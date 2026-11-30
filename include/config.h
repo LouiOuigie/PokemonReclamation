@@ -3,6 +3,13 @@
 
 #include "global.h"
 
+// Development only. When defined, a new game starts with the Kanto campaign
+// already complete (badges, National Dex with 80 species owned, Elite Four
+// rematch beaten, a strong party). Oak's speech and naming are skipped and
+// the player starts in Oak's lab facing him, so pressing A gives the Summons.
+// Must stay commented out for releases.
+//#define DEBUG_START_AT_SUMMONS
+
 // In the Generation 3 games, Asserts were used in various debug builds.
 // Ruby/Sapphire and Emerald do not have these asserts while Fire Red
 // still has them in the ROM. This is because the developers forgot

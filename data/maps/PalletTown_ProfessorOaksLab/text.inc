@@ -355,3 +355,21 @@ PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
     .string "ONE ISLAND first…\p"
     .string "Anyways, I'm outta here!$"
 
+
+PalletTown_ProfessorOaksLab_Text_Summons::
+    .string "OAK: {PLAYER}! Champion twice over,\n"
+    .string "and a POKéDEX this full…\p"
+    .string "There is nothing left in KANTO\n"
+    .string "that can test you.\p"
+    .string "West of here lies JOHTO. New\n"
+    .string "POKéMON, eight GYMS, and a friend\l"
+    .string "of mine, PROF. ELM.\p"
+    .string "A ship to JOHTO leaves from\n"
+    .string "VERMILION HARBOR.\p"
+    .string "Bring your very best team.\n"
+    .string "I will meet you at the dock.$"
+
+PalletTown_ProfessorOaksLab_Text_SummonsReminder::
+    .string "OAK: The ship to JOHTO is waiting\n"
+    .string "at VERMILION HARBOR, {PLAYER}.\p"
+    .string "Bring your very best team.$"

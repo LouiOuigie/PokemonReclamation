@@ -29,6 +29,14 @@
 #include "berry_powder.h"
 #include "pokemon_jump.h"
 #include "event_scripts.h"
+#ifdef DEBUG_START_AT_SUMMONS
+#include "pokemon.h"
+#include "pokedex.h"
+#include "constants/species.h"
+#include "constants/moves.h"
+#include "constants/flags.h"
+#include "constants/vars.h"
+#endif
 
 // this file's functions
 static void ResetMiniGamesResults(void);
@@ -104,6 +112,63 @@ void ResetMenuAndMonGlobals(void)
     ResetSpecialVars();
 }
 
+#ifdef DEBUG_START_AT_SUMMONS
+#define DEBUG_OWNED_COUNT 80
+#define DEBUG_PARTY_LEVEL 70
+
+static void DebugSetUpSummonsState(void)
+{
+    static const u16 sParty[PARTY_SIZE] = {
+        SPECIES_CHARIZARD, SPECIES_SNORLAX, SPECIES_LAPRAS,
+        SPECIES_ALAKAZAM, SPECIES_JOLTEON, SPECIES_DRAGONITE,
+    };
+    u16 i;
+    struct Pokemon mon;
+
+    // Story progress
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    FlagSet(FLAG_SYS_POKEDEX_GET);
+    FlagSet(FLAG_SYS_B_DASH);
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    FlagSet(FLAG_SYS_CAN_LINK_WITH_RS);
+    FlagSet(FLAG_BEAT_ELITE_FOUR_REMATCH);
+    EnableNationalPokedex();
+    for (i = FLAG_BADGE01_GET; i <= FLAG_BADGE08_GET; i++)
+        FlagSet(i);
+    for (i = FLAG_WORLD_MAP_PALLET_TOWN; i <= FLAG_WORLD_MAP_SAFFRON_CITY; i++)
+        FlagSet(i);
+
+    // Pallet Town and Oak's lab as they are after the National Dex scene
+    VarSet(VAR_MAP_SCENE_PALLET_TOWN_OAK, 3);
+    VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9);
+    FlagClear(FLAG_HIDE_OAK_IN_HIS_LAB);
+    FlagSet(FLAG_HIDE_OAK_IN_PALLET_TOWN);
+    FlagSet(FLAG_HIDE_RIVAL_IN_LAB);
+    FlagSet(FLAG_HIDE_BULBASAUR_BALL);
+    FlagSet(FLAG_HIDE_SQUIRTLE_BALL);
+    FlagSet(FLAG_HIDE_CHARMANDER_BALL);
+    FlagSet(FLAG_HIDE_POKEDEX);
+
+    for (i = 1; i <= DEBUG_OWNED_COUNT; i++)
+    {
+        GetSetPokedexFlag(i, FLAG_SET_SEEN);
+        GetSetPokedexFlag(i, FLAG_SET_CAUGHT);
+    }
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        CreateMon(&mon, sParty[i], DEBUG_PARTY_LEVEL, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        if (sParty[i] == SPECIES_DRAGONITE)
+            SetMonMoveSlot(&mon, MOVE_FLY, 0);
+        GiveMonToPlayer(&mon);
+    }
+
+    // Start in Oak's lab, standing in front of him
+    SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
+    WarpIntoMap();
+}
+#endif // DEBUG_START_AT_SUMMONS
+
 void NewGameInitData(void)
 {
     u8 rivalName[PLAYER_NAME_LENGTH + 1];
@@ -149,6 +214,9 @@ void NewGameInitData(void)
     RunScriptImmediately(EventScript_ResetAllMapFlags);
     StringCopy(gSaveBlock1Ptr->rivalName, rivalName);
     ResetTrainerTowerResults();
+#ifdef DEBUG_START_AT_SUMMONS
+    DebugSetUpSummonsState();
+#endif
 }
 
 static void ResetMiniGamesResults(void)

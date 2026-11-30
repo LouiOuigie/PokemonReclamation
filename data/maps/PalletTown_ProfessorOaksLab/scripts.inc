@@ -568,7 +568,7 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
-	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
+	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_TrySummons
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_TryStartNationalDexScene
 	goto_if_eq VAR_MAP_SCENE_CERULEAN_CITY_RIVAL, 1, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
@@ -578,6 +578,29 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 3, PalletTown_ProfessorOaksLab_EventScript_OakCanReachNextTownWithMon
 	msgbox PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose
 	release
+	end
+
+@ The Summons: Oak invites the player to Johto once the Elite Four rematch
+@ is beaten and SUMMONS_OWNED_COUNT species are owned in the National Dex.
+.set SUMMONS_OWNED_COUNT, 80
+
+PalletTown_ProfessorOaksLab_EventScript_TrySummons::
+	goto_if_set FLAG_RECEIVED_JOHTO_SUMMONS, PalletTown_ProfessorOaksLab_EventScript_SummonsReminder
+	goto_if_unset FLAG_BEAT_ELITE_FOUR_REMATCH, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
+	setvar VAR_0x8004, 1
+	specialvar VAR_RESULT, GetPokedexCount
+	goto_if_lt VAR_0x8006, SUMMONS_OWNED_COUNT, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	msgbox PalletTown_ProfessorOaksLab_Text_Summons
+	setflag FLAG_RECEIVED_JOHTO_SUMMONS
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_SummonsReminder::
+	goto_if_questlog EventScript_ReleaseEnd
+	msgbox PalletTown_ProfessorOaksLab_Text_SummonsReminder
+	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex::

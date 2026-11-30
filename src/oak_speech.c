@@ -685,6 +685,17 @@ static void CB2_NewGameScene(void)
 
 void StartNewGameScene(void)
 {
+#ifdef DEBUG_START_AT_SUMMONS
+    // Skip Oak's speech and the naming screens.
+    static const u8 sDebugPlayerName[] = _("DEBUG");
+    static const u8 sDebugRivalName[] = _("BLUE");
+
+    gSaveBlock2Ptr->playerGender = MALE;
+    StringCopy(gSaveBlock2Ptr->playerName, sDebugPlayerName);
+    StringCopy(gSaveBlock1Ptr->rivalName, sDebugRivalName);
+    SetMainCallback2(CB2_NewGame);
+    return;
+#endif
     gPlttBufferUnfaded[0] = RGB_BLACK;
     gPlttBufferFaded[0]   = RGB_BLACK;
     CreateTask(Task_NewGameScene, 0);

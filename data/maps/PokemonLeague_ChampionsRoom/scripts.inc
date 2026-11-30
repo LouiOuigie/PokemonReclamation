@@ -58,6 +58,7 @@ PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	savebgm MUS_VICTORY_GYM_LEADER
 	call_if_unset FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_ChampionsRoom_EventScript_Battle
 	call_if_set FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_ChampionsRoom_EventScript_Rematch
+	call_if_set FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_ChampionsRoom_EventScript_SetBeatRematch
 	setflag FLAG_TEMP_4
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_CHAMP
@@ -110,6 +111,11 @@ PokemonLeague_ChampionsRoom_EventScript_Rematch::
 	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_RematchSquirtle
 	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_RematchBulbasaur
 	call_if_eq VAR_STARTER_MON, 0, PokemonLeague_ChampionsRoom_EventScript_RematchCharmander
+	return
+
+@ Unlike FLAG_DEFEATED_CHAMP, this is never cleared. It is one of the Summons conditions.
+PokemonLeague_ChampionsRoom_EventScript_SetBeatRematch::
+	setflag FLAG_BEAT_ELITE_FOUR_REMATCH
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Intro::
