@@ -14,6 +14,18 @@ _Avoid_: Base game, vanilla game
 The added second campaign: Crystal's main story path from New Bark Town to the Indigo Plateau, played under FireRed's rules.
 _Avoid_: Post-game, Crystal part, Gen 2 part
 
+**Gold**:
+The protagonist of Pokémon Gold and Crystal, here a New Bark Town boy who receives his first Pokémon the same day as the player and becomes their friendly rival through the Johto campaign.
+_Avoid_: Ethan, the Johto hero, the player (the player is the Kanto Champion)
+
+**Silver**:
+The red-haired boy who steals the last of Professor Elm's starters and battles the player repeatedly, as Crystal's rival does; hostile where Gold is friendly.
+_Avoid_: The rival (there are two; name the one meant), ???
+
+**Johto starter**:
+One of Cyndaquil, Totodile and Chikorita. The player chooses first, Gold takes the one whose type beats the player's, and Silver steals the one left.
+_Avoid_: Starter (alone, when the Kanto starter could be meant)
+
 **Summons**:
 Professor Oak's invitation to travel to Johto, offered once the Kanto campaign is complete and 80 species are owned.
 _Avoid_: Trigger, unlock

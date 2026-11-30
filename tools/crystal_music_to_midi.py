@@ -1,0 +1,1042 @@
+#!/usr/bin/env python3
+"""Convert a pokecrystal music .asm file to a Standard MIDI File for mid2agb.
+
+Usage:
+    crystal_music_to_midi.py SONG.asm OUT.mid --profile gb|firered|FILE.json
+                             [--song Music_Label] [--report]
+    crystal_music_to_midi.py --check OUT.mid      (parse a MIDI back, print stats)
+
+Only the Python standard library is used; the MIDI bytes are written by hand.
+
+Timing model
+------------
+Crystal: a note lasts  length * speed * tempo / 256  video frames, where
+`speed` is the first argument of note_type / drum_speed and `tempo` the
+argument of the tempo command.  A quarter note is 48 "units" (length*speed,
+e.g. length 4 at speed 12), so with PPQN = 48 one MIDI tick is exactly one
+unit and nothing is rounded.  BPM = 60 * 59.7275 * 256 / (48 * tempo)
+= 19113.6 / tempo (the docs' 19200 / tempo assumes 60.0 fps).
+mid2agb rescales to 24 clocks per quarter and stores tempo as BPM/2, so the
+converter writes the nearest even BPM into the MIDI.
+
+Pitch model
+-----------
+Crystal's FrequencyTable row 1 (C_ = $F82C) is register 44 -> 65.4 Hz = MIDI 36
+and `octave n` shifts it up n-1 octaves, so on the square channels
+    midi = 24 + 12 * octave + (pitch - 1)        (C_ = 1 ... B_ = 12)
+The wave channel plays the same register one octave lower (32-step wave).
+The converter always works in sounding pitch; a profile can transpose a part
+(the "gb" profile adds 12 back on the wave channel because the GBA's PSG wave
+channel has the same one-octave drop built in, which makes the frequency
+registers identical to Crystal's).
+
+Profiles
+--------
+A profile says how each Crystal channel becomes a MIDI track.  See PROFILES
+below; a JSON file with the same structure can be passed instead of a name.
+Per channel:
+    name       track name
+    volume     CC7 (0-127)
+    pan        CC10 offset from centre (-64..63), or "auto" to follow the
+               song's stereo_panning commands scaled by profile["pan_width"]
+    transpose  semitones added to every note
+    velocity   {"base": b, "per": p}  -> velocity = b + p * level, where level
+               is the Crystal volume as a 0-15 nibble (wave channel volumes
+               1/2/3 count as 15/8/4);  or "gb" -> 8 * level + 4, which makes
+               the GBA PSG envelope start at exactly that nibble when the
+               track volume and the song master volume are both 127
+    program    fixed MIDI program, or
+    gb         {"square_base": n, "swell_base": n} / {"wave_base": n}: pick the
+               program from duty cycle + envelope (see voicegroup191), or
+    rules      list of dicts; the first one whose conditions all match a note
+               wins.  Conditions: duty, if_volume, fade, fade_min, fade_max,
+               fade_negative, wave,
+               key_min, key_max (sounding MIDI key before transpose).
+               Results: program, transpose, volume, velocity, level_add.
+    drums      (noise channel) {drum name from drumkits.asm: {"program", "key",
+               "velocity", "gate" (ticks)} or {"drop": true}}; an exact name
+               wins over a name-prefix entry ("Snare"), then "default".  With
+               no match the conversion stops rather than guessing.
+"""
+
+import argparse
+import json
+import math
+import os
+import re
+import struct
+import sys
+
+PPQN = 48                 # one tick == one Crystal length*speed unit
+GB_FPS = 59.7275
+PITCHES = {"C_": 1, "C#": 2, "D_": 3, "D#": 4, "E_": 5, "F_": 6,
+           "F#": 7, "G_": 8, "G#": 9, "A_": 10, "A#": 11, "B_": 12}
+WAVE_LEVEL = {0: 0, 1: 15, 2: 8, 3: 4}     # ch3 volume code -> 0-15 nibble
+
+# Commands that are understood.  Anything else that is actually reached while
+# playing a channel raises an error (nothing is dropped silently).
+IGNORED_WITH_WARNING = {
+    "pitch_offset": "fine detune is not reproduced",
+    "sfx_priority_on": "no effect on music conversion",
+    "sfx_priority_off": "no effect on music conversion",
+}
+
+# Percussion for the FireRed-style profiles.  FireRed's town and route themes
+# play their hats and ticks on the PSG noise channel (program 126 = 15-bit
+# noise, 127 = 7-bit noise in every music voicegroup), and the Crystal drums
+# used so far are all single short noise bursts, so each one maps to the noise
+# voice of the same width at the key whose gNoiseTable entry gives the same
+# clock rate as Crystal's noise_note frequency byte.  Velocities assume track
+# volume 80 and master volume 90 and give an envelope start of 4 (81) or 5 (99)
+# out of 15, the level FireRed's own hats sit at.  A drum that is not listed
+# is an error: look it up in pokecrystal/audio/drumkits.asm and add it.
+#   name       Crystal noise_note            -> voice, key
+#   Triangle1  vol 5 fade 1 freq $2A (7-bit)  -> 127, 72
+#   HiHat1     vol 8 fade 1 freq $10          -> 126, 79
+#   Snare13    vol 5 fade 1 freq $32          -> 126, 68
+#   Drum27     vol 9 fade 2 freq $10 (longer) -> 126, 79, longer gate
+#   Drum28     vol 9 fade 1 freq $00          -> 126, 80
+FIRERED_NOISE_TRACK = {
+    "name": "Noise percussion", "volume": 80, "pan": 0,
+    "drums": {
+        "Triangle1": {"program": 127, "key": 72, "velocity": 81, "gate": 4},
+        "HiHat1": {"program": 126, "key": 79, "velocity": 81, "gate": 4},
+        "Snare13": {"program": 126, "key": 68, "velocity": 81, "gate": 4},
+        "Drum27": {"program": 126, "key": 79, "velocity": 99, "gate": 12},
+        "Drum28": {"program": 126, "key": 80, "velocity": 99, "gate": 4},
+    },
+}
+
+PROFILES = {
+    # Game Boy style: voicegroup191 (pokefirered/sound/voice_groups.inc).
+    #   0-31   square 1, program = duty*8 + fade   (fade 0 = held, 1-7 = decay)
+    #   32-63  square 2, same layout
+    #   64-67  square 1 swell (negative fade), by duty;  68-71 square 2 swell
+    #   72-81  programmable wave with Crystal wave 0-9
+    #   82-83  noise (15-bit / 7-bit)
+    "gb": {
+        "midi_cfg": "-E -R0 -G191 -V127",
+        "pan_width": 63,
+        "vibrato_scale": 1.0,
+        "channels": {
+            "1": {"name": "Square 1", "volume": 127, "pan": "auto",
+                  "velocity": "gb",
+                  "gb": {"square_base": 0, "swell_base": 64}, "swell_level_add": 3},
+            "2": {"name": "Square 2", "volume": 127, "pan": "auto",
+                  "velocity": "gb",
+                  "gb": {"square_base": 32, "swell_base": 68}, "swell_level_add": 3},
+            "3": {"name": "Wave", "volume": 127, "pan": "auto",
+                  "velocity": "gb", "transpose": 12,
+                  "gb": {"wave_base": 72}},
+            "4": {"name": "Noise", "volume": 127, "pan": "auto",
+                  "velocity": "gb",
+                  # rough guesses by name prefix; not checked against any song
+                  "drums": {"default": {"program": 83, "key": 60, "velocity": 84, "gate": 6},
+                            "Kick": {"program": 82, "key": 48, "velocity": 100, "gate": 6},
+                            "Snare": {"program": 82, "key": 67, "velocity": 92, "gate": 8},
+                            "HiHat": {"program": 83, "key": 72, "velocity": 60, "gate": 3},
+                            "Triangle": {"program": 83, "key": 79, "velocity": 52, "gate": 12}}},
+        },
+    },
+    # FireRed style: voicegroup173 (Pewter City's), sampled instruments.
+    #   73 flute, 24 nylon guitar, 25 nylon guitar (soft attack),
+    #   35 fretless bass, 5 detuned EP (high), 48 string ensemble, 0 drum kit
+    "firered": {
+        "midi_cfg": "-E -R50 -G173 -V090",
+        "pan_width": 32,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "Guitar", "volume": 62, "pan": 30,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 25, "volume": 72},
+                      {"program": 24},
+                  ]},
+            "2": {"name": "Bass / EP", "volume": 90, "pan": 0,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"key_max": 61, "program": 35, "transpose": -12, "volume": 92},
+                      {"program": 5, "transpose": -12, "volume": 58},
+                  ]},
+            "3": {"name": "Flute / Strings", "volume": 96, "pan": -14,
+                  "velocity": {"base": 52, "per": 4},
+                  "rules": [
+                      {"key_max": 59, "program": 48, "volume": 56},
+                      {"program": 73, "volume": 96},
+                  ]},
+            "4": dict(FIRERED_NOISE_TRACK),
+        },
+    },
+    # Route 29 on voicegroup153 (Route 11's): piano / flute lead, harp, PSG wave bass.
+    "firered-route29": {
+        "midi_cfg": "-E -R50 -G153 -V090",
+        "pan_width": 32,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "Harp", "volume": 60, "pan": 28,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 46},
+            "2": {"name": "Piano / Flute", "volume": 92, "pan": 0,
+                  "velocity": {"base": 52, "per": 4},
+                  "rules": [
+                      {"fade_min": 4, "program": 73, "volume": 108, "velocity": {"base": 36, "per": 4}},
+                      {"program": 1},
+                  ]},
+            # program 92 = programmable wave (single-cycle sample), which has
+            # the Game Boy's octave drop built in, hence +12
+            "3": {"name": "Wave bass", "volume": 44, "pan": 0, "transpose": 12,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 92},
+            "4": dict(FIRERED_NOISE_TRACK),
+        },
+    },
+    # Elm's Lab on voicegroup173: Oak's Lab's guitar / bass voices plus a noise hat.
+    "firered-elmslab": {
+        "midi_cfg": "-E -R50 -G173 -V090",
+        "pan_width": 32,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "EP", "volume": 50, "pan": -28,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 4},
+            "2": {"name": "Guitar", "volume": 96, "pan": 0,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 24},
+            "3": {"name": "Bass", "volume": 92, "pan": 8, "transpose": -12,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 35},
+            "4": dict(FIRERED_NOISE_TRACK),
+        },
+    },
+    # Cherrygrove City on voicegroup172 (Vermilion's): flute, EP, PSG wave bass.
+    "firered-cherrygrove": {
+        "midi_cfg": "-E -R50 -G172 -V090",
+        "pan_width": 32,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "EP", "volume": 52, "pan": -26,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 4},
+            "2": {"name": "Flute", "volume": 100, "pan": 10,
+                  "velocity": {"base": 40, "per": 4},
+                  "program": 73},
+            # program 92 here is a two-cycle wave sample, so it sounds at the
+            # written key: no transpose
+            "3": {"name": "Wave bass", "volume": 100, "pan": 0,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 92},
+            "4": dict(FIRERED_NOISE_TRACK),
+        },
+    },
+}
+
+
+class ConvertError(Exception):
+    pass
+
+
+def warn(msg):
+    print("warning: " + msg, file=sys.stderr)
+
+
+# --------------------------------------------------------------------------
+# Parsing the .asm
+# --------------------------------------------------------------------------
+
+def parse_int(tok):
+    tok = tok.strip()
+    if tok.upper() == "TRUE":
+        return 1
+    if tok.upper() == "FALSE":
+        return 0
+    neg = tok.startswith("-")
+    if neg:
+        tok = tok[1:].strip()
+    if tok.startswith("$"):
+        v = int(tok[1:], 16)
+    elif tok.startswith("%"):
+        v = int(tok[1:], 2)
+    else:
+        v = int(tok)
+    return -v if neg else v
+
+
+def parse_asm(path):
+    """Return (commands, labels).  commands = [(op, [raw args], lineno)],
+    labels = {full label name: index into commands}.  Local labels (.x) are
+    stored as Global.x."""
+    cmds, labels = [], {}
+    scope = None
+    with open(path, encoding="utf-8") as f:
+        for lineno, raw in enumerate(f, 1):
+            line = raw.split(";", 1)[0].strip()
+            if not line:
+                continue
+            m = re.match(r"^(\.?[A-Za-z_][A-Za-z0-9_]*)::?\s*(.*)$", line)
+            if not m:
+                # rgbds also accepts a local label with no colon on its own line
+                m = re.match(r"^(\.[A-Za-z_][A-Za-z0-9_]*)()$", line)
+            if m:
+                name = m.group(1)
+                if name.startswith("."):
+                    if scope is None:
+                        raise ConvertError("%s:%d: local label before any global label" % (path, lineno))
+                    name = scope + name
+                else:
+                    scope = name
+                labels[name] = len(cmds)
+                line = m.group(2).strip()
+                if not line:
+                    continue
+            parts = line.split(None, 1)
+            op = parts[0]
+            args = [a.strip() for a in parts[1].split(",")] if len(parts) > 1 else []
+            cmds.append((op, args, lineno, scope))
+    return cmds, labels
+
+
+def find_songs(cmds, labels):
+    """Return {song label: {channel number: label}} from the headers."""
+    songs = {}
+    for name, idx in labels.items():
+        if "." in name or idx >= len(cmds) or cmds[idx][0] != "channel_count":
+            continue
+        n = parse_int(cmds[idx][1][0])
+        chans = {}
+        for op, args, lineno, _ in cmds[idx + 1: idx + 1 + n]:
+            if op != "channel":
+                raise ConvertError("line %d: expected 'channel' in header of %s" % (lineno, name))
+            chans[parse_int(args[0])] = args[1]
+        songs[name] = chans
+    return songs
+
+
+def load_drumkits(asm_path):
+    """Read pokecrystal/audio/drumkits.asm (found relative to the song) and
+    return [[names of kit 0], ...], or None if it is not there."""
+    p = os.path.join(os.path.dirname(os.path.abspath(asm_path)), "..", "drumkits.asm")
+    if not os.path.exists(p):
+        return None
+    kits, cur = [], None
+    with open(p, encoding="utf-8") as f:
+        for line in f:
+            line = line.split(";", 1)[0].strip()
+            m = re.match(r"^Drumkit(\d+):", line)
+            if m:
+                cur = []
+                kits.append(cur)
+                continue
+            if re.match(r"^[A-Za-z_0-9]+:", line):
+                cur = None if not line.startswith("Drumkit") else cur
+                continue
+            m = re.match(r"^dw\s+(\w+)", line)
+            if m and cur is not None:
+                cur.append(m.group(1))
+    return kits
+
+
+# --------------------------------------------------------------------------
+# Running one channel
+# --------------------------------------------------------------------------
+
+class Note:
+    __slots__ = ("start", "dur", "key", "attrs", "drum")
+
+    def __init__(self, start, dur, key, attrs, drum=None):
+        self.start, self.dur, self.key, self.attrs, self.drum = start, dur, key, attrs, drum
+
+    def sig(self, origin):
+        return (self.start - origin, self.dur, self.key, self.attrs, self.drum)
+
+
+class ChannelRun:
+    """Interprets one channel.  Produces notes (absolute ticks), tempo changes
+    and the loop region [loop_start, loop_end) if the channel loops forever."""
+
+    MAX_STEPS = 2000000
+
+    def __init__(self, cmds, labels, chan_no, entry_label, path):
+        self.cmds, self.labels, self.chan, self.path = cmds, labels, chan_no, path
+        if entry_label not in labels:
+            raise ConvertError("channel %d: label %s not found" % (chan_no, entry_label))
+        self.pc = labels[entry_label]
+        self.time = 0
+        self.notes = []
+        self.tempos = []            # (tick, crystal tempo value)
+        self.warned = set()
+        # channel state
+        self.octave = 4             # engine default is whatever was left; 4 is a safe guess
+        self.octave_set = False
+        self.speed = 12
+        self.volume = 15 if chan_no != 3 else 1
+        self.fade = 0
+        self.duty = 0
+        self.vibrato = (0, 0, 0)
+        self.pan = (1, 1)
+        self.tr_oct = 0
+        self.tr_pitch = 0
+        self.drumkit = None
+        self.call_stack = []
+        self.loop_count = 0
+        self.loop_start = None
+        self.loop_end = None
+        self.ended = False
+        self.steps = 0
+        self.looping = False        # engine's SOUND_LOOPING flag (one counter per channel)
+        self.seen = {}
+        self.cycle = None
+
+    def err(self, lineno, msg):
+        raise ConvertError("%s:%d (channel %d): %s" % (self.path, lineno, self.chan, msg))
+
+    def target(self, name, scope, lineno):
+        full = scope + name if name.startswith(".") else name
+        if full not in self.labels:
+            self.err(lineno, "unknown label %s" % name)
+        return self.labels[full]
+
+    def attrs(self):
+        return (self.duty, self.volume, self.fade, self.vibrato, self.pan)
+
+    def state_key(self):
+        return (self.octave, self.speed, self.volume, self.fade, self.duty, self.vibrato,
+                self.pan, self.tr_oct, self.tr_pitch, self.drumkit, self.looping,
+                self.loop_count, tuple(self.call_stack))
+
+    def jump(self, tgt):
+        """Take a jump.  Returns True when the channel is now provably periodic."""
+        self.pc = tgt
+        key = (tgt, self.state_key())
+        if key in self.seen:
+            if self.seen[key] == self.time:
+                raise ConvertError("channel %d: endless loop that takes no time" % self.chan)
+            self.cycle = (self.seen[key], self.time)
+            return True
+        self.seen[key] = self.time
+        return False
+
+    def run(self):
+        """Play until the channel ends ('end') or is known to repeat ('loop';
+        self.cycle = (tick, later tick) with identical state)."""
+        while True:
+            self.steps += 1
+            if self.steps > self.MAX_STEPS:
+                raise ConvertError("channel %d: gave up after %d commands (runaway loop?)"
+                                   % (self.chan, self.steps))
+            if self.pc >= len(self.cmds):
+                raise ConvertError("channel %d ran off the end of the file" % self.chan)
+            op, a, lineno, scope = self.cmds[self.pc]
+            self.pc += 1
+
+            if op == "note":
+                if self.chan == 4:
+                    self.err(lineno, "'note' on the noise channel (expected drum_note)")
+                if a[0] not in PITCHES:
+                    self.err(lineno, "unknown pitch %r" % a[0])
+                if not self.octave_set:
+                    self.err(lineno, "note before any 'octave' command")
+                dur = parse_int(a[1]) * self.speed
+                key = 24 + 12 * (self.octave - self.tr_oct) + PITCHES[a[0]] - 1 + self.tr_pitch
+                if self.chan == 3:
+                    key -= 12
+                self.notes.append(Note(self.time, dur, key, self.attrs()))
+                self.time += dur
+            elif op == "drum_note":
+                if self.chan != 4:
+                    self.err(lineno, "drum_note outside the noise channel")
+                dur = parse_int(a[1]) * self.speed
+                self.notes.append(Note(self.time, dur, 0, self.attrs(),
+                                       drum=(self.drumkit, parse_int(a[0]))))
+                self.time += dur
+            elif op == "rest":
+                self.time += parse_int(a[0]) * self.speed
+            elif op == "octave":
+                self.octave = parse_int(a[0])
+                self.octave_set = True
+            elif op == "note_type":
+                self.speed = parse_int(a[0])
+                if len(a) >= 3:
+                    self.volume, self.fade = parse_int(a[1]), parse_int(a[2])
+            elif op == "drum_speed":
+                self.speed = parse_int(a[0])
+            elif op == "volume_envelope":
+                self.volume, self.fade = parse_int(a[0]), parse_int(a[1])
+            elif op == "duty_cycle":
+                self.duty = parse_int(a[0]) & 3
+            elif op == "tempo":
+                self.tempos.append((self.time, parse_int(a[0])))
+            elif op == "volume":
+                if (parse_int(a[0]), parse_int(a[1])) != (7, 7):
+                    self.note_once("volume", lineno, "master volume other than 7,7 is not reproduced")
+            elif op in ("stereo_panning", "force_stereo_panning"):
+                self.pan = (1 if parse_int(a[0]) else 0, 1 if parse_int(a[1]) else 0)
+            elif op == "vibrato":
+                if len(a) >= 3:
+                    self.vibrato = (parse_int(a[0]), parse_int(a[1]), parse_int(a[2]))
+                else:
+                    b = parse_int(a[1])
+                    self.vibrato = (parse_int(a[0]), b >> 4, b & 15)
+            elif op == "transpose":
+                self.tr_oct, self.tr_pitch = parse_int(a[0]), parse_int(a[1])
+            elif op == "toggle_noise":
+                if a:
+                    self.drumkit = parse_int(a[0])
+                # without an argument it mutes the channel; kept as "no change"
+            elif op == "sound_call":
+                if self.call_stack:
+                    self.err(lineno, "nested sound_call (the Crystal engine has one return slot)")
+                self.call_stack.append(self.pc)
+                self.pc = self.target(a[0], scope, lineno)
+            elif op == "sound_ret":
+                if self.call_stack:
+                    self.pc = self.call_stack.pop()
+                else:
+                    self.ended = True
+                    return "end"
+            elif op == "sound_jump":
+                if self.jump(self.target(a[0], scope, lineno)):
+                    return "loop"
+            elif op == "sound_loop":
+                count = parse_int(a[0])
+                tgt = self.target(a[1], scope, lineno)
+                if count == 0 and not self.looping:
+                    if self.jump(tgt):
+                        return "loop"
+                else:
+                    # Same as the engine (Music_Loop): one counter and one
+                    # "looping" flag per channel; the body plays `count` times
+                    # in total, and while the flag is set even a count of 0 is
+                    # treated as a counted loop.
+                    if not self.looping:
+                        self.looping = True
+                        self.loop_count = count - 1
+                    if self.loop_count == 0:
+                        self.looping = False
+                    else:
+                        self.loop_count -= 1
+                        if self.jump(tgt):
+                            return "loop"
+            elif op in IGNORED_WITH_WARNING:
+                self.note_once(op, lineno, IGNORED_WITH_WARNING[op])
+            else:
+                self.err(lineno, "unsupported command '%s %s'" % (op, ", ".join(a)))
+
+    def note_once(self, key, lineno, msg):
+        if key not in self.warned:
+            self.warned.add(key)
+            warn("%s:%d (channel %d): %s: %s" % (os.path.basename(self.path), lineno, self.chan, key, msg))
+
+
+def run_channel(cmds, labels, chan_no, entry, path):
+    """Play a channel and find its loop.  Returns the ChannelRun with
+    loop_start/loop_end set (None if the channel ends with sound_ret).
+
+    A channel is periodic once it takes a jump with exactly the same engine
+    state (octave, envelope, loop counter, ...) as at an earlier jump to the
+    same place; that gives the period.  The loop start is then moved back as
+    far as the notes really repeat, which for an ordinary song is the loop
+    label itself.  Because the state carries over a jump, a song whose first
+    pass differs from later ones simply gets a longer intro."""
+    r = ChannelRun(cmds, labels, chan_no, entry, path)
+    if r.run() == "end":
+        return r
+    t_a, t_b = r.cycle
+    period = t_b - t_a
+    notes = r.notes
+    i = len([n for n in notes if n.start < t_a]) - 1
+    j = len(notes) - 1
+    start = t_a
+    while i >= 0 and notes[j].start >= t_a and notes[i].sig(0) == notes[j].sig(period):
+        start = notes[i].start
+        i -= 1
+        j -= 1
+    prev_a = notes[i].start + notes[i].dur if i >= 0 else 0
+    prev_b = notes[j].start + notes[j].dur - period if j >= 0 else 0
+    start = max(0, min(start, max(prev_a, prev_b)))     # also take leading silence
+    r.loop_start, r.loop_end = start, start + period
+    return r
+
+
+def extend_channel(r, until):
+    """Unroll a looping channel's notes so they cover [0, until)."""
+    if r.loop_start is None:
+        return [n for n in r.notes if n.start < until]
+    # r.notes covers intro + (possibly one settling pass) + ... + one body ending at loop_end
+    body = [n for n in r.notes if r.loop_start <= n.start < r.loop_end]
+    out = [n for n in r.notes if n.start < r.loop_end]
+    length = r.loop_end - r.loop_start
+    shift = length
+    while r.loop_start + shift < until:
+        for n in body:
+            out.append(Note(n.start + shift, n.dur, n.key, n.attrs, n.drum))
+        shift += length
+    res = []
+    for n in out:
+        if n.start >= until:
+            continue
+        if n.start + n.dur > until:
+            if n.drum is None:
+                warn("channel %d: note at tick %d cut at the loop end" % (r.chan, n.start))
+            n = Note(n.start, until - n.start, n.key, n.attrs, n.drum)
+        res.append(n)
+    return res
+
+
+# --------------------------------------------------------------------------
+# MIDI writing
+# --------------------------------------------------------------------------
+
+def vlq(n):
+    out = [n & 0x7F]
+    n >>= 7
+    while n:
+        out.append((n & 0x7F) | 0x80)
+        n >>= 7
+    return bytes(reversed(out))
+
+
+def track_chunk(events):
+    """events: list of (tick, order, bytes).  Sorted by tick then order."""
+    events = sorted(events, key=lambda e: (e[0], e[1]))
+    data = bytearray()
+    last = 0
+    for tick, _, payload in events:
+        data += vlq(tick - last) + payload
+        last = tick
+    data += vlq(0) + b"\xFF\x2F\x00"
+    return b"MTrk" + struct.pack(">I", len(data)) + bytes(data)
+
+
+def meta(kind, payload):
+    return bytes([0xFF, kind]) + vlq(len(payload)) + payload
+
+
+def crystal_bpm(tempo):
+    return 60.0 * GB_FPS * 256.0 / (48.0 * tempo)
+
+
+def clamp(v, lo, hi):
+    return max(lo, min(hi, v))
+
+
+def vib_cents(extent, key, wave):
+    """Peak pitch deviation (cents) of Crystal vibrato `extent` at a note.
+    The engine nudges the 11-bit frequency register by about extent/2 either
+    way; one register step is 1/(2048-x) of the period."""
+    reg_key = key + 12 if wave else key          # wave sounds an octave below its register
+    period = 2048.0 - 44.0                        # C at MIDI 36
+    period /= 2.0 ** ((reg_key - 36) / 12.0)
+    if period < 1:
+        period = 1
+    return 1731.0 * (extent / 2.0) / period
+
+
+class TrackBuilder:
+    def __init__(self, midi_chan, name):
+        self.ch = midi_chan
+        self.ev = [(0, 0, meta(0x03, name.encode("ascii", "replace")))]
+        self.state = {}
+
+    def cc(self, tick, num, val, force=False):
+        val = clamp(int(val), 0, 127)
+        if not force and self.state.get(("cc", num)) == val:
+            return
+        self.state[("cc", num)] = val
+        self.ev.append((tick, 2, bytes([0xB0 | self.ch, num, val])))
+
+    def program(self, tick, prog, force=False):
+        if not force and self.state.get("prog") == prog:
+            return
+        self.state["prog"] = prog
+        self.ev.append((tick, 1, bytes([0xC0 | self.ch, prog])))
+
+    def note(self, tick, dur, key, vel):
+        self.ev.append((tick, 5, bytes([0x90 | self.ch, key, vel])))
+        self.ev.append((tick + dur, 0, bytes([0x80 | self.ch, key, 0])))   # offs sort first
+
+
+def match_rule(rule, note, chan_no):
+    duty, volume, fade, _, _ = note.attrs
+    if "duty" in rule and rule["duty"] != duty:
+        return False
+    if "if_volume" in rule and rule["if_volume"] != volume:
+        return False
+    if "fade" in rule and rule["fade"] != fade:
+        return False
+    if "fade_negative" in rule and rule["fade_negative"] != (fade < 0):
+        return False
+    if "fade_min" in rule and fade < rule["fade_min"]:
+        return False
+    if "fade_max" in rule and fade > rule["fade_max"]:
+        return False
+    if "wave" in rule and (chan_no != 3 or rule["wave"] != fade):
+        return False
+    if "key_min" in rule and note.key < rule["key_min"]:
+        return False
+    if "key_max" in rule and note.key > rule["key_max"]:
+        return False
+    return True
+
+
+def resolve_voice(cfg, note, chan_no, drumkits):
+    """Return (program, key, velocity, volume, gate_ticks or None) for a note."""
+    duty, volume, fade, _, _ = note.attrs
+    level = WAVE_LEVEL.get(volume, 15) if chan_no == 3 else clamp(volume, 0, 15)
+    transpose = cfg.get("transpose", 0)
+    track_vol = cfg.get("volume", 100)
+    velocity_cfg = cfg.get("velocity", {"base": 64, "per": 4})
+    gate = None
+    key = note.key
+
+    if note.drum is not None:
+        kit, inst = note.drum
+        dcfg = cfg.get("drums")
+        if dcfg is None:
+            raise ConvertError("profile has no 'drums' mapping for channel 4")
+        name = None
+        if drumkits is not None and kit is not None and kit < len(drumkits) and inst < len(drumkits[kit]):
+            name = drumkits[kit][inst]
+        entry = dcfg.get(name) if name else None
+        if entry is None and name:
+            for prefix, val in dcfg.items():
+                if prefix != "default" and name.startswith(prefix) and not name[len(prefix):].strip("0123456789"):
+                    entry = val
+                    break
+        if entry is None:
+            entry = dcfg.get("default")
+        if entry is None:
+            raise ConvertError("drum kit %s instrument %d (%s) has no entry in the profile's drum map"
+                               % (kit, inst, name or "name unknown: drumkits.asm not found"))
+        if entry.get("drop"):
+            return 0, 0, 0, track_vol, None
+        key = entry["key"]
+        if not 0 <= key <= 127:
+            raise ConvertError("drum map key %d out of range" % key)
+        return entry["program"], key, clamp(entry["velocity"], 1, 127), track_vol, entry.get("gate")
+    elif "gb" in cfg:
+        g = cfg["gb"]
+        if chan_no == 3:
+            if not 0 <= fade <= 9:
+                raise ConvertError("wave instrument %d has no voice in the gb profile" % fade)
+            program = g["wave_base"] + fade
+        elif fade < 0:
+            program = g["swell_base"] + duty
+            level = clamp(level + cfg.get("swell_level_add", 0), 0, 15)
+        else:
+            program = g["square_base"] + duty * 8 + (fade & 7)
+    elif "rules" in cfg:
+        for rule in cfg["rules"]:
+            if match_rule(rule, note, chan_no):
+                program = rule["program"]
+                transpose = rule.get("transpose", transpose)
+                track_vol = rule.get("volume", track_vol)
+                velocity_cfg = rule.get("velocity", velocity_cfg)
+                level = clamp(level + rule.get("level_add", 0), 0, 15)
+                break
+        else:
+            raise ConvertError("channel %d: no profile rule matches note (duty %d, volume %d, "
+                               "fade %d, key %d)" % (chan_no, duty, volume, fade, note.key))
+    elif "program" in cfg:
+        program = cfg["program"]
+    else:
+        raise ConvertError("profile channel %d needs 'program', 'rules' or 'gb'" % chan_no)
+
+    if velocity_cfg == "gb":
+        vel = 8 * level + 4
+    else:
+        vel = velocity_cfg["base"] + velocity_cfg["per"] * level
+    vel = clamp(int(round(vel)), 1, 127) if level > 0 else 0
+    key += transpose
+    if not 0 <= key <= 127:
+        raise ConvertError("channel %d: MIDI key %d out of range" % (chan_no, key))
+    return program, key, vel, track_vol, gate
+
+
+def convert(asm_path, out_path, profile, song=None, quiet=False):
+    cmds, labels = parse_asm(asm_path)
+    songs = find_songs(cmds, labels)
+    if not songs:
+        raise ConvertError("no song header (channel_count) found in %s" % asm_path)
+    if song is None:
+        if len(songs) > 1:
+            raise ConvertError("several songs in file, pick one with --song: %s" % ", ".join(songs))
+        song = next(iter(songs))
+    if song not in songs:
+        raise ConvertError("song %s not found; available: %s" % (song, ", ".join(songs)))
+    chans = songs[song]
+    drumkits = load_drumkits(asm_path)
+
+    runs = {}
+    for no in sorted(chans):
+        if no > 4:
+            raise ConvertError("channel %d is a sound-effect channel; only music channels 1-4 are supported" % no)
+        runs[no] = run_channel(cmds, labels, no, chans[no], asm_path)
+
+    looping = [r for r in runs.values() if r.loop_start is not None]
+    if looping:
+        loop_start = max(r.loop_start for r in looping)
+        loop_len = 1
+        for r in looping:
+            loop_len = loop_len * (r.loop_end - r.loop_start) // math.gcd(loop_len, r.loop_end - r.loop_start)
+        if loop_len > PPQN * 4 * 2000:
+            raise ConvertError("channel loop lengths %s only line up after %d ticks; refusing to unroll"
+                               % ([r.loop_end - r.loop_start for r in looping], loop_len))
+        end = loop_start + loop_len
+    else:
+        loop_start = None
+        end = max(r.time for r in runs.values())
+
+    # tempo map (taken from every channel; Crystal tempo is global)
+    tempos = sorted(set(t for r in runs.values() for t in r.tempos if t[0] < end))
+    if not tempos or tempos[0][0] != 0:
+        raise ConvertError("no tempo command at the start of the song")
+    if loop_start is not None:
+        at_loop = [v for t, v in tempos if t <= loop_start][-1]
+        at_end = tempos[-1][1]
+        if at_loop != at_end:
+            tempos.append((loop_start, at_loop))   # re-assert so the loop restarts at the right tempo
+            tempos = sorted(set(tempos))
+
+    if any(n.dur % 2 or n.start % 2 for r in runs.values() for n in r.notes):
+        warn("some note times are odd unit counts; mid2agb's 24 clocks/beat will round them")
+
+    # ---- conductor track
+    cond = [(0, 0, meta(0x03, song.encode("ascii", "replace")))]
+    bar = PPQN * 4
+    pickup = (loop_start or 0) % bar
+    if pickup and pickup % PPQN == 0:
+        cond.append((0, 1, meta(0x58, bytes([pickup // PPQN, 2, 24, 8]))))
+        cond.append((pickup, 1, meta(0x58, bytes([4, 2, 24, 8]))))
+    else:
+        cond.append((0, 1, meta(0x58, bytes([4, 2, 24, 8]))))
+    for t, v in tempos:
+        # The GBA player stores BPM/2, and mid2agb truncates, so write the
+        # nearest even BPM ourselves (125.7 would otherwise become 124).
+        even_bpm = max(2, 2 * int(round(crystal_bpm(v) / 2.0)))
+        cond.append((t, 2, meta(0x51, struct.pack(">I", 60000000 // even_bpm)[1:])))
+    if loop_start is not None:
+        cond.append((loop_start, 3, meta(0x06, b"[")))
+        cond.append((end, 3, meta(0x06, b"]")))
+    else:
+        cond.append((end, 3, meta(0x01, b"end")))
+    tracks = [track_chunk(cond)]
+
+    bpm0 = crystal_bpm(tempos[0][1])
+    report = {"song": song, "tempo": tempos[0][1], "bpm": bpm0, "ppqn": PPQN,
+              "loop_start": loop_start, "end": end, "channels": {}}
+
+    for no in sorted(runs):
+        cfg = profile["channels"].get(str(no))
+        if cfg is None:
+            raise ConvertError("profile has no entry for channel %d" % no)
+        r = runs[no]
+        notes = extend_channel(r, end)
+        tb = TrackBuilder(no - 1, cfg.get("name", "Channel %d" % no))
+        pan_width = profile.get("pan_width", 40)
+        vib_scale = profile.get("vibrato_scale", 1.0)
+
+        frames_per_tick = 48.0 * tempos[0][1] / 256.0 / PPQN
+        clocks_per_frame = bpm0 / 150.0              # m4a: 150 BPM == 1 clock per frame
+
+        def emit_state(tick, n, force):
+            program, key, vel, vol, gate = resolve_voice(cfg, n, no, drumkits)
+            tb.program(tick, program, force)
+            tb.cc(tick, 7, vol, force)
+            pan_cfg = cfg.get("pan", "auto")
+            if pan_cfg == "auto":
+                left, right = n.attrs[4]
+                pan = 0 if left == right else (-pan_width if left else pan_width)
+            else:
+                pan = pan_cfg
+            tb.cc(tick, 10, 64 + pan, force)
+            # Vibrato -> the player's own LFO: LFODL is Crystal's per-note
+            # delay, LFOS its rate, MOD the depth this note would get on the
+            # Game Boy (the register nudge is a bigger pitch change the higher
+            # the note).  Notes too short to reach the delay leave MOD alone.
+            delay, extent, rate = n.attrs[3]
+            if n.drum is not None or extent == 0:
+                tb.cc(tick, 1, 0, force)
+            else:
+                lfos = clamp(int(round(256.0 / (2 * (rate + 1) * clocks_per_frame))), 1, 127)
+                tb.cc(tick, 0x15, lfos, force)                                   # LFOS
+                tb.cc(tick, 0x1A, clamp(int(round(delay * clocks_per_frame)), 0, 127), force)  # LFODL
+                if force or n.dur * frames_per_tick > delay:
+                    cents = vib_cents(extent, n.key, no == 3)
+                    tb.cc(tick, 1, clamp(int(round(cents / 6.25 * vib_scale)), 0, 127), force)  # MOD
+            return key, vel, gate
+
+        restated = loop_start is None
+        count = 0
+        for i, n in enumerate(notes):
+            if i == 0 and n.start > 0 and (loop_start is None or n.start < loop_start or loop_start > 0):
+                emit_state(0, n, True)               # set the track up at the very start
+            if not restated and n.start >= loop_start:
+                # the player keeps its state across the jump back, so restate
+                # everything right at the loop point
+                restated = True
+                emit_state(loop_start, n, True)
+            key, vel, gate = emit_state(n.start, n, False)
+            if vel > 0:
+                dur = n.dur if gate is None else min(n.dur, gate)
+                tb.note(n.start, dur, key, vel)
+                count += 1
+        tracks.append(track_chunk(tb.ev))
+        report["channels"][no] = {
+            "notes": count,
+            "loop_start": r.loop_start, "loop_end": r.loop_end,
+            "own_loop_len": None if r.loop_start is None else r.loop_end - r.loop_start,
+        }
+
+    with open(out_path, "wb") as f:
+        f.write(b"MThd" + struct.pack(">IHHH", 6, 1, len(tracks), PPQN))
+        for t in tracks:
+            f.write(t)
+
+    if not quiet:
+        print("%s -> %s" % (song, out_path))
+        print("  tempo %d -> %.2f BPM, written as %d (PPQN %d, 1 tick = 1 Crystal length*speed unit)"
+              % (report["tempo"], bpm0, 2 * int(round(bpm0 / 2.0)), PPQN))
+        for no, c in report["channels"].items():
+            if c["loop_start"] is None:
+                print("  channel %d: %d notes, no loop" % (no, c["notes"]))
+            else:
+                print("  channel %d: %d notes written, own loop %d..%d ticks (%.2f beats long)"
+                      % (no, c["notes"], c["loop_start"], c["loop_end"], c["own_loop_len"] / PPQN))
+        if loop_start is not None:
+            print("  song loop: ticks %d..%d = beats %.2f..%.2f (loop length %.2f beats, total %.2f beats)"
+                  % (loop_start, end, loop_start / PPQN, end / PPQN, (end - loop_start) / PPQN, end / PPQN))
+        else:
+            print("  no loop; total %.2f beats" % (end / PPQN))
+        if "midi_cfg" in profile:
+            print("  suggested midi.cfg options: %s" % profile["midi_cfg"])
+    return report
+
+
+# --------------------------------------------------------------------------
+# Reading a MIDI back (independent check)
+# --------------------------------------------------------------------------
+
+def check_midi(path):
+    with open(path, "rb") as f:
+        data = f.read()
+    if data[:4] != b"MThd":
+        raise ConvertError("not a MIDI file")
+    hlen, fmt, ntrk, div = struct.unpack(">IHHH", data[4:14])
+    pos = 8 + hlen
+    print("%s: format %d, %d tracks, %d ticks per quarter" % (path, fmt, ntrk, div))
+    loop_a = loop_b = None
+    song_end = 0
+    for ti in range(ntrk):
+        if data[pos:pos + 4] != b"MTrk":
+            raise ConvertError("bad track header at %d" % pos)
+        (tlen,) = struct.unpack(">I", data[pos + 4:pos + 8])
+        p, stop = pos + 8, pos + 8 + tlen
+        pos = stop
+        tick, status = 0, 0
+        name, notes, on, programs, last_off = "", 0, {}, [], 0
+        hanging = 0
+        while p < stop:
+            d = 0
+            while True:
+                b = data[p]
+                p += 1
+                d = (d << 7) | (b & 0x7F)
+                if not b & 0x80:
+                    break
+            tick += d
+            b = data[p]
+            if b == 0xFF:
+                kind = data[p + 1]
+                p += 2
+                ln = 0
+                while True:
+                    c = data[p]
+                    p += 1
+                    ln = (ln << 7) | (c & 0x7F)
+                    if not c & 0x80:
+                        break
+                payload = data[p:p + ln]
+                p += ln
+                if kind == 0x03:
+                    name = payload.decode("ascii", "replace")
+                elif kind in (1, 6) and payload == b"[":
+                    loop_a = tick
+                elif kind in (1, 6) and payload == b"]":
+                    loop_b = tick
+                elif kind == 0x51:
+                    us = int.from_bytes(payload, "big")
+                    print("  tempo at tick %d: %d us/quarter = %.2f BPM" % (tick, us, 60000000.0 / us))
+                elif kind == 0x58:
+                    print("  time signature at tick %d: %d/%d" % (tick, payload[0], 1 << payload[1]))
+                elif kind == 0x2F:
+                    song_end = max(song_end, tick)
+                continue
+            if b in (0xF0, 0xF7):
+                raise ConvertError("sysex not expected")
+            if b & 0x80:
+                status = b
+                p += 1
+            hi = status & 0xF0
+            if hi in (0xC0, 0xD0):
+                if hi == 0xC0:
+                    programs.append(data[p])
+                p += 1
+            else:
+                k, v = data[p], data[p + 1]
+                p += 2
+                if hi == 0x90 and v > 0:
+                    if k in on:
+                        hanging += 1
+                    on[k] = tick
+                    notes += 1
+                elif hi == 0x80 or (hi == 0x90 and v == 0):
+                    on.pop(k, None)
+                    last_off = max(last_off, tick)
+        uniq = []
+        for pr in programs:
+            if pr not in uniq:
+                uniq.append(pr)
+        print("  track %d %-18s notes %4d  programs %s  last note-off tick %d%s%s"
+              % (ti, repr(name), notes, uniq, last_off,
+                 "  UNFINISHED NOTES %d" % len(on) if on else "",
+                 "  OVERLAPPING SAME-KEY NOTES %d" % hanging if hanging else ""))
+    print("  total length: %d ticks = %.2f beats" % (song_end, song_end / div))
+    if loop_a is not None and loop_b is not None:
+        print("  loop: '[' at tick %d (beat %.2f), ']' at tick %d (beat %.2f), loop length %.2f beats"
+              % (loop_a, loop_a / div, loop_b, loop_b / div, (loop_b - loop_a) / div))
+    else:
+        print("  loop: none")
+    return {"div": div, "end": song_end, "loop": (loop_a, loop_b)}
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("input", nargs="?")
+    ap.add_argument("output", nargs="?")
+    ap.add_argument("--profile", default="gb",
+                    help="one of: %s; or a JSON file" % ", ".join(sorted(PROFILES)))
+    ap.add_argument("--song", help="song header label if the file holds several")
+    ap.add_argument("--check", metavar="MID", help="parse a MIDI file back and print stats")
+    args = ap.parse_args()
+    try:
+        if args.check:
+            check_midi(args.check)
+            return 0
+        if not args.input or not args.output:
+            ap.error("input .asm and output .mid are required")
+        if args.profile in PROFILES:
+            profile = PROFILES[args.profile]
+        elif os.path.exists(args.profile):
+            with open(args.profile, encoding="utf-8") as f:
+                profile = json.load(f)
+        else:
+            ap.error("unknown profile %r" % args.profile)
+        convert(args.input, args.output, profile, args.song)
+    except ConvertError as e:
+        print("error: %s" % e, file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

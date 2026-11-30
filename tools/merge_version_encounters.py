@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Merge FireRed and LeafGreen wild encounter tables into one.
 
-Reads the pristine table from git (HEAD of the pokefirered submodule) and
+Reads the pristine table from git (pret's commit the hack is based on) and
 writes src/data/wild_encounters.json with every _FireRed and _LeafGreen
 table replaced by the same merged table, so the species of both versions
 appear whichever version is built.
@@ -16,6 +16,7 @@ import json, subprocess, sys, os
 
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pokefirered")
 PATH = "src/data/wild_encounters.json"
+BASE_COMMIT = "ce6406d8c"  # pret/pokefirered commit the hack branched from
 KINDS = ["land_mons", "water_mons", "rock_smash_mons", "fishing_mons"]
 FISHING_GROUPS = [range(0, 2), range(2, 5), range(5, 10)]  # old, good, super rod
 
@@ -91,7 +92,7 @@ def merge_all(raw, protected, report):
 
 
 def main():
-    raw = subprocess.check_output(["git", "-C", REPO, "show", "HEAD:" + PATH])
+    raw = subprocess.check_output(["git", "-C", REPO, "show", BASE_COMMIT + ":" + PATH])
     before = species_of(json.loads(raw)["wild_encounter_groups"][0]["encounters"])
     protected = set()
     while True:  # species that would vanish from the game are protected from dropping
@@ -101,6 +102,11 @@ def main():
             break
         protected |= lost
     data, problems = merge_all(raw, protected, "-v" in sys.argv)
+    # Keep entries added since (the Johto maps), which the base commit lacks.
+    merged = data["wild_encounter_groups"][0]["encounters"]
+    known = {e["base_label"] for e in merged}
+    current = json.load(open(os.path.join(REPO, PATH)))["wild_encounter_groups"][0]["encounters"]
+    merged.extend(e for e in current if e["base_label"] not in known)
     with open(os.path.join(REPO, PATH), "w") as f:
         json.dump(data, f, indent=2)
         f.write("\n")
