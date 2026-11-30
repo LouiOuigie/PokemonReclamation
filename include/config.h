@@ -3,12 +3,24 @@
 
 #include "global.h"
 
-// Development only. When defined, a new game starts with the Kanto campaign
-// already complete (badges, National Dex with 80 species owned, Elite Four
-// rematch beaten, a strong party). Oak's speech and naming are skipped and
-// the player starts in Oak's lab facing him, so pressing A gives the Summons.
-// Must stay commented out for releases.
+// Development only: debug starts. With one of these defined, New Game skips
+// Oak's speech and naming and begins with the Kanto campaign complete (badges,
+// National Dex with 80 owned, Elite Four rematch beaten, a strong party).
+// Both must stay commented out for releases.
+//
+// DEBUG_START_AT_SUMMONS: start in Oak's lab facing him; press A for the Summons.
+// DEBUG_START_AT_SENDOFF: Summons already received; start at Vermilion harbour
+//   facing Oak, with a level-100 party, items, money and a few boxed Pokemon,
+//   so the Send-off and the Theft can be tested.
+// DEBUG_START_AT_STARTER: the Theft has already happened; start in Elm's lab
+//   facing the first starter's Poke Ball.
 //#define DEBUG_START_AT_SUMMONS
+//#define DEBUG_START_AT_SENDOFF
+//#define DEBUG_START_AT_STARTER
+
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER)
+#define DEBUG_START
+#endif
 
 // In the Generation 3 games, Asserts were used in various debug builds.
 // Ruby/Sapphire and Emerald do not have these asserts while Fire Red

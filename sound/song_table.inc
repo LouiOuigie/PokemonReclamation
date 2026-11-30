@@ -346,6 +346,10 @@ gSongTable::
 	song mus_trainer_tower, 0, 0
 	song mus_slow_pallet, 0, 0
 	song mus_teachy_tv_menu, 0, 0
+	song mus_new_bark_town, 0, 0
+	song mus_route29, 0, 0
+	song mus_elms_lab, 0, 0
+	song mus_cherrygrove_city, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

@@ -324,6 +324,19 @@ struct BattleTowerData // Leftover from R/S
     /*0x04D1, 0x0581*/ u8 filler_4D1[0x317];
 }; /* size = 0x7E8 */
 
+// What Team Rocket holds during the Lockout. Stored in space the original
+// game left unused, split across both save blocks (see also StolenBag).
+// Item quantities are stored unencrypted.
+struct StolenGoods
+{
+    struct BoxPokemon party[PARTY_SIZE];
+    u16 tmHmIds[BAG_TMHM_COUNT];
+    u8 tmHmQuantities[BAG_TMHM_COUNT];
+    u32 money;
+    u8 partyCount;
+    u8 sealedBoxCount; // boxes 0..sealedBoxCount-1 hold the pre-Theft Pokemon
+};
+
 struct SaveBlock2
 {
     /*0x000*/ u8 playerName[PLAYER_NAME_LENGTH + 1];
@@ -354,7 +367,8 @@ struct SaveBlock2
     /*0xAF0*/ struct BerryCrush berryCrush;
     /*0xB00*/ struct PokemonJumpRecords pokeJump;
     /*0xB10*/ struct BerryPickingResults berryPick;
-    /*0xB20*/ u8 filler_B20[0x400];
+    /*0xB20*/ struct StolenGoods stolen;
+              u8 filler_B20[0x400 - sizeof(struct StolenGoods)];
     /*0xF20*/ u32 encryptionKey;
 }; // size: 0xF24
 
@@ -756,6 +770,13 @@ struct ExternalEventFlags
 
 } __attribute__((packed));/*size = 0x15*/
 
+struct StolenBag
+{
+    struct ItemSlot items[BAG_ITEMS_COUNT];
+    struct ItemSlot pokeBalls[BAG_POKEBALLS_COUNT];
+    struct ItemSlot berries[BAG_BERRIES_COUNT];
+};
+
 struct SaveBlock1
 {
     /*0x0000*/ struct Coords16 pos;
@@ -806,7 +827,8 @@ struct SaveBlock1
     /*0x30D0*/ struct Roamer roamer;
     /*0x30EC*/ struct EnigmaBerry enigmaBerry;
     /*0x3120*/ struct MysteryGiftSave mysteryGift;
-    /*0x348C*/ u8 unused_348C[400];
+    /*0x348C*/ struct StolenBag stolenBag;
+               u8 unused_348C[400 - sizeof(struct StolenBag)];
     /*0x361C*/ struct RamScript ramScript;
     /*0x3A08*/ struct RecordMixingGift recordMixingGift; // unused
     /*0x3A18*/ u8 seen2[DEX_FLAGS_NO];

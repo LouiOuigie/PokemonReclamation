@@ -409,6 +409,12 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             gTasks[taskId].tState = 4;
         else
             gTasks[taskId].tState = 1;
+
+        // In Johto before the first Pokemon Center, Prof. Elm heals the party
+        loc = GetHealLocation(HEAL_LOCATION_NEW_BARK_TOWN);
+        if (gSaveBlock1Ptr->lastHealLocation.mapGroup == loc->mapGroup
+         && gSaveBlock1Ptr->lastHealLocation.mapNum == loc->mapNum)
+            gTasks[taskId].tState = 7;
         break;
     case 1:
         if (PrintWhiteOutRecoveryMessage(taskId, gText_PlayerScurriedToCenter, 2, 8))
@@ -424,8 +430,23 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             gTasks[taskId].tState++;
         }
         break;
+    case 7:
+        if (PrintWhiteOutRecoveryMessage(taskId, gText_PlayerScurriedToElmsLab, 2, 8))
+        {
+            ObjectEventTurn(&gObjectEvents[gPlayerAvatar.objectEventId], DIR_NORTH);
+            gTasks[taskId].tState++;
+        }
+        break;
+    case 9:
+        if (FieldFadeTransitionBackgroundEffectIsFinished() == TRUE)
+        {
+            DestroyTask(taskId);
+            ScriptContext_SetupScript(EventScript_AfterWhiteOutElmHeal);
+        }
+        break;
     case 2:
     case 5:
+    case 8:
         windowId = gTasks[taskId].tWindowId;
         ClearWindowTilemap(windowId);
         CopyWindowToVram(windowId, COPYWIN_MAP);

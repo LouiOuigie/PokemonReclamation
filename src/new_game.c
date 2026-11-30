@@ -29,13 +29,18 @@
 #include "berry_powder.h"
 #include "pokemon_jump.h"
 #include "event_scripts.h"
-#ifdef DEBUG_START_AT_SUMMONS
+#include "theft.h"
+#ifdef DEBUG_START
 #include "pokemon.h"
 #include "pokedex.h"
 #include "constants/species.h"
 #include "constants/moves.h"
 #include "constants/flags.h"
 #include "constants/vars.h"
+#include "constants/items.h"
+#include "money.h"
+#include "pokemon_storage_system.h"
+#include "constants/heal_locations.h"
 #endif
 
 // this file's functions
@@ -112,9 +117,13 @@ void ResetMenuAndMonGlobals(void)
     ResetSpecialVars();
 }
 
-#ifdef DEBUG_START_AT_SUMMONS
+#ifdef DEBUG_START
 #define DEBUG_OWNED_COUNT 80
+#ifdef DEBUG_START_AT_SENDOFF
+#define DEBUG_PARTY_LEVEL 100
+#else
 #define DEBUG_PARTY_LEVEL 70
+#endif
 
 static void DebugSetUpSummonsState(void)
 {
@@ -159,15 +168,54 @@ static void DebugSetUpSummonsState(void)
     {
         CreateMon(&mon, sParty[i], DEBUG_PARTY_LEVEL, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         if (sParty[i] == SPECIES_DRAGONITE)
-            SetMonMoveSlot(&mon, MOVE_FLY, 0);
+            SetMonMoveSlot(&mon, MOVE_FLY, 1);
+#ifdef DEBUG_START_AT_SENDOFF
+        SetMonMoveSlot(&mon, MOVE_RETURN, 0); // mashing A wins the Send-off
+#endif
         GiveMonToPlayer(&mon);
     }
 
+#ifdef DEBUG_START_AT_SENDOFF
+    {
+        // Things for the Theft to take: items, money, and boxed Pokemon
+        // scattered across boxes so that compaction can be checked.
+        static const u16 sBoxed[][3] = { // species, box, slot
+            {SPECIES_PIDGEY, 0, 4}, {SPECIES_RATTATA, 2, 7}, {SPECIES_ZUBAT, 5, 29},
+        };
+        FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+        FlagClear(FLAG_HIDE_VERMILION_CITY_PROF_OAK);
+        // Options that let a test get through the battle by pressing A only
+        gSaveBlock2Ptr->optionsBattleStyle = OPTIONS_BATTLE_STYLE_SET;
+        gSaveBlock2Ptr->optionsBattleSceneOff = TRUE;
+        gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
+        AddBagItem(ITEM_POTION, 5);
+        AddBagItem(ITEM_ULTRA_BALL, 10);
+        AddBagItem(ITEM_BICYCLE, 1);
+        SetMoney(&gSaveBlock1Ptr->money, 50000);
+        for (i = 0; i < ARRAY_COUNT(sBoxed); i++)
+        {
+            CreateMon(&mon, sBoxed[i][0], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+            gPokemonStoragePtr->boxes[sBoxed[i][1]][sBoxed[i][2]] = mon.box;
+        }
+        SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
+        WarpIntoMap();
+    }
+#elif defined(DEBUG_START_AT_STARTER)
+    AddBagItem(ITEM_ULTRA_BALL, 10);
+    SetMoney(&gSaveBlock1Ptr->money, 50000);
+    FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+    TheftTakeEverything();
+    VarSet(VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 1);
+    SetLastHealLocationWarp(HEAL_LOCATION_NEW_BARK_TOWN);
+    SetWarpDestination(MAP_GROUP(MAP_NEW_BARK_TOWN_ELMS_LAB), MAP_NUM(MAP_NEW_BARK_TOWN_ELMS_LAB), WARP_ID_NONE, 8, 5);
+    WarpIntoMap();
+#else
     // Start in Oak's lab, standing in front of him
     SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
     WarpIntoMap();
+#endif
 }
-#endif // DEBUG_START_AT_SUMMONS
+#endif // DEBUG_START
 
 void NewGameInitData(void)
 {
@@ -199,6 +247,7 @@ void NewGameInitData(void)
     gPlayerPartyCount = 0;
     ZeroPlayerPartyMons();
     ResetPokemonStorageSystem();
+    ClearStolenGoods();
     ClearRoamerData();
     gSaveBlock1Ptr->registeredItem = 0;
     ClearBag();
@@ -214,7 +263,7 @@ void NewGameInitData(void)
     RunScriptImmediately(EventScript_ResetAllMapFlags);
     StringCopy(gSaveBlock1Ptr->rivalName, rivalName);
     ResetTrainerTowerResults();
-#ifdef DEBUG_START_AT_SUMMONS
+#ifdef DEBUG_START
     DebugSetUpSummonsState();
 #endif
 }

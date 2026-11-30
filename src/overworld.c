@@ -1531,8 +1531,12 @@ void CB2_NewGame(void)
     ResetSafariZoneFlag_();
     NewGameInitData();
     ResetInitialPlayerAvatarState();
-#ifdef DEBUG_START_AT_SUMMONS
-    sInitialPlayerAvatarState.direction = DIR_NORTH; // face Prof. Oak
+#ifdef DEBUG_START
+#ifdef DEBUG_START_AT_SENDOFF
+    sInitialPlayerAvatarState.direction = DIR_EAST; // face Prof. Oak at the dock
+#else
+    sInitialPlayerAvatarState.direction = DIR_NORTH; // face Prof. Oak in his lab
+#endif
     sInitialPlayerAvatarState.hasDirectionSet = TRUE;
 #endif
     PlayTimeCounter_Start();

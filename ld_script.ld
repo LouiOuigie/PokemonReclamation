@@ -95,6 +95,7 @@ SECTIONS {
         src/trade_scene.o(.text);
         src/play_time.o(.text);
         src/new_game.o(.text);
+        src/theft.o(.text);
         src/overworld.o(.text);
         src/fieldmap.o(.text);
         src/metatile_behavior.o(.text);
@@ -965,6 +966,10 @@ SECTIONS {
         sound/songs/midi/mus_trainer_tower.o(.rodata);
         sound/songs/midi/mus_slow_pallet.o(.rodata);
         sound/songs/midi/mus_teachy_tv_menu.o(.rodata);
+        sound/songs/midi/mus_new_bark_town.o(.rodata);
+        sound/songs/midi/mus_route29.o(.rodata);
+        sound/songs/midi/mus_elms_lab.o(.rodata);
+        sound/songs/midi/mus_cherrygrove_city.o(.rodata);
     } > ROM =0
 
     lib_rodata :

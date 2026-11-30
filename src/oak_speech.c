@@ -685,7 +685,7 @@ static void CB2_NewGameScene(void)
 
 void StartNewGameScene(void)
 {
-#ifdef DEBUG_START_AT_SUMMONS
+#ifdef DEBUG_START
     // Skip Oak's speech and the naming screens.
     static const u8 sDebugPlayerName[] = _("DEBUG");
     static const u8 sDebugRivalName[] = _("BLUE");

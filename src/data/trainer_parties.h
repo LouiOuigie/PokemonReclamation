@@ -7134,7 +7134,6 @@ static const struct TrainerMonNoItemDefaultMoves sParty_HikerFranklin2[] = {
     },
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_PkmnProfProfOak[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PlayerBrendan[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PlayerMay[] = {DUMMY_TRAINER_MON};
 static const struct TrainerMonNoItemDefaultMoves sParty_PlayerRed[] = {DUMMY_TRAINER_MON};
@@ -10858,5 +10857,163 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
         .iv = 50,
         .lvl = 39,
         .species = SPECIES_MUK,
+    },
+};
+
+// The Send-off: Prof. Oak's team, built on his unused team from Red and Blue.
+// The last Pokemon is the starter that neither the player nor the rival chose.
+static const struct TrainerMonItemCustomMoves sParty_ProfOakVenusaur[] = {
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_TAUROS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_SWAGGER},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_EXEGGUTOR,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_EGG_BOMB},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_BITE, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_HYPER_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_OUTRAGE, MOVE_WING_ATTACK, MOVE_THUNDERBOLT, MOVE_DRAGON_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_VENUSAUR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_EARTHQUAKE},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_ProfOakBlastoise[] = {
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_TAUROS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_SWAGGER},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_EXEGGUTOR,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_EGG_BOMB},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_BITE, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_HYPER_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_OUTRAGE, MOVE_WING_ATTACK, MOVE_THUNDERBOLT, MOVE_DRAGON_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_BLASTOISE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_EARTHQUAKE, MOVE_RAIN_DANCE},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_ProfOakCharizard[] = {
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_TAUROS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_SWAGGER},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_EXEGGUTOR,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_PSYCHIC, MOVE_GIGA_DRAIN, MOVE_SLEEP_POWDER, MOVE_EGG_BOMB},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED, MOVE_BITE, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_HYDRO_PUMP, MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE, MOVE_HYPER_BEAM},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_OUTRAGE, MOVE_WING_ATTACK, MOVE_THUNDERBOLT, MOVE_DRAGON_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_CHARIZARD,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_WING_ATTACK, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE},
+    },
+};
+
+// Gold, the Johto rival. He takes the starter that beats the player's.
+static const struct TrainerMonNoItemDefaultMoves sParty_GoldElmsLabTotodile[] = {
+    {
+        .iv = 100,
+        .lvl = 5,
+        .species = SPECIES_TOTODILE,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_GoldElmsLabChikorita[] = {
+    {
+        .iv = 100,
+        .lvl = 5,
+        .species = SPECIES_CHIKORITA,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_GoldElmsLabCyndaquil[] = {
+    {
+        .iv = 100,
+        .lvl = 5,
+        .species = SPECIES_CYNDAQUIL,
     },
 };

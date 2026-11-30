@@ -746,12 +746,19 @@
 #define TRAINER_CHAMPION_REMATCH_BULBASAUR       740
 #define TRAINER_CHAMPION_REMATCH_CHARMANDER      741
 #define TRAINER_CUE_BALL_PAXTON                  742
+// The Send-off. TRAINER_PKMN_PROF_PROF_OAK (511) is the Venusaur team.
+#define TRAINER_PKMN_PROF_PROF_OAK_BLASTOISE     743
+#define TRAINER_PKMN_PROF_PROF_OAK_CHARIZARD     744
+// Gold's first battle, in Elm's lab. Named for Gold's starter.
+#define TRAINER_GOLD_ELMS_LAB_TOTODILE           745
+#define TRAINER_GOLD_ELMS_LAB_CHIKORITA          746
+#define TRAINER_GOLD_ELMS_LAB_CYNDAQUIL          747
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
-//       only space for 25 additional trainers before trainer flag space overflows.
+//       only space for 20 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             743
+#define NUM_TRAINERS                             748
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

@@ -767,11 +767,11 @@
 #define FLAG_FOUGHT_DEOXYS                               0x2E4
 #define FLAG_BEAT_ELITE_FOUR_REMATCH                     0x2E5
 #define FLAG_RECEIVED_JOHTO_SUMMONS                      0x2E6
-#define FLAG_0x2E7                                       0x2E7
-#define FLAG_0x2E8                                       0x2E8
-#define FLAG_0x2E9                                       0x2E9
-#define FLAG_0x2EA                                       0x2EA
-#define FLAG_0x2EB                                       0x2EB
+#define FLAG_HIDE_VERMILION_CITY_PROF_OAK                0x2E7
+#define FLAG_LOCKOUT_ACTIVE                              0x2E8 // set by the Theft, cleared by the Reclamation
+#define FLAG_HIDE_THEFT_SHIP_ROCKETS                     0x2E9
+#define FLAG_HIDE_ELMS_LAB_CYNDAQUIL_BALL                0x2EA
+#define FLAG_HIDE_ELMS_LAB_TOTODILE_BALL                 0x2EB
 #define FLAG_REVIVED_DOME                                0x2EC
 #define FLAG_REVIVED_HELIX                               0x2ED
 #define FLAG_REVIVED_AMBER                               0x2EE
@@ -794,10 +794,10 @@
 #define FLAG_OAKS_RATING_IS_VIA_PC                       0x2FF
 
 // Unused?
-#define FLAG_0x300               0x300
-#define FLAG_0x301               0x301
-#define FLAG_0x302               0x302
-#define FLAG_0x303               0x303
+#define FLAG_HIDE_ELMS_LAB_CHIKORITA_BALL 0x300
+#define FLAG_HIDE_ELMS_LAB_GOLD  0x301
+#define FLAG_HIDE_GOLD_AT_HOME   0x302
+#define FLAG_HIDE_NEW_BARK_TOWN_SILVER 0x303
 #define FLAG_0x304               0x304
 #define FLAG_0x305               0x305
 #define FLAG_0x306               0x306

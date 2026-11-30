@@ -594,6 +594,7 @@ PalletTown_ProfessorOaksLab_EventScript_TrySummons::
 	special QuestLog_CutRecording
 	msgbox PalletTown_ProfessorOaksLab_Text_Summons
 	setflag FLAG_RECEIVED_JOHTO_SUMMONS
+	clearflag FLAG_HIDE_VERMILION_CITY_PROF_OAK
 	release
 	end
 

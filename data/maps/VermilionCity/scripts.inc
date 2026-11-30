@@ -264,3 +264,53 @@ VermilionCity_EventScript_GymSign::
 VermilionCity_EventScript_HarborSign::
 	msgbox VermilionCity_Text_VermilionHarbor, MSGBOX_SIGN
 	end
+
+@ The Send-off: Prof. Oak tests the player's team before the voyage to Johto.
+@ Winning leads straight aboard, so the team that won is the Stolen Party.
+VermilionCity_EventScript_ProfOak::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VermilionCity_Text_OakReadyToSail, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_EventScript_OakNotReady
+	msgbox VermilionCity_Text_OakShowMeYourTeam
+	call_if_eq VAR_STARTER_MON, 0, VermilionCity_EventScript_OakBattleVenusaur
+	call_if_eq VAR_STARTER_MON, 1, VermilionCity_EventScript_OakBattleBlastoise
+	call_if_eq VAR_STARTER_MON, 2, VermilionCity_EventScript_OakBattleCharizard
+	goto_if_eq VAR_0x8008, TRUE, VermilionCity_EventScript_OakSendOffLost
+	msgbox VermilionCity_Text_OakBoardTheShip
+	closemessage
+	special HealPlayerParty
+	playse SE_SS_ANNE_HORN
+	fadescreen FADE_TO_BLACK
+	waitse
+	warp MAP_THEFT_SHIP_CABIN, 2, 4
+	waitstate
+	release
+	end
+
+@ VAR_0x8008 is TRUE if the player lost. A loss costs nothing: the party is healed and the player may retry.
+VermilionCity_EventScript_OakBattleVenusaur::
+	trainerbattle_earlyrival TRAINER_PKMN_PROF_PROF_OAK, RIVAL_BATTLE_HEAL_AFTER, VermilionCity_Text_OakDefeat, VermilionCity_Text_OakVictory
+	copyvar VAR_0x8008, VAR_RESULT
+	return
+
+VermilionCity_EventScript_OakBattleBlastoise::
+	trainerbattle_earlyrival TRAINER_PKMN_PROF_PROF_OAK_BLASTOISE, RIVAL_BATTLE_HEAL_AFTER, VermilionCity_Text_OakDefeat, VermilionCity_Text_OakVictory
+	copyvar VAR_0x8008, VAR_RESULT
+	return
+
+VermilionCity_EventScript_OakBattleCharizard::
+	trainerbattle_earlyrival TRAINER_PKMN_PROF_PROF_OAK_CHARIZARD, RIVAL_BATTLE_HEAL_AFTER, VermilionCity_Text_OakDefeat, VermilionCity_Text_OakVictory
+	copyvar VAR_0x8008, VAR_RESULT
+	return
+
+VermilionCity_EventScript_OakNotReady::
+	msgbox VermilionCity_Text_OakTakeYourTime
+	release
+	end
+
+VermilionCity_EventScript_OakSendOffLost::
+	msgbox VermilionCity_Text_OakTrainMore
+	release
+	end

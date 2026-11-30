@@ -352,6 +352,10 @@
 #define MUS_TRAINER_TOWER         344 // MUS_T_TOWER
 #define MUS_SLOW_PALLET           345 // MUS_SLOWMASARA
 #define MUS_TEACHY_TV_MENU        346 // MUS_TVNOIZE
+#define MUS_NEW_BARK_TOWN          347 // Crystal: New Bark Town, FireRed instruments
+#define MUS_ROUTE29                348 // Crystal: Route 29, FireRed instruments
+#define MUS_ELMS_LAB               349 // Crystal: Elm's Lab, FireRed instruments
+#define MUS_CHERRYGROVE_CITY       350 // Crystal: Cherrygrove City, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

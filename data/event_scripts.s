@@ -512,6 +512,14 @@ gStdScriptsEnd::
 	.include "data/maps/SixIsland_WaterPath_House1/scripts.inc"
 	.include "data/maps/SixIsland_WaterPath_House2/scripts.inc"
 	.include "data/maps/SevenIsland_SevaultCanyon_House/scripts.inc"
+	.include "data/maps/NewBarkTown/scripts.inc"
+	.include "data/maps/NewBarkTown_ElmsLab/scripts.inc"
+	.include "data/maps/TheftShip_Cabin/scripts.inc"
+	.include "data/maps/Route29/scripts.inc"
+	.include "data/maps/NewBarkTown_GoldsHouse_1F/scripts.inc"
+	.include "data/maps/NewBarkTown_GoldsHouse_2F/scripts.inc"
+	.include "data/maps/NewBarkTown_NeighborsHouse/scripts.inc"
+	.include "data/maps/NewBarkTown_ElmsHouse/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/MtMoon_1F/text.inc"
@@ -803,6 +811,14 @@ gStdScriptsEnd::
 	.include "data/maps/SixIsland_WaterPath_House1/text.inc"
 	.include "data/maps/SixIsland_WaterPath_House2/text.inc"
 	.include "data/maps/SevenIsland_SevaultCanyon_House/text.inc"
+	.include "data/maps/NewBarkTown/text.inc"
+	.include "data/maps/NewBarkTown_ElmsLab/text.inc"
+	.include "data/maps/TheftShip_Cabin/text.inc"
+	.include "data/maps/Route29/text.inc"
+	.include "data/maps/NewBarkTown_GoldsHouse_1F/text.inc"
+	.include "data/maps/NewBarkTown_GoldsHouse_2F/text.inc"
+	.include "data/maps/NewBarkTown_NeighborsHouse/text.inc"
+	.include "data/maps/NewBarkTown_ElmsHouse/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
@@ -1011,6 +1027,9 @@ Text_MoveCanOnlyBeLearnedOnce::
 	.string "once. Is that okay?$"
 
 EventScript_ResetAllMapFlags::
+	setflag FLAG_HIDE_VERMILION_CITY_PROF_OAK
+	setflag FLAG_HIDE_THEFT_SHIP_ROCKETS
+	setflag FLAG_HIDE_ELMS_LAB_GOLD
 	setflag FLAG_HIDE_OAK_IN_HIS_LAB
 	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
 	setflag FLAG_HIDE_BILL_HUMAN_SEA_COTTAGE

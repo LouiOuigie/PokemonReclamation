@@ -8071,3 +8071,97 @@ voicegroup190::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound_no_resample 64, 104, DirectSoundWaveData_ethnic_flavours_atarigane, 255, 0, 255, 0
 	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0
+
+	.align 2
+@ Game Boy style voices for music converted from Pokemon Crystal by
+@ tools/crystal_music_to_midi.py (--profile gb). Layout:
+@   0-31   square 1: program = duty * 8 + fade (fade 0 = held, 1-7 = decay step time)
+@   32-63  square 2: same layout
+@   64-67  square 1 swell (Crystal negative fade), by duty; 68-71 square 2 swell
+@   72-81  programmable wave, Crystal wave samples 0-9
+@   82-83  noise (15-bit, 7-bit)
+voicegroup191::
+	voice_square_1 60, 0, 0, 0, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 0, 0, 1, 0, 0
+	voice_square_1 60, 0, 0, 0, 0, 2, 0, 0
+	voice_square_1 60, 0, 0, 0, 0, 3, 0, 0
+	voice_square_1 60, 0, 0, 0, 0, 4, 0, 0
+	voice_square_1 60, 0, 0, 0, 0, 5, 0, 0
+	voice_square_1 60, 0, 0, 0, 0, 6, 0, 0
+	voice_square_1 60, 0, 0, 0, 0, 7, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 1, 0, 1, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 2, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 3, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 4, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 5, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 6, 0, 0
+	voice_square_1 60, 0, 0, 1, 0, 7, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 1, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 2, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 3, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 4, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 5, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 6, 0, 0
+	voice_square_1 60, 0, 0, 2, 0, 7, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 0, 1, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 2, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 3, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 4, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 5, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 6, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 7, 0, 0
+	voice_square_2 60, 0, 0, 0, 0, 15, 0
+	voice_square_2 60, 0, 0, 0, 1, 0, 0
+	voice_square_2 60, 0, 0, 0, 2, 0, 0
+	voice_square_2 60, 0, 0, 0, 3, 0, 0
+	voice_square_2 60, 0, 0, 0, 4, 0, 0
+	voice_square_2 60, 0, 0, 0, 5, 0, 0
+	voice_square_2 60, 0, 0, 0, 6, 0, 0
+	voice_square_2 60, 0, 0, 0, 7, 0, 0
+	voice_square_2 60, 0, 1, 0, 0, 15, 0
+	voice_square_2 60, 0, 1, 0, 1, 0, 0
+	voice_square_2 60, 0, 1, 0, 2, 0, 0
+	voice_square_2 60, 0, 1, 0, 3, 0, 0
+	voice_square_2 60, 0, 1, 0, 4, 0, 0
+	voice_square_2 60, 0, 1, 0, 5, 0, 0
+	voice_square_2 60, 0, 1, 0, 6, 0, 0
+	voice_square_2 60, 0, 1, 0, 7, 0, 0
+	voice_square_2 60, 0, 2, 0, 0, 15, 0
+	voice_square_2 60, 0, 2, 0, 1, 0, 0
+	voice_square_2 60, 0, 2, 0, 2, 0, 0
+	voice_square_2 60, 0, 2, 0, 3, 0, 0
+	voice_square_2 60, 0, 2, 0, 4, 0, 0
+	voice_square_2 60, 0, 2, 0, 5, 0, 0
+	voice_square_2 60, 0, 2, 0, 6, 0, 0
+	voice_square_2 60, 0, 2, 0, 7, 0, 0
+	voice_square_2 60, 0, 3, 0, 0, 15, 0
+	voice_square_2 60, 0, 3, 0, 1, 0, 0
+	voice_square_2 60, 0, 3, 0, 2, 0, 0
+	voice_square_2 60, 0, 3, 0, 3, 0, 0
+	voice_square_2 60, 0, 3, 0, 4, 0, 0
+	voice_square_2 60, 0, 3, 0, 5, 0, 0
+	voice_square_2 60, 0, 3, 0, 6, 0, 0
+	voice_square_2 60, 0, 3, 0, 7, 0, 0
+	voice_square_1 60, 0, 0, 0, 1, 0, 15, 0
+	voice_square_1 60, 0, 0, 1, 1, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 1, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 1, 0, 15, 0
+	voice_square_2 60, 0, 0, 1, 0, 15, 0
+	voice_square_2 60, 0, 1, 1, 0, 15, 0
+	voice_square_2 60, 0, 2, 1, 0, 15, 0
+	voice_square_2 60, 0, 3, 1, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal0, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal1, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal2, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal3, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal4, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal5, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal6, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal7, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal8, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal9, 0, 0, 15, 0
+	voice_noise 60, 0, 0, 0, 2, 0, 0
+	voice_noise 60, 0, 1, 0, 1, 0, 0

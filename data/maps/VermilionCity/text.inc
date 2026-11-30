@@ -129,3 +129,42 @@ VermilionCity_Text_Route2AideHasPackageForYou::
     .string "If you're in the ROUTE 2 area,\n"
     .string "please look for him.$"
 
+
+VermilionCity_Text_OakReadyToSail::
+    .string "OAK: Ah, {PLAYER}! The ship to\n"
+    .string "JOHTO sails within the hour.\p"
+    .string "Before you board, I want to see\n"
+    .string "the team you are taking with you.\p"
+    .string "Once we battle, there is no going\n"
+    .string "back for other POKéMON.\p"
+    .string "Are you ready?$"
+
+VermilionCity_Text_OakTakeYourTime::
+    .string "OAK: Take your time. Choose the\n"
+    .string "team you trust the most.$"
+
+VermilionCity_Text_OakShowMeYourTeam::
+    .string "OAK: It has been a long time since\n"
+    .string "I battled in earnest.\p"
+    .string "Show me what a CHAMPION can do!$"
+
+VermilionCity_Text_OakDefeat::
+    .string "Splendid! Simply splendid!$"
+
+VermilionCity_Text_OakVictory::
+    .string "Hm. Not quite yet, {PLAYER}.$"
+
+VermilionCity_Text_OakTrainMore::
+    .string "OAK: JOHTO will ask more of you\n"
+    .string "than that.\p"
+    .string "I have healed your POKéMON.\n"
+    .string "Train a little more, and try me\l"
+    .string "again whenever you like.$"
+
+VermilionCity_Text_OakBoardTheShip::
+    .string "OAK: You have grown far beyond\n"
+    .string "anything I could teach you.\p"
+    .string "Let me see to your POKéMON…\p"
+    .string "There. Fighting fit, all of them.\p"
+    .string "Give my regards to PROF. ELM.\n"
+    .string "Now, off you go!$"
