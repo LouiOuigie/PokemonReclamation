@@ -16,9 +16,13 @@
 //   facing the first starter's Poke Ball.
 //#define DEBUG_START_AT_SUMMONS
 //#define DEBUG_START_AT_SENDOFF
+// DEBUG_START_AT_MR_POKEMON: Cyndaquil chosen, Gold battled, Elm's errand given;
+//   start at the door of Mr. Pokemon's house on Route 30. From here the egg,
+//   Silver's ambush in Cherrygrove and the officer in the lab can be played.
 //#define DEBUG_START_AT_STARTER
+//#define DEBUG_START_AT_MR_POKEMON
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON)
 #define DEBUG_START
 #endif
 

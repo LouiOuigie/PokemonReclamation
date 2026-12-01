@@ -356,6 +356,8 @@
 #define MUS_ROUTE29                348 // Crystal: Route 29, FireRed instruments
 #define MUS_ELMS_LAB               349 // Crystal: Elm's Lab, FireRed instruments
 #define MUS_CHERRYGROVE_CITY       350 // Crystal: Cherrygrove City, FireRed instruments
+#define MUS_ROUTE30                351 // Crystal: Route 30, FireRed instruments
+#define MUS_ENCOUNTER_JOHTO_RIVAL  352 // Crystal: rival (Silver) encounter, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

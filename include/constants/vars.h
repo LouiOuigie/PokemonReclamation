@@ -193,7 +193,7 @@
 
 #define VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 0x408C
 #define VAR_JOHTO_STARTER          0x408D // 0: Cyndaquil, 1: Totodile, 2: Chikorita
-#define VAR_0x408E                 0x408E
+#define VAR_MAP_SCENE_CHERRYGROVE_CITY 0x408E // 1: Silver waits to ambush the player, 2: done
 #define VAR_0x408F                 0x408F
 #define VAR_0x4090                 0x4090
 #define VAR_0x4091                 0x4091

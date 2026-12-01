@@ -970,6 +970,8 @@ SECTIONS {
         sound/songs/midi/mus_route29.o(.rodata);
         sound/songs/midi/mus_elms_lab.o(.rodata);
         sound/songs/midi/mus_cherrygrove_city.o(.rodata);
+        sound/songs/midi/mus_route30.o(.rodata);
+        sound/songs/midi/mus_encounter_johto_rival.o(.rodata);
     } > ROM =0
 
     lib_rodata :

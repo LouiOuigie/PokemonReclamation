@@ -125,3 +125,82 @@ NewBarkTown_ElmsLab_Text_ElmAllBetter::
     .string "Wild POKéMON are no joke when you\n"
     .string "are starting from scratch. Keep a\l"
     .string "POTION or two on hand.$"
+
+NewBarkTown_ElmsLab_Text_ElmItWasStolen::
+    .string "ELM: {PLAYER}! It's terrible!\p"
+    .string "While my back was turned, someone\n"
+    .string "broke the window and took the last\l"
+    .string "of the POKéMON from the table!$"
+
+NewBarkTown_ElmsLab_Text_OfficerYouMustBeTheThief::
+    .string "OFFICER: I was told a POKéMON was\n"
+    .string "stolen here, and I've just begun\l"
+    .string "my search for clues.\p"
+    .string "Rule number one: the criminal\n"
+    .string "always returns to the scene.\p"
+    .string "Oh my. So you're the one!$"
+
+NewBarkTown_ElmsLab_Text_ElmThisIsMyGuest::
+    .string "ELM: No, no! {PLAYER} was away on\n"
+    .string "an errand for me.\p"
+    .string "If anything, {PLAYER} knows better\n"
+    .string "than any of us what it is to have\l"
+    .string "POKéMON stolen.$"
+
+NewBarkTown_ElmsLab_Text_OfficerDidYouGetHisName::
+    .string "OFFICER: I see. My apologies.\p"
+    .string "A red-haired boy was seen running\n"
+    .string "west. You came from that way.\p"
+    .string "You battled him? Did you happen\n"
+    .string "to get his name?$"
+
+NewBarkTown_ElmsLab_Text_ToldOfficerTheName::
+    .string "{PLAYER} told the OFFICER the name\n"
+    .string "on the boy's TRAINER CARD: SILVER.$"
+
+NewBarkTown_ElmsLab_Text_OfficerThanks::
+    .string "OFFICER: SILVER. Got it.\p"
+    .string "Thank you for your help with the\n"
+    .string "investigation!$"
+
+NewBarkTown_ElmsLab_Text_OfficerInvestigating::
+    .string "OFFICER: I'm searching for clues.\n"
+    .string "Please don't touch anything.$"
+
+NewBarkTown_ElmsLab_Text_ElmAboutTheEgg::
+    .string "ELM: What a day. First you wash\n"
+    .string "ashore, and now this.\p"
+    .string "But tell me. What was MR. POKéMON's\n"
+    .string "great discovery?$"
+
+NewBarkTown_ElmsLab_Text_HandedOverMysteryEgg::
+    .string "{PLAYER} handed the MYSTERY EGG\n"
+    .string "to PROF. ELM.$"
+
+NewBarkTown_ElmsLab_Text_ElmGymAdvice::
+    .string "ELM: An EGG! I will need time to\n"
+    .string "study this properly.\p"
+    .string "{PLAYER}, a thief here, and TEAM\n"
+    .string "ROCKET at sea. JOHTO is not as\l"
+    .string "quiet as I believed.\p"
+    .string "If you mean to find the people who\n"
+    .string "took your POKéMON, you will need to\l"
+    .string "be strong again first.\p"
+    .string "Take the POKéMON GYM challenge. The\n"
+    .string "GYM LEADERS hear everything that\l"
+    .string "happens in their towns.\p"
+    .string "The nearest GYM is in VIOLET CITY,\n"
+    .string "north of ROUTE 30 and ROUTE 31.$"
+
+NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain::
+    .string "ELM: A thief here, and TEAM ROCKET\n"
+    .string "at sea. JOHTO is not as quiet as\l"
+    .string "I believed.\p"
+    .string "If you mean to find the people who\n"
+    .string "took your POKéMON, you will need to\l"
+    .string "be strong again first.\p"
+    .string "Take the POKéMON GYM challenge. The\n"
+    .string "GYM LEADERS hear everything that\l"
+    .string "happens in their towns.\p"
+    .string "The nearest GYM is in VIOLET CITY,\n"
+    .string "north of ROUTE 30 and ROUTE 31.$"

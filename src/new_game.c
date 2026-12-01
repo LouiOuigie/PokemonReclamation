@@ -200,6 +200,24 @@ static void DebugSetUpSummonsState(void)
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
         WarpIntoMap();
     }
+#elif defined(DEBUG_START_AT_MR_POKEMON)
+    SetMoney(&gSaveBlock1Ptr->money, 50000);
+    FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+    TheftTakeEverything();
+    // As after the starter scene with Cyndaquil chosen and Gold taking Totodile
+    CreateMon(&mon, SPECIES_CYNDAQUIL, 8, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    AddBagItem(ITEM_POKE_BALL, 5);
+    AddBagItem(ITEM_POTION, 3);
+    VarSet(VAR_JOHTO_STARTER, 0);
+    FlagSet(FLAG_HIDE_ELMS_LAB_CYNDAQUIL_BALL);
+    FlagSet(FLAG_HIDE_ELMS_LAB_TOTODILE_BALL);
+    FlagSet(FLAG_HIDE_GOLD_AT_HOME);
+    VarSet(VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 3);
+    SetLastHealLocationWarp(HEAL_LOCATION_CHERRYGROVE_CITY);
+    SetWarpDestination(MAP_GROUP(MAP_ROUTE30_MR_POKEMONS_HOUSE), MAP_NUM(MAP_ROUTE30_MR_POKEMONS_HOUSE), WARP_ID_NONE, 4, 8);
+    WarpIntoMap();
 #elif defined(DEBUG_START_AT_STARTER)
     AddBagItem(ITEM_ULTRA_BALL, 10);
     SetMoney(&gSaveBlock1Ptr->money, 50000);

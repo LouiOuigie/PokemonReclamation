@@ -350,6 +350,8 @@ gSongTable::
 	song mus_route29, 0, 0
 	song mus_elms_lab, 0, 0
 	song mus_cherrygrove_city, 0, 0
+	song mus_route30, 0, 0
+	song mus_encounter_johto_rival, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

@@ -11017,3 +11017,107 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GoldElmsLabCyndaquil[] =
         .species = SPECIES_CYNDAQUIL,
     },
 };
+
+// Route 30
+static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterJoeyRoute30[] = {
+    {
+        .iv = 0,
+        .lvl = 4,
+        .species = SPECIES_RATTATA,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterMikey[] = {
+    {
+        .iv = 0,
+        .lvl = 2,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 4,
+        .species = SPECIES_RATTATA,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherDon[] = {
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_CATERPIE,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_CATERPIE,
+    },
+};
+
+// Silver. He steals the starter that is weak to the player's. His name is not known yet.
+static const struct TrainerMonNoItemDefaultMoves sParty_SilverCherrygroveChikorita[] = {
+    {
+        .iv = 0,
+        .lvl = 5,
+        .species = SPECIES_CHIKORITA,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SilverCherrygroveCyndaquil[] = {
+    {
+        .iv = 0,
+        .lvl = 5,
+        .species = SPECIES_CYNDAQUIL,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SilverCherrygroveTotodile[] = {
+    {
+        .iv = 0,
+        .lvl = 5,
+        .species = SPECIES_TOTODILE,
+    },
+};
+
+// Route 46
+static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerErin[] = {
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_PONYTA,
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_PONYTA,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerBailey[] = {
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_GEODUDE,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_CamperTed[] = {
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_MANKEY,
+    },
+};

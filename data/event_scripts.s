@@ -520,6 +520,17 @@ gStdScriptsEnd::
 	.include "data/maps/NewBarkTown_GoldsHouse_2F/scripts.inc"
 	.include "data/maps/NewBarkTown_NeighborsHouse/scripts.inc"
 	.include "data/maps/NewBarkTown_ElmsHouse/scripts.inc"
+	.include "data/maps/CherrygroveCity/scripts.inc"
+	.include "data/maps/CherrygroveCity_PokemonCenter_1F/scripts.inc"
+	.include "data/maps/CherrygroveCity_Mart/scripts.inc"
+	.include "data/maps/CherrygroveCity_GymSpeechHouse/scripts.inc"
+	.include "data/maps/CherrygroveCity_GuideGentsHouse/scripts.inc"
+	.include "data/maps/CherrygroveCity_EvolutionSpeechHouse/scripts.inc"
+	.include "data/maps/Route30/scripts.inc"
+	.include "data/maps/Route30_BerryHouse/scripts.inc"
+	.include "data/maps/Route30_MrPokemonsHouse/scripts.inc"
+	.include "data/maps/Route29_Route46Gate/scripts.inc"
+	.include "data/maps/Route46/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/MtMoon_1F/text.inc"
@@ -819,6 +830,17 @@ gStdScriptsEnd::
 	.include "data/maps/NewBarkTown_GoldsHouse_2F/text.inc"
 	.include "data/maps/NewBarkTown_NeighborsHouse/text.inc"
 	.include "data/maps/NewBarkTown_ElmsHouse/text.inc"
+	.include "data/maps/CherrygroveCity/text.inc"
+	.include "data/maps/CherrygroveCity_PokemonCenter_1F/text.inc"
+	.include "data/maps/CherrygroveCity_Mart/text.inc"
+	.include "data/maps/CherrygroveCity_GymSpeechHouse/text.inc"
+	.include "data/maps/CherrygroveCity_GuideGentsHouse/text.inc"
+	.include "data/maps/CherrygroveCity_EvolutionSpeechHouse/text.inc"
+	.include "data/maps/Route30/text.inc"
+	.include "data/maps/Route30_BerryHouse/text.inc"
+	.include "data/maps/Route30_MrPokemonsHouse/text.inc"
+	.include "data/maps/Route29_Route46Gate/text.inc"
+	.include "data/maps/Route46/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
@@ -1030,6 +1052,8 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_VERMILION_CITY_PROF_OAK
 	setflag FLAG_HIDE_THEFT_SHIP_ROCKETS
 	setflag FLAG_HIDE_ELMS_LAB_GOLD
+	setflag FLAG_HIDE_ELMS_LAB_OFFICER
+	setflag FLAG_HIDE_CHERRYGROVE_CITY_SILVER
 	setflag FLAG_HIDE_OAK_IN_HIS_LAB
 	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
 	setflag FLAG_HIDE_BILL_HUMAN_SEA_COTTAGE

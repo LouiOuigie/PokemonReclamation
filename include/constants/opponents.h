@@ -753,12 +753,24 @@
 #define TRAINER_GOLD_ELMS_LAB_TOTODILE           745
 #define TRAINER_GOLD_ELMS_LAB_CHIKORITA          746
 #define TRAINER_GOLD_ELMS_LAB_CYNDAQUIL          747
+// Route 30
+#define TRAINER_YOUNGSTER_JOEY_ROUTE30           748 // Kanto already has a Youngster Joey
+#define TRAINER_YOUNGSTER_MIKEY                  749
+#define TRAINER_BUG_CATCHER_DON                  750
+// Silver's first battle, in Cherrygrove City. Named for Silver's starter.
+#define TRAINER_SILVER_CHERRYGROVE_CHIKORITA     751
+#define TRAINER_SILVER_CHERRYGROVE_CYNDAQUIL     752
+#define TRAINER_SILVER_CHERRYGROVE_TOTODILE      753
+// Route 46
+#define TRAINER_PICNICKER_ERIN                   754
+#define TRAINER_HIKER_BAILEY                     755
+#define TRAINER_CAMPER_TED                       756
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
-//       only space for 20 additional trainers before trainer flag space overflows.
+//       only space for 11 additional trainers before trainer flag space overflows.
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define NUM_TRAINERS                             748
+#define NUM_TRAINERS                             757
 #define MAX_TRAINERS_COUNT                       768
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

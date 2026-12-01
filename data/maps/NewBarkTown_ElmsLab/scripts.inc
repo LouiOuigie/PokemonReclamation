@@ -4,6 +4,7 @@ NewBarkTown_ElmsLab_MapScripts::
 
 NewBarkTown_ElmsLab_OnFrame::
 	map_script_2 VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 0, NewBarkTown_ElmsLab_EventScript_WakeUp
+	map_script_2 VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 4, NewBarkTown_ElmsLab_EventScript_AfterTheBreakIn
 	.2byte 0
 
 @ The start of the Johto campaign: the player comes to in Elm's lab after the Theft.
@@ -19,11 +20,14 @@ NewBarkTown_ElmsLab_EventScript_WakeUp::
 	releaseall
 	end
 
-@ Scene var: 0 = just arrived, 1 = awake and choosing, 2 = has a starter
+@ Scene var: 0 = just arrived, 1 = awake and choosing, 2 = has a starter,
+@ 3 = sent to Mr. Pokemon, 4 = Silver has stolen the last starter,
+@ 5 = reported to the officer and handed over the Mystery Egg
 NewBarkTown_ElmsLab_EventScript_Elm::
 	lock
 	faceplayer
 	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_ge VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 5, NewBarkTown_ElmsLab_EventScript_ElmGymAdvice
 	goto_if_ge VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 2, NewBarkTown_ElmsLab_EventScript_ElmAfterStarter
 	msgbox NewBarkTown_ElmsLab_Text_ElmChooseOne
 	release
@@ -495,3 +499,74 @@ EventScript_AfterWhiteOutElmHeal::
 	fadedefaultbgm
 	releaseall
 	end
+
+NewBarkTown_ElmsLab_EventScript_ElmGymAdvice::
+	msgbox NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain
+	release
+	end
+
+NewBarkTown_ElmsLab_EventScript_Officer::
+	msgbox NewBarkTown_ElmsLab_Text_OfficerInvestigating, MSGBOX_NPC
+	end
+
+@ The player returns from Mr. Pokemon's house to find the last starter stolen.
+@ Runs as they come through the door at (6, 12).
+NewBarkTown_ElmsLab_EventScript_AfterTheBreakIn::
+	lockall
+	applymovement LOCALID_PLAYER, NewBarkTown_ElmsLab_Movement_PlayerToElm
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox NewBarkTown_ElmsLab_Text_ElmItWasStolen
+	closemessage
+	applymovement LOCALID_ELMS_LAB_OFFICER, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox NewBarkTown_ElmsLab_Text_OfficerYouMustBeTheThief
+	msgbox NewBarkTown_ElmsLab_Text_ElmThisIsMyGuest
+	msgbox NewBarkTown_ElmsLab_Text_OfficerDidYouGetHisName
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox NewBarkTown_ElmsLab_Text_ToldOfficerTheName
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox NewBarkTown_ElmsLab_Text_OfficerThanks
+	closemessage
+	applymovement LOCALID_ELMS_LAB_OFFICER, NewBarkTown_ElmsLab_Movement_OfficerLeaves
+	waitmovement 0
+	playse SE_EXIT
+	removeobject LOCALID_ELMS_LAB_OFFICER
+	setflag FLAG_HIDE_ELMS_LAB_OFFICER
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox NewBarkTown_ElmsLab_Text_ElmAboutTheEgg
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message NewBarkTown_ElmsLab_Text_HandedOverMysteryEgg
+	waitmessage
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	waitfanfare
+	clearflag FLAG_GOT_MYSTERY_EGG
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox NewBarkTown_ElmsLab_Text_ElmGymAdvice
+	setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 5
+	releaseall
+	end
+
+@ From the door at (6, 12) to (6, 4), in front of Elm
+NewBarkTown_ElmsLab_Movement_PlayerToElm::
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+@ From (5, 4) down the left of the centre aisle to the door
+NewBarkTown_ElmsLab_Movement_OfficerLeaves::
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end

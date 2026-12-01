@@ -45,3 +45,15 @@ NewBarkTown_EventScript_StopAtWestExit::
 NewBarkTown_Movement_StepBackEast::
 	walk_right
 	step_end
+
+NewBarkTown_EventScript_GoldsHouseSign::
+	msgbox NewBarkTown_Text_GoldsHouseSign, MSGBOX_SIGN
+	end
+
+NewBarkTown_EventScript_ElmsHouseSign::
+	msgbox NewBarkTown_Text_ElmsHouseSign, MSGBOX_SIGN
+	end
+
+NewBarkTown_EventScript_NeighborsMailbox::
+	msgbox NewBarkTown_Text_NeighborsMailbox, MSGBOX_SIGN
+	end

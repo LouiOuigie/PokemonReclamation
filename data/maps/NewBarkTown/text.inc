@@ -31,3 +31,13 @@ NewBarkTown_Text_NoPokemonTurnBack::
     .string "Without a POKéMON of your own, it\n"
     .string "is too dangerous. PROF. ELM's\l"
     .string "offer is waiting at the LAB.$"
+
+NewBarkTown_Text_GoldsHouseSign::
+    .string "GOLD's house$"
+
+NewBarkTown_Text_ElmsHouseSign::
+    .string "ELM's house$"
+
+NewBarkTown_Text_NeighborsMailbox::
+    .string "It's a neighbor's mailbox.\n"
+    .string "It's stuffed with gardening catalogs.$"
