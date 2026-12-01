@@ -104,6 +104,24 @@ FIRERED_NOISE_TRACK = {
         "Snare13": {"program": 126, "key": 68, "velocity": 81, "gate": 4},
         "Drum27": {"program": 126, "key": 79, "velocity": 99, "gate": 12},
         "Drum28": {"program": 126, "key": 80, "velocity": 99, "gate": 4},
+        # Snare14: vol 8 fade 1 freq $31 (15-bit, shift 3, divider 1 = 32768 Hz
+        # clock = gNoiseTable $14 = key 72).  Route 30 uses it as a constant
+        # tick, so it is a noise voice here; a song that uses it as a real
+        # backbeat (the rival theme) overrides it with the sampled snare.
+        "Snare14": {"program": 126, "key": 72, "velocity": 81, "gate": 4},
+    },
+}
+
+# Sampled kit for the tenser themes, the way mus_encounter_rival plays it:
+# program 0 is the drum kit (voicegroup002), key 36 = kick, 38 = snare, both
+# as short N06 hits.  FireRed: track volume 110, velocity 72-127.
+#   Kick1    1 frame of low 7-bit thump (vol 8, freq $6B) + hiss -> kick, key 36
+#   Snare14  vol 8 fade 1 hiss                                     -> snare, key 38
+FIRERED_RIVAL_KIT_TRACK = {
+    "name": "Drum kit", "volume": 100, "pan": 0,
+    "drums": {
+        "Kick1": {"program": 0, "key": 36, "velocity": 104, "gate": 12},
+        "Snare14": {"program": 0, "key": 38, "velocity": 88, "gate": 12},
     },
 }
 
@@ -188,6 +206,51 @@ PROFILES = {
                   "velocity": {"base": 110, "per": 0},
                   "program": 92},
             "4": dict(FIRERED_NOISE_TRACK),
+        },
+    },
+    # Route 30 on voicegroup153 (Route 11's): flute lead, piano, PSG wave bass.
+    "firered-route30": {
+        "midi_cfg": "-E -R50 -G153 -V090",
+        "pan_width": 32,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "Piano", "volume": 72, "pan": -28,
+                  "velocity": {"base": 56, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 1, "level_add": 5},
+                      {"program": 1},
+                  ]},
+            "2": {"name": "Flute / Piano", "volume": 108, "pan": 0,
+                  "velocity": {"base": 36, "per": 4},
+                  "rules": [
+                      {"fade_min": 1, "fade_max": 4, "program": 1, "volume": 92,
+                       "velocity": {"base": 52, "per": 4}},
+                      {"fade_negative": True, "program": 73, "level_add": 6},
+                      {"program": 73},
+                  ]},
+            "3": {"name": "Wave bass", "volume": 44, "pan": 0, "transpose": 12,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 92},
+            "4": dict(FIRERED_NOISE_TRACK),
+        },
+    },
+    # Rival encounter on voicegroup174 (mus_encounter_rival's): organ lead,
+    # distortion guitar, synth bass, sampled kick and snare.
+    "firered-lookrival": {
+        "midi_cfg": "-E -R50 -G174 -V079",
+        "pan_width": 32,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "Dist guitar", "volume": 54, "pan": 32, "transpose": -12,
+                  "velocity": {"base": 76, "per": 4},
+                  "program": 30},
+            "2": {"name": "Organ", "volume": 100, "pan": 0,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 17},
+            "3": {"name": "Synth bass", "volume": 110, "pan": -16, "transpose": -12,
+                  "velocity": {"base": 88, "per": 4},
+                  "program": 38},
+            "4": dict(FIRERED_RIVAL_KIT_TRACK),
         },
     },
     # Elm's Lab on voicegroup173: Oak's Lab's guitar / bass voices plus a noise hat.
@@ -557,7 +620,7 @@ def run_channel(cmds, labels, chan_no, entry, path):
     return r
 
 
-def extend_channel(r, until):
+def extend_channel(r, until, quiet=False):
     """Unroll a looping channel's notes so they cover [0, until)."""
     if r.loop_start is None:
         return [n for n in r.notes if n.start < until]
@@ -575,7 +638,7 @@ def extend_channel(r, until):
         if n.start >= until:
             continue
         if n.start + n.dur > until:
-            if n.drum is None:
+            if n.drum is None and not quiet:
                 warn("channel %d: note at tick %d cut at the loop end" % (r.chan, n.start))
             n = Note(n.start, until - n.start, n.key, n.attrs, n.drum)
         res.append(n)
@@ -597,10 +660,11 @@ def vlq(n):
 
 def track_chunk(events):
     """events: list of (tick, order, bytes).  Sorted by tick then order."""
-    events = sorted(events, key=lambda e: (e[0], e[1]))
+    events = sorted(events, key=lambda e: e[:-1])
     data = bytearray()
     last = 0
-    for tick, _, payload in events:
+    for e in events:
+        tick, payload = e[0], e[-1]
         data += vlq(tick - last) + payload
         last = tick
     data += vlq(0) + b"\xFF\x2F\x00"
@@ -634,7 +698,7 @@ def vib_cents(extent, key, wave):
 class TrackBuilder:
     def __init__(self, midi_chan, name):
         self.ch = midi_chan
-        self.ev = [(0, 0, meta(0x03, name.encode("ascii", "replace")))]
+        self.ev = [(0, 0, 0, meta(0x03, name.encode("ascii", "replace")))]
         self.state = {}
 
     def cc(self, tick, num, val, force=False):
@@ -642,17 +706,17 @@ class TrackBuilder:
         if not force and self.state.get(("cc", num)) == val:
             return
         self.state[("cc", num)] = val
-        self.ev.append((tick, 2, bytes([0xB0 | self.ch, num, val])))
+        self.ev.append((tick, 2, len(self.ev), bytes([0xB0 | self.ch, num, val])))
 
     def program(self, tick, prog, force=False):
         if not force and self.state.get("prog") == prog:
             return
         self.state["prog"] = prog
-        self.ev.append((tick, 1, bytes([0xC0 | self.ch, prog])))
+        self.ev.append((tick, 1, len(self.ev), bytes([0xC0 | self.ch, prog])))
 
     def note(self, tick, dur, key, vel):
-        self.ev.append((tick, 5, bytes([0x90 | self.ch, key, vel])))
-        self.ev.append((tick + dur, 0, bytes([0x80 | self.ch, key, 0])))   # offs sort first
+        self.ev.append((tick, 5, len(self.ev), bytes([0x90 | self.ch, key, vel])))
+        self.ev.append((tick + dur, 0, len(self.ev), bytes([0x80 | self.ch, key, 0])))   # offs sort first
 
 
 def match_rule(rule, note, chan_no):
@@ -781,6 +845,17 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
         if loop_len > PPQN * 4 * 2000:
             raise ConvertError("channel loop lengths %s only line up after %d ticks; refusing to unroll"
                                % ([r.loop_end - r.loop_start for r in looping], loop_len))
+        # Every channel repeats from loop_start on, so any later tick works as
+        # the loop point too.  Take the first one where no pitched note is
+        # still sounding, so nothing is cut at the loop end and then missing
+        # after the jump back.
+        probe = [n for r in looping if r.chan != 4
+                 for n in extend_channel(r, loop_start + 2 * loop_len, quiet=True)]
+        for cand in [loop_start] + sorted(set(n.start for n in probe
+                                               if loop_start < n.start <= loop_start + loop_len)):
+            if not any(n.start < cand < n.start + n.dur for n in probe):
+                loop_start = cand
+                break
         end = loop_start + loop_len
     else:
         loop_start = None
@@ -826,6 +901,8 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
               "loop_start": loop_start, "end": end, "channels": {}}
 
     for no in sorted(runs):
+        if no in profile.get("mute_channels", []):
+            continue
         cfg = profile["channels"].get(str(no))
         if cfg is None:
             raise ConvertError("profile has no entry for channel %d" % no)
@@ -834,6 +911,10 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
         tb = TrackBuilder(no - 1, cfg.get("name", "Channel %d" % no))
         pan_width = profile.get("pan_width", 40)
         vib_scale = profile.get("vibrato_scale", 1.0)
+        vib_mode = profile.get("vibrato", "lfodl")
+        vib_explicit = profile.get("vibrato_explicit", {})
+        gate_scale = profile.get("gate_scale", 1.0)
+        gate_min = profile.get("gate_min", 12)
 
         frames_per_tick = 48.0 * tempos[0][1] / 256.0 / PPQN
         clocks_per_frame = bpm0 / 150.0              # m4a: 150 BPM == 1 clock per frame
@@ -854,7 +935,16 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
             # Game Boy (the register nudge is a bigger pitch change the higher
             # the note).  Notes too short to reach the delay leave MOD alone.
             delay, extent, rate = n.attrs[3]
-            if n.drum is not None or extent == 0:
+            if vib_mode == "off":
+                pass                                 # no MOD / LFOS / LFODL at all
+            elif vib_mode == "explicit":
+                # the way FireRed's own songs are written: one fixed LFO speed,
+                # no LFODL, MOD switched on part-way through a long note and
+                # off again at its end (see the note loop below)
+                if force:
+                    tb.cc(tick, 0x15, vib_explicit.get("lfos", 44), True)
+                    tb.cc(tick, 1, 0, True)
+            elif n.drum is not None or extent == 0:
                 tb.cc(tick, 1, 0, force)
             else:
                 lfos = clamp(int(round(256.0 / (2 * (rate + 1) * clocks_per_frame))), 1, 127)
@@ -878,8 +968,16 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
             key, vel, gate = emit_state(n.start, n, False)
             if vel > 0:
                 dur = n.dur if gate is None else min(n.dur, gate)
+                if gate is None and gate_scale != 1.0 and dur > gate_min:
+                    dur = max(gate_min, int(dur * gate_scale) // 2 * 2)
                 tb.note(n.start, dur, key, vel)
                 count += 1
+                if (vib_mode == "explicit" and n.drum is None and n.attrs[3][1]
+                        and n.dur >= vib_explicit.get("min_ticks", 48)):
+                    on = n.start + max(2, int(round(n.attrs[3][0] * clocks_per_frame)) * 2)
+                    if on < n.start + n.dur:
+                        tb.cc(on, 1, vib_explicit.get("mod", 5))
+                        tb.cc(n.start + n.dur, 1, 0)
         tracks.append(track_chunk(tb.ev))
         report["channels"][no] = {
             "notes": count,
@@ -1007,6 +1105,44 @@ def check_midi(path):
     else:
         print("  loop: none")
     return {"div": div, "end": song_end, "loop": (loop_a, loop_b)}
+
+
+def _variant(base, **changes):
+    """Copy of a profile with top-level keys replaced and, via `channels`,
+    per-channel overrides merged in."""
+    import copy
+    p = copy.deepcopy(PROFILES[base])
+    chans = changes.pop("channels", {})
+    p.update(changes)
+    for no, over in chans.items():
+        p["channels"][no].update(over)
+    return p
+
+
+# Temporary listening tests on New Bark Town: each differs from "firered" in
+# one respect only (except test-best-guess).
+PROFILES["test-no-vibrato"] = _variant("firered", vibrato="off")
+PROFILES["test-slow-vibrato"] = _variant(
+    "firered", vibrato="explicit", vibrato_explicit={"lfos": 44, "mod": 5, "min_ticks": 48})
+PROFILES["test-short-tails"] = _variant(
+    "firered", gate_scale=0.5, gate_min=12,
+    channels={"2": {"rules": [
+        {"key_max": 61, "program": 35, "transpose": -12, "volume": 92},
+        {"program": 4, "transpose": -12, "volume": 58}]}})        # EP low: short release
+PROFILES["test-quiet"] = _variant("firered", midi_cfg="-E -R50 -G173 -V060")
+_LOW_RANGE = {
+    "2": {"rules": [
+        {"key_max": 61, "program": 35, "volume": 92},                    # bass at Crystal's own octave
+        {"program": 5, "transpose": -24, "volume": 58}]},                # EP lead one more octave down
+    "3": {"rules": [
+        {"key_max": 59, "program": 48, "transpose": 12, "volume": 56},   # string pad up an octave
+        {"program": 73, "volume": 96}]},
+}
+PROFILES["test-low-range"] = _variant("firered", channels=_LOW_RANGE)
+PROFILES["test-best-guess"] = _variant("firered", vibrato="off", midi_cfg="-E -R50 -G173 -V080",
+                                       channels=_LOW_RANGE)
+PROFILES["test-no-reverb"] = _variant("firered", midi_cfg="-E -R0 -G173 -V090")
+PROFILES["test-solo-lead"] = _variant("firered", mute_channels=[1, 2])
 
 
 def main():

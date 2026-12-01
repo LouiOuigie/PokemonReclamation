@@ -33,6 +33,8 @@ PLAN = [
     'TTTT""""TTTTTT....................TTTT""""""""""TTTTTTTTTTTT',  # 19
     'TTTTTTTTTTTTTTTTTTTTTTTT................""""TTTTTTTTTTTTTTTT',  # 20
     'TTTTTTTTTTTTTTTTTTTTTTTT................""""TTTTTTTTTTTTTTTT',  # 21
+    'T' * 60,  # 22  trees closing the south edge (nothing walkable touches the map edge)
+    'T' * 60,  # 23
 ]
 
 W, H = len(PLAN[0]), len(PLAN)
@@ -107,10 +109,7 @@ def build():
     for j in range(GATE_H):
         for i in range(GATE_W):
             m[j][GATE_X + i] = r6[j * 24 + 10 + i]
-    # gate is not enterable yet: block the doorway
-    for x in (GATE_X + 2, GATE_X + 3):
-        assert m[5][x] & 0x3FF == 0x191
-        m[5][x] = 0x191 | SOLID
+    # doorway tiles (26,5) (27,5) keep Route 6's bits; Route29/map.json has the warps
     return m
 
 

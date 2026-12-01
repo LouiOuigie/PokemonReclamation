@@ -79,8 +79,9 @@ for x in range(2, 24):
 # --- west exit to Route 29 (y 8..9) -----------------------------------------
 put(0, 7, 0x024, SOLID); put(1, 7, 0x027, SOLID)
 put(0, 10, 0x00E, SOLID); put(1, 10, 0x00F, SOLID)
-put(1, 8, 0x28E); put(1, 9, 0x29E)
-put(0, 8, 0x2A6); put(0, 9, 0x2B6)   # rounded end; Route 29's grass continues west of it
+# plain grass between the trees, same tiles and parity as Route 29's lane (no path stub)
+put(0, 8, 0x008); put(1, 8, 0x009)
+put(0, 9, 0x010); put(1, 9, 0x011)
 
 # --- buildings (rectangles from Pallet Town) --------------------------------
 copy(12, 9, 9, 6, 2, 3)      # Oak's lab + margins -> Elm's lab, door at (6,7)
@@ -91,8 +92,8 @@ copy(3, 3, 8, 6, 11, 11)     # Elm's house, door (14,15)
 put(2, 3, 0x2AE); put(2, 4, 0x2B6)
 for y in (5, 6, 7):
     put(2, y, 0x011)
-put(2, 8, 0x28E)
-put(2, 9, 0x2C6)
+put(2, 8, 0x2A6)     # corner of the town ground: grass above (lab margin) and to the west (exit lane)
+put(2, 9, 0x2AE)
 put(10, 8, 0x2BE)
 
 # --- signs: fence-sign-fence on a grass lip (as below Oak's lab) -------------
