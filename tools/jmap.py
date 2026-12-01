@@ -22,8 +22,20 @@ def load(layout_dir, w):
     return [list(b[i:i + w]) for i in range(0, len(b), w)]
 
 
+# ':' ground styles: tile for (edge/corner case) -> metatile id
+GROUND = {
+    # Pallet Town's light ground (secondary gTileset_PalletTown)
+    'pallet': dict(nw=0x2A6, ne=0x28F, sw=0x2B6, se=0x29F, n=0x28E, s=0x29E, w=0x295, w_tree=0x2AE, e=0x297,
+                   d_nw=0x2BE, d_ne=0x2BF, d_sw=0x2C6, d_se=0x2C7, full=0x296),
+    # grey pavement of the General tileset (as in Viridian City)
+    'pavement': dict(nw=0x165, ne=0x167, sw=0x175, se=0x177, n=0x166, s=0x176, w=0x16D, w_tree=0x16D, e=0x16F,
+                     d_nw=0x195, d_ne=0x196, d_sw=0x19D, d_se=0x19E, full=0x16E),
+}
+
+
 class Map:
-    def __init__(self, plan):
+    def __init__(self, plan, ground='pallet'):
+        self.g = GROUND[ground]
         self.plan = plan
         self.W, self.H = len(plan[0]), len(plan)
         for i, r in enumerate(plan):
@@ -63,19 +75,20 @@ class Map:
         n, s, w, e = not P(x, y - 1), not P(x, y + 1), not P(x - 1, y), not P(x + 1, y)
         if (n and s) or (w and e):
             self.warnings.append(('1-wide path', x, y))
-        if n and w: return 0x2A6
-        if n and e: return 0x28F
-        if s and w: return 0x2B6
-        if s and e: return 0x29F
-        if n: return 0x28E
-        if s: return 0x29E
-        if w: return 0x2AE if self.at(x - 1, y) == 'T' else 0x295
-        if e: return 0x297
-        d = [t for t, (dx, dy) in ((0x2BE, (-1, -1)), (0x2BF, (1, -1)), (0x2C6, (-1, 1)), (0x2C7, (1, 1)))
+        g = self.g
+        if n and w: return g['nw']
+        if n and e: return g['ne']
+        if s and w: return g['sw']
+        if s and e: return g['se']
+        if n: return g['n']
+        if s: return g['s']
+        if w: return g['w_tree'] if self.at(x - 1, y) == 'T' else g['w']
+        if e: return g['e']
+        d = [g[t] for t, (dx, dy) in (('d_nw', (-1, -1)), ('d_ne', (1, -1)), ('d_sw', (-1, 1)), ('d_se', (1, 1)))
              if not P(x + dx, y + dy)]
         if len(d) > 1:
             self.warnings.append(('two inner corners', x, y))
-        return d[0] if d else 0x296
+        return d[0] if d else g['full']
 
     # --- water ---------------------------------------------------------------
     def land(self, x, y):
@@ -198,6 +211,50 @@ def fence_sign(mp, x, y):
         mp.m[y - 1][x - 1 + i] = t | WALK
     p = pallet()
     mp.m[y][x - 1], mp.m[y][x], mp.m[y][x + 1] = p[16][12], p[16][16], p[16][19]
+
+
+def house_v(mp, x, y):
+    """Viridian-style house on grass, 6x4 (left column is hedge/gap). Door at (x+2, y+3)."""
+    v = viridian()
+    mp.stamp(v, 24, 15, 5, 1, x + 1, y)     # roof-top row of the school: same roof, grass behind it
+    mp.stamp(v, 23, 9, 6, 3, x, y + 1)
+
+
+def school_v(mp, x, y):
+    """Viridian's school building on grass, 6x5 (last row is its flower bed). Door at (x+2, y+3)."""
+    mp.stamp(viridian(), 23, 15, 6, 5, x, y)
+
+
+def gym_v(mp, x, y):
+    """Viridian's Gym on grass, 6x5. Door at (x+3, y+4); Gym sign block at (x-1, y+4)."""
+    v = viridian()
+    mp.stamp(v, 33, 6, 6, 5, x, y)
+    mp.stamp(v, 32, 9, 1, 2, x - 1, y + 3)
+
+
+def gate_ew(mp, x, y):
+    """East-west gate building from Route 8, 8x6 (last row is the fence). The side entrance
+    tiles are (x, y+3) on the west face and (x+7, y+3) on the east face."""
+    mp.stamp(load('Route8', 72), 0, 7, 8, 6, x, y)
+
+
+def tall_building(mp, x, y):
+    """The big striped-roof building from Route 22 (League gate), 9x7; the roof has no top
+    edge, so it must run off the top of the map. Door at (x+4, y+5); row y+6 is the steps."""
+    mp.stamp(load('Route22', 48), 4, 0, 9, 7, x, y)
+
+
+def cave_mound(mp, x, y):
+    """5x3 rock mound with a cave mouth at (x+2, y+2) (made solid: not enterable)."""
+    rows = ((0x068, 0x069, 0x069, 0x069, 0x06A), (0x070, 0x071, 0x071, 0x071, 0x072), (0x078, 0x079, 0x0A9, 0x079, 0x07A))
+    for j, r in enumerate(rows):
+        for i, t in enumerate(r):
+            mp.m[y + j][x + i] = t | SOLID
+
+
+def seg(*parts):
+    """Build a plan row from (char, count) pairs / strings."""
+    return ''.join(p if isinstance(p, str) else p[0] * p[1] for p in parts)
 
 
 def reach(m, start, jumps=True):

@@ -253,6 +253,131 @@ PROFILES = {
             "4": dict(FIRERED_RIVAL_KIT_TRACK),
         },
     },
+    # Violet City on voicegroup168 (Celadon's): piano / flute lead, EP comping,
+    # PSG square bass (program 81, the way Celadon and most FireRed songs play
+    # bass), sampled kick and snare with noise hats.
+    "firered-violet": {
+        "midi_cfg": "-E -R50 -G168 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [73]},
+        "channels": {
+            "1": {"name": "EP", "volume": 50, "pan": "auto",
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 4},
+            "2": {"name": "Piano / Flute", "volume": 88, "pan": 0,
+                  "velocity": {"base": 52, "per": 4},
+                  "rules": [
+                      {"duty": 3, "program": 73, "volume": 100, "velocity": {"base": 44, "per": 4}},
+                      {"program": 1},
+                  ]},
+            "3": {"name": "Square bass", "volume": 75, "pan": 0,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 81},
+            # Kick1 / Snare14 / Snare12 -> sampled kick 36 and solo snare 37 as
+            # mus_fuchsia plays them (N06); Snare12 is Snare14 one step louder.
+            # Hats stay on the noise voice at the matching clock rate.
+            "4": {"name": "Kit + noise hats", "volume": 72, "pan": 0,
+                  "drums": {
+                      "Kick1": {"program": 0, "key": 36, "velocity": 88, "gate": 12},
+                      "Snare14": {"program": 0, "key": 37, "velocity": 80, "gate": 12},
+                      "Snare12": {"program": 0, "key": 37, "velocity": 88, "gate": 12},
+                      "Drum28": {"program": 126, "key": 80, "velocity": 84, "gate": 4},
+                      "Drum27": {"program": 126, "key": 79, "velocity": 104, "gate": 12},
+                  }},
+        },
+    },
+    # Sprout Tower on voicegroup139 (Lavender's): flute as the shakuhachi,
+    # harp as the koto, PSG wave drone/bass, Lavender's own Japanese percussion.
+    "firered-sprout": {
+        "midi_cfg": "-E -R50 -G139 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [73, 92]},
+        "channels": {
+            "1": {"name": "Harp", "volume": 60, "pan": 24,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 46},
+            "2": {"name": "Flute", "volume": 100, "pan": 0,
+                  "velocity": {"base": 40, "per": 4},
+                  "program": 73},
+            # program 92 here is a two-cycle wave, so it sounds at the written key
+            "3": {"name": "Wave bass", "volume": 60, "pan": -16,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 92},
+            # Triangle2 (two quiet 7-bit ticks) -> atarigane hand gong, program
+            # 10 key 60 at velocity 48, exactly as mus_lavender plays it.
+            # Snare4 (vol 8 fade 1 hiss) -> kotsuzumi hand drum, kit key 88,
+            # Lavender's velocity 52-56 at volume 127 = about 68 at volume 100.
+            # Both samples have release 0, so the gate is the full note.
+            "4": {"name": "Atarigane / kotsuzumi", "volume": 100, "pan": 0,
+                  "drums": {
+                      "Triangle2": {"program": 10, "key": 60, "velocity": 48, "gate": 48},
+                      "Snare4": {"program": 0, "key": 88, "velocity": 68, "gate": 48},
+                  }},
+        },
+    },
+    # Route 36 on voicegroup152 (Route 3's): trumpet lead, strings, PSG square
+    # bass, sampled marching snare.
+    "firered-route36": {
+        "midi_cfg": "-E -R50 -G152 -V086",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [56]},
+        "channels": {
+            "1": {"name": "Strings", "volume": 56, "pan": -24,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 48, "level_add": 5},
+                      {"program": 48},
+                  ]},
+            "2": {"name": "Trumpet", "volume": 96, "pan": 8,
+                  "velocity": {"base": 52, "per": 4},
+                  "program": 56},
+            "3": {"name": "Square bass", "volume": 80, "pan": 0,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 81},
+            # Snare9/10/11 are one hiss at volume 9 / 7 / 6: the orchestra snare
+            # (kit key 40, what Route 24 uses) at three velocities, well under
+            # Route 24's track volume of 119.  HiHat3 (vol 10 fade 2, freq $11 =
+            # 131072 Hz clock = gNoiseTable $02 = key 78) stays on the noise voice.
+            "4": {"name": "Snare + noise hat", "volume": 80, "pan": 0,
+                  "drums": {
+                      "Snare9": {"program": 0, "key": 40, "velocity": 96, "gate": 12},
+                      "Snare10": {"program": 0, "key": 40, "velocity": 72, "gate": 12},
+                      "Snare11": {"program": 0, "key": 40, "velocity": 56, "gate": 12},
+                      "HiHat3": {"program": 126, "key": 78, "velocity": 84, "gate": 12},
+                  }},
+        },
+    },
+    # Johto gym leader battle on voicegroup155 (mus_vs_gym_leader's): horn /
+    # organ lead, EP / strings harmony, PSG square bass.  The Crystal song has
+    # three channels and no noise channel, so there is no percussion track.
+    "firered-johtogym": {
+        "midi_cfg": "-E -R50 -G155 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 5, "min_ticks": 48, "programs": [60]},
+        "channels": {
+            "1": {"name": "EP / Strings", "volume": 66, "pan": -24,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 48, "volume": 70, "level_add": 6},
+                      {"fade_min": 1, "fade_max": 4, "program": 4},
+                      {"program": 48, "volume": 70},
+                  ]},
+            "2": {"name": "Organ / Horn", "volume": 90, "pan": 8,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 60, "level_add": 7},
+                      {"fade_min": 1, "fade_max": 4, "program": 17, "volume": 85},
+                      {"program": 60},
+                  ]},
+            "3": {"name": "Square bass", "volume": 84, "pan": 0,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 81},
+        },
+    },
     # Elm's Lab on voicegroup173: Oak's Lab's guitar / bass voices plus a noise hat.
     "firered-elmslab": {
         "midi_cfg": "-E -R50 -G173 -V090",
@@ -953,7 +1078,7 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
                 if force or n.dur * frames_per_tick > delay:
                     cents = vib_cents(extent, n.key, no == 3)
                     tb.cc(tick, 1, clamp(int(round(cents / 6.25 * vib_scale)), 0, 127), force)  # MOD
-            return key, vel, gate
+            return key, vel, gate, program
 
         restated = loop_start is None
         count = 0
@@ -965,7 +1090,7 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
                 # everything right at the loop point
                 restated = True
                 emit_state(loop_start, n, True)
-            key, vel, gate = emit_state(n.start, n, False)
+            key, vel, gate, program = emit_state(n.start, n, False)
             if vel > 0:
                 dur = n.dur if gate is None else min(n.dur, gate)
                 if gate is None and gate_scale != 1.0 and dur > gate_min:
@@ -973,6 +1098,7 @@ def convert(asm_path, out_path, profile, song=None, quiet=False):
                 tb.note(n.start, dur, key, vel)
                 count += 1
                 if (vib_mode == "explicit" and n.drum is None and n.attrs[3][1]
+                        and program in vib_explicit.get("programs", [program])
                         and n.dur >= vib_explicit.get("min_ticks", 48)):
                     on = n.start + max(2, int(round(n.attrs[3][0] * clocks_per_frame)) * 2)
                     if on < n.start + n.dur:

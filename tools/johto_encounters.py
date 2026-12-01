@@ -6,7 +6,8 @@ Usage: tools/johto_encounters.py <GSC_MAP_NAME> <FR_MAP_CONSTANT> <label>
 
 Grass only for now. Each species' target rate is its average rate across the
 three games and the three times of day (there is no clock yet), every species
-gets at least one slot, and the table is written into
+gets at least one slot (when there are more species than slots the rarest
+are dropped and reported), and the table is written into
 pokefirered/src/data/wild_encounters.json for both builds, replacing any
 existing entry for the same map.
 """
@@ -94,7 +95,12 @@ def main():
                 target[sp] = target.get(sp, 0) + rate / n
                 lo, hi = levels.get(sp, (lvl, lvl))
                 levels[sp] = (min(lo, lvl), max(hi, lvl))
-    assert len(target) <= len(FR_LAND_RATES), target
+    dropped = []
+    while len(target) > len(FR_LAND_RATES):  # more species than slots: drop the rarest
+        sp = min(target, key=lambda x: (target[x], x))
+        dropped.append((sp, round(target.pop(sp), 2)))
+    if dropped:
+        print(f"{fr_map}: no slot for {dropped} (rarest species; check they appear on a nearby map)")
     percent = max(p for p, _ in tables)
     land = {"encounter_rate": round(percent * 2.1), "mons": fit(target, levels, FR_LAND_RATES)}
 

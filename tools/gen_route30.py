@@ -5,8 +5,8 @@ map edge), 4 extra columns on the east and room for FireRed-size houses."""
 import jmap
 
 PLAN = [
-    'TTTTTTTTTTTTTTTTTTTTTTTTTT',  # 0   north end closed with trees until Route 31 exists (lane is x6-9)
-    'TTTTTTTTTTTTTTTTTTTTTTTTTT',  # 1
+    'TTTTTT....TTTTTTTTTTTTTTTT',  # 0   north end (Route 31), lane x6-9
+    'TTTTTT....TTTTTTTTTTTTTTTT',  # 1
     'TTTTTT....TTTT::::::::::TT',  # 2   Mr. Pokemon's yard x14-23, y2-9
     'TTTTTTvv..TTTT::::::::::TT',  # 3
     'TTTT......TT..::::::::::TT',  # 4
