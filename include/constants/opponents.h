@@ -778,7 +778,7 @@
 #define TRAINER_BIRD_KEEPER_ABE                  766
 #define TRAINER_LEADER_FALKNER                   767
 // From here on, defeat is recorded in SaveBlock1.extraTrainerFlags (see above).
-// Gold's second battle, outside Violet Gym. Named for Gold's starter.
+// Gold's second battle, at the south exit of Violet City. Named for Gold's starter.
 #define TRAINER_GOLD_VIOLET_CITY_TOTODILE        768
 #define TRAINER_GOLD_VIOLET_CITY_CHIKORITA       769
 #define TRAINER_GOLD_VIOLET_CITY_CYNDAQUIL       770

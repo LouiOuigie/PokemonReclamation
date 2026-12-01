@@ -9,7 +9,7 @@ VioletCity_Gym_EventScript_Falkner::
 	end
 
 @ The Zephyr Badge. Winning also defeats the Gym's trainers and sends Gold to
-@ wait outside the Gym.
+@ wait near the south exit.
 VioletCity_Gym_EventScript_DefeatedFalkner::
 	setflag FLAG_JOHTO_BADGE01_GET
 	settrainerflag TRAINER_BIRD_KEEPER_ROD

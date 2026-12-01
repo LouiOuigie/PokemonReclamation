@@ -1,5 +1,5 @@
 VioletCity_SproutTower_3F_Text_StoneMarker::
-    .string "A weathered stone marker…\n"
+    .string "A POKéMON statue…\n"
     .string "It looks very distinguished.$"
 
 VioletCity_SproutTower_3F_Text_JinIntro::

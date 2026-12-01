@@ -44,6 +44,7 @@ VioletCity_SproutTower_3F_EventScript_SilverAndElder::
 	waitmovement 0
 	applymovement LOCALID_SPROUT_TOWER_SILVER, Common_Movement_ExclamationMark
 	waitmovement 0
+	call VioletCity_SproutTower_3F_EventScript_SilverWalksToPlayer
 	msgbox VioletCity_SproutTower_3F_Text_SilverToPlayer
 	closemessage
 	textcolor NPC_TEXT_COLOR_NEUTRAL
@@ -76,3 +77,34 @@ VioletCity_SproutTower_3F_EventScript_Neal::
 	trainerbattle_single TRAINER_SAGE_NEAL, VioletCity_SproutTower_3F_Text_NealIntro, VioletCity_SproutTower_3F_Text_NealDefeat
 	msgbox VioletCity_SproutTower_3F_Text_NealPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ Silver stands at (10, 3); the player is on the row below, at x 5 to 14.
+@ He walks along his row until he is directly above the player, then faces them.
+VioletCity_SproutTower_3F_EventScript_SilverWalksToPlayer::
+	getplayerxy VAR_0x8004, VAR_0x8005
+VioletCity_SproutTower_3F_EventScript_SilverWalkLoop::
+	goto_if_lt VAR_0x8004, 10, VioletCity_SproutTower_3F_EventScript_SilverStepLeft
+	goto_if_gt VAR_0x8004, 10, VioletCity_SproutTower_3F_EventScript_SilverStepRight
+	applymovement LOCALID_SPROUT_TOWER_SILVER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	return
+
+VioletCity_SproutTower_3F_EventScript_SilverStepLeft::
+	applymovement LOCALID_SPROUT_TOWER_SILVER, VioletCity_SproutTower_3F_Movement_StepLeft
+	waitmovement 0
+	addvar VAR_0x8004, 1
+	goto VioletCity_SproutTower_3F_EventScript_SilverWalkLoop
+
+VioletCity_SproutTower_3F_EventScript_SilverStepRight::
+	applymovement LOCALID_SPROUT_TOWER_SILVER, VioletCity_SproutTower_3F_Movement_StepRight
+	waitmovement 0
+	subvar VAR_0x8004, 1
+	goto VioletCity_SproutTower_3F_EventScript_SilverWalkLoop
+
+VioletCity_SproutTower_3F_Movement_StepLeft::
+	walk_left
+	step_end
+
+VioletCity_SproutTower_3F_Movement_StepRight::
+	walk_right
+	step_end

@@ -51,10 +51,13 @@ VioletCity_Text_FruitTree::
     .string "It's a fruit-bearing tree.\n"
     .string "There's nothing on it right now…$"
 
+VioletCity_Text_GoldWaitUp::
+    .string "GOLD: {PLAYER}! Wait up!$"
+
 VioletCity_Text_GoldChallenge::
-    .string "GOLD: {PLAYER}! There you are!\p"
-    .string "Is that the ZEPHYRBADGE? I got\n"
-    .string "mine this morning!\p"
+    .string "GOLD: Leaving already? So you've\n"
+    .string "got the ZEPHYRBADGE too!\p"
+    .string "I got mine this morning!\p"
     .string "FALKNER's birds were tough, but my\n"
     .string "team's grown a lot since the LAB.\p"
     .string "Come on, let me show you!$"
@@ -74,3 +77,7 @@ VioletCity_Text_GoldAfterBattle::
     .string "Aren't those the guys who robbed\n"
     .string "you? I'm going to go take a look.\p"
     .string "Race you there, {PLAYER}!$"
+
+VioletCity_Text_Route32Sign::
+    .string "ROUTE 32 AHEAD\n"
+    .string "UNION CAVE - AZALEA TOWN$"

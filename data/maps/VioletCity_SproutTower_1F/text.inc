@@ -24,3 +24,7 @@ VioletCity_SproutTower_1F_Text_ChowPostBattle::
     .string "cooperation.\p"
     .string "We must always be thankful for\n"
     .string "this.$"
+
+VioletCity_SproutTower_1F_Text_Statue::
+    .string "A POKéMON statue…\n"
+    .string "It looks very distinguished.$"

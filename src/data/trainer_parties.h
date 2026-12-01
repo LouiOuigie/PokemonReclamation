@@ -11022,31 +11022,31 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GoldElmsLabCyndaquil[] =
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterJoeyRoute30[] = {
     {
         .iv = 0,
-        .lvl = 4,
+        .lvl = 5,
         .species = SPECIES_RATTATA,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterMikey[] = {
     {
         .iv = 0,
-        .lvl = 2,
+        .lvl = 4,
         .species = SPECIES_PIDGEY,
     },
     {
         .iv = 0,
-        .lvl = 4,
+        .lvl = 6,
         .species = SPECIES_RATTATA,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherDon[] = {
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 5,
         .species = SPECIES_CATERPIE,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 5,
         .species = SPECIES_CATERPIE,
     },
 };
@@ -11126,22 +11126,22 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperTed[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherWade[] = {
     {
         .iv = 0,
-        .lvl = 2,
+        .lvl = 5,
         .species = SPECIES_CATERPIE,
     },
     {
         .iv = 0,
-        .lvl = 2,
+        .lvl = 5,
         .species = SPECIES_CATERPIE,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 6,
         .species = SPECIES_WEEDLE,
     },
     {
         .iv = 0,
-        .lvl = 2,
+        .lvl = 5,
         .species = SPECIES_CATERPIE,
     },
 };
@@ -11150,94 +11150,94 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherWade[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_SageChow[] = {
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 6,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 6,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 6,
         .species = SPECIES_BELLSPROUT,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_SageNico[] = {
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 6,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 6,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 7,
         .species = SPECIES_BELLSPROUT,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_SageEdmond[] = {
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 7,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 7,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 3,
+        .lvl = 7,
         .species = SPECIES_BELLSPROUT,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_SageJin[] = {
     {
         .iv = 0,
-        .lvl = 6,
+        .lvl = 9,
         .species = SPECIES_BELLSPROUT,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_SageTroy[] = {
     {
         .iv = 0,
-        .lvl = 7,
+        .lvl = 9,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
-        .lvl = 7,
+        .lvl = 9,
         .species = SPECIES_HOOTHOOT,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_SageNeal[] = {
     {
         .iv = 0,
-        .lvl = 6,
+        .lvl = 9,
         .species = SPECIES_BELLSPROUT,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_ElderLi[] = {
     {
         .iv = 0,
-        .lvl = 7,
-        .species = SPECIES_BELLSPROUT,
-    },
-    {
-        .iv = 0,
-        .lvl = 7,
+        .lvl = 10,
         .species = SPECIES_BELLSPROUT,
     },
     {
         .iv = 0,
         .lvl = 10,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
         .species = SPECIES_HOOTHOOT,
     },
 };
@@ -11246,71 +11246,71 @@ static const struct TrainerMonNoItemDefaultMoves sParty_ElderLi[] = {
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperRod[] = {
     {
         .iv = 0,
-        .lvl = 7,
+        .lvl = 10,
         .species = SPECIES_PIDGEY,
     },
     {
         .iv = 0,
-        .lvl = 7,
+        .lvl = 10,
         .species = SPECIES_PIDGEY,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperAbe[] = {
     {
         .iv = 0,
-        .lvl = 9,
+        .lvl = 12,
         .species = SPECIES_SPEAROW,
     },
 };
 static const struct TrainerMonNoItemCustomMoves sParty_LeaderFalkner[] = {
     {
         .iv = 100,
-        .lvl = 7,
+        .lvl = 12,
         .species = SPECIES_PIDGEY,
-        .moves = {MOVE_TACKLE, MOVE_MUD_SLAP, MOVE_NONE, MOVE_NONE},
+        .moves = {MOVE_TACKLE, MOVE_MUD_SLAP, MOVE_GUST, MOVE_AERIAL_ACE},
     },
     {
         .iv = 150,
-        .lvl = 9,
-        .species = SPECIES_PIDGEOTTO,
-        .moves = {MOVE_TACKLE, MOVE_MUD_SLAP, MOVE_GUST, MOVE_NONE},
+        .lvl = 14,
+        .species = SPECIES_NOCTOWL,
+        .moves = {MOVE_AERIAL_ACE, MOVE_PECK, MOVE_FORESIGHT, MOVE_TACKLE},
     },
 };
 
-// Gold outside Violet Gym
+// Gold at the south exit of Violet City
 static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityTotodile[] = {
     {
         .iv = 0,
-        .lvl = 9,
+        .lvl = 12,
         .species = SPECIES_PIDGEY,
     },
     {
         .iv = 0,
-        .lvl = 12,
+        .lvl = 15,
         .species = SPECIES_TOTODILE,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityChikorita[] = {
     {
         .iv = 0,
-        .lvl = 9,
+        .lvl = 12,
         .species = SPECIES_PIDGEY,
     },
     {
         .iv = 0,
-        .lvl = 12,
+        .lvl = 15,
         .species = SPECIES_CHIKORITA,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityCyndaquil[] = {
     {
         .iv = 0,
-        .lvl = 9,
+        .lvl = 12,
         .species = SPECIES_PIDGEY,
     },
     {
         .iv = 0,
-        .lvl = 12,
+        .lvl = 15,
         .species = SPECIES_CYNDAQUIL,
     },
 };

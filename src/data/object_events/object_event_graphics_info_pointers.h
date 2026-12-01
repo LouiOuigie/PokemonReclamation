@@ -153,6 +153,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SSAnne;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ProfElm;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gold;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Silver;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Falkner;
 
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -311,4 +312,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_PROF_ELM]                 = &gObjectEventGraphicsInfo_ProfElm,
     [OBJ_EVENT_GFX_GOLD]                     = &gObjectEventGraphicsInfo_Gold,
     [OBJ_EVENT_GFX_SILVER]                   = &gObjectEventGraphicsInfo_Silver,
+    [OBJ_EVENT_GFX_FALKNER]                  = &gObjectEventGraphicsInfo_Falkner,
 };

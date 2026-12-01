@@ -17,3 +17,7 @@ VioletCity_SproutTower_1F_EventScript_Chow::
 	trainerbattle_single TRAINER_SAGE_CHOW, VioletCity_SproutTower_1F_Text_ChowIntro, VioletCity_SproutTower_1F_Text_ChowDefeat
 	msgbox VioletCity_SproutTower_1F_Text_ChowPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+VioletCity_SproutTower_1F_EventScript_Statue::
+	msgbox VioletCity_SproutTower_1F_Text_Statue, MSGBOX_SIGN
+	end

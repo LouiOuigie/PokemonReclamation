@@ -37,19 +37,31 @@ VioletCity_EventScript_AcademySign::
 	msgbox VioletCity_Text_AcademySign, MSGBOX_SIGN
 	end
 
+VioletCity_EventScript_Route32Sign::
+	msgbox VioletCity_Text_Route32Sign, MSGBOX_SIGN
+	end
+
 VioletCity_EventScript_FruitTree::
 	msgbox VioletCity_Text_FruitTree, MSGBOX_SIGN
 	end
 
-@ Gold's second battle. Runs when the player steps out of the Gym, at (21, 20),
-@ with the Zephyr Badge. Gold comes along the street from the east, out of view.
-VioletCity_EventScript_GoldAfterGym::
+@ Gold's second battle. Runs when the player, holding the Zephyr Badge, steps
+@ into the south exit lane at (14, 36) or (15, 36). Gold runs in along row 35
+@ from the east, starting 8 tiles away and out of view, and stops just above
+@ the player.
+@ TODO: once Route 32 exists, have him leave south instead of the way he came.
+VioletCity_EventScript_GoldAtExit::
 	lockall
+	getplayerxy VAR_0x8004, VAR_0x8005
+	addvar VAR_0x8004, 8
+	setobjectxyperm LOCALID_VIOLET_CITY_GOLD, VAR_0x8004, 35
 	clearflag FLAG_HIDE_VIOLET_CITY_GOLD
 	addobject LOCALID_VIOLET_CITY_GOLD
-	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldApproach
-	waitmovement 0
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_Text_GoldWaitUp
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldRunIn
 	waitmovement 0
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox VioletCity_Text_GoldChallenge
@@ -59,7 +71,7 @@ VioletCity_EventScript_GoldAfterGym::
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox VioletCity_Text_GoldAfterBattle
 	closemessage
-	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldLeave
+	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldRunOff
 	waitmovement 0
 	removeobject LOCALID_VIOLET_CITY_GOLD
 	setflag FLAG_HIDE_VIOLET_CITY_GOLD
@@ -80,8 +92,7 @@ VioletCity_EventScript_BattleGoldCyndaquil::
 	trainerbattle_earlyrival TRAINER_GOLD_VIOLET_CITY_CYNDAQUIL, RIVAL_BATTLE_HEAL_AFTER, VioletCity_Text_GoldDefeat, VioletCity_Text_GoldVictory
 	return
 
-@ From (30, 21) west along the street to (22, 21), then up beside the player
-VioletCity_Movement_GoldApproach::
+VioletCity_Movement_GoldRunIn::
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
@@ -90,13 +101,10 @@ VioletCity_Movement_GoldApproach::
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
-	walk_fast_up
-	walk_in_place_faster_left
+	walk_in_place_faster_down
 	step_end
 
-VioletCity_Movement_GoldLeave::
-	walk_fast_down
-	walk_fast_right
+VioletCity_Movement_GoldRunOff::
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
