@@ -77,6 +77,16 @@ def fit(target, levels, rates):
     return out
 
 
+# Levels added to Crystal's wild levels so the Johto campaign follows FireRed's
+# level curve (docs/adr/0004). Maps not listed keep Crystal's levels.
+LEVEL_BONUS = {
+    "MAP_ROUTE30": 1,
+    "MAP_ROUTE31": 2,
+    "MAP_VIOLET_CITY_SPROUT_TOWER_2F": 2,
+    "MAP_VIOLET_CITY_SPROUT_TOWER_3F": 2,
+}
+
+
 def main():
     gsc_map, fr_map, label = sys.argv[1:4]
     sources = [("pokecrystal", {"_CRYSTAL"}), ("pokegold", {"_GOLD"}), ("pokegold", {"_SILVER"})]
@@ -95,6 +105,8 @@ def main():
                 target[sp] = target.get(sp, 0) + rate / n
                 lo, hi = levels.get(sp, (lvl, lvl))
                 levels[sp] = (min(lo, lvl), max(hi, lvl))
+    bonus = LEVEL_BONUS.get(fr_map, 0)  # steeper level curve, see docs/adr/0004
+    levels = {sp: (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
     dropped = []
     while len(target) > len(FR_LAND_RATES):  # more species than slots: drop the rarest
         sp = min(target, key=lambda x: (target[x], x))

@@ -1,0 +1,23 @@
+# The Johto campaign follows FireRed's level curve, not Crystal's
+
+Crystal's levels climb slowly (Falkner's strongest is level 9, Clair's 40), which the project owner finds too shallow. The Johto campaign instead tracks FireRed's Gym levels, so each Johto Gym Leader's strongest Pokémon sits where the matching Kanto Leader's does:
+
+| Gym | Crystal | Here |
+|---|---|---|
+| Falkner | 9 | 14 |
+| Bugsy | 16 | 21 |
+| Whitney | 20 | 24 |
+| Morty | 25 | 29 |
+| Chuck | 30 | 36 |
+| Jasmine | 35 | 40 |
+| Pryce | 31 | 44 |
+| Clair | 40 | 50 |
+
+Everything between two Gyms rises with them, so the player is not forced to grind: route and dungeon trainers, Gold and Silver, and wild Pokémon. Species, teams and moves otherwise stay Crystal's.
+
+## Consequences
+
+- Crystal's levels can no longer be copied in as they are. Each new area needs its trainer levels chosen against this table.
+- Wild levels are Crystal's plus a per-map bonus kept in `LEVEL_BONUS` in `tools/johto_encounters.py`, so regenerating a table keeps the bonus. A new map needs an entry there.
+- Up to Falkner the bonus is small at first (Route 29 unchanged, Route 30 +1, Route 31 and Sprout Tower +2) and trainers rise by 1 to 5 levels, most near the Gym.
+- Route 46's three trainers keep Crystal's levels (13 to 17) for now; they are only reachable from the Blackthorn side and must be raised to fit Clair's range when that area is built.
