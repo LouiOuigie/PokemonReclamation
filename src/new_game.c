@@ -200,6 +200,30 @@ static void DebugSetUpSummonsState(void)
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
         WarpIntoMap();
     }
+#elif defined(DEBUG_START_AT_VIOLET_CITY)
+    SetMoney(&gSaveBlock1Ptr->money, 50000);
+    FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+    TheftTakeEverything();
+    // As after Silver's theft was reported: Cyndaquil chosen, Gold has Totodile,
+    // Silver has Chikorita, the egg is with Elm.
+    CreateMon(&mon, SPECIES_CYNDAQUIL, 12, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEY, 9, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    AddBagItem(ITEM_POKE_BALL, 10);
+    AddBagItem(ITEM_POTION, 5);
+    VarSet(VAR_JOHTO_STARTER, 0);
+    FlagSet(FLAG_HIDE_ELMS_LAB_CYNDAQUIL_BALL);
+    FlagSet(FLAG_HIDE_ELMS_LAB_TOTODILE_BALL);
+    FlagSet(FLAG_HIDE_ELMS_LAB_CHIKORITA_BALL);
+    FlagSet(FLAG_HIDE_GOLD_AT_HOME);
+    FlagSet(FLAG_HIDE_NEW_BARK_TOWN_SILVER);
+    VarSet(VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 5);
+    VarSet(VAR_MAP_SCENE_CHERRYGROVE_CITY, 2);
+    SetLastHealLocationWarp(HEAL_LOCATION_VIOLET_CITY);
+    SetWarpDestination(MAP_GROUP(MAP_VIOLET_CITY), MAP_NUM(MAP_VIOLET_CITY), WARP_ID_NONE, 31, 31);
+    WarpIntoMap();
 #elif defined(DEBUG_START_AT_MR_POKEMON)
     SetMoney(&gSaveBlock1Ptr->money, 50000);
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);

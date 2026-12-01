@@ -11121,3 +11121,196 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CamperTed[] = {
         .species = SPECIES_MANKEY,
     },
 };
+
+// Route 31
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherWade[] = {
+    {
+        .iv = 0,
+        .lvl = 2,
+        .species = SPECIES_CATERPIE,
+    },
+    {
+        .iv = 0,
+        .lvl = 2,
+        .species = SPECIES_CATERPIE,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_WEEDLE,
+    },
+    {
+        .iv = 0,
+        .lvl = 2,
+        .species = SPECIES_CATERPIE,
+    },
+};
+
+// Sprout Tower
+static const struct TrainerMonNoItemDefaultMoves sParty_SageChow[] = {
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SageNico[] = {
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SageEdmond[] = {
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 3,
+        .species = SPECIES_BELLSPROUT,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SageJin[] = {
+    {
+        .iv = 0,
+        .lvl = 6,
+        .species = SPECIES_BELLSPROUT,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SageTroy[] = {
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_HOOTHOOT,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_SageNeal[] = {
+    {
+        .iv = 0,
+        .lvl = 6,
+        .species = SPECIES_BELLSPROUT,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_ElderLi[] = {
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_BELLSPROUT,
+    },
+    {
+        .iv = 0,
+        .lvl = 10,
+        .species = SPECIES_HOOTHOOT,
+    },
+};
+
+// Violet Gym
+static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperRod[] = {
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 7,
+        .species = SPECIES_PIDGEY,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperAbe[] = {
+    {
+        .iv = 0,
+        .lvl = 9,
+        .species = SPECIES_SPEAROW,
+    },
+};
+static const struct TrainerMonNoItemCustomMoves sParty_LeaderFalkner[] = {
+    {
+        .iv = 100,
+        .lvl = 7,
+        .species = SPECIES_PIDGEY,
+        .moves = {MOVE_TACKLE, MOVE_MUD_SLAP, MOVE_NONE, MOVE_NONE},
+    },
+    {
+        .iv = 150,
+        .lvl = 9,
+        .species = SPECIES_PIDGEOTTO,
+        .moves = {MOVE_TACKLE, MOVE_MUD_SLAP, MOVE_GUST, MOVE_NONE},
+    },
+};
+
+// Gold outside Violet Gym
+static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityTotodile[] = {
+    {
+        .iv = 0,
+        .lvl = 9,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_TOTODILE,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityChikorita[] = {
+    {
+        .iv = 0,
+        .lvl = 9,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_CHIKORITA,
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityCyndaquil[] = {
+    {
+        .iv = 0,
+        .lvl = 9,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_CYNDAQUIL,
+    },
+};

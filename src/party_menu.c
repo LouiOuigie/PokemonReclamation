@@ -164,6 +164,36 @@ static void CursorCB_Store(u8 taskId);
 static void CursorCB_Register(u8 taskId);
 static void CursorCB_Trade1(u8 taskId);
 static void CursorCB_Trade2(u8 taskId);
+// The Johto maps are the map groups from New Bark Town's group onward.
+bool32 IsPlayerInJohto(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup >= MAP_GROUP(MAP_NEW_BARK_TOWN);
+}
+
+// In Kanto each HM field move needs the Kanto badge of the same number. In
+// Johto the Kanto badges do not count: the moves unlock with Johto badges in
+// Crystal's order. Rock Smash needs no badge there (it was a TM in Crystal).
+bool32 HasBadgeForFieldMove(u8 fieldMove)
+{
+    static const u16 sJohtoBadgeForFieldMove[] = {
+        [FIELD_MOVE_FLASH]      = FLAG_JOHTO_BADGE01_GET, // Zephyr
+        [FIELD_MOVE_CUT]        = FLAG_JOHTO_BADGE02_GET, // Hive
+        [FIELD_MOVE_STRENGTH]   = FLAG_JOHTO_BADGE03_GET, // Plain
+        [FIELD_MOVE_SURF]       = FLAG_JOHTO_BADGE04_GET, // Fog
+        [FIELD_MOVE_FLY]        = FLAG_JOHTO_BADGE05_GET, // Storm
+        [FIELD_MOVE_ROCK_SMASH] = 0,
+        [FIELD_MOVE_WATERFALL]  = FLAG_JOHTO_BADGE08_GET, // Rising
+    };
+
+    if (fieldMove > FIELD_MOVE_WATERFALL)
+        return TRUE;
+    if (!IsPlayerInJohto())
+        return FlagGet(FLAG_BADGE01_GET + fieldMove);
+    if (sJohtoBadgeForFieldMove[fieldMove] == 0)
+        return TRUE;
+    return FlagGet(sJohtoBadgeForFieldMove[fieldMove]);
+}
+
 static void CursorCB_FieldMove(u8 taskId);
 static bool8 SetUpFieldMove_Fly(void);
 static bool8 SetUpFieldMove_Waterfall(void);
@@ -3923,7 +3953,7 @@ static void CursorCB_FieldMove(u8 taskId)
     else
     {
         // All field moves before WATERFALL are HMs.
-        if (fieldMove <= FIELD_MOVE_WATERFALL && FlagGet(FLAG_BADGE01_GET + fieldMove) != TRUE)
+        if (fieldMove <= FIELD_MOVE_WATERFALL && HasBadgeForFieldMove(fieldMove) != TRUE)
         {
             DisplayPartyMenuMessage(gText_CantUseUntilNewBadge, TRUE);
             gTasks[taskId].func = Task_ReturnToChooseMonAfterText;

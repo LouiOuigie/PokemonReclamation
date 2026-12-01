@@ -358,6 +358,10 @@
 #define MUS_CHERRYGROVE_CITY       350 // Crystal: Cherrygrove City, FireRed instruments
 #define MUS_ROUTE30                351 // Crystal: Route 30, FireRed instruments
 #define MUS_ENCOUNTER_JOHTO_RIVAL  352 // Crystal: rival (Silver) encounter, FireRed instruments
+#define MUS_VIOLET_CITY            353 // Crystal: Violet City, FireRed instruments
+#define MUS_SPROUT_TOWER           354 // Crystal: Sprout Tower, FireRed instruments
+#define MUS_ROUTE36                355 // Crystal: Route 36, FireRed instruments
+#define MUS_VS_JOHTO_GYM_LEADER    356 // Crystal: Johto gym leader battle, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

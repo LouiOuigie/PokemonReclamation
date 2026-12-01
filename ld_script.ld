@@ -972,6 +972,10 @@ SECTIONS {
         sound/songs/midi/mus_cherrygrove_city.o(.rodata);
         sound/songs/midi/mus_route30.o(.rodata);
         sound/songs/midi/mus_encounter_johto_rival.o(.rodata);
+        sound/songs/midi/mus_violet_city.o(.rodata);
+        sound/songs/midi/mus_sprout_tower.o(.rodata);
+        sound/songs/midi/mus_route36.o(.rodata);
+        sound/songs/midi/mus_vs_johto_gym_leader.o(.rodata);
     } > ROM =0
 
     lib_rodata :

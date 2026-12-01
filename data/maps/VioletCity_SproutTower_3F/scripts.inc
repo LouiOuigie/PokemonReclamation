@@ -1,0 +1,78 @@
+VioletCity_SproutTower_3F_MapScripts::
+	.byte 0
+
+@ The Elder is the tower's final test. Beating him earns HM05 (Flash).
+VioletCity_SproutTower_3F_EventScript_Elder::
+	trainerbattle_single TRAINER_ELDER_LI, VioletCity_SproutTower_3F_Text_ElderIntro, VioletCity_SproutTower_3F_Text_ElderDefeat, VioletCity_SproutTower_3F_EventScript_ElderDefeated, NO_MUSIC
+	goto_if_unset FLAG_GOT_HM05_FROM_ELDER, VioletCity_SproutTower_3F_EventScript_GiveFlash
+	msgbox VioletCity_SproutTower_3F_Text_ElderAfter
+	release
+	end
+
+VioletCity_SproutTower_3F_EventScript_ElderDefeated::
+	goto VioletCity_SproutTower_3F_EventScript_GiveFlash
+	end
+
+VioletCity_SproutTower_3F_EventScript_GiveFlash::
+	msgbox VioletCity_SproutTower_3F_Text_ElderTakeFlash
+	checkitemspace ITEM_HM05
+	goto_if_eq VAR_RESULT, FALSE, VioletCity_SproutTower_3F_EventScript_NoRoomForFlash
+	giveitem_msg VioletCity_SproutTower_3F_Text_ReceivedHM05, ITEM_HM05
+	setflag FLAG_GOT_HM05_FROM_ELDER
+	msgbox VioletCity_SproutTower_3F_Text_ElderExplainFlash
+	release
+	end
+
+VioletCity_SproutTower_3F_EventScript_NoRoomForFlash::
+	msgbox VioletCity_SproutTower_3F_Text_ElderNoRoom
+	release
+	end
+
+@ As the player nears the alcove, Silver has just beaten the Elder. He takes
+@ his HM, sneers at the player and leaves with an Escape Rope.
+VioletCity_SproutTower_3F_EventScript_SilverAndElder::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_SproutTower_3F_Text_ElderToSilver
+	closemessage
+	playbgm MUS_ENCOUNTER_JOHTO_RIVAL, 0
+	msgbox VioletCity_SproutTower_3F_Text_SilverToElder
+	closemessage
+	applymovement LOCALID_SPROUT_TOWER_SILVER, Common_Movement_FacePlayer
+	waitmovement 0
+	applymovement LOCALID_SPROUT_TOWER_SILVER, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox VioletCity_SproutTower_3F_Text_SilverToPlayer
+	closemessage
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	msgbox VioletCity_SproutTower_3F_Text_SilverUsedEscapeRope
+	closemessage
+	playse SE_WARP_OUT
+	removeobject LOCALID_SPROUT_TOWER_SILVER
+	setflag FLAG_HIDE_SPROUT_TOWER_SILVER
+	waitse
+	setvar VAR_MAP_SCENE_SPROUT_TOWER_3F, 1
+	fadedefaultbgm
+	releaseall
+	end
+
+VioletCity_SproutTower_3F_EventScript_StoneMarker::
+	msgbox VioletCity_SproutTower_3F_Text_StoneMarker, MSGBOX_SIGN
+	end
+
+VioletCity_SproutTower_3F_EventScript_Jin::
+	trainerbattle_single TRAINER_SAGE_JIN, VioletCity_SproutTower_3F_Text_JinIntro, VioletCity_SproutTower_3F_Text_JinDefeat
+	msgbox VioletCity_SproutTower_3F_Text_JinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VioletCity_SproutTower_3F_EventScript_Troy::
+	trainerbattle_single TRAINER_SAGE_TROY, VioletCity_SproutTower_3F_Text_TroyIntro, VioletCity_SproutTower_3F_Text_TroyDefeat
+	msgbox VioletCity_SproutTower_3F_Text_TroyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VioletCity_SproutTower_3F_EventScript_Neal::
+	trainerbattle_single TRAINER_SAGE_NEAL, VioletCity_SproutTower_3F_Text_NealIntro, VioletCity_SproutTower_3F_Text_NealDefeat
+	msgbox VioletCity_SproutTower_3F_Text_NealPostBattle, MSGBOX_AUTOCLOSE
+	end

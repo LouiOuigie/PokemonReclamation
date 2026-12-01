@@ -765,12 +765,38 @@
 #define TRAINER_PICNICKER_ERIN                   754
 #define TRAINER_HIKER_BAILEY                     755
 #define TRAINER_CAMPER_TED                       756
+// Route 31, Sprout Tower and Violet Gym
+#define TRAINER_BUG_CATCHER_WADE                 757
+#define TRAINER_SAGE_CHOW                        758
+#define TRAINER_SAGE_NICO                        759
+#define TRAINER_SAGE_EDMOND                      760
+#define TRAINER_SAGE_JIN                         761
+#define TRAINER_SAGE_TROY                        762
+#define TRAINER_SAGE_NEAL                        763
+#define TRAINER_ELDER_LI                         764
+#define TRAINER_BIRD_KEEPER_ROD                  765
+#define TRAINER_BIRD_KEEPER_ABE                  766
+#define TRAINER_LEADER_FALKNER                   767
+// From here on, defeat is recorded in SaveBlock1.extraTrainerFlags (see above).
+// Gold's second battle, outside Violet Gym. Named for Gold's starter.
+#define TRAINER_GOLD_VIOLET_CITY_TOTODILE        768
+#define TRAINER_GOLD_VIOLET_CITY_CHIKORITA       769
+#define TRAINER_GOLD_VIOLET_CITY_CYNDAQUIL       770
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
-//       only space for 11 additional trainers before trainer flag space overflows.
-//       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+// Trainers 0 to MAX_TRAINERS_COUNT - 1 each use one of the original event
+// flags (TRAINER_FLAGS_START onward) to record that they were defeated.
+// That range is full at 768, and growing it would shift everything stored
+// after the flags in the save file, which breaks save editors such as PKHeX.
+// So trainers from MAX_TRAINERS_COUNT up record defeat in a separate bit
+// array, SaveBlock1.extraTrainerFlags, which occupies 64 bytes the original
+// game left unused. See docs/adr/0003 in the PokemonTBD repository.
+//
+// Trainer ids must also stay below TRAINER_SECRET_BASE (0x400), a special
+// id the battle engine tests for, so the hard limit is 1024 trainers.
 
-#define NUM_TRAINERS                             757
-#define MAX_TRAINERS_COUNT                       768
+#define NUM_TRAINERS                             771
+#define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
+#define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
+#define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

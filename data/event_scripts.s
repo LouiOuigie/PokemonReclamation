@@ -531,6 +531,18 @@ gStdScriptsEnd::
 	.include "data/maps/Route30_MrPokemonsHouse/scripts.inc"
 	.include "data/maps/Route29_Route46Gate/scripts.inc"
 	.include "data/maps/Route46/scripts.inc"
+	.include "data/maps/Route31/scripts.inc"
+	.include "data/maps/Route31_VioletGate/scripts.inc"
+	.include "data/maps/VioletCity/scripts.inc"
+	.include "data/maps/VioletCity_PokemonCenter_1F/scripts.inc"
+	.include "data/maps/VioletCity_Mart/scripts.inc"
+	.include "data/maps/VioletCity_EarlsAcademy/scripts.inc"
+	.include "data/maps/VioletCity_NicknameSpeechHouse/scripts.inc"
+	.include "data/maps/VioletCity_KylesHouse/scripts.inc"
+	.include "data/maps/VioletCity_SproutTower_1F/scripts.inc"
+	.include "data/maps/VioletCity_SproutTower_2F/scripts.inc"
+	.include "data/maps/VioletCity_SproutTower_3F/scripts.inc"
+	.include "data/maps/VioletCity_Gym/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/MtMoon_1F/text.inc"
@@ -841,6 +853,18 @@ gStdScriptsEnd::
 	.include "data/maps/Route30_MrPokemonsHouse/text.inc"
 	.include "data/maps/Route29_Route46Gate/text.inc"
 	.include "data/maps/Route46/text.inc"
+	.include "data/maps/Route31/text.inc"
+	.include "data/maps/Route31_VioletGate/text.inc"
+	.include "data/maps/VioletCity/text.inc"
+	.include "data/maps/VioletCity_PokemonCenter_1F/text.inc"
+	.include "data/maps/VioletCity_Mart/text.inc"
+	.include "data/maps/VioletCity_EarlsAcademy/text.inc"
+	.include "data/maps/VioletCity_NicknameSpeechHouse/text.inc"
+	.include "data/maps/VioletCity_KylesHouse/text.inc"
+	.include "data/maps/VioletCity_SproutTower_1F/text.inc"
+	.include "data/maps/VioletCity_SproutTower_2F/text.inc"
+	.include "data/maps/VioletCity_SproutTower_3F/text.inc"
+	.include "data/maps/VioletCity_Gym/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
@@ -1054,6 +1078,7 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_ELMS_LAB_GOLD
 	setflag FLAG_HIDE_ELMS_LAB_OFFICER
 	setflag FLAG_HIDE_CHERRYGROVE_CITY_SILVER
+	setflag FLAG_HIDE_VIOLET_CITY_GOLD
 	setflag FLAG_HIDE_OAK_IN_HIS_LAB
 	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
 	setflag FLAG_HIDE_BILL_HUMAN_SEA_COTTAGE

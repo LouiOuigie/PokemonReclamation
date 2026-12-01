@@ -801,18 +801,18 @@
 #define FLAG_GOT_MYSTERY_EGG     0x304
 #define FLAG_HIDE_ELMS_LAB_OFFICER 0x305
 #define FLAG_HIDE_CHERRYGROVE_CITY_SILVER 0x306
-#define FLAG_0x307               0x307
-#define FLAG_0x308               0x308
-#define FLAG_0x309               0x309
-#define FLAG_0x30A               0x30A
-#define FLAG_0x30B               0x30B
-#define FLAG_0x30C               0x30C
-#define FLAG_0x30D               0x30D
-#define FLAG_0x30E               0x30E
-#define FLAG_0x30F               0x30F
-#define FLAG_0x310               0x310
-#define FLAG_0x311               0x311
-#define FLAG_0x312               0x312
+#define FLAG_JOHTO_BADGE01_GET 0x307 // Zephyr
+#define FLAG_JOHTO_BADGE02_GET 0x308 // Hive
+#define FLAG_JOHTO_BADGE03_GET 0x309 // Plain
+#define FLAG_JOHTO_BADGE04_GET 0x30A // Fog
+#define FLAG_JOHTO_BADGE05_GET 0x30B // Storm
+#define FLAG_JOHTO_BADGE06_GET 0x30C // Mineral
+#define FLAG_JOHTO_BADGE07_GET 0x30D // Glacier
+#define FLAG_JOHTO_BADGE08_GET 0x30E // Rising
+#define FLAG_HIDE_SPROUT_TOWER_SILVER 0x30F
+#define FLAG_GOT_HM05_FROM_ELDER 0x310
+#define FLAG_HIDE_VIOLET_CITY_GOLD 0x311
+#define FLAG_GOT_TM_FROM_FALKNER 0x312
 #define FLAG_0x313               0x313
 #define FLAG_0x314               0x314
 #define FLAG_0x315               0x315

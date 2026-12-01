@@ -352,6 +352,10 @@ gSongTable::
 	song mus_cherrygrove_city, 0, 0
 	song mus_route30, 0, 0
 	song mus_encounter_johto_rival, 0, 0
+	song mus_violet_city, 0, 0
+	song mus_sprout_tower, 0, 0
+	song mus_route36, 0, 0
+	song mus_vs_johto_gym_leader, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

@@ -5862,6 +5862,9 @@ static u16 GetBattleBGM(void)
         case TRAINER_CLASS_CHAMPION:
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_LEADER:
+            if (IsPlayerInJohto())
+                return MUS_VS_JOHTO_GYM_LEADER;
+            return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_BOSS:

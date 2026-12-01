@@ -20,9 +20,13 @@
 //   start at the door of Mr. Pokemon's house on Route 30. From here the egg,
 //   Silver's ambush in Cherrygrove and the officer in the lab can be played.
 //#define DEBUG_START_AT_STARTER
+// DEBUG_START_AT_VIOLET_CITY: the egg delivered and Silver met; start outside
+//   Violet City's Pokemon Center with a level-12 Cyndaquil and a Pidgey, to
+//   play Sprout Tower, the Gym and Gold's second battle.
 //#define DEBUG_START_AT_MR_POKEMON
+//#define DEBUG_START_AT_VIOLET_CITY
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY)
 #define DEBUG_START
 #endif
 

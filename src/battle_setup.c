@@ -683,10 +683,13 @@ static u8 TrainerBattleLoadArg8(const u8 *ptr)
     return T1_READ_8(ptr);
 }
 
-static u16 GetTrainerAFlag(void)
-{
-    return TRAINER_FLAGS_START + gTrainerBattleOpponent_A;
-}
+bool8 HasTrainerBeenFought(u16 trainerId);
+void SetTrainerFlag(u16 trainerId);
+void ClearTrainerFlag(u16 trainerId);
+
+STATIC_ASSERT(NUM_TRAINERS <= TRAINERS_LIMIT, TrainerIdsMustStayBelowSecretBase);
+STATIC_ASSERT(TRAINERS_LIMIT <= MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8, ExtraTrainerFlagsTooSmall);
+STATIC_ASSERT(sizeof(((struct SaveBlock1 *)0)->extraTrainerFlags) == EXTRA_TRAINER_FLAG_BYTES, ExtraTrainerFlagsSizeMismatch);
 
 static bool32 IsPlayerDefeated(u32 battleOutcome)
 {
@@ -842,7 +845,7 @@ bool32 GetTrainerFlagFromScriptPointer(const u8 *data)
 {
     u32 flag = TrainerBattleLoadArg16(data + 2);
 
-    return FlagGet(TRAINER_FLAGS_START + flag);
+    return HasTrainerBeenFought(flag);
 }
 
 void SetUpTrainerMovement(void)
@@ -864,32 +867,56 @@ u16 GetRivalBattleFlags(void)
 
 u16 Script_HasTrainerBeenFought(void)
 {
-    return FlagGet(GetTrainerAFlag());
+    return HasTrainerBeenFought(gTrainerBattleOpponent_A);
 }
 
 void SetBattledTrainerFlag(void)
 {
-    FlagSet(GetTrainerAFlag());
+    SetTrainerFlag(gTrainerBattleOpponent_A);
 }
 
 // not used
 static void SetBattledTrainerFlag2(void)
 {
-    FlagSet(GetTrainerAFlag());
+    SetTrainerFlag(gTrainerBattleOpponent_A);
+}
+
+// Trainers from MAX_TRAINERS_COUNT up keep their defeated flag in
+// SaveBlock1.extraTrainerFlags instead of the event flags.
+static bool32 UsesExtraTrainerFlag(u16 trainerId)
+{
+    return trainerId >= MAX_TRAINERS_COUNT && trainerId < TRAINERS_LIMIT;
 }
 
 bool8 HasTrainerBeenFought(u16 trainerId)
 {
+    if (UsesExtraTrainerFlag(trainerId))
+    {
+        u32 i = trainerId - MAX_TRAINERS_COUNT;
+        return (gSaveBlock1Ptr->extraTrainerFlags[i / 8] >> (i % 8)) & 1;
+    }
     return FlagGet(TRAINER_FLAGS_START + trainerId);
 }
 
 void SetTrainerFlag(u16 trainerId)
 {
+    if (UsesExtraTrainerFlag(trainerId))
+    {
+        u32 i = trainerId - MAX_TRAINERS_COUNT;
+        gSaveBlock1Ptr->extraTrainerFlags[i / 8] |= 1 << (i % 8);
+        return;
+    }
     FlagSet(TRAINER_FLAGS_START + trainerId);
 }
 
 void ClearTrainerFlag(u16 trainerId)
 {
+    if (UsesExtraTrainerFlag(trainerId))
+    {
+        u32 i = trainerId - MAX_TRAINERS_COUNT;
+        gSaveBlock1Ptr->extraTrainerFlags[i / 8] &= ~(1 << (i % 8));
+        return;
+    }
     FlagClear(TRAINER_FLAGS_START + trainerId);
 }
 

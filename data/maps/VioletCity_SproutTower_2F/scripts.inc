@@ -1,0 +1,16 @@
+VioletCity_SproutTower_2F_MapScripts::
+	.byte 0
+
+VioletCity_SproutTower_2F_EventScript_StoneMarker::
+	msgbox VioletCity_SproutTower_2F_Text_StoneMarker, MSGBOX_SIGN
+	end
+
+VioletCity_SproutTower_2F_EventScript_Nico::
+	trainerbattle_single TRAINER_SAGE_NICO, VioletCity_SproutTower_2F_Text_NicoIntro, VioletCity_SproutTower_2F_Text_NicoDefeat
+	msgbox VioletCity_SproutTower_2F_Text_NicoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VioletCity_SproutTower_2F_EventScript_Edmond::
+	trainerbattle_single TRAINER_SAGE_EDMOND, VioletCity_SproutTower_2F_Text_EdmondIntro, VioletCity_SproutTower_2F_Text_EdmondDefeat
+	msgbox VioletCity_SproutTower_2F_Text_EdmondPostBattle, MSGBOX_AUTOCLOSE
+	end
