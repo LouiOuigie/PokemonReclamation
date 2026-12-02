@@ -827,6 +827,7 @@ SB2_ENCRYPTION_KEY = 0xF20
 MON_SIZE, MON_LEVEL, MON_HP = 100, 84, 86
 OBJECT_EVENT_SIZE, OBJECT_EVENT_COORDS, PLAYER_AVATAR_OBJECT_ID, MAIN_CALLBACK2 = 36, 16, 5, 4
 MAP_OFFSET = 7
+MAIN_STATE = 0x438  # gMain.state (include/main.h)
 SUBSTRUCT_ORDERS = ['GAEM', 'GAME', 'GEAM', 'GEMA', 'GMAE', 'GMEA', 'AGEM', 'AGME', 'AEGM', 'AEMG', 'AMGE', 'AMEG',
                     'EGAM', 'EGMA', 'EAGM', 'EAMG', 'EMGA', 'EMAG', 'MGAE', 'MGEA', 'MAGE', 'MAEG', 'MEGA', 'MEAG']
 KEYS = {'up': 'UP', 'down': 'DOWN', 'left': 'LEFT', 'right': 'RIGHT'}
@@ -1020,7 +1021,9 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   frames N                   run N frames (60 = one second)
   press KEYS [HOLD] [AFTER]  press KEYS for HOLD frames (4), then wait AFTER frames (12); KEYS like A, START, UP, A+B
   hold KEYS | release KEYS   keep keys down across commands (release all)
-  walk DIR [N]               walk N tiles up/down/left/right (stops early if blocked) and report the position
+  walk DIR [N]               walk N tiles up/down/left/right (stops early if blocked or at a door) and report the position
+  warp MAP [X Y | WARP]      jump to MAP (RuinsOfAlph_Outside, MAP_RUINS_OF_ALPH_OUTSIDE or 44.16) at X Y,
+                             or standing on its warp number WARP (default 0); must be in the overworld
   mash KEY N [GAP]           press KEY N times, GAP frames apart (20)
   boot [MAX]                 press through the intro, title and menus until the overworld (MAX presses, 400)
   until ADDR SIZE VALUE MAX  run until the SIZE-byte value at ADDR equals VALUE (MAX frames)
@@ -1055,17 +1058,29 @@ def emu_run_line(emu, line, label='emu'):
         dx, dy = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}[d]
         emu.raw(f'hold {d}')
         frames = 0
+        g0, m0 = emu.player()[:2]
         while frames < 24 * n + 16:
             emu.raw('frames 1')
             frames += 1
-            _, _, x, y = emu.player()
+            g, m, x, y = emu.player()
+            if (g, m) != (g0, m0) or not emu.in_overworld():
+                break
             if (x - x0) * dx + (y - y0) * dy >= n:
                 break
         emu.raw(f'release {d}')
-        emu.raw('frames 16')
+        # a door only starts its fade a few frames after the step lands, so look again after a short wait
+        for _ in range(4):
+            g, m = emu.player()[:2]
+            if (g, m) != (g0, m0) or not emu.in_overworld():
+                settle_overworld(emu)
+                g, m, x, y = emu.player()
+                return f'went through a warp to {map_name(g, m)} ({x},{y})'
+            emu.raw('frames 10')
         _, _, x, y = emu.player()
         moved = abs(x - x0) + abs(y - y0)
         return f'at ({x},{y}), moved {moved} of {n}' + ('' if moved >= n else ' (blocked or turned)')
+    if c == 'warp':
+        return emu_warp(emu, args)
     if c == 'mash':
         key, n = args[0], int(args[1])
         gap = int(args[2]) if len(args) > 2 else 20
@@ -1090,6 +1105,71 @@ def emu_run_line(emu, line, label='emu'):
     if c in ('savestate', 'loadstate', 'savedata') and args:
         args[0] = os.path.abspath(args[0])
     return emu.raw(' '.join([c] + args)).strip()
+
+
+def settle_overworld(emu, max_frames=600):
+    """Run until the overworld is back and has been for a moment (map loads, fades)."""
+    for _ in range(max_frames // 10):
+        if emu.in_overworld():
+            break
+        emu.raw('frames 10')
+    else:
+        die(f'not back in the overworld after {max_frames} frames')
+    emu.raw('frames 40')
+
+
+def find_map(token):
+    """(group, num, name) for RuinsOfAlph_Outside, MAP_RUINS_OF_ALPH_OUTSIDE, ruins_of_alph_outside or 44.16."""
+    groups = json.load(open(game('data', 'maps', 'map_groups.json')))
+    m = re.match(r'^(\d+)[.:](\d+)$', token)
+    if m:
+        g, n = int(m.group(1)), int(m.group(2))
+        return g, n, map_name(g, n)
+    want = re.sub(r'[^a-z0-9]', '', token.lower().removeprefix('map_'))
+    for g, gname in enumerate(groups['group_order']):
+        for n, name in enumerate(groups[gname]):
+            if re.sub(r'[^a-z0-9]', '', name.lower()) == want:
+                return g, n, name
+    # MAP_ROUTE32_RUINS_OF_ALPH_GATE style: compare against the map.json "id"
+    for g, gname in enumerate(groups['group_order']):
+        for n, name in enumerate(groups[gname]):
+            j = game('data', 'maps', name, 'map.json')
+            if os.path.exists(j) and re.sub(r'[^a-z0-9]', '', json.load(open(j)).get('id', '').lower().removeprefix('map_')) == want:
+                return g, n, name
+    die(f'no map {token!r} (try `tbd.py mapinfo` names, MAP_ constants or GROUP.NUM)')
+
+
+def emu_warp(emu, args):
+    """Jump straight to a map, the way the game's own WarpIntoMap + CB2_LoadMap do it."""
+    if not args:
+        die('warp MAP [X Y | WARP]')
+    g, n, name = find_map(args[0])
+    if len(args) >= 3:
+        x, y = int(args[1]), int(args[2])
+    else:
+        wid = int(args[1]) if len(args) == 2 else 0
+        warps = json.load(open(game('data', 'maps', name, 'map.json'))).get('warp_events', [])
+        if wid >= len(warps):
+            die(f'{name} has {len(warps)} warps; give X Y instead')
+        x, y = int(warps[wid]['x']), int(warps[wid]['y'])
+    if not emu.in_overworld():
+        die('warp only works from the overworld (close menus and text first)')
+    dest = struct.pack('<bbbxhh', g, n, -1, x, y)
+    sb1 = emu.r32('gSaveBlock1Ptr')
+    for addr in (sb1 + SB1_LOCATION, emu.addr('sWarpDestination')):
+        for i, b in enumerate(dest):
+            emu.raw(f'w8 {addr + i} {b}')
+    emu.raw(f'w16 {sb1 + SB1_POS} {x}')
+    emu.raw(f'w16 {sb1 + SB1_POS + 2} {y}')
+    emu.raw(f"w8 {emu.addr('gMain') + MAIN_STATE} 0")
+    emu.raw(f"w32 {emu.addr('gFieldCallback')} 0")
+    emu.raw(f"w32 {emu.addr('gMain') + MAIN_CALLBACK2} {emu.addr('CB2_LoadMap') | 1}")
+    emu.raw('frames 10')
+    settle_overworld(emu)
+    g2, n2, x2, y2 = emu.player()
+    if (g2, n2) != (g, n):
+        die(f'warp ended up on {map_name(g2, n2)} instead of {name}')
+    return f'warped to {name} ({x2},{y2})'
 
 
 def session_dir(name):
