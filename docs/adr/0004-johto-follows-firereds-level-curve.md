@@ -18,6 +18,6 @@ Everything between two Gyms rises with them, so the player is not forced to grin
 ## Consequences
 
 - Crystal's levels can no longer be copied in as they are. Each new area needs its trainer levels chosen against this table.
-- Wild levels are Crystal's plus a per-map bonus kept in `LEVEL_BONUS` in `tools/johto_encounters.py`, so regenerating a table keeps the bonus. A new map needs an entry there.
+- Wild levels are Crystal's plus a per-map bonus kept in `LEVEL_BONUS` in the johto_encounters section of `tools/tbd.py` (run as `tools/tbd.py encounters`), so regenerating a table keeps the bonus. A new map needs an entry there.
 - Up to Falkner the bonus is small at first (Route 29 unchanged, Route 30 +1, Route 31 and Sprout Tower +2) and trainers rise by 1 to 5 levels, most near the Gym.
 - Route 46's three trainers keep Crystal's levels (13 to 17) for now; they are only reachable from the Blackthorn side and must be raised to fit Clair's range when that area is built.
