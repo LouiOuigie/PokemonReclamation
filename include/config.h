@@ -25,8 +25,11 @@
 //   play Sprout Tower, the Gym and Gold's second battle.
 //#define DEBUG_START_AT_MR_POKEMON
 //#define DEBUG_START_AT_VIOLET_CITY
+// DEBUG_START_AT_AZALEA_TOWN: Falkner and Gold beaten; start outside the Azalea
+// Pokemon Center with the Rockets still at the well.
+//#define DEBUG_START_AT_AZALEA_TOWN
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN)
 #define DEBUG_START
 #endif
 

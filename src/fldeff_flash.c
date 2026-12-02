@@ -10,6 +10,7 @@
 #include "script.h"
 #include "constants/songs.h"
 #include "constants/map_types.h"
+#include "constants/maps.h"
 
 struct FlashStruct
 {
@@ -161,8 +162,28 @@ static const u16 sCaveTransitionPalette[] = INCBIN_U16("graphics/cave_transition
 static const u32 sCaveTransitionTilemap[] = INCBIN_U32("graphics/cave_transition/tilemap.bin.lz");
 static const u32 sCaveTransitionTiles[] = INCBIN_U32("graphics/cave_transition/tiles.4bpp.lz");
 
+// PokemonTBD: as in Crystal, Flash used in the Ruins of Alph's Aerodactyl
+// chamber opens its hidden wall (the chamber itself is not dark).
+static bool8 IsInAerodactylChamberWithWallClosed(void)
+{
+#ifndef MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER
+    return FALSE;
+#else
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER)
+        && !FlagGet(FLAG_WALL_OPENED_IN_AERODACTYL_CHAMBER);
+#endif
+}
+
 bool8 SetUpFieldMove_Flash(void)
 {
+    if (IsInAerodactylChamberWithWallClosed())
+    {
+        gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
+        gPostMenuFieldCallback = FieldCallback_Flash;
+        return TRUE;
+    }
+
     if (gMapHeader.cave != TRUE)
         return FALSE;
 
@@ -185,6 +206,14 @@ static void FieldCallback_Flash(void)
 static void FldEff_UseFlash(void)
 {
     PlaySE(SE_M_REFLECT);
+    if (IsInAerodactylChamberWithWallClosed())
+    {
+#ifdef MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER
+        FlagSet(FLAG_WALL_OPENED_IN_AERODACTYL_CHAMBER);
+        ScriptContext_SetupScript(RuinsOfAlph_AerodactylChamber_EventScript_FlashOpensWall);
+        return;
+#endif
+    }
     FlagSet(FLAG_SYS_FLASH_ACTIVE);
     ScriptContext_SetupScript(EventScript_FldEffFlash);
 }

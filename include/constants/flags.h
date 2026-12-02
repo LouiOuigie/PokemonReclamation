@@ -191,43 +191,43 @@
 
 // Unused?
 #define FLAG_0x0AF               0x0AF
-#define FLAG_0x0B0               0x0B0
-#define FLAG_0x0B1               0x0B1
-#define FLAG_0x0B2               0x0B2
-#define FLAG_0x0B3               0x0B3
-#define FLAG_0x0B4               0x0B4
-#define FLAG_0x0B5               0x0B5
-#define FLAG_0x0B6               0x0B6
-#define FLAG_0x0B7               0x0B7
-#define FLAG_0x0B8               0x0B8
-#define FLAG_0x0B9               0x0B9
-#define FLAG_0x0BA               0x0BA
-#define FLAG_0x0BB               0x0BB
-#define FLAG_0x0BC               0x0BC
-#define FLAG_0x0BD               0x0BD
-#define FLAG_0x0BE               0x0BE
-#define FLAG_0x0BF               0x0BF
-#define FLAG_0x0C0               0x0C0
-#define FLAG_0x0C1               0x0C1
-#define FLAG_0x0C2               0x0C2
-#define FLAG_0x0C3               0x0C3
-#define FLAG_0x0C4               0x0C4
-#define FLAG_0x0C5               0x0C5
-#define FLAG_0x0C6               0x0C6
-#define FLAG_0x0C7               0x0C7
-#define FLAG_0x0C8               0x0C8
-#define FLAG_0x0C9               0x0C9
-#define FLAG_0x0CA               0x0CA
-#define FLAG_0x0CB               0x0CB
-#define FLAG_0x0CC               0x0CC
-#define FLAG_0x0CD               0x0CD
-#define FLAG_0x0CE               0x0CE
-#define FLAG_0x0CF               0x0CF
-#define FLAG_0x0D0               0x0D0
-#define FLAG_0x0D1               0x0D1
-#define FLAG_0x0D2               0x0D2
-#define FLAG_0x0D3               0x0D3
-#define FLAG_0x0D4               0x0D4
+#define FLAG_ITEM_UNION_CAVE_1F_GREAT_BALL 0x0B0 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_1F_X_ATTACK 0x0B1 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_1F_POTION 0x0B2 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_1F_AWAKENING 0x0B3 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_B1F_TM39 0x0B4 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_B1F_X_DEFEND 0x0B5 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_B2F_ELIXIR 0x0B6 // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_B2F_HYPER_POTION 0x0B7 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_ORAN_BERRY 0x0B8 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_PECHA_BERRY 0x0B9 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_HEAL_POWDER 0x0BA // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_ENERGY_POWDER 0x0BB // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_LEPPA_BERRY 0x0BC // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_MYSTIC_WATER 0x0BD // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_STARDUST 0x0BE // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_STAR_PIECE 0x0BF // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_SITRUS_BERRY 0x0C0 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_MOON_STONE 0x0C1 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_HEAL_POWDER 0x0C2 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_ENERGY_ROOT 0x0C3 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_SITRUS_BERRY 0x0C4 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_LEPPA_BERRY 0x0C5 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_REVIVAL_HERB 0x0C6 // PokemonTBD
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_CHARCOAL 0x0C7 // PokemonTBD
+#define FLAG_SOLVED_KABUTO_PUZZLE 0x0C8 // PokemonTBD
+#define FLAG_SOLVED_OMANYTE_PUZZLE 0x0C9 // PokemonTBD
+#define FLAG_SOLVED_AERODACTYL_PUZZLE 0x0CA // PokemonTBD
+#define FLAG_SOLVED_HO_OH_PUZZLE 0x0CB // PokemonTBD
+#define FLAG_WALL_OPENED_IN_KABUTO_CHAMBER 0x0CC // PokemonTBD
+#define FLAG_WALL_OPENED_IN_OMANYTE_CHAMBER 0x0CD // PokemonTBD
+#define FLAG_WALL_OPENED_IN_AERODACTYL_CHAMBER 0x0CE // PokemonTBD
+#define FLAG_WALL_OPENED_IN_HO_OH_CHAMBER 0x0CF // PokemonTBD
+#define FLAG_HIDE_UNION_CAVE_B2F_LAPRAS 0x0D0 // PokemonTBD
+#define FLAG_SAW_WALL_OPEN_IN_KABUTO_CHAMBER 0x0D1 // PokemonTBD: the opening was shown
+#define FLAG_SAW_WALL_OPEN_IN_OMANYTE_CHAMBER 0x0D2 // PokemonTBD: the opening was shown
+#define FLAG_SAW_WALL_OPEN_IN_AERODACTYL_CHAMBER 0x0D3 // PokemonTBD: the opening was shown
+#define FLAG_SAW_WALL_OPEN_IN_HO_OH_CHAMBER 0x0D4 // PokemonTBD: the opening was shown
 #define FLAG_0x0D5               0x0D5
 #define FLAG_0x0D6               0x0D6
 #define FLAG_0x0D7               0x0D7
@@ -813,18 +813,18 @@
 #define FLAG_GOT_HM05_FROM_ELDER 0x310
 #define FLAG_HIDE_VIOLET_CITY_GOLD 0x311
 #define FLAG_GOT_TM_FROM_FALKNER 0x312
-#define FLAG_0x313               0x313
-#define FLAG_0x314               0x314
-#define FLAG_0x315               0x315
-#define FLAG_0x316               0x316
-#define FLAG_0x317               0x317
-#define FLAG_0x318               0x318
-#define FLAG_0x319               0x319
-#define FLAG_0x31A               0x31A
-#define FLAG_0x31B               0x31B
-#define FLAG_0x31C               0x31C
-#define FLAG_0x31D               0x31D
-#define FLAG_0x31E               0x31E
+#define FLAG_HIDE_SLOWPOKE_WELL_ROCKETS 0x313
+#define FLAG_HIDE_SLOWPOKE_WELL_KURT 0x314
+#define FLAG_HIDE_AZALEA_TOWN_WELL_GUARD 0x315
+#define FLAG_HIDE_AZALEA_TOWN_ROCKETS 0x316
+#define FLAG_HIDE_AZALEA_TOWN_SILVER 0x317
+#define FLAG_HIDE_KURTS_HOUSE_KURT 0x318
+#define FLAG_HIDE_KURTS_HOUSE_SLOWPOKE 0x319
+#define FLAG_GOT_TM_FROM_BUGSY 0x31A
+#define FLAG_GOT_BALL_FROM_KURT 0x31B
+#define FLAG_HIDE_SLOWPOKE_WELL_GOLD 0x31C
+#define FLAG_GOT_MIRACLE_SEED_ROUTE32 0x31D
+#define FLAG_DID_ROCKY_TRADE 0x31E
 #define FLAG_0x31F               0x31F
 #define FLAG_0x320               0x320
 #define FLAG_0x321               0x321

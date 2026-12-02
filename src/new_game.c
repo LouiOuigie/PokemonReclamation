@@ -200,6 +200,37 @@ static void DebugSetUpSummonsState(void)
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
         WarpIntoMap();
     }
+#elif defined(DEBUG_START_AT_AZALEA_TOWN)
+    SetMoney(&gSaveBlock1Ptr->money, 50000);
+    FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+    TheftTakeEverything();
+    // As on arriving from Route 33: Cyndaquil chosen, Falkner and Gold beaten.
+    CreateMon(&mon, SPECIES_QUILAVA, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOTTO, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_MAREEP, 16, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    AddBagItem(ITEM_POKE_BALL, 10);
+    AddBagItem(ITEM_POTION, 5);
+    AddBagItem(ITEM_SUPER_POTION, 5);
+    VarSet(VAR_JOHTO_STARTER, 0);
+    FlagSet(FLAG_HIDE_ELMS_LAB_CYNDAQUIL_BALL);
+    FlagSet(FLAG_HIDE_ELMS_LAB_TOTODILE_BALL);
+    FlagSet(FLAG_HIDE_ELMS_LAB_CHIKORITA_BALL);
+    FlagSet(FLAG_HIDE_GOLD_AT_HOME);
+    FlagSet(FLAG_HIDE_NEW_BARK_TOWN_SILVER);
+    VarSet(VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 5);
+    VarSet(VAR_MAP_SCENE_CHERRYGROVE_CITY, 2);
+    FlagSet(FLAG_JOHTO_BADGE01_GET);
+    FlagSet(FLAG_GOT_TM_FROM_FALKNER);
+    VarSet(VAR_MAP_SCENE_VIOLET_CITY, 2);
+    FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
+    VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);
+    SetLastHealLocationWarp(HEAL_LOCATION_AZALEA_TOWN);
+    SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 18, 19);
+    WarpIntoMap();
 #elif defined(DEBUG_START_AT_VIOLET_CITY)
     SetMoney(&gSaveBlock1Ptr->money, 50000);
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);

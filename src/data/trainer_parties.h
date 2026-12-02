@@ -11314,3 +11314,462 @@ static const struct TrainerMonNoItemDefaultMoves sParty_GoldVioletCityCyndaquil[
         .species = SPECIES_CYNDAQUIL,
     },
 };
+
+// Route 32 to Azalea Town. Levels follow docs/adr/0004 (Bugsy's strongest is 21).
+static const struct TrainerMonNoItemDefaultMoves sParty_FishermanJustin[] = {
+    {
+        .iv = 0,
+        .lvl = 11,
+        .species = SPECIES_MAGIKARP,
+    },
+    {
+        .iv = 0,
+        .lvl = 11,
+        .species = SPECIES_MAGIKARP,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_MAGIKARP,
+    },
+    {
+        .iv = 0,
+        .lvl = 11,
+        .species = SPECIES_MAGIKARP,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_FishermanRalph[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_GOLDEEN,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_FishermanHenry[] = {
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_POLIWAG,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_POLIWAG,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterAlbert[] = {
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_ZUBAT,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterGordon[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_WOOPER,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CamperRoland[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_NIDORAN_M,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerLiz[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_NIDORAN_F,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperPeter[] = {
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_SPEAROW,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerDaniel[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_ONIX,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerRussell[] = {
+    {
+        .iv = 0,
+        .lvl = 12,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_GEODUDE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_FirebreatherBill[] = {
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_KOFFING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_FirebreatherRay[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_VULPIX,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacLarry[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_SLOWPOKE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerAnthony[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_MACHOP,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntSlowpokeWell1[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_RATTATA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntSlowpokeWell2[] = {
+    {
+        .iv = 0,
+        .lvl = 13,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_ZUBAT,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntSlowpokeWell3[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_EKANS,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_TwinsAmyAndMay[] = {
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_SPINARAK,
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_LEDYBA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherBenny[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_WEEDLE,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_KAKUNA,
+    },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_BEEDRILL,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherAl[] = {
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_CATERPIE,
+    },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_WEEDLE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherJosh[] = {
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_PARAS,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_LeaderBugsy[] = {
+    {
+        .iv = 100,
+        .lvl = 18,
+        .species = SPECIES_BUTTERFREE,
+        .moves = {MOVE_CONFUSION, MOVE_STUN_SPORE, MOVE_SUPERSONIC, MOVE_TACKLE},
+    },
+    {
+        .iv = 100,
+        .lvl = 18,
+        .species = SPECIES_PINECO,
+        .moves = {MOVE_TACKLE, MOVE_PROTECT, MOVE_SELF_DESTRUCT, MOVE_TAKE_DOWN},
+    },
+    {
+        .iv = 150,
+        .lvl = 21,
+        .species = SPECIES_SCYTHER,
+        .moves = {MOVE_QUICK_ATTACK, MOVE_LEER, MOVE_PURSUIT, MOVE_STEEL_WING},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SilverAzaleaChikorita[] = {
+    {
+        .iv = 100,
+        .lvl = 16,
+        .species = SPECIES_GASTLY,
+    },
+    {
+        .iv = 100,
+        .lvl = 18,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 150,
+        .lvl = 20,
+        .species = SPECIES_BAYLEEF,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SilverAzaleaCyndaquil[] = {
+    {
+        .iv = 100,
+        .lvl = 16,
+        .species = SPECIES_GASTLY,
+    },
+    {
+        .iv = 100,
+        .lvl = 18,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 150,
+        .lvl = 20,
+        .species = SPECIES_QUILAVA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SilverAzaleaTotodile[] = {
+    {
+        .iv = 100,
+        .lvl = 16,
+        .species = SPECIES_GASTLY,
+    },
+    {
+        .iv = 100,
+        .lvl = 18,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 150,
+        .lvl = 20,
+        .species = SPECIES_CROCONAW,
+    },
+};
+
+// Only used when there is no Stolen Party (debug starts); see theft.c.
+static const struct TrainerMonNoItemDefaultMoves sParty_ExecutiveMaxStandIn[] = {
+    { .iv = 250, .lvl = 62, .species = SPECIES_SNORLAX },
+    { .iv = 250, .lvl = 62, .species = SPECIES_LAPRAS },
+    { .iv = 250, .lvl = 64, .species = SPECIES_CHARIZARD },
+};
+
+// Ruins of Alph and Union Cave B1F/B2F (Crystal levels moved onto the steeper curve).
+static const struct TrainerMonNoItemDefaultMoves sParty_PsychicNathan[] = {
+    {
+        .iv = 0,
+        .lvl = 30,
+        .species = SPECIES_GIRAFARIG,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerPhillip[] = {
+    {
+        .iv = 0,
+        .lvl = 27,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 27,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 27,
+        .species = SPECIES_GRAVELER,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerLeonard[] = {
+    {
+        .iv = 0,
+        .lvl = 27,
+        .species = SPECIES_GEODUDE,
+    },
+    {
+        .iv = 0,
+        .lvl = 29,
+        .species = SPECIES_MACHOP,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacAndrew[] = {
+    {
+        .iv = 0,
+        .lvl = 28,
+        .species = SPECIES_MAROWAK,
+    },
+    {
+        .iv = 0,
+        .lvl = 28,
+        .species = SPECIES_MAROWAK,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacCalvin[] = {
+    {
+        .iv = 0,
+        .lvl = 30,
+        .species = SPECIES_KANGASKHAN,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerNick[] = {
+    {
+        .iv = 0,
+        .lvl = 30,
+        .species = SPECIES_CHARMANDER,
+        .moves = {MOVE_EMBER, MOVE_SMOKESCREEN, MOVE_RAGE, MOVE_SCARY_FACE},
+    },
+    {
+        .iv = 0,
+        .lvl = 30,
+        .species = SPECIES_SQUIRTLE,
+        .moves = {MOVE_WITHDRAW, MOVE_WATER_GUN, MOVE_BITE, MOVE_RAPID_SPIN},
+    },
+    {
+        .iv = 0,
+        .lvl = 30,
+        .species = SPECIES_BULBASAUR,
+        .moves = {MOVE_LEECH_SEED, MOVE_POISON_POWDER, MOVE_SLEEP_POWDER, MOVE_RAZOR_LEAF},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerGwen[] = {
+    {
+        .iv = 0,
+        .lvl = 30,
+        .species = SPECIES_EEVEE,
+    },
+    {
+        .iv = 0,
+        .lvl = 26,
+        .species = SPECIES_FLAREON,
+    },
+    {
+        .iv = 0,
+        .lvl = 26,
+        .species = SPECIES_VAPOREON,
+    },
+    {
+        .iv = 0,
+        .lvl = 26,
+        .species = SPECIES_JOLTEON,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerEmma[] = {
+    {
+        .iv = 0,
+        .lvl = 33,
+        .species = SPECIES_POLIWHIRL,
+    },
+};

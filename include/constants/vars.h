@@ -196,8 +196,8 @@
 #define VAR_MAP_SCENE_CHERRYGROVE_CITY 0x408E // 1: Silver waits to ambush the player, 2: done
 #define VAR_MAP_SCENE_VIOLET_CITY  0x408F // 1: Gold stops the player in the south exit lane, 2: done
 #define VAR_MAP_SCENE_SPROUT_TOWER_3F 0x4090 // 0: Silver is with the Elder, 1: he has left
-#define VAR_0x4091                 0x4091
-#define VAR_0x4092                 0x4092
+#define VAR_MAP_SCENE_AZALEA_TOWN  0x4091 // 0: Rockets hold the well, 1: Kurt has gone to the well, 2: Max beat the player (waking in the Center), 3: well cleared, 4: Silver fought
+#define VAR_MAP_SCENE_SLOWPOKE_WELL_B1F 0x4092 // 0: Gold waits at the entrance, 1: met him
 #define VAR_0x4093                 0x4093
 #define VAR_0x4094                 0x4094
 #define VAR_0x4095                 0x4095

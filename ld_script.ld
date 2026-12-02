@@ -96,6 +96,7 @@ SECTIONS {
         src/play_time.o(.text);
         src/new_game.o(.text);
         src/theft.o(.text);
+        src/unown_puzzle.o(.text);
         src/overworld.o(.text);
         src/fieldmap.o(.text);
         src/metatile_behavior.o(.text);
@@ -976,6 +977,11 @@ SECTIONS {
         sound/songs/midi/mus_sprout_tower.o(.rodata);
         sound/songs/midi/mus_route36.o(.rodata);
         sound/songs/midi/mus_vs_johto_gym_leader.o(.rodata);
+        sound/songs/midi/mus_azalea_town.o(.rodata);
+        sound/songs/midi/mus_union_cave.o(.rodata);
+        sound/songs/midi/mus_dark_cave.o(.rodata);
+        sound/songs/midi/mus_vs_johto_rocket.o(.rodata);
+        sound/songs/midi/mus_vs_johto_rival.o(.rodata);
     } > ROM =0
 
     lib_rodata :

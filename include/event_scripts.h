@@ -1262,4 +1262,7 @@ extern const u8 TradeCenter_EventScript_Chair1[];
 extern const u8 TradeCenter_ConfirmLeaveRoom[];
 extern const u8 TradeCenter_TerminateLink[];
 
+// PokemonTBD
+extern const u8 RuinsOfAlph_AerodactylChamber_EventScript_FlashOpensWall[];
+
 #endif //GUARD_EVENT_SCRIPTS_H

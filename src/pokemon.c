@@ -5847,6 +5847,22 @@ void ClearBattleMonForms(void)
         gBattleMonForms[i] = 0;
 }
 
+// Silver's battles play Crystal's rival battle theme.
+static bool32 IsSilverBattle(u16 trainerId)
+{
+    switch (trainerId)
+    {
+    case TRAINER_SILVER_CHERRYGROVE_CHIKORITA:
+    case TRAINER_SILVER_CHERRYGROVE_CYNDAQUIL:
+    case TRAINER_SILVER_CHERRYGROVE_TOTODILE:
+    case TRAINER_SILVER_AZALEA_CHIKORITA:
+    case TRAINER_SILVER_AZALEA_CYNDAQUIL:
+    case TRAINER_SILVER_AZALEA_TOTODILE:
+        return TRUE;
+    }
+    return FALSE;
+}
+
 static u16 GetBattleBGM(void)
 {
     if (gBattleTypeFlags & BATTLE_TYPE_KYOGRE_GROUDON)
@@ -5857,6 +5873,8 @@ static u16 GetBattleBGM(void)
         return MUS_RS_VS_TRAINER;
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
+        if (IsSilverBattle(gTrainerBattleOpponent_A))
+            return MUS_VS_JOHTO_RIVAL;
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:
@@ -5867,8 +5885,11 @@ static u16 GetBattleBGM(void)
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_GYM_LEADER;
-        case TRAINER_CLASS_BOSS:
         case TRAINER_CLASS_TEAM_ROCKET:
+            if (IsPlayerInJohto())
+                return MUS_VS_JOHTO_ROCKET;
+            return MUS_VS_TRAINER;
+        case TRAINER_CLASS_BOSS:
         case TRAINER_CLASS_COOLTRAINER:
         case TRAINER_CLASS_GENTLEMAN:
         case TRAINER_CLASS_RIVAL_LATE:

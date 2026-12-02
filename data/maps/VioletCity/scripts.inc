@@ -49,7 +49,8 @@ VioletCity_EventScript_FruitTree::
 @ into the south exit lane at (14, 36) or (15, 36). Gold runs in along row 35
 @ from the east, starting 8 tiles away and out of view, and stops just above
 @ the player.
-@ TODO: once Route 32 exists, have him leave south instead of the way he came.
+@ Afterwards he slips past the player down the other column of the lane and
+@ runs south onto Route 32.
 VioletCity_EventScript_GoldAtExit::
 	lockall
 	getplayerxy VAR_0x8004, VAR_0x8005
@@ -71,13 +72,24 @@ VioletCity_EventScript_GoldAtExit::
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox VioletCity_Text_GoldAfterBattle
 	closemessage
-	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldRunOff
-	waitmovement 0
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 14, VioletCity_EventScript_GoldLeavesByEastColumn
+	call_if_eq VAR_0x8004, 15, VioletCity_EventScript_GoldLeavesByWestColumn
 	removeobject LOCALID_VIOLET_CITY_GOLD
 	setflag FLAG_HIDE_VIOLET_CITY_GOLD
 	setvar VAR_MAP_SCENE_VIOLET_CITY, 2
 	releaseall
 	end
+
+VioletCity_EventScript_GoldLeavesByEastColumn::
+	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldLeaveByEastColumn
+	waitmovement 0
+	return
+
+VioletCity_EventScript_GoldLeavesByWestColumn::
+	applymovement LOCALID_VIOLET_CITY_GOLD, VioletCity_Movement_GoldLeaveByWestColumn
+	waitmovement 0
+	return
 
 @ Losing costs nothing: the party is healed and the story goes on.
 VioletCity_EventScript_BattleGoldTotodile::
@@ -104,13 +116,24 @@ VioletCity_Movement_GoldRunIn::
 	walk_in_place_faster_down
 	step_end
 
-VioletCity_Movement_GoldRunOff::
+VioletCity_Movement_GoldLeaveByEastColumn::
 	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+VioletCity_Movement_GoldLeaveByWestColumn::
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
 	step_end

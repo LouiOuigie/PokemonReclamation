@@ -1,10 +1,14 @@
 #include "global.h"
+#include "data.h"
 #include "event_data.h"
 #include "item.h"
 #include "money.h"
 #include "pokemon.h"
 #include "pokemon_storage_system.h"
+#include "string_util.h"
 #include "theft.h"
+#include "constants/opponents.h"
+#include "constants/species.h"
 #include "constants/items.h"
 
 // Money the player is left with after the Theft.
@@ -98,4 +102,56 @@ void TheftTakeEverything(void)
     FlagClear(FLAG_SYS_POKEMON_GET);
     // TODO: replace with per-box sealing so the unsealed boxes stay usable.
     FlagSet(FLAG_SYS_PC_STORAGE_DISABLED);
+}
+
+// Executive Max fights with the Stolen Party itself before the Reclamation,
+// at full strength and fully healed. The trainer's own party in trainers.h is
+// only a stand-in for when nothing was stolen (debug starts).
+bool8 TrainerUsesStolenParty(u16 trainerNum)
+{
+    if (gSaveBlock2Ptr->stolen.partyCount == 0)
+        return FALSE;
+    switch (trainerNum)
+    {
+    case TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL:
+        return TRUE;
+    }
+    return FALSE;
+}
+
+u8 CreateStolenPartyForBattle(struct Pokemon *party)
+{
+    u32 i;
+    u8 count = 0;
+
+    ZeroEnemyPartyMons();
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct BoxPokemon *box = &gSaveBlock2Ptr->stolen.party[i];
+        if (GetBoxMonData(box, MON_DATA_SPECIES, NULL) == SPECIES_NONE
+         || GetBoxMonData(box, MON_DATA_IS_EGG, NULL))
+            continue;
+        BoxMonToMon(box, &party[count]); // full HP, no status
+        MonRestorePP(&party[count]);
+        count++;
+    }
+    return count;
+}
+
+// Special: puts the species name of the Stolen Party's lead in gStringVar1.
+void BufferStolenPartyLead(void)
+{
+    u32 i;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        struct BoxPokemon *box = &gSaveBlock2Ptr->stolen.party[i];
+        u16 species = GetBoxMonData(box, MON_DATA_SPECIES, NULL);
+        if (species != SPECIES_NONE && !GetBoxMonData(box, MON_DATA_IS_EGG, NULL))
+        {
+            StringCopy(gStringVar1, gSpeciesNames[species]);
+            return;
+        }
+    }
+    StringCopy(gStringVar1, gSpeciesNames[SPECIES_DRAGONITE]);
 }

@@ -1,0 +1,74 @@
+RuinsOfAlph_ResearchCenter_MapScripts::
+	.byte 0
+
+@ RuinsOfAlph_ResearchCenter_EventScript_Scientist1/2/3 are story scripts (not defined here).
+
+RuinsOfAlph_ResearchCenter_EventScript_Computer::
+	msgbox RuinsOfAlph_ResearchCenter_Text_ExplorationYear10, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Printer::
+	msgbox RuinsOfAlph_ResearchCenter_Text_DoesntWorkYet, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Bookshelf::
+	msgbox RuinsOfAlph_ResearchCenter_Text_AcademicBooks, MSGBOX_SIGN
+	end
+
+@ PokemonTBD: Crystal's scientists. There is no Unown Dex here, so "Unown
+@ appeared" means any puzzle is solved and "all Unown" means all four are.
+RuinsOfAlph_ResearchCenter_EventScript_CheckPuzzles::
+	setvar VAR_RESULT, 0
+	call_if_set FLAG_SOLVED_KABUTO_PUZZLE, RuinsOfAlph_ResearchCenter_EventScript_AddPuzzle
+	call_if_set FLAG_SOLVED_OMANYTE_PUZZLE, RuinsOfAlph_ResearchCenter_EventScript_AddPuzzle
+	call_if_set FLAG_SOLVED_AERODACTYL_PUZZLE, RuinsOfAlph_ResearchCenter_EventScript_AddPuzzle
+	call_if_set FLAG_SOLVED_HO_OH_PUZZLE, RuinsOfAlph_ResearchCenter_EventScript_AddPuzzle
+	return
+
+RuinsOfAlph_ResearchCenter_EventScript_AddPuzzle::
+	addvar VAR_RESULT, 1
+	return
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist1::
+	lock
+	faceplayer
+	call RuinsOfAlph_ResearchCenter_EventScript_CheckPuzzles
+	goto_if_eq VAR_RESULT, 4, RuinsOfAlph_ResearchCenter_EventScript_Scientist1All
+	goto_if_ne VAR_RESULT, 0, RuinsOfAlph_ResearchCenter_EventScript_Scientist1Appeared
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist1
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist1Appeared::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist1Appeared
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist1All::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist1All
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist2::
+	lock
+	faceplayer
+	call RuinsOfAlph_ResearchCenter_EventScript_CheckPuzzles
+	goto_if_eq VAR_RESULT, 4, RuinsOfAlph_ResearchCenter_EventScript_Scientist2All
+	goto_if_ne VAR_RESULT, 0, RuinsOfAlph_ResearchCenter_EventScript_Scientist2Appeared
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist2
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist2Appeared::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist2Appeared
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist2All::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist2All
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist3::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist3, MSGBOX_NPC
+	end

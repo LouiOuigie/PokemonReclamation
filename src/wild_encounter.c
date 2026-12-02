@@ -35,6 +35,8 @@ static EWRAM_DATA struct WildEncounterData sWildEncounterData = {};
 static EWRAM_DATA bool8 sWildEncountersDisabled = FALSE;
 
 static bool8 UnlockedTanobyOrAreNotInTanoby(void);
+static bool8 IsJohtoUnownTable(const struct WildPokemonHeader *header);
+static u8 GetJohtoUnownLetterCount(u8 *letters);
 static u32 GenerateUnownPersonalityByLetter(u8 letter);
 static bool8 IsWildLevelAllowedByRepel(u8 level);
 static void ApplyFluteEncounterRateMod(u32 *rate);
@@ -198,6 +200,10 @@ static u16 GetCurrentMapWildMonHeaderId(void)
 
             if (!UnlockedTanobyOrAreNotInTanoby())
                 break;
+
+            // PokemonTBD: the Ruins of Alph have no Unown until a puzzle is solved
+            if (IsJohtoUnownTable(wildHeader) && GetJohtoUnownLetterCount(NULL) == 0)
+                break;
             return i;
         }
     }
@@ -223,6 +229,40 @@ static bool8 UnlockedTanobyOrAreNotInTanoby(void)
     return FALSE;
 }
 
+// PokemonTBD: Ruins of Alph Unown, as in Crystal. Each solved puzzle adds its
+// letters: Kabuto A-K, Omanyte L-R, Aerodactyl S-W, Ho-Oh X-Z.
+static const struct { u16 flag; u8 first; u8 last; } sJohtoUnownLetterSets[] = {
+    { FLAG_SOLVED_KABUTO_PUZZLE,      0, 10 },
+    { FLAG_SOLVED_OMANYTE_PUZZLE,    11, 17 },
+    { FLAG_SOLVED_AERODACTYL_PUZZLE, 18, 22 },
+    { FLAG_SOLVED_HO_OH_PUZZLE,      23, 25 },
+};
+
+static bool8 IsJohtoUnownTable(const struct WildPokemonHeader *header)
+{
+    if (header->mapGroup == MAP_GROUP(MAP_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER))
+        return FALSE;
+    return header->landMonsInfo != NULL
+        && header->landMonsInfo->wildPokemon[0].species == SPECIES_UNOWN;
+}
+
+static u8 GetJohtoUnownLetterCount(u8 *letters)
+{
+    u8 i, letter, count = 0;
+    for (i = 0; i < ARRAY_COUNT(sJohtoUnownLetterSets); i++)
+    {
+        if (!FlagGet(sJohtoUnownLetterSets[i].flag))
+            continue;
+        for (letter = sJohtoUnownLetterSets[i].first; letter <= sJohtoUnownLetterSets[i].last; letter++)
+        {
+            if (letters != NULL)
+                letters[count] = letter;
+            count++;
+        }
+    }
+    return count;
+}
+
 static void GenerateWildMon(u16 species, u8 level, u8 slot)
 {
     u32 personality;
@@ -231,6 +271,14 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     if (species != SPECIES_UNOWN)
     {
         CreateMonWithNature(&gEnemyParty[0], species, level, USE_RANDOM_IVS, Random() % NUM_NATURES);
+    }
+    else if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER))
+    {
+        u8 letters[NUM_UNOWN_FORMS];
+        u8 count = GetJohtoUnownLetterCount(letters);
+        u8 letter = count ? letters[Random() % count] : 0;
+        personality = GenerateUnownPersonalityByLetter(letter);
+        CreateMon(&gEnemyParty[0], species, level, USE_RANDOM_IVS, TRUE, personality, FALSE, 0);
     }
     else
     {

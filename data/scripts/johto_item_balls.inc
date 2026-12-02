@@ -1,0 +1,100 @@
+@ Item balls in the Johto campaign (Union Cave, Ruins of Alph). Crystal items
+@ that do not exist in Gen 3 are replaced: Berry -> Oran, PsnCureBerry -> Pecha,
+@ MysteryBerry -> Leppa, Gold Berry -> Sitrus, TM39 Swift -> TM39 Rock Tomb.
+
+UnionCave1FGreatBall_EventScript_Item::
+	finditem ITEM_GREAT_BALL
+	end
+
+UnionCave1FXAttack_EventScript_Item::
+	finditem ITEM_X_ATTACK
+	end
+
+UnionCave1FPotion_EventScript_Item::
+	finditem ITEM_POTION
+	end
+
+UnionCave1FAwakening_EventScript_Item::
+	finditem ITEM_AWAKENING
+	end
+
+UnionCaveB1FTM39_EventScript_Item::
+	finditem ITEM_TM39
+	end
+
+UnionCaveB1FXDefend_EventScript_Item::
+	finditem ITEM_X_DEFEND
+	end
+
+UnionCaveB2FElixir_EventScript_Item::
+	finditem ITEM_ELIXIR
+	end
+
+UnionCaveB2FHyperPotion_EventScript_Item::
+	finditem ITEM_HYPER_POTION
+	end
+
+RuinsOfAlphKabutoItemRoomOranBerry_EventScript_Item::
+	finditem ITEM_ORAN_BERRY
+	end
+
+RuinsOfAlphKabutoItemRoomPechaBerry_EventScript_Item::
+	finditem ITEM_PECHA_BERRY
+	end
+
+RuinsOfAlphKabutoItemRoomHealPowder_EventScript_Item::
+	finditem ITEM_HEAL_POWDER
+	end
+
+RuinsOfAlphKabutoItemRoomEnergyPowder_EventScript_Item::
+	finditem ITEM_ENERGY_POWDER
+	end
+
+RuinsOfAlphOmanyteItemRoomLeppaBerry_EventScript_Item::
+	finditem ITEM_LEPPA_BERRY
+	end
+
+RuinsOfAlphOmanyteItemRoomMysticWater_EventScript_Item::
+	finditem ITEM_MYSTIC_WATER
+	end
+
+RuinsOfAlphOmanyteItemRoomStardust_EventScript_Item::
+	finditem ITEM_STARDUST
+	end
+
+RuinsOfAlphOmanyteItemRoomStarPiece_EventScript_Item::
+	finditem ITEM_STAR_PIECE
+	end
+
+RuinsOfAlphAerodactylItemRoomSitrusBerry_EventScript_Item::
+	finditem ITEM_SITRUS_BERRY
+	end
+
+RuinsOfAlphAerodactylItemRoomMoonStone_EventScript_Item::
+	finditem ITEM_MOON_STONE
+	end
+
+RuinsOfAlphAerodactylItemRoomHealPowder_EventScript_Item::
+	finditem ITEM_HEAL_POWDER
+	end
+
+RuinsOfAlphAerodactylItemRoomEnergyRoot_EventScript_Item::
+	finditem ITEM_ENERGY_ROOT
+	end
+
+RuinsOfAlphHoOhItemRoomSitrusBerry_EventScript_Item::
+	finditem ITEM_SITRUS_BERRY
+	end
+
+RuinsOfAlphHoOhItemRoomLeppaBerry_EventScript_Item::
+	finditem ITEM_LEPPA_BERRY
+	end
+
+RuinsOfAlphHoOhItemRoomRevivalHerb_EventScript_Item::
+	finditem ITEM_REVIVAL_HERB
+	end
+
+RuinsOfAlphHoOhItemRoomCharcoal_EventScript_Item::
+	finditem ITEM_CHARCOAL
+	end
+

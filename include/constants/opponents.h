@@ -782,6 +782,32 @@
 #define TRAINER_GOLD_VIOLET_CITY_TOTODILE        768
 #define TRAINER_GOLD_VIOLET_CITY_CHIKORITA       769
 #define TRAINER_GOLD_VIOLET_CITY_CYNDAQUIL       770
+// Route 32, Union Cave, Route 33, Slowpoke Well, Azalea Gym, Silver in Azalea Town
+#define TRAINER_FISHERMAN_JUSTIN                         771
+#define TRAINER_FISHERMAN_RALPH                          772
+#define TRAINER_FISHERMAN_HENRY                          773
+#define TRAINER_YOUNGSTER_ALBERT                         774
+#define TRAINER_YOUNGSTER_GORDON                         775
+#define TRAINER_CAMPER_ROLAND                            776
+#define TRAINER_PICNICKER_LIZ                            777
+#define TRAINER_BIRD_KEEPER_PETER                        778
+#define TRAINER_HIKER_DANIEL                             779
+#define TRAINER_HIKER_RUSSELL                            780
+#define TRAINER_FIREBREATHER_BILL                        781
+#define TRAINER_FIREBREATHER_RAY                         782
+#define TRAINER_POKEMANIAC_LARRY                         783
+#define TRAINER_HIKER_ANTHONY                            784
+#define TRAINER_ROCKET_GRUNT_SLOWPOKE_WELL_1             785
+#define TRAINER_ROCKET_GRUNT_SLOWPOKE_WELL_2             786
+#define TRAINER_ROCKET_GRUNT_SLOWPOKE_WELL_3             787
+#define TRAINER_TWINS_AMY_AND_MAY                        788
+#define TRAINER_BUG_CATCHER_BENNY                        789
+#define TRAINER_BUG_CATCHER_AL                           790
+#define TRAINER_BUG_CATCHER_JOSH                         791
+#define TRAINER_LEADER_BUGSY                             792
+#define TRAINER_SILVER_AZALEA_CHIKORITA                  793
+#define TRAINER_SILVER_AZALEA_CYNDAQUIL                  794
+#define TRAINER_SILVER_AZALEA_TOTODILE                   795
 
 // Trainers 0 to MAX_TRAINERS_COUNT - 1 each use one of the original event
 // flags (TRAINER_FLAGS_START onward) to record that they were defeated.
@@ -794,7 +820,21 @@
 // Trainer ids must also stay below TRAINER_SECRET_BASE (0x400), a special
 // id the battle engine tests for, so the hard limit is 1024 trainers.
 
-#define NUM_TRAINERS                             771
+// Executive Max. Before the Reclamation he battles with the Stolen Party
+// itself (see TrainerUsesStolenParty in theft.c).
+#define TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL      796
+
+// Ruins of Alph and Union Cave B1F/B2F. Levels follow docs/adr/0004.
+#define TRAINER_PSYCHIC_NATHAN                           797
+#define TRAINER_HIKER_PHILLIP                            798
+#define TRAINER_HIKER_LEONARD                            799
+#define TRAINER_POKEMANIAC_ANDREW                        800
+#define TRAINER_POKEMANIAC_CALVIN                        801
+#define TRAINER_COOLTRAINER_NICK                         802
+#define TRAINER_COOLTRAINER_GWEN                         803
+#define TRAINER_COOLTRAINER_EMMA                         804
+
+#define NUM_TRAINERS                             805
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

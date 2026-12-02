@@ -1,0 +1,27 @@
+UnionCave_1F_MapScripts::
+	.byte 0
+
+UnionCave_1F_EventScript_Russell::
+	trainerbattle_single TRAINER_HIKER_RUSSELL, UnionCave_1F_Text_RussellIntro, UnionCave_1F_Text_RussellDefeat
+	msgbox UnionCave_1F_Text_RussellPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Daniel::
+	trainerbattle_single TRAINER_HIKER_DANIEL, UnionCave_1F_Text_DanielIntro, UnionCave_1F_Text_DanielDefeat
+	msgbox UnionCave_1F_Text_DanielPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Larry::
+	trainerbattle_single TRAINER_POKEMANIAC_LARRY, UnionCave_1F_Text_LarryIntro, UnionCave_1F_Text_LarryDefeat
+	msgbox UnionCave_1F_Text_LarryPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Bill::
+	trainerbattle_single TRAINER_FIREBREATHER_BILL, UnionCave_1F_Text_BillIntro, UnionCave_1F_Text_BillDefeat
+	msgbox UnionCave_1F_Text_BillPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Ray::
+	trainerbattle_single TRAINER_FIREBREATHER_RAY, UnionCave_1F_Text_RayIntro, UnionCave_1F_Text_RayDefeat
+	msgbox UnionCave_1F_Text_RayPostBattle, MSGBOX_AUTOCLOSE
+	end

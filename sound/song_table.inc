@@ -356,6 +356,11 @@ gSongTable::
 	song mus_sprout_tower, 0, 0
 	song mus_route36, 0, 0
 	song mus_vs_johto_gym_leader, 0, 0
+	song mus_azalea_town, 0, 0
+	song mus_union_cave, 0, 0
+	song mus_dark_cave, 0, 0
+	song mus_vs_johto_rocket, 0, 0
+	song mus_vs_johto_rival, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

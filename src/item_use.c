@@ -633,6 +633,13 @@ void ItemUseOutOfBattle_EscapeRope(u8 taskId)
 
 static void ItemUseOnFieldCB_EscapeRope(u8 taskId)
 {
+    // PokemonTBD: as in Crystal, an Escape Rope used in the Ruins of Alph's
+    // Kabuto chamber opens its hidden wall for the next visit.
+#ifdef MAP_RUINS_OF_ALPH_KABUTO_CHAMBER
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RUINS_OF_ALPH_KABUTO_CHAMBER)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_RUINS_OF_ALPH_KABUTO_CHAMBER))
+        FlagSet(FLAG_WALL_OPENED_IN_KABUTO_CHAMBER);
+#endif
     Overworld_ResetStateAfterDigEscRope();
     RemoveUsedItem();
     gTasks[taskId].data[0] = 0;

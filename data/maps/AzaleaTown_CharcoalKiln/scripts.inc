@@ -1,0 +1,10 @@
+AzaleaTown_CharcoalKiln_MapScripts::
+	.byte 0
+
+AzaleaTown_CharcoalKiln_EventScript_Boss::
+	msgbox AzaleaTown_CharcoalKiln_Text_SlowpokeDisappeared, MSGBOX_NPC
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_Apprentice::
+	msgbox AzaleaTown_CharcoalKiln_Text_WhereHaveSlowpokeGone, MSGBOX_NPC
+	end

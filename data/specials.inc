@@ -453,4 +453,7 @@ gSpecials::
 	def_special LoopWingFlapSound
 	def_special CreateEnemyEventMon
 	def_special TheftTakeEverything
+	def_special BufferStolenPartyLead
+	def_special UnownPuzzle
+	def_special PartyMonHoldsItem
 gSpecialsEnd::

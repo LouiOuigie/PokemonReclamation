@@ -362,6 +362,11 @@
 #define MUS_SPROUT_TOWER           354 // Crystal: Sprout Tower, FireRed instruments
 #define MUS_ROUTE36                355 // Crystal: Route 36, FireRed instruments
 #define MUS_VS_JOHTO_GYM_LEADER    356 // Crystal: Johto gym leader battle, FireRed instruments
+#define MUS_AZALEA_TOWN            357 // Crystal: Azalea Town, FireRed instruments
+#define MUS_UNION_CAVE             358 // Crystal: Union Cave, FireRed instruments
+#define MUS_DARK_CAVE              359 // Crystal: Dark Cave (also Slowpoke Well), FireRed instruments
+#define MUS_VS_JOHTO_ROCKET        360 // Crystal: Team Rocket battle, FireRed instruments
+#define MUS_VS_JOHTO_RIVAL          361 // Crystal: rival (Silver) battle, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

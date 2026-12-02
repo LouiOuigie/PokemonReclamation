@@ -1,0 +1,14 @@
+Route32_RuinsOfAlphGate_MapScripts::
+	.byte 0
+
+Route32_RuinsOfAlphGate_EventScript_Officer::
+	msgbox Route32_RuinsOfAlphGate_Text_TouristSite, MSGBOX_NPC
+	end
+
+Route32_RuinsOfAlphGate_EventScript_PokefanM::
+	msgbox Route32_RuinsOfAlphGate_Text_ScientistInTheMaking, MSGBOX_NPC
+	end
+
+Route32_RuinsOfAlphGate_EventScript_Youngster::
+	msgbox Route32_RuinsOfAlphGate_Text_DrawingsOnPanels, MSGBOX_NPC
+	end

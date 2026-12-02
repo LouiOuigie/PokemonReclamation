@@ -178,6 +178,25 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
+    },
+    // Kyle's ROCKY, as in Crystal. Crystal's Bitter Berry is a Persim Berry
+    // in Gen 3; IVs follow Crystal's DVs (attack 9, defense 6, speed 6,
+    // special 6) doubled.
+    [INGAME_TRADE_ONIX] =
+    {
+        .nickname = _("ROCKY"),
+        .species = SPECIES_ONIX,
+        .ivs = {12, 18, 12, 12, 12, 12},
+        .abilityNum = 0,
+        .otId = 48926,
+        .conditions = {5, 30, 5, 5, 5},
+        .personality = 0x9b3e7a12,
+        .heldItem = ITEM_PERSIM_BERRY,
+        .mailNum = 255,
+        .otName = _("KYLE"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_BELLSPROUT
     }
 };
 
