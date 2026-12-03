@@ -275,6 +275,30 @@ def write_syms(dest):
     write(dest, out)
 
 
+RELEASE_FILES = ('pokefirered.gba', 'pokefirered.elf', 'pokefirered.map', 'pokefirered.sym')
+
+
+def keep_release():
+    """Every build writes pokefirered/pokefirered.gba (where `release` points). Set the release
+    files aside before debug builds; restore_release() puts them back if no release build replaced
+    them, or removes a debug build's leftovers if there was no release before."""
+    keep = os.path.join(STATE_DIR, 'release')
+    shutil.rmtree(keep, ignore_errors=True)
+    os.makedirs(keep)
+    had = [f for f in RELEASE_FILES if os.path.exists(game(f))]
+    for f in had:
+        shutil.copy2(game(f), os.path.join(keep, f))
+    return keep, had
+
+
+def restore_release(keep, had):
+    for f in RELEASE_FILES:
+        if f in had:
+            shutil.copy2(os.path.join(keep, f), game(f))
+        elif os.path.exists(game(f)):
+            os.remove(game(f))
+
+
 def cmd_rebuild_all(a):
     config = game('include', 'config.h')
     original = read(config)
@@ -285,6 +309,7 @@ def cmd_rebuild_all(a):
     if on:
         die(f'config.h has {on} switched on; comment it out first so the normal ROM is right')
     failed = 0
+    keep, had = keep_release()
     try:
         for define, name in wanted:
             off = f'//#define DEBUG_START_AT_{define}\n'
@@ -309,16 +334,23 @@ def cmd_rebuild_all(a):
     if commented != len(DEBUG_STARTS):
         print(f'WARNING config.h has {commented} commented debug starts, expected {len(DEBUG_STARTS)}')
         failed += 1
+    release_ok = False
     if not a.no_release and not (failed and not a.keep_going):
         rc, log = make(quiet=True)
         if rc == 0:
             write_syms(game('pokefirered.sym'))
+            release_ok = True
             print('ok      pokefirered/pokefirered.gba (normal ROM)')
         else:
             failed += 1
             print(f'FAILED  normal ROM (log: {os.path.relpath(log, ROOT)})')
             for line in summarize_log(log, 8):
                 print('        ' + line)
+    if not release_ok and wanted:
+        restore_release(keep, had)
+        print('kept    pokefirered/pokefirered.gba (the normal ROM from before)' if 'pokefirered.gba' in had
+              else 'note    no normal ROM built (run without --no-release to build one)')
+    shutil.rmtree(keep, ignore_errors=True)
     for sav in glob.glob(os.path.join(ROOT, 'pokefirered-debug-*.sav')):
         os.remove(sav)
     return 1 if failed else 0
@@ -1281,7 +1313,7 @@ def parser():
 
     r = s.add_parser('rebuild-all', help='every debug ROM then the normal ROM')
     r.add_argument('names', nargs='*', help='only these debug starts (default all)')
-    r.add_argument('--no-release', action='store_true')
+    r.add_argument('--no-release', action='store_true', help='skip the normal ROM (the existing one is kept)')
     r.add_argument('--keep-going', action='store_true')
 
     s.add_parser('test', help='compile and run tools/tests/*.c')
