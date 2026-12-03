@@ -36,7 +36,8 @@ Playing
     shot ROM [OUT] [--last N] [--crop X,Y,W,H]   enlarge or tile the newest mGBA screenshots
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/tbd.py emu -h)
-    check ilex [--build]            emulator smoke test of Ilex Forest on its debug ROM
+    check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
+                                    the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokefirered/pokefirered.gba) or a debug start name
 (summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest -> pokefirered-debug-NAME.gba).
@@ -1010,9 +1011,10 @@ class Emu:
         sb1 = self.r32('gSaveBlock1Ptr')
         return self.r16(sb1 + SB1_VARS + (vid - 0x4000) * 2)
 
-    def party(self):
-        count = self.r8('gPlayerPartyCount')
-        base = self.addr('gPlayerParty')
+    def party(self, which='gPlayerParty', count=None):
+        """Decoded mons of gPlayerParty, or of gEnemyParty with count=1 (the wild mon)."""
+        count = self.r8('gPlayerPartyCount') if count is None else count
+        base = self.addr(which)
         mons = []
         for i in range(min(count, 6)):
             b = self.read(base + i * MON_SIZE, MON_SIZE)
@@ -1025,7 +1027,7 @@ class Emu:
             species, item = struct.unpack('<HH', g[:4])
             moves = struct.unpack('<HHHH', at[:8])
             level, hp, maxhp = b[MON_LEVEL], *struct.unpack('<HH', b[MON_HP:MON_HP + 4])
-            mons.append({'nickname': decode_text(b[8:18]), 'species': species, 'level': level,
+            mons.append({'personality': pid, 'nickname': decode_text(b[8:18]), 'species': species, 'level': level,
                          'hp': hp, 'max_hp': maxhp, 'item': item, 'moves': [m for m in moves if m]})
         return mons
 
@@ -1527,7 +1529,174 @@ def check_ilex(emu):
         yield 'battle in grass under a crown', 'no wild battle in 200 steps of crown-covered tall grass'
 
 
-CHECKS = {'ilex': ('ilexforest', ILEX_SOURCES, check_ilex)}
+RUINS_SOURCES = ['data/maps/RuinsOfAlph_KabutoChamber', 'data/maps/RuinsOfAlph_InnerChamber',
+                 'data/layouts/RuinsOfAlph_KabutoChamber', 'data/layouts/RuinsOfAlph_InnerChamber',
+                 'data/scripts/ruins_of_alph.inc', 'src/unown_puzzle.c', 'src/wild_encounter.c',
+                 'graphics/unown_puzzle', 'data/tilesets/secondary/tanoby_ruins', 'src/data/wild_encounters.json']
+
+# struct UnownPuzzleScreen (src/unown_puzzle.c): u16 tilemap[32*32], u8 heldTiles[16*32], then these u8s
+PUZZLE_BOARD, PUZZLE_ID, PUZZLE_CURSOR, PUZZLE_HELD, PUZZLE_STATE, PUZZLE_SOLVED = 0xA00, 0xA24, 0xA25, 0xA26, 0xA27, 0xA2C
+PUZZLE_STATE_INPUT = 1
+UNOWN_SAMPLES = 8                              # wild Unown looked at after the solve, one per RNG seed
+
+
+def puzzle_cursor_move(sq, key):
+    """Puzzle_MoveCursor in src/unown_puzzle.c: 6x6 board, no wrapping, the hint plate (squares
+    31..34) is skipped and LEFT/RIGHT along the bottom row jump across it."""
+    row, col = divmod(sq, 6)
+    if key == 'UP':
+        return sq - 6 if row > 0 else sq
+    if key == 'DOWN':
+        return sq + 6 if row < 5 and not 30 < sq + 6 < 35 else sq
+    if key == 'LEFT':
+        return 30 if sq == 35 else sq - 1 if col > 0 else sq
+    return 35 if sq == 30 else sq + 1 if col < 5 else sq
+
+
+def puzzle_path(a, b):
+    """Shortest list of d-pad keys taking the cursor from square A to square B."""
+    prev = {a: None}
+    todo = [a]
+    while todo:
+        sq = todo.pop(0)
+        if sq == b:
+            break
+        for key in ('UP', 'DOWN', 'LEFT', 'RIGHT'):
+            n = puzzle_cursor_move(sq, key)
+            if n not in prev:
+                prev[n] = (sq, key)
+                todo.append(n)
+    keys = []
+    while prev[b]:
+        b, key = prev[b]
+        keys.append(key)
+    return keys[::-1]
+
+
+def unown_letter(personality):
+    """GET_UNOWN_LETTER (include/pokemon.h): 0 = A ... 25 = Z, 26 = !, 27 = ?"""
+    p = personality
+    return (((p & 0x03000000) >> 18) | ((p & 0x030000) >> 12) | ((p & 0x0300) >> 6) | (p & 0x03)) % 28
+
+
+def wild_battle_mon(emu, start, max_walks=40):
+    """Walk up and down from START (a 'warp MAP X Y' line) until a wild battle starts; the wild mon
+    or None."""
+    emu_run_line(emu, start)
+    for i in range(max_walks):
+        out = emu_run_line(emu, 'walk down 3' if i % 2 == 0 else 'walk up 3')
+        if 'battle started' in (out or ''):
+            return emu.party('gEnemyParty', count=1)[0]
+    return None
+
+
+def check_ruins(emu):
+    """Ruins of Alph, Kabuto puzzle: no Unown before a puzzle is solved; solve the panel through
+    game input (cursor moves and A, reading the shuffled board from memory); the solved flag; the fall
+    into the Inner Chamber; and the wild Unown there are only A..K. Yields (name, problem or None)."""
+    flags = defines('include/constants/flags.h')
+    species = defines('include/constants/species.h')
+    solved_flag = flags['FLAG_SOLVED_KABUTO_PUZZLE']
+
+    yield 'fresh game: Kabuto not solved', 'FLAG_SOLVED_KABUTO_PUZZLE is already set' if emu.flag(solved_flag) else None
+    mon = wild_battle_mon(emu, 'warp RuinsOfAlph_InnerChamber 16 5', max_walks=40)   # 120 steps
+    yield 'no wild Unown before a puzzle is solved', None if mon is None else f"a wild battle started (species {mon['species']})"
+
+    # stand under the Kabuto panel (5,3), facing it
+    emu_run_line(emu, 'warp RuinsOfAlph_KabutoChamber 5 5')
+    emu_run_line(emu, 'walk up 1')
+    out = emu_run_line(emu, 'walk up 1')
+    g, n, x, y = emu.player()
+    if (map_name(g, n), x, y) != ('RuinsOfAlph_KabutoChamber', 5, 4):
+        yield 'stand at the Kabuto panel', f'at {map_name(g, n)} ({x},{y}); last step said: {out}'
+        return
+    emu.raw('press A 4 10')
+    ptr = 0
+    for _ in range(120):
+        ptr = emu.r32('sPuzzle')
+        if ptr and emu.r8(ptr + PUZZLE_STATE) == PUZZLE_STATE_INPUT:
+            break
+        emu.raw('frames 5')
+    else:
+        yield 'A at the panel opens the puzzle', 'the puzzle screen did not open within 600 frames'
+        return
+    board = list(emu.read(ptr + PUZZLE_BOARD, 36))
+    pid = emu.r8(ptr + PUZZLE_ID)
+    centre = [r * 6 + c for r in range(1, 5) for c in range(1, 5)]
+    if pid != 0 or sorted(board)[-16:] != list(range(1, 17)) or any(board[sq] for sq in centre):
+        yield 'A at the panel opens the puzzle', f'puzzle {pid}, board {board}: expected Kabuto (0) with 16 pieces on the ring'
+        return
+    yield 'A at the panel opens the Kabuto puzzle (16 pieces on the ring)', None
+
+    def cursor_to(target):
+        for key in puzzle_path(emu.r8(ptr + PUZZLE_CURSOR), target):
+            want = puzzle_cursor_move(emu.r8(ptr + PUZZLE_CURSOR), key)
+            emu.raw(f'press {key} 2 6')
+            got = emu.r8(ptr + PUZZLE_CURSOR)
+            if got != want:
+                return f'{key} moved the cursor to square {got}, expected {want}'
+        return None
+
+    for piece in range(1, 17):
+        src = board.index(piece)
+        dst = centre[piece - 1]
+        problem = cursor_to(src)
+        if not problem:
+            emu.raw('press A 2 6')
+            if emu.r8(ptr + PUZZLE_HELD) != piece:
+                problem = f'A on square {src} did not pick up piece {piece} (holding {emu.r8(ptr + PUZZLE_HELD)})'
+        if not problem:
+            problem = cursor_to(dst)
+        if not problem:
+            emu.raw('press A 2 6')
+            board = list(emu.read(ptr + PUZZLE_BOARD, 36))
+            if board[dst] != piece or emu.r8(ptr + PUZZLE_HELD):
+                problem = f'A on square {dst} did not place piece {piece}'
+        if problem:
+            yield f'move piece {piece} into place', problem
+            return
+    yield 'all 16 pieces placed: the puzzle says solved', None if emu.r8(ptr + PUZZLE_SOLVED) == 1 else 'its solved byte is still 0'
+
+    # the chime, the word, the tremors and the fall: press A through the message until the Inner Chamber
+    for _ in range(300):
+        g, n, x, y = emu.player()
+        if map_name(g, n) == 'RuinsOfAlph_InnerChamber' and emu.in_overworld() and not emu.r8('sLockFieldControls'):
+            break
+        if map_name(g, n) == 'RuinsOfAlph_KabutoChamber' and emu.in_overworld():
+            emu.raw('press A 4 16')
+        else:
+            emu.raw('frames 20')
+    yield 'FLAG_SOLVED_KABUTO_PUZZLE set', None if emu.flag(solved_flag) else 'the flag is not set'
+    # the script warps to the Inner Chamber's warp 4, the Kabuto stairs (an MB_CAVE_DOOR tile), and the
+    # game walks the player out of a door it arrives on: one step south
+    w = find_map('RuinsOfAlph_InnerChamber').json['warp_events'][4]
+    want = ('RuinsOfAlph_InnerChamber', w['x'], w['y'] + 1)
+    got = (map_name(g, n), x, y)
+    yield 'fell into the Inner Chamber', None if got == want and emu.in_overworld() \
+        else f'expected {want[0]} ({want[1]},{want[2]}) in the overworld, got {got[0]} ({x},{y})'
+
+    # wild Unown: each sample starts from the same moment with its own RNG seed, so the letters are fixed
+    inner = os.path.join(STATE_DIR, 'check-ruins-inner.state')
+    emu.raw(f'savestate {inner}')
+    letters, problem = [], None
+    for seed in range(UNOWN_SAMPLES):
+        emu.raw(f'loadstate {inner}')
+        emu.raw(f"w32 {emu.addr('gRngValue')} {(seed + 1) * 0x9E3779B1 & 0xFFFFFFFF}")
+        mon = wild_battle_mon(emu, 'warp RuinsOfAlph_InnerChamber 16 5')
+        if mon is None:
+            problem = f'no wild battle in 120 steps (seed {seed})'
+            break
+        if mon['species'] != species['SPECIES_UNOWN']:
+            problem = f"seed {seed}: a wild species {mon['species']}, not Unown"
+            break
+        letters.append('ABCDEFGHIJKLMNOPQRSTUVWXYZ!?'[unown_letter(mon['personality'])])
+    if not problem and any(c > 'K' for c in letters):
+        problem = f"letters {''.join(letters)}: Kabuto alone unlocks only A-K"
+    yield f"wild Unown after Kabuto are A-K ({''.join(letters) or 'none'})", problem
+
+
+CHECKS = {'ilex': ('ilexforest', ILEX_SOURCES, check_ilex),
+          'ruins': ('violetcity', RUINS_SOURCES, check_ruins)}
 
 
 def cmd_check(a):
