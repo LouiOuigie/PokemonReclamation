@@ -7931,44 +7931,6 @@ def check_midi(path):
     return {"div": div, "end": song_end, "loop": (loop_a, loop_b)}
 
 
-def _variant(base, **changes):
-    """Copy of a profile with top-level keys replaced and, via `channels`,
-    per-channel overrides merged in."""
-    import copy
-    p = copy.deepcopy(PROFILES[base])
-    chans = changes.pop("channels", {})
-    p.update(changes)
-    for no, over in chans.items():
-        p["channels"][no].update(over)
-    return p
-
-
-# Temporary listening tests on New Bark Town: each differs from "firered" in
-# one respect only (except test-best-guess).
-PROFILES["test-no-vibrato"] = _variant("firered", vibrato="off")
-PROFILES["test-slow-vibrato"] = _variant(
-    "firered", vibrato="explicit", vibrato_explicit={"lfos": 44, "mod": 5, "min_ticks": 48})
-PROFILES["test-short-tails"] = _variant(
-    "firered", gate_scale=0.5, gate_min=12,
-    channels={"2": {"rules": [
-        {"key_max": 61, "program": 35, "transpose": -12, "volume": 92},
-        {"program": 4, "transpose": -12, "volume": 58}]}})        # EP low: short release
-PROFILES["test-quiet"] = _variant("firered", midi_cfg="-E -R50 -G173 -V060")
-_LOW_RANGE = {
-    "2": {"rules": [
-        {"key_max": 61, "program": 35, "volume": 92},                    # bass at Crystal's own octave
-        {"program": 5, "transpose": -24, "volume": 58}]},                # EP lead one more octave down
-    "3": {"rules": [
-        {"key_max": 59, "program": 48, "transpose": 12, "volume": 56},   # string pad up an octave
-        {"program": 73, "volume": 96}]},
-}
-PROFILES["test-low-range"] = _variant("firered", channels=_LOW_RANGE)
-PROFILES["test-best-guess"] = _variant("firered", vibrato="off", midi_cfg="-E -R50 -G173 -V080",
-                                       channels=_LOW_RANGE)
-PROFILES["test-no-reverb"] = _variant("firered", midi_cfg="-E -R0 -G173 -V090")
-PROFILES["test-solo-lead"] = _variant("firered", mute_channels=[1, 2])
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("input", nargs="?")
