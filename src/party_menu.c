@@ -449,6 +449,20 @@ COMMON_DATA void (*gItemUseCB)(u8, TaskFunc) = NULL;
 #include "data/pokemon/tutor_learnsets.h"
 #include "data/party_menu.h"
 
+// PokemonTBD: special for the overworld Cut/Strength/Rock Smash scripts, so they use the
+// party menu's badge rule. In: VAR_0x8004 = move (e.g. MOVE_CUT). Out: TRUE if the badge allows it.
+bool8 CheckBadgeForFieldMove(void)
+{
+    u8 i;
+
+    for (i = 0; i <= FIELD_MOVE_WATERFALL; i++)
+    {
+        if (sFieldMoves[i] == gSpecialVar_0x8004)
+            return HasBadgeForFieldMove(i);
+    }
+    return TRUE;
+}
+
 void InitPartyMenu(u8 menuType, u8 layout, u8 partyAction, bool8 keepCursorPos, u8 messageId, TaskFunc task, MainCallback callback)
 {
     u16 i;

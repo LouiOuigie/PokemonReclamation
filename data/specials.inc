@@ -457,4 +457,5 @@ gSpecials::
 	def_special UnownPuzzle
 	def_special PartyMonHoldsItem
 	def_special HeadbuttTreeEncounter
+	def_special CheckBadgeForFieldMove
 gSpecialsEnd::

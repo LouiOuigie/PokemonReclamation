@@ -85,5 +85,6 @@ void ChoosePartyMonByMenuType(u8 menuType);
 
 bool32 IsPlayerInJohto(void);
 bool32 HasBadgeForFieldMove(u8 fieldMove);
+bool8 CheckBadgeForFieldMove(void);
 
 #endif // GUARD_PARTY_MENU_H
