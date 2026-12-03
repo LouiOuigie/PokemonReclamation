@@ -10,7 +10,7 @@ Building
                                     saves kept (--fresh-saves clears the rebuilt ones)
     test                            compile and run tools/tests/*.c
 
-Generating (the project's original tools, kept verbatim as sections of this file)
+Generating
     gen NAME|all [args]             map, tileset and sprite generators (gen list shows them)
     gen check [--keep]              run gen all twice in a throwaway copy; list files that drift
     encounters GSC FR LABEL         Johto wild table from Gold/Silver/Crystal
@@ -29,24 +29,26 @@ Looking things up
 
 Editing
     sub FILE OLD NEW [-n COUNT]     replace text that must occur exactly COUNT times
-    py [-c CODE | FILE] [args]      run Python with this file's sections importable
+    py [-c CODE | FILE] [args]      run Python with `import tbd` giving this file's functions
 
 Playing
     play ROM [--keep-save]          open a ROM in the mGBA app (clean save and screenshots)
     shot ROM [OUT] [--last N] [--crop X,Y,W,H]   enlarge or tile the newest mGBA screenshots
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/tbd.py emu -h)
-    check ilex [--build]            emulator smoke test of Ilex Forest on its debug ROM
+    check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
+                                    the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 (summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest -> pokefirered-debug-NAME.gba).
 """
-import argparse, glob, hashlib, importlib.abc, importlib.util, json, os, re, shutil, struct
+import argparse, collections, difflib, glob, hashlib, json, math, os, random, re, shutil, struct
 import subprocess, sys, tempfile, time
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
 GAME = os.path.join(ROOT, 'pokeTBD')
+RENDERS = os.path.join(ROOT, 'renders')         # previews (git-ignored)
 STATE_DIR = os.path.join(ROOT, '.tbd')          # git-ignored: logs, emulator sessions
 MGBA_SRC = os.path.join(ROOT, 'mgba-src')
 BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build in this tree
@@ -79,120 +81,30 @@ def game(*p):
     return os.path.join(GAME, *p)
 
 
-# ---------------------------------------------------------------------------------------------
-# Sections: the project's original tools live at the end of this file, one per "# @@section".
-# Each runs in its own namespace, exactly as when it was a separate .py file, and they can
-# import one another by their old module names (import jmap, from gen_tower_tiles import ...).
-
-_SECTION_RE = re.compile(r'^# @@section (\w+)\n', re.M)
-_SECTIONS = None
-
-
-def sections():
-    global _SECTIONS
-    if _SECTIONS is None:
-        text = read(os.path.abspath(__file__))
-        found = list(_SECTION_RE.finditer(text))
-        _SECTIONS = {}
-        for i, m in enumerate(found):
-            end = found[i + 1].start() if i + 1 < len(found) else len(text)
-            # pad with newlines so tracebacks show this file's real line numbers
-            _SECTIONS[m.group(1)] = '\n' * text.count('\n', 0, m.end()) + text[m.end():end]
-    return _SECTIONS
-
-
-def _section_code(name):
-    return compile(sections()[name], os.path.abspath(__file__), 'exec')
-
-
-class _SectionImporter(importlib.abc.MetaPathFinder, importlib.abc.Loader):
-    def find_spec(self, name, path=None, target=None):
-        if name in sections():
-            return importlib.util.spec_from_loader(name, self)
-        if name == 'tbd':
-            return importlib.util.spec_from_loader(name, self)
-        return None
-
-    def create_module(self, spec):
-        if spec.name == 'tbd':
-            return sys.modules['__main__']
-        return None
-
-    def exec_module(self, module):
-        if module.__name__ == 'tbd' or module is sys.modules.get('__main__'):
-            return
-        module.__file__ = os.path.abspath(__file__)
-        exec(_section_code(module.__name__), module.__dict__)
-
-
-sys.meta_path.insert(0, _SectionImporter())
-
-
-def run_section(name, argv):
-    """Run a section as if it were `python3 tools/<name>.py argv...`."""
-    if name not in sections():
-        die(f'no tool section {name!r}')
-    for loaded in [m for m in sys.modules if m in sections()]:
-        del sys.modules[loaded]  # each run starts clean, as separate scripts did
-    g = {'__name__': '__main__', '__file__': os.path.abspath(__file__), '__builtins__': __builtins__}
-    old = sys.argv
-    sys.argv = [f'tbd.py {name}'] + list(argv)
-    try:
-        exec(_section_code(name), g)
-    except SystemExit as e:
-        return e.code if isinstance(e.code, int) else (0 if e.code is None else 1)
-    finally:
-        sys.argv = old
-    return 0
-
-
-# Subcommands that hand their arguments straight to an original tool.
-PASSTHROUGH = {
-    'encounters': 'johto_encounters',
-    'render': 'render_map',
-    'render-crystal': 'render_crystal',
-    'metatiles': 'metatile_sheet',
-    'seams': 'seam_view',
-    'music': 'crystal_music_to_midi',
-}
-
-# `gen all` order: tilesets first, then maps, then art.
-GEN_ORDER = ['tower_tiles', 'ruins_tiles', 'new_bark_town', 'route29', 'route30', 'route31', 'route32',
-             'route33', 'route46', 'cherrygrove', 'violet', 'violet_gym', 'azalea', 'azalea_gym',
-             'sprout_tower', 'slowpoke_well', 'union_cave', 'ruins_of_alph', 'ilex_forest', 'prof_elm_sprite',
-             'rival_sprites', 'falkner_sprite', 'bugsy_sprite', 'farfetchd_sprite', 'unown_puzzle_art', 'unown_puzzle_ui']
-GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
-
-
 def gen_names():
-    names = [n[4:] for n in sections() if n.startswith('gen_')]
-    return sorted(names)
+    return sorted(GENERATORS)
 
 
 def cmd_gen(argv):
     if not argv or argv[0] in ('-h', '--help', 'list'):
         print('usage: tbd.py gen NAME [args] | gen all | gen check [--keep]\n\ngenerators:')
         for n in gen_names():
-            doc = (sections()['gen_' + n].split('"""') + ['', ''])[1].strip()
+            doc = (GENERATORS[n].__doc__ or '').strip()
             print(f'  {n:18} {doc.splitlines()[0] if doc else ""}')
         return 0
     if argv[0] == 'check':
         return cmd_gen_check(argv[1:])
     if argv[0] == 'all':
-        missing = set(gen_names()) - set(GEN_ORDER)
-        if missing:
-            die(f'add {sorted(missing)} to GEN_ORDER in tools/tbd.py')
-        for n in GEN_ORDER:
+        for n, generate in GENERATORS.items():
             print(f'== gen {n}', flush=True)
-            rc = run_section('gen_' + n, GEN_ALL_ARGS.get(n, []))
+            rc = generate(GEN_ALL_ARGS.get(n, []))
             if rc:
                 return rc
         return 0
     name = argv[0]
-    section = 'gen_' + name
-    if section not in sections():
+    if name not in GENERATORS:
         die(f'no generator {name!r}; `tbd.py gen list` shows them')
-    return run_section(section, argv[1:])
+    return GENERATORS[name](argv[1:]) or 0
 
 
 def _tree_hashes(top, skip=('build', '.git')):
@@ -531,15 +443,86 @@ def defines(*rel_paths):
 # ---------------------------------------------------------------------------------------------
 # Maps
 
-def all_map_jsons():
-    out = {}
-    for p in glob.glob(game('data', 'maps', '*', 'map.json')):
-        try:
-            d = json.load(open(p))
-        except Exception:
-            continue
-        out[os.path.basename(os.path.dirname(p))] = d
-    return out
+class MapRecord:
+    """One FireRed map: its directory under data/maps, its place in map_groups.json (the group and
+    number the game uses, as in MAP_* constants and warps) and its map.json, read when first used."""
+
+    def __init__(self, name, group, num):
+        self.name, self.group, self.num = name, group, num
+        self._json = None
+
+    @property
+    def json(self):
+        if self._json is None:
+            self._json = json.load(open(game('data', 'maps', self.name, 'map.json')))
+        return self._json
+
+    @property
+    def id(self):
+        return self.json.get('id')
+
+    def __repr__(self):
+        return f'<map {self.name} {self.group}.{self.num}>'
+
+
+_MAP_TABLE = []
+
+
+def map_table():
+    """Every map, in map_groups.json order, then any map directory that file does not list
+    (group and num None). Read once per run."""
+    if not _MAP_TABLE:
+        groups = json.load(open(game('data', 'maps', 'map_groups.json')))
+        listed = set()
+        for g, gname in enumerate(groups['group_order']):
+            for n, name in enumerate(groups[gname]):
+                _MAP_TABLE.append(MapRecord(name, g, n))
+                listed.add(name)
+        for p in sorted(glob.glob(game('data', 'maps', '*', 'map.json'))):
+            name = os.path.basename(os.path.dirname(p))
+            if name not in listed:
+                _MAP_TABLE.append(MapRecord(name, None, None))
+    return _MAP_TABLE
+
+
+def _loose(name):
+    return re.sub(r'[^a-z0-9]', '', name.lower().removeprefix('map_'))
+
+
+def find_map(token, what='map'):
+    """The map a name on the command line means: its directory (Route33), its MAP_ constant
+    (MAP_ROUTE33), GROUP.NUM as the game numbers it (44.11), or a loose spelling (route_33)."""
+    table = map_table()
+    m = re.match(r'^(\d+)[.:](\d+)$', token)
+    if m:
+        g, n = int(m.group(1)), int(m.group(2))
+        for r in table:
+            if (r.group, r.num) == (g, n):
+                return r
+        die(f'no {what} {token!r}: map_groups.json has no group {g} map {n}')
+    for r in table:
+        if r.name == token:
+            return r
+    for r in table:
+        if token in (r.id, r.json.get('name')):
+            return r
+    want = _loose(token)
+    loose = [r for r in table if want in (_loose(r.name), _loose(r.id or ''))]
+    if len(loose) == 1:
+        return loose[0]
+    if loose:
+        die(f'{token!r} could be any of {[r.name for r in loose]}')
+    close = difflib.get_close_matches(token, [r.name for r in table], n=3)
+    die(f'no {what} {token!r}' + (f'; did you mean {", ".join(close)}?' if close else
+                                  ' (use a data/maps directory name, a MAP_ constant or GROUP.NUM)'))
+
+
+def map_name(group, num):
+    """data/maps directory name of the map the game numbers group.num"""
+    for r in map_table():
+        if (r.group, r.num) == (group, num):
+            return r.name
+    return f'group {group} map {num}'
 
 
 def defined_labels():
@@ -550,23 +533,11 @@ def defined_labels():
     return labels
 
 
-def find_map(name, maps):
-    if name in maps:
-        return name
-    for k, d in maps.items():
-        if d.get('id') == name or d.get('name') == name:
-            return k
-    loose = [k for k in maps if k.lower().replace('_', '') == name.lower().replace('_', '')]
-    if len(loose) == 1:
-        return loose[0]
-    die(f'no map {name!r}' + (f'; did you mean {loose}?' if loose else ''))
-
-
 def cmd_mapinfo(a):
-    maps = all_map_jsons()
-    key = find_map(a.map, maps)
-    d = maps[key]
-    by_id = {m.get('id'): k for k, m in maps.items()}
+    rec = find_map(a.map)
+    key, d = rec.name, rec.json
+    maps = {r.name: r.json for r in map_table()}
+    by_id = {r.id: r.name for r in map_table()}
     print(f"{key}  ({d.get('id')})  layout {d.get('layout')}  music {d.get('music')}  "
           f"type {d.get('map_type')}  weather {d.get('weather')}")
     scripts = []
@@ -867,10 +838,11 @@ def cmd_offsetof(a):
 
 
 # ---------------------------------------------------------------------------------------------
-# Headless emulator: tbd-emu, a small C program on mGBA's core library (see EMU_C below)
+# Headless emulator: tbd-emu, a small C program on mGBA's core library (source: tools/tbd-emu.c)
 
 EMU_DIR = os.path.join(MGBA_SRC, 'build')
 EMU_BIN = os.path.join(EMU_DIR, 'tbd-emu')
+EMU_SRC = os.path.join(TOOLS, 'tbd-emu.c')               # the runner's C source (tracked)
 EMU_SESSIONS = os.path.join(STATE_DIR, 'emu')
 MGBA_CMAKE = ['-DCMAKE_BUILD_TYPE=Release', '-DBUILD_QT=OFF', '-DBUILD_SDL=OFF', '-DBUILD_STATIC=ON',
               '-DBUILD_SHARED=OFF', '-DBUILD_GL=OFF', '-DBUILD_GLES2=OFF', '-DBUILD_GLES3=OFF', '-DUSE_FFMPEG=OFF',
@@ -890,14 +862,13 @@ def emu_build(force=False, quiet=False):
         print('building libmgba (one time, about a minute)...', file=sys.stderr)
         subprocess.check_call(['cmake', '..'] + MGBA_CMAKE, cwd=EMU_DIR, env=ENV, stdout=subprocess.DEVNULL)
         subprocess.check_call(['make', '-j8', 'mgba'], cwd=EMU_DIR, env=ENV, stdout=subprocess.DEVNULL)
-    digest = hashlib.sha1(EMU_C.encode()).hexdigest()
+    with open(EMU_SRC, 'rb') as f:              # rebuild whenever tools/tbd-emu.c changes
+        digest = hashlib.sha1(f.read()).hexdigest()
     stamp = EMU_BIN + '.sha1'
     if not force and os.path.exists(EMU_BIN) and os.path.exists(stamp) and read(stamp) == digest:
         return EMU_BIN
-    src = EMU_BIN + '.c'
-    write(src, EMU_C)
     subprocess.check_call(['clang', '-O2', '-Wall', '-I', os.path.join(MGBA_SRC, 'include'), '-I', os.path.join(EMU_DIR, 'include'),
-                           '-I/opt/homebrew/include', src, lib, '-L/opt/homebrew/lib', '-lpng', '-lz',
+                           '-I/opt/homebrew/include', EMU_SRC, lib, '-L/opt/homebrew/lib', '-lpng', '-lz',
                            '-framework', 'CoreFoundation', '-framework', 'Foundation', '-o', EMU_BIN], env=ENV)
     write(stamp, digest)
     if not quiet:
@@ -1040,9 +1011,10 @@ class Emu:
         sb1 = self.r32('gSaveBlock1Ptr')
         return self.r16(sb1 + SB1_VARS + (vid - 0x4000) * 2)
 
-    def party(self):
-        count = self.r8('gPlayerPartyCount')
-        base = self.addr('gPlayerParty')
+    def party(self, which='gPlayerParty', count=None):
+        """Decoded mons of gPlayerParty, or of gEnemyParty with count=1 (the wild mon)."""
+        count = self.r8('gPlayerPartyCount') if count is None else count
+        base = self.addr(which)
         mons = []
         for i in range(min(count, 6)):
             b = self.read(base + i * MON_SIZE, MON_SIZE)
@@ -1055,7 +1027,7 @@ class Emu:
             species, item = struct.unpack('<HH', g[:4])
             moves = struct.unpack('<HHHH', at[:8])
             level, hp, maxhp = b[MON_LEVEL], *struct.unpack('<HH', b[MON_HP:MON_HP + 4])
-            mons.append({'nickname': decode_text(b[8:18]), 'species': species, 'level': level,
+            mons.append({'personality': pid, 'nickname': decode_text(b[8:18]), 'species': species, 'level': level,
                          'hp': hp, 'max_hp': maxhp, 'item': item, 'moves': [m for m in moves if m]})
         return mons
 
@@ -1066,14 +1038,6 @@ def _names(header, prefix):
         if k.startswith(prefix) and v is not None and v not in out:
             out[v] = k[len(prefix):]
     return out
-
-
-def map_name(group, num):
-    groups = json.load(open(game('data', 'maps', 'map_groups.json')))
-    try:
-        return groups[groups['group_order'][group]][num]
-    except (IndexError, KeyError):
-        return f'group {group} map {num}'
 
 
 def game_state(emu, flags=(), vars_=(), var_match=None):
@@ -1238,24 +1202,11 @@ def settle_overworld(emu, max_frames=600, die_on_timeout=True):
 
 
 def emu_find_map(token):
-    """(group, num, name) for RuinsOfAlph_Outside, MAP_RUINS_OF_ALPH_OUTSIDE, ruins_of_alph_outside or 44.16."""
-    groups = json.load(open(game('data', 'maps', 'map_groups.json')))
-    m = re.match(r'^(\d+)[.:](\d+)$', token)
-    if m:
-        g, n = int(m.group(1)), int(m.group(2))
-        return g, n, map_name(g, n)
-    want = re.sub(r'[^a-z0-9]', '', token.lower().removeprefix('map_'))
-    for g, gname in enumerate(groups['group_order']):
-        for n, name in enumerate(groups[gname]):
-            if re.sub(r'[^a-z0-9]', '', name.lower()) == want:
-                return g, n, name
-    # MAP_ROUTE32_RUINS_OF_ALPH_GATE style: compare against the map.json "id"
-    for g, gname in enumerate(groups['group_order']):
-        for n, name in enumerate(groups[gname]):
-            j = game('data', 'maps', name, 'map.json')
-            if os.path.exists(j) and re.sub(r'[^a-z0-9]', '', json.load(open(j)).get('id', '').lower().removeprefix('map_')) == want:
-                return g, n, name
-    die(f'no map {token!r} (try `tbd.py mapinfo` names, MAP_ constants or GROUP.NUM)')
+    """(group, num, name) for a map the emulator can warp to; find_map() says which names work."""
+    rec = find_map(token)
+    if rec.group is None:
+        die(f'{rec.name} is not in map_groups.json, so the game has no number for it to warp to')
+    return rec.group, rec.num, rec.name
 
 
 def emu_warp(emu, args):
@@ -1267,7 +1218,7 @@ def emu_warp(emu, args):
         x, y = int(args[1]), int(args[2])
     else:
         wid = int(args[1]) if len(args) == 2 else 0
-        warps = json.load(open(game('data', 'maps', name, 'map.json'))).get('warp_events', [])
+        warps = find_map(name).json.get('warp_events', [])
         if wid >= len(warps):
             die(f'{name} has {len(warps)} warps; give X Y instead')
         x, y = int(warps[wid]['x']), int(warps[wid]['y'])
@@ -1468,10 +1419,10 @@ def parser():
     est.add_argument('--vars', help='every saved var whose name matches this regex')
     est.add_argument('--json', action='store_true')
 
-    for name, section in PASSTHROUGH.items():
-        s.add_parser(name, help=f'(original tool {section}; arguments pass through)', add_help=False)
+    for name, fn in PASSTHROUGH.items():
+        s.add_parser(name, help=f'({fn.__name__}; arguments pass through)', add_help=False)
     s.add_parser('gen', help='run a generator: gen list | gen NAME [args] | gen all', add_help=False)
-    s.add_parser('py', help='run Python with the sections importable', add_help=False)
+    s.add_parser('py', help='run Python with `import tbd` giving this file\'s functions', add_help=False)
     return p
 
 
@@ -1490,7 +1441,7 @@ def emu_run_args(eu):
 def main(argv):
     try:
         if argv and argv[0] in PASSTHROUGH:
-            return run_section(PASSTHROUGH[argv[0]], argv[1:])
+            return PASSTHROUGH[argv[0]](argv[1:]) or 0
         if argv and argv[0] == 'gen':
             return cmd_gen(argv[1:])
         if argv and argv[0] == 'py':
@@ -1578,7 +1529,174 @@ def check_ilex(emu):
         yield 'battle in grass under a crown', 'no wild battle in 200 steps of crown-covered tall grass'
 
 
-CHECKS = {'ilex': ('ilexforest', ILEX_SOURCES, check_ilex)}
+RUINS_SOURCES = ['data/maps/RuinsOfAlph_KabutoChamber', 'data/maps/RuinsOfAlph_InnerChamber',
+                 'data/layouts/RuinsOfAlph_KabutoChamber', 'data/layouts/RuinsOfAlph_InnerChamber',
+                 'data/scripts/ruins_of_alph.inc', 'src/unown_puzzle.c', 'src/wild_encounter.c',
+                 'graphics/unown_puzzle', 'data/tilesets/secondary/tanoby_ruins', 'src/data/wild_encounters.json']
+
+# struct UnownPuzzleScreen (src/unown_puzzle.c): u16 tilemap[32*32], u8 heldTiles[16*32], then these u8s
+PUZZLE_BOARD, PUZZLE_ID, PUZZLE_CURSOR, PUZZLE_HELD, PUZZLE_STATE, PUZZLE_SOLVED = 0xA00, 0xA24, 0xA25, 0xA26, 0xA27, 0xA2C
+PUZZLE_STATE_INPUT = 1
+UNOWN_SAMPLES = 8                              # wild Unown looked at after the solve, one per RNG seed
+
+
+def puzzle_cursor_move(sq, key):
+    """Puzzle_MoveCursor in src/unown_puzzle.c: 6x6 board, no wrapping, the hint plate (squares
+    31..34) is skipped and LEFT/RIGHT along the bottom row jump across it."""
+    row, col = divmod(sq, 6)
+    if key == 'UP':
+        return sq - 6 if row > 0 else sq
+    if key == 'DOWN':
+        return sq + 6 if row < 5 and not 30 < sq + 6 < 35 else sq
+    if key == 'LEFT':
+        return 30 if sq == 35 else sq - 1 if col > 0 else sq
+    return 35 if sq == 30 else sq + 1 if col < 5 else sq
+
+
+def puzzle_path(a, b):
+    """Shortest list of d-pad keys taking the cursor from square A to square B."""
+    prev = {a: None}
+    todo = [a]
+    while todo:
+        sq = todo.pop(0)
+        if sq == b:
+            break
+        for key in ('UP', 'DOWN', 'LEFT', 'RIGHT'):
+            n = puzzle_cursor_move(sq, key)
+            if n not in prev:
+                prev[n] = (sq, key)
+                todo.append(n)
+    keys = []
+    while prev[b]:
+        b, key = prev[b]
+        keys.append(key)
+    return keys[::-1]
+
+
+def unown_letter(personality):
+    """GET_UNOWN_LETTER (include/pokemon.h): 0 = A ... 25 = Z, 26 = !, 27 = ?"""
+    p = personality
+    return (((p & 0x03000000) >> 18) | ((p & 0x030000) >> 12) | ((p & 0x0300) >> 6) | (p & 0x03)) % 28
+
+
+def wild_battle_mon(emu, start, max_walks=40):
+    """Walk up and down from START (a 'warp MAP X Y' line) until a wild battle starts; the wild mon
+    or None."""
+    emu_run_line(emu, start)
+    for i in range(max_walks):
+        out = emu_run_line(emu, 'walk down 3' if i % 2 == 0 else 'walk up 3')
+        if 'battle started' in (out or ''):
+            return emu.party('gEnemyParty', count=1)[0]
+    return None
+
+
+def check_ruins(emu):
+    """Ruins of Alph, Kabuto puzzle: no Unown before a puzzle is solved; solve the panel through
+    game input (cursor moves and A, reading the shuffled board from memory); the solved flag; the fall
+    into the Inner Chamber; and the wild Unown there are only A..K. Yields (name, problem or None)."""
+    flags = defines('include/constants/flags.h')
+    species = defines('include/constants/species.h')
+    solved_flag = flags['FLAG_SOLVED_KABUTO_PUZZLE']
+
+    yield 'fresh game: Kabuto not solved', 'FLAG_SOLVED_KABUTO_PUZZLE is already set' if emu.flag(solved_flag) else None
+    mon = wild_battle_mon(emu, 'warp RuinsOfAlph_InnerChamber 16 5', max_walks=40)   # 120 steps
+    yield 'no wild Unown before a puzzle is solved', None if mon is None else f"a wild battle started (species {mon['species']})"
+
+    # stand under the Kabuto panel (5,3), facing it
+    emu_run_line(emu, 'warp RuinsOfAlph_KabutoChamber 5 5')
+    emu_run_line(emu, 'walk up 1')
+    out = emu_run_line(emu, 'walk up 1')
+    g, n, x, y = emu.player()
+    if (map_name(g, n), x, y) != ('RuinsOfAlph_KabutoChamber', 5, 4):
+        yield 'stand at the Kabuto panel', f'at {map_name(g, n)} ({x},{y}); last step said: {out}'
+        return
+    emu.raw('press A 4 10')
+    ptr = 0
+    for _ in range(120):
+        ptr = emu.r32('sPuzzle')
+        if ptr and emu.r8(ptr + PUZZLE_STATE) == PUZZLE_STATE_INPUT:
+            break
+        emu.raw('frames 5')
+    else:
+        yield 'A at the panel opens the puzzle', 'the puzzle screen did not open within 600 frames'
+        return
+    board = list(emu.read(ptr + PUZZLE_BOARD, 36))
+    pid = emu.r8(ptr + PUZZLE_ID)
+    centre = [r * 6 + c for r in range(1, 5) for c in range(1, 5)]
+    if pid != 0 or sorted(board)[-16:] != list(range(1, 17)) or any(board[sq] for sq in centre):
+        yield 'A at the panel opens the puzzle', f'puzzle {pid}, board {board}: expected Kabuto (0) with 16 pieces on the ring'
+        return
+    yield 'A at the panel opens the Kabuto puzzle (16 pieces on the ring)', None
+
+    def cursor_to(target):
+        for key in puzzle_path(emu.r8(ptr + PUZZLE_CURSOR), target):
+            want = puzzle_cursor_move(emu.r8(ptr + PUZZLE_CURSOR), key)
+            emu.raw(f'press {key} 2 6')
+            got = emu.r8(ptr + PUZZLE_CURSOR)
+            if got != want:
+                return f'{key} moved the cursor to square {got}, expected {want}'
+        return None
+
+    for piece in range(1, 17):
+        src = board.index(piece)
+        dst = centre[piece - 1]
+        problem = cursor_to(src)
+        if not problem:
+            emu.raw('press A 2 6')
+            if emu.r8(ptr + PUZZLE_HELD) != piece:
+                problem = f'A on square {src} did not pick up piece {piece} (holding {emu.r8(ptr + PUZZLE_HELD)})'
+        if not problem:
+            problem = cursor_to(dst)
+        if not problem:
+            emu.raw('press A 2 6')
+            board = list(emu.read(ptr + PUZZLE_BOARD, 36))
+            if board[dst] != piece or emu.r8(ptr + PUZZLE_HELD):
+                problem = f'A on square {dst} did not place piece {piece}'
+        if problem:
+            yield f'move piece {piece} into place', problem
+            return
+    yield 'all 16 pieces placed: the puzzle says solved', None if emu.r8(ptr + PUZZLE_SOLVED) == 1 else 'its solved byte is still 0'
+
+    # the chime, the word, the tremors and the fall: press A through the message until the Inner Chamber
+    for _ in range(300):
+        g, n, x, y = emu.player()
+        if map_name(g, n) == 'RuinsOfAlph_InnerChamber' and emu.in_overworld() and not emu.r8('sLockFieldControls'):
+            break
+        if map_name(g, n) == 'RuinsOfAlph_KabutoChamber' and emu.in_overworld():
+            emu.raw('press A 4 16')
+        else:
+            emu.raw('frames 20')
+    yield 'FLAG_SOLVED_KABUTO_PUZZLE set', None if emu.flag(solved_flag) else 'the flag is not set'
+    # the script warps to the Inner Chamber's warp 4, the Kabuto stairs (an MB_CAVE_DOOR tile), and the
+    # game walks the player out of a door it arrives on: one step south
+    w = find_map('RuinsOfAlph_InnerChamber').json['warp_events'][4]
+    want = ('RuinsOfAlph_InnerChamber', w['x'], w['y'] + 1)
+    got = (map_name(g, n), x, y)
+    yield 'fell into the Inner Chamber', None if got == want and emu.in_overworld() \
+        else f'expected {want[0]} ({want[1]},{want[2]}) in the overworld, got {got[0]} ({x},{y})'
+
+    # wild Unown: each sample starts from the same moment with its own RNG seed, so the letters are fixed
+    inner = os.path.join(STATE_DIR, 'check-ruins-inner.state')
+    emu.raw(f'savestate {inner}')
+    letters, problem = [], None
+    for seed in range(UNOWN_SAMPLES):
+        emu.raw(f'loadstate {inner}')
+        emu.raw(f"w32 {emu.addr('gRngValue')} {(seed + 1) * 0x9E3779B1 & 0xFFFFFFFF}")
+        mon = wild_battle_mon(emu, 'warp RuinsOfAlph_InnerChamber 16 5')
+        if mon is None:
+            problem = f'no wild battle in 120 steps (seed {seed})'
+            break
+        if mon['species'] != species['SPECIES_UNOWN']:
+            problem = f"seed {seed}: a wild species {mon['species']}, not Unown"
+            break
+        letters.append('ABCDEFGHIJKLMNOPQRSTUVWXYZ!?'[unown_letter(mon['personality'])])
+    if not problem and any(c > 'K' for c in letters):
+        problem = f"letters {''.join(letters)}: Kabuto alone unlocks only A-K"
+    yield f"wild Unown after Kabuto are A-K ({''.join(letters) or 'none'})", problem
+
+
+CHECKS = {'ilex': ('ilexforest', ILEX_SOURCES, check_ilex),
+          'ruins': ('violetcity', RUINS_SOURCES, check_ruins)}
 
 
 def cmd_check(a):
@@ -1615,230 +1733,71 @@ def cmd_check(a):
     return 1 if failed else 0
 
 
-EMU_C = r'''/* tbd-emu: a headless GBA emulator driven by a line protocol on stdin.
- * Built on mGBA's core library. Every command answers one line on stdout,
- * starting "ok" or "err". Lines starting with '#' and blank lines are ignored.
- *
- *   frames N                 run N frames
- *   press KEYS [H] [R]       hold KEYS for H frames (default 4), then release for R (default 12)
- *   hold KEYS | release KEYS|all
- *   until ADDR SIZE VALUE MAX   run frames until the SIZE-byte value at ADDR == VALUE (max MAX frames)
- *   shot PATH                write the screen as a PNG
- *   read ADDR LEN            hex dump of LEN bytes
- *   r8|r16|r32 ADDR          read one value (decimal and hex)
- *   w8|w16|w32 ADDR VALUE    write one value
- *   savestate PATH | loadstate PATH
- *   savedata PATH            write the cartridge save (.sav)
- *   reset | frame | quit
- * KEYS is a '+'-joined list of A B SELECT START RIGHT LEFT UP DOWN R L.
- * Numbers accept 0x hex.
- */
-#include <mgba/flags.h>
-#include <mgba/core/core.h>
-#include <mgba/core/serialize.h>
-#include <mgba/core/config.h>
-#include <mgba/core/log.h>
-#include <stdarg.h>
-#include <mgba-util/png-io.h>
-#include <mgba-util/vfs.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <strings.h>
-#include <fcntl.h>
-
-static struct mCore* core;
-static color_t* video;
-static unsigned vw, vh;
-static uint32_t held;
-
-static const char* const KEY_NAMES[] = { "A", "B", "SELECT", "START", "RIGHT", "LEFT", "UP", "DOWN", "R", "L" };
-
-static long num(const char* s) { return s ? strtol(s, NULL, 0) : 0; }
-
-static int parseKeys(const char* s, uint32_t* out) {
-	char buf[128];
-	*out = 0;
-	if (!s) return 0;
-	snprintf(buf, sizeof(buf), "%s", s);
-	for (char* t = strtok(buf, "+,"); t; t = strtok(NULL, "+,")) {
-		int found = 0;
-		for (int i = 0; i < 10; ++i) {
-			if (!strcasecmp(t, KEY_NAMES[i])) { *out |= 1u << i; found = 1; }
-		}
-		if (!strcasecmp(t, "all")) { *out = 0x3FF; found = 1; }
-		if (!found) return 0;
-	}
-	return 1;
-}
-
-static void runFrames(long n) {
-	for (long i = 0; i < n; ++i) {
-		core->setKeys(core, held);
-		core->runFrame(core);
-	}
-}
-
-static uint32_t readSized(uint32_t addr, int size) {
-	if (size == 1) return core->busRead8(core, addr);
-	if (size == 2) return core->busRead16(core, addr);
-	return core->busRead32(core, addr);
-}
-
-static int writePng(const char* path) {
-	struct VFile* vf = VFileOpen(path, O_CREAT | O_TRUNC | O_WRONLY);
-	if (!vf) return 0;
-	png_structp png = PNGWriteOpen(vf);
-	png_infop info = PNGWriteHeader(png, vw, vh);
-	int ok = PNGWritePixels(png, vw, vh, 256, video);
-	PNGWriteClose(png, info);
-	vf->close(vf);
-	return ok;
-}
-
-static void command(char* line) {
-	char* argv[8] = { 0 };
-	int argc = 0;
-	for (char* t = strtok(line, " \t\r\n"); t && argc < 8; t = strtok(NULL, " \t\r\n")) argv[argc++] = t;
-	if (!argc || argv[0][0] == '#') return;
-	const char* c = argv[0];
-	uint32_t keys;
-
-	if (!strcmp(c, "frames")) {
-		runFrames(num(argv[1]));
-		printf("ok frame=%u\n", core->frameCounter(core));
-	} else if (!strcmp(c, "press")) {
-		if (!parseKeys(argv[1], &keys)) { printf("err bad keys\n"); return; }
-		long h = argc > 2 ? num(argv[2]) : 4, r = argc > 3 ? num(argv[3]) : 12;
-		uint32_t before = held;
-		held |= keys; runFrames(h);
-		held = before & ~keys; runFrames(r);
-		printf("ok frame=%u\n", core->frameCounter(core));
-	} else if (!strcmp(c, "hold")) {
-		if (!parseKeys(argv[1], &keys)) { printf("err bad keys\n"); return; }
-		held |= keys; printf("ok held=0x%x\n", held);
-	} else if (!strcmp(c, "release")) {
-		if (!parseKeys(argv[1], &keys)) { printf("err bad keys\n"); return; }
-		held &= ~keys; printf("ok held=0x%x\n", held);
-	} else if (!strcmp(c, "until")) {
-		uint32_t addr = num(argv[1]); int size = num(argv[2]); uint32_t want = num(argv[3]); long max = num(argv[4]);
-		long i;
-		for (i = 0; i < max && readSized(addr, size) != want; ++i) runFrames(1);
-		if (readSized(addr, size) == want) printf("ok after=%ld\n", i);
-		else printf("err timeout value=0x%x\n", readSized(addr, size));
-	} else if (!strcmp(c, "shot")) {
-		printf(writePng(argv[1]) ? "ok\n" : "err cannot write\n");
-	} else if (!strcmp(c, "read")) {
-		uint32_t addr = num(argv[1]); long n = num(argv[2]);
-		printf("ok ");
-		for (long i = 0; i < n; ++i) printf("%02x", core->busRead8(core, addr + i));
-		printf("\n");
-	} else if (!strcmp(c, "r8") || !strcmp(c, "r16") || !strcmp(c, "r32")) {
-		uint32_t v = readSized(num(argv[1]), c[1] == '8' ? 1 : c[1] == '1' ? 2 : 4);
-		printf("ok %u 0x%x\n", v, v);
-	} else if (!strcmp(c, "w8") || !strcmp(c, "w16") || !strcmp(c, "w32")) {
-		uint32_t a = num(argv[1]), v = num(argv[2]);
-		if (c[1] == '8') core->busWrite8(core, a, v);
-		else if (c[1] == '1') core->busWrite16(core, a, v);
-		else core->busWrite32(core, a, v);
-		printf("ok\n");
-	} else if (!strcmp(c, "savestate") || !strcmp(c, "loadstate")) {
-		int save = c[0] == 's';
-		struct VFile* vf = VFileOpen(argv[1], save ? (O_CREAT | O_TRUNC | O_RDWR) : O_RDONLY);
-		if (!vf) { printf("err cannot open\n"); return; }
-		int ok = save ? mCoreSaveStateNamed(core, vf, SAVESTATE_SAVEDATA) : mCoreLoadStateNamed(core, vf, SAVESTATE_SAVEDATA);
-		vf->close(vf);
-		printf(ok ? "ok\n" : "err state failed\n");
-	} else if (!strcmp(c, "savedata")) {
-		void* sram = NULL;
-		size_t size = core->savedataClone(core, &sram);
-		FILE* f = fopen(argv[1], "wb");
-		if (!f) { printf("err cannot write\n"); free(sram); return; }
-		fwrite(sram, 1, size, f); fclose(f); free(sram);
-		printf("ok size=%zu\n", size);
-	} else if (!strcmp(c, "reset")) {
-		core->reset(core); held = 0; printf("ok\n");
-	} else if (!strcmp(c, "frame")) {
-		printf("ok %u\n", core->frameCounter(core));
-	} else if (!strcmp(c, "quit")) {
-		printf("ok\n"); fflush(stdout); exit(0);
-	} else {
-		printf("err unknown command %s\n", c);
-	}
-}
-
-static void quietLog(struct mLogger* l, int category, enum mLogLevel level, const char* format, va_list args) {
-	(void) l; (void) category;
-	if (getenv("TBD_EMU_LOG") || level & mLOG_FATAL) { vfprintf(stderr, format, args); fputc('\n', stderr); }
-}
-static struct mLogger sQuietLogger = { .log = quietLog };
-
-int main(int argc, char** argv) {
-	mLogSetDefaultLogger(&sQuietLogger);
-	if (argc < 2) { fprintf(stderr, "usage: tbd-emu ROM [SAV]\n"); return 1; }
-	core = mCoreFind(argv[1]);
-	if (!core) { fprintf(stderr, "not a ROM: %s\n", argv[1]); return 1; }
-	core->init(core);
-	mCoreInitConfig(core, NULL);
-	core->desiredVideoDimensions(core, &vw, &vh);
-	video = calloc(256 * 256, sizeof(color_t));
-	core->setVideoBuffer(core, video, 256);
-	core->setAudioBufferSize(core, 2048);
-	if (!mCoreLoadFile(core, argv[1])) { fprintf(stderr, "cannot load %s\n", argv[1]); return 1; }
-	core->reset(core);
-	if (argc > 2) {
-		/* Load a .sav into memory only: the file itself is never written. */
-		FILE* f = fopen(argv[2], "rb");
-		if (!f) { fprintf(stderr, "cannot open save %s\n", argv[2]); return 1; }
-		static uint8_t buf[0x20000];
-		size_t n = fread(buf, 1, sizeof(buf), f);
-		fclose(f);
-		core->savedataRestore(core, buf, n, false);
-		core->reset(core);
-	}
-	setvbuf(stdout, NULL, _IOLBF, 0);
-	printf("ok ready %ux%u\n", vw, vh);
-	char line[1024];
-	while (fgets(line, sizeof(line), stdin)) command(line);
-	return 0;
-}
-'''
-
-
-if __name__ != '__main__':
-    raise ImportError('tools/tbd.py is a program, not a module (inside `tbd.py py`, `import tbd` works)')
-sys.exit(main(sys.argv[1:]))
-
 # =============================================================================================
-# Everything below is the project's original tools, one per section, kept as they were.
-# They never run at the top level: the sys.exit above ends the program first, and each
-# section is executed on demand in its own namespace (see sections() and run_section()).
-# Edit them in place; `tools/tbd.py gen NAME` etc. pick the changes up.
+# Generators and tools (formerly separate scripts): ordinary functions. Entry points are
+# gen_NAME(argv) for `tbd.py gen NAME` and cmd_NAME(argv) for the commands in PASSTHROUGH.
 # =============================================================================================
 
-# @@section jmap
-"""Shared ASCII-plan -> FireRed block compiler for the Johto maps.
 
-Tilesets: gTileset_General (primary) + gTileset_PalletTown (secondary).
-Legend:  T tree (aligned 2x2 blocks)   . grass   " tall grass   ~ water (auto shore)
-         : Pallet-style light town ground (auto edges)
-         v south ledge   > east ledge   < west ledge   e / w bottom corner of a > / < column
-         S sign   F fruit tree (bush)
-Buildings are stamped afterwards from rectangles of existing FireRed maps, so every
-block keeps a metatile id / collision / elevation that the original game uses.
-"""
-import os, struct
+# ---------------------------------------------------------------------------------------------
+# jmap
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokeTBD')
 WALK = 3 << 12
 SOLID = 1 << 10
 WATER = 1 << 12
+T, G, P, R = 'T', '.', ':', '"'   # plan letters: tree, grass, town ground, tall grass
 
 
 def load(layout_dir, w):
-    d = open(os.path.join(ROOT, 'data/layouts', layout_dir, 'map.bin'), 'rb').read()
+    d = open(os.path.join(GAME, 'data/layouts', layout_dir, 'map.bin'), 'rb').read()
     b = struct.unpack('<%dH' % (len(d) // 2), d)
     return [list(b[i:i + w]) for i in range(0, len(b), w)]
+
+
+# Border of most Johto outdoor maps: FireRed's tree block, impassable.
+TREE_BORDER = (0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID)
+
+
+def write_layout_bins(name, rows, border):
+    """Write data/layouts/NAME/map.bin and border.bin, the one place FireRed's packing lives.
+
+    rows: the block grid, each block a u16 (bits 0-9 metatile, 10-11 collision, 12-15 elevation),
+    written little-endian row by row. border: four block values (2x2, row by row), or the name of
+    an existing layout whose border.bin is copied. Returns the layout directory."""
+    out = os.path.join(GAME, 'data/layouts', name)
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
+        for row in rows:
+            fh.write(struct.pack('<%dH' % len(row), *row))
+    if isinstance(border, str):
+        shutil.copyfile(os.path.join(GAME, 'data/layouts', border, 'border.bin'), os.path.join(out, 'border.bin'))
+    else:
+        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
+            fh.write(struct.pack('<4H', *border))
+    return out
+
+
+def layouts_json_upsert(entries):
+    """Put layouts.json entries for new layouts in place (same id replaced, else appended)."""
+    lj_path = os.path.join(GAME, 'data/layouts/layouts.json')
+    lj = json.load(open(lj_path))
+    for entry in entries:
+        have = [i for i, l in enumerate(lj['layouts']) if l and l.get('id') == entry['id']]
+        if have:
+            lj['layouts'][have[0]] = entry
+        else:
+            lj['layouts'].append(entry)
+    with open(lj_path, 'w') as fh:
+        json.dump(lj, fh, indent=2)
+        fh.write('\n')
+
+
+def layout_entry(name, lid, rows, pri, sec):
+    """The layouts.json entry for a generated 2x2-border layout."""
+    return {"id": lid, "name": name + '_Layout', "width": len(rows[0]), "height": len(rows),
+            "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
+            "border_filepath": "data/layouts/%s/border.bin" % name,
+            "blockdata_filepath": "data/layouts/%s/map.bin" % name}
 
 
 # ':' ground styles: tile for (edge/corner case) -> metatile id
@@ -1981,13 +1940,7 @@ class Map:
                 self.m[y + j][x + i] = src[sy + j][sx + i]
 
     def write(self, name):
-        out = os.path.join(ROOT, 'data/layouts', name)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as f:
-            for row in self.m:
-                f.write(struct.pack('<%dH' % self.W, *row))
-        with open(os.path.join(out, 'border.bin'), 'wb') as f:
-            f.write(struct.pack('<4H', 0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID))
+        out = write_layout_bins(name, self.m, TREE_BORDER)
         for w in self.warnings:
             print('WARNING', w)
         print('wrote', out, self.W, 'x', self.H)
@@ -2103,12 +2056,9 @@ def reach(m, start, jumps=True):
     allw = {(x, y) for x in range(W) for y in range(H) if walk(x, y)}
     return seen, allw
 
-# @@section cave_tiles
-"""Data-driven cave autotiler: learns which gTileset_Cave metatile FireRed uses for a wall
-cell from the floor/wall pattern around it in Mt. Moon's layouts, then applies that to a
-plan ('#' wall, '.' floor). Every block therefore keeps an id and bits the original uses."""
-import collections, json, os, struct
-import jmap
+
+# ---------------------------------------------------------------------------------------------
+# cave_tiles
 
 SOURCES = (('MtMoon_1F', 48), ('MtMoon_B1F', 49), ('MtMoon_B2F', 48))
 N8 = ((-1, -1), (0, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (0, 1), (1, 1))
@@ -2127,7 +2077,7 @@ def table():
     full, small, floor = collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter), collections.Counter()
     roof = collections.Counter()
     for name, w in SOURCES:
-        m = jmap.load(name, w)
+        m = load(name, w)
         h = len(m)
         at = lambda x, y: _cls(m[y][x]) if 0 <= x < w and 0 <= y < h else '#'
         for y in range(h):
@@ -2147,7 +2097,7 @@ def table():
     return _tab
 
 
-def build(plan):
+def cave_build(plan):
     full, small, floor, roof = table()
     W, H = len(plan[0]), len(plan)
     at = lambda x, y: plan[y][x] if 0 <= x < W and 0 <= y < H else '#'
@@ -2195,25 +2145,59 @@ def build(plan):
                 out[y][x] = TOP
     return out, miss
 
-# @@section gen_tower_tiles
-"""Adds our own FireRed-style tiles for Sprout Tower's interior and Violet Gym to the
-dojo tileset (data/tilesets/secondary/pewter_gym, shared by Pewter Gym and the Saffron Dojo).
 
-Nothing existing is changed: the original 208 tiles and 101 metatiles stay as they are; new
-tiles and metatiles are appended, and the two palette slots that tileset leaves unused
-(10 and 11) get a dark-wood palette and the gym palette (black void, walkway wood, stone). Re-running regenerates everything
-after the original data. All art here is drawn by this script (no ripped graphics).
+# ---------------------------------------------------------------------------------------------
+# Appending our own tiles to a FireRed secondary tileset (Sprout Tower, Ruins of Alph, Ilex Forest)
 
-Import METATILE (name -> metatile id) from here in the layout generators.
-"""
-import os, struct
-from PIL import Image
+def append_tileset(ts_dir, orig_tiles, orig_metatiles, tiles, metas, attrs):
+    """Rewrite a secondary tileset as its first ORIG_TILES tiles and ORIG_METATILES metatiles
+    (the game's own, never changed) followed by ours, so a rerun replaces what the last run added.
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokeTBD')
-TS = os.path.join(ROOT, 'data/tilesets/secondary/pewter_gym')
-ORIG_TILES, ORIG_METATILES = 208, 101
-FIRST_TILE = 640 + ORIG_TILES
-FIRST_METATILE = 640 + ORIG_METATILES          # 0x2E5
+    tiles: 8x8 grids of colour indices, appended to tiles.png from tile ORIG_TILES on.
+    metas: metatile entries (u16, 8 per metatile: 4 bottom then 4 top) for metatiles.bin.
+    attrs: one u32 per new metatile for metatile_attributes.bin."""
+    from PIL import Image
+    png = Image.open(os.path.join(ts_dir, 'tiles.png'))
+    assert png.mode == 'P' and png.width == 128 and orig_tiles % 16 == 0 and png.height >= orig_tiles // 2, png.size
+    out = Image.new('P', (128, (orig_tiles + len(tiles) + 15) // 16 * 8), 0)
+    out.putpalette(png.getpalette())
+    out.paste(png.crop((0, 0, 128, orig_tiles // 2)), (0, 0))
+    px = out.load()
+    for k, g in enumerate(tiles):
+        t = orig_tiles + k
+        for y in range(8):
+            for x in range(8):
+                px[(t % 16) * 8 + x, (t // 16) * 8 + y] = g[y][x]
+    out.save(os.path.join(ts_dir, 'tiles.png'), bits=4)
+    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
+        path = os.path.join(ts_dir, fn)
+        size = struct.calcsize('<' + fmt)
+        d = open(path, 'rb').read()[:orig_metatiles * per * size]
+        assert len(d) == orig_metatiles * per * size
+        open(path, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+
+
+def plain_metatiles(specs, first_tile):
+    """(name, palette, 16x16 pixels, attributes) specs -> append_tileset's tiles, metas, attrs:
+    each metatile is four fresh tiles on its bottom layer and an empty top layer."""
+    tiles, metas, attrs = [], [], []
+    for name, pal, g, attr in specs:
+        for q in range(4):
+            qx, qy = (q % 2) * 8, (q // 2) * 8
+            metas.append((640 + first_tile + len(tiles)) | (pal << 12))
+            tiles.append([row[qx:qx + 8] for row in g[qy:qy + 8]])
+        metas += [0, 0, 0, 0]
+        attrs.append(attr)
+    return tiles, metas, attrs
+
+
+# ---------------------------------------------------------------------------------------------
+# gen_tower_tiles
+
+tower_tiles_TS = os.path.join(GAME, 'data/tilesets/secondary/pewter_gym')
+tower_tiles_ORIG_TILES, tower_tiles_ORIG_METATILES = 208, 101
+FIRST_TILE = 640 + tower_tiles_ORIG_TILES
+tower_tiles_FIRST_METATILE = 640 + tower_tiles_ORIG_METATILES          # 0x2E5
 
 # ---- palettes (index 0 is transparent) -------------------------------------------------
 WOOD = [(0, 0, 0), (36, 24, 20), (96, 64, 44), (128, 90, 60), (156, 116, 80), (72, 48, 34), (70, 44, 30),
@@ -2225,12 +2209,12 @@ SKY = [(0, 0, 0), (8, 8, 16), (160, 208, 248), (224, 240, 255), (255, 255, 255),
 PAL_WOOD, PAL_SKY = 10, 11
 
 
-def blank(c):
+def tower_tiles_blank(c):
     return [[c] * 16 for _ in range(16)]
 
 
 def planks(body=3, light=4, seam=5, dark=2):
-    g = blank(body)
+    g = tower_tiles_blank(body)
     for y in range(16):
         band = y // 8
         for x in range(16):
@@ -2247,7 +2231,7 @@ def planks(body=3, light=4, seam=5, dark=2):
 
 def posts():
     """Palisade wall: two rounded log posts side by side."""
-    g = blank(10)
+    g = tower_tiles_blank(10)
     shade = [1, 6, 7, 8, 9, 8, 7, 1]
     for y in range(16):
         for x in range(16):
@@ -2268,7 +2252,7 @@ def posts():
 
 
 def void():
-    g = blank(10)
+    g = tower_tiles_blank(10)
     for y in range(16):
         for x in range(16):
             if y % 4 == 3 or (x + (4 if (y // 4) % 2 else 0)) % 8 == 7:
@@ -2279,7 +2263,7 @@ def void():
 def pillar(left, top=False, bottom=False):
     """Half of the big central pillar (2 blocks wide)."""
     ramp = [1, 12, 12, 13, 13, 13, 7, 7, 7, 8, 8, 8, 9, 9, 9, 9]     # edge -> centre
-    g = blank(13)
+    g = tower_tiles_blank(13)
     for y in range(16):
         for x in range(16):
             c = ramp[x] if left else ramp[15 - x]
@@ -2321,7 +2305,7 @@ def mat(g, c1, c2, outline):
     return g
 
 
-def statue(g, stone, light, dark, outline):
+def tower_tiles_statue(g, stone, light, dark, outline):
     """A sprout-shaped statue on a pedestal."""
     for y in range(11, 16):                     # pedestal
         for x in range(3, 13):
@@ -2340,7 +2324,7 @@ def statue(g, stone, light, dark, outline):
 
 def sky(variant):
     """The open drop around the walkways: plain black, as in Crystal's gym."""
-    return blank(1)
+    return tower_tiles_blank(1)
 
 
 def sky_shadow():
@@ -2362,7 +2346,7 @@ def walkway():
 
 
 def stone_wall():
-    g = blank(13)
+    g = tower_tiles_blank(13)
     for y in range(16):
         for x in range(16):
             if y % 8 == 7 or (x + (4 if (y // 8) % 2 else 0)) % 8 == 7:
@@ -2372,101 +2356,76 @@ def stone_wall():
     return g
 
 
-# name, palette, pixels, attributes (behaviour | encounter<<24 | layer<<29)
+# name, palette, pixel drawing (called by write), attributes (behaviour | encounter<<24 | layer<<29)
 ENC_FLOOR = 0x0100000B        # MB_INDOOR_ENCOUNTER + land encounters (whole floor is an encounter area)
-SPECS = [
-    ('TOWER_FLOOR', PAL_WOOD, planks(), ENC_FLOOR),
-    ('TOWER_DAIS', PAL_WOOD, planks(body=4, light=9, seam=3, dark=3), ENC_FLOOR),
-    ('TOWER_POSTS', PAL_WOOD, posts(), 0),
-    ('TOWER_VOID', PAL_WOOD, void(), 0),
-    ('TOWER_PILLAR_TL', PAL_WOOD, pillar(True, top=True), 0),
-    ('TOWER_PILLAR_TR', PAL_WOOD, pillar(False, top=True), 0),
-    ('TOWER_PILLAR_L', PAL_WOOD, pillar(True), 0),
-    ('TOWER_PILLAR_R', PAL_WOOD, pillar(False), 0),
-    ('TOWER_PILLAR_BL', PAL_WOOD, pillar(True, bottom=True), 0),
-    ('TOWER_PILLAR_BR', PAL_WOOD, pillar(False, bottom=True), 0),
-    ('TOWER_LADDER', PAL_WOOD, ladder(), 0x61),                       # MB_LADDER
-    ('TOWER_STATUE', PAL_WOOD, statue(planks(), 14, 15, 7, 1), 0),
-    ('TOWER_MAT', PAL_WOOD, mat(planks(), 13, 14, 1), 0x65),          # MB_SOUTH_ARROW_WARP
-    ('GYM_SKY_A', PAL_SKY, sky(0), 0),
-    ('GYM_SKY_B', PAL_SKY, sky(1), 0),
-    ('GYM_SKY_PLAIN', PAL_SKY, sky(2), 0),
-    ('GYM_SKY_SHADOW', PAL_SKY, sky_shadow(), 0),
-    ('GYM_WALKWAY', PAL_SKY, walkway(), 0),
-    ('GYM_WALL', PAL_SKY, stone_wall(), 0),
-    ('GYM_STATUE', PAL_SKY, statue(walkway(), 13, 14, 15, 7), 0),
-    ('GYM_MAT', PAL_SKY, mat(walkway(), 5, 2, 7), 0x65),
+tower_tiles_SPECS = [
+    ('TOWER_FLOOR', PAL_WOOD, lambda: planks(), ENC_FLOOR),
+    ('TOWER_DAIS', PAL_WOOD, lambda: planks(body=4, light=9, seam=3, dark=3), ENC_FLOOR),
+    ('TOWER_POSTS', PAL_WOOD, lambda: posts(), 0),
+    ('TOWER_VOID', PAL_WOOD, lambda: void(), 0),
+    ('TOWER_PILLAR_TL', PAL_WOOD, lambda: pillar(True, top=True), 0),
+    ('TOWER_PILLAR_TR', PAL_WOOD, lambda: pillar(False, top=True), 0),
+    ('TOWER_PILLAR_L', PAL_WOOD, lambda: pillar(True), 0),
+    ('TOWER_PILLAR_R', PAL_WOOD, lambda: pillar(False), 0),
+    ('TOWER_PILLAR_BL', PAL_WOOD, lambda: pillar(True, bottom=True), 0),
+    ('TOWER_PILLAR_BR', PAL_WOOD, lambda: pillar(False, bottom=True), 0),
+    ('TOWER_LADDER', PAL_WOOD, lambda: ladder(), 0x61),                       # MB_LADDER
+    ('TOWER_STATUE', PAL_WOOD, lambda: tower_tiles_statue(planks(), 14, 15, 7, 1), 0),
+    ('TOWER_MAT', PAL_WOOD, lambda: mat(planks(), 13, 14, 1), 0x65),          # MB_SOUTH_ARROW_WARP
+    ('GYM_SKY_A', PAL_SKY, lambda: sky(0), 0),
+    ('GYM_SKY_B', PAL_SKY, lambda: sky(1), 0),
+    ('GYM_SKY_PLAIN', PAL_SKY, lambda: sky(2), 0),
+    ('GYM_SKY_SHADOW', PAL_SKY, lambda: sky_shadow(), 0),
+    ('GYM_WALKWAY', PAL_SKY, lambda: walkway(), 0),
+    ('GYM_WALL', PAL_SKY, lambda: stone_wall(), 0),
+    ('GYM_STATUE', PAL_SKY, lambda: tower_tiles_statue(walkway(), 13, 14, 15, 7), 0),
+    ('GYM_MAT', PAL_SKY, lambda: mat(walkway(), 5, 2, 7), 0x65),
 ]
-METATILE = {name: FIRST_METATILE + i for i, (name, *_rest) in enumerate(SPECS)}
+tower_tiles_METATILE = {name: tower_tiles_FIRST_METATILE + i for i, (name, *_rest) in enumerate(tower_tiles_SPECS)}
 
 
-def write():
+def tower_tiles_write():
+    specs = [(name, pal, draw(), attr) for name, pal, draw, attr in tower_tiles_SPECS]   # draw the art first
     # palettes
     for n, pal in ((PAL_WOOD, WOOD), (PAL_SKY, SKY)):
-        with open(os.path.join(TS, 'palettes/%02d.pal' % n), 'w', newline='') as f:
+        with open(os.path.join(tower_tiles_TS, 'palettes/%02d.pal' % n), 'w', newline='') as f:
             f.write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % c for c in pal))
-    # tiles
-    png = Image.open(os.path.join(TS, 'tiles.png'))
-    assert png.mode == 'P' and png.width == 128
-    rows_orig = ORIG_TILES // 16
-    ntiles = len(SPECS) * 4
-    rows_new = (ntiles + 15) // 16
-    out = Image.new('P', (128, (rows_orig + rows_new) * 8), 0)
-    out.putpalette(png.getpalette())
-    out.paste(png.crop((0, 0, 128, rows_orig * 8)), (0, 0))
-    px = out.load()
-    metas, attrs = [], []
-    for i, (name, pal, g, attr) in enumerate(SPECS):
-        ents = []
-        for q in range(4):
-            t = ORIG_TILES + i * 4 + q
-            tx, ty = (t % 16) * 8, (t // 16) * 8
-            qx, qy = (q % 2) * 8, (q // 2) * 8
-            for y in range(8):
-                for x in range(8):
-                    px[tx + x, ty + y] = g[qy + y][qx + x]
-            ents.append((640 + t) | (pal << 12))
-        metas += ents + [0, 0, 0, 0]
-        attrs.append(attr)
-    out.save(os.path.join(TS, 'tiles.png'), bits=4)
-    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
-        p = os.path.join(TS, fn)
-        size = struct.calcsize('<' + fmt)
-        d = open(p, 'rb').read()[:ORIG_METATILES * per * size]
-        assert len(d) == ORIG_METATILES * per * size
-        open(p, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+    # tiles, metatiles and their attributes
+    ntiles = len(tower_tiles_SPECS) * 4
+    append_tileset(tower_tiles_TS, tower_tiles_ORIG_TILES, tower_tiles_ORIG_METATILES,
+                   *plain_metatiles(specs, tower_tiles_ORIG_TILES))
     print('pewter_gym tileset: %d tiles, %d metatiles (%s..%s new)' % (
-        ORIG_TILES + ntiles, ORIG_METATILES + len(SPECS), hex(FIRST_METATILE), hex(FIRST_METATILE + len(SPECS) - 1)))
+        tower_tiles_ORIG_TILES + ntiles, tower_tiles_ORIG_METATILES + len(tower_tiles_SPECS), hex(tower_tiles_FIRST_METATILE), hex(tower_tiles_FIRST_METATILE + len(tower_tiles_SPECS) - 1)))
 
 
-if __name__ == '__main__':
-    write()
+def gen_tower_tiles(argv=()):
+    """Adds our own FireRed-style tiles for Sprout Tower's interior and Violet Gym to the
+    dojo tileset (data/tilesets/secondary/pewter_gym, shared by Pewter Gym and the Saffron Dojo).
 
-# @@section gen_ruins_tiles
-"""Adds our own FireRed-style tiles for the Ruins of Alph interiors to the Tanoby Ruins
-tileset (data/tilesets/secondary/tanoby_ruins, used by the seven Tanoby chambers).
+    Nothing existing is changed: the original 208 tiles and 101 metatiles stay as they are; new
+    tiles and metatiles are appended, and the two palette slots that tileset leaves unused
+    (10 and 11) get a dark-wood palette and the gym palette (black void, walkway wood, stone). Re-running regenerates everything
+    after the original data. All art here is drawn by this script (no ripped graphics).
 
-Nothing existing is changed: the original 80 tiles and 94 metatiles stay as they are; new
-tiles and metatiles are appended and drawn only with the tileset's own palettes (7 stone,
-8 sandstone, 11 grey-gem door). Re-running regenerates everything after the original data.
-Pixels are drawn here or recoloured from Tanoby's own tiles (no Crystal graphics).
+    Import METATILE (name -> metatile id) from here in the layout generators.
+    """
+    tower_tiles_write()
 
-Import METATILE (name -> metatile id) from here in the layout generators.
-"""
-import os, struct
-from PIL import Image
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokeTBD')
-TS = os.path.join(ROOT, 'data/tilesets/secondary/tanoby_ruins')
-ORIG_TILES, ORIG_METATILES = 80, 94
-FIRST_METATILE = 640 + ORIG_METATILES          # 0x2DE
+# ---------------------------------------------------------------------------------------------
+# gen_ruins_tiles
+
+ruins_tiles_TS = os.path.join(GAME, 'data/tilesets/secondary/tanoby_ruins')
+ruins_tiles_ORIG_TILES, ruins_tiles_ORIG_METATILES = 80, 94
+ruins_tiles_FIRST_METATILE = 640 + ruins_tiles_ORIG_METATILES          # 0x2DE
 PAL_STONE, PAL_SAND, PAL_DOOR = 7, 8, 11
 
 
 def _orig():
-    png = Image.open(os.path.join(TS, 'tiles.png'))
+    from PIL import Image
+    png = Image.open(os.path.join(ruins_tiles_TS, 'tiles.png'))
     px = png.load()
-    m = open(os.path.join(TS, 'metatiles.bin'), 'rb').read()[:ORIG_METATILES * 16]
+    m = open(os.path.join(ruins_tiles_TS, 'metatiles.bin'), 'rb').read()[:ruins_tiles_ORIG_METATILES * 16]
     return px, struct.unpack('<%dH' % (len(m) // 2), m)
 
 
@@ -2488,7 +2447,7 @@ def floor():
     return grid_of(0x288)          # palette 7 sandy floor
 
 
-def statue():
+def ruins_tiles_statue():
     """Small stone idol (an Unown-like eye) on a pedestal, on floor."""
     g = floor()
     for y in range(11, 16):
@@ -2603,193 +2562,165 @@ def glyph_wall(n):
     return g
 
 
-# name, palette, pixels, attributes (behaviour | encounter<<24 | layer<<29)
-SPECS = [
-    ('RUINS_STATUE', PAL_STONE, statue(), 0),
-    ('RUINS_PANEL', PAL_STONE, panel(), 0),
-    ('RUINS_TABLET', PAL_STONE, tablet(), 0),
-    ('RUINS_HOLE', PAL_STONE, hole(), 0x66),            # MB_FALL_WARP
-    ('RUINS_DOOR_OPEN', PAL_DOOR, door_open(), 0x60),   # MB_CAVE_DOOR
-    ('RUINS_STAIRS', PAL_SAND, stairs(), 0x60),         # MB_CAVE_DOOR
-] + [('RUINS_GLYPH_WALL_%d' % n, PAL_SAND, glyph_wall(n), 0) for n in range(4)]
-METATILE = {name: FIRST_METATILE + i for i, (name, *_rest) in enumerate(SPECS)}
+# name, palette, pixel drawing (called by write), attributes (behaviour | encounter<<24 | layer<<29)
+ruins_tiles_SPECS = [
+    ('RUINS_STATUE', PAL_STONE, lambda: ruins_tiles_statue(), 0),
+    ('RUINS_PANEL', PAL_STONE, lambda: panel(), 0),
+    ('RUINS_TABLET', PAL_STONE, lambda: tablet(), 0),
+    ('RUINS_HOLE', PAL_STONE, lambda: hole(), 0x66),            # MB_FALL_WARP
+    ('RUINS_DOOR_OPEN', PAL_DOOR, lambda: door_open(), 0x60),   # MB_CAVE_DOOR
+    ('RUINS_STAIRS', PAL_SAND, lambda: stairs(), 0x60),         # MB_CAVE_DOOR
+] + [('RUINS_GLYPH_WALL_%d' % n, PAL_SAND, (lambda n=n: glyph_wall(n)), 0) for n in range(4)]
+ruins_tiles_METATILE = {name: ruins_tiles_FIRST_METATILE + i for i, (name, *_rest) in enumerate(ruins_tiles_SPECS)}
 
 
-def write():
-    png = Image.open(os.path.join(TS, 'tiles.png'))
-    assert png.mode == 'P' and png.width == 128
-    rows_orig = ORIG_TILES // 16
-    ntiles = len(SPECS) * 4
-    rows_new = (ntiles + 15) // 16
-    out = Image.new('P', (128, (rows_orig + rows_new) * 8), 0)
-    out.putpalette(png.getpalette())
-    out.paste(png.crop((0, 0, 128, rows_orig * 8)), (0, 0))
-    px = out.load()
-    metas, attrs = [], []
-    for i, (name, pal, g, attr) in enumerate(SPECS):
-        ents = []
-        for q in range(4):
-            t = ORIG_TILES + i * 4 + q
-            tx, ty = (t % 16) * 8, (t // 16) * 8
-            qx, qy = (q % 2) * 8, (q // 2) * 8
-            for y in range(8):
-                for x in range(8):
-                    px[tx + x, ty + y] = g[qy + y][qx + x]
-            ents.append((640 + t) | (pal << 12))
-        metas += ents + [0, 0, 0, 0]
-        attrs.append(attr)
-    out.save(os.path.join(TS, 'tiles.png'), bits=4)
-    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
-        p = os.path.join(TS, fn)
-        size = struct.calcsize('<' + fmt)
-        d = open(p, 'rb').read()[:ORIG_METATILES * per * size]
-        assert len(d) == ORIG_METATILES * per * size
-        open(p, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+def ruins_tiles_write():
+    specs = [(name, pal, draw(), attr) for name, pal, draw, attr in ruins_tiles_SPECS]   # draw the art first
+    ntiles = len(ruins_tiles_SPECS) * 4
+    append_tileset(ruins_tiles_TS, ruins_tiles_ORIG_TILES, ruins_tiles_ORIG_METATILES,
+                   *plain_metatiles(specs, ruins_tiles_ORIG_TILES))
     print('tanoby_ruins tileset: %d tiles, %d metatiles (%s..%s new)' % (
-        ORIG_TILES + ntiles, ORIG_METATILES + len(SPECS), hex(FIRST_METATILE), hex(FIRST_METATILE + len(SPECS) - 1)))
+        ruins_tiles_ORIG_TILES + ntiles, ruins_tiles_ORIG_METATILES + len(ruins_tiles_SPECS), hex(ruins_tiles_FIRST_METATILE), hex(ruins_tiles_FIRST_METATILE + len(ruins_tiles_SPECS) - 1)))
 
 
-if __name__ == '__main__':
-    write()
+def gen_ruins_tiles(argv=()):
+    """Adds our own FireRed-style tiles for the Ruins of Alph interiors to the Tanoby Ruins
+    tileset (data/tilesets/secondary/tanoby_ruins, used by the seven Tanoby chambers).
 
-# @@section gen_new_bark_town
-"""Generate pokeTBD/data/layouts/NewBarkTown/{map,border}.bin.
+    Nothing existing is changed: the original 80 tiles and 94 metatiles stay as they are; new
+    tiles and metatiles are appended and drawn only with the tileset's own palettes (7 stone,
+    8 sandstone, 11 grey-gem door). Re-running regenerates everything after the original data.
+    Pixels are drawn here or recoloured from Tanoby's own tiles (no Crystal graphics).
 
-The town is assembled from rectangles copied out of Pallet Town's map.bin
-(same tilesets: gTileset_General + gTileset_PalletTown), so every block keeps
-Pallet Town's metatile id, collision and elevation bits.
-Arrangement follows Crystal's New Bark Town: Elm's lab upper left, player's
-house upper right, two houses below, water on the east, Route 29 exit west.
-"""
-import os, struct
-
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokeTBD')
-PW, PH = 24, 20
-d = open(os.path.join(ROOT, 'data/layouts/PalletTown/map.bin'), 'rb').read()
-PAL = struct.unpack('<%dH' % (PW * PH), d)
-W, H = 26, 20
-
-WALK = 3 << 12          # passable, elevation 3
-SOLID = 1 << 10         # impassable, elevation 0
-WATER = 1 << 12         # passable (surf), elevation 1
-m = [[0x296 | WALK] * W for _ in range(H)]
+    Import METATILE (name -> metatile id) from here in the layout generators.
+    """
+    ruins_tiles_write()
 
 
-def put(x, y, mid, bits=WALK):
-    m[y][x] = mid | bits
+# ---------------------------------------------------------------------------------------------
+# gen_new_bark_town
+
+def gen_new_bark_town(argv=()):
+    """Generate pokeTBD/data/layouts/NewBarkTown/{map,border}.bin.
+
+    The town is assembled from rectangles copied out of Pallet Town's map.bin
+    (same tilesets: gTileset_General + gTileset_PalletTown), so every block keeps
+    Pallet Town's metatile id, collision and elevation bits.
+    Arrangement follows Crystal's New Bark Town: Elm's lab upper left, player's
+    house upper right, two houses below, water on the east, Route 29 exit west.
+    """
+    PW, PH = 24, 20
+    d = open(os.path.join(GAME, 'data/layouts/PalletTown/map.bin'), 'rb').read()
+    PAL = struct.unpack('<%dH' % (PW * PH), d)
+    W, H = 26, 20
+
+    WALK = 3 << 12          # passable, elevation 3
+    SOLID = 1 << 10         # impassable, elevation 0
+    WATER = 1 << 12         # passable (surf), elevation 1
+    m = [[0x296 | WALK] * W for _ in range(H)]
 
 
-def copy(px, py, w, h, x, y):
-    """Copy a w*h rectangle from Pallet Town (px,py) to (x,y), bits included."""
-    for j in range(h):
-        for i in range(w):
-            m[y + j][x + i] = PAL[(py + j) * PW + px + i]
+    def put(x, y, mid, bits=WALK):
+        m[y][x] = mid | bits
 
 
-def tree(x, y, left_open=False, right_open=False):
-    """One half-tree block; parity of (x,y) picks the quarter, like the border."""
-    top, lefthalf = y % 2 == 0, x % 2 == 0
-    if top:
-        mid = (0x01E if left_open else 0x01C) if lefthalf else (0x01F if right_open else 0x01D)
-    else:
-        mid = (0x016 if left_open else 0x014) if lefthalf else (0x017 if right_open else 0x015)
-    put(x, y, mid, SOLID)
+    def copy(px, py, w, h, x, y):
+        """Copy a w*h rectangle from Pallet Town (px,py) to (x,y), bits included."""
+        for j in range(h):
+            for i in range(w):
+                m[y + j][x + i] = PAL[(py + j) * PW + px + i]
 
 
-# --- light ground area x 2..19, y 2..17 with Pallet's edge tiles -------------
-for x in range(3, 19):
-    put(x, 2, 0x28E)
-    put(x, 17, 0x29E)
-for y in range(3, 17):
-    put(2, y, 0x2AE)
-    put(19, y, 0x297)
-put(2, 2, 0x2A6); put(19, 2, 0x28F); put(2, 17, 0x2B6); put(19, 17, 0x29F)
+    def tree(x, y, left_open=False, right_open=False):
+        """One half-tree block; parity of (x,y) picks the quarter, like the border."""
+        top, lefthalf = y % 2 == 0, x % 2 == 0
+        if top:
+            mid = (0x01E if left_open else 0x01C) if lefthalf else (0x01F if right_open else 0x01D)
+        else:
+            mid = (0x016 if left_open else 0x014) if lefthalf else (0x017 if right_open else 0x015)
+        put(x, y, mid, SOLID)
 
-# --- trees ------------------------------------------------------------------
-for y in range(H):
-    for x in range(W):
-        if y < 2 or y >= 18 or x < 2 or x >= 24 or (x >= 20 and y < 8):
-            tree(x, y)
-# west wall: open ground to the right
-for y in range(2, 18):
-    tree(1, y, right_open=True)
-# east wall beside the pond / NE block beside the town: open ground to the left
-for y in range(8, 18):
-    tree(24, y, left_open=True)
-for y in range(2, 8):
-    tree(20, y, left_open=True)
-# bottom halves facing open ground (top tree row)
-for x in range(2, 20):
-    put(x, 1, 0x024 if x % 2 == 0 else 0x025, SOLID)
-put(1, 1, 0x017, SOLID)
-# NE block bottom row facing the pond
-for x in range(20, 24):
-    put(x, 7, 0x024 if x % 2 == 0 else 0x025, SOLID)
-put(20, 7, 0x026, SOLID)
-# top halves of the bottom tree row (grass behind them)
-for x in range(2, 24):
-    put(x, 18, 0x00E if x % 2 == 0 else 0x00F, SOLID)
 
-# --- west exit to Route 29 (y 8..9) -----------------------------------------
-put(0, 7, 0x024, SOLID); put(1, 7, 0x027, SOLID)
-put(0, 10, 0x00E, SOLID); put(1, 10, 0x00F, SOLID)
-# plain grass between the trees, same tiles and parity as Route 29's lane (no path stub)
-put(0, 8, 0x008); put(1, 8, 0x009)
-put(0, 9, 0x010); put(1, 9, 0x011)
+    # --- light ground area x 2..19, y 2..17 with Pallet's edge tiles -------------
+    for x in range(3, 19):
+        put(x, 2, 0x28E)
+        put(x, 17, 0x29E)
+    for y in range(3, 17):
+        put(2, y, 0x2AE)
+        put(19, y, 0x297)
+    put(2, 2, 0x2A6); put(19, 2, 0x28F); put(2, 17, 0x2B6); put(19, 17, 0x29F)
 
-# --- buildings (rectangles from Pallet Town) --------------------------------
-copy(12, 9, 9, 6, 2, 3)      # Oak's lab + margins -> Elm's lab, door at (6,7)
-copy(3, 3, 8, 6, 11, 3)      # house + mailbox -> player's house, door (14,7)
-copy(3, 3, 8, 6, 3, 11)      # neighbour's house, door (6,15)
-copy(3, 3, 8, 6, 11, 11)     # Elm's house, door (14,15)
-# the lab sits one column closer to the trees than in Pallet: fix its left margin
-put(2, 3, 0x2AE); put(2, 4, 0x2B6)
-for y in (5, 6, 7):
-    put(2, y, 0x011)
-put(2, 8, 0x2A6)     # corner of the town ground: grass above (lab margin) and to the west (exit lane)
-put(2, 9, 0x2AE)
-put(10, 8, 0x2BE)
+    # --- trees ------------------------------------------------------------------
+    for y in range(H):
+        for x in range(W):
+            if y < 2 or y >= 18 or x < 2 or x >= 24 or (x >= 20 and y < 8):
+                tree(x, y)
+    # west wall: open ground to the right
+    for y in range(2, 18):
+        tree(1, y, right_open=True)
+    # east wall beside the pond / NE block beside the town: open ground to the left
+    for y in range(8, 18):
+        tree(24, y, left_open=True)
+    for y in range(2, 8):
+        tree(20, y, left_open=True)
+    # bottom halves facing open ground (top tree row)
+    for x in range(2, 20):
+        put(x, 1, 0x024 if x % 2 == 0 else 0x025, SOLID)
+    put(1, 1, 0x017, SOLID)
+    # NE block bottom row facing the pond
+    for x in range(20, 24):
+        put(x, 7, 0x024 if x % 2 == 0 else 0x025, SOLID)
+    put(20, 7, 0x026, SOLID)
+    # top halves of the bottom tree row (grass behind them)
+    for x in range(2, 24):
+        put(x, 18, 0x00E if x % 2 == 0 else 0x00F, SOLID)
 
-# --- signs: fence-sign-fence on a grass lip (as below Oak's lab) -------------
-def sign(x, y):
-    put(x - 1, y - 1, 0x2C7); put(x, y - 1, 0x29E); put(x + 1, y - 1, 0x2C6)
-    m[y][x - 1] = PAL[16 * PW + 12]   # 290 fence left end
-    m[y][x] = PAL[16 * PW + 16]       # 002 sign
-    m[y][x + 1] = PAL[16 * PW + 19]   # 288 fence right end
+    # --- west exit to Route 29 (y 8..9) -----------------------------------------
+    put(0, 7, 0x024, SOLID); put(1, 7, 0x027, SOLID)
+    put(0, 10, 0x00E, SOLID); put(1, 10, 0x00F, SOLID)
+    # plain grass between the trees, same tiles and parity as Route 29's lane (no path stub)
+    put(0, 8, 0x008); put(1, 8, 0x009)
+    put(0, 9, 0x010); put(1, 9, 0x011)
 
-sign(4, 10)    # ELM POKEMON LAB
-sign(10, 10)   # town sign
+    # --- buildings (rectangles from Pallet Town) --------------------------------
+    copy(12, 9, 9, 6, 2, 3)      # Oak's lab + margins -> Elm's lab, door at (6,7)
+    copy(3, 3, 8, 6, 11, 3)      # house + mailbox -> player's house, door (14,7)
+    copy(3, 3, 8, 6, 3, 11)      # neighbour's house, door (6,15)
+    copy(3, 3, 8, 6, 11, 11)     # Elm's house, door (14,15)
+    # the lab sits one column closer to the trees than in Pallet: fix its left margin
+    put(2, 3, 0x2AE); put(2, 4, 0x2B6)
+    for y in (5, 6, 7):
+        put(2, y, 0x011)
+    put(2, 8, 0x2A6)     # corner of the town ground: grass above (lab margin) and to the west (exit lane)
+    put(2, 9, 0x2AE)
+    put(10, 8, 0x2BE)
 
-# --- pond on the east side: x 20..23, y 8..16 -------------------------------
-put(20, 8, 0x122, WATER); put(21, 8, 0x123, WATER); put(22, 8, 0x123, WATER); put(23, 8, 0x121, WATER)
-for y in range(9, 16):
-    put(20, y, 0x12A, WATER); put(21, y, 0x12B, WATER); put(22, y, 0x12B, WATER); put(23, y, 0x12C, WATER)
-for x in range(20, 24):
-    put(x, 16, 0x133)
-    put(x, 17, 0x011 if x % 2 == 0 else 0x008)
+    # --- signs: fence-sign-fence on a grass lip (as below Oak's lab) -------------
+    def sign(x, y):
+        put(x - 1, y - 1, 0x2C7); put(x, y - 1, 0x29E); put(x + 1, y - 1, 0x2C6)
+        m[y][x - 1] = PAL[16 * PW + 12]   # 290 fence left end
+        m[y][x] = PAL[16 * PW + 16]       # 002 sign
+        m[y][x + 1] = PAL[16 * PW + 19]   # 288 fence right end
 
-out = os.path.join(ROOT, 'data/layouts/NewBarkTown')
-os.makedirs(out, exist_ok=True)
-with open(os.path.join(out, 'map.bin'), 'wb') as f:
-    for row in m:
-        f.write(struct.pack('<%dH' % W, *row))
-with open(os.path.join(out, 'border.bin'), 'wb') as f:
-    f.write(open(os.path.join(ROOT, 'data/layouts/PalletTown/border.bin'), 'rb').read())
-print('wrote', out, W, 'x', H)
+    sign(4, 10)    # ELM POKEMON LAB
+    sign(10, 10)   # town sign
 
-# @@section gen_route29
-"""Generate pokeTBD/data/layouts/Route29/{map,border}.bin from an ASCII plan.
+    # --- pond on the east side: x 20..23, y 8..16 -------------------------------
+    put(20, 8, 0x122, WATER); put(21, 8, 0x123, WATER); put(22, 8, 0x123, WATER); put(23, 8, 0x121, WATER)
+    for y in range(9, 16):
+        put(20, y, 0x12A, WATER); put(21, y, 0x12B, WATER); put(22, y, 0x12B, WATER); put(23, y, 0x12C, WATER)
+    for x in range(20, 24):
+        put(x, 16, 0x133)
+        put(x, 17, 0x011 if x % 2 == 0 else 0x008)
 
-Legend:  T tree (aligned 2x2 blocks)   . grass   " tall grass
-         v south ledge (jump down over it)   > east ledge   < west ledge
-         e / w  bottom corner of an east / west ledge column
-         S sign   F fruit tree (bush)   G Route 46 gate (copied from Route 6)
-Rows are Crystal's Route 29 rows shifted down by 4 (room for the gate).
-"""
-import os, struct
+    out = write_layout_bins('NewBarkTown', m, 'PalletTown')
+    print('wrote', out, W, 'x', H)
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokeTBD')
-PLAN = [
+
+# ---------------------------------------------------------------------------------------------
+# gen_route29
+
+route29_PLAN = [
     'TTTTTTTTTTTTTTTTTTTTTTTTGGGGGGTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 0
     'TTTTTTTTTTTTTTTTTTTTTTTTGGGGGGTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 1
     'TTTTTTTTTTTTTTTTTTTTTTTTGGGGGGTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 2
@@ -2816,29 +2747,27 @@ PLAN = [
     'T' * 60,  # 23
 ]
 
-W, H = len(PLAN[0]), len(PLAN)
-assert all(len(r) == W for r in PLAN)
-WALK = 3 << 12
-SOLID = 1 << 10
+route29_W, route29_H = len(route29_PLAN[0]), len(route29_PLAN)
+assert all(len(r) == route29_W for r in route29_PLAN)
 GATE_X, GATE_W, GATE_H = 24, 6, 9       # Route 6 rect (10,0) 6x9: building, steps, sand path
 
 
-def at(x, y):
-    if not (0 <= x < W and 0 <= y < H):
+def route29_at(x, y):
+    if not (0 <= x < route29_W and 0 <= y < route29_H):
         return 'T'
-    return PLAN[y][x]
+    return route29_PLAN[y][x]
 
 
-def is_tree(x, y):
-    c = at(x, y)
+def route29_is_tree(x, y):
+    c = route29_at(x, y)
     return c == 'T' or (c == 'G' and y < 4)   # roof of the gate sits inside the forest
 
 
-def tree(x, y):
+def route29_tree(x, y):
     bx, by = x & ~1, y & ~1
-    assert all(at(bx + i, by + j) == 'T' for i in (0, 1) for j in (0, 1)), ('misaligned tree', x, y)
-    above, below = is_tree(x, by - 1), is_tree(x, by + 2)
-    lopen, ropen = not is_tree(bx - 1, y), not is_tree(bx + 2, y)
+    assert all(route29_at(bx + i, by + j) == 'T' for i in (0, 1) for j in (0, 1)), ('misaligned tree', x, y)
+    above, below = route29_is_tree(x, by - 1), route29_is_tree(x, by + 2)
+    lopen, ropen = not route29_is_tree(bx - 1, y), not route29_is_tree(bx + 2, y)
     if y % 2 == 0:
         if not above:
             return 0x00E if x % 2 == 0 else 0x00F
@@ -2849,15 +2778,15 @@ def tree(x, y):
 
 
 def cell(x, y):
-    c = at(x, y)
+    c = route29_at(x, y)
     if c == 'T':
-        return tree(x, y) | SOLID
+        return route29_tree(x, y) | SOLID
     if c == '.':
         return ((0x008, 0x009), (0x010, 0x011))[y % 2][x % 2] | WALK
     if c == '"':
         return 0x00D | WALK
     if c == 'v':
-        l, r = at(x - 1, y), at(x + 1, y)
+        l, r = route29_at(x - 1, y), route29_at(x + 1, y)
         if l not in 'vw' and r in 've':
             return 0x0B0 | SOLID
         if l in 'vw' and r not in 've':
@@ -2865,9 +2794,9 @@ def cell(x, y):
         assert l in 'vw' and r in 've', ('single ledge', x, y)
         return 0x087 | SOLID
     if c == '>':
-        return (0x086 if at(x, y - 1) == '>' else 0x084) | SOLID
+        return (0x086 if route29_at(x, y - 1) == '>' else 0x084) | SOLID
     if c == '<':
-        return (0x085 if at(x, y - 1) == '<' else 0x083) | SOLID
+        return (0x085 if route29_at(x, y - 1) == '<' else 0x083) | SOLID
     if c == 'e':
         return 0x08E | SOLID
     if c == 'w':
@@ -2881,9 +2810,9 @@ def cell(x, y):
     raise ValueError(c)
 
 
-def build():
-    m = [[cell(x, y) for x in range(W)] for y in range(H)]
-    d = open(os.path.join(ROOT, 'data/layouts/Route6/map.bin'), 'rb').read()
+def route29_build():
+    m = [[cell(x, y) for x in range(route29_W)] for y in range(route29_H)]
+    d = open(os.path.join(GAME, 'data/layouts/Route6/map.bin'), 'rb').read()
     r6 = struct.unpack('<%dH' % (len(d) // 2), d)
     for j in range(GATE_H):
         for i in range(GATE_W):
@@ -2892,24 +2821,24 @@ def build():
     return m
 
 
-if __name__ == '__main__':
-    m = build()
-    out = os.path.join(ROOT, 'data/layouts/Route29')
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as f:
-        for row in m:
-            f.write(struct.pack('<%dH' % W, *row))
-    with open(os.path.join(out, 'border.bin'), 'wb') as f:
-        f.write(struct.pack('<4H', 0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID))
-    print('wrote', out, W, 'x', H)
+def gen_route29(argv=()):
+    """Generate pokeTBD/data/layouts/Route29/{map,border}.bin from an ASCII plan.
 
-# @@section gen_route30
-"""Generate pokeTBD/data/layouts/Route30. See the jmap section of tools/tbd.py for the legend.
-Crystal's Route 30 with 2 tree columns added on the west (so nothing walkable touches the
-map edge), 4 extra columns on the east and room for FireRed-size houses."""
-import jmap
+    Legend:  T tree (aligned 2x2 blocks)   . grass   " tall grass
+         v south ledge (jump down over it)   > east ledge   < west ledge
+         e / w  bottom corner of an east / west ledge column
+         S sign   F fruit tree (bush)   G Route 46 gate (copied from Route 6)
+    Rows are Crystal's Route 29 rows shifted down by 4 (room for the gate).
+    """
+    m = route29_build()
+    out = write_layout_bins('Route29', m, TREE_BORDER)
+    print('wrote', out, route29_W, 'x', route29_H)
 
-PLAN = [
+
+# ---------------------------------------------------------------------------------------------
+# gen_route30
+
+route30_PLAN = [
     'TTTTTT....TTTTTTTTTTTTTTTT',  # 0   north end (Route 31), lane x6-9
     'TTTTTT....TTTTTTTTTTTTTTTT',  # 1
     'TTTTTT....TTTT::::::::::TT',  # 2   Mr. Pokemon's yard x14-23, y2-9
@@ -2971,33 +2900,35 @@ MR_POKEMON = (15, 3)    # door (18,7), mailbox (16,7)
 BERRY = (5, 39)         # door (8,43), mailbox (6,43)
 
 
-def build():
-    mp = jmap.Map(PLAN)
+def route30_build():
+    mp = Map(route30_PLAN)
     mp.build()
-    jmap.house(mp, *MR_POKEMON)
-    jmap.house(mp, *BERRY)
+    house(mp, *MR_POKEMON)
+    house(mp, *BERRY)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('Route30')
+def gen_route30(argv=()):
+    """Generate pokeTBD/data/layouts/Route30. See the jmap helpers in tools/tbd.py for the legend.
+    Crystal's Route 30 with 2 tree columns added on the west (so nothing walkable touches the
+    map edge), 4 extra columns on the east and room for FireRed-size houses.
+    """
+    route30_build().write('Route30')
 
-# @@section gen_route31
-"""Generate pokeTBD/data/layouts/Route31. See the jmap section of tools/tbd.py for the legend.
-Crystal's Route 31 shifted 2 columns east of x=5 to make room for the FireRed gate (x0-7)."""
-import jmap
-from jmap import seg
 
-T, W, G, R = 'T', '~', '.', '"'
-PLAN = [
+# ---------------------------------------------------------------------------------------------
+# gen_route31
+
+route31_W = '~'
+route31_PLAN = [
     T * 42,                                                                          # 0
     T * 42,                                                                          # 1
-    seg((T, 18), (W, 6), (T, 10), (G, 6), 'TT'),                                     # 2
-    seg((T, 18), (W, 6), (T, 10), (G, 6), 'TT'),                                     # 3   cave mound x34-38, y3-5
-    seg((G, 8), (G, 10), (W, 10), 'TT', (G, 4), (G, 6), 'TT'),                       # 4   gate x0-7, y4-9
-    seg((G, 8), '.S', (G, 8), (W, 10), 'TT', '...S', (G, 6), 'TT'),                  # 5
-    seg((G, 8), (G, 7), '>', (G, 6), (W, 6), 'TT', (G, 10), 'TT'),                   # 6
-    seg((G, 8), (G, 7), '>', '..F...', (W, 6), 'TT', (G, 10), 'TT'),                 # 7   gate entrance tile (7,7)
+    seg((T, 18), (route31_W, 6), (T, 10), (G, 6), 'TT'),                                     # 2
+    seg((T, 18), (route31_W, 6), (T, 10), (G, 6), 'TT'),                                     # 3   cave mound x34-38, y3-5
+    seg((G, 8), (G, 10), (route31_W, 10), 'TT', (G, 4), (G, 6), 'TT'),                       # 4   gate x0-7, y4-9
+    seg((G, 8), '.S', (G, 8), (route31_W, 10), 'TT', '...S', (G, 6), 'TT'),                  # 5
+    seg((G, 8), (G, 7), '>', (G, 6), (route31_W, 6), 'TT', (G, 10), 'TT'),                   # 6
+    seg((G, 8), (G, 7), '>', '..F...', (route31_W, 6), 'TT', (G, 10), 'TT'),                 # 7   gate entrance tile (7,7)
     seg((G, 8), (G, 7), '>', (G, 24), 'TT'),                                         # 8
     seg((G, 8), 'vvv.vvve', (G, 24), 'TT'),                                          # 9
     seg((T, 8), (R, 8), 'TT', (G, 6), (T, 10), (R, 2), (G, 4), 'TT'),                # 10
@@ -3009,32 +2940,31 @@ PLAN = [
     seg((T, 26), (G, 4), (T, 12)),                                                   # 16  south lane x26-29 (Route 30)
     seg((T, 26), (G, 4), (T, 12)),                                                   # 17
 ]
-GATE = (0, 4)       # east-face entrance tile (7,7)
-CAVE = (34, 3)      # mouth (36,5)
+route31_GATE = (0, 4)       # east-face entrance tile (7,7)
+route31_CAVE = (34, 3)      # mouth (36,5)
 
 
-def build():
-    mp = jmap.Map(PLAN)
+def route31_build():
+    mp = Map(route31_PLAN)
     mp.build()
-    jmap.gate_ew(mp, *GATE)
-    jmap.cave_mound(mp, *CAVE)
+    gate_ew(mp, *route31_GATE)
+    cave_mound(mp, *route31_CAVE)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('Route31')
+def gen_route31(argv=()):
+    """Generate pokeTBD/data/layouts/Route31. See the jmap helpers in tools/tbd.py for the legend.
+    Crystal's Route 31 shifted 2 columns east of x=5 to make room for the FireRed gate (x0-7).
+    """
+    route31_build().write('Route31')
 
-# @@section gen_route32
-"""Generate pokeTBD/data/layouts/Route32 (General + LavenderTown tilesets, for the
-boardwalk). A shortened Route 32 in Crystal's order: lane from Violet City, grass fields,
-the fishing pier across the bay, the Pokemon Center, Union Cave's mouth. The Ruins of Alph
-gate and Crystal's southern strip towards Route 33 are left out. Legend: the jmap section of tools/tbd.py."""
-import jmap
-from jmap import seg
 
-T, W, G, R = 'T', '~', '.', '"'
+# ---------------------------------------------------------------------------------------------
+# gen_route32
+
+route32_W = '~'
 field = seg((T, 4), (G, 16), (T, 4))
-PLAN = (
+route32_PLAN = (
     [seg((T, 12), '..', (T, 10))] * 2 +                    # 0-1   lane from Violet City x12-13
     [field] * 6 +                                          # 2-7   Ruins of Alph gate x0-7 y2-7
     [seg((T, 10), '..', (T, 12))] * 2 +                    # 8-9   choke point x10-11 (the blocker)
@@ -3044,7 +2974,7 @@ PLAN = (
     [field] +                                              # 15
     [seg((T, 4), (R, 4), (G, 8), (R, 4), (T, 4))] * 4 +    # 16-19
     [field] * 2 +                                          # 20-21 north bank
-    [seg('TT', (W, 20), 'TT')] * 16 +                      # 22-37 bay; boardwalk x11-13
+    [seg('TT', (route32_W, 20), 'TT')] * 16 +                      # 22-37 bay; boardwalk x11-13
     [seg('TT', (G, 20), 'TT')] * 2 +                       # 38-39 south bank
     [field] * 6 +                                          # 40-45 Pokemon Center x14-18, door (16,45)
     [seg((T, 4), (R, 6), (G, 10), (T, 4))] * 2 +           # 46-47
@@ -3052,41 +2982,43 @@ PLAN = (
     [T * 24] * 2                                           # 54-55
 )
 PIER_X, PIER_Y = (11, 12, 13), range(22, 38)
-CENTER = (14, 41)
-CAVE = (5, 48)
-SIGNS = [(15, 3), (10, 50)]
-GATE = (0, 2)        # Route 8's gate; east-face entrance (7,5) leads to Route32_RuinsOfAlphGate
+route32_CENTER = (14, 41)
+route32_CAVE = (5, 48)
+route32_SIGNS = [(15, 3), (10, 50)]
+route32_GATE = (0, 2)        # Route 8's gate; east-face entrance (7,5) leads to Route32_RuinsOfAlphGate
 
 
-def build():
-    rows = [list(r) for r in PLAN]
-    for x, y in SIGNS:
+def route32_build():
+    rows = [list(r) for r in route32_PLAN]
+    for x, y in route32_SIGNS:
         rows[y][x] = 'S'
-    mp = jmap.Map([''.join(r) for r in rows])
+    mp = Map([''.join(r) for r in rows])
     mp.build()
-    r12 = jmap.load('Route12', 24)
+    r12 = load('Route12', 24)
     for y in PIER_Y:                                   # vertical boardwalk, as on Route 12
         for i, x in enumerate(PIER_X):
             mp.m[y][x] = r12[24][13 + i]
     for x in PIER_X:                                   # no shore lip where the boardwalk lands
-        mp.m[38][x] = ((0x008, 0x009), (0x010, 0x011))[38 % 2][x % 2] | jmap.WALK
-    jmap.center(mp, *CENTER)
-    jmap.gate_ew(mp, *GATE)
-    jmap.cave_mound(mp, *CAVE, enterable=True)
+        mp.m[38][x] = ((0x008, 0x009), (0x010, 0x011))[38 % 2][x % 2] | WALK
+    center(mp, *route32_CENTER)
+    gate_ew(mp, *route32_GATE)
+    cave_mound(mp, *route32_CAVE, enterable=True)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('Route32')
+def gen_route32(argv=()):
+    """Generate pokeTBD/data/layouts/Route32 (General + LavenderTown tilesets, for the
+    boardwalk). A shortened Route 32 in Crystal's order: lane from Violet City, grass fields,
+    the fishing pier across the bay, the Pokemon Center, Union Cave's mouth. The Ruins of Alph
+    gate and Crystal's southern strip towards Route 33 are left out. Legend: the jmap helpers in tools/tbd.py.
+    """
+    route32_build().write('Route32')
 
-# @@section gen_route33
-"""Generate pokeTBD/data/layouts/Route33 (the part south of Union Cave's exit).
-The west lane to Azalea Town is x0-1, y8-9."""
-import jmap
-from jmap import seg
 
-T, G, R = 'T', '.', '"'
-PLAN = (
+# ---------------------------------------------------------------------------------------------
+# gen_route33
+
+route33_PLAN = (
     [T * 22] * 2 +
     [seg((T, 8), (G, 10), (T, 4))] * 4 +          # 2-5   cave mound x10-14, mouth (12,4)
     [seg((T, 4), (G, 14), (T, 4))] * 2 +          # 6-7
@@ -3094,32 +3026,33 @@ PLAN = (
     [seg((T, 4), (R, 6), (G, 8), (T, 4))] * 2 +   # 10-11
     [T * 22] * 2
 )
-CAVE = (10, 2)
-SIGNS = [(15, 5)]
-FRUIT = (16, 10)
+route33_CAVE = (10, 2)
+route33_SIGNS = [(15, 5)]
+route33_FRUIT = (16, 10)
 
 
-def build():
-    rows = [list(r) for r in PLAN]
-    for x, y in SIGNS:
+def route33_build():
+    rows = [list(r) for r in route33_PLAN]
+    for x, y in route33_SIGNS:
         rows[y][x] = 'S'
-    rows[FRUIT[1]][FRUIT[0]] = 'F'
-    mp = jmap.Map([''.join(r) for r in rows])
+    rows[route33_FRUIT[1]][route33_FRUIT[0]] = 'F'
+    mp = Map([''.join(r) for r in rows])
     mp.build()
-    jmap.cave_mound(mp, *CAVE, enterable=True)
+    cave_mound(mp, *route33_CAVE, enterable=True)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('Route33')
+def gen_route33(argv=()):
+    """Generate pokeTBD/data/layouts/Route33 (the part south of Union Cave's exit).
+    The west lane to Azalea Town is x0-1, y8-9.
+    """
+    route33_build().write('Route33')
 
-# @@section gen_route46
-"""Generate pokeTBD/data/layouts/Route46. See the jmap section of tools/tbd.py for the legend.
-Crystal's Route 46, simplified: the gate at the south end only reaches the lower area;
-every way north is a one-way ledge. G = north face of the Route 29 gate (from Route 5)."""
-import jmap
 
-PLAN = [
+# ---------------------------------------------------------------------------------------------
+# gen_route46
+
+route46_PLAN = [
     'TTTTTTTTTTTTTTTTTTTT',  # 0   north end closed with trees until Route 45 exists
     'TTTTTTTTTTTTTTTTTTTT',  # 1
     'TT................TT',  # 2
@@ -3155,25 +3088,29 @@ PLAN = [
     'TTTTTT......TTTTTTTT',  # 32
     'TTTTTT......TTTTTTTT',  # 33
 ] + ['TTTTTT......TTTTTTTT'] * 8      # 34-41 gate, stamped below
-GATE = (6, 34)   # entry tiles (8,34) (9,34)
+route46_GATE = (6, 34)   # entry tiles (8,34) (9,34)
 
 
-def build():
-    mp = jmap.Map(PLAN)
+def route46_build():
+    mp = Map(route46_PLAN)
     mp.build()
-    mp.stamp(jmap.load('Route5', 48), 22, 32, 6, 8, *GATE)
+    mp.stamp(load('Route5', 48), 22, 32, 6, 8, *route46_GATE)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('Route46')
+def gen_route46(argv=()):
+    """Generate pokeTBD/data/layouts/Route46. See the jmap helpers in tools/tbd.py for the legend.
+    Crystal's Route 46, simplified: the gate at the south end only reaches the lower area;
+    every way north is a one-way ledge. G = north face of the Route 29 gate (from Route 5).
+    """
+    route46_build().write('Route46')
 
-# @@section gen_cherrygrove
-"""Generate pokeTBD/data/layouts/CherrygroveCity. See the jmap section of tools/tbd.py for the legend."""
-import jmap
+
+# ---------------------------------------------------------------------------------------------
+# gen_cherrygrove
 
 T4, S8 = 'TTTT', '~' * 8
-PLAN = (
+cherrygrove_PLAN = (
     ['T' * 16 + '..' + 'T' * 24] * 2 +                              # 0-1   north exit lane (Route 30), grass like the route
     ['T' * 10 + ':' * 28 + T4] * 2 +                                # 2-3
     ['T' * 10 + ':' * 9 + '.' * 14 + ':' * 5 + T4] * 4 +            # 4-7   lawn of the Mart and Center
@@ -3185,48 +3122,47 @@ PLAN = (
     ['~' * 38 + T4] * 6                                             # 20-25 sea
 )
 
-MART = (20, 5)       # door (22,8)
-CENTER = (26, 4)     # door (28,8)
+cherrygrove_MART = (20, 5)       # door (22,8)
+cherrygrove_CENTER = (26, 4)     # door (28,8)
 HOUSES = [(11, 11), (19, 11), (27, 11)]   # doors (14,15) (22,15) (30,15); mailboxes (12,15) (20,15) (28,15)
 TOWN_SIGN = (14, 7)
 
 
-def build():
-    mp = jmap.Map(PLAN)
-    for bx, by, w in ((MART[0], MART[1] + 3, 4), (CENTER[0], CENTER[1] + 4, 5)):
+def cherrygrove_build():
+    mp = Map(cherrygrove_PLAN)
+    for bx, by, w in ((cherrygrove_MART[0], cherrygrove_MART[1] + 3, 4), (cherrygrove_CENTER[0], cherrygrove_CENTER[1] + 4, 5)):
         door = bx + 2
         mp.pathlike |= {(door - 1, by), (door, by), (door + 1, by)}
     mp.build()
-    jmap.mart(mp, *MART)
-    jmap.center(mp, *CENTER)
+    mart(mp, *cherrygrove_MART)
+    center(mp, *cherrygrove_CENTER)
     for h in HOUSES:
-        jmap.house(mp, *h)
-    jmap.fence_sign(mp, *TOWN_SIGN)
+        house(mp, *h)
+    fence_sign(mp, *TOWN_SIGN)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('CherrygroveCity')
+def gen_cherrygrove(argv=()):
+    """Generate pokeTBD/data/layouts/CherrygroveCity. See the jmap helpers in tools/tbd.py for the legend."""
+    cherrygrove_build().write('CherrygroveCity')
 
-# @@section gen_violet
-"""Generate pokeTBD/data/layouts/VioletCity (General + ViridianCity tilesets).
-See the jmap section of tools/tbd.py for the legend. ':' is grey pavement here."""
-import jmap
-from jmap import seg
 
-T, W, G, P = 'T', '~', '.', ':'
-top = seg((T, 8), (W, 12), G, (G, 9), '..', (W, 8), (T, 4))                 # ponds either side of the tower
-body = seg((T, 2), (G, 38), (T, 4))
+# ---------------------------------------------------------------------------------------------
+# gen_violet
+
+violet_W = '~'
+top = seg((T, 8), (violet_W, 12), G, (G, 9), '..', (violet_W, 8), (T, 4))                 # ponds either side of the tower
+violet_body = seg((T, 2), (G, 38), (T, 4))
 street = seg((T, 2), '..', (P, 34), '..', (T, 4))
-PLAN = (
+violet_PLAN = (
     [seg((T, 20), G, (G, 9), '..', (T, 12))] * 2 +                           # 0-1   Sprout Tower roof runs off the top
     [top] * 5 +                                                              # 2-6   tower x21-29, door (25,5)
-    [seg((T, 8), (W, 12), (G, 12), (W, 8), (T, 4))] * 2 +                    # 7-8   the tower's island
-    [seg((T, 8), (W, 12), (W, 5), '..', (W, 5), (W, 8), (T, 4))] +           # 9     moat, causeway at x25-26
-    [seg((T, 8), (W, 12), (G, 20), (T, 4))] * 4 +                            # 10-13
-    [body] * 7 +                                                             # 14-20 houses, Mart, Gym, academy (doors on y19)
+    [seg((T, 8), (violet_W, 12), (G, 12), (violet_W, 8), (T, 4))] * 2 +                    # 7-8   the tower's island
+    [seg((T, 8), (violet_W, 12), (violet_W, 5), '..', (violet_W, 5), (violet_W, 8), (T, 4))] +           # 9     moat, causeway at x25-26
+    [seg((T, 8), (violet_W, 12), (G, 20), (T, 4))] * 4 +                            # 10-13
+    [violet_body] * 7 +                                                             # 14-20 houses, Mart, Gym, academy (doors on y19)
     [street] * 4 +                                                           # 21-24 main street
-    [body] +                                                                 # 25
+    [violet_body] +                                                                 # 25
     [seg((T, 2), (G, 34), (G, 8))] * 2 +                                     # 26-27 east gate x36-43, y26-31
     [seg((T, 10), (G, 26), (G, 8))] * 4 +                                    # 28-31
     [seg((T, 10), (G, 26), (T, 8))] * 4 +                                    # 32-35
@@ -3236,13 +3172,13 @@ PLAN = (
 # south lane (Route 32) = x14-15: y36-37 is already open, extend it through y38-39.
 TOWER = (22, 0)        # pagoda x22-28, door (25,5)
 NICKNAME = (3, 16)     # door (5,19)
-MART = (11, 16)        # door (13,19)
-GYM = (18, 15)         # door (21,19), Gym sign (17,19)
+violet_MART = (11, 16)        # door (13,19)
+violet_GYM = (18, 15)         # door (21,19), Gym sign (17,19)
 ACADEMY = (27, 16)     # door (29,19)
-CENTER = (29, 26)      # door (31,30)
+violet_CENTER = (29, 26)      # door (31,30)
 KYLE = (18, 27)        # door (20,30)
-GATE = (36, 26)        # west-face entrance tile (36,29)
-SIGNS = [(28, 8), (24, 20), (33, 19), (13, 35)]   # Sprout Tower, city, academy, south exit
+violet_GATE = (36, 26)        # west-face entrance tile (36,29)
+violet_SIGNS = [(28, 8), (24, 20), (33, 19), (13, 35)]   # Sprout Tower, city, academy, south exit
 SOUTH_PATH_X = (14, 15)   # y25-37; the fruit bush that stood at (14,33) is gone
 HEDGE_X = (20, 21, 29, 30, 31)
 # Sprout Tower: a three-tier pagoda built from the striped roof / eave / wall rows of the
@@ -3256,7 +3192,7 @@ PAGODA_GAPS = [(22, 0), (23, 0), (27, 0), (28, 0), (22, 1), (28, 1), (22, 2), (2
 
 
 def pagoda(mp):
-    r22 = jmap.load('Route22', 48)
+    r22 = load('Route22', 48)
     src = lambda col, row: r22[row][4 + col]          # League gate rect starts at (4,0), 9 wide
     for y, x0, kind, w in PAGODA:
         mid = w - 2
@@ -3274,9 +3210,9 @@ def pagoda(mp):
             mp.m[y][x0 + i] = c
 
 
-def build():
-    rows = [list(r) for r in PLAN]
-    for x, y in SIGNS:
+def violet_build():
+    rows = [list(r) for r in violet_PLAN]
+    for x, y in violet_SIGNS:
         rows[y][x] = 'S'
     # paved branch from the main street down to the south exit lane, 2 wide
     for y in range(25, 38):       # stops two rows short of the edge; the last lane rows are grass like Route 32
@@ -3289,32 +3225,30 @@ def build():
             rows[y][x] = 'F'
     for x, y in PAGODA_GAPS:
         rows[y][x] = 'F'
-    mp = jmap.Map([''.join(r) for r in rows], ground='pavement')
+    mp = Map([''.join(r) for r in rows], ground='pavement')
     mp.build()
     pagoda(mp)
-    jmap.house_v(mp, *NICKNAME)
-    jmap.mart(mp, *MART)
-    jmap.gym_v(mp, *GYM)
-    jmap.school_v(mp, *ACADEMY)
-    jmap.center(mp, *CENTER)
-    jmap.house_v(mp, *KYLE)
-    jmap.gate_ew(mp, *GATE)
+    house_v(mp, *NICKNAME)
+    mart(mp, *violet_MART)
+    gym_v(mp, *violet_GYM)
+    school_v(mp, *ACADEMY)
+    center(mp, *violet_CENTER)
+    house_v(mp, *KYLE)
+    gate_ew(mp, *violet_GATE)
     return mp
 
 
-if __name__ == '__main__':
-    build().write('VioletCity')
+def gen_violet(argv=()):
+    """Generate pokeTBD/data/layouts/VioletCity (General + ViridianCity tilesets).
+    See the jmap helpers in tools/tbd.py for the legend. ':' is grey pavement here.
+    """
+    violet_build().write('VioletCity')
 
-# @@section gen_violet_gym
-"""Generate Violet Gym on Crystal's floor plan (10x16 plus one sky row): a narrow wooden
-walkway zig-zagging over open sky up to Falkner. Coordinates are Crystal's.
-Tiles are ours (tools/tbd.py gen tower_tiles). Legend: # sky (row 0: wall)  . walkway
-D exit mat   S statue"""
-import os, struct
-import jmap
-from gen_tower_tiles import METATILE as M
 
-PLAN = [
+# ---------------------------------------------------------------------------------------------
+# gen_violet_gym
+
+violet_gym_PLAN = [
     '##########',
     '..........',
     '..##..##..',
@@ -3333,10 +3267,10 @@ PLAN = [
     '....DD....',
     '##########',
 ]
-W, H = 10, 17
+violet_gym_W, violet_gym_H = 10, 17
 
 
-def build(PLAN=PLAN):
+def violet_gym_build(PLAN=violet_gym_PLAN):
     W, H = len(PLAN[0]), len(PLAN)
     at = lambda x, y: PLAN[y][x] if 0 <= x < W and 0 <= y < H else '#'
     m = [[0] * W for _ in range(H)]
@@ -3344,98 +3278,96 @@ def build(PLAN=PLAN):
         for x in range(W):
             c = at(x, y)
             if c == '.':
-                v = M['GYM_WALKWAY'] | jmap.WALK
+                v = tower_tiles_METATILE['GYM_WALKWAY'] | WALK
             elif c == 'D':
-                v = M['GYM_MAT'] | jmap.WALK
+                v = tower_tiles_METATILE['GYM_MAT'] | WALK
             elif c == 'S':
-                v = M['GYM_STATUE'] | jmap.SOLID
+                v = tower_tiles_METATILE['GYM_STATUE'] | SOLID
             elif y == 0 or (y == 1 and all(ch == '#' for ch in PLAN[1])):
-                v = M['GYM_WALL'] | jmap.SOLID
+                v = tower_tiles_METATILE['GYM_WALL'] | SOLID
             elif at(x, y - 1) in '.DS' and y > 0:
-                v = M['GYM_SKY_SHADOW'] | jmap.SOLID
+                v = tower_tiles_METATILE['GYM_SKY_SHADOW'] | SOLID
             else:
-                v = M[('GYM_SKY_A', 'GYM_SKY_PLAIN', 'GYM_SKY_B', 'GYM_SKY_PLAIN')[(x * 3 + y * 5) % 4]] | jmap.SOLID
+                v = tower_tiles_METATILE[('GYM_SKY_A', 'GYM_SKY_PLAIN', 'GYM_SKY_B', 'GYM_SKY_PLAIN')[(x * 3 + y * 5) % 4]] | SOLID
             m[y][x] = v
     return m
 
 
-def write(name, plan):
-    out = os.path.join(jmap.ROOT, 'data/layouts', name)
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-        for row in build(plan):
-            fh.write(struct.pack('<%dH' % len(plan[0]), *row))
-    with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-        fh.write(struct.pack('<4H', *[M['GYM_SKY_PLAIN'] | jmap.SOLID] * 4))
+def violet_gym_write(name, plan):
+    out = write_layout_bins(name, violet_gym_build(plan), [tower_tiles_METATILE['GYM_SKY_PLAIN'] | SOLID] * 4)
     print('wrote', out, len(plan[0]), 'x', len(plan))
 
 
-if __name__ == '__main__':
-    write('VioletCity_Gym', PLAN)
+def gen_violet_gym(argv=()):
+    """Generate Violet Gym on Crystal's floor plan (10x16 plus one sky row): a narrow wooden
+    walkway zig-zagging over open sky up to Falkner. Coordinates are Crystal's.
+    Tiles are ours (tools/tbd.py gen tower_tiles). Legend: # sky (row 0: wall)  . walkway
+    D exit mat   S statue
+    """
+    violet_gym_write('VioletCity_Gym', violet_gym_PLAN)
 
-# @@section gen_azalea
-"""Generate pokeTBD/data/layouts/AzaleaTown (General + ViridianCity tilesets, as Violet
-City). Legend: the jmap section of tools/tbd.py; ':' is grey pavement. The west exit is the
-east end of Route 8's gate building (x0-2, y10-15), cut by the map edge as Crystal draws it:
-its arrow door (2,13) leads to IlexForestAzaleaGate. The gate's side wing (2,11)-(2,14) is
-walkable only at y12-13 (its ends are made solid), so the way in passes Silver's trigger tiles
-(3,12) or (3,13)."""
-import jmap
-from jmap import seg
 
-T, G, P = 'T', '.', ':'
-body = seg((T, 4), (G, 36), (T, 4))
-PLAN = (
+# ---------------------------------------------------------------------------------------------
+# gen_azalea
+
+azalea_body = seg((T, 4), (G, 36), (T, 4))
+azalea_PLAN = (
     [T * 44] * 2 +
-    [body] * 8 +                                           # 2-9   Kurt's house, Mart, the well
+    [azalea_body] * 8 +                                           # 2-9   Kurt's house, Mart, the well
     [seg((G, 4), '..', (P, 32), '..', (T, 4))] * 2 +       # 10-11 main street; gate x0-2 y10-15
     [seg((G, 40), (T, 4))] * 2 +                           # 12-13 west lane, gate door (2,13)
     [seg((G, 40), (T, 4))] * 2 +                           # 14-15
-    [body] * 2 +                                           # 16-17 Center, kiln, Gym
+    [azalea_body] * 2 +                                           # 16-17 Center, kiln, Gym
     [seg((T, 4), (G, 40))] * 2 +                           # 18-19 east exit lane (Route 33)
-    [body] * 4 +                                           # 20-23
+    [azalea_body] * 4 +                                           # 20-23
     [T * 44] * 2
 )
 KURT = (6, 4)        # door (8,7)
-MART = (20, 4)       # door (22,7)
+azalea_MART = (20, 4)       # door (22,7)
 WELL = (32, 3)       # mouth (34,5)
-GYM = (6, 16)        # door (9,20), Gym sign (5,20)
-CENTER = (16, 14)    # door (18,18)
+azalea_GYM = (6, 16)        # door (9,20), Gym sign (5,20)
+azalea_CENTER = (16, 14)    # door (18,18)
 KILN = (26, 15)      # door (28,18)
 ILEX_GATE = (0, 10)  # east end of an east-west gate, door (2,13) (warp 6 -> IlexForestAzaleaGate)
-SIGNS = [(20, 9), (11, 7), (33, 18), (5, 11), (31, 6)]   # town, Kurt's house, kiln, Ilex Forest, well
-FRUIT = (12, 3)
+azalea_SIGNS = [(20, 9), (11, 7), (33, 18), (5, 11), (31, 6)]   # town, Kurt's house, kiln, Ilex Forest, well
+azalea_FRUIT = (12, 3)
 
 
-def build():
-    rows = [list(r) for r in PLAN]
-    for x, y in SIGNS:
+def azalea_build():
+    rows = [list(r) for r in azalea_PLAN]
+    for x, y in azalea_SIGNS:
         rows[y][x] = 'S'
-    rows[FRUIT[1]][FRUIT[0]] = 'F'
-    mp = jmap.Map([''.join(r) for r in rows], ground='pavement')
+    rows[azalea_FRUIT[1]][azalea_FRUIT[0]] = 'F'
+    mp = Map([''.join(r) for r in rows], ground='pavement')
     mp.build()
-    jmap.house_v(mp, *KURT)
-    jmap.mart(mp, *MART)
-    jmap.cave_mound(mp, *WELL, enterable=True)
-    jmap.gym_v(mp, *GYM)
-    jmap.center(mp, *CENTER)
-    jmap.house_v(mp, *KILN)
-    mp.stamp(jmap.load('Route8', 72), 5, 7, 3, 6, *ILEX_GATE)   # gate_ew's last 3 columns
+    house_v(mp, *KURT)
+    mart(mp, *azalea_MART)
+    cave_mound(mp, *WELL, enterable=True)
+    gym_v(mp, *azalea_GYM)
+    center(mp, *azalea_CENTER)
+    house_v(mp, *KILN)
+    mp.stamp(load('Route8', 72), 5, 7, 3, 6, *ILEX_GATE)   # gate_ew's last 3 columns
     gx, gy = ILEX_GATE
     for y in (gy + 1, gy + 4):                                   # the wing's ends stay drawn but solid
-        mp.m[y][gx + 2] = (mp.m[y][gx + 2] & 0x3FF) | jmap.SOLID
+        mp.m[y][gx + 2] = (mp.m[y][gx + 2] & 0x3FF) | SOLID
     return mp
 
 
-if __name__ == '__main__':
-    build().write('AzaleaTown')
+def gen_azalea(argv=()):
+    """Generate pokeTBD/data/layouts/AzaleaTown (General + ViridianCity tilesets, as Violet
+    City). Legend: the jmap helpers in tools/tbd.py; ':' is grey pavement. The west exit is the
+    east end of Route 8's gate building (x0-2, y10-15), cut by the map edge as Crystal draws it:
+    its arrow door (2,13) leads to IlexForestAzaleaGate. The gate's side wing (2,11)-(2,14) is
+    walkable only at y12-13 (its ends are made solid), so the way in passes Silver's trigger tiles
+    (3,12) or (3,13).
+    """
+    azalea_build().write('AzaleaTown')
 
-# @@section gen_azalea_gym
-"""Generate Azalea Gym on Crystal's floor plan (10x16 plus one void row), drawn like
-Violet Gym: plank walkways over a black drop. Coordinates are Crystal's."""
-import gen_violet_gym
 
-PLAN = [
+# ---------------------------------------------------------------------------------------------
+# gen_azalea_gym
+
+azalea_gym_PLAN = [
     '##########',
     '##########',
     '..........',
@@ -3455,18 +3387,15 @@ PLAN = [
     '##########',
 ]
 
-if __name__ == '__main__':
-    gen_violet_gym.write('AzaleaTown_Gym', PLAN)
+def gen_azalea_gym(argv=()):
+    """Generate Azalea Gym on Crystal's floor plan (10x16 plus one void row), drawn like
+    Violet Gym: plank walkways over a black drop. Coordinates are Crystal's.
+    """
+    violet_gym_write('AzaleaTown_Gym', azalea_gym_PLAN)
 
-# @@section gen_sprout_tower
-"""Generate the three Sprout Tower floors on Crystal's own floor plans (20x16, plus one
-void row at the bottom so the exit mat is not on the map edge). Coordinates are Crystal's.
-Tiles are ours, added to the dojo tileset by tools/tbd.py gen tower_tiles.
-Legend: # wall (log palisade where it borders floor, dark void otherwise)   . floor
-        L ladder   D exit mat   P central pillar   S statue   d dais floor"""
-import os, struct
-import jmap
-from gen_tower_tiles import METATILE as M
+
+# ---------------------------------------------------------------------------------------------
+# gen_sprout_tower
 
 PLANS = {
     1: [
@@ -3524,58 +3453,55 @@ PLANS = {
         '####.#........#.####',
     ],
 }
-W, H = 20, 17
+sprout_tower_W, sprout_tower_H = 20, 17
 
 
-def build(floor):
-    plan = PLANS[floor] + ['#' * W]
-    assert all(len(r) == W for r in plan) and len(plan) == H
-    at = lambda x, y: plan[y][x] if 0 <= x < W and 0 <= y < H else '#'
+def sprout_tower_build(floor):
+    plan = PLANS[floor] + ['#' * sprout_tower_W]
+    assert all(len(r) == sprout_tower_W for r in plan) and len(plan) == sprout_tower_H
+    at = lambda x, y: plan[y][x] if 0 <= x < sprout_tower_W and 0 <= y < sprout_tower_H else '#'
     is_floor = lambda x, y: at(x, y) in '.LDd'
-    m = [[0] * W for _ in range(H)]
-    for y in range(H):
-        for x in range(W):
+    m = [[0] * sprout_tower_W for _ in range(sprout_tower_H)]
+    for y in range(sprout_tower_H):
+        for x in range(sprout_tower_W):
             c = at(x, y)
             if c == '.':
-                v = M['TOWER_FLOOR'] | jmap.WALK
+                v = tower_tiles_METATILE['TOWER_FLOOR'] | WALK
             elif c == 'd':
-                v = M['TOWER_DAIS'] | jmap.WALK
+                v = tower_tiles_METATILE['TOWER_DAIS'] | WALK
             elif c == 'L':
-                v = M['TOWER_LADDER'] | jmap.WALK
+                v = tower_tiles_METATILE['TOWER_LADDER'] | WALK
             elif c == 'D':
-                v = M['TOWER_MAT'] | jmap.WALK
+                v = tower_tiles_METATILE['TOWER_MAT'] | WALK
             elif c == 'S':
-                v = M['TOWER_STATUE'] | jmap.SOLID
+                v = tower_tiles_METATILE['TOWER_STATUE'] | SOLID
             elif c == 'P':
                 row = 'T' if at(x, y - 1) != 'P' else ('B' if at(x, y + 1) != 'P' else '')
-                v = M['TOWER_PILLAR_' + row + ('L' if at(x - 1, y) != 'P' else 'R')] | jmap.SOLID
+                v = tower_tiles_METATILE['TOWER_PILLAR_' + row + ('L' if at(x - 1, y) != 'P' else 'R')] | SOLID
             else:
                 near = any(is_floor(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
-                v = (M['TOWER_POSTS'] if near else M['TOWER_VOID']) | jmap.SOLID
+                v = (tower_tiles_METATILE['TOWER_POSTS'] if near else tower_tiles_METATILE['TOWER_VOID']) | SOLID
             m[y][x] = v
     return m
 
 
-if __name__ == '__main__':
+def gen_sprout_tower(argv=()):
+    """Generate the three Sprout Tower floors on Crystal's own floor plans (20x16, plus one
+    void row at the bottom so the exit mat is not on the map edge). Coordinates are Crystal's.
+    Tiles are ours, added to the dojo tileset by tools/tbd.py gen tower_tiles.
+    Legend: # wall (log palisade where it borders floor, dark void otherwise)   . floor
+        L ladder   D exit mat   P central pillar   S statue   d dais floor
+    """
     for f in (1, 2, 3):
-        m = build(f)
-        out = os.path.join(jmap.ROOT, 'data/layouts/VioletCity_SproutTower_%dF' % f)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-            for row in m:
-                fh.write(struct.pack('<%dH' % W, *row))
-        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-            fh.write(struct.pack('<4H', *[M['TOWER_VOID'] | jmap.SOLID] * 4))
-        print('wrote', out, W, 'x', H)
+        m = sprout_tower_build(f)
+        out = write_layout_bins('VioletCity_SproutTower_%dF' % f, m, [tower_tiles_METATILE['TOWER_VOID'] | SOLID] * 4)
+        print('wrote', out, sprout_tower_W, 'x', sprout_tower_H)
 
-# @@section gen_slowpoke_well
-"""Generate Slowpoke Well B1F: Crystal's route (in at the south-east, north along the east
-passage, west through the long hall to the boss) with thick FireRed-style rock, auto-tiled
-from Mt. Moon (the cave_tiles section of tools/tbd.py). Crystal's water and the boulder way to B2F are left out."""
-import os, shutil, struct
-import jmap, cave_tiles
 
-PLAN = (
+# ---------------------------------------------------------------------------------------------
+# gen_slowpoke_well
+
+slowpoke_well_PLAN = (
     ['#' * 26] * 3 +
     ['###' + '.' * 20 + '###'] * 5 +                 # 3-7   long hall; the boss is at its west end
     ['#' * 17 + '......###'] * 5 +                   # 8-12  east passage x17-22
@@ -3583,13 +3509,13 @@ PLAN = (
     ['#' * 19 + '...####'] * 2 +                     # 18-19 notch to the exit mat (20,19)
     ['#' * 26] * 4
 )
-W, H = 26, len(PLAN)
+slowpoke_well_W, slowpoke_well_H = 26, len(slowpoke_well_PLAN)
 EXIT = (20, 19)
 
 
-def build():
-    m, miss = cave_tiles.build(PLAN)
-    mm = jmap.load('MtMoon_1F', 48)
+def slowpoke_well_build():
+    m, miss = cave_build(slowpoke_well_PLAN)
+    mm = load('MtMoon_1F', 48)
     x, y = EXIT
     for j in range(4):
         for i in range(7):
@@ -3597,25 +3523,20 @@ def build():
     return m, miss
 
 
-if __name__ == '__main__':
-    m, miss = build()
-    out = os.path.join(jmap.ROOT, 'data/layouts/SlowpokeWell_B1F')
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-        for row in m:
-            fh.write(struct.pack('<%dH' % W, *row))
-    shutil.copy(os.path.join(jmap.ROOT, 'data/layouts/MtMoon_1F/border.bin'), os.path.join(out, 'border.bin'))
-    print('wrote', out, W, 'x', H, 'fallback cells', miss)
+def gen_slowpoke_well(argv=()):
+    """Generate Slowpoke Well B1F: Crystal's route (in at the south-east, north along the east
+    passage, west through the long hall to the boss) with thick FireRed-style rock, auto-tiled
+    from Mt. Moon (cave_build in tools/tbd.py). Crystal's water and the boulder way to B2F are left out.
+    """
+    m, miss = slowpoke_well_build()
+    out = write_layout_bins('SlowpokeWell_B1F', m, 'MtMoon_1F')
+    print('wrote', out, slowpoke_well_W, 'x', slowpoke_well_H, 'fallback cells', miss)
 
-# @@section gen_union_cave
-"""Generate Union Cave 1F, B1F and B2F: simplified through-routes with thick FireRed-style
-rock masses, auto-tiled from Mt. Moon (the cave_tiles section of tools/tbd.py); they follow Crystal's order of
-rooms, not its tiles. Ladders are Mt. Moon's (down 0x285 / hole 0x2AF, up 0x296); water is
-the General tileset's plain surf water (it has no cave shoreline)."""
-import os, shutil, struct
-import jmap, cave_tiles
 
-WATER = 0x12B | jmap.WATER
+# ---------------------------------------------------------------------------------------------
+# gen_union_cave
+
+union_cave_WATER = 0x12B | WATER
 LADDER_DOWN, LADDER_UP, HOLE_DOWN = 0x3285, 0x3296, 0x32AF
 ROCK = 0x0682                                    # Mt. Moon's small rock on the floor (solid)
 
@@ -3651,10 +3572,10 @@ FLOORS = {
 }
 
 
-def build(name):
+def union_cave_build(name):
     f = FLOORS[name]
-    m, miss = cave_tiles.build(f['plan'])
-    mm = jmap.load('MtMoon_1F', 48)
+    m, miss = cave_build(f['plan'])
+    mm = load('MtMoon_1F', 48)
     for x, y in f['exits']:                 # Mt. Moon's exit: mat row and the wall rows around it
         for j in range(4):
             for i in range(7):
@@ -3662,47 +3583,26 @@ def build(name):
     for (x, y), t in f['tiles'].items():
         m[y][x] = t
     for x, y in f['water']:
-        m[y][x] = WATER
+        m[y][x] = union_cave_WATER
     return m
 
 
-if __name__ == '__main__':
+def gen_union_cave(argv=()):
+    """Generate Union Cave 1F, B1F and B2F: simplified through-routes with thick FireRed-style
+    rock masses, auto-tiled from Mt. Moon (cave_build in tools/tbd.py); they follow Crystal's order of
+    rooms, not its tiles. Ladders are Mt. Moon's (down 0x285 / hole 0x2AF, up 0x296); water is
+    the General tileset's plain surf water (it has no cave shoreline).
+    """
     for name, f in FLOORS.items():
-        m = build(name)
-        out = os.path.join(jmap.ROOT, 'data/layouts', name)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-            for row in m:
-                fh.write(struct.pack('<%dH' % len(row), *row))
-        shutil.copy(os.path.join(jmap.ROOT, 'data/layouts/MtMoon_1F/border.bin'), os.path.join(out, 'border.bin'))
+        m = union_cave_build(name)
+        out = write_layout_bins(name, m, 'MtMoon_1F')
         print('wrote', out, len(m[0]), 'x', len(m))
 
-# @@section gen_ruins_of_alph
-"""Generate the Ruins of Alph: the outside (General + SeviiIslands67 tilesets, Tanoby's
-ruin mounds on sand), and every interior on Building + TanobyRuins with our own tiles from
-tools/tbd.py gen ruins_tiles (run that first). Crystal's plan and order of rooms, FireRed tiles.
 
-  tools/tbd.py gen ruins_of_alph            layouts (map.bin/border.bin) + layouts.json
-  tools/tbd.py gen ruins_of_alph --events   also (re)writes every Ruins map.json and map_groups.json
-
-Interiors (x0 / x(W-1) side walls, rows 0-1 wall, row 2 wall foot, last row the exit lip):
-  chamber 12x12   wall door (6,1)  panel (5,3)  sign (6,3)  statues (3,3) (8,3)
-                  collapsing floor (5,4) (6,4)  exit mats (5,10) (6,10)
-  item room 12x12 doorways (5,1) (6,1) to the word room, exit mats (5,10) (6,10)
-  word room 22x12 exit doorway (17,1) to the Inner Chamber, entry mats (9,10) (10,10)
-  inner chamber 22x30  stairs up: Kabuto (16,4)(17,4) Ho-Oh (4,16)(5,16)
-                       Omanyte (4,22)(5,22) Aerodactyl (16,25)(17,25), exit mats (10,28) (11,28)
-"""
-import json, os, shutil, struct, sys
-import jmap
-from jmap import seg
-from gen_ruins_tiles import METATILE as RT
-
-WALK = jmap.WALK
-SOLID = jmap.SOLID
+# ---------------------------------------------------------------------------------------------
+# gen_ruins_of_alph
 
 # --- the outside ------------------------------------------------------------------------
-T, G, P, R = 'T', '.', ':', '"'
 OW, OH = 24, 36
 OPLAN = (
     [T * 24] * 2 +                                              # 0-1   closed north exit (Route 36)
@@ -3721,15 +3621,15 @@ MOUNDS = {                       # Tanoby ruin mound 5x5, door at (x+2, y+4)
     'HoOh': (2, 13), 'Kabuto': (14, 3), 'Omanyte': (2, 25), 'Aerodactyl': (16, 28), 'Inner': (10, 9)}
 CAVES = [(8, 19), (8, 27)]       # Union Cave B1F mouths
 LAB = (17, 8)                    # Seven Island's building 5x4, door (18,11)
-GATE = (14, 17)                  # Route 8 gate, west entrance (14,20)
+ruins_of_alph_GATE = (14, 17)                  # Route 8 gate, west entrance (14,20)
 OSIGNS = [(14, 8), (14, 16), (20, 12)]   # mystery chamber, ruins, research center
 
 
 def outside():
     rows = [list(r) for r in OPLAN]
-    mp = jmap.Map([''.join(r) for r in rows], ground='sand')
+    mp = Map([''.join(r) for r in rows], ground='sand')
     mp.build()
-    tan = jmap.load('SevenIsland_TanobyRuins', 144)
+    tan = load('SevenIsland_TanobyRuins', 144)
     for x, y in MOUNDS.values():
         mp.stamp(tan, 42, 7, 5, 4, x, y)
         mp.stamp(tan, 43, 11, 3, 1, x + 1, y + 4)
@@ -3739,8 +3639,8 @@ def outside():
         for i, t in enumerate((0x0A8, 0x0A9, 0x0AA)):
             mp.m[y][x - 1 + i] = t | SOLID
         mp.m[y][x] = 0x0A9 | WALK
-    mp.stamp(jmap.load('SevenIsland', 24), 10, 6, 5, 4, *LAB)
-    jmap.gate_ew(mp, *GATE)
+    mp.stamp(load('SevenIsland', 24), 10, 6, 5, 4, *LAB)
+    gate_ew(mp, *ruins_of_alph_GATE)
     for x, y in OSIGNS:
         mp.m[y][x] = 0x002 | SOLID
     for w in mp.warnings:
@@ -3766,7 +3666,7 @@ def room(W, H, c, doors=(), mats=(), glyphs=False):
     m[2][1], m[2][W - 2] = 0x29E | WALK, 0x29F | WALK
     for x in range(2, W - 2):
         m[0][x] = (0x280 + c) | SOLID
-        m[1][x] = (RT['RUINS_GLYPH_WALL_%d' % ((x * 7 + c) % 4)] if glyphs else 0x287) | SOLID
+        m[1][x] = (ruins_tiles_METATILE['RUINS_GLYPH_WALL_%d' % ((x * 7 + c) % 4)] if glyphs else 0x287) | SOLID
         m[2][x] = 0x2DC | WALK
     for x in doors:
         m[0][x], m[1][x], m[2][x] = 0x286 | SOLID, (0x288 + c) | SOLID, 0x28E | WALK
@@ -3782,24 +3682,24 @@ def room(W, H, c, doors=(), mats=(), glyphs=False):
 
 def chamber(name):
     m = room(12, 12, COLOUR[name], doors=(3, 6, 8), mats=(5, 6))
-    m[3][5], m[3][6] = RT['RUINS_PANEL'] | SOLID, RT['RUINS_TABLET'] | SOLID
-    m[3][3] = m[3][8] = RT['RUINS_STATUE'] | SOLID
+    m[3][5], m[3][6] = ruins_tiles_METATILE['RUINS_PANEL'] | SOLID, ruins_tiles_METATILE['RUINS_TABLET'] | SOLID
+    m[3][3] = m[3][8] = ruins_tiles_METATILE['RUINS_STATUE'] | SOLID
     return m
 
 
 def item_room(name):
     m = room(12, 12, COLOUR[name], doors=(5, 6), mats=(5, 6))
-    m[1][5] = m[1][6] = RT['RUINS_DOOR_OPEN'] | WALK
-    m[3][3] = m[3][8] = RT['RUINS_STATUE'] | SOLID
+    m[1][5] = m[1][6] = ruins_tiles_METATILE['RUINS_DOOR_OPEN'] | WALK
+    m[3][3] = m[3][8] = ruins_tiles_METATILE['RUINS_STATUE'] | SOLID
     return m
 
 
 def word_room(name):
     m = room(22, 12, COLOUR[name], doors=(17,), mats=(9, 10), glyphs=True)
-    m[1][17] = RT['RUINS_DOOR_OPEN'] | WALK
+    m[1][17] = ruins_tiles_METATILE['RUINS_DOOR_OPEN'] | WALK
     for x in (4, 14):                                  # carved stone blocks along the hall
         for y in (5, 6):
-            m[y][x] = m[y][x + 1] = RT['RUINS_GLYPH_WALL_%d' % ((x + y) % 4)] | SOLID
+            m[y][x] = m[y][x + 1] = ruins_tiles_METATILE['RUINS_GLYPH_WALL_%d' % ((x + y) % 4)] | SOLID
     return m
 
 
@@ -3813,20 +3713,28 @@ INNER_STATUES = ([(x, 4) for x in (3, 6, 9, 12)] + [(x, 9) for x in (3, 6, 9, 12
 def inner():
     m = room(22, 30, COLOUR['Inner'], doors=(4, 10, 11, 17), mats=(10, 11))
     for x, y in INNER_STATUES:
-        m[y][x] = RT['RUINS_STATUE'] | SOLID
+        m[y][x] = ruins_tiles_METATILE['RUINS_STATUE'] | SOLID
     for st in INNER_STAIRS.values():
         for x, y in st:
-            m[y][x] = RT['RUINS_STAIRS'] | WALK
+            m[y][x] = ruins_tiles_METATILE['RUINS_STAIRS'] | WALK
     return m
 
 
 CHAMBERS = ('HoOh', 'Kabuto', 'Omanyte', 'Aerodactyl')
-LAYOUTS = {'RuinsOfAlph_Outside': (outside, 'gTileset_General', 'gTileset_SeviiIslands67')}
-for n in CHAMBERS:
-    LAYOUTS['RuinsOfAlph_%sChamber' % n] = ((lambda n=n: chamber(n)), 'gTileset_Building', 'gTileset_TanobyRuins')
-    LAYOUTS['RuinsOfAlph_%sItemRoom' % n] = ((lambda n=n: item_room(n)), 'gTileset_Building', 'gTileset_TanobyRuins')
-    LAYOUTS['RuinsOfAlph_%sWordRoom' % n] = ((lambda n=n: word_room(n)), 'gTileset_Building', 'gTileset_TanobyRuins')
-LAYOUTS['RuinsOfAlph_InnerChamber'] = (inner, 'gTileset_Building', 'gTileset_TanobyRuins')
+
+
+def ruins_layouts():
+    """layout name -> (builder, primary tileset, secondary tileset)"""
+    layouts = {'RuinsOfAlph_Outside': (outside, 'gTileset_General', 'gTileset_SeviiIslands67')}
+    for n in CHAMBERS:
+        layouts['RuinsOfAlph_%sChamber' % n] = ((lambda n=n: chamber(n)), 'gTileset_Building', 'gTileset_TanobyRuins')
+        layouts['RuinsOfAlph_%sItemRoom' % n] = ((lambda n=n: item_room(n)), 'gTileset_Building', 'gTileset_TanobyRuins')
+        layouts['RuinsOfAlph_%sWordRoom' % n] = ((lambda n=n: word_room(n)), 'gTileset_Building', 'gTileset_TanobyRuins')
+    layouts['RuinsOfAlph_InnerChamber'] = (inner, 'gTileset_Building', 'gTileset_TanobyRuins')
+    return layouts
+
+
+LAYOUTS = ruins_layouts()
 
 
 def snake(name):
@@ -3839,51 +3747,41 @@ def layout_id(name):
 
 
 def write_layouts():
-    lj_path = os.path.join(jmap.ROOT, 'data/layouts/layouts.json')
-    lj = json.load(open(lj_path))
-    have = {l['id']: i for i, l in enumerate(lj['layouts']) if l}
+    entries = []
     for name, (fn, pri, sec) in LAYOUTS.items():
         m = fn()
-        out = os.path.join(jmap.ROOT, 'data/layouts', name)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-            for row in m:
-                fh.write(struct.pack('<%dH' % len(row), *row))
-        if name == 'RuinsOfAlph_Outside':
-            with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-                fh.write(struct.pack('<4H', 0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID))
-        else:
-            shutil.copy(os.path.join(jmap.ROOT, 'data/layouts/SevenIsland_TanobyRuins_MoneanChamber/border.bin'),
-                        os.path.join(out, 'border.bin'))
-        entry = {"id": layout_id(name), "name": name + '_Layout', "width": len(m[0]), "height": len(m),
-                 "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
-                 "border_filepath": "data/layouts/%s/border.bin" % name,
-                 "blockdata_filepath": "data/layouts/%s/map.bin" % name}
-        if entry['id'] in have:
-            lj['layouts'][have[entry['id']]] = entry
-        else:
-            lj['layouts'].append(entry)
+        # outside: the tree border; the chambers: Tanoby's dark rock
+        out = write_layout_bins(name, m, TREE_BORDER if name == 'RuinsOfAlph_Outside'
+                                else 'SevenIsland_TanobyRuins_MoneanChamber')
+        entries.append(layout_entry(name, layout_id(name), m, pri, sec))
         print('wrote', out, len(m[0]), 'x', len(m))
-    with open(lj_path, 'w') as fh:
-        json.dump(lj, fh, indent=2)
-        fh.write('\n')
+    layouts_json_upsert(entries)
 
 
-if __name__ == '__main__':
+def gen_ruins_of_alph(argv=()):
+    """Generate the Ruins of Alph: the outside (General + SeviiIslands67 tilesets, Tanoby's
+    ruin mounds on sand), and every interior on Building + TanobyRuins with our own tiles from
+    tools/tbd.py gen ruins_tiles (run that first). Crystal's plan and order of rooms, FireRed tiles.
+
+    tools/tbd.py gen ruins_of_alph            layouts (map.bin/border.bin) + layouts.json
+    tools/tbd.py gen ruins_of_alph --events   also (re)writes every Ruins map.json and map_groups.json
+
+    Interiors (x0 / x(W-1) side walls, rows 0-1 wall, row 2 wall foot, last row the exit lip):
+    chamber 12x12   wall door (6,1)  panel (5,3)  sign (6,3)  statues (3,3) (8,3)
+                  collapsing floor (5,4) (6,4)  exit mats (5,10) (6,10)
+    item room 12x12 doorways (5,1) (6,1) to the word room, exit mats (5,10) (6,10)
+    word room 22x12 exit doorway (17,1) to the Inner Chamber, entry mats (9,10) (10,10)
+    inner chamber 22x30  stairs up: Kabuto (16,4)(17,4) Ho-Oh (4,16)(5,16)
+                       Omanyte (4,22)(5,22) Aerodactyl (16,25)(17,25), exit mats (10,28) (11,28)
+    """
     write_layouts()
-    if '--events' in sys.argv:
-        import ruins_of_alph_events
-        ruins_of_alph_events.write()
+    if '--events' in argv:
+        ruins_events_write()
 
-# @@section ruins_of_alph_events
-"""map.json for every Ruins of Alph map (+ the Route 32 gate), and their place in
-map_groups.json (gMapGroup_JohtoRoutes). Run through tools/tbd.py gen ruins_of_alph --events.
-Warp ids are 0-based FireRed ids; the plan follows Crystal's (see gen_ruins_of_alph.py)."""
-import json, os
-import jmap
-from gen_ruins_of_alph import MOUNDS, CAVES, LAB, GATE, OSIGNS, CHAMBERS, INNER_STAIRS, INNER_STATUES, layout_id, snake
 
-ROOT = jmap.ROOT
+# ---------------------------------------------------------------------------------------------
+# ruins_of_alph_events
+
 GROUP = 'gMapGroup_JohtoRoutes'
 MAPSEC = 'MAPSEC_RUINS_OF_ALPH'
 OUT_WARP = {'HoOh': 0, 'Kabuto': 1, 'Omanyte': 2, 'Aerodactyl': 3}     # outside warp id of each chamber door
@@ -3943,7 +3841,7 @@ def maps():
     o['warp_events'].append(warp(LAB[0] + 1, LAB[1] + 3, 'RuinsOfAlph_ResearchCenter', 0))
     o['warp_events'].append(warp(*CAVES[0], 'UnionCave_B1F', 2))
     o['warp_events'].append(warp(*CAVES[1], 'UnionCave_B1F', 3))
-    o['warp_events'].append(warp(GATE[0], GATE[1] + 3, 'Route32_RuinsOfAlphGate', 1))
+    o['warp_events'].append(warp(ruins_of_alph_GATE[0], ruins_of_alph_GATE[1] + 3, 'Route32_RuinsOfAlphGate', 1))
     o['object_events'] = [
         obj('OBJ_EVENT_GFX_YOUNGSTER', 6, 20, 'RuinsOfAlph_Outside_EventScript_Nathan', trainer=3),
         obj('OBJ_EVENT_GFX_FISHER', 13, 17, 'RuinsOfAlph_Outside_EventScript_Fisher', 'MOVEMENT_TYPE_LOOK_AROUND'),
@@ -4037,15 +3935,15 @@ ORDER = (['Route32_RuinsOfAlphGate', 'RuinsOfAlph_Outside', 'RuinsOfAlph_Researc
          ['RuinsOfAlph_%s%s' % (n, s) for s in ('Chamber', 'ItemRoom', 'WordRoom') for n in CHAMBERS])
 
 
-def write():
+def ruins_events_write():
     M = maps()
     for name in ORDER:
-        d = os.path.join(ROOT, 'data/maps', name)
+        d = os.path.join(GAME, 'data/maps', name)
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, 'map.json'), 'w') as fh:
             json.dump(M[name], fh, indent=2)
             fh.write('\n')
-    p = os.path.join(ROOT, 'data/maps/map_groups.json')
+    p = os.path.join(GAME, 'data/maps/map_groups.json')
     mg = json.load(open(p))
     for name in ORDER:
         if name not in mg[GROUP]:
@@ -4055,39 +3953,11 @@ def write():
         fh.write('\n')
     print('wrote %d map.json files' % len(ORDER))
 
-# @@section gen_ilex_forest
-"""Generate Ilex Forest (General + ViridianForest tilesets) and the Route 34 gate's layout.
 
-  tools/tbd.py gen ilex_forest     layouts IlexForest and Route34IlexForestGate (+ layouts.json),
-                                   and the shrine metatile appended to the ViridianForest tileset
+# ---------------------------------------------------------------------------------------------
+# gen_ilex_forest
 
-Trees are Viridian Forest's tall trees. They need an odd number of rows to close and Crystal's
-runs are even, so each run's crown (0x288/0x28A) is drawn on the tile above it, over whatever
-is there (ground, tall grass, a bush, a ledge): new metatiles whose bottom layer is that tile
-flattened and whose top layer is the crown, layer NORMAL, so you walk behind it. Behaviour and
-collision stay the base tile's. Small trees ('o') are all round bushes, as Crystal draws them.
-
-The plan keeps Crystal's tile coordinates 1:1 (15x27 blocks = 30x54 tiles). The layout adds a
-ring of PAD = 2 tree tiles (34x58): Crystal's forest walks right up to the map
-edge, and FireRed's 2x2 border can't close a tree above or beside walkable ground, so trees
-there were cut off. So map.json and scripts use Crystal's coordinates + (2,2). Every tile is
-walkable exactly where Crystal's is (the check at the end compares with pokecrystal), except:
-Crystal's ledges are flagged on the tile you stand on, FireRed's on the tile you jump over, so
-the fence tiles behind Crystal's ledges become FireRed ledges ((22,3) (24,3) (25,3) and
-(23,23) (24,23) (26,23) south, (14,14) (14,15) (22,22) west, (27,22) east); and the Cut tree
-(8,25) is walkable ground under an OBJ_EVENT_GFX_CUT_TREE object (IlexForest/map.json).
-Legend:  T  Viridian Forest tree, 2 tiles wide (left half on even x)
-         o  small tree: a round bush
-         .  ground   "  tall grass (wild encounters)   ~  pond   C  ground under the Cut tree
-         v < >  ledges (jump down / west / east)   w e  bottom corners of a < / > column
-         S  sign   P  shrine (our own metatile SHRINE)   H  gate buildings, stamped: north (0-5, 0-5) door (1,5); south =
-         Route 8's gate without its east strip, (3,39), arrow door (3,42)
-The Route 34 gate is Saffron's north-south gate with a counter at (7-8, 3-4) for the teacher."""
-import json, os, shutil, struct, sys
-import jmap
-
-SOLID, WALK, WATER = jmap.SOLID, jmap.WALK, jmap.WATER
-PLAN = [
+ilex_forest_PLAN = [
     'HHHHHHTTTTTTooo.......""""ooTT',  # 0
     'HHHHHHTTTTTT....oooooo""""..TT',  # 1
     'HHHHHHTTTTTTTT.oTTTTTT....TTTT',  # 2
@@ -4143,10 +4013,10 @@ PLAN = [
     'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 52
     'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 53
 ]
-W, H = 30, 54
-FOREST_TS = os.path.join(jmap.ROOT, 'data/tilesets/secondary/viridian_forest')
-ORIG_TILES, ORIG_METATILES = 112, 43          # Viridian Forest's own; ours are appended
-SHRINE = 0x280 + ORIG_METATILES               # 0x2AB
+ilex_forest_W, ilex_forest_H = 30, 54
+FOREST_TS = os.path.join(GAME, 'data/tilesets/secondary/viridian_forest')
+ilex_forest_ORIG_TILES, ilex_forest_ORIG_METATILES = 112, 43          # Viridian Forest's own; ours are appended
+SHRINE = 0x280 + ilex_forest_ORIG_METATILES               # 0x2AB
 SHRINE_PAL = 10                               # greys, tans and a pale yellow
 SHRINE_GROUND = 0x008                         # its bottom layer: the ground at (8,22)
 SHRINE_ART = (                                # palette 10 indices, '.' transparent
@@ -4180,18 +4050,18 @@ GATE34_COUNTER = {(7, 2): 0x282 | WALK, (8, 2): 0x282 | WALK,   # floor (was a p
                   (7, 4): 0x2A5 | SOLID, (8, 4): 0x2A5 | SOLID}  # counter front, MB_COUNTER
 
 
-def at(x, y, out='T'):
-    return PLAN[y][x] if 0 <= x < W and 0 <= y < H else out
+def ilex_forest_at(x, y, out='T'):
+    return ilex_forest_PLAN[y][x] if 0 <= x < ilex_forest_W and 0 <= y < ilex_forest_H else out
 
 
-def tree(x, y):
+def ilex_forest_tree(x, y):
     return forest_tree(x + PAD, y + PAD)
 
 
 def ledge(x, y):
-    c = at(x, y)
+    c = ilex_forest_at(x, y)
     if c == 'v':
-        l, r = at(x - 1, y), at(x + 1, y)
+        l, r = ilex_forest_at(x - 1, y), ilex_forest_at(x + 1, y)
         if l in 'vw' and r in 've':
             return 0x087
         if l in 'vw':
@@ -4204,13 +4074,13 @@ def ledge(x, y):
     if c == 'e':
         return 0x08E
     if c == '<':
-        return 0x085 if at(x, y - 1) == '<' else 0x083
-    return 0x086 if at(x, y - 1) == '>' else 0x084
+        return 0x085 if ilex_forest_at(x, y - 1) == '<' else 0x083
+    return 0x086 if ilex_forest_at(x, y - 1) == '>' else 0x084
 
 
 PAD = 2
-PP = ['T' * (W + 2 * PAD)] * PAD + ['T' * PAD + r + 'T' * PAD for r in PLAN] + ['T' * (W + 2 * PAD)] * PAD
-PW, PH = W + 2 * PAD, H + 2 * PAD
+PP = ['T' * (ilex_forest_W + 2 * PAD)] * PAD + ['T' * PAD + r + 'T' * PAD for r in ilex_forest_PLAN] + ['T' * (ilex_forest_W + 2 * PAD)] * PAD
+PW, PH = ilex_forest_W + 2 * PAD, ilex_forest_H + 2 * PAD
 # Viridian Forest trees, 2 wide (left half on even x): a crown CROWN on the tile above the run, then
 # rows A (even y) and B (odd y) alternating, the last A row LAST, and the trunk row BOTTOM.
 CROWN, ROW_A, ROW_B, LAST, BOTTOM = (0x288, 0x28A), (0x290, 0x292), (0x298, 0x29A), (0x2A0, 0x2A2), (0x2A3, 0x2A5)
@@ -4220,7 +4090,7 @@ def pat(x, y):
     return PP[y][x] if 0 <= x < PW and 0 <= y < PH else 'T'
 
 
-def is_tree(x, y):
+def ilex_forest_is_tree(x, y):
     return pat(x, y) in 'TH'          # a gate building continues the trees it is stamped over
 
 
@@ -4228,17 +4098,17 @@ def forest_tree(x, y):
     """Padded coordinates. Crystal's runs start on even and end on odd rows, so a run is always
     A B ... LAST BOTTOM with its crown on the row above (see crowns())."""
     i = x % 2
-    if not is_tree(x, y + 1):
+    if not ilex_forest_is_tree(x, y + 1):
         assert y % 2 == 1 or pat(x, y) == 'H', ('tree run ends on an even row', x, y)
         return BOTTOM[i]
-    if not is_tree(x, y + 2):
+    if not ilex_forest_is_tree(x, y + 2):
         return LAST[i]
     return (ROW_A if y % 2 == 0 else ROW_B)[i]
 
 
 def pad(m):
     """The built plan inside a PAD-wide ring of trees."""
-    return [[m[y - PAD][x - PAD] if PAD <= x < W + PAD and PAD <= y < H + PAD else forest_tree(x, y) | SOLID
+    return [[m[y - PAD][x - PAD] if PAD <= x < ilex_forest_W + PAD and PAD <= y < ilex_forest_H + PAD else forest_tree(x, y) | SOLID
              for x in range(PW)] for y in range(PH)]
 
 
@@ -4247,16 +4117,15 @@ def crown_cells():
     out = []
     for y in range(PH - 1):
         for x in range(PW):
-            if pat(x, y + 1) == 'T' and not is_tree(x, y):
+            if pat(x, y + 1) == 'T' and not ilex_forest_is_tree(x, y):
                 assert (y + 1) % 2 == 0, ('tree run starts on an odd row', x, y + 1)
                 out.append((x, y))
     return out
 
 
 def _renderer():
-    import render_map as R
-    d = R.tileset_dirs()
-    return R.Renderer(R.Tileset(d['gTileset_General']), R.Tileset(d['gTileset_ViridianForest']))
+    d = tileset_dirs()
+    return Renderer(Tileset(d['gTileset_General']), Tileset(d['gTileset_ViridianForest']))
 
 
 def _entries(r, mid):
@@ -4310,7 +4179,7 @@ def crown_metatiles(bases):
     def add(pix):
         if pix not in tiles:
             tiles.append(pix)
-        return ORIG_TILES + 4 + tiles.index(pix)
+        return ilex_forest_ORIG_TILES + 4 + tiles.index(pix)
 
     for base, half in bases:
         bottom, top = [], []
@@ -4336,40 +4205,20 @@ def crown_metatiles(bases):
 def write_tileset_extras(crowns):
     """Append our tiles and metatiles to the Viridian Forest tileset (reruns replace them): the
     shrine SHRINE (4 tiles), then the crown metatiles from SHRINE + 1 on, one per (base, half)."""
-    from PIL import Image
-    attrs_g = open(os.path.join(jmap.ROOT, 'data/tilesets/primary/general/metatile_attributes.bin'), 'rb').read()
+    attrs_g = open(os.path.join(GAME, 'data/tilesets/primary/general/metatile_attributes.bin'), 'rb').read()
     ctiles, cmetas = crown_metatiles(crowns)
-    png = Image.open(os.path.join(FOREST_TS, 'tiles.png'))
-    assert png.mode == 'P' and png.width == 128 and png.height >= ORIG_TILES // 16 * 8, png.size
-    ntiles = ORIG_TILES + 4 + len(ctiles)
-    out = Image.new('P', (128, (ntiles + 15) // 16 * 8), 0)
-    out.putpalette(png.getpalette())
-    out.paste(png.crop((0, 0, 128, ORIG_TILES // 16 * 8)), (0, 0))
-    px = out.load()
-    grids = []
-    for q in range(4):
-        grids.append([[0 if ch == '.' else int(ch, 16) for ch in SHRINE_ART[(q // 2) * 8 + y][(q % 2) * 8:(q % 2) * 8 + 8]]
-                      for y in range(8)])
-    for k, g in enumerate(grids + ctiles):
-        t = ORIG_TILES + k
-        for y in range(8):
-            for x in range(8):
-                px[(t % 16) * 8 + x, (t // 16) * 8 + y] = g[y][x]
-    out.save(os.path.join(FOREST_TS, 'tiles.png'), bits=4)
-    gm = open(os.path.join(jmap.ROOT, 'data/tilesets/primary/general/metatiles.bin'), 'rb').read()
-    metas = list(struct.unpack_from('<4H', gm, SHRINE_GROUND * 16)) + [(640 + ORIG_TILES + q) | (SHRINE_PAL << 12) for q in range(4)]
+    ntiles = ilex_forest_ORIG_TILES + 4 + len(ctiles)
+    shrine = [[[0 if ch == '.' else int(ch, 16) for ch in SHRINE_ART[(q // 2) * 8 + y][(q % 2) * 8:(q % 2) * 8 + 8]]
+               for y in range(8)] for q in range(4)]
+    gm = open(os.path.join(GAME, 'data/tilesets/primary/general/metatiles.bin'), 'rb').read()
+    metas = list(struct.unpack_from('<4H', gm, SHRINE_GROUND * 16)) + [(640 + ilex_forest_ORIG_TILES + q) | (SHRINE_PAL << 12) for q in range(4)]
     attrs = [1 << 29]                                            # shrine: behaviour 0, layer COVERED
     for (base, half), mt in zip(crowns, cmetas):
         metas += mt
         attrs.append(struct.unpack_from('<I', attrs_g, 4 * base)[0] & ~(3 << 29))   # base's behaviour, layer NORMAL
-    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
-        path = os.path.join(FOREST_TS, fn)
-        size = struct.calcsize('<' + fmt)
-        d = open(path, 'rb').read()[:ORIG_METATILES * per * size]
-        assert len(d) == ORIG_METATILES * per * size
-        open(path, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+    append_tileset(FOREST_TS, ilex_forest_ORIG_TILES, ilex_forest_ORIG_METATILES, shrine + ctiles, metas, attrs)
     print('viridian_forest tileset: %d tiles, %d metatiles (shrine %s, %d crowns)' % (
-        ntiles, ORIG_METATILES + 1 + len(crowns), hex(SHRINE), len(crowns)))
+        ntiles, ilex_forest_ORIG_METATILES + 1 + len(crowns), hex(SHRINE), len(crowns)))
 
 
 def add_crowns(mp):
@@ -4386,18 +4235,18 @@ def add_crowns(mp):
     return mp
 
 
-def build():
-    pond = jmap.Map([''.join('~' if c == '~' else '.' for c in r) for r in PLAN])
-    m = [[0] * W for _ in range(H)]
-    for y in range(H):
-        for x in range(W):
-            c = PLAN[y][x]
+def ilex_forest_build():
+    pond = Map([''.join('~' if c == '~' else '.' for c in r) for r in ilex_forest_PLAN])
+    m = [[0] * ilex_forest_W for _ in range(ilex_forest_H)]
+    for y in range(ilex_forest_H):
+        for x in range(ilex_forest_W):
+            c = ilex_forest_PLAN[y][x]
             if c == 'T':
-                v = tree(x, y) | SOLID
+                v = ilex_forest_tree(x, y) | SOLID
             elif c == 'o':
                 v = 0x005 | SOLID                   # round bush
             elif c in '.C':
-                v = (0x133 if at(x, y - 1) == '~' else ((0x008, 0x009), (0x010, 0x011))[y % 2][x % 2]) | WALK
+                v = (0x133 if ilex_forest_at(x, y - 1) == '~' else ((0x008, 0x009), (0x010, 0x011))[y % 2][x % 2]) | WALK
             elif c == '"':
                 v = 0x00D | WALK
             elif c == '~':
@@ -4416,17 +4265,17 @@ def build():
     for j, row in enumerate(NORTH_GATE):
         for i, t in enumerate(row):
             m[j][i] = t | (WALK if (i, j) == NORTH_DOOR else SOLID)
-    r8 = jmap.load('Route8', 72)
+    r8 = load('Route8', 72)
     gx, gy = SOUTH_GATE
     for j in range(6):
         for i in range(7):
             m[gy + j][gx + i] = r8[7 + j][i]
-    assert all(m[y][x] for y in range(H) for x in range(W)), 'unfilled H cells'
+    assert all(m[y][x] for y in range(ilex_forest_H) for x in range(ilex_forest_W)), 'unfilled H cells'
     return m
 
 
 def gate34():
-    m = jmap.load('SaffronCity_NorthSouthEntrance', 9)
+    m = load('SaffronCity_NorthSouthEntrance', 9)
     for (x, y), v in GATE34_COUNTER.items():
         m[y][x] = v
     return m
@@ -4435,7 +4284,7 @@ def gate34():
 def crystal_check(m):
     """Print every tile whose walkability differs from Crystal's IlexForest (none expected
     beyond the ledges and the Cut tree described above)."""
-    cr = os.path.join(jmap.ROOT, '..', 'pokecrystal')
+    cr = os.path.join(GAME, '..', 'pokecrystal')
     coll = [l.split(';')[0].replace('tilecoll', '').strip().split(', ')
             for l in open(os.path.join(cr, 'data/tilesets/forest_collision.asm')) if l.strip().startswith('tilecoll')]
     blk = open(os.path.join(cr, 'maps/IlexForest.blk'), 'rb').read()
@@ -4455,35 +4304,41 @@ def crystal_check(m):
 
 
 def write_layout(name, lid, m, pri, sec, border):
-    out = os.path.join(jmap.ROOT, 'data/layouts', name)
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-        for row in m:
-            fh.write(struct.pack('<%dH' % len(row), *row))
-    if isinstance(border, str):
-        shutil.copy(os.path.join(jmap.ROOT, 'data/layouts', border, 'border.bin'), os.path.join(out, 'border.bin'))
-    else:
-        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-            fh.write(struct.pack('<4H', *border))
-    lj_path = os.path.join(jmap.ROOT, 'data/layouts/layouts.json')
-    lj = json.load(open(lj_path))
-    entry = {"id": lid, "name": name + '_Layout', "width": len(m[0]), "height": len(m),
-             "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
-             "border_filepath": "data/layouts/%s/border.bin" % name,
-             "blockdata_filepath": "data/layouts/%s/map.bin" % name}
-    have = [i for i, l in enumerate(lj['layouts']) if l and l.get('id') == lid]
-    if have:
-        lj['layouts'][have[0]] = entry
-    else:
-        lj['layouts'].append(entry)
-    with open(lj_path, 'w') as fh:
-        json.dump(lj, fh, indent=2)
-        fh.write('\n')
+    out = write_layout_bins(name, m, border)
+    layouts_json_upsert([layout_entry(name, lid, m, pri, sec)])
     print('wrote', out, len(m[0]), 'x', len(m))
 
 
-if __name__ == '__main__':
-    m = build()
+def gen_ilex_forest(argv=()):
+    """Generate Ilex Forest (General + ViridianForest tilesets) and the Route 34 gate's layout.
+
+    tools/tbd.py gen ilex_forest     layouts IlexForest and Route34IlexForestGate (+ layouts.json),
+                                   and the shrine metatile appended to the ViridianForest tileset
+
+    Trees are Viridian Forest's tall trees. They need an odd number of rows to close and Crystal's
+    runs are even, so each run's crown (0x288/0x28A) is drawn on the tile above it, over whatever
+    is there (ground, tall grass, a bush, a ledge): new metatiles whose bottom layer is that tile
+    flattened and whose top layer is the crown, layer NORMAL, so you walk behind it. Behaviour and
+    collision stay the base tile's. Small trees ('o') are all round bushes, as Crystal draws them.
+
+    The plan keeps Crystal's tile coordinates 1:1 (15x27 blocks = 30x54 tiles). The layout adds a
+    ring of PAD = 2 tree tiles (34x58): Crystal's forest walks right up to the map
+    edge, and FireRed's 2x2 border can't close a tree above or beside walkable ground, so trees
+    there were cut off. So map.json and scripts use Crystal's coordinates + (2,2). Every tile is
+    walkable exactly where Crystal's is (the check at the end compares with pokecrystal), except:
+    Crystal's ledges are flagged on the tile you stand on, FireRed's on the tile you jump over, so
+    the fence tiles behind Crystal's ledges become FireRed ledges ((22,3) (24,3) (25,3) and
+    (23,23) (24,23) (26,23) south, (14,14) (14,15) (22,22) west, (27,22) east); and the Cut tree
+    (8,25) is walkable ground under an OBJ_EVENT_GFX_CUT_TREE object (IlexForest/map.json).
+    Legend:  T  Viridian Forest tree, 2 tiles wide (left half on even x)
+         o  small tree: a round bush
+         .  ground   "  tall grass (wild encounters)   ~  pond   C  ground under the Cut tree
+         v < >  ledges (jump down / west / east)   w e  bottom corners of a < / > column
+         S  sign   P  shrine (our own metatile SHRINE)   H  gate buildings, stamped: north (0-5, 0-5) door (1,5); south =
+         Route 8's gate without its east strip, (3,39), arrow door (3,42)
+    The Route 34 gate is Saffron's north-south gate with a counter at (7-8, 3-4) for the teacher.
+    """
+    m = ilex_forest_build()
     crystal_check(m)
     write_layout('IlexForest', 'LAYOUT_ILEX_FOREST', add_crowns(pad(m)), 'gTileset_General', 'gTileset_ViridianForest',
                  [t | SOLID for t in ROW_A + ROW_B])
@@ -4491,19 +4346,11 @@ if __name__ == '__main__':
                  'gTileset_GenericBuilding2', 'SaffronCity_NorthSouthEntrance')
 
 
-# @@section gen_prof_elm_sprite
-"""Generate the Professor Elm overworld sheet (9 frames, 16x32, npc_pink palette).
+# ---------------------------------------------------------------------------------------------
+# gen_prof_elm_sprite
 
-A hand repaint of FireRed's scientist sheet: new hair, small round glasses,
-open lab coat over a blue shirt, dark trousers. Also writes preview renders.
-"""
-import os
-from PIL import Image
-
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE = os.path.join(ROOT, 'pokeTBD/graphics/object_events/pics/people')
 PALDIR = os.path.join(ROOT, 'pokeTBD/graphics/object_events/palettes')
-RENDERS = os.path.join(ROOT, 'renders')
 HEX = '0123456789ABCDEF'
 
 
@@ -4514,6 +4361,7 @@ def read_pal(name):
 
 
 def load_frames(name):
+    from PIL import Image
     im = Image.open(os.path.join(PEOPLE, name + '.png'))
     n = im.size[0] // 16
     return [[[im.getpixel((f * 16 + x, y)) for x in range(16)] for y in range(32)] for f in range(n)], im.getpalette()[:48]
@@ -4529,9 +4377,9 @@ def put(frame, row, text, col=0):
 
 # npc_white -> npc_pink index remap for everything not repainted by hand:
 # tie (6) -> shirt blue (8); stray hair tones -> brown (4) / dark (A).
-REMAP = {5: 3, 6: 8, 7: 10}
+prof_elm_sprite_REMAP = {5: 3, 6: 8, 7: 10}
 
-HEAD_FRONT = [  # rows 10..20 of the standing frame
+prof_elm_sprite_HEAD_FRONT = [  # rows 10..20 of the standing frame
     "........AA......",
     "......AA44A.....",
     "....AA4344AA....",
@@ -4544,7 +4392,7 @@ HEAD_FRONT = [  # rows 10..20 of the standing frame
     "..F4DEFCCFED4F..",
     "...F3DD22DD3F...",
 ]
-HEAD_BACK = [  # rows 10..22
+prof_elm_sprite_HEAD_BACK = [  # rows 10..22
     "......AA........",
     ".....A44AA......",
     "....AA4434AA....",
@@ -4559,7 +4407,7 @@ HEAD_BACK = [  # rows 10..22
     "...FF433334FF...",
     "..FBDFFFFFFDBF..",
 ]
-HEAD_SIDE = [  # rows 10..21
+prof_elm_sprite_HEAD_SIDE = [  # rows 10..21
     ".......AA.......",
     "......A44AA.....",
     "....AA4344AA....",
@@ -4575,21 +4423,21 @@ HEAD_SIDE = [  # rows 10..21
 ]
 
 
-def build():
+def prof_elm_sprite_build():
     sci, _ = load_frames('scientist')
-    frames = [[[REMAP.get(p, p) for p in row] for row in fr] for fr in sci[:9]]
+    frames = [[[prof_elm_sprite_REMAP.get(p, p) for p in row] for row in fr] for fr in sci[:9]]
 
     # heads: standing frames, then walk frames one pixel lower
     for f, dy in ((0, 0), (3, 1), (4, 1)):
-        for i, t in enumerate(HEAD_FRONT):
+        for i, t in enumerate(prof_elm_sprite_HEAD_FRONT):
             put(frames[f], 10 + i + dy, t)
-    for i, t in enumerate(HEAD_BACK):
+    for i, t in enumerate(prof_elm_sprite_HEAD_BACK):
         put(frames[1], 10 + i, t)
     for f in (5, 6):
-        for i, t in enumerate(HEAD_BACK[:11]):
+        for i, t in enumerate(prof_elm_sprite_HEAD_BACK[:11]):
             put(frames[f], 11 + i, t)
     for f, dy in ((2, 0), (7, 1), (8, 1)):
-        for i, t in enumerate(HEAD_SIDE):
+        for i, t in enumerate(prof_elm_sprite_HEAD_SIDE):
             put(frames[f], 10 + i + dy, t)
 
     # back walk frames: neck row sits between the raised hands
@@ -4615,28 +4463,67 @@ def build():
     return frames
 
 
-def sheet(frames, pal):
-    im = Image.new('P', (16 * len(frames), 32), 0)
+# ---- shared by the overworld sprite generators (Elm, the rivals, Falkner, Bugsy, Farfetch'd).
+# Each generator keeps its own pixels, palette, close-up framing and extra previews.
+
+def sprite_sheet(frames, pal):
+    """Frames (rows of colour indices, all one size) side by side as an indexed image."""
+    from PIL import Image
+    h, w = len(frames[0]), len(frames[0][0])
+    im = Image.new('P', (w * len(frames), h), 0)
     im.putpalette(pal + [0] * (768 - len(pal)))
     for f, fr in enumerate(frames):
-        for y in range(32):
-            for x in range(16):
-                im.putpixel((f * 16 + x, y), fr[y][x])
+        for y in range(h):
+            for x in range(w):
+                im.putpixel((f * w + x, y), fr[y][x])
     return im
 
 
-def main():
-    pal = read_pal('npc_pink')
-    frames = build()
-    im = sheet(frames, pal)
-    out = os.path.join(PEOPLE, 'prof_elm.png')
+def export_sprite(frames, pal, out, title, scale=10):
+    """Write the game's sheet to OUT (4-bit indexed, index 0 transparent) and an enlarged RGB
+    preview to renders/TITLE_sheet.png. Returns (indexed sheet, RGB sheet) for further previews."""
+    from PIL import Image
+    im = sprite_sheet(frames, pal)
     im.save(out, bits=4, transparency=0)
-
     os.makedirs(RENDERS, exist_ok=True)
-    bg = tuple(pal[:3])
-    S = 10
     rgb = im.convert('RGB')
-    rgb.resize((rgb.width * S, rgb.height * S), Image.NEAREST).save(os.path.join(RENDERS, 'ProfElm_sheet.png'))
+    rgb.resize((rgb.width * scale, rgb.height * scale), Image.NEAREST).save(os.path.join(RENDERS, title + '_sheet.png'))
+    return im, rgb
+
+
+def sprite_closeup(rgb, bg, title, top, scale=20):
+    """renders/TITLE_closeup.png: the three standing poses (south, north, west) from row TOP down,
+    on a 48x24 background of colour BG, enlarged SCALE times."""
+    from PIL import Image
+    close = Image.new('RGB', (48, 24), bg)
+    for i in range(3):
+        close.paste(rgb.crop((i * 16, top, i * 16 + 16, 32)), (i * 16, 0))
+    close.resize((48 * scale, 24 * scale), Image.NEAREST).save(os.path.join(RENDERS, title + '_closeup.png'))
+
+
+def print_frames(frames, first_row):
+    """Print the frames side by side as hex from FIRST_ROW down ('.' = transparent)."""
+    for y in range(first_row, len(frames[0])):
+        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+
+
+def indices_used(frames):
+    return sorted({p for fr in frames for r in fr for p in r})
+
+
+def gen_prof_elm_sprite(argv=()):
+    """Generate the Professor Elm overworld sheet (9 frames, 16x32, npc_pink palette).
+
+    A hand repaint of FireRed's scientist sheet: new hair, small round glasses,
+    open lab coat over a blue shirt, dark trousers. Also writes preview renders.
+    """
+    from PIL import Image
+    pal = read_pal('npc_pink')
+    frames = prof_elm_sprite_build()
+    out = os.path.join(PEOPLE, 'prof_elm.png')
+    S = 10
+    im, rgb = export_sprite(frames, pal, out, 'ProfElm', S)
+    bg = tuple(pal[:3])
 
     cmp_ = Image.new('RGB', (160, 96), bg)
     cmp_.paste(rgb, (0, 0))
@@ -4645,32 +4532,16 @@ def main():
     cmp_.resize((160 * S, 96 * S), Image.NEAREST).save(os.path.join(RENDERS, 'ProfElm_compare.png'))
 
     # close-up of the three standing poses at 20x
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 9, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * 20, 24 * 20), Image.NEAREST).save(os.path.join(RENDERS, 'ProfElm_closeup.png'))
+    sprite_closeup(rgb, bg, 'ProfElm', top=9)
 
-    used = sorted({p for fr in frames for r in fr for p in r})
-    print('wrote', out, im.size, 'indices used', used)
-    for y in range(9, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+    print('wrote', out, im.size, 'indices used', indices_used(frames))
+    print_frames(frames, 9)
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# gen_rival_sprites
 
-# @@section gen_rival_sprites
-"""Generate the GOLD and SILVER overworld sheets (9 frames, 16x32, npc_blue palette).
-
-GOLD is a hand repaint of FireRed's youngster sheet; SILVER of the rival (Blue)
-sheet with a new head. Also writes preview renders. Sibling of
-gen_prof_elm_sprite.py, whose helpers it reuses.
-"""
-import os
-from PIL import Image
-from gen_prof_elm_sprite import PEOPLE, RENDERS, HEX, read_pal, load_frames, put, sheet
-
-PAL = 'npc_blue'
+rival_sprites_PAL = 'npc_blue'
 
 
 def copy_head(src, new, stand, walk, rows):
@@ -4879,36 +4750,24 @@ SILVER_BODY = [
 ]
 
 
-# ------------------------------------------------------------------ output
-def dump(frames):
-    for y in range(9, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+def gen_rival_sprites(argv=()):
+    """Generate the GOLD and SILVER overworld sheets (9 frames, 16x32, npc_blue palette).
 
-
-def closeup(rgb, bg, path, scale=20):
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 8, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * scale, 24 * scale), Image.NEAREST).save(path)
-
-
-def main():
-    pal = read_pal(PAL)
+    GOLD is a hand repaint of FireRed's youngster sheet; SILVER of the rival (Blue)
+    sheet with a new head. Also writes preview renders. Sibling of
+    gen_prof_elm_sprite.py, whose helpers it reuses.
+    """
+    from PIL import Image
+    pal = read_pal(rival_sprites_PAL)
     bg = tuple(pal[:3])
-    S = 10
-    os.makedirs(RENDERS, exist_ok=True)
     stands = []
     for name, title, builder in (('gold', 'Gold', build_gold), ('silver', 'Silver', build_silver)):
         frames = builder()
-        im = sheet(frames, pal)
-        out = os.path.join(PEOPLE, name + '.png')
-        im.save(out, bits=4, transparency=0)
-        rgb = im.convert('RGB')
-        rgb.resize((rgb.width * S, rgb.height * S), Image.NEAREST).save(os.path.join(RENDERS, title + '_sheet.png'))
-        closeup(rgb, bg, os.path.join(RENDERS, title + '_closeup.png'))
+        im, rgb = export_sprite(frames, pal, os.path.join(PEOPLE, name + '.png'), title)
+        sprite_closeup(rgb, bg, title, top=8)
         stands.append(rgb.crop((0, 0, 48, 32)))
-        print(name, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
-        dump(frames)
+        print(name, im.size, 'indices', indices_used(frames))
+        print_frames(frames, 9)
 
     # Gold, Silver, RED and Elm standing poses (south, north, west) side by side
     for n in ('red_normal', 'prof_elm'):
@@ -4925,25 +4784,14 @@ def main():
     cmp_.resize((cmp_.width * 8, cmp_.height * 8), Image.NEAREST).save(os.path.join(RENDERS, 'Rivals_compare.png'))
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# gen_falkner_sprite
 
-# @@section gen_falkner_sprite
-"""Generate the FALKNER overworld sheet (9 frames, 16x32, npc_pink palette).
-
-A hand repaint of FireRed's black belt sheet (gi body, wide trousers) with a
-new head: blue hair swept over one eye, light blue kimono top, dark hakama.
-Sibling of gen_prof_elm_sprite.py, whose helpers it reuses.
-"""
-import os
-from PIL import Image
-from gen_prof_elm_sprite import PEOPLE, RENDERS, HEX, read_pal, load_frames, put, sheet
-
-PAL = 'npc_pink'
+falkner_sprite_PAL = 'npc_pink'
 # npc_white -> npc_pink for anything not repainted by hand
-REMAP = {5: 9, 6: 9, 7: 10, 11: 8, 12: 9, 14: 8}
+falkner_sprite_REMAP = {5: 9, 6: 9, 7: 10, 11: 8, 12: 9, 14: 8}
 
-HEAD_FRONT = [  # rows 11..22 of the standing frame
+falkner_sprite_HEAD_FRONT = [  # rows 11..22 of the standing frame
     "......AAAA......",
     "....AA9999AA....",
     "...A99889999A...",
@@ -4957,7 +4805,7 @@ HEAD_FRONT = [  # rows 11..22 of the standing frame
     "...F9A322233F...",
     "..D8943333498D..",
 ]
-HEAD_BACK = [
+falkner_sprite_HEAD_BACK = [
     "......AAAA......",
     "....AA9999AA....",
     "...A99998899A...",
@@ -4971,7 +4819,7 @@ HEAD_BACK = [
     "...FAAAAAAAAF...",
     "..D89AAAAAA98D..",
 ]
-HEAD_SIDE = [
+falkner_sprite_HEAD_SIDE = [
     "......AAAA......",
     "....AA9999AA....",
     "...A98899999A...",
@@ -5057,10 +4905,10 @@ BODY = {
 }
 
 
-def build():
+def falkner_sprite_build():
     src, _ = load_frames('black_belt')
     src = src[:9]
-    new = [[[REMAP.get(p, p) for p in row] for row in fr] for fr in src]
+    new = [[[falkner_sprite_REMAP.get(p, p) for p in row] for row in fr] for fr in src]
 
     def head(f, rows, dy):
         # keep the raised hands of the walk frames, which sit beside the head
@@ -5073,9 +4921,9 @@ def build():
         for y, x, p in keep:
             new[f][y][x] = p
 
-    for f, rows, dy in ((0, HEAD_FRONT, 0), (3, HEAD_FRONT, 1), (4, HEAD_FRONT, 1),
-                        (1, HEAD_BACK, 0), (5, HEAD_BACK, 1), (6, HEAD_BACK, 1),
-                        (2, HEAD_SIDE, 0), (7, HEAD_SIDE, 1), (8, HEAD_SIDE, 1)):
+    for f, rows, dy in ((0, falkner_sprite_HEAD_FRONT, 0), (3, falkner_sprite_HEAD_FRONT, 1), (4, falkner_sprite_HEAD_FRONT, 1),
+                        (1, falkner_sprite_HEAD_BACK, 0), (5, falkner_sprite_HEAD_BACK, 1), (6, falkner_sprite_HEAD_BACK, 1),
+                        (2, falkner_sprite_HEAD_SIDE, 0), (7, falkner_sprite_HEAD_SIDE, 1), (8, falkner_sprite_HEAD_SIDE, 1)):
         head(f, rows, dy)
     for f, (y0, rows) in BODY.items():
         for i, t in enumerate(rows):
@@ -5089,44 +4937,30 @@ def build():
     return new
 
 
-def main():
-    pal = read_pal(PAL)
-    bg = tuple(pal[:3])
-    frames = build()
-    im = sheet(frames, pal)
+def gen_falkner_sprite(argv=()):
+    """Generate the FALKNER overworld sheet (9 frames, 16x32, npc_pink palette).
+
+    A hand repaint of FireRed's black belt sheet (gi body, wide trousers) with a
+    new head: blue hair swept over one eye, light blue kimono top, dark hakama.
+    Sibling of gen_prof_elm_sprite.py, whose helpers it reuses.
+    """
+    pal = read_pal(falkner_sprite_PAL)
+    frames = falkner_sprite_build()
     out = os.path.join(PEOPLE, 'falkner.png')
-    im.save(out, bits=4, transparency=0)
-    os.makedirs(RENDERS, exist_ok=True)
-    rgb = im.convert('RGB')
-    rgb.resize((rgb.width * 10, rgb.height * 10), Image.NEAREST).save(os.path.join(RENDERS, 'Falkner_sheet.png'))
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 8, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * 20, 24 * 20), Image.NEAREST).save(os.path.join(RENDERS, 'Falkner_closeup.png'))
-    print('wrote', out, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
-    for y in range(9, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+    im, rgb = export_sprite(frames, pal, out, 'Falkner')
+    sprite_closeup(rgb, tuple(pal[:3]), 'Falkner', top=8)
+    print('wrote', out, im.size, 'indices', indices_used(frames))
+    print_frames(frames, 9)
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# gen_bugsy_sprite
 
-# @@section gen_bugsy_sprite
-"""Generate the BUGSY overworld sheet (9 frames, 16x32, npc_green palette).
-
-A hand repaint of FireRed's bug catcher sheet: the straw hat is replaced by a
-new head with a short orchid-purple bob, the shirt becomes a green top and the
-shorts khaki. Sibling of gen_prof_elm_sprite.py, whose helpers it reuses.
-"""
-import os
-from PIL import Image
-from gen_prof_elm_sprite import PEOPLE, RENDERS, HEX, read_pal, load_frames, put, sheet
-
-PAL = 'npc_green'
+bugsy_sprite_PAL = 'npc_green'
 # body rows only: shirt pinks -> greens, green shorts -> khaki
 BODY_REMAP = {12: 9, 11: 8, 13: 10, 9: 6, 10: 7, 6: 9}
 
-HEAD_FRONT = [  # rows 12..23 of the standing frame
+bugsy_sprite_HEAD_FRONT = [  # rows 12..23 of the standing frame
     "......DDDD......",
     "....DDBBBBDD....",
     "...DBBEEBBBBD...",
@@ -5140,7 +4974,7 @@ HEAD_FRONT = [  # rows 12..23 of the standing frame
     ".DCC33422433CCD.",
     "..DDF433334FDD..",
 ]
-HEAD_BACK = [
+bugsy_sprite_HEAD_BACK = [
     "......DDDD......",
     "....DDBBBBDD....",
     "...DBBBBEEBBD...",
@@ -5154,7 +4988,7 @@ HEAD_BACK = [
     ".DCCCBCCBCBCCCD.",
     "..DDDCCCCCCDDD..",
 ]
-HEAD_SIDE = [
+bugsy_sprite_HEAD_SIDE = [
     "......DDDD......",
     "....DDBBBBDD....",
     "...DBEEBBBBBD...",
@@ -5174,13 +5008,13 @@ STAMPS = [
 ]
 
 
-def build():
+def bugsy_sprite_build():
     src, _ = load_frames('bug_catcher')
     src = src[:9]
     new = [[row[:] for row in fr] for fr in src]
-    for f, rows, dy in ((0, HEAD_FRONT, 0), (3, HEAD_FRONT, 1), (4, HEAD_FRONT, 1),
-                        (1, HEAD_BACK, 0), (5, HEAD_BACK, 1), (6, HEAD_BACK, 1),
-                        (2, HEAD_SIDE, 0), (7, HEAD_SIDE, 1), (8, HEAD_SIDE, 1)):
+    for f, rows, dy in ((0, bugsy_sprite_HEAD_FRONT, 0), (3, bugsy_sprite_HEAD_FRONT, 1), (4, bugsy_sprite_HEAD_FRONT, 1),
+                        (1, bugsy_sprite_HEAD_BACK, 0), (5, bugsy_sprite_HEAD_BACK, 1), (6, bugsy_sprite_HEAD_BACK, 1),
+                        (2, bugsy_sprite_HEAD_SIDE, 0), (7, bugsy_sprite_HEAD_SIDE, 1), (8, bugsy_sprite_HEAD_SIDE, 1)):
         fr = new[f]
         for y in range(24 + dy, 32):
             fr[y] = [BODY_REMAP.get(p, p) for p in fr[y]]
@@ -5198,40 +5032,26 @@ def build():
     return new
 
 
-def main():
-    pal = read_pal(PAL)
-    bg = tuple(pal[:3])
-    frames = build()
-    im = sheet(frames, pal)
+def gen_bugsy_sprite(argv=()):
+    """Generate the BUGSY overworld sheet (9 frames, 16x32, npc_green palette).
+
+    A hand repaint of FireRed's bug catcher sheet: the straw hat is replaced by a
+    new head with a short orchid-purple bob, the shirt becomes a green top and the
+    shorts khaki. Sibling of gen_prof_elm_sprite.py, whose helpers it reuses.
+    """
+    pal = read_pal(bugsy_sprite_PAL)
+    frames = bugsy_sprite_build()
     out = os.path.join(PEOPLE, 'bugsy.png')
-    im.save(out, bits=4, transparency=0)
-    os.makedirs(RENDERS, exist_ok=True)
-    rgb = im.convert('RGB')
-    rgb.resize((rgb.width * 10, rgb.height * 10), Image.NEAREST).save(os.path.join(RENDERS, 'Bugsy_sheet.png'))
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 8, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * 20, 24 * 20), Image.NEAREST).save(os.path.join(RENDERS, 'Bugsy_closeup.png'))
-    print('wrote', out, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
-    for y in range(11, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+    im, rgb = export_sprite(frames, pal, out, 'Bugsy')
+    sprite_closeup(rgb, tuple(pal[:3]), 'Bugsy', top=8)
+    print('wrote', out, im.size, 'indices', indices_used(frames))
+    print_frames(frames, 11)
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# gen_farfetchd_sprite
 
-# @@section gen_farfetchd_sprite
-"""Generate the FARFETCH'D overworld sheet (3 frames: down, up, left; 16x16, npc_green palette),
-the size and layout of FireRed's Pidgey sheet. Drawn here: a brown duck with a cream face and a
-yellow beak, holding a green leek with a white stalk (npc_green: 1-4 creams and browns, 5-6
-yellows, 8-9 greens, E white, F black outline).
-  graphics/object_events/pics/pokemon/farfetchd.png  (OBJ_EVENT_GFX_FARFETCHD)
-"""
-import os
-from PIL import Image
-from gen_prof_elm_sprite import RENDERS, HEX, read_pal
-
-OUT = os.path.join(os.path.dirname(RENDERS), 'pokeTBD/graphics/object_events/pics/pokemon/farfetchd.png')
+farfetchd_sprite_OUT = os.path.join(os.path.dirname(RENDERS), 'pokeTBD/graphics/object_events/pics/pokemon/farfetchd.png')
 FRAMES = [
     [  # facing down
         "................",
@@ -5290,41 +5110,25 @@ FRAMES = [
 ]
 
 
-def main():
+def gen_farfetchd_sprite(argv=()):
+    """Generate the FARFETCH'D overworld sheet (3 frames: down, up, left; 16x16, npc_green palette),
+    the size and layout of FireRed's Pidgey sheet. Drawn here: a brown duck with a cream face and a
+    yellow beak, holding a green leek with a white stalk (npc_green: 1-4 creams and browns, 5-6
+    yellows, 8-9 greens, E white, F black outline).
+    graphics/object_events/pics/pokemon/farfetchd.png  (OBJ_EVENT_GFX_FARFETCHD)
+    """
     pal = read_pal('npc_green')
-    im = Image.new('P', (16 * len(FRAMES), 16), 0)
-    im.putpalette(pal + [0] * (768 - len(pal)))
-    px = im.load()
     for f, rows in enumerate(FRAMES):
         assert len(rows) == 16 and all(len(r) == 16 for r in rows), f
-        for y, r in enumerate(rows):
-            for x, ch in enumerate(r):
-                px[f * 16 + x, y] = 0 if ch == '.' else HEX.index(ch)
-    im.save(OUT, bits=4, transparency=0)
-    os.makedirs(RENDERS, exist_ok=True)
-    im.convert('RGB').resize((im.width * 12, im.height * 12), Image.NEAREST).save(os.path.join(RENDERS, 'Farfetchd_sheet.png'))
-    print('wrote', OUT, im.size)
+    frames = [[[0 if ch == '.' else HEX.index(ch) for ch in r] for r in rows] for rows in FRAMES]
+    im, _ = export_sprite(frames, pal, farfetchd_sprite_OUT, 'Farfetchd', scale=12)
+    print('wrote', farfetchd_sprite_OUT, im.size)
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# gen_unown_puzzle_art
 
-# @@section gen_unown_puzzle_art
-"""Generate the Ruins of Alph sliding-puzzle tablets (Kabuto, Omanyte,
-Aerodactyl, Ho-Oh): 96x96, 4bpp indexed, one shared palette.
-
-Each picture is drawn from geometric shapes into a raised/recessed mask at 4x
-and then shaded as a stone relief (lit from the top left). Nothing is traced
-from another game's graphics.
-"""
-import math
-import os
-import random
-from PIL import Image, ImageDraw
-
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'pokeTBD/graphics/unown_puzzle')
-RENDERS = os.path.join(ROOT, 'renders')
+unown_puzzle_art_OUT = os.path.join(ROOT, 'pokeTBD/graphics/unown_puzzle')
 N, SS = 96, 4
 
 PALETTE = [
@@ -5342,6 +5146,7 @@ PALETTE = [
 
 class Canvas:
     def __init__(self):
+        from PIL import Image, ImageDraw
         self.im = Image.new('L', (N * SS, N * SS), 0)
         self.d = ImageDraw.Draw(self.im)
 
@@ -5388,6 +5193,7 @@ class Canvas:
             d.rectangle((k, k, e - 1 - k, e - 1 - k), outline=0)
 
     def mask(self):
+        from PIL import Image
         small = self.im.resize((N, N), Image.BOX)
         return [[small.getpixel((x, y)) >= 128 for x in range(N)] for y in range(N)]
 
@@ -5590,10 +5396,11 @@ def ho_oh():
     return c.mask()
 
 
-PICTURES = (('kabuto', kabuto), ('omanyte', omanyte), ('aerodactyl', aerodactyl), ('ho_oh', ho_oh))
+unown_puzzle_art_PICTURES = (('kabuto', kabuto), ('omanyte', omanyte), ('aerodactyl', aerodactyl), ('ho_oh', ho_oh))
 
 
 def to_image(px):
+    from PIL import Image
     im = Image.new('P', (N, N), 0)
     flat = [v for c in PALETTE for v in c]
     im.putpalette(flat + [0] * (768 - len(flat)))
@@ -5617,18 +5424,26 @@ def piece_report(name, m, px):
     return worst
 
 
-def main():
-    os.makedirs(OUT, exist_ok=True)
+def gen_unown_puzzle_art(argv=()):
+    """Generate the Ruins of Alph sliding-puzzle tablets (Kabuto, Omanyte,
+    Aerodactyl, Ho-Oh): 96x96, 4bpp indexed, one shared palette.
+
+    Each picture is drawn from geometric shapes into a raised/recessed mask at 4x
+    and then shaded as a stone relief (lit from the top left). Nothing is traced
+    from another game's graphics.
+    """
+    from PIL import Image
+    os.makedirs(unown_puzzle_art_OUT, exist_ok=True)
     os.makedirs(RENDERS, exist_ok=True)
-    with open(os.path.join(OUT, 'tablets.pal'), 'w', newline='') as f:
+    with open(os.path.join(unown_puzzle_art_OUT, 'tablets.pal'), 'w', newline='') as f:
         f.write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % c for c in PALETTE))
     S = 5
     allim = Image.new('RGB', (4 * (N * S + 10) + 10, N * S + 20), (30, 30, 30))
-    for i, (name, fn) in enumerate(PICTURES):
+    for i, (name, fn) in enumerate(unown_puzzle_art_PICTURES):
         m = fn()
         px = shade(m, name)
         im = to_image(px)
-        im.save(os.path.join(OUT, name + '.png'), bits=4)
+        im.save(os.path.join(unown_puzzle_art_OUT, name + '.png'), bits=4)
         print(name, 'colours used', sorted({p for r in px for p in r}), 'min piece detail', piece_report(name, m, px))
         rgb = im.convert('RGB')
         allim.paste(rgb.resize((N * S, N * S), Image.NEAREST), (10 + i * (N * S + 10), 10))
@@ -5643,34 +5458,13 @@ def main():
     allim.save(os.path.join(RENDERS, 'UnownPuzzle_all.png'))
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# gen_unown_puzzle_ui
 
-# @@section gen_unown_puzzle_ui
-"""Generate the Unown puzzle screen's frame, slots, hint plate and cursor.
-
-Writes, under pokeTBD/graphics/unown_puzzle/:
-  ui.png      BG tileset (8 tiles wide), 4bpp, its palette is the UI palette
-  cursor.png  32x32 cursor sprite (corner brackets), same palette
-
-The tile order below must match the UI_TILE_* defines in src/unown_puzzle.c.
-
-With --placeholders it also writes numbered-grid placeholder pictures
-(kabuto/omanyte/aerodactyl/ho_oh.png, 96x96) but only where no picture exists
-yet, so it never overwrites the real art.
-
-A mock-up of the whole screen is written to renders/UnownPuzzle_mockup.png.
-"""
-import os
-import sys
-from PIL import Image
-
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 GFX = os.path.join(ROOT, 'pokeTBD/graphics/unown_puzzle')
-RENDERS = os.path.join(ROOT, 'renders')
-PICTURES = ('kabuto', 'omanyte', 'aerodactyl', 'ho_oh')
+unown_puzzle_ui_PICTURES = ('kabuto', 'omanyte', 'aerodactyl', 'ho_oh')
 
-PAL = [
+unown_puzzle_ui_PAL = [
     (24, 24, 32),     # 0  backdrop (transparent on the cursor sprite)
     (248, 248, 248),  # 1  white: plate fill
     (88, 88, 96),     # 2  text
@@ -5699,13 +5493,13 @@ T_PLATE = 31        # 9 tiles: TL, T, TR, L, M, R, BL, B, BR
 NUM_TILES = 40
 
 
-def blank(w, h, c=0):
+def unown_puzzle_ui_blank(w, h, c=0):
     return [[c] * w for _ in range(h)]
 
 
 def wall_block():
     """16x16 brick pattern."""
-    g = blank(16, 16, 5)
+    g = unown_puzzle_ui_blank(16, 16, 5)
     for y in range(16):
         for x in range(16):
             row = y // 8
@@ -5723,7 +5517,7 @@ def wall_block():
 def frame_block():
     """24x24 picture of a framed box; its corners/edges become frame tiles."""
     n = 24
-    g = blank(n, n, 0)
+    g = unown_puzzle_ui_blank(n, n, 0)
     bands = [8, 7, 7, 6, 5, 4, 8]  # outer->inner, 7 px; px 7 stays inside
     for y in range(n):
         for x in range(n):
@@ -5738,7 +5532,7 @@ def frame_block():
 
 
 def ring_block():
-    g = blank(24, 24, 9)
+    g = unown_puzzle_ui_blank(24, 24, 9)
     for y in range(24):
         for x in range(24):
             if x == 0 or y == 0 or x == 23 or y == 23:
@@ -5755,7 +5549,7 @@ def ring_block():
 
 
 def void_block():
-    g = blank(24, 24, 13)
+    g = unown_puzzle_ui_blank(24, 24, 13)
     for y in range(24):
         for x in range(24):
             if x <= 1 or y <= 1:
@@ -5770,7 +5564,7 @@ def void_block():
 
 
 def plate_block():
-    g = blank(24, 24, 1)
+    g = unown_puzzle_ui_blank(24, 24, 1)
     for y in range(24):
         for x in range(24):
             d = min(x, y, 23 - x, 23 - y)
@@ -5792,7 +5586,7 @@ def tiles_from(block, w_tiles, h_tiles):
 
 
 def build_tiles():
-    tiles = [blank(8, 8, 0)]
+    tiles = [unown_puzzle_ui_blank(8, 8, 0)]
     tiles += tiles_from(wall_block(), 2, 2)
     f = tiles_from(frame_block(), 3, 3)
     tiles += [f[0], f[1], f[2], f[3], f[5], f[6], f[7], f[8]]
@@ -5804,7 +5598,7 @@ def build_tiles():
 
 
 def cursor_sprite():
-    g = blank(32, 32, 0)
+    g = unown_puzzle_ui_blank(32, 32, 0)
     arm = 9
     for y in range(32):
         for x in range(32):
@@ -5833,6 +5627,7 @@ def flat_pal(pal):
 
 
 def save_indexed(grid, path, pal):
+    from PIL import Image
     h, w = len(grid), len(grid[0])
     im = Image.new('P', (w, h), 0)
     im.putpalette(flat_pal(pal))
@@ -5859,7 +5654,7 @@ DIGITS = {
 
 def placeholder(name):
     pal = [(255, 0, 255), (48, 34, 28), (132, 102, 74), (214, 186, 140)] + [(0, 0, 0)] * 12
-    g = blank(96, 96, 2)
+    g = unown_puzzle_ui_blank(96, 96, 2)
     for p in range(16):
         ox, oy = (p % 4) * 24, (p // 4) * 24
         for y in range(24):
@@ -5880,14 +5675,15 @@ def placeholder(name):
 
 def mockup(tiles, cursor):
     """Full 240x160 screen as the game lays it out (see UnownPuzzle_DrawBoard)."""
-    scr = Image.new('RGB', (240, 160), PAL[0])
+    from PIL import Image
+    scr = Image.new('RGB', (240, 160), unown_puzzle_ui_PAL[0])
     pic_path = os.path.join(GFX, 'kabuto.png')
     pic = Image.open(pic_path).convert('RGB') if os.path.exists(pic_path) else None
 
     def put_tile(t, tx, ty):
         for y in range(8):
             for x in range(8):
-                scr.putpixel((tx * 8 + x, ty * 8 + y), PAL[tiles[t][y][x]])
+                scr.putpixel((tx * 8 + x, ty * 8 + y), unown_puzzle_ui_PAL[tiles[t][y][x]])
 
     for ty in range(20):
         for tx in range(30):
@@ -5929,26 +5725,40 @@ def mockup(tiles, cursor):
     for y in range(32):
         for x in range(32):
             if cursor[y][x]:
-                scr.putpixel((48 - 4 + x, 8 - 4 + y), PAL[cursor[y][x]])
+                scr.putpixel((48 - 4 + x, 8 - 4 + y), unown_puzzle_ui_PAL[cursor[y][x]])
     os.makedirs(RENDERS, exist_ok=True)
     scr.resize((720, 480), Image.NEAREST).save(os.path.join(RENDERS, 'UnownPuzzle_mockup.png'))
 
 
-def main():
+def gen_unown_puzzle_ui(argv=()):
+    """Generate the Unown puzzle screen's frame, slots, hint plate and cursor.
+
+    Writes, under pokeTBD/graphics/unown_puzzle/:
+    ui.png      BG tileset (8 tiles wide), 4bpp, its palette is the UI palette
+    cursor.png  32x32 cursor sprite (corner brackets), same palette
+
+    The tile order below must match the UI_TILE_* defines in src/unown_puzzle.c.
+
+    With --placeholders it also writes numbered-grid placeholder pictures
+    (kabuto/omanyte/aerodactyl/ho_oh.png, 96x96) but only where no picture exists
+    yet, so it never overwrites the real art.
+
+    A mock-up of the whole screen is written to renders/UnownPuzzle_mockup.png.
+    """
     os.makedirs(GFX, exist_ok=True)
     tiles = build_tiles()
-    sheet = blank(64, (NUM_TILES // 8) * 8, 0)
+    sheet = unown_puzzle_ui_blank(64, (NUM_TILES // 8) * 8, 0)
     for i, t in enumerate(tiles):
         ox, oy = (i % 8) * 8, (i // 8) * 8
         for y in range(8):
             for x in range(8):
                 sheet[oy + y][ox + x] = t[y][x]
-    save_indexed(sheet, os.path.join(GFX, 'ui.png'), PAL)
+    save_indexed(sheet, os.path.join(GFX, 'ui.png'), unown_puzzle_ui_PAL)
     cur = cursor_sprite()
-    save_indexed(cur, os.path.join(GFX, 'cursor.png'), PAL)
+    save_indexed(cur, os.path.join(GFX, 'cursor.png'), unown_puzzle_ui_PAL)
 
-    if '--placeholders' in sys.argv:
-        for n in PICTURES:
+    if '--placeholders' in argv:
+        for n in unown_puzzle_ui_PICTURES:
             path = os.path.join(GFX, n + '.png')
             if not os.path.exists(path):
                 placeholder(n)
@@ -5956,25 +5766,9 @@ def main():
     mockup(tiles, cur)
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# johto_encounters
 
-# @@section johto_encounters
-"""Build a Johto map's wild encounter table from Gold, Silver and Crystal.
-
-Usage: tools/tbd.py encounters <GSC_MAP_NAME> <FR_MAP_CONSTANT> <label>
-  e.g. tools/tbd.py encounters ROUTE_29 MAP_ROUTE29 sRoute29
-
-Grass, plus Crystal's water table when it has one (no fishing yet). Each species' target rate is its average rate across the
-three games and the three times of day (there is no clock yet), every species
-gets at least one slot (when there are more species than slots the rarest
-are dropped and reported), and the table is written into
-pokeTBD/src/data/wild_encounters.json for both builds, replacing any
-existing entry for the same map.
-"""
-import json, os, re, sys
-
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 GSC_GRASS_RATES = [30, 30, 20, 10, 5, 4, 1]
 FR_LAND_RATES = [20, 20, 10, 10, 10, 10, 5, 5, 4, 4, 1, 1]
 SPECIES_FIXES = {"NIDORAN_F": "NIDORAN_F", "NIDORAN_M": "NIDORAN_M", "FARFETCH_D": "FARFETCHD", "MR__MIME": "MR_MIME", "HO_OH": "HO_OH"}
@@ -6088,8 +5882,20 @@ LEVEL_BONUS = {
 CRYSTAL_DAY_ONLY = {"MAP_ILEX_FOREST"}
 
 
-def main():
-    gsc_map, fr_map, label = sys.argv[1:4]
+def cmd_encounters(argv=()):
+    """Build a Johto map's wild encounter table from Gold, Silver and Crystal.
+
+    Usage: tools/tbd.py encounters <GSC_MAP_NAME> <FR_MAP_CONSTANT> <label>
+    e.g. tools/tbd.py encounters ROUTE_29 MAP_ROUTE29 sRoute29
+
+    Grass, plus Crystal's water table when it has one (no fishing yet). Each species' target rate is its average rate across the
+    three games and the three times of day (there is no clock yet), every species
+    gets at least one slot (when there are more species than slots the rarest
+    are dropped and reported), and the table is written into
+    pokeTBD/src/data/wild_encounters.json for both builds, replacing any
+    existing entry for the same map.
+    """
+    gsc_map, fr_map, label = argv[0:3]
     sources = [("pokecrystal", {"_CRYSTAL"}), ("pokegold", {"_GOLD"}), ("pokegold", {"_SILVER"})]
     if fr_map in CRYSTAL_DAY_ONLY:
         sources = sources[:1]
@@ -6141,32 +5947,9 @@ def main():
     print("  slots:", [(m["species"][8:], m["min_level"], m["max_level"]) for m in land["mons"]])
 
 
-if __name__ == "__main__":
-    main()
+# ---------------------------------------------------------------------------------------------
+# merge_version_encounters
 
-# @@section merge_version_encounters
-"""Merge FireRed and LeafGreen wild encounter tables into one.
-
-Reads the pristine table from git (pret's commit the hack is based on) and
-writes src/data/wild_encounters.json with every _FireRed and _LeafGreen
-table replaced by the same merged table, so the species of both versions
-appear whichever version is built.
-
-Slot rates are fixed by the engine, so each table is refitted: a species'
-target rate is the average of its rates in the two versions, every species
-gets at least one slot, and the remaining slots go to whichever species is
-furthest below its target. Fishing is refitted per rod. Where a table has
-more species than slots, the rarest are dropped and reported.
-
-Historical: this produced the committed merge once (from BASE_COMMIT) and is no longer a
-tbd.py subcommand, because rerunning it rewrites every FireRed/LeafGreen table and would undo
-hand edits made since. To reproduce the original merge on purpose, in a throwaway copy:
-    tools/tbd.py py -c "import tbd; tbd.run_section('merge_version_encounters', [])"
-Johto tables are added with `tbd.py encounters`, which is unaffected.
-"""
-import json, subprocess, sys, os
-
-REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pokeTBD")
 PATH = "src/data/wild_encounters.json"
 BASE_COMMIT = "ce6406d8c"  # pret/pokefirered commit the hack branched from
 KINDS = ["land_mons", "water_mons", "rock_smash_mons", "fishing_mons"]
@@ -6243,8 +6026,27 @@ def merge_all(raw, protected, report):
     return data, problems
 
 
-def main():
-    raw = subprocess.check_output(["git", "-C", REPO, "show", BASE_COMMIT + ":" + PATH])
+def merge_version_encounters(argv=()):
+    """Merge FireRed and LeafGreen wild encounter tables into one.
+
+    Reads the pristine table from git (pret's commit the hack is based on) and
+    writes src/data/wild_encounters.json with every _FireRed and _LeafGreen
+    table replaced by the same merged table, so the species of both versions
+    appear whichever version is built.
+
+    Slot rates are fixed by the engine, so each table is refitted: a species'
+    target rate is the average of its rates in the two versions, every species
+    gets at least one slot, and the remaining slots go to whichever species is
+    furthest below its target. Fishing is refitted per rod. Where a table has
+    more species than slots, the rarest are dropped and reported.
+
+    Historical: this produced the committed merge once (from BASE_COMMIT) and is no longer a
+    tbd.py subcommand, because rerunning it rewrites every FireRed/LeafGreen table and would undo
+    hand edits made since. To reproduce the original merge on purpose, in a throwaway copy:
+    tools/tbd.py py -c "import tbd; tbd.merge_version_encounters()"
+    Johto tables are added with `tbd.py encounters`, which is unaffected.
+    """
+    raw = subprocess.check_output(["git", "-C", GAME, "show", BASE_COMMIT + ":" + PATH])
     before = species_of(json.loads(raw)["wild_encounter_groups"][0]["encounters"])
     protected = set()
     while True:  # species that would vanish from the game are protected from dropping
@@ -6253,37 +6055,21 @@ def main():
         if not lost:
             break
         protected |= lost
-    data, problems = merge_all(raw, protected, "-v" in sys.argv)
+    data, problems = merge_all(raw, protected, "-v" in argv)
     # Keep entries added since (the Johto maps), which the base commit lacks.
     merged = data["wild_encounter_groups"][0]["encounters"]
     known = {e["base_label"] for e in merged}
-    current = json.load(open(os.path.join(REPO, PATH)))["wild_encounter_groups"][0]["encounters"]
+    current = json.load(open(os.path.join(GAME, PATH)))["wild_encounter_groups"][0]["encounters"]
     merged.extend(e for e in current if e["base_label"] not in known)
-    with open(os.path.join(REPO, PATH), "w") as f:
+    with open(os.path.join(GAME, PATH), "w") as f:
         json.dump(data, f, indent=2)
         f.write("\n")
     print(f"merged; {problems} table(s) dropped a species that is still found elsewhere; protected: {sorted(protected)}")
 
 
-if __name__ == "__main__":
-    main()
+# ---------------------------------------------------------------------------------------------
+# render_map
 
-# @@section render_map
-"""Render a pokeTBD map layout to a PNG.
-
-Usage: tools/tbd.py render <LAYOUT_ID | layout name | map name | MAP_ID> [-o out.png]
-                           [--scale N] [--border N] [--grid] [--collision] [--ids]
-
-Block format (map.bin, u16 LE): bits 0-9 metatile id, 10-11 collision, 12-15 elevation.
-Metatile (metatiles.bin): 8 u16 tile entries (4 bottom layer, 4 top layer);
-  each entry: bits 0-9 tile, 10 hflip, 11 vflip, 12-15 palette.
-Tiles 0-639 / metatiles 0-639 / palettes 0-6 come from the primary tileset,
-tiles 640-1023 / metatiles 640-1023 / palettes 7-12 from the secondary.
-"""
-import argparse, json, os, re, struct, sys
-from PIL import Image, ImageDraw
-
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokeTBD')
 NUM_TILES_IN_PRIMARY = 640
 NUM_METATILES_IN_PRIMARY = 640
 NUM_PALS_IN_PRIMARY = 7
@@ -6292,8 +6078,8 @@ NUM_PALS_TOTAL = 13
 
 def tileset_dirs():
     """Map gTileset_X -> data dir, via src/data/tilesets/{headers,metatiles}.h."""
-    hdr = open(os.path.join(ROOT, 'src/data/tilesets/headers.h')).read()
-    met = open(os.path.join(ROOT, 'src/data/tilesets/metatiles.h')).read()
+    hdr = open(os.path.join(GAME, 'src/data/tilesets/headers.h')).read()
+    met = open(os.path.join(GAME, 'src/data/tilesets/metatiles.h')).read()
     sym2dir = {m.group(1): m.group(2) for m in
                re.finditer(r'(gMetatiles_\w+)\[\]\s*=\s*INCBIN_U16\("([^"]+)/metatiles\.bin"\)', met)}
     out = {}
@@ -6306,7 +6092,8 @@ def tileset_dirs():
 
 class Tileset:
     def __init__(self, d):
-        self.dir = os.path.join(ROOT, d)
+        from PIL import Image
+        self.dir = os.path.join(GAME, d)
         img = Image.open(os.path.join(self.dir, 'tiles.png'))
         assert img.mode == 'P', 'tiles.png must be indexed'
         self.w, self.h = img.size
@@ -6341,6 +6128,7 @@ class Renderer:
         self.cache = {}
 
     def metatile(self, mid):
+        from PIL import Image
         if mid in self.cache:
             return self.cache[mid]
         ts, idx = (self.pri, mid) if mid < NUM_METATILES_IN_PRIMARY else (self.sec, mid - NUM_METATILES_IN_PRIMARY)
@@ -6368,33 +6156,38 @@ class Renderer:
 
 
 def find_layout(key):
-    layouts = json.load(open(os.path.join(ROOT, 'data/layouts/layouts.json')))['layouts']
-    layouts = [l for l in layouts if 'id' in l]
+    """A layout by its id or name (LAYOUT_ROUTE29, Route29_Layout, Route29), else the layout of the
+    map find_map() finds for key."""
+    layouts = [l for l in json.load(open(os.path.join(GAME, 'data/layouts/layouts.json')))['layouts'] if 'id' in l]
     for l in layouts:
         if key in (l['id'], l['name'], l['name'].replace('_Layout', '')):
             return l
-    mj = os.path.join(ROOT, 'data/maps', key, 'map.json')
-    if not os.path.exists(mj):
-        for d in os.listdir(os.path.join(ROOT, 'data/maps')):
-            p = os.path.join(ROOT, 'data/maps', d, 'map.json')
-            if os.path.exists(p) and json.load(open(p)).get('id') == key:
-                mj = p
-                break
-    if os.path.exists(mj):
-        lid = json.load(open(mj))['layout']
-        for l in layouts:
-            if l['id'] == lid:
-                return l
-    sys.exit('layout/map not found: ' + key)
+    rec = find_map(key, what='layout or map')
+    for l in layouts:
+        if l['id'] == rec.json['layout']:
+            return l
+    die(f"{rec.name}'s layout {rec.json['layout']} is not in layouts.json")
 
 
 def read_blocks(path):
-    data = open(os.path.join(ROOT, path), 'rb').read()
+    data = open(os.path.join(GAME, path), 'rb').read()
     return struct.unpack('<%dH' % (len(data) // 2), data)
 
 
-def main():
-    ap = argparse.ArgumentParser()
+def cmd_render(argv=()):
+    """Render a pokeTBD map layout to a PNG.
+
+    Usage: tools/tbd.py render <LAYOUT_ID | layout name | map name | MAP_ID> [-o out.png]
+                           [--scale N] [--border N] [--grid] [--collision] [--ids]
+
+    Block format (map.bin, u16 LE): bits 0-9 metatile id, 10-11 collision, 12-15 elevation.
+    Metatile (metatiles.bin): 8 u16 tile entries (4 bottom layer, 4 top layer);
+    each entry: bits 0-9 tile, 10 hflip, 11 vflip, 12-15 palette.
+    Tiles 0-639 / metatiles 0-639 / palettes 0-6 come from the primary tileset,
+    tiles 640-1023 / metatiles 640-1023 / palettes 7-12 from the secondary.
+    """
+    from PIL import Image, ImageDraw
+    ap = argparse.ArgumentParser(prog='tools/tbd.py render')
     ap.add_argument('layout')
     ap.add_argument('-o', '--out')
     ap.add_argument('--scale', type=int, default=2)
@@ -6403,7 +6196,7 @@ def main():
     ap.add_argument('--collision', action='store_true', help='tint impassable blocks red')
     ap.add_argument('--raw', nargs=3, metavar=('DIR', 'W', 'H'), help='render an unregistered layout: data/layouts/DIR with W x H, tilesets of the given layout argument')
     ap.add_argument('--ids', action='store_true', help='print the block grid (metatile ids in hex) to stdout')
-    a = ap.parse_args()
+    a = ap.parse_args(argv)
 
     L = find_layout(a.layout)
     dirs = tileset_dirs()
@@ -6446,27 +6239,23 @@ def main():
     if a.ids:
         for y in range(h):
             print(' '.join('%03X%s%X' % (blocks[y * w + x] & 0x3FF, '#' if blocks[y * w + x] & 0xC00 else '.', blocks[y * w + x] >> 12) for x in range(w)))
-    out = a.out or os.path.join(ROOT, '..', 'renders', L['name'].replace('_Layout', '') + '.png')
+    out = a.out or os.path.join(GAME, '..', 'renders', L['name'].replace('_Layout', '') + '.png')
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     img.save(out)
     print(os.path.abspath(out), img.size)
 
 
-if __name__ == '__main__':
-    main()
+# ---------------------------------------------------------------------------------------------
+# render_crystal
 
-# @@section render_crystal
-"""Reference render of a pokecrystal map (greyscale tiles, no palettes) for side-by-side
-comparison only: tools/tbd.py render-crystal MapName W H tileset out.png [scale]"""
-import os, sys
-from PIL import Image
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokecrystal')
+render_crystal_R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pokecrystal')
 
 def render(name, w, h, ts, scale=2):
-    png = Image.open(os.path.join(R, 'gfx/tilesets', ts + '.png')).convert('L')
+    from PIL import Image
+    png = Image.open(os.path.join(render_crystal_R, 'gfx/tilesets', ts + '.png')).convert('L')
     tw = png.width // 8
-    meta = open(os.path.join(R, 'data/tilesets', ts + '_metatiles.bin'), 'rb').read()
-    blk = open(os.path.join(R, 'maps', name + '.blk'), 'rb').read()
+    meta = open(os.path.join(render_crystal_R, 'data/tilesets', ts + '_metatiles.bin'), 'rb').read()
+    blk = open(os.path.join(render_crystal_R, 'maps', name + '.blk'), 'rb').read()
     img = Image.new('L', (w * 32, h * 32), 255)
     for i, b in enumerate(blk[:w * h]):
         for j in range(16):
@@ -6477,20 +6266,21 @@ def render(name, w, h, ts, scale=2):
                 img.paste(png.crop((sx, sy, sx + 8, sy + 8)), ((i % w) * 32 + (j % 4) * 8, (i // w) * 32 + (j // 4) * 8))
     return img.resize((img.width * scale, img.height * scale), Image.NEAREST)
 
-if __name__ == '__main__':
-    a = sys.argv
+def cmd_render_crystal(argv=()):
+    """Reference render of a pokecrystal map (greyscale tiles, no palettes) for side-by-side
+    comparison only: tools/tbd.py render-crystal MapName W H tileset out.png [scale]
+    """
+    a = ['render-crystal'] + list(argv)
     render(a[1], int(a[2]), int(a[3]), a[4], int(a[6]) if len(a) > 6 else 2).save(a[5])
 
-# @@section metatile_sheet
-"""Render a tileset's metatiles as a labelled sheet: tools/tbd.py metatiles gTileset_General gTileset_X out.png [scale]"""
-import sys, os
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import render_map as R
-from PIL import Image, ImageDraw
 
-def sheet(pri, sec, out, S=2, which='secondary'):
-    d = R.tileset_dirs()
-    r = R.Renderer(R.Tileset(d[pri]), R.Tileset(d[sec]))
+# ---------------------------------------------------------------------------------------------
+# metatile_sheet
+
+def metatiles_sheet(pri, sec, out, S=2, which='secondary'):
+    from PIL import Image, ImageDraw
+    d = tileset_dirs()
+    r = Renderer(Tileset(d[pri]), Tileset(d[sec]))
     if which == 'secondary':
         start, n = 640, len(r.sec.metatiles) // 8
     else:
@@ -6507,48 +6297,38 @@ def sheet(pri, sec, out, S=2, which='secondary'):
     img.save(out)
     return img
 
-if __name__ == '__main__':
-    sheet(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 2)
+def cmd_metatiles(argv=()):
+    """Render a tileset's metatiles as a labelled sheet: tools/tbd.py metatiles gTileset_General gTileset_X out.png [scale]"""
+    metatiles_sheet(argv[0], argv[1], argv[2], int(argv[3]) if len(argv) > 3 else 2)
 
-# @@section seam_view
-"""Player's-view seam checker.
 
-Reproduces how src/fieldmap.c composes what is drawn around a map:
-  * the map's own blocks;
-  * for each connection, a strip of the neighbour copied into the 7-block margin
-    (8 columns on the east side), clipped to the margin, at the connection offset;
-  * everywhere else (margin not covered by a connection, corners, and anything
-    further out) the map's border block, tiled by local coordinate modulo border size.
-For each connection it compares, tile by tile, what map A draws and what map B draws
-for the same world positions inside the screen window around every crossing tile
-(7 blocks left/right, 5 up/down, +1 for scrolling), and writes a side-by-side PNG.
+# ---------------------------------------------------------------------------------------------
+# seam_view
 
-Usage: tools/tbd.py seams [-o SUFFIX] [MapA MapB ...]   (default: all Johto seams)
-       tools/tbd.py seams --edge Map DIR                 (view of an unconnected edge)
-"""
-import json, os, struct, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import render_map as R
-from PIL import Image, ImageDraw
-
-ROOT = R.ROOT
 MARGIN = 7
 VIEW_X, VIEW_Y = 7, 5
-_layouts = {l['id']: l for l in json.load(open(os.path.join(ROOT, 'data/layouts/layouts.json')))['layouts'] if 'id' in l}
-_dirs = R.tileset_dirs()
+_seam_tables = []      # [layouts by id, tileset dirs], loaded on first use
+
+
+def seam_tables():
+    if not _seam_tables:
+        _seam_tables.append({l['id']: l for l in json.load(open(os.path.join(GAME, 'data/layouts/layouts.json')))['layouts'] if 'id' in l})
+        _seam_tables.append(tileset_dirs())
+    return _seam_tables
 _maps = {}
 
 
 class MapData:
     def __init__(self, name):
         self.name = name
-        self.json = json.load(open(os.path.join(ROOT, 'data/maps', name, 'map.json')))
+        self.json = find_map(name).json
+        _layouts, _dirs = seam_tables()
         L = _layouts[self.json['layout']]
         self.w, self.h = L['width'], L['height']
-        self.blocks = R.read_blocks(L['blockdata_filepath'])
+        self.blocks = read_blocks(L['blockdata_filepath'])
         self.bw, self.bh = L['border_width'], L['border_height']
-        self.border = R.read_blocks(L['border_filepath'])
-        self.renderer = R.Renderer(R.Tileset(_dirs[L['primary_tileset']]), R.Tileset(_dirs[L['secondary_tileset']]))
+        self.border = read_blocks(L['border_filepath'])
+        self.renderer = Renderer(Tileset(_dirs[L['primary_tileset']]), Tileset(_dirs[L['secondary_tileset']]))
         self.conns = self.json.get('connections') or []
 
     def own(self, x, y):
@@ -6578,21 +6358,14 @@ class MapData:
 
 
 def get_map(name):
+    name = find_map(name).name
     if name not in _maps:
         _maps[name] = MapData(name)
     return _maps[name]
 
 
 def get_map_by_id(mid):
-    for d in os.listdir(os.path.join(ROOT, 'data/maps')):
-        p = os.path.join(ROOT, 'data/maps', d, 'map.json')
-        if d in _maps and _maps[d].json['id'] == mid:
-            return _maps[d]
-    for d in os.listdir(os.path.join(ROOT, 'data/maps')):
-        p = os.path.join(ROOT, 'data/maps', d, 'map.json')
-        if os.path.exists(p) and json.load(open(p))['id'] == mid:
-            return get_map(d)
-    raise KeyError(mid)
+    return get_map(find_map(mid).name)
 
 
 def walk(b):
@@ -6607,6 +6380,7 @@ def b_origin(a, c):
 
 
 def draw(m, x0, y0, x1, y1, scale=2):
+    from PIL import Image
     img = Image.new('RGB', ((x1 - x0) * 16, (y1 - y0) * 16))
     shade = Image.new('RGB', (16, 16), (0, 0, 0))
     for y in range(y0, y1):
@@ -6620,6 +6394,8 @@ def draw(m, x0, y0, x1, y1, scale=2):
 
 
 def check(a_name, b_name, suffix, quiet=False):
+    from PIL import Image, ImageDraw
+    a_name, b_name = find_map(a_name).name, find_map(b_name).name
     a = get_map(a_name)
     conn = [c for c in a.conns if get_map_by_id(c['map']).name == b_name]
     assert conn, 'no connection %s -> %s' % (a_name, b_name)
@@ -6667,7 +6443,7 @@ def check(a_name, b_name, suffix, quiet=False):
     dr = ImageDraw.Draw(out)
     dr.text((2, 1), 'drawn from %s (darker = border)' % a.name, fill=(0, 0, 0))
     dr.text((ia.width + 18, 1), 'drawn from %s' % b.name, fill=(0, 0, 0))
-    p = os.path.abspath(os.path.join(ROOT, '..', 'renders', 'seam_%s_%s_%s.png' % (a.name, b.name, suffix)))
+    p = os.path.abspath(os.path.join(GAME, '..', 'renders', 'seam_%s_%s_%s.png' % (a.name, b.name, suffix)))
     out.save(p)
     print('%s <-> %s (%s, %s origin in %s coords = %d,%d): crossing tiles %s; %d mismatches -> %s' % (
         a.name, b.name, d, b.name, a.name, ox, oy, [(c[0], c[1]) for c in cross], len(mism), p))
@@ -6679,6 +6455,7 @@ def check(a_name, b_name, suffix, quiet=False):
 
 
 def edge(name, direction, suffix='edge'):
+    name = find_map(name).name
     m = get_map(name)
     if direction == 'up':
         xs = [x for x in range(m.w) if walk(m.own(x, 0))]; pts = [(x, 0) for x in xs]
@@ -6690,15 +6467,30 @@ def edge(name, direction, suffix='edge'):
         pts = [(m.w - 1, y) for y in range(m.h) if walk(m.own(m.w - 1, y))]
     x0, x1 = min(p[0] for p in pts) - VIEW_X, max(p[0] for p in pts) + VIEW_X + 1
     y0, y1 = min(p[1] for p in pts) - VIEW_Y, max(p[1] for p in pts) + VIEW_Y + 1
-    p = os.path.abspath(os.path.join(ROOT, '..', 'renders', 'edge_%s_%s_%s.png' % (name, direction, suffix)))
+    p = os.path.abspath(os.path.join(GAME, '..', 'renders', 'edge_%s_%s_%s.png' % (name, direction, suffix)))
     draw(m, x0, y0, x1, y1).save(p)
     print('edge %s %s: walkable edge tiles %s -> %s' % (name, direction, pts, p))
 
 
 SEAMS = [('NewBarkTown', 'Route29'), ('Route29', 'CherrygroveCity'), ('CherrygroveCity', 'Route30')]
 
-if __name__ == '__main__':
-    args = sys.argv[1:]
+def cmd_seams(argv=()):
+    """Player's-view seam checker.
+
+    Reproduces how src/fieldmap.c composes what is drawn around a map:
+    * the map's own blocks;
+    * for each connection, a strip of the neighbour copied into the 7-block margin
+    (8 columns on the east side), clipped to the margin, at the connection offset;
+    * everywhere else (margin not covered by a connection, corners, and anything
+    further out) the map's border block, tiled by local coordinate modulo border size.
+    For each connection it compares, tile by tile, what map A draws and what map B draws
+    for the same world positions inside the screen window around every crossing tile
+    (7 blocks left/right, 5 up/down, +1 for scrolling), and writes a side-by-side PNG.
+
+    Usage: tools/tbd.py seams [-o SUFFIX] [MapA MapB ...]   (default: all Johto seams)
+       tools/tbd.py seams --edge Map DIR                 (view of an unconnected edge)
+    """
+    args = list(argv)
     suffix = 'view'
     if args[:1] == ['-o']:
         suffix, args = args[1], args[2:]
@@ -6709,74 +6501,9 @@ if __name__ == '__main__':
         for a, b in pairs:
             check(a, b, suffix)
 
-# @@section crystal_music_to_midi
-"""Convert a pokecrystal music .asm file to a Standard MIDI File for mid2agb.
 
-Usage:
-    crystal_music_to_midi.py SONG.asm OUT.mid --profile gb|firered|FILE.json
-                             [--song Music_Label] [--report]
-    crystal_music_to_midi.py --check OUT.mid      (parse a MIDI back, print stats)
-
-Only the Python standard library is used; the MIDI bytes are written by hand.
-
-Timing model
-------------
-Crystal: a note lasts  length * speed * tempo / 256  video frames, where
-`speed` is the first argument of note_type / drum_speed and `tempo` the
-argument of the tempo command.  A quarter note is 48 "units" (length*speed,
-e.g. length 4 at speed 12), so with PPQN = 48 one MIDI tick is exactly one
-unit and nothing is rounded.  BPM = 60 * 59.7275 * 256 / (48 * tempo)
-= 19113.6 / tempo (the docs' 19200 / tempo assumes 60.0 fps).
-mid2agb rescales to 24 clocks per quarter and stores tempo as BPM/2, so the
-converter writes the nearest even BPM into the MIDI.
-
-Pitch model
------------
-Crystal's FrequencyTable row 1 (C_ = $F82C) is register 44 -> 65.4 Hz = MIDI 36
-and `octave n` shifts it up n-1 octaves, so on the square channels
-    midi = 24 + 12 * octave + (pitch - 1)        (C_ = 1 ... B_ = 12)
-The wave channel plays the same register one octave lower (32-step wave).
-The converter always works in sounding pitch; a profile can transpose a part
-(the "gb" profile adds 12 back on the wave channel because the GBA's PSG wave
-channel has the same one-octave drop built in, which makes the frequency
-registers identical to Crystal's).
-
-Profiles
---------
-A profile says how each Crystal channel becomes a MIDI track.  See PROFILES
-below; a JSON file with the same structure can be passed instead of a name.
-Per channel:
-    name       track name
-    volume     CC7 (0-127)
-    pan        CC10 offset from centre (-64..63), or "auto" to follow the
-               song's stereo_panning commands scaled by profile["pan_width"]
-    transpose  semitones added to every note
-    velocity   {"base": b, "per": p}  -> velocity = b + p * level, where level
-               is the Crystal volume as a 0-15 nibble (wave channel volumes
-               1/2/3 count as 15/8/4);  or "gb" -> 8 * level + 4, which makes
-               the GBA PSG envelope start at exactly that nibble when the
-               track volume and the song master volume are both 127
-    program    fixed MIDI program, or
-    gb         {"square_base": n, "swell_base": n} / {"wave_base": n}: pick the
-               program from duty cycle + envelope (see voicegroup191), or
-    rules      list of dicts; the first one whose conditions all match a note
-               wins.  Conditions: duty, if_volume, fade, fade_min, fade_max,
-               fade_negative, wave,
-               key_min, key_max (sounding MIDI key before transpose).
-               Results: program, transpose, volume, velocity, level_add.
-    drums      (noise channel) {drum name from drumkits.asm: {"program", "key",
-               "velocity", "gate" (ticks)} or {"drop": true}}; an exact name
-               wins over a name-prefix entry ("Snare"), then "default".  With
-               no match the conversion stops rather than guessing.
-"""
-
-import argparse
-import json
-import math
-import os
-import re
-import struct
-import sys
+# ---------------------------------------------------------------------------------------------
+# crystal_music_to_midi
 
 PPQN = 48                 # one tick == one Crystal length*speed unit
 GB_FPS = 59.7275
@@ -8106,15 +7833,74 @@ def check_midi(path):
     return {"div": div, "end": song_end, "loop": (loop_a, loop_b)}
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+def cmd_music(argv=()):
+    """Convert a pokecrystal music .asm file to a Standard MIDI File for mid2agb.
+
+    Usage:
+    crystal_music_to_midi.py SONG.asm OUT.mid --profile gb|firered|FILE.json
+                             [--song Music_Label] [--report]
+    crystal_music_to_midi.py --check OUT.mid      (parse a MIDI back, print stats)
+
+    Only the Python standard library is used; the MIDI bytes are written by hand.
+
+    Timing model
+    ------------
+    Crystal: a note lasts  length * speed * tempo / 256  video frames, where
+    `speed` is the first argument of note_type / drum_speed and `tempo` the
+    argument of the tempo command.  A quarter note is 48 "units" (length*speed,
+    e.g. length 4 at speed 12), so with PPQN = 48 one MIDI tick is exactly one
+    unit and nothing is rounded.  BPM = 60 * 59.7275 * 256 / (48 * tempo)
+    = 19113.6 / tempo (the docs' 19200 / tempo assumes 60.0 fps).
+    mid2agb rescales to 24 clocks per quarter and stores tempo as BPM/2, so the
+    converter writes the nearest even BPM into the MIDI.
+
+    Pitch model
+    -----------
+    Crystal's FrequencyTable row 1 (C_ = $F82C) is register 44 -> 65.4 Hz = MIDI 36
+    and `octave n` shifts it up n-1 octaves, so on the square channels
+    midi = 24 + 12 * octave + (pitch - 1)        (C_ = 1 ... B_ = 12)
+    The wave channel plays the same register one octave lower (32-step wave).
+    The converter always works in sounding pitch; a profile can transpose a part
+    (the "gb" profile adds 12 back on the wave channel because the GBA's PSG wave
+    channel has the same one-octave drop built in, which makes the frequency
+    registers identical to Crystal's).
+
+    Profiles
+    --------
+    A profile says how each Crystal channel becomes a MIDI track.  See PROFILES
+    below; a JSON file with the same structure can be passed instead of a name.
+    Per channel:
+    name       track name
+    volume     CC7 (0-127)
+    pan        CC10 offset from centre (-64..63), or "auto" to follow the
+               song's stereo_panning commands scaled by profile["pan_width"]
+    transpose  semitones added to every note
+    velocity   {"base": b, "per": p}  -> velocity = b + p * level, where level
+               is the Crystal volume as a 0-15 nibble (wave channel volumes
+               1/2/3 count as 15/8/4);  or "gb" -> 8 * level + 4, which makes
+               the GBA PSG envelope start at exactly that nibble when the
+               track volume and the song master volume are both 127
+    program    fixed MIDI program, or
+    gb         {"square_base": n, "swell_base": n} / {"wave_base": n}: pick the
+               program from duty cycle + envelope (see voicegroup191), or
+    rules      list of dicts; the first one whose conditions all match a note
+               wins.  Conditions: duty, if_volume, fade, fade_min, fade_max,
+               fade_negative, wave,
+               key_min, key_max (sounding MIDI key before transpose).
+               Results: program, transpose, volume, velocity, level_add.
+    drums      (noise channel) {drum name from drumkits.asm: {"program", "key",
+               "velocity", "gate" (ticks)} or {"drop": true}}; an exact name
+               wins over a name-prefix entry ("Snare"), then "default".  With
+               no match the conversion stops rather than guessing.
+    """
+    ap = argparse.ArgumentParser(prog='tools/tbd.py music', description=cmd_music.__doc__.split("\n\n")[0])
     ap.add_argument("input", nargs="?")
     ap.add_argument("output", nargs="?")
     ap.add_argument("--profile", default="gb",
                     help="one of: %s; or a JSON file" % ", ".join(sorted(PROFILES)))
     ap.add_argument("--song", help="song header label if the file holds several")
     ap.add_argument("--check", metavar="MID", help="parse a MIDI file back and print stats")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
     try:
         if args.check:
             check_midi(args.check)
@@ -8135,5 +7921,52 @@ def main():
     return 0
 
 
-if __name__ == "__main__":
-    sys.exit(main())
+# ---------------------------------------------------------------------------------------------
+# Command tables (after every function they name)
+
+# Subcommands that hand their arguments straight to a tool function.
+PASSTHROUGH = {
+    'encounters': cmd_encounters,
+    'render': cmd_render,
+    'render-crystal': cmd_render_crystal,
+    'metatiles': cmd_metatiles,
+    'seams': cmd_seams,
+    'music': cmd_music,
+}
+
+# `gen NAME` generators, in `gen all` order: tilesets first, then maps, then art.
+GENERATORS = {
+    'tower_tiles': gen_tower_tiles,
+    'ruins_tiles': gen_ruins_tiles,
+    'new_bark_town': gen_new_bark_town,
+    'route29': gen_route29,
+    'route30': gen_route30,
+    'route31': gen_route31,
+    'route32': gen_route32,
+    'route33': gen_route33,
+    'route46': gen_route46,
+    'cherrygrove': gen_cherrygrove,
+    'violet': gen_violet,
+    'violet_gym': gen_violet_gym,
+    'azalea': gen_azalea,
+    'azalea_gym': gen_azalea_gym,
+    'sprout_tower': gen_sprout_tower,
+    'slowpoke_well': gen_slowpoke_well,
+    'union_cave': gen_union_cave,
+    'ruins_of_alph': gen_ruins_of_alph,
+    'ilex_forest': gen_ilex_forest,
+    'prof_elm_sprite': gen_prof_elm_sprite,
+    'rival_sprites': gen_rival_sprites,
+    'falkner_sprite': gen_falkner_sprite,
+    'bugsy_sprite': gen_bugsy_sprite,
+    'farfetchd_sprite': gen_farfetchd_sprite,
+    'unown_puzzle_art': gen_unown_puzzle_art,
+    'unown_puzzle_ui': gen_unown_puzzle_ui,
+}
+GEN_ORDER = list(GENERATORS)
+GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
+
+if __name__ != '__main__':
+    raise ImportError('tools/tbd.py is a program, not a module (inside `tbd.py py`, `import tbd` works)')
+sys.exit(main(sys.argv[1:]))
+
