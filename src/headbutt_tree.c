@@ -64,6 +64,36 @@ static const struct TreeMon sForestRare[TREE_MON_COUNT] = {
     {5, SPECIES_KAKUNA, 10},
 };
 
+// Crystal's TreeMonSet_Route
+static const struct TreeMon sRouteCommon[TREE_MON_COUNT] = {
+    {50, SPECIES_HOOTHOOT, 10},
+    {15, SPECIES_SPINARAK, 10},
+    {15, SPECIES_LEDYBA, 10},
+    {10, SPECIES_EXEGGCUTE, 10},
+    {5, SPECIES_EXEGGCUTE, 10},
+    {5, SPECIES_EXEGGCUTE, 10},
+};
+
+// Crystal's TreeMonSet_Kanto
+static const struct TreeMon sKantoCommon[TREE_MON_COUNT] = {
+    {50, SPECIES_HOOTHOOT, 10},
+    {15, SPECIES_EKANS, 10},
+    {15, SPECIES_HOOTHOOT, 10},
+    {10, SPECIES_EXEGGCUTE, 10},
+    {5, SPECIES_EXEGGCUTE, 10},
+    {5, SPECIES_EXEGGCUTE, 10},
+};
+
+// The rare list of TreeMonSet_Route, _Kanto and _Lake (identical in Crystal)
+static const struct TreeMon sRouteKantoRare[TREE_MON_COUNT] = {
+    {50, SPECIES_HOOTHOOT, 10},
+    {15, SPECIES_PINECO, 10},
+    {15, SPECIES_PINECO, 10},
+    {10, SPECIES_EXEGGCUTE, 10},
+    {5, SPECIES_EXEGGCUTE, 10},
+    {5, SPECIES_EXEGGCUTE, 10},
+};
+
 // Crystal's TreeMonSet_Town
 static const struct TreeMon sTownCommon[TREE_MON_COUNT] = {
     {50, SPECIES_SPEAROW, 10},
@@ -96,6 +126,10 @@ static const struct TreeMon sTownCanyonRare[TREE_MON_COUNT] = {
 
 static const struct HeadbuttMap sHeadbuttMaps[] = {
     {MAP_ILEX_FOREST, sForestTrees,  sForestCommon, sForestRare,     8},
+    {MAP_ROUTE29,     sGeneralTrees, sRouteCommon,  sRouteKantoRare, 0},
+    {MAP_ROUTE30,     sGeneralTrees, sRouteCommon,  sRouteKantoRare, 1},
+    {MAP_ROUTE31,     sGeneralTrees, sRouteCommon,  sRouteKantoRare, 2},
+    {MAP_ROUTE32,     sGeneralTrees, sKantoCommon,  sRouteKantoRare, 6},
     {MAP_AZALEA_TOWN, sGeneralTrees, sTownCommon,   sTownCanyonRare, 8},
     {MAP_ROUTE33,     sGeneralTrees, sTownCommon,   sTownCanyonRare, 8},
     {MAP_ROUTE46,     sGeneralTrees, sCanyonCommon, sTownCanyonRare, 0},
