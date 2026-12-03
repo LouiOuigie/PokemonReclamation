@@ -12,6 +12,7 @@ Building
 
 Generating (the project's original tools, kept verbatim as sections of this file)
     gen NAME|all [args]             map, tileset and sprite generators (gen list shows them)
+    gen check [--keep]              run gen all twice in a throwaway copy; list files that drift
     encounters GSC FR LABEL         Johto wild table from Gold/Silver/Crystal
     render MAP [-o out.png]         render a FireRed map
     render-crystal ...              reference render of a Crystal map
@@ -159,7 +160,7 @@ PASSTHROUGH = {
 GEN_ORDER = ['tower_tiles', 'ruins_tiles', 'new_bark_town', 'route29', 'route30', 'route31', 'route32',
              'route33', 'route46', 'cherrygrove', 'violet', 'violet_gym', 'azalea', 'azalea_gym',
              'sprout_tower', 'slowpoke_well', 'union_cave', 'ruins_of_alph', 'ilex_forest', 'prof_elm_sprite',
-             'rival_sprites', 'falkner_sprite', 'bugsy_sprite', 'unown_puzzle_art', 'unown_puzzle_ui']
+             'rival_sprites', 'falkner_sprite', 'bugsy_sprite', 'farfetchd_sprite', 'unown_puzzle_art', 'unown_puzzle_ui']
 GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
 
 
@@ -170,11 +171,13 @@ def gen_names():
 
 def cmd_gen(argv):
     if not argv or argv[0] in ('-h', '--help', 'list'):
-        print('usage: tbd.py gen NAME [args] | gen all\n\ngenerators:')
+        print('usage: tbd.py gen NAME [args] | gen all | gen check [--keep]\n\ngenerators:')
         for n in gen_names():
             doc = (sections()['gen_' + n].split('"""') + ['', ''])[1].strip()
             print(f'  {n:18} {doc.splitlines()[0] if doc else ""}')
         return 0
+    if argv[0] == 'check':
+        return cmd_gen_check(argv[1:])
     if argv[0] == 'all':
         missing = set(gen_names()) - set(GEN_ORDER)
         if missing:
@@ -190,6 +193,72 @@ def cmd_gen(argv):
     if section not in sections():
         die(f'no generator {name!r}; `tbd.py gen list` shows them')
     return run_section(section, argv[1:])
+
+
+def _tree_hashes(top, skip=('build', '.git')):
+    out = {}
+    for d, dirs, files in os.walk(top):
+        dirs[:] = [x for x in dirs if x not in skip and not os.path.islink(os.path.join(d, x))]
+        for f in files:
+            path = os.path.join(d, f)
+            if not os.path.islink(path):
+                with open(path, 'rb') as fh:
+                    out[os.path.relpath(path, top)] = hashlib.sha1(fh.read()).hexdigest()
+    return out
+
+
+def _diff_hashes(a, b):
+    return sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
+
+
+def cmd_gen_check(argv):
+    """Run `gen all` twice in a throwaway copy and list the files it changes. The copy starts from
+    the working tree as it is now (uncommitted edits included), so an empty result means the
+    generators reproduce the current files exactly; nothing in the real tree is written."""
+    keep = '--keep' in argv
+    tmp = tempfile.mkdtemp(prefix='tbd-gen-check-')
+    try:
+        shutil.copytree(TOOLS, os.path.join(tmp, 'tools'), ignore=shutil.ignore_patterns('__pycache__'))
+        # APFS clone (instant, no extra space); plain copy elsewhere
+        if subprocess.run(['cp', '-cR', GAME, os.path.join(tmp, 'pokefirered')], stderr=subprocess.DEVNULL).returncode:
+            shutil.rmtree(os.path.join(tmp, 'pokefirered'), ignore_errors=True)
+            shutil.copytree(GAME, os.path.join(tmp, 'pokefirered'), symlinks=True,
+                            ignore=shutil.ignore_patterns('build', '*.o'))
+        for ref in ('pokecrystal', 'pokegold'):         # read-only references
+            os.symlink(os.path.join(ROOT, ref), os.path.join(tmp, ref))
+        os.makedirs(os.path.join(tmp, '.tbd'))
+        game_copy = os.path.join(tmp, 'pokefirered')     # renders/ and other previews are not compared
+        runs = [_tree_hashes(game_copy)]
+        for i in (1, 2):
+            print(f'== gen all in the copy (run {i} of 2)', flush=True)
+            log = os.path.join(tmp, '.tbd', f'gen-all-{i}.log')
+            with open(log, 'w') as fh:
+                rc = subprocess.run([sys.executable, os.path.join(tmp, 'tools', 'tbd.py'), 'gen', 'all'],
+                                    cwd=tmp, stdout=fh, stderr=subprocess.STDOUT, env=ENV).returncode
+            if rc:
+                print(f'FAILED  gen all exited {rc}; last lines of the log:')
+                print(''.join(open(log).readlines()[-15:]), end='')
+                keep = True
+                return 1
+            runs.append(_tree_hashes(game_copy))
+        drift = ['pokefirered/' + f for f in _diff_hashes(runs[0], runs[1])]
+        unstable = ['pokefirered/' + f for f in _diff_hashes(runs[1], runs[2])]
+        for f in drift:
+            rel = f.removeprefix('pokefirered/')
+            print(f'drift   {f}' + ('  (no longer written)' if rel not in runs[1] else '  (new)' if rel not in runs[0] else ''))
+        for f in unstable:
+            print(f'unstable {f}  (changed again on the second run)')
+        if drift or unstable:
+            keep = True
+            print(f'{len(drift)} file(s) differ from the working tree, {len(unstable)} change between runs')
+            return 1
+        print('all generated files match the working tree, and a second run changes nothing')
+        return 0
+    finally:
+        if keep:
+            print(f'copy kept at {tmp} (compare with: diff -r {tmp}/pokefirered pokefirered)')
+        else:
+            shutil.rmtree(tmp, ignore_errors=True)
 
 
 # ---------------------------------------------------------------------------------------------
