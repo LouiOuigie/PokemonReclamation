@@ -164,18 +164,18 @@ GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
 
 def gen_names():
     names = [n[4:] for n in sections() if n.startswith('gen_')]
-    return sorted(names) + ['cave_tiles']
+    return sorted(names)
 
 
 def cmd_gen(argv):
     if not argv or argv[0] in ('-h', '--help', 'list'):
         print('usage: tbd.py gen NAME [args] | gen all\n\ngenerators:')
         for n in gen_names():
-            doc = (sections()[n if n == 'cave_tiles' else 'gen_' + n].split('"""') + ['', ''])[1].strip()
+            doc = (sections()['gen_' + n].split('"""') + ['', ''])[1].strip()
             print(f'  {n:18} {doc.splitlines()[0] if doc else ""}')
         return 0
     if argv[0] == 'all':
-        missing = set(gen_names()) - set(GEN_ORDER) - {'cave_tiles'}
+        missing = set(gen_names()) - set(GEN_ORDER)
         if missing:
             die(f'add {sorted(missing)} to GEN_ORDER in tools/tbd.py')
         for n in GEN_ORDER:
@@ -185,7 +185,7 @@ def cmd_gen(argv):
                 return rc
         return 0
     name = argv[0]
-    section = name if name == 'cave_tiles' else 'gen_' + name
+    section = 'gen_' + name
     if section not in sections():
         die(f'no generator {name!r}; `tbd.py gen list` shows them')
     return run_section(section, argv[1:])
