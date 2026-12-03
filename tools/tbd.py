@@ -4294,15 +4294,52 @@ def prof_elm_sprite_build():
     return frames
 
 
-def prof_elm_sprite_sheet(frames, pal):
+# ---- shared by the overworld sprite generators (Elm, the rivals, Falkner, Bugsy, Farfetch'd).
+# Each generator keeps its own pixels, palette, close-up framing and extra previews.
+
+def sprite_sheet(frames, pal):
+    """Frames (rows of colour indices, all one size) side by side as an indexed image."""
     from PIL import Image
-    im = Image.new('P', (16 * len(frames), 32), 0)
+    h, w = len(frames[0]), len(frames[0][0])
+    im = Image.new('P', (w * len(frames), h), 0)
     im.putpalette(pal + [0] * (768 - len(pal)))
     for f, fr in enumerate(frames):
-        for y in range(32):
-            for x in range(16):
-                im.putpixel((f * 16 + x, y), fr[y][x])
+        for y in range(h):
+            for x in range(w):
+                im.putpixel((f * w + x, y), fr[y][x])
     return im
+
+
+def export_sprite(frames, pal, out, title, scale=10):
+    """Write the game's sheet to OUT (4-bit indexed, index 0 transparent) and an enlarged RGB
+    preview to renders/TITLE_sheet.png. Returns (indexed sheet, RGB sheet) for further previews."""
+    from PIL import Image
+    im = sprite_sheet(frames, pal)
+    im.save(out, bits=4, transparency=0)
+    os.makedirs(RENDERS, exist_ok=True)
+    rgb = im.convert('RGB')
+    rgb.resize((rgb.width * scale, rgb.height * scale), Image.NEAREST).save(os.path.join(RENDERS, title + '_sheet.png'))
+    return im, rgb
+
+
+def sprite_closeup(rgb, bg, title, top, scale=20):
+    """renders/TITLE_closeup.png: the three standing poses (south, north, west) from row TOP down,
+    on a 48x24 background of colour BG, enlarged SCALE times."""
+    from PIL import Image
+    close = Image.new('RGB', (48, 24), bg)
+    for i in range(3):
+        close.paste(rgb.crop((i * 16, top, i * 16 + 16, 32)), (i * 16, 0))
+    close.resize((48 * scale, 24 * scale), Image.NEAREST).save(os.path.join(RENDERS, title + '_closeup.png'))
+
+
+def print_frames(frames, first_row):
+    """Print the frames side by side as hex from FIRST_ROW down ('.' = transparent)."""
+    for y in range(first_row, len(frames[0])):
+        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+
+
+def indices_used(frames):
+    return sorted({p for fr in frames for r in fr for p in r})
 
 
 def gen_prof_elm_sprite(argv=()):
@@ -4314,15 +4351,10 @@ def gen_prof_elm_sprite(argv=()):
     from PIL import Image
     pal = read_pal('npc_pink')
     frames = prof_elm_sprite_build()
-    im = prof_elm_sprite_sheet(frames, pal)
     out = os.path.join(PEOPLE, 'prof_elm.png')
-    im.save(out, bits=4, transparency=0)
-
-    os.makedirs(RENDERS, exist_ok=True)
-    bg = tuple(pal[:3])
     S = 10
-    rgb = im.convert('RGB')
-    rgb.resize((rgb.width * S, rgb.height * S), Image.NEAREST).save(os.path.join(RENDERS, 'ProfElm_sheet.png'))
+    im, rgb = export_sprite(frames, pal, out, 'ProfElm', S)
+    bg = tuple(pal[:3])
 
     cmp_ = Image.new('RGB', (160, 96), bg)
     cmp_.paste(rgb, (0, 0))
@@ -4331,15 +4363,10 @@ def gen_prof_elm_sprite(argv=()):
     cmp_.resize((160 * S, 96 * S), Image.NEAREST).save(os.path.join(RENDERS, 'ProfElm_compare.png'))
 
     # close-up of the three standing poses at 20x
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 9, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * 20, 24 * 20), Image.NEAREST).save(os.path.join(RENDERS, 'ProfElm_closeup.png'))
+    sprite_closeup(rgb, bg, 'ProfElm', top=9)
 
-    used = sorted({p for fr in frames for r in fr for p in r})
-    print('wrote', out, im.size, 'indices used', used)
-    for y in range(9, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+    print('wrote', out, im.size, 'indices used', indices_used(frames))
+    print_frames(frames, 9)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -4554,20 +4581,6 @@ SILVER_BODY = [
 ]
 
 
-# ------------------------------------------------------------------ output
-def dump(frames):
-    for y in range(9, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
-
-
-def closeup(rgb, bg, path, scale=20):
-    from PIL import Image
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 8, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * scale, 24 * scale), Image.NEAREST).save(path)
-
-
 def gen_rival_sprites(argv=()):
     """Generate the GOLD and SILVER overworld sheets (9 frames, 16x32, npc_blue palette).
 
@@ -4578,20 +4591,14 @@ def gen_rival_sprites(argv=()):
     from PIL import Image
     pal = read_pal(rival_sprites_PAL)
     bg = tuple(pal[:3])
-    S = 10
-    os.makedirs(RENDERS, exist_ok=True)
     stands = []
     for name, title, builder in (('gold', 'Gold', build_gold), ('silver', 'Silver', build_silver)):
         frames = builder()
-        im = prof_elm_sprite_sheet(frames, pal)
-        out = os.path.join(PEOPLE, name + '.png')
-        im.save(out, bits=4, transparency=0)
-        rgb = im.convert('RGB')
-        rgb.resize((rgb.width * S, rgb.height * S), Image.NEAREST).save(os.path.join(RENDERS, title + '_sheet.png'))
-        closeup(rgb, bg, os.path.join(RENDERS, title + '_closeup.png'))
+        im, rgb = export_sprite(frames, pal, os.path.join(PEOPLE, name + '.png'), title)
+        sprite_closeup(rgb, bg, title, top=8)
         stands.append(rgb.crop((0, 0, 48, 32)))
-        print(name, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
-        dump(frames)
+        print(name, im.size, 'indices', indices_used(frames))
+        print_frames(frames, 9)
 
     # Gold, Silver, RED and Elm standing poses (south, north, west) side by side
     for n in ('red_normal', 'prof_elm'):
@@ -4768,23 +4775,13 @@ def gen_falkner_sprite(argv=()):
     new head: blue hair swept over one eye, light blue kimono top, dark hakama.
     Sibling of gen_prof_elm_sprite.py, whose helpers it reuses.
     """
-    from PIL import Image
     pal = read_pal(falkner_sprite_PAL)
-    bg = tuple(pal[:3])
     frames = falkner_sprite_build()
-    im = prof_elm_sprite_sheet(frames, pal)
     out = os.path.join(PEOPLE, 'falkner.png')
-    im.save(out, bits=4, transparency=0)
-    os.makedirs(RENDERS, exist_ok=True)
-    rgb = im.convert('RGB')
-    rgb.resize((rgb.width * 10, rgb.height * 10), Image.NEAREST).save(os.path.join(RENDERS, 'Falkner_sheet.png'))
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 8, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * 20, 24 * 20), Image.NEAREST).save(os.path.join(RENDERS, 'Falkner_closeup.png'))
-    print('wrote', out, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
-    for y in range(9, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+    im, rgb = export_sprite(frames, pal, out, 'Falkner')
+    sprite_closeup(rgb, tuple(pal[:3]), 'Falkner', top=8)
+    print('wrote', out, im.size, 'indices', indices_used(frames))
+    print_frames(frames, 9)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -4873,23 +4870,13 @@ def gen_bugsy_sprite(argv=()):
     new head with a short orchid-purple bob, the shirt becomes a green top and the
     shorts khaki. Sibling of gen_prof_elm_sprite.py, whose helpers it reuses.
     """
-    from PIL import Image
     pal = read_pal(bugsy_sprite_PAL)
-    bg = tuple(pal[:3])
     frames = bugsy_sprite_build()
-    im = prof_elm_sprite_sheet(frames, pal)
     out = os.path.join(PEOPLE, 'bugsy.png')
-    im.save(out, bits=4, transparency=0)
-    os.makedirs(RENDERS, exist_ok=True)
-    rgb = im.convert('RGB')
-    rgb.resize((rgb.width * 10, rgb.height * 10), Image.NEAREST).save(os.path.join(RENDERS, 'Bugsy_sheet.png'))
-    close = Image.new('RGB', (48, 24), bg)
-    for i in range(3):
-        close.paste(rgb.crop((i * 16, 8, i * 16 + 16, 32)), (i * 16, 0))
-    close.resize((48 * 20, 24 * 20), Image.NEAREST).save(os.path.join(RENDERS, 'Bugsy_closeup.png'))
-    print('wrote', out, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
-    for y in range(11, 32):
-        print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+    im, rgb = export_sprite(frames, pal, out, 'Bugsy')
+    sprite_closeup(rgb, tuple(pal[:3]), 'Bugsy', top=8)
+    print('wrote', out, im.size, 'indices', indices_used(frames))
+    print_frames(frames, 11)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -4961,19 +4948,11 @@ def gen_farfetchd_sprite(argv=()):
     yellows, 8-9 greens, E white, F black outline).
     graphics/object_events/pics/pokemon/farfetchd.png  (OBJ_EVENT_GFX_FARFETCHD)
     """
-    from PIL import Image
     pal = read_pal('npc_green')
-    im = Image.new('P', (16 * len(FRAMES), 16), 0)
-    im.putpalette(pal + [0] * (768 - len(pal)))
-    px = im.load()
     for f, rows in enumerate(FRAMES):
         assert len(rows) == 16 and all(len(r) == 16 for r in rows), f
-        for y, r in enumerate(rows):
-            for x, ch in enumerate(r):
-                px[f * 16 + x, y] = 0 if ch == '.' else HEX.index(ch)
-    im.save(farfetchd_sprite_OUT, bits=4, transparency=0)
-    os.makedirs(RENDERS, exist_ok=True)
-    im.convert('RGB').resize((im.width * 12, im.height * 12), Image.NEAREST).save(os.path.join(RENDERS, 'Farfetchd_sheet.png'))
+    frames = [[[0 if ch == '.' else HEX.index(ch) for ch in r] for r in rows] for rows in FRAMES]
+    im, _ = export_sprite(frames, pal, farfetchd_sprite_OUT, 'Farfetchd', scale=12)
     print('wrote', farfetchd_sprite_OUT, im.size)
 
 
