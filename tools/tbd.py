@@ -35,6 +35,7 @@ Playing
     shot ROM [OUT] [--last N] [--crop X,Y,W,H]   enlarge or tile the newest mGBA screenshots
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/tbd.py emu -h)
+    check ilex [--build]            emulator smoke test of Ilex Forest on its debug ROM
 
 ROM names: a path, `release` (pokefirered/pokefirered.gba) or a debug start name
 (summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest -> pokefirered-debug-NAME.gba).
@@ -1324,6 +1325,10 @@ def parser():
 
     s.add_parser('test', help='compile and run tools/tests/*.c')
 
+    c = s.add_parser('check', help='emulator smoke test of a map on its debug ROM')
+    c.add_argument('what', choices=sorted(CHECKS))
+    c.add_argument('--build', action='store_true', help='rebuild that debug ROM first (the normal ROM is kept)')
+
     pl = s.add_parser('play', help='open a ROM in the mGBA app')
     pl.add_argument('rom')
     pl.add_argument('--keep-save', action='store_true')
@@ -1436,10 +1441,109 @@ def main(argv):
             return cmd_crystal_trainer(a) if a.crystal_cmd == 'trainer' else cmd_crystal_map(a)
         return {'build': cmd_build, 'rebuild-all': cmd_rebuild_all, 'test': cmd_test, 'play': cmd_play,
                 'shot': cmd_shot, 'mapinfo': cmd_mapinfo, 'free-ids': cmd_free_ids, 'offsetof': cmd_offsetof,
-                'sub': cmd_sub, 'emu': cmd_emu}[a.cmd](a)
+                'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
     except ToolError as e:
         print(f'tbd: {e}', file=sys.stderr)
         return 1
+
+
+# ---------------------------------------------------------------------------------------------
+# Checks: repeatable emulator smoke tests (tbd.py check NAME)
+
+ILEX_SOURCES = ['data/maps/IlexForest', 'data/layouts/IlexForest', 'data/maps/IlexForestAzaleaGate',
+                'data/maps/Route34IlexForestGate', 'data/maps/AzaleaTown', 'data/tilesets/secondary/viridian_forest',
+                'src/headbutt_tree.c', 'data/scripts/field_moves.inc']
+
+
+def newest_mtime(paths):
+    t = 0
+    for p in paths:
+        for f in [p] if os.path.isfile(p) else glob.glob(os.path.join(p, '**', '*'), recursive=True):
+            t = max(t, os.path.getmtime(f))
+    return t
+
+
+def check_ilex(emu):
+    """Ilex Forest: both doors each way, walking under tree crowns, grass under a crown, a tree
+    without Headbutt. Each test starts from the same booted state. Yields (name, problem or None)."""
+    def at(want_map, want_x, want_y, out):
+        g, n, x, y = emu.player()
+        got = map_name(g, n)
+        if not emu.in_overworld():
+            return f'not in the overworld after the last step ({out})'
+        if (got, x, y) != (want_map, want_x, want_y):
+            return f'expected {want_map} ({want_x},{want_y}), got {got} ({x},{y}); last step said: {out}'
+        return None
+
+    def walks(*cmds):
+        out = None
+        for c in cmds:
+            out = emu_run_line(emu, c)
+        return out
+
+    out = walks('warp AzaleaTown 3 13', 'walk left 2')
+    yield 'Azalea Town -> gatehouse', at('IlexForestAzaleaGate', 11, 5, out)
+    out = walks('walk left 10', 'walk left 1')
+    yield 'gatehouse -> Ilex Forest', at('IlexForest', 5, 44, out)
+    out = walks('walk left 1', 'walk right 1', 'walk right 1')
+    yield 'Ilex Forest -> gatehouse', at('IlexForestAzaleaGate', 1, 5, out)
+    out = walks('walk right 10', 'walk right 2')
+    yield 'gatehouse -> Azalea Town', at('AzaleaTown', 2, 13, out)
+    out = walks('warp IlexForest 3 8', 'walk up 1', 'walk up 1')
+    yield 'Ilex Forest -> Route 34 gatehouse', at('Route34IlexForestGate', 4, 9, out)
+    out = walks('walk up 1', 'walk down 1', 'walk down 1')       # the game walks the player out one step
+    yield 'Route 34 gatehouse -> Ilex Forest', at('IlexForest', 3, 8, out)
+    out = walks('warp IlexForest 26 33', 'walk right 3')
+    yield 'walk under tree crowns (26..29,33)', at('IlexForest', 29, 33, out)
+    # a tree with no Headbutt Pokemon in the party: A does nothing and the player can still walk
+    out = walks('walk down 1', 'press A 4 60', 'walk left 1')     # the trees start below the crown row
+    yield 'A at a tree, no Headbutt', at('IlexForest', 28, 33, out)
+    # tall grass drawn under a crown (18..23,31) must still start battles
+    walks('warp IlexForest 18 31')
+    for i in range(40):
+        out = walks('walk right 5' if i % 2 == 0 else 'walk left 5')
+        if 'battle started' in (out or ''):
+            yield 'battle in grass under a crown', None
+            break
+    else:
+        yield 'battle in grass under a crown', 'no wild battle in 200 steps of crown-covered tall grass'
+
+
+CHECKS = {'ilex': ('ilexforest', ILEX_SOURCES, check_ilex)}
+
+
+def cmd_check(a):
+    rom_name, sources, run = CHECKS[a.what]
+    if a.build:
+        rc = cmd_rebuild_all(argparse.Namespace(names=[rom_name], no_release=True, keep_going=False,
+                                                fresh_saves=False))
+        if rc:
+            return rc
+    rom = os.path.join(ROOT, f'pokefirered-debug-{rom_name}.gba')
+    if not os.path.exists(rom):
+        die(f'no {os.path.basename(rom)}; run with --build')
+    if newest_mtime([game(p) for p in sources]) > os.path.getmtime(rom):
+        print(f'warning {os.path.basename(rom)} is older than its maps or code; --build rebuilds it first')
+    failed = 0
+    with Emu(rom) as emu:                     # no save file: a fresh game every time
+        emu_run_line(emu, 'boot')
+        base = os.path.join(STATE_DIR, f'check-{a.what}.state')
+        os.makedirs(STATE_DIR, exist_ok=True)
+        emu.raw(f'savestate {base}')
+        tests = run(emu)
+        while True:
+            try:
+                name, problem = next(tests)
+            except StopIteration:
+                break
+            except (EmuError, ToolError, SystemExit) as e:
+                print(f'FAIL    stopped early: {e}')
+                failed += 1
+                break
+            print(f'ok      {name}' if not problem else f'FAIL    {name}: {problem}')
+            failed += bool(problem)
+    print(f'{failed} failed' if failed else 'all passed')
+    return 1 if failed else 0
 
 
 EMU_C = r'''/* tbd-emu: a headless GBA emulator driven by a line protocol on stdin.
