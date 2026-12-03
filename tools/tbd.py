@@ -6,7 +6,8 @@
 
 Building
     build [--quiet] [make args]     build the ROM (takes the shared build lock)
-    rebuild-all [NAME...]           every debug ROM, then the normal ROM; config.h always restored
+    rebuild-all [NAME...]           every debug ROM, then the normal ROM; config.h always restored;
+                                    saves kept (--fresh-saves clears the rebuilt ones)
     test                            compile and run tools/tests/*.c
 
 Generating (the project's original tools, kept verbatim as sections of this file)
@@ -309,6 +310,7 @@ def cmd_rebuild_all(a):
     if on:
         die(f'config.h has {on} switched on; comment it out first so the normal ROM is right')
     failed = 0
+    built = []
     keep, had = keep_release()
     try:
         for define, name in wanted:
@@ -320,6 +322,7 @@ def cmd_rebuild_all(a):
             if rc == 0:
                 shutil.copy(game('pokefirered.gba'), os.path.join(ROOT, f'pokefirered-debug-{name}.gba'))
                 write_syms(os.path.join(ROOT, f'pokefirered-debug-{name}.sym'))
+                built.append(name)
                 print(f'ok      pokefirered-debug-{name}.gba')
             else:
                 failed += 1
@@ -351,8 +354,12 @@ def cmd_rebuild_all(a):
         print('kept    pokefirered/pokefirered.gba (the normal ROM from before)' if 'pokefirered.gba' in had
               else 'note    no normal ROM built (run without --no-release to build one)')
     shutil.rmtree(keep, ignore_errors=True)
-    for sav in glob.glob(os.path.join(ROOT, 'pokefirered-debug-*.sav')):
-        os.remove(sav)
+    if a.fresh_saves:                       # only the ROMs rebuilt just now
+        for name in built:
+            sav = os.path.join(ROOT, f'pokefirered-debug-{name}.sav')
+            if os.path.exists(sav):
+                os.remove(sav)
+                print(f'cleared pokefirered-debug-{name}.sav')
     return 1 if failed else 0
 
 
@@ -1315,6 +1322,8 @@ def parser():
     r.add_argument('names', nargs='*', help='only these debug starts (default all)')
     r.add_argument('--no-release', action='store_true', help='skip the normal ROM (the existing one is kept)')
     r.add_argument('--keep-going', action='store_true')
+    r.add_argument('--fresh-saves', action='store_true',
+                   help='delete the cartridge saves of the debug ROMs rebuilt successfully (saves are kept by default)')
 
     s.add_parser('test', help='compile and run tools/tests/*.c')
 
