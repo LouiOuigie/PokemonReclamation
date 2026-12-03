@@ -13,7 +13,6 @@ Building
 Generating (the project's original tools, kept verbatim as sections of this file)
     gen NAME|all [args]             map, tileset and sprite generators (gen list shows them)
     encounters GSC FR LABEL         Johto wild table from Gold/Silver/Crystal
-    merge-encounters                merge FireRed/LeafGreen tables
     render MAP [-o out.png]         render a FireRed map
     render-crystal ...              reference render of a Crystal map
     metatiles PRI SEC out.png       labelled metatile sheet
@@ -148,7 +147,6 @@ def run_section(name, argv):
 # Subcommands that hand their arguments straight to an original tool.
 PASSTHROUGH = {
     'encounters': 'johto_encounters',
-    'merge-encounters': 'merge_version_encounters',
     'render': 'render_map',
     'render-crystal': 'render_crystal',
     'metatiles': 'metatile_sheet',
@@ -5988,6 +5986,12 @@ target rate is the average of its rates in the two versions, every species
 gets at least one slot, and the remaining slots go to whichever species is
 furthest below its target. Fishing is refitted per rod. Where a table has
 more species than slots, the rarest are dropped and reported.
+
+Historical: this produced the committed merge once (from BASE_COMMIT) and is no longer a
+tbd.py subcommand, because rerunning it rewrites every FireRed/LeafGreen table and would undo
+hand edits made since. To reproduce the original merge on purpose, in a throwaway copy:
+    tools/tbd.py py -c "import tbd; tbd.run_section('merge_version_encounters', [])"
+Johto tables are added with `tbd.py encounters`, which is unaffected.
 """
 import json, subprocess, sys, os
 
