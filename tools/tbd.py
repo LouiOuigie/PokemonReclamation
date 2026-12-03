@@ -890,9 +890,8 @@ def decode_text(b):
 class Emu:
     """One running tbd-emu process. cmd() sends a protocol line and returns the reply after 'ok'."""
 
-    def __init__(self, rom, sav=None, echo=False):
+    def __init__(self, rom, sav=None):
         self.rom = rom_path(rom)
-        self.echo = echo
         self.syms = None
         self.shot_dir = os.path.join(STATE_DIR, 'shots')
         args = [emu_build(quiet=True), self.rom] + ([os.path.abspath(sav)] if sav else [])
@@ -1958,7 +1957,6 @@ def table():
         m = jmap.load(name, w)
         h = len(m)
         at = lambda x, y: _cls(m[y][x]) if 0 <= x < w and 0 <= y < h else '#'
-        behav_ok = lambda v: True
         for y in range(h):
             for x in range(w):
                 v = m[y][x]
