@@ -41,7 +41,7 @@ Playing
 ROM names: a path, `release` (pokefirered/pokefirered.gba) or a debug start name
 (summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest -> pokefirered-debug-NAME.gba).
 """
-import argparse, collections, glob, hashlib, json, math, os, random, re, shutil, struct
+import argparse, collections, difflib, glob, hashlib, json, math, os, random, re, shutil, struct
 import subprocess, sys, tempfile, time
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
@@ -442,15 +442,86 @@ def defines(*rel_paths):
 # ---------------------------------------------------------------------------------------------
 # Maps
 
-def all_map_jsons():
-    out = {}
-    for p in glob.glob(game('data', 'maps', '*', 'map.json')):
-        try:
-            d = json.load(open(p))
-        except Exception:
-            continue
-        out[os.path.basename(os.path.dirname(p))] = d
-    return out
+class MapRecord:
+    """One FireRed map: its directory under data/maps, its place in map_groups.json (the group and
+    number the game uses, as in MAP_* constants and warps) and its map.json, read when first used."""
+
+    def __init__(self, name, group, num):
+        self.name, self.group, self.num = name, group, num
+        self._json = None
+
+    @property
+    def json(self):
+        if self._json is None:
+            self._json = json.load(open(game('data', 'maps', self.name, 'map.json')))
+        return self._json
+
+    @property
+    def id(self):
+        return self.json.get('id')
+
+    def __repr__(self):
+        return f'<map {self.name} {self.group}.{self.num}>'
+
+
+_MAP_TABLE = []
+
+
+def map_table():
+    """Every map, in map_groups.json order, then any map directory that file does not list
+    (group and num None). Read once per run."""
+    if not _MAP_TABLE:
+        groups = json.load(open(game('data', 'maps', 'map_groups.json')))
+        listed = set()
+        for g, gname in enumerate(groups['group_order']):
+            for n, name in enumerate(groups[gname]):
+                _MAP_TABLE.append(MapRecord(name, g, n))
+                listed.add(name)
+        for p in sorted(glob.glob(game('data', 'maps', '*', 'map.json'))):
+            name = os.path.basename(os.path.dirname(p))
+            if name not in listed:
+                _MAP_TABLE.append(MapRecord(name, None, None))
+    return _MAP_TABLE
+
+
+def _loose(name):
+    return re.sub(r'[^a-z0-9]', '', name.lower().removeprefix('map_'))
+
+
+def find_map(token, what='map'):
+    """The map a name on the command line means: its directory (Route33), its MAP_ constant
+    (MAP_ROUTE33), GROUP.NUM as the game numbers it (44.11), or a loose spelling (route_33)."""
+    table = map_table()
+    m = re.match(r'^(\d+)[.:](\d+)$', token)
+    if m:
+        g, n = int(m.group(1)), int(m.group(2))
+        for r in table:
+            if (r.group, r.num) == (g, n):
+                return r
+        die(f'no {what} {token!r}: map_groups.json has no group {g} map {n}')
+    for r in table:
+        if r.name == token:
+            return r
+    for r in table:
+        if token in (r.id, r.json.get('name')):
+            return r
+    want = _loose(token)
+    loose = [r for r in table if want in (_loose(r.name), _loose(r.id or ''))]
+    if len(loose) == 1:
+        return loose[0]
+    if loose:
+        die(f'{token!r} could be any of {[r.name for r in loose]}')
+    close = difflib.get_close_matches(token, [r.name for r in table], n=3)
+    die(f'no {what} {token!r}' + (f'; did you mean {", ".join(close)}?' if close else
+                                  ' (use a data/maps directory name, a MAP_ constant or GROUP.NUM)'))
+
+
+def map_name(group, num):
+    """data/maps directory name of the map the game numbers group.num"""
+    for r in map_table():
+        if (r.group, r.num) == (group, num):
+            return r.name
+    return f'group {group} map {num}'
 
 
 def defined_labels():
@@ -461,23 +532,11 @@ def defined_labels():
     return labels
 
 
-def find_map(name, maps):
-    if name in maps:
-        return name
-    for k, d in maps.items():
-        if d.get('id') == name or d.get('name') == name:
-            return k
-    loose = [k for k in maps if k.lower().replace('_', '') == name.lower().replace('_', '')]
-    if len(loose) == 1:
-        return loose[0]
-    die(f'no map {name!r}' + (f'; did you mean {loose}?' if loose else ''))
-
-
 def cmd_mapinfo(a):
-    maps = all_map_jsons()
-    key = find_map(a.map, maps)
-    d = maps[key]
-    by_id = {m.get('id'): k for k, m in maps.items()}
+    rec = find_map(a.map)
+    key, d = rec.name, rec.json
+    maps = {r.name: r.json for r in map_table()}
+    by_id = {r.id: r.name for r in map_table()}
     print(f"{key}  ({d.get('id')})  layout {d.get('layout')}  music {d.get('music')}  "
           f"type {d.get('map_type')}  weather {d.get('weather')}")
     scripts = []
@@ -979,14 +1038,6 @@ def _names(header, prefix):
     return out
 
 
-def map_name(group, num):
-    groups = json.load(open(game('data', 'maps', 'map_groups.json')))
-    try:
-        return groups[groups['group_order'][group]][num]
-    except (IndexError, KeyError):
-        return f'group {group} map {num}'
-
-
 def game_state(emu, flags=(), vars_=(), var_match=None):
     fl = defines('include/constants/flags.h')
     vr = defines('include/constants/vars.h')
@@ -1149,24 +1200,11 @@ def settle_overworld(emu, max_frames=600, die_on_timeout=True):
 
 
 def emu_find_map(token):
-    """(group, num, name) for RuinsOfAlph_Outside, MAP_RUINS_OF_ALPH_OUTSIDE, ruins_of_alph_outside or 44.16."""
-    groups = json.load(open(game('data', 'maps', 'map_groups.json')))
-    m = re.match(r'^(\d+)[.:](\d+)$', token)
-    if m:
-        g, n = int(m.group(1)), int(m.group(2))
-        return g, n, map_name(g, n)
-    want = re.sub(r'[^a-z0-9]', '', token.lower().removeprefix('map_'))
-    for g, gname in enumerate(groups['group_order']):
-        for n, name in enumerate(groups[gname]):
-            if re.sub(r'[^a-z0-9]', '', name.lower()) == want:
-                return g, n, name
-    # MAP_ROUTE32_RUINS_OF_ALPH_GATE style: compare against the map.json "id"
-    for g, gname in enumerate(groups['group_order']):
-        for n, name in enumerate(groups[gname]):
-            j = game('data', 'maps', name, 'map.json')
-            if os.path.exists(j) and re.sub(r'[^a-z0-9]', '', json.load(open(j)).get('id', '').lower().removeprefix('map_')) == want:
-                return g, n, name
-    die(f'no map {token!r} (try `tbd.py mapinfo` names, MAP_ constants or GROUP.NUM)')
+    """(group, num, name) for a map the emulator can warp to; find_map() says which names work."""
+    rec = find_map(token)
+    if rec.group is None:
+        die(f'{rec.name} is not in map_groups.json, so the game has no number for it to warp to')
+    return rec.group, rec.num, rec.name
 
 
 def emu_warp(emu, args):
@@ -1178,7 +1216,7 @@ def emu_warp(emu, args):
         x, y = int(args[1]), int(args[2])
     else:
         wid = int(args[1]) if len(args) == 2 else 0
-        warps = json.load(open(game('data', 'maps', name, 'map.json'))).get('warp_events', [])
+        warps = find_map(name).json.get('warp_events', [])
         if wid >= len(warps):
             die(f'{name} has {len(warps)} warps; give X Y instead')
         x, y = int(warps[wid]['x']), int(warps[wid]['y'])
@@ -6035,24 +6073,17 @@ class Renderer:
 
 
 def find_layout(key):
-    layouts = json.load(open(os.path.join(GAME, 'data/layouts/layouts.json')))['layouts']
-    layouts = [l for l in layouts if 'id' in l]
+    """A layout by its id or name (LAYOUT_ROUTE29, Route29_Layout, Route29), else the layout of the
+    map find_map() finds for key."""
+    layouts = [l for l in json.load(open(os.path.join(GAME, 'data/layouts/layouts.json')))['layouts'] if 'id' in l]
     for l in layouts:
         if key in (l['id'], l['name'], l['name'].replace('_Layout', '')):
             return l
-    mj = os.path.join(GAME, 'data/maps', key, 'map.json')
-    if not os.path.exists(mj):
-        for d in os.listdir(os.path.join(GAME, 'data/maps')):
-            p = os.path.join(GAME, 'data/maps', d, 'map.json')
-            if os.path.exists(p) and json.load(open(p)).get('id') == key:
-                mj = p
-                break
-    if os.path.exists(mj):
-        lid = json.load(open(mj))['layout']
-        for l in layouts:
-            if l['id'] == lid:
-                return l
-    sys.exit('layout/map not found: ' + key)
+    rec = find_map(key, what='layout or map')
+    for l in layouts:
+        if l['id'] == rec.json['layout']:
+            return l
+    die(f"{rec.name}'s layout {rec.json['layout']} is not in layouts.json")
 
 
 def read_blocks(path):
@@ -6207,7 +6238,7 @@ _maps = {}
 class MapData:
     def __init__(self, name):
         self.name = name
-        self.json = json.load(open(os.path.join(GAME, 'data/maps', name, 'map.json')))
+        self.json = find_map(name).json
         _layouts, _dirs = seam_tables()
         L = _layouts[self.json['layout']]
         self.w, self.h = L['width'], L['height']
@@ -6244,21 +6275,14 @@ class MapData:
 
 
 def get_map(name):
+    name = find_map(name).name
     if name not in _maps:
         _maps[name] = MapData(name)
     return _maps[name]
 
 
 def get_map_by_id(mid):
-    for d in os.listdir(os.path.join(GAME, 'data/maps')):
-        p = os.path.join(GAME, 'data/maps', d, 'map.json')
-        if d in _maps and _maps[d].json['id'] == mid:
-            return _maps[d]
-    for d in os.listdir(os.path.join(GAME, 'data/maps')):
-        p = os.path.join(GAME, 'data/maps', d, 'map.json')
-        if os.path.exists(p) and json.load(open(p))['id'] == mid:
-            return get_map(d)
-    raise KeyError(mid)
+    return get_map(find_map(mid).name)
 
 
 def walk(b):
@@ -6288,6 +6312,7 @@ def draw(m, x0, y0, x1, y1, scale=2):
 
 def check(a_name, b_name, suffix, quiet=False):
     from PIL import Image, ImageDraw
+    a_name, b_name = find_map(a_name).name, find_map(b_name).name
     a = get_map(a_name)
     conn = [c for c in a.conns if get_map_by_id(c['map']).name == b_name]
     assert conn, 'no connection %s -> %s' % (a_name, b_name)
@@ -6347,6 +6372,7 @@ def check(a_name, b_name, suffix, quiet=False):
 
 
 def edge(name, direction, suffix='edge'):
+    name = find_map(name).name
     m = get_map(name)
     if direction == 'up':
         xs = [x for x in range(m.w) if walk(m.own(x, 0))]; pts = [(x, 0) for x in xs]
