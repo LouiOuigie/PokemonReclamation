@@ -1978,6 +1978,51 @@ def cave_build(plan):
 
 
 # ---------------------------------------------------------------------------------------------
+# Appending our own tiles to a FireRed secondary tileset (Sprout Tower, Ruins of Alph, Ilex Forest)
+
+def append_tileset(ts_dir, orig_tiles, orig_metatiles, tiles, metas, attrs):
+    """Rewrite a secondary tileset as its first ORIG_TILES tiles and ORIG_METATILES metatiles
+    (the game's own, never changed) followed by ours, so a rerun replaces what the last run added.
+
+    tiles: 8x8 grids of colour indices, appended to tiles.png from tile ORIG_TILES on.
+    metas: metatile entries (u16, 8 per metatile: 4 bottom then 4 top) for metatiles.bin.
+    attrs: one u32 per new metatile for metatile_attributes.bin."""
+    from PIL import Image
+    png = Image.open(os.path.join(ts_dir, 'tiles.png'))
+    assert png.mode == 'P' and png.width == 128 and orig_tiles % 16 == 0 and png.height >= orig_tiles // 2, png.size
+    out = Image.new('P', (128, (orig_tiles + len(tiles) + 15) // 16 * 8), 0)
+    out.putpalette(png.getpalette())
+    out.paste(png.crop((0, 0, 128, orig_tiles // 2)), (0, 0))
+    px = out.load()
+    for k, g in enumerate(tiles):
+        t = orig_tiles + k
+        for y in range(8):
+            for x in range(8):
+                px[(t % 16) * 8 + x, (t // 16) * 8 + y] = g[y][x]
+    out.save(os.path.join(ts_dir, 'tiles.png'), bits=4)
+    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
+        path = os.path.join(ts_dir, fn)
+        size = struct.calcsize('<' + fmt)
+        d = open(path, 'rb').read()[:orig_metatiles * per * size]
+        assert len(d) == orig_metatiles * per * size
+        open(path, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+
+
+def plain_metatiles(specs, first_tile):
+    """(name, palette, 16x16 pixels, attributes) specs -> append_tileset's tiles, metas, attrs:
+    each metatile is four fresh tiles on its bottom layer and an empty top layer."""
+    tiles, metas, attrs = [], [], []
+    for name, pal, g, attr in specs:
+        for q in range(4):
+            qx, qy = (q % 2) * 8, (q // 2) * 8
+            metas.append((640 + first_tile + len(tiles)) | (pal << 12))
+            tiles.append([row[qx:qx + 8] for row in g[qy:qy + 8]])
+        metas += [0, 0, 0, 0]
+        attrs.append(attr)
+    return tiles, metas, attrs
+
+
+# ---------------------------------------------------------------------------------------------
 # gen_tower_tiles
 
 tower_tiles_TS = os.path.join(GAME, 'data/tilesets/secondary/pewter_gym')
@@ -2173,40 +2218,13 @@ tower_tiles_METATILE = {name: tower_tiles_FIRST_METATILE + i for i, (name, *_res
 def tower_tiles_write():
     specs = [(name, pal, draw(), attr) for name, pal, draw, attr in tower_tiles_SPECS]   # draw the art first
     # palettes
-    from PIL import Image
     for n, pal in ((PAL_WOOD, WOOD), (PAL_SKY, SKY)):
         with open(os.path.join(tower_tiles_TS, 'palettes/%02d.pal' % n), 'w', newline='') as f:
             f.write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % c for c in pal))
-    # tiles
-    png = Image.open(os.path.join(tower_tiles_TS, 'tiles.png'))
-    assert png.mode == 'P' and png.width == 128
-    rows_orig = tower_tiles_ORIG_TILES // 16
+    # tiles, metatiles and their attributes
     ntiles = len(tower_tiles_SPECS) * 4
-    rows_new = (ntiles + 15) // 16
-    out = Image.new('P', (128, (rows_orig + rows_new) * 8), 0)
-    out.putpalette(png.getpalette())
-    out.paste(png.crop((0, 0, 128, rows_orig * 8)), (0, 0))
-    px = out.load()
-    metas, attrs = [], []
-    for i, (name, pal, g, attr) in enumerate(specs):
-        ents = []
-        for q in range(4):
-            t = tower_tiles_ORIG_TILES + i * 4 + q
-            tx, ty = (t % 16) * 8, (t // 16) * 8
-            qx, qy = (q % 2) * 8, (q // 2) * 8
-            for y in range(8):
-                for x in range(8):
-                    px[tx + x, ty + y] = g[qy + y][qx + x]
-            ents.append((640 + t) | (pal << 12))
-        metas += ents + [0, 0, 0, 0]
-        attrs.append(attr)
-    out.save(os.path.join(tower_tiles_TS, 'tiles.png'), bits=4)
-    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
-        p = os.path.join(tower_tiles_TS, fn)
-        size = struct.calcsize('<' + fmt)
-        d = open(p, 'rb').read()[:tower_tiles_ORIG_METATILES * per * size]
-        assert len(d) == tower_tiles_ORIG_METATILES * per * size
-        open(p, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+    append_tileset(tower_tiles_TS, tower_tiles_ORIG_TILES, tower_tiles_ORIG_METATILES,
+                   *plain_metatiles(specs, tower_tiles_ORIG_TILES))
     print('pewter_gym tileset: %d tiles, %d metatiles (%s..%s new)' % (
         tower_tiles_ORIG_TILES + ntiles, tower_tiles_ORIG_METATILES + len(tower_tiles_SPECS), hex(tower_tiles_FIRST_METATILE), hex(tower_tiles_FIRST_METATILE + len(tower_tiles_SPECS) - 1)))
 
@@ -2389,36 +2407,9 @@ ruins_tiles_METATILE = {name: ruins_tiles_FIRST_METATILE + i for i, (name, *_res
 
 def ruins_tiles_write():
     specs = [(name, pal, draw(), attr) for name, pal, draw, attr in ruins_tiles_SPECS]   # draw the art first
-    from PIL import Image
-    png = Image.open(os.path.join(ruins_tiles_TS, 'tiles.png'))
-    assert png.mode == 'P' and png.width == 128
-    rows_orig = ruins_tiles_ORIG_TILES // 16
     ntiles = len(ruins_tiles_SPECS) * 4
-    rows_new = (ntiles + 15) // 16
-    out = Image.new('P', (128, (rows_orig + rows_new) * 8), 0)
-    out.putpalette(png.getpalette())
-    out.paste(png.crop((0, 0, 128, rows_orig * 8)), (0, 0))
-    px = out.load()
-    metas, attrs = [], []
-    for i, (name, pal, g, attr) in enumerate(specs):
-        ents = []
-        for q in range(4):
-            t = ruins_tiles_ORIG_TILES + i * 4 + q
-            tx, ty = (t % 16) * 8, (t // 16) * 8
-            qx, qy = (q % 2) * 8, (q // 2) * 8
-            for y in range(8):
-                for x in range(8):
-                    px[tx + x, ty + y] = g[qy + y][qx + x]
-            ents.append((640 + t) | (pal << 12))
-        metas += ents + [0, 0, 0, 0]
-        attrs.append(attr)
-    out.save(os.path.join(ruins_tiles_TS, 'tiles.png'), bits=4)
-    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
-        p = os.path.join(ruins_tiles_TS, fn)
-        size = struct.calcsize('<' + fmt)
-        d = open(p, 'rb').read()[:ruins_tiles_ORIG_METATILES * per * size]
-        assert len(d) == ruins_tiles_ORIG_METATILES * per * size
-        open(p, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+    append_tileset(ruins_tiles_TS, ruins_tiles_ORIG_TILES, ruins_tiles_ORIG_METATILES,
+                   *plain_metatiles(specs, ruins_tiles_ORIG_TILES))
     print('tanoby_ruins tileset: %d tiles, %d metatiles (%s..%s new)' % (
         ruins_tiles_ORIG_TILES + ntiles, ruins_tiles_ORIG_METATILES + len(ruins_tiles_SPECS), hex(ruins_tiles_FIRST_METATILE), hex(ruins_tiles_FIRST_METATILE + len(ruins_tiles_SPECS) - 1)))
 
@@ -4045,39 +4036,18 @@ def crown_metatiles(bases):
 def write_tileset_extras(crowns):
     """Append our tiles and metatiles to the Viridian Forest tileset (reruns replace them): the
     shrine SHRINE (4 tiles), then the crown metatiles from SHRINE + 1 on, one per (base, half)."""
-    from PIL import Image
-    from PIL import Image
     attrs_g = open(os.path.join(GAME, 'data/tilesets/primary/general/metatile_attributes.bin'), 'rb').read()
     ctiles, cmetas = crown_metatiles(crowns)
-    png = Image.open(os.path.join(FOREST_TS, 'tiles.png'))
-    assert png.mode == 'P' and png.width == 128 and png.height >= ilex_forest_ORIG_TILES // 16 * 8, png.size
     ntiles = ilex_forest_ORIG_TILES + 4 + len(ctiles)
-    out = Image.new('P', (128, (ntiles + 15) // 16 * 8), 0)
-    out.putpalette(png.getpalette())
-    out.paste(png.crop((0, 0, 128, ilex_forest_ORIG_TILES // 16 * 8)), (0, 0))
-    px = out.load()
-    grids = []
-    for q in range(4):
-        grids.append([[0 if ch == '.' else int(ch, 16) for ch in SHRINE_ART[(q // 2) * 8 + y][(q % 2) * 8:(q % 2) * 8 + 8]]
-                      for y in range(8)])
-    for k, g in enumerate(grids + ctiles):
-        t = ilex_forest_ORIG_TILES + k
-        for y in range(8):
-            for x in range(8):
-                px[(t % 16) * 8 + x, (t // 16) * 8 + y] = g[y][x]
-    out.save(os.path.join(FOREST_TS, 'tiles.png'), bits=4)
+    shrine = [[[0 if ch == '.' else int(ch, 16) for ch in SHRINE_ART[(q // 2) * 8 + y][(q % 2) * 8:(q % 2) * 8 + 8]]
+               for y in range(8)] for q in range(4)]
     gm = open(os.path.join(GAME, 'data/tilesets/primary/general/metatiles.bin'), 'rb').read()
     metas = list(struct.unpack_from('<4H', gm, SHRINE_GROUND * 16)) + [(640 + ilex_forest_ORIG_TILES + q) | (SHRINE_PAL << 12) for q in range(4)]
     attrs = [1 << 29]                                            # shrine: behaviour 0, layer COVERED
     for (base, half), mt in zip(crowns, cmetas):
         metas += mt
         attrs.append(struct.unpack_from('<I', attrs_g, 4 * base)[0] & ~(3 << 29))   # base's behaviour, layer NORMAL
-    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
-        path = os.path.join(FOREST_TS, fn)
-        size = struct.calcsize('<' + fmt)
-        d = open(path, 'rb').read()[:ilex_forest_ORIG_METATILES * per * size]
-        assert len(d) == ilex_forest_ORIG_METATILES * per * size
-        open(path, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+    append_tileset(FOREST_TS, ilex_forest_ORIG_TILES, ilex_forest_ORIG_METATILES, shrine + ctiles, metas, attrs)
     print('viridian_forest tileset: %d tiles, %d metatiles (shrine %s, %d crowns)' % (
         ntiles, ilex_forest_ORIG_METATILES + 1 + len(crowns), hex(SHRINE), len(crowns)))
 
