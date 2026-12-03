@@ -456,4 +456,5 @@ gSpecials::
 	def_special BufferStolenPartyLead
 	def_special UnownPuzzle
 	def_special PartyMonHoldsItem
+	def_special HeadbuttTreeEncounter
 gSpecialsEnd::

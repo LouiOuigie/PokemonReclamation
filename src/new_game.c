@@ -30,6 +30,8 @@
 #include "pokemon_jump.h"
 #include "event_scripts.h"
 #include "theft.h"
+#include "battle_setup.h"
+#include "constants/opponents.h"
 #ifdef DEBUG_START
 #include "pokemon.h"
 #include "pokedex.h"
@@ -200,10 +202,19 @@ static void DebugSetUpSummonsState(void)
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
         WarpIntoMap();
     }
-#elif defined(DEBUG_START_AT_AZALEA_TOWN)
+#elif defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST)
     SetMoney(&gSaveBlock1Ptr->money, 50000);
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
     TheftTakeEverything();
+#ifdef DEBUG_START_AT_ILEX_FOREST
+    // As after Azalea: the well cleared, Bugsy and Silver beaten.
+    CreateMon(&mon, SPECIES_QUILAVA, 22, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOTTO, 21, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_FLAAFFY, 20, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+#else
     // As on arriving from Route 33: Cyndaquil chosen, Falkner and Gold beaten.
     CreateMon(&mon, SPECIES_QUILAVA, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -211,6 +222,7 @@ static void DebugSetUpSummonsState(void)
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_MAREEP, 16, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
+#endif
     FlagSet(FLAG_SYS_POKEMON_GET);
     AddBagItem(ITEM_POKE_BALL, 10);
     AddBagItem(ITEM_POTION, 5);
@@ -229,7 +241,32 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
     VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);
     SetLastHealLocationWarp(HEAL_LOCATION_AZALEA_TOWN);
+#ifdef DEBUG_START_AT_ILEX_FOREST
+    // Slowpoke Well cleared (as SlowpokeWell_B1F's ending does)
+    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_ROCKETS);
+    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_KURT);
+    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_GOLD);
+    FlagSet(FLAG_HIDE_AZALEA_TOWN_WELL_GUARD);
+    FlagSet(FLAG_HIDE_AZALEA_TOWN_ROCKETS);
+    FlagClear(FLAG_HIDE_KURTS_HOUSE_KURT);
+    FlagClear(FLAG_HIDE_KURTS_HOUSE_SLOWPOKE);
+    FlagSet(FLAG_GOT_BALL_FROM_KURT);
+    VarSet(VAR_MAP_SCENE_SLOWPOKE_WELL_B1F, 1);
+    SetTrainerFlag(TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL);
+    // Bugsy and his Gym
+    FlagSet(FLAG_JOHTO_BADGE02_GET);
+    FlagSet(FLAG_GOT_TM_FROM_BUGSY);
+    SetTrainerFlag(TRAINER_LEADER_BUGSY);
+    SetTrainerFlag(TRAINER_TWINS_AMY_AND_MAY);
+    SetTrainerFlag(TRAINER_BUG_CATCHER_BENNY);
+    SetTrainerFlag(TRAINER_BUG_CATCHER_AL);
+    SetTrainerFlag(TRAINER_BUG_CATCHER_JOSH);
+    // Silver fought at the west exit
+    VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
+    SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 6, 12);
+#else
     SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 18, 19);
+#endif
     WarpIntoMap();
 #elif defined(DEBUG_START_AT_VIOLET_CITY)
     SetMoney(&gSaveBlock1Ptr->money, 50000);

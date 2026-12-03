@@ -11,6 +11,7 @@
 #include "field_fadetransition.h"
 #include "field_player_avatar.h"
 #include "field_poison.h"
+#include "headbutt_tree.h"
 #include "field_specials.h"
 #include "item_menu.h"
 #include "link.h"
@@ -402,6 +403,10 @@ static const u8 *GetInteractionScript(struct MapPosition *position, u8 metatileB
     script = GetInteractedWaterScript(position, metatileBehavior, direction);
     if (script != NULL)
         return script;
+
+    // PokemonTBD: Headbutt trees
+    if (IsHeadbuttTreeAt(position->x, position->y))
+        return EventScript_HeadbuttTree;
 
     return NULL;
 }

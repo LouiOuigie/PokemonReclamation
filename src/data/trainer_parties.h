@@ -11773,3 +11773,16 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerEmma[] = {
         .species = SPECIES_POLIWHIRL,
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherWayne[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_LEDYBA,
+    },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_PARAS,
+    },
+};

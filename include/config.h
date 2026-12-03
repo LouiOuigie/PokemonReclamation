@@ -28,8 +28,11 @@
 // DEBUG_START_AT_AZALEA_TOWN: Falkner and Gold beaten; start outside the Azalea
 // Pokemon Center with the Rockets still at the well.
 //#define DEBUG_START_AT_AZALEA_TOWN
+// DEBUG_START_AT_ILEX_FOREST: Slowpoke Well cleared, Bugsy and Silver beaten;
+// start at Azalea's west exit, a few steps from the Ilex Forest gate.
+//#define DEBUG_START_AT_ILEX_FOREST
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST)
 #define DEBUG_START
 #endif
 

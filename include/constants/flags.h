@@ -228,10 +228,10 @@
 #define FLAG_SAW_WALL_OPEN_IN_OMANYTE_CHAMBER 0x0D2 // PokemonTBD: the opening was shown
 #define FLAG_SAW_WALL_OPEN_IN_AERODACTYL_CHAMBER 0x0D3 // PokemonTBD: the opening was shown
 #define FLAG_SAW_WALL_OPEN_IN_HO_OH_CHAMBER 0x0D4 // PokemonTBD: the opening was shown
-#define FLAG_0x0D5               0x0D5
-#define FLAG_0x0D6               0x0D6
-#define FLAG_0x0D7               0x0D7
-#define FLAG_0x0D8               0x0D8
+#define FLAG_ITEM_ILEX_FOREST_REVIVE 0x0D5 // PokemonTBD
+#define FLAG_ITEM_ILEX_FOREST_X_ATTACK 0x0D6 // PokemonTBD
+#define FLAG_ITEM_ILEX_FOREST_ANTIDOTE 0x0D7 // PokemonTBD
+#define FLAG_ITEM_ILEX_FOREST_ETHER 0x0D8 // PokemonTBD
 #define FLAG_0x0D9               0x0D9
 #define FLAG_0x0DA               0x0DA
 #define FLAG_0x0DB               0x0DB
@@ -825,18 +825,18 @@
 #define FLAG_HIDE_SLOWPOKE_WELL_GOLD 0x31C
 #define FLAG_GOT_MIRACLE_SEED_ROUTE32 0x31D
 #define FLAG_DID_ROCKY_TRADE 0x31E
-#define FLAG_0x31F               0x31F
-#define FLAG_0x320               0x320
-#define FLAG_0x321               0x321
-#define FLAG_0x322               0x322
-#define FLAG_0x323               0x323
-#define FLAG_0x324               0x324
-#define FLAG_0x325               0x325
-#define FLAG_0x326               0x326
-#define FLAG_0x327               0x327
-#define FLAG_0x328               0x328
-#define FLAG_0x329               0x329
-#define FLAG_0x32A               0x32A
+#define FLAG_HIDE_ILEX_FOREST_FARFETCHD 0x31F
+#define FLAG_HIDE_ILEX_FOREST_APPRENTICE 0x320
+#define FLAG_HIDE_ILEX_FOREST_CHARCOAL_MASTER 0x321
+#define FLAG_HIDE_ROUTE34_ILEX_FOREST_GATE_GUARD 0x322 // removed when Route 34 is built
+#define FLAG_GOT_HM01_FROM_CHARCOAL_MASTER 0x323
+#define FLAG_GOT_CHARCOAL_IN_KILN 0x324
+#define FLAG_TAUGHT_HEADBUTT_IN_ILEX_FOREST 0x325
+#define FLAG_HERDED_FARFETCHD 0x326
+#define FLAG_HIDE_CHARCOAL_KILN_BOSS 0x327
+#define FLAG_HIDE_CHARCOAL_KILN_APPRENTICE 0x328
+#define FLAG_HIDE_CHARCOAL_KILN_FARFETCHD 0x329
+#define FLAG_GOT_TM12_IN_ROUTE34_ILEX_FOREST_GATE 0x32A
 #define FLAG_0x32B               0x32B
 #define FLAG_0x32C               0x32C
 #define FLAG_0x32D               0x32D
@@ -1036,7 +1036,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE25_ELIXIR                                    (FLAG_HIDDEN_ITEMS_START +   4)
 #define FLAG_HIDDEN_ITEM_ROUTE25_ETHER                                     (FLAG_HIDDEN_ITEMS_START +   5)
 #define FLAG_HIDDEN_ITEM_ROUTE9_ETHER                                      (FLAG_HIDDEN_ITEMS_START +   6)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x07                                       (FLAG_HIDDEN_ITEMS_START +   7)
+#define FLAG_HIDDEN_ITEM_ILEX_FOREST_ETHER                                       (FLAG_HIDDEN_ITEMS_START +   7)
 #define FLAG_HIDDEN_ITEM_SSANNE_B1F_CORRIDOR_HYPER_POTION                  (FLAG_HIDDEN_ITEMS_START +   8)
 #define FLAG_HIDDEN_ITEM_ROUTE10_SUPER_POTION                              (FLAG_HIDDEN_ITEMS_START +   9)
 #define FLAG_HIDDEN_ITEM_ROUTE10_MAX_ETHER                                 (FLAG_HIDDEN_ITEMS_START +  10)
@@ -1045,7 +1045,7 @@
 #define FLAG_HIDDEN_ITEM_ROCKET_HIDEOUT_B4F_NEST_BALL                      (FLAG_HIDDEN_ITEMS_START +  13)
 #define FLAG_HIDDEN_ITEM_POKEMON_TOWER_5F_BIG_MUSHROOM                     (FLAG_HIDDEN_ITEMS_START +  14)
 #define FLAG_HIDDEN_ITEM_ROUTE13_PP_UP                                     (FLAG_HIDDEN_ITEMS_START +  15)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x10                                       (FLAG_HIDDEN_ITEMS_START +  16)
+#define FLAG_HIDDEN_ITEM_ILEX_FOREST_SUPER_POTION                                       (FLAG_HIDDEN_ITEMS_START +  16)
 #define FLAG_HIDDEN_ITEM_ROUTE17_RARE_CANDY                                (FLAG_HIDDEN_ITEMS_START +  17)
 #define FLAG_HIDDEN_ITEM_ROUTE17_FULL_RESTORE                              (FLAG_HIDDEN_ITEMS_START +  18)
 #define FLAG_HIDDEN_ITEM_ROUTE17_PP_UP                                     (FLAG_HIDDEN_ITEMS_START +  19)
@@ -1069,7 +1069,7 @@
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_1F_ULTRA_BALL                        (FLAG_HIDDEN_ITEMS_START +  37)
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_1F_FULL_RESTORE                      (FLAG_HIDDEN_ITEMS_START +  38)
 #define FLAG_HIDDEN_ITEM_CERULEAN_CAVE_1F_ULTRA_BALL                       (FLAG_HIDDEN_ITEMS_START +  39)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x28                                       (FLAG_HIDDEN_ITEMS_START +  40)
+#define FLAG_HIDDEN_ITEM_ILEX_FOREST_FULL_HEAL                                       (FLAG_HIDDEN_ITEMS_START +  40)
 #define FLAG_HIDDEN_ITEM_ROUTE11_ESCAPE_ROPE                               (FLAG_HIDDEN_ITEMS_START +  41)
 #define FLAG_HIDDEN_ITEM_ROUTE12_HYPER_POTION                              (FLAG_HIDDEN_ITEMS_START +  42)
 #define FLAG_HIDDEN_ITEM_UNUSED_0x2B                                       (FLAG_HIDDEN_ITEMS_START +  43)

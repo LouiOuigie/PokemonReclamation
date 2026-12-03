@@ -1765,6 +1765,18 @@ static const struct SpriteFrameImage sPicTable_Pidgey[] = {
     overworld_frame(gObjectEventPic_Pidgey, 2, 2, 2),
 };
 
+static const struct SpriteFrameImage sPicTable_Farfetchd[] = {
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 1),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 2),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 1),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 1),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 2),
+    overworld_frame(gObjectEventPic_Farfetchd, 2, 2, 2),
+};
+
 static const struct SpriteFrameImage sPicTable_Clefairy[] = {
     overworld_frame(gObjectEventPic_Clefairy, 2, 2, 0),
     overworld_frame(gObjectEventPic_Clefairy, 2, 2, 1),

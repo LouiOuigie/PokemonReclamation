@@ -1,4 +1,4 @@
-@ Item balls in the Johto campaign (Union Cave, Ruins of Alph). Crystal items
+@ Item balls in the Johto campaign (Union Cave, Ruins of Alph, Ilex Forest). Crystal items
 @ that do not exist in Gen 3 are replaced: Berry -> Oran, PsnCureBerry -> Pecha,
 @ MysteryBerry -> Leppa, Gold Berry -> Sitrus, TM39 Swift -> TM39 Rock Tomb.
 
@@ -98,3 +98,19 @@ RuinsOfAlphHoOhItemRoomCharcoal_EventScript_Item::
 	finditem ITEM_CHARCOAL
 	end
 
+
+IlexForestRevive_EventScript_Item::
+	finditem ITEM_REVIVE
+	end
+
+IlexForestXAttack_EventScript_Item::
+	finditem ITEM_X_ATTACK
+	end
+
+IlexForestAntidote_EventScript_Item::
+	finditem ITEM_ANTIDOTE
+	end
+
+IlexForestEther_EventScript_Item::
+	finditem ITEM_ETHER
+	end

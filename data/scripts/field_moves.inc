@@ -283,3 +283,40 @@ EventScript_FailSweetScent::
 
 Text_LooksLikeNothingHere::
 	.string "Looks like there's nothing here…$"
+
+@ PokemonTBD: Headbutt trees (src/headbutt_tree.c). Nothing happens without a Headbutt user, as in Crystal.
+EventScript_HeadbuttTree::
+	goto_if_questlog EventScript_ReleaseEnd
+	lockall
+	checkpartymove MOVE_HEADBUTT
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_HeadbuttTreeEnd
+	bufferpartymonnick STR_VAR_1, VAR_RESULT
+	buffermovename STR_VAR_2, MOVE_HEADBUTT
+	msgbox Text_AskHeadbuttTree, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_HeadbuttTreeEnd
+	msgbox Text_MonUsedMove
+	closemessage
+	setvar VAR_0x8004, 0   @ vertical pan
+	setvar VAR_0x8005, 2   @ horizontal pan
+	setvar VAR_0x8006, 4   @ shakes
+	setvar VAR_0x8007, 2   @ frames per shake
+	special ShakeScreen
+	delay 24
+	special HeadbuttTreeEncounter
+	goto_if_eq VAR_RESULT, FALSE, EventScript_HeadbuttTreeNothing
+	dowildbattle
+	releaseall
+	end
+
+EventScript_HeadbuttTreeNothing::
+	msgbox Text_HeadbuttTreeNothing
+EventScript_HeadbuttTreeEnd::
+	releaseall
+	end
+
+Text_AskHeadbuttTree::
+	.string "A POKéMON could be in this tree.\p"
+	.string "Want to HEADBUTT it?$"
+
+Text_HeadbuttTreeNothing::
+	.string "Nope. Nothing…$"

@@ -834,7 +834,10 @@
 #define TRAINER_COOLTRAINER_GWEN                         803
 #define TRAINER_COOLTRAINER_EMMA                         804
 
-#define NUM_TRAINERS                             805
+// Ilex Forest. Crystal's levels +7, after Bugsy (docs/adr/0004).
+#define TRAINER_BUG_CATCHER_WAYNE                        805
+
+#define NUM_TRAINERS                             806
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

@@ -573,6 +573,9 @@ gStdScriptsEnd::
 	.include "data/maps/RuinsOfAlph_KabutoWordRoom/scripts.inc"
 	.include "data/maps/RuinsOfAlph_OmanyteWordRoom/scripts.inc"
 	.include "data/maps/RuinsOfAlph_AerodactylWordRoom/scripts.inc"
+	.include "data/maps/IlexForest/scripts.inc"
+	.include "data/maps/IlexForestAzaleaGate/scripts.inc"
+	.include "data/maps/Route34IlexForestGate/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/MtMoon_1F/text.inc"
@@ -924,6 +927,9 @@ gStdScriptsEnd::
 	.include "data/maps/RuinsOfAlph_KabutoWordRoom/text.inc"
 	.include "data/maps/RuinsOfAlph_OmanyteWordRoom/text.inc"
 	.include "data/maps/RuinsOfAlph_AerodactylWordRoom/text.inc"
+	.include "data/maps/IlexForest/text.inc"
+	.include "data/maps/IlexForestAzaleaGate/text.inc"
+	.include "data/maps/Route34IlexForestGate/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"

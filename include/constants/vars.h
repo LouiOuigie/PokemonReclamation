@@ -198,7 +198,7 @@
 #define VAR_MAP_SCENE_SPROUT_TOWER_3F 0x4090 // 0: Silver is with the Elder, 1: he has left
 #define VAR_MAP_SCENE_AZALEA_TOWN  0x4091 // 0: Rockets hold the well, 1: Kurt has gone to the well, 2: Max beat the player (waking in the Center), 3: well cleared, 4: Silver fought
 #define VAR_MAP_SCENE_SLOWPOKE_WELL_B1F 0x4092 // 0: Gold waits at the entrance, 1: met him
-#define VAR_0x4093                 0x4093
+#define VAR_ILEX_FOREST_FARFETCHD  0x4093 // where the lost Farfetch'd is: 0 or 1 at the start, 10 back with the apprentice (Crystal's wFarfetchdPosition)
 #define VAR_0x4094                 0x4094
 #define VAR_0x4095                 0x4095
 #define VAR_0x4096                 0x4096
