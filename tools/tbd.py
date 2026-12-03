@@ -39,7 +39,7 @@ Playing
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
-ROM names: a path, `release` (pokefirered/pokefirered.gba) or a debug start name
+ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 (summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest -> pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, glob, hashlib, json, math, os, random, re, shutil, struct
@@ -47,7 +47,7 @@ import subprocess, sys, tempfile, time
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
-GAME = os.path.join(ROOT, 'pokefirered')
+GAME = os.path.join(ROOT, 'pokeTBD')
 RENDERS = os.path.join(ROOT, 'renders')         # previews (git-ignored)
 STATE_DIR = os.path.join(ROOT, '.tbd')          # git-ignored: logs, emulator sessions
 MGBA_SRC = os.path.join(ROOT, 'mgba-src')
@@ -132,14 +132,14 @@ def cmd_gen_check(argv):
     try:
         shutil.copytree(TOOLS, os.path.join(tmp, 'tools'), ignore=shutil.ignore_patterns('__pycache__'))
         # APFS clone (instant, no extra space); plain copy elsewhere
-        if subprocess.run(['cp', '-cR', GAME, os.path.join(tmp, 'pokefirered')], stderr=subprocess.DEVNULL).returncode:
-            shutil.rmtree(os.path.join(tmp, 'pokefirered'), ignore_errors=True)
-            shutil.copytree(GAME, os.path.join(tmp, 'pokefirered'), symlinks=True,
+        if subprocess.run(['cp', '-cR', GAME, os.path.join(tmp, 'pokeTBD')], stderr=subprocess.DEVNULL).returncode:
+            shutil.rmtree(os.path.join(tmp, 'pokeTBD'), ignore_errors=True)
+            shutil.copytree(GAME, os.path.join(tmp, 'pokeTBD'), symlinks=True,
                             ignore=shutil.ignore_patterns('build', '*.o'))
         for ref in ('pokecrystal', 'pokegold'):         # read-only references
             os.symlink(os.path.join(ROOT, ref), os.path.join(tmp, ref))
         os.makedirs(os.path.join(tmp, '.tbd'))
-        game_copy = os.path.join(tmp, 'pokefirered')     # renders/ and other previews are not compared
+        game_copy = os.path.join(tmp, 'pokeTBD')     # renders/ and other previews are not compared
         runs = [_tree_hashes(game_copy)]
         for i in (1, 2):
             print(f'== gen all in the copy (run {i} of 2)', flush=True)
@@ -153,10 +153,10 @@ def cmd_gen_check(argv):
                 keep = True
                 return 1
             runs.append(_tree_hashes(game_copy))
-        drift = ['pokefirered/' + f for f in _diff_hashes(runs[0], runs[1])]
-        unstable = ['pokefirered/' + f for f in _diff_hashes(runs[1], runs[2])]
+        drift = ['pokeTBD/' + f for f in _diff_hashes(runs[0], runs[1])]
+        unstable = ['pokeTBD/' + f for f in _diff_hashes(runs[1], runs[2])]
         for f in drift:
-            rel = f.removeprefix('pokefirered/')
+            rel = f.removeprefix('pokeTBD/')
             print(f'drift   {f}' + ('  (no longer written)' if rel not in runs[1] else '  (new)' if rel not in runs[0] else ''))
         for f in unstable:
             print(f'unstable {f}  (changed again on the second run)')
@@ -168,7 +168,7 @@ def cmd_gen_check(argv):
         return 0
     finally:
         if keep:
-            print(f'copy kept at {tmp} (compare with: diff -r {tmp}/pokefirered pokefirered)')
+            print(f'copy kept at {tmp} (compare with: diff -r {tmp}/pokeTBD pokeTBD)')
         else:
             shutil.rmtree(tmp, ignore_errors=True)
 
@@ -260,7 +260,7 @@ RELEASE_FILES = ('pokefirered.gba', 'pokefirered.elf', 'pokefirered.map', 'pokef
 
 
 def keep_release():
-    """Every build writes pokefirered/pokefirered.gba (where `release` points). Set the release
+    """Every build writes pokeTBD/pokefirered.gba (where `release` points). Set the release
     files aside before debug builds; restore_release() puts them back if no release build replaced
     them, or removes a debug build's leftovers if there was no release before."""
     keep = os.path.join(STATE_DIR, 'release')
@@ -323,7 +323,7 @@ def cmd_rebuild_all(a):
         if rc == 0:
             write_syms(game('pokefirered.sym'))
             release_ok = True
-            print('ok      pokefirered/pokefirered.gba (normal ROM)')
+            print('ok      pokeTBD/pokefirered.gba (normal ROM)')
         else:
             failed += 1
             print(f'FAILED  normal ROM (log: {os.path.relpath(log, ROOT)})')
@@ -331,7 +331,7 @@ def cmd_rebuild_all(a):
                 print('        ' + line)
     if not release_ok and wanted:
         restore_release(keep, had)
-        print('kept    pokefirered/pokefirered.gba (the normal ROM from before)' if 'pokefirered.gba' in had
+        print('kept    pokeTBD/pokefirered.gba (the normal ROM from before)' if 'pokefirered.gba' in had
               else 'note    no normal ROM built (run without --no-release to build one)')
     shutil.rmtree(keep, ignore_errors=True)
     if a.fresh_saves:                       # only the ROMs rebuilt just now
@@ -2601,7 +2601,7 @@ def gen_ruins_tiles(argv=()):
 # gen_new_bark_town
 
 def gen_new_bark_town(argv=()):
-    """Generate pokefirered/data/layouts/NewBarkTown/{map,border}.bin.
+    """Generate pokeTBD/data/layouts/NewBarkTown/{map,border}.bin.
 
     The town is assembled from rectangles copied out of Pallet Town's map.bin
     (same tilesets: gTileset_General + gTileset_PalletTown), so every block keeps
@@ -2822,7 +2822,7 @@ def route29_build():
 
 
 def gen_route29(argv=()):
-    """Generate pokefirered/data/layouts/Route29/{map,border}.bin from an ASCII plan.
+    """Generate pokeTBD/data/layouts/Route29/{map,border}.bin from an ASCII plan.
 
     Legend:  T tree (aligned 2x2 blocks)   . grass   " tall grass
          v south ledge (jump down over it)   > east ledge   < west ledge
@@ -2909,7 +2909,7 @@ def route30_build():
 
 
 def gen_route30(argv=()):
-    """Generate pokefirered/data/layouts/Route30. See the jmap helpers in tools/tbd.py for the legend.
+    """Generate pokeTBD/data/layouts/Route30. See the jmap helpers in tools/tbd.py for the legend.
     Crystal's Route 30 with 2 tree columns added on the west (so nothing walkable touches the
     map edge), 4 extra columns on the east and room for FireRed-size houses.
     """
@@ -2953,7 +2953,7 @@ def route31_build():
 
 
 def gen_route31(argv=()):
-    """Generate pokefirered/data/layouts/Route31. See the jmap helpers in tools/tbd.py for the legend.
+    """Generate pokeTBD/data/layouts/Route31. See the jmap helpers in tools/tbd.py for the legend.
     Crystal's Route 31 shifted 2 columns east of x=5 to make room for the FireRed gate (x0-7).
     """
     route31_build().write('Route31')
@@ -3007,7 +3007,7 @@ def route32_build():
 
 
 def gen_route32(argv=()):
-    """Generate pokefirered/data/layouts/Route32 (General + LavenderTown tilesets, for the
+    """Generate pokeTBD/data/layouts/Route32 (General + LavenderTown tilesets, for the
     boardwalk). A shortened Route 32 in Crystal's order: lane from Violet City, grass fields,
     the fishing pier across the bay, the Pokemon Center, Union Cave's mouth. The Ruins of Alph
     gate and Crystal's southern strip towards Route 33 are left out. Legend: the jmap helpers in tools/tbd.py.
@@ -3043,7 +3043,7 @@ def route33_build():
 
 
 def gen_route33(argv=()):
-    """Generate pokefirered/data/layouts/Route33 (the part south of Union Cave's exit).
+    """Generate pokeTBD/data/layouts/Route33 (the part south of Union Cave's exit).
     The west lane to Azalea Town is x0-1, y8-9.
     """
     route33_build().write('Route33')
@@ -3099,7 +3099,7 @@ def route46_build():
 
 
 def gen_route46(argv=()):
-    """Generate pokefirered/data/layouts/Route46. See the jmap helpers in tools/tbd.py for the legend.
+    """Generate pokeTBD/data/layouts/Route46. See the jmap helpers in tools/tbd.py for the legend.
     Crystal's Route 46, simplified: the gate at the south end only reaches the lower area;
     every way north is a one-way ledge. G = north face of the Route 29 gate (from Route 5).
     """
@@ -3143,7 +3143,7 @@ def cherrygrove_build():
 
 
 def gen_cherrygrove(argv=()):
-    """Generate pokefirered/data/layouts/CherrygroveCity. See the jmap helpers in tools/tbd.py for the legend."""
+    """Generate pokeTBD/data/layouts/CherrygroveCity. See the jmap helpers in tools/tbd.py for the legend."""
     cherrygrove_build().write('CherrygroveCity')
 
 
@@ -3239,7 +3239,7 @@ def violet_build():
 
 
 def gen_violet(argv=()):
-    """Generate pokefirered/data/layouts/VioletCity (General + ViridianCity tilesets).
+    """Generate pokeTBD/data/layouts/VioletCity (General + ViridianCity tilesets).
     See the jmap helpers in tools/tbd.py for the legend. ':' is grey pavement here.
     """
     violet_build().write('VioletCity')
@@ -3354,7 +3354,7 @@ def azalea_build():
 
 
 def gen_azalea(argv=()):
-    """Generate pokefirered/data/layouts/AzaleaTown (General + ViridianCity tilesets, as Violet
+    """Generate pokeTBD/data/layouts/AzaleaTown (General + ViridianCity tilesets, as Violet
     City). Legend: the jmap helpers in tools/tbd.py; ':' is grey pavement. The west exit is the
     east end of Route 8's gate building (x0-2, y10-15), cut by the map edge as Crystal draws it:
     its arrow door (2,13) leads to IlexForestAzaleaGate. The gate's side wing (2,11)-(2,14) is
@@ -4349,8 +4349,8 @@ def gen_ilex_forest(argv=()):
 # ---------------------------------------------------------------------------------------------
 # gen_prof_elm_sprite
 
-PEOPLE = os.path.join(ROOT, 'pokefirered/graphics/object_events/pics/people')
-PALDIR = os.path.join(ROOT, 'pokefirered/graphics/object_events/palettes')
+PEOPLE = os.path.join(ROOT, 'pokeTBD/graphics/object_events/pics/people')
+PALDIR = os.path.join(ROOT, 'pokeTBD/graphics/object_events/palettes')
 HEX = '0123456789ABCDEF'
 
 
@@ -5051,7 +5051,7 @@ def gen_bugsy_sprite(argv=()):
 # ---------------------------------------------------------------------------------------------
 # gen_farfetchd_sprite
 
-farfetchd_sprite_OUT = os.path.join(os.path.dirname(RENDERS), 'pokefirered/graphics/object_events/pics/pokemon/farfetchd.png')
+farfetchd_sprite_OUT = os.path.join(os.path.dirname(RENDERS), 'pokeTBD/graphics/object_events/pics/pokemon/farfetchd.png')
 FRAMES = [
     [  # facing down
         "................",
@@ -5128,7 +5128,7 @@ def gen_farfetchd_sprite(argv=()):
 # ---------------------------------------------------------------------------------------------
 # gen_unown_puzzle_art
 
-unown_puzzle_art_OUT = os.path.join(ROOT, 'pokefirered/graphics/unown_puzzle')
+unown_puzzle_art_OUT = os.path.join(ROOT, 'pokeTBD/graphics/unown_puzzle')
 N, SS = 96, 4
 
 PALETTE = [
@@ -5461,7 +5461,7 @@ def gen_unown_puzzle_art(argv=()):
 # ---------------------------------------------------------------------------------------------
 # gen_unown_puzzle_ui
 
-GFX = os.path.join(ROOT, 'pokefirered/graphics/unown_puzzle')
+GFX = os.path.join(ROOT, 'pokeTBD/graphics/unown_puzzle')
 unown_puzzle_ui_PICTURES = ('kabuto', 'omanyte', 'aerodactyl', 'ho_oh')
 
 unown_puzzle_ui_PAL = [
@@ -5733,7 +5733,7 @@ def mockup(tiles, cursor):
 def gen_unown_puzzle_ui(argv=()):
     """Generate the Unown puzzle screen's frame, slots, hint plate and cursor.
 
-    Writes, under pokefirered/graphics/unown_puzzle/:
+    Writes, under pokeTBD/graphics/unown_puzzle/:
     ui.png      BG tileset (8 tiles wide), 4bpp, its palette is the UI palette
     cursor.png  32x32 cursor sprite (corner brackets), same palette
 
@@ -5892,7 +5892,7 @@ def cmd_encounters(argv=()):
     three games and the three times of day (there is no clock yet), every species
     gets at least one slot (when there are more species than slots the rarest
     are dropped and reported), and the table is written into
-    pokefirered/src/data/wild_encounters.json for both builds, replacing any
+    pokeTBD/src/data/wild_encounters.json for both builds, replacing any
     existing entry for the same map.
     """
     gsc_map, fr_map, label = argv[0:3]
@@ -5927,7 +5927,7 @@ def cmd_encounters(argv=()):
     percent = max(p for p, _ in tables)
     land = {"encounter_rate": round(percent * 2.1), "mons": fit(target, levels, FR_LAND_RATES)}
 
-    path = os.path.join(ROOT, "pokefirered/src/data/wild_encounters.json")
+    path = os.path.join(ROOT, "pokeTBD/src/data/wild_encounters.json")
     data = json.load(open(path))
     enc = data["wild_encounter_groups"][0]["encounters"]
     enc[:] = [e for e in enc if e["map"] != fr_map]
@@ -6175,7 +6175,7 @@ def read_blocks(path):
 
 
 def cmd_render(argv=()):
-    """Render a pokefirered map layout to a PNG.
+    """Render a pokeTBD map layout to a PNG.
 
     Usage: tools/tbd.py render <LAYOUT_ID | layout name | map name | MAP_ID> [-o out.png]
                            [--scale N] [--border N] [--grid] [--collision] [--ids]
@@ -6564,7 +6564,7 @@ FIRERED_RIVAL_KIT_TRACK = {
 }
 
 PROFILES = {
-    # Game Boy style: voicegroup191 (pokefirered/sound/voice_groups.inc).
+    # Game Boy style: voicegroup191 (pokeTBD/sound/voice_groups.inc).
     #   0-31   square 1, program = duty*8 + fade   (fade 0 = held, 1-7 = decay)
     #   32-63  square 2, same layout
     #   64-67  square 1 swell (negative fade), by duty;  68-71 square 2 swell
