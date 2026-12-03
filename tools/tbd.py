@@ -1585,6 +1585,52 @@ def load(layout_dir, w):
     return [list(b[i:i + w]) for i in range(0, len(b), w)]
 
 
+# Border of most Johto outdoor maps: FireRed's tree block, impassable.
+TREE_BORDER = (0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID)
+
+
+def write_layout_bins(name, rows, border):
+    """Write data/layouts/NAME/map.bin and border.bin, the one place FireRed's packing lives.
+
+    rows: the block grid, each block a u16 (bits 0-9 metatile, 10-11 collision, 12-15 elevation),
+    written little-endian row by row. border: four block values (2x2, row by row), or the name of
+    an existing layout whose border.bin is copied. Returns the layout directory."""
+    out = os.path.join(GAME, 'data/layouts', name)
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
+        for row in rows:
+            fh.write(struct.pack('<%dH' % len(row), *row))
+    if isinstance(border, str):
+        shutil.copyfile(os.path.join(GAME, 'data/layouts', border, 'border.bin'), os.path.join(out, 'border.bin'))
+    else:
+        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
+            fh.write(struct.pack('<4H', *border))
+    return out
+
+
+def layouts_json_upsert(entries):
+    """Put layouts.json entries for new layouts in place (same id replaced, else appended)."""
+    lj_path = os.path.join(GAME, 'data/layouts/layouts.json')
+    lj = json.load(open(lj_path))
+    for entry in entries:
+        have = [i for i, l in enumerate(lj['layouts']) if l and l.get('id') == entry['id']]
+        if have:
+            lj['layouts'][have[0]] = entry
+        else:
+            lj['layouts'].append(entry)
+    with open(lj_path, 'w') as fh:
+        json.dump(lj, fh, indent=2)
+        fh.write('\n')
+
+
+def layout_entry(name, lid, rows, pri, sec):
+    """The layouts.json entry for a generated 2x2-border layout."""
+    return {"id": lid, "name": name + '_Layout', "width": len(rows[0]), "height": len(rows),
+            "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
+            "border_filepath": "data/layouts/%s/border.bin" % name,
+            "blockdata_filepath": "data/layouts/%s/map.bin" % name}
+
+
 # ':' ground styles: tile for (edge/corner case) -> metatile id
 GROUND = {
     # Pallet Town's light ground (secondary gTileset_PalletTown)
@@ -1725,13 +1771,7 @@ class Map:
                 self.m[y + j][x + i] = src[sy + j][sx + i]
 
     def write(self, name):
-        out = os.path.join(GAME, 'data/layouts', name)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as f:
-            for row in self.m:
-                f.write(struct.pack('<%dH' % self.W, *row))
-        with open(os.path.join(out, 'border.bin'), 'wb') as f:
-            f.write(struct.pack('<4H', 0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID))
+        out = write_layout_bins(name, self.m, TREE_BORDER)
         for w in self.warnings:
             print('WARNING', w)
         print('wrote', out, self.W, 'x', self.H)
@@ -2513,13 +2553,7 @@ def gen_new_bark_town(argv=()):
         put(x, 16, 0x133)
         put(x, 17, 0x011 if x % 2 == 0 else 0x008)
 
-    out = os.path.join(GAME, 'data/layouts/NewBarkTown')
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as f:
-        for row in m:
-            f.write(struct.pack('<%dH' % W, *row))
-    with open(os.path.join(out, 'border.bin'), 'wb') as f:
-        f.write(open(os.path.join(GAME, 'data/layouts/PalletTown/border.bin'), 'rb').read())
+    out = write_layout_bins('NewBarkTown', m, 'PalletTown')
     print('wrote', out, W, 'x', H)
 
 
@@ -2637,13 +2671,7 @@ def gen_route29(argv=()):
     Rows are Crystal's Route 29 rows shifted down by 4 (room for the gate).
     """
     m = route29_build()
-    out = os.path.join(GAME, 'data/layouts/Route29')
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as f:
-        for row in m:
-            f.write(struct.pack('<%dH' % route29_W, *row))
-    with open(os.path.join(out, 'border.bin'), 'wb') as f:
-        f.write(struct.pack('<4H', 0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID))
+    out = write_layout_bins('Route29', m, TREE_BORDER)
     print('wrote', out, route29_W, 'x', route29_H)
 
 
@@ -3106,13 +3134,7 @@ def violet_gym_build(PLAN=violet_gym_PLAN):
 
 
 def violet_gym_write(name, plan):
-    out = os.path.join(GAME, 'data/layouts', name)
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-        for row in violet_gym_build(plan):
-            fh.write(struct.pack('<%dH' % len(plan[0]), *row))
-    with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-        fh.write(struct.pack('<4H', *[tower_tiles_METATILE['GYM_SKY_PLAIN'] | SOLID] * 4))
+    out = write_layout_bins(name, violet_gym_build(plan), [tower_tiles_METATILE['GYM_SKY_PLAIN'] | SOLID] * 4)
     print('wrote', out, len(plan[0]), 'x', len(plan))
 
 
@@ -3312,13 +3334,7 @@ def gen_sprout_tower(argv=()):
     """
     for f in (1, 2, 3):
         m = sprout_tower_build(f)
-        out = os.path.join(GAME, 'data/layouts/VioletCity_SproutTower_%dF' % f)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-            for row in m:
-                fh.write(struct.pack('<%dH' % sprout_tower_W, *row))
-        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-            fh.write(struct.pack('<4H', *[tower_tiles_METATILE['TOWER_VOID'] | SOLID] * 4))
+        out = write_layout_bins('VioletCity_SproutTower_%dF' % f, m, [tower_tiles_METATILE['TOWER_VOID'] | SOLID] * 4)
         print('wrote', out, sprout_tower_W, 'x', sprout_tower_H)
 
 
@@ -3353,12 +3369,7 @@ def gen_slowpoke_well(argv=()):
     from Mt. Moon (cave_build in tools/tbd.py). Crystal's water and the boulder way to B2F are left out.
     """
     m, miss = slowpoke_well_build()
-    out = os.path.join(GAME, 'data/layouts/SlowpokeWell_B1F')
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-        for row in m:
-            fh.write(struct.pack('<%dH' % slowpoke_well_W, *row))
-    shutil.copy(os.path.join(GAME, 'data/layouts/MtMoon_1F/border.bin'), os.path.join(out, 'border.bin'))
+    out = write_layout_bins('SlowpokeWell_B1F', m, 'MtMoon_1F')
     print('wrote', out, slowpoke_well_W, 'x', slowpoke_well_H, 'fallback cells', miss)
 
 
@@ -3424,12 +3435,7 @@ def gen_union_cave(argv=()):
     """
     for name, f in FLOORS.items():
         m = union_cave_build(name)
-        out = os.path.join(GAME, 'data/layouts', name)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-            for row in m:
-                fh.write(struct.pack('<%dH' % len(row), *row))
-        shutil.copy(os.path.join(GAME, 'data/layouts/MtMoon_1F/border.bin'), os.path.join(out, 'border.bin'))
+        out = write_layout_bins(name, m, 'MtMoon_1F')
         print('wrote', out, len(m[0]), 'x', len(m))
 
 
@@ -3581,34 +3587,15 @@ def layout_id(name):
 
 
 def write_layouts():
-    lj_path = os.path.join(GAME, 'data/layouts/layouts.json')
-    lj = json.load(open(lj_path))
-    have = {l['id']: i for i, l in enumerate(lj['layouts']) if l}
+    entries = []
     for name, (fn, pri, sec) in LAYOUTS.items():
         m = fn()
-        out = os.path.join(GAME, 'data/layouts', name)
-        os.makedirs(out, exist_ok=True)
-        with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-            for row in m:
-                fh.write(struct.pack('<%dH' % len(row), *row))
-        if name == 'RuinsOfAlph_Outside':
-            with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-                fh.write(struct.pack('<4H', 0x01C | SOLID, 0x01D | SOLID, 0x014 | SOLID, 0x015 | SOLID))
-        else:
-            shutil.copy(os.path.join(GAME, 'data/layouts/SevenIsland_TanobyRuins_MoneanChamber/border.bin'),
-                        os.path.join(out, 'border.bin'))
-        entry = {"id": layout_id(name), "name": name + '_Layout', "width": len(m[0]), "height": len(m),
-                 "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
-                 "border_filepath": "data/layouts/%s/border.bin" % name,
-                 "blockdata_filepath": "data/layouts/%s/map.bin" % name}
-        if entry['id'] in have:
-            lj['layouts'][have[entry['id']]] = entry
-        else:
-            lj['layouts'].append(entry)
+        # outside: the tree border; the chambers: Tanoby's dark rock
+        out = write_layout_bins(name, m, TREE_BORDER if name == 'RuinsOfAlph_Outside'
+                                else 'SevenIsland_TanobyRuins_MoneanChamber')
+        entries.append(layout_entry(name, layout_id(name), m, pri, sec))
         print('wrote', out, len(m[0]), 'x', len(m))
-    with open(lj_path, 'w') as fh:
-        json.dump(lj, fh, indent=2)
-        fh.write('\n')
+    layouts_json_upsert(entries)
 
 
 def gen_ruins_of_alph(argv=()):
@@ -4178,30 +4165,8 @@ def crystal_check(m):
 
 
 def write_layout(name, lid, m, pri, sec, border):
-    out = os.path.join(GAME, 'data/layouts', name)
-    os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
-        for row in m:
-            fh.write(struct.pack('<%dH' % len(row), *row))
-    if isinstance(border, str):
-        shutil.copy(os.path.join(GAME, 'data/layouts', border, 'border.bin'), os.path.join(out, 'border.bin'))
-    else:
-        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
-            fh.write(struct.pack('<4H', *border))
-    lj_path = os.path.join(GAME, 'data/layouts/layouts.json')
-    lj = json.load(open(lj_path))
-    entry = {"id": lid, "name": name + '_Layout', "width": len(m[0]), "height": len(m),
-             "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
-             "border_filepath": "data/layouts/%s/border.bin" % name,
-             "blockdata_filepath": "data/layouts/%s/map.bin" % name}
-    have = [i for i, l in enumerate(lj['layouts']) if l and l.get('id') == lid]
-    if have:
-        lj['layouts'][have[0]] = entry
-    else:
-        lj['layouts'].append(entry)
-    with open(lj_path, 'w') as fh:
-        json.dump(lj, fh, indent=2)
-        fh.write('\n')
+    out = write_layout_bins(name, m, border)
+    layouts_json_upsert([layout_entry(name, lid, m, pri, sec)])
     print('wrote', out, len(m[0]), 'x', len(m))
 
 
