@@ -1072,7 +1072,9 @@ def emu_run_line(emu, line, label='emu'):
         for _ in range(4):
             g, m = emu.player()[:2]
             if (g, m) != (g0, m0) or not emu.in_overworld():
-                settle_overworld(emu)
+                why = settle_overworld(emu, die_on_timeout=False)
+                if why:
+                    return f'stopped: {why}'
                 g, m, x, y = emu.player()
                 return f'went through a warp to {map_name(g, m)} ({x},{y})'
             emu.raw('frames 10')
@@ -1107,15 +1109,25 @@ def emu_run_line(emu, line, label='emu'):
     return emu.raw(' '.join([c] + args)).strip()
 
 
-def settle_overworld(emu, max_frames=600):
-    """Run until the overworld is back and has been for a moment (map loads, fades)."""
+def in_battle(emu):
+    return emu.r32(emu.addr('gMain') + MAIN_CALLBACK2) == (emu.addr('BattleMainCB2') | 1)
+
+
+def settle_overworld(emu, max_frames=600, die_on_timeout=True):
+    """Run until the overworld is back and has been for a moment (map loads, fades).
+    Returns None, or (with die_on_timeout=False) why it did not come back."""
     for _ in range(max_frames // 10):
         if emu.in_overworld():
             break
+        if in_battle(emu):
+            return 'a battle started (`state` shows it; run or fight with presses)'
         emu.raw('frames 10')
     else:
-        die(f'not back in the overworld after {max_frames} frames')
+        if die_on_timeout:
+            die(f'not back in the overworld after {max_frames} frames')
+        return f'left the overworld and did not come back within {max_frames} frames (a menu or scene?)'
     emu.raw('frames 40')
+    return None
 
 
 def find_map(token):
