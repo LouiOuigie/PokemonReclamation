@@ -37,7 +37,7 @@ Playing
                                     (tools/tbd.py emu -h)
 
 ROM names: a path, `release` (pokefirered/pokefirered.gba) or a debug start name
-(summons, sendoff, starter, mrpokemon, violetcity, azaleatown -> pokefirered-debug-NAME.gba).
+(summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest -> pokefirered-debug-NAME.gba).
 """
 import argparse, glob, hashlib, importlib.abc, importlib.util, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
@@ -51,7 +51,8 @@ BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build i
 ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
 DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('STARTER', 'starter'),
-                ('MR_POKEMON', 'mrpokemon'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown')]
+                ('MR_POKEMON', 'mrpokemon'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
+                ('ILEX_FOREST', 'ilexforest')]
 
 
 class ToolError(Exception):
@@ -157,7 +158,7 @@ PASSTHROUGH = {
 # `gen all` order: tilesets first, then maps, then art.
 GEN_ORDER = ['tower_tiles', 'ruins_tiles', 'new_bark_town', 'route29', 'route30', 'route31', 'route32',
              'route33', 'route46', 'cherrygrove', 'violet', 'violet_gym', 'azalea', 'azalea_gym',
-             'sprout_tower', 'slowpoke_well', 'union_cave', 'ruins_of_alph', 'prof_elm_sprite',
+             'sprout_tower', 'slowpoke_well', 'union_cave', 'ruins_of_alph', 'ilex_forest', 'prof_elm_sprite',
              'rival_sprites', 'falkner_sprite', 'bugsy_sprite', 'unown_puzzle_art', 'unown_puzzle_ui']
 GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
 
@@ -1130,7 +1131,7 @@ def settle_overworld(emu, max_frames=600, die_on_timeout=True):
     return None
 
 
-def find_map(token):
+def emu_find_map(token):
     """(group, num, name) for RuinsOfAlph_Outside, MAP_RUINS_OF_ALPH_OUTSIDE, ruins_of_alph_outside or 44.16."""
     groups = json.load(open(game('data', 'maps', 'map_groups.json')))
     m = re.match(r'^(\d+)[.:](\d+)$', token)
@@ -1155,7 +1156,7 @@ def emu_warp(emu, args):
     """Jump straight to a map, the way the game's own WarpIntoMap + CB2_LoadMap do it."""
     if not args:
         die('warp MAP [X Y | WARP]')
-    g, n, name = find_map(args[0])
+    g, n, name = emu_find_map(args[0])
     if len(args) >= 3:
         x, y = int(args[1]), int(args[2])
     else:
@@ -1166,6 +1167,8 @@ def emu_warp(emu, args):
         x, y = int(warps[wid]['x']), int(warps[wid]['y'])
     if not emu.in_overworld():
         die('warp only works from the overworld (close menus and text first)')
+    if emu.r8('sLockFieldControls'):
+        die('a script is running (text box or scene); finish it before warping')
     dest = struct.pack('<bbbxhh', g, n, -1, x, y)
     sb1 = emu.r32('gSaveBlock1Ptr')
     for addr in (sb1 + SB1_LOCATION, emu.addr('sWarpDestination')):
@@ -1712,13 +1715,12 @@ class Map:
         if n and w: return 0x122
         if n and e: return 0x121
         if n: return 0x123
-        if w: return 0x12A
-        if e: return 0x12C
+        # a west/east shore whose land tile is itself a south shore (water above it) turns
+        # the corner here, beside that land tile, as in FireRed's Safari Zone and Route 12
+        if w: return 0x12A if L(x - 1, y - 1) else 0x129
+        if e: return 0x12C if L(x + 1, y - 1) else 0x128
         if L(x - 1, y - 1): return 0x131
         if L(x + 1, y - 1): return 0x130
-        if not L(x, y + 1):
-            if L(x - 1, y + 1): return 0x129
-            if L(x + 1, y + 1): return 0x128
         return 0x12B
 
     # --- everything ------------------------------------------------------------
@@ -3163,8 +3165,11 @@ if __name__ == '__main__':
 
 # @@section gen_azalea
 """Generate pokefirered/data/layouts/AzaleaTown (General + ViridianCity tilesets, as Violet
-City). Legend: the jmap section of tools/tbd.py; ':' is grey pavement. The west lane towards Ilex Forest is
-open at x2-3, y12-13 and closed by trees at x0-1 (reopen those for the Ilex gate)."""
+City). Legend: the jmap section of tools/tbd.py; ':' is grey pavement. The west exit is the
+east end of Route 8's gate building (x0-2, y10-15), cut by the map edge as Crystal draws it:
+its arrow door (2,13) leads to IlexForestAzaleaGate. The gate's side wing (2,11)-(2,14) is
+walkable only at y12-13 (its ends are made solid), so the way in passes Silver's trigger tiles
+(3,12) or (3,13)."""
 import jmap
 from jmap import seg
 
@@ -3173,9 +3178,10 @@ body = seg((T, 4), (G, 36), (T, 4))
 PLAN = (
     [T * 44] * 2 +
     [body] * 8 +                                           # 2-9   Kurt's house, Mart, the well
-    [seg((T, 4), '..', (P, 32), '..', (T, 4))] * 2 +       # 10-11 main street
-    [seg('TT', (G, 38), (T, 4))] * 2 +                     # 12-13 west lane x2-3 (Ilex Forest, closed at x0-1)
-    [body] * 4 +                                           # 14-17 Center, kiln, Gym
+    [seg((G, 4), '..', (P, 32), '..', (T, 4))] * 2 +       # 10-11 main street; gate x0-2 y10-15
+    [seg((G, 40), (T, 4))] * 2 +                           # 12-13 west lane, gate door (2,13)
+    [seg((G, 40), (T, 4))] * 2 +                           # 14-15
+    [body] * 2 +                                           # 16-17 Center, kiln, Gym
     [seg((T, 4), (G, 40))] * 2 +                           # 18-19 east exit lane (Route 33)
     [body] * 4 +                                           # 20-23
     [T * 44] * 2
@@ -3186,6 +3192,7 @@ WELL = (32, 3)       # mouth (34,5)
 GYM = (6, 16)        # door (9,20), Gym sign (5,20)
 CENTER = (16, 14)    # door (18,18)
 KILN = (26, 15)      # door (28,18)
+ILEX_GATE = (0, 10)  # east end of an east-west gate, door (2,13) (warp 6 -> IlexForestAzaleaGate)
 SIGNS = [(20, 9), (11, 7), (33, 18), (5, 11), (31, 6)]   # town, Kurt's house, kiln, Ilex Forest, well
 FRUIT = (12, 3)
 
@@ -3203,6 +3210,10 @@ def build():
     jmap.gym_v(mp, *GYM)
     jmap.center(mp, *CENTER)
     jmap.house_v(mp, *KILN)
+    mp.stamp(jmap.load('Route8', 72), 5, 7, 3, 6, *ILEX_GATE)   # gate_ew's last 3 columns
+    gx, gy = ILEX_GATE
+    for y in (gy + 1, gy + 4):                                   # the wing's ends stay drawn but solid
+        mp.m[y][gx + 2] = (mp.m[y][gx + 2] & 0x3FF) | jmap.SOLID
     return mp
 
 
@@ -3833,6 +3844,442 @@ def write():
         json.dump(mg, fh, indent=2)
         fh.write('\n')
     print('wrote %d map.json files' % len(ORDER))
+
+# @@section gen_ilex_forest
+"""Generate Ilex Forest (General + ViridianForest tilesets) and the Route 34 gate's layout.
+
+  tools/tbd.py gen ilex_forest     layouts IlexForest and Route34IlexForestGate (+ layouts.json),
+                                   and the shrine metatile appended to the ViridianForest tileset
+
+Trees are Viridian Forest's tall trees. They need an odd number of rows to close and Crystal's
+runs are even, so each run's crown (0x288/0x28A) is drawn on the tile above it, over whatever
+is there (ground, tall grass, a bush, a ledge): new metatiles whose bottom layer is that tile
+flattened and whose top layer is the crown, layer NORMAL, so you walk behind it. Behaviour and
+collision stay the base tile's. Small trees ('o') are all round bushes, as Crystal draws them.
+
+The plan keeps Crystal's tile coordinates 1:1 (15x27 blocks = 30x54 tiles). The layout adds a
+ring of PAD = 2 tree tiles (34x58): Crystal's forest walks right up to the map
+edge, and FireRed's 2x2 border can't close a tree above or beside walkable ground, so trees
+there were cut off. So map.json and scripts use Crystal's coordinates + (2,2). Every tile is
+walkable exactly where Crystal's is (the check at the end compares with pokecrystal), except:
+Crystal's ledges are flagged on the tile you stand on, FireRed's on the tile you jump over, so
+the fence tiles behind Crystal's ledges become FireRed ledges ((22,3) (24,3) (25,3) and
+(23,23) (24,23) (26,23) south, (14,14) (14,15) (22,22) west, (27,22) east); and the Cut tree
+(8,25) is walkable ground under an OBJ_EVENT_GFX_CUT_TREE object (IlexForest/map.json).
+Legend:  T  Viridian Forest tree, 2 tiles wide (left half on even x)
+         o  small tree: a round bush
+         .  ground   "  tall grass (wild encounters)   ~  pond   C  ground under the Cut tree
+         v < >  ledges (jump down / west / east)   w e  bottom corners of a < / > column
+         S  sign   P  shrine (our own metatile SHRINE)   H  gate buildings, stamped: north (0-5, 0-5) door (1,5); south =
+         Route 8's gate without its east strip, (3,39), arrow door (3,42)
+The Route 34 gate is Saffron's north-south gate with a counter at (7-8, 3-4) for the teacher."""
+import json, os, shutil, struct, sys
+import jmap
+
+SOLID, WALK, WATER = jmap.SOLID, jmap.WALK, jmap.WATER
+PLAN = [
+    'HHHHHHTTTTTTooo.......""""ooTT',  # 0
+    'HHHHHHTTTTTT....oooooo""""..TT',  # 1
+    'HHHHHHTTTTTTTT.oTTTTTT....TTTT',  # 2
+    'HHHHHHTTTTTTTT.oTTTTTTv.vvTTTT',  # 3
+    'HHHHHHTTTT""...oTTTTTT"".....o',  # 4
+    'HHHHHHTTTT""ooooTTTTTT""oooo..',  # 5
+    '".""oooo""""TTTTooTTTT.oTTTTo.',  # 6
+    '""""....""".TTTTo.TTTT.oTTTTo.',  # 7
+    '""""~~~~~~TTTTTTo.""oo.oTTTTo.',  # 8
+    '""""~~~~~~TTTTTToo""...oTTTTo.',  # 9
+    'TTTT~~~~~~"""".......oTTTTTTo.',  # 10
+    'TTTT~~~~~~"""".oooooooTTTTTT..',  # 11
+    'TTTT~~~~...oo.TTTTTTTTTTTTo..o',  # 12
+    'TTTT~~~~""ooo.TTTTTTTTTTTT...o',  # 13
+    'TTo......oTTo.<.o.TTTT."....TT',  # 14
+    'TT..""""ooTTo.<...TTTT""ooooTT',  # 15
+    'oo..TT""ooTTTTTTo......oTTTTTT',  # 16
+    'o..STT""..TTTTTTooooooooTTTTTT',  # 17
+    '""..TTTTTTTTTTTTTTTTTTTTTTTTTT',  # 18
+    '"".oTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 19
+    '.oTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 20
+    '.oTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 21
+    '.oTTTTo.P.TTTToooooo""<....>".',  # 22
+    '.oTTTTo...TTTTo.....""wvv.ve""',  # 23
+    '..........TTTTo.TTTT..........',  # 24
+    'ooooooooCoTTTTo.TTTTooooooooo.',  # 25
+    'TTTTTTTT.oTTTT""TTTTTTTTTTTTo.',  # 26
+    'TTTTTTTT.oTTTT""TTTTTTTTTTTTo.',  # 27
+    'TT"""....oTTTT"""""""".oTTTT""',  # 28
+    'TT"""""".oTTTT"."""""".oTTTT""',  # 29
+    'TT""TTTT.oTTTT""TTTTTT""oooo""',  # 30
+    'TT""TTTT.oTTTT."TTTTTT."....."',  # 31
+    'oo""TTTT.oTTTT.oTTTT.".oTTTT""',  # 32
+    '..""TTTT.oTTTT.oTTTT"".oTTTT""',  # 33
+    '""TTTTTT"""""".oTTTT""oooooo.o',  # 34
+    '""TTTTTT"".""".oTTTT"".......o',  # 35
+    '""TTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 36
+    '""TTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 37
+    '""ooTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 38
+    '""oHHHHHHHTTTTTTTTTTTTTTTTTTTT',  # 39
+    '"".HHHHHHHTTTTTTTTTTTTTTTTTTTT',  # 40
+    '"".HHHHHHHTTTTTTTTTTTTTTTTTTTT',  # 41
+    '"".HHHHHHHTTTTTTTTTTTTTTTTTTTT',  # 42
+    '"".HHHHHHHTTTTTTTTTTTTTTTTTTTT',  # 43
+    'TToHHHHHHHTTTTTTTTTTTTTTTTTTTT',  # 44
+    'TTooTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 45
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 46
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 47
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 48
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 49
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 50
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 51
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 52
+    'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',  # 53
+]
+W, H = 30, 54
+FOREST_TS = os.path.join(jmap.ROOT, 'data/tilesets/secondary/viridian_forest')
+ORIG_TILES, ORIG_METATILES = 112, 43          # Viridian Forest's own; ours are appended
+SHRINE = 0x280 + ORIG_METATILES               # 0x2AB
+SHRINE_PAL = 10                               # greys, tans and a pale yellow
+SHRINE_GROUND = 0x008                         # its bottom layer: the ground at (8,22)
+SHRINE_ART = (                                # palette 10 indices, '.' transparent
+    '......7777......',
+    '....77455477....',
+    '..774555555477..',
+    '.74555555555547.',
+    '7445555555555447',
+    '7777777777777777',
+    '...7DDDDDDDD7...',
+    '...7D777777D7...',
+    '...7D766667D7...',
+    '...7D76BB67D7...',
+    '...7D766667D7...',
+    '...7E766667E7...',
+    '..777777777777..',
+    '.73333333333337.',
+    '.74444444444447.',
+    '.77777777777777.',
+)
+NORTH_GATE = ((0x044, 0x045, 0x045, 0x045, 0x045, 0x046),     # roof
+              (0x04C, 0x04D, 0x04D, 0x04D, 0x04D, 0x04E),
+              (0x183, 0x184, 0x184, 0x184, 0x184, 0x185),     # windows
+              (0x1B6, 0x1B5, 0x1B5, 0x1B5, 0x1B5, 0x1B7),
+              (0x188, 0x189, 0x18A, 0x05D, 0x05D, 0x05E),     # Viridian Forest's gate door, 1 wide
+              (0x190, 0x191, 0x192, 0x065, 0x065, 0x066))
+NORTH_DOOR = (1, 5)          # 0x191 MB_CAVE_DOOR, warp 0 -> Route34IlexForestGate
+SOUTH_GATE = (3, 39)         # Route 8's gate columns 0-6; east arrow warp (3,42), warp 1
+GATE34_COUNTER = {(7, 2): 0x282 | WALK, (8, 2): 0x282 | WALK,   # floor (was a plant)
+                  (7, 3): 0x2EC | WALK, (8, 3): 0x2EC | WALK,   # counter top: the teacher stands here
+                  (7, 4): 0x2A5 | SOLID, (8, 4): 0x2A5 | SOLID}  # counter front, MB_COUNTER
+
+
+def at(x, y, out='T'):
+    return PLAN[y][x] if 0 <= x < W and 0 <= y < H else out
+
+
+def tree(x, y):
+    return forest_tree(x + PAD, y + PAD)
+
+
+def ledge(x, y):
+    c = at(x, y)
+    if c == 'v':
+        l, r = at(x - 1, y), at(x + 1, y)
+        if l in 'vw' and r in 've':
+            return 0x087
+        if l in 'vw':
+            return 0x0B1                            # right end
+        if r in 've':
+            return 0x0B0                            # left end
+        return 0x0B1 if l == 'T' else 0x0B0 if r == 'T' else 0x087   # a single one grows out of a tree
+    if c == 'w':
+        return 0x08D
+    if c == 'e':
+        return 0x08E
+    if c == '<':
+        return 0x085 if at(x, y - 1) == '<' else 0x083
+    return 0x086 if at(x, y - 1) == '>' else 0x084
+
+
+PAD = 2
+PP = ['T' * (W + 2 * PAD)] * PAD + ['T' * PAD + r + 'T' * PAD for r in PLAN] + ['T' * (W + 2 * PAD)] * PAD
+PW, PH = W + 2 * PAD, H + 2 * PAD
+# Viridian Forest trees, 2 wide (left half on even x): a crown CROWN on the tile above the run, then
+# rows A (even y) and B (odd y) alternating, the last A row LAST, and the trunk row BOTTOM.
+CROWN, ROW_A, ROW_B, LAST, BOTTOM = (0x288, 0x28A), (0x290, 0x292), (0x298, 0x29A), (0x2A0, 0x2A2), (0x2A3, 0x2A5)
+
+
+def pat(x, y):
+    return PP[y][x] if 0 <= x < PW and 0 <= y < PH else 'T'
+
+
+def is_tree(x, y):
+    return pat(x, y) in 'TH'          # a gate building continues the trees it is stamped over
+
+
+def forest_tree(x, y):
+    """Padded coordinates. Crystal's runs start on even and end on odd rows, so a run is always
+    A B ... LAST BOTTOM with its crown on the row above (see crowns())."""
+    i = x % 2
+    if not is_tree(x, y + 1):
+        assert y % 2 == 1 or pat(x, y) == 'H', ('tree run ends on an even row', x, y)
+        return BOTTOM[i]
+    if not is_tree(x, y + 2):
+        return LAST[i]
+    return (ROW_A if y % 2 == 0 else ROW_B)[i]
+
+
+def pad(m):
+    """The built plan inside a PAD-wide ring of trees."""
+    return [[m[y - PAD][x - PAD] if PAD <= x < W + PAD and PAD <= y < H + PAD else forest_tree(x, y) | SOLID
+             for x in range(PW)] for y in range(PH)]
+
+
+def crown_cells():
+    """Tiles just above a tree run (padded coordinates): its crown is drawn over what is there."""
+    out = []
+    for y in range(PH - 1):
+        for x in range(PW):
+            if pat(x, y + 1) == 'T' and not is_tree(x, y):
+                assert (y + 1) % 2 == 0, ('tree run starts on an odd row', x, y + 1)
+                out.append((x, y))
+    return out
+
+
+def _renderer():
+    import render_map as R
+    d = R.tileset_dirs()
+    return R.Renderer(R.Tileset(d['gTileset_General']), R.Tileset(d['gTileset_ViridianForest']))
+
+
+def _entries(r, mid):
+    ts, i = (r.pri, mid) if mid < 0x280 else (r.sec, mid - 0x280)
+    return ts.metatiles[i * 8:i * 8 + 8]
+
+
+def _quadrant(r, mid, q, layers=(0, 1)):
+    """16 colours -> RGB of one 8x8 quadrant of a metatile (None = transparent), and the palettes used."""
+    px = [[None] * 8 for _ in range(8)]
+    pals = []
+    for layer in layers:
+        e = _entries(r, mid)[layer * 4 + q]
+        t, hf, vf, pal = e & 0x3FF, e & 0x400, e & 0x800, e >> 12
+        src = r.pri.tile(t) if t < 640 else r.sec.tile(t - 640)
+        if any(any(row) for row in src):
+            pals.append(pal)
+        for y in range(8):
+            for x in range(8):
+                c = src[7 - y if vf else y][7 - x if hf else x]
+                if c:
+                    px[y][x] = r.pals[pal][c]
+    return px, pals
+
+
+def _index(px, pal, opaque):
+    """RGB pixels -> colour indices of one palette (exact colours only; index 0 = transparent)."""
+    out = []
+    for row in px:
+        o = []
+        for c in row:
+            if c is None:
+                assert not opaque, 'hole in an opaque tile'
+                o.append(0)
+            else:
+                k = [i for i in range(1, 16) if tuple(pal[i]) == tuple(c)]
+                if not k:
+                    return None
+                o.append(k[0])
+        out.append(o)
+    return out
+
+
+def crown_metatiles(bases):
+    """For each (base metatile, half): bottom layer = the base flattened into one opaque layer,
+    top layer = the Viridian Forest crown's own pixels (what 0x288/0x28A draw over plain ground
+    0x008). Layer NORMAL, so the crown is drawn over the player walking behind the tree."""
+    r = _renderer()
+    tiles, metas = [], []
+
+    def add(pix):
+        if pix not in tiles:
+            tiles.append(pix)
+        return ORIG_TILES + 4 + tiles.index(pix)
+
+    for base, half in bases:
+        bottom, top = [], []
+        for q in range(4):
+            px, pals = _quadrant(r, base, q)
+            if pals:
+                ix = next((p, g) for p in pals for g in [_index(px, r.pals[p], True)] if g)
+                bottom.append((640 + add(ix[1])) | ix[0] << 12)
+            else:
+                bottom.append(_entries(r, base)[q])
+            crown, cp = _quadrant(r, CROWN[half], q)
+            ground, _ = _quadrant(r, 0x008, q)
+            only = [[c if c != g else None for c, g in zip(cr, gr)] for cr, gr in zip(crown, ground)]
+            if any(c for row in only for c in row):
+                p = next(p for p in cp if p >= 7 and _index(only, r.pals[p], False))
+                top.append((640 + add(_index(only, r.pals[p], False))) | p << 12)
+            else:
+                top.append(0)
+        metas.append(bottom + top)
+    return tiles, metas
+
+
+def write_tileset_extras(crowns):
+    """Append our tiles and metatiles to the Viridian Forest tileset (reruns replace them): the
+    shrine SHRINE (4 tiles), then the crown metatiles from SHRINE + 1 on, one per (base, half)."""
+    from PIL import Image
+    attrs_g = open(os.path.join(jmap.ROOT, 'data/tilesets/primary/general/metatile_attributes.bin'), 'rb').read()
+    ctiles, cmetas = crown_metatiles(crowns)
+    png = Image.open(os.path.join(FOREST_TS, 'tiles.png'))
+    assert png.mode == 'P' and png.width == 128 and png.height >= ORIG_TILES // 16 * 8, png.size
+    ntiles = ORIG_TILES + 4 + len(ctiles)
+    out = Image.new('P', (128, (ntiles + 15) // 16 * 8), 0)
+    out.putpalette(png.getpalette())
+    out.paste(png.crop((0, 0, 128, ORIG_TILES // 16 * 8)), (0, 0))
+    px = out.load()
+    grids = []
+    for q in range(4):
+        grids.append([[0 if ch == '.' else int(ch, 16) for ch in SHRINE_ART[(q // 2) * 8 + y][(q % 2) * 8:(q % 2) * 8 + 8]]
+                      for y in range(8)])
+    for k, g in enumerate(grids + ctiles):
+        t = ORIG_TILES + k
+        for y in range(8):
+            for x in range(8):
+                px[(t % 16) * 8 + x, (t // 16) * 8 + y] = g[y][x]
+    out.save(os.path.join(FOREST_TS, 'tiles.png'), bits=4)
+    gm = open(os.path.join(jmap.ROOT, 'data/tilesets/primary/general/metatiles.bin'), 'rb').read()
+    metas = list(struct.unpack_from('<4H', gm, SHRINE_GROUND * 16)) + [(640 + ORIG_TILES + q) | (SHRINE_PAL << 12) for q in range(4)]
+    attrs = [1 << 29]                                            # shrine: behaviour 0, layer COVERED
+    for (base, half), mt in zip(crowns, cmetas):
+        metas += mt
+        attrs.append(struct.unpack_from('<I', attrs_g, 4 * base)[0] & ~(3 << 29))   # base's behaviour, layer NORMAL
+    for fn, fmt, per, new in (('metatiles.bin', 'H', 8, metas), ('metatile_attributes.bin', 'I', 1, attrs)):
+        path = os.path.join(FOREST_TS, fn)
+        size = struct.calcsize('<' + fmt)
+        d = open(path, 'rb').read()[:ORIG_METATILES * per * size]
+        assert len(d) == ORIG_METATILES * per * size
+        open(path, 'wb').write(d + struct.pack('<%d%s' % (len(new), fmt), *new))
+    print('viridian_forest tileset: %d tiles, %d metatiles (shrine %s, %d crowns)' % (
+        ntiles, ORIG_METATILES + 1 + len(crowns), hex(SHRINE), len(crowns)))
+
+
+def add_crowns(mp):
+    """Put the crowns on the padded map and write the tileset extras they need."""
+    cells = crown_cells()
+    bases = []
+    for x, y in cells:
+        key = (mp[y][x] & 0x3FF, x % 2)
+        assert key[0] < 0x280, ('crown over a secondary metatile', x, y, hex(key[0]))
+        if key not in bases:
+            bases.append(key)
+        mp[y][x] = (SHRINE + 1 + bases.index(key)) | (mp[y][x] & 0xFC00)
+    write_tileset_extras(bases)
+    return mp
+
+
+def build():
+    pond = jmap.Map([''.join('~' if c == '~' else '.' for c in r) for r in PLAN])
+    m = [[0] * W for _ in range(H)]
+    for y in range(H):
+        for x in range(W):
+            c = PLAN[y][x]
+            if c == 'T':
+                v = tree(x, y) | SOLID
+            elif c == 'o':
+                v = 0x005 | SOLID                   # round bush
+            elif c in '.C':
+                v = (0x133 if at(x, y - 1) == '~' else ((0x008, 0x009), (0x010, 0x011))[y % 2][x % 2]) | WALK
+            elif c == '"':
+                v = 0x00D | WALK
+            elif c == '~':
+                v = pond.water(x, y) | WATER
+            elif c in 'v<>we':
+                v = ledge(x, y) | SOLID
+            elif c == 'S':
+                v = 0x003 | SOLID
+            elif c == 'P':
+                v = SHRINE | SOLID
+            elif c == 'H':
+                v = 0
+            else:
+                raise ValueError((c, x, y))
+            m[y][x] = v
+    for j, row in enumerate(NORTH_GATE):
+        for i, t in enumerate(row):
+            m[j][i] = t | (WALK if (i, j) == NORTH_DOOR else SOLID)
+    r8 = jmap.load('Route8', 72)
+    gx, gy = SOUTH_GATE
+    for j in range(6):
+        for i in range(7):
+            m[gy + j][gx + i] = r8[7 + j][i]
+    assert all(m[y][x] for y in range(H) for x in range(W)), 'unfilled H cells'
+    return m
+
+
+def gate34():
+    m = jmap.load('SaffronCity_NorthSouthEntrance', 9)
+    for (x, y), v in GATE34_COUNTER.items():
+        m[y][x] = v
+    return m
+
+
+def crystal_check(m):
+    """Print every tile whose walkability differs from Crystal's IlexForest (none expected
+    beyond the ledges and the Cut tree described above)."""
+    cr = os.path.join(jmap.ROOT, '..', 'pokecrystal')
+    coll = [l.split(';')[0].replace('tilecoll', '').strip().split(', ')
+            for l in open(os.path.join(cr, 'data/tilesets/forest_collision.asm')) if l.strip().startswith('tilecoll')]
+    blk = open(os.path.join(cr, 'maps/IlexForest.blk'), 'rb').read()
+    walk_c = {'FLOOR', 'DOOR', 'WARP_CARPET_RIGHT', 'HOP_DOWN', 'HOP_LEFT', 'HOP_DOWN_LEFT', 'HOP_DOWN_RIGHT'}
+    expected = {(8, 25)}
+    diff = []
+    for i, b in enumerate(blk[:15 * 27]):
+        for k in range(4):
+            x, y = 2 * (i % 15) + k % 2, 2 * (i // 15) + k // 2
+            c = coll[b][k]
+            cw = 'water' if c == 'WATER' else c in walk_c
+            v = m[y][x]
+            fw = 'water' if v >> 12 == 1 and not v & 0xC00 else not v & 0xC00
+            if cw != fw and (x, y) not in expected:
+                diff.append((x, y, c, hex(v)))
+    print('walkability differs from Crystal at', diff if diff else 'no tile')
+
+
+def write_layout(name, lid, m, pri, sec, border):
+    out = os.path.join(jmap.ROOT, 'data/layouts', name)
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, 'map.bin'), 'wb') as fh:
+        for row in m:
+            fh.write(struct.pack('<%dH' % len(row), *row))
+    if isinstance(border, str):
+        shutil.copy(os.path.join(jmap.ROOT, 'data/layouts', border, 'border.bin'), os.path.join(out, 'border.bin'))
+    else:
+        with open(os.path.join(out, 'border.bin'), 'wb') as fh:
+            fh.write(struct.pack('<4H', *border))
+    lj_path = os.path.join(jmap.ROOT, 'data/layouts/layouts.json')
+    lj = json.load(open(lj_path))
+    entry = {"id": lid, "name": name + '_Layout', "width": len(m[0]), "height": len(m),
+             "border_width": 2, "border_height": 2, "primary_tileset": pri, "secondary_tileset": sec,
+             "border_filepath": "data/layouts/%s/border.bin" % name,
+             "blockdata_filepath": "data/layouts/%s/map.bin" % name}
+    have = [i for i, l in enumerate(lj['layouts']) if l and l.get('id') == lid]
+    if have:
+        lj['layouts'][have[0]] = entry
+    else:
+        lj['layouts'].append(entry)
+    with open(lj_path, 'w') as fh:
+        json.dump(lj, fh, indent=2)
+        fh.write('\n')
+    print('wrote', out, len(m[0]), 'x', len(m))
+
+
+if __name__ == '__main__':
+    m = build()
+    crystal_check(m)
+    write_layout('IlexForest', 'LAYOUT_ILEX_FOREST', add_crowns(pad(m)), 'gTileset_General', 'gTileset_ViridianForest',
+                 [t | SOLID for t in ROW_A + ROW_B])
+    write_layout('Route34IlexForestGate', 'LAYOUT_ROUTE34_ILEX_FOREST_GATE', gate34(), 'gTileset_Building',
+                 'gTileset_GenericBuilding2', 'SaffronCity_NorthSouthEntrance')
+
 
 # @@section gen_prof_elm_sprite
 """Generate the Professor Elm overworld sheet (9 frames, 16x32, npc_pink palette).
@@ -4558,6 +5005,95 @@ def main():
     print('wrote', out, im.size, 'indices', sorted({p for fr in frames for r in fr for p in r}))
     for y in range(11, 32):
         print('  '.join(''.join('.' if p == 0 else HEX[p] for p in fr[y]) for fr in frames))
+
+
+if __name__ == '__main__':
+    main()
+
+# @@section gen_farfetchd_sprite
+"""Generate the FARFETCH'D overworld sheet (3 frames: down, up, left; 16x16, npc_green palette),
+the size and layout of FireRed's Pidgey sheet. Drawn here: a brown duck with a cream face and a
+yellow beak, holding a green leek with a white stalk (npc_green: 1-4 creams and browns, 5-6
+yellows, 8-9 greens, E white, F black outline).
+  graphics/object_events/pics/pokemon/farfetchd.png  (OBJ_EVENT_GFX_FARFETCHD)
+"""
+import os
+from PIL import Image
+from gen_prof_elm_sprite import RENDERS, HEX, read_pal
+
+OUT = os.path.join(os.path.dirname(RENDERS), 'pokefirered/graphics/object_events/pics/pokemon/farfetchd.png')
+FRAMES = [
+    [  # facing down
+        "................",
+        "................",
+        "............8...",
+        "...........898..",
+        "......FFFF.F9F..",
+        ".....F3333FF9F..",
+        "....F311113F9F..",
+        "....F1F11F1F9F..",
+        "....F315513F9F..",
+        "...F43355334E4F.",
+        "..F433333334E4F.",
+        "..F443333344EF..",
+        "...F44333444F...",
+        "....FF444FFF....",
+        ".....F5F.F5F....",
+        "................",
+    ],
+    [  # facing up
+        "................",
+        "................",
+        "...8............",
+        "..898...........",
+        "..F9F.FFFF......",
+        "..F9FF3333F.....",
+        "..F9F333333F....",
+        "..F9F333333F....",
+        "..F9F333333F....",
+        ".F4E43333334F...",
+        ".F4E433333334F..",
+        "..FE44333334F...",
+        "...F44344344F...",
+        "....FF444FFF....",
+        ".....F5F.F5F....",
+        "................",
+    ],
+    [  # facing left
+        "................",
+        "................",
+        "..........8.....",
+        ".........898....",
+        "....FFFF.F9F....",
+        "...F3333FF9F....",
+        "..F311133F9F....",
+        "..F1F1133F9F....",
+        "F55F11333F9F....",
+        ".FFF4333334E4F..",
+        "...F43333334E4F.",
+        "...F443333344EF.",
+        "....F44433344F..",
+        ".....FF4444FF...",
+        "......F5FF5F....",
+        "................",
+    ],
+]
+
+
+def main():
+    pal = read_pal('npc_green')
+    im = Image.new('P', (16 * len(FRAMES), 16), 0)
+    im.putpalette(pal + [0] * (768 - len(pal)))
+    px = im.load()
+    for f, rows in enumerate(FRAMES):
+        assert len(rows) == 16 and all(len(r) == 16 for r in rows), f
+        for y, r in enumerate(rows):
+            for x, ch in enumerate(r):
+                px[f * 16 + x, y] = 0 if ch == '.' else HEX.index(ch)
+    im.save(OUT, bits=4, transparency=0)
+    os.makedirs(RENDERS, exist_ok=True)
+    im.convert('RGB').resize((im.width * 12, im.height * 12), Image.NEAREST).save(os.path.join(RENDERS, 'Farfetchd_sheet.png'))
+    print('wrote', OUT, im.size)
 
 
 if __name__ == '__main__':
@@ -5334,21 +5870,30 @@ LEVEL_BONUS = {
     "MAP_UNION_CAVE_B2F": 7,
     "MAP_RUINS_OF_ALPH_OUTSIDE": 7,
     "MAP_RUINS_OF_ALPH_INNER_CHAMBER": 7,
+    "MAP_ILEX_FOREST": 8,
 }
+
+# Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
+# project owner decided for these; the others average all three games and times of day.
+CRYSTAL_DAY_ONLY = {"MAP_ILEX_FOREST"}
 
 
 def main():
     gsc_map, fr_map, label = sys.argv[1:4]
     sources = [("pokecrystal", {"_CRYSTAL"}), ("pokegold", {"_GOLD"}), ("pokegold", {"_SILVER"})]
+    if fr_map in CRYSTAL_DAY_ONLY:
+        sources = sources[:1]
     tables = []
     for repo, defines in sources:
         t = grass_table(os.path.join(ROOT, repo, "data/wild/johto_grass.asm"), defines, gsc_map)
         if t:
+            if fr_map in CRYSTAL_DAY_ONLY:
+                t = (t[0], t[1][:2])  # morning and day
             tables.append(t)
     if not tables:
         sys.exit(f"no grass table for {gsc_map}")
     target, levels = {}, {}
-    n = len(tables) * 3
+    n = sum(len(times) for _, times in tables)
     for percent, times in tables:
         for mons in times:
             for rate, (lvl, sp) in zip(GSC_GRASS_RATES, mons):
