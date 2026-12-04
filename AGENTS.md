@@ -2,7 +2,7 @@
 
 - You **MUST** (re)read README.md now to understand the ethos of this project from first principles.
 
-- I am a world-class elite chemical/pharmaceutical engineer, but I have never written code outside small MatLab programs before, and have certainly never made a game.  Keep that in mind in your responses.  Assume I’m comfortable with technical reasoning and experiments. Explain unfamiliar software and game-development concepts with a small example, diagram, analogy, or occasionally an Artifact when it helps.
+- I am a world-class elite chemical/pharmaceutical engineer, but I have never written code outside small MATLAB programs before, and have certainly never made a game.  Keep that in mind in your responses.  Assume I’m comfortable with technical reasoning and experiments. Explain unfamiliar software and game-development concepts with a small example, diagram, analogy, or occasionally an Artifact when it helps.
 
 - 👨🏼‍💻 **Keep things simple**:  Avoid unnecessary complexity.  Avoid over-engineering.  Don't be "safe" to the level of paranoia.
   + 🤔 For example, in error handling, for every edge case or possible error evaluate whether hitting that edge case or error is likely to happen in practice. If it is likely to happen, handle it. If it is unlikely to happen, assert it in the code along with a comment justifying why it's unlikely.
