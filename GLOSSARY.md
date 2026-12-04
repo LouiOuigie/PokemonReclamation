@@ -63,7 +63,7 @@ _Avoid_: Locked PC, lost boxes
 ### Making the game
 
 **Debug start**:
-A build of the game whose new game begins at a later story point with a prepared party, flags and position (`pokefirered-debug-NAME.gba`, chosen in `include/config.h`). Used for play-testing a stretch without replaying everything before it.
+A build of the game whose new game begins at a later story point with a prepared party, flags and position (`roms/pokefirered-debug-NAME.gba`, chosen in `include/config.h`). Used for play-testing a stretch without replaying everything before it. Only debug starts have the START menu's CHEATS entry (1-hit KO, no damage, max money, repel), stored in flags 0x020–0x023.
 _Avoid_: Save file, cheat ROM
 
 **Scenario**:

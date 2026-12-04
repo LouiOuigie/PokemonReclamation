@@ -1,0 +1,89 @@
+# Debug-start cheats: the START menu's CHEATS entry and all four cheats.
+# Run:  tools/tbd.py emu run route34 --script tools/scenarios/cheats.txt --no-save
+# Expect:
+#   - shots 1-3: START menu with CHEATS above EXIT; cheats menu all OFF; then all ON.
+#   - the four FLAG_CHEAT_... flags read True; `state` shows money 999999.
+#   - 40 steps in Route 34's grass with REPEL on: no battle (each walk moves 4 of 4).
+#   - REPEL off: a wild PIDGEY Lv20 (HP 49) appears within a few steps.
+#   - two turns of LEER: PIDGEY uses QUICK ATTACK, then GUST (gLastMoves+2 reads 98, 16),
+#     and QUILAVA's HP (gBattleMons+0x28) stays 64. (With NO DAMAGE off, a GUST takes 16.)
+#   - QUICK ATTACK: PIDGEY's HP (gBattleMons+0x80) goes 49 -> 0. (Without 1-HIT KO, about 15 damage.)
+# Wild battle text scrolls by itself, so each turn is two A presses and a wait;
+# extra A presses would start the next turn.
+# The emulator is deterministic, so the same ROM gives the same battle every run.
+boot
+frames 60
+press START 4 30
+press UP
+press UP 4 20
+shot
+press A 4 40
+shot
+press A 4 20
+press DOWN
+press A 4 20
+press DOWN
+press A 4 20
+press DOWN
+press A 4 20
+shot
+flag FLAG_CHEAT_ONE_HIT_KO
+flag FLAG_CHEAT_NO_DAMAGE
+flag FLAG_CHEAT_MONEY
+flag FLAG_CHEAT_REPEL
+press B 4 30
+state
+# Repel: back and forth through the grass west of the Day-Care fields.
+warp Route34 9 29
+frames 60
+walk down 4
+walk up 4
+walk down 4
+walk up 4
+walk down 4
+walk up 4
+walk down 4
+walk up 4
+walk down 4
+walk up 4
+# REPEL off (START remembers CHEATS; UP wraps the cheats cursor to REPEL).
+press START 4 30
+press A 4 40
+press UP
+press A 4 20
+shot
+press B 4 30
+flag FLAG_CHEAT_REPEL
+walk down 4
+walk up 4
+walk down 4
+frames 400
+mash B 3 40
+frames 200
+shot
+r16 gBattleMons+0x28
+r16 gBattleMons+0x80
+# Two turns of LEER: the wild PIDGEY attacks, QUILAVA keeps 64 HP.
+# (A third turn would let PIDGEY's WHIRLWIND end the battle.)
+press A 4 30
+press A 4 30
+frames 900
+r16 gLastMoves+2
+r16 gBattleMons+0x28
+press A 4 30
+press A 4 30
+frames 900
+shot
+r16 gLastMoves+2
+r16 gBattleMons+0x28
+# QUICK ATTACK (bottom right): one hit knocks PIDGEY out.
+press A 4 30
+press DOWN
+press RIGHT
+press A 4 30
+frames 240
+shot
+r16 gBattleMons+0x80
+mash A 10 60
+frames 300
+state
