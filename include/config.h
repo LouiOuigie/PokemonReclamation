@@ -8,22 +8,13 @@
 // National Dex with 80 owned, Elite Four rematch beaten, a strong party).
 // Both must stay commented out for releases.
 //
-// DEBUG_START_AT_SUMMONS: start in Oak's lab facing him; press A for the Summons.
 // DEBUG_START_AT_SENDOFF: Summons already received; start at Vermilion harbour
 //   facing Oak, with a level-100 party, items, money and a few boxed Pokemon,
 //   so the Send-off and the Theft can be tested.
-// DEBUG_START_AT_STARTER: the Theft has already happened; start in Elm's lab
-//   facing the first starter's Poke Ball.
-//#define DEBUG_START_AT_SUMMONS
 //#define DEBUG_START_AT_SENDOFF
-// DEBUG_START_AT_MR_POKEMON: Cyndaquil chosen, Gold battled, Elm's errand given;
-//   start at the door of Mr. Pokemon's house on Route 30. From here the egg,
-//   Silver's ambush in Cherrygrove and the officer in the lab can be played.
-//#define DEBUG_START_AT_STARTER
 // DEBUG_START_AT_VIOLET_CITY: the egg delivered and Silver met; start outside
 //   Violet City's Pokemon Center with a level-12 Cyndaquil and a Pidgey, to
 //   play Sprout Tower, the Gym and Gold's second battle.
-//#define DEBUG_START_AT_MR_POKEMON
 //#define DEBUG_START_AT_VIOLET_CITY
 // DEBUG_START_AT_AZALEA_TOWN: Falkner and Gold beaten; start outside the Azalea
 // Pokemon Center with the Rockets still at the well.
@@ -35,7 +26,7 @@
 // north of the Ilex Forest gate (Quilava and Flaaffy can breed at the Day Care).
 //#define DEBUG_START_AT_ROUTE_34
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
+#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
 #define DEBUG_START
 #endif
 
