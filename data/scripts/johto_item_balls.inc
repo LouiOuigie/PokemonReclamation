@@ -114,3 +114,7 @@ IlexForestAntidote_EventScript_Item::
 IlexForestEther_EventScript_Item::
 	finditem ITEM_ETHER
 	end
+
+Route34Nugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end

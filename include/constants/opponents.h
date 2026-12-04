@@ -837,7 +837,19 @@
 // Ilex Forest. Crystal's levels +7, after Bugsy (docs/adr/0004).
 #define TRAINER_BUG_CATCHER_WAYNE                        805
 
-#define NUM_TRAINERS                             806
+// Route 34. Crystal's levels +7, after Bugsy (docs/adr/0004). Officer Keith battles at any
+// time (no day and night yet); the Cooltrainers' beach needs Surf.
+#define TRAINER_CAMPER_TODD                              806
+#define TRAINER_PICNICKER_GINA                           807
+#define TRAINER_YOUNGSTER_SAMUEL                         808
+#define TRAINER_YOUNGSTER_IAN                            809
+#define TRAINER_POKEFAN_BRANDON                          810
+#define TRAINER_OFFICER_KEITH                            811
+#define TRAINER_COOLTRAINER_IRENE                        812
+#define TRAINER_COOLTRAINER_JENN                         813
+#define TRAINER_COOLTRAINER_KATE                         814
+
+#define NUM_TRAINERS                             815
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

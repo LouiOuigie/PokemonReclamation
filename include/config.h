@@ -31,8 +31,11 @@
 // DEBUG_START_AT_ILEX_FOREST: Slowpoke Well cleared, Bugsy and Silver beaten;
 // start at Azalea's west exit, a few steps from the Ilex Forest gate.
 //#define DEBUG_START_AT_ILEX_FOREST
+// DEBUG_START_AT_ROUTE_34: as DEBUG_START_AT_ILEX_FOREST, but start on Route 34 just
+// north of the Ilex Forest gate (Quilava and Flaaffy can breed at the Day Care).
+//#define DEBUG_START_AT_ROUTE_34
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_STARTER) || defined(DEBUG_START_AT_MR_POKEMON) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
 #define DEBUG_START
 #endif
 

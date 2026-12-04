@@ -11786,3 +11786,121 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherWayne[] = {
         .species = SPECIES_PARAS,
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CamperTodd[] = {
+    {
+        .iv = 0,
+        .lvl = 21,
+        .species = SPECIES_PSYDUCK,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerGina[] = {
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_HOPPIP,
+    },
+    {
+        .iv = 0,
+        .lvl = 16,
+        .species = SPECIES_HOPPIP,
+    },
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_BULBASAUR,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterSamuel[] = {
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_SANDSHREW,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_SPEAROW,
+    },
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_SPEAROW,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterIan[] = {
+    {
+        .iv = 0,
+        .lvl = 17,
+        .species = SPECIES_MANKEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_DIGLETT,
+    },
+};
+
+static const struct TrainerMonItemDefaultMoves sParty_PokefanBrandon[] = {
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_SNUBBULL,
+        .heldItem = ITEM_ORAN_BERRY,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_OfficerKeith[] = {
+    {
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_GROWLITHE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerIrene[] = {
+    {
+        .iv = 0,
+        .lvl = 29,
+        .species = SPECIES_GOLDEEN,
+    },
+    {
+        .iv = 0,
+        .lvl = 31,
+        .species = SPECIES_SEAKING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerJenn[] = {
+    {
+        .iv = 0,
+        .lvl = 31,
+        .species = SPECIES_STARYU,
+    },
+    {
+        .iv = 0,
+        .lvl = 33,
+        .species = SPECIES_STARMIE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerKate[] = {
+    {
+        .iv = 0,
+        .lvl = 33,
+        .species = SPECIES_SHELLDER,
+    },
+    {
+        .iv = 0,
+        .lvl = 35,
+        .species = SPECIES_CLOYSTER,
+    },
+};

@@ -36,9 +36,3 @@ Route34IlexForestGate_EventScript_Butterfree::
 Route34IlexForestGate_EventScript_Lass::
 	msgbox Route34IlexForestGate_Text_Lass, MSGBOX_NPC
 	end
-
-@ Route 34 is not built yet. The guard stands in the north doorway until it
-@ is; remove him (FLAG_HIDE_ROUTE34_ILEX_FOREST_GATE_GUARD) then.
-Route34IlexForestGate_EventScript_Guard::
-	msgbox Route34IlexForestGate_Text_Guard, MSGBOX_NPC
-	end

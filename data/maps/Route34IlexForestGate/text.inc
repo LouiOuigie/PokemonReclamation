@@ -26,8 +26,3 @@ Route34IlexForestGate_Text_Lass::
     .string "across time.\p"
     .string "I think that it must be a\n"
     .string "GRASS-type POKéMON.$"
-
-Route34IlexForestGate_Text_Guard::
-    .string "Sorry, the road to ROUTE 34 is\n"
-    .string "closed for work right now.\p"
-    .string "It should open up again soon.$"

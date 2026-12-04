@@ -232,7 +232,7 @@
 #define FLAG_ITEM_ILEX_FOREST_X_ATTACK 0x0D6 // PokemonTBD
 #define FLAG_ITEM_ILEX_FOREST_ANTIDOTE 0x0D7 // PokemonTBD
 #define FLAG_ITEM_ILEX_FOREST_ETHER 0x0D8 // PokemonTBD
-#define FLAG_0x0D9               0x0D9
+#define FLAG_ITEM_ROUTE34_NUGGET 0x0D9 // PokemonTBD
 #define FLAG_0x0DA               0x0DA
 #define FLAG_0x0DB               0x0DB
 #define FLAG_0x0DC               0x0DC
@@ -828,7 +828,7 @@
 #define FLAG_HIDE_ILEX_FOREST_FARFETCHD 0x31F
 #define FLAG_HIDE_ILEX_FOREST_APPRENTICE 0x320
 #define FLAG_HIDE_ILEX_FOREST_CHARCOAL_MASTER 0x321
-#define FLAG_HIDE_ROUTE34_ILEX_FOREST_GATE_GUARD 0x322 // removed when Route 34 is built
+#define FLAG_HIDE_ROUTE34_DAY_CARE_MAN 0x322 // outside only while an Egg waits (was the Ilex gate's guard)
 #define FLAG_GOT_HM01_FROM_CHARCOAL_MASTER 0x323
 #define FLAG_GOT_CHARCOAL_IN_KILN 0x324
 #define FLAG_TAUGHT_HEADBUTT_IN_ILEX_FOREST 0x325
@@ -837,8 +837,8 @@
 #define FLAG_HIDE_CHARCOAL_KILN_APPRENTICE 0x328
 #define FLAG_HIDE_CHARCOAL_KILN_FARFETCHD 0x329
 #define FLAG_GOT_TM12_IN_ROUTE34_ILEX_FOREST_GATE 0x32A
-#define FLAG_0x32B               0x32B
-#define FLAG_0x32C               0x32C
+#define FLAG_HIDE_DAY_CARE_MAN_INSIDE 0x32B
+#define FLAG_GOT_SOFT_SAND_FROM_KATE 0x32C
 #define FLAG_0x32D               0x32D
 #define FLAG_0x32E               0x32E
 #define FLAG_0x32F               0x32F
@@ -1072,8 +1072,8 @@
 #define FLAG_HIDDEN_ITEM_ILEX_FOREST_FULL_HEAL                                       (FLAG_HIDDEN_ITEMS_START +  40)
 #define FLAG_HIDDEN_ITEM_ROUTE11_ESCAPE_ROPE                               (FLAG_HIDDEN_ITEMS_START +  41)
 #define FLAG_HIDDEN_ITEM_ROUTE12_HYPER_POTION                              (FLAG_HIDDEN_ITEMS_START +  42)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x2B                                       (FLAG_HIDDEN_ITEMS_START +  43)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x2C                                       (FLAG_HIDDEN_ITEMS_START +  44)
+#define FLAG_HIDDEN_ITEM_ROUTE34_RARE_CANDY                                       (FLAG_HIDDEN_ITEMS_START +  43)
+#define FLAG_HIDDEN_ITEM_ROUTE34_SUPER_POTION                                       (FLAG_HIDDEN_ITEMS_START +  44)
 #define FLAG_HIDDEN_ITEM_UNUSED_0x2D                                       (FLAG_HIDDEN_ITEMS_START +  45)
 #define FLAG_HIDDEN_ITEM_UNUSED_0x2E                                       (FLAG_HIDDEN_ITEMS_START +  46)
 #define FLAG_HIDDEN_ITEM_CELADON_CITY_PP_UP                                (FLAG_HIDDEN_ITEMS_START +  47)

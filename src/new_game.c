@@ -202,11 +202,11 @@ static void DebugSetUpSummonsState(void)
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
         WarpIntoMap();
     }
-#elif defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST)
+#elif defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
     SetMoney(&gSaveBlock1Ptr->money, 50000);
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
     TheftTakeEverything();
-#ifdef DEBUG_START_AT_ILEX_FOREST
+#if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
     // As after Azalea: the well cleared, Bugsy and Silver beaten.
     CreateMon(&mon, SPECIES_QUILAVA, 22, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -241,7 +241,7 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
     VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);
     SetLastHealLocationWarp(HEAL_LOCATION_AZALEA_TOWN);
-#ifdef DEBUG_START_AT_ILEX_FOREST
+#if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
     // Slowpoke Well cleared (as SlowpokeWell_B1F's ending does)
     FlagSet(FLAG_HIDE_SLOWPOKE_WELL_ROCKETS);
     FlagSet(FLAG_HIDE_SLOWPOKE_WELL_KURT);
@@ -263,7 +263,11 @@ static void DebugSetUpSummonsState(void)
     SetTrainerFlag(TRAINER_BUG_CATCHER_JOSH);
     // Silver fought at the west exit
     VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
+#ifdef DEBUG_START_AT_ROUTE_34
+    SetWarpDestination(MAP_GROUP(MAP_ROUTE34), MAP_NUM(MAP_ROUTE34), WARP_ID_NONE, 14, 41);
+#else
     SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 6, 12);
+#endif
 #else
     SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 18, 19);
 #endif
