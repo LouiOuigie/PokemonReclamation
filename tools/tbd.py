@@ -46,7 +46,7 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
-(summons, sendoff, starter, mrpokemon, violetcity, azaleatown, ilexforest, route34 -> pokefirered-debug-NAME.gba).
+(sendoff, violetcity, azaleatown, ilexforest, route34 -> pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, glob, hashlib, json, math, os, random, re, shutil, struct
 import subprocess, sys, tempfile, time
@@ -75,8 +75,7 @@ MGBA_SRC = os.path.join(ROOT, 'mgba-src')
 BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build in this tree
 ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
-DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('STARTER', 'starter'),
-                ('MR_POKEMON', 'mrpokemon'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
+DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34')]
 
 
@@ -6972,36 +6971,6 @@ FIRERED_RIVAL_KIT_TRACK = {
 }
 
 PROFILES = {
-    # Game Boy style: voicegroup191 (pokeTBD/sound/voice_groups.inc).
-    #   0-31   square 1, program = duty*8 + fade   (fade 0 = held, 1-7 = decay)
-    #   32-63  square 2, same layout
-    #   64-67  square 1 swell (negative fade), by duty;  68-71 square 2 swell
-    #   72-81  programmable wave with Crystal wave 0-9
-    #   82-83  noise (15-bit / 7-bit)
-    "gb": {
-        "midi_cfg": "-E -R0 -G191 -V127",
-        "pan_width": 63,
-        "vibrato_scale": 1.0,
-        "channels": {
-            "1": {"name": "Square 1", "volume": 127, "pan": "auto",
-                  "velocity": "gb",
-                  "gb": {"square_base": 0, "swell_base": 64}, "swell_level_add": 3},
-            "2": {"name": "Square 2", "volume": 127, "pan": "auto",
-                  "velocity": "gb",
-                  "gb": {"square_base": 32, "swell_base": 68}, "swell_level_add": 3},
-            "3": {"name": "Wave", "volume": 127, "pan": "auto",
-                  "velocity": "gb", "transpose": 12,
-                  "gb": {"wave_base": 72}},
-            "4": {"name": "Noise", "volume": 127, "pan": "auto",
-                  "velocity": "gb",
-                  # rough guesses by name prefix; not checked against any song
-                  "drums": {"default": {"program": 83, "key": 60, "velocity": 84, "gate": 6},
-                            "Kick": {"program": 82, "key": 48, "velocity": 100, "gate": 6},
-                            "Snare": {"program": 82, "key": 67, "velocity": 92, "gate": 8},
-                            "HiHat": {"program": 83, "key": 72, "velocity": 60, "gate": 3},
-                            "Triangle": {"program": 83, "key": 79, "velocity": 52, "gate": 12}}},
-        },
-    },
     # FireRed style: voicegroup173 (Pewter City's), sampled instruments.
     #   73 flute, 24 nylon guitar, 25 nylon guitar (soft attack),
     #   35 fretless bass, 5 detuned EP (high), 48 string ensemble, 0 drum kit
@@ -7983,17 +7952,6 @@ def resolve_voice(cfg: Json, note: Note, chan_no: int, drumkits: list[list[str]]
         if not 0 <= key <= 127:
             raise ConvertError("drum map key %d out of range" % key)
         return entry["program"], key, clamp(entry["velocity"], 1, 127), track_vol, entry.get("gate")
-    elif "gb" in cfg:
-        g = cfg["gb"]
-        if chan_no == 3:
-            if not 0 <= fade <= 9:
-                raise ConvertError("wave instrument %d has no voice in the gb profile" % fade)
-            program = g["wave_base"] + fade
-        elif fade < 0:
-            program = g["swell_base"] + duty
-            level = clamp(level + cfg.get("swell_level_add", 0), 0, 15)
-        else:
-            program = g["square_base"] + duty * 8 + (fade & 7)
     elif "rules" in cfg:
         for rule in cfg["rules"]:
             if match_rule(rule, note, chan_no):
@@ -8009,12 +7967,9 @@ def resolve_voice(cfg: Json, note: Note, chan_no: int, drumkits: list[list[str]]
     elif "program" in cfg:
         program = cfg["program"]
     else:
-        raise ConvertError("profile channel %d needs 'program', 'rules' or 'gb'" % chan_no)
+        raise ConvertError("profile channel %d needs 'program' or 'rules'" % chan_no)
 
-    if velocity_cfg == "gb":
-        vel = 8 * level + 4
-    else:
-        vel = velocity_cfg["base"] + velocity_cfg["per"] * level
+    vel = velocity_cfg["base"] + velocity_cfg["per"] * level
     vel = clamp(int(round(vel)), 1, 127) if level > 0 else 0
     key += transpose
     if not 0 <= key <= 127:
@@ -8318,9 +8273,8 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
     """Convert a pokecrystal music .asm file to a Standard MIDI File for mid2agb.
 
     Usage:
-    crystal_music_to_midi.py SONG.asm OUT.mid --profile gb|firered|FILE.json
-                             [--song Music_Label] [--report]
-    crystal_music_to_midi.py --check OUT.mid      (parse a MIDI back, print stats)
+    tools/tbd.py music SONG.asm OUT.mid [--profile NAME] [--song Music_Label]
+    tools/tbd.py music --check OUT.mid      (parse a MIDI back, print stats)
 
     Only the Python standard library is used; the MIDI bytes are written by hand.
 
@@ -8341,15 +8295,12 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
     and `octave n` shifts it up n-1 octaves, so on the square channels
     midi = 24 + 12 * octave + (pitch - 1)        (C_ = 1 ... B_ = 12)
     The wave channel plays the same register one octave lower (32-step wave).
-    The converter always works in sounding pitch; a profile can transpose a part
-    (the "gb" profile adds 12 back on the wave channel because the GBA's PSG wave
-    channel has the same one-octave drop built in, which makes the frequency
-    registers identical to Crystal's).
+    The converter always works in sounding pitch; a profile can transpose a part.
 
     Profiles
     --------
-    A profile says how each Crystal channel becomes a MIDI track.  See PROFILES
-    below; a JSON file with the same structure can be passed instead of a name.
+    A profile says how each Crystal channel becomes a MIDI track (see PROFILES;
+    FireRed's sampled instruments, ADR 0002).
     Per channel:
     name       track name
     volume     CC7 (0-127)
@@ -8358,12 +8309,8 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
     transpose  semitones added to every note
     velocity   {"base": b, "per": p}  -> velocity = b + p * level, where level
                is the Crystal volume as a 0-15 nibble (wave channel volumes
-               1/2/3 count as 15/8/4);  or "gb" -> 8 * level + 4, which makes
-               the GBA PSG envelope start at exactly that nibble when the
-               track volume and the song master volume are both 127
+               1/2/3 count as 15/8/4)
     program    fixed MIDI program, or
-    gb         {"square_base": n, "swell_base": n} / {"wave_base": n}: pick the
-               program from duty cycle + envelope (see voicegroup191), or
     rules      list of dicts; the first one whose conditions all match a note
                wins.  Conditions: duty, if_volume, fade, fade_min, fade_max,
                fade_negative, wave,
@@ -8377,8 +8324,7 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
     ap = argparse.ArgumentParser(prog='tools/tbd.py music', description=cmd_music.__doc__.split("\n\n")[0])
     ap.add_argument("input", nargs="?")
     ap.add_argument("output", nargs="?")
-    ap.add_argument("--profile", default="gb",
-                    help="one of: %s; or a JSON file" % ", ".join(sorted(PROFILES)))
+    ap.add_argument("--profile", default="firered", choices=sorted(PROFILES))
     ap.add_argument("--song", help="song header label if the file holds several")
     ap.add_argument("--check", metavar="MID", help="parse a MIDI file back and print stats")
     args = ap.parse_args(argv)
@@ -8388,14 +8334,7 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
             return 0
         if not args.input or not args.output:
             ap.error("input .asm and output .mid are required")
-        if args.profile in PROFILES:
-            profile = PROFILES[args.profile]
-        elif os.path.exists(args.profile):
-            with open(args.profile, encoding="utf-8") as f:
-                profile = json.load(f)
-        else:
-            ap.error("unknown profile %r" % args.profile)
-        convert(args.input, args.output, profile, args.song)
+        convert(args.input, args.output, PROFILES[args.profile], args.song)
     except ConvertError as e:
         print("error: %s" % e, file=sys.stderr)
         return 1
