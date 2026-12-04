@@ -1,7 +1,6 @@
 EventScript_PC::
 	goto_if_questlog EventScript_ReleaseEnd
 	lockall
-	special ReopenPCAfterTheft
 	goto_if_set FLAG_SYS_PC_STORAGE_DISABLED, EventScript_PCDisabled
 	setvar VAR_0x8004, HELPCONTEXT_PC
 	special Script_SetHelpContext

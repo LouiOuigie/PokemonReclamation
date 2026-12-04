@@ -62,14 +62,6 @@ void SetCurrentBox(u8 boxId)
         gPokemonStoragePtr->currentBox = boxId;
 }
 
-// Special: the PC was switched off by the Theft in older saves. Turn it back
-// on while any box is still open.
-void ReopenPCAfterTheft(void)
-{
-    if (FlagGet(FLAG_LOCKOUT_ACTIVE) && gSaveBlock2Ptr->stolen.sealedBoxCount < TOTAL_BOXES_COUNT)
-        FlagClear(FLAG_SYS_PC_STORAGE_DISABLED);
-}
-
 u32 GetBoxMonDataAt(u8 boxId, u8 boxPosition, s32 request)
 {
     if (boxId < TOTAL_BOXES_COUNT && boxPosition < IN_BOX_COUNT)
