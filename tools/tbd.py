@@ -1,8 +1,14 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.15"
+# dependencies = ["pillow==13.0.0"]
+# ///
 """tbd: the PokemonTBD project tool. One program, many subcommands.
 
     tools/tbd.py -h                 list every subcommand
     tools/tbd.py <command> -h       help for one
+
+Needs uv (brew install uv). The script header pins Python 3.15 and Pillow 13.0.0; uv fetches both.
 
 Building
     build [--quiet] [make args]     build the ROM (takes the shared build lock)
@@ -44,6 +50,10 @@ ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 """
 import argparse, collections, difflib, glob, hashlib, json, math, os, random, re, shutil, struct
 import subprocess, sys, tempfile, time
+
+# A plain `python3 tools/tbd.py` may be an older Python without the pinned Pillow.
+if sys.version_info < (3, 15):
+    sys.exit('tbd.py needs Python 3.15: run it as tools/tbd.py (uv reads the header above)')
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
