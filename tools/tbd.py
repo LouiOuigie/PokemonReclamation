@@ -1627,6 +1627,15 @@ def unown_letter(personality: int) -> int:
     return (((p & 0x03000000) >> 18) | ((p & 0x030000) >> 12) | ((p & 0x0300) >> 6) | (p & 0x03)) % 28
 
 
+UNOWN_LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ!?'
+
+
+def unown_forms_a_to_k(forms: Iterable[int]) -> bool:
+    """Kabuto alone unlocks forms 0-10 (A-K). Compare form numbers, not characters: '!' and '?'
+    sort before 'K', so a character test would let them through (issue #21)."""
+    return all(0 <= f <= 10 for f in forms)
+
+
 def wild_battle_mon(emu: Emu, start: str, max_walks: int = 40) -> dict[str, Any] | None:  # Any: mixed-type mon record (int, str, list[int]) read by key
     """Walk up and down from START (a 'warp MAP X Y' line) until a wild battle starts; the wild mon
     or None."""
@@ -1726,7 +1735,7 @@ def check_ruins(emu: Emu) -> Iterator[tuple[str, str | None]]:
     # wild Unown: each sample starts from the same moment with its own RNG seed, so the letters are fixed
     inner = os.path.join(STATE_DIR, 'check-ruins-inner.state')
     emu.raw(f'savestate {inner}')
-    letters, problem = [], None
+    forms, problem = [], None
     for seed in range(UNOWN_SAMPLES):
         emu.raw(f'loadstate {inner}')
         emu.raw(f"w32 {emu.addr('gRngValue')} {(seed + 1) * 0x9E3779B1 & 0xFFFFFFFF}")
@@ -1737,10 +1746,11 @@ def check_ruins(emu: Emu) -> Iterator[tuple[str, str | None]]:
         if mon['species'] != species['SPECIES_UNOWN']:
             problem = f"seed {seed}: a wild species {mon['species']}, not Unown"
             break
-        letters.append('ABCDEFGHIJKLMNOPQRSTUVWXYZ!?'[unown_letter(mon['personality'])])
-    if not problem and any(c > 'K' for c in letters):
-        problem = f"letters {''.join(letters)}: Kabuto alone unlocks only A-K"
-    yield f"wild Unown after Kabuto are A-K ({''.join(letters) or 'none'})", problem
+        forms.append(unown_letter(mon['personality']))
+    letters = ''.join(UNOWN_LETTERS[f] for f in forms)
+    if not problem and not unown_forms_a_to_k(forms):
+        problem = f"letters {letters}: Kabuto alone unlocks only A-K"
+    yield f"wild Unown after Kabuto are A-K ({letters or 'none'})", problem
 
 
 CHECKS = {'ilex': ('ilexforest', ILEX_SOURCES, check_ilex),
