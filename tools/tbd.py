@@ -6220,38 +6220,21 @@ def variant_lines(path: str, defines: set[str]) -> Iterator[str]:
             yield line
 
 
-def grass_table(path: str, defines: set[str], gsc_map: str) -> tuple[int, list[list[tuple[int, str]]]] | None:
-    """Return (percent, [[(level, species) x7] x3]) or None."""
+def wild_table(kind: str, count: int, path: str, defines: set[str], gsc_map: str) -> tuple[int, list[tuple[int, str]]] | None:
+    """Read a map's def_{kind}_wildmons block (kind is grass or water): (percent, [(level, species) x count]) or None.
+    Grass has 21 slots (7 each for morning, day, night); water has 3."""
     lines = list(variant_lines(path, defines))
     for i, line in enumerate(lines):
-        if line == f"def_grass_wildmons {gsc_map}":
+        if line == f"def_{kind}_wildmons {gsc_map}":
             percent = int(re.match(r"db (\d+) percent", lines[i + 1]).group(1))
             mons = []
             for l in lines[i + 2:]:
-                if l.startswith("end_grass_wildmons"):
+                if l.startswith(f"end_{kind}_wildmons"):
                     break
                 m = re.match(r"db (\d+), (\w+)", l)
                 if m:
                     mons.append((int(m.group(1)), m.group(2)))
-            assert len(mons) == 21, (path, gsc_map, len(mons))
-            return percent, [mons[0:7], mons[7:14], mons[14:21]]
-    return None
-
-
-def water_table(path: str, defines: set[str], gsc_map: str) -> tuple[int, list[tuple[int, str]]] | None:
-    """Return (percent, [(level, species) x3]) or None."""
-    lines = list(variant_lines(path, defines))
-    for i, line in enumerate(lines):
-        if line == f"def_water_wildmons {gsc_map}":
-            percent = int(re.match(r"db (\d+) percent", lines[i + 1]).group(1))
-            mons = []
-            for l in lines[i + 2:]:
-                if l.startswith("end_water_wildmons"):
-                    break
-                m = re.match(r"db (\d+), (\w+)", l)
-                if m:
-                    mons.append((int(m.group(1)), m.group(2)))
-            assert len(mons) == 3, (path, gsc_map, len(mons))
+            assert len(mons) == count, (path, gsc_map, len(mons))
             return percent, mons
     return None
 
@@ -6324,11 +6307,13 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
         sources = sources[:1]
     tables = []
     for repo, defines in sources:
-        t = grass_table(os.path.join(ROOT, repo, "data/wild/johto_grass.asm"), defines, gsc_map)
+        t = wild_table("grass", 21, os.path.join(ROOT, repo, "data/wild/johto_grass.asm"), defines, gsc_map)
         if t:
+            percent, mons = t
+            times = [mons[0:7], mons[7:14], mons[14:21]]
             if fr_map in CRYSTAL_DAY_ONLY:
-                t = (t[0], t[1][:2])  # morning and day
-            tables.append(t)
+                times = times[:2]  # morning and day
+            tables.append((percent, times))
     if not tables:
         sys.exit(f"no grass table for {gsc_map}")
     target, levels = {}, {}
@@ -6354,7 +6339,7 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
     data = json.load(open(path))
     enc = data["wild_encounter_groups"][0]["encounters"]
     enc[:] = [e for e in enc if e["map"] != fr_map]
-    water = water_table(os.path.join(ROOT, "pokecrystal/data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map)
+    water = wild_table("water", 3, os.path.join(ROOT, "pokecrystal/data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map)
     for version in ("FireRed", "LeafGreen"):
         entry = {"map": fr_map, "base_label": f"{label}_{version}", "land_mons": json.loads(json.dumps(land))}
         if water:
