@@ -1,0 +1,41 @@
+GoldenrodCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_PokemonCenter_1F_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
+	.byte 0
+
+GoldenrodCity_PokemonCenter_1F_OnTransition::
+	setrespawn HEAL_LOCATION_GOLDENROD_CITY
+	end
+
+GoldenrodCity_PokemonCenter_1F_EventScript_Nurse::
+	lock
+	faceplayer
+	call EventScript_PkmnCenterNurse
+	release
+	end
+
+GoldenrodCity_PokemonCenter_1F_EventScript_VSSeekerAide::
+	lock
+	faceplayer
+	checkitem ITEM_VS_SEEKER
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_PokemonCenter_1F_EventScript_VSSeekerAideExplain
+	msgbox GoldenrodCity_PokemonCenter_1F_Text_VSSeekerAideGive
+	giveitem ITEM_VS_SEEKER
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_VS_SEEKER
+	msgbox GoldenrodCity_PokemonCenter_1F_Text_VSSeekerAideAfter
+	release
+	end
+
+GoldenrodCity_PokemonCenter_1F_EventScript_VSSeekerAideExplain::
+	msgbox GoldenrodCity_PokemonCenter_1F_Text_VSSeekerAideExplain
+	release
+	end
+
+GoldenrodCity_PokemonCenter_1F_EventScript_GameboyKid::
+	msgbox GoldenrodCity_PokemonCenter_1F_Text_GameboyKid, MSGBOX_NPC
+	end
+
+GoldenrodCity_PokemonCenter_1F_EventScript_Lass::
+	msgbox GoldenrodCity_PokemonCenter_1F_Text_Lass, MSGBOX_NPC
+	end

@@ -15,5 +15,12 @@ Route33_EventScript_FruitTree::
 
 Route33_EventScript_Anthony::
 	trainerbattle_single TRAINER_HIKER_ANTHONY, Route33_Text_AnthonyIntro, Route33_Text_AnthonyDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route33_EventScript_AnthonyRematch
+	msgbox Route33_Text_AnthonyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route33_EventScript_AnthonyRematch::
+	trainerbattle_rematch TRAINER_HIKER_ANTHONY, Route33_Text_AnthonyRematchIntro, Route33_Text_AnthonyDefeat
 	msgbox Route33_Text_AnthonyPostBattle, MSGBOX_AUTOCLOSE
 	end

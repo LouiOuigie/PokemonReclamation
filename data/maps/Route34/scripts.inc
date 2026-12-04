@@ -11,24 +11,7 @@ Route34_OnTransition::
 Route34_EventScript_EndTransition::
 	end
 
-@ Goldenrod City is not built yet. The guard stands in the lane and turns the
-@ player back; remove him and add the north connection when it is.
-Route34_EventScript_GoldenrodGuard::
-	msgbox Route34_Text_GoldenrodGuard, MSGBOX_NPC
-	end
-
-Route34_EventScript_GoldenrodGuardStop::
-	lockall
-	applymovement LOCALID_ROUTE34_GOLDENROD_GUARD, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	msgbox Route34_Text_GoldenrodGuard
-	closemessage
-	applymovement LOCALID_ROUTE34_GOLDENROD_GUARD, Common_Movement_WalkInPlaceFasterDown
-	applymovement OBJ_EVENT_ID_PLAYER, Route34_Movement_StepBack
-	waitmovement 0
-	releaseall
-	end
-
+@ Also used by the Route 35 gate officer in Goldenrod.
 Route34_Movement_StepBack::
 	walk_down
 	step_end
@@ -112,32 +95,67 @@ Route34_EventScript_DayCareCheckOnTwoMons::
 	return
 
 @ ---------------------------------------------------------------------------
-@ Trainers. Levels are Crystal's +7 (docs/adr/0004). Todd and Gina are
-@ Crystal's phone-rematch trainers; their VS Seeker rematches come with the
-@ Johto rematch tables (see the Goldenrod VS Seeker plan).
+@ Trainers. Levels are Crystal's +7 (docs/adr/0004). Every trainer here has
+@ VS Seeker rematches (sRematches in src/vs_seeker.c): Todd and Gina, Crystal's
+@ phone-rematch trainers, get Crystal's later teams; the rest the same team.
 
 Route34_EventScript_Todd::
 	trainerbattle_single TRAINER_CAMPER_TODD, Route34_Text_ToddIntro, Route34_Text_ToddDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_ToddRematch
+	msgbox Route34_Text_ToddPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_ToddRematch::
+	trainerbattle_rematch TRAINER_CAMPER_TODD, Route34_Text_ToddRematchIntro, Route34_Text_ToddDefeat
 	msgbox Route34_Text_ToddPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route34_EventScript_Gina::
 	trainerbattle_single TRAINER_PICNICKER_GINA, Route34_Text_GinaIntro, Route34_Text_GinaDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_GinaRematch
+	msgbox Route34_Text_GinaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_GinaRematch::
+	trainerbattle_rematch TRAINER_PICNICKER_GINA, Route34_Text_GinaRematchIntro, Route34_Text_GinaDefeat
 	msgbox Route34_Text_GinaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route34_EventScript_Samuel::
 	trainerbattle_single TRAINER_YOUNGSTER_SAMUEL, Route34_Text_SamuelIntro, Route34_Text_SamuelDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_SamuelRematch
+	msgbox Route34_Text_SamuelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_SamuelRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_SAMUEL, Route34_Text_SamuelRematchIntro, Route34_Text_SamuelDefeat
 	msgbox Route34_Text_SamuelPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route34_EventScript_Ian::
 	trainerbattle_single TRAINER_YOUNGSTER_IAN, Route34_Text_IanIntro, Route34_Text_IanDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_IanRematch
+	msgbox Route34_Text_IanPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_IanRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_IAN, Route34_Text_IanRematchIntro, Route34_Text_IanDefeat
 	msgbox Route34_Text_IanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route34_EventScript_Brandon::
 	trainerbattle_single TRAINER_POKEFAN_BRANDON, Route34_Text_BrandonIntro, Route34_Text_BrandonDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_BrandonRematch
+	msgbox Route34_Text_BrandonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_BrandonRematch::
+	trainerbattle_rematch TRAINER_POKEFAN_BRANDON, Route34_Text_BrandonRematchIntro, Route34_Text_BrandonDefeat
 	msgbox Route34_Text_BrandonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -145,11 +163,26 @@ Route34_EventScript_Brandon::
 @ is always here and battles when spoken to.
 Route34_EventScript_Keith::
 	trainerbattle_single TRAINER_OFFICER_KEITH, Route34_Text_KeithIntro, Route34_Text_KeithDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_KeithRematch
+	msgbox Route34_Text_KeithPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_KeithRematch::
+	trainerbattle_rematch TRAINER_OFFICER_KEITH, Route34_Text_KeithRematchIntro, Route34_Text_KeithDefeat
 	msgbox Route34_Text_KeithPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route34_EventScript_Irene::
 	trainerbattle_single TRAINER_COOLTRAINER_IRENE, Route34_Text_IreneIntro, Route34_Text_IreneDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_IreneRematch
+	goto_if_defeated TRAINER_COOLTRAINER_KATE, Route34_EventScript_IreneAfterKate
+	msgbox Route34_Text_IrenePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_IreneRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_IRENE, Route34_Text_IreneRematchIntro, Route34_Text_IreneDefeat
 	goto_if_defeated TRAINER_COOLTRAINER_KATE, Route34_EventScript_IreneAfterKate
 	msgbox Route34_Text_IrenePostBattle, MSGBOX_AUTOCLOSE
 	end
@@ -160,6 +193,14 @@ Route34_EventScript_IreneAfterKate::
 
 Route34_EventScript_Jenn::
 	trainerbattle_single TRAINER_COOLTRAINER_JENN, Route34_Text_JennIntro, Route34_Text_JennDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_JennRematch
+	goto_if_defeated TRAINER_COOLTRAINER_KATE, Route34_EventScript_JennAfterKate
+	msgbox Route34_Text_JennPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_JennRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_JENN, Route34_Text_JennRematchIntro, Route34_Text_JennDefeat
 	goto_if_defeated TRAINER_COOLTRAINER_KATE, Route34_EventScript_JennAfterKate
 	msgbox Route34_Text_JennPostBattle, MSGBOX_AUTOCLOSE
 	end
@@ -171,6 +212,13 @@ Route34_EventScript_JennAfterKate::
 Route34_EventScript_Kate::
 	trainerbattle_single TRAINER_COOLTRAINER_KATE, Route34_Text_KateIntro, Route34_Text_KateDefeat, Route34_EventScript_KateGiveSoftSand
 	goto_if_unset FLAG_GOT_SOFT_SAND_FROM_KATE, Route34_EventScript_KateGiveSoftSand
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route34_EventScript_KateRematch
+	msgbox Route34_Text_KatePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route34_EventScript_KateRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_KATE, Route34_Text_KateRematchIntro, Route34_Text_KateDefeat
 	msgbox Route34_Text_KatePostBattle, MSGBOX_AUTOCLOSE
 	end
 

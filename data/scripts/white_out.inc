@@ -3,13 +3,20 @@ EventScript_AfterWhiteOutHeal::
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox Text_FirstShouldRestoreMonsHealth
 	call EventScript_PkmnCenterNurse_TakeAndHealPkmn
-	call_if_unset FLAG_DEFEATED_BROCK, EventScript_AfterWhiteOutHealMsgPreBrock
-	call_if_set FLAG_DEFEATED_BROCK, EventScript_AfterWhiteOutHealMsg
+	call EventScript_AfterWhiteOutHealChooseMsg
 	applymovement VAR_LAST_TALKED, Movement_Bow
 	waitmovement 0
 	fadedefaultbgm
 	releaseall
 	end
+
+@ The beginner's advice (buy Potions) is only for a new Kanto player. In Johto
+@ (FLAG_LOCKOUT_ACTIVE) the player has already beaten the League, even when a
+@ debug start skipped Kanto and left FLAG_DEFEATED_BROCK unset.
+EventScript_AfterWhiteOutHealChooseMsg::
+	goto_if_set FLAG_DEFEATED_BROCK, EventScript_AfterWhiteOutHealMsg
+	goto_if_set FLAG_LOCKOUT_ACTIVE, EventScript_AfterWhiteOutHealMsg
+	goto EventScript_AfterWhiteOutHealMsgPreBrock
 
 EventScript_AfterWhiteOutHealMsgPreBrock::
 	msgbox Text_MonsHealedShouldBuyPotions

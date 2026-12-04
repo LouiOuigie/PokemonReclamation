@@ -109,6 +109,7 @@ const u16 gObjectEventPic_Gold[] = INCBIN_U16("graphics/object_events/pics/peopl
 const u16 gObjectEventPic_Silver[] = INCBIN_U16("graphics/object_events/pics/people/silver.4bpp");
 const u16 gObjectEventPic_Falkner[] = INCBIN_U16("graphics/object_events/pics/people/falkner.4bpp");
 const u16 gObjectEventPic_Bugsy[] = INCBIN_U16("graphics/object_events/pics/people/bugsy.4bpp");
+const u16 gObjectEventPic_Whitney[] = INCBIN_U16("graphics/object_events/pics/people/whitney.4bpp");
 const u16 gObjectEventPic_Blue[] = INCBIN_U16("graphics/object_events/pics/people/blue.4bpp");
 const u16 gObjectEventPic_Nurse[] = INCBIN_U16("graphics/object_events/pics/people/nurse.4bpp");
 const u16 gObjectEventPic_CableClubReceptionist[] = INCBIN_U16("graphics/object_events/pics/people/cable_club_receptionist.4bpp");

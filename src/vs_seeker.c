@@ -59,7 +59,7 @@ typedef enum
 struct RematchData
 {
     u16 trainerIdxs[MAX_REMATCH_PARTIES];
-    u16 mapGroup; // unused
+    u16 mapGroup; // tells Johto entries apart (IsJohtoRematch)
     u16 mapNum; // unused
 };
 
@@ -560,6 +560,54 @@ static const struct RematchData sRematches[] = {
       MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS) },
    { {TRAINER_GENTLEMAN_CLIFFORD, TRAINER_GENTLEMAN_CLIFFORD},
       MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS) },
+   // PokemonTBD: Johto. Tiers unlock by Johto badges, not Kanto progress (see
+   // IsRematchTierUnlocked): 1 VS Seeker, 2 badge 4, 3 badge 6, 4 badge 8.
+   // Crystal's phone-rematch trainers get Crystal's later teams; everyone else
+   // rematches with the same team.
+   { {TRAINER_BUG_CATCHER_DON, TRAINER_BUG_CATCHER_DON},
+      MAP(MAP_ROUTE30) },
+   { {TRAINER_YOUNGSTER_JOEY_ROUTE30, TRAINER_YOUNGSTER_JOEY_ROUTE30_2, TRAINER_YOUNGSTER_JOEY_ROUTE30_3, TRAINER_YOUNGSTER_JOEY_ROUTE30_4, TRAINER_YOUNGSTER_JOEY_ROUTE30_5},
+      MAP(MAP_ROUTE30) },
+   { {TRAINER_YOUNGSTER_MIKEY, TRAINER_YOUNGSTER_MIKEY},
+      MAP(MAP_ROUTE30) },
+   { {TRAINER_BUG_CATCHER_WADE, TRAINER_BUG_CATCHER_WADE_2, TRAINER_BUG_CATCHER_WADE_3, TRAINER_BUG_CATCHER_WADE_4, TRAINER_BUG_CATCHER_WADE_5},
+      MAP(MAP_ROUTE31) },
+   { {TRAINER_BIRD_KEEPER_PETER, TRAINER_BIRD_KEEPER_PETER},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_CAMPER_ROLAND, TRAINER_CAMPER_ROLAND},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_FISHERMAN_HENRY, TRAINER_FISHERMAN_HENRY},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_FISHERMAN_JUSTIN, TRAINER_FISHERMAN_JUSTIN},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_FISHERMAN_RALPH, TRAINER_FISHERMAN_RALPH_2, TRAINER_FISHERMAN_RALPH_3, TRAINER_FISHERMAN_RALPH_4, TRAINER_FISHERMAN_RALPH_5},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_PICNICKER_LIZ, TRAINER_PICNICKER_LIZ_2, TRAINER_PICNICKER_LIZ_3, TRAINER_PICNICKER_LIZ_4, TRAINER_PICNICKER_LIZ_5},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_YOUNGSTER_ALBERT, TRAINER_YOUNGSTER_ALBERT},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_YOUNGSTER_GORDON, TRAINER_YOUNGSTER_GORDON},
+      MAP(MAP_ROUTE32) },
+   { {TRAINER_HIKER_ANTHONY, TRAINER_HIKER_ANTHONY_2, TRAINER_HIKER_ANTHONY_3, TRAINER_HIKER_ANTHONY_4, TRAINER_HIKER_ANTHONY_5},
+      MAP(MAP_ROUTE33) },
+   { {TRAINER_CAMPER_TODD, TRAINER_CAMPER_TODD_2, TRAINER_CAMPER_TODD_3, TRAINER_CAMPER_TODD_4, TRAINER_CAMPER_TODD_5},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_PICNICKER_GINA, TRAINER_PICNICKER_GINA_2, TRAINER_PICNICKER_GINA_3, TRAINER_PICNICKER_GINA_4, TRAINER_PICNICKER_GINA_5},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_YOUNGSTER_SAMUEL, TRAINER_YOUNGSTER_SAMUEL},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_YOUNGSTER_IAN, TRAINER_YOUNGSTER_IAN},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_POKEFAN_BRANDON, TRAINER_POKEFAN_BRANDON},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_OFFICER_KEITH, TRAINER_OFFICER_KEITH},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_COOLTRAINER_IRENE, TRAINER_COOLTRAINER_IRENE},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_COOLTRAINER_JENN, TRAINER_COOLTRAINER_JENN},
+      MAP(MAP_ROUTE34) },
+   { {TRAINER_COOLTRAINER_KATE, TRAINER_COOLTRAINER_KATE},
+      MAP(MAP_ROUTE34) },
 };
 
 static const u8 sMovementScript_Wait48[] = {
@@ -970,33 +1018,58 @@ void ClearRematchStateByTrainerId(void)
     }
 }
 
-static void TryGetRematchTrainerIdGivenGameState(const u16 * trainerIdxs, u8 * rematchIdx_p)
+// PokemonTBD: Johto trainers (any map in gMapGroup_JohtoTowns or
+// gMapGroup_JohtoRoutes) unlock their rematch tiers with Johto badges. A player
+// in Johto has already finished Kanto and so has every Kanto story flag, which
+// would open all of their tiers at once.
+static bool8 IsJohtoRematch(const struct RematchData *rematch)
 {
-    switch (*rematchIdx_p)
+    return rematch->mapGroup == MAP_GROUP(MAP_NEW_BARK_TOWN)
+        || rematch->mapGroup == MAP_GROUP(MAP_ROUTE29);
+}
+
+static bool8 IsRematchTierUnlocked(const struct RematchData *rematch, u8 rematchIdx)
+{
+    if (IsJohtoRematch(rematch))
     {
-     case 0:
-         break;
-     case 1:
-         if (!FlagGet(FLAG_GOT_VS_SEEKER))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 2:
-         if (!FlagGet(FLAG_WORLD_MAP_CELADON_CITY))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 3:
-         if (!FlagGet(FLAG_WORLD_MAP_FUCHSIA_CITY))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 4:
-         if (!FlagGet(FLAG_SYS_GAME_CLEAR))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
-     case 5:
-         if (!FlagGet(FLAG_SYS_CAN_LINK_WITH_RS))
-             *rematchIdx_p = GetRematchTrainerIdGivenGameState(trainerIdxs, *rematchIdx_p);
-         break;
+        switch (rematchIdx)
+        {
+        case 0:
+            return TRUE;
+        case 1:
+            return FlagGet(FLAG_GOT_VS_SEEKER);
+        case 2:
+            return FlagGet(FLAG_JOHTO_BADGE04_GET);
+        case 3:
+            return FlagGet(FLAG_JOHTO_BADGE06_GET);
+        case 4:
+            return FlagGet(FLAG_JOHTO_BADGE08_GET);
+        default:
+            return FALSE; // Tier 5 waits for the Johto League.
+        }
     }
+
+    switch (rematchIdx)
+    {
+    case 1:
+        return FlagGet(FLAG_GOT_VS_SEEKER);
+    case 2:
+        return FlagGet(FLAG_WORLD_MAP_CELADON_CITY);
+    case 3:
+        return FlagGet(FLAG_WORLD_MAP_FUCHSIA_CITY);
+    case 4:
+        return FlagGet(FLAG_SYS_GAME_CLEAR);
+    case 5:
+        return FlagGet(FLAG_SYS_CAN_LINK_WITH_RS);
+    default:
+        return TRUE;
+    }
+}
+
+static void TryGetRematchTrainerIdGivenGameState(const struct RematchData *rematch, u8 * rematchIdx_p)
+{
+    if (*rematchIdx_p != 0 && !IsRematchTierUnlocked(rematch, *rematchIdx_p))
+        *rematchIdx_p = GetRematchTrainerIdGivenGameState(rematch->trainerIdxs, *rematchIdx_p);
 }
 
 static u8 GetRematchTrainerIdGivenGameState(const u16 *trainerIdxs, u8 rematchIdx)
@@ -1079,7 +1152,7 @@ int GetRematchTrainerId(u16 trainerId)
     j = GetNextAvailableRematchTrainer(sRematches, trainerId, &i);
     if (!j)
         return 0;
-    TryGetRematchTrainerIdGivenGameState(sRematches[i].trainerIdxs, &j);
+    TryGetRematchTrainerIdGivenGameState(&sRematches[i], &j);
     return sRematches[i].trainerIdxs[j];
 }
 

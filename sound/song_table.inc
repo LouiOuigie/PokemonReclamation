@@ -361,6 +361,8 @@ gSongTable::
 	song mus_dark_cave, 0, 0
 	song mus_vs_johto_rocket, 0, 0
 	song mus_vs_johto_rival, 0, 0
+	song mus_goldenrod_city, 0, 0
+	song mus_game_corner_johto, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

@@ -1,0 +1,51 @@
+GoldenrodCity_HappinessRatersHouse_MapScripts::
+	.byte 0
+
+GoldenrodCity_HappinessRatersHouse_EventScript_Rater::
+	lock
+	faceplayer
+	bufferleadmonspeciesname STR_VAR_1
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_LetMeSee
+	specialvar VAR_RESULT, GetLeadMonFriendship
+	switch VAR_RESULT
+	case 6, GoldenrodCity_HappinessRatersHouse_EventScript_LovesYou
+	case 5, GoldenrodCity_HappinessRatersHouse_EventScript_Trusts
+	case 4, GoldenrodCity_HappinessRatersHouse_EventScript_SortOfHappy
+	case 3, GoldenrodCity_HappinessRatersHouse_EventScript_QuiteCute
+	case 2, GoldenrodCity_HappinessRatersHouse_EventScript_NotUsedToYou
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_LooksMean
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_LovesYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_LovesYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_Trusts::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_Trusts
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_SortOfHappy::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_SortOfHappy
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_QuiteCute::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_QuiteCute
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_NotUsedToYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_NotUsedToYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_PokefanM::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_PokefanM, MSGBOX_NPC
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_Twin::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_Twin, MSGBOX_NPC
+	end

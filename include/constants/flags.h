@@ -839,8 +839,8 @@
 #define FLAG_GOT_TM12_IN_ROUTE34_ILEX_FOREST_GATE 0x32A
 #define FLAG_HIDE_DAY_CARE_MAN_INSIDE 0x32B
 #define FLAG_GOT_SOFT_SAND_FROM_KATE 0x32C
-#define FLAG_0x32D               0x32D
-#define FLAG_0x32E               0x32E
+#define FLAG_GOT_TM45_FROM_WHITNEY 0x32D
+#define FLAG_GOT_TM_FROM_GOLDENROD_RECEPTIONIST 0x32E
 #define FLAG_0x32F               0x32F
 #define FLAG_0x330               0x330
 #define FLAG_0x331               0x331

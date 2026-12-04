@@ -47,3 +47,7 @@ Route31_Text_WadePostBattle::
     .string "have six with you.\p"
     .string "If you catch one, it'll go to your\n"
     .string "BOX automatically.$"
+
+Route31_Text_WadeRematchIntro::
+    .string "I was waiting for you.\n"
+    .string "Let's battle!$"

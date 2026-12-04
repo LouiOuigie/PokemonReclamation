@@ -88,6 +88,7 @@ static const u8 sTextColorTable[] =
     [OBJ_EVENT_GFX_PROF_ELM / 2]                = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MALE), // and OBJ_EVENT_GFX_GOLD
     [OBJ_EVENT_GFX_SILVER / 2]                  = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MALE), // and OBJ_EVENT_GFX_FALKNER
     [OBJ_EVENT_GFX_BUGSY / 2]                   = COLORS(NPC_TEXT_COLOR_MALE, NPC_TEXT_COLOR_MON), // OBJ_EVENT_GFX_FARFETCHD
+    [OBJ_EVENT_GFX_WHITNEY / 2]                 = COLORS(NPC_TEXT_COLOR_FEMALE, NPC_TEXT_COLOR_NEUTRAL),
 };
 
 void DynamicPlaceholderTextUtil_Reset(void)

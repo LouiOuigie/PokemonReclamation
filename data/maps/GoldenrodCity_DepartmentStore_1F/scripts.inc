@@ -1,0 +1,26 @@
+GoldenrodCity_DepartmentStore_1F_MapScripts::
+	.byte 0
+
+GoldenrodCity_DepartmentStore_1F_EventScript_Receptionist::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_Receptionist, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_EventScript_Gentleman::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_Gentleman, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_EventScript_PokefanF::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_PokefanF, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_EventScript_BugCatcher::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_BugCatcher, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_EventScript_Directory::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_Directory, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_1F_EventScript_FloorSign::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_FloorSign, MSGBOX_SIGN
+	end

@@ -367,6 +367,8 @@
 #define MUS_DARK_CAVE              359 // Crystal: Dark Cave (also Slowpoke Well), FireRed instruments
 #define MUS_VS_JOHTO_ROCKET        360 // Crystal: Team Rocket battle, FireRed instruments
 #define MUS_VS_JOHTO_RIVAL          361 // Crystal: rival (Silver) battle, FireRed instruments
+#define MUS_GOLDENROD_CITY         362 // Crystal: Goldenrod City, FireRed instruments
+#define MUS_GAME_CORNER_JOHTO      363 // Crystal: Game Corner, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

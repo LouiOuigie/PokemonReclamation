@@ -87,7 +87,7 @@
 #define VAR_WONDER_NEWS_STEP_COUNTER       0x4028
 #define VAR_0x4029                         0x4029
 #define VAR_0x402A                         0x402A
-#define VAR_0x402B                         0x402B
+#define VAR_MAP_SCENE_GOLDENROD_GYM        0x402B // 1: Whitney is crying (Bridget explains), 2: she stopped
 #define VAR_0x402C                         0x402C
 #define VAR_0x402D                         0x402D
 #define VAR_0x402E                         0x402E

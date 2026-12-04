@@ -15,41 +15,97 @@ Route32_EventScript_UnionCaveSign::
 
 Route32_EventScript_Albert::
 	trainerbattle_single TRAINER_YOUNGSTER_ALBERT, Route32_Text_AlbertIntro, Route32_Text_AlbertDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_AlbertRematch
+	msgbox Route32_Text_AlbertPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_AlbertRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_ALBERT, Route32_Text_AlbertRematchIntro, Route32_Text_AlbertDefeat
 	msgbox Route32_Text_AlbertPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Liz::
 	trainerbattle_single TRAINER_PICNICKER_LIZ, Route32_Text_LizIntro, Route32_Text_LizDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_LizRematch
+	msgbox Route32_Text_LizPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_LizRematch::
+	trainerbattle_rematch TRAINER_PICNICKER_LIZ, Route32_Text_LizRematchIntro, Route32_Text_LizDefeat
 	msgbox Route32_Text_LizPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Roland::
 	trainerbattle_single TRAINER_CAMPER_ROLAND, Route32_Text_RolandIntro, Route32_Text_RolandDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_RolandRematch
+	msgbox Route32_Text_RolandPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_RolandRematch::
+	trainerbattle_rematch TRAINER_CAMPER_ROLAND, Route32_Text_RolandRematchIntro, Route32_Text_RolandDefeat
 	msgbox Route32_Text_RolandPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Justin::
 	trainerbattle_single TRAINER_FISHERMAN_JUSTIN, Route32_Text_JustinIntro, Route32_Text_JustinDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_JustinRematch
+	msgbox Route32_Text_JustinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_JustinRematch::
+	trainerbattle_rematch TRAINER_FISHERMAN_JUSTIN, Route32_Text_JustinRematchIntro, Route32_Text_JustinDefeat
 	msgbox Route32_Text_JustinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Henry::
 	trainerbattle_single TRAINER_FISHERMAN_HENRY, Route32_Text_HenryIntro, Route32_Text_HenryDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_HenryRematch
+	msgbox Route32_Text_HenryPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_HenryRematch::
+	trainerbattle_rematch TRAINER_FISHERMAN_HENRY, Route32_Text_HenryRematchIntro, Route32_Text_HenryDefeat
 	msgbox Route32_Text_HenryPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Ralph::
 	trainerbattle_single TRAINER_FISHERMAN_RALPH, Route32_Text_RalphIntro, Route32_Text_RalphDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_RalphRematch
+	msgbox Route32_Text_RalphPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_RalphRematch::
+	trainerbattle_rematch TRAINER_FISHERMAN_RALPH, Route32_Text_RalphRematchIntro, Route32_Text_RalphDefeat
 	msgbox Route32_Text_RalphPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Gordon::
 	trainerbattle_single TRAINER_YOUNGSTER_GORDON, Route32_Text_GordonIntro, Route32_Text_GordonDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_GordonRematch
+	msgbox Route32_Text_GordonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_GordonRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_GORDON, Route32_Text_GordonRematchIntro, Route32_Text_GordonDefeat
 	msgbox Route32_Text_GordonPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route32_EventScript_Peter::
 	trainerbattle_single TRAINER_BIRD_KEEPER_PETER, Route32_Text_PeterIntro, Route32_Text_PeterDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_PeterRematch
+	msgbox Route32_Text_PeterPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route32_EventScript_PeterRematch::
+	trainerbattle_rematch TRAINER_BIRD_KEEPER_PETER, Route32_Text_PeterRematchIntro, Route32_Text_PeterDefeat
 	msgbox Route32_Text_PeterPostBattle, MSGBOX_AUTOCLOSE
 	end
 

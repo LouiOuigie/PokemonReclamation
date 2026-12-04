@@ -1,0 +1,10 @@
+GoldenrodCity_BillsFamilysHouse_MapScripts::
+	.byte 0
+
+GoldenrodCity_BillsFamilysHouse_EventScript_Mom::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_Mom, MSGBOX_NPC
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_Sister::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_Sister, MSGBOX_NPC
+	end

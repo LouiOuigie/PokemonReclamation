@@ -1,0 +1,22 @@
+GoldenrodCity_DepartmentStore_Roof_MapScripts::
+	.byte 0
+
+GoldenrodCity_DepartmentStore_Roof_EventScript_FloorSign::
+	msgbox GoldenrodCity_DepartmentStore_Roof_Text_FloorSign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_Roof_EventScript_SuperNerd::
+	msgbox GoldenrodCity_DepartmentStore_Roof_Text_SuperNerd, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_Roof_EventScript_PokefanF::
+	msgbox GoldenrodCity_DepartmentStore_Roof_Text_PokefanF, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_Roof_EventScript_Fisher::
+	msgbox GoldenrodCity_DepartmentStore_Roof_Text_Fisher, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_Roof_EventScript_Twin::
+	msgbox GoldenrodCity_DepartmentStore_Roof_Text_Twin, MSGBOX_NPC
+	end

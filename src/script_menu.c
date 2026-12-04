@@ -490,6 +490,28 @@ static const struct MenuAction sMultichoiceList_JoinOrLead[] = {
     { gOtherText_Exit }
 };
 
+// Goldenrod Game Corner: Crystal's prize counters (TMs 25/14/38 are the same moves in Gen 3)
+static const u8 sText_GoldenrodTM25[] = _("TM25{CLEAR_TO 0x48}{FONT_SMALL}5,500 COINS");
+static const u8 sText_GoldenrodTM14[] = _("TM14{CLEAR_TO 0x48}{FONT_SMALL}5,500 COINS");
+static const u8 sText_GoldenrodTM38[] = _("TM38{CLEAR_TO 0x48}{FONT_SMALL}5,500 COINS");
+static const u8 sText_GoldenrodAbra[] = _("ABRA{CLEAR_TO 0x4B}{FONT_SMALL}   100 COINS");
+static const u8 sText_GoldenrodCubone[] = _("CUBONE{CLEAR_TO 0x4B}{FONT_SMALL}   800 COINS");
+static const u8 sText_GoldenrodWobbuffet[] = _("WOBBUFFET{CLEAR_TO 0x4B}{FONT_SMALL} 1,500 COINS");
+
+static const struct MenuAction sMultichoiceList_GoldenrodTMPrizes[] = {
+    { sText_GoldenrodTM25 },
+    { sText_GoldenrodTM14 },
+    { sText_GoldenrodTM38 },
+    { gText_NoThanks },
+};
+
+static const struct MenuAction sMultichoiceList_GoldenrodMonPrizes[] = {
+    { sText_GoldenrodAbra },
+    { sText_GoldenrodCubone },
+    { sText_GoldenrodWobbuffet },
+    { gText_NoThanks },
+};
+
 static const struct MenuAction sMultichoiceList_TrainerTowerMode[] = {
     { gOtherText_Single },
     { gOtherText_Double },
@@ -568,6 +590,8 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_62]                                         = MULTICHOICE(sMultichoiceList_62),
     [MULTICHOICE_JOIN_OR_LEAD]                               = MULTICHOICE(sMultichoiceList_JoinOrLead),
     [MULTICHOICE_TRAINER_TOWER_MODE]                         = MULTICHOICE(sMultichoiceList_TrainerTowerMode),
+    [MULTICHOICE_GOLDENROD_TM_PRIZES]                        = MULTICHOICE(sMultichoiceList_GoldenrodTMPrizes),
+    [MULTICHOICE_GOLDENROD_MON_PRIZES]                       = MULTICHOICE(sMultichoiceList_GoldenrodMonPrizes),
 };
 
 // From Cool to Berries goes unused

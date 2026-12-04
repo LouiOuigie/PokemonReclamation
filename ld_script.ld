@@ -982,6 +982,8 @@ SECTIONS {
         sound/songs/midi/mus_dark_cave.o(.rodata);
         sound/songs/midi/mus_vs_johto_rocket.o(.rodata);
         sound/songs/midi/mus_vs_johto_rival.o(.rodata);
+        sound/songs/midi/mus_goldenrod_city.o(.rodata);
+        sound/songs/midi/mus_game_corner_johto.o(.rodata);
     } > ROM =0
 
     lib_rodata :

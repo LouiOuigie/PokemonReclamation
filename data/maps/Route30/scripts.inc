@@ -31,16 +31,37 @@ Route30_EventScript_FruitTree::
 
 Route30_EventScript_Joey::
 	trainerbattle_single TRAINER_YOUNGSTER_JOEY_ROUTE30, Route30_Text_JoeyIntro, Route30_Text_JoeyDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route30_EventScript_JoeyRematch
+	msgbox Route30_Text_JoeyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route30_EventScript_JoeyRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_JOEY_ROUTE30, Route30_Text_JoeyRematchIntro, Route30_Text_JoeyDefeat
 	msgbox Route30_Text_JoeyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route30_EventScript_Mikey::
 	trainerbattle_single TRAINER_YOUNGSTER_MIKEY, Route30_Text_MikeyIntro, Route30_Text_MikeyDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route30_EventScript_MikeyRematch
+	msgbox Route30_Text_MikeyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route30_EventScript_MikeyRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_MIKEY, Route30_Text_MikeyRematchIntro, Route30_Text_MikeyDefeat
 	msgbox Route30_Text_MikeyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route30_EventScript_Don::
 	trainerbattle_single TRAINER_BUG_CATCHER_DON, Route30_Text_DonIntro, Route30_Text_DonDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route30_EventScript_DonRematch
+	msgbox Route30_Text_DonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route30_EventScript_DonRematch::
+	trainerbattle_rematch TRAINER_BUG_CATCHER_DON, Route30_Text_DonRematchIntro, Route30_Text_DonDefeat
 	msgbox Route30_Text_DonPostBattle, MSGBOX_AUTOCLOSE
 	end
 

@@ -31,5 +31,12 @@ Route31_EventScript_FruitTree::
 
 Route31_EventScript_Wade::
 	trainerbattle_single TRAINER_BUG_CATCHER_WADE, Route31_Text_WadeIntro, Route31_Text_WadeDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route31_EventScript_WadeRematch
+	msgbox Route31_Text_WadePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route31_EventScript_WadeRematch::
+	trainerbattle_rematch TRAINER_BUG_CATCHER_WADE, Route31_Text_WadeRematchIntro, Route31_Text_WadeDefeat
 	msgbox Route31_Text_WadePostBattle, MSGBOX_AUTOCLOSE
 	end

@@ -44,6 +44,10 @@ Route30_Text_JoeyPostBattle::
     .string "No! I'm sticking with this one no\n"
     .string "matter what!$"
 
+Route30_Text_JoeyRematchIntro::
+    .string "I've been waiting!\n"
+    .string "Let's battle now!$"
+
 Route30_Text_MikeyIntro::
     .string "You're a POKéMON TRAINER, right?\p"
     .string "Then you have to battle!$"
@@ -58,6 +62,11 @@ Route30_Text_MikeyPostBattle::
     .string "I'm going to battle other people\n"
     .string "to get better.$"
 
+Route30_Text_MikeyRematchIntro::
+    .string "You're back! I've been battling\n"
+    .string "other people to get better.\p"
+    .string "Let's see if it worked!$"
+
 Route30_Text_DonIntro::
     .string "Instead of a bug POKéMON, I found\n"
     .string "a TRAINER!$"
@@ -69,6 +78,11 @@ Route30_Text_DonPostBattle::
     .string "I ran out of POKé BALLS while I was\n"
     .string "catching POKéMON.\p"
     .string "I should've bought some more…$"
+
+Route30_Text_DonRematchIntro::
+    .string "I bought plenty of POKé BALLS\n"
+    .string "this time!\p"
+    .string "Now, let's battle!$"
 
 Route30_Text_BerryHouseMailbox::
     .string "It's a mailbox.\n"

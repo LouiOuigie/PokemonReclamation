@@ -25,6 +25,10 @@ Route32_Text_AlbertPostBattle::
     .string "I'm not using the same tough\n"
     .string "POKéMON as everyone else.$"
 
+Route32_Text_AlbertRematchIntro::
+    .string "I'm still using my favorites!\n"
+    .string "They've gotten tough, too!$"
+
 Route32_Text_LizIntro::
     .string "Uh-huh. Yeah, and you know…\p"
     .string "Pardon? Battle? I'm busy talking.\p"
@@ -36,6 +40,10 @@ Route32_Text_LizDefeat::
 Route32_Text_LizPostBattle::
     .string "I was having a nice chat too.$"
 
+Route32_Text_LizRematchIntro::
+    .string "You're late!\n"
+    .string "Let's get started now!$"
+
 Route32_Text_RolandIntro::
     .string "That glance…\n"
     .string "It's intriguing.$"
@@ -46,6 +54,10 @@ Route32_Text_RolandDefeat::
 Route32_Text_RolandPostBattle::
     .string "If you don't want to battle, just\n"
     .string "avoid eye contact.$"
+
+Route32_Text_RolandRematchIntro::
+    .string "That glance again…\n"
+    .string "I knew we'd meet once more.$"
 
 Route32_Text_JustinIntro::
     .string "Whoa!\n"
@@ -59,6 +71,10 @@ Route32_Text_JustinPostBattle::
     .string "The essence of fishing and POKéMON\n"
     .string "is the same.$"
 
+Route32_Text_JustinRematchIntro::
+    .string "Calm, collected…\n"
+    .string "This time, I'm ready for you!$"
+
 Route32_Text_HenryIntro::
     .string "My POKéMON?\n"
     .string "Freshly caught!$"
@@ -69,6 +85,10 @@ Route32_Text_HenryDefeat::
 Route32_Text_HenryPostBattle::
     .string "Freshly caught POKéMON are no match\n"
     .string "for properly raised ones.$"
+
+Route32_Text_HenryRematchIntro::
+    .string "Freshly caught, and properly\n"
+    .string "raised now! Want to see?$"
 
 Route32_Text_RalphIntro::
     .string "I'm really good at both fishing\n"
@@ -82,6 +102,10 @@ Route32_Text_RalphPostBattle::
     .string "Fishing is a lifelong passion.\p"
     .string "POKéMON are lifelong friends!$"
 
+Route32_Text_RalphRematchIntro::
+    .string "Hey, kid!\p"
+    .string "No losing for me this day!$"
+
 Route32_Text_GordonIntro::
     .string "I found some good POKéMON in the\n"
     .string "grass!\p"
@@ -93,6 +117,10 @@ Route32_Text_GordonDefeat::
 Route32_Text_GordonPostBattle::
     .string "The grass is full of clingy things.$"
 
+Route32_Text_GordonRematchIntro::
+    .string "The grass is still full of clingy\n"
+    .string "things, but I'm ready for you!$"
+
 Route32_Text_PeterIntro::
     .string "That BADGE! It's from VIOLET CITY!\p"
     .string "You beat FALKNER?$"
@@ -103,6 +131,10 @@ Route32_Text_PeterDefeat::
 Route32_Text_PeterPostBattle::
     .string "I should train again at the GYM in\n"
     .string "VIOLET CITY.$"
+
+Route32_Text_PeterRematchIntro::
+    .string "You again! I've been training\n"
+    .string "hard at the VIOLET GYM!$"
 
 Route32_Text_BlockerGoToGym::
     .string "Wait up! What's the hurry?\p"

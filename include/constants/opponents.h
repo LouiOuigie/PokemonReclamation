@@ -848,8 +848,44 @@
 #define TRAINER_COOLTRAINER_IRENE                        812
 #define TRAINER_COOLTRAINER_JENN                         813
 #define TRAINER_COOLTRAINER_KATE                         814
+#define TRAINER_LEADER_WHITNEY                           815
+#define TRAINER_LASS_CARRIE                              816
+#define TRAINER_LASS_BRIDGET                             817
+#define TRAINER_BEAUTY_VICTORIA                          818
+#define TRAINER_BEAUTY_SAMANTHA                          819
 
-#define NUM_TRAINERS                             815
+// VS Seeker rematch teams for Johto trainers (src/vs_seeker.c), from Crystal's
+// phone rematches. _2 to _5 unlock with the VS Seeker and badges 4, 6 and 8.
+#define TRAINER_YOUNGSTER_JOEY_ROUTE30_2         820
+#define TRAINER_YOUNGSTER_JOEY_ROUTE30_3         821
+#define TRAINER_YOUNGSTER_JOEY_ROUTE30_4         822
+#define TRAINER_YOUNGSTER_JOEY_ROUTE30_5         823
+#define TRAINER_BUG_CATCHER_WADE_2               824
+#define TRAINER_BUG_CATCHER_WADE_3               825
+#define TRAINER_BUG_CATCHER_WADE_4               826
+#define TRAINER_BUG_CATCHER_WADE_5               827
+#define TRAINER_FISHERMAN_RALPH_2                828
+#define TRAINER_FISHERMAN_RALPH_3                829
+#define TRAINER_FISHERMAN_RALPH_4                830
+#define TRAINER_FISHERMAN_RALPH_5                831
+#define TRAINER_PICNICKER_LIZ_2                  832
+#define TRAINER_PICNICKER_LIZ_3                  833
+#define TRAINER_PICNICKER_LIZ_4                  834
+#define TRAINER_PICNICKER_LIZ_5                  835
+#define TRAINER_HIKER_ANTHONY_2                  836
+#define TRAINER_HIKER_ANTHONY_3                  837
+#define TRAINER_HIKER_ANTHONY_4                  838
+#define TRAINER_HIKER_ANTHONY_5                  839
+#define TRAINER_CAMPER_TODD_2                    840
+#define TRAINER_CAMPER_TODD_3                    841
+#define TRAINER_CAMPER_TODD_4                    842
+#define TRAINER_CAMPER_TODD_5                    843
+#define TRAINER_PICNICKER_GINA_2                 844
+#define TRAINER_PICNICKER_GINA_3                 845
+#define TRAINER_PICNICKER_GINA_4                 846
+#define TRAINER_PICNICKER_GINA_5                 847
+
+#define NUM_TRAINERS                             848
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE
