@@ -1134,14 +1134,10 @@ static s8 DetermineBoxScrollDirection(u8 boxId)
     u8 i;
     u8 currentBox = StorageGetCurrentBox();
 
-    for (i = 0; currentBox != boxId; i++)
-    {
-        currentBox++;
-        if (currentBox >= TOTAL_BOXES_COUNT)
-            currentBox = 0;
-    }
+    for (i = 0; currentBox != boxId && i < TOTAL_BOXES_COUNT; i++)
+        currentBox = StorageGetAdjacentOpenBox(currentBox, 1);
 
-    return (i < TOTAL_BOXES_COUNT / 2) ? 1 : -1;
+    return (i < StorageGetOpenBoxCount() / 2) ? 1 : -1;
 }
 
 void SetWallpaperForCurrentBox(u8 wallpaperId)

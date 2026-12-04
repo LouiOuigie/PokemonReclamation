@@ -1,6 +1,7 @@
 #include "global.h"
 #include "gflib.h"
 #include "pokemon_storage_system_internal.h"
+#include "event_data.h"
 
 void BackupPokemonStorage(struct PokemonStorage * dest)
 {
@@ -12,16 +13,61 @@ void RestorePokemonStorage(struct PokemonStorage * src)
     *gPokemonStoragePtr = *src;
 }
 
+// Sealed boxes: after the Theft, boxes 0..sealedBoxCount-1 hold the pre-Theft
+// (Kanto) Pokemon and are hidden from the PC until the Reclamation clears
+// FLAG_LOCKOUT_ACTIVE. The rest of the boxes work as usual.
+u8 StorageGetFirstOpenBox(void)
+{
+    u8 sealed;
+
+    if (!FlagGet(FLAG_LOCKOUT_ACTIVE))
+        return 0;
+    sealed = gSaveBlock2Ptr->stolen.sealedBoxCount;
+    return (sealed < TOTAL_BOXES_COUNT) ? sealed : 0;
+}
+
+bool8 StorageIsBoxSealed(u8 boxId)
+{
+    return boxId < StorageGetFirstOpenBox();
+}
+
+// The next open box after boxId (direction 1) or before it (direction -1),
+// wrapping around past the sealed boxes.
+u8 StorageGetAdjacentOpenBox(u8 boxId, s8 direction)
+{
+    u8 first = StorageGetFirstOpenBox();
+
+    if (direction > 0)
+        return (boxId + 1 >= TOTAL_BOXES_COUNT) ? first : boxId + 1;
+    else
+        return (boxId <= first) ? TOTAL_BOXES_COUNT - 1 : boxId - 1;
+}
+
+u8 StorageGetOpenBoxCount(void)
+{
+    return TOTAL_BOXES_COUNT - StorageGetFirstOpenBox();
+}
+
 // Functions here are general utility functions.
 u8 StorageGetCurrentBox(void)
 {
+    if (StorageIsBoxSealed(gPokemonStoragePtr->currentBox))
+        gPokemonStoragePtr->currentBox = StorageGetFirstOpenBox();
     return gPokemonStoragePtr->currentBox;
 }
 
 void SetCurrentBox(u8 boxId)
 {
-    if (boxId < TOTAL_BOXES_COUNT)
+    if (boxId < TOTAL_BOXES_COUNT && !StorageIsBoxSealed(boxId))
         gPokemonStoragePtr->currentBox = boxId;
+}
+
+// Special: the PC was switched off by the Theft in older saves. Turn it back
+// on while any box is still open.
+void ReopenPCAfterTheft(void)
+{
+    if (FlagGet(FLAG_LOCKOUT_ACTIVE) && gSaveBlock2Ptr->stolen.sealedBoxCount < TOTAL_BOXES_COUNT)
+        FlagClear(FLAG_SYS_PC_STORAGE_DISABLED);
 }
 
 u32 GetBoxMonDataAt(u8 boxId, u8 boxPosition, s32 request)

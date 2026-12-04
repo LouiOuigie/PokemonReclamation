@@ -458,4 +458,5 @@ gSpecials::
 	def_special PartyMonHoldsItem
 	def_special HeadbuttTreeEncounter
 	def_special CheckBadgeForFieldMove
+	def_special ReopenPCAfterTheft
 gSpecialsEnd::

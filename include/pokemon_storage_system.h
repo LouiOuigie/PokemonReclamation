@@ -58,6 +58,11 @@ void ZeroBoxMonAt(u8 boxId, u8 monPosition);
 void CB2_ReturnToPokeStorage(void);
 void ResetPokemonStorageSystem(void);
 u8 StorageGetCurrentBox(void);
+u8 StorageGetFirstOpenBox(void);
+bool8 StorageIsBoxSealed(u8 boxId);
+u8 StorageGetAdjacentOpenBox(u8 boxId, s8 direction);
+u8 StorageGetOpenBoxCount(void);
+void ReopenPCAfterTheft(void);
 void DrawTextWindowAndBufferTiles(const u8 *string, void *dst, u8 zero1, u8 zero2, u8 *buffer, s32 bytesToBuffer);
 
 #endif // GUARD_POKEMON_STORAGE_SYSTEM_H

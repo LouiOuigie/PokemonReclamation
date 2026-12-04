@@ -687,9 +687,7 @@ static void Task_PokeStorageMain(u8 taskId)
             break;
         case INPUT_SCROLL_RIGHT:
             PlaySE(SE_SELECT);
-            gStorage->newCurrBoxId = StorageGetCurrentBox() + 1;
-            if (gStorage->newCurrBoxId >= TOTAL_BOXES_COUNT)
-                gStorage->newCurrBoxId = 0;
+            gStorage->newCurrBoxId = StorageGetAdjacentOpenBox(StorageGetCurrentBox(), 1);
             if (gStorage->boxOption != OPTION_MOVE_ITEMS)
             {
                 SetUpScrollToBox(gStorage->newCurrBoxId);
@@ -703,9 +701,7 @@ static void Task_PokeStorageMain(u8 taskId)
             break;
         case INPUT_SCROLL_LEFT:
             PlaySE(SE_SELECT);
-            gStorage->newCurrBoxId = StorageGetCurrentBox() - 1;
-            if (gStorage->newCurrBoxId < 0)
-                gStorage->newCurrBoxId = TOTAL_BOXES_COUNT - 1;
+            gStorage->newCurrBoxId = StorageGetAdjacentOpenBox(StorageGetCurrentBox(), -1);
             if (gStorage->boxOption != OPTION_MOVE_ITEMS)
             {
                 SetUpScrollToBox(gStorage->newCurrBoxId);

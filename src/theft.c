@@ -100,8 +100,10 @@ void TheftTakeEverything(void)
     FlagSet(FLAG_LOCKOUT_ACTIVE);
     // No Pokemon until the player receives a Johto starter.
     FlagClear(FLAG_SYS_POKEMON_GET);
-    // TODO: replace with per-box sealing so the unsealed boxes stay usable.
-    FlagSet(FLAG_SYS_PC_STORAGE_DISABLED);
+    // The sealed boxes are hidden by the PC (StorageIsBoxSealed); it is only
+    // switched off when there is no open box left.
+    if (stolen->sealedBoxCount >= TOTAL_BOXES_COUNT)
+        FlagSet(FLAG_SYS_PC_STORAGE_DISABLED);
 }
 
 // Executive Max fights with the Stolen Party itself before the Reclamation,

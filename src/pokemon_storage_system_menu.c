@@ -606,14 +606,13 @@ static void ChooseBoxMenu_DestroySprites(void)
 
 static void ChooseBoxMenu_MoveRight(void)
 {
-    if (++sChooseBoxMenu->curBox >= TOTAL_BOXES_COUNT)
-        sChooseBoxMenu->curBox = 0;
+    sChooseBoxMenu->curBox = StorageGetAdjacentOpenBox(sChooseBoxMenu->curBox, 1);
     ChooseBoxMenu_PrintBoxNameAndCount();
 }
 
 static void ChooseBoxMenu_MoveLeft(void)
 {
-    sChooseBoxMenu->curBox = (sChooseBoxMenu->curBox == 0 ? TOTAL_BOXES_COUNT - 1 : sChooseBoxMenu->curBox - 1);
+    sChooseBoxMenu->curBox = StorageGetAdjacentOpenBox(sChooseBoxMenu->curBox, -1);
     ChooseBoxMenu_PrintBoxNameAndCount();
 }
 
