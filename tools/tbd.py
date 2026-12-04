@@ -47,7 +47,7 @@ Playing
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 (sendoff, violetcity, azaleatown, ilexforest, route34 -> pokefirered-debug-NAME.gba).
 """
-import argparse, collections, difflib, glob, hashlib, json, math, os, random, re, shutil, struct
+import argparse, collections, difflib, functools, glob, hashlib, json, math, os, random, re, shutil, struct
 import subprocess, sys, tempfile, time
 
 # A plain `python3 tools/tbd.py` may be an older Python without the pinned Pillow.
@@ -439,24 +439,92 @@ def defines(*rel_paths: str) -> dict[str, int | None]:
 
 class MapRecord:
     """One FireRed map: its directory under data/maps, its place in map_groups.json (the group and
-    number the game uses, as in MAP_* constants and warps) and its map.json, read when first used."""
+    number the game uses, as in MAP_* constants and warps), and, each read when first used, its
+    map.json, its layout (size, blocks, border, tilesets) and a renderer for its tilesets."""
 
     def __init__(self, name: str, group: int | None, num: int | None) -> None:
         self.name, self.group, self.num = name, group, num
-        self._json = None
 
-    @property
+    @functools.cached_property
     def json(self) -> Json:
-        if self._json is None:
-            self._json = json.load(open(game('data', 'maps', self.name, 'map.json')))
-        return self._json
+        with open(game('data', 'maps', self.name, 'map.json')) as f:
+            return json.load(f)
 
     @property
     def id(self) -> str | None:
         return self.json.get('id')
 
+    @functools.cached_property
+    def layout(self) -> Json:
+        return layouts()[self.json['layout']]
+
+    @property
+    def w(self) -> int:
+        return self.layout['width']
+
+    @property
+    def h(self) -> int:
+        return self.layout['height']
+
+    @property
+    def bw(self) -> int:
+        return self.layout['border_width']
+
+    @property
+    def bh(self) -> int:
+        return self.layout['border_height']
+
+    @functools.cached_property
+    def blocks(self) -> tuple[int, ...]:
+        return read_blocks(self.layout['blockdata_filepath'])
+
+    @functools.cached_property
+    def border(self) -> tuple[int, ...]:
+        return read_blocks(self.layout['border_filepath'])
+
+    @functools.cached_property
+    def renderer(self) -> Renderer:
+        dirs = tileset_dirs()
+        return Renderer(Tileset(dirs[self.layout['primary_tileset']]), Tileset(dirs[self.layout['secondary_tileset']]))
+
+    @property
+    def conns(self) -> list[Json]:
+        return self.json.get('connections') or []
+
+    def own(self, x: int, y: int) -> int | None:
+        return self.blocks[y * self.w + x] if 0 <= x < self.w and 0 <= y < self.h else None
+
+    def view(self, x: int, y: int) -> tuple[int, str]:
+        """Block drawn at local (x, y) while this map is the current map: (block, source)."""
+        b = self.own(x, y)
+        if b is not None:
+            return b, 'map'
+        if -MARGIN <= x <= self.w + MARGIN and -MARGIN <= y < self.h + MARGIN:   # inside the backup map
+            for c in self.conns:
+                o, off, d = find_map(c['map']), c['offset'], c['direction']
+                if d == 'left' and -MARGIN <= x < 0:
+                    s = o.own(o.w + x, y - off)
+                elif d == 'right' and self.w <= x <= self.w + MARGIN:
+                    s = o.own(x - self.w, y - off)
+                elif d == 'up' and -MARGIN <= y < 0:
+                    s = o.own(x - off, o.h + y)
+                elif d == 'down' and self.h <= y < self.h + MARGIN:
+                    s = o.own(x - off, y - self.h)
+                else:
+                    continue
+                if s is not None:
+                    return s, 'conn'
+        return self.border[(x % self.bw) + (y % self.bh) * self.bw] | 0x400, 'border'
+
     def __repr__(self) -> str:
         return f'<map {self.name} {self.group}.{self.num}>'
+
+
+@functools.cache
+def layouts() -> dict[str, Json]:
+    """Every layout in layouts.json with an id, by id. Read once per run."""
+    with open(game('data', 'layouts', 'layouts.json')) as f:
+        return {l['id']: l for l in json.load(f)['layouts'] if 'id' in l}
 
 
 _MAP_TABLE = []
@@ -4739,15 +4807,10 @@ class Renderer:
 def find_layout(key: str) -> Json:
     """A layout by its id or name (LAYOUT_ROUTE29, Route29_Layout, Route29), else the layout of the
     map find_map() finds for key."""
-    layouts = [l for l in json.load(open(os.path.join(GAME, 'data/layouts/layouts.json')))['layouts'] if 'id' in l]
-    for l in layouts:
+    for l in layouts().values():
         if key in (l['id'], l['name'], l['name'].replace('_Layout', '')):
             return l
-    rec = find_map(key, what='layout or map')
-    for l in layouts:
-        if l['id'] == rec.json['layout']:
-            return l
-    die(f"{rec.name}'s layout {rec.json['layout']} is not in layouts.json")
+    return find_map(key, what='layout or map').layout
 
 
 def read_blocks(path: str) -> tuple[int, ...]:
@@ -4887,79 +4950,20 @@ def cmd_metatiles(argv: Sequence[str] = ()) -> None:
 
 MARGIN = 7
 VIEW_X, VIEW_Y = 7, 5
-_seam_tables = []      # [layouts by id, tileset dirs], loaded on first use
-
-
-def seam_tables() -> list[dict[str, Json]]:
-    if not _seam_tables:
-        _seam_tables.append({l['id']: l for l in json.load(open(os.path.join(GAME, 'data/layouts/layouts.json')))['layouts'] if 'id' in l})
-        _seam_tables.append(tileset_dirs())
-    return _seam_tables
-_maps = {}
-
-
-class MapData:
-    def __init__(self, name: str) -> None:
-        self.name = name
-        self.json = find_map(name).json
-        _layouts, _dirs = seam_tables()
-        L = _layouts[self.json['layout']]
-        self.w, self.h = L['width'], L['height']
-        self.blocks = read_blocks(L['blockdata_filepath'])
-        self.bw, self.bh = L['border_width'], L['border_height']
-        self.border = read_blocks(L['border_filepath'])
-        self.renderer = Renderer(Tileset(_dirs[L['primary_tileset']]), Tileset(_dirs[L['secondary_tileset']]))
-        self.conns = self.json.get('connections') or []
-
-    def own(self, x: int, y: int) -> int | None:
-        return self.blocks[y * self.w + x] if 0 <= x < self.w and 0 <= y < self.h else None
-
-    def view(self, x: int, y: int) -> tuple[int, str]:
-        """Block drawn at local (x, y) while this map is the current map: (block, source)."""
-        b = self.own(x, y)
-        if b is not None:
-            return b, 'map'
-        if -MARGIN <= x <= self.w + MARGIN and -MARGIN <= y < self.h + MARGIN:   # inside the backup map
-            for c in self.conns:
-                o, off, d = get_map_by_id(c['map']), c['offset'], c['direction']
-                if d == 'left' and -MARGIN <= x < 0:
-                    s = o.own(o.w + x, y - off)
-                elif d == 'right' and self.w <= x <= self.w + MARGIN:
-                    s = o.own(x - self.w, y - off)
-                elif d == 'up' and -MARGIN <= y < 0:
-                    s = o.own(x - off, o.h + y)
-                elif d == 'down' and self.h <= y < self.h + MARGIN:
-                    s = o.own(x - off, y - self.h)
-                else:
-                    continue
-                if s is not None:
-                    return s, 'conn'
-        return self.border[(x % self.bw) + (y % self.bh) * self.bw] | 0x400, 'border'
-
-
-def get_map(name: str) -> MapData:
-    name = find_map(name).name
-    if name not in _maps:
-        _maps[name] = MapData(name)
-    return _maps[name]
-
-
-def get_map_by_id(mid: str) -> MapData:
-    return get_map(find_map(mid).name)
 
 
 def walk(b: int | None) -> bool:
     return b is not None and not b & 0xC00 and b >> 12 == 3
 
 
-def b_origin(a: MapData, c: Json) -> tuple[MapData, tuple[int, int]]:
+def b_origin(a: MapRecord, c: Json) -> tuple[MapRecord, tuple[int, int]]:
     """Origin of connected map b in a's local coordinates."""
-    b = get_map_by_id(c['map'])
+    b = find_map(c['map'])
     d, off = c['direction'], c['offset']
     return b, {'left': (-b.w, off), 'right': (a.w, off), 'up': (off, -b.h), 'down': (off, a.h)}[d]
 
 
-def draw(m: MapData, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Image.Image:
+def draw(m: MapRecord, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Image.Image:
     from PIL import Image
     img = Image.new('RGB', ((x1 - x0) * 16, (y1 - y0) * 16))
     shade = Image.new('RGB', (16, 16), (0, 0, 0))
@@ -4976,12 +4980,12 @@ def draw(m: MapData, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Imag
 def check(a_name: str, b_name: str, suffix: str, quiet: bool = False) -> list[tuple[int, int, int, str, int, str]]:
     from PIL import Image, ImageDraw
     a_name, b_name = find_map(a_name).name, find_map(b_name).name
-    a = get_map(a_name)
-    conn = [c for c in a.conns if get_map_by_id(c['map']).name == b_name]
+    a = find_map(a_name)
+    conn = [c for c in a.conns if find_map(c['map']).name == b_name]
     assert conn, 'no connection %s -> %s' % (a_name, b_name)
     b, (ox, oy) = b_origin(a, conn[0])
     d = conn[0]['direction']
-    back = [c for c in b.conns if get_map_by_id(c['map']).name == a_name]
+    back = [c for c in b.conns if find_map(c['map']).name == a_name]
     assert back, 'no reverse connection'
     _, (rx, ry) = b_origin(b, back[0])
     assert (rx, ry) == (-ox, -oy), ('offsets disagree', (ox, oy), (rx, ry))
@@ -5036,7 +5040,7 @@ def check(a_name: str, b_name: str, suffix: str, quiet: bool = False) -> list[tu
 
 def edge(name: str, direction: str, suffix: str = 'edge') -> None:
     name = find_map(name).name
-    m = get_map(name)
+    m = find_map(name)
     if direction == 'up':
         xs = [x for x in range(m.w) if walk(m.own(x, 0))]; pts = [(x, 0) for x in xs]
     elif direction == 'down':
