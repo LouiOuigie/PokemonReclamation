@@ -37,7 +37,7 @@ _Avoid_: Oak fight, gate battle, test
 ### The Rocket plot
 
 **Theft**:
-The event on the way to Johto in which Team Rocket takes the player's party, bag items and most of their money, and locks them out of the PC.
+The event on the way to Johto in which Team Rocket takes the player's party, bag items (key items stay) and most of their money, and seals the PC boxes holding their Kanto Pokémon. The PC itself stays usable for Johto Pokémon.
 _Avoid_: Robbery, heist, wipe, reset
 
 **Executive Max**:
@@ -53,5 +53,19 @@ The period between the Theft and the Reclamation, during which the player's pre-
 _Avoid_: Stranding, lock
 
 **Reclamation**:
-The battle at the end of Victory Road against a Team Rocket member who uses the Stolen Party; winning it ends the Lockout.
+The battle at the end of Victory Road against Executive Max, who uses the Stolen Party at its real levels; winning it ends the Lockout (see ADR 0006).
 _Avoid_: Final Rocket battle, rematch, recovery
+
+**Sealed boxes**:
+The PC boxes that held Pokémon at the Theft. They are hidden from the PC during the Lockout and come back at the Reclamation.
+_Avoid_: Locked PC, lost boxes
+
+### Making the game
+
+**Debug start**:
+A build of the game whose new game begins at a later story point with a prepared party, flags and position (`pokefirered-debug-NAME.gba`, chosen in `include/config.h`). Used for play-testing a stretch without replaying everything before it.
+_Avoid_: Save file, cheat ROM
+
+**Scenario**:
+A committed emulator script in `tools/scenarios/` that plays one feature through from a debug start and ends with the facts to check (a flag, a position, screenshots).
+_Avoid_: Test script, macro

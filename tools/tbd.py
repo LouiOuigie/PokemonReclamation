@@ -1158,6 +1158,8 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   state                      decoded game state (map, position, party, money, badges)
   flag NAME | var NAME       one flag or var from flags.h / vars.h
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
+Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
+  tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save
 """
 
 
