@@ -10,4 +10,4 @@ Johto uses Crystal's soundtrack, converted from the note data in `pret/pokecryst
 
 ## Consequences
 
-Each track needs its instruments chosen by hand after conversion (`tools/tbd.py music`, `--profile firered`). The Game Boy voice set built for the prototype (`voicegroup191`) stays in the ROM unused, in case in-game radios or jingles want it later.
+Each track needs its instruments chosen by hand after conversion (`tools/tbd.py music`, whose profiles are all FireRed-instrument ones; `firered` is the default). The Game Boy voice set built for the prototype (`voicegroup191`, its Crystal wave samples and the `gb` profile) was removed on 2026-12-04 because nothing used it; git history keeps it if radios or jingles ever want it.

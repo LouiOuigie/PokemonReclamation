@@ -48,6 +48,13 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 - 🌱 Grow the system in layers.  Start from the smallest version that works and add features incrementally.
 - 😌 Don't be paranoid.
 
+## 🎮 PokemonTBD workflow
+
+- 🖼️ **Show before you hand over.** After a visual change (map, tiles, sprites, NPC placement), look at it yourself before the user plays: `tools/tbd.py render MAP` next to `tools/tbd.py render-crystal ...`, or emulator screenshots of the changed spots. Send the picture with the ROM. Visual bugs found by the user took up to three play-test rounds each.
+- ⚡ **Build only what will be played.** While iterating, rebuild just that debug start (`tools/tbd.py rebuild-all route34 --no-release`). Run the full `tools/tbd.py rebuild-all` once, before committing.
+- 🎬 **Check features with saved scenarios.** `tools/scenarios/*.txt`, run with `tools/tbd.py emu run ROM --script FILE --no-save`. Add one when a feature is done.
+- 📝 **Record decisions in the repo.** Terms in `GLOSSARY.md`, hard-to-reverse choices in `docs/adr/`, built/placeholder/deferred lists in `docs/johto-status.md`.
+
 ## Agent skills
 
 ### Issue tracker
