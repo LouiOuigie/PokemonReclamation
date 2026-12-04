@@ -1233,8 +1233,9 @@ class EmuError(ToolError):
     pass
 
 
-def rom_symbols(rom: str) -> dict[str, int]:
-    """name -> address for a ROM, from the .sym beside it (`build` and `rebuild-all` write one per ROM)."""
+def rom_symbols(rom: str) -> dict[str, list[int]]:
+    """name -> addresses for a ROM, from the .sym beside it (`build` and `rebuild-all` write one per ROM).
+    A name can have several: about 1300 static functions and variables share a name with another file's."""
     sym = rom[:-4] + '.sym'
     if not os.path.exists(sym):
         die(f'no {os.path.relpath(sym, ROOT)}: build that ROM with tools/tbd.py build or rebuild-all')
@@ -1242,7 +1243,7 @@ def rom_symbols(rom: str) -> dict[str, int]:
     for line in read(sym).splitlines():
         parts = line.split()
         if len(parts) == 3:
-            table[parts[2]] = int(parts[0], 16)
+            table.setdefault(parts[2], []).append(int(parts[0], 16))
     return table
 
 
@@ -1315,11 +1316,19 @@ class Emu:
         m = re.match(r'^([A-Za-z_]\w*)([+-](?:0x[0-9a-fA-F]+|\d+))?$', token)
         if not m:
             return int(token, 0)
+        found = self.addrs(m.group(1))
+        if len(found) > 1:
+            die(f"{m.group(1)} names {len(found)} things (static, one per file): {', '.join(hex(x) for x in found)}; "
+                'give the address instead')
+        return found[0] + (int(m.group(2), 0) if m.group(2) else 0)
+
+    def addrs(self, name: str) -> list[int]:
+        """Every address with this name."""
         if self.syms is None:
             self.syms = rom_symbols(self.rom)
-        if m.group(1) not in self.syms:
-            die(f'unknown symbol {m.group(1)}')
-        return self.syms[m.group(1)] + (int(m.group(2), 0) if m.group(2) else 0)
+        if name not in self.syms:
+            die(f'unknown symbol {name}')
+        return self.syms[name]
 
     def r8(self, a: int | str) -> int:
         return int(self.raw(f'r8 {self.addr(str(a)) if isinstance(a, str) else a}').split()[0])
@@ -1549,13 +1558,13 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
         limit = int(args[1]) if len(args) > 1 else 3600
         # Each battle controller (player, Safari, Oak's old man, Pokedude) has its own static
         # function of that name; whichever one is running means the same thing.
-        want = {int(l.split()[0], 16) | 1 for l in read(emu.rom[:-4] + '.sym').splitlines() if l.endswith(' ' + handler)}
-        text_wait = emu.addr('CompleteOnInactiveTextPrinter2') | 1
+        want = {x | 1 for x in emu.addrs(handler)}
+        text_wait = {x | 1 for x in emu.addrs('CompleteOnInactiveTextPrinter2')}   # one per controller too
         start = emu.frame()
         while (now := emu.r32('gBattlerControllerFuncs')) not in want:
             if emu.frame() - start > limit:
                 die(f'no {args[0]} within {limit} frames')
-            if now == text_wait:              # a message waiting for a button ("Wild PIDGEY appeared!")
+            if now in text_wait:              # a message waiting for a button ("Wild PIDGEY appeared!")
                 emu_run_line(emu, 'press B 4 10')
             else:
                 emu.raw('frames 10')
@@ -1857,6 +1866,7 @@ def emu_run_args(eu: argparse.ArgumentParser) -> None:
 
 
 def main(argv: list[str]) -> int:
+    sys.stdout.reconfigure(line_buffering=True)   # show progress lines as they happen, even through a pipe
     try:
         if argv and argv[0] in PASSTHROUGH:
             return PASSTHROUGH[argv[0]](argv[1:]) or 0
