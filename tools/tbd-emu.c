@@ -7,6 +7,7 @@
  *   hold KEYS | release KEYS|all
  *   until ADDR SIZE VALUE MAX   run frames until the SIZE-byte value at ADDR == VALUE (max MAX frames)
  *   shot PATH                write the screen as a PNG
+ *   record PATH [EVERY] | record stop   record every EVERY-th frame to PATH.rgb and the sound to PATH.pcm
  *   read ADDR LEN            hex dump of LEN bytes
  *   r8|r16|r32 ADDR          read one value (decimal and hex)
  *   w8|w16|w32 ADDR VALUE    write one value
@@ -21,6 +22,7 @@
 #include <mgba/core/serialize.h>
 #include <mgba/core/config.h>
 #include <mgba/core/log.h>
+#include <mgba/core/blip_buf.h>
 #include <stdarg.h>
 #include <mgba-util/png-io.h>
 #include <mgba-util/vfs.h>
@@ -55,10 +57,34 @@ static int parseKeys(const char* s, uint32_t* out) {
 	return 1;
 }
 
+/* Recording: every EVERY-th frame's pixels go to PATH.rgb (240x160, 4 bytes a pixel, rows of
+ * the screen only), and all the sound to PATH.pcm (16-bit stereo at RECORD_RATE Hz). */
+#define RECORD_RATE 48000
+static FILE *recVideo, *recAudio;
+static long recEvery, recCount, recFrames, recSamples;
+
+static void recordFrame(void) {
+	if (recCount++ % recEvery == 0) {
+		for (unsigned y = 0; y < vh; ++y) fwrite(video + y * 256, sizeof(color_t), vw, recVideo);
+		++recFrames;
+	}
+	static short buf[4096 * 2];
+	blip_t *left = core->getAudioChannel(core, 0), *right = core->getAudioChannel(core, 1);
+	int avail;
+	while ((avail = blip_samples_avail(left)) > 0) {
+		if (avail > 4096) avail = 4096;
+		blip_read_samples(left, buf, avail, 1);
+		blip_read_samples(right, buf + 1, avail, 1);
+		fwrite(buf, sizeof(short) * 2, avail, recAudio);
+		recSamples += avail;
+	}
+}
+
 static void runFrames(long n) {
 	for (long i = 0; i < n; ++i) {
 		core->setKeys(core, held);
 		core->runFrame(core);
+		if (recVideo) recordFrame();
 	}
 }
 
@@ -109,6 +135,23 @@ static void command(char* line) {
 		for (i = 0; i < max && readSized(addr, size) != want; ++i) runFrames(1);
 		if (readSized(addr, size) == want) printf("ok after=%ld\n", i);
 		else printf("err timeout value=0x%x\n", readSized(addr, size));
+	} else if (!strcmp(c, "record") && argc > 1 && !strcmp(argv[1], "stop")) {
+		if (!recVideo) { printf("err not recording\n"); return; }
+		fclose(recVideo); fclose(recAudio); recVideo = recAudio = NULL;
+		printf("ok frames=%ld samples=%ld\n", recFrames, recSamples);
+	} else if (!strcmp(c, "record") && argc > 1) {
+		char path[1024];
+		recEvery = argc > 2 ? num(argv[2]) : 1;
+		if (recEvery < 1) recEvery = 1;
+		snprintf(path, sizeof(path), "%s.rgb", argv[1]); recVideo = fopen(path, "wb");
+		snprintf(path, sizeof(path), "%s.pcm", argv[1]); recAudio = fopen(path, "wb");
+		if (!recVideo || !recAudio) { printf("err cannot write\n"); return; }
+		for (int ch = 0; ch < 2; ++ch) {
+			blip_set_rates(core->getAudioChannel(core, ch), core->frequency(core), RECORD_RATE);
+			blip_clear(core->getAudioChannel(core, ch));
+		}
+		recCount = recFrames = recSamples = 0;
+		printf("ok rate=%d\n", RECORD_RATE);
 	} else if (!strcmp(c, "shot")) {
 		printf(writePng(argv[1]) ? "ok\n" : "err cannot write\n");
 	} else if (!strcmp(c, "read")) {

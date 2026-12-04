@@ -5,11 +5,11 @@
 #   - the four FLAG_CHEAT_... flags read True; `state` shows money 999999.
 #   - 40 steps in Route 34's grass with REPEL on: no battle (each walk moves 4 of 4).
 #   - REPEL off: a wild PIDGEY Lv20 (HP 49) appears within a few steps.
-#   - two turns of LEER: PIDGEY uses QUICK ATTACK, then GUST (gLastMoves+2 reads 98, 16),
+#   - two turns of LEER: PIDGEY uses SAND ATTACK, then GUST (gLastMoves+2 reads 28, 16),
 #     and QUILAVA's HP (gBattleMons+0x28) stays 64. (With NO DAMAGE off, a GUST takes 16.)
 #   - QUICK ATTACK: PIDGEY's HP (gBattleMons+0x80) goes 49 -> 0. (Without 1-HIT KO, about 15 damage.)
-# Wild battle text scrolls by itself, so each turn is two A presses and a wait;
-# extra A presses would start the next turn.
+# Wild battle text scrolls by itself, so each turn is two A presses, then
+# `wait battle-menu` until the FIGHT/BAG menu takes input again.
 # The emulator is deterministic, so the same ROM gives the same battle every run.
 boot
 frames 60
@@ -57,9 +57,7 @@ flag FLAG_CHEAT_REPEL
 walk down 4
 walk up 4
 walk down 4
-frames 400
-mash B 3 40
-frames 200
+wait battle-menu
 shot
 r16 gBattleMons+0x28
 r16 gBattleMons+0x80
@@ -67,16 +65,17 @@ r16 gBattleMons+0x80
 # (A third turn would let PIDGEY's WHIRLWIND end the battle.)
 press A 4 30
 press A 4 30
-frames 900
+wait battle-menu
 r16 gLastMoves+2
 r16 gBattleMons+0x28
 press A 4 30
 press A 4 30
-frames 900
+wait battle-menu
 shot
 r16 gLastMoves+2
 r16 gBattleMons+0x28
-# QUICK ATTACK (bottom right): one hit knocks PIDGEY out.
+# QUICK ATTACK (bottom right): one hit knocks PIDGEY out. (--video records from here.)
+clip
 press A 4 30
 press DOWN
 press RIGHT
@@ -84,6 +83,8 @@ press A 4 30
 frames 240
 shot
 r16 gBattleMons+0x80
+press A 4 120
+clip end
 mash A 10 60
 frames 300
 state

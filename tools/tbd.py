@@ -884,8 +884,11 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
     for (script, _), cells in triggers.items():
         # A trigger that guards a way through splits the cells around it into sides that only
         # meet through it. If they all still meet with the trigger taken away, it can be bypassed.
-        around = {n for x, y in cells for n in g.steps(x, y) if n not in cells}
-        if len(around) > 1 and around <= g.reach([min(around)], avoid=cells):
+        # People who stand still (like the officer beside his trigger) block the way round too.
+        blocked = cells | {(o['x'], o['y']) for o in d.get('object_events', [])
+                           if not re.search('WANDER|WALK', o.get('movement_type', ''))}
+        around = {n for x, y in cells for n in g.steps(x, y) if n not in blocked}
+        if len(around) > 1 and around <= g.reach([min(around)], avoid=blocked):
             problems.append(f'trigger {script} ({len(cells)} tile{"s" * (len(cells) > 1)}) can be walked around')
     return problems
 
@@ -1198,6 +1201,34 @@ def emu_build(force: bool = False, quiet: bool = False) -> str:
     return EMU_BIN
 
 
+MP4_SRC = os.path.join(TOOLS, 'tbd-mp4.swift')          # recording -> MP4, with macOS's AVFoundation
+MP4_BIN = os.path.join(EMU_DIR, 'tbd-mp4')
+GBA_FRAME = 280896 / 16777216                            # seconds per GBA frame (about 1/59.73)
+CLIP_EVERY = 2                                           # keep every 2nd frame: about 30 frames a second
+
+
+def make_clip(raw: str, out: str) -> tuple[str, str]:
+    """raw.rgb + raw.pcm (from tbd-emu's `record`) -> out.mp4 (4x, with sound) and out.gif (2x, silent)."""
+    from PIL import Image
+    with open(MP4_SRC, 'rb') as f:
+        digest = hashlib.sha1(f.read()).hexdigest()
+    if not (os.path.exists(MP4_BIN + '.sha1') and read(MP4_BIN + '.sha1') == digest):
+        subprocess.check_call(['swiftc', '-O', MP4_SRC, '-o', MP4_BIN])   # a few seconds, once
+        write(MP4_BIN + '.sha1', digest)
+    subprocess.check_call([MP4_BIN, raw, '240', '160', str(CLIP_EVERY), '4', out + '.mp4'], stdout=subprocess.DEVNULL)
+    data = open(raw + '.rgb', 'rb').read()
+    size = 240 * 160 * 4
+    frames = [Image.frombytes('RGBX', (240, 160), data[i:i + size]).convert('RGB').resize((480, 320), Image.NEAREST)
+              for i in range(0, len(data), size)]
+    # GIF delays are whole hundredths of a second: round the running time so the total stays exact.
+    cs = [round(i * CLIP_EVERY * GBA_FRAME * 100) for i in range(len(frames) + 1)]
+    frames[0].save(out + '.gif', save_all=True, append_images=frames[1:], loop=0,
+                   duration=[10 * (b - a) for a, b in zip(cs, cs[1:])])
+    os.remove(raw + '.rgb')
+    os.remove(raw + '.pcm')
+    return out + '.mp4', out + '.gif'
+
+
 class EmuError(ToolError):
     pass
 
@@ -1389,18 +1420,19 @@ def game_state(emu: Emu, flags: Iterable[str] = (), vars_: Iterable[str] = (), v
     return st
 
 
-def print_state(st: dict[str, Any]) -> None:  # Any: mixed-type state record (ints, strs, lists, dicts) read by key and dumped as JSON
-    print(f"frame {st['frame']}  {'overworld' if st['overworld'] else 'not in the overworld (menu, battle or script screen)'}")
-    print(f"map {st['map']} ({st['map_group']}.{st['map_num']})  x {st['x']} y {st['y']}  money {st['money']}")
-    print(f"badges: Kanto {st['kanto_badges'] or 'none'}  Johto {st['johto_badges'] or 'none'}")
-    print(f"party ({len(st['party'])}):")
+def format_state(st: dict[str, Any]) -> str:  # Any: mixed-type state record (ints, strs, lists, dicts) read by key and dumped as JSON
+    out = [f"frame {st['frame']}  {'overworld' if st['overworld'] else 'not in the overworld (menu, battle or script screen)'}"]
+    out.append(f"map {st['map']} ({st['map_group']}.{st['map_num']})  x {st['x']} y {st['y']}  money {st['money']}")
+    out.append(f"badges: Kanto {st['kanto_badges'] or 'none'}  Johto {st['johto_badges'] or 'none'}")
+    out.append(f"party ({len(st['party'])}):")
     for m in st['party']:
-        print(f"  {m['species']:12} lv{m['level']:>3}  hp {m['hp']:9} {('@' + m['item']) if m['item'] else ''}  "
+        out.append(f"  {m['species']:12} lv{m['level']:>3}  hp {m['hp']:9} {('@' + m['item']) if m['item'] else ''}  "
               f"{', '.join(m['moves'])}" + (f"  \"{m['nickname']}\"" if m['nickname'].upper() != str(m['species']).replace('_', ' ') else ''))
     for k, v in st['flags'].items():
-        print(f'  {k} = {v}')
+        out.append(f'  {k} = {v}')
     for k, v in st['vars'].items():
-        print(f'  {k} = {v}')
+        out.append(f'  {k} = {v}')
+    return '\n'.join(out)
 
 
 EMU_HELP = """emulator commands (one per line in a script, or as arguments):
@@ -1413,6 +1445,8 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   mash KEY N [GAP]           press KEY N times, GAP frames apart (20)
   boot [MAX]                 press through the intro, title and menus until the overworld (MAX presses, 400)
   until ADDR SIZE VALUE MAX  run until the SIZE-byte value at ADDR equals VALUE (MAX frames)
+  wait battle-menu|move-menu [MAX]  run until the player's FIGHT/BAG menu (or move list) takes input;
+                             battle text moves on by itself, so extra A presses would start the next turn
   shot [PATH]                screenshot (default .tbd/shots/<session>-<frame>.png)
   read ADDR LEN | r8/r16/r32 ADDR | w8/w16/w32 ADDR VALUE   memory; ADDR may be a symbol (gPlayerParty+4)
   state                      decoded game state (map, position, party, money, badges)
@@ -1421,6 +1455,10 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
   tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save --sheet
 (--sheet puts every screenshot of the run into one numbered picture to look at.)
+  clip | clip end            with --video: start the recording here instead of at the beginning,
+                             and stop it here instead of at the end
+--video records the run as .tbd/clips/NAME.mp4 (4x, with sound) and NAME.gif (2x, silent), to show a
+scene that moves; take shots and read state too, to check what the clip shows.
 """
 
 
@@ -1503,8 +1541,25 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
             emu.raw('press A 4 16' if i % 3 else 'press START 4 16')
         die(f'not in the overworld after {limit} presses')
     if c == 'state':
-        print_state(game_state(emu))
-        return None
+        return format_state(game_state(emu))
+    if c == 'wait':             # battle text moves on by itself, so presses can't time the menu
+        if not args or args[0] not in ('battle-menu', 'move-menu'):
+            die('wait battle-menu|move-menu [MAX]')
+        handler = {'battle-menu': 'HandleInputChooseAction', 'move-menu': 'HandleInputChooseMove'}[args[0]]
+        limit = int(args[1]) if len(args) > 1 else 3600
+        # Each battle controller (player, Safari, Oak's old man, Pokedude) has its own static
+        # function of that name; whichever one is running means the same thing.
+        want = {int(l.split()[0], 16) | 1 for l in read(emu.rom[:-4] + '.sym').splitlines() if l.endswith(' ' + handler)}
+        text_wait = emu.addr('CompleteOnInactiveTextPrinter2') | 1
+        start = emu.frame()
+        while (now := emu.r32('gBattlerControllerFuncs')) not in want:
+            if emu.frame() - start > limit:
+                die(f'no {args[0]} within {limit} frames')
+            if now == text_wait:              # a message waiting for a button ("Wild PIDGEY appeared!")
+                emu_run_line(emu, 'press B 4 10')
+            else:
+                emu.raw('frames 10')
+        return f'{args[0]} at frame {emu.frame()}'
     if c in ('flag', 'var'):
         st = game_state(emu, flags=args if c == 'flag' else (), vars_=args if c == 'var' else ())
         return ' '.join(f'{k}={v}' for k, v in {**st['flags'], **st['vars']}.items())
@@ -1634,7 +1689,16 @@ def cmd_emu(a: argparse.Namespace) -> int:
             if a.load:
                 emu.raw(f'loadstate {os.path.abspath(a.load)}')
             shots, before = [], ''          # (screenshot, the command before it) for --sheet
+            clip = os.path.join(STATE_DIR, 'clips', label)
+            if a.video:                     # record from a `clip` line, or from the start if there is none
+                os.makedirs(os.path.dirname(clip), exist_ok=True)
+                if 'clip' not in (l.strip() for l in lines):
+                    emu.raw(f'record {clip} {CLIP_EVERY}')
             for line in lines:
+                if line.strip() in ('clip', 'clip end'):
+                    if a.video:
+                        emu.raw('record stop' if line.strip() == 'clip end' else f'record {clip} {CLIP_EVERY}')
+                    continue
                 if line.strip() and not line.strip().startswith('#') and not a.quiet:
                     print(f'> {line.strip()}')
                 out = emu_run_line(emu, line, label)
@@ -1651,6 +1715,10 @@ def cmd_emu(a: argparse.Namespace) -> int:
                 print(shots[-1][0])
             if a.sheet and shots:
                 print('sheet', contact_sheet(shots, os.path.join(emu.shot_dir, f'{label}-sheet.png')))
+            if a.video:
+                if 'clip end' not in (l.strip() for l in lines):
+                    emu.raw('record stop')
+                print('clip', *make_clip(clip, clip))
         elif a.emu_cmd == 'shot':
             print(emu_run_line(emu, 'shot ' + (a.out or ''), label))
         elif a.emu_cmd == 'mem':
@@ -1659,7 +1727,7 @@ def cmd_emu(a: argparse.Namespace) -> int:
             st = game_state(emu, a.flag, a.var, a.vars)
             print(json.dumps(st, indent=1) if a.json else '', end='\n' if a.json else '')
             if not a.json:
-                print_state(st)
+                print(format_state(st))
         if session and a.emu_cmd == 'run' and not a.no_save:
             emu.raw(f"savestate {os.path.join(session_dir(session), 'state.ss')}")
     finally:
@@ -1782,6 +1850,8 @@ def emu_run_args(eu: argparse.ArgumentParser) -> None:
     eu.add_argument('--shot', action='store_true', help='screenshot at the end')
     eu.add_argument('--sheet', action='store_true',
                     help="also put every screenshot of the run into one numbered picture (.tbd/shots/NAME-sheet.png)")
+    eu.add_argument('--video', action='store_true',
+                    help='also record the run (from a `clip` line, if the script has one) as .tbd/clips/NAME.mp4 and .gif')
     eu.add_argument('--no-save', action='store_true', help="don't update the session's state")
     eu.add_argument('-q', '--quiet', action='store_true')
 
@@ -1811,6 +1881,7 @@ def main(argv: list[str]) -> int:
                 'mapinfo': cmd_mapinfo, 'lint': cmd_lint, 'compare': cmd_compare, 'free-ids': cmd_free_ids, 'offsetof': cmd_offsetof,
                 'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check, 'serve': cmd_serve}[a.cmd](a)
     except ToolError as e:
+        sys.stdout.flush()                   # so the error comes after the output that led to it
         print(f'tbd: {e}', file=sys.stderr)
         return 1
 

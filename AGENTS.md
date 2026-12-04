@@ -55,6 +55,7 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 - 📱 **The user plays on their phone.** `tools/tbd.py serve` serves `roms/` to a phone browser (see the Playing section of `tools/tbd.py -h`).
 - ⚡ **Build only what will be played.** While iterating, rebuild just that debug start (`tools/tbd.py rebuild-all route34 --no-release`). Run the full `tools/tbd.py rebuild-all` once, before committing.
 - 🎬 **Check features with saved scenarios.** `tools/scenarios/*.txt`, run with `tools/tbd.py emu run ROM --script FILE --no-save`. Add one when a feature is done.
+- 🎥 **Lead with a clip for gameplay changes.** The user reviews by reading replies, so for anything a player sees move (battles, cutscenes, NPCs, menus), run its scenario with `--video` (mark the scene with `clip` / `clip end` lines) and send `.tbd/clips/NAME.mp4` with SendUserFile at the top of the reply. MP4 and GIF both play inline on desktop and iPhone; the MP4 has sound. Say in one sentence what to watch for, then briefly what you checked yourself (screenshots, `state`/memory reads; don't trust the clip alone). When the user needs to try the controls or make a choice, also name the ROM in `roms/` to play. Clips stay in `.tbd/` (out of Git).
 - 📝 **Record decisions in the repo.** Terms in `GLOSSARY.md`, hard-to-reverse choices in `docs/adr/`, built/placeholder/deferred lists in `docs/johto-status.md`.
 
 ## Agent skills
