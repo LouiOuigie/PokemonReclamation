@@ -43,10 +43,11 @@
 #define FLAG_TEMP_1F     (TEMP_FLAGS_START + 0x1F)
 #define TEMP_FLAGS_END   FLAG_TEMP_1F
 
-#define FLAG_0x020               0x020
-#define FLAG_0x021               0x021
-#define FLAG_0x022               0x022
-#define FLAG_0x023               0x023
+// Debug-start cheats (see src/cheats.c); unused in release builds.
+#define FLAG_CHEAT_ONE_HIT_KO    0x020
+#define FLAG_CHEAT_NO_DAMAGE     0x021
+#define FLAG_CHEAT_MONEY         0x022
+#define FLAG_CHEAT_REPEL         0x023
 #define FLAG_0x024               0x024
 #define FLAG_0x025               0x025
 #define FLAG_0x026               0x026

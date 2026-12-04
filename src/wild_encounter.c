@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cheats.h"
 #include "random.h"
 #include "wild_encounter.h"
 #include "event_data.h"
@@ -406,6 +407,8 @@ bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetatileBehavior)
     struct Roamer * roamer;
 
     if (sWildEncountersDisabled == TRUE)
+        return FALSE;
+    if (CheatOn(FLAG_CHEAT_REPEL))
         return FALSE;
 
     headerId = GetCurrentMapWildMonHeaderId();

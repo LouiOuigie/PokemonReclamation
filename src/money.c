@@ -1,4 +1,5 @@
 #include "global.h"
+#include "cheats.h"
 #include "gflib.h"
 #include "event_data.h"
 #include "menu.h"
@@ -50,6 +51,9 @@ void AddMoney(u32 *moneyPtr, u32 toAdd)
 void RemoveMoney(u32 *moneyPtr, u32 toSub)
 {
     u32 toSet = GetMoney(moneyPtr);
+
+    if (CheatOn(FLAG_CHEAT_MONEY))
+        return;
 
     // can't subtract more than you already have
     if (toSet < toSub)
