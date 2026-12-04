@@ -2,6 +2,8 @@
 
 - You **MUST** (re)read README.md now to understand the ethos of this project from first principles.
 
+- I am a world-class elite chemical/pharmaceutical engineer, but I have never written code outside small MATLAB programs before, and have certainly never made a game.  Keep that in mind in your responses.  Assume I’m comfortable with technical reasoning and experiments. Explain unfamiliar software and game-development concepts with a small example, diagram, analogy, or occasionally an Artifact when it helps.
+
 - 👨🏼‍💻 **Keep things simple**:  Avoid unnecessary complexity.  Avoid over-engineering.  Don't be "safe" to the level of paranoia.
   + 🤔 For example, in error handling, for every edge case or possible error evaluate whether hitting that edge case or error is likely to happen in practice. If it is likely to happen, handle it. If it is unlikely to happen, assert it in the code along with a comment justifying why it's unlikely.
 - 🧪 Before committing to a plan, when applicable run small experiments to validate the approach.
@@ -15,8 +17,7 @@
 - 🪶 Keep things **simple**: Choose the smallest solution that satisfies the actual requirements. Remove unnecessary moving parts. Make dependencies, abstractions, fallbacks, and defensive code justify their existence. Preserve the requirements when simplifying.
 - 🛡️ Avoid **paranoia**: Do not over-engineer or over-complicate solutions based on unlikely scenarios.
 - 🧪 Let **experiments** guide decisions: Use experiments to make decisions.  When a design depends on an important uncertainty, test it with a small experiment. Match investigation and safeguards to the likelihood and impact of failure. Stop when the evidence is sufficient.
-- 🧠 Understand the **mechanism**: Investigate causes and explain the relevant tradeoffs. Learn from established systems and evaluate their choices independently. Challenge my assumptions when you have evidence.
-- 📚  **Understand**: I value knowledge accumulating across sessions.  It is important to me that I understand how my projects work.  I care deeply about retaining control of my projects.  Preserve useful decisions, evidence, and lessons in the appropriate project records. Keep instructions focused. Explain things in plain language, with precision, warmth, and useful examples. Emojis are welcome. 🙂
+- 🎮‼️**Playtesting** is **key** to this project.‼️
 
 For complex plans or refactors, consult the /five-step-engineering-algorithm if you deem it useful.
 
@@ -26,7 +27,8 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 
 - 👀 **Notice.** Friction is a tool or instruction that makes the work slower or harder than the task needs.  Signs: you used a workaround; you retried or re-read the same thing several times; a step took far more tool calls or time than it should (a `⏱` note marks any tool call that took 10 s or more); you followed a "must" that did nothing useful in this situation.
 - 🐞 **Bugs count too.** A bug is a tool that does the wrong thing: wrong output, a crash, a misleading error message, or behavior that contradicts its own help or documentation.  Report a bug in the `🔧 Friction` section even when it cost little time.  Give the exact command, what happened, and what you expected.
-- 🎯 **Stay on task.** Don't stop to fix friction.  Keep following the instructions and take a one-line note.  Fix it right away only if it blocks the task, or if the fix is tiny and inside the task's scope.  If it's costing a lot of time right now, tell me in one line, then keep going.
+- 🎯 **Stay on task.** Don't stop to fix friction, but you may fix it in a subagent.  Keep following the instructions and take a one-line note.  Fix it right away only if it blocks the task, or if the fix is tiny and inside the task's scope.  If it's costing a lot of time right now, then fix it in a subagent.
+    * If an issue happens a few times or is costing a lot of time now, open a GitHub Issue for it and task a subagent to fix it (and to put the Issue# in the commit message so it closes automatically) and push it.
 - 📣 **Report at the end.** In the task's final reply, add a `🔧 Friction` section with at most three items, most costly first.  For each one: what happened, with evidence ("re-read 3 files before each of 9 `sl` calls"); the smallest change that would fix it; and a quick check that would show the fix works.
 - 🤫 **Stay quiet otherwise.** Leave out the section when nothing is worth reporting, and skip one-off flakes.  Separate what you saw from what you think caused it: the cause might be the tool, the environment, or you.
 
