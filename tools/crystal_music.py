@@ -562,6 +562,91 @@ PROFILES = {
                   }},
         },
     },
+    # National Park on voicegroup187 (mus_sevii_route's, FireRed's open
+    # countryside): Crystal's wave melody as flute, the echoing channel-1
+    # figures as harp (strings for its held notes), PSG square bass.
+    "firered-nationalpark": {
+        "midi_cfg": "-E -R50 -G187 -V080",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [73, 60]},
+        "channels": {
+            "1": {"name": "Harp / Strings", "volume": 64, "pan": 24,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade": 8, "program": 48, "volume": 60},
+                      {"program": 46},
+                  ]},
+            # Channels 2 and 3 swap roles in the middle section: channel 2's
+            # bass (never above key 66) takes the tune (key 68 and up), and the
+            # wave channel drops to a bass line on wave instrument 5.  The tune
+            # there goes to mus_sevii_route's French horn.
+            "2": {"name": "Square bass / Horn", "volume": 78, "pan": 0,
+                  "velocity": {"base": 110, "per": 0},
+                  "rules": [
+                      {"key_min": 67, "program": 60, "volume": 84,
+                       "velocity": {"base": 52, "per": 4}},
+                      {"program": 81},
+                  ]},
+            # program 92 here is a two-cycle wave, so it sounds at the written key
+            "3": {"name": "Flute / Wave bass", "volume": 100, "pan": -12,
+                  "velocity": {"base": 44, "per": 4},
+                  "rules": [
+                      {"wave": 5, "program": 92, "volume": 72, "velocity": {"base": 110, "per": 0}},
+                      {"program": 73},
+                  ]},
+            # Kit 3: Kick1 / Kick2 -> sampled kick, Snare14 (the backbeat here)
+            # -> solo snare, as Violet City.  Drum28 stays the noise hat.
+            # Crash2 (vol 8 fade 4, freq $12 = 65536 Hz clock = gNoiseTable
+            # $04 = key 76) is an open-hat hiss: 15-bit noise, longer gate.
+            "4": {"name": "Kit + noise hats", "volume": 72, "pan": 0,
+                  "drums": {
+                      "Kick1": {"program": 0, "key": 36, "velocity": 88, "gate": 12},
+                      "Kick2": {"program": 0, "key": 36, "velocity": 100, "gate": 12},
+                      "Snare14": {"program": 0, "key": 37, "velocity": 80, "gate": 12},
+                      "Drum28": {"program": 126, "key": 80, "velocity": 84, "gate": 4},
+                      "Crash2": {"program": 126, "key": 76, "velocity": 84, "gate": 24},
+                  }},
+        },
+    },
+    # Bug-Catching Contest on voicegroup141 (mus_cycling's, FireRed's other
+    # jaunty theme): Crystal's wave melody as flute, channel 2's oom-pah as
+    # PSG square bass (low notes) and accordion (the chord notes), channel 1's
+    # off-beat stabs as nylon guitar and its held counter-line as trumpet.
+    "firered-bugcontest": {
+        "midi_cfg": "-E -R50 -G141 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [73, 56]},
+        "channels": {
+            "1": {"name": "Guitar / Trumpet", "volume": 64, "pan": 24,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade_min": 1, "fade_max": 3, "program": 24, "volume": 70},
+                      {"program": 56},
+                  ]},
+            "2": {"name": "Bass / Accordion", "volume": 60, "pan": -16,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"key_max": 59, "program": 81, "volume": 78, "velocity": {"base": 110, "per": 0}},
+                      {"program": 21},
+                  ]},
+            "3": {"name": "Flute", "volume": 100, "pan": 0,
+                  "velocity": {"base": 44, "per": 4},
+                  "program": 73},
+            # Kit 4, all short 15-bit noise like FireRed's hats: Snare14 is the
+            # steady eighth-note tick (key 72), Snare13 the softer one (key 68),
+            # Drum33 is Snare14 at volume 10.  Crash1 (vol 8 fade 8, long) ->
+            # the kit's sampled crash cymbal.
+            "4": {"name": "Noise percussion", "volume": 80, "pan": 0,
+                  "drums": {
+                      "Snare13": {"program": 126, "key": 68, "velocity": 81, "gate": 4},
+                      "Snare14": {"program": 126, "key": 72, "velocity": 81, "gate": 4},
+                      "Drum33": {"program": 126, "key": 72, "velocity": 104, "gate": 4},
+                      "Crash1": {"program": 0, "key": 49, "velocity": 64, "gate": 48},
+                  }},
+        },
+    },
 }
 
 

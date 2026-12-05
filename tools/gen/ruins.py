@@ -201,7 +201,7 @@ def gen_ruins_tiles(argv: Sequence[str] = ()) -> None:
 
 # --- the outside ------------------------------------------------------------------------
 OPLAN = (
-    [T * 24] * 2 +                                              # 0-1   closed north exit (Route 36)
+    [T * 24] * 2 +                                              # 0-1   Route 36 gate x6-11 y0-6 (NORTH_GATE)
     [seg('TT', (G, 10), (P, 8), 'TTTT')] * 2 +                  # 2-3   Kabuto mound x14-18 y3-7
     [seg('TT', (G, 2), 'TT', (G, 4), 'TT', (P, 8), 'TTTT')] * 2 +   # 4-5
     [seg('TT', (G, 2), 'TT', (G, 2), (P, 12), 'TTTT')] * 2 +    # 6-7
@@ -218,6 +218,7 @@ MOUNDS = {                       # Tanoby ruin mound 5x5, door at (x+2, y+4)
 CAVES = [(8, 19), (8, 27)]       # Union Cave B1F mouths
 LAB = (17, 8)                    # Seven Island's building 5x4, door (18,11)
 ruins_of_alph_GATE = (14, 17)                  # Route 8 gate, west entrance (14,20)
+NORTH_GATE = (6, 0)              # Route 5's gate, its lower 7 rows: door (8,5) (9,5) to Route 36's gate
 OSIGNS = [(14, 8), (14, 16), (20, 12)]   # mystery chamber, ruins, research center
 
 
@@ -237,6 +238,7 @@ def outside() -> list[list[int]]:
         mp.m[y][x] = 0x0A9 | WALK
     mp.stamp(load('SevenIsland', 24), 10, 6, 5, 4, *LAB)
     gate_ew(mp, *ruins_of_alph_GATE)
+    mp.stamp(load('Route5', 48), 22, 33, 6, 7, *NORTH_GATE)
     for x, y in OSIGNS:
         mp.m[y][x] = 0x002 | SOLID
     for w in mp.warnings:
@@ -440,6 +442,8 @@ def maps() -> dict[str, dict[str, Json]]:
     o['warp_events'].append(warp(*CAVES[0], 'UnionCave_B1F', 2))
     o['warp_events'].append(warp(*CAVES[1], 'UnionCave_B1F', 3))
     o['warp_events'].append(warp(ruins_of_alph_GATE[0], ruins_of_alph_GATE[1] + 3, 'Route32_RuinsOfAlphGate', 1))
+    for i in (2, 3):                                     # warps 9, 10
+        o['warp_events'].append(warp(NORTH_GATE[0] + i, NORTH_GATE[1] + 5, 'Route36_RuinsOfAlphGate', i))
     o['object_events'] = [
         obj('OBJ_EVENT_GFX_YOUNGSTER', 6, 20, 'RuinsOfAlph_Outside_EventScript_Nathan', trainer=3),
         obj('OBJ_EVENT_GFX_FISHER', 13, 17, 'RuinsOfAlph_Outside_EventScript_Fisher', 'MOVEMENT_TYPE_LOOK_AROUND'),

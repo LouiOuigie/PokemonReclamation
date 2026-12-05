@@ -1,4 +1,4 @@
-# Route 35: the Goldenrod gate, Randy's Kenya errand, the TM, a trainer, and the two closed ways on.
+# Route 35: the Goldenrod gate, Randy's Kenya errand, the TM, a trainer, and the park gate.
 # Run:  tools/tbd.py emu run route34 --script tools/scenarios/route35.txt --no-save --sheet
 # Expect:
 #   - shot 1: Route 35 just north of the Goldenrod gate (the pond, the sign, the fence).
@@ -8,7 +8,7 @@
 #   - the TM04 ball is picked up (FLAG_ITEM_ROUTE35_TM04).
 #   - Camper Elliot (10,20) sees the player at (10,23): his SANDSHREW (species 27, at
 #     gBattleMons+0x58) is level 21 (Crystal's 13, +8).
-#   - the Route 36 guard turns the player back to (19,2); the park gate officer to (5,3).
+#   - through the park gate into the National Park (bug-contest.txt covers the park).
 # Dialogue scrolls slowly in this ROM, so text is pressed through with long mashes.
 boot
 # Goldenrod -> the gate: Randy (3,5), talk from (4,5) facing left.
@@ -55,13 +55,7 @@ press UP 2 10
 mash A 10 30
 mash B 6 30
 flag FLAG_ITEM_ROUTE35_TM04
-# The Route 36 guard: step onto his trigger (19,1) and get turned back.
-warp Route35 19 4
-frames 60
-walk up 3
-mash B 30 30
-state
-# The National Park gate: the officer turns the player back.
+# Through the National Park gate into the park.
 warp Route35 4 7
 frames 30
 walk up 2

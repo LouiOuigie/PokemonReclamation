@@ -1,0 +1,128 @@
+# Route 36: in from Violet City, the odd tree, Floria and the Flower Shop's SQUIRTBOTTLE, the
+# SUDOWOODO battle, the HM06 man, Arthur, both gates, the Route 37 guard and Route 35 below.
+# Run:  tools/tbd.py emu run route34 --script tools/scenarios/route36.txt --no-save --sheet --video
+# Expect:
+#   - shot 1: Violet City's west road, Route 36 beyond it; shot 2: Route 36's east end, walked
+#     into from Violet (no garbled Violet houses: Route 36 uses Violet's secondary tileset).
+#   - shot 3: the odd tree shaking (no SQUIRTBOTTLE yet).
+#   - shot 4: Floria gone after her talk (FLAG_MET_FLORIA).
+#   - Flower Shop: Floria there (FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP after her talk); her sister
+#     lends the SQUIRTBOTTLE once the PLAIN BADGE is set (FLAG_GOT_SQUIRTBOTTLE).
+#   - shot 5: the battle: a wild SUDOWOODO (species 185) at level 28.
+#   - shot 6: after running, the tree is gone (FLAG_FOUGHT_SUDOWOODO); the fisher gives HM06.
+#   - Arthur gives a HARD STONE; the Ruins gate leads to the Ruins of Alph (shot 7);
+#     the park gate leads into the National Park; the Route 37 guard turns the player back;
+#     Route 35 leads up.
+boot
+# Violet City's west road into Route 36.
+warp VioletCity 4 22
+frames 30
+shot
+walk left 6
+frames 60
+shot
+state
+# The odd tree, from its east side (38,9): it shakes.
+warp Route36 40 9
+frames 60
+walk left 2
+press LEFT 2 10
+press A 4 6
+shot
+mash B 10 30
+# Floria (35,12), from her right: she walks away down and left.
+warp Route36 36 13
+frames 60
+walk up 1
+press LEFT 2 10
+press A 4 10
+mash B 50 30
+frames 150
+shot
+flag FLAG_MET_FLORIA
+# The Flower Shop: Floria (8,5), then her sister (3,4) without and with the PLAIN BADGE.
+warp GoldenrodCity_FlowerShop 8 6
+frames 60
+press UP 2 10
+press A 4 10
+mash B 40 30
+flag FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP
+walk left 4
+walk up 2
+press LEFT 2 10
+press A 4 10
+mash B 30 30
+setflag FLAG_JOHTO_BADGE03_GET
+press A 4 10
+mash B 50 30
+flag FLAG_GOT_SQUIRTBOTTLE
+# The SQUIRTBOTTLE on the tree: a wild SUDOWOODO.
+warp Route36 40 9
+frames 60
+walk left 2
+press LEFT 2 10
+clip
+press A 4 10
+frames 200
+press A 4 10
+mash B 30 30
+wait battle-menu
+shot
+clip end
+r16 gBattleMons+0x58
+r8 gBattleMons+0x82
+# Run (bottom right of the battle menu), then the tree is gone.
+press RIGHT 2 10
+press DOWN 2 10
+press A 4 10
+mash B 20 30
+frames 120
+shot
+flag FLAG_FOUGHT_SUDOWOODO
+# The Rock Smash man (46,9), from his left: HM06.
+warp Route36 45 10
+frames 60
+walk up 1
+press RIGHT 2 10
+press A 4 10
+mash B 60 30
+flag FLAG_GOT_HM06_FROM_ROUTE36_MAN
+# Arthur (48,6, wanders): talk at once from his right.
+warp Route36 49 6
+press LEFT 2 4
+press A 4 10
+mash B 50 30
+flag FLAG_GOT_HARD_STONE_FROM_ARTHUR
+# The Ruins of Alph gate (49,13): down through it to the Ruins.
+warp Route36 49 11
+frames 60
+walk down 2
+frames 90
+walk down 8
+frames 60
+walk down 8
+frames 90
+shot
+state
+# The National Park gate: in from Route 36 and through to the park.
+warp Route36 21 8
+frames 60
+walk left 1
+frames 90
+walk left 3
+frames 60
+walk left 3
+mash B 30 30
+state
+# The Route 37 guard turns the player back to (30,2).
+warp Route36 30 3
+frames 60
+walk up 2
+mash B 30 30
+state
+# Route 35's lane leads up into Route 36.
+warp Route35 19 4
+frames 60
+walk up 6
+frames 60
+state

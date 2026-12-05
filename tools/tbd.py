@@ -1476,6 +1476,7 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   read ADDR LEN | r8/r16/r32 ADDR | w8/w16/w32 ADDR VALUE   memory; ADDR may be a symbol (gPlayerParty+4)
   state                      decoded game state (map, position, party, money, badges)
   flag NAME | var NAME       one flag or var from flags.h / vars.h
+  setflag NAME | clearflag NAME   set a flag (skip ahead in a story: a badge, an event)
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
   tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save --sheet
@@ -1591,6 +1592,13 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
             else:
                 emu.raw('frames 10')
         return f'{args[0]} at frame {emu.frame()}'
+    if c in ('setflag', 'clearflag'):
+        fid = defines('include/constants/flags.h')[args[0]]
+        sb1 = emu.r32('gSaveBlock1Ptr')
+        a = sb1 + SB1_FLAGS + fid // 8
+        b = emu.r8(a)
+        emu.raw(f'w8 {a} {b | 1 << fid % 8 if c == "setflag" else b & ~(1 << fid % 8)}')
+        return f'{args[0]}={c == "setflag"}'
     if c in ('flag', 'var'):
         st = game_state(emu, flags=args if c == 'flag' else (), vars_=args if c == 'var' else ())
         return ' '.join(f'{k}={v}' for k, v in {**st['flags'], **st['vars']}.items())
@@ -2288,6 +2296,8 @@ LEVEL_BONUS = {
     "MAP_ILEX_FOREST": 8,
     "MAP_ROUTE34": 8,
     "MAP_ROUTE35": 8,
+    "MAP_ROUTE36": 8,
+    "MAP_NATIONAL_PARK": 8,
 }
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
@@ -2825,6 +2835,9 @@ GENERATORS = {
     'ilex_forest': 'ilex',
     'route34': 'route34',
     'route35': 'route35',
+    'route36': 'route36',
+    'sudowoodo_sprite': 'route36',
+    'national_park': 'park',
     'townmap': 'townmap',
     'goldenrod': 'goldenrod',
     'goldenrod_gym': 'goldenrod',

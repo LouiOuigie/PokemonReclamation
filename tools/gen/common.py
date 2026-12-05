@@ -248,6 +248,17 @@ def gate_ew(mp: Map, x: int, y: int) -> None:
     mp.stamp(load('Route8', 72), 0, 7, 8, 6, x, y)
 
 
+def no_cut_trees(plan: list[str], boxes: Iterable[tuple[int, int, int, int]]) -> list[str]:
+    """Plan 'T' cells whose 2x2 tree overlaps a box (x, y, w, h) that a building will be stamped
+    over become bushes 'F', so no half tree is left beside the building."""
+    def hit(x: int, y: int) -> bool:
+        bx, by = x & ~1, y & ~1
+        return any(bx + 1 >= x0 and bx <= x0 + w - 1 and by + 1 >= y0 and by <= y0 + h - 1
+                   for x0, y0, w, h in boxes)
+    return [''.join('F' if c == 'T' and hit(x, y) else c for x, c in enumerate(row))
+            for y, row in enumerate(plan)]
+
+
 def seg(*parts: str | tuple[str, int]) -> str:
     """Build a plan row from (char, count) pairs / strings."""
     return ''.join(p if isinstance(p, str) else p[0] * p[1] for p in parts)

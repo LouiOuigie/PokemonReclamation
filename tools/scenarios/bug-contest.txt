@@ -1,0 +1,149 @@
+# The Bug-Catching Contest and the National Park.
+# Run:  tools/tbd.py emu run route34 --script tools/scenarios/bug-contest.txt --no-save --sheet --video
+# Expect:
+#   - Registration in the Route 36 gate: the party drops to the first POKéMON (QUILAVA), 20 balls,
+#     VAR_BUG_CONTEST=1; the player is in NationalPark_BugContest at (33,18).
+#   - shot 1: START shows "20 MIN. LEFT / BALLS 20" and RETIRE.
+#   - shot 2: a wild bug POKéMON; the battle menu reads FIGHT / BALL20 / POKéMON / RUN.
+#     "DEBUG used PARK BALL!", caught, then "Caught X!" in the park (the party stays at 1).
+#   - shot 3: a second battle; after the catch "You already caught a X ... Switch it for Y?" YES.
+#   - shot 4: START > RETIRE > YES: the results in the Route 36 gate, five contestants watching.
+#   - At the end: VAR_BUG_CONTEST=0, the party back (QUILAVA, PIDGEOTTO, FLAAFFY) plus the
+#     second catch, a prize or an ORAN BERRY.
+#   - The normal park: in through the Route 36 gate's west door (shot 5), out through the
+#     Route 35 gate; the teacher's QUICK CLAW; Jack's battle (shot 6: his ODDISH at level 20).
+boot
+warp Route36_NationalParkGate 8 4
+frames 30
+clip
+press UP 2 10
+mash A 100 30
+frames 60
+var VAR_BUG_CONTEST
+r8 gNumSafariBalls
+walk left 6
+press START 4 40
+shot
+press B 4 20
+state
+walk up 3
+walk left 3
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+wait battle-menu 900
+shot
+# Make the catch certain: the wild POKéMON at 1 HP and asleep (gBattleMons[1].hp, .status1).
+w16 gBattleMons+0x80 1
+w32 gBattleMons+0xA4 3
+press RIGHT 2 10
+press A 4 10
+frames 600
+mash A 16 40
+frames 60
+state
+r8 gNumSafariBalls
+mash B 3 30
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+walk down 2
+walk up 2
+wait battle-menu 900
+shot
+# Make the catch certain: the wild POKéMON at 1 HP and asleep (gBattleMons[1].hp, .status1).
+w16 gBattleMons+0x80 1
+w32 gBattleMons+0xA4 3
+press RIGHT 2 10
+press A 4 10
+frames 600
+shot
+mash A 16 40
+frames 60
+# START > RETIRE (4th) > YES.
+press START 4 30
+press DOWN 2 8
+press DOWN 2 8
+press DOWN 2 8
+press A 4 40
+press A 4 60
+frames 200
+shot
+mash A 60 40
+frames 100
+clip end
+state
+var VAR_BUG_CONTEST
+# The normal park, from the Route 36 gate's west door; out through the Route 35 gate.
+warp Route36_NationalParkGate 2 5
+frames 30
+walk left 2
+frames 30
+shot
+state
+warp NationalPark 10 44
+frames 60
+walk down 4
+frames 90
+state
+# The teacher (27,41) gives a QUICK CLAW.
+warp NationalPark 27 42
+frames 60
+press UP 2 10
+press A 4 20
+mash A 25 30
+mash B 8 30
+frames 60
+shot
+mash B 8 30
+flag FLAG_GOT_QUICK_CLAW_FROM_PARK_TEACHER
+# Jack (27,23): he sees the player or is talked to.
+warp NationalPark 27 27
+frames 60
+walk up 3
+press UP 2 10
+press A 4 30
+shot
+mash A 20 30
+wait battle-menu 900
+state
