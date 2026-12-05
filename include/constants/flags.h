@@ -234,11 +234,11 @@
 #define FLAG_ITEM_ILEX_FOREST_ANTIDOTE 0x0D7 // PokemonTBD
 #define FLAG_ITEM_ILEX_FOREST_ETHER 0x0D8 // PokemonTBD
 #define FLAG_ITEM_ROUTE34_NUGGET 0x0D9 // PokemonTBD
-#define FLAG_0x0DA               0x0DA
-#define FLAG_0x0DB               0x0DB
-#define FLAG_0x0DC               0x0DC
-#define FLAG_0x0DD               0x0DD
-#define FLAG_0x0DE               0x0DE
+#define FLAG_ITEM_ROUTE35_TM04   0x0DA // PokemonTBD
+#define FLAG_GOT_KENYA           0x0DB // Randy gave Kenya (Route 35 gate)
+#define FLAG_GAVE_KENYA          0x0DC // handed to the Route 31 man
+#define FLAG_GOT_TM50_FROM_ROUTE31_MAN 0x0DD
+#define FLAG_GOT_HP_UP_FROM_RANDY 0x0DE
 #define FLAG_0x0DF               0x0DF
 #define FLAG_0x0E0               0x0E0
 #define FLAG_0x0E1               0x0E1

@@ -12466,3 +12466,156 @@ static const struct TrainerMonNoItemCustomMoves sParty_PicnickerGina5[] = {
         .moves = {MOVE_SOLAR_BEAM, MOVE_RAZOR_LEAF, MOVE_HEADBUTT, MOVE_MUD_SLAP},
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CamperIvan[] = {
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_DIGLETT,
+    },
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_DIGLETT,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CamperElliot[] = {
+    {
+        .iv = 0,
+        .lvl = 21,
+        .species = SPECIES_SANDSHREW,
+    },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_MARILL,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_PicnickerBrooke[] = {
+    {
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_PIKACHU,
+        .moves = {MOVE_THUNDER_SHOCK, MOVE_GROWL, MOVE_QUICK_ATTACK, MOVE_DOUBLE_TEAM},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerKim[] = {
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_VULPIX,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperBryan[] = {
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_PIDGEY,
+    },
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_PIDGEOTTO,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_FirebreatherWalt[] = {
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_MAGMAR,
+    },
+    {
+        .iv = 0,
+        .lvl = 21,
+        .species = SPECIES_MAGMAR,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherArnie[] = {
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_VENONAT,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_JugglerIrwin[] = {
+    {
+        .iv = 0,
+        .lvl = 10,
+        .species = SPECIES_VOLTORB,
+    },
+    {
+        .iv = 0,
+        .lvl = 14,
+        .species = SPECIES_VOLTORB,
+    },
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_VOLTORB,
+    },
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_VOLTORB,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_OfficerDirk[] = {
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_GROWLITHE,
+    },
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_GROWLITHE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherArnie2[] = {
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_VENONAT,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_BugCatcherArnie3[] = {
+    {
+        .iv = 0,
+        .lvl = 34,
+        .species = SPECIES_VENOMOTH,
+        .moves = {MOVE_DISABLE, MOVE_SUPERSONIC, MOVE_CONFUSION, MOVE_LEECH_LIFE},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_BugCatcherArnie4[] = {
+    {
+        .iv = 0,
+        .lvl = 46,
+        .species = SPECIES_VENOMOTH,
+        .moves = {MOVE_GUST, MOVE_SUPERSONIC, MOVE_PSYBEAM, MOVE_LEECH_LIFE},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_BugCatcherArnie5[] = {
+    {
+        .iv = 0,
+        .lvl = 52,
+        .species = SPECIES_VENOMOTH,
+        .moves = {MOVE_GUST, MOVE_SUPERSONIC, MOVE_PSYCHIC, MOVE_TOXIC},
+    },
+};

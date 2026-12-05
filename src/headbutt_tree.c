@@ -131,6 +131,7 @@ static const struct HeadbuttMap sHeadbuttMaps[] = {
     {MAP_ROUTE31,     sGeneralTrees, sRouteCommon,  sRouteKantoRare, 2},
     {MAP_ROUTE32,     sGeneralTrees, sKantoCommon,  sRouteKantoRare, 6},
     {MAP_ROUTE34,     sGeneralTrees, sRouteCommon,  sRouteKantoRare, 8},
+    {MAP_ROUTE35,     sGeneralTrees, sRouteCommon,  sRouteKantoRare, 8},
     {MAP_AZALEA_TOWN, sGeneralTrees, sTownCommon,   sTownCanyonRare, 8},
     {MAP_ROUTE33,     sGeneralTrees, sTownCommon,   sTownCanyonRare, 8},
     {MAP_ROUTE46,     sGeneralTrees, sCanyonCommon, sTownCanyonRare, 0},

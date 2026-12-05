@@ -885,7 +885,24 @@
 #define TRAINER_PICNICKER_GINA_4                 846
 #define TRAINER_PICNICKER_GINA_5                 847
 
-#define NUM_TRAINERS                             848
+// Route 35. Crystal's levels +8, around Whitney (docs/adr/0004). Officer Dirk battles at any
+// time (no day and night yet); Firebreather Walt and Dirk use placeholder classes.
+#define TRAINER_CAMPER_IVAN                              848
+#define TRAINER_CAMPER_ELLIOT                            849
+#define TRAINER_PICNICKER_BROOKE                         850
+#define TRAINER_PICNICKER_KIM                            851
+#define TRAINER_BIRD_KEEPER_BRYAN                        852
+#define TRAINER_FIREBREATHER_WALT                        853
+#define TRAINER_BUG_CATCHER_ARNIE                        854
+#define TRAINER_JUGGLER_IRWIN                            855
+#define TRAINER_OFFICER_DIRK                             856
+// Bug Catcher Arnie's VS Seeker rematch teams (Crystal phone rematches).
+#define TRAINER_BUG_CATCHER_ARNIE_2              857
+#define TRAINER_BUG_CATCHER_ARNIE_3              858
+#define TRAINER_BUG_CATCHER_ARNIE_4              859
+#define TRAINER_BUG_CATCHER_ARNIE_5              860
+
+#define NUM_TRAINERS                             861
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

@@ -118,3 +118,7 @@ IlexForestEther_EventScript_Item::
 Route34Nugget_EventScript_Item::
 	finditem ITEM_NUGGET
 	end
+
+Route35TM04_EventScript_Item::
+	finditem ITEM_TM04
+	end

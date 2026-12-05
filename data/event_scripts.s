@@ -970,6 +970,10 @@ gStdScriptsEnd::
 	.include "data/maps/GoldenrodCity_BillsFamilysHouse/text.inc"
 	.include "data/maps/Route35_GoldenrodGate/scripts.inc"
 	.include "data/maps/Route35_GoldenrodGate/text.inc"
+	.include "data/maps/Route35/scripts.inc"
+	.include "data/maps/Route35/text.inc"
+	.include "data/maps/Route35_NationalParkGate/scripts.inc"
+	.include "data/maps/Route35_NationalParkGate/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"

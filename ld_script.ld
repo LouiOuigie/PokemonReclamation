@@ -97,6 +97,7 @@ SECTIONS {
         src/new_game.o(.text);
         src/theft.o(.text);
         src/cheats.o(.text);
+        src/kenya.o(.text);
         src/unown_puzzle.o(.text);
         src/overworld.o(.text);
         src/fieldmap.o(.text);
@@ -444,6 +445,7 @@ SECTIONS {
         src/field_tasks.o(.rodata);
         src/start_menu.o(.rodata);
         src/cheats.o(.rodata);
+        src/kenya.o(.rodata);
         src/tileset_anims.o(.rodata);
         src/palette.o(.rodata);
         src/sound.o(.rodata);

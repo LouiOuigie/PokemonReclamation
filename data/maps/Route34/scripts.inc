@@ -11,7 +11,7 @@ Route34_OnTransition::
 Route34_EventScript_EndTransition::
 	end
 
-@ Also used by the Route 35 gate officer in Goldenrod.
+@ Also used by the guards who turn the player back (Route 35, its National Park gate).
 Route34_Movement_StepBack::
 	walk_down
 	step_end

@@ -51,3 +51,43 @@ Route31_Text_WadePostBattle::
 Route31_Text_WadeRematchIntro::
     .string "I was waiting for you.\n"
     .string "Let's battle!$"
+
+Route31_Text_SleepyManGotMail::
+    .string "…Zzzz… Huh?\p"
+    .string "What's that? You have a letter\n"
+    .string "for me?$"
+
+Route31_Text_HandedOverKenya::
+    .string "{PLAYER} handed over KENYA, with\n"
+    .string "the letter.$"
+
+Route31_Text_ReadingMail::
+    .string "Let's see…\p"
+    .string "…DARK CAVE leads to another road…\p"
+    .string "That's good to know.\n"
+    .string "Thanks for bringing this to me.\p"
+    .string "My friend's a good guy, and you're\n"
+    .string "swell too!\p"
+    .string "I know! I want you to have this!$"
+
+Route31_Text_ReceivedTM50::
+    .string "{PLAYER} received TM50.$"
+
+Route31_Text_DescribeTM50::
+    .string "TM50 is OVERHEAT.\p"
+    .string "It's a blazing attack, but it\n"
+    .string "wears out the user's SP. ATK.\p"
+    .string "Ooooh… Too hot for me…$"
+
+Route31_Text_NoKenya::
+    .string "Hm? Where's my buddy's SPEAROW?\p"
+    .string "Bring KENYA along, would you?$"
+
+Route31_Text_CantTakeLastMon::
+    .string "If I take that POKéMON from you,\n"
+    .string "what are you going to use in\l"
+    .string "battle?$"
+
+Route31_Text_SleepyManNoRoom::
+    .string "Oh, your BAG's full. Make some\n"
+    .string "room and come back.$"
