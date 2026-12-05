@@ -1,5 +1,5 @@
 # Route 36: in from Violet City, the odd tree, Floria and the Flower Shop's SQUIRTBOTTLE, the
-# SUDOWOODO battle, the HM06 man, Arthur, both gates, the Route 37 guard and Route 35 below.
+# SUDOWOODO battle, the HM06 man, Arthur, both gates, the way up to Route 37 and Route 35 below.
 # Run:  tools/tbd.py emu run route34 --script tools/scenarios/route36.txt --no-save --sheet --video
 # Expect:
 #   - shot 1: Violet City's west road, Route 36 beyond it; shot 2: Route 36's east end, walked
@@ -11,7 +11,7 @@
 #   - shot 5: the battle: a wild SUDOWOODO (species 185) at level 28.
 #   - shot 6: after running, the tree is gone (FLAG_FOUGHT_SUDOWOODO); the fisher gives HM06.
 #   - Arthur gives a HARD STONE; the Ruins gate leads to the Ruins of Alph (shot 7);
-#     the park gate leads into the National Park; the Route 37 guard turns the player back;
+#     the park gate leads into the National Park; the lane north leads into Route 37;
 #     Route 35 leads up.
 boot
 # Violet City's west road into Route 36.
@@ -114,11 +114,11 @@ frames 60
 walk left 3
 mash B 30 30
 state
-# The Route 37 guard turns the player back to (30,2).
+# The lane north leads into Route 37 (route37.txt covers it).
 warp Route36 30 3
 frames 60
-walk up 2
-mash B 30 30
+walk up 5
+frames 60
 state
 # Route 35's lane leads up into Route 36.
 warp Route35 19 4

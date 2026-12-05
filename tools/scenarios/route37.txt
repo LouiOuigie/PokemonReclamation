@@ -1,0 +1,90 @@
+# Route 37: up from Route 36, Psychic Greg, the twins' double battle, Sunny's MAGNET, the hidden
+# ETHER, the ledges and the Ecruteak guard.
+# Run:  tools/tbd.py emu run route34 --script tools/scenarios/route37.txt --no-save --sheet
+# Expect:
+#   - shot 1: the Route 36 / Route 37 seam (no guard on Route 36 any more); shot 2: Route 37's
+#     bottom, walked into from Route 36.
+#   - Sunny (16,8) gives a MAGNET (FLAG_GOT_MAGNET_FROM_SUNNY).
+#   - the hidden ETHER at (4,2) is found (FLAG_HIDDEN_ITEM_ROUTE37_ETHER).
+#   - the ledge at (4,7) is jumped down from (4,6) to (4,8), and is a wall from below.
+#   - the guard turns the player back from row 1 to (8,2).
+#   - shot 3: Greg's DROWZEE, level 25 (species 96 at gBattleMons+0x58); he is beaten.
+#   - shot 4: ANN & ANNE as a double battle (gBattleTypeFlags bit 0; CLEFAIRY 35 and
+#     JIGGLYPUFF 39 at level 24, at gBattleMons+0x58 and +0x108), last as it is left running.
+boot
+# Route 36's lane north into Route 37.
+warp Route36 30 4
+frames 60
+walk up 3
+frames 30
+shot
+walk up 4
+frames 60
+shot
+state
+# Sunny, at once after arriving (before she wanders), from below.
+warp Route37 16 9
+press UP 2 2
+press A 4 20
+mash A 30 30
+mash B 8 30
+frames 60
+flag FLAG_GOT_MAGNET_FROM_SUNNY
+# The hidden ETHER at (4,2), from (4,3) facing up.
+warp Route37 4 3
+frames 30
+press UP 2 10
+press A 4 30
+mash A 8 30
+mash B 6 30
+flag FLAG_HIDDEN_ITEM_ROUTE37_ETHER
+# The ledge (4,7): down from (4,6), not back up.
+warp Route37 4 5
+frames 30
+walk down 2
+frames 30
+state
+walk up 1
+state
+# The Ecruteak guard: up the west lane to row 1.
+warp Route37 8 4
+frames 30
+walk up 3
+mash B 20 30
+frames 30
+state
+# Psychic Greg (6,6), from below.
+warp Route37 6 8
+frames 30
+walk up 1
+press UP 2 10
+press A 4 30
+mash A 12 30
+wait battle-menu 900
+shot
+r16 gBattleMons+0x58
+r8 gBattleMons+0x82
+# Win at once: DROWZEE at 1 HP, then QUICK ATTACK (the 4th move).
+w16 gBattleMons+0x80 1
+press A 4 20
+wait move-menu 300
+press RIGHT 2 8
+press DOWN 2 8
+press A 4 20
+mash A 30 40
+mash B 10 30
+frames 60
+state
+# The twins (6,12) (7,12) look down one cell: step in front of them.
+warp Route37 6 15
+frames 30
+walk up 1
+walk up 1
+mash A 12 30
+wait battle-menu 900
+shot
+r32 gBattleTypeFlags
+r16 gBattleMons+0x58
+r8 gBattleMons+0x82
+r16 gBattleMons+0x108
+r8 gBattleMons+0x132

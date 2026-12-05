@@ -2297,6 +2297,7 @@ LEVEL_BONUS = {
     "MAP_ROUTE34": 8,
     "MAP_ROUTE35": 8,
     "MAP_ROUTE36": 8,
+    "MAP_ROUTE37": 8,
     "MAP_NATIONAL_PARK": 8,
 }
 
@@ -2836,6 +2837,7 @@ GENERATORS = {
     'route34': 'route34',
     'route35': 'route35',
     'route36': 'route36',
+    'route37': 'route37',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',

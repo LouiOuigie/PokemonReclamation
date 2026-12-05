@@ -2,6 +2,19 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Route 37 (built 2026-12-05)
+
+**Scope chosen by the project owner:**
+- The whole route (`tools/tbd.py gen route37`) from Crystal's terrain, cell for cell; Route 36 connects below (its guard is gone). Crystal's ledges are moved one cell down (Crystal flags the cell you stand on, FireRed the cell you jump over).
+- Psychic Greg at +8; Crystal's two ANN & ANNE trainers are one FireRed twins double battle (level 24), both with VS Seeker rematches.
+- Sunny of Sunday is there every day (no clock yet) and gives the MAGNET once. The hidden ETHER, the sign, Route 36's music.
+- Wild grass table (+8, Crystal's morning, day and night mixed), Headbutt trees (Route +8).
+- Check it with `tools/scenarios/route37.txt`.
+
+**Closed or placeholder:**
+- A guard at the top turns the player back from Ecruteak City (triggers (7..12,1)); remove him and add the north connection when Ecruteak is built. The ledge at the top right (into the east pocket) is reachable only past him.
+- Crystal's three fruit trees are left out (no berry trees yet).
+
 ## National Park and the Bug-Catching Contest (built 2026-12-05)
 
 **Scope chosen by the project owner:**
@@ -49,7 +62,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **Closed or placeholder:**
 - The National Park gate is open (see National Park).
-- A guard at the top turns the player back from Route 37 (triggers on row 1); remove him and add the north connection when Route 37 is built.
+- Route 37's guard at the top is gone; Route 36 connects up to Route 37.
 - Deferred: the Suicune sighting; no fruit tree (no berry trees yet).
 
 ## Route 35 (built 2026-12-04)
@@ -113,8 +126,8 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - One `sHeadbuttMaps` entry per map, each with its own level bonus. The lists hold Crystal's level 10, and the level is 10 plus the map's LEVEL_BONUS.
 - You press A on a tree; there is no party-menu field move. The screen shakes instead of the tree wobbling.
 - **Done:** Ilex Forest (Forest +8), Azalea (Town +8), Route 33 (Town +8), Route 46 (Canyon +0), Routes 29–31 (Route +0/+1/+2), Route 32 (Kanto +6), Route 34 (Route +8). Heracross is catchable, but only from rare trees.
-- **Also done:** Route 35 (Route +8), Route 36 (Route +8).
-- **To add as maps are built:** Routes 37–39 (Route), 42 (Town), 43 and the Lake of Rage (Lake), 44–45 (Canyon).
+- **Also done:** Route 35 (Route +8), Route 36 (Route +8), Route 37 (Route +8).
+- **To add as maps are built:** Routes 38–39 (Route), 42 (Town), 43 and the Lake of Rage (Lake), 44–45 (Canyon).
 
 ## Ruins of Alph (parked on 2026-12-02)
 
