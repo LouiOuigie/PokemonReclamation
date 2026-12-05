@@ -64,10 +64,6 @@ ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
 
-# A plain `python3 tools/tbd.py` may be an older Python without the pinned Pillow.
-if sys.version_info < (3, 15):
-    sys.exit('tbd.py needs Python 3.15: run it as tools/tbd.py (uv reads the header above)')
-
 # This file runs as __main__; registering it as `tbd` lets tools/gen/*.py, tools/crystal_music.py
 # and `tbd.py py` scripts `from tbd import ...` without loading it a second time.
 sys.modules.setdefault('tbd', sys.modules[__name__])
