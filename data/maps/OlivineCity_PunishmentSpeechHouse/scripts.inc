@@ -1,0 +1,10 @@
+OlivineCity_PunishmentSpeechHouse_MapScripts::
+	.byte 0
+
+OlivineCity_PunishmentSpeechHouse_EventScript_Dad::
+	msgbox OlivineCity_PunishmentSpeechHouse_Text_Dad, MSGBOX_NPC
+	end
+
+OlivineCity_PunishmentSpeechHouse_EventScript_Daughter::
+	msgbox OlivineCity_PunishmentSpeechHouse_Text_Daughter, MSGBOX_NPC
+	end

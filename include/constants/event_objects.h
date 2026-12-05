@@ -163,8 +163,13 @@
 #define OBJ_EVENT_GFX_FARFETCHD 157
 #define OBJ_EVENT_GFX_WHITNEY 158
 #define OBJ_EVENT_GFX_SUDOWOODO 159
+#define OBJ_EVENT_GFX_EUSINE 160
+#define OBJ_EVENT_GFX_MORTY 161
+#define OBJ_EVENT_GFX_JASMINE 162
+#define OBJ_EVENT_GFX_MILTANK 163
+#define OBJ_EVENT_GFX_AMPHAROS 164
 
-#define NUM_OBJ_EVENT_GFX     160
+#define NUM_OBJ_EVENT_GFX     165
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

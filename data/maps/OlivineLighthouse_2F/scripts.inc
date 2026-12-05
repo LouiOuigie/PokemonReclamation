@@ -1,0 +1,44 @@
+OlivineLighthouse_2F_MapScripts::
+	.byte 0
+
+OlivineLighthouse_2F_EventScript_Fall16_13::
+	lockall
+	playse SE_FALL
+	waitse
+	warp MAP_OLIVINE_LIGHTHOUSE_1F, 16, 13
+	waitstate
+	releaseall
+	end
+
+OlivineLighthouse_2F_EventScript_Fall17_13::
+	lockall
+	playse SE_FALL
+	waitse
+	warp MAP_OLIVINE_LIGHTHOUSE_1F, 17, 13
+	waitstate
+	releaseall
+	end
+
+OlivineLighthouse_2F_EventScript_Huey::
+	trainerbattle_single TRAINER_SAILOR_HUEY_LIGHTHOUSE, OlivineLighthouse_2F_Text_HueyIntro, OlivineLighthouse_2F_Text_HueyDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_2F_EventScript_HueyRematch
+	msgbox OlivineLighthouse_2F_Text_HueyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_2F_EventScript_HueyRematch::
+	trainerbattle_rematch TRAINER_SAILOR_HUEY_LIGHTHOUSE, OlivineLighthouse_2F_Text_HueyIntro, OlivineLighthouse_2F_Text_HueyDefeat
+	msgbox OlivineLighthouse_2F_Text_HueyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_2F_EventScript_Alfred::
+	trainerbattle_single TRAINER_GENTLEMAN_ALFRED, OlivineLighthouse_2F_Text_AlfredIntro, OlivineLighthouse_2F_Text_AlfredDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_2F_EventScript_AlfredRematch
+	msgbox OlivineLighthouse_2F_Text_AlfredPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_2F_EventScript_AlfredRematch::
+	trainerbattle_rematch TRAINER_GENTLEMAN_ALFRED, OlivineLighthouse_2F_Text_AlfredIntro, OlivineLighthouse_2F_Text_AlfredDefeat
+	msgbox OlivineLighthouse_2F_Text_AlfredPostBattle, MSGBOX_AUTOCLOSE
+	end

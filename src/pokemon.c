@@ -5845,20 +5845,12 @@ void ClearBattleMonForms(void)
         gBattleMonForms[i] = 0;
 }
 
-// Silver's battles play Crystal's rival battle theme.
+// Silver's battles play Crystal's rival battle theme: every trainer named SILVER, so each new
+// rival battle gets it without being listed here.
 static bool32 IsSilverBattle(u16 trainerId)
 {
-    switch (trainerId)
-    {
-    case TRAINER_SILVER_CHERRYGROVE_CHIKORITA:
-    case TRAINER_SILVER_CHERRYGROVE_CYNDAQUIL:
-    case TRAINER_SILVER_CHERRYGROVE_TOTODILE:
-    case TRAINER_SILVER_AZALEA_CHIKORITA:
-    case TRAINER_SILVER_AZALEA_CYNDAQUIL:
-    case TRAINER_SILVER_AZALEA_TOTODILE:
-        return TRUE;
-    }
-    return FALSE;
+    static const u8 sSilverName[] = _("SILVER");
+    return StringCompare(gTrainers[trainerId].trainerName, sSilverName) == 0;
 }
 
 static u16 GetBattleBGM(void)

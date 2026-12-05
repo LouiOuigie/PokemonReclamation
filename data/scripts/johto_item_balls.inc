@@ -130,3 +130,31 @@ NationalParkParlyzHeal_EventScript_Item::
 NationalParkTM28_EventScript_Item::
 	finditem ITEM_TM28
 	end
+
+Route38_OranBerry_EventScript_Item::
+	finditem ITEM_ORAN_BERRY
+	end
+
+Route39_OranBerry_EventScript_Item::
+	finditem ITEM_ORAN_BERRY
+	end
+
+OlivineLighthouse_3F_Ether_EventScript_Item::
+	finditem ITEM_ETHER
+	end
+
+OlivineLighthouse_5F_RareCandy_EventScript_Item::
+	finditem ITEM_RARE_CANDY
+	end
+
+OlivineLighthouse_5F_SuperRepel_EventScript_Item::
+	finditem ITEM_SUPER_REPEL
+	end
+
+OlivineLighthouse_5F_Tm34_EventScript_Item::
+	finditem ITEM_TM34
+	end
+
+OlivineLighthouse_6F_SuperPotion_EventScript_Item::
+	finditem ITEM_SUPER_POTION
+	end

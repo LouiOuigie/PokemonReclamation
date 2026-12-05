@@ -1,5 +1,3 @@
-@ Ecruteak City is not built yet: a guard on row 1 turns the player back (triggers (7..12,1));
-@ remove him and his triggers and add the north connection when it is.
 Route37_MapScripts::
 	.byte 0
 
@@ -70,20 +68,4 @@ Route37_EventScript_ReleaseEnd::
 @ ---------------------------------------------------------------------------
 Route37_EventScript_RouteSign::
 	msgbox Route37_Text_RouteSign, MSGBOX_SIGN
-	end
-
-Route37_EventScript_EcruteakGuard::
-	msgbox Route37_Text_EcruteakClosed, MSGBOX_NPC
-	end
-
-Route37_EventScript_EcruteakGuardStop::
-	lockall
-	applymovement LOCALID_ROUTE37_ECRUTEAK_GUARD, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	msgbox Route37_Text_EcruteakClosed
-	closemessage
-	applymovement LOCALID_ROUTE37_ECRUTEAK_GUARD, Common_Movement_WalkInPlaceFasterDown
-	applymovement OBJ_EVENT_ID_PLAYER, Route34_Movement_StepBack
-	waitmovement 0
-	releaseall
 	end

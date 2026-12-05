@@ -1,0 +1,56 @@
+OlivineLighthouse_3F_MapScripts::
+	.byte 0
+
+OlivineLighthouse_3F_EventScript_Fall16_11::
+	lockall
+	playse SE_FALL
+	waitse
+	warp MAP_OLIVINE_LIGHTHOUSE_2F, 16, 11
+	waitstate
+	releaseall
+	end
+
+OlivineLighthouse_3F_EventScript_Fall17_11::
+	lockall
+	playse SE_FALL
+	waitse
+	warp MAP_OLIVINE_LIGHTHOUSE_2F, 17, 11
+	waitstate
+	releaseall
+	end
+
+OlivineLighthouse_3F_EventScript_Terrell::
+	trainerbattle_single TRAINER_SAILOR_TERRELL, OlivineLighthouse_3F_Text_TerrellIntro, OlivineLighthouse_3F_Text_TerrellDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_3F_EventScript_TerrellRematch
+	msgbox OlivineLighthouse_3F_Text_TerrellPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_3F_EventScript_TerrellRematch::
+	trainerbattle_rematch TRAINER_SAILOR_TERRELL, OlivineLighthouse_3F_Text_TerrellIntro, OlivineLighthouse_3F_Text_TerrellDefeat
+	msgbox OlivineLighthouse_3F_Text_TerrellPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_3F_EventScript_Preston::
+	trainerbattle_single TRAINER_GENTLEMAN_PRESTON, OlivineLighthouse_3F_Text_PrestonIntro, OlivineLighthouse_3F_Text_PrestonDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_3F_EventScript_PrestonRematch
+	msgbox OlivineLighthouse_3F_Text_PrestonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_3F_EventScript_PrestonRematch::
+	trainerbattle_rematch TRAINER_GENTLEMAN_PRESTON, OlivineLighthouse_3F_Text_PrestonIntro, OlivineLighthouse_3F_Text_PrestonDefeat
+	msgbox OlivineLighthouse_3F_Text_PrestonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_3F_EventScript_Theo::
+	trainerbattle_single TRAINER_BIRD_KEEPER_THEO, OlivineLighthouse_3F_Text_TheoIntro, OlivineLighthouse_3F_Text_TheoDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_3F_EventScript_TheoRematch
+	msgbox OlivineLighthouse_3F_Text_TheoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_3F_EventScript_TheoRematch::
+	trainerbattle_rematch TRAINER_BIRD_KEEPER_THEO, OlivineLighthouse_3F_Text_TheoIntro, OlivineLighthouse_3F_Text_TheoDefeat
+	msgbox OlivineLighthouse_3F_Text_TheoPostBattle, MSGBOX_AUTOCLOSE
+	end

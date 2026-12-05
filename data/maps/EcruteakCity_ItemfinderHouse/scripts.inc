@@ -1,0 +1,37 @@
+EcruteakCity_ItemfinderHouse_MapScripts::
+	.byte 0
+
+@ Gives the ITEMFINDER, as in Crystal. A player who already has one (from Kanto) only hears how
+@ it works.
+EcruteakCity_ItemfinderHouse_EventScript_ItemfinderGuy::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_ITEMFINDER_IN_ECRUTEAK, EcruteakCity_ItemfinderHouse_EventScript_Explain
+	checkitem ITEM_ITEMFINDER
+	goto_if_eq VAR_RESULT, TRUE, EcruteakCity_ItemfinderHouse_EventScript_Explain
+	msgbox EcruteakCity_ItemfinderHouse_Text_EcruteakItemfinderAdventure, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EcruteakCity_ItemfinderHouse_EventScript_Declined
+	msgbox EcruteakCity_ItemfinderHouse_Text_EcruteakItemfinderTrueSpirit
+	giveitem ITEM_ITEMFINDER
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_ITEMFINDER_IN_ECRUTEAK
+EcruteakCity_ItemfinderHouse_EventScript_Explain::
+	msgbox EcruteakCity_ItemfinderHouse_Text_ItemfinderExplanation
+	release
+	end
+
+EcruteakCity_ItemfinderHouse_EventScript_Declined::
+	msgbox EcruteakCity_ItemfinderHouse_Text_EcruteakItemfinderToEachHisOwn
+	release
+	end
+
+EcruteakCity_ItemfinderHouse_EventScript_HistoryBook::
+	lockall
+	msgbox EcruteakCity_ItemfinderHouse_Text_EcruteakHistoryBook, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EcruteakCity_ItemfinderHouse_EventScript_CloseBook
+	msgbox EcruteakCity_ItemfinderHouse_Text_EcruteakTwoTowers, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EcruteakCity_ItemfinderHouse_EventScript_CloseBook
+	msgbox EcruteakCity_ItemfinderHouse_Text_EcruteakThreeMon
+EcruteakCity_ItemfinderHouse_EventScript_CloseBook::
+	releaseall
+	end

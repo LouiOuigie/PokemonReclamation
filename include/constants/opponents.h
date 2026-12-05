@@ -928,7 +928,60 @@
 #define TRAINER_PSYCHIC_GREG                             877
 #define TRAINER_TWINS_ANN_AND_ANNE                       878
 
-#define NUM_TRAINERS                             879
+// Ecruteak City: Morty and his Gym, the Kimono Girls, Silver in the Burned Tower. Crystal's levels
+// +4 (Morty, his Gym, Silver) and +8 (Kimono Girls, as Route 37) (docs/adr/0004). Mediums are
+// Channelers and Kimono Girls Ladies here (placeholder classes).
+#define TRAINER_LEADER_MORTY                             879
+#define TRAINER_SAGE_JEFFREY                             880
+#define TRAINER_SAGE_PING                                881
+#define TRAINER_CHANNELER_MARTHA                         882
+#define TRAINER_CHANNELER_GRACE                          883
+#define TRAINER_LADY_NAOKO                               884
+#define TRAINER_LADY_SAYO                                885
+#define TRAINER_LADY_ZUKI                                886
+#define TRAINER_LADY_KUNI                                887
+#define TRAINER_LADY_MIKI                                888
+#define TRAINER_SILVER_BURNED_TOWER_CHIKORITA            889
+#define TRAINER_SILVER_BURNED_TOWER_CYNDAQUIL            890
+#define TRAINER_SILVER_BURNED_TOWER_TOTODILE             891
+#define TRAINER_SCHOOL_KID_CHAD                          892
+#define TRAINER_SCHOOL_KID_CHAD_2                        893
+#define TRAINER_SCHOOL_KID_CHAD_3                        894
+#define TRAINER_SCHOOL_KID_CHAD_4                        895
+#define TRAINER_SCHOOL_KID_CHAD_5                        896
+#define TRAINER_LASS_DANA                                897
+#define TRAINER_LASS_DANA_2                              898
+#define TRAINER_LASS_DANA_3                              899
+#define TRAINER_LASS_DANA_4                              900
+#define TRAINER_LASS_DANA_5                              901
+#define TRAINER_BIRD_KEEPER_TOBY                         902
+#define TRAINER_BEAUTY_VALERIE                           903
+#define TRAINER_SAILOR_HARRY                             904
+#define TRAINER_BEAUTY_OLIVIA_ROUTE38                    905
+#define TRAINER_SAILOR_EUGENE                            906
+#define TRAINER_POKEFAN_DEREK                            907
+#define TRAINER_POKEFAN_DEREK_2                          908
+#define TRAINER_POKEFAN_DEREK_3                          909
+#define TRAINER_POKEFAN_RUTH                             910
+#define TRAINER_PSYCHIC_NORMAN                           911
+#define TRAINER_POKEFAN_JAIME                            912
+#define TRAINER_SAILOR_HUEY_LIGHTHOUSE                   913
+#define TRAINER_SAILOR_HUEY_LIGHTHOUSE_2                 914
+#define TRAINER_SAILOR_HUEY_LIGHTHOUSE_3                 915
+#define TRAINER_SAILOR_HUEY_LIGHTHOUSE_4                 916
+#define TRAINER_GENTLEMAN_ALFRED                         917
+#define TRAINER_SAILOR_TERRELL                           918
+#define TRAINER_GENTLEMAN_PRESTON                        919
+#define TRAINER_BIRD_KEEPER_THEO                         920
+#define TRAINER_SAILOR_KENT                              921
+#define TRAINER_LASS_CONNIE                              922
+#define TRAINER_SAILOR_ERNEST                            923
+#define TRAINER_BIRD_KEEPER_DENIS                        924
+#define TRAINER_GOLD_OLIVINE_CITY_TOTODILE               925
+#define TRAINER_GOLD_OLIVINE_CITY_CHIKORITA              926
+#define TRAINER_GOLD_OLIVINE_CITY_CYNDAQUIL              927
+
+#define NUM_TRAINERS                             928
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

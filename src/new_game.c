@@ -208,6 +208,23 @@ static void DebugSetUpSummonsState(void)
     TheftTakeEverything();
 #if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #ifdef DEBUG_START_AT_ROUTE_37
+#ifdef DEBUG_START_AT_ROUTE_38
+    // As after Morty: about the Lighthouse trainers' levels (Crystal +10) and Gold's (30-33).
+    CreateMon(&mon, SPECIES_QUILAVA, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOTTO, 31, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_FLAAFFY, 30, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+#elif defined(DEBUG_START_AT_ECRUTEAK_GYM)
+    // As after the Burned Tower: a few levels from Route 37, Silver and its wild POKEMON.
+    CreateMon(&mon, SPECIES_QUILAVA, 30, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOTTO, 28, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_FLAAFFY, 27, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+#else
     // As after Goldenrod and Route 36: Whitney beaten, the Sudowoodo cleared.
     CreateMon(&mon, SPECIES_QUILAVA, 27, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -215,6 +232,7 @@ static void DebugSetUpSummonsState(void)
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_FLAAFFY, 25, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
+#endif
 #else
     // As after Azalea: the well cleared, Bugsy and Silver beaten.
     CreateMon(&mon, SPECIES_QUILAVA, 22, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
@@ -283,8 +301,30 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_GOT_SQUIRTBOTTLE);
     AddBagItem(ITEM_SQUIRTBOTTLE, 1);
     FlagSet(FLAG_FOUGHT_SUDOWOODO);
+#ifdef DEBUG_START_AT_ECRUTEAK_GYM
+    // The Burned Tower: Silver beaten (he has Chikorita: VAR_JOHTO_STARTER 0), the beasts gone,
+    // so the Gym's old man has left
+    FlagSet(FLAG_BEAT_BURNED_TOWER_RIVAL);
+    SetTrainerFlag(TRAINER_SILVER_BURNED_TOWER_CHIKORITA);
+    FlagSet(FLAG_RELEASED_THE_BEASTS);
+    AddBagItem(ITEM_SUPER_POTION, 5);
+    AddBagItem(ITEM_AWAKENING, 3);
+    SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
+#ifdef DEBUG_START_AT_ROUTE_38
+    // Morty beaten: the FOGBADGE and TM30.
+    FlagSet(FLAG_JOHTO_BADGE04_GET);
+    SetTrainerFlag(TRAINER_LEADER_MORTY);
+    FlagSet(FLAG_GOT_TM30_FROM_MORTY);
+    AddBagItem(ITEM_TM30, 1);
+    AddBagItem(ITEM_ORAN_BERRY, 1); // with Route 38's and 39's, the three for Moomoo
+    SetWarpDestination(MAP_GROUP(MAP_ROUTE38), MAP_NUM(MAP_ROUTE38), WARP_ID_NONE, 31, 8);
+#else
+    SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 7, 28);
+#endif
+#else
     SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
     SetWarpDestination(MAP_GROUP(MAP_ROUTE37), MAP_NUM(MAP_ROUTE37), WARP_ID_NONE, 8, 16);
+#endif
 #elif defined(DEBUG_START_AT_ROUTE_34)
     SetWarpDestination(MAP_GROUP(MAP_ROUTE34), MAP_NUM(MAP_ROUTE34), WARP_ID_NONE, 14, 41);
 #else

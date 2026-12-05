@@ -69,9 +69,3 @@ Route37_Text_SunnyAfter::
 
 Route37_Text_RouteSign::
     .string "ROUTE 37$"
-
-Route37_Text_EcruteakClosed::
-    .string "Sorry, the road to ECRUTEAK CITY\n"
-    .string "is closed.\p"
-    .string "It's being worked on.\p"
-    .string "Please come back later.$"

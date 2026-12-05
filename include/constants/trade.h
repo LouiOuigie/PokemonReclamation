@@ -20,6 +20,7 @@
 #define INGAME_TRADE_TANGELA   7
 #define INGAME_TRADE_SEEL      8
 #define INGAME_TRADE_ONIX      9  // Kyle in Violet City (Johto)
+#define INGAME_TRADE_VOLTORB  10  // Tim in Olivine City (Johto)
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

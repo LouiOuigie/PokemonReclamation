@@ -86,10 +86,10 @@
 #define VAR_QUEST_LOG_MON_COUNTS           0x4027
 #define VAR_WONDER_NEWS_STEP_COUNTER       0x4028
 #define VAR_BUG_CONTEST                    0x4029 // PokemonTBD: BUG_CONTEST_* (include/constants/bug_contest.h)
-#define VAR_0x402A                         0x402A
+#define VAR_MOOMOO_BERRIES                 0x402A // PokemonTBD: berries given to the sick MILTANK
 #define VAR_MAP_SCENE_GOLDENROD_GYM        0x402B // 1: Whitney is crying (Bridget explains), 2: she stopped
-#define VAR_0x402C                         0x402C
-#define VAR_0x402D                         0x402D
+#define VAR_MAP_SCENE_OLIVINE_CITY         0x402C // 1: Silver has walked past
+#define VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD 0x402D // 1: Gold has battled at the Lighthouse door
 #define VAR_0x402E                         0x402E
 
 #define VAR_0x402F                         0x402F

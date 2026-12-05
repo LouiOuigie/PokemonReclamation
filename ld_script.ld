@@ -990,6 +990,10 @@ SECTIONS {
         sound/songs/midi/mus_game_corner_johto.o(.rodata);
         sound/songs/midi/mus_national_park.o(.rodata);
         sound/songs/midi/mus_bug_catching_contest.o(.rodata);
+        sound/songs/midi/mus_ecruteak_city.o(.rodata);
+        sound/songs/midi/mus_burned_tower.o(.rodata);
+        sound/songs/midi/mus_dancing_hall.o(.rodata);
+        sound/songs/midi/mus_lighthouse.o(.rodata);
     } > ROM =0
 
     lib_rodata :

@@ -253,17 +253,17 @@
 #define FLAG_GOT_QUICK_CLAW_FROM_PARK_TEACHER 0x0EA // PokemonTBD
 #define FLAG_GOT_MAGNET_FROM_SUNNY 0x0EB // PokemonTBD
 #define FLAG_MET_SUNNY            0x0EC // PokemonTBD
-#define FLAG_0x0ED               0x0ED
-#define FLAG_0x0EE               0x0EE
-#define FLAG_0x0EF               0x0EF
-#define FLAG_0x0F0               0x0F0
-#define FLAG_0x0F1               0x0F1
-#define FLAG_0x0F2               0x0F2
-#define FLAG_0x0F3               0x0F3
-#define FLAG_0x0F4               0x0F4
-#define FLAG_0x0F5               0x0F5
-#define FLAG_0x0F6               0x0F6
-#define FLAG_0x0F7               0x0F7
+#define FLAG_MET_BILL_IN_ECRUTEAK 0x0ED // PokemonTBD
+#define FLAG_GOT_EEVEE_FROM_BILL 0x0EE // PokemonTBD
+#define FLAG_HIDE_GOLDENROD_BILL 0x0EF // PokemonTBD
+#define FLAG_GOT_ITEMFINDER_IN_ECRUTEAK 0x0F0 // PokemonTBD
+#define FLAG_GOT_HM03_FROM_DANCE_THEATER 0x0F1 // PokemonTBD
+#define FLAG_GOT_TM30_FROM_MORTY 0x0F2 // PokemonTBD
+#define FLAG_BEAT_BURNED_TOWER_RIVAL 0x0F3 // PokemonTBD
+#define FLAG_RELEASED_THE_BEASTS 0x0F4 // PokemonTBD
+#define FLAG_ITEM_BURNED_TOWER_HP_UP 0x0F5 // PokemonTBD
+#define FLAG_ITEM_BURNED_TOWER_TM20 0x0F6 // PokemonTBD
+#define FLAG_HIDE_BURNED_TOWER_B1F_EUSINE 0x0F7 // PokemonTBD
 #define FLAG_0x0F8               0x0F8
 #define FLAG_0x0F9               0x0F9
 #define FLAG_0x0FA               0x0FA
@@ -842,22 +842,22 @@
 #define FLAG_GOT_SOFT_SAND_FROM_KATE 0x32C
 #define FLAG_GOT_TM45_FROM_WHITNEY 0x32D
 #define FLAG_GOT_TM_FROM_GOLDENROD_RECEPTIONIST 0x32E
-#define FLAG_0x32F               0x32F
-#define FLAG_0x330               0x330
-#define FLAG_0x331               0x331
-#define FLAG_0x332               0x332
-#define FLAG_0x333               0x333
-#define FLAG_0x334               0x334
-#define FLAG_0x335               0x335
-#define FLAG_0x336               0x336
-#define FLAG_0x337               0x337
-#define FLAG_0x338               0x338
-#define FLAG_0x339               0x339
-#define FLAG_0x33A               0x33A
-#define FLAG_0x33B               0x33B
-#define FLAG_0x33C               0x33C
-#define FLAG_0x33D               0x33D
-#define FLAG_0x33E               0x33E
+#define FLAG_HIDE_OLIVINE_CITY_SILVER 0x32F // PokemonTBD
+#define FLAG_HIDE_OLIVINE_CITY_GOLD 0x330 // PokemonTBD
+#define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO 0x331 // PokemonTBD
+#define FLAG_HEALED_MOOMOO 0x332 // PokemonTBD
+#define FLAG_GOT_TM44_FROM_MOOMOO_FARM 0x333 // PokemonTBD
+#define FLAG_GOT_HM04_IN_OLIVINE_CAFE 0x334 // PokemonTBD
+#define FLAG_GOT_GOOD_ROD_IN_OLIVINE 0x335 // PokemonTBD
+#define FLAG_DID_VOLTY_TRADE 0x336 // PokemonTBD
+#define FLAG_ITEM_ROUTE38_ORAN_BERRY 0x337 // PokemonTBD
+#define FLAG_ITEM_ROUTE39_ORAN_BERRY 0x338 // PokemonTBD
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_3F_ETHER 0x339 // PokemonTBD
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_RARE_CANDY 0x33A // PokemonTBD
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_SUPER_REPEL 0x33B // PokemonTBD
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_TM34 0x33C // PokemonTBD
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_6F_SUPER_POTION 0x33D // PokemonTBD
+#define FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS 0x33E // PokemonTBD
 #define FLAG_0x33F               0x33F
 #define FLAG_0x340               0x340
 #define FLAG_0x341               0x341
@@ -1154,7 +1154,7 @@
 #define FLAG_HIDDEN_ITEM_SSANNE_KITCHEN_CHERI_BERRY                        (FLAG_HIDDEN_ITEMS_START + 121)
 #define FLAG_HIDDEN_ITEM_SSANNE_KITCHEN_CHESTO_BERRY                       (FLAG_HIDDEN_ITEMS_START + 122)
 #define FLAG_HIDDEN_ITEM_ROUTE9_RARE_CANDY                                 (FLAG_HIDDEN_ITEMS_START + 123)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x7C                                       (FLAG_HIDDEN_ITEMS_START + 124)
+#define FLAG_HIDDEN_ITEM_ECRUTEAK_CITY_HYPER_POTION                        (FLAG_HIDDEN_ITEMS_START + 124)
 #define FLAG_HIDDEN_ITEM_ROUTE10_PERSIM_BERRY                              (FLAG_HIDDEN_ITEMS_START + 125)
 #define FLAG_HIDDEN_ITEM_ROUTE10_CHERI_BERRY                               (FLAG_HIDDEN_ITEMS_START + 126)
 #define FLAG_HIDDEN_ITEM_ROUTE8_RAWST_BERRY                                (FLAG_HIDDEN_ITEMS_START + 127)
@@ -1223,10 +1223,10 @@
 #define FLAG_HIDDEN_ITEM_SSANNE_EXTERIOR_LAVA_COOKIE                       (FLAG_HIDDEN_ITEMS_START + 190)
 
 // Unused hidden item flags
-#define FLAG_UNUSED_0x4A7               0x4A7 // Unused Flag
-#define FLAG_UNUSED_0x4A8               0x4A8 // Unused Flag
-#define FLAG_UNUSED_0x4A9               0x4A9 // Unused Flag
-#define FLAG_UNUSED_0x4AA               0x4AA // Unused Flag
+#define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ETHER (FLAG_HIDDEN_ITEMS_START + 191) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 192) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_ROUTE39_NUGGET (FLAG_HIDDEN_ITEMS_START + 193) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_OLIVINE_LIGHTHOUSE_5F_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 194) // PokemonTBD
 #define FLAG_UNUSED_0x4AB               0x4AB // Unused Flag
 #define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag

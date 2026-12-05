@@ -371,6 +371,10 @@
 #define MUS_GAME_CORNER_JOHTO      363 // Crystal: Game Corner, FireRed instruments
 #define MUS_NATIONAL_PARK          364 // Crystal: National Park, FireRed instruments
 #define MUS_BUG_CATCHING_CONTEST   365 // Crystal: Bug-Catching Contest, FireRed instruments
+#define MUS_ECRUTEAK_CITY          366 // Crystal: Ecruteak City, FireRed instruments
+#define MUS_BURNED_TOWER           367 // Crystal: Burned Tower, FireRed instruments
+#define MUS_DANCING_HALL           368 // Crystal: Dancing Hall (Kimono Girls), FireRed instruments
+#define MUS_LIGHTHOUSE             369 // Crystal: Olivine Lighthouse, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

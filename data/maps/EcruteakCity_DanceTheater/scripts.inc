@@ -1,0 +1,87 @@
+EcruteakCity_DanceTheater_MapScripts::
+	.byte 0
+
+@ Crystal's five Kimono Girls (Ladies here, Crystal's levels +8). Beating all five earns HM03
+@ SURF from the gentleman in the audience.
+
+EcruteakCity_DanceTheater_EventScript_Naoko::
+	trainerbattle_single TRAINER_LADY_NAOKO, EcruteakCity_DanceTheater_Text_KimonoGirlNaokoSeen, EcruteakCity_DanceTheater_Text_KimonoGirlNaokoBeaten
+	msgbox EcruteakCity_DanceTheater_Text_KimonoGirlNaokoAfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_DanceTheater_EventScript_Sayo::
+	trainerbattle_single TRAINER_LADY_SAYO, EcruteakCity_DanceTheater_Text_KimonoGirlSayoSeen, EcruteakCity_DanceTheater_Text_KimonoGirlSayoBeaten
+	msgbox EcruteakCity_DanceTheater_Text_KimonoGirlSayoAfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_DanceTheater_EventScript_Zuki::
+	trainerbattle_single TRAINER_LADY_ZUKI, EcruteakCity_DanceTheater_Text_KimonoGirlZukiSeen, EcruteakCity_DanceTheater_Text_KimonoGirlZukiBeaten
+	msgbox EcruteakCity_DanceTheater_Text_KimonoGirlZukiAfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_DanceTheater_EventScript_Kuni::
+	trainerbattle_single TRAINER_LADY_KUNI, EcruteakCity_DanceTheater_Text_KimonoGirlKuniSeen, EcruteakCity_DanceTheater_Text_KimonoGirlKuniBeaten
+	msgbox EcruteakCity_DanceTheater_Text_KimonoGirlKuniAfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_DanceTheater_EventScript_Miki::
+	trainerbattle_single TRAINER_LADY_MIKI, EcruteakCity_DanceTheater_Text_KimonoGirlMikiSeen, EcruteakCity_DanceTheater_Text_KimonoGirlMikiBeaten
+	msgbox EcruteakCity_DanceTheater_Text_KimonoGirlMikiAfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_DanceTheater_EventScript_SurfGuy::
+	lock
+	faceplayer
+	msgbox EcruteakCity_DanceTheater_Text_SurfGuyNeverLeftAScratch
+	goto_if_set FLAG_GOT_HM03_FROM_DANCE_THEATER, EcruteakCity_DanceTheater_EventScript_SurfGuyDone
+	goto_if_not_defeated TRAINER_LADY_NAOKO, EcruteakCity_DanceTheater_EventScript_SurfGuyChallenge
+	goto_if_not_defeated TRAINER_LADY_SAYO, EcruteakCity_DanceTheater_EventScript_SurfGuyChallenge
+	goto_if_not_defeated TRAINER_LADY_ZUKI, EcruteakCity_DanceTheater_EventScript_SurfGuyChallenge
+	goto_if_not_defeated TRAINER_LADY_KUNI, EcruteakCity_DanceTheater_EventScript_SurfGuyChallenge
+	goto_if_not_defeated TRAINER_LADY_MIKI, EcruteakCity_DanceTheater_EventScript_SurfGuyChallenge
+	msgbox EcruteakCity_DanceTheater_Text_SurfGuyLikeADance
+	giveitem ITEM_HM03
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_GOT_HM03_FROM_DANCE_THEATER
+	msgbox EcruteakCity_DanceTheater_Text_SurfGuySurfExplanation
+	release
+	end
+
+EcruteakCity_DanceTheater_EventScript_SurfGuyChallenge::
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, EcruteakCity_DanceTheater_EventScript_SurfGuyLassie
+	msgbox EcruteakCity_DanceTheater_Text_SurfGuyLadGift
+	release
+	end
+
+EcruteakCity_DanceTheater_EventScript_SurfGuyLassie::
+	msgbox EcruteakCity_DanceTheater_Text_SurfGuyLassieGift
+	release
+	end
+
+EcruteakCity_DanceTheater_EventScript_SurfGuyDone::
+	msgbox EcruteakCity_DanceTheater_Text_SurfGuyElegantKimonoGirls
+	release
+	end
+
+EcruteakCity_DanceTheater_EventScript_Rhydon::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MACHOKE, CRY_MODE_NORMAL
+	msgbox EcruteakCity_DanceTheater_Text_Rhydon
+	waitmoncry
+	release
+	end
+
+EcruteakCity_DanceTheater_EventScript_CooltrainerM::
+	msgbox EcruteakCity_DanceTheater_Text_CooltrainerM, MSGBOX_NPC
+	end
+
+EcruteakCity_DanceTheater_EventScript_Granny::
+	msgbox EcruteakCity_DanceTheater_Text_Granny, MSGBOX_NPC
+	end
+
+EcruteakCity_DanceTheater_EventScript_FancyPanel::
+	msgbox EcruteakCity_DanceTheater_Text_FancyPanel, MSGBOX_SIGN
+	end

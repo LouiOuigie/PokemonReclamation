@@ -365,6 +365,10 @@ gSongTable::
 	song mus_game_corner_johto, 0, 0
 	song mus_national_park, 0, 0
 	song mus_bug_catching_contest, 0, 0
+	song mus_ecruteak_city, 0, 0
+	song mus_burned_tower, 0, 0
+	song mus_dancing_hall, 0, 0
+	song mus_lighthouse, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

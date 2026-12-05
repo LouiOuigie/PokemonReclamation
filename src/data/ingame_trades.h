@@ -197,6 +197,25 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_BELLSPROUT
+    },
+    // Tim's VOLTY, as in Crystal. Crystal's PRZCUREBERRY is a Cheri Berry in
+    // Gen 3; IVs follow Crystal's DVs (attack 9, defense 8, speed 8,
+    // special 8; HP 8) doubled.
+    [INGAME_TRADE_VOLTORB] =
+    {
+        .nickname = _("VOLTY"),
+        .species = SPECIES_VOLTORB,
+        .ivs = {16, 18, 16, 16, 16, 16},
+        .abilityNum = 0,
+        .otId = 29189,
+        .conditions = {5, 5, 5, 30, 5},
+        .personality = 0x5c21e804,
+        .heldItem = ITEM_CHERI_BERRY,
+        .mailNum = 255,
+        .otName = _("TIM"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_KRABBY
     }
 };
 

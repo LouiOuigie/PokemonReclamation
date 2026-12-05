@@ -28,6 +28,21 @@
 // DEBUG_START_AT_ROUTE_37: as DEBUG_START_AT_ROUTE_34, plus Whitney beaten and the Sudowoodo
 // cleared with the SQUIRTBOTTLE; start at the bottom of Route 37, team a few levels higher.
 //#define DEBUG_START_AT_ROUTE_37
+// DEBUG_START_AT_ECRUTEAK_GYM: as DEBUG_START_AT_ROUTE_37, plus Silver beaten in the Burned
+// Tower and the beasts released (Morty's Gym is open); start at the Gym door, team at about
+// Morty's levels. Morty, his trainers, Bill, the Itemfinder and the Dance Theater are untouched.
+//#define DEBUG_START_AT_ECRUTEAK_GYM
+// DEBUG_START_AT_ROUTE_38: as DEBUG_START_AT_ECRUTEAK_GYM, plus Morty beaten (FOGBADGE, TM30);
+// start on Route 38 just west of the Ecruteak gate, team a few levels higher.
+//#define DEBUG_START_AT_ROUTE_38
+
+#ifdef DEBUG_START_AT_ROUTE_38
+#define DEBUG_START_AT_ECRUTEAK_GYM // the story up to Morty's Gym; new_game.c adds Morty on top
+#endif
+
+#ifdef DEBUG_START_AT_ECRUTEAK_GYM
+#define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
+#endif
 
 #if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
