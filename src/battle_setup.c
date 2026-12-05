@@ -25,6 +25,7 @@
 #include "vs_seeker.h"
 #include "battle.h"
 #include "battle_transition.h"
+#include "bug_contest.h"
 #include "battle_controllers.h"
 #include "constants/battle_setup.h"
 #include "constants/event_objects.h"
@@ -250,7 +251,7 @@ static void DoStandardWildBattle(void)
     FreezeObjectEvents();
     StopPlayerAvatar();
     gMain.savedCallback = CB2_EndWildBattle;
-    gBattleTypeFlags = 0;
+    gBattleTypeFlags = BugContest_IsRunning() ? BATTLE_TYPE_BUG_CONTEST : 0;
     CreateBattleStartTask(GetWildBattleTransition(), 0);
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_WILD_BATTLES);
@@ -423,7 +424,23 @@ static void CB2_EndWildBattle(void)
 {
     CpuFill16(0, (void *)BG_PLTT, BG_PLTT_SIZE);
     ResetOamRange(0, 128);
-    if (IsPlayerDefeated(gBattleOutcome) == TRUE)
+    if (gBattleTypeFlags & BATTLE_TYPE_BUG_CONTEST)
+    {
+        // As in Crystal: losing ends the contest (healed) instead of whiting out; a catch is
+        // kept or switched, and the last PARK BALL ends it.
+        if (IsPlayerDefeated(gBattleOutcome) == TRUE)
+        {
+            HealPlayerParty();
+            ScriptContext_SetupScript(BugContest_EventScript_Lost);
+        }
+        else
+        {
+            ScriptContext_SetupScript(BugContest_EventScript_AfterBattle);
+        }
+        ScriptContext_Stop();
+        SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+    }
+    else if (IsPlayerDefeated(gBattleOutcome) == TRUE)
     {
         SetMainCallback2(CB2_WhiteOut);
     }

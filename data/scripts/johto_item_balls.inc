@@ -122,3 +122,11 @@ Route34Nugget_EventScript_Item::
 Route35TM04_EventScript_Item::
 	finditem ITEM_TM04
 	end
+
+NationalParkParlyzHeal_EventScript_Item::
+	finditem ITEM_PARALYZE_HEAL
+	end
+
+NationalParkTM28_EventScript_Item::
+	finditem ITEM_TM28
+	end

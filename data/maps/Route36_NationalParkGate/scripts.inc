@@ -1,0 +1,136 @@
+Route36_NationalParkGate_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route36_NationalParkGate_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Route36_NationalParkGate_OnFrame
+	.byte 0
+
+@ The contestants show only for the results (src/bug_contest.c).
+Route36_NationalParkGate_OnTransition::
+	setvar VAR_0x8004, BUG_CONTEST_JUDGING
+	special BugContest_HideContestants
+	end
+
+Route36_NationalParkGate_OnFrame::
+	map_script_2 VAR_BUG_CONTEST, BUG_CONTEST_RUNNING, Route36_NationalParkGate_EventScript_LeaveContestEarly
+	map_script_2 VAR_BUG_CONTEST, BUG_CONTEST_JUDGING, BugContest_EventScript_Results
+	.2byte 0
+
+@ The Bug-Catching Contest officer (data/scripts/bug_contest.inc).
+Route36_NationalParkGate_EventScript_Officer::
+	lock
+	faceplayer
+	call BugContest_EventScript_Register
+	goto_if_eq VAR_0x8005, FALSE, Route36_NationalParkGate_EventScript_Release
+	playse SE_EXIT
+	warp MAP_NATIONAL_PARK_BUG_CONTEST, 33, 18
+	waitstate
+	end
+
+Route36_NationalParkGate_EventScript_Release::
+	release
+	end
+
+Route36_NationalParkGate_EventScript_LeaveContestEarly::
+	lockall
+	call BugContest_EventScript_AskToFinish
+	goto_if_eq VAR_RESULT, YES, Route36_NationalParkGate_EventScript_FinishNow
+	msgbox BugContest_Text_GoFinish
+	closemessage
+	warp MAP_NATIONAL_PARK_BUG_CONTEST, 33, 18
+	waitstate
+	end
+
+Route36_NationalParkGate_EventScript_FinishNow::
+	msgbox Route36_NationalParkGate_Text_WaitHere
+	goto BugContest_EventScript_GoToResults
+
+@ The contestants after the results: FLAG_TEMP_B is set when the player won.
+Route36_NationalParkGate_EventScript_Contestant1::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant1Won
+	msgbox Route36_NationalParkGate_Text_Contestant1Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant1Won::
+	msgbox Route36_NationalParkGate_Text_Contestant1Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant2::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant2Won
+	msgbox Route36_NationalParkGate_Text_Contestant2Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant2Won::
+	msgbox Route36_NationalParkGate_Text_Contestant2Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant3::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant3Won
+	msgbox Route36_NationalParkGate_Text_Contestant3Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant3Won::
+	msgbox Route36_NationalParkGate_Text_Contestant3Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant4::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant4Won
+	msgbox Route36_NationalParkGate_Text_Contestant4Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant4Won::
+	msgbox Route36_NationalParkGate_Text_Contestant4Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant5::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant5Won
+	msgbox Route36_NationalParkGate_Text_Contestant5Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant5Won::
+	msgbox Route36_NationalParkGate_Text_Contestant5Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant6::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant6Won
+	msgbox Route36_NationalParkGate_Text_Contestant6Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant6Won::
+	msgbox Route36_NationalParkGate_Text_Contestant6Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant7::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant7Won
+	msgbox Route36_NationalParkGate_Text_Contestant7Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant7Won::
+	msgbox Route36_NationalParkGate_Text_Contestant7Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant8::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant8Won
+	msgbox Route36_NationalParkGate_Text_Contestant8Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant8Won::
+	msgbox Route36_NationalParkGate_Text_Contestant8Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant9::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant9Won
+	msgbox Route36_NationalParkGate_Text_Contestant9Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant9Won::
+	msgbox Route36_NationalParkGate_Text_Contestant9Won, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant10::
+	goto_if_set FLAG_TEMP_B, Route36_NationalParkGate_EventScript_Contestant10Won
+	msgbox Route36_NationalParkGate_Text_Contestant10Lost, MSGBOX_NPC
+	end
+
+Route36_NationalParkGate_EventScript_Contestant10Won::
+	msgbox Route36_NationalParkGate_Text_Contestant10Won, MSGBOX_NPC
+	end
+

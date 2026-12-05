@@ -369,6 +369,8 @@
 #define MUS_VS_JOHTO_RIVAL          361 // Crystal: rival (Silver) battle, FireRed instruments
 #define MUS_GOLDENROD_CITY         362 // Crystal: Goldenrod City, FireRed instruments
 #define MUS_GAME_CORNER_JOHTO      363 // Crystal: Game Corner, FireRed instruments
+#define MUS_NATIONAL_PARK          364 // Crystal: National Park, FireRed instruments
+#define MUS_BUG_CATCHING_CONTEST   365 // Crystal: Bug-Catching Contest, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

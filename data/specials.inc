@@ -215,6 +215,16 @@ gSpecials::
 	def_special NullFieldSpecial
 	def_special EnterSafariMode
 	def_special ExitSafariMode
+	def_special BugContest_Enter
+	def_special BugContest_GetPartyCount
+	def_special BugContest_BufferMinutesLeft
+	def_special BugContest_GetBallsLeft
+	def_special BugContest_TakeCatch
+	def_special BugContest_SwitchCatch
+	def_special BugContest_HideContestants
+	def_special BugContest_Judge
+	def_special BugContest_BufferPlace
+	def_special BugContest_ReturnMons
 	def_special NullFieldSpecial  @ Misc Hoenn specials
 	def_special NullFieldSpecial
 	def_special NullFieldSpecial

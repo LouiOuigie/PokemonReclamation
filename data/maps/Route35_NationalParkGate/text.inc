@@ -1,10 +1,10 @@
-Route35_NationalParkGate_Text_Closed::
-    .string "Sorry, the NATIONAL PARK is closed\n"
-    .string "while its grounds are being\l"
-    .string "worked on.\p"
-    .string "Please come back later.$"
+Route35_NationalParkGate_Text_WaitAtNorthGate::
+    .string "OK. Please wait at the North Gate\n"
+    .string "for the announcement of the\l"
+    .string "winners.$"
 
 Route35_NationalParkGate_Text_Youngster::
-    .string "When the PARK opens again, I'm\n"
-    .string "going to enter the Bug-Catching\l"
-    .string "Contest!$"
+    .string "Not only do you earn a prize just\n"
+    .string "for taking part in the Bug-\l"
+    .string "Catching Contest, you also get to\l"
+    .string "keep the bug POKéMON you catch!$"

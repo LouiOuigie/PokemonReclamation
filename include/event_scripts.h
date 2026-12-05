@@ -1128,6 +1128,10 @@ extern const u8 EventScript_FailSweetScent[];
 extern const u8 EventScript_FldEffRockSmash[];
 
 extern const u8 SafariZone_EventScript_TimesUp[];
+extern const u8 BugContest_EventScript_TimesUp[];
+extern const u8 BugContest_EventScript_Lost[];
+extern const u8 BugContest_EventScript_AfterBattle[];
+extern const u8 BugContest_EventScript_QuitPrompt[];
 extern const u8 SafariZone_EventScript_RetirePrompt[];
 extern const u8 SafariZone_EventScript_OutOfBallsMidBattle[];
 extern const u8 SafariZone_EventScript_OutOfBalls[];

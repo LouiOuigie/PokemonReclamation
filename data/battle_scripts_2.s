@@ -81,6 +81,7 @@ BattleScript_SafariNoIncGameStat::
 	setbyte gBattleCommunication, 0
 	displaydexinfo
 BattleScript_CaughtPokemonSkipNewDex::
+	jumpifbattletype BATTLE_TYPE_BUG_CONTEST, BattleScript_CaughtPokemonSkipNickname
 	printstring STRINGID_GIVENICKNAMECAPTURED
 	waitstate
 	setbyte gBattleCommunication, 0
@@ -105,10 +106,12 @@ BattleScript_OldMan_Pokedude_CaughtMessage::
 BattleScript_ShakeBallThrow::
 	printfromtable gBallEscapeStringIds
 	waitmessage B_WAIT_TIME_LONG
-	jumpifnotbattletype BATTLE_TYPE_SAFARI, BattleScript_CatchFailEnd
+	jumpifnotbattletype BATTLE_TYPE_SAFARI | BATTLE_TYPE_BUG_CONTEST, BattleScript_CatchFailEnd
 	jumpifbyte CMP_NOT_EQUAL, gNumSafariBalls, 0, BattleScript_CatchFailEnd
+	jumpifbattletype BATTLE_TYPE_BUG_CONTEST, BattleScript_ContestOutOfBalls
 	printstring STRINGID_OUTOFSAFARIBALLS
 	waitmessage B_WAIT_TIME_LONG
+BattleScript_ContestOutOfBalls::
 	setbyte gBattleOutcome, B_OUTCOME_NO_SAFARI_BALLS
 BattleScript_CatchFailEnd::
 	finishaction

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
@@ -4142,7 +4143,8 @@ static void DisplayCantUseSurfMessage(void)
 
 static bool8 SetUpFieldMove_Fly(void)
 {
-    if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE)
+    // Not out of the Bug-Catching Contest: the other POKéMON are still at the gate.
+    if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE && !BugContest_IsRunning())
         return TRUE;
     else
         return FALSE;

@@ -988,6 +988,8 @@ SECTIONS {
         sound/songs/midi/mus_vs_johto_rival.o(.rodata);
         sound/songs/midi/mus_goldenrod_city.o(.rodata);
         sound/songs/midi/mus_game_corner_johto.o(.rodata);
+        sound/songs/midi/mus_national_park.o(.rodata);
+        sound/songs/midi/mus_bug_catching_contest.o(.rodata);
     } > ROM =0
 
     lib_rodata :

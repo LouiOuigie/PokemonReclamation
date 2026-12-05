@@ -119,20 +119,3 @@ Route35_EventScript_DirkRematch::
 Route35_EventScript_RouteSign::
 	msgbox Route35_Text_RouteSign, MSGBOX_SIGN
 	end
-
-@ Route 36 is not built yet; remove the guard, his trigger and add the north connection when it is.
-Route35_EventScript_Route36Guard::
-	msgbox Route35_Text_Route36Closed, MSGBOX_NPC
-	end
-
-Route35_EventScript_Route36GuardStop::
-	lockall
-	applymovement LOCALID_ROUTE35_ROUTE36_GUARD, Common_Movement_WalkInPlaceFasterRight
-	waitmovement 0
-	msgbox Route35_Text_Route36Closed
-	closemessage
-	applymovement LOCALID_ROUTE35_ROUTE36_GUARD, Common_Movement_WalkInPlaceFasterDown
-	applymovement OBJ_EVENT_ID_PLAYER, Route34_Movement_StepBack
-	waitmovement 0
-	releaseall
-	end

@@ -139,9 +139,3 @@ Route35_Text_RouteSign::
     .string "ROUTE 35\p"
     .string "GOLDENROD CITY -\n"
     .string "NATIONAL PARK$"
-
-Route35_Text_Route36Closed::
-    .string "Sorry, ROUTE 36 is closed.\p"
-    .string "Something odd is blocking the\n"
-    .string "road up ahead.\p"
-    .string "Please come back later.$"

@@ -12619,3 +12619,245 @@ static const struct TrainerMonNoItemCustomMoves sParty_BugCatcherArnie5[] = {
         .moves = {MOVE_GUST, MOVE_SUPERSONIC, MOVE_PSYCHIC, MOVE_TOXIC},
     },
 };
+
+static const struct TrainerMonNoItemCustomMoves sParty_PsychicMark[] = {
+    {
+        .iv = 0,
+        .lvl = 21,
+        .species = SPECIES_ABRA,
+        .moves = {MOVE_TELEPORT, MOVE_FLASH, MOVE_NONE, MOVE_NONE},
+    },
+    {
+        .iv = 0,
+        .lvl = 21,
+        .species = SPECIES_ABRA,
+        .moves = {MOVE_TELEPORT, MOVE_FLASH, MOVE_NONE, MOVE_NONE},
+    },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_KADABRA,
+        .moves = {MOVE_TELEPORT, MOVE_KINESIS, MOVE_CONFUSION, MOVE_NONE},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidAlan[] = {
+    {
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_TANGELA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidAlan2[] = {
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_TANGELA,
+    },
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_YANMA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidAlan3[] = {
+    {
+        .iv = 0,
+        .lvl = 26,
+        .species = SPECIES_NATU,
+    },
+    {
+        .iv = 0,
+        .lvl = 28,
+        .species = SPECIES_TANGELA,
+    },
+    {
+        .iv = 0,
+        .lvl = 26,
+        .species = SPECIES_QUAGSIRE,
+    },
+    {
+        .iv = 0,
+        .lvl = 31,
+        .species = SPECIES_YANMA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidAlan4[] = {
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_NATU,
+    },
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_TANGELA,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_QUAGSIRE,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_YANMA,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidAlan5[] = {
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_XATU,
+        .moves = {MOVE_PECK, MOVE_NIGHT_SHADE, MOVE_SWIFT, MOVE_FUTURE_SIGHT},
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_TANGELA,
+        .moves = {MOVE_POISON_POWDER, MOVE_VINE_WHIP, MOVE_BIND, MOVE_MEGA_DRAIN},
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_YANMA,
+        .moves = {MOVE_QUICK_ATTACK, MOVE_DOUBLE_TEAM, MOVE_SONIC_BOOM, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_QUAGSIRE,
+        .moves = {MOVE_TAIL_WHIP, MOVE_SLAM, MOVE_AMNESIA, MOVE_EARTHQUAKE},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidJack[] = {
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_ODDISH,
+    },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_VOLTORB,
+    },
+};
+
+static const struct TrainerMonItemDefaultMoves sParty_PokefanBeverly[] = {
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_SNUBBULL,
+        .heldItem = ITEM_ORAN_BERRY,  // Crystal's BERRY
+    },
+};
+
+static const struct TrainerMonItemDefaultMoves sParty_PokefanWilliam[] = {
+    {
+        .iv = 0,
+        .lvl = 22,
+        .species = SPECIES_RAICHU,
+        .heldItem = ITEM_ORAN_BERRY,  // Crystal's BERRY
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_LassKrise[] = {
+    {
+        .iv = 0,
+        .lvl = 20,
+        .species = SPECIES_ODDISH,
+    },
+    {
+        .iv = 0,
+        .lvl = 23,
+        .species = SPECIES_CUBONE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidJack2[] = {
+    {
+        .iv = 0,
+        .lvl = 15,
+        .species = SPECIES_ODDISH,
+    },
+    {
+        .iv = 0,
+        .lvl = 18,
+        .species = SPECIES_VOLTORB,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidJack3[] = {
+    {
+        .iv = 0,
+        .lvl = 34,
+        .species = SPECIES_GLOOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_ELECTRODE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SchoolKidJack4[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_GLOOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_GROWLITHE,
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_ELECTRODE,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_SchoolKidJack5[] = {
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_ELECTRODE,
+        .moves = {MOVE_SCREECH, MOVE_SONIC_BOOM, MOVE_ROLLOUT, MOVE_LIGHT_SCREEN},
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_GROWLITHE,
+        .moves = {MOVE_SUNNY_DAY, MOVE_LEER, MOVE_TAKE_DOWN, MOVE_FLAME_WHEEL},
+    },
+    {
+        .iv = 0,
+        .lvl = 49,
+        .species = SPECIES_VILEPLUME,
+        .moves = {MOVE_SOLAR_BEAM, MOVE_SLEEP_POWDER, MOVE_ACID, MOVE_MOONLIGHT},
+    },
+};
+
+static const struct TrainerMonItemDefaultMoves sParty_PokefanBeverly2[] = {
+    {
+        .iv = 0,
+        .lvl = 19,
+        .species = SPECIES_SNUBBULL,
+        .heldItem = ITEM_ORAN_BERRY,  // Crystal's BERRY
+    },
+};
+
+static const struct TrainerMonItemDefaultMoves sParty_PokefanBeverly3[] = {
+    {
+        .iv = 0,
+        .lvl = 36,
+        .species = SPECIES_GRANBULL,
+        .heldItem = ITEM_ORAN_BERRY,  // Crystal's BERRY
+    },
+};

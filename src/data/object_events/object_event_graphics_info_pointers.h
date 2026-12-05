@@ -157,6 +157,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Falkner;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Bugsy;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Farfetchd;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Whitney;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sudowoodo;
 
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -319,4 +320,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_BUGSY]                    = &gObjectEventGraphicsInfo_Bugsy,
     [OBJ_EVENT_GFX_FARFETCHD]                = &gObjectEventGraphicsInfo_Farfetchd,
     [OBJ_EVENT_GFX_WHITNEY]                  = &gObjectEventGraphicsInfo_Whitney,
+    [OBJ_EVENT_GFX_SUDOWOODO]                = &gObjectEventGraphicsInfo_Sudowoodo,
 };

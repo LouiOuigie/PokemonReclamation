@@ -223,6 +223,7 @@ extern const u8 gText_MoveInterfacePP[];
 extern const u8 gText_MoveInterfaceType[];
 extern const u8 gText_LinkStandby[];
 extern const u8 gText_BattleMenu[];
+extern const u8 gText_BugContestBattleMenu[];
 extern const u8 gText_WhatWillPkmnDo[];
 
 // battle_script_commands

@@ -388,6 +388,9 @@ $(OBJEVENTGFXDIR)/pokemon/pidgeot.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/pokemon/pidgey.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
 
+$(OBJEVENTGFXDIR)/pokemon/sudowoodo.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 2
+
 $(OBJEVENTGFXDIR)/pokemon/farfetchd.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
 

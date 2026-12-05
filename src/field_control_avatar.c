@@ -21,6 +21,7 @@
 #include "renewable_hidden_items.h"
 #include "quest_log.h"
 #include "safari_zone.h"
+#include "bug_contest.h"
 #include "script.h"
 #include "start_menu.h"
 #include "trainer_see.h"
@@ -682,6 +683,8 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
         }
     }
     if (SafariZoneTakeStep() == TRUE)
+        return TRUE;
+    if (BugContest_TakeStep() == TRUE)
         return TRUE;
     return FALSE;
 }

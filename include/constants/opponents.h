@@ -902,7 +902,29 @@
 #define TRAINER_BUG_CATCHER_ARNIE_4              859
 #define TRAINER_BUG_CATCHER_ARNIE_5              860
 
-#define NUM_TRAINERS                             861
+// Route 36. Crystal's levels +8 (docs/adr/0004). Schoolboy Alan is a School Kid here.
+#define TRAINER_PSYCHIC_MARK                             861
+#define TRAINER_SCHOOL_KID_ALAN                          862
+// School Kid Alan's VS Seeker rematch teams (Crystal phone rematches).
+#define TRAINER_SCHOOL_KID_ALAN_2                863
+#define TRAINER_SCHOOL_KID_ALAN_3                864
+#define TRAINER_SCHOOL_KID_ALAN_4                865
+#define TRAINER_SCHOOL_KID_ALAN_5                866
+
+// National Park. Crystal's levels +8 (docs/adr/0004). Schoolboy Jack is a School Kid here.
+#define TRAINER_SCHOOL_KID_JACK                          867
+#define TRAINER_POKEFAN_BEVERLY                          868
+#define TRAINER_POKEFAN_WILLIAM                          869
+#define TRAINER_LASS_KRISE                               870
+// Jack's and Beverly's VS Seeker rematch teams (Crystal phone rematches).
+#define TRAINER_SCHOOL_KID_JACK_2                871
+#define TRAINER_SCHOOL_KID_JACK_3                872
+#define TRAINER_SCHOOL_KID_JACK_4                873
+#define TRAINER_SCHOOL_KID_JACK_5                874
+#define TRAINER_POKEFAN_BEVERLY_2                875
+#define TRAINER_POKEFAN_BEVERLY_3                876
+
+#define NUM_TRAINERS                             877
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

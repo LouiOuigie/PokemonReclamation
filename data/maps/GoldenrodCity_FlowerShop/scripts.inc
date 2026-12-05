@@ -1,10 +1,72 @@
 GoldenrodCity_FlowerShop_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_FlowerShop_OnTransition
 	.byte 0
 
+@ Floria is here after meeting the player on Route 36 until she has talked to them here, and
+@ again once her sister has lent the SQUIRTBOTTLE (Crystal's EVENT_FLORIA_AT_FLOWER_SHOP).
+GoldenrodCity_FlowerShop_OnTransition::
+	setflag FLAG_HIDE_FLOWER_SHOP_FLORIA
+	goto_if_unset FLAG_MET_FLORIA, GoldenrodCity_FlowerShop_EventScript_End
+	goto_if_set FLAG_GOT_SQUIRTBOTTLE, GoldenrodCity_FlowerShop_EventScript_ShowFloria
+	goto_if_set FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP, GoldenrodCity_FlowerShop_EventScript_End
+GoldenrodCity_FlowerShop_EventScript_ShowFloria::
+	clearflag FLAG_HIDE_FLOWER_SHOP_FLORIA
+GoldenrodCity_FlowerShop_EventScript_End::
+	end
+
+@ Lends the SQUIRTBOTTLE once Floria has asked for it and the player has the PLAIN BADGE.
 GoldenrodCity_FlowerShop_EventScript_Teacher::
-	msgbox GoldenrodCity_FlowerShop_Text_Teacher, MSGBOX_NPC
+	lock
+	goto_if_set FLAG_FOUGHT_SUDOWOODO, GoldenrodCity_FlowerShop_EventScript_TeacherLalala
+	goto_if_set FLAG_GOT_SQUIRTBOTTLE, GoldenrodCity_FlowerShop_EventScript_TeacherCareful
+	goto_if_unset FLAG_MET_FLORIA, GoldenrodCity_FlowerShop_EventScript_TeacherWorried
+	goto_if_unset FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP, GoldenrodCity_FlowerShop_EventScript_TeacherLalala
+	faceplayer
+	goto_if_unset FLAG_JOHTO_BADGE03_GET, GoldenrodCity_FlowerShop_EventScript_TeacherNoBadge
+	msgbox GoldenrodCity_FlowerShop_Text_TeacherHeresSquirtbottle
+	giveitem_msg GoldenrodCity_FlowerShop_Text_ReceivedSquirtbottle, ITEM_SQUIRTBOTTLE, 1, MUS_OBTAIN_KEY_ITEM
+	setflag FLAG_GOT_SQUIRTBOTTLE
+	release
+	end
+
+GoldenrodCity_FlowerShop_EventScript_TeacherLalala::
+	msgbox GoldenrodCity_FlowerShop_Text_TeacherLalala
+	release
+	end
+
+GoldenrodCity_FlowerShop_EventScript_TeacherCareful::
+	faceplayer
+	msgbox GoldenrodCity_FlowerShop_Text_TeacherCareful
+	release
+	end
+
+GoldenrodCity_FlowerShop_EventScript_TeacherWorried::
+	faceplayer
+	msgbox GoldenrodCity_FlowerShop_Text_TeacherWorried
+	release
+	end
+
+GoldenrodCity_FlowerShop_EventScript_TeacherNoBadge::
+	msgbox GoldenrodCity_FlowerShop_Text_TeacherNoBadge
+	release
 	end
 
 GoldenrodCity_FlowerShop_EventScript_Floria::
-	msgbox GoldenrodCity_FlowerShop_Text_Floria, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_FOUGHT_SUDOWOODO, GoldenrodCity_FlowerShop_EventScript_FloriaItWasAMon
+	goto_if_set FLAG_GOT_SQUIRTBOTTLE, GoldenrodCity_FlowerShop_EventScript_FloriaYouBeatWhitney
+	msgbox GoldenrodCity_FlowerShop_Text_FloriaWonder
+	setflag FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP
+	release
+	end
+
+GoldenrodCity_FlowerShop_EventScript_FloriaYouBeatWhitney::
+	msgbox GoldenrodCity_FlowerShop_Text_FloriaYouBeatWhitney
+	release
+	end
+
+GoldenrodCity_FlowerShop_EventScript_FloriaItWasAMon::
+	msgbox GoldenrodCity_FlowerShop_Text_FloriaItWasAMon
+	release
 	end

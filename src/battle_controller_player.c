@@ -1,4 +1,6 @@
 #include "global.h"
+#include "safari_zone.h"
+#include "string_util.h"
 #include "gflib.h"
 #include "data.h"
 #include "item.h"
@@ -2415,7 +2417,16 @@ static void PlayerHandleChooseAction(void)
 
     gBattlerControllerFuncs[gActiveBattler] = HandleChooseActionAfterDma3;
     BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
-    BattlePutTextOnWindow(gText_BattleMenu, B_WIN_ACTION_MENU);
+    if (gBattleTypeFlags & BATTLE_TYPE_BUG_CONTEST)
+    {
+        ConvertIntToDecimalStringN(gStringVar1, gNumSafariBalls, STR_CONV_MODE_LEFT_ALIGN, 2);
+        StringExpandPlaceholders(gStringVar4, gText_BugContestBattleMenu);
+        BattlePutTextOnWindow(gStringVar4, B_WIN_ACTION_MENU);
+    }
+    else
+    {
+        BattlePutTextOnWindow(gText_BattleMenu, B_WIN_ACTION_MENU);
+    }
     for (i = 0; i < 4; ++i)
         ActionSelectionDestroyCursorAt(i);
     ActionSelectionCreateCursorAt(gActionSelectionCursor[gActiveBattler], 0);
@@ -2456,6 +2467,16 @@ void InitMoveSelectionsVarsAndStrings(void)
 static void PlayerHandleChooseItem(void)
 {
     s32 i;
+
+    // The Bug-Catching Contest: BAG is the PARK BALL, thrown at once. It catches like a GREAT
+    // BALL and is one (Gen 3 has no PARK BALL item).
+    if (gBattleTypeFlags & BATTLE_TYPE_BUG_CONTEST)
+    {
+        gNumSafariBalls--;
+        BtlController_EmitOneReturnValue(BUFFER_B, ITEM_GREAT_BALL);
+        PlayerBufferExecCompleted();
+        return;
+    }
 
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 0x10, RGB_BLACK);
     gBattlerControllerFuncs[gActiveBattler] = OpenBagAndChooseItem;

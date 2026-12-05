@@ -19,10 +19,10 @@
       "local_id": "LOCALID_ROUTE35_PARK_GATE_OFFICER",
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_POLICEMAN",
-      "x": 4,
-      "y": 2,
+      "x": 1,
+      "y": 4,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -59,18 +59,22 @@
       "elevation": 3,
       "dest_map": "MAP_ROUTE35",
       "dest_warp_id": "3"
-    }
-  ],
-  "coord_events": [
+    },
     {
-      "type": "trigger",
-      "x": 5,
-      "y": 2,
+      "x": 4,
+      "y": 1,
       "elevation": 3,
-      "var": "VAR_TEMP_1",
-      "var_value": "0",
-      "script": "Route35_NationalParkGate_EventScript_OfficerStop"
+      "dest_map": "MAP_NATIONAL_PARK",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "elevation": 3,
+      "dest_map": "MAP_NATIONAL_PARK",
+      "dest_warp_id": "2"
     }
   ],
+  "coord_events": [],
   "bg_events": []
 }

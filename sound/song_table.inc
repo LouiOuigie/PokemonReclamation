@@ -363,6 +363,8 @@ gSongTable::
 	song mus_vs_johto_rival, 0, 0
 	song mus_goldenrod_city, 0, 0
 	song mus_game_corner_johto, 0, 0
+	song mus_national_park, 0, 0
+	song mus_bug_catching_contest, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

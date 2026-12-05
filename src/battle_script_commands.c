@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bug_contest.h"
 #include "cheats.h"
 #include "gflib.h"
 #include "item.h"
@@ -9619,7 +9620,12 @@ static void Cmd_handleballthrow(void)
 
 static void Cmd_givecaughtmon(void)
 {
-    if (GiveMonToPlayer(&gEnemyParty[gBattlerPartyIndexes[gBattlerAttacker ^ BIT_SIDE]]) != MON_GIVEN_TO_PARTY)
+    if (gBattleTypeFlags & BATTLE_TYPE_BUG_CONTEST)
+    {
+        // Held until the field script asks whether to keep it (src/bug_contest.c).
+        BugContest_SetPendingCatch(&gEnemyParty[gBattlerPartyIndexes[gBattlerAttacker ^ BIT_SIDE]]);
+    }
+    else if (GiveMonToPlayer(&gEnemyParty[gBattlerPartyIndexes[gBattlerAttacker ^ BIT_SIDE]]) != MON_GIVEN_TO_PARTY)
     {
         if (!ShouldShowBoxWasFullMessage())
         {

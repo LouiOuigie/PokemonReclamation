@@ -48,6 +48,7 @@ EventScript_FieldPoison::
 	end
 
 EventScript_FieldWhiteOut::
+	goto_if_eq VAR_BUG_CONTEST, BUG_CONTEST_RUNNING, BugContest_EventScript_LostInField
 	checkmoney 1
 	goto_if_eq VAR_RESULT, FALSE, EventScript_FieldWhiteOutNoMoney
 	goto_if_eq VAR_RESULT, TRUE, EventScript_FieldWhiteOutHasMoney

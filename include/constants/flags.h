@@ -239,18 +239,18 @@
 #define FLAG_GAVE_KENYA          0x0DC // handed to the Route 31 man
 #define FLAG_GOT_TM50_FROM_ROUTE31_MAN 0x0DD
 #define FLAG_GOT_HP_UP_FROM_RANDY 0x0DE
-#define FLAG_0x0DF               0x0DF
-#define FLAG_0x0E0               0x0E0
-#define FLAG_0x0E1               0x0E1
-#define FLAG_0x0E2               0x0E2
-#define FLAG_0x0E3               0x0E3
-#define FLAG_0x0E4               0x0E4
-#define FLAG_0x0E5               0x0E5
-#define FLAG_0x0E6               0x0E6
-#define FLAG_0x0E7               0x0E7
-#define FLAG_0x0E8               0x0E8
-#define FLAG_0x0E9               0x0E9
-#define FLAG_0x0EA               0x0EA
+#define FLAG_MET_FLORIA           0x0DF // Route 36: Floria at the odd tree
+#define FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP 0x0E0
+#define FLAG_GOT_SQUIRTBOTTLE     0x0E1
+#define FLAG_FOUGHT_SUDOWOODO     0x0E2 // also hides the odd tree
+#define FLAG_HIDE_ROUTE36_FLORIA  0x0E3 // set on entering Route 36 (Route36_OnTransition)
+#define FLAG_HIDE_FLOWER_SHOP_FLORIA 0x0E4 // set on entering the Flower Shop
+#define FLAG_GOT_HM06_FROM_ROUTE36_MAN 0x0E5
+#define FLAG_GOT_HARD_STONE_FROM_ARTHUR 0x0E6
+#define FLAG_MET_ARTHUR           0x0E7
+#define FLAG_ITEM_NATIONAL_PARK_TM28 0x0E8 // PokemonTBD
+#define FLAG_ITEM_NATIONAL_PARK_PARLYZ_HEAL 0x0E9 // PokemonTBD
+#define FLAG_GOT_QUICK_CLAW_FROM_PARK_TEACHER 0x0EA // PokemonTBD
 #define FLAG_0x0EB               0x0EB
 #define FLAG_0x0EC               0x0EC
 #define FLAG_0x0ED               0x0ED
@@ -1075,7 +1075,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE12_HYPER_POTION                              (FLAG_HIDDEN_ITEMS_START +  42)
 #define FLAG_HIDDEN_ITEM_ROUTE34_RARE_CANDY                                       (FLAG_HIDDEN_ITEMS_START +  43)
 #define FLAG_HIDDEN_ITEM_ROUTE34_SUPER_POTION                                       (FLAG_HIDDEN_ITEMS_START +  44)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x2D                                       (FLAG_HIDDEN_ITEMS_START +  45)
+#define FLAG_HIDDEN_ITEM_NATIONAL_PARK_FULL_HEAL                                 (FLAG_HIDDEN_ITEMS_START +  45)
 #define FLAG_HIDDEN_ITEM_UNUSED_0x2E                                       (FLAG_HIDDEN_ITEMS_START +  46)
 #define FLAG_HIDDEN_ITEM_CELADON_CITY_PP_UP                                (FLAG_HIDDEN_ITEMS_START +  47)
 #define FLAG_HIDDEN_ITEM_VERMILION_CITY_MAX_ETHER                          (FLAG_HIDDEN_ITEMS_START +  48)

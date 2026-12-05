@@ -13,6 +13,7 @@
 #include "event_data.h"
 #include "fieldmap.h"
 #include "safari_zone.h"
+#include "bug_contest.h"
 #include "start_menu.h"
 #include "menu.h"
 #include "load_save.h"
@@ -79,6 +80,7 @@ static bool8 sSaveDialogIsPrinting;
 static void SetUpStartMenu_Link(void);
 static void SetUpStartMenu_UnionRoom(void);
 static void SetUpStartMenu_SafariZone(void);
+static void SetUpStartMenu_BugContest(void);
 static void SetUpStartMenu_NormalField(void);
 static bool8 StartCB_HandleInput(void);
 static void StartMenu_FadeScreenIfLeavingOverworld(void);
@@ -211,6 +213,15 @@ static void SetHasPokedexAndPokemon(void)
     FlagSet(FLAG_SYS_POKEMON_GET);
 }
 
+static const u8 sStartMenuDesc_QuitContest[] = _("End the Bug-Catching Contest and have\nyour POKéMON judged.");
+
+static const u8 *GetStartMenuDesc(void)
+{
+    if (sStartMenuOrder[sStartMenuCursorPos] == STARTMENU_RETIRE && BugContest_IsRunning())
+        return sStartMenuDesc_QuitContest;
+    return sStartMenuDescPointers[sStartMenuOrder[sStartMenuCursorPos]];
+}
+
 static void SetUpStartMenu(void)
 {
     sNumStartMenuItems = 0;
@@ -220,6 +231,8 @@ static void SetUpStartMenu(void)
         SetUpStartMenu_UnionRoom();
     else if (GetSafariZoneFlag() == TRUE)
         SetUpStartMenu_SafariZone();
+    else if (BugContest_IsRunning())
+        SetUpStartMenu_BugContest();
     else
         SetUpStartMenu_NormalField();
 }
@@ -256,6 +269,17 @@ static void SetUpStartMenu_SafariZone(void)
     AppendToStartMenuItems(STARTMENU_EXIT);
 }
 
+// Crystal's contest menu: QUIT (RETIRE) in SAVE's place, and no BAG.
+static void SetUpStartMenu_BugContest(void)
+{
+    AppendToStartMenuItems(STARTMENU_POKEDEX);
+    AppendToStartMenuItems(STARTMENU_POKEMON);
+    AppendToStartMenuItems(STARTMENU_PLAYER);
+    AppendToStartMenuItems(STARTMENU_RETIRE);
+    AppendToStartMenuItems(STARTMENU_OPTION);
+    AppendToStartMenuItems(STARTMENU_EXIT);
+}
+
 static void SetUpStartMenu_Link(void)
 {
     AppendToStartMenuItems(STARTMENU_POKEMON);
@@ -279,17 +303,24 @@ static void DrawSafariZoneStatsWindow(void)
     sSafariZoneStatsWindowId = AddWindow(&sSafariZoneStatsWindowTemplate);
     PutWindowTilemap(sSafariZoneStatsWindowId);
     DrawStdWindowFrame(sSafariZoneStatsWindowId, FALSE);
-    ConvertIntToDecimalStringN(gStringVar1, gSafariZoneStepCounter, STR_CONV_MODE_RIGHT_ALIGN, 3);
-    ConvertIntToDecimalStringN(gStringVar2, 600, STR_CONV_MODE_RIGHT_ALIGN, 3);
-    ConvertIntToDecimalStringN(gStringVar3, gNumSafariBalls, STR_CONV_MODE_RIGHT_ALIGN, 2);
-    StringExpandPlaceholders(gStringVar4, gText_MenuSafariStats);
+    if (BugContest_IsRunning())
+    {
+        BugContest_StatsText(gStringVar4);
+    }
+    else
+    {
+        ConvertIntToDecimalStringN(gStringVar1, gSafariZoneStepCounter, STR_CONV_MODE_RIGHT_ALIGN, 3);
+        ConvertIntToDecimalStringN(gStringVar2, 600, STR_CONV_MODE_RIGHT_ALIGN, 3);
+        ConvertIntToDecimalStringN(gStringVar3, gNumSafariBalls, STR_CONV_MODE_RIGHT_ALIGN, 2);
+        StringExpandPlaceholders(gStringVar4, gText_MenuSafariStats);
+    }
     AddTextPrinterParameterized(sSafariZoneStatsWindowId, FONT_NORMAL, gStringVar4, 4, 3, 0xFF, NULL);
     CopyWindowToVram(sSafariZoneStatsWindowId, COPYWIN_GFX);
 }
 
 static void DestroySafariZoneStatsWindow(void)
 {
-    if (GetSafariZoneFlag())
+    if (GetSafariZoneFlag() || BugContest_IsRunning())
     {
         ClearStdWindowAndFrameToTransparent(sSafariZoneStatsWindowId, FALSE);
         CopyWindowToVram(sSafariZoneStatsWindowId, COPYWIN_GFX);
@@ -339,7 +370,7 @@ static s8 DoDrawStartMenu(void)
         sDrawStartMenuState[0]++;
         break;
     case 3:
-        if (GetSafariZoneFlag())
+        if (GetSafariZoneFlag() || BugContest_IsRunning())
             DrawSafariZoneStatsWindow();
         sDrawStartMenuState[0]++;
         break;
@@ -351,7 +382,7 @@ static s8 DoDrawStartMenu(void)
         sStartMenuCursorPos = Menu_InitCursor(GetStartMenuWindowId(), FONT_NORMAL, 0, 0, 15, sNumStartMenuItems, sStartMenuCursorPos);
         if (SHOW_START_MENU_HELP)
         {
-            DrawHelpMessageWindowWithText(sStartMenuDescPointers[sStartMenuOrder[sStartMenuCursorPos]]);
+            DrawHelpMessageWindowWithText(GetStartMenuDesc());
         }
         CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_MAP);
         return TRUE;
@@ -435,7 +466,7 @@ static bool8 StartCB_HandleInput(void)
         sStartMenuCursorPos = Menu_MoveCursor(-1);
         if (SHOW_START_MENU_HELP)
         {
-            PrintTextOnHelpMessageWindow(sStartMenuDescPointers[sStartMenuOrder[sStartMenuCursorPos]], 2);
+            PrintTextOnHelpMessageWindow(GetStartMenuDesc(), 2);
         }
     }
     if (JOY_NEW(DPAD_DOWN))
@@ -444,7 +475,7 @@ static bool8 StartCB_HandleInput(void)
         sStartMenuCursorPos = Menu_MoveCursor(+1);
         if (SHOW_START_MENU_HELP)
         {
-            PrintTextOnHelpMessageWindow(sStartMenuDescPointers[sStartMenuOrder[sStartMenuCursorPos]], 2);
+            PrintTextOnHelpMessageWindow(GetStartMenuDesc(), 2);
         }
     }
     if (JOY_NEW(A_BUTTON))
@@ -574,7 +605,10 @@ static bool8 StartMenuSafariZoneRetireCallback(void)
     DestroySafariZoneStatsWindow();
     DestroyHelpMessageWindow_();
     CloseStartMenu();
-    SafariZoneRetirePrompt();
+    if (BugContest_IsRunning())
+        ScriptContext_SetupScript(BugContest_EventScript_QuitPrompt);
+    else
+        SafariZoneRetirePrompt();
     return TRUE;
 }
 
