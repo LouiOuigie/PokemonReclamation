@@ -208,7 +208,31 @@ static void DebugSetUpSummonsState(void)
     TheftTakeEverything();
 #if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #ifdef DEBUG_START_AT_ROUTE_37
-#ifdef DEBUG_START_AT_ROUTE_38
+#ifdef DEBUG_START_AT_OLIVINE_GYM
+    // As after Cianwood and Chuck: about Jasmine's levels (39-42).
+    CreateMon(&mon, SPECIES_TYPHLOSION, 40, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOT, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_AMPHAROS, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_POLIWHIRL, 37, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_SURF, 2);
+    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+    GiveMonToPlayer(&mon);
+#elif defined(DEBUG_START_AT_ROUTE_40)
+    // As after Olivine: about Route 40's swimmers (Crystal +14, 34-36); POLIWHIRL surfs.
+    CreateMon(&mon, SPECIES_QUILAVA, 35, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOTTO, 34, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_FLAAFFY, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_POLIWHIRL, 32, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_SURF, 2);
+    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+    GiveMonToPlayer(&mon);
+#elif defined(DEBUG_START_AT_ROUTE_38)
     // As after Morty: about the Lighthouse trainers' levels (Crystal +10) and Gold's (30-33).
     CreateMon(&mon, SPECIES_QUILAVA, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -317,7 +341,44 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_GOT_TM30_FROM_MORTY);
     AddBagItem(ITEM_TM30, 1);
     AddBagItem(ITEM_ORAN_BERRY, 1); // with Route 38's and 39's, the three for Moomoo
+#ifdef DEBUG_START_AT_ROUTE_40
+    // Olivine: Silver and Gold met, the HMs, Jasmine waiting for medicine for AMPHY.
+    FlagSet(FLAG_GOT_HM03_FROM_DANCE_THEATER);
+    AddBagItem(ITEM_HM03, 1);
+    FlagSet(FLAG_GOT_HM04_IN_OLIVINE_CAFE);
+    AddBagItem(ITEM_HM04, 1);
+    FlagSet(FLAG_HIDE_OLIVINE_CITY_SILVER);
+    VarSet(VAR_MAP_SCENE_OLIVINE_CITY, 1);
+    FlagSet(FLAG_HIDE_OLIVINE_CITY_GOLD);
+    VarSet(VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD, 1);
+    FlagSet(FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS);
+    AddBagItem(ITEM_SUPER_POTION, 5);
+    SetLastHealLocationWarp(HEAL_LOCATION_OLIVINE_CITY);
+#ifdef DEBUG_START_AT_OLIVINE_GYM
+    // Cianwood: Suicune and Eusine seen, the SECRETPOTION used on AMPHY, Chuck beaten.
+    VarSet(VAR_MAP_SCENE_CIANWOOD_CITY, 1);
+    FlagSet(FLAG_HIDE_CIANWOOD_CITY_SUICUNE);
+    FlagSet(FLAG_HIDE_CIANWOOD_CITY_EUSINE);
+    FlagSet(FLAG_GOT_SECRETPOTION);
+    FlagSet(FLAG_HEALED_AMPHY);
+    FlagSet(FLAG_HIDE_OLIVINE_LIGHTHOUSE_JASMINE);
+    FlagClear(FLAG_HIDE_OLIVINE_GYM_JASMINE);
+    FlagSet(FLAG_JOHTO_BADGE05_GET);
+    SetTrainerFlag(TRAINER_LEADER_CHUCK);
+    FlagSet(FLAG_HIDE_CIANWOOD_GYM_BOULDER);
+    FlagSet(FLAG_GOT_TM01_FROM_CHUCK);
+    AddBagItem(ITEM_TM01, 1);
+    FlagSet(FLAG_GOT_HM02);
+    AddBagItem(ITEM_HM02, 1);
+    AddBagItem(ITEM_HYPER_POTION, 5);
+    AddBagItem(ITEM_FULL_HEAL, 3);
+    SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 10, 12);
+#else
+    SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 1, 23);
+#endif
+#else
     SetWarpDestination(MAP_GROUP(MAP_ROUTE38), MAP_NUM(MAP_ROUTE38), WARP_ID_NONE, 31, 8);
+#endif
 #else
     SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 7, 28);
 #endif

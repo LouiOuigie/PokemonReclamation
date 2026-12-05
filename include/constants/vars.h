@@ -90,7 +90,7 @@
 #define VAR_MAP_SCENE_GOLDENROD_GYM        0x402B // 1: Whitney is crying (Bridget explains), 2: she stopped
 #define VAR_MAP_SCENE_OLIVINE_CITY         0x402C // 1: Silver has walked past
 #define VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD 0x402D // 1: Gold has battled at the Lighthouse door
-#define VAR_0x402E                         0x402E
+#define VAR_MAP_SCENE_CIANWOOD_CITY        0x402E // 1: Suicune has run off over the sea
 
 #define VAR_0x402F                         0x402F
 

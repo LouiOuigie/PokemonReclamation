@@ -61,6 +61,7 @@
 #include "constants/battle.h"
 #include "constants/easy_chat.h"
 #include "constants/field_effects.h"
+#include "constants/region_map_sections.h"
 #include "constants/item_effects.h"
 #include "constants/items.h"
 #include "constants/maps.h"
@@ -4144,6 +4145,10 @@ static void DisplayCantUseSurfMessage(void)
 static bool8 SetUpFieldMove_Fly(void)
 {
     // Not out of the Bug-Catching Contest: the other POKéMON are still at the gate.
+    // PokemonTBD: not in Johto until it has Fly destinations (docs/johto-status.md).
+    u8 mapsec = gMapHeader.regionMapSectionId;
+    if (mapsec >= JOHTO_MAPSEC_START && mapsec < SEVII_MAPSEC_START)
+        return FALSE;
     if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE && !BugContest_IsRunning())
         return TRUE;
     else

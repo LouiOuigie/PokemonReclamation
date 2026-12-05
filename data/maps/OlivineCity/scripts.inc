@@ -29,10 +29,6 @@ OlivineCity_EventScript_LighthouseSign::
 	msgbox OlivineCity_Text_LighthouseSign, MSGBOX_SIGN
 	end
 
-OlivineCity_EventScript_Route40Sign::
-	msgbox OlivineCity_Text_Route40Sign, MSGBOX_SIGN
-	end
-
 @ Silver leaves the Gym (Jasmine is away at the Lighthouse) and passes the player.
 OlivineCity_EventScript_Silver::
 	lockall

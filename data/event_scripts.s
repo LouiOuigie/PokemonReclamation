@@ -1009,6 +1009,26 @@ gStdScriptsEnd::
 	.include "data/maps/EcruteakCity_WiseTriosRoom/text.inc"
 	.include "data/maps/BurnedTower_1F/text.inc"
 	.include "data/maps/BurnedTower_B1F/text.inc"
+	.include "data/maps/Route40/scripts.inc"
+	.include "data/maps/Route41/scripts.inc"
+	.include "data/maps/CianwoodCity/scripts.inc"
+	.include "data/maps/CianwoodCity_PokemonCenter_1F/scripts.inc"
+	.include "data/maps/CianwoodCity_Pharmacy/scripts.inc"
+	.include "data/maps/CianwoodCity_ManiasHouse/scripts.inc"
+	.include "data/maps/CianwoodCity_PhotoStudio/scripts.inc"
+	.include "data/maps/CianwoodCity_LugiaSpeechHouse/scripts.inc"
+	.include "data/maps/CianwoodCity_PokeSeersHouse/scripts.inc"
+	.include "data/maps/CianwoodCity_Gym/scripts.inc"
+	.include "data/maps/Route40/text.inc"
+	.include "data/maps/Route41/text.inc"
+	.include "data/maps/CianwoodCity/text.inc"
+	.include "data/maps/CianwoodCity_PokemonCenter_1F/text.inc"
+	.include "data/maps/CianwoodCity_Pharmacy/text.inc"
+	.include "data/maps/CianwoodCity_ManiasHouse/text.inc"
+	.include "data/maps/CianwoodCity_PhotoStudio/text.inc"
+	.include "data/maps/CianwoodCity_LugiaSpeechHouse/text.inc"
+	.include "data/maps/CianwoodCity_PokeSeersHouse/text.inc"
+	.include "data/maps/CianwoodCity_Gym/text.inc"
 	.include "data/maps/Route38/scripts.inc"
 	.include "data/maps/Route38_EcruteakGate/scripts.inc"
 	.include "data/maps/Route39/scripts.inc"
@@ -1263,6 +1283,8 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_VIOLET_CITY_GOLD
 	setflag FLAG_HIDE_OLIVINE_CITY_SILVER
 	setflag FLAG_HIDE_OLIVINE_CITY_GOLD
+	setflag FLAG_HIDE_CIANWOOD_CITY_EUSINE
+	setflag FLAG_HIDE_OLIVINE_GYM_JASMINE
 	setflag FLAG_HIDE_SLOWPOKE_WELL_KURT
 	setflag FLAG_HIDE_AZALEA_TOWN_SILVER
 	setflag FLAG_HIDE_KURTS_HOUSE_SLOWPOKE

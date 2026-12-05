@@ -32,10 +32,6 @@ OlivineCity_Text_LighthouseSign::
     .string "OLIVINE LIGHTHOUSE\n"
     .string "Also known as the GLITTER LIGHTHOUSE$"
 
-OlivineCity_Text_Route40Sign::
-    .string "ROUTE 40 is closed for now.\n"
-    .string "The way west lies across the sea.$"
-
 OlivineCity_Text_Silver::
     .string "…\p"
     .string "You again?\p"

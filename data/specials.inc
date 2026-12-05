@@ -470,4 +470,5 @@ gSpecials::
 	def_special CheckBadgeForFieldMove
 	def_special GiveKenya
 	def_special TakeKenya
+	def_special PokeSeer_ReadMon
 gSpecialsEnd::

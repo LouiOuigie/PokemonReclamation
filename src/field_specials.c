@@ -2563,3 +2563,38 @@ static void Task_WingFlapSound(u8 taskId)
     if (data[0] == gSpecialVar_0x8004 - 1)
         DestroyTask(taskId);
 }
+
+// PokemonTBD: the Poke Seer in Cianwood (Crystal's PokeSeer). The party slot is in VAR_0x8004.
+// VAR_RESULT: 0 an EGG, 1 met here at this level, 2 hatched here, 3 traded (from the OT, who met
+// it here), 4 no place to tell (a fateful encounter). STR_VAR_1 the nickname, STR_VAR_2 the place,
+// STR_VAR_3 the met level (the OT's name for a trade). VAR_0x8005: how much it has grown since,
+// 0 (under 10 levels) to 4 (90 or more), for Crystal's five pieces of advice.
+u16 PokeSeer_ReadMon(void)
+{
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u8 metLocation, metLevel, level;
+    u32 otId;
+    u8 ot[PLAYER_NAME_LENGTH + 1];
+
+    if (GetMonData(mon, MON_DATA_IS_EGG))
+        return 0;
+    GetMonData(mon, MON_DATA_NICKNAME, gStringVar1);
+    StringGet_Nickname(gStringVar1);
+    metLocation = GetMonData(mon, MON_DATA_MET_LOCATION);
+    metLevel = GetMonData(mon, MON_DATA_MET_LEVEL);
+    level = GetMonData(mon, MON_DATA_LEVEL);
+    otId = GetMonData(mon, MON_DATA_OT_ID);
+    ConvertIntToDecimalStringN(gStringVar3, metLevel, STR_CONV_MODE_LEFT_ALIGN, 3);
+    level -= metLevel;
+    gSpecialVar_0x8005 = level < 10 ? 0 : level < 30 ? 1 : level < 60 ? 2 : level < 90 ? 3 : 4;
+    if (metLocation == METLOC_FATEFUL_ENCOUNTER || metLocation == METLOC_IN_GAME_TRADE)
+        return 4;
+    GetMapNameGeneric(gStringVar2, metLocation);
+    if (otId != GetPlayerTrainerId())
+    {
+        GetMonData(mon, MON_DATA_OT_NAME, ot);
+        StringCopy(gStringVar3, ot);
+        return 3;
+    }
+    return metLevel == 0 ? 2 : 1;
+}

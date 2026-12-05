@@ -858,18 +858,18 @@
 #define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_TM34 0x33C // PokemonTBD
 #define FLAG_ITEM_OLIVINE_LIGHTHOUSE_6F_SUPER_POTION 0x33D // PokemonTBD
 #define FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS 0x33E // PokemonTBD
-#define FLAG_0x33F               0x33F
-#define FLAG_0x340               0x340
-#define FLAG_0x341               0x341
-#define FLAG_0x342               0x342
-#define FLAG_0x343               0x343
-#define FLAG_0x344               0x344
-#define FLAG_0x345               0x345
-#define FLAG_0x346               0x346
-#define FLAG_0x347               0x347
-#define FLAG_0x348               0x348
-#define FLAG_0x349               0x349
-#define FLAG_0x34A               0x34A
+#define FLAG_HIDE_CIANWOOD_CITY_SUICUNE 0x33F // PokemonTBD
+#define FLAG_HIDE_CIANWOOD_CITY_EUSINE 0x340 // PokemonTBD
+#define FLAG_GOT_SECRETPOTION 0x341 // PokemonTBD
+#define FLAG_HEALED_AMPHY 0x342 // PokemonTBD
+#define FLAG_HIDE_OLIVINE_LIGHTHOUSE_JASMINE 0x343 // PokemonTBD
+#define FLAG_HIDE_OLIVINE_GYM_JASMINE 0x344 // PokemonTBD
+#define FLAG_GOT_TM01_FROM_CHUCK 0x345 // PokemonTBD
+#define FLAG_GOT_SHUCKLE_FROM_MANIA 0x346 // PokemonTBD
+#define FLAG_GOT_SHARP_BEAK_FROM_MONICA 0x347 // PokemonTBD
+#define FLAG_MET_MONICA 0x348 // PokemonTBD
+#define FLAG_HIDE_CIANWOOD_GYM_BOULDER 0x349 // PokemonTBD
+#define FLAG_GOT_TM23_FROM_JASMINE 0x34A // PokemonTBD
 #define FLAG_0x34B               0x34B
 #define FLAG_0x34C               0x34C
 #define FLAG_0x34D               0x34D
@@ -1227,6 +1227,9 @@
 #define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 192) // PokemonTBD
 #define FLAG_HIDDEN_ITEM_ROUTE39_NUGGET (FLAG_HIDDEN_ITEMS_START + 193) // PokemonTBD
 #define FLAG_HIDDEN_ITEM_OLIVINE_LIGHTHOUSE_5F_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 194) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_ROUTE40_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 195) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_REVIVE (FLAG_HIDDEN_ITEMS_START + 196) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 197) // PokemonTBD
 #define FLAG_UNUSED_0x4AB               0x4AB // Unused Flag
 #define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag

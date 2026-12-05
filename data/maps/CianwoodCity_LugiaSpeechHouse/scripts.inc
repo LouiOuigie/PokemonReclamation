@@ -1,0 +1,14 @@
+CianwoodCity_LugiaSpeechHouse_MapScripts::
+	.byte 0
+
+CianwoodCity_LugiaSpeechHouse_EventScript_Teacher::
+	msgbox CianwoodCity_LugiaSpeechHouse_Text_Teacher, MSGBOX_NPC
+	end
+
+CianwoodCity_LugiaSpeechHouse_EventScript_Lass::
+	msgbox CianwoodCity_LugiaSpeechHouse_Text_Lass, MSGBOX_NPC
+	end
+
+CianwoodCity_LugiaSpeechHouse_EventScript_Twin::
+	msgbox CianwoodCity_LugiaSpeechHouse_Text_Twin, MSGBOX_NPC
+	end

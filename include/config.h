@@ -35,6 +35,22 @@
 // DEBUG_START_AT_ROUTE_38: as DEBUG_START_AT_ECRUTEAK_GYM, plus Morty beaten (FOGBADGE, TM30);
 // start on Route 38 just west of the Ecruteak gate, team a few levels higher.
 //#define DEBUG_START_AT_ROUTE_38
+// DEBUG_START_AT_ROUTE_40: as DEBUG_START_AT_ROUTE_38, plus Olivine done up to the SECRETPOTION
+// errand (Silver and Gold met, Jasmine has explained AMPHY's sickness, HM03 and HM04); start at
+// Olivine's west edge with a POLIWHIRL that knows SURF and STRENGTH, team at about Route 40's levels.
+//#define DEBUG_START_AT_ROUTE_40
+// DEBUG_START_AT_OLIVINE_GYM: as DEBUG_START_AT_ROUTE_40, plus Cianwood done (Suicune seen, Chuck
+// beaten: STORMBADGE, TM01, HM02) and AMPHY healed, so Jasmine is in her Gym; start outside its
+// door, team at about Jasmine's levels.
+//#define DEBUG_START_AT_OLIVINE_GYM
+
+#ifdef DEBUG_START_AT_OLIVINE_GYM
+#define DEBUG_START_AT_ROUTE_40 // the story up to Route 40; new_game.c adds Cianwood on top
+#endif
+
+#ifdef DEBUG_START_AT_ROUTE_40
+#define DEBUG_START_AT_ROUTE_38 // the story up to Route 38; new_game.c adds Olivine on top
+#endif
 
 #ifdef DEBUG_START_AT_ROUTE_38
 #define DEBUG_START_AT_ECRUTEAK_GYM // the story up to Morty's Gym; new_game.c adds Morty on top

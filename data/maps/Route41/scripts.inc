@@ -1,0 +1,122 @@
+Route41_MapScripts::
+	.byte 0
+
+Route41_EventScript_Charlie::
+	trainerbattle_single TRAINER_SWIMMER_MALE_CHARLIE, Route41_Text_CharlieIntro, Route41_Text_CharlieDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_CharlieRematch
+	msgbox Route41_Text_CharliePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_CharlieRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_CHARLIE, Route41_Text_CharlieIntro, Route41_Text_CharlieDefeat
+	msgbox Route41_Text_CharliePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_George::
+	trainerbattle_single TRAINER_SWIMMER_MALE_GEORGE, Route41_Text_GeorgeIntro, Route41_Text_GeorgeDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_GeorgeRematch
+	msgbox Route41_Text_GeorgePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_GeorgeRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_GEORGE, Route41_Text_GeorgeIntro, Route41_Text_GeorgeDefeat
+	msgbox Route41_Text_GeorgePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Berke::
+	trainerbattle_single TRAINER_SWIMMER_MALE_BERKE, Route41_Text_BerkeIntro, Route41_Text_BerkeDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_BerkeRematch
+	msgbox Route41_Text_BerkePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_BerkeRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_BERKE, Route41_Text_BerkeIntro, Route41_Text_BerkeDefeat
+	msgbox Route41_Text_BerkePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Kirk::
+	trainerbattle_single TRAINER_SWIMMER_MALE_KIRK, Route41_Text_KirkIntro, Route41_Text_KirkDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_KirkRematch
+	msgbox Route41_Text_KirkPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_KirkRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_KIRK, Route41_Text_KirkIntro, Route41_Text_KirkDefeat
+	msgbox Route41_Text_KirkPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Mathew::
+	trainerbattle_single TRAINER_SWIMMER_MALE_MATHEW, Route41_Text_MathewIntro, Route41_Text_MathewDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_MathewRematch
+	msgbox Route41_Text_MathewPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_MathewRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_MATHEW, Route41_Text_MathewIntro, Route41_Text_MathewDefeat
+	msgbox Route41_Text_MathewPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Kaylee::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_KAYLEE, Route41_Text_KayleeIntro, Route41_Text_KayleeDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_KayleeRematch
+	msgbox Route41_Text_KayleePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_KayleeRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_KAYLEE, Route41_Text_KayleeIntro, Route41_Text_KayleeDefeat
+	msgbox Route41_Text_KayleePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Susie::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_SUSIE, Route41_Text_SusieIntro, Route41_Text_SusieDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_SusieRematch
+	msgbox Route41_Text_SusiePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_SusieRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_SUSIE, Route41_Text_SusieIntro, Route41_Text_SusieDefeat
+	msgbox Route41_Text_SusiePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Denise::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_DENISE_JOHTO, Route41_Text_DeniseIntro, Route41_Text_DeniseDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_DeniseRematch
+	msgbox Route41_Text_DenisePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_DeniseRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_DENISE_JOHTO, Route41_Text_DeniseIntro, Route41_Text_DeniseDefeat
+	msgbox Route41_Text_DenisePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Kara::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_KARA, Route41_Text_KaraIntro, Route41_Text_KaraDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_KaraRematch
+	msgbox Route41_Text_KaraPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_KaraRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_KARA, Route41_Text_KaraIntro, Route41_Text_KaraDefeat
+	msgbox Route41_Text_KaraPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_Wendy::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_WENDY, Route41_Text_WendyIntro, Route41_Text_WendyDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route41_EventScript_WendyRematch
+	msgbox Route41_Text_WendyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route41_EventScript_WendyRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_WENDY, Route41_Text_WendyIntro, Route41_Text_WendyDefeat
+	msgbox Route41_Text_WendyPostBattle, MSGBOX_AUTOCLOSE
+	end

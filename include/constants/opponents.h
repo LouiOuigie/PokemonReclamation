@@ -980,8 +980,33 @@
 #define TRAINER_GOLD_OLIVINE_CITY_TOTODILE               925
 #define TRAINER_GOLD_OLIVINE_CITY_CHIKORITA              926
 #define TRAINER_GOLD_OLIVINE_CITY_CYNDAQUIL              927
+#define TRAINER_SWIMMER_MALE_SIMON                       928
+#define TRAINER_SWIMMER_MALE_RANDALL                     929
+#define TRAINER_SWIMMER_FEMALE_ELAINE                    930
+#define TRAINER_SWIMMER_FEMALE_PAULA                     931
+#define TRAINER_SWIMMER_MALE_CHARLIE                     932
+#define TRAINER_SWIMMER_MALE_GEORGE                      933
+#define TRAINER_SWIMMER_MALE_BERKE                       934
+#define TRAINER_SWIMMER_MALE_KIRK                        935
+#define TRAINER_SWIMMER_MALE_MATHEW                      936
+#define TRAINER_SWIMMER_FEMALE_KAYLEE                    937
+#define TRAINER_SWIMMER_FEMALE_SUSIE                     938
+#define TRAINER_SWIMMER_FEMALE_DENISE_JOHTO                   939
+#define TRAINER_SWIMMER_FEMALE_KARA                      940
+#define TRAINER_SWIMMER_FEMALE_WENDY                     941
+#define TRAINER_BLACK_BELT_YOSHI                         942
+#define TRAINER_BLACK_BELT_LAO                           943
+#define TRAINER_BLACK_BELT_NOB                           944
+#define TRAINER_BLACK_BELT_LUNG                          945
+#define TRAINER_LEADER_CHUCK                             946
+#define TRAINER_LASS_ELLEN                               947
+#define TRAINER_LASS_NAOMI                               948
+#define TRAINER_POKEFAN_HAROLD                           949
+#define TRAINER_YOUNGSTER_OWEN                           950
+#define TRAINER_BEAUTY_MONICA                            951
+#define TRAINER_LEADER_JASMINE                           952
 
-#define NUM_TRAINERS                             928
+#define NUM_TRAINERS                             953
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE
