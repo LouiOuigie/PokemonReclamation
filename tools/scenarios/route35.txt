@@ -1,0 +1,82 @@
+# Route 35: the Goldenrod gate, Randy's Kenya errand, the TM, a trainer, and the two closed ways on.
+# Run:  tools/tbd.py emu run route34 --script tools/scenarios/route35.txt --no-save --sheet
+# Expect:
+#   - shot 1: Route 35 just north of the Goldenrod gate (the pond, the sign, the fence).
+#   - Randy gives KENYA, a level 18 SPEAROW (FLAG_GOT_KENYA); the Route 31 man takes it
+#     (party back to 3, FLAG_GAVE_KENYA) and gives TM50; Randy then gives an HP UP
+#     (FLAG_GOT_HP_UP_FROM_RANDY).
+#   - the TM04 ball is picked up (FLAG_ITEM_ROUTE35_TM04).
+#   - Camper Elliot (10,20) sees the player at (10,23): his SANDSHREW (species 27, at
+#     gBattleMons+0x58) is level 21 (Crystal's 13, +8).
+#   - the Route 36 guard turns the player back to (19,2); the park gate officer to (5,3).
+# Dialogue scrolls slowly in this ROM, so text is pressed through with long mashes.
+boot
+# Goldenrod -> the gate: Randy (3,5), talk from (4,5) facing left.
+warp GoldenrodCity 20 7
+frames 30
+walk up 2
+frames 40
+walk up 4
+press LEFT 2 10
+mash A 40 30
+mash B 10 30
+flag FLAG_GOT_KENYA
+state
+# On to Route 35.
+walk up 4
+frames 60
+walk up 2
+shot
+# Deliver Kenya to the sleepy man on Route 31 (19,7).
+warp Route31 19 9
+frames 60
+walk up 1
+press UP 2 10
+mash A 60 30
+mash B 10 30
+flag FLAG_GAVE_KENYA
+flag FLAG_GOT_TM50_FROM_ROUTE31_MAN
+state
+# Back to Randy for the HP UP.
+warp GoldenrodCity 20 7
+frames 30
+walk up 2
+frames 40
+walk up 4
+press LEFT 2 10
+mash A 30 30
+mash B 10 30
+flag FLAG_GOT_HP_UP_FROM_RANDY
+# The TM04 ball at (15,16), from (15,17).
+warp Route35 15 19
+frames 60
+walk up 2
+press UP 2 10
+mash A 10 30
+mash B 6 30
+flag FLAG_ITEM_ROUTE35_TM04
+# The Route 36 guard: step onto his trigger (19,1) and get turned back.
+warp Route35 19 4
+frames 60
+walk up 3
+mash B 30 30
+state
+# The National Park gate: the officer turns the player back.
+warp Route35 4 7
+frames 30
+walk up 2
+frames 60
+walk right 1
+walk up 7
+mash B 30 30
+state
+# Last, as the battle is left running: Camper Elliot (10,20) looks down 3 tiles: step into his sight from the east.
+warp Route35 11 23
+frames 60
+walk left 1
+frames 60
+mash A 6 60
+wait battle-menu
+shot
+r16 gBattleMons+0x58
+r8 gBattleMons+0x82

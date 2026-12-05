@@ -2,6 +2,21 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Route 35 (built 2026-12-04)
+
+**Scope chosen by the project owner:**
+- The whole route, the Goldenrod gate (now open) and the National Park gate. The Park and the Bug-Catching Contest are the next area.
+- Crystal's nine trainers at +8 levels (Whitney's range), each with VS Seeker rematches; Bug Catcher Arnie, Crystal's phone-rematch trainer, gets Crystal's later teams. Officer Dirk battles at any time.
+- Randy's errand: he gives KENYA, a level 18 Spearow (`src/kenya.c`, OT RANDY, no real mail: the letter is only in the text). The sleepy man on Route 31 takes Kenya and gives TM50; Randy then gives an HP UP. Gen 3's TM50 is Overheat and the Route 35 TM is TM04 Calm Mind (the same-number rule). Check it all with `tools/scenarios/route35.txt`.
+- Wild grass and pond tables (+8), Headbutt trees (Route +8).
+
+**Closed or placeholder:**
+- The National Park gate's officer turns the player back (VAR_TEMP_1 trigger at (5,2)).
+- A guard at the top of the route turns the player back from Route 36 (trigger at (19,1)); remove him and add the north connection when Route 36 is built.
+- No fruit tree (no berry trees yet).
+- Firebreather Walt uses the BURGLAR class and portrait and walks as OBJ_EVENT_GFX_POKE_MANIAC; Officer Dirk is a PKMN RANGER with the policeman sprite, like Officer Keith.
+- The west bank beyond the pond needs Surf, as in Crystal.
+
 ## Goldenrod City (built 2026-12-03)
 
 **Scope chosen by the project owner:**
@@ -12,7 +27,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **Closed or placeholder:**
 - Radio Tower, the Underground (both huts) and the Magnet Train station are locked doors with sign text. The Radio Tower uses Celadon's condo style, and no Magnet Train rails are drawn.
-- The Route 35 gate officer turns the player back (a VAR_TEMP_1 trigger at (5,2)).
 - Bill is away from his family's house until Ecruteak.
 - The Flower Shop has no Squirtbottle until Route 36 is built.
 - Whitney's battle portrait is TRAINER_PIC_LASS. Her overworld sprite (OBJ_EVENT_GFX_WHITNEY) is drawn.
@@ -49,7 +63,8 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - One `sHeadbuttMaps` entry per map, each with its own level bonus. The lists hold Crystal's level 10, and the level is 10 plus the map's LEVEL_BONUS.
 - You press A on a tree; there is no party-menu field move. The screen shakes instead of the tree wobbling.
 - **Done:** Ilex Forest (Forest +8), Azalea (Town +8), Route 33 (Town +8), Route 46 (Canyon +0), Routes 29–31 (Route +0/+1/+2), Route 32 (Kanto +6), Route 34 (Route +8). Heracross is catchable, but only from rare trees.
-- **To add as maps are built:** Routes 35–39 (Route), 42 (Town), 43 and the Lake of Rage (Lake), 44–45 (Canyon).
+- **Also done:** Route 35 (Route +8).
+- **To add as maps are built:** Routes 36–39 (Route), 42 (Town), 43 and the Lake of Rage (Lake), 44–45 (Canyon).
 
 ## Ruins of Alph (parked on 2026-12-02)
 

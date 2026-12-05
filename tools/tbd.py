@@ -39,8 +39,9 @@ Looking things up
     offsetof TYPE [FIELD...]        struct offsets/sizes as the game compiles them
 
 Checking maps
-    lint [MAP...|all]               doors without warps, no way out, people on solid tiles, triggers
-                                    you can walk around (default: the maps this project changed)
+    lint [MAP...|all]               doors without warps, no way out, people on solid tiles or in
+                                    front of a PC, triggers you can walk around (default: the maps
+                                    this project changed)
     compare MAP                     terrain against Crystal's map; renders/MAP_vs_crystal.png
 
 Editing
@@ -345,7 +346,10 @@ def cmd_rebuild_all(a: argparse.Namespace) -> int:
             rc, log = make(quiet=True, log_name=f'build-{name}.log')
             if rc == 0:
                 os.makedirs(ROMS, exist_ok=True)
-                shutil.copy(game('pokefirered.gba'), debug_rom(name))
+                # a new file, not an overwrite: an mGBA app playing this ROM maps the old file
+                # into memory, and rewriting it under the running game can crash it
+                shutil.copy(game('pokefirered.gba'), debug_rom(name) + '.tmp')
+                os.replace(debug_rom(name) + '.tmp', debug_rom(name))
                 write_syms(debug_rom(name, 'sym'))
                 built.append(name)
                 print(f'ok      pokefirered-debug-{name}.gba')
@@ -749,7 +753,7 @@ def cmd_mapinfo(a: argparse.Namespace) -> int:
 # open, no way out, people standing on furniture, triggers you can walk around)
 
 MB_WARPS = set(range(0x60, 0x72))      # MB_CAVE_DOOR .. MB_UNION_ROOM_WARP: tiles a warp can fire on
-MB_WARP_DOOR, MB_COUNTER = 0x69, 0x80
+MB_WARP_DOOR, MB_COUNTER, MB_PC = 0x69, 0x80, 0x83
 OUTDOORS = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE')
 MB_JUMPS = {0x38: (1, 0), 0x39: (-1, 0), 0x3A: (0, -1), 0x3B: (0, 1)}   # MB_JUMP_EAST/WEST/NORTH/SOUTH
 STEPS = ((1, 0), (-1, 0), (0, 1), (0, -1))
@@ -867,6 +871,8 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
             continue                         # FireRed itself places some cut trees in the next map
         if not g.free[p] and 'ITEM_BALL' not in o.get('graphics_id', '') and 'BOULDER' not in o.get('graphics_id', ''):
             problems.append(f'{what} stands on a solid tile at {p}')
+        if g.mb.get((p[0], p[1] - 1)) == MB_PC:
+            problems.append(f'{what} at {p} stands in front of the PC: the player cannot use it')
         if o.get('script') in (None, '0x0', '0', 'NULL') or not anywhere:
             continue
         near = {(p[0] + dx * k, p[1] + dy * k) for dx, dy in STEPS for k in (1, 2)
@@ -1409,8 +1415,8 @@ def game_state(emu: Emu, flags: Iterable[str] = (), vars_: Iterable[str] = (), v
     for m in emu.party():
         st['party'].append({'species': species.get(m['species'], m['species']), 'nickname': m['nickname'],
                             'level': m['level'], 'hp': f"{m['hp']}/{m['max_hp']}",
-                            'item': items.get(m['item'], m['item']) if m['item'] else None,
-                            'moves': [moves.get(v, v) for v in m['moves']]})
+                            'item': items.get(m['item'], str(m['item'])) if m['item'] else None,
+                            'moves': [moves.get(v, str(v)) for v in m['moves']]})
     st['kanto_badges'] = [i for i in range(1, 9) if fl.get(f'FLAG_BADGE0{i}_GET') is not None and emu.flag(fl[f'FLAG_BADGE0{i}_GET'])]
     st['johto_badges'] = [i for i in range(1, 9) if fl.get(f'FLAG_JOHTO_BADGE0{i}_GET') is not None and emu.flag(fl[f'FLAG_JOHTO_BADGE0{i}_GET'])]
     st['flags'] = {}
@@ -1560,12 +1566,18 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
         # function of that name; whichever one is running means the same thing.
         want = {x | 1 for x in emu.addrs(handler)}
         text_wait = {x | 1 for x in emu.addrs('CompleteOnInactiveTextPrinter2')}   # one per controller too
-        start = emu.frame()
+        start = still = emu.frame()
+        last = None
         while (now := emu.r32('gBattlerControllerFuncs')) not in want:
             if emu.frame() - start > limit:
                 die(f'no {args[0]} within {limit} frames')
-            if now in text_wait:              # a message waiting for a button ("Wild PIDGEY appeared!")
+            if now != last:
+                last, still = now, emu.frame()
+            # A message waiting for a button: the controller's own ("Wild PIDGEY appeared!"), or the
+            # battle engine's while the controller idles ("CAMPER ELLIOT would like to battle!").
+            if now in text_wait or emu.frame() - still > 90:
                 emu_run_line(emu, 'press B 4 10')
+                still = emu.frame()
             else:
                 emu.raw('frames 10')
         return f'{args[0]} at frame {emu.frame()}'
@@ -2265,6 +2277,7 @@ LEVEL_BONUS = {
     "MAP_RUINS_OF_ALPH_INNER_CHAMBER": 7,
     "MAP_ILEX_FOREST": 8,
     "MAP_ROUTE34": 8,
+    "MAP_ROUTE35": 8,
 }
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
@@ -2801,6 +2814,7 @@ GENERATORS = {
     'ruins_of_alph': 'ruins',
     'ilex_forest': 'ilex',
     'route34': 'route34',
+    'route35': 'route35',
     'goldenrod': 'goldenrod',
     'goldenrod_gym': 'goldenrod',
     'goldenrod_game_corner': 'goldenrod',
