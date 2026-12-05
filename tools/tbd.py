@@ -40,8 +40,8 @@ Looking things up
 
 Checking maps
     lint [MAP...|all]               doors without warps, no way out, people on solid tiles or in
-                                    front of a PC, triggers you can walk around (default: the maps
-                                    this project changed)
+                                    front of a PC or wall map, triggers you can walk around
+                                    (default: the maps this project changed)
     compare MAP                     terrain against Crystal's map; renders/MAP_vs_crystal.png
 
 Editing
@@ -113,6 +113,14 @@ def read(path: str) -> str:
 def write(path: str, text: str) -> None:
     with open(path, 'w', encoding='utf-8') as f:
         f.write(text)
+
+
+def write_config(path: str, text: str) -> None:
+    """Write config.h a second after the last build's objects. make (3.81 on macOS) compares
+    whole seconds, so objects compiled in the same second as a switch of debug start count as
+    up to date: a debug start_menu.o once went into the normal ROM (undefined OpenCheatsMenu)."""
+    time.sleep(1.1)
+    write(path, text)
 
 
 def render_path(name: str) -> str:
@@ -342,7 +350,7 @@ def cmd_rebuild_all(a: argparse.Namespace) -> int:
             off = f'//#define DEBUG_START_AT_{define}\n'
             if original.count(off) != 1:
                 die(f'config.h should contain exactly one line {off.strip()!r}')
-            write(config, original.replace(off, off[2:]))
+            write_config(config, original.replace(off, off[2:]))
             rc, log = make(quiet=True, log_name=f'build-{name}.log')
             if rc == 0:
                 os.makedirs(ROMS, exist_ok=True)
@@ -361,7 +369,7 @@ def cmd_rebuild_all(a: argparse.Namespace) -> int:
                 if not a.keep_going:
                     break
     finally:
-        write(config, original)
+        write_config(config, original)
     commented = len(re.findall(r'^//#define DEBUG_START_AT_', read(config), re.M))
     if commented != len(DEBUG_STARTS):
         print(f'WARNING config.h has {commented} commented debug starts, expected {len(DEBUG_STARTS)}')
@@ -753,7 +761,8 @@ def cmd_mapinfo(a: argparse.Namespace) -> int:
 # open, no way out, people standing on furniture, triggers you can walk around)
 
 MB_WARPS = set(range(0x60, 0x72))      # MB_CAVE_DOOR .. MB_UNION_ROOM_WARP: tiles a warp can fire on
-MB_WARP_DOOR, MB_COUNTER, MB_PC = 0x69, 0x80, 0x83
+MB_WARP_DOOR, MB_COUNTER = 0x69, 0x80
+MB_USED_FROM_BELOW = {0x83: 'PC', 0x85: 'Town Map'}      # MB_PC, MB_REGION_MAP
 OUTDOORS = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE')
 MB_JUMPS = {0x38: (1, 0), 0x39: (-1, 0), 0x3A: (0, -1), 0x3B: (0, 1)}   # MB_JUMP_EAST/WEST/NORTH/SOUTH
 STEPS = ((1, 0), (-1, 0), (0, 1), (0, -1))
@@ -871,8 +880,9 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
             continue                         # FireRed itself places some cut trees in the next map
         if not g.free[p] and 'ITEM_BALL' not in o.get('graphics_id', '') and 'BOULDER' not in o.get('graphics_id', ''):
             problems.append(f'{what} stands on a solid tile at {p}')
-        if g.mb.get((p[0], p[1] - 1)) == MB_PC:
-            problems.append(f'{what} at {p} stands in front of the PC: the player cannot use it')
+        if g.mb.get((p[0], p[1] - 1)) in MB_USED_FROM_BELOW:
+            problems.append(f'{what} at {p} stands in front of the {MB_USED_FROM_BELOW[g.mb[p[0], p[1] - 1]]}: '
+                            'the player cannot use it')
         if o.get('script') in (None, '0x0', '0', 'NULL') or not anywhere:
             continue
         near = {(p[0] + dx * k, p[1] + dy * k) for dx, dy in STEPS for k in (1, 2)
@@ -2815,6 +2825,7 @@ GENERATORS = {
     'ilex_forest': 'ilex',
     'route34': 'route34',
     'route35': 'route35',
+    'townmap': 'townmap',
     'goldenrod': 'goldenrod',
     'goldenrod_gym': 'goldenrod',
     'goldenrod_game_corner': 'goldenrod',

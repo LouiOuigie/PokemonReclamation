@@ -2,6 +2,22 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Johto Town Map (built 2026-12-04)
+
+- In Johto, the Town Map (wall maps, the TOWN MAP item) shows Johto: Crystal's Pokegear map drawn
+  cell for cell in FireRed's Town Map tiles. Kanto and the Sevii Islands are as before.
+- `tools/tbd.py gen townmap` (`tools/gen/townmap.py`) writes the picture
+  (`graphics/region_map/johto.bin`), which grid cell is which place
+  (`src/data/region_map/region_map_layout_johto.h`) and the places' boxes in
+  `region_map_sections.json`. Road cells go to the route that reaches them first along the
+  roads, from Crystal's one landmark point per route. **Rerun it after adding a Johto MAPSEC**
+  (they go before `MAPSEC_ONE_ISLAND`); a place shows on the map once its MAPSEC exists.
+- Deferred: Fly destinations in Johto (until Fly is in reach); visited/unvisited colours for
+  Johto towns and dungeons (no world-map flags yet, so every name shows as a route and every
+  dungeon icon as unvisited); dungeon previews (A on a dungeon) are off in Johto; no switching
+  between the Johto and Kanto maps; the coastline is blocky, cell by cell like Crystal's.
+- Scenario: `tools/scenarios/townmap.txt`.
+
 ## Route 35 (built 2026-12-04)
 
 **Scope chosen by the project owner:**

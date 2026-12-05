@@ -1,0 +1,42 @@
+# The Town Map: Johto's in Johto, Kanto's in Kanto. Read from a Pokemon Center's wall map.
+# The wall map first says A TOWN MAP.; the next A opens it.
+# Run:  tools/tbd.py emu run route34 --script tools/scenarios/townmap.txt --no-save --sheet --video
+# Expect:
+#   - shot 1: the Johto map (from Crystal's), the player's icon on Goldenrod City, the top bar
+#     says GOLDENROD CITY and there is no switch-map button.
+#   - shot 2: the cursor moved up 3 onto Route 35 (the top bar says ROUTE 35).
+#   - shot 3: the cursor on Violet City, with SPROUT TOWER as the second name.
+#   - shot 4: Viridian's wall map is still Kanto's.
+boot
+warp GoldenrodCity_PokemonCenter_1F 12 3
+frames 30
+walk up 1
+press UP 2 10
+press A 4 40
+clip
+mash A 3 40
+frames 90
+shot
+press UP 4 20
+press UP 4 20
+press UP 4 20
+frames 20
+shot
+press RIGHT 4 20
+press RIGHT 4 20
+press RIGHT 4 20
+press RIGHT 4 20
+press UP 4 20
+frames 20
+shot
+clip end
+press B 4 120
+mash B 4 30
+warp ViridianCity_PokemonCenter_1F 12 3
+frames 30
+walk up 1
+press UP 2 10
+press A 4 40
+mash A 3 40
+frames 90
+shot
