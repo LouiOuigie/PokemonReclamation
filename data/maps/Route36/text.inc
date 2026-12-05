@@ -138,7 +138,3 @@ Route36_Text_TrainerTips2::
     .string "It is convenient for exploring\n"
     .string "caves and other landmarks.$"
 
-Route36_Text_Route37Closed::
-    .string "Sorry, ROUTE 37 is closed.\p"
-    .string "The road north is being worked on.\p"
-    .string "Please come back later.$"

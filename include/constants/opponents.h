@@ -924,7 +924,11 @@
 #define TRAINER_POKEFAN_BEVERLY_2                875
 #define TRAINER_POKEFAN_BEVERLY_3                876
 
-#define NUM_TRAINERS                             877
+// Route 37. Crystal's levels +8 (docs/adr/0004). Crystal's two ANN & ANNE trainers are one double battle.
+#define TRAINER_PSYCHIC_GREG                             877
+#define TRAINER_TWINS_ANN_AND_ANNE                       878
+
+#define NUM_TRAINERS                             879
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

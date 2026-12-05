@@ -251,8 +251,8 @@
 #define FLAG_ITEM_NATIONAL_PARK_TM28 0x0E8 // PokemonTBD
 #define FLAG_ITEM_NATIONAL_PARK_PARLYZ_HEAL 0x0E9 // PokemonTBD
 #define FLAG_GOT_QUICK_CLAW_FROM_PARK_TEACHER 0x0EA // PokemonTBD
-#define FLAG_0x0EB               0x0EB
-#define FLAG_0x0EC               0x0EC
+#define FLAG_GOT_MAGNET_FROM_SUNNY 0x0EB // PokemonTBD
+#define FLAG_MET_SUNNY            0x0EC // PokemonTBD
 #define FLAG_0x0ED               0x0ED
 #define FLAG_0x0EE               0x0EE
 #define FLAG_0x0EF               0x0EF
@@ -1076,7 +1076,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE34_RARE_CANDY                                       (FLAG_HIDDEN_ITEMS_START +  43)
 #define FLAG_HIDDEN_ITEM_ROUTE34_SUPER_POTION                                       (FLAG_HIDDEN_ITEMS_START +  44)
 #define FLAG_HIDDEN_ITEM_NATIONAL_PARK_FULL_HEAL                                 (FLAG_HIDDEN_ITEMS_START +  45)
-#define FLAG_HIDDEN_ITEM_UNUSED_0x2E                                       (FLAG_HIDDEN_ITEMS_START +  46)
+#define FLAG_HIDDEN_ITEM_ROUTE37_ETHER                                     (FLAG_HIDDEN_ITEMS_START +  46)
 #define FLAG_HIDDEN_ITEM_CELADON_CITY_PP_UP                                (FLAG_HIDDEN_ITEMS_START +  47)
 #define FLAG_HIDDEN_ITEM_VERMILION_CITY_MAX_ETHER                          (FLAG_HIDDEN_ITEMS_START +  48)
 #define FLAG_HIDDEN_ITEM_CERULEAN_CITY_RARE_CANDY                          (FLAG_HIDDEN_ITEMS_START +  49)

@@ -638,6 +638,10 @@ static const struct RematchData sRematches[] = {
       MAP(MAP_NATIONAL_PARK) },
    { {TRAINER_LASS_KRISE, TRAINER_LASS_KRISE},
       MAP(MAP_NATIONAL_PARK) },
+   { {TRAINER_PSYCHIC_GREG, TRAINER_PSYCHIC_GREG},
+      MAP(MAP_ROUTE37) },
+   { {TRAINER_TWINS_ANN_AND_ANNE, TRAINER_TWINS_ANN_AND_ANNE},
+      MAP(MAP_ROUTE37) },
 };
 
 static const u8 sMovementScript_Wait48[] = {

@@ -985,6 +985,8 @@ gStdScriptsEnd::
 	.include "data/maps/Route36_RuinsOfAlphGate/text.inc"
 	.include "data/maps/NationalPark/text.inc"
 	.include "data/maps/NationalPark_BugContest/text.inc"
+	.include "data/maps/Route37/scripts.inc"
+	.include "data/maps/Route37/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"

@@ -226,20 +226,3 @@ Route36_EventScript_TrainerTips1::
 Route36_EventScript_TrainerTips2::
 	msgbox Route36_Text_TrainerTips2, MSGBOX_SIGN
 	end
-
-@ Route 37 is not built yet (triggers on row 1, beside the sign and the guard); remove the guard, his triggers and add the north connection when it is.
-Route36_EventScript_Route37Guard::
-	msgbox Route36_Text_Route37Closed, MSGBOX_NPC
-	end
-
-Route36_EventScript_Route37GuardStop::
-	lockall
-	applymovement LOCALID_ROUTE36_ROUTE37_GUARD, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	msgbox Route36_Text_Route37Closed
-	closemessage
-	applymovement LOCALID_ROUTE36_ROUTE37_GUARD, Common_Movement_WalkInPlaceFasterDown
-	applymovement OBJ_EVENT_ID_PLAYER, Route34_Movement_StepBack
-	waitmovement 0
-	releaseall
-	end

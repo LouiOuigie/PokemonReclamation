@@ -12861,3 +12861,27 @@ static const struct TrainerMonItemDefaultMoves sParty_PokefanBeverly3[] = {
         .heldItem = ITEM_ORAN_BERRY,  // Crystal's BERRY
     },
 };
+
+static const struct TrainerMonNoItemCustomMoves sParty_PsychicGreg[] = {
+    {
+        .iv = 0,
+        .lvl = 25,
+        .species = SPECIES_DROWZEE,
+        .moves = {MOVE_HYPNOSIS, MOVE_DISABLE, MOVE_DREAM_EATER, MOVE_NONE},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_TwinsAnnAndAnne[] = {
+    {
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_CLEFAIRY,
+        .moves = {MOVE_GROWL, MOVE_ENCORE, MOVE_DOUBLE_SLAP, MOVE_METRONOME},
+    },
+    {
+        .iv = 0,
+        .lvl = 24,
+        .species = SPECIES_JIGGLYPUFF,
+        .moves = {MOVE_SING, MOVE_DEFENSE_CURL, MOVE_POUND, MOVE_DISABLE},
+    },
+};
