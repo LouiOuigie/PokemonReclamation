@@ -1,0 +1,207 @@
+"""Union Cave generator."""
+import re
+from collections.abc import Sequence
+from gen.common import layout_entry, layouts_json_upsert, write_layout_bins
+from tbd import CRYSTAL, crystal_collision, read
+
+# ---------------------------------------------------------------------------------------------
+# gen_union_cave
+
+# Crystal's three floors cell for cell (Crystal (x, y) is our (x, y), each floor 20x36), drawn
+# with FireRed's cave tiles (General + Cave, as Victory Road) and General's pond water.
+#
+# Crystal draws its caves as raised floors ringed by rock, set in a lower floor that runs out to
+# the map's edge. Most of that lower floor can't be reached (it is scenery, walkable only in the
+# collision table), so the floor here is what a player can actually reach: a flood from the warps
+# under Crystal's movement rules. Crystal's UP_WALL is a wall along a cell's top edge (no stepping
+# between it and the cell above); FireRed has no edge walls, so an UP_WALL cell with floor or
+# water above becomes solid, a cliff face below the upper floor.
+#
+# Everything not reached is rock. Rock touching the floor is a rim facing it (Victory Road's
+# tiles, picked from which neighbours are floor); a lone solid cell inside the floor, or a wall
+# one cell thick, is a boulder; rock further out is the cave's rock top.
+
+FLOORS = {  # our layout: (Crystal map, down-ladder warps, up-ladder warps)
+    'UnionCave_1F': ('UnionCave1F', [(5, 19), (3, 33)], []),
+    'UnionCave_B1F': ('UnionCaveB1F', [(17, 31)], [(7, 19), (3, 33)]),
+    'UnionCave_B2F': ('UnionCaveB2F', [], [(5, 3)]),
+}
+
+WALK = 0x3000                 # elevation 3, no collision
+WATER = 0x1000                # elevation 1 (surfing)
+SOLID = 0x0400                # collision, elevation 0
+
+FLOOR, ROCK_TOP, BOULDER, BOULDERS = 0x281, 0x291, 0x282, 0x283
+DOWN_LADDER, UP_LADDER, LADDER_TOP = 0x2AF, 0x297, 0x28E
+EXIT, EXIT_MAT, MAT_LEFT, MAT_RIGHT = 0x287, 0x2C9, 0x2C8, 0x2CA     # south arrow warp, mouth
+JUMP_EAST = 0x2A9
+# rim: which sides (n, s, e, w) are floor -> metatile (Victory Road's)
+RIM = {'s': 0x299, 'n': 0x289, 'e': 0x292, 'w': 0x290,
+       'se': 0x29A, 'sw': 0x298, 'ne': 0x28A, 'nw': 0x288}
+RIM_DIAGONAL = {'se': 0x29B, 'sw': 0x29C, 'ne': 0x2A3, 'nw': 0x2A4}   # only a corner is floor
+# General's pond: which sides are land -> metatile (rocky lip on the far and side banks; the
+# near bank, land to the south, has none in FireRed)
+SHORE = {'': 0x12B, 'n': 0x123, 'nw': 0x120, 'ne': 0x121, 'w': 0x12A, 'e': 0x12C,
+         's': 0x12B, 'sw': 0x12A, 'se': 0x12C}
+SHORE_INNER = {'ne': 0x130, 'nw': 0x131}                               # only a corner is land
+
+N, S, E, W = (0, -1), (0, 1), (1, 0), (-1, 0)
+
+
+def crystal_warps(cmap: str) -> list[tuple[int, int]]:
+    return [(int(x), int(y)) for x, y in
+            re.findall(r'warp_event\s+(\d+),\s+(\d+)', read(f'{CRYSTAL}/maps/{cmap}.asm'))]
+
+
+def crystal_rocks(cmap: str, w: int) -> set[tuple[int, int]]:
+    """Cells Crystal draws as a round rock (its cave tiles $0C $0D $1C $1D)."""
+    meta = open(f'{CRYSTAL}/data/tilesets/cave_metatiles.bin', 'rb').read()
+    blk = open(f'{CRYSTAL}/maps/{cmap}.blk', 'rb').read()
+    out = set()
+    for i, b in enumerate(blk):
+        for qx in (0, 1):
+            for qy in (0, 1):
+                t = [meta[b * 16 + (2 * qy + dy) * 4 + 2 * qx + dx] for dy in (0, 1) for dx in (0, 1)]
+                if t == [0x0C, 0x0D, 0x1C, 0x1D]:
+                    out.add((2 * (i % (w // 2)) + qx, 2 * (i // (w // 2)) + qy))
+    return out
+
+
+def reachable(coll: dict[tuple[int, int], str], starts: list[tuple[int, int]]) -> set[tuple[int, int]]:
+    """Cells a player reaches from STARTS under Crystal's rules (walls, UP_WALL edges, ledges that
+    hop right, surfing allowed)."""
+    def step(p: tuple[int, int], d: tuple[int, int]) -> tuple[int, int] | None:
+        q = (p[0] + d[0], p[1] + d[1])
+        if coll[p] == 'HOP_RIGHT' and d == E:
+            return (p[0] + 2, p[1])
+        if q not in coll or coll[q] == 'WALL' or 'HOP' in coll[q] and d == W:
+            return None
+        if d == S and coll[q] == 'UP_WALL' or d == N and coll[p] == 'UP_WALL':
+            return None
+        return q
+    seen, todo = set(starts), list(starts)
+    while todo:
+        p = todo.pop()
+        for d in (N, S, E, W):
+            q = step(p, d)
+            if q is not None and q not in seen:
+                seen.add(q)
+                todo.append(q)
+    return seen
+
+
+def union_cave_floor(layout: str) -> tuple[list[list[int]], set[tuple[int, int]]]:
+    """The block grid of one floor, and the cells a player can stand on or surf."""
+    cmap, downs, ups = FLOORS[layout]
+    coll, ts = crystal_collision(cmap)
+    assert ts == 'CAVE'
+    w, h = max(x for x, _ in coll) + 1, max(y for _, y in coll) + 1
+    warps = crystal_warps(cmap)
+    reach = reachable(coll, warps)
+    water = {p for p in reach if coll[p] == 'WATER'}
+    floor = reach - water
+    cliffs = {p for p in floor if coll[p] == 'UP_WALL' and (p[0], p[1] - 1) in reach}
+    floor -= cliffs             # UP_WALL under floor or water: the cliff face below it
+    jumps = {(x + 1, y) for x, y in floor if coll[x, y] == 'HOP_RIGHT'}
+    assert all(coll[p] == 'WALL' and (p[0] + 1, p[1]) in floor for p in jumps)
+    ladder_tops = {(x, y - 1) for x, y in ups}
+    floor -= ladder_tops
+    open_ = floor | water | jumps            # the cells you stand or surf on
+    exits = [p for p in warps if coll[p] == 'WARP_CARPET_DOWN']
+    mats = {(x, y + 1) for x, y in exits}
+    assert set(warps) == set(downs) | set(ups) | set(exits), (cmap, warps)
+    assert all(coll[p] == 'LADDER' for p in downs + ups)
+
+    # Crystal's rocks beside the floor stay rocks, and the rims around them treat them as floor
+    rocks = {(x, y) for x, y in crystal_rocks(cmap, w) - open_
+             if any((x + dx, y + dy) in open_ for dx in (-1, 0, 1) for dy in (-1, 0, 1))}
+
+    def is_open(x: int, y: int) -> bool:
+        return (x, y) in open_ or (x, y) in rocks
+
+    def deep(x: int, y: int) -> bool:          # rock with no floor beside it, or off the map
+        return not (0 <= x < w and 0 <= y < h) or not any(
+            is_open(x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+
+    def sides(x: int, y: int, test) -> str:
+        return ''.join(k for k, (dx, dy) in (('n', N), ('s', S), ('e', E), ('w', W)) if test(x + dx, y + dy))
+
+    def rock(x: int, y: int) -> int:
+        if (x, y) in rocks:
+            return BOULDER
+        around = sides(x, y, is_open)
+        if not around:
+            diag = [k for k, dx, dy in (('ne', 1, -1), ('nw', -1, -1), ('se', 1, 1), ('sw', -1, 1)) if is_open(x + dx, y + dy)]
+            if not diag:
+                return ROCK_TOP
+            if len(diag) == 1:
+                return RIM_DIAGONAL[diag[0]]
+            common = set.intersection(*(set(k) for k in diag))       # se + sw: floor to the south
+            return RIM[common.pop()] if len(common) == 1 else BOULDERS
+        if (x, y) in cliffs:                     # Crystal's UP_WALL: the upper floor's edge
+            return RIM['s']
+        backed = any(deep(x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+        key = ''.join(sorted(around, key='nsew'.index))
+        if not backed or key not in RIM:         # a wall one cell thick: rubble
+            return BOULDERS
+        return RIM[key]
+
+    def shore(x: int, y: int) -> int:
+        land = lambda a, b: (a, b) not in water
+        key = ''.join(sorted(sides(x, y, land), key='nsew'.index))
+        key = {'ns': 'n', 'nse': 'ne', 'nsw': 'nw'}.get(key, key)
+        if key == '':
+            for k, dx in (('ne', 1), ('nw', -1)):
+                if land(x + dx, y - 1):
+                    return SHORE_INNER[k]
+        assert key in SHORE, ('pond shape', layout, x, y, key)
+        return SHORE[key]
+
+    rows = []
+    for y in range(h):
+        row = []
+        for x in range(w):
+            p = (x, y)
+            if p in downs:
+                b = WALK | DOWN_LADDER
+            elif p in ups:
+                b = WALK | UP_LADDER
+            elif p in ladder_tops:
+                b = SOLID | LADDER_TOP
+            elif p in exits:
+                b = WALK | EXIT
+            elif p in mats:
+                b = SOLID | EXIT_MAT
+            elif p in jumps:
+                b = SOLID | JUMP_EAST           # FireRed's ledges are solid; the jump crosses them
+            elif p in floor:
+                b = WALK | FLOOR
+            elif p in water:
+                b = WATER | shore(x, y)
+            else:
+                b = SOLID | rock(x, y)
+            row.append(b)
+        rows.append(row)
+    for x, y in mats:                    # the mouth's sides, where the wall runs on beside it
+        for dx, side in ((-1, MAT_LEFT), (1, MAT_RIGHT)):
+            if rows[y][x + dx] & 0x3FF == RIM['n']:
+                rows[y][x + dx] = SOLID | side
+    return rows, open_
+
+
+def gen_union_cave(argv: Sequence[str] = ()) -> None:
+    """Generate pokeTBD/data/layouts/UnionCave_1F, _B1F and _B2F (General + Cave tilesets).
+
+    Crystal's three floors read from its collision: the floor a player reaches, rock rims around
+    it, boulders, General's pond water with shoreline, whole ladders, the cave mouths.
+    """
+    for layout in FLOORS:
+        rows, open_ = union_cave_floor(layout)
+        letters = {FLOOR: '.', ROCK_TOP: ' ', BOULDER: 'o', BOULDERS: 'o', DOWN_LADDER: 'D', UP_LADDER: 'U',
+                   LADDER_TOP: '^', EXIT: 'X', EXIT_MAT: '_', JUMP_EAST: '>'}
+        print(layout)
+        for row in rows:
+            print(''.join(letters.get(b & 0x3FF, '~' if b >> 12 == 1 else '#') for b in row))
+        write_layout_bins(layout, rows, [SOLID | ROCK_TOP] * 4)
+        layouts_json_upsert([layout_entry(layout, 'LAYOUT_UNION_CAVE_' + layout.split('_')[1],
+                                          rows, 'gTileset_General', 'gTileset_Cave')])

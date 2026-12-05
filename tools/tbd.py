@@ -59,7 +59,7 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
-(sendoff, violetcity, azaleatown, ilexforest, route34 -> roms/pokefirered-debug-NAME.gba).
+(sendoff, violetcity, azaleatown, ilexforest, route34, route37 -> roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
@@ -94,7 +94,8 @@ BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build i
 ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
 DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
-                ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34')]
+                ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
+                ('ROUTE_37', 'route37')]
 
 
 class ToolError(Exception):
@@ -2569,15 +2570,25 @@ def render(name: str, w: int, h: int, ts: str, scale: int = 2) -> Image.Image:
 TERRAIN_LETTERS = {'walk': '.', 'grass': '"', 'water': '~', 'ledge': 'v', 'solid': '#'}
 
 
-def crystal_terrain(name: str) -> dict[tuple[int, int], str]:
-    """Terrain of a pokecrystal map, one entry per FireRed-sized cell (a Crystal block is 2x2 of
-    them): walk, grass, water, ledge or solid, from the tileset's collision and Crystal's
-    permission table."""
+def crystal_collision(name: str) -> tuple[dict[tuple[int, int], str], str]:
+    """Collision of a pokecrystal map, one entry per FireRed-sized cell (a Crystal block is 2x2 of
+    them): the tileset's raw COLL_ name (FLOOR, WALL, UP_WALL, LADDER, HOP_RIGHT, ...), and the
+    tileset name."""
     attrs = read(os.path.join(CRYSTAL, 'data/maps/attributes.asm'))
     m = re.search(rf'map_attributes {name}, (\w+),', attrs) or die(f'pokecrystal has no map {name}')
     w, h = map(int, re.search(rf'map_const {m.group(1)},\s+(\d+),\s+(\d+)',
                               read(os.path.join(CRYSTAL, 'constants/map_constants.asm'))).groups())
     ts = re.search(rf'^\s+map {name}, TILESET_(\w+),', read(os.path.join(CRYSTAL, 'data/maps/maps.asm')), re.M).group(1)
+    coll = [l.split(';')[0].replace('tilecoll', '').strip().split(', ')
+            for l in open(os.path.join(CRYSTAL, f'data/tilesets/{ts.lower()}_collision.asm'))
+            if l.strip().startswith('tilecoll')]
+    blk = open(os.path.join(CRYSTAL, 'maps', name + '.blk'), 'rb').read()
+    return {(2 * (i % w) + k % 2, 2 * (i // w) + k // 2): coll[b][k] for i, b in enumerate(blk[:w * h]) for k in range(4)}, ts
+
+
+def crystal_terrain(name: str) -> dict[tuple[int, int], str]:
+    """Terrain of a pokecrystal map, one entry per FireRed-sized cell: walk, grass, water, ledge or
+    solid, from the tileset's collision and Crystal's permission table."""
     values = {k: int(v, 16) for k, v in re.findall(r'DEF COLL_(\w+)\s+EQU \$(\w+)',
                                                      read(os.path.join(CRYSTAL, 'constants/collision_constants.asm')))}
     perm = re.findall(r'^\s+db (\w+)', read(os.path.join(CRYSTAL, 'data/collision/collision_permissions.asm')), re.M)
@@ -2588,11 +2599,7 @@ def crystal_terrain(name: str) -> dict[tuple[int, int], str]:
             return 'grass'
         p = perm[values[c] if c in values else int(c, 16)]
         return {'WATER_TILE': 'water', 'WALL_TILE': 'solid'}.get(p, 'walk')
-    coll = [[terrain(c) for c in l.split(';')[0].replace('tilecoll', '').strip().split(', ')]
-            for l in open(os.path.join(CRYSTAL, f'data/tilesets/{ts.lower()}_collision.asm'))
-            if l.strip().startswith('tilecoll')]
-    blk = open(os.path.join(CRYSTAL, 'maps', name + '.blk'), 'rb').read()
-    return {(2 * (i % w) + k % 2, 2 * (i // w) + k // 2): coll[b][k] for i, b in enumerate(blk[:w * h]) for k in range(4)}
+    return {p: terrain(c) for p, c in crystal_collision(name)[0].items()}
 
 
 def firered_terrain(rec: MapRecord) -> dict[tuple[int, int], str]:
@@ -2838,6 +2845,7 @@ GENERATORS = {
     'route35': 'route35',
     'route36': 'route36',
     'route37': 'route37',
+    'union_cave': 'unioncave',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',

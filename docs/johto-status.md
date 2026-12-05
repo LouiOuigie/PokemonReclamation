@@ -2,6 +2,23 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Union Cave (rebuilt 2026-12-05)
+
+**Scope chosen by the project owner:**
+- All three floors (`tools/tbd.py gen union_cave`) from Crystal's collision, cell for cell (Crystal (x, y) is our (x, y), each floor 20x36), drawn with FireRed's cave tiles (General + Cave, Victory Road's rims) and General's pond water with a rocky lip (as Cerulean Cave).
+- The floor is what a player can reach in Crystal: a flood from the warps under Crystal's rules. Crystal's unreachable lower floor is rock. Crystal's one-way cliff edges (UP_WALL, a wall on a cell's top edge) become a cliff face cell where there is floor or water above them; walls one cell thick become rubble.
+- Crystal's round rocks are FireRed boulders (solid). The Strength boulder on B1F (7,10) blocks the way from the Ruins mouth at (3,11), as in Crystal. B1F's ledge at (13,10..11) is jumped east.
+- The water on B1F and B2F needs Surf, as in Crystal; the ponds on 1F are scenery reached only by Surf too.
+- Every trainer, item ball, ladder, the cave mouths and the Lapras are at Crystal's spots. Up ladders are whole (a ladder top on the cell above). Warp ids kept, so Route 32, Route 33 and the Ruins of Alph needed no change.
+- Check it with `tools/scenarios/union-cave.txt`.
+
+**Not checked:** surfing (no debug team knows Surf) and pushing the boulder (no Strength).
+
+## Violet City trees beside the gate (fixed 2026-12-05)
+
+- The two cut-off trees at the west edge beside the Route 36 opening, rows 19-20 and 25-26, are whole tree ends and bushes now (hand-edited `data/layouts/VioletCity/map.bin`).
+- `map_data_rules.mk`: the maps object now depends on `data/layouts/*/*.bin`, so a hand-edited map.bin is rebuilt.
+
 ## Route 37 (built 2026-12-05)
 
 **Scope chosen by the project owner:**
@@ -138,7 +155,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
   - the scientists' "all four solved" lines;
   - whether a hole draws under the player's own tile.
 - Extend `check ruins` as each puzzle is finished.
-- Neither the Ruins nor Union Cave has been play-tested by the project owner yet.
+- The Ruins have not been play-tested by the project owner yet.
 
 ## The Theft and the PC
 
