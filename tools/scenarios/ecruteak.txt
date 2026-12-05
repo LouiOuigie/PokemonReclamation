@@ -1,0 +1,273 @@
+# Ecruteak City: the road up from Route 37, every door, BILL and his EEVEE, the ITEMFINDER, the
+# closed Gym, Silver and the hole in the Burned Tower, the beasts, Morty's invisible floor, the
+# Fog Badge, the Dance Theater's gift, and the sages at the Tin Tower.
+# Run:  tools/tbd.py emu run route37 --script tools/scenarios/ecruteak.txt --no-save --sheet
+# Expect:
+#   - Route 37's west lane leads up into Ecruteak City (18,35); shots 1-3 look over the city.
+#   - the house above the Lugia house has no door (as in Crystal): nothing to read, can't walk in.
+#   - each door leads in: Pokemon Center, Mart, Lugia house, Dance Theater, Itemfinder house,
+#     Gym, Burned Tower, Tin Tower entrance (state after each).
+#   - BILL (2,6) in the Pokemon Center goes home (FLAG_MET_BILL_IN_ECRUTEAK); in Goldenrod he
+#     gives an EEVEE level 25 (FLAG_GOT_EEVEE_FROM_BILL, party of 4).
+#   - the ITEMFINDER (FLAG_GOT_ITEMFINDER_IN_ECRUTEAK); the history book lies on the table.
+#   - the Gym's old man sends the player back to (4,17) before the beasts are released.
+#   - Silver battles at (11,9) of the Burned Tower (shot: his first POKEMON) to his own music (the
+#     two r32 values match), then the floor gives
+#     way and the player lands in B1F (10,9).
+#   - three steps up, the beasts cry and run (FLAG_RELEASED_THE_BEASTS); the music comes back
+#     (r32 shows 15, not 2147483663); EUSINE (his own sprite) talks and leaves in a fade to black;
+#     the ladder (7,15) leads up to 1F and its mat out to the city (5,6).
+#   - the Gym: in from the door, a step onto a pit at (4,12) drops the player back to (4,14);
+#     Morty (his own sprite) battles (shot: his HAUNTER, species 93 in the r16 after it),
+#     gives the FOGBADGE and TM30 (FLAG_JOHTO_BADGE04_GET, FLAG_GOT_TM30_FROM_MORTY).
+#   - the Dance Theater's gentleman holds back SURF until all five are beaten.
+#   - the Tin Tower sages push the player back from (4,7) to (4,8).
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+# Up from Route 37.
+warp Route37 8 2
+frames 30
+walk up 3
+frames 60
+state
+shot
+warp EcruteakCity 17 22
+frames 30
+shot
+warp EcruteakCity 8 12
+frames 30
+shot
+# Crystal's houses without a door (no warp, no sign): (5,17) is wall
+warp EcruteakCity 5 18
+frames 30
+press UP 2 10
+press A 4 30
+frames 60
+shot
+walk up 1
+state
+# The doors, each from the cell below it.
+warp EcruteakCity 23 28
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+shot
+# BILL, from his right.
+warp EcruteakCity_PokemonCenter_1F 3 6
+frames 30
+press LEFT 2 10
+press A 4 30
+mash B 90 20
+frames 60
+flag FLAG_MET_BILL_IN_ECRUTEAK
+warp EcruteakCity 30 22
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+warp EcruteakCity 5 22
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+warp EcruteakCity 23 22
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+shot
+# The Dance Theater's gentleman (7,10), from below: no SURF yet.
+warp EcruteakCity_DanceTheater 7 11
+frames 30
+press UP 2 10
+press A 4 30
+mash B 30 20
+flag FLAG_GOT_HM03_FROM_DANCE_THEATER
+warp EcruteakCity 13 28
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+# The ITEMFINDER (2,3), from below.
+warp EcruteakCity_ItemfinderHouse 2 4
+frames 30
+press UP 2 10
+press A 4 400
+mash A 3 400
+mash B 90 20
+frames 60
+flag FLAG_GOT_ITEMFINDER_IN_ECRUTEAK
+shot
+# The Tin Tower entrance, and its sages.
+warp EcruteakCity 18 12
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+warp EcruteakCity_TinTowerEntrance 4 9
+frames 30
+walk up 2
+mash B 30 20
+frames 60
+state
+# The Gym before the beasts: turned back.
+warp EcruteakCity 7 28
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+walk up 1
+mash B 30 20
+frames 60
+state
+# The Burned Tower: in through its door.
+warp EcruteakCity 5 6
+frames 30
+press UP 2 10
+walk up 1
+frames 300
+state
+shot
+# Silver: step next to him at (11,9). A fixed random seed, as for Morty.
+warp BurnedTower_1F 12 9
+w32 gRngValue 0x1234
+frames 200
+walk left 1
+mash B 20 30
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+# the music playing (song header) against Crystal's rival battle theme, MUS_VS_JOHTO_RIVAL (361)
+r32 gMPlayInfo_BGM
+r32 gSongTable+2888
+# Four POKEMON, each one EMBER (the 3rd move) with the ONE-HIT KO and NO DAMAGE cheats.
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 40 30
+frames 240
+mash B 60 30
+frames 300
+state
+flag FLAG_BEAT_BURNED_TOWER_RIVAL
+# B1F: three steps up to the beasts.
+shot
+walk up 3
+frames 900
+mash B 6 30
+frames 60
+flag FLAG_RELEASED_THE_BEASTS
+shot
+# the music is back (status 15: no 0x80000000 'paused' bit), then down to EUSINE (10,12): he
+# talks, the screen goes dark and he is gone
+r32 gMPlayInfo_BGM+4
+walk down 5
+press DOWN 2 10
+press A 4 30
+mash B 70 30
+frames 120
+shot
+# up the ladder (7,15) to 1F and out of the tower: the city at (5,6), not a black screen
+walk down 2
+walk left 3
+walk down 2
+frames 200
+state
+walk right 2
+press DOWN 2 10
+frames 400
+state
+shot
+# The Gym's invisible floor, walked into from the door (its trigger must leave the pits on): up
+# past SAGE PING (marked beaten), (4,13) is path and (4,12) a pit.
+warp EcruteakCity 7 28
+frames 30
+setflag TRAINER_SAGE_PING
+press UP 2 10
+walk up 1
+frames 120
+walk up 4
+walk up 1
+frames 120
+state
+# Morty (5,1), from below. A fixed random seed, so a Hypnosis or a miss can't add a turn
+# that the presses below don't expect (seed 0x7: no sleep; 0x1234 and 0x2 let GENGAR's
+# HYPNOSIS land).
+warp EcruteakCity_Gym 5 3
+w32 gRngValue 0x7
+frames 30
+walk up 1
+press UP 2 10
+press A 4 30
+mash B 90 20
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 40 30
+frames 240
+mash B 80 30
+frames 120
+flag FLAG_JOHTO_BADGE04_GET
+flag FLAG_GOT_TM30_FROM_MORTY
+state
+# BILL at home in Goldenrod (2,4), from below.
+warp GoldenrodCity_BillsFamilysHouse 2 5
+frames 30
+press UP 2 10
+press A 4 400
+mash A 4 400
+mash B 60 20
+frames 60
+flag FLAG_GOT_EEVEE_FROM_BILL
+state

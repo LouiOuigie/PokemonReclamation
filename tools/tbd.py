@@ -59,7 +59,8 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
-(sendoff, violetcity, azaleatown, ilexforest, route34, route37 -> roms/pokefirered-debug-NAME.gba).
+(sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38 ->
+roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
@@ -95,7 +96,7 @@ ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
 DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
-                ('ROUTE_37', 'route37')]
+                ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38')]
 
 
 class ToolError(Exception):
@@ -879,7 +880,8 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         what = f"object {i} ({o.get('graphics_id', '').replace('OBJ_EVENT_GFX_', '')})"
         if p not in g.mb:
             continue                         # FireRed itself places some cut trees in the next map
-        if not g.free[p] and 'ITEM_BALL' not in o.get('graphics_id', '') and 'BOULDER' not in o.get('graphics_id', ''):
+        # things that lie on a table or block the way on purpose may stand on solid tiles
+        if not g.free[p] and not any(k in o.get('graphics_id', '') for k in ('ITEM_BALL', 'BOULDER', 'POKEDEX')):
             problems.append(f'{what} stands on a solid tile at {p}')
         if g.mb.get((p[0], p[1] - 1)) in MB_USED_FROM_BELOW:
             problems.append(f'{what} at {p} stands in front of the {MB_USED_FROM_BELOW[g.mb[p[0], p[1] - 1]]}: '
@@ -1266,6 +1268,7 @@ def rom_symbols(rom: str) -> dict[str, list[int]]:
 
 # Offsets inside the game's structures (from `tbd.py offsetof`; re-check if global.h changes).
 SB1_POS, SB1_LOCATION, SB1_MONEY, SB1_FLAGS, SB1_VARS = 0x0, 0x4, 0x290, 0xEE0, 0x1000
+SB1_EXTRA_TRAINER_FLAGS = 0x3A94
 SB2_ENCRYPTION_KEY = 0xF20
 MON_SIZE, MON_LEVEL, MON_HP = 100, 84, 86
 OBJECT_EVENT_SIZE, OBJECT_EVENT_COORDS, PLAYER_AVATAR_OBJECT_ID, MAIN_CALLBACK2 = 36, 16, 5, 4
@@ -1477,7 +1480,7 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   read ADDR LEN | r8/r16/r32 ADDR | w8/w16/w32 ADDR VALUE   memory; ADDR may be a symbol (gPlayerParty+4)
   state                      decoded game state (map, position, party, money, badges)
   flag NAME | var NAME       one flag or var from flags.h / vars.h
-  setflag NAME | clearflag NAME   set a flag (skip ahead in a story: a badge, an event)
+  setflag NAME | clearflag NAME   set a flag (skip ahead in a story: a badge, an event; TRAINER_X: beaten)
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
   tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save --sheet
@@ -1594,9 +1597,16 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
                 emu.raw('frames 10')
         return f'{args[0]} at frame {emu.frame()}'
     if c in ('setflag', 'clearflag'):
-        fid = defines('include/constants/flags.h')[args[0]]
+        # A TRAINER_* name is that trainer's 'beaten' flag; trainers from MAX_TRAINERS_COUNT up keep
+        # theirs in SaveBlock1's extraTrainerFlags (battle_setup.c, HasTrainerBeenFought).
+        d = defines('include/constants/flags.h', 'include/constants/opponents.h')
         sb1 = emu.r32('gSaveBlock1Ptr')
-        a = sb1 + SB1_FLAGS + fid // 8
+        if args[0].startswith('TRAINER_') and d[args[0]] >= d['MAX_TRAINERS_COUNT']:
+            fid = d[args[0]] - d['MAX_TRAINERS_COUNT']
+            a = sb1 + SB1_EXTRA_TRAINER_FLAGS + fid // 8
+        else:
+            fid = d['TRAINER_FLAGS_START'] + d[args[0]] if args[0].startswith('TRAINER_') else d[args[0]]
+            a = sb1 + SB1_FLAGS + fid // 8
         b = emu.r8(a)
         emu.raw(f'w8 {a} {b | 1 << fid % 8 if c == "setflag" else b & ~(1 << fid % 8)}')
         return f'{args[0]}={c == "setflag"}'
@@ -2263,6 +2273,40 @@ def water_mons(table: tuple[int, list[tuple[int, str]]], bonus: int) -> Json:
     return {"encounter_rate": round(percent * 2.1), "mons": out}
 
 
+FR_ROD_RATES = {"Old": [70, 30], "Good": [60, 20, 20], "Super": [40, 40, 15, 4, 1]}
+
+
+def fishing_mons(gsc_map: str, bonus: int) -> Json | None:
+    """The map's Crystal fishing group (data/maps/maps.asm) onto FireRed's rod slots. Each rod's
+    species keep Crystal's rates as closely as its slots allow (fit); a time_group entry is its
+    day and night species at half the rate each (there is no clock yet)."""
+    name = gsc_map.replace("_", "")
+    m = re.search(r"map (\w+), .*?, (FISHGROUP_\w+)", "\n".join(
+        l for l in open(os.path.join(CRYSTAL, "data/maps/maps.asm")) if l.split(",")[0].strip().upper() == "MAP " + name))
+    if not m or m.group(2) == "FISHGROUP_NONE":
+        return None
+    consts = re.findall(r"const (FISHGROUP_\w+)", open(os.path.join(CRYSTAL, "constants/map_data_constants.asm")).read())
+    fish = open(os.path.join(CRYSTAL, "data/wild/fish.asm")).read()
+    groups = re.findall(r"fishgroup [^,]+, \.(\w+), +\.(\w+), +\.(\w+)", fish)
+    times = [re.findall(r"(\w+), +(\d+)", l) for l in
+             re.search(r"TimeFishGroups:\n(.*?)(?:\n\n|\Z)", fish, re.S).group(1).split("\n") if l.strip().startswith("db")]
+    out = []
+    for rod, label in zip(("Old", "Good", "Super"), groups[consts.index(m.group(2)) - 1]):
+        body = re.search(rf"^\.{label}:\n(.*?)(?:\n\n|\n\.)", fish, re.S | re.M).group(1)
+        target, levels, last = {}, {}, 0
+        for l in body.split("\n"):
+            e = re.match(r"\s*db +(\d+) percent(?: \+ 1)?, +(?:time_group (\d+)|(\w+), +(\d+))", l)
+            rate, last = int(e.group(1)) - last, int(e.group(1))
+            picks = [(sp, int(lv), rate / 2) for sp, lv in times[int(e.group(2))]] if e.group(2) else \
+                [(e.group(3), int(e.group(4)), rate)]
+            for sp, lv, r in picks:
+                target[sp] = target.get(sp, 0) + r
+                lo, hi = levels.get(sp, (lv + bonus, lv + bonus))
+                levels[sp] = (min(lo, lv + bonus), max(hi, lv + bonus))
+        out += fit(target, levels, FR_ROD_RATES[rod])
+    return {"encounter_rate": 20, "mons": out}
+
+
 def fit(target: dict[str, float], levels: dict[str, tuple[int, int]], rates: list[int]) -> list[Json]:
     given = {s: 0 for s in target}
     count = {s: 0 for s in target}
@@ -2300,6 +2344,11 @@ LEVEL_BONUS = {
     "MAP_ROUTE36": 8,
     "MAP_ROUTE37": 8,
     "MAP_NATIONAL_PARK": 8,
+    "MAP_BURNED_TOWER_1F": 8,
+    "MAP_BURNED_TOWER_B1F": 8,
+    "MAP_ROUTE38": 10,
+    "MAP_OLIVINE_CITY": 10,
+    "MAP_ROUTE39": 10,
 }
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
@@ -2313,7 +2362,8 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
     Usage: tools/tbd.py encounters <GSC_MAP_NAME> <FR_MAP_CONSTANT> <label>
     e.g. tools/tbd.py encounters ROUTE_29 MAP_ROUTE29 sRoute29
 
-    Grass, plus Crystal's water table when it has one (no fishing yet). Each species' target rate is its average rate across the
+    Grass (when the map has any), Crystal's water table and its fishing group (fishing_mons) when
+    it has them. Each species' target rate is its average rate across the
     three games and the three times of day (there is no clock yet), every species
     gets at least one slot (when there are more species than slots the rarest
     are dropped and reported), and the table is written into
@@ -2333,8 +2383,11 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
             if fr_map in CRYSTAL_DAY_ONLY:
                 times = times[:2]  # morning and day
             tables.append((percent, times))
-    if not tables:
-        sys.exit(f"no grass table for {gsc_map}")
+    bonus = LEVEL_BONUS.get(fr_map, 0)  # steeper level curve, see docs/adr/0004
+    water = wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map)
+    fishing = fishing_mons(gsc_map, bonus)
+    if not (tables or water or fishing):
+        sys.exit(f"no wild Pokemon for {gsc_map}")
     target, levels = {}, {}
     n = sum(len(times) for _, times in tables)
     for percent, times in tables:
@@ -2343,7 +2396,6 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
                 target[sp] = target.get(sp, 0) + rate / n
                 lo, hi = levels.get(sp, (lvl, lvl))
                 levels[sp] = (min(lo, lvl), max(hi, lvl))
-    bonus = LEVEL_BONUS.get(fr_map, 0)  # steeper level curve, see docs/adr/0004
     levels = {sp: (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
     dropped = []
     while len(target) > len(FR_LAND_RATES):  # more species than slots: drop the rarest
@@ -2351,27 +2403,33 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
         dropped.append((sp, round(target.pop(sp), 2)))
     if dropped:
         print(f"{fr_map}: no slot for {dropped} (rarest species; check they appear on a nearby map)")
-    percent = max(p for p, _ in tables)
-    land = {"encounter_rate": round(percent * 2.1), "mons": fit(target, levels, FR_LAND_RATES)}
+    land = tables and {"encounter_rate": round(max(p for p, _ in tables) * 2.1),
+                       "mons": fit(target, levels, FR_LAND_RATES)}
 
     path = game("src", "data", "wild_encounters.json")
     data = json.load(open(path))
     enc = data["wild_encounter_groups"][0]["encounters"]
     enc[:] = [e for e in enc if e["map"] != fr_map]
-    water = wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map)
     for version in ("FireRed", "LeafGreen"):
-        entry = {"map": fr_map, "base_label": f"{label}_{version}", "land_mons": json.loads(json.dumps(land))}
+        entry = {"map": fr_map, "base_label": f"{label}_{version}"}
+        if land:
+            entry["land_mons"] = json.loads(json.dumps(land))
         if water:
             entry["water_mons"] = water_mons(water, bonus)
+        if fishing:
+            entry["fishing_mons"] = json.loads(json.dumps(fishing))
         enc.append(entry)
     if water:
         print("  water:", [(m["species"][8:], m["min_level"]) for m in water_mons(water, bonus)["mons"]])
+    if fishing:
+        print("  fishing:", [(m["species"][8:], m["min_level"]) for m in fishing["mons"]])
     with open(path, "w") as f:
         json.dump(data, f, indent=2)
         f.write("\n")
-    shown = {s: round(t, 1) for s, t in sorted(target.items(), key=lambda kv: -kv[1])}
-    print(f"{fr_map}: rate {land['encounter_rate']}, target % {shown}")
-    print("  slots:", [(m["species"][8:], m["min_level"], m["max_level"]) for m in land["mons"]])
+    if land:
+        shown = {s: round(t, 1) for s, t in sorted(target.items(), key=lambda kv: -kv[1])}
+        print(f"{fr_map}: rate {land['encounter_rate']}, target % {shown}")
+        print("  slots:", [(m["species"][8:], m["min_level"], m["max_level"]) for m in land["mons"]])
 
 
 # ---------------------------------------------------------------------------------------------
@@ -2846,6 +2904,18 @@ GENERATORS = {
     'route36': 'route36',
     'route37': 'route37',
     'union_cave': 'unioncave',
+    'ecruteak': 'ecruteak',
+    'ecruteak_interiors': 'ecruteak',
+    'eusine_sprite': 'ecruteak',
+    'morty_sprite': 'ecruteak',
+    'jasmine_sprite': 'olivine_sprite',
+    'miltank_sprite': 'olivine_sprite',
+    'ampharos_sprite': 'olivine_sprite',
+    'route38': 'olivine',
+    'route39': 'olivine',
+    'olivine': 'olivine',
+    'lighthouse_tiles': 'olivine',
+    'olivine_interiors': 'olivine',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',

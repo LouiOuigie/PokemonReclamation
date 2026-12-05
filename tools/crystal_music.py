@@ -647,6 +647,68 @@ PROFILES = {
                   }},
         },
     },
+    # Burned Tower on voicegroup173, Dark Cave's voices: nylon guitar for the
+    # short stabs and strings for the held notes, organ lead, fretless bass.
+    "firered-burnedtower": {
+        "midi_cfg": "-E -R50 -G173 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [17]},
+        "channels": {
+            "1": {"name": "Guitar / Strings", "volume": 64, "pan": 24,
+                  "velocity": {"base": 60, "per": 4},
+                  "rules": [
+                      {"fade": 0, "program": 48, "volume": 62},
+                      {"program": 24},
+                  ]},
+            "2": {"name": "Organ", "volume": 92, "pan": -8,
+                  "velocity": {"base": 52, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 17, "level_add": 6},
+                      {"program": 17},
+                  ]},
+            "3": {"name": "Bass", "volume": 92, "pan": 0,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 35},
+            # HiHat1 as in FIRERED_NOISE_TRACK.  Snare5 (vol 8 fade 2, freq $23
+            # = 524288/3/8 = 21845 Hz clock = gNoiseTable $16 = key 70).
+            "4": {"name": "Noise percussion", "volume": 80, "pan": 0,
+                  "drums": {
+                      "HiHat1": {"program": 126, "key": 79, "velocity": 81, "gate": 4},
+                      "Snare5": {"program": 126, "key": 70, "velocity": 81, "gate": 12},
+                  }},
+        },
+    },
+    # Olivine Lighthouse on voicegroup172 (Vermilion's, the seaside town):
+    # harp for the decaying counter-line, flute lead, PSG wave bass.
+    "firered-lighthouse": {
+        "midi_cfg": "-E -R50 -G172 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [73]},
+        "channels": {
+            "1": {"name": "Harp", "volume": 64, "pan": 24,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 46},
+            "2": {"name": "Flute", "volume": 100, "pan": 0,
+                  "velocity": {"base": 40, "per": 4},
+                  "program": 73},
+            # program 92 here is a two-cycle wave (09.pcm), so it sounds at the written key
+            "3": {"name": "Wave bass", "volume": 60, "pan": -16,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 92},
+            # Drumkit 0: Snare5/6/7 are vol 8 fade 2 hisses at freq $23/$25/$26
+            # = 21845 / 13107 / 10923 Hz clock = gNoiseTable $16 / $25 / $26
+            # = keys 70 / 67 / 66.  Triangle1 as in FIRERED_NOISE_TRACK.
+            "4": {"name": "Noise percussion", "volume": 80, "pan": 0,
+                  "drums": {
+                      "Triangle1": {"program": 127, "key": 72, "velocity": 81, "gate": 4},
+                      "Snare5": {"program": 126, "key": 70, "velocity": 81, "gate": 12},
+                      "Snare6": {"program": 126, "key": 67, "velocity": 81, "gate": 12},
+                      "Snare7": {"program": 126, "key": 66, "velocity": 81, "gate": 12},
+                  }},
+        },
+    },
 }
 
 

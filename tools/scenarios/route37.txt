@@ -1,5 +1,5 @@
 # Route 37: up from Route 36, Psychic Greg, the twins' double battle, Sunny's MAGNET, the hidden
-# ETHER, the ledges and the Ecruteak guard.
+# ETHER, the ledges and the road north into Ecruteak City.
 # Run:  tools/tbd.py emu run route34 --script tools/scenarios/route37.txt --no-save --sheet
 # Expect:
 #   - shot 1: the Route 36 / Route 37 seam (no guard on Route 36 any more); shot 2: Route 37's
@@ -7,7 +7,7 @@
 #   - Sunny (16,8) gives a MAGNET (FLAG_GOT_MAGNET_FROM_SUNNY).
 #   - the hidden ETHER at (4,2) is found (FLAG_HIDDEN_ITEM_ROUTE37_ETHER).
 #   - the ledge at (4,7) is jumped down from (4,6) to (4,8), and is a wall from below.
-#   - the guard turns the player back from row 1 to (8,2).
+#   - the west lane leads up off the top into Ecruteak City (18,34).
 #   - shot 3: Greg's DROWZEE, level 25 (species 96 at gBattleMons+0x58); he is beaten.
 #   - shot 4: ANN & ANNE as a double battle (gBattleTypeFlags bit 0; CLEFAIRY 35 and
 #     JIGGLYPUFF 39 at level 24, at gBattleMons+0x58 and +0x108), last as it is left running.
@@ -46,12 +46,11 @@ frames 30
 state
 walk up 1
 state
-# The Ecruteak guard: up the west lane to row 1.
+# The west lane north into Ecruteak City.
 warp Route37 8 4
 frames 30
-walk up 3
-mash B 20 30
-frames 30
+walk up 5
+frames 60
 state
 # Psychic Greg (6,6), from below.
 warp Route37 6 8

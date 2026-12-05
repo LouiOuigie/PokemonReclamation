@@ -1,0 +1,261 @@
+# Route 38, its Ecruteak gate, Route 39 and Moomoo Farm, Olivine City (Silver, Gold at the
+# Lighthouse door, the buildings), the Lighthouse up to Jasmine and AMPHY.
+# Run:  tools/tbd.py emu run route38 --script tools/scenarios/olivine.txt --no-save --sheet
+# Expect:
+#   - west out of Ecruteak (0,18) the road is open: Route 38's gate east face (39,8) leads into
+#     the gate and out its west door onto Route 38 (31,8); Route 38's west edge to Route 39.
+#   - the farmer (3,2) tells about MILTANK (FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO); the two ORAN
+#     BERRY balls (Route 38 (12,10), Route 39 (9,3)) and the debug start's one make three;
+#     MILTANK in the barn takes them (VAR_MOOMOO_BERRIES 1, 2, 3) and is healed
+#     (FLAG_HEALED_MOOMOO); the farmer's wife gives TM44 (FLAG_GOT_TM44_FROM_MOOMOO_FARM).
+#   - Route 39's south edge leads into Olivine City (19,0).
+#   - at (13,12) Silver walks out from the Gym, talks and leaves (VAR_MAP_SCENE_OLIVINE_CITY 1).
+#   - stepping up to the Lighthouse door (29,28), Gold calls out and runs in from out of view
+#     (shot: him on his way), battles (shot: his PIDGEOTTO, species 17), then walks back off the
+#     way he came (shot: gone; FLAG_HIDE_OLIVINE_CITY_GOLD, VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD 1).
+#   - the Lighthouse: in through its door; 1F's ladder (3,11) to 2F; 2F's pit (16,13) drops to
+#     1F (16,13); Jasmine on 6F explains AMPHY's sickness (FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS).
+#   - HM04 in the Cafe, the GOOD ROD, the Gym guide, the PC; the GOOD ROD hooks a KRABBY in the sea.
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+# Ecruteak's west road and the gate.
+warp EcruteakCity 1 18
+frames 30
+walk left 2
+frames 30
+state
+press LEFT 2 10
+walk left 1
+frames 120
+state
+shot
+walk left 11
+frames 120
+state
+shot
+# Route 38 to Route 39.
+warp Route38 1 9
+frames 30
+walk left 2
+frames 30
+state
+# The ORAN BERRY balls.
+warp Route38 12 11
+frames 30
+press UP 2 10
+press A 4 30
+mash B 16 20
+frames 60
+flag FLAG_ITEM_ROUTE38_ORAN_BERRY
+warp Route39 9 4
+frames 30
+press UP 2 10
+press A 4 30
+mash B 16 20
+frames 60
+flag FLAG_ITEM_ROUTE39_ORAN_BERRY
+# The farmer, from below.
+warp Route39 5 4
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+warp Route39_Farmhouse 3 3
+frames 30
+press UP 2 10
+press A 4 30
+mash B 20 30
+frames 60
+flag FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO
+# MILTANK, from below: three berries.
+warp Route39_Barn 3 4
+frames 30
+press UP 2 10
+press A 4 60
+press B 4 90
+press B 4 90
+press B 4 90
+press A 4 90
+press A 4 90
+mash B 8 60
+frames 60
+var VAR_MOOMOO_BERRIES
+press A 4 60
+press B 4 90
+press B 4 90
+press B 4 90
+press A 4 90
+press A 4 90
+mash B 8 60
+frames 60
+var VAR_MOOMOO_BERRIES
+press A 4 60
+press B 4 90
+press B 4 90
+press B 4 90
+press A 4 90
+press A 4 90
+frames 300
+mash B 10 60
+frames 60
+var VAR_MOOMOO_BERRIES
+flag FLAG_HEALED_MOOMOO
+shot
+# The farmer's wife (7,4), from her left.
+warp Route39_Farmhouse 6 4
+frames 30
+press RIGHT 2 10
+press A 4 30
+mash B 25 40
+frames 60
+flag FLAG_GOT_TM44_FROM_MOOMOO_FARM
+# Down into Olivine.
+warp Route39 10 34
+frames 30
+walk down 3
+frames 60
+state
+shot
+# Silver, at (13,12).
+warp OlivineCity 15 12
+frames 30
+walk left 2
+frames 200
+shot
+mash B 60 40
+frames 200
+var VAR_MAP_SCENE_OLIVINE_CITY
+shot
+# Gold: stepping up to the Lighthouse door (29,28) brings him running in from (21,22). Fixed seed.
+warp OlivineCity 28 28
+w32 gRngValue 0x7
+frames 30
+walk right 1
+frames 60
+press B 4 20
+press B 4 10
+frames 60
+shot
+mash B 12 30
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+frames 60
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+frames 60
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+frames 60
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 40 30
+frames 240
+mash B 40 30
+frames 200
+flag FLAG_HIDE_OLIVINE_CITY_GOLD
+var VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD
+state
+shot
+# Into the Lighthouse.
+press UP 2 10
+walk up 1
+frames 150
+state
+shot
+# 1F's ladder (3,11) up to 2F.
+warp OlivineLighthouse_1F 3 12
+frames 30
+walk up 1
+frames 120
+state
+# 2F's pit (16,13), stepped onto from (15,13): down to 1F (16,13).
+warp OlivineLighthouse_2F 15 13
+frames 30
+walk right 1
+frames 150
+state
+# Jasmine (8,8) on 6F, from below.
+warp OlivineLighthouse_6F 8 9
+frames 30
+press UP 2 10
+press A 4 30
+mash B 40 40
+frames 60
+flag FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS
+shot
+# The Cafe's sailor (4,3), from his left: HM04.
+warp OlivineCity_Cafe 3 3
+frames 30
+press RIGHT 2 10
+press A 4 30
+mash B 30 40
+frames 60
+flag FLAG_GOT_HM04_IN_OLIVINE_CAFE
+# The GOOD ROD (2,3), from below: A through the text answers YES (and talks to him again after).
+warp OlivineCity_GoodRodHouse 2 4
+frames 30
+press UP 2 10
+press A 4 30
+mash A 30 40
+mash B 20 40
+frames 60
+flag FLAG_GOT_GOOD_ROD_IN_OLIVINE
+# The Gym, from its door: the guide (7,13).
+warp OlivineCity 10 12
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+shot
+# The Pokemon Center, from its door.
+warp OlivineCity 13 22
+frames 30
+press UP 2 10
+walk up 1
+frames 120
+state
+shot
+# The GOOD ROD on Olivine's sea, from the south shore (3,25), fixed random seed: KRABBY (98) at
+# level 30 bites. Wait for the bite before pressing A (an early A reels in nothing).
+w32 gRngValue 2
+warp OlivineCity 3 25
+frames 30
+press DOWN 2 10
+press START 4 30
+press DOWN 4 10
+press DOWN 4 10
+press A 4 60
+press RIGHT 4 30
+press DOWN 4 20
+press DOWN 4 20
+press DOWN 4 20
+press A 4 30
+press A 4 40
+frames 140
+press A 4 30
+frames 200
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+r8 gBattleMons+0x82

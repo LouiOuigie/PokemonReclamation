@@ -83,9 +83,13 @@ GROUND = {
 
 
 class Map:
-    def __init__(self, plan: list[str], ground: str = 'pallet') -> None:
+    def __init__(self, plan: list[str], ground: str = 'pallet',
+                 up: tuple[list[str], int] | None = None, down: tuple[list[str], int] | None = None) -> None:
+        """up/down: the plan of the map connected above/below and its connection offset (its x 0 is
+        our x OFFSET), so trees at the seam continue into it or end, as they do on the map itself."""
         self.g = GROUND[ground]
         self.plan = plan
+        self.up, self.down = up, down
         self.W, self.H = len(plan[0]), len(plan)
         for i, r in enumerate(plan):
             assert len(r) == self.W, ('row length', i, len(r))
@@ -94,9 +98,15 @@ class Map:
         self.m = None
 
     def at(self, x: int, y: int, outside: str = 'T') -> str:
-        if not (0 <= x < self.W and 0 <= y < self.H):
-            return outside
-        return self.plan[y][x]
+        if 0 <= x < self.W and 0 <= y < self.H:
+            return self.plan[y][x]
+        side, ny = (self.up, y + len(self.up[0])) if y < 0 and self.up else \
+            (self.down, y - self.H) if y >= self.H and self.down else (None, 0)
+        if side and 0 <= x < self.W:
+            plan, off = side
+            if 0 <= ny < len(plan) and 0 <= x - off < len(plan[0]):
+                return plan[ny][x - off]
+        return outside
 
     # --- trees -----------------------------------------------------------
     def is_tree(self, x: int, y: int) -> bool:

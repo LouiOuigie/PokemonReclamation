@@ -2,6 +2,49 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Routes 38 and 39, Olivine City and the Lighthouse (built 2026-12-05)
+
+**Scope chosen by the project owner:**
+- Route 38 with its Ecruteak gate, Route 39 with Moomoo Farm, Olivine City and its buildings, the Lighthouse 1F-6F; stopping where Jasmine asks for medicine from Cianwood. Ecruteak's west road is open (its sign is gone).
+- The outdoor maps (`tools/tbd.py gen route38`, `route39`, `olivine`; `tools/gen/olivine.py`) from Crystal's terrain, cell for cell; the sea uses General's water; every sea rock (Crystal's breakwaters and boulders) is our one-cell rock, the middle of General's 2x2 rock without its dark square of shallows. The gate is Route 8's at Route 38's east end (32-39, 5-10). FireRed has no lighthouse, so the Lighthouse exterior is our own art (`gen lighthouse_tiles`, 56 metatiles and the one-cell rock appended to the Viridian City tileset; `renders/Lighthouse.png`): the lantern stands in the sea with the shore running on behind it, five floors with two windows each, and a stone base a floor high with the door. The Lighthouse floors and Jasmine's Gym (`gen olivine_interiors`) are Crystal's collision with Sprout Tower's tower tiles; each of Crystal's pits is a trigger dropping the player to the same spot one floor down.
+- Trainers at Crystal's +10 (the project owner's choice for this stretch), all with VS Seeker rematches; Chad, Dana, Derek and Huey get Crystal's later teams. Wild grass +10.
+- Gold's third battle (the project owner's team and scene): when the player steps up to the Lighthouse door (29,28), Gold calls out and runs in from out of view (21,22), battles (PIDGEOTTO 30, AIPOM 30, POLIWHIRL 31, and at 33 the middle form of the starter that beats the player's; losing costs nothing), then walks back off the way he came. He does not go into the Lighthouse. His hidden-at-start flag is set in `EventScript_ResetAllMapFlags`.
+- Silver walks out from the Gym when the player first steps on (13,12), talks (Crystal's text) and leaves (no battle). Crystal's second trigger (13,13) is the Good Rod house's wall here.
+- Moomoo Farm: the farmer explains; MILTANK needs three ORAN BERRIES (Crystal: seven BERRIES; with no berry trees, Route 38's and 39's fruit trees are ORAN BERRY balls); healed, the farmer sells MOOMOO MILK (¥500) and his wife gives TM44 REST (Crystal's TM13 SNORE is no TM in FireRed).
+- Olivine: Pokémon Center (heal spot), Mart (Crystal's list without SURF MAIL), Café (HM04 STRENGTH), the GOOD ROD, Tim's VOLTORB "VOLTY" for a KRABBY (holding a CHERI BERRY), the punishment speech house, the Gym (only the guide: Jasmine is at the Lighthouse). The Pokémon Center's fishing guru rates friendship like Goldenrod's rater.
+- Lighthouse: Crystal's nine trainers, ETHER, RARE CANDY, SUPER REPEL, TM34 (Crystal's TM34 SWAGGER; ours is SHOCK WAVE), SUPER POTION, the hidden HYPER POTION; Jasmine and AMPHY on 6F (FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS). Music: the Lighthouse theme ported from Crystal (1F-5F), Violet's on 6F as in Crystal.
+- MILTANK and AMPHAROS have their own overworld sprites (`tools/tbd.py gen miltank_sprite`, `ampharos_sprite`; 16x16 like FireRed's Pokémon, three poses).
+- Jasmine's overworld sprite is our own (`tools/tbd.py gen jasmine_sprite`, a repaint of BEAUTY: brown hair with side tufts, white dress with green trim).
+- The Route 38 gate's officer asks if you came all the way from Pallet Town in Kanto (Crystal's asks about New Bark Town).
+- Check it with `tools/scenarios/olivine.txt`. Debug start `route38` (`roms/pokefirered-debug-route38.gba`): Morty beaten, on Route 38 by the gate, with one ORAN BERRY.
+
+**Closed or placeholder:**
+- The Port is shut (a sign: no ships sailing); Route 40 west is closed with a bush and a sign. Cianwood, the SECRETPOTION and Jasmine's Gym battle wait.
+- Olivine Gym uses the tower tiles. Jasmine's battle portrait doesn't exist yet.
+- Olivine's sea has Crystal's water and fishing tables (+10; `tools/tbd.py encounters` now writes fishing from Crystal's fishing groups, and town maps with no grass). The other Johto maps with water have no fishing tables yet.
+- Jaime battles all day (Crystal: night only; no clock yet).
+- The Lighthouse music has not been listened to.
+
+## Ecruteak City, the Burned Tower and Morty's Gym (built 2026-12-05)
+
+**Scope chosen by the project owner:**
+- The city (`tools/tbd.py gen ecruteak`, `tools/gen/ecruteak.py`) from Crystal's terrain, cell for cell, with FireRed building stamps on Crystal's footprints: Viridian's green house cut to 4 wide, Viridian's Mart, Gym and Pokémon Center, and Violet's Sprout Tower exterior for both towers. Route 37 connects below (its guard is gone).
+- Pokémon Center (with a heal spot), Mart (Crystal's list), the ITEMFINDER house, the Lugia speech house, the Dance Theater: five Kimono Girls (LADY class, an Eevee evolution each, level 25); the gentleman gives HM03 SURF once all five are beaten. Surf works in Johto from the Fog Badge.
+- BILL waits in the Pokémon Center. Talking to him sends him home; in his family's Goldenrod house he gives an EEVEE (level 25).
+- The interiors (`tools/tbd.py gen ecruteak_interiors`): Gym, Burned Tower 1F and B1F, Dance Theater, Tin Tower entrance, Wise Trio's room, from Crystal's collision with Sprout Tower's tower tiles.
+- Burned Tower: Silver at (8,9) battles when you step beside him (team by starter, Crystal +4; every trainer named SILVER gets his battle music); then the floor gives way at (10,9) into B1F. Three steps up in B1F the three beasts cry and run (FLAG_RELEASED_THE_BEASTS); Eusine waits in B1F and leaves in a fade to black once talked to; 1F is empty after, as in Crystal, where Morty and Eusine have gone (his own overworld sprite: `tools/tbd.py gen eusine_sprite`, a repaint of rich_boy with a purple suit, red bow tie, white cape). Items: HP UP, TM20 (stands in for ENDURE), the hidden ETHER and ULTRA BALL; Rock Smash rock and Strength boulder at Crystal's spots. Wild tables +8. Music: Ecruteak City, Burned Tower, Dancing Hall, ported from Crystal.
+- Morty's Gym: the old man blocks the door until the beasts are released. The maze floor is all darkness; a step onto a pit drops the player back to the entrance (4,14) (the door's warning triggers, across row 16, use VAR_TEMP_2 so they can't switch the pits off). Four trainers and Morty, the FOGBADGE and TM30. Morty's team is the project owner's: HAUNTER 25, MISDREAVUS 26 (SPELL TAG), STANTLER 27, GENGAR 29 (SITRUS BERRY; ADR 0004).
+- Held items for the earlier leaders (chosen 2026-12-05; each has a type booster or a berry, growing with the order): Falkner PIDGEY SHARP BEAK, NOCTOWL ORAN BERRY; Bugsy BUTTERFREE TWISTED SPOON (its CONFUSION), SCYTHER ORAN BERRY; Whitney MILTANK SILK SCARF (its STOMP).
+- Tin Tower entrance: the sages push the player back. The Wise Trio's room is reached only from the Tin Tower grounds (one-way warps into the city).
+- Check it with `tools/scenarios/ecruteak.txt`. Debug start `ecruteakgym` (`roms/pokefirered-debug-ecruteakgym.gba`): after the Burned Tower, at the Gym door.
+
+**Closed or placeholder:**
+- The Route 42 exit is closed with a bush and a sign (Route 38 opened with Olivine).
+- The Tin Tower itself and the roaming beasts wait. The beasts' scene is short (they cry and vanish).
+- The Tin Tower door is shut (sign text). Crystal's five houses without a door have none here either (a wall where the door would be).
+- Morty's overworld sprite is his own (`tools/tbd.py gen morty_sprite`, a repaint of Silver's: blond hair, purple headband and scarf, dark clothes); his battle portrait is still the CHANNELER pic; the Kimono Girls are LADY.
+- The music has not been listened to.
+
 ## Union Cave (rebuilt 2026-12-05)
 
 **Scope chosen by the project owner:**
@@ -29,7 +72,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Check it with `tools/scenarios/route37.txt`.
 
 **Closed or placeholder:**
-- A guard at the top turns the player back from Ecruteak City (triggers (7..12,1)); remove him and add the north connection when Ecruteak is built. The ledge at the top right (into the east pocket) is reachable only past him.
 - Crystal's three fruit trees are left out (no berry trees yet).
 
 ## National Park and the Bug-Catching Contest (built 2026-12-05)
@@ -107,7 +149,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **Closed or placeholder:**
 - Radio Tower, the Underground (both huts) and the Magnet Train station are locked doors with sign text. The Radio Tower uses Celadon's condo style, and no Magnet Train rails are drawn.
-- Bill is away from his family's house until Ecruteak.
+- Bill is away from his family's house until the player meets him in Ecruteak; then he gives an EEVEE there.
 - The Flower Shop lends the SQUIRTBOTTLE (see Route 36); Floria comes and goes as in Crystal.
 - Whitney's battle portrait is TRAINER_PIC_LASS. Her overworld sprite (OBJ_EVENT_GFX_WHITNEY) is drawn.
 - The map sections GOLDENROD_CITY and ROUTE_35 live in `src/data/region_map/region_map_sections.json`. The `.h` files are generated and git-ignored.
@@ -132,7 +174,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 - The Celebi shrine is read-only. The GS Ball event, Kurt and the Lass in the forest, and the gate teacher's "forest is restless" scene wait for the post-game.
 - The Route 34 gate's Butterfree uses OBJ_EVENT_GFX_CLEFAIRY. (The project owner dislikes placeholder Pokémon sprites: Farfetch'd got its own on 2026-12-02.)
-- There is no fishing yet: `tools/tbd.py encounters` cannot write fishing tables, and Crystal's pond has one.
+- There is no fishing yet: Crystal's pond has a fishing group, and `tools/tbd.py encounters` can now write it (not yet rerun here).
 - **Settled on 2026-12-02:**
   - The Headbutt man teaches Headbutt once, as a move tutor (TUTOR_MOVE_HEADBUTT = 15, learned by Crystal's TM02 list).
   - Wild levels are Crystal's +8, and Wayne's are Crystal's +7.

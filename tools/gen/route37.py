@@ -49,7 +49,8 @@ def gen_route37(argv: Sequence[str] = ()) -> None:
     Crystal's Route 37 read from its terrain: Route 36 below (x5-15 at the bottom), the road
     north to Ecruteak (x7-13, top), the ledges down from the top, the east pocket.
     """
-    mp = Map(route37_plan())
+    from gen.ecruteak import ecruteak_plan
+    mp = Map(route37_plan(), up=(ecruteak_plan(), -10))      # Ecruteak's x 10 is our x 0
     mp.build()
     for row in mp.plan:
         print(row)
