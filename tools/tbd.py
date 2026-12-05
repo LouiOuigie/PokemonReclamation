@@ -50,9 +50,6 @@ Editing
 
 Playing
     play ROM [--fresh-save]         open a ROM in the mGBA app (keeps its save unless --fresh-save)
-    serve [--lan] [--port N]        the ROMs in roms/ for a phone browser (EmulatorJS). Use HTTPS on
-                                    iPhone: `tailscale serve --bg 8137` or `serve --certfile PEM`.
-                                    Saves stay in the phone's browser and are scoped to the site address.
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/tbd.py emu -h)
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
@@ -438,83 +435,6 @@ def cmd_play(a: argparse.Namespace) -> int:
         os.remove(png)
     subprocess.check_call(['open', '-g', '-a', 'mGBA', rom])
     print(f'opened {os.path.relpath(rom, ROOT)} in mGBA' + (' (fresh save)' if a.fresh_save else ''))
-    return 0
-
-
-# ---------------------------------------------------------------------------------------------
-# Playing on a phone: a small web server with the ROMs in roms/, played in the browser by
-# EmulatorJS (its mGBA core, loaded from the EmulatorJS CDN; the ROM never leaves this Mac and
-# the phone). Use HTTPS on iPhone so Safari can compile the WebAssembly core at full speed.
-# Saves live in the phone's browser, one per ROM name, so they carry over to a rebuilt ROM.
-
-EJS_DATA = 'https://cdn.emulatorjs.org/stable/data/'
-PLAY_PAGE = """<!doctype html><html><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><title>{title}</title>
-<style>html,body{{margin:0;height:100%;background:#000}} #game{{width:100%;height:100%}}</style>
-</head><body><div id="game"></div><script>
-EJS_player = '#game'; EJS_core = 'gba'; EJS_gameName = {name!r};
-EJS_gameUrl = {url!r}; EJS_pathtodata = {data!r}; EJS_startOnLoaded = true;
-</script><script src="{data}loader.js"></script></body></html>"""
-
-
-def playable_roms() -> list[tuple[str, str]]:
-    """(name, path) of every ROM the phone can play, newest build first."""
-    roms = [(os.path.basename(p)[len('pokefirered-debug-'):-4], p)
-            for p in glob.glob(os.path.join(ROMS, 'pokefirered-debug-*.gba'))]
-    if os.path.exists(game('pokefirered.gba')):
-        roms.append(('release', game('pokefirered.gba')))
-    return sorted(roms, key=lambda r: -os.path.getmtime(r[1]))
-
-
-def cmd_serve(a: argparse.Namespace) -> int:
-    import http.server
-    if a.keyfile and not a.certfile:
-        die('--keyfile requires --certfile')
-
-    class Handler(http.server.BaseHTTPRequestHandler):
-        def reply(self, body: bytes, kind: str) -> None:
-            self.send_response(200)
-            self.send_header('Content-Type', kind)
-            self.send_header('Cache-Control', 'no-store')
-            self.send_header('Content-Length', str(len(body)))
-            self.end_headers()
-            if self.command != 'HEAD':
-                self.wfile.write(body)
-
-        def do_HEAD(self) -> None:          # EmulatorJS asks for the ROM's size first
-            self.do_GET()
-
-        def do_GET(self) -> None:
-            roms = dict(playable_roms())
-            path = self.path.split('?')[0]
-            name = path.split('/')[-1].removesuffix('.gba')
-            if path == '/':
-                rows = ''.join(f'<p><a href="/play/{n}">{n}</a> <small>built '
-                               f'{time.strftime("%b %d %H:%M", time.localtime(os.path.getmtime(p)))}</small></p>'
-                               for n, p in playable_roms())
-                self.reply(f'<!doctype html><meta name="viewport" content="width=device-width">'
-                           f'<body style="font:20px sans-serif;margin:24px"><h2>PokemonTBD</h2>{rows}'.encode(), 'text/html')
-            elif path.startswith('/play/') and name in roms:
-                stamp = int(os.path.getmtime(roms[name]))
-                self.reply(PLAY_PAGE.format(title=f'TBD {name}', name=f'PokemonTBD-{name}',
-                                            url=f'/rom/{name}.gba?v={stamp}', data=EJS_DATA).encode(), 'text/html')
-            elif path.startswith('/rom/') and name in roms:
-                self.reply(open(roms[name], 'rb').read(), 'application/octet-stream')
-            else:
-                self.send_error(404)
-
-    host = '0.0.0.0' if a.lan else '127.0.0.1'
-    if a.certfile:
-        server = http.server.ThreadingHTTPSServer((host, a.port), Handler, certfile=a.certfile, keyfile=a.keyfile)
-        print(f'serving roms/ over HTTPS on port {a.port}  (Ctrl-C stops)\n'
-              '  open the hostname on your certificate')
-    else:
-        server = http.server.ThreadingHTTPServer((host, a.port), Handler)
-        print(f'serving roms/ on http://{host}:{a.port}  (Ctrl-C stops)\n'
-              f'  for full speed on iPhone, use HTTPS: `tailscale serve --bg {a.port}` or `serve --certfile PEM`')
-    with server:
-        server.serve_forever()
     return 0
 
 
@@ -1820,11 +1740,6 @@ def parser() -> argparse.ArgumentParser:
     c.add_argument('what', choices=sorted(CHECKS))
     c.add_argument('--build', action='store_true', help='rebuild that debug ROM first (the normal ROM is kept)')
 
-    sv = s.add_parser('serve', help='serve the ROMs to a phone browser (EmulatorJS); see the Playing section')
-    sv.add_argument('--port', type=int, default=8137)
-    sv.add_argument('--lan', action='store_true', help='also answer other devices on this network (home Wi-Fi)')
-    sv.add_argument('--certfile', help='trusted PEM certificate chain for HTTPS, including the private key if combined')
-    sv.add_argument('--keyfile', help='private key for HTTPS when stored separately from the certificate')
     pl = s.add_parser('play', help='open a ROM in the mGBA app')
     pl.add_argument('rom')
     pl.add_argument('--fresh-save', action='store_true', help="delete the ROM's save first (kept by default)")
@@ -1944,7 +1859,7 @@ def main(argv: list[str]) -> int:
             return cmd_crystal_trainer(a) if a.crystal_cmd == 'trainer' else cmd_crystal_map(a)
         return {'build': cmd_build, 'rebuild-all': cmd_rebuild_all, 'test': cmd_test, 'play': cmd_play,
                 'mapinfo': cmd_mapinfo, 'lint': cmd_lint, 'compare': cmd_compare, 'free-ids': cmd_free_ids, 'offsetof': cmd_offsetof,
-                'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check, 'serve': cmd_serve}[a.cmd](a)
+                'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
     except ToolError as e:
         sys.stdout.flush()                   # so the error comes after the output that led to it
         print(f'tbd: {e}', file=sys.stderr)
