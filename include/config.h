@@ -25,8 +25,11 @@
 // DEBUG_START_AT_ROUTE_34: as DEBUG_START_AT_ILEX_FOREST, but start on Route 34 just
 // north of the Ilex Forest gate (Quilava and Flaaffy can breed at the Day Care).
 //#define DEBUG_START_AT_ROUTE_34
+// DEBUG_START_AT_ROUTE_37: as DEBUG_START_AT_ROUTE_34, plus Whitney beaten and the Sudowoodo
+// cleared with the SQUIRTBOTTLE; start at the bottom of Route 37, team a few levels higher.
+//#define DEBUG_START_AT_ROUTE_37
 
-#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34)
+#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 
