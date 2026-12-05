@@ -31,6 +31,7 @@ enum {
     REGIONMAP_SEVII123,
     REGIONMAP_SEVII45,
     REGIONMAP_SEVII67,
+    REGIONMAP_JOHTO,     // this project's
     REGIONMAP_COUNT
 };
 
@@ -411,6 +412,7 @@ static const u32 sKanto_Tilemap[] = INCBIN_U32("graphics/region_map/kanto.bin.lz
 static const u32 sSevii123_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_123.bin.lz");
 static const u32 sSevii45_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_45.bin.lz");
 static const u32 sSevii67_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_67.bin.lz");
+static const u32 sJohto_Tilemap[] = INCBIN_U32("graphics/region_map/johto.bin.lz"); // tools/tbd.py gen townmap
 static const u32 sMapEdge_Tilemap[] = INCBIN_U32("graphics/region_map/map_edge.bin.lz");
 static const u32 sSwitchMap_KantoSeviiAll_Tilemap[] = INCBIN_U32("graphics/region_map/switch_map_kanto_sevii_all.bin.lz");
 static const u32 sSwitchMap_KantoSevii123_Tilemap[] = INCBIN_U32("graphics/region_map/switch_map_kanto_sevii_123.bin.lz");
@@ -824,6 +826,7 @@ static const u8 sTextColors[] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_CO
 #include "data/region_map/region_map_layout_sevii_123.h"
 #include "data/region_map/region_map_layout_sevii_45.h"
 #include "data/region_map/region_map_layout_sevii_67.h"
+#include "data/region_map/region_map_layout_johto.h"
 
 static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_PALLET_TOWN         - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_PALLET_TOWN},
@@ -1029,7 +1032,14 @@ static void InitRegionMapType(void)
         sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
     region = REGIONMAP_KANTO;
     j = REGIONMAP_KANTO;
-    if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START)
+    if (gMapHeader.regionMapSectionId >= JOHTO_MAPSEC_START && gMapHeader.regionMapSectionId < SEVII_MAPSEC_START)
+    {
+        // Johto shows only its own map: no switching to Kanto, and no dungeon previews (they are Kanto's)
+        region = REGIONMAP_JOHTO;
+        sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
+        sRegionMap->permissions[MAPPERM_HAS_MAP_PREVIEW] = FALSE;
+    }
+    else if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START)
     {
         // Mapsec is in Sevii Islands, determine which map to use
         while (region == REGIONMAP_KANTO)
@@ -1142,6 +1152,9 @@ static bool8 LoadRegionMapGfx(void)
         break;
     case 8:
         LZ77UnCompWram(sSevii67_Tilemap, sRegionMap->layouts[REGIONMAP_SEVII67]);
+        break;
+    case 9:
+        LZ77UnCompWram(sJohto_Tilemap, sRegionMap->layouts[REGIONMAP_JOHTO]);
         break;
     default:
         LZ77UnCompWram(sBackground_Tilemap, sRegionMap->layouts[REGIONMAP_COUNT]);
@@ -3363,6 +3376,8 @@ static u8 GetSelectedMapSection(u8 whichMap, u8 layer, s16 y, s16 x)
         return sRegionMapSections_Sevii45[layer][y][x];
     case REGIONMAP_SEVII67:
         return sRegionMapSections_Sevii67[layer][y][x];
+    case REGIONMAP_JOHTO:
+        return sRegionMapSections_Johto[layer][y][x];
     default:
         return MAPSEC_NONE;
     }
@@ -3555,6 +3570,13 @@ static void CreateDungeonIconSprite(u8 whichMap, u8 numIcons, u16 x, u16 y, u8 t
     sMapIcons->dungeonIcons[numIcons].region = whichMap;
 }
 
+// Johto's map is shown only in Johto and the others only outside it, so only their icons are made
+// (the icon arrays hold 25 each, which Kanto, Sevii and Johto together would outgrow).
+static bool8 IsRegionShown(u8 region)
+{
+    return (region == REGIONMAP_JOHTO) == (GetRegionMapPlayerIsOn() == REGIONMAP_JOHTO);
+}
+
 static void CreateFlyIcons(void)
 {
     u16 i, y, x;
@@ -3563,6 +3585,8 @@ static void CreateFlyIcons(void)
     {
         for (i = 0; i < REGIONMAP_COUNT; i++)
         {
+            if (!IsRegionShown(i))
+                continue;
             for (y = 0; y < MAP_HEIGHT; y++)
             {
                 for (x = 0; x < MAP_WIDTH; x++)
@@ -3585,6 +3609,8 @@ static void CreateDungeonIcons(void)
     u8 mapsec;
     for (i = 0; i < REGIONMAP_COUNT; i++)
     {
+        if (!IsRegionShown(i))
+            continue;
         for (y = 0; y < MAP_HEIGHT; y++)
         {
             for (x = 0; x < MAP_WIDTH; x++)

@@ -13,6 +13,10 @@ enum {
 // Values before KANTO_MAPSEC_START are assumed to have no data.
 #define KANTO_MAPSEC_START   MAPSEC_PALLET_TOWN
 
+// Johto's values (this project) run from JOHTO_MAPSEC_START up to SEVII_MAPSEC_START, so new
+// Johto MAPSECs go before MAPSEC_ONE_ISLAND. They are drawn on the Johto Town Map.
+#define JOHTO_MAPSEC_START   MAPSEC_NEW_BARK_TOWN
+
 // Values starting from SEVII_MAPSEC_START are assumed to have data in sSeviiMapsecs.
 #define SEVII_MAPSEC_START   MAPSEC_ONE_ISLAND
 
