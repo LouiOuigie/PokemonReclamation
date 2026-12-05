@@ -59,7 +59,7 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
-(sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38 ->
+(sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
@@ -96,7 +96,8 @@ ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
 DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
-                ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38')]
+                ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
+                ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym')]
 
 
 class ToolError(Exception):
@@ -2349,6 +2350,9 @@ LEVEL_BONUS = {
     "MAP_ROUTE38": 10,
     "MAP_OLIVINE_CITY": 10,
     "MAP_ROUTE39": 10,
+    "MAP_ROUTE40": 14,
+    "MAP_ROUTE41": 14,
+    "MAP_CIANWOOD_CITY": 14,
 }
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
@@ -2916,6 +2920,10 @@ GENERATORS = {
     'olivine': 'olivine',
     'lighthouse_tiles': 'olivine',
     'olivine_interiors': 'olivine',
+    'route40': 'cianwood',
+    'route41': 'cianwood',
+    'cianwood': 'cianwood',
+    'cianwood_gym': 'cianwood',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',

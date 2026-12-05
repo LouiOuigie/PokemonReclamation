@@ -1,0 +1,281 @@
+# Route 40, Route 41, Cianwood City (Suicune and Eusine, the Pharmacy's SECRETPOTION, Mania's
+# SHUCKLE, the Poke Seer, Chuck), back to the Lighthouse to heal AMPHY.
+# Run:  tools/tbd.py emu run route40 --script tools/scenarios/cianwood.txt --no-save --sheet
+# Expect:
+#   - the debug start stands at Olivine's west edge (1,23); west onto Route 40's beach.
+#   - the beach people are trainers (Ellen, Naomi, Harold, Owen, Monica); Monica (8,10) battles,
+#     then gives the SHARP BEAK (FLAG_GOT_SHARP_BEAK_FROM_MONICA).
+#   - SURF from the beach (15,13); one step down into Simon's sight (14,15): a battle.
+#   - Route 40's south edge leads onto Route 41 (x+30), Randall on the way.
+#   - Cianwood: stepping on (11,16) Suicune bounds past and away, Eusine walks up, talks, leaves
+#     (VAR_MAP_SCENE_CIANWOOD_CITY 1, both hidden after).
+#   - the pharmacist gives the SECRETPOTION (FLAG_GOT_SECRETPOTION).
+#   - Mania gives SHUCKLE (party of 5); the Seer reads the first POKEMON.
+#   - Chuck throws his boulder aside, battles, gives the STORMBADGE and TM01
+#     (FLAG_JOHTO_BADGE05_GET, FLAG_GOT_TM01_FROM_CHUCK); his wife gives HM02 (FLAG_GOT_HM02).
+#   - Jasmine on the Lighthouse's 6F takes the SECRETPOTION: AMPHY healed (FLAG_HEALED_AMPHY),
+#     Jasmine gone from 6F and back in her Gym (FLAG_HIDE_OLIVINE_GYM_JASMINE clear).
+#   - Jasmine battles (five POKEMON), gives the MINERALBADGE and TM23 IRON TAIL
+#     (FLAG_JOHTO_BADGE06_GET, FLAG_GOT_TM23_FROM_JASMINE).
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+state
+shot
+# West onto Route 40.
+walk left 3
+frames 60
+state
+shot
+# Monica (8,10), from below: she battles (FARFETCH'D 34, DODRIO 36), then gives the SHARP BEAK.
+warp Route40 8 11
+w32 gRngValue 0x7
+frames 30
+press UP 2 10
+press A 4 30
+mash B 8 30
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 12 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 12 30
+frames 200
+mash B 30 30
+frames 60
+state
+press UP 2 10
+press A 4 30
+mash B 30 30
+frames 60
+flag FLAG_GOT_SHARP_BEAK_FROM_MONICA
+# SURF from the beach (15,13), then one step down into Simon's sight.
+warp Route40 15 13
+frames 30
+press DOWN 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+state
+shot
+walk down 1
+frames 120
+shot
+mash B 12 30
+wait battle-menu 2000
+shot
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 12 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 12 30
+frames 200
+mash B 30 30
+frames 100
+state
+shot
+# South along x 15 to Route 41 (Randall (18,30) counted as beaten: his whole team takes too long).
+setflag TRAINER_SWIMMER_MALE_RANDALL
+walk down 21
+frames 30
+walk down 2
+frames 60
+state
+shot
+# Cianwood: Suicune and Eusine, from (11,17) one step up onto (11,16).
+warp CianwoodCity 11 17
+frames 30
+shot
+walk up 1
+frames 100
+shot
+frames 150
+shot
+mash B 60 30
+frames 200
+shot
+var VAR_MAP_SCENE_CIANWOOD_CITY
+flag FLAG_HIDE_CIANWOOD_CITY_SUICUNE
+flag FLAG_HIDE_CIANWOOD_CITY_EUSINE
+# The town from its Pokemon Center.
+warp CianwoodCity 23 45
+frames 30
+shot
+# The pharmacist (2,3), from below: the SECRETPOTION.
+warp CianwoodCity_Pharmacy 2 4
+frames 30
+press UP 2 10
+press A 4 30
+mash B 40 30
+frames 60
+flag FLAG_GOT_SECRETPOTION
+# Mania (2,4), from below: A through his text answers YES; SHUCKLE.
+warp CianwoodCity_ManiasHouse 2 5
+frames 30
+press UP 2 10
+press A 4 30
+mash A 30 40
+mash B 20 30
+frames 60
+flag FLAG_GOT_SHUCKLE_FROM_MANIA
+state
+# The Seer (2,3), from below: A through the text picks the first POKEMON (QUILAVA, met at 35).
+warp CianwoodCity_PokeSeersHouse 2 4
+frames 30
+press UP 2 10
+press A 4 40
+mash A 6 40
+press A 4 90
+press A 4 90
+mash A 4 60
+shot
+mash A 3 60
+shot
+mash B 10 30
+# Chuck (4,1), from below. Fixed random seed: HITMONTOP's DETECT can block a move, and four
+# turns must be enough.
+warp CianwoodCity_Gym 4 2
+w32 gRngValue 0x7
+frames 30
+shot
+press UP 2 10
+press A 4 40
+mash B 12 40
+frames 60
+shot
+mash B 6 40
+frames 60
+shot
+mash B 6 40
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 40 30
+frames 300
+shot
+mash B 100 30
+frames 100
+flag FLAG_JOHTO_BADGE05_GET
+flag FLAG_GOT_TM01_FROM_CHUCK
+shot
+# Chuck's wife (10,46), stepped next to: HM02.
+warp CianwoodCity 10 47
+frames 30
+press UP 2 10
+press A 4 30
+mash B 50 30
+frames 60
+flag FLAG_GOT_HM02
+# Back to Jasmine (8,8) on the Lighthouse's 6F, from below: YES, AMPHY healed.
+warp OlivineLighthouse_6F 8 9
+frames 30
+press UP 2 10
+press A 4 40
+press A 4 40
+press A 4 40
+press A 4 40
+press A 4 60
+frames 200
+mash B 60 40
+frames 200
+shot
+flag FLAG_HEALED_AMPHY
+flag FLAG_HIDE_OLIVINE_LIGHTHOUSE_JASMINE
+flag FLAG_HIDE_OLIVINE_GYM_JASMINE
+# Jasmine in her Gym (5,3).
+warp OlivineCity_Gym 5 5
+frames 30
+shot
+# Jasmine (5,3), from below: MAGNETON, SKARMORY, OMASTAR, SCIZOR, STEELIX (the AI sends in the
+# best match, so the order varies; species shown with r16). Fixed seed. MINERALBADGE and TM23.
+warp OlivineCity_Gym 5 4
+w32 gRngValue 0x7
+frames 30
+press UP 2 10
+press A 4 40
+mash B 25 40
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+wait battle-menu 2000
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 10 30
+mash B 40 30
+frames 300
+shot
+mash B 100 30
+frames 100
+shot
+flag FLAG_JOHTO_BADGE06_GET
+flag FLAG_GOT_TM23_FROM_JASMINE

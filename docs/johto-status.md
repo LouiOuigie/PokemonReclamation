@@ -2,6 +2,30 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Routes 40 and 41, Cianwood City and Chuck's Gym (built 2026-12-05)
+
+**Scope chosen by the project owner:**
+- Route 40 (the beach and sea west of Olivine), Route 41 (open sea), Cianwood City and its buildings, Chuck's Gym; then back to Olivine: the pharmacist's SECRETPOTION heals AMPHY, and Jasmine goes back to her Gym and battles.
+- Maps from Crystal's terrain (`tools/tbd.py gen route40`, `route41`, `cianwood`, `cianwood_gym`; `tools/gen/cianwood.py`). Crystal's buoys are one-cell rocks; its whirlpools are a new WHIRLPOOL metatile (solid; appended by `gen lighthouse_tiles`); its cliffs (UP_WALL) are solid, so the mountains behind them are trees.
+- The Whirl Islands are scenery: each gap in their rock fences holds a whirlpool, which is solid until HM09 WHIRLPOOL (docs/adr/0008).
+- Swimmers at Crystal's +14, all with VS Seeker rematches; Chuck's Black Belts at +12 (no rematches, as Morty's Gym). Wild sea Pokémon +14, with Crystal's fishing groups. Route 41's Denise is `TRAINER_SWIMMER_FEMALE_DENISE_JOHTO` (FireRed has a Denise already).
+- Chuck (the project owner's team): PRIMEAPE 37, HITMONTOP 38, MACHOKE 38, POLIWRATH 40 (SITRUS BERRY); PRIMEAPE and MACHOKE know FOCUS PUNCH. He throws his boulder aside before the battle, as in Crystal. Prize: STORMBADGE and TM01 FOCUS PUNCH (Crystal: DYNAMICPUNCH). Three Strength boulders bar the way to him.
+- Suicune watches from north of the town; stepping on (11,16) it bounds past and away over the sea, then Eusine walks up, talks and leaves (no battle: the project owner's choice).
+- Cianwood: Pokémon Center (heal spot), the Pharmacy (SECRETPOTION once Jasmine has explained, then a medicine mart), Mania's SHUCKLE (level 25, ORAN BERRY), the Poké Seer (says where and at what level a Pokémon was met: `special PokeSeer_ReadMon`), the Lugia speech house, Chuck's wife (HM02 FLY after the badge). Monica of Monday stands on Route 40 every day; she battles, then gives the SHARP BEAK.
+- Jasmine (the project owner's team): MAGNETON 39, SKARMORY 39, OMASTAR 40, SCIZOR 41, STEELIX 42 (SITRUS BERRY); OMASTAR for her Rock-type past (Crystal's Lighthouse 3F: she "used to use rock POKéMON like ONIX"). Prize: MINERALBADGE and TM23 IRON TAIL, as in Crystal. Her Gym has no other trainers, as in Crystal. FireRed's AI sends in whichever POKéMON matches up best, so STEELIX isn't always last.
+- Route 40's beach people are all trainers (the project owner's request, 2026-12-05, to soften the climb to Chuck), our own teams at 33-36 with VS Seeker rematches (`.tbd/route40_trainers.py`): Lass Ellen (MARILL, CLEFAIRY), Lass Naomi (STARYU, CORSOLA, SEEL), Pokéfan Harold (GRANBULL, URSARING), Youngster Owen (RATICATE, SANDSLASH, GRAVELER, HITMONLEE), Beauty Monica (FARFETCH'D, DODRIO).
+- Past the edges of Route 40, Route 41 and Cianwood is open sea (Crystal's border block for these maps), not trees.
+- SECRETPOTION reuses item 269 (Ruby and Sapphire's DEVON GOODS).
+- Check it with `tools/scenarios/cianwood.txt`. Debug start `route40` (`roms/pokefirered-debug-route40.gba`): Olivine done up to the errand, at Olivine's west edge, POLIWHIRL with SURF and STRENGTH. Debug start `olivinegym` (`roms/pokefirered-debug-olivinegym.gba`): Cianwood done, Chuck beaten, AMPHY healed; outside Jasmine's Gym, team at 37-40.
+
+**Closed or placeholder:**
+- Fly can't be used anywhere in Johto yet (`SetUpFieldMove_Fly`): the Johto map has no fly destinations. HM02 is given, as in Crystal.
+- The Battle Tower gate on Route 40 is a shut house with a sign; its people talk about the Tower not being open.
+- The Photo Studio's photographer only talks (his camera is broken).
+- Chuck uses the BLACK BELT sprite and portrait, Jasmine the BEAUTY portrait (placeholder); Eusine's Cianwood text is shortened from Crystal's (no battle).
+- Mania's SHUCKLE has no nickname or Mania OT; Mania never asks for it back.
+- The Whirl Islands, their hidden items on unreachable islets, and Route 41's island trainers wait for HM09.
+
 ## Routes 38 and 39, Olivine City and the Lighthouse (built 2026-12-05)
 
 **Scope chosen by the project owner:**
@@ -19,8 +43,8 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Check it with `tools/scenarios/olivine.txt`. Debug start `route38` (`roms/pokefirered-debug-route38.gba`): Morty beaten, on Route 38 by the gate, with one ORAN BERRY.
 
 **Closed or placeholder:**
-- The Port is shut (a sign: no ships sailing); Route 40 west is closed with a bush and a sign. Cianwood, the SECRETPOTION and Jasmine's Gym battle wait.
-- Olivine Gym uses the tower tiles. Jasmine's battle portrait doesn't exist yet.
+- The Port is shut (a sign: no ships sailing). Route 40 west is open; Jasmine's battle is built (see Cianwood).
+- Olivine Gym uses the tower tiles. Jasmine's battle portrait is a placeholder (BEAUTY).
 - Olivine's sea has Crystal's water and fishing tables (+10; `tools/tbd.py encounters` now writes fishing from Crystal's fishing groups, and town maps with no grass). The other Johto maps with water have no fishing tables yet.
 - Jaime battles all day (Crystal: night only; no clock yet).
 - The Lighthouse music has not been listened to.

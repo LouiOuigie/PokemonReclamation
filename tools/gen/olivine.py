@@ -80,17 +80,20 @@ def terrain_plan(cmap: str, starts: list[tuple[int, int]], signs: Sequence[tuple
 
 
 class SeaMap(Map):
-    """Map with sea rocks, counted as sea by the shore drawing: each 'R' is our one-cell rock
-    (SMALL_ROCK, cut from General's 2x2 sea rock, ROCK). Crystal's breakwaters are rows of single
-    rocks, and the 2x2 rock's dark square of shallows looks pasted onto Johto's lighter sea."""
+    """Map with sea rocks and whirlpools, counted as sea by the shore drawing: each 'R' is our
+    one-cell rock (SMALL_ROCK, cut from General's 2x2 sea rock, ROCK; Crystal's breakwaters and
+    buoy lines are rows of single rocks, and the 2x2 rock's dark square of shallows looks pasted
+    onto Johto's lighter sea), each 'W' our whirlpool (WHIRLPOOL, solid until HM09 Whirlpool)."""
     ROCK = ((0x1CB, 0x1CC), (0x1D3, 0x1D4))
 
     def land(self, x: int, y: int) -> bool:
-        return self.at(x, y, '~') not in '~R'
+        return self.at(x, y, '~') not in '~RW'
 
     def cell(self, x: int, y: int) -> int:
         if self.at(x, y) == 'R':
             return SMALL_ROCK | SOLID
+        if self.at(x, y) == 'W':
+            return WHIRLPOOL | SOLID
         return super().cell(x, y)
 
 
@@ -196,10 +199,9 @@ def gen_route39(argv: Sequence[str] = ()) -> None:
 # Center, Viridian's green house cut to 4 wide for the four houses (its top row is walkable roof,
 # so the Good Rod house leaves the street above it one row wide), the Port building shut (the
 # ship isn't sailing yet; its walkway ends at a sign), and the Lighthouse, our own tiles
-# (gen_lighthouse_tiles) on Crystal's tower x28-31, y14-27, door (29,27). Route 40's road west is
-# closed with a bush and a sign.
-OLIVINE_SIGNS = [(17, 11), (20, 24), (7, 11), (30, 28), (3, 23), (14, 21), (20, 17)]
-OLIVINE_CLOSED = [(0, 20), (0, 22), (0, 23), (0, 24), (0, 25)]
+# (gen_lighthouse_tiles) on Crystal's tower x28-31, y14-27, door (29,27). Route 40 connects west
+# (Route 40's y 0 is Olivine's y 18).
+OLIVINE_SIGNS = [(17, 11), (20, 24), (7, 11), (30, 28), (14, 21), (20, 17)]
 LIGHTHOUSE = (28, 14, 4, 14)          # x, y, w, h; the door is (29, 27)
 
 
@@ -243,7 +245,8 @@ def lighthouse_stamp() -> list[list[int]]:
 # a white brick tower with two windows on each of its five floors, and a stone base, a floor high,
 # with a wooden door (a warp door without an opening animation: FireRed skips it for doors it has
 # no frames for). After them comes SMALL_ROCK, a one-cell sea rock: the middle of General's 2x2
-# rock (its four inner 8x8 tiles) over open sea, without the big rock's dark ring.
+# rock (its four inner 8x8 tiles) over open sea, without the big rock's dark ring; then WHIRLPOOL,
+# a dark blue spiral with white foam on the top layer over open sea (whirlpool_pixels).
 lighthouse_TS = 'pokeTBD/data/tilesets/secondary/viridian_city'
 lighthouse_ORIG_TILES, lighthouse_ORIG_METATILES = 112, 95
 lighthouse_FIRST = 0x280 + lighthouse_ORIG_METATILES
@@ -251,6 +254,8 @@ lighthouse_PAL = 2
 lighthouse_SEA = 0x12B                 # General's open water, under SMALL_ROCK
 MB_WARP_DOOR = 0x69
 SMALL_ROCK = lighthouse_FIRST + 4 * 14
+WHIRLPOOL = SMALL_ROCK + 1
+WHIRLPOOL_PAL = 3                      # General's palette 3: whites and sea blues
 LANTERN = [(x, y) for y in (14, 15) for x in range(28, 32)]   # map cells under the lantern rows
 
 
@@ -314,9 +319,28 @@ def lighthouse_pixels() -> list[list[int]]:
     return px
 
 
+def whirlpool_pixels() -> list[list[int]]:
+    """16x16 in General palette 3, 0 = the sea showing through: three dark blue spiral arms over
+    mid blue, edged with light blue and white foam towards the rim, a dark eye."""
+    import math
+    px = [[0] * 16 for _ in range(16)]
+    for y in range(16):
+        for x in range(16):
+            dx, dy = x - 7.5, y - 7.5
+            r = math.hypot(dx, dy)
+            if r > 7.6:
+                continue
+            if r < 1.6:
+                px[y][x] = 14
+                continue
+            f = (math.atan2(dy, dx) / (2 * math.pi) * 3 + r / 4.5) % 1
+            px[y][x] = 14 if f < 0.38 else 13 if f < 0.52 else (1 if r > 5 else 10) if f < 0.68 else 12 if r < 6.6 else 0
+    return px
+
+
 def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
-    """Append the Olivine Lighthouse's 56 metatiles and SMALL_ROCK to the Viridian City tileset (after its own 95
-    metatiles and 112 tiles) and write renders/Lighthouse.png."""
+    """Append the Olivine Lighthouse's 56 metatiles, SMALL_ROCK and WHIRLPOOL to the Viridian City
+    tileset (after its own 95 metatiles and 112 tiles) and write renders/Lighthouse.png."""
     import struct
     from gen.common import append_tileset
     from PIL import Image
@@ -357,6 +381,15 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
     metas += entries(lighthouse_SEA)[:4] + [entries(r[0][0])[7], entries(r[0][1])[6],
                                              entries(r[1][0])[5], entries(r[1][1])[4]]
     attrs.append(struct.unpack_from('<I', gen_attrs, r[0][0] * 4)[0])
+    # WHIRLPOOL: open sea, the spiral on the top layer (solid on the map, like the rock)
+    wp = whirlpool_pixels()
+    top = []
+    for q in range(4):
+        x0, y0 = (q % 2) * 8, (q // 2) * 8
+        top.append((0x280 + lighthouse_ORIG_TILES + len(tiles)) | WHIRLPOOL_PAL << 12)
+        tiles.append([row[x0:x0 + 8] for row in wp[y0:y0 + 8]])
+    metas += entries(lighthouse_SEA)[:4] + top
+    attrs.append(struct.unpack_from('<I', gen_attrs, r[0][0] * 4)[0])
     append_tileset(lighthouse_TS, lighthouse_ORIG_TILES, lighthouse_ORIG_METATILES, tiles, metas, attrs)
     pal = [tuple(map(int, l.split())) for l in
            open('pokeTBD/data/tilesets/primary/general/palettes/02.pal').read().split('\n')[3:19]]
@@ -367,7 +400,7 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
 
 
 def olivine_plan() -> list[str]:
-    rows = terrain_plan('OlivineCity', [(19, 0), (13, 22)], OLIVINE_SIGNS, OLIVINE_CLOSED)
+    rows = terrain_plan('OlivineCity', [(19, 0), (13, 22)], OLIVINE_SIGNS)
     rows = [list(r) for r in no_cut_trees(rows, boxes(olivine_buildings()))]
     for x, y in LANTERN:            # the lantern stands in the sea: shores run on behind it
         rows[y][x] = '~'
@@ -404,10 +437,11 @@ OLIVINE_INTERIORS = {f'OlivineLighthouse_{f}F': f'OlivineLighthouse{f}F' for f i
 OLIVINE_INTERIORS['OlivineCity_Gym'] = 'OlivineGym'
 
 
-def olivine_room(layout: str) -> list[list[int]]:
+def olivine_room(layout: str, cmap: str | None = None) -> list[list[int]]:
+    """LAYOUT drawn from Crystal's map CMAP (default: its OLIVINE_INTERIORS entry)."""
     from gen.common import tower_tiles_METATILE as T
     from gen.unioncave import reachable, crystal_warps
-    cmap = OLIVINE_INTERIORS[layout]
+    cmap = cmap or OLIVINE_INTERIORS[layout]
     coll, _ = crystal_collision(cmap)
     w, h = max(x for x, _ in coll) + 1, max(y for _, y in coll) + 1
     walk = reachable(coll, crystal_warps(cmap))
