@@ -253,6 +253,7 @@ lighthouse_FIRST = 0x280 + lighthouse_ORIG_METATILES
 lighthouse_PAL = 2
 lighthouse_SEA = 0x12B                 # General's open water, under SMALL_ROCK
 MB_WARP_DOOR = 0x69
+MB_WHIRLPOOL = 0x14                    # HM09 Whirlpool calms it (src/fldeff_whirlpool.c)
 SMALL_ROCK = lighthouse_FIRST + 4 * 14
 WHIRLPOOL = SMALL_ROCK + 1
 WHIRLPOOL_PAL = 3                      # General's palette 3: whites and sea blues
@@ -381,7 +382,8 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
     metas += entries(lighthouse_SEA)[:4] + [entries(r[0][0])[7], entries(r[0][1])[6],
                                              entries(r[1][0])[5], entries(r[1][1])[4]]
     attrs.append(struct.unpack_from('<I', gen_attrs, r[0][0] * 4)[0])
-    # WHIRLPOOL: open sea, the spiral on the top layer (solid on the map, like the rock)
+    # WHIRLPOOL: open sea, the spiral on the top layer (solid on the map, like the rock), with
+    # behaviour MB_WHIRLPOOL for HM09
     wp = whirlpool_pixels()
     top = []
     for q in range(4):
@@ -389,7 +391,7 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
         top.append((0x280 + lighthouse_ORIG_TILES + len(tiles)) | WHIRLPOOL_PAL << 12)
         tiles.append([row[x0:x0 + 8] for row in wp[y0:y0 + 8]])
     metas += entries(lighthouse_SEA)[:4] + top
-    attrs.append(struct.unpack_from('<I', gen_attrs, r[0][0] * 4)[0])
+    attrs.append(struct.unpack_from('<I', gen_attrs, r[0][0] * 4)[0] & ~0x1FF | MB_WHIRLPOOL)
     append_tileset(lighthouse_TS, lighthouse_ORIG_TILES, lighthouse_ORIG_METATILES, tiles, metas, attrs)
     pal = [tuple(map(int, l.split())) for l in
            open('pokeTBD/data/tilesets/primary/general/palettes/02.pal').read().split('\n')[3:19]]

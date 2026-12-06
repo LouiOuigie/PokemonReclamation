@@ -221,12 +221,12 @@ def pokemon_sprite_preview() -> None:
     from PIL import Image
     from tbd import GAME, render_path
     sheets = []
-    for name in ('miltank', 'ampharos', 'red_gyarados'):
+    for name in ('miltank', 'ampharos', 'red_gyarados', 'dragonite'):
         path = os.path.join(GAME, POKEMON_DIR, name + '.png')
         if os.path.exists(path):
             sheets.append(Image.open(path).convert('RGBA'))
     grass = (115, 197, 107)
-    big = Image.new('RGB', (4 * 56 + 8, 8 + 4 * 20 * len(sheets) + 40), grass)
+    big = Image.new('RGB', (max(4 * 56, 80 * len(sheets)) + 8, 8 + 4 * 20 * len(sheets) + 40), grass)
     for i, sh in enumerate(sheets):
         for f in range(3):
             fr = sh.crop((f * 16, 0, f * 16 + 16, 16)).resize((64, 64), Image.NEAREST)
@@ -252,3 +252,109 @@ def gen_red_gyarados_sprite(argv: Sequence[str] = ()) -> None:
     """Generate the RED GYARADOS overworld sheet (3 frames, 16x16, npc_pink palette):
     graphics/object_events/pics/pokemon/red_gyarados.png (OBJ_EVENT_GFX_RED_GYARADOS)."""
     pokemon_sprite_write('red_gyarados', [RED_GYARADOS_FRAME] * 3, 'npc_pink')
+
+
+# LANCE's DRAGONITE, one 16x16 tile like FireRed's other overworld POKeMON (a 32x32 try was too
+# big beside Lance), in npc_green (Jasmine's): 5 gold body, 6 olive shading, 1-2 creams (belly),
+# 8-9 greens (wings), 4 dark red-brown outline, F black eyes. South, north, west.
+DRAGONITE_FRAMES = [
+    [
+        '....4......4....',
+        '.....4....4.....',
+        '....44444444....',
+        '...4555555554...',
+        '...45F5555F54...',
+        '...4555555554...',
+        '.4..45555554..4.',
+        '494.44555544.494',
+        '4894455555544984',
+        '4884551111554884',
+        '.48455122155484.',
+        '..445511115544..',
+        '..455512215554..',
+        '..455511115554..',
+        '..456555555654..',
+        '...444....444...',
+    ],
+    [
+        '....4......4....',
+        '.....4....4.....',
+        '....44444444....',
+        '...4555555554...',
+        '...4555555554...',
+        '...4555555554...',
+        '.4..45555554..4.',
+        '494.45555554.494',
+        '4894555555554984',
+        '4884559889554884',
+        '.48455899855484.',
+        '..445555555544..',
+        '..455555555554..',
+        '..455555555554..',
+        '..456555555654..',
+        '...444.44.444...',
+    ],
+    [
+        '......4.........',
+        '.......4........',
+        '....44444.......',
+        '...4555554......',
+        '..45F555554.....',
+        '.4555555554.....',
+        '..4444555554....',
+        '......45554.....',
+        '.....411555.494.',
+        '.....4115554894.',
+        '....41115554884.',
+        '....41155555444.',
+        '....411555555554',
+        '.....4555555544.',
+        '.....45665566554',
+        '......444.444.4.',
+    ],
+]
+
+
+def gen_dragonite_sprite(argv: Sequence[str] = ()) -> None:
+    """Generate the DRAGONITE overworld sheet (3 frames, 16x16, npc_green palette):
+    graphics/object_events/pics/pokemon/dragonite.png (OBJ_EVENT_GFX_DRAGONITE)."""
+    pokemon_sprite_write('dragonite', DRAGONITE_FRAMES, 'npc_green')
+
+
+# LANCE: FireRed's sheet has only three frames (south, north, west) and its picture table repeats
+# them while he walks, so he glides. Six walking frames are made from the standing ones the way
+# FireRed's 9-frame sheets (BLUE's, say) do it: the whole body bobs down a pixel, and below
+# lance_sprite_LEGS one leg stays planted (it moves down with the body) while the other lifts (it
+# keeps its standing rows); facing west, the feet shuffle a pixel forward or back instead.
+lance_sprite_LEGS = 29  # first row of the legs/boots in the standing frames
+
+
+def lance_sprite_walk(stand: list[list[int]], step: int, side: bool) -> list[list[int]]:
+    """One walking frame: STEP 0 or 1 picks the leg (or, facing west, the shuffle direction)."""
+    down = [[0] * 16] + [row[:] for row in stand[:-1]]  # the body, one pixel lower
+    for y in range(lance_sprite_LEGS + 1, 32):
+        if side:
+            row = down[y]
+            down[y] = row[1:] + [0] if step == 0 else [0] + row[:-1]
+        else:
+            lifted = range(8, 16) if step == 0 else range(0, 8)
+            for x in lifted:
+                down[y][x] = stand[y][x]
+    return down
+
+
+def gen_lance_sprite(argv: Sequence[str] = ()) -> None:
+    """Add walking frames to LANCE's sheet: graphics/object_events/pics/people/lance.png becomes
+    9 frames (south, north, west, then two walking frames each), like BLUE's. Reads only the
+    first three (standing) frames, so running it again gives the same sheet."""
+    import os
+    from PIL import Image
+    from gen.goldenrod import sprite_sheet
+    from tbd import GAME
+    path = os.path.join(GAME, 'graphics/object_events/pics/people/lance.png')
+    im = Image.open(path)
+    pal = im.getpalette()[:48]
+    stand = [[[im.getpixel((f * 16 + x, y)) for x in range(16)] for y in range(32)] for f in range(3)]
+    frames = stand + [lance_sprite_walk(stand[f], s, f == 2) for f in range(3) for s in (0, 1)]
+    sprite_sheet(frames, pal).save(path, bits=4, transparency=0)
+    print('wrote', path)

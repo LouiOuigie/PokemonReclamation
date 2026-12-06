@@ -98,7 +98,7 @@ DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42')]
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany')]
 
 
 class ToolError(Exception):
@@ -2455,19 +2455,30 @@ def tileset_dirs() -> dict[str, str]:
     met = open(os.path.join(GAME, 'src/data/tilesets/metatiles.h')).read()
     sym2dir = {m.group(1): m.group(2) for m in
                re.finditer(r'(gMetatiles_\w+)\[\]\s*=\s*INCBIN_U16\("([^"]+)/metatiles\.bin"\)', met)}
+    gfx = open(os.path.join(GAME, 'src/data/tilesets/graphics.h')).read()
+    tiles2dir = {m.group(1): m.group(2) for m in
+                 re.finditer(r'(gTilesetTiles_\w+)\[\]\s*=\s*INCBIN_U32\("([^"]+)/tiles\.4bpp', gfx)}
     out = {}
     for m in re.finditer(r'const struct Tileset (gTileset_\w+)\s*=\s*\{(.*?)\};', hdr, re.S):
         mm = re.search(r'\.metatiles\s*=\s*(\w+)', m.group(2))
+        tt = re.search(r'\.tiles\s*=\s*(\w+)', m.group(2))
         if mm and mm.group(1) in sym2dir:
             out[m.group(1)] = sym2dir[mm.group(1)]
+            # a tileset may borrow another's tiles and palettes (SilphCo uses Condominiums')
+            if tt and tt.group(1) in tiles2dir and tiles2dir[tt.group(1)] != out[m.group(1)]:
+                TILES_DIR[out[m.group(1)]] = tiles2dir[tt.group(1)]
     return out
+
+
+TILES_DIR: dict[str, str] = {}   # metatile dir -> the dir of the tiles and palettes it uses
 
 
 class Tileset:
     def __init__(self, d: str) -> None:
         from PIL import Image
         self.dir = os.path.join(GAME, d)
-        img = Image.open(os.path.join(self.dir, 'tiles.png'))
+        gfx = os.path.join(GAME, TILES_DIR.get(d, d))
+        img = Image.open(os.path.join(gfx, 'tiles.png'))
         assert img.mode == 'P', 'tiles.png must be indexed'
         self.w, self.h = img.size
         self.px = img.load()
@@ -2478,7 +2489,7 @@ class Tileset:
         self.attrs = struct.unpack('<%dI' % (len(data) // 4), data)
         self.pals = []
         for i in range(16):
-            p = os.path.join(self.dir, 'palettes', '%02d.pal' % i)
+            p = os.path.join(gfx, 'palettes', '%02d.pal' % i)
             cols = [(0, 0, 0)] * 16
             if os.path.exists(p):
                 lines = open(p).read().split('\n')[3:19]
@@ -2920,6 +2931,10 @@ GENERATORS = {
     'miltank_sprite': 'olivine_sprite',
     'ampharos_sprite': 'olivine_sprite',
     'red_gyarados_sprite': 'olivine_sprite',
+    'dragonite_sprite': 'olivine_sprite',
+    'lance_sprite': 'olivine_sprite',
+    'pryce_sprite': 'mahogany_sprite',
+    'electrode_sprite': 'mahogany_sprite',
     'route38': 'olivine',
     'route39': 'olivine',
     'olivine': 'olivine',
@@ -2933,6 +2948,11 @@ GENERATORS = {
     'mahogany': 'mahogany',
     'route43': 'mahogany',
     'lake_of_rage': 'mahogany',
+    'mahogany_gym': 'mahogany',
+    'mahogany_mart_tiles': 'mahogany',
+    'rocket_base_b1f': 'hideout',
+    'rocket_base_b2f': 'hideout',
+    'rocket_base_b3f': 'hideout',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',

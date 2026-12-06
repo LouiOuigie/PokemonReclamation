@@ -10,7 +10,7 @@ Crystal's levels climb slowly (Falkner's strongest is level 9, Clair's 40), whic
 | Morty | 25 | 29 |
 | Chuck | 30 | 40 |
 | Jasmine | 35 | 42 |
-| Pryce | 31 | 44 |
+| Pryce | 31 | 45 |
 | Clair | 40 | 50 |
 
 Everything between two Gyms rises with them, so the player is not forced to grind: route and dungeon trainers, Gold and Silver, and wild Pokémon. Species, teams and moves otherwise stay Crystal's.
@@ -22,4 +22,6 @@ Everything between two Gyms rises with them, so the player is not forced to grin
 - Up to Falkner the bonus is small at first (Route 29 unchanged, Route 30 +1, Route 31 and Sprout Tower +2) and trainers rise by 1 to 5 levels, most near the Gym.
 - Chuck (40) and Jasmine (42) sit above the plain Kanto match: the project owner's choice on 2026-12-05, since the fifth Gym comes after the Lighthouse and the sea routes, where a team that battles every trainer reaches about 38.
 - Route 42, Route 43 and the Lake of Rage (before Pryce): trainers at Crystal's +15 (38-42), wild Pokémon at +20 (Crystal's wild levels there are low), and the RED GYARADOS at 42: the project owner's choice on 2026-12-05.
+- Team Rocket's hideout under Mahogany: trainers at Crystal's +15 (grunts 31-34, scientists 35-39; the two executives 40-42, raised after the first play test so none is below 40); Pryce's Gym trainers at +13 (37-41); Pryce's ace PILOSWINE at 45 rather than 44, with the project owner's team (DEWGONG, CLOYSTER, SNEASEL, DELIBIRD, PILOSWINE): the project owner's choice on 2026-12-05.
+- Every Johto Gym Leader carries two healing items suited to their level (Potions of the right strength, FULL HEAL or FULL RESTORE): the project owner's choice on 2026-12-05.
 - Route 46's three trainers keep Crystal's levels (13 to 17) for now; they are only reachable from the Blackthorn side and must be raised to fit Clair's range when that area is built.

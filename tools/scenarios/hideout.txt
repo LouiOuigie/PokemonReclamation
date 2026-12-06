@@ -1,0 +1,118 @@
+# Team Rocket's hideout under Mahogany and Pryce's Gym: the scenes between the battles. Battles are
+# skipped (a trap's wild battle is run from), so the executives' scenes are not in it; the story
+# flags they set are set by hand where needed.
+# Run:  tools/tbd.py emu run mahogany --script tools/scenarios/hideout.txt --no-save --sheet --video
+# Expect:
+#   1. The souvenir shop: Lance and DRAGONITE wait; "DRAGONITE, HYPER BEAM." knocks the BLACK BELT
+#      aside; Lance talks of the radio signal, walks to the fridge, the stairs appear (x8-9, y0-2),
+#      "I'll go first", he goes down (VAR_MAP_SCENE_MAHOGANY_MART 2).
+#   2. Walking up onto (7,1) and right takes the stairs to B1F (27,2), on a teleport pad.
+#   3. B1F (3,7): a white flash, a cry, a wild VOLTORB Lv38 (a hidden trap); run from it.
+#   4. B2F (5,14): Lance heals the team (VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F 1).
+#   5. B3F, down the stairs at (27,14): Lance steps over and tells of the two passwords (VAR 1).
+#   6. B3F (8,10): Silver walks in from the left room, talks (no battle), shoves the player to (9,10)
+#      and leaves (VAR 2).
+#   7. With both tail passwords: the office door (10,9), an orange shutter, opens ("The door opened!").
+#   8. The hideout cleared: the Fisher is gone, the Gym door (6,13) leads into Pryce's ice Gym;
+#      sliding up, up, up, left, up, right, down, left, up, right reaches (5,4) below Pryce, whose
+#      battle starts.
+boot
+clip
+walk up 1
+frames 200
+shot
+press A 4 90
+press A 4 90
+shot
+mash A 10 60
+shot
+mash A 20 60
+frames 120
+var VAR_MAP_SCENE_MAHOGANY_MART
+walk up 3
+walk right 2
+walk up 2
+shot
+clip end
+walk right 1
+walk up 1
+press RIGHT 16 120
+frames 120
+state
+shot
+# 3. a trap
+warp TeamRocketBase_B1F 3 6
+frames 30
+walk down 1
+frames 400
+shot
+wait battle-menu 600
+press RIGHT 4 10
+press DOWN 4 10
+press A 4 200
+press A 4 120
+frames 60
+# 4. Lance heals
+warp TeamRocketBase_B2F 4 14
+frames 30
+walk right 1
+frames 30
+press A 4 90
+shot
+mash A 16 90
+frames 120
+var VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F
+# 5. the passwords
+warp TeamRocketBase_B3F 3
+frames 150
+shot
+mash A 16 90
+frames 150
+var VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F
+# 6. Silver
+warp TeamRocketBase_B3F 6 10
+frames 30
+walk right 2
+frames 200
+shot
+mash A 30 90
+frames 120
+var VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F
+state
+# 7. the office door
+setflag FLAG_LEARNED_SLOWPOKETAIL
+setflag FLAG_LEARNED_RATICATE_TAIL
+warp TeamRocketBase_B3F 10 10
+frames 30
+press UP 4 20
+mash A 6 90
+frames 60
+shot
+flag FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE
+# 8. Pryce's Gym
+setflag FLAG_CLEARED_ROCKET_HIDEOUT
+setflag FLAG_HIDE_MAHOGANY_TOWN_FISHER
+setflag TRAINER_SKIER_ROXANNE
+setflag TRAINER_BOARDER_BRAD
+setflag TRAINER_BOARDER_DOUGLAS
+warp MahoganyTown 6 14
+frames 30
+walk up 1
+frames 90
+shot
+walk up 1
+walk up 1
+walk up 1
+walk up 1
+walk left 1
+walk up 1
+walk right 1
+walk down 1
+walk left 1
+walk up 1
+walk right 1
+frames 30
+state
+press UP 8 30
+press A 4 120
+shot

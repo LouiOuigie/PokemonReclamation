@@ -12,3 +12,15 @@ The Reclamation must let the new Johto team beat the Stolen Party: that is the c
 
 - `src/theft.c` says Max fights with the Stolen Party "at full strength and fully healed". That stays true; disobedience is added on top when the Reclamation is built.
 - The disobedience odds need play-testing against Johto teams of different levels, not just one.
+
+## The scene (decided with the project owner, one question at a time; issue #27)
+
+- 2026-12-06: when the player's old ace faces them, the feeling is **grief, then pride**: first the loss of seeing it fight for Max, then the pride of watching it refuse him and fight for the player instead. Its resistance is the turn from one to the other, so the player should recognise it as loyalty, not as a random penalty on Max.
+- 2026-12-06: the Stolen Party's refusals have **their own lines that point at the player** (for example "CHARIZARD looked over at {PLAYER}…"), not FireRed's stock disobedience text ("is loafing around!"), which blames the Pokémon. Same mechanic underneath; only the Reclamation's texts change.
+- 2026-12-06: the resistance **grows through the battle**: the first Pokémon Max sends out rarely refuses, each later one more often, and the ace, sent out last, refuses most. The refusal chance rises with the number of Max's Pokémon already knocked out; how steeply is tuned in play-testing (#29).
+- 2026-12-06: after the win the Stolen Party goes **back to the PC** (the first free slots, beside the Sealed boxes, which come back), not into the party: the Johto team stays with the player, and swapping is the player's own choice at a PC (#27's question: do they hesitate to box the Johto team?).
+- 2026-12-06: the **ace** is the Stolen Party's highest-level Pokémon (ties: the earlier party slot). Max sends it out last.
+- 2026-12-06: the first Reclamation play-test (#28) uses a team the project owner shapes (species, levels with one clear ace, moves, nicknames) and takes through the Send-off and the Theft themselves, not the generic level-70 debug team.
+- 2026-12-06: for play-testing, the Send-off debug start's party becomes a fixed Champion team: BLAZE (Charizard 74, the ace: Flamethrower, Dragon Claw, Earthquake, Aerial Ace), NESSIE (Lapras 70), LAZLO (Snorlax 69), SPARKY (Jolteon 68), REX (Nidoking 68), SKY (Dragonite 66). In a real playthrough the Stolen Party is whatever team the player used in the Send-off; nothing about the Reclamation may assume this test team.
+- 2026-12-06: the first play-tests use **one Johto team, built around Typhlosion** (around level 50). Feraligatr and Meganium teams can come later if the tuning needs them.
+- 2026-12-06: the test Johto team is Typhlosion 54, Ampharos 51, the RED GYARADOS 50 (shiny), Piloswine 49, Sudowoodo 48, Noctowl 47, with moves each could know at that level in FireRed's data plus the TMs and HMs a player has by then.

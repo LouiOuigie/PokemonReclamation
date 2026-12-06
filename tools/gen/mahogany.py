@@ -1,7 +1,7 @@
 """Route 42, Mahogany Town, Route 43 and the Lake of Rage generator: Crystal's maps cell for cell."""
 from collections.abc import Sequence
 from gen.cianwood import sea_plan, surf_reach
-from gen.common import SOLID, WALK, gate_ew, layout_entry, layouts_json_upsert, load, no_cut_trees, reach, shore_lips, viridian
+from gen.common import SOLID, WALK, gate_ew, layout_entry, layouts_json_upsert, load, no_cut_trees, reach, shore_lips, viridian, write_layout_bins
 from gen.olivine import SeaMap, boxes, house4, part, stamp_all
 from tbd import crystal_collision
 
@@ -88,24 +88,24 @@ def gen_route42(argv: Sequence[str] = ()) -> None:
 # gen_mahogany
 
 # Mahogany Town (20x18) on Crystal's footprints, as Olivine: the souvenir shop and the RED
-# GYARADOS speech house are Viridian's green house cut to 4 wide, Viridian's Gym (its door shut
-# until the Gym opens; the Fisher stands in front of it) and Pokemon Center. Crystal's Route 43
-# gate is half in this map: here the road runs on to the top edge, and the gate building stands at
-# Route 43's south end. Crystal's Gym sign (3,13) is under our wider Gym: it moves to (9,13).
+# GYARADOS speech house are Viridian's green house cut to 4 wide, Viridian's Gym and Pokemon
+# Center. Crystal's Route 43 gate is half in this map: here the road runs on to the top edge, and
+# the gate building stands at Route 43's south end. Crystal's Gym sign (3,13) is under our wider
+# Gym: it moves to (9,13). The Fisher stands in front of the Gym's door (6,13) until the Rocket
+# Hideout is cleared.
 MAHOGANY_SIGNS = [(1, 5), (9, 7), (9, 13)]
 MAHOGANY_NORTH_ROAD = [(9, 0), (10, 0), (9, 1), (10, 1)]
 
 
 def mahogany_buildings() -> dict:
     h = house4()
-    gym = [r[:] for r in part(viridian(), 33, 6, 6, 5)]
-    gym[4][3] = (gym[4][3] & 0x3FF) | SOLID          # shut until the Gym is built
+    gym = [r[:] for r in part(viridian(), 33, 6, 6, 5)]      # door (3, 4)
     center = [[0x17B | WALK, 0x17C | WALK, 0x17D | WALK, 0x17E | WALK, 0x17F | WALK]] + \
         part(viridian(), 24, 23, 5, 4)              # door (2, 4)
     return {
         'mart': (h, (10, 4), (11, 7)),
         'speech_house': (h, (16, 4), (17, 7)),
-        'gym': (gym, (3, 9), None),
+        'gym': (gym, (3, 9), (6, 13)),
         'pokemon_center': (center, (13, 9), (15, 13)),
     }
 
@@ -205,3 +205,85 @@ def gen_lake_of_rage(argv: Sequence[str] = ()) -> None:
     for spot in [(18, 22), (21, 29), (30, 24), (5, 15), (37, 7), (36, 14), (4, 5), (8, 10), (34, 2), (10, 35)]:
         assert spot in seen, ('cut off', spot)
     write(mp, 'LakeOfRage', 'LAYOUT_LAKE_OF_RAGE')
+
+
+# ---------------------------------------------------------------------------------------------
+# gen_mahogany_gym
+
+# Pryce's Gym (10x19): Crystal's ice floor cell for cell, in Icefall Cave's look (General +
+# SeafoamIslands, the only tileset with FireRed's sliding ice, MB_ICE). Ice slides the player until
+# a floor cell or a rock stops them, as in Crystal. Crystal's two rows of wall at the top are the
+# cave's wall face; its pillars are rocks in the ice; its exit mat (4,17) (5,17) is the cave's south
+# exit (MB_SOUTH_ARROW_WARP). Below it, one more row (y18, not in Crystal) is the cave's bottom wall
+# with Icefall Cave's patch of daylight under the exit, so the way out shows (the project owner
+# found no clear exit).
+GYM_WALL, GYM_LIGHT = 0x289, [0x2C8, 0x2C9, 0x2C9, 0x2CA]  # the light spans x3-6, under the exit
+GYM_ICE, GYM_FLOOR, GYM_ROCK, GYM_FACE, GYM_EXIT, GYM_DARK = 0x34B, 0x281, 0x33F, 0x299, 0x287, 0x291
+
+
+def gen_mahogany_gym(argv: Sequence[str] = ()) -> None:
+    """Generate pokeTBD/data/layouts/MahoganyGym (General + SeafoamIslands tilesets)."""
+    col = crystal_collision('MahoganyGym')[0]
+    w, h = 10, 18
+    tile = {'ICE': GYM_ICE | WALK, 'FLOOR': GYM_FLOOR | WALK, 'WARP_CARPET_DOWN': GYM_EXIT | WALK}
+    rows = [[(GYM_FACE | SOLID) if y < 2 else tile.get(col[x, y], GYM_ROCK | SOLID) for x in range(w)]
+            for y in range(h)]
+    rows.append([(GYM_LIGHT[x - 3] if 3 <= x <= 6 else GYM_WALL) | SOLID for x in range(w)])
+    for row in rows:
+        print(' '.join('%03x%s' % (b & 0x3FF, '#' if b & SOLID else ' ') for b in row))
+    write_layout_bins('MahoganyGym', rows, [GYM_DARK | SOLID] * 4)
+    layouts_json_upsert([layout_entry('MahoganyGym', 'LAYOUT_MAHOGANY_GYM', rows, 'gTileset_General',
+                                      'gTileset_SeafoamIslands')])
+
+
+# ---------------------------------------------------------------------------------------------
+# gen_mahogany_mart_tiles
+
+# The souvenir shop's hidden stairs (Crystal's (7,3), behind the counter staff): FireRed's Mart
+# tileset has none, so the Rocket Hideout's stairwell is appended to it. Six of the Building
+# metatiles FireRed's hideout draws its stairs down with (their tiles are SilphCo's, palette 12;
+# Mart has no palette 12, so SilphCo's is copied in), and a Mart floor that warps when walked
+# right off (MB_DOWN_RIGHT_STAIR_WARP). The shop opens them over its fridge (x7-9, y0-2) with
+# setmetatile once Lance uncovers them (MART_STAIRS: cell -> metatile, solid).
+mart_tiles_ORIG_TILES, mart_tiles_ORIG_METATILES = 48, 67
+MART_STAIRS_FROM = [0x256, 0x257, 0x25E, 0x25F, 0x266, 0x267]          # Building metatiles
+MART_STAIRS_ENTRY = 0x280 + mart_tiles_ORIG_METATILES + len(MART_STAIRS_FROM)
+_s = {m: 0x280 + mart_tiles_ORIG_METATILES + i for i, m in enumerate(MART_STAIRS_FROM)}
+MART_STAIRS = {(7, 0): (0x287, True), (7, 1): (MART_STAIRS_ENTRY, False), (7, 2): (0x284, False),
+               (8, 0): (_s[0x256], True), (9, 0): (_s[0x257], True), (8, 1): (_s[0x25E], True),
+               (9, 1): (_s[0x25F], True), (8, 2): (_s[0x266], True), (9, 2): (_s[0x267], True)}
+
+
+def gen_mahogany_mart_tiles(argv: Sequence[str] = ()) -> None:
+    """Append the hidden stairs to pokeTBD/data/tilesets/secondary/mart (and its palette 12)."""
+    import os, shutil, struct
+    from PIL import Image
+    from gen.common import append_tileset
+    from tbd import GAME
+    ts = lambda d: os.path.join(GAME, 'data/tilesets', d)
+    u = lambda path, f: struct.unpack('<%d%s' % (os.path.getsize(path) // struct.calcsize(f), f), open(path, 'rb').read())
+    bmeta = u(ts('primary/building/metatiles.bin'), 'H')
+    battr = u(ts('primary/building/metatile_attributes.bin'), 'I')
+    src = Image.open(ts('secondary/condominiums/tiles.png'))       # SilphCo's tiles
+    px = src.load()
+    tiles, metas, attrs, seen = [], [], [], {}
+    for m in MART_STAIRS_FROM:
+        for e in bmeta[m * 8:m * 8 + 8]:
+            t = e & 0x3FF
+            if t >= 640:
+                assert e >> 12 == 12, (hex(m), hex(e))            # SilphCo's palette 12 only
+                if t not in seen:
+                    seen[t] = 640 + mart_tiles_ORIG_TILES + len(tiles)
+                    k = t - 640
+                    tiles.append([[px[(k % 16) * 8 + x, (k // 16) * 8 + y] for x in range(8)] for y in range(8)])
+                e = (e & ~0x3FF) | seen[t]
+            metas.append(e)
+        attrs.append(battr[m])
+    mmeta = u(ts('secondary/mart/metatiles.bin'), 'H')
+    mattr = u(ts('secondary/mart/metatile_attributes.bin'), 'I')
+    floor = 0x284 - 0x280                                          # the shop's plain floor
+    metas += list(mmeta[floor * 8:floor * 8 + 8])
+    attrs.append((mattr[floor] & ~0x1FF) | 0x6E)                   # MB_DOWN_RIGHT_STAIR_WARP
+    append_tileset(ts('secondary/mart'), mart_tiles_ORIG_TILES, mart_tiles_ORIG_METATILES, tiles, metas, attrs)
+    shutil.copyfile(ts('secondary/condominiums/palettes/12.pal'), ts('secondary/mart/palettes/12.pal'))
+    print('appended %d tiles, %d metatiles; stairs entry metatile 0x%X' % (len(tiles), len(attrs), MART_STAIRS_ENTRY))

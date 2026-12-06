@@ -2,6 +2,30 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Mahogany's souvenir shop, Team Rocket's hideout, HM09 and Pryce's Gym (built 2026-12-05)
+
+**Scope chosen by the project owner:**
+- From Lance waiting in the souvenir shop to Pryce's GLACIERBADGE; stopping before the Radio Tower.
+- The shop (Crystal's MAHOGANY_MART_1F): once the player has agreed to help at the Lake, Lance and his DRAGONITE wait inside; DRAGONITE's HYPER BEAM knocks the BLACK BELT aside, Lance finds the stairs behind the fridge and goes down first (VAR_MAP_SCENE_MAHOGANY_MART). FireRed's Mart has no stairs: `tools/tbd.py gen mahogany_mart_tiles` appends the hideout's stairwell metatiles to the Mart tileset, and the shop draws them over its fridge (x7-9, y0-2) with setmetatile. Walk up onto (7,1) and right to go down. Once the hideout is cleared its Rocket staff are gone and a GRANNY sells Crystal's later list without RAGECANDYBAR and FLOWER MAIL.
+- The hideout, B1F-B3F (`tools/tbd.py gen rocket_base_b1f`, `b2f`, `b3f`; `tools/gen/hideout.py`): Crystal's terrain cell for cell in FireRed's hideout look (Building + SilphCo): thick walls as wall faces, one-cell walls as teal partitions, furniture (crates, computers, lockers for bookshelves, plants, tables, desks), the transmitter as two Silph generators over computers. Every Crystal stair, ladder and warp panel is a SilphCo teleport pad (FireRed draws stairs only as 3x3 stairwells); the locked doors are orange shutters.
+- B1F: the security cameras are FireRed's PERSIAN statues ("A security camera, made to look like a PERSIAN…"); walking past one calls two grunts in turn (Crystal's positions and paths), until the switch in the computer by the lockers (19,11) turns them off. 22 hidden floor traps start a wild VOLTORB 38, GEODUDE 36 or KOFFING 36 (a white flash and a cry), each once.
+- B2F: Lance heals the team; the transmitter room door opens with MURKROW's password; Executive F (with a grunt) battles, DRAGONITE and Lance join; then the player knocks out or catches the three ELECTRODE (38) powering the transmitter while Lance takes the other side. Lance then gives HM09 WHIRLPOOL; the hideout is cleared (the toll gate's Rockets leave, the Fisher leaves the Gym door, the Lake's trainers and people come back, Route 43's gate gets an officer who gives TM36 SLUDGE BOMB).
+- B3F: Lance tells of the two passwords as the player comes down beside him (or when talked to, if the player came another way); the grunts who know them (Grunt F5: SLOWPOKETAIL, Grunt M28: RATICATE TAIL) tell them after battle; Silver walks in, talks and shoves the player aside (no battle: the project owner's choice); Executive M waits behind the door; MURKROW (FireRed's SPEAROW sprite) repeats "HAIL GIOVANNI".
+- Levels (Crystal +15; ADR 0004): grunts 31-34, scientists 35-39; the two executives 40-42 (Crystal +15 would be 37-40; the project owner asked for 40 or higher) with the anime's teams: Executive M as James (WEEZING, VICTREEBEL, GYARADOS), Executive F as Jessie (ARBOK, WOBBUFFET, LICKITUNG); no VS Seeker rematches. Items: HYPER POTION, NUGGET, GUARD SPEC., TM46 THIEF, PROTEIN, X SPECIAL, FULL HEAL, ICE HEAL, ULTRA BALL.
+- HM09 WHIRLPOOL (ADR 0008): item 347 (FireRed's empty ITEM_15B), learnable by every Water-type (a rule in `CanMonLearnTMHM`, no learnset bits), not forgettable like the other HMs. Field use needs the GLACIERBADGE: press A facing a whirlpool while surfing, or choose it in the party menu. The whirlpool metatile (0x318, Viridian City tileset) has the new behaviour MB_WHIRLPOOL (0x14); a calmed whirlpool is open sea until the map reloads, as in Crystal. Route 41's four whirlpools can now be crossed. Check it with `tools/scenarios/whirlpool.txt` (debug start `route40`).
+- Pryce's Gym (`tools/tbd.py gen mahogany_gym`): Crystal's sliding-ice floor cell for cell, in Icefall Cave's look (General + SeafoamIslands, FireRed's only sliding ice). Five trainers at Crystal +13 (37-41), no rematches. Pryce (the project owner's team): DEWGONG 42, CLOYSTER 43, SNEASEL 43, DELIBIRD 42, PILOSWINE 45 (SITRUS BERRY); HYPER POTION and FULL RESTORE. Prize: GLACIERBADGE and TM13 ICE BEAM (Crystal: TM16 ICY WIND).
+- Every Johto Gym Leader now has two healing items (the project owner's request).
+- After the first play test (the project owner's requests): LANCE walks (`tools/tbd.py gen lance_sprite` adds six walking frames to FireRed's three-frame sheet; before, he glided); DRAGONITE is redrawn (`gen dragonite_sprite`; its old sheet had no tile-order rule in `spritesheet_rules.mk` and came out scrambled, as did RED GYARADOS's); beaten Rockets run off instead of vanishing (the camera grunts back the way they came, Executive F and her grunt off to the right); a spent camera or trap no longer freezes the player (a step trigger that only `end`s leaves the player stuck mid-step; it now `releaseall`s).
+- After the second play test (the project owner's notes): DRAGONITE stays one 16x16 tile (a 32x32 try was too big); the shop plays the Rocket hideout theme until the hideout is cleared and Cherrygrove's after, as Crystal does (a special case in `GetLocationMusic`); the hideout's desks are Silph Co's one-row grey tables (its white desks need four rows and looked cut off; its big grey meeting table read as a blank rectangle and is two tables instead); the ELECTRODE have their own sprite (`gen electrode_sprite`, VOLTORB's colours swapped) and PRYCE his (`gen pryce_sprite`: FireRed's OLD_MAN_2 in a grey coat and red scarf); Executive M no longer counts three years since Team Rocket disbanded; Lance's farewell speaks to the stolen team; Pryce gives "TM13" and then says what it is; the Gym has one more row below the floor, the cave's wall with Icefall Cave's patch of daylight under the exit.
+- Check it with `tools/scenarios/hideout.txt` (the scenes between battles). Debug start `mahogany` (`roms/pokefirered-debug-mahogany.gba`): the Lake done (RED SCALE, Lance asked for help), outside the souvenir shop, team at 43-46.
+
+**Closed or placeholder:**
+- The Whirl Islands' caves are still shut; only Route 41's whirlpools are open.
+- Skiers and Boarders are COOLTRAINER classes and pictures, with the BEAUTY and ROCKER overworld sprites (FireRed has no Skier or Boarder).
+- The ELECTRODE use the VOLTORB overworld sprite; MURKROW uses SPEAROW's; the executives use the grunt sprites.
+- Crystal's hidden REVIVE (B1F) and FULL HEAL (B2F) are left out: no hidden-item flags left.
+- No rematches with the Gym trainers (as in Morty's and Chuck's Gyms).
+
 ## Route 42, Mahogany Town, Route 43 and the Lake of Rage (built 2026-12-05)
 
 **Scope chosen by the project owner:**
@@ -16,12 +40,12 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **Closed or placeholder:**
 - Mt. Mortar is not built: its three mouths on Route 42 are shut rock mounds. Its outside passage doesn't join Route 42's halves (they are joined by Surf), so it waits with the rest of the mountain.
-- Mahogany's Gym is shut (its door is wall; the Fisher stands in front, as in Crystal until the Hideout). The souvenir shop has no stairs to the Rocket Hideout yet. Pryce, the Hideout and HM09 are the next round.
+- Mahogany's Gym is blocked by the Fisher until the Hideout is cleared, as in Crystal (built in the next round, above).
 - The RAGECANDYBAR man has no candy ("the new batch isn't ready"): FireRed has no RAGECANDYBAR item. The fishing guru doesn't measure MAGIKARP yet.
 - Music: Mahogany uses Cherrygrove's theme, the routes and the Lake Route 36's (Crystal's Mahogany and Lake of Rage themes are not converted).
 - FireRed's hidden-item flags are used up (ours end at FLAG_HIDDEN_ITEMS_START + 199, the last before FLAG_DEFEATED_BROCK): Route 42's hidden SUPER POTION and the Lake's hidden MAX POTION are left out. More hidden items need a new flag range.
 - Route 42's Apricorn trees are left out (FireRed has no Apricorns).
-- Lance uses FireRed's Lance sprite; he does not yet appear in Mahogany.
+- Lance uses FireRed's Lance sprite, with walking frames added (see the hideout).
 - The RED SCALE does nothing yet (Mr. Pokémon trades it for the EXP. SHARE in Crystal).
 
 ## Routes 40 and 41, Cianwood City and Chuck's Gym (built 2026-12-05)
@@ -29,7 +53,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 **Scope chosen by the project owner:**
 - Route 40 (the beach and sea west of Olivine), Route 41 (open sea), Cianwood City and its buildings, Chuck's Gym; then back to Olivine: the pharmacist's SECRETPOTION heals AMPHY, and Jasmine goes back to her Gym and battles.
 - Maps from Crystal's terrain (`tools/tbd.py gen route40`, `route41`, `cianwood`, `cianwood_gym`; `tools/gen/cianwood.py`). Crystal's buoys are one-cell rocks; its whirlpools are a new WHIRLPOOL metatile (solid; appended by `gen lighthouse_tiles`); its cliffs (UP_WALL) are solid, so the mountains behind them are trees.
-- The Whirl Islands are scenery: each gap in their rock fences holds a whirlpool, which is solid until HM09 WHIRLPOOL (docs/adr/0008).
+- The Whirl Islands are scenery: each gap in their rock fences holds a whirlpool, which HM09 WHIRLPOOL calms (docs/adr/0008); the islands' caves are still shut.
 - Swimmers at Crystal's +14, all with VS Seeker rematches; Chuck's Black Belts at +12 (no rematches, as Morty's Gym). Wild sea Pokémon +14, with Crystal's fishing groups. Route 41's Denise is `TRAINER_SWIMMER_FEMALE_DENISE_JOHTO` (FireRed has a Denise already).
 - Chuck (the project owner's team): PRIMEAPE 37, HITMONTOP 38, MACHOKE 38, POLIWRATH 40 (SITRUS BERRY); PRIMEAPE and MACHOKE know FOCUS PUNCH. He throws his boulder aside before the battle, as in Crystal. Prize: STORMBADGE and TM01 FOCUS PUNCH (Crystal: DYNAMICPUNCH). Three Strength boulders bar the way to him.
 - Suicune watches from north of the town; stepping on (11,16) it bounds past and away over the sea, then Eusine walks up, talks and leaves (no battle: the project owner's choice).
@@ -46,7 +70,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The Photo Studio's photographer only talks (his camera is broken).
 - Chuck uses the BLACK BELT sprite and portrait, Jasmine the BEAUTY portrait (placeholder); Eusine's Cianwood text is shortened from Crystal's (no battle).
 - Mania's SHUCKLE has no nickname or Mania OT; Mania never asks for it back.
-- The Whirl Islands, their hidden items on unreachable islets, and Route 41's island trainers wait for HM09.
+- The Whirl Islands' caves and their hidden items wait to be built (HM09 now crosses Route 41's whirlpools).
 
 ## Routes 38 and 39, Olivine City and the Lighthouse (built 2026-12-05)
 

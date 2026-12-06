@@ -1,0 +1,136 @@
+# HM09 WHIRLPOOL (ADR 0008): taught from the TM case to a Water type only, then used on Route 41's
+# whirlpool south of the south-east island, from the A-press prompt and from the party menu.
+# Run:  tools/tbd.py emu run route40 --script tools/scenarios/whirlpool.txt --no-save --sheet
+# Expect:
+#   - the debug start's bag has HM03 and HM04; HM04's slot is rewritten to HM09 (item 347).
+#     The address is gSaveBlock1Ptr (0x2025594 on this boot) + bagPocket_TMHM (0x464) + slot 2;
+#     the `read` before it must show 3e01.. 5501.. 5601.. (TM30, HM03, HM04).
+#   - TM case: "HM No9 WHIRLPOOL"; using it, POLIWHIRL is ABLE, QUILAVA, PIDGEOTTO, FLAAFFY are
+#     NOT ABLE (Water types only). POLIWHIRL forgets HYPNOSIS for WHIRLPOOL (state).
+#   - Route 41 (28,43), the island's south beach: SURF, south to (28,47), facing the whirlpool (28,48).
+#   - A without the GLACIERBADGE: "It's a vicious WHIRLPOOL! A POKeMON may be able to pass it."
+#   - With FLAG_JOHTO_BADGE07_GET: "Want to use WHIRLPOOL?" YES, "POLIWHIRL used WHIRLPOOL!",
+#     POLIWHIRL's picture flashes, the whirlpool is open sea; surf on through to (28,49).
+#   - Warping back brings the whirlpool back (not saved, as in Crystal); the party menu's WHIRLPOOL
+#     calms it too, and the player surfs through again to (28,49).
+boot
+# HM04 -> HM09 in the TM case pocket
+read 0x20259F8 12
+w16 0x2025A00 347
+# START > BAG > KEY ITEMS > TM CASE > USE > HM09 > USE
+press START 4 30
+press DOWN 4 10
+press DOWN 4 10
+press A 4 90
+press RIGHT 4 30
+press DOWN 4 10
+press A 4 30
+press A 4 90
+press DOWN 4 10
+shot
+press A 4 30
+press A 4 90
+shot
+# POLIWHIRL (4th): learn it, forget HYPNOSIS (the first move)
+press DOWN 4 10
+press DOWN 4 10
+press DOWN 4 10
+press A 4 60
+press A 4 60
+press A 4 60
+press A 4 90
+press A 4 90
+press A 4 60
+press A 4 90
+press A 4 90
+press A 4 90
+press A 4 90
+mash A 6 60
+frames 120
+press B 4 60
+press B 4 60
+press B 4 60
+press B 4 60
+frames 60
+press A 4 60
+frames 60
+press B 4 60
+press B 4 60
+press B 4 60
+press B 4 60
+frames 60
+state
+# Route 41: SURF from the island's south beach, south to the whirlpool
+warp Route41 28 43
+frames 30
+press DOWN 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+walk down 3
+frames 20
+shot
+# No GLACIERBADGE: it can't be used. (Text prints slowly: wait for each page before pressing A.)
+press A 4 10
+frames 120
+shot
+press A 4 10
+frames 160
+shot
+press A 4 10
+frames 30
+# The GLACIERBADGE: A, YES
+setflag FLAG_JOHTO_BADGE07_GET
+clip
+press A 4 10
+frames 120
+press A 4 10
+frames 120
+shot
+press A 4 10
+frames 160
+shot
+press A 4 10
+frames 30
+shot
+frames 120
+shot
+walk down 2
+frames 20
+clip end
+shot
+state
+# Back again: the whirlpool is back; this time from the party menu (START remembers BAG)
+warp Route41 28 43
+frames 30
+press DOWN 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+walk down 3
+frames 20
+shot
+press START 4 30
+press UP 4 10
+press A 4 60
+press DOWN 4 10
+press DOWN 4 10
+press DOWN 4 10
+press A 4 30
+shot
+press DOWN 4 10
+press A 4 30
+frames 200
+shot
+walk down 2
+frames 20
+shot
+state
