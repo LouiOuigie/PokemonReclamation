@@ -82,20 +82,32 @@ func appendSound(_ at: Int) -> Int {
     return n
 }
 
-// Hand both over in time order: the writer interleaves them, and waits for the one that lags.
+// Prefer time order when both inputs are ready. The writer interleaves the tracks itself;
+// waiting for the earlier input can stall while the writer needs data from the other one.
 var i = 0, at = 0
 while i < frames || at < samples {
-    let videoNext = i < frames && (at >= samples || Double(Int64(i) * every * 280896) / 16777216 <= Double(at) / Double(rate))
-    let input = videoNext ? vIn : aIn
-    while !input.isReadyForMoreMediaData { usleep(1000) }
-    if videoNext { appendFrame(i); i += 1 } else { at += appendSound(at) }
-    if i == frames && videoNext { vIn.markAsFinished() }
-    if at == samples && !videoNext { aIn.markAsFinished() }
+    let videoReady = i < frames && vIn.isReadyForMoreMediaData
+    let audioReady = at < samples && aIn.isReadyForMoreMediaData
+    if !videoReady && !audioReady {
+        if writer.status != .writing { break }
+        usleep(1000)
+        continue
+    }
+    if videoReady && (!audioReady || Double(Int64(i) * every * 280896) / 16777216 <= Double(at) / Double(rate)) {
+        appendFrame(i)
+        i += 1
+        if i == frames { vIn.markAsFinished() }
+    } else {
+        at += appendSound(at)
+        if at == samples { aIn.markAsFinished() }
+    }
 }
 
-let done = DispatchSemaphore(value: 0)
-writer.finishWriting { done.signal() }
-done.wait()
+if writer.status == .writing {
+    let done = DispatchSemaphore(value: 0)
+    writer.finishWriting { done.signal() }
+    done.wait()
+}
 if writer.status != .completed {
     FileHandle.standardError.write("tbd-mp4: \(writer.error?.localizedDescription ?? "failed")\n".data(using: .utf8)!)
     exit(1)

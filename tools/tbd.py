@@ -50,9 +50,6 @@ Editing
 
 Playing
     play ROM [--fresh-save]         open a ROM in the mGBA app (keeps its save unless --fresh-save)
-    serve [--lan] [--port N]        the ROMs in roms/ for a phone browser (EmulatorJS); from the phone,
-                                    over Tailscale: `tailscale serve --bg 8137` once, open its https
-                                    address, Share > Add to Home Screen. Saves stay in the phone's browser.
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/tbd.py emu -h)
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
@@ -65,18 +62,13 @@ roms/pokefirered-debug-NAME.gba).
 import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
 
-# A plain `python3 tools/tbd.py` may be an older Python without the pinned Pillow.
-if sys.version_info < (3, 15):
-    sys.exit('tbd.py needs Python 3.15: run it as tools/tbd.py (uv reads the header above)')
-
 # This file runs as __main__; registering it as `tbd` lets tools/gen/*.py, tools/crystal_music.py
 # and `tbd.py py` scripts `from tbd import ...` without loading it a second time.
 sys.modules.setdefault('tbd', sys.modules[__name__])
 
 from collections.abc import Callable, Iterable, Iterator, Sequence
-from typing import IO, TYPE_CHECKING, Any, NoReturn
-if TYPE_CHECKING:  # Pillow is imported inside the functions that draw, so other commands start fast.
-    from PIL import Image, ImageDraw
+from typing import IO, Any, NoReturn
+lazy from PIL import Image, ImageDraw
 
 # JSON documents (map.json, layouts.json, wild_encounters.json, music profiles, emu session files)
 # are indexed several levels deep. Typing them as object would need an isinstance check at every
@@ -438,73 +430,6 @@ def cmd_play(a: argparse.Namespace) -> int:
         os.remove(png)
     subprocess.check_call(['open', '-g', '-a', 'mGBA', rom])
     print(f'opened {os.path.relpath(rom, ROOT)} in mGBA' + (' (fresh save)' if a.fresh_save else ''))
-    return 0
-
-
-# ---------------------------------------------------------------------------------------------
-# Playing on a phone: a small web server with the ROMs in roms/, played in the browser by
-# EmulatorJS (its mGBA core, loaded from the EmulatorJS CDN; the ROM never leaves this Mac and
-# the phone). Reach it over Tailscale (`tailscale serve PORT`) or, with --lan, on home Wi-Fi.
-# Saves live in the phone's browser, one per ROM name, so they carry over to a rebuilt ROM.
-
-EJS_DATA = 'https://cdn.emulatorjs.org/stable/data/'
-PLAY_PAGE = """<!doctype html><html><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><title>{title}</title>
-<style>html,body{{margin:0;height:100%;background:#000}} #game{{width:100%;height:100%}}</style>
-</head><body><div id="game"></div><script>
-EJS_player = '#game'; EJS_core = 'gba'; EJS_gameName = {name!r};
-EJS_gameUrl = {url!r}; EJS_pathtodata = {data!r}; EJS_startOnLoaded = true;
-</script><script src="{data}loader.js"></script></body></html>"""
-
-
-def playable_roms() -> list[tuple[str, str]]:
-    """(name, path) of every ROM the phone can play, newest build first."""
-    roms = [(os.path.basename(p)[len('pokefirered-debug-'):-4], p)
-            for p in glob.glob(os.path.join(ROMS, 'pokefirered-debug-*.gba'))]
-    if os.path.exists(game('pokefirered.gba')):
-        roms.append(('release', game('pokefirered.gba')))
-    return sorted(roms, key=lambda r: -os.path.getmtime(r[1]))
-
-
-def cmd_serve(a: argparse.Namespace) -> int:
-    import http.server
-    class Handler(http.server.BaseHTTPRequestHandler):
-        def reply(self, body: bytes, kind: str) -> None:
-            self.send_response(200)
-            self.send_header('Content-Type', kind)
-            self.send_header('Cache-Control', 'no-store')
-            self.send_header('Content-Length', str(len(body)))
-            self.end_headers()
-            if self.command != 'HEAD':
-                self.wfile.write(body)
-
-        def do_HEAD(self) -> None:          # EmulatorJS asks for the ROM's size first
-            self.do_GET()
-
-        def do_GET(self) -> None:
-            roms = dict(playable_roms())
-            path = self.path.split('?')[0]
-            name = path.split('/')[-1].removesuffix('.gba')
-            if path == '/':
-                rows = ''.join(f'<p><a href="/play/{n}">{n}</a> <small>built '
-                               f'{time.strftime("%b %d %H:%M", time.localtime(os.path.getmtime(p)))}</small></p>'
-                               for n, p in playable_roms())
-                self.reply(f'<!doctype html><meta name="viewport" content="width=device-width">'
-                           f'<body style="font:20px sans-serif;margin:24px"><h2>PokemonTBD</h2>{rows}'.encode(), 'text/html')
-            elif path.startswith('/play/') and name in roms:
-                stamp = int(os.path.getmtime(roms[name]))
-                self.reply(PLAY_PAGE.format(title=f'TBD {name}', name=f'PokemonTBD-{name}',
-                                            url=f'/rom/{name}.gba?v={stamp}', data=EJS_DATA).encode(), 'text/html')
-            elif path.startswith('/rom/') and name in roms:
-                self.reply(open(roms[name], 'rb').read(), 'application/octet-stream')
-            else:
-                self.send_error(404)
-
-    host = '0.0.0.0' if a.lan else '127.0.0.1'
-    print(f'serving roms/ on http://{host}:{a.port}  (Ctrl-C stops)\n'
-          f'  phone over Tailscale: run `tailscale serve --bg {a.port}` once, then open the https address it prints')
-    http.server.ThreadingHTTPServer((host, a.port), Handler).serve_forever()
     return 0
 
 
@@ -922,10 +847,14 @@ def cmd_lint(a: argparse.Namespace) -> int:
     elif a.maps:
         recs = [find_map(m) for m in a.maps]
     else:                                    # the maps this project added or changed (not FireRed's own)
-        base = subprocess.run(['git', '-C', GAME, 'merge-base', 'HEAD', 'origin/master'],
-                              capture_output=True, text=True, check=True).stdout.strip()
-        changed = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps'],
-                                 capture_output=True, text=True, check=True).stdout.split()
+        # Last upstream FireRed commit before the first PokemonTBD change.
+        base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'
+        diff = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps'],
+                              capture_output=True, text=True)
+        if diff.returncode:
+            die(f'Cannot compare maps with FireRed baseline {base[:9]}: {diff.stderr.strip()}\n'
+                'To lint specific maps, run tools/tbd.py lint Route35 Route35_GoldenrodGate Route35_NationalParkGate')
+        changed = diff.stdout.split()
         changed += subprocess.run(['git', '-C', GAME, 'ls-files', '--others', '--exclude-standard', 'data/maps'],
                                   capture_output=True, text=True, check=True).stdout.split()
         names = {p.split('/')[2] for p in changed if p.count('/') >= 3}
@@ -1224,19 +1153,30 @@ def emu_build(force: bool = False, quiet: bool = False) -> str:
 
 MP4_SRC = os.path.join(TOOLS, 'tbd-mp4.swift')          # recording -> MP4, with macOS's AVFoundation
 MP4_BIN = os.path.join(EMU_DIR, 'tbd-mp4')
+MP4_TIMEOUT = 60                                        # seconds per encode attempt
 GBA_FRAME = 280896 / 16777216                            # seconds per GBA frame (about 1/59.73)
 CLIP_EVERY = 2                                           # keep every 2nd frame: about 30 frames a second
 
 
 def make_clip(raw: str, out: str) -> tuple[str, str]:
     """raw.rgb + raw.pcm (from tbd-emu's `record`) -> out.mp4 (4x, with sound) and out.gif (2x, silent)."""
-    from PIL import Image
     with open(MP4_SRC, 'rb') as f:
         digest = hashlib.sha1(f.read()).hexdigest()
     if not (os.path.exists(MP4_BIN + '.sha1') and read(MP4_BIN + '.sha1') == digest):
         subprocess.check_call(['swiftc', '-O', MP4_SRC, '-o', MP4_BIN])   # a few seconds, once
         write(MP4_BIN + '.sha1', digest)
-    subprocess.check_call([MP4_BIN, raw, '240', '160', str(CLIP_EVERY), '4', out + '.mp4'], stdout=subprocess.DEVNULL)
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(os.path.abspath(out))) as tmp:
+        encoded = os.path.join(tmp, 'clip.mp4')
+        command = [MP4_BIN, raw, '240', '160', str(CLIP_EVERY), '4', encoded]
+        for attempt in range(2):
+            try:
+                subprocess.check_call(command, stdout=subprocess.DEVNULL, timeout=MP4_TIMEOUT)
+                break
+            except subprocess.TimeoutExpired:
+                if attempt:
+                    die(f'MP4 encoder timed out twice. Raw recording kept at {raw}.rgb and {raw}.pcm')
+                print(f'MP4 encoder timed out after {MP4_TIMEOUT}s. Retrying the recording.', file=sys.stderr)
+        os.replace(encoded, out + '.mp4')
     data = open(raw + '.rgb', 'rb').read()
     size = 240 * 160 * 4
     frames = [Image.frombytes('RGBX', (240, 160), data[i:i + size]).convert('RGB').resize((480, 320), Image.NEAREST)
@@ -1496,7 +1436,6 @@ scene that moves; take shots and read state too, to check what the clip shows.
 
 def contact_sheet(shots: list[tuple[str, str]], out: str, cols: int = 4) -> str:
     """Screenshots side by side at 2x, each captioned with its number and the command before it."""
-    from PIL import Image, ImageDraw
     w, h, cap = 480, 320, 14
     rows = (len(shots) + cols - 1) // cols
     sheet = Image.new('RGB', (cols * w, rows * (h + cap)), 'white')
@@ -1810,9 +1749,6 @@ def parser() -> argparse.ArgumentParser:
     c.add_argument('what', choices=sorted(CHECKS))
     c.add_argument('--build', action='store_true', help='rebuild that debug ROM first (the normal ROM is kept)')
 
-    sv = s.add_parser('serve', help='serve the ROMs to a phone browser (EmulatorJS); see the Playing section')
-    sv.add_argument('--port', type=int, default=8137)
-    sv.add_argument('--lan', action='store_true', help='also answer other devices on this network (home Wi-Fi)')
     pl = s.add_parser('play', help='open a ROM in the mGBA app')
     pl.add_argument('rom')
     pl.add_argument('--fresh-save', action='store_true', help="delete the ROM's save first (kept by default)")
@@ -1932,7 +1868,7 @@ def main(argv: list[str]) -> int:
             return cmd_crystal_trainer(a) if a.crystal_cmd == 'trainer' else cmd_crystal_map(a)
         return {'build': cmd_build, 'rebuild-all': cmd_rebuild_all, 'test': cmd_test, 'play': cmd_play,
                 'mapinfo': cmd_mapinfo, 'lint': cmd_lint, 'compare': cmd_compare, 'free-ids': cmd_free_ids, 'offsetof': cmd_offsetof,
-                'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check, 'serve': cmd_serve}[a.cmd](a)
+                'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
     except ToolError as e:
         sys.stdout.flush()                   # so the error comes after the output that led to it
         print(f'tbd: {e}', file=sys.stderr)
@@ -2475,7 +2411,6 @@ TILES_DIR: dict[str, str] = {}   # metatile dir -> the dir of the tiles and pale
 
 class Tileset:
     def __init__(self, d: str) -> None:
-        from PIL import Image
         self.dir = os.path.join(GAME, d)
         gfx = os.path.join(GAME, TILES_DIR.get(d, d))
         img = Image.open(os.path.join(gfx, 'tiles.png'))
@@ -2512,7 +2447,6 @@ class Renderer:
         self.cache = {}
 
     def metatile(self, mid: int) -> Image.Image:
-        from PIL import Image
         if mid in self.cache:
             return self.cache[mid]
         ts, idx = (self.pri, mid) if mid < NUM_METATILES_IN_PRIMARY else (self.sec, mid - NUM_METATILES_IN_PRIMARY)
@@ -2565,7 +2499,6 @@ def cmd_render(argv: Sequence[str] = ()) -> None:
     Tiles 0-639 / metatiles 0-639 / palettes 0-6 come from the primary tileset,
     tiles 640-1023 / metatiles 640-1023 / palettes 7-12 from the secondary.
     """
-    from PIL import Image, ImageDraw
     ap = argparse.ArgumentParser(prog='tools/tbd.py render')
     ap.add_argument('layout')
     ap.add_argument('-o', '--out')
@@ -2629,7 +2562,6 @@ def cmd_render(argv: Sequence[str] = ()) -> None:
 
 
 def render(name: str, w: int, h: int, ts: str, scale: int = 2) -> Image.Image:
-    from PIL import Image
     png = Image.open(os.path.join(CRYSTAL, 'gfx/tilesets', ts + '.png')).convert('L')
     tw = png.width // 8
     meta = open(os.path.join(CRYSTAL, 'data/tilesets', ts + '_metatiles.bin'), 'rb').read()
@@ -2691,7 +2623,6 @@ def firered_terrain(rec: MapRecord) -> dict[tuple[int, int], str]:
 
 def cmd_compare(a: argparse.Namespace) -> int:
     """Our map's terrain against Crystal's, cell by cell, with the mismatches marked on a render."""
-    from PIL import ImageDraw
     rec = find_map(a.map)
     ours, theirs = firered_terrain(rec), crystal_terrain(a.crystal or rec.name)
     if a.offset:
@@ -2734,7 +2665,6 @@ def cmd_render_crystal(argv: Sequence[str] = ()) -> None:
 # metatile_sheet
 
 def metatiles_sheet(pri: str, sec: str, out: str, S: int = 2, which: str = 'secondary') -> Image.Image:
-    from PIL import Image, ImageDraw
     d = tileset_dirs()
     r = Renderer(Tileset(d[pri]), Tileset(d[sec]))
     if which == 'secondary':
@@ -2777,7 +2707,6 @@ def b_origin(a: MapRecord, c: Json) -> tuple[MapRecord, tuple[int, int]]:
 
 
 def draw(m: MapRecord, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Image.Image:
-    from PIL import Image
     img = Image.new('RGB', ((x1 - x0) * 16, (y1 - y0) * 16))
     shade = Image.new('RGB', (16, 16), (0, 0, 0))
     for y in range(y0, y1):
@@ -2791,7 +2720,6 @@ def draw(m: MapRecord, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Im
 
 
 def check(a_name: str, b_name: str, suffix: str, quiet: bool = False) -> list[tuple[int, int, int, str, int, str]]:
-    from PIL import Image, ImageDraw
     a_name, b_name = find_map(a_name).name, find_map(b_name).name
     a = find_map(a_name)
     conn = [c for c in a.conns if find_map(c['map']).name == b_name]
