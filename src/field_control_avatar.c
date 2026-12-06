@@ -613,6 +613,9 @@ static const u8 *GetInteractedWaterScript(struct MapPosition *unused1, u8 metati
     if (HasBadgeForFieldMove(FIELD_MOVE_SURF) == TRUE && PartyHasMonWithSurf() == TRUE && IsPlayerFacingSurfableFishableWater() == TRUE)
         return EventScript_UseSurf;
 
+    if (MetatileBehavior_IsWhirlpool(metatileBehavior) == TRUE)
+        return EventScript_Whirlpool;
+
     if (MetatileBehavior_IsWaterfall(metatileBehavior) == TRUE)
     {
         if (HasBadgeForFieldMove(FIELD_MOVE_WATERFALL) == TRUE && IsPlayerSurfingNorth() == TRUE)

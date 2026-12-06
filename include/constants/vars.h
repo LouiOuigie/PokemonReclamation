@@ -99,7 +99,7 @@
 #define VAR_RESET_RTC_ENABLE               0x4032
 #define VAR_ENIGMA_BERRY_AVAILABLE         0x4033
 
-#define VAR_0x4034                         0x4034
+#define VAR_MAP_SCENE_MAHOGANY_MART        0x4034 // 1: Lance uncovers the stairs (PokemonTBD)
 #define VAR_RESORT_GOREGEOUS_STEP_COUNTER  0x4035
 #define VAR_RESORT_GORGEOUS_REQUESTED_MON  0x4036
 #define VAR_PC_BOX_TO_SEND_MON             0x4037
@@ -110,9 +110,9 @@
 #define VAR_0x403C                         0x403C // Set to 0x0302, never read
 #define VAR_HERACROSS_SIZE_RECORD          0x403D
 #define VAR_DEOXYS_INTERACTION_NUM         0x403E
-#define VAR_0x403F                         0x403F
+#define VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F 0x403F // 0: Lance heals, 1: the executive, 2: the Electrodes, 3: done (PokemonTBD)
 #define VAR_MAGIKARP_SIZE_RECORD           0x4040
-#define VAR_0x4041                         0x4041
+#define VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F 0x4041 // 0: Lance and the passwords, 1: Silver, 2: the executive, 3: done (PokemonTBD)
 #define VAR_TRAINER_CARD_MON_ICON_TINT_IDX 0x4042
 #define VAR_TRAINER_CARD_MON_ICON_1        0x4043
 #define VAR_TRAINER_CARD_MON_ICON_2        0x4044

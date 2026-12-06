@@ -1,6 +1,16 @@
 Route43_Gate_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route43_Gate_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, Route43_Gate_OnFrame
 	.byte 0
+
+@ The officer (FLAG_TEMP_2) is here only once the Rockets are gone.
+Route43_Gate_OnTransition::
+	call_if_unset FLAG_CLEARED_ROCKET_HIDEOUT, Route43_Gate_EventScript_HideOfficer
+	end
+
+Route43_Gate_EventScript_HideOfficer::
+	setflag FLAG_TEMP_2
+	return
 
 @ VAR_TEMP_1 starts at 0 each time the gate is entered: one toll per visit.
 Route43_Gate_OnFrame::
@@ -37,4 +47,22 @@ Route43_Gate_EventScript_Paid::
 	fadedefaultbgm
 	releaseall
 Route43_Gate_EventScript_End::
+	end
+
+Route43_Gate_EventScript_Officer::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_TM36_FROM_ROUTE43_GATE_OFFICER, Route43_Gate_EventScript_OfficerDone
+	msgbox Route43_Gate_Text_OfficerFoundTM
+	checkitemspace ITEM_TM36
+	goto_if_eq VAR_RESULT, FALSE, Route43_Gate_EventScript_OfficerEnd
+	giveitem ITEM_TM36
+	setflag FLAG_GOT_TM36_FROM_ROUTE43_GATE_OFFICER
+Route43_Gate_EventScript_OfficerEnd::
+	release
+	end
+
+Route43_Gate_EventScript_OfficerDone::
+	msgbox Route43_Gate_Text_OfficerAvoidGrass
+	release
 	end

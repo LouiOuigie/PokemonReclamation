@@ -1634,7 +1634,7 @@ static const s8 sFriendshipEventDeltas[][3] =
 static const u16 sHMMoves[] = 
 {
     MOVE_CUT, MOVE_FLY, MOVE_SURF, MOVE_STRENGTH, MOVE_FLASH,
-    MOVE_ROCK_SMASH, MOVE_WATERFALL, MOVE_DIVE, HM_MOVES_END
+    MOVE_ROCK_SMASH, MOVE_WATERFALL, MOVE_DIVE, MOVE_WHIRLPOOL, HM_MOVES_END
 };
 
 #if defined(FIRERED)
@@ -5723,6 +5723,11 @@ u32 CanMonLearnTMHM(struct Pokemon *mon, u8 tm)
     if (species == SPECIES_EGG)
     {
         return 0;
+    }
+    else if (tm == ITEM_HM09 - ITEM_TM01)
+    {
+        // PokemonTBD: HM09 Whirlpool is a rule, not a learnset bit: every Water type (ADR 0008)
+        return gSpeciesInfo[species].types[0] == TYPE_WATER || gSpeciesInfo[species].types[1] == TYPE_WATER;
     }
     else if (tm < 32)
     {

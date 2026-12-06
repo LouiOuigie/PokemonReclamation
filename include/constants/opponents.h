@@ -1018,8 +1018,27 @@
 #define TRAINER_FISHERMAN_RAYMOND                        963
 #define TRAINER_COOLTRAINER_AARON                        964
 #define TRAINER_COOLTRAINER_LOIS                         965
+#define TRAINER_ROCKET_GRUNTM_16                         966
+#define TRAINER_ROCKET_GRUNTM_17                         967
+#define TRAINER_ROCKET_GRUNTM_18                         968
+#define TRAINER_ROCKET_GRUNTM_19                         969
+#define TRAINER_ROCKET_GRUNTM_20                         970
+#define TRAINER_ROCKET_GRUNTM_21                         971
+#define TRAINER_ROCKET_GRUNTM_28                         972
+#define TRAINER_ROCKET_GRUNTF_5                          973
+#define TRAINER_SCIENTIST_JED                            974
+#define TRAINER_SCIENTIST_ROSS                           975
+#define TRAINER_SCIENTIST_MITCH                          976
+#define TRAINER_ROCKET_EXECUTIVE_HIDEOUT_M               977
+#define TRAINER_ROCKET_EXECUTIVE_HIDEOUT_F               978
+#define TRAINER_SKIER_ROXANNE                            979
+#define TRAINER_SKIER_CLARISSA                           980
+#define TRAINER_BOARDER_RONALD                           981
+#define TRAINER_BOARDER_BRAD                             982
+#define TRAINER_BOARDER_DOUGLAS                          983
+#define TRAINER_LEADER_PRYCE                             984
 
-#define NUM_TRAINERS                             966
+#define NUM_TRAINERS                             985
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

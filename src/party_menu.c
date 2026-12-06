@@ -175,6 +175,8 @@ bool32 IsPlayerInJohto(void)
 // In Kanto each HM field move needs the Kanto badge of the same number. In
 // Johto the Kanto badges do not count: the moves unlock with Johto badges in
 // Crystal's order. Rock Smash needs no badge there (it was a TM in Crystal).
+// HM09 Whirlpool has no Kanto badge: it needs the Glacier Badge everywhere.
+// Moves that are not HMs need no badge.
 bool32 HasBadgeForFieldMove(u8 fieldMove)
 {
     static const u16 sJohtoBadgeForFieldMove[] = {
@@ -187,6 +189,8 @@ bool32 HasBadgeForFieldMove(u8 fieldMove)
         [FIELD_MOVE_WATERFALL]  = FLAG_JOHTO_BADGE08_GET, // Rising
     };
 
+    if (fieldMove == FIELD_MOVE_WHIRLPOOL)
+        return FlagGet(FLAG_JOHTO_BADGE07_GET); // Glacier
     if (fieldMove > FIELD_MOVE_WATERFALL)
         return TRUE;
     if (!IsPlayerInJohto())
@@ -457,7 +461,7 @@ bool8 CheckBadgeForFieldMove(void)
 {
     u8 i;
 
-    for (i = 0; i <= FIELD_MOVE_WATERFALL; i++)
+    for (i = 0; sFieldMoves[i] != FIELD_MOVE_END; i++)
     {
         if (sFieldMoves[i] == gSpecialVar_0x8004)
             return HasBadgeForFieldMove(i);
@@ -3968,8 +3972,7 @@ static void CursorCB_FieldMove(u8 taskId)
     }
     else
     {
-        // All field moves before WATERFALL are HMs.
-        if (fieldMove <= FIELD_MOVE_WATERFALL && HasBadgeForFieldMove(fieldMove) != TRUE)
+        if (HasBadgeForFieldMove(fieldMove) != TRUE)
         {
             DisplayPartyMenuMessage(gText_CantUseUntilNewBadge, TRUE);
             gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
@@ -4776,8 +4779,8 @@ bool8 IsMoveHm(u16 move)
 {
     u8 i;
 
-    for (i = 0; i < NUM_HIDDEN_MACHINES - 1; ++i) // no dive
-        if (sTMHMMoves[i + NUM_TECHNICAL_MACHINES] == move)
+    for (i = 0; i < NUM_HIDDEN_MACHINES; ++i)
+        if (sTMHMMoves[i + NUM_TECHNICAL_MACHINES] == move && move != MOVE_DIVE) // no dive
             return TRUE;
     return FALSE;
 }

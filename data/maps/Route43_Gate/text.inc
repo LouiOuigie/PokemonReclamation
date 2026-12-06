@@ -13,3 +13,14 @@ Route43_Gate_Text_ThankYou::
 
 Route43_Gate_Text_AllYouGot::
     .string "Then pay what you have, please.$"
+
+Route43_Gate_Text_OfficerFoundTM::
+    .string "I got chased from my post by these\n"
+    .string "thugs in black.\p"
+    .string "They left this behind.\p"
+    .string "It makes me uncomfortable. Could\n"
+    .string "you take it away?$"
+
+Route43_Gate_Text_OfficerAvoidGrass::
+    .string "Use this gate to avoid walking in\n"
+    .string "the grass.$"

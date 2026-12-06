@@ -208,7 +208,21 @@ static void DebugSetUpSummonsState(void)
     TheftTakeEverything();
 #if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #ifdef DEBUG_START_AT_ROUTE_37
-#ifdef DEBUG_START_AT_ROUTE_42
+#ifdef DEBUG_START_AT_MAHOGANY
+    // As after the Lake of Rage: about the hideout's Rockets (Crystal +15, 31-38), its executives
+    // (40-44) and Pryce (42-45). POLIWRATH surfs and is the Water-type for HM09.
+    CreateMon(&mon, SPECIES_TYPHLOSION, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_CUT, 3);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOT, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_AMPHAROS, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_POLIWRATH, 43, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_SURF, 2);
+    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+    GiveMonToPlayer(&mon);
+#elif defined(DEBUG_START_AT_ROUTE_42)
     // As after Jasmine: about Route 42's and 43's trainers (Crystal +15, 38-42) and the RED
     // GYARADOS (42). TYPHLOSION cuts, POLIWRATH surfs.
     CreateMon(&mon, SPECIES_TYPHLOSION, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
@@ -396,7 +410,21 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HM01, 1);
     AddBagItem(ITEM_ULTRA_BALL, 10);
     SetMoney(&gSaveBlock1Ptr->money, 5000); // enough for Team Rocket's toll, five times over
+#ifdef DEBUG_START_AT_MAHOGANY
+    // The Lake of Rage: Suicune ran off Route 42, the RED GYARADOS beaten, Lance waits in the shop.
+    VarSet(VAR_MAP_SCENE_ROUTE42, 1);
+    FlagSet(FLAG_HIDE_ROUTE42_SUICUNE);
+    FlagSet(FLAG_SAW_RED_GYARADOS);
+    FlagSet(FLAG_HIDE_LAKE_OF_RAGE_RED_GYARADOS);
+    AddBagItem(ITEM_RED_SCALE, 1);
+    FlagSet(FLAG_DECIDED_TO_HELP_LANCE);
+    FlagSet(FLAG_HIDE_LAKE_OF_RAGE_LANCE);
+    VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 1);
+    AddBagItem(ITEM_FULL_RESTORE, 3);
+    SetWarpDestination(MAP_GROUP(MAP_MAHOGANY_TOWN), MAP_NUM(MAP_MAHOGANY_TOWN), WARP_ID_NONE, 11, 8);
+#else
     SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 38, 26);
+#endif
 #else
     SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 10, 12);
 #endif

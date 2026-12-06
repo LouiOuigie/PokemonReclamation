@@ -129,6 +129,7 @@ LakeOfRage_EventScript_LanceAgreed::
 	removeobject LOCALID_LAKE_OF_RAGE_LANCE
 	setflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
 	setflag FLAG_DECIDED_TO_HELP_LANCE
+	setvar VAR_MAP_SCENE_MAHOGANY_MART, 1
 	release
 	end
 

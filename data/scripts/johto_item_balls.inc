@@ -182,3 +182,39 @@ LakeOfRage_Elixir_EventScript_Item::
 LakeOfRage_Tm17_EventScript_Item::
 	finditem ITEM_TM17
 	end
+
+TeamRocketBase_B1F_HyperPotion_EventScript_Item::
+	finditem ITEM_HYPER_POTION
+	end
+
+TeamRocketBase_B1F_Nugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end
+
+TeamRocketBase_B1F_GuardSpec_EventScript_Item::
+	finditem ITEM_GUARD_SPEC
+	end
+
+TeamRocketBase_B2F_Tm46_EventScript_Item::
+	finditem ITEM_TM46
+	end
+
+TeamRocketBase_B3F_Protein_EventScript_Item::
+	finditem ITEM_PROTEIN
+	end
+
+TeamRocketBase_B3F_XSpecial_EventScript_Item::
+	finditem ITEM_X_SPECIAL
+	end
+
+TeamRocketBase_B3F_FullHeal_EventScript_Item::
+	finditem ITEM_FULL_HEAL
+	end
+
+TeamRocketBase_B3F_IceHeal_EventScript_Item::
+	finditem ITEM_ICE_HEAL
+	end
+
+TeamRocketBase_B3F_UltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end

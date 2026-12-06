@@ -49,6 +49,10 @@ bool8 SetUpFieldMove_SoftBoiled(void);
 void ChooseMonForSoftboiled(u8 taskId);
 void Task_TryUseSoftboiledOnPartyMon(u8 taskId);
 
+// whirlpool
+bool8 SetUpFieldMove_Whirlpool(void);
+bool8 FldEff_UseWhirlpool(void);
+
 // sweetscent
 bool8 SetUpFieldMove_SweetScent(void);
 bool8 FldEff_SweetScent(void);

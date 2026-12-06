@@ -329,3 +329,50 @@ Text_AskHeadbuttTree::
 
 Text_HeadbuttTreeNothing::
 	.string "Nope. Nothing…$"
+
+@ PokemonTBD: HM09 Whirlpool (ADR 0008; src/fldeff_whirlpool.c). Facing a whirlpool while surfing,
+@ as Crystal's TryWhirlpoolOW: with the Glacier Badge and a party Pokemon that knows it, calm it.
+EventScript_Whirlpool::
+	goto_if_questlog EventScript_ReleaseEnd
+	lockall
+	setvar VAR_0x8004, MOVE_WHIRLPOOL
+	specialvar VAR_RESULT, CheckBadgeForFieldMove
+	goto_if_eq VAR_RESULT, FALSE, EventScript_CantWhirlpool
+	checkpartymove MOVE_WHIRLPOOL
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CantWhirlpool
+	setfieldeffectargument 0, VAR_RESULT
+	bufferpartymonnick STR_VAR_1, VAR_RESULT
+	buffermovename STR_VAR_2, MOVE_WHIRLPOOL
+	msgbox Text_UseWhirlpool, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_DontWhirlpool
+	msgbox Text_MonUsedMove
+	closemessage
+	dofieldeffect FLDEFF_USE_WHIRLPOOL
+	waitstate
+	releaseall
+	end
+
+EventScript_FldEffWhirlpool::
+	lockall
+	dofieldeffect FLDEFF_USE_WHIRLPOOL
+	waitstate
+	releaseall
+	end
+
+EventScript_CantWhirlpool::
+	msgbox Text_WhirlpoolMayPass
+	releaseall
+	end
+
+EventScript_DontWhirlpool::
+	closemessage
+	releaseall
+	end
+
+Text_UseWhirlpool::
+	.string "It's a vicious WHIRLPOOL!\p"
+	.string "Want to use WHIRLPOOL?$"
+
+Text_WhirlpoolMayPass::
+	.string "It's a vicious WHIRLPOOL!\p"
+	.string "A POKéMON may be able to pass it.$"

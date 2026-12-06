@@ -48,6 +48,15 @@
 // (TYPHLOSION knows CUT).
 //#define DEBUG_START_AT_ROUTE_42
 
+// DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,
+// RED SCALE, Lance asked for help); start in Mahogany outside the souvenir shop, where Lance waits,
+// team at about the hideout's and Pryce's levels.
+//#define DEBUG_START_AT_MAHOGANY
+
+#ifdef DEBUG_START_AT_MAHOGANY
+#define DEBUG_START_AT_ROUTE_42 // the story up to Route 42; new_game.c adds the Lake of Rage on top
+#endif
+
 #ifdef DEBUG_START_AT_ROUTE_42
 #define DEBUG_START_AT_OLIVINE_GYM // the story up to Jasmine's Gym; new_game.c adds Jasmine on top
 #endif

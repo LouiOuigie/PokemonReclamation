@@ -889,63 +889,63 @@
 #define FLAG_ITEM_LAKE_OF_RAGE_ELIXIR 0x35B // PokemonTBD
 #define FLAG_ITEM_LAKE_OF_RAGE_TM17 0x35C // PokemonTBD
 #define FLAG_SAW_RED_GYARADOS 0x35D // PokemonTBD
-#define FLAG_0x35E               0x35E
-#define FLAG_0x35F               0x35F
-#define FLAG_0x360               0x360
-#define FLAG_0x361               0x361
-#define FLAG_0x362               0x362
-#define FLAG_0x363               0x363
-#define FLAG_0x364               0x364
-#define FLAG_0x365               0x365
-#define FLAG_0x366               0x366
-#define FLAG_0x367               0x367
-#define FLAG_0x368               0x368
-#define FLAG_0x369               0x369
-#define FLAG_0x36A               0x36A
-#define FLAG_0x36B               0x36B
-#define FLAG_0x36C               0x36C
-#define FLAG_0x36D               0x36D
-#define FLAG_0x36E               0x36E
-#define FLAG_0x36F               0x36F
-#define FLAG_0x370               0x370
-#define FLAG_0x371               0x371
-#define FLAG_0x372               0x372
-#define FLAG_0x373               0x373
-#define FLAG_0x374               0x374
-#define FLAG_0x375               0x375
-#define FLAG_0x376               0x376
-#define FLAG_0x377               0x377
-#define FLAG_0x378               0x378
-#define FLAG_0x379               0x379
-#define FLAG_0x37A               0x37A
-#define FLAG_0x37B               0x37B
-#define FLAG_0x37C               0x37C
-#define FLAG_0x37D               0x37D
-#define FLAG_0x37E               0x37E
-#define FLAG_0x37F               0x37F
-#define FLAG_0x380               0x380
-#define FLAG_0x381               0x381
-#define FLAG_0x382               0x382
-#define FLAG_0x383               0x383
-#define FLAG_0x384               0x384
-#define FLAG_0x385               0x385
-#define FLAG_0x386               0x386
-#define FLAG_0x387               0x387
-#define FLAG_0x388               0x388
-#define FLAG_0x389               0x389
-#define FLAG_0x38A               0x38A
-#define FLAG_0x38B               0x38B
-#define FLAG_0x38C               0x38C
-#define FLAG_0x38D               0x38D
-#define FLAG_0x38E               0x38E
-#define FLAG_0x38F               0x38F
-#define FLAG_0x390               0x390
-#define FLAG_0x391               0x391
-#define FLAG_0x392               0x392
-#define FLAG_0x393               0x393
-#define FLAG_0x394               0x394
-#define FLAG_0x395               0x395
-#define FLAG_0x396               0x396
+#define FLAG_GOT_HM09 0x35E // PokemonTBD
+#define FLAG_HIDE_MAHOGANY_MART_LANCE 0x35F // PokemonTBD
+#define FLAG_UNCOVERED_MAHOGANY_MART_STAIRS 0x360 // PokemonTBD
+#define FLAG_HIDE_MAHOGANY_MART_GRANNY 0x361 // PokemonTBD
+#define FLAG_TURNED_OFF_SECURITY_CAMERAS 0x362 // PokemonTBD
+#define FLAG_SECURITY_CAMERA_1 0x363 // PokemonTBD
+#define FLAG_SECURITY_CAMERA_2 0x364 // PokemonTBD
+#define FLAG_SECURITY_CAMERA_3 0x365 // PokemonTBD
+#define FLAG_SECURITY_CAMERA_4 0x366 // PokemonTBD
+#define FLAG_SECURITY_CAMERA_5 0x367 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_1 0x368 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_2 0x369 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_3 0x36A // PokemonTBD
+#define FLAG_EXPLODING_TRAP_4 0x36B // PokemonTBD
+#define FLAG_EXPLODING_TRAP_5 0x36C // PokemonTBD
+#define FLAG_EXPLODING_TRAP_6 0x36D // PokemonTBD
+#define FLAG_EXPLODING_TRAP_7 0x36E // PokemonTBD
+#define FLAG_EXPLODING_TRAP_8 0x36F // PokemonTBD
+#define FLAG_EXPLODING_TRAP_9 0x370 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_10 0x371 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_11 0x372 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_12 0x373 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_13 0x374 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_14 0x375 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_15 0x376 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_16 0x377 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_17 0x378 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_18 0x379 // PokemonTBD
+#define FLAG_EXPLODING_TRAP_19 0x37A // PokemonTBD
+#define FLAG_EXPLODING_TRAP_20 0x37B // PokemonTBD
+#define FLAG_EXPLODING_TRAP_21 0x37C // PokemonTBD
+#define FLAG_EXPLODING_TRAP_22 0x37D // PokemonTBD
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE 0x37E // PokemonTBD
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE 0x37F // PokemonTBD
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE 0x380 // PokemonTBD
+#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1 0x381 // PokemonTBD
+#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2 0x382 // PokemonTBD
+#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3 0x383 // PokemonTBD
+#define FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER 0x384 // PokemonTBD
+#define FLAG_LEARNED_HAIL_GIOVANNI 0x385 // PokemonTBD
+#define FLAG_LEARNED_SLOWPOKETAIL 0x386 // PokemonTBD
+#define FLAG_LEARNED_RATICATE_TAIL 0x387 // PokemonTBD
+#define FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE 0x388 // PokemonTBD
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B3F_LANCE 0x389 // PokemonTBD
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B3F_EXECUTIVE 0x38A // PokemonTBD
+#define FLAG_HIDE_TEAM_ROCKET_BASE_SILVER 0x38B // PokemonTBD
+#define FLAG_GOT_TM13_FROM_PRYCE 0x38C // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_HYPER_POTION 0x38D // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_NUGGET 0x38E // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_GUARD_SPEC 0x38F // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B2F_TM46 0x390 // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_PROTEIN 0x391 // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_X_SPECIAL 0x392 // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_FULL_HEAL 0x393 // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ICE_HEAL 0x394 // PokemonTBD
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ULTRA_BALL 0x395 // PokemonTBD
+#define FLAG_GOT_TM36_FROM_ROUTE43_GATE_OFFICER 0x396 // PokemonTBD
 #define FLAG_0x397               0x397
 #define FLAG_0x398               0x398
 #define FLAG_0x399               0x399

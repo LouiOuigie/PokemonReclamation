@@ -990,6 +990,10 @@ void Overworld_SetWarpDestinationFromWarp(struct WarpData * warp)
 
 static u16 GetLocationMusic(struct WarpData * warp)
 {
+    // As in Crystal (GetMapMusic): Mahogany's souvenir shop plays the Rocket hideout theme while
+    // Team Rocket is under it, and Cherrygrove's theme once the hideout is cleared.
+    if (warp->mapGroup == MAP_GROUP(MAP_MAHOGANY_TOWN_MART) && warp->mapNum == MAP_NUM(MAP_MAHOGANY_TOWN_MART))
+        return FlagGet(FLAG_CLEARED_ROCKET_HIDEOUT) ? MUS_CHERRYGROVE_CITY : MUS_ROCKET_HIDEOUT;
     return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
 }
 
