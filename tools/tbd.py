@@ -65,18 +65,13 @@ roms/pokefirered-debug-NAME.gba).
 import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
 
-# A plain `python3 tools/tbd.py` may be an older Python without the pinned Pillow.
-if sys.version_info < (3, 15):
-    sys.exit('tbd.py needs Python 3.15: run it as tools/tbd.py (uv reads the header above)')
-
 # This file runs as __main__; registering it as `tbd` lets tools/gen/*.py, tools/crystal_music.py
 # and `tbd.py py` scripts `from tbd import ...` without loading it a second time.
 sys.modules.setdefault('tbd', sys.modules[__name__])
 
 from collections.abc import Callable, Iterable, Iterator, Sequence
-from typing import IO, TYPE_CHECKING, Any, NoReturn
-if TYPE_CHECKING:  # Pillow is imported inside the functions that draw, so other commands start fast.
-    from PIL import Image, ImageDraw
+from typing import IO, Any, NoReturn
+lazy from PIL import Image, ImageDraw
 
 # JSON documents (map.json, layouts.json, wild_encounters.json, music profiles, emu session files)
 # are indexed several levels deep. Typing them as object would need an isinstance check at every
@@ -1235,7 +1230,6 @@ CLIP_EVERY = 2                                           # keep every 2nd frame:
 
 def make_clip(raw: str, out: str) -> tuple[str, str]:
     """raw.rgb + raw.pcm (from tbd-emu's `record`) -> out.mp4 (4x, with sound) and out.gif (2x, silent)."""
-    from PIL import Image
     with open(MP4_SRC, 'rb') as f:
         digest = hashlib.sha1(f.read()).hexdigest()
     if not (os.path.exists(MP4_BIN + '.sha1') and read(MP4_BIN + '.sha1') == digest):
@@ -1512,7 +1506,6 @@ scene that moves; take shots and read state too, to check what the clip shows.
 
 def contact_sheet(shots: list[tuple[str, str]], out: str, cols: int = 4) -> str:
     """Screenshots side by side at 2x, each captioned with its number and the command before it."""
-    from PIL import Image, ImageDraw
     w, h, cap = 480, 320, 14
     rows = (len(shots) + cols - 1) // cols
     sheet = Image.new('RGB', (cols * w, rows * (h + cap)), 'white')
@@ -2481,7 +2474,6 @@ def tileset_dirs() -> dict[str, str]:
 
 class Tileset:
     def __init__(self, d: str) -> None:
-        from PIL import Image
         self.dir = os.path.join(GAME, d)
         img = Image.open(os.path.join(self.dir, 'tiles.png'))
         assert img.mode == 'P', 'tiles.png must be indexed'
@@ -2517,7 +2509,6 @@ class Renderer:
         self.cache = {}
 
     def metatile(self, mid: int) -> Image.Image:
-        from PIL import Image
         if mid in self.cache:
             return self.cache[mid]
         ts, idx = (self.pri, mid) if mid < NUM_METATILES_IN_PRIMARY else (self.sec, mid - NUM_METATILES_IN_PRIMARY)
@@ -2570,7 +2561,6 @@ def cmd_render(argv: Sequence[str] = ()) -> None:
     Tiles 0-639 / metatiles 0-639 / palettes 0-6 come from the primary tileset,
     tiles 640-1023 / metatiles 640-1023 / palettes 7-12 from the secondary.
     """
-    from PIL import Image, ImageDraw
     ap = argparse.ArgumentParser(prog='tools/tbd.py render')
     ap.add_argument('layout')
     ap.add_argument('-o', '--out')
@@ -2634,7 +2624,6 @@ def cmd_render(argv: Sequence[str] = ()) -> None:
 
 
 def render(name: str, w: int, h: int, ts: str, scale: int = 2) -> Image.Image:
-    from PIL import Image
     png = Image.open(os.path.join(CRYSTAL, 'gfx/tilesets', ts + '.png')).convert('L')
     tw = png.width // 8
     meta = open(os.path.join(CRYSTAL, 'data/tilesets', ts + '_metatiles.bin'), 'rb').read()
@@ -2696,7 +2685,6 @@ def firered_terrain(rec: MapRecord) -> dict[tuple[int, int], str]:
 
 def cmd_compare(a: argparse.Namespace) -> int:
     """Our map's terrain against Crystal's, cell by cell, with the mismatches marked on a render."""
-    from PIL import ImageDraw
     rec = find_map(a.map)
     ours, theirs = firered_terrain(rec), crystal_terrain(a.crystal or rec.name)
     if a.offset:
@@ -2739,7 +2727,6 @@ def cmd_render_crystal(argv: Sequence[str] = ()) -> None:
 # metatile_sheet
 
 def metatiles_sheet(pri: str, sec: str, out: str, S: int = 2, which: str = 'secondary') -> Image.Image:
-    from PIL import Image, ImageDraw
     d = tileset_dirs()
     r = Renderer(Tileset(d[pri]), Tileset(d[sec]))
     if which == 'secondary':
@@ -2782,7 +2769,6 @@ def b_origin(a: MapRecord, c: Json) -> tuple[MapRecord, tuple[int, int]]:
 
 
 def draw(m: MapRecord, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Image.Image:
-    from PIL import Image
     img = Image.new('RGB', ((x1 - x0) * 16, (y1 - y0) * 16))
     shade = Image.new('RGB', (16, 16), (0, 0, 0))
     for y in range(y0, y1):
@@ -2796,7 +2782,6 @@ def draw(m: MapRecord, x0: int, y0: int, x1: int, y1: int, scale: int = 2) -> Im
 
 
 def check(a_name: str, b_name: str, suffix: str, quiet: bool = False) -> list[tuple[int, int, int, str, int, str]]:
-    from PIL import Image, ImageDraw
     a_name, b_name = find_map(a_name).name, find_map(b_name).name
     a = find_map(a_name)
     conn = [c for c in a.conns if find_map(c['map']).name == b_name]
