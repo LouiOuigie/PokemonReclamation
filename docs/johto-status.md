@@ -68,7 +68,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Fly can't be used anywhere in Johto yet (`SetUpFieldMove_Fly`): the Johto map has no fly destinations. HM02 is given, as in Crystal.
 - The Battle Tower gate on Route 40 is a shut house with a sign; its people talk about the Tower not being open.
 - The Photo Studio's photographer only talks (his camera is broken).
-- Chuck uses the BLACK BELT sprite and portrait, Jasmine the BEAUTY portrait (placeholder); Eusine's Cianwood text is shortened from Crystal's (no battle).
+- Chuck uses the BLACK BELT sprite; Eusine's Cianwood text is shortened from Crystal's (no battle).
 - Mania's SHUCKLE has no nickname or Mania OT; Mania never asks for it back.
 - The Whirl Islands' caves and their hidden items wait to be built (HM09 now crosses Route 41's whirlpools).
 
@@ -90,7 +90,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **Closed or placeholder:**
 - The Port is shut (a sign: no ships sailing). Route 40 west is open; Jasmine's battle is built (see Cianwood).
-- Olivine Gym uses the tower tiles. Jasmine's battle portrait is a placeholder (BEAUTY).
+- Olivine Gym uses the tower tiles.
 - Olivine's sea has Crystal's water and fishing tables (+10; `tools/tbd.py encounters` now writes fishing from Crystal's fishing groups, and town maps with no grass). The other Johto maps with water have no fishing tables yet.
 - Jaime battles all day (Crystal: night only; no clock yet).
 - The Lighthouse music has not been listened to.
@@ -112,7 +112,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The Route 42 exit is closed with a bush and a sign (Route 38 opened with Olivine).
 - The Tin Tower itself and the roaming beasts wait. The beasts' scene is short (they cry and vanish).
 - The Tin Tower door is shut (sign text). Crystal's five houses without a door have none here either (a wall where the door would be).
-- Morty's overworld sprite is his own (`tools/tbd.py gen morty_sprite`, a repaint of Silver's: blond hair, purple headband and scarf, dark clothes); his battle portrait is still the CHANNELER pic; the Kimono Girls are LADY.
+- Morty's overworld sprite is his own (`tools/tbd.py gen morty_sprite`, a repaint of Silver's: blond hair, purple headband and scarf, dark clothes); the Kimono Girls are LADY.
 - The music has not been listened to.
 
 ## Union Cave (rebuilt 2026-12-05)
@@ -221,7 +221,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Radio Tower, the Underground (both huts) and the Magnet Train station are locked doors with sign text. The Radio Tower uses Celadon's condo style, and no Magnet Train rails are drawn.
 - Bill is away from his family's house until the player meets him in Ecruteak; then he gives an EEVEE there.
 - The Flower Shop lends the SQUIRTBOTTLE (see Route 36); Floria comes and goes as in Crystal.
-- Whitney's battle portrait is TRAINER_PIC_LASS. Her overworld sprite (OBJ_EVENT_GFX_WHITNEY) is drawn.
+- Her overworld sprite (OBJ_EVENT_GFX_WHITNEY) is drawn.
 - The map sections GOLDENROD_CITY and ROUTE_35 live in `src/data/region_map/region_map_sections.json`. The `.h` files are generated and git-ignored.
 - Events were written by the untracked `.tbd/goldenrod_city.py` and `.tbd/goldenrod_interiors.py`; the committed files are the source of truth (ADR 0005).
 
@@ -284,10 +284,15 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Placeholders: Max's sprite (a Rocket Grunt), the room and its music, the refusal lines' wording. Not checked: losing and retrying.
 - Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (47-54, RED GYARADOS), eight Johto badges, in front of Max.
 
+## Johto battle portraits and Executive Max's look (2026-12-06)
+
+- Gold, Silver, Eusine, all eight Gym Leaders, Will and Karen have their HeartGold/SoulSilver portraits (`tools/tbd.py gen trainer_pics`, ADR 0010); every Gold, Silver and Gym Leader battle uses them. Eusine, Will and Karen's portraits wait for their battles.
+- Executive Max has his own portrait and walking sprite (`gen max_pic`, `gen max_sprite`, OBJ_EVENT_GFX_EXECUTIVE_MAX with its own palette), from the project owner's generated pictures in `tools/gen/max/`: a black suit, olive tie, white flower, no Rocket uniform. Used in Slowpoke Well and the Reclamation room.
+
 ## Still open, everywhere
 
 - Johto badges are not shown on the trainer card.
-- Some battle portraits are placeholders.
+- Johto trainers other than Gold, Silver, the Gym Leaders and Max use FireRed class portraits.
 - The Mystery Egg.
 - Route 46's trainer levels must rise to Clair's range when Blackthorn is built (ADR 0004).
 - Day and night, planned for version 2.
