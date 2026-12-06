@@ -1,0 +1,61 @@
+# FLY in Johto: every Johto town the player has entered is a FLY destination, landing outside its
+# POKéMON CENTER (New Bark: outside ELM's LAB), as Kanto's towns are. Entering a town (or any map
+# in it) sets its FLAG_WORLD_MAP_* flag; the radiotower debug start has visited all nine.
+# Run:  tools/tbd.py emu run radiotower --script tools/scenarios/fly.txt --no-save --sheet --video
+# Expect:
+#   1. START > POKéMON > PIDGEOT > FLY: the Johto map with a wing on each of the nine towns.
+#   2. Mahogany chosen: PIDGEOT flies there; the player stands at (15,14), below the CENTER's door.
+#   3. With Ecruteak's flag cleared and the map re-entered, Ecruteak has no wing and A does nothing.
+boot
+# 1. the FLY map from Goldenrod
+press START 4 30
+press DOWN 4 10
+press A 4 60
+press DOWN 4 10
+press A 4 30
+clip
+press DOWN 4 10
+press A 4 30
+frames 120
+shot
+# 2. Mahogany: 7 right and 6 up from Goldenrod
+press RIGHT 4 12
+press RIGHT 4 12
+press RIGHT 4 12
+press RIGHT 4 12
+press RIGHT 4 12
+press RIGHT 4 12
+press RIGHT 4 12
+press UP 4 12
+press UP 4 12
+press UP 4 12
+press UP 4 12
+press UP 4 12
+press UP 4 12
+frames 20
+shot
+press A 4 30
+frames 400
+clip end
+shot
+state
+flag FLAG_WORLD_MAP_MAHOGANY_TOWN
+# 3. an unvisited town can't be chosen
+clearflag FLAG_WORLD_MAP_ECRUTEAK_CITY
+press START 4 30
+press A 4 60
+press DOWN 4 10
+press A 4 30
+press DOWN 4 10
+press A 4 30
+frames 120
+press LEFT 4 12
+press LEFT 4 12
+press LEFT 4 12
+press LEFT 4 12
+press LEFT 4 12
+frames 20
+shot
+press A 4 30
+frames 60
+shot

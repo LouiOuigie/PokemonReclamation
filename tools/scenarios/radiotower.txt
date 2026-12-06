@@ -1,0 +1,139 @@
+# The Radio Tower arc: the broadcast in Mahogany, the Radio Tower, the Goldenrod Underground (its
+# basement door, Silver, the switches, the warehouse and the DIRECTOR), the KEYCARD shutter, and the
+# boss on 5F with Executive Max. Battles are won with the debug cheats (1-HIT KO, NO DAMAGE) and
+# `win`. B moves text on (it answers NO to yes/no).
+# Run:  tools/tbd.py emu run radiotower --script tools/scenarios/radiotower.txt --no-save --sheet --video
+# Expect:
+#   1. Mahogany (VAR_MAP_SCENE_MAHOGANY_TOWN 1): the broadcast plays; then a man stands on the east
+#      road (19,9); FLAG_RADIO_TOWER_TAKEOVER is set.
+#   2. Goldenrod: a Rocket beside the Radio Tower door (6,16); the door leads into 1F (Rocket music,
+#      a grunt by the stairs, the receptionist behind her counter).
+#   3. 5F west stairs: the false DIRECTOR (the hideout's male executive) walks up, battles, gives
+#      the BASEMENT KEY (VAR_MAP_SCENE_RADIO_TOWER_5F 1).
+#   4. The Underground: the basement stairs (4,9) open with the key; down them, the switch rooms.
+#   5. Two steps in, Silver comes down the stairs and battles (six POKéMON), then leaves (VAR 1).
+#   6. Switch 1 opens shutters 1, 7 and 10 (VAR_UNDERGROUND_DOORS 0x241).
+#   7. The warehouse: the DIRECTOR gives the KEYCARD (FLAG_RESCUED_RADIO_DIRECTOR).
+#   8. 3F: the KEYCARD slot opens the shutter (15,4)-(15,6) (FLAG_USED_KEYCARD).
+#   9. 5F east: the boss executive battles (five POKéMON); Max walks over, talks, and the Rockets
+#      leave in a fade; the DIRECTOR comes up the east stairs with the CLEAR BELL
+#      (FLAG_CLEARED_RADIO_TOWER, VAR_MAP_SCENE_RADIO_TOWER_5F 2).
+#  10. 1F afterwards: Goldenrod's music, no grunt, the visitors back.
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+# 1. the broadcast
+clearflag FLAG_RADIO_TOWER_TAKEOVER
+setvar VAR_MAP_SCENE_MAHOGANY_TOWN 1
+warp MahoganyTown 6 14
+frames 60
+shot
+mash B 30 40
+frames 60
+shot
+flag FLAG_RADIO_TOWER_TAKEOVER
+var VAR_MAP_SCENE_MAHOGANY_TOWN
+# 2. Goldenrod and 1F
+warp GoldenrodCity 5 17
+frames 60
+walk up 1
+shot
+walk up 1
+frames 200
+shot
+# 3. the false DIRECTOR
+warp RadioTower_5F 0 2
+frames 60
+walk down 1
+frames 30
+mash B 3 40
+frames 120
+shot
+win
+mash B 40 40
+frames 60
+var VAR_MAP_SCENE_RADIO_TOWER_5F
+state
+# 4. the basement stairs
+warp GoldenrodUnderground 4 10
+frames 60
+press UP 4 20
+press A 4 60
+mash B 4 40
+frames 30
+shot
+flag FLAG_USED_BASEMENT_KEY
+walk up 1
+walk right 1
+frames 120
+state
+# 5. Silver
+walk down 1
+walk left 4
+frames 30
+mash B 2 40
+frames 200
+shot
+win
+mash B 80 40
+frames 200
+var VAR_MAP_SCENE_GOLDENROD_UNDERGROUND_SWITCH_ROOMS
+shot
+# 6. switch 1
+warp GoldenrodUnderground_SwitchRooms 16 2
+frames 60
+press UP 4 20
+press A 4 90
+press A 4 90
+frames 90
+press A 4 90
+frames 90
+shot
+press A 4 90
+frames 120
+shot
+var VAR_UNDERGROUND_SWITCHES VAR_UNDERGROUND_DOORS
+walk down 2
+frames 30
+shot
+# 7. the DIRECTOR
+warp GoldenrodUnderground_Warehouse 12 9
+frames 60
+press UP 4 20
+press A 4 60
+mash B 70 40
+frames 60
+flag FLAG_RESCUED_RADIO_DIRECTOR
+# 8. the KEYCARD shutter
+warp RadioTower_3F 14 4
+frames 60
+press UP 4 20
+press A 4 60
+mash B 15 40
+frames 60
+shot
+flag FLAG_USED_KEYCARD
+# 9. the boss and Max
+warp RadioTower_5F 16 5
+frames 60
+clip
+walk down 1
+frames 120
+win
+mash B 3 90
+frames 60
+shot
+mash B 12 90
+frames 120
+shot
+mash B 75 90
+frames 200
+clip end
+shot
+flag FLAG_CLEARED_RADIO_TOWER
+var VAR_MAP_SCENE_RADIO_TOWER_5F
+# 10. afterwards
+warp RadioTower_1F 3 7
+frames 60
+shot
+state

@@ -2,6 +2,37 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## FLY in Johto (built 2026-12-06)
+
+- Each Johto town is a FLY destination once the player has entered it (the town or any map in it, such as a house or the Underground), as Kanto's towns are. FLY lands just below the town's POKéMON CENTER door; in New Bark, below ELM's LAB (the HEAL_LOCATION_* spots in `src/data/heal_locations.json`). The Route 32 POKéMON CENTER is not a destination, as in Crystal.
+- How: nine flags `FLAG_WORLD_MAP_NEW_BARK_TOWN` … `FLAG_WORLD_MAP_MAHOGANY_TOWN` (system flags 0x8C3-0x8CB). Kanto sets its flags from each town's script (`setworldmapflag`); Johto's are set in C on every map load from the map's MAPSEC (`SetJohtoTownVisited`, `src/overworld.c`; the town table is `sJohtoTownFlags` in `src/region_map.c`), so no town script or generator changes. A save from before this change marks a town the next time the player enters it.
+- FLY still needs the STORMBADGE and HM02 (Chuck's wife). In Johto the FLY map shows only Johto, and in Kanto only Kanto: no flying between the regions. Kanto's FLY is FireRed's, unchanged.
+- The debug starts mark the towns their story has passed, and from `olivinegym` on, PIDGEOT knows FLY.
+- Check it with `tools/scenarios/fly.txt` (debug start `radiotower`): the map with nine towns, a flight to Mahogany, and an unvisited town that can't be chosen.
+
+## The Radio Tower takeover: Goldenrod Underground and Radio Tower 1F-5F (built 2026-12-06)
+
+**Scope chosen by the project owner:**
+- The Radio Tower arc only: the broadcast, Goldenrod's Underground (the tunnel, its switch rooms, the warehouse and the DIRECTOR) and the Radio Tower 1F-5F. Route 44 onward is the next round.
+- The trigger: leaving Pryce's Gym with the GLACIERBADGE (VAR_MAP_SCENE_MAHOGANY_TOWN 1), every radio in Mahogany plays the Rockets' broadcast (FLAG_RADIO_TOWER_TAKEOVER); then a man stands on Mahogany's east road (19,9) until the tower is cleared. During the takeover a Rocket stands beside the Radio Tower door and each Underground hut in Goldenrod, and the tower plays the Rocket hideout theme (`GetLocationMusic`).
+- Who is about follows Crystal's events, worked out on each map load from FLAG_RADIO_TOWER_TAKEOVER and FLAG_CLEARED_RADIO_TOWER into temporary flags (`RadioTower_EventScript_HidePeople`, RadioTower_1F): Rockets only during the takeover; the tower's visitors away during it; some people only after it; the 2F BLACK BELT who keeps visitors off the stairs only before it.
+- Goldenrod's three "closed" doors are open: the Radio Tower (5,15) and the Underground huts (10,7), (9,30), which are FireRed's Underground Path entrances (`GoldenrodCity_UndergroundNorthEntrance`, `...SouthEntrance`).
+- The tunnel (`tools/tbd.py gen goldenrod_underground`): FireRed's Underground Path look, 8 wide and Crystal's 36 long, not Crystal's L shape (that tileset only draws a straight tunnel). Four trainers (two POKéMANIACs, two SUPER NERDs, 37-40), the bitter-herb GRANNY (ENERGYPOWDER, ENERGY ROOT, HEAL POWDER, REVIVAL HERB), a NUGGET (Crystal's COIN CASE). Crystal's basement door is a third staircase (4,9), shut until the BASEMENT KEY opens it (FLAG_USED_BASEMENT_KEY); stand on its landing and walk right, as on FireRed's Underground Path stairs.
+- The switch rooms and the warehouse (`gen goldenrod_switch_rooms`, `gen goldenrod_warehouse`): Crystal's terrain cell for cell in the hideout's look. The eleven shutters and three switches plus the emergency switch follow Crystal's table: which shutters are open depends on the order the switches are flipped (specials `UndergroundFlipSwitch`, `UndergroundSwitchIsOn`, `UndergroundDrawDoors` in `src/field_specials.c`; VAR_UNDERGROUND_SWITCHES, VAR_UNDERGROUND_DOORS). Silver comes down the stairs behind the player and battles (VAR_MAP_SCENE_GOLDENROD_UNDERGROUND_SWITCH_ROOMS). The DIRECTOR in the warehouse gives the KEYCARD (FLAG_RESCUED_RADIO_DIRECTOR). Items: SMOKE BALL, FULL HEAL, MAX ETHER, TM35 (Crystal's TM35 by number: FLAMETHROWER in Gen 3), ULTRA BALL.
+- The Radio Tower (`gen radio_tower_1f` .. `5f`): Crystal's floors in FireRed's Game Freak office look (Building + Condominiums), one wall row more on top, so Crystal's (x, y) is our (x, y+1). Staircases are FireRed's pictures beside a one-cell landing (walk onto the landing and towards the stairs); stairs in Crystal's map corners use mirrored copies appended to the tileset (`gen radio_tower_tiles`), as does the 1F reception counter, so the player can talk to the receptionist across it. 3F's KEYCARD slot (14,3) opens the shutter (15,4)-(15,6) (FLAG_USED_KEYCARD); the COOLTRAINER there gives TM11 SUNNY DAY after the tower is cleared.
+- 5F: the false DIRECTOR is the hideout's male executive (the anime's James team, WEEZING 45, VICTREEBEL 44, GYARADOS 46): he walks up as the player comes off the west stairs (0,3), battles, and gives the BASEMENT KEY (VAR_MAP_SCENE_RADIO_TOWER_5F 1). Jessie (ARBOK 45, WOBBUFFET 45, LICKITUNG 47) guards the east side. The boss is a new executive in Crystal's Archer role: GOLBAT 45, MUK 45, MIGHTYENA 46, NIDOKING 46, HOUNDOOM 48 (SITRUS BERRY; two HYPER POTIONs). Executive Max runs the broadcast from the studio, watches his executive lose, says his piece and leaves with the Rockets without a battle, still holding the Stolen Party (the project owner: Max fighting with a weaker team than the one he stole would make no sense). The DIRECTOR then comes up the east stairs and gives the CLEAR BELL (item 282; a key item that does nothing yet, kept for the Tin Tower) (FLAG_CLEARED_RADIO_TOWER).
+- 4F: a new executive (RATICATE 43, HYPNO 44, GOLBAT 45) below the east stairs, in Crystal's Executivem2's place.
+- Levels: ordinary trainers at Crystal's +16 (37-43; the project owner: building experience towards the Reclamation), the executives 44-48, Silver SNEASEL 44, GOLBAT 45, MAGNETON 45, HAUNTER 45, KADABRA 45 and his final-form starter, the one weak to the player's, at 47. No VS Seeker rematches.
+- Every battle with Silver or Gold now whites out on a loss like any trainer's (lose money, back to the last Pokémon Center): Cherrygrove, Azalea, Violet, the Burned Tower, Olivine and the Underground (the project owner, 2026-12-06). Two stay free losses: Max at the Slowpoke Well, and Silver's first battle in Elm's lab, which runs inside the starter-choosing script and would strand the story if it whited out.
+- New items in FireRed's unused slots: KEYCARD (281, was RM. 1 KEY; FireRed's own CARD KEY stays Silph Co.'s), CLEAR BELL (282, was RM. 2 KEY, with the SOOTHE BELL's icon); the BASEMENT KEY (271) has a new description.
+- Check it with `tools/scenarios/radiotower.txt` (the whole arc, battles won with the 1-HIT KO cheat and the new `win` scenario command). Debug start `radiotower` (`roms/pokefirered-debug-radiotower.gba`): the hideout cleared, Pryce beaten, the broadcast heard; outside the Radio Tower, team at 46-49.
+
+**Closed or placeholder:**
+- The warehouse's way out (17,2) leads up into the Department Store's 1F entrance (one way): Crystal's Department Store B1F is not built.
+- Route 44: the man on Mahogany's east road leaves once the tower is cleared, but the road ends at the map's edge until Route 44 is built.
+- Left out for now (no Pokégear, BLUE CARD or LUCKY NUMBER show): the radio quiz, the Lucky Number man, BUENA and her prize desk, DJ MARY's PINK BOW (not in Gen 3), the bargain merchant and the haircut brothers. Crystal's hidden items in the Underground are left out (no hidden-item flags left).
+- Burglars use FireRed's MAN overworld sprite, Super Nerds the BOY sprite; the executives and Max use the grunt sprites, the false DIRECTOR the GENTLEMAN.
+
 ## Mahogany's souvenir shop, Team Rocket's hideout, HM09 and Pryce's Gym (built 2026-12-05)
 
 **Scope chosen by the project owner:**
@@ -65,7 +96,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Check it with `tools/scenarios/cianwood.txt`. Debug start `route40` (`roms/pokefirered-debug-route40.gba`): Olivine done up to the errand, at Olivine's west edge, POLIWHIRL with SURF and STRENGTH. Debug start `olivinegym` (`roms/pokefirered-debug-olivinegym.gba`): Cianwood done, Chuck beaten, AMPHY healed; outside Jasmine's Gym, team at 37-40.
 
 **Closed or placeholder:**
-- Fly can't be used anywhere in Johto yet (`SetUpFieldMove_Fly`): the Johto map has no fly destinations. HM02 is given, as in Crystal.
 - The Battle Tower gate on Route 40 is a shut house with a sign; its people talk about the Tower not being open.
 - The Photo Studio's photographer only talks (his camera is broken).
 - Chuck uses the BLACK BELT sprite and portrait, Jasmine the BEAUTY portrait (placeholder); Eusine's Cianwood text is shortened from Crystal's (no battle).
@@ -171,9 +201,8 @@ A living list, newest areas first. Update it in the same change that builds, rep
   `region_map_sections.json`. Road cells go to the route that reaches them first along the
   roads, from Crystal's one landmark point per route. **Rerun it after adding a Johto MAPSEC**
   (they go before `MAPSEC_ONE_ISLAND`); a place shows on the map once its MAPSEC exists.
-- Deferred: Fly destinations in Johto (until Fly is in reach); visited/unvisited colours for
-  Johto towns and dungeons (no world-map flags yet, so every name shows as a route and every
-  dungeon icon as unvisited); dungeon previews (A on a dungeon) are off in Johto; no switching
+- Deferred: visited/unvisited colours for Johto dungeons (no world-map flags for them, so every
+  dungeon icon shows as unvisited); dungeon previews (A on a dungeon) are off in Johto; no switching
   between the Johto and Kanto maps; the coastline is blocky, cell by cell like Crystal's.
 - Scenario: `tools/scenarios/townmap.txt`.
 

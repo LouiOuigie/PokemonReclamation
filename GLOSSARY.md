@@ -20,6 +20,7 @@ _Avoid_: Ethan, the Johto hero, the player (the player is the Kanto Champion)
 
 **Silver**:
 The red-haired boy who steals the last of Professor Elm's starters and battles the player repeatedly, as Crystal's rival does; hostile where Gold is friendly.
+A loss to Silver or Gold whites out like any trainer battle (the project owner, 2026-12-06); only Silver's first battle in Elm's lab is a free loss.
 _Avoid_: The rival (there are two; name the one meant), ???
 
 **Johto starter**:

@@ -56,5 +56,6 @@ Six Pokémon each (the project owner's rule, for challenge); the ace last. Every
 
 - Silver's Victory Road battle in Crystal needs rethinking now that he waits as Champion.
 - GLOSSARY's Reclamation moves to after the Johto League; where exactly Max confronts the player there is open.
+- At the Radio Tower (built 2026-12-06) Max does not battle: he runs the broadcast, watches his executive (the tower's boss, ace at 48) lose, and leaves still holding the Stolen Party. The project owner's reasoning: Max fighting with a weaker team than the one he stole would make no sense; the Reclamation stays his one real battle.
 - ADR 0004's table gets the new rows when each area is built; routes, wild Pokémon and Route 46 rise with them.
 - ADR 0006's refusal tuning (30% + 12% per knockout, ace 90%) was play-tested with a Johto team at 47-54. With a team around 61-63 the fight is easier, so the odds must be re-tested, and the `reclamation` debug start's Johto team raised to match.

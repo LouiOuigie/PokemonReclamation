@@ -90,7 +90,8 @@ DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RECLAMATION', 'reclamation')]
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RADIO_TOWER', 'radiotower'),
+                ('RECLAMATION', 'reclamation')]
 
 
 class ToolError(Exception):
@@ -444,7 +445,7 @@ def defines(*rel_paths: str) -> dict[str, int | None]:
     raw = {}
     for rel in rel_paths:
         for name, value in _DEFINE_RE.findall(read(game(rel))):
-            raw.setdefault(name, re.sub(r'/\*.*?\*/', '', value).strip())
+            raw.setdefault(name, re.sub(r'/\*.*?\*/|//.*', '', value).strip())
     done = {}
 
     def ev(name: str, depth: int = 0) -> int | None:
@@ -1358,7 +1359,7 @@ def _names(header: str, prefix: str) -> dict[int, str]:
 
 
 def game_state(emu: Emu, flags: Iterable[str] = (), vars_: Iterable[str] = (), var_match: str | None = None) -> dict[str, Any]:  # Any: mixed-type state record (ints, strs, lists, dicts) read by key and dumped as JSON
-    fl = defines('include/constants/flags.h')
+    fl = defines('include/constants/flags.h', 'include/constants/opponents.h')  # opponents.h: MAX_TRAINERS_COUNT, under SYS_FLAGS
     vr = defines('include/constants/vars.h')
     group, num, x, y = emu.player()
     sb1, sb2 = emu.r32('gSaveBlock1Ptr'), emu.r32('gSaveBlock2Ptr')
@@ -1423,6 +1424,9 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   state                      decoded game state (map, position, party, money, badges)
   flag NAME | var NAME       one flag or var from flags.h / vars.h
   setflag NAME | clearflag NAME   set a flag (skip ahead in a story: a badge, an event; TRAINER_X: beaten)
+  setvar NAME VALUE               set a saved var (0x4000-0x40FF), e.g. a map's scene
+  win [MAX]                       B through the text up to a battle, then FIGHT with the first move
+                                  each turn until it is over (with the 1-HIT KO cheat on)
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
   tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save --sheet
@@ -1537,6 +1541,23 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
             else:
                 emu.raw('frames 10')
         return f'{args[0]} at frame {emu.frame()}'
+    if c == 'win':              # needs a cheat that makes the first move win (1-HIT KO)
+        limit = int(args[0]) if args else 30000
+        start = emu.frame()
+        menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
+        while not in_battle(emu):                       # the text before the battle
+            if emu.frame() - start > limit:
+                die(f'no battle within {limit} frames')
+            emu.raw('press B 4 20')
+        while in_battle(emu):
+            if emu.frame() - start > limit:
+                die(f'battle not over within {limit} frames')
+            if emu.r32('gBattlerControllerFuncs') in menu:
+                emu.raw('press A 4 30')                 # FIGHT
+                emu.raw('press A 4 30')                 # the first move
+            else:
+                emu.raw('press B 4 20')                 # text, level-up boxes, NO to yes/no
+        return f'battle over at frame {emu.frame()}'
     if c in ('setflag', 'clearflag'):
         # A TRAINER_* name is that trainer's 'beaten' flag; trainers from MAX_TRAINERS_COUNT up keep
         # theirs in SaveBlock1's extraTrainerFlags (battle_setup.c, HasTrainerBeenFought).
@@ -1551,6 +1572,11 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
         b = emu.r8(a)
         emu.raw(f'w8 {a} {b | 1 << fid % 8 if c == "setflag" else b & ~(1 << fid % 8)}')
         return f'{args[0]}={c == "setflag"}'
+    if c == 'setvar':
+        vid, value = defines('include/constants/vars.h')[args[0]], int(args[1], 0)
+        assert 0x4000 <= vid < 0x4100, f'{args[0]} is not a saved var'
+        emu.raw(f'w16 {emu.r32("gSaveBlock1Ptr") + SB1_VARS + (vid - 0x4000) * 2} {value}')
+        return f'{args[0]}={value}'
     if c in ('flag', 'var'):
         st = game_state(emu, flags=args if c == 'flag' else (), vars_=args if c == 'var' else ())
         return ' '.join(f'{k}={v}' for k, v in {**st['flags'], **st['vars']}.items())
@@ -2881,6 +2907,15 @@ GENERATORS = {
     'rocket_base_b1f': 'hideout',
     'rocket_base_b2f': 'hideout',
     'rocket_base_b3f': 'hideout',
+    'radio_tower_tiles': 'radiotower',
+    'radio_tower_1f': 'radiotower',
+    'radio_tower_2f': 'radiotower',
+    'radio_tower_3f': 'radiotower',
+    'radio_tower_4f': 'radiotower',
+    'radio_tower_5f': 'radiotower',
+    'goldenrod_underground': 'radiotower',
+    'goldenrod_switch_rooms': 'radiotower',
+    'goldenrod_warehouse': 'radiotower',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',

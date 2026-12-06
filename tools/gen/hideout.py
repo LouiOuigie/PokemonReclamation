@@ -40,6 +40,11 @@ SHUTTER = 0x318, 0x319                               # the locked door, left and
 PARTITION = {'': 0x2E5, 'e': 0x2A5, 'w': 0x29F, 'ew': 0x2A7, 's': 0x29D, 'n': 0x2AE, 'ns': 0x29E,
              'se': 0x28D, 'sw': 0x28E, 'ne': 0x295, 'nw': 0x296}
 CROSS = 0x2A6                                        # four neighbours
+HIDEOUT_LOOK = dict(FLOOR=FLOOR, SHADE=SHADE, EDGE=EDGE, EDGE_SHADE=EDGE_SHADE, EDGE_CORNER_W=EDGE_CORNER_W,
+                    EDGE_CORNER_E=EDGE_CORNER_E, VOID=VOID, FACE_HI=FACE_HI, FACE_LO=FACE_LO, FACE_ONE=FACE_ONE,
+                    FACE_END=FACE_END, BORDER_W=BORDER_W, BORDER_E=BORDER_E, BORDER_SW=BORDER_SW,
+                    BORDER_SE=BORDER_SE, BORDER_NW=BORDER_NW, BORDER_NE=BORDER_NE, PAD=PAD, SHUTTER=SHUTTER,
+                    PARTITION=PARTITION, CROSS=CROSS)
 
 STATUE = [[0x240], [0x248]]
 PLANT = [[0x300], [0x308]]
@@ -100,7 +105,6 @@ FLOORS = {  # our layout: (Crystal map, furniture, locked door cells, door-open 
     'TeamRocketBase_B2F': ('TeamRocketBaseB2F', B2F_FURNITURE, B2F_DOOR, B2F_DOOR_OPEN),
     'TeamRocketBase_B3F': ('TeamRocketBaseB3F', B3F_FURNITURE, B3F_DOOR, B3F_DOOR_OPEN),
 }
-W, H = 30, 18
 Cell = tuple[int, int]
 N, S, E, WEST = (0, -1), (0, 1), (1, 0), (-1, 0)
 
@@ -121,17 +125,31 @@ def flood(open_: set[Cell], starts: list[Cell]) -> set[Cell]:
     return seen
 
 
-def hideout_floor(layout: str) -> tuple[list[list[int]], list[str]]:
-    """The block grid of one floor (doors shut) and its plan, one letter a cell."""
-    cmap, furniture, door, door_open = FLOORS[layout]
+def hideout_floor(layout: str, spec: tuple | None = None, height: int | None = None, look: dict | None = None,
+                  top: int = 0, walled: frozenset[Cell] = frozenset(), warp_tiles: dict[Cell, int] | None = None,
+                  islands: frozenset[Cell] = frozenset(),
+                  ) -> tuple[list[list[int]], list[str]]:
+    """The block grid of one floor (doors shut) and its plan, one letter a cell. SPEC is
+    (Crystal map, furniture, locked door cells, door-open metatiles) for a map not in FLOORS (the
+    Goldenrod Underground's rooms); HEIGHT keeps only Crystal's top rows. LOOK replaces metatiles
+    of HIDEOUT_LOOK (the Radio Tower's office look). TOP wall rows go above Crystal's map (FireRed
+    walls are two cells high), moving its cells down; WALLED cells (ours) become wall, as where a
+    staircase picture stands on Crystal's floor; WARP_TILES draws those warps (default PAD); ISLANDS are
+    floor no warp reaches (behind the Radio Tower's reception counter)."""
+    L = HIDEOUT_LOOK | (look or {})
+    cmap, furniture, door, door_open = spec or FLOORS[layout]
     coll = crystal_collision(cmap)[0]
-    assert max(coll) == (W - 1, H - 1), cmap
-    crystal_walk = {p for p, c in coll.items() if c in ('FLOOR', 'LADDER', 'WARP_PANEL')}
-    assert set(coll.values()) <= {'FLOOR', 'LADDER', 'WARP_PANEL', 'WALL', 'COUNTER', 'BOOKSHELF'}, cmap
-    warps = crystal_warps(cmap)
+    W, H = max(coll)[0] + 1, (height or max(coll)[1] + 1) + top
+    coll = {(x, y + top): c for (x, y), c in coll.items() if y + top < H}
+    coll |= {(x, y): 'WALL' for x in range(W) for y in range(top)}
+    coll |= {p: 'WALL' for p in walled}
+    steps = ('LADDER', 'WARP_PANEL', 'DOOR', 'WARP_CARPET_DOWN', 'STAIRCASE')
+    crystal_walk = {p for p, c in coll.items() if c == 'FLOOR' or c in steps}
+    assert set(coll.values()) <= {'FLOOR', 'WALL', 'COUNTER', 'BOOKSHELF', 'PC', *steps}, cmap
+    warps = [(x, y + top) for x, y in crystal_warps(cmap) if y + top < H]
     pads = [p for p in warps if coll[p] != 'FLOOR']          # stairs and the panel; the rest only land you
     assert all(p not in crystal_walk for p in door), ('door not shut in Crystal', cmap)
-    walk = flood(crystal_walk | set(door), warps) - set(door)
+    walk = (flood(crystal_walk | set(door), warps) | islands) - set(door)
     assert walk == crystal_walk, ('Crystal floor out of reach', cmap, sorted(crystal_walk - walk))
     assert not walk & furniture.keys(), ('furniture on the floor', cmap, walk & furniture.keys())
 
@@ -156,33 +174,33 @@ def hideout_floor(layout: str) -> tuple[list[list[int]], list[str]]:
         if f:
             for side, d in (('e', E), ('w', WEST)):
                 if add(p, d) in walk:
-                    return FACE_END[f, side]
-            return FACE_HI if f == 'hi' else FACE_LO if face(add(p, N)) == 'hi' else FACE_ONE
+                    return L['FACE_END'][f, side]
+            return L['FACE_HI'] if f == 'hi' else L['FACE_LO'] if face(add(p, N)) == 'hi' else L['FACE_ONE']
         if open_(add(p, E)):
-            return BORDER_W if open_(add(p, (1, 1))) else BORDER_SW
+            return L['BORDER_W'] if open_(add(p, (1, 1))) else L['BORDER_SW']
         if open_(add(p, WEST)):
-            return BORDER_E if open_(add(p, (-1, 1))) else BORDER_SE
-        for d, top, side in ((E, BORDER_NW, BORDER_W), (WEST, BORDER_NE, BORDER_E)):
+            return L['BORDER_E'] if open_(add(p, (-1, 1))) else L['BORDER_SE']
+        for d, top, side in ((E, L['BORDER_NW'], L['BORDER_W']), (WEST, L['BORDER_NE'], L['BORDER_E'])):
             if face(add(p, d)):
                 return top if face(add(add(p, d), N)) is None else side
-        return VOID
+        return L['VOID']
 
     def partition_piece(p: Cell) -> int:
         key = ''.join(k for k, d in (('n', N), ('s', S), ('e', E), ('w', WEST)) if partition(add(p, d)))
         if len(key) == 3:                                   # a T: the straight bar it leans on
-            return PARTITION['ns' if 'ns' in key else 'ew']
-        return PARTITION.get(key, CROSS)
+            return L['PARTITION']['ns' if 'ns' in key else 'ew']
+        return L['PARTITION'].get(key, L['CROSS'])
 
     def floor(p: Cell) -> int:
         below = add(p, S)
         if inside(below) and thick(below):
             m = room_wall(below)
-            if m in (BORDER_W, BORDER_SW):
-                return EDGE_CORNER_W
-            if m in (BORDER_E, BORDER_SE):
-                return EDGE_CORNER_E
-            return EDGE_SHADE if thick(add(p, WEST)) else EDGE
-        return SHADE if face(add(p, N)) or thick(add(p, WEST)) else FLOOR
+            if m in (L['BORDER_W'], L['BORDER_SW']):
+                return L['EDGE_CORNER_W']
+            if m in (L['BORDER_E'], L['BORDER_SE']):
+                return L['EDGE_CORNER_E']
+            return L['EDGE_SHADE'] if thick(add(p, WEST)) else L['EDGE']
+        return L['SHADE'] if face(add(p, N)) or thick(add(p, WEST)) else L['FLOOR']
 
     rows, plan = [], []
     for y in range(H):
@@ -190,11 +208,11 @@ def hideout_floor(layout: str) -> tuple[list[list[int]], list[str]]:
         for x in range(W):
             p = (x, y)
             if p in pads:
-                b, c = WALK | PAD, 'W'
+                b, c = WALK | (warp_tiles or {}).get(p, L['PAD']), 'W'
             elif p in walk:
                 b, c = WALK | floor(p), '.'
-            elif p in door:
-                b, c = SOLID | SHUTTER[door.index(p)], 'D'
+            elif p in door:                                 # a shutter: left and right cell
+                b, c = SOLID | L['SHUTTER'][add(p, WEST) in door and add(p, E) not in door], 'D'
             elif p in furniture:
                 b, c = SOLID | furniture[p], 'F'
             elif thick(p):
@@ -210,11 +228,11 @@ def hideout_floor(layout: str) -> tuple[list[list[int]], list[str]]:
     ours = {(x, y) for y in range(H) for x in range(W) if not rows[y][x] & 0xC00}
     assert ours == crystal_walk, ('walkable cells differ', cmap, sorted(ours ^ crystal_walk))
     opened = {p for p, m in door_open.items() if p in door}
-    if door:                                                # the 2x2 block holds the door cells
+    if door_open:                                           # the 2x2 block holds the door cells
         assert set(door_open) == {add(min(door_open), (dx, dy)) for dx in (0, 1) for dy in (0, 1)} >= set(door)
     assert all(rows[y][x] & 0x3FF == m for (x, y), m in door_open.items() if (x, y) not in door), 'door floor row'
     for extra in (set(), opened):
-        assert flood(ours | extra, warps) == flood(crystal_walk | extra, warps), ('reach differs', cmap, extra)
+        assert flood(ours | extra, warps) | islands == flood(crystal_walk | extra, warps) | islands, ('reach differs', cmap, extra)
     return rows, plan
 
 
