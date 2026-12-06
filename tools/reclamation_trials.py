@@ -12,10 +12,10 @@ numbers differently, and plays the fight with a fixed policy standing in for a c
   REVIVE the highest-level fainted POKeMON while the one in battle is above half HP.
 It never switches by choice and never uses status moves, so a good player does somewhat better.
 """
-import argparse, struct, sys
+import argparse, os, struct, sys
 from concurrent.futures import ThreadPoolExecutor
 
-from tbd import Emu, EmuError, MAIN_CALLBACK2, defines, emu_run_line, in_battle, rom_path
+from tbd import Emu, EmuError, MAIN_CALLBACK2, STATE_DIR, decode_text, defines, emu_run_line, in_battle, rom_path
 
 ROM = 'reclamation'
 MON_SIZE = 0x58                        # struct BattlePokemon
@@ -45,7 +45,7 @@ class Bot:
                 break
             if a != 0xFE:                  # FE FE: the FORESIGHT marker; the rows after it still apply
                 self.chart[a, d] = m / 10
-        self.turns = 0
+        self.turns, self.said = 0, ''
 
     def log(self, *a):
         if self.verbose:
@@ -236,6 +236,12 @@ class Bot:
             elif e.r32('gBattlerControllerFuncs') in self.f_action:
                 self.act()
             else:
+                if self.verbose:                              # --log: Max's items, as the battle's text says
+                    text = decode_text(e.read('gDisplayedStringBattle', 60))
+                    if text != self.said and ('used' in text and 'MAX' in text or 'back' in text or 'sent' in text):
+                        self.log(' '.join(text.split('?')))
+                        e.raw(f'shot {os.path.join(STATE_DIR, "shots", f"max-item-{self.turns}.png")}')
+                    self.said = text
                 self.press('B', 10)                           # text; NO to "Will you switch?"
         else:
             raise EmuError(f'seed {self.seed}: the battle did not end')
