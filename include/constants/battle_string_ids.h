@@ -389,7 +389,11 @@
 #define STRINGID_STOLENMONIGNORESMAX 388
 #define STRINGID_STOLENACEFIGHTSFORPLAYER 389
 
-#define BATTLESTRINGS_COUNT     390
+#define STRINGID_TRAINERREVIVEDMON 390
+
+#define STRINGID_MAXWITHDRAWSACE 391
+
+#define BATTLESTRINGS_COUNT     392
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

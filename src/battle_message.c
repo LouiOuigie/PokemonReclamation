@@ -367,6 +367,8 @@ static const u8 sText_PkmnBeganToNap[] = _("{B_ATK_NAME_WITH_PREFIX} began to na
 static const u8 sText_StolenMonLooksAtPlayer[] = _("{B_OPPONENT_MON1_NAME} looked over\nat {B_PLAYER_NAME}…");
 static const u8 sText_StolenMonWontAttackPlayer[] = _("{B_OPPONENT_MON1_NAME} hesitated.\nIt won't attack {B_PLAYER_NAME}!");
 static const u8 sText_StolenMonIgnoresMax[] = _("{B_OPPONENT_MON1_NAME} ignored\n{B_TRAINER1_NAME}'s order!");
+static const u8 sText_MaxWithdrawsAce[] = _("{B_TRAINER1_NAME}: Useless!\nGet back here, {B_OPPONENT_MON1_NAME}!");
+static const u8 sText_TrainerRevivedMon[] = _("{B_BUFF1} is back\non its feet!");
 static const u8 sText_StolenAceFightsForPlayer[] = _("{B_OPPONENT_MON1_NAME} remembers\nwho it fights for!");
 static const u8 sText_PkmnLoafing[] = _("{B_ATK_NAME_WITH_PREFIX} is\nloafing around!");
 static const u8 sText_PkmnWontObey[] = _("{B_ATK_NAME_WITH_PREFIX} won't\nobey!");
@@ -897,7 +899,9 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_STOLENMONLOOKSATPLAYER - BATTLESTRINGS_TABLE_START]        = sText_StolenMonLooksAtPlayer,
     [STRINGID_STOLENMONWONTATTACKPLAYER - BATTLESTRINGS_TABLE_START]     = sText_StolenMonWontAttackPlayer,
     [STRINGID_STOLENMONIGNORESMAX - BATTLESTRINGS_TABLE_START]           = sText_StolenMonIgnoresMax,
-    [STRINGID_STOLENACEFIGHTSFORPLAYER - BATTLESTRINGS_TABLE_START]      = sText_StolenAceFightsForPlayer
+    [STRINGID_STOLENACEFIGHTSFORPLAYER - BATTLESTRINGS_TABLE_START]      = sText_StolenAceFightsForPlayer,
+    [STRINGID_TRAINERREVIVEDMON - BATTLESTRINGS_TABLE_START]             = sText_TrainerRevivedMon,
+    [STRINGID_MAXWITHDRAWSACE - BATTLESTRINGS_TABLE_START]               = sText_MaxWithdrawsAce
 };
 
 const u16 gMissStringIds[] =

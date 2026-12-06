@@ -3151,8 +3151,14 @@ u8 IsMonDisobedient(void)
         return 0;
     if (GetBattlerSide(gBattlerAttacker) == B_SIDE_OPPONENT)
     {
-        if (!StolenMonRefusesMax())
+        switch (StolenMonRefusesMax())
+        {
+        case STOLEN_MON_OBEYS:
             return 0;
+        case STOLEN_ACE_WITHDRAWN:
+            gBattlescriptCurrInstr = BattleScript_StolenAceWithdrawn;
+            return 1;
+        }
         gBattlescriptCurrInstr = BattleScript_StolenMonRefuses;
         return 1;
     }

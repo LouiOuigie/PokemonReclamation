@@ -4223,6 +4223,15 @@ static void HandleAction_UseItem(void)
             else
                 gBattleCommunication[MULTISTRING_CHOOSER] = 0;
             break;
+        case AI_ITEM_REVIVE: // a fainted Pokemon in the party comes back with half its HP
+            {
+                u8 slot = *(gBattleStruct->AI_itemFlags + gBattlerAttacker / 2);
+                u16 hp = GetMonData(&gEnemyParty[slot], MON_DATA_MAX_HP) / 2;
+
+                SetMonData(&gEnemyParty[slot], MON_DATA_HP, &hp);
+                PREPARE_MON_NICK_BUFFER(gBattleTextBuff1, gBattlerAttacker, slot);
+            }
+            break;
         }
 
         gBattlescriptCurrInstr = gBattlescriptsForUsingItem[*(gBattleStruct->AI_itemType + gBattlerAttacker / 2)];

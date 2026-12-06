@@ -40,6 +40,7 @@ gBattlescriptsForUsingItem::
 	.4byte BattleScript_AIUseStatRestore
 	.4byte BattleScript_AIUseXstat
 	.4byte BattleScript_AIUseGuardSpec
+	.4byte BattleScript_AIUseRevive
 
 gBattlescriptsForRunningByItem::
 	.4byte BattleScript_UseFluffyTail
@@ -148,6 +149,16 @@ BattleScript_AIUseFullRestoreOrHpHeal::
 	waitmessage B_WAIT_TIME_LONG
 	updatestatusicon BS_ATTACKER
 	moveendcase 15
+	finishaction
+
+BattleScript_AIUseRevive::
+	printstring STRINGID_EMPTYSTRING3
+	pause B_WAIT_TIME_MED
+	playse SE_USE_ITEM
+	printstring STRINGID_TRAINER1USEDITEM
+	waitmessage B_WAIT_TIME_LONG
+	printstring STRINGID_TRAINERREVIVEDMON
+	waitmessage B_WAIT_TIME_LONG
 	finishaction
 
 BattleScript_AIUseStatRestore::

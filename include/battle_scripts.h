@@ -175,6 +175,7 @@ extern const u8 BattleScript_AbilityCuredStatus[];
 extern const u8 BattleScript_IgnoresAndUsesRandomMove[];
 extern const u8 BattleScript_MoveUsedLoafingAround[];
 extern const u8 BattleScript_StolenMonRefuses[];
+extern const u8 BattleScript_StolenAceWithdrawn[];
 extern const u8 BattleScript_IgnoresAndFallsAsleep[];
 extern const u8 BattleScript_SubstituteFade[];
 extern const u8 BattleScript_BerryCurePrlzEnd2[];

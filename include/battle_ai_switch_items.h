@@ -9,6 +9,7 @@ enum {
     AI_ITEM_CURE_CONDITION,
     AI_ITEM_X_STAT,
     AI_ITEM_GUARD_SPECS,
+    AI_ITEM_REVIVE, // PokemonTBD: FireRed's trainers never revive
     AI_ITEM_NOT_RECOGNIZABLE
 };
 

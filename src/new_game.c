@@ -124,6 +124,7 @@ void ResetMenuAndMonGlobals(void)
 
 // The Send-off's test team (ADR 0006): the party the Theft takes in every debug
 // start. A real playthrough uses the player's own team; nothing may assume this one.
+// One nickname (BLAZE) is enough to show that nicknames survive the Theft.
 struct DebugMon
 {
     u16 species;
@@ -134,11 +135,11 @@ struct DebugMon
 
 static const struct DebugMon sDebugParty[PARTY_SIZE] = {
     {SPECIES_CHARIZARD, 74, _("BLAZE"),  {MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE}},
-    {SPECIES_LAPRAS,    70, _("NESSIE"), {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY}},
-    {SPECIES_SNORLAX,   69, _("LAZLO"),  {MOVE_BODY_SLAM, MOVE_HYPER_BEAM, MOVE_SHADOW_BALL, MOVE_REST}},
-    {SPECIES_JOLTEON,   68, _("SPARKY"), {MOVE_THUNDERBOLT, MOVE_PIN_MISSILE, MOVE_DOUBLE_KICK, MOVE_QUICK_ATTACK}},
-    {SPECIES_NIDOKING,  68, _("REX"),    {MOVE_MEGAHORN, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_DOUBLE_KICK}},
-    {SPECIES_DRAGONITE, 66, _("SKY"),    {MOVE_OUTRAGE, MOVE_FLY, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE}},
+    {SPECIES_LAPRAS,    70, _(""), {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY}},
+    {SPECIES_SNORLAX,   69, _(""),  {MOVE_BODY_SLAM, MOVE_HYPER_BEAM, MOVE_SHADOW_BALL, MOVE_REST}},
+    {SPECIES_JOLTEON,   68, _(""), {MOVE_THUNDERBOLT, MOVE_PIN_MISSILE, MOVE_DOUBLE_KICK, MOVE_QUICK_ATTACK}},
+    {SPECIES_NIDOKING,  68, _(""),    {MOVE_MEGAHORN, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_DOUBLE_KICK}},
+    {SPECIES_DRAGONITE, 66, _(""),    {MOVE_OUTRAGE, MOVE_FLY, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE}},
 };
 
 static void DebugGiveMon(u16 species, u8 level, const u8 *nickname, const u16 *moves, bool8 shiny)
@@ -199,7 +200,8 @@ static void DebugSetUpSummonsState(void)
     }
 
     for (i = 0; i < PARTY_SIZE; i++)
-        DebugGiveMon(sDebugParty[i].species, sDebugParty[i].level, sDebugParty[i].nickname, sDebugParty[i].moves, FALSE);
+        DebugGiveMon(sDebugParty[i].species, sDebugParty[i].level,
+                     sDebugParty[i].nickname[0] != EOS ? sDebugParty[i].nickname : NULL, sDebugParty[i].moves, FALSE);
 
 #ifdef DEBUG_START_AT_SENDOFF
     {

@@ -551,6 +551,8 @@ static u8 GetAI_ItemType(u8 itemId, const u8 *itemEffect) // NOTE: should take u
 {
     if (itemId == ITEM_FULL_RESTORE)
         return AI_ITEM_FULL_RESTORE;
+    else if (itemEffect[4] & ITEM4_REVIVE) // before HEAL_HP: a REVIVE has both bits
+        return AI_ITEM_REVIVE;
     else if (itemEffect[4] & ITEM4_HEAL_HP)
         return AI_ITEM_HEAL_HP;
     else if (itemEffect[3] & ITEM3_STATUS_ALL)
@@ -662,6 +664,26 @@ static bool8 ShouldUseItem(void)
             battlerSide = GetBattlerSide(gActiveBattler);
             if (gDisableStructs[gActiveBattler].isFirstTurn && gSideTimers[battlerSide].mistTimer == 0)
                 shouldUse = TRUE;
+            break;
+        case AI_ITEM_REVIVE:
+            {
+                // The highest-level fainted Pokemon; its party slot goes to the script in AI_itemFlags.
+                s32 j, best = PARTY_SIZE;
+
+                for (j = 0; j < PARTY_SIZE; ++j)
+                {
+                    if (GetMonData(&gEnemyParty[j], MON_DATA_SPECIES_OR_EGG) != SPECIES_NONE
+                     && GetMonData(&gEnemyParty[j], MON_DATA_SPECIES_OR_EGG) != SPECIES_EGG
+                     && GetMonData(&gEnemyParty[j], MON_DATA_HP) == 0
+                     && (best == PARTY_SIZE || GetMonData(&gEnemyParty[j], MON_DATA_LEVEL) > GetMonData(&gEnemyParty[best], MON_DATA_LEVEL)))
+                        best = j;
+                }
+                if (best != PARTY_SIZE)
+                {
+                    *(gBattleStruct->AI_itemFlags + gActiveBattler / 2) = best;
+                    shouldUse = TRUE;
+                }
+            }
             break;
         case AI_ITEM_NOT_RECOGNIZABLE:
             return FALSE;

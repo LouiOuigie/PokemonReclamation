@@ -199,44 +199,53 @@ u8 StolenPartyHeldBackMon(void)
 // The Stolen Party resists Max (ADR 0006): each time one of its Pokemon is
 // ordered to move it may refuse, more often the more of Max's Pokemon are
 // already down, and the ace (sent out last) most of all. Tuned (#29) with
-// tools/reclamation_trials.py: a Johto team around level 60 that uses no items
-// wins about one fight in three (7 of 20); refusing never, it won none of 20.
+// tools/reclamation_trials.py and set by the project owner (ADR 0006).
 #define REFUSAL_PERCENT_FIRST   10 // Max's first Pokemon
 #define REFUSAL_PERCENT_PER_KO  5  // added for each of Max's fainted Pokemon
-#define REFUSAL_PERCENT_ACE     40
+#define REFUSAL_PERCENT_ACE     80
 
-// TRUE if the attacking Pokemon refuses; MULTISTRING_CHOOSER then picks its
-// line, which moves from doubt to pride as the battle goes on.
-bool8 StolenMonRefusesMax(void)
+// STOLEN_MON_REFUSES (or STOLEN_ACE_WITHDRAWN) if the attacking Pokemon refuses;
+// MULTISTRING_CHOOSER then picks its line, which moves from doubt to pride as the battle goes on.
+u8 StolenMonRefusesMax(void)
 {
-    u32 i, fainted = 0, others = 0, percent;
+    u32 i, fainted = 0, last = 0, percent;
     bool8 isAce;
 
     if (gTrainerBattleOpponent_A != TRAINER_EXECUTIVE_MAX_RECLAMATION)
-        return FALSE;
+        return STOLEN_MON_OBEYS;
     for (i = 0; i < PARTY_SIZE; i++)
     {
         if (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES) == SPECIES_NONE)
             continue;
         if (GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
             fainted++;
-        others++;
+        last = i;
     }
-    // The ace comes out only once every other Pokemon has fainted (StolenPartyHeldBackMon).
-    isAce = (fainted + 1 == others);
+    // The ace is last in Max's party (CreateStolenPartyForBattle).
+    isAce = (gBattlerPartyIndexes[gBattlerAttacker] == last);
     percent = isAce ? REFUSAL_PERCENT_ACE : REFUSAL_PERCENT_FIRST + REFUSAL_PERCENT_PER_KO * fainted;
     if (Random() % 100 >= percent)
-        return FALSE;
+        return STOLEN_MON_OBEYS;
 
     if (isAce)
+    {
         gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_STOLEN_ACE_FIGHTS_FOR_PLAYER;
+        // The ace is meant to come last. If it is out while another of Max's Pokemon can still
+        // fight (his AI switched it in, or he revived one), its refusal makes him call it back.
+        for (i = 0; i < PARTY_SIZE; i++)
+        {
+            if (i != last && GetMonData(&gEnemyParty[i], MON_DATA_SPECIES) != SPECIES_NONE
+             && GetMonData(&gEnemyParty[i], MON_DATA_HP) != 0)
+                return STOLEN_ACE_WITHDRAWN;
+        }
+    }
     else if (fainted < 2)
         gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_STOLEN_LOOKS_AT_PLAYER;
     else if (fainted < 4)
         gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_STOLEN_WONT_ATTACK_PLAYER;
     else
         gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_STOLEN_IGNORES_MAX;
-    return TRUE;
+    return STOLEN_MON_REFUSES;
 }
 
 static void ReturnPocket(struct ItemSlot *pocket, u32 count)

@@ -4198,6 +4198,29 @@ BattleScript_StolenMonRefuses::
 	moveendto MOVEEND_NEXT_TARGET
 	end
 
+@ The ace refused while another of Max's Pokemon can still fight: he calls it back (as BATON PASS
+@ switches, his AI choosing the next Pokemon).
+BattleScript_StolenAceWithdrawn::
+	printfromtable gStolenMonRefusalStringIds
+	waitmessage B_WAIT_TIME_LONG
+	printstring STRINGID_MAXWITHDRAWSACE
+	waitmessage B_WAIT_TIME_LONG
+	openpartyscreen BS_ATTACKER, BattleScript_StolenAceStays
+	switchoutabilities BS_ATTACKER
+	waitstate
+	switchhandleorder BS_ATTACKER, 2
+	returntoball BS_ATTACKER
+	getswitchedmondata BS_ATTACKER
+	switchindataupdate BS_ATTACKER
+	hpthresholds BS_ATTACKER
+	printstring STRINGID_SWITCHINMON
+	switchinanim BS_ATTACKER, TRUE
+	waitstate
+	switchineffects BS_ATTACKER
+BattleScript_StolenAceStays::
+	moveendto MOVEEND_NEXT_TARGET
+	end
+
 BattleScript_IgnoresAndFallsAsleep::
 	printstring STRINGID_PKMNBEGANTONAP
 	waitmessage B_WAIT_TIME_LONG
