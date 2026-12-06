@@ -12,9 +12,12 @@ RadioTower_3F_OnLoad::
 	end
 
 RadioTower_3F_EventScript_OpenShutter::
-	setmetatile 15, 4, 0x281, FALSE
-	setmetatile 15, 5, 0x281, FALSE
-	setmetatile 15, 6, 0x281, FALSE
+	setmetatile 15, 5, 0x2A8, TRUE
+	setmetatile 15, 6, 0x2B0, TRUE
+	setmetatile 16, 5, 0x371, FALSE
+	setmetatile 16, 6, 0x282, FALSE
+	setmetatile 17, 5, 0x2A9, TRUE
+	setmetatile 17, 6, 0x2B1, TRUE
 	return
 
 RadioTower_3F_EventScript_SuperNerd::

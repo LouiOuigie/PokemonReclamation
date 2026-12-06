@@ -7,7 +7,7 @@ GoldenrodUnderground_OnLoad::
 	end
 
 GoldenrodUnderground_EventScript_OpenBasement::
-	setmetatile 4, 9, 0x2C3, FALSE
+	setmetatile 13, 8, 0x2C9, FALSE
 	return
 
 GoldenrodUnderground_EventScript_Donald::

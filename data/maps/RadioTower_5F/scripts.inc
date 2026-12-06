@@ -39,8 +39,6 @@ RadioTower_5F_EventScript_JamesScene::
 
 RadioTower_5F_EventScript_JamesMovement_Approach::
 	walk_left
-	walk_left
-	walk_left
 	walk_up
 	walk_up
 	walk_up
@@ -64,7 +62,7 @@ RadioTower_5F_EventScript_DirectorsOfficeSign::
 	end
 
 @ ---- The boss executive (Crystal's RadioTower5FRocketBossScript). The player comes down the east
-@ corridor to (16,6) and steps two left, beside him; Max watches from the studio desk. ----
+@ corridor to (17,7) and steps two left, beside him; Max watches from the studio desk. ----
 RadioTower_5F_EventScript_Boss::
 	lockall
 	applymovement OBJ_EVENT_ID_PLAYER, RadioTower_5F_EventScript_BossMovement_PlayerLeft
@@ -126,6 +124,10 @@ RadioTower_5F_EventScript_BossMovement_MaxComes::
 
 RadioTower_5F_EventScript_BossMovement_DirectorComes::
 	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
 	walk_right
 	walk_right
 	walk_right
@@ -145,5 +147,9 @@ RadioTower_5F_EventScript_BossMovement_DirectorLeaves::
 	walk_left
 	walk_left
 	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
 	walk_up
 	step_end
