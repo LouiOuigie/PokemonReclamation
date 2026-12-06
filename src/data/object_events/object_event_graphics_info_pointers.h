@@ -167,6 +167,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedGyarados;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dragonite;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Electrode;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pryce;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ExecutiveMax;
 
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -339,4 +340,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DRAGONITE]                = &gObjectEventGraphicsInfo_Dragonite,
     [OBJ_EVENT_GFX_ELECTRODE]                = &gObjectEventGraphicsInfo_Electrode,
     [OBJ_EVENT_GFX_PRYCE]                    = &gObjectEventGraphicsInfo_Pryce,
+    [OBJ_EVENT_GFX_EXECUTIVE_MAX]            = &gObjectEventGraphicsInfo_ExecutiveMax,
 };

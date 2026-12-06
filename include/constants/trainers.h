@@ -166,6 +166,21 @@
 #define TRAINER_PIC_RUIN_MANIAC           145
 #define TRAINER_PIC_LADY                  146
 #define TRAINER_PIC_PAINTER               147
+// PokemonTBD: Johto portraits from HeartGold/SoulSilver (tools/tbd.py gen trainer_pics, ADR 0010)
+#define TRAINER_PIC_GOLD                     148
+#define TRAINER_PIC_SILVER                   149
+#define TRAINER_PIC_EUSINE                   150
+#define TRAINER_PIC_LEADER_FALKNER           151
+#define TRAINER_PIC_LEADER_BUGSY             152
+#define TRAINER_PIC_LEADER_WHITNEY           153
+#define TRAINER_PIC_LEADER_MORTY             154
+#define TRAINER_PIC_LEADER_CHUCK             155
+#define TRAINER_PIC_LEADER_JASMINE           156
+#define TRAINER_PIC_LEADER_PRYCE             157
+#define TRAINER_PIC_LEADER_CLAIR             158
+#define TRAINER_PIC_ELITE_FOUR_WILL          159
+#define TRAINER_PIC_ELITE_FOUR_KAREN         160
+#define TRAINER_PIC_EXECUTIVE_MAX            161 // tools/tbd.py gen max_pic
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

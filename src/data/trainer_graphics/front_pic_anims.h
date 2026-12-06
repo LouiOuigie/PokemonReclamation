@@ -738,6 +738,76 @@ static const union AnimCmd *const sAnims_Painter[] =
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_Gold[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Silver[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Eusine[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderFalkner[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderBugsy[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderWhitney[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderMorty[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderChuck[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderJasmine[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderPryce[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderClair[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_EliteFourWill[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_EliteFourKaren[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_ExecutiveMax[] =
+{
+    sAnim_GeneralFrame0,
+};
+
 const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
 {
     [TRAINER_PIC_AQUA_LEADER_ARCHIE]    = sAnims_AquaLeaderArchie,
@@ -888,4 +958,18 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_RUIN_MANIAC]           = sAnims_RuinManiac,
     [TRAINER_PIC_LADY]                  = sAnims_Lady,
     [TRAINER_PIC_PAINTER]               = sAnims_Painter,
+    [TRAINER_PIC_GOLD] = sAnims_Gold,
+    [TRAINER_PIC_SILVER] = sAnims_Silver,
+    [TRAINER_PIC_EUSINE] = sAnims_Eusine,
+    [TRAINER_PIC_LEADER_FALKNER] = sAnims_LeaderFalkner,
+    [TRAINER_PIC_LEADER_BUGSY] = sAnims_LeaderBugsy,
+    [TRAINER_PIC_LEADER_WHITNEY] = sAnims_LeaderWhitney,
+    [TRAINER_PIC_LEADER_MORTY] = sAnims_LeaderMorty,
+    [TRAINER_PIC_LEADER_CHUCK] = sAnims_LeaderChuck,
+    [TRAINER_PIC_LEADER_JASMINE] = sAnims_LeaderJasmine,
+    [TRAINER_PIC_LEADER_PRYCE] = sAnims_LeaderPryce,
+    [TRAINER_PIC_LEADER_CLAIR] = sAnims_LeaderClair,
+    [TRAINER_PIC_ELITE_FOUR_WILL] = sAnims_EliteFourWill,
+    [TRAINER_PIC_ELITE_FOUR_KAREN] = sAnims_EliteFourKaren,
+    [TRAINER_PIC_EXECUTIVE_MAX] = sAnims_ExecutiveMax,
 };

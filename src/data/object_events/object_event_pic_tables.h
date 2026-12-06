@@ -1909,6 +1909,18 @@ static const struct SpriteFrameImage sPicTable_Pryce[] = {
     overworld_frame(gObjectEventPic_Pryce, 2, 4, 8),
 };
 
+static const struct SpriteFrameImage sPicTable_ExecutiveMax[] = {
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 0),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 1),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 2),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 3),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 4),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 5),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 6),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 7),
+    overworld_frame(gObjectEventPic_ExecutiveMax, 2, 4, 8),
+};
+
 static const struct SpriteFrameImage sPicTable_Clefairy[] = {
     overworld_frame(gObjectEventPic_Clefairy, 2, 2, 0),
     overworld_frame(gObjectEventPic_Clefairy, 2, 2, 1),
