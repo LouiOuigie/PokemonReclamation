@@ -68,6 +68,11 @@ def gen_max_pic(argv=()):
     ])
     detail(out, 17, 12, [' 1eee1', '1ebfee1', '1eeeee1', '111b111',
                           '1bb4bb1', ' 4bbb4', '  111'])
+    # Outline the tiny knot and blade explicitly so brown skin tones do not
+    # bleed into the olive tie when the collar is downsampled.
+    detail(out, 33, 17, ['bb4b', '3dccb', '4bc4b', '34dc4',
+                         ' 4cdc', '  cdc', '  2cdc', '   cc', '   2c',
+                         '    c', '    2'])
     detail(out, 39, 19, [' b ', 'bbb', ' 4 '])
     save(out, 'trainers/front_pics/executive_max_front_pic.png', 'trainers/palettes/executive_max.pal')
 
