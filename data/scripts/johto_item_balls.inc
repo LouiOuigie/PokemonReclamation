@@ -158,3 +158,27 @@ OlivineLighthouse_5F_Tm34_EventScript_Item::
 OlivineLighthouse_6F_SuperPotion_EventScript_Item::
 	finditem ITEM_SUPER_POTION
 	end
+
+Route42_UltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+Route42_SuperPotion_EventScript_Item::
+	finditem ITEM_SUPER_POTION
+	end
+
+Route43_MaxEther_EventScript_Item::
+	finditem ITEM_MAX_ETHER
+	end
+
+Route43_PersimBerry_EventScript_Item::
+	finditem ITEM_PERSIM_BERRY
+	end
+
+LakeOfRage_Elixir_EventScript_Item::
+	finditem ITEM_ELIXIR
+	end
+
+LakeOfRage_Tm17_EventScript_Item::
+	finditem ITEM_TM17
+	end

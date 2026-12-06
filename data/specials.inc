@@ -471,4 +471,6 @@ gSpecials::
 	def_special GiveKenya
 	def_special TakeKenya
 	def_special PokeSeer_ReadMon
+	def_special MakeScriptedWildMonShiny
+	def_special NpcFlyAway
 gSpecialsEnd::

@@ -2598,3 +2598,17 @@ u16 PokeSeer_ReadMon(void)
     }
     return metLevel == 0 ? 2 : 1;
 }
+
+// PokemonTBD: the Lake of Rage's RED GYARADOS (Crystal's BATTLETYPE_FORCESHINY). Call after
+// setwildbattle: remakes the wild POKéMON it made (gEnemyParty[0], same species and level, no held
+// item) with a personality whose shiny value for the player's trainer ID is 0, so it is shiny.
+void MakeScriptedWildMonShiny(void)
+{
+    u16 species = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
+    u8 level = GetMonData(&gEnemyParty[0], MON_DATA_LEVEL);
+    u32 otId = T1_READ_32(gSaveBlock2Ptr->playerTrainerId);
+    u16 lo = Random();
+    u32 personality = ((u32)(lo ^ HIHALF(otId) ^ LOHALF(otId)) << 16) | lo;
+
+    CreateMon(&gEnemyParty[0], species, level, 32, TRUE, personality, OT_ID_PLAYER_ID, 0);
+}

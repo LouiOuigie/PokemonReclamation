@@ -4031,3 +4031,100 @@ void FldEff_PhotoFlash(void)
     BeginNormalPaletteFade(PALETTES_ALL, -1, 0x0F, 0x00, RGB_WHITE);
     CreateTask(Task_PhotoFlash, 90);
 }
+
+// PokemonTBD: an NPC leaves by Fly, as the player does: its POKéMON's picture (species
+// VAR_0x8005), the bird swooping down to the NPC (object local id VAR_0x8004, on screen near the
+// player), the NPC hopping on, and the two flying off out of sight. The NPC object is left for
+// the script to remove. Used by Lance at the Lake of Rage (special NpcFlyAway, then waitstate).
+#define tState    data[0]
+#define tObjId    data[1]
+#define tBird     data[2]
+#define tWait     data[3]
+
+static void Task_NpcFlyAway(u8 taskId)
+{
+    struct Task *task = &gTasks[taskId];
+    struct ObjectEvent *npc = &gObjectEvents[task->tObjId];
+    struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct Sprite *bird = &gSprites[task->tBird];
+
+    switch (task->tState)
+    {
+    case 0: // the POKéMON's picture (personality chosen so it is not shiny for OT ID 0)
+        gFieldEffectArguments[0] = gSpecialVar_0x8005;
+        gFieldEffectArguments[1] = 0;
+        gFieldEffectArguments[2] = 0x12345678;
+        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON);
+        task->tState++;
+        break;
+    case 1: // the bird comes out of its ball and away
+        if (!FieldEffectActiveListContains(FLDEFF_FIELD_MOVE_SHOW_MON))
+        {
+            task->tBird = CreateFlyBirdSprite();
+            task->tState++;
+        }
+        break;
+    case 2:
+        if (GetFlyBirdAnimCompleted(task->tBird))
+        {
+            ObjectEventClearHeldMovementIfActive(npc);
+            ObjectEventSetHeldMovement(npc, MOVEMENT_ACTION_FACE_LEFT);
+            task->tWait = 16;
+            task->tState++;
+        }
+        break;
+    case 3: // it swoops down through the NPC's place (the player's swoop, moved by the NPC's offset)
+        if (--task->tWait <= 0 && ObjectEventClearHeldMovementIfFinished(npc))
+        {
+            PlaySE(SE_M_FLY);
+            StartFlyBirdSwoopDown(task->tBird);
+            bird->x += (npc->currentCoords.x - player->currentCoords.x) * 16;
+            bird->y += (npc->currentCoords.y - player->currentCoords.y) * 16;
+            task->tWait = 0;
+            task->tState++;
+        }
+        break;
+    case 4: // the NPC hops on
+        if (++task->tWait >= 8)
+        {
+            ObjectEventSetHeldMovement(npc, MOVEMENT_ACTION_JUMP_IN_PLACE_LEFT);
+            task->tWait = 0;
+            task->tState++;
+        }
+        break;
+    case 5: // and rides it off screen, drawn in front of it
+        if (++task->tWait >= 10)
+        {
+            ObjectEventClearHeldMovementIfActive(npc);
+            npc->hasShadow = FALSE;
+            gSprites[npc->spriteId].oam.priority = 1;
+            gSprites[npc->spriteId].subpriority = 0;
+            SetFlyBirdPlayerSpriteId(task->tBird, npc->spriteId);
+            StartSpriteAnim(bird, 0);   // the bird alone: its other frames carry the player
+            DoBirdSpriteWithPlayerAffineAnim(bird, 0);
+            bird->callback = SpriteCB_FlyBirdWithPlayer;
+            task->tState++;
+        }
+        break;
+    case 6:
+        if (GetFlyBirdAnimCompleted(task->tBird))
+        {
+            gSprites[npc->spriteId].invisible = TRUE;
+            DestroySprite(bird);
+            DestroyTask(taskId);
+            ScriptContext_Enable();
+        }
+        break;
+    }
+}
+
+void NpcFlyAway(void)
+{
+    u8 taskId = CreateTask(Task_NpcFlyAway, 0xFE);
+    gTasks[taskId].tObjId = GetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup);
+}
+
+#undef tState
+#undef tObjId
+#undef tBird
+#undef tWait

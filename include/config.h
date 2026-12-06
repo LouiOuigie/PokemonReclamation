@@ -43,6 +43,14 @@
 // beaten: STORMBADGE, TM01, HM02) and AMPHY healed, so Jasmine is in her Gym; start outside its
 // door, team at about Jasmine's levels.
 //#define DEBUG_START_AT_OLIVINE_GYM
+// DEBUG_START_AT_ROUTE_42: as DEBUG_START_AT_OLIVINE_GYM, plus Jasmine beaten (MINERALBADGE, TM23)
+// and HM01; start at Ecruteak's east edge, team at about Route 42's and the Lake of Rage's levels
+// (TYPHLOSION knows CUT).
+//#define DEBUG_START_AT_ROUTE_42
+
+#ifdef DEBUG_START_AT_ROUTE_42
+#define DEBUG_START_AT_OLIVINE_GYM // the story up to Jasmine's Gym; new_game.c adds Jasmine on top
+#endif
 
 #ifdef DEBUG_START_AT_OLIVINE_GYM
 #define DEBUG_START_AT_ROUTE_40 // the story up to Route 40; new_game.c adds Cianwood on top

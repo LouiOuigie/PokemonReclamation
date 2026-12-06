@@ -278,7 +278,7 @@
 #define ITEM_10B 267
 #define ITEM_SQUIRTBOTTLE 268
 #define ITEM_SECRETPOTION 269 // PokemonTBD: was Ruby and Sapphire's DEVON GOODS
-#define ITEM_SOOT_SACK 270
+#define ITEM_RED_SCALE 270 // PokemonTBD: was Ruby and Sapphire's SOOT SACK
 #define ITEM_BASEMENT_KEY 271
 #define ITEM_ACRO_BIKE 272
 #define ITEM_POKEBLOCK_CASE 273

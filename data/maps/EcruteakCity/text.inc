@@ -84,9 +84,5 @@ EcruteakCity_Text_BurnedTowerSign::
     .string "mysterious fire.\p"
     .string "Please stay away, as it is unsafe.$"
 
-EcruteakCity_Text_Route42Closed::
-    .string "ROUTE 42 is closed while the road\n"
-    .string "is being repaired.$"
-
 EcruteakCity_Text_TinTowerDoor::
     .string "The door is shut tight.$"

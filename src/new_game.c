@@ -208,7 +208,21 @@ static void DebugSetUpSummonsState(void)
     TheftTakeEverything();
 #if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #ifdef DEBUG_START_AT_ROUTE_37
-#ifdef DEBUG_START_AT_OLIVINE_GYM
+#ifdef DEBUG_START_AT_ROUTE_42
+    // As after Jasmine: about Route 42's and 43's trainers (Crystal +15, 38-42) and the RED
+    // GYARADOS (42). TYPHLOSION cuts, POLIWRATH surfs.
+    CreateMon(&mon, SPECIES_TYPHLOSION, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_CUT, 3);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOT, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_AMPHAROS, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_POLIWRATH, 41, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_SURF, 2);
+    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+    GiveMonToPlayer(&mon);
+#elif defined(DEBUG_START_AT_OLIVINE_GYM)
     // As after Cianwood and Chuck: about Jasmine's levels (39-42).
     CreateMon(&mon, SPECIES_TYPHLOSION, 40, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -372,7 +386,20 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HM02, 1);
     AddBagItem(ITEM_HYPER_POTION, 5);
     AddBagItem(ITEM_FULL_HEAL, 3);
+#ifdef DEBUG_START_AT_ROUTE_42
+    // Jasmine beaten: the MINERALBADGE and TM23; HM01 (from Ilex Forest) for Route 42's Cut tree.
+    FlagSet(FLAG_JOHTO_BADGE06_GET);
+    SetTrainerFlag(TRAINER_LEADER_JASMINE);
+    FlagSet(FLAG_GOT_TM23_FROM_JASMINE);
+    AddBagItem(ITEM_TM23, 1);
+    FlagSet(FLAG_GOT_HM01_FROM_CHARCOAL_MASTER);
+    AddBagItem(ITEM_HM01, 1);
+    AddBagItem(ITEM_ULTRA_BALL, 10);
+    SetMoney(&gSaveBlock1Ptr->money, 5000); // enough for Team Rocket's toll, five times over
+    SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 38, 26);
+#else
     SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 10, 12);
+#endif
 #else
     SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 1, 23);
 #endif

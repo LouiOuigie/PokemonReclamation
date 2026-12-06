@@ -870,25 +870,25 @@
 #define FLAG_MET_MONICA 0x348 // PokemonTBD
 #define FLAG_HIDE_CIANWOOD_GYM_BOULDER 0x349 // PokemonTBD
 #define FLAG_GOT_TM23_FROM_JASMINE 0x34A // PokemonTBD
-#define FLAG_0x34B               0x34B
-#define FLAG_0x34C               0x34C
-#define FLAG_0x34D               0x34D
-#define FLAG_0x34E               0x34E
-#define FLAG_0x34F               0x34F
-#define FLAG_0x350               0x350
-#define FLAG_0x351               0x351
-#define FLAG_0x352               0x352
-#define FLAG_0x353               0x353
-#define FLAG_0x354               0x354
-#define FLAG_0x355               0x355
-#define FLAG_0x356               0x356
-#define FLAG_0x357               0x357
-#define FLAG_0x358               0x358
-#define FLAG_0x359               0x359
-#define FLAG_0x35A               0x35A
-#define FLAG_0x35B               0x35B
-#define FLAG_0x35C               0x35C
-#define FLAG_0x35D               0x35D
+#define FLAG_HIDE_ROUTE42_SUICUNE 0x34B // PokemonTBD
+#define FLAG_CLEARED_ROCKET_HIDEOUT 0x34C // PokemonTBD
+#define FLAG_HIDE_LAKE_OF_RAGE_CIVILIANS 0x34D // PokemonTBD
+#define FLAG_HIDE_LAKE_OF_RAGE_LANCE 0x34E // PokemonTBD
+#define FLAG_HIDE_LAKE_OF_RAGE_RED_GYARADOS 0x34F // PokemonTBD
+#define FLAG_DECIDED_TO_HELP_LANCE 0x350 // PokemonTBD
+#define FLAG_REFUSED_TO_HELP_LANCE 0x351 // PokemonTBD
+#define FLAG_HIDE_ROUTE43_GATE_ROCKETS 0x352 // PokemonTBD
+#define FLAG_HIDE_MAHOGANY_TOWN_FISHER 0x353 // PokemonTBD
+#define FLAG_GOT_TM10_FROM_HIDDEN_POWER_HOUSE 0x354 // PokemonTBD
+#define FLAG_MET_WESLEY 0x355 // PokemonTBD
+#define FLAG_GOT_BLACK_BELT_FROM_WESLEY 0x356 // PokemonTBD
+#define FLAG_ITEM_ROUTE42_ULTRA_BALL 0x357 // PokemonTBD
+#define FLAG_ITEM_ROUTE42_SUPER_POTION 0x358 // PokemonTBD
+#define FLAG_ITEM_ROUTE43_MAX_ETHER 0x359 // PokemonTBD
+#define FLAG_ITEM_ROUTE43_PERSIM_BERRY 0x35A // PokemonTBD
+#define FLAG_ITEM_LAKE_OF_RAGE_ELIXIR 0x35B // PokemonTBD
+#define FLAG_ITEM_LAKE_OF_RAGE_TM17 0x35C // PokemonTBD
+#define FLAG_SAW_RED_GYARADOS 0x35D // PokemonTBD
 #define FLAG_0x35E               0x35E
 #define FLAG_0x35F               0x35F
 #define FLAG_0x360               0x360
@@ -1230,6 +1230,8 @@
 #define FLAG_HIDDEN_ITEM_ROUTE40_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 195) // PokemonTBD
 #define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_REVIVE (FLAG_HIDDEN_ITEMS_START + 196) // PokemonTBD
 #define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 197) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 198) // PokemonTBD
+#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 199) // PokemonTBD: the last slot before FLAG_DEFEATED_BROCK (0x4B0)
 #define FLAG_UNUSED_0x4AB               0x4AB // Unused Flag
 #define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag

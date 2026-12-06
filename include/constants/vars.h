@@ -92,7 +92,7 @@
 #define VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD 0x402D // 1: Gold has battled at the Lighthouse door
 #define VAR_MAP_SCENE_CIANWOOD_CITY        0x402E // 1: Suicune has run off over the sea
 
-#define VAR_0x402F                         0x402F
+#define VAR_MAP_SCENE_ROUTE42             0x402F // 1: Suicune has run off (PokemonTBD)
 
 #define VAR_ICE_STEP_COUNT                 0x4030
 #define VAR_STARTER_MON                    0x4031 // 0: Bulbasaur, 1: Squirtle, 2: Charmander

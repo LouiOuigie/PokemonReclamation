@@ -1005,8 +1005,21 @@
 #define TRAINER_YOUNGSTER_OWEN                           950
 #define TRAINER_BEAUTY_MONICA                            951
 #define TRAINER_LEADER_JASMINE                           952
+#define TRAINER_FISHERMAN_TULLY                          953
+#define TRAINER_HIKER_BENJAMIN                           954
+#define TRAINER_POKEMANIAC_SHANE                         955
+#define TRAINER_POKEMANIAC_BEN                           956
+#define TRAINER_POKEMANIAC_BRENT                         957
+#define TRAINER_POKEMANIAC_RON                           958
+#define TRAINER_FISHERMAN_MARVIN                         959
+#define TRAINER_PICNICKER_TIFFANY                        960
+#define TRAINER_CAMPER_SPENCER                           961
+#define TRAINER_FISHERMAN_ANDRE                          962
+#define TRAINER_FISHERMAN_RAYMOND                        963
+#define TRAINER_COOLTRAINER_AARON                        964
+#define TRAINER_COOLTRAINER_LOIS                         965
 
-#define NUM_TRAINERS                             953
+#define NUM_TRAINERS                             966
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE
