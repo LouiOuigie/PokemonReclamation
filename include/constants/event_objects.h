@@ -172,8 +172,9 @@
 #define OBJ_EVENT_GFX_DRAGONITE 166
 #define OBJ_EVENT_GFX_ELECTRODE 167
 #define OBJ_EVENT_GFX_PRYCE 168
+#define OBJ_EVENT_GFX_EXECUTIVE_MAX 169
 
-#define NUM_OBJ_EVENT_GFX     169
+#define NUM_OBJ_EVENT_GFX     170
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
