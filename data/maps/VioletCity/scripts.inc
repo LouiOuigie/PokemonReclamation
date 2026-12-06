@@ -91,17 +91,17 @@ VioletCity_EventScript_GoldLeavesByWestColumn::
 	waitmovement 0
 	return
 
-@ Losing costs nothing: the party is healed and the story goes on.
+@ A loss whites out, as any trainer battle (the project owner, 2026-12-06); the scene plays again.
 VioletCity_EventScript_BattleGoldTotodile::
-	trainerbattle_earlyrival TRAINER_GOLD_VIOLET_CITY_TOTODILE, RIVAL_BATTLE_HEAL_AFTER, VioletCity_Text_GoldDefeat, VioletCity_Text_GoldVictory
+	trainerbattle_no_intro TRAINER_GOLD_VIOLET_CITY_TOTODILE, VioletCity_Text_GoldDefeat
 	return
 
 VioletCity_EventScript_BattleGoldChikorita::
-	trainerbattle_earlyrival TRAINER_GOLD_VIOLET_CITY_CHIKORITA, RIVAL_BATTLE_HEAL_AFTER, VioletCity_Text_GoldDefeat, VioletCity_Text_GoldVictory
+	trainerbattle_no_intro TRAINER_GOLD_VIOLET_CITY_CHIKORITA, VioletCity_Text_GoldDefeat
 	return
 
 VioletCity_EventScript_BattleGoldCyndaquil::
-	trainerbattle_earlyrival TRAINER_GOLD_VIOLET_CITY_CYNDAQUIL, RIVAL_BATTLE_HEAL_AFTER, VioletCity_Text_GoldDefeat, VioletCity_Text_GoldVictory
+	trainerbattle_no_intro TRAINER_GOLD_VIOLET_CITY_CYNDAQUIL, VioletCity_Text_GoldDefeat
 	return
 
 VioletCity_Movement_GoldRunIn::

@@ -55,27 +55,11 @@ GoldenrodCity_Text_FlowerShopSign::
     .string "Blooming Beautiful\n"
     .string "FLOWER SHOP$"
 
-GoldenrodCity_Text_RadioTowerClosed::
-    .string "The door is locked.\p"
-    .string "A notice says: “Closed for\n"
-    .string "renovations. We'll be back on the\l"
-    .string "air soon!”$"
-
 GoldenrodCity_Text_StationClosed::
     .string "The door is locked.\p"
     .string "A notice says: “MAGNET TRAIN\n"
     .string "service is not running at this\l"
     .string "time.”$"
-
-GoldenrodCity_Text_UndergroundNorthClosed::
-    .string "The shutter is down.\p"
-    .string "A notice says: “UNDERGROUND closed\n"
-    .string "for repairs.”$"
-
-GoldenrodCity_Text_UndergroundSouthClosed::
-    .string "The shutter is down.\p"
-    .string "A notice says: “UNDERGROUND closed\n"
-    .string "for repairs.”$"
 
 GoldenrodCity_Text_PokefanM::
     .string "They built the new RADIO TOWER to\n"
@@ -102,3 +86,15 @@ GoldenrodCity_Text_Lass::
 GoldenrodCity_Text_Gramps::
     .string "Whew! This is one big town. I don't\n"
     .string "know where anything is.$"
+
+GoldenrodCity_Text_TowerRocket::
+    .string "Hey, kid! The RADIO TOWER's closed.\n"
+    .string "TEAM ROCKET's running the show now!$"
+
+GoldenrodCity_Text_NorthRocket::
+    .string "The UNDERGROUND? Go on down. You\n"
+    .string "won't find anything... I think.$"
+
+GoldenrodCity_Text_SouthRocket::
+    .string "Hey! What are you looking at? Beat\n"
+    .string "it, kid!$"

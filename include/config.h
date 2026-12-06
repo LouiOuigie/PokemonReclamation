@@ -57,6 +57,15 @@
 // team at about the hideout's and Pryce's levels.
 //#define DEBUG_START_AT_MAHOGANY
 
+// DEBUG_START_AT_RADIO_TOWER: as DEBUG_START_AT_MAHOGANY, plus the Rocket hideout cleared and
+// Pryce beaten (GLACIERBADGE); the Rockets' broadcast has played. Start in Goldenrod outside the
+// Radio Tower, team at about the Radio Tower's levels.
+//#define DEBUG_START_AT_RADIO_TOWER
+
+#ifdef DEBUG_START_AT_RADIO_TOWER
+#define DEBUG_START_AT_MAHOGANY // the story up to the hideout; new_game.c adds the hideout and Pryce on top
+#endif
+
 #ifdef DEBUG_START_AT_MAHOGANY
 #define DEBUG_START_AT_ROUTE_42 // the story up to Route 42; new_game.c adds the Lake of Rage on top
 #endif

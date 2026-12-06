@@ -269,13 +269,31 @@ static void DebugSetUpSummonsState(void)
     TheftTakeEverything();
 #if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #ifdef DEBUG_START_AT_ROUTE_37
-#ifdef DEBUG_START_AT_MAHOGANY
+#ifdef DEBUG_START_AT_RADIO_TOWER
+    // As after Pryce: about the Radio Tower's Rockets (Crystal +16, 37-43), its executives (44-48)
+    // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs.
+    CreateMon(&mon, SPECIES_TYPHLOSION, 49, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_CUT, 3);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PIDGEOT, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_AMPHAROS, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_POLIWRATH, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_SURF, 2);
+    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+    GiveMonToPlayer(&mon);
+    CreateMon(&mon, SPECIES_PILOSWINE, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    GiveMonToPlayer(&mon);
+#elif defined(DEBUG_START_AT_MAHOGANY)
     // As after the Lake of Rage: about the hideout's Rockets (Crystal +15, 31-38), its executives
     // (40-44) and Pryce (42-45). POLIWRATH surfs and is the Water-type for HM09.
     CreateMon(&mon, SPECIES_TYPHLOSION, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     SetMonMoveSlot(&mon, MOVE_CUT, 3);
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_PIDGEOT, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_AMPHAROS, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -290,6 +308,7 @@ static void DebugSetUpSummonsState(void)
     SetMonMoveSlot(&mon, MOVE_CUT, 3);
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_PIDGEOT, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_AMPHAROS, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -302,6 +321,7 @@ static void DebugSetUpSummonsState(void)
     CreateMon(&mon, SPECIES_TYPHLOSION, 40, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_PIDGEOT, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_AMPHAROS, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -382,6 +402,10 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
     VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);
     SetLastHealLocationWarp(HEAL_LOCATION_AZALEA_TOWN);
+    FlagSet(FLAG_WORLD_MAP_NEW_BARK_TOWN);
+    FlagSet(FLAG_WORLD_MAP_CHERRYGROVE_CITY);
+    FlagSet(FLAG_WORLD_MAP_VIOLET_CITY);
+    FlagSet(FLAG_WORLD_MAP_AZALEA_TOWN);
 #if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
     // Slowpoke Well cleared (as SlowpokeWell_B1F's ending does)
     FlagSet(FLAG_HIDE_SLOWPOKE_WELL_ROCKETS);
@@ -406,6 +430,7 @@ static void DebugSetUpSummonsState(void)
     VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
 #ifdef DEBUG_START_AT_ROUTE_37
     // Whitney and her Gym, Floria and the SQUIRTBOTTLE, the Sudowoodo
+    FlagSet(FLAG_WORLD_MAP_GOLDENROD_CITY);
     FlagSet(FLAG_JOHTO_BADGE03_GET);
     FlagSet(FLAG_GOT_TM45_FROM_WHITNEY);
     SetTrainerFlag(TRAINER_LEADER_WHITNEY);
@@ -423,6 +448,7 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_SUPER_POTION, 5);
     AddBagItem(ITEM_AWAKENING, 3);
     SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
+    FlagSet(FLAG_WORLD_MAP_ECRUTEAK_CITY);
 #ifdef DEBUG_START_AT_ROUTE_38
     // Morty beaten: the FOGBADGE and TM30.
     FlagSet(FLAG_JOHTO_BADGE04_GET);
@@ -443,8 +469,10 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS);
     AddBagItem(ITEM_SUPER_POTION, 5);
     SetLastHealLocationWarp(HEAL_LOCATION_OLIVINE_CITY);
+    FlagSet(FLAG_WORLD_MAP_OLIVINE_CITY);
 #ifdef DEBUG_START_AT_OLIVINE_GYM
     // Cianwood: Suicune and Eusine seen, the SECRETPOTION used on AMPHY, Chuck beaten.
+    FlagSet(FLAG_WORLD_MAP_CIANWOOD_CITY);
     VarSet(VAR_MAP_SCENE_CIANWOOD_CITY, 1);
     FlagSet(FLAG_HIDE_CIANWOOD_CITY_SUICUNE);
     FlagSet(FLAG_HIDE_CIANWOOD_CITY_EUSINE);
@@ -473,6 +501,7 @@ static void DebugSetUpSummonsState(void)
     SetMoney(&gSaveBlock1Ptr->money, 5000); // enough for Team Rocket's toll, five times over
 #ifdef DEBUG_START_AT_MAHOGANY
     // The Lake of Rage: Suicune ran off Route 42, the RED GYARADOS beaten, Lance waits in the shop.
+    FlagSet(FLAG_WORLD_MAP_MAHOGANY_TOWN);
     VarSet(VAR_MAP_SCENE_ROUTE42, 1);
     FlagSet(FLAG_HIDE_ROUTE42_SUICUNE);
     FlagSet(FLAG_SAW_RED_GYARADOS);
@@ -482,7 +511,31 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_HIDE_LAKE_OF_RAGE_LANCE);
     VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 1);
     AddBagItem(ITEM_FULL_RESTORE, 3);
+#ifdef DEBUG_START_AT_RADIO_TOWER
+    // The hideout cleared (Lance gone, HM09), Pryce beaten (GLACIERBADGE, TM13), the broadcast heard.
+    FlagSet(FLAG_UNCOVERED_MAHOGANY_MART_STAIRS);
+    VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 2);
+    FlagSet(FLAG_HIDE_MAHOGANY_MART_LANCE);
+    VarSet(VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 3);
+    VarSet(VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F, 3);
+    FlagSet(FLAG_HIDE_ROUTE43_GATE_ROCKETS);
+    FlagSet(FLAG_CLEARED_ROCKET_HIDEOUT);
+    FlagSet(FLAG_GOT_HM09);
+    AddBagItem(ITEM_HM09, 1);
+    FlagSet(FLAG_JOHTO_BADGE07_GET);
+    SetTrainerFlag(TRAINER_LEADER_PRYCE);
+    FlagSet(FLAG_GOT_TM13_FROM_PRYCE);
+    AddBagItem(ITEM_TM13, 1);
+    VarSet(VAR_MAP_SCENE_MAHOGANY_TOWN, 2);
+    FlagSet(FLAG_RADIO_TOWER_TAKEOVER);
+    AddBagItem(ITEM_HYPER_POTION, 5);
+    AddBagItem(ITEM_REVIVE, 3);
+    SetMoney(&gSaveBlock1Ptr->money, 20000);
+    SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
+    SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 5, 16);
+#else
     SetWarpDestination(MAP_GROUP(MAP_MAHOGANY_TOWN), MAP_NUM(MAP_MAHOGANY_TOWN), WARP_ID_NONE, 11, 8);
+#endif
 #else
     SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 38, 26);
 #endif

@@ -14506,3 +14506,592 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderPryce[] = {
         .moves = {MOVE_EARTHQUAKE, MOVE_BLIZZARD, MOVE_ROCK_SLIDE, MOVE_TAKE_DOWN},
     },
 };
+
+// The Radio Tower arc (.tbd/radiotower_trainers.py).
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm3[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_RATICATE,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_RATICATE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm4[] = {
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_GRIMER,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_GRIMER,
+    },
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_MUK,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm5[] = {
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_RATTATA,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_RATTATA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm6[] = {
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_ZUBAT,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm7[] = {
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_GRIMER,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_RATTATA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm8[] = {
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_WEEZING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm9[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_RATICATE,
+    },
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_KOFFING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm10[] = {
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_ZUBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_GOLBAT,
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_GRIMER,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm11[] = {
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_MUK,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_RATTATA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm13[] = {
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_RATTATA,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm14[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_RATICATE,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_GOLBAT,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm15[] = {
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_GRIMER,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_WEEZING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm24[] = {
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_KOFFING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm25[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_MUK,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntf2[] = {
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_ARBOK,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntf3[] = {
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_GLOOM,
+    },
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_GLOOM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntf4[] = {
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_EKANS,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_ODDISH,
+    },
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_EKANS,
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_GLOOM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_ScientistMarc[] = {
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_MAGNEMITE,
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_MAGNEMITE,
+    },
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_MAGNEMITE,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_ScientistRich[] = {
+    {
+        .iv = 0,
+        .lvl = 43,
+        .species = SPECIES_PORYGON,
+        .moves = {MOVE_CONVERSION, MOVE_CONVERSION_2, MOVE_RECOVER, MOVE_TRI_ATTACK},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BurglarDuncan[] = {
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_KOFFING,
+    },
+    {
+        .iv = 0,
+        .lvl = 41,
+        .species = SPECIES_MAGMAR,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_KOFFING,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_BurglarEddie[] = {
+    {
+        .iv = 0,
+        .lvl = 42,
+        .species = SPECIES_GROWLITHE,
+        .moves = {MOVE_ROAR, MOVE_EMBER, MOVE_LEER, MOVE_TAKE_DOWN},
+    },
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_KOFFING,
+        .moves = {MOVE_TACKLE, MOVE_SMOG, MOVE_SLUDGE, MOVE_SMOKESCREEN},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdEric[] = {
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_MUK,
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_MUK,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdTeru[] = {
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_MAGNETON,
+    },
+    {
+        .iv = 0,
+        .lvl = 39,
+        .species = SPECIES_ELECTRODE,
+    },
+    {
+        .iv = 0,
+        .lvl = 37,
+        .species = SPECIES_MAGNETON,
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_MAGNETON,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacIssac[] = {
+    {
+        .iv = 0,
+        .lvl = 40,
+        .species = SPECIES_LICKITUNG,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacDonald[] = {
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_SLOWBRO,
+    },
+    {
+        .iv = 0,
+        .lvl = 38,
+        .species = SPECIES_SLOWKING,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_RocketExecutiveTowerJames[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_WEEZING,
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_VICTREEBEL,
+    },
+    {
+        .iv = 0,
+        .lvl = 46,
+        .species = SPECIES_GYARADOS,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_RocketExecutiveTower4f[] = {
+    {
+        .iv = 60,
+        .lvl = 43,
+        .species = SPECIES_RATICATE,
+        .moves = {MOVE_HYPER_FANG, MOVE_SUPER_FANG, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT},
+    },
+    {
+        .iv = 60,
+        .lvl = 44,
+        .species = SPECIES_HYPNO,
+        .moves = {MOVE_PSYCHIC, MOVE_HYPNOSIS, MOVE_HEADBUTT, MOVE_DISABLE},
+    },
+    {
+        .iv = 60,
+        .lvl = 45,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_AIR_CUTTER},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_RocketExecutiveTowerJessie[] = {
+    {
+        .iv = 60,
+        .lvl = 45,
+        .species = SPECIES_ARBOK,
+        .moves = {MOVE_BITE, MOVE_GLARE, MOVE_SCREECH, MOVE_SLUDGE_BOMB},
+    },
+    {
+        .iv = 60,
+        .lvl = 45,
+        .species = SPECIES_WOBBUFFET,
+        .moves = {MOVE_COUNTER, MOVE_MIRROR_COAT, MOVE_SAFEGUARD, MOVE_DESTINY_BOND},
+    },
+    {
+        .iv = 60,
+        .lvl = 47,
+        .species = SPECIES_LICKITUNG,
+        .moves = {MOVE_SLAM, MOVE_STOMP, MOVE_KNOCK_OFF, MOVE_SUPERSONIC},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_RocketExecutiveTowerBoss[] = {
+    {
+        .iv = 100,
+        .lvl = 45,
+        .species = SPECIES_GOLBAT,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_TOXIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 45,
+        .species = SPECIES_MUK,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_THUNDERBOLT, MOVE_FIRE_BLAST, MOVE_MINIMIZE},
+    },
+    {
+        .iv = 100,
+        .lvl = 46,
+        .species = SPECIES_MIGHTYENA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_CRUNCH, MOVE_TAKE_DOWN, MOVE_SCARY_FACE, MOVE_SWAGGER},
+    },
+    {
+        .iv = 100,
+        .lvl = 46,
+        .species = SPECIES_NIDOKING,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_EARTHQUAKE, MOVE_MEGAHORN, MOVE_THUNDERBOLT, MOVE_SLUDGE_BOMB},
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_HOUNDOOM,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_FAINT_ATTACK, MOVE_SHADOW_BALL, MOVE_ROAR},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_SilverUndergroundChikorita[] = {
+    {
+        .iv = 150,
+        .lvl = 44,
+        .species = SPECIES_SNEASEL,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_ICE_BEAM, MOVE_QUICK_ATTACK, MOVE_SCREECH},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_AIR_CUTTER},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_MAGNETON,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM, MOVE_LOCK_ON},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_HAUNTER,
+        .moves = {MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_CURSE, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_KADABRA,
+        .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_FUTURE_SIGHT, MOVE_REFLECT},
+    },
+    {
+        .iv = 200,
+        .lvl = 47,
+        .species = SPECIES_MEGANIUM,
+        .moves = {MOVE_RAZOR_LEAF, MOVE_BODY_SLAM, MOVE_REFLECT, MOVE_POISON_POWDER},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_SilverUndergroundCyndaquil[] = {
+    {
+        .iv = 150,
+        .lvl = 44,
+        .species = SPECIES_SNEASEL,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_ICE_BEAM, MOVE_QUICK_ATTACK, MOVE_SCREECH},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_AIR_CUTTER},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_MAGNETON,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM, MOVE_LOCK_ON},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_HAUNTER,
+        .moves = {MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_CURSE, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_KADABRA,
+        .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_FUTURE_SIGHT, MOVE_REFLECT},
+    },
+    {
+        .iv = 200,
+        .lvl = 47,
+        .species = SPECIES_TYPHLOSION,
+        .moves = {MOVE_FLAMETHROWER, MOVE_QUICK_ATTACK, MOVE_SMOKESCREEN, MOVE_SWIFT},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_SilverUndergroundTotodile[] = {
+    {
+        .iv = 150,
+        .lvl = 44,
+        .species = SPECIES_SNEASEL,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_ICE_BEAM, MOVE_QUICK_ATTACK, MOVE_SCREECH},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_GOLBAT,
+        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_AIR_CUTTER},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_MAGNETON,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SONIC_BOOM, MOVE_LOCK_ON},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_HAUNTER,
+        .moves = {MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_CURSE, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 150,
+        .lvl = 45,
+        .species = SPECIES_KADABRA,
+        .moves = {MOVE_PSYCHIC, MOVE_RECOVER, MOVE_FUTURE_SIGHT, MOVE_REFLECT},
+    },
+    {
+        .iv = 200,
+        .lvl = 47,
+        .species = SPECIES_FERALIGATR,
+        .moves = {MOVE_SURF, MOVE_BITE, MOVE_SLASH, MOVE_SCARY_FACE},
+    },
+};

@@ -100,17 +100,17 @@ AzaleaTown_EventScript_SilverStepsDown::
 	waitmovement 0
 	return
 
-@ Silver has the starter that beats the player's. Losing costs nothing.
+@ Silver has the starter that beats the player's. A loss whites out (the project owner, 2026-12-06).
 AzaleaTown_EventScript_BattleSilverChikorita::
-	trainerbattle_earlyrival TRAINER_SILVER_AZALEA_CHIKORITA, RIVAL_BATTLE_HEAL_AFTER, AzaleaTown_Text_SilverDefeat, AzaleaTown_Text_SilverVictory
+	trainerbattle_no_intro TRAINER_SILVER_AZALEA_CHIKORITA, AzaleaTown_Text_SilverDefeat
 	return
 
 AzaleaTown_EventScript_BattleSilverCyndaquil::
-	trainerbattle_earlyrival TRAINER_SILVER_AZALEA_CYNDAQUIL, RIVAL_BATTLE_HEAL_AFTER, AzaleaTown_Text_SilverDefeat, AzaleaTown_Text_SilverVictory
+	trainerbattle_no_intro TRAINER_SILVER_AZALEA_CYNDAQUIL, AzaleaTown_Text_SilverDefeat
 	return
 
 AzaleaTown_EventScript_BattleSilverTotodile::
-	trainerbattle_earlyrival TRAINER_SILVER_AZALEA_TOTODILE, RIVAL_BATTLE_HEAL_AFTER, AzaleaTown_Text_SilverDefeat, AzaleaTown_Text_SilverVictory
+	trainerbattle_no_intro TRAINER_SILVER_AZALEA_TOTODILE, AzaleaTown_Text_SilverDefeat
 	return
 
 @ From (13, 12) to (4, 12)

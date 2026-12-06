@@ -2612,3 +2612,95 @@ void MakeScriptedWildMonShiny(void)
 
     CreateMon(&gEnemyParty[0], species, level, 32, TRUE, personality, OT_ID_PLAYER_ID, 0);
 }
+
+// PokemonTBD: the Goldenrod Underground's switch rooms (Crystal's GoldenrodUndergroundSwitch-
+// RoomEntrances). Switches 1-3 add 1, 2 and 3 to a position (0-6); each position opens some of the
+// eleven shutters, shuts others and leaves the rest as they were, so which shutters are open
+// depends on the order the switches were flipped (Crystal's table). The emergency switch opens a
+// fixed set and counts as all three switches on (position 6); flipped back, everything shuts.
+// VAR_UNDERGROUND_SWITCHES holds the switches (bits 0-2; bit 3 the emergency switch),
+// VAR_UNDERGROUND_DOORS the open shutters (bit n-1: shutter n).
+#define UG_DOOR(n) (1 << ((n) - 1))
+#define UG_ALL_DOORS 0x7FF
+#define UG_EMERGENCY 7
+#define UG_OPEN_FLOOR 0x281    // the hideout floor (SilphCo), walkable
+
+static const u16 sUndergroundOpens[] = {
+    0,
+    UG_DOOR(1) | UG_DOOR(7) | UG_DOOR(10),
+    UG_DOOR(2) | UG_DOOR(8) | UG_DOOR(9),
+    UG_DOOR(3) | UG_DOOR(7) | UG_DOOR(10),
+    UG_DOOR(4) | UG_DOOR(8) | UG_DOOR(9),
+    UG_DOOR(5) | UG_DOOR(7) | UG_DOOR(10),
+    UG_DOOR(6) | UG_DOOR(8) | UG_DOOR(9) | UG_DOOR(11),
+    UG_DOOR(3) | UG_DOOR(5) | UG_DOOR(6) | UG_DOOR(8) | UG_DOOR(9) | UG_DOOR(11),
+};
+static const u16 sUndergroundShuts[] = {
+    UG_ALL_DOORS,
+    UG_DOOR(6) | UG_DOOR(8) | UG_DOOR(9) | UG_DOOR(11),
+    UG_DOOR(5) | UG_DOOR(7) | UG_DOOR(10) | UG_DOOR(11),
+    UG_DOOR(4) | UG_DOOR(8) | UG_DOOR(9) | UG_DOOR(11),
+    UG_DOOR(3) | UG_DOOR(7) | UG_DOOR(10) | UG_DOOR(11),
+    UG_DOOR(2) | UG_DOOR(8) | UG_DOOR(9) | UG_DOOR(11),
+    UG_DOOR(1) | UG_DOOR(7) | UG_DOOR(10),
+    UG_DOOR(1) | UG_DOOR(2) | UG_DOOR(4) | UG_DOOR(7) | UG_DOOR(10),
+};
+
+// The shutters' cells (tools/gen/radiotower.py UG_DOORS): 1-6 are 2x2, 7-11 one column of two.
+static const u8 sUndergroundDoorCells[][3] = { // x, y, shutter
+    {16, 6, 1}, {17, 6, 1}, {16, 7, 1}, {17, 7, 1},
+    {10, 6, 2}, {11, 6, 2}, {10, 7, 2}, {11, 7, 2},
+    { 2, 6, 3}, { 3, 6, 3}, { 2, 7, 3}, { 3, 7, 3},
+    { 2, 10, 4}, { 3, 10, 4}, { 2, 11, 4}, { 3, 11, 4},
+    {10, 10, 5}, {11, 10, 5}, {10, 11, 5}, {11, 11, 5},
+    {16, 10, 6}, {17, 10, 6}, {16, 11, 6}, {17, 11, 6},
+    {12, 8, 7}, {12, 9, 7},
+    { 6, 8, 8}, { 6, 9, 8},
+    {12, 12, 9}, {12, 13, 9},
+    { 6, 12, 10}, { 6, 13, 10},
+    {18, 12, 11}, {18, 13, 11},
+};
+
+// Draws every shutter as VAR_UNDERGROUND_DOORS says: open is floor, shut is the layout's own block.
+void UndergroundDrawDoors(void)
+{
+    u16 doors = VarGet(VAR_UNDERGROUND_DOORS);
+    const struct MapLayout *layout = gMapHeader.mapLayout;
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sUndergroundDoorCells); i++)
+    {
+        u8 x = sUndergroundDoorCells[i][0], y = sUndergroundDoorCells[i][1];
+        u16 block = (doors & UG_DOOR(sUndergroundDoorCells[i][2])) ? UG_OPEN_FLOOR : layout->map[x + y * layout->width];
+        MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, block);
+    }
+}
+
+// VAR_RESULT: TRUE if switch VAR_0x8004 (0-2; 3 the emergency switch) is on.
+void UndergroundSwitchIsOn(void)
+{
+    gSpecialVar_Result = (VarGet(VAR_UNDERGROUND_SWITCHES) >> gSpecialVar_0x8004) & 1;
+}
+
+// Flips switch VAR_0x8004 (0-2; 3 the emergency switch) and opens and shuts the shutters.
+void UndergroundFlipSwitch(void)
+{
+    u16 switches = VarGet(VAR_UNDERGROUND_SWITCHES);
+    u16 doors = VarGet(VAR_UNDERGROUND_DOORS);
+    u16 position;
+
+    if (gSpecialVar_0x8004 == 3)
+    {
+        switches = (switches & 8) ? 0 : 0xF;
+        position = switches ? UG_EMERGENCY : 0;
+    }
+    else
+    {
+        switches ^= 1 << gSpecialVar_0x8004;
+        position = (switches & 1) + ((switches >> 1) & 1) * 2 + ((switches >> 2) & 1) * 3;
+    }
+    doors = (doors | sUndergroundOpens[position]) & ~sUndergroundShuts[position];
+    VarSet(VAR_UNDERGROUND_SWITCHES, switches);
+    VarSet(VAR_UNDERGROUND_DOORS, doors);
+    UndergroundDrawDoors();
+}

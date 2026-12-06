@@ -57,6 +57,7 @@ MahoganyGym_EventScript_Pryce::
 
 MahoganyGym_EventScript_PryceDefeated::
 	setflag FLAG_JOHTO_BADGE07_GET
+	setvar VAR_MAP_SCENE_MAHOGANY_TOWN, 1  @ the Rockets' broadcast, outside
 	settrainerflag TRAINER_SKIER_ROXANNE
 	settrainerflag TRAINER_BOARDER_RONALD
 	settrainerflag TRAINER_SKIER_CLARISSA

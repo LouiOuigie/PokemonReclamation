@@ -1039,7 +1039,39 @@
 #define TRAINER_LEADER_PRYCE                             984
 
 #define TRAINER_EXECUTIVE_MAX_RECLAMATION                985
-#define NUM_TRAINERS                             986
+#define TRAINER_ROCKET_GRUNTM_3                          986
+#define TRAINER_ROCKET_GRUNTM_4                          987
+#define TRAINER_ROCKET_GRUNTM_5                          988
+#define TRAINER_ROCKET_GRUNTM_6                          989
+#define TRAINER_ROCKET_GRUNTM_7                          990
+#define TRAINER_ROCKET_GRUNTM_8                          991
+#define TRAINER_ROCKET_GRUNTM_9                          992
+#define TRAINER_ROCKET_GRUNTM_10                         993
+#define TRAINER_ROCKET_GRUNTM_11                         994
+#define TRAINER_ROCKET_GRUNTM_13                         995
+#define TRAINER_ROCKET_GRUNTM_14                         996
+#define TRAINER_ROCKET_GRUNTM_15                         997
+#define TRAINER_ROCKET_GRUNTM_24                         998
+#define TRAINER_ROCKET_GRUNTM_25                         999
+#define TRAINER_ROCKET_GRUNTF_2                          1000
+#define TRAINER_ROCKET_GRUNTF_3                          1001
+#define TRAINER_ROCKET_GRUNTF_4                          1002
+#define TRAINER_SCIENTIST_MARC                           1003
+#define TRAINER_SCIENTIST_RICH                           1004
+#define TRAINER_BURGLAR_DUNCAN                           1005
+#define TRAINER_BURGLAR_EDDIE                            1006
+#define TRAINER_SUPER_NERD_ERIC                          1007
+#define TRAINER_SUPER_NERD_TERU                          1008
+#define TRAINER_POKEMANIAC_ISSAC                         1009
+#define TRAINER_POKEMANIAC_DONALD                        1010
+#define TRAINER_ROCKET_EXECUTIVE_TOWER_JAMES             1011
+#define TRAINER_ROCKET_EXECUTIVE_TOWER_4F                1012
+#define TRAINER_ROCKET_EXECUTIVE_TOWER_JESSIE            1013
+#define TRAINER_ROCKET_EXECUTIVE_TOWER_BOSS              1014
+#define TRAINER_SILVER_UNDERGROUND_CHIKORITA             1015
+#define TRAINER_SILVER_UNDERGROUND_CYNDAQUIL             1016
+#define TRAINER_SILVER_UNDERGROUND_TOTODILE              1017
+#define NUM_TRAINERS                             1018
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

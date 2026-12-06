@@ -4148,10 +4148,6 @@ static void DisplayCantUseSurfMessage(void)
 static bool8 SetUpFieldMove_Fly(void)
 {
     // Not out of the Bug-Catching Contest: the other POKéMON are still at the gate.
-    // PokemonTBD: not in Johto until it has Fly destinations (docs/johto-status.md).
-    u8 mapsec = gMapHeader.regionMapSectionId;
-    if (mapsec >= JOHTO_MAPSEC_START && mapsec < SEVII_MAPSEC_START)
-        return FALSE;
     if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE && !BugContest_IsRunning())
         return TRUE;
     else

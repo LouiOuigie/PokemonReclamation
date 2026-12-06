@@ -75,17 +75,17 @@ CherrygroveCity_EventScript_SilverAmbush::
 	releaseall
 	end
 
-@ Losing costs nothing: the party is healed and the story goes on.
+@ A loss whites out, as any trainer battle (the project owner, 2026-12-06); the scene plays again.
 CherrygroveCity_EventScript_BattleSilverChikorita::
-	trainerbattle_earlyrival TRAINER_SILVER_CHERRYGROVE_CHIKORITA, RIVAL_BATTLE_HEAL_AFTER, CherrygroveCity_Text_SilverDefeat, CherrygroveCity_Text_SilverVictory
+	trainerbattle_no_intro TRAINER_SILVER_CHERRYGROVE_CHIKORITA, CherrygroveCity_Text_SilverDefeat
 	return
 
 CherrygroveCity_EventScript_BattleSilverCyndaquil::
-	trainerbattle_earlyrival TRAINER_SILVER_CHERRYGROVE_CYNDAQUIL, RIVAL_BATTLE_HEAL_AFTER, CherrygroveCity_Text_SilverDefeat, CherrygroveCity_Text_SilverVictory
+	trainerbattle_no_intro TRAINER_SILVER_CHERRYGROVE_CYNDAQUIL, CherrygroveCity_Text_SilverDefeat
 	return
 
 CherrygroveCity_EventScript_BattleSilverTotodile::
-	trainerbattle_earlyrival TRAINER_SILVER_CHERRYGROVE_TOTODILE, RIVAL_BATTLE_HEAL_AFTER, CherrygroveCity_Text_SilverDefeat, CherrygroveCity_Text_SilverVictory
+	trainerbattle_no_intro TRAINER_SILVER_CHERRYGROVE_TOTODILE, CherrygroveCity_Text_SilverDefeat
 	return
 
 CherrygroveCity_EventScript_SilverLeavesFromTopRow::

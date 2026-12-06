@@ -218,3 +218,31 @@ TeamRocketBase_B3F_IceHeal_EventScript_Item::
 TeamRocketBase_B3F_UltraBall_EventScript_Item::
 	finditem ITEM_ULTRA_BALL
 	end
+
+GoldenrodUnderground_Nugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end
+
+GoldenrodUnderground_SwitchRooms_SmokeBall_EventScript_Item::
+	finditem ITEM_SMOKE_BALL
+	end
+
+GoldenrodUnderground_SwitchRooms_FullHeal_EventScript_Item::
+	finditem ITEM_FULL_HEAL
+	end
+
+GoldenrodUnderground_Warehouse_MaxEther_EventScript_Item::
+	finditem ITEM_MAX_ETHER
+	end
+
+GoldenrodUnderground_Warehouse_Tm35_EventScript_Item::
+	finditem ITEM_TM35
+	end
+
+GoldenrodUnderground_Warehouse_UltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+RadioTower_5F_UltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end

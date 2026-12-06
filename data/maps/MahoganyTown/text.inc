@@ -32,3 +32,24 @@ MahoganyTown_Text_GymSign::
     .string "MAHOGANY TOWN POKéMON GYM LEADER:\n"
     .string "PRYCE The Teacher of Winter's\l"
     .string "Harshness$"
+
+MahoganyTown_Text_Broadcast::
+    .string "...Crackle... Bzzt...\p"
+    .string "Every radio in MAHOGANY TOWN\n"
+    .string "crackles at once...\p"
+    .string "This is TEAM ROCKET! We have taken\n"
+    .string "over the RADIO TOWER in GOLDENROD\l"
+    .string "CITY!\p"
+    .string "GIOVANNI! Can you hear us? Wherever\n"
+    .string "you are, come back to us!\p"
+    .string "TEAM ROCKET is back! ...Bzzt...$"
+
+MahoganyTown_Text_RoadBlocker::
+    .string "Did you hear that? TEAM ROCKET has\n"
+    .string "taken over the RADIO TOWER in\l"
+    .string "GOLDENROD!\p"
+    .string "Nobody goes east to ROUTE 44 while\n"
+    .string "those crooks are about. Not on my\l"
+    .string "watch.\p"
+    .string "If you want to help, GOLDENROD is\n"
+    .string "back west.$"

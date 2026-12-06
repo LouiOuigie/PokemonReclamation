@@ -264,19 +264,19 @@
 #define FLAG_ITEM_BURNED_TOWER_HP_UP 0x0F5 // PokemonTBD
 #define FLAG_ITEM_BURNED_TOWER_TM20 0x0F6 // PokemonTBD
 #define FLAG_HIDE_BURNED_TOWER_B1F_EUSINE 0x0F7 // PokemonTBD
-#define FLAG_0x0F8               0x0F8
-#define FLAG_0x0F9               0x0F9
-#define FLAG_0x0FA               0x0FA
-#define FLAG_0x0FB               0x0FB
-#define FLAG_0x0FC               0x0FC
-#define FLAG_0x0FD               0x0FD
-#define FLAG_0x0FE               0x0FE
-#define FLAG_0x0FF               0x0FF
-#define FLAG_0x100               0x100
-#define FLAG_0x101               0x101
-#define FLAG_0x102               0x102
-#define FLAG_0x103               0x103
-#define FLAG_0x104               0x104
+#define FLAG_RADIO_TOWER_TAKEOVER 0x0F8 // PokemonTBD: set by the broadcast in Mahogany
+#define FLAG_CLEARED_RADIO_TOWER 0x0F9 // PokemonTBD
+#define FLAG_USED_BASEMENT_KEY 0x0FA // PokemonTBD
+#define FLAG_USED_KEYCARD 0x0FB // PokemonTBD
+#define FLAG_RESCUED_RADIO_DIRECTOR 0x0FC // PokemonTBD: he gave the KEYCARD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_NUGGET 0x0FD // PokemonTBD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_SMOKE_BALL 0x0FE // PokemonTBD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_FULL_HEAL 0x0FF // PokemonTBD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_MAX_ETHER 0x100 // PokemonTBD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_TM35 0x101 // PokemonTBD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_ULTRA_BALL 0x102 // PokemonTBD
+#define FLAG_ITEM_RADIO_TOWER_5F_ULTRA_BALL 0x103 // PokemonTBD
+#define FLAG_GOT_TM11_FROM_RADIO_TOWER 0x104 // PokemonTBD
 #define FLAG_0x105               0x105
 #define FLAG_0x106               0x106
 #define FLAG_0x107               0x107
@@ -1467,15 +1467,15 @@
 #define FLAG_WORLD_MAP_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY       (SYS_FLAGS + 0xC1)
 #define FLAG_WORLD_MAP_BIRTH_ISLAND_EXTERIOR                        (SYS_FLAGS + 0xC2)
 
-#define FLAG_0x8C3                                                  (SYS_FLAGS + 0xC3)
-#define FLAG_0x8C4                                                  (SYS_FLAGS + 0xC4)
-#define FLAG_0x8C5                                                  (SYS_FLAGS + 0xC5)
-#define FLAG_0x8C6                                                  (SYS_FLAGS + 0xC6)
-#define FLAG_0x8C7                                                  (SYS_FLAGS + 0xC7)
-#define FLAG_0x8C8                                                  (SYS_FLAGS + 0xC8)
-#define FLAG_0x8C9                                                  (SYS_FLAGS + 0xC9)
-#define FLAG_0x8CA                                                  (SYS_FLAGS + 0xCA)
-#define FLAG_0x8CB                                                  (SYS_FLAGS + 0xCB)
+#define FLAG_WORLD_MAP_NEW_BARK_TOWN                                (SYS_FLAGS + 0xC3) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_CHERRYGROVE_CITY                             (SYS_FLAGS + 0xC4) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_VIOLET_CITY                                  (SYS_FLAGS + 0xC5) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_AZALEA_TOWN                                  (SYS_FLAGS + 0xC6) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_GOLDENROD_CITY                               (SYS_FLAGS + 0xC7) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_ECRUTEAK_CITY                                (SYS_FLAGS + 0xC8) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_OLIVINE_CITY                                 (SYS_FLAGS + 0xC9) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_CIANWOOD_CITY                                (SYS_FLAGS + 0xCA) // PokemonTBD: Johto FLY
+#define FLAG_WORLD_MAP_MAHOGANY_TOWN                                (SYS_FLAGS + 0xCB) // PokemonTBD: Johto FLY
 #define FLAG_0x8CC                                                  (SYS_FLAGS + 0xCC)
 #define FLAG_0x8CD                                                  (SYS_FLAGS + 0xCD)
 #define FLAG_0x8CE                                                  (SYS_FLAGS + 0xCE)

@@ -72,7 +72,7 @@ OlivineCity_Movement_SilverLeave::
 	walk_down
 	step_end
 
-@ Gold's third battle, at the Lighthouse door. Losing costs nothing, as in Violet City.
+@ Gold's third battle, at the Lighthouse door. A loss whites out, as in Violet City.
 OlivineCity_EventScript_Gold::
 	lockall
 	clearflag FLAG_HIDE_OLIVINE_CITY_GOLD
@@ -132,13 +132,13 @@ OlivineCity_Movement_GoldLeave::
 	step_end
 
 OlivineCity_EventScript_GoldTotodile::
-	trainerbattle_earlyrival TRAINER_GOLD_OLIVINE_CITY_TOTODILE, RIVAL_BATTLE_HEAL_AFTER, OlivineCity_Text_GoldDefeat, OlivineCity_Text_GoldVictory
+	trainerbattle_no_intro TRAINER_GOLD_OLIVINE_CITY_TOTODILE, OlivineCity_Text_GoldDefeat
 	return
 
 OlivineCity_EventScript_GoldChikorita::
-	trainerbattle_earlyrival TRAINER_GOLD_OLIVINE_CITY_CHIKORITA, RIVAL_BATTLE_HEAL_AFTER, OlivineCity_Text_GoldDefeat, OlivineCity_Text_GoldVictory
+	trainerbattle_no_intro TRAINER_GOLD_OLIVINE_CITY_CHIKORITA, OlivineCity_Text_GoldDefeat
 	return
 
 OlivineCity_EventScript_GoldCyndaquil::
-	trainerbattle_earlyrival TRAINER_GOLD_OLIVINE_CITY_CYNDAQUIL, RIVAL_BATTLE_HEAL_AFTER, OlivineCity_Text_GoldDefeat, OlivineCity_Text_GoldVictory
+	trainerbattle_no_intro TRAINER_GOLD_OLIVINE_CITY_CYNDAQUIL, OlivineCity_Text_GoldDefeat
 	return

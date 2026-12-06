@@ -1,5 +1,10 @@
 GoldenrodCity_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_OnTransition
 	.byte 0
+
+GoldenrodCity_OnTransition::
+	call RadioTower_EventScript_HidePeople
+	end
 
 GoldenrodCity_EventScript_StationSign::
 	msgbox GoldenrodCity_Text_StationSign, MSGBOX_SIGN
@@ -49,20 +54,8 @@ GoldenrodCity_EventScript_FlowerShopSign::
 	msgbox GoldenrodCity_Text_FlowerShopSign, MSGBOX_SIGN
 	end
 
-GoldenrodCity_EventScript_RadioTowerClosed::
-	msgbox GoldenrodCity_Text_RadioTowerClosed, MSGBOX_SIGN
-	end
-
 GoldenrodCity_EventScript_StationClosed::
 	msgbox GoldenrodCity_Text_StationClosed, MSGBOX_SIGN
-	end
-
-GoldenrodCity_EventScript_UndergroundNorthClosed::
-	msgbox GoldenrodCity_Text_UndergroundNorthClosed, MSGBOX_SIGN
-	end
-
-GoldenrodCity_EventScript_UndergroundSouthClosed::
-	msgbox GoldenrodCity_Text_UndergroundSouthClosed, MSGBOX_SIGN
 	end
 
 GoldenrodCity_EventScript_PokefanM::
@@ -87,4 +80,16 @@ GoldenrodCity_EventScript_Lass::
 
 GoldenrodCity_EventScript_Gramps::
 	msgbox GoldenrodCity_Text_Gramps, MSGBOX_NPC
+	end
+
+GoldenrodCity_EventScript_TowerRocket::
+	msgbox GoldenrodCity_Text_TowerRocket, MSGBOX_NPC
+	end
+
+GoldenrodCity_EventScript_NorthRocket::
+	msgbox GoldenrodCity_Text_NorthRocket, MSGBOX_NPC
+	end
+
+GoldenrodCity_EventScript_SouthRocket::
+	msgbox GoldenrodCity_Text_SouthRocket, MSGBOX_NPC
 	end

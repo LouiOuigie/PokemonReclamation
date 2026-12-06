@@ -31,6 +31,7 @@
 #include "new_game.h"
 #include "new_menu_helpers.h"
 #include "overworld.h"
+#include "region_map.h"
 #include "play_time.h"
 #include "quest_log.h"
 #include "quest_log_objects.h"
@@ -749,6 +750,14 @@ bool8 SetDiveWarpDive(u16 x, u16 y)
 
 // Map loaders
 
+// PokemonTBD: entering a Johto town (or a building in it) makes it a FLY destination.
+static void SetJohtoTownVisited(void)
+{
+    u16 flag = GetJohtoTownFlag(gMapHeader.regionMapSectionId);
+    if (flag)
+        FlagSet(flag);
+}
+
 void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
 {
     int paletteIndex;
@@ -767,6 +776,7 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
     ChooseAmbientCrySpecies();
     SetDefaultFlashLevel();
     Overworld_ClearSavedMusic();
+    SetJohtoTownVisited();
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     InitMap();
@@ -804,6 +814,7 @@ static void LoadMapFromWarp(bool32 unused)
         FlagClear(FLAG_SYS_FLASH_ACTIVE);
     SetDefaultFlashLevel();
     Overworld_ClearSavedMusic();
+    SetJohtoTownVisited();
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     UpdateLocationHistoryForRoamer();
@@ -994,6 +1005,11 @@ static u16 GetLocationMusic(struct WarpData * warp)
     // Team Rocket is under it, and Cherrygrove's theme once the hideout is cleared.
     if (warp->mapGroup == MAP_GROUP(MAP_MAHOGANY_TOWN_MART) && warp->mapNum == MAP_NUM(MAP_MAHOGANY_TOWN_MART))
         return FlagGet(FLAG_CLEARED_ROCKET_HIDEOUT) ? MUS_CHERRYGROVE_CITY : MUS_ROCKET_HIDEOUT;
+    // The Radio Tower plays it too while Team Rocket holds it (Crystal's MUSIC_ROCKET_OVERTURE).
+    if (warp->mapGroup == MAP_GROUP(MAP_RADIO_TOWER_1F)
+     && warp->mapNum >= MAP_NUM(MAP_RADIO_TOWER_1F) && warp->mapNum <= MAP_NUM(MAP_RADIO_TOWER_5F)
+     && FlagGet(FLAG_RADIO_TOWER_TAKEOVER) && !FlagGet(FLAG_CLEARED_RADIO_TOWER))
+        return MUS_ROCKET_HIDEOUT;
     return Overworld_GetMapHeaderByGroupAndId(warp->mapGroup, warp->mapNum)->music;
 }
 

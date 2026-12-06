@@ -884,6 +884,16 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_POKEMON_TOWER       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_CERULEAN_CAVE       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_POWER_PLANT         - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
+    // PokemonTBD: Johto's towns, landing outside the POKéMON CENTER (New Bark: ELM's LAB)
+    [MAPSEC_NEW_BARK_TOWN       - KANTO_MAPSEC_START] = {MAP(MAP_NEW_BARK_TOWN),                  HEAL_LOCATION_NEW_BARK_TOWN},
+    [MAPSEC_CHERRYGROVE_CITY    - KANTO_MAPSEC_START] = {MAP(MAP_CHERRYGROVE_CITY),               HEAL_LOCATION_CHERRYGROVE_CITY},
+    [MAPSEC_VIOLET_CITY         - KANTO_MAPSEC_START] = {MAP(MAP_VIOLET_CITY),                    HEAL_LOCATION_VIOLET_CITY},
+    [MAPSEC_AZALEA_TOWN         - KANTO_MAPSEC_START] = {MAP(MAP_AZALEA_TOWN),                    HEAL_LOCATION_AZALEA_TOWN},
+    [MAPSEC_GOLDENROD_CITY      - KANTO_MAPSEC_START] = {MAP(MAP_GOLDENROD_CITY),                 HEAL_LOCATION_GOLDENROD_CITY},
+    [MAPSEC_ECRUTEAK_CITY       - KANTO_MAPSEC_START] = {MAP(MAP_ECRUTEAK_CITY),                  HEAL_LOCATION_ECRUTEAK_CITY},
+    [MAPSEC_OLIVINE_CITY        - KANTO_MAPSEC_START] = {MAP(MAP_OLIVINE_CITY),                   HEAL_LOCATION_OLIVINE_CITY},
+    [MAPSEC_CIANWOOD_CITY       - KANTO_MAPSEC_START] = {MAP(MAP_CIANWOOD_CITY),                  HEAL_LOCATION_CIANWOOD_CITY},
+    [MAPSEC_MAHOGANY_TOWN       - KANTO_MAPSEC_START] = {MAP(MAP_MAHOGANY_TOWN),                  HEAL_LOCATION_MAHOGANY_TOWN},
     [MAPSEC_ONE_ISLAND          - KANTO_MAPSEC_START] = {MAP(MAP_ONE_ISLAND),                            HEAL_LOCATION_ONE_ISLAND},
     [MAPSEC_TWO_ISLAND          - KANTO_MAPSEC_START] = {MAP(MAP_TWO_ISLAND),                            HEAL_LOCATION_TWO_ISLAND},
     [MAPSEC_THREE_ISLAND        - KANTO_MAPSEC_START] = {MAP(MAP_THREE_ISLAND),                          HEAL_LOCATION_THREE_ISLAND},
@@ -2962,6 +2972,28 @@ static u16 GetDungeonMapsecUnderCursor(void)
     return mapsec;
 }
 
+// PokemonTBD: the flag each Johto town sets on the player's first visit (overworld.c), which
+// makes it a FLY destination, as Kanto's towns do with setworldmapflag.
+static const u16 sJohtoTownFlags[SEVII_MAPSEC_START - JOHTO_MAPSEC_START] = {
+    [MAPSEC_NEW_BARK_TOWN - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_NEW_BARK_TOWN,
+    [MAPSEC_CHERRYGROVE_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_CHERRYGROVE_CITY,
+    [MAPSEC_VIOLET_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_VIOLET_CITY,
+    [MAPSEC_AZALEA_TOWN - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_AZALEA_TOWN,
+    [MAPSEC_GOLDENROD_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_GOLDENROD_CITY,
+    [MAPSEC_ECRUTEAK_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_ECRUTEAK_CITY,
+    [MAPSEC_OLIVINE_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_OLIVINE_CITY,
+    [MAPSEC_CIANWOOD_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_CIANWOOD_CITY,
+    [MAPSEC_MAHOGANY_TOWN - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_MAHOGANY_TOWN,
+};
+
+// The town's visit flag, or 0 when the map section is not a Johto town.
+u16 GetJohtoTownFlag(u16 mapsec)
+{
+    if (mapsec < JOHTO_MAPSEC_START || mapsec >= SEVII_MAPSEC_START)
+        return 0;
+    return sJohtoTownFlags[mapsec - JOHTO_MAPSEC_START];
+}
+
 static u8 GetMapsecType(u8 mapsec)
 {
     switch (mapsec)
@@ -3011,6 +3043,8 @@ static u8 GetMapsecType(u8 mapsec)
     case MAPSEC_NONE:
         return MAPSECTYPE_NONE;
     default:
+        if (GetJohtoTownFlag(mapsec))
+            return FlagGet(GetJohtoTownFlag(mapsec)) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
         return MAPSECTYPE_ROUTE;
     }
 }
