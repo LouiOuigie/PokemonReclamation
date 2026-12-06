@@ -1224,6 +1224,7 @@ def emu_build(force: bool = False, quiet: bool = False) -> str:
 
 MP4_SRC = os.path.join(TOOLS, 'tbd-mp4.swift')          # recording -> MP4, with macOS's AVFoundation
 MP4_BIN = os.path.join(EMU_DIR, 'tbd-mp4')
+MP4_TIMEOUT = 60                                        # seconds per encode attempt
 GBA_FRAME = 280896 / 16777216                            # seconds per GBA frame (about 1/59.73)
 CLIP_EVERY = 2                                           # keep every 2nd frame: about 30 frames a second
 
@@ -1236,7 +1237,18 @@ def make_clip(raw: str, out: str) -> tuple[str, str]:
     if not (os.path.exists(MP4_BIN + '.sha1') and read(MP4_BIN + '.sha1') == digest):
         subprocess.check_call(['swiftc', '-O', MP4_SRC, '-o', MP4_BIN])   # a few seconds, once
         write(MP4_BIN + '.sha1', digest)
-    subprocess.check_call([MP4_BIN, raw, '240', '160', str(CLIP_EVERY), '4', out + '.mp4'], stdout=subprocess.DEVNULL)
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(os.path.abspath(out))) as tmp:
+        encoded = os.path.join(tmp, 'clip.mp4')
+        command = [MP4_BIN, raw, '240', '160', str(CLIP_EVERY), '4', encoded]
+        for attempt in range(2):
+            try:
+                subprocess.check_call(command, stdout=subprocess.DEVNULL, timeout=MP4_TIMEOUT)
+                break
+            except subprocess.TimeoutExpired:
+                if attempt:
+                    die(f'MP4 encoder timed out twice. Raw recording kept at {raw}.rgb and {raw}.pcm')
+                print(f'MP4 encoder timed out after {MP4_TIMEOUT}s. Retrying the recording.', file=sys.stderr)
+        os.replace(encoded, out + '.mp4')
     data = open(raw + '.rgb', 'rb').read()
     size = 240 * 160 * 4
     frames = [Image.frombytes('RGBX', (240, 160), data[i:i + size]).convert('RGB').resize((480, 320), Image.NEAREST)
