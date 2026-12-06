@@ -1,7 +1,7 @@
 """Routes 38 and 39, Olivine City and the Olivine Lighthouse generator."""
 import re
 from collections.abc import Sequence
-from gen.common import SOLID, WALK, WATER, Map, gate_ew, layout_entry, layouts_json_upsert, no_cut_trees, reach, viridian
+from gen.common import SOLID, WALK, WATER, Map, gate_ew, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, viridian
 from tbd import crystal_collision, crystal_terrain
 
 # ---------------------------------------------------------------------------------------------
@@ -404,7 +404,7 @@ def olivine_plan() -> list[str]:
     rows = [list(r) for r in no_cut_trees(rows, boxes(olivine_buildings()))]
     for x, y in LANTERN:            # the lantern stands in the sea: shores run on behind it
         rows[y][x] = '~'
-    return [''.join(r) for r in rows]
+    return shore_lips([''.join(r) for r in rows], boxes(olivine_buildings()))
 
 
 def gen_olivine(argv: Sequence[str] = ()) -> None:

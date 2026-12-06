@@ -1,0 +1,126 @@
+# Route 42, Mahogany Town, Route 43 (Team Rocket's toll), the Lake of Rage (the RED GYARADOS and
+# Lance).
+# Run:  tools/tbd.py emu run route42 --script tools/scenarios/mahogany.txt --no-save --sheet
+# Expect:
+#   - the debug start stands at Ecruteak's east edge (38,26); east into Route 42's gate, through it
+#     onto Route 42 (8,8).
+#   - Route 42's Cut tree (24,13) cut from above; one step down onto (24,14): Suicune bounds away
+#     (VAR_MAP_SCENE_ROUTE42 1, FLAG_HIDE_ROUTE42_SUICUNE set).
+#   - Mahogany Town from its Pokemon Center.
+#   - Route 43's toll gate, entered from the south: the Rockets stop the player, take 1000 (the
+#     money box shows it).
+#   - every pond's south shore has its lip (Crystal's ponds end on trees: shore_lips).
+#   - the Lake of Rage: SURF from the south shore (18,28), four up, the RED GYARADOS (18,22):
+#     shiny (red in battle), level 42. Knocked out: hidden, the RED SCALE (FLAG_SAW_RED_GYARADOS),
+#     Lance on the shore.
+#   - Lance (21,28), from below: he knows the player (the Kanto Champion); YES, and he leaves by
+#     Fly (special NpcFlyAway: DRAGONITE's picture, the bird) (FLAG_DECIDED_TO_HELP_LANCE).
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+state
+shot
+# East through the gate onto Route 42.
+walk right 2
+frames 60
+state
+walk right 10
+frames 60
+state
+shot
+# Route 42's Cut tree (24,13), from above: YES, cut. Then down onto Suicune's trigger (24,14).
+warp Route42 24 12
+frames 30
+press DOWN 2 10
+press A 4 40
+mash A 14 40
+frames 120
+shot
+walk down 1
+frames 30
+walk down 1
+frames 100
+shot
+frames 100
+var VAR_MAP_SCENE_ROUTE42
+flag FLAG_HIDE_ROUTE42_SUICUNE
+# Mahogany Town from its Pokemon Center.
+warp MahoganyTown 15 14
+frames 30
+shot
+# Route 43's toll gate from the south: the Rockets take the toll.
+warp Route43 16 37
+frames 30
+walk up 1
+frames 150
+shot
+press A 4 60
+frames 60
+shot
+mash A 10 40
+frames 60
+shot
+state
+# The Lake of Rage: SURF from the south shore (18,28).
+warp LakeOfRage 18 28
+frames 30
+shot
+press UP 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+state
+walk up 4
+frames 30
+state
+shot
+# The RED GYARADOS (18,22), straight ahead.
+w32 gRngValue 0x7
+press A 4 40
+mash B 8 40
+wait battle-menu 2000
+shot
+r16 gBattleMons+0x58
+press A 4 20
+wait move-menu 300
+press DOWN 2 8
+press A 4 20
+mash B 12 30
+frames 200
+mash B 30 30
+frames 100
+shot
+flag FLAG_SAW_RED_GYARADOS
+flag FLAG_HIDE_LAKE_OF_RAGE_RED_GYARADOS
+flag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+# Lance (21,28), from below: A through his text answers YES.
+warp LakeOfRage 21 29
+frames 30
+shot
+press UP 2 10
+press A 4 40
+mash A 30 40
+shot
+mash A 12 40
+frames 60
+press A 4 2
+frames 250
+press A 4 2
+frames 250
+press A 4 2
+# He leaves by Fly: DRAGONITE's picture, the bird swoops down, he rides it off to the left.
+frames 40
+shot
+frames 80
+shot
+frames 16
+shot
+frames 100
+shot
+flag FLAG_DECIDED_TO_HELP_LANCE
+flag FLAG_HIDE_LAKE_OF_RAGE_LANCE

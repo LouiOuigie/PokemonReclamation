@@ -177,6 +177,30 @@ AMPHAROS_FRAMES = [
 ]
 
 
+# The Lake of Rage's RED GYARADOS, rearing out of the water, in npc_pink: 4 dark red-brown outline,
+# 6 red body, 5 pink highlights, 7 dark red shading, 1-2 creams (belly, crest), E white fangs and
+# barbels, F black (eyes, mouth), 8-9 blues (the splash around it). It never turns: one frame, used
+# for all three facings.
+RED_GYARADOS_FRAME = [
+    '......4..4......',
+    '.....414414.....',
+    '....46666664....',
+    '...4666666664...',
+    '..46EF6666FE64..',
+    '..466466664664..',
+    '.4E46666666664E.',
+    '.4E466FFFF664E4.',
+    '..446FEFFEF644..',
+    '...44FFFFFF44...',
+    '....47222274....',
+    '...4672222764...',
+    '..466722227664..',
+    '.88466722766488.',
+    '8998846666488998',
+    '.88998844889988.',
+]
+
+
 def pokemon_sprite_write(name: str, rows: list[list[str]], pal_name: str) -> list[list[list[int]]]:
     """Write graphics/object_events/pics/pokemon/NAME.png from three 16x16 frames of hex rows."""
     import os
@@ -192,12 +216,12 @@ def pokemon_sprite_write(name: str, rows: list[list[str]], pal_name: str) -> lis
 
 
 def pokemon_sprite_preview() -> None:
-    """renders/miltank_ampharos.png: both sheets' three frames on grass green, at 4x and at 1x."""
+    """renders/johto_pokemon_sprites.png: each sheet's three frames on grass green, at 4x and at 1x."""
     import os
     from PIL import Image
     from tbd import GAME, render_path
     sheets = []
-    for name in ('miltank', 'ampharos'):
+    for name in ('miltank', 'ampharos', 'red_gyarados'):
         path = os.path.join(GAME, POKEMON_DIR, name + '.png')
         if os.path.exists(path):
             sheets.append(Image.open(path).convert('RGBA'))
@@ -209,7 +233,7 @@ def pokemon_sprite_preview() -> None:
             big.paste(fr, (8 + f * 76, 8 + i * 80), fr)
             small = sh.crop((f * 16, 0, f * 16 + 16, 16))
             big.paste(small, (8 + f * 24 + i * 80, 8 + 80 * len(sheets) + 8), small)
-    big.save(render_path('miltank_ampharos.png'))
+    big.save(render_path('johto_pokemon_sprites.png'))
 
 
 def gen_miltank_sprite(argv: Sequence[str] = ()) -> None:
@@ -222,3 +246,9 @@ def gen_ampharos_sprite(argv: Sequence[str] = ()) -> None:
     """Generate the AMPHAROS overworld sheet (3 frames, 16x16, npc_blue palette, like Pikachu's):
     graphics/object_events/pics/pokemon/ampharos.png (OBJ_EVENT_GFX_AMPHAROS)."""
     pokemon_sprite_write('ampharos', AMPHAROS_FRAMES, 'npc_blue')
+
+
+def gen_red_gyarados_sprite(argv: Sequence[str] = ()) -> None:
+    """Generate the RED GYARADOS overworld sheet (3 frames, 16x16, npc_pink palette):
+    graphics/object_events/pics/pokemon/red_gyarados.png (OBJ_EVENT_GFX_RED_GYARADOS)."""
+    pokemon_sprite_write('red_gyarados', [RED_GYARADOS_FRAME] * 3, 'npc_pink')

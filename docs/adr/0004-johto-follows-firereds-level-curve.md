@@ -21,4 +21,5 @@ Everything between two Gyms rises with them, so the player is not forced to grin
 - Wild levels are Crystal's plus a per-map bonus kept in `LEVEL_BONUS` in the johto_encounters section of `tools/tbd.py` (run as `tools/tbd.py encounters`), so regenerating a table keeps the bonus. A new map needs an entry there.
 - Up to Falkner the bonus is small at first (Route 29 unchanged, Route 30 +1, Route 31 and Sprout Tower +2) and trainers rise by 1 to 5 levels, most near the Gym.
 - Chuck (40) and Jasmine (42) sit above the plain Kanto match: the project owner's choice on 2026-12-05, since the fifth Gym comes after the Lighthouse and the sea routes, where a team that battles every trainer reaches about 38.
+- Route 42, Route 43 and the Lake of Rage (before Pryce): trainers at Crystal's +15 (38-42), wild Pokémon at +20 (Crystal's wild levels there are low), and the RED GYARADOS at 42: the project owner's choice on 2026-12-05.
 - Route 46's three trainers keep Crystal's levels (13 to 17) for now; they are only reachable from the Blackthorn side and must be raised to fit Clair's range when that area is built.

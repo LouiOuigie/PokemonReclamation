@@ -258,6 +258,21 @@ def gate_ew(mp: Map, x: int, y: int) -> None:
     mp.stamp(load('Route8', 72), 0, 7, 8, 6, x, y)
 
 
+def shore_lips(plan: list[str], boxes: Iterable[tuple[int, int, int, int]] = ()) -> list[str]:
+    """FireRed draws water's south shore as a lip on the grass cell below the water. Crystal's
+    water often ends straight onto trees or bushes, which have no lip: the bottom water cell of
+    each such column becomes grass, so the lip has somewhere to go. Cells under a building to be
+    stamped (BOXES: x, y, w, h) are left alone."""
+    boxes = list(boxes)
+    inside = lambda x, y: any(x0 <= x < x0 + w and y0 <= y < y0 + h for x0, y0, w, h in boxes)
+    out = [list(r) for r in plan]
+    for y in range(len(out) - 1):
+        for x, c in enumerate(out[y]):
+            if c == '~' and out[y + 1][x] not in '.~RW' and not inside(x, y) and not inside(x, y + 1):
+                out[y][x] = '.'
+    return [''.join(r) for r in out]
+
+
 def no_cut_trees(plan: list[str], boxes: Iterable[tuple[int, int, int, int]]) -> list[str]:
     """Plan 'T' cells whose 2x2 tree overlaps a box (x, y, w, h) that a building will be stamped
     over become bushes 'F', so no half tree is left beside the building."""

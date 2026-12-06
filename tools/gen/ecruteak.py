@@ -76,9 +76,11 @@ def buildings() -> dict[str, tuple[list[list[int]], tuple[int, int], tuple[int, 
     }
 
 
-SIGNS = [(15, 21), (38, 10), (8, 28), (21, 21), (2, 10),   # Crystal's: city, Tin Tower, Gym, theater, Burned Tower
-         (35, 25)]                                           # ours: the closed Route 42 gate
+SIGNS = [(15, 21), (38, 10), (8, 28), (21, 21), (2, 10)]   # Crystal's: city, Tin Tower, Gym, theater, Burned Tower
 CLOSED = [(39, 9), (39, 10), (39, 11)]                       # the east edge by the Tin Tower
+# The road east to Route 42: Crystal's gate (a separate map) is entered at (35,26-27); here the
+# road runs on to the edge, and Route 42's gate building stands at Route 42's west end.
+ROAD_EAST = [(x, y) for x in range(35, 40) for y in (26, 27)]
 STARTS = [(17, 35), (21, 2)]     # from Route 37; the Tin Tower's grounds, reached through the Wise Trio's room
 
 
@@ -91,6 +93,8 @@ def ecruteak_plan() -> list[str]:
             kind[x, y], kind[x, y + 1] = 'walk', 'ledge'
     for p in CLOSED + SIGNS:
         kind[p] = 'solid'
+    for p in ROAD_EAST:
+        kind[p] = 'walk'
     # walkable cells nobody reaches are scenery: solid
     seen, todo = set(STARTS), list(STARTS)
     while todo:
@@ -142,7 +146,7 @@ def gen_ecruteak(argv: Sequence[str] = ()) -> None:
     for name, (_, _, door) in buildings().items():
         if door and name != 'tin_tower':
             assert (door[0], door[1] + 1) in seen, ('door cut off', name)
-    for spot in [(0, 19), (35, 27), (5, 6), (3, 9), (10, 10)]:
+    for spot in [(0, 19), (39, 26), (5, 6), (3, 9), (10, 10)]:
         assert spot in seen or spot == (0, 19) and (1, 19) in seen, ('cut off', spot)
     tower_seen, _ = reach(mp.m, STARTS[1])
     assert (36, 7) in tower_seen and not tower_seen & seen

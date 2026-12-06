@@ -1,6 +1,6 @@
 """Route 40, Route 41 and Cianwood City generator: Crystal's sea west of Olivine, cell for cell."""
 from collections.abc import Sequence
-from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, no_cut_trees, reach, viridian, write_layout_bins
+from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, viridian, write_layout_bins
 from gen.olivine import SeaMap, boxes, house4, olivine_room, part, stamp_all, terrain_plan
 from tbd import crystal_collision
 
@@ -14,10 +14,10 @@ from tbd import crystal_collision
 # are solid, so the cliff tops behind them (Crystal's mountains, FLOOR inside) are never reached
 # and become trees.
 def sea_plan(cmap: str, starts: list[tuple[int, int]], signs: Sequence[tuple[int, int]] = (),
-             solid: Sequence[tuple[int, int]] = ()) -> list[list[str]]:
+             solid: Sequence[tuple[int, int]] = (), walk: Sequence[tuple[int, int]] = ()) -> list[list[str]]:
     coll, _ = crystal_collision(cmap)
     cliffs = [p for p, c in coll.items() if c == 'UP_WALL']
-    rows = [list(r) for r in terrain_plan(cmap, starts, signs, list(solid) + cliffs)]
+    rows = [list(r) for r in terrain_plan(cmap, starts, signs, list(solid) + cliffs, walk)]
     for (x, y), c in coll.items():
         if c == 'BUOY':
             rows[y][x] = 'R'
@@ -94,7 +94,7 @@ def gen_route40(argv: Sequence[str] = ()) -> None:
 # whirlpool in its one gap. The islands are scenery until HM09 and the Whirl Islands are built:
 # their beaches stay, their rocky mounds are bushes and trees.
 def route41_plan() -> list[str]:
-    return [''.join(r) for r in sea_plan('Route41', [(0, 1)])]
+    return shore_lips([''.join(r) for r in sea_plan('Route41', [(0, 1)])])
 
 
 def gen_route41(argv: Sequence[str] = ()) -> None:
@@ -140,7 +140,7 @@ def cianwood_buildings() -> dict:
 def cianwood_plan() -> list[str]:
     # Crystal's one-cell ledge under Suicune (10,15) is a bush: Suicune stands above it at (10,14)
     rows = sea_plan('CianwoodCity', [(20, 44), (29, 20)], CIANWOOD_SIGNS, [(10, 15)])
-    return no_cut_trees([''.join(r) for r in rows], boxes(cianwood_buildings()))
+    return shore_lips(no_cut_trees([''.join(r) for r in rows], boxes(cianwood_buildings())), boxes(cianwood_buildings()))
 
 
 def gen_cianwood(argv: Sequence[str] = ()) -> None:

@@ -2,6 +2,28 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## Route 42, Mahogany Town, Route 43 and the Lake of Rage (built 2026-12-05)
+
+**Scope chosen by the project owner:**
+- Route 42 with its Ecruteak gate, Mahogany Town, Route 43 with its two gates and Team Rocket's toll, the Lake of Rage up to the RED GYARADOS and Lance; stopping where Lance flies off to meet the player in Mahogany. Ecruteak's east road is open (its "closed" sign is gone).
+- Maps from Crystal's terrain, cell for cell (`tools/tbd.py gen route42`, `mahogany`, `route43`, `lake_of_rage`; `tools/gen/mahogany.py`). Route 42's Ecruteak gate is Route 8's east-west gate at its west end; Route 43's two gates (Mahogany's at its south end, the toll gate in the middle) are Route 5's north-south gate. Mahogany's buildings are Viridian's (green house cut to 4 wide, Gym, Pokémon Center), as Olivine's. FireRed draws ledges at least two wide, so Crystal's single ledge cells are bushes. FireRed draws water's south shore on the grass below it; where Crystal's water ends on trees or bushes, its bottom row is grass (`shore_lips` in `tools/gen/common.py`; also applied to Olivine, Cianwood and Route 41, 2026-12-05, after the project owner saw shoreless ponds).
+- Trainers at Crystal's +15 (38-42), all with VS Seeker rematches (`.tbd/mahogany_trainers.py`); wild Pokémon +20, with Crystal's water and fishing tables. The Lake's four trainers (Andre, Raymond, Aaron, Lois) are hidden until the Rocket Hideout is cleared, as in Crystal.
+- Team Rocket's toll: every time the player enters the toll gate, the two Rockets take ¥1000, or all the player has if less (Crystal's ROUTE43GATE_TOLL). They leave with the Hideout.
+- Suicune waits on Route 42 behind the Cut tree once it has run from Cianwood; stepping on (24,14) it bounds away (VAR_MAP_SCENE_ROUTE42).
+- The RED GYARADOS (the project owner's choice): shiny (`special MakeScriptedWildMonShiny`), level 42, catchable, with its own overworld sprite (`tools/tbd.py gen red_gyarados_sprite`). After the battle (won, caught or run from) it is gone and the RED SCALE is left (item 270, Ruby and Sapphire's SOOT SACK slot); Lance appears on the shore; he knows the player (the Kanto Champion, whose team Team Rocket took), asks for help and leaves by Fly, as the player does (`special NpcFlyAway`: DRAGONITE's picture, then FireRed's Fly bird swoops down and carries him off) (FLAG_DECIDED_TO_HELP_LANCE). A loss leaves it there for another try.
+- Mahogany: Pokémon Center (heal spot), the souvenir shop's Mart (Crystal's list without SLOWPOKETAIL), the RED GYARADOS speech house. Lake of Rage: the Hidden Power house (TM10), the fishing guru's house (his story only), Wesley (BLACK BELT; every day, as there is no clock), ELIXIR, TM17 PROTECT (Crystal's TM DETECT), hidden FULL RESTORE and RARE CANDY. Route 43's fruit tree is a PERSIM BERRY ball (Crystal's BITTER BERRY).
+- Check it with `tools/scenarios/mahogany.txt`. Debug start `route42` (`roms/pokefirered-debug-route42.gba`): Jasmine beaten, HM01, at Ecruteak's east edge, team at 41-44 (TYPHLOSION cuts, POLIWRATH surfs), ¥5000.
+
+**Closed or placeholder:**
+- Mt. Mortar is not built: its three mouths on Route 42 are shut rock mounds. Its outside passage doesn't join Route 42's halves (they are joined by Surf), so it waits with the rest of the mountain.
+- Mahogany's Gym is shut (its door is wall; the Fisher stands in front, as in Crystal until the Hideout). The souvenir shop has no stairs to the Rocket Hideout yet. Pryce, the Hideout and HM09 are the next round.
+- The RAGECANDYBAR man has no candy ("the new batch isn't ready"): FireRed has no RAGECANDYBAR item. The fishing guru doesn't measure MAGIKARP yet.
+- Music: Mahogany uses Cherrygrove's theme, the routes and the Lake Route 36's (Crystal's Mahogany and Lake of Rage themes are not converted).
+- FireRed's hidden-item flags are used up (ours end at FLAG_HIDDEN_ITEMS_START + 199, the last before FLAG_DEFEATED_BROCK): Route 42's hidden SUPER POTION and the Lake's hidden MAX POTION are left out. More hidden items need a new flag range.
+- Route 42's Apricorn trees are left out (FireRed has no Apricorns).
+- Lance uses FireRed's Lance sprite; he does not yet appear in Mahogany.
+- The RED SCALE does nothing yet (Mr. Pokémon trades it for the EXP. SHARE in Crystal).
+
 ## Routes 40 and 41, Cianwood City and Chuck's Gym (built 2026-12-05)
 
 **Scope chosen by the project owner:**

@@ -97,7 +97,8 @@ ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
-                ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym')]
+                ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
+                ('ROUTE_42', 'route42')]
 
 
 class ToolError(Exception):
@@ -2353,6 +2354,9 @@ LEVEL_BONUS = {
     "MAP_ROUTE40": 14,
     "MAP_ROUTE41": 14,
     "MAP_CIANWOOD_CITY": 14,
+    "MAP_ROUTE42": 20,
+    "MAP_ROUTE43": 20,
+    "MAP_LAKE_OF_RAGE": 20,
 }
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
@@ -2915,6 +2919,7 @@ GENERATORS = {
     'jasmine_sprite': 'olivine_sprite',
     'miltank_sprite': 'olivine_sprite',
     'ampharos_sprite': 'olivine_sprite',
+    'red_gyarados_sprite': 'olivine_sprite',
     'route38': 'olivine',
     'route39': 'olivine',
     'olivine': 'olivine',
@@ -2924,6 +2929,10 @@ GENERATORS = {
     'route41': 'cianwood',
     'cianwood': 'cianwood',
     'cianwood_gym': 'cianwood',
+    'route42': 'mahogany',
+    'mahogany': 'mahogany',
+    'route43': 'mahogany',
+    'lake_of_rage': 'mahogany',
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',
