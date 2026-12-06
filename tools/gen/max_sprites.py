@@ -1,188 +1,103 @@
-"""Executive Max's battle portrait and overworld sprite (gen_max_pic, gen_max_sprite).
+"""Convert Max's supplied artwork to FireRed's indexed overworld and battle graphics."""
+from pathlib import Path
 
-Max is the project owner's design (2026-12-06): short curly brown hair, a beard, a broad smile, a
-black suit with a white shirt, an olive-green tie and a white flower on his lapel; no Team Rocket
-uniform. The project owner made both pictures with an image generator: `tools/gen/max/portrait.png`
-(one full-body figure, shrunk here to the GBA's size and colours) and `tools/gen/max/walking.png` (a
-3x4 grid of walking poses, the reference for the overworld head drawn below).
-"""
-from collections.abc import Sequence
+from PIL import Image, ImageOps
+from tbd import GAME, TOOLS
 
-MAX_DIR = 'max'
-max_pic_SIZE = 64
-max_pic_HEIGHT = 62           # the figure's height in the 64x64 frame
-
-
-def figure(img):
-    """The image cropped to its opaque pixels (alpha at least half)."""
-    return img.crop(img.getchannel('A').point(lambda v: 255 if v >= 128 else 0).getbbox())
+ART = Path(TOOLS) / 'gen/max'
+GFX = Path(GAME) / 'graphics'
+# One transparent entry plus fifteen visible colours. Reserve small details explicitly
+# so the dark suit cannot consume the colours needed by the tie, flower and Poké Ball.
+PALETTE = bytes.fromhex(
+    '70c0a0 181820 303038 505060 807880 402820 704028 a06848 '
+    'c88860 e8a878 f8c898 f8f0e8 787838 a8a048 c83030 f86848'
+)
 
 
-def palette_of(img):
-    """15 colours for img's opaque pixels, as an indexed copy of img. Octree keeps small bright
-    details (the POKe BALL's red, the white flower) that median cut merges into the large dark suit."""
-    from PIL import Image
-    rgb = Image.new('RGB', img.size, (0, 0, 0))
-    rgb.paste(img, mask=img.getchannel('A'))
-    return rgb.quantize(15, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
+def indexed_figure(source, height):
+    alpha = source.getchannel('A')
+    bounds = alpha.point(lambda a: 255 if a >= 128 else 0).getbbox()
+    figure = source.crop(bounds)
+    width = round(figure.width * height / figure.height)
+    figure = figure.resize((width, height), Image.Resampling.BOX)
+    # Quantize against opaque entries only; the silhouette determines transparency.
+    colors = Image.new('P', (1, 1))
+    colors.putpalette(PALETTE[3:] + PALETTE[3:6] * 241)
+    indices = figure.convert('RGB').quantize(palette=colors, dither=Image.Dither.NONE)
+    result = indices.point([min(i + 1, 15) for i in range(256)])
+    # A brown edge averaged with skin can be closer to the olive tie shade
+    # than to either brown. Only admit olive for yellow-green source pixels.
+    for y in range(height):
+        for x in range(width):
+            if result.getpixel((x, y)) in (12, 13):
+                r, g, b, _ = figure.getpixel((x, y))
+                if g - b < 12 or r - g > (g - b) / 2:
+                    regular = range(1, 12)  # outlines, suit, hair, skin and shirt
+                    nearest = min(regular, key=lambda i: sum(
+                        (v - c) ** 2 for v, c in zip((r, g, b), PALETTE[3*i:3*i+3])))
+                    result.putpixel((x, y), nearest)
+    result.putpalette(PALETTE)
+    result.paste(0, mask=figure.getchannel('A').point(lambda a: 255 if a < 128 else 0))
+    return result
 
 
-def shrink(idx, alpha, box, w, h):
-    """Shrink `box` of the indexed image to w x h: each pixel takes the most common colour of the
-    block it covers (index+1; 0 if the block is mostly transparent). Averaging would blend colours
-    into new ones; voting keeps the picture's own."""
-    from collections import Counter
-    bx0, by0, bx1, by1 = box
-    out = []
-    for y in range(h):
-        row = []
-        for x in range(w):
-            b = (bx0 + x * (bx1 - bx0) // w, by0 + y * (by1 - by0) // h,
-                 bx0 + (x + 1) * (bx1 - bx0) // w, by0 + (y + 1) * (by1 - by0) // h)
-            votes = Counter(i + 1 if a >= 128 else 0
-                            for i, a in zip(idx.crop(b).getdata(), alpha.crop(b).getdata()))
-            row.append(votes.most_common(1)[0][0])
-        out.append(row)
-    return out
+def save(image, picture, palette):
+    image.putpalette(PALETTE)
+    image.save(GFX / picture, bits=4, transparency=0)
+    lines = ['JASC-PAL', '0100', '16']
+    for i in range(0, len(PALETTE), 3):
+        lines.append(' '.join(map(str, PALETTE[i:i + 3])))
+    (GFX / palette).write_bytes(('\r\n'.join(lines) + '\r\n').encode('ascii'))
 
 
-def write_pal(path, rgb):
-    with open(path, 'w', newline='\r\n') as fh:
-        fh.write('JASC-PAL\n0100\n16\n')
-        for i in range(16):
-            fh.write('%d %d %d\n' % tuple(rgb[i * 3:i * 3 + 3]))
+def detail(image, x, y, rows):
+    """Place native-pixel accents that fall between samples when the art is reduced."""
+    for dy, row in enumerate(rows):
+        for dx, color in enumerate(row):
+            if color != ' ':
+                image.putpixel((x + dx, y + dy), int(color, 16))
 
 
-def gen_max_pic(argv: Sequence[str] = ()) -> None:
-    """Generate graphics/trainers/front_pics/executive_max_front_pic.png and
-    palettes/executive_max.pal from tools/gen/max/portrait.png."""
-    import os
-    from PIL import Image
-    from tbd import GAME, TOOLS
-    src = Image.open(os.path.join(TOOLS, 'gen', MAX_DIR, 'portrait.png')).convert('RGBA')
-    alpha = src.getchannel('A')
-    box = alpha.point(lambda v: 255 if v >= 128 else 0).getbbox()
-    q = palette_of(src)
-    h = max_pic_HEIGHT
-    w = round((box[2] - box[0]) * h / (box[3] - box[1]))
-    assert w <= max_pic_SIZE, w   # he stands upright: taller than wide
-    rgb = [115, 197, 164] + q.getpalette()[:45]   # index 0: FireRed's usual mint, transparent
-    out = Image.new('P', (max_pic_SIZE, max_pic_SIZE), 0)
-    out.putpalette(rgb)
-    x0, y0 = (max_pic_SIZE - w) // 2, max_pic_SIZE - h
-    for y, row in enumerate(shrink(q, alpha, box, w, h)):
-        for x, c in enumerate(row):
-            out.putpixel((x0 + x, y0 + y), c)
-    out.save(os.path.join(GAME, 'graphics/trainers/front_pics/executive_max_front_pic.png'), bits=4, transparency=0)
-    write_pal(os.path.join(GAME, 'graphics/trainers/palettes/executive_max.pal'), rgb)
-    print(f'wrote executive_max_front_pic.png ({w}x{h}), executive_max.pal')
+def gen_max_pic(argv=()):
+    figure = indexed_figure(Image.open(ART / 'portrait.png').convert('RGBA'), 64)
+    out = Image.new('P', (64, 64))
+    out.paste(figure, ((64 - figure.width) // 2, 0))
+    detail(out, 30, 6, [
+        '9aaaaa99', 'a655aa65', 'aab1aa1a', 'aab1aa1a',
+        '9aaa98aa', '69965665', '669bbbb6', '56789976', ' 566665 ',
+    ])
+    detail(out, 17, 12, [' 1eee1', '1ebfee1', '1eeeee1', '111b111',
+                          '1bb4bb1', ' 4bbb4', '  111'])
+    # Outline the tiny knot and blade explicitly so brown skin tones do not
+    # bleed into the olive tie when the collar is downsampled.
+    detail(out, 33, 17, ['bb4b', '3dccb', '4bc4b', '34dc4',
+                         ' 4cdc', '  cdc', '  2cdc', '   cc', '   2c',
+                         '    c', '    2'])
+    detail(out, 39, 19, [' b ', 'bbb', ' 4 '])
+    save(out, 'trainers/front_pics/executive_max_front_pic.png', 'trainers/palettes/executive_max.pal')
 
 
-# --- the overworld sprite (9 frames of 16x32, its own palette) ------------------------------------
-# Shrinking walking.png 12-fold blurred his face away (lopsided eyes, no mouth), so the head is drawn
-# here pixel by pixel after it: big curly brown hair, a beard and a grin. The body and its walking
-# poses are FireRed's GIOVANNI (giovanni.png), the only man in a suit FireRed draws, recoloured.
-max_sprite_PALETTE = [
-    (115, 197, 164),                                   # 0 transparent
-    (248, 208, 176), (232, 168, 128), (192, 120, 88),  # 1-3 skin
-    (184, 120, 72), (136, 80, 48), (88, 48, 32),       # 4-6 hair and beard, light to dark
-    (248, 248, 248), (192, 192, 200),                  # 7-8 shirt, flower and teeth; shirt shade
-    (104, 104, 116), (60, 60, 70), (34, 34, 42),       # 9-B suit, light to dark
-    (150, 150, 64), (100, 100, 40),                    # C-D tie
-    (16, 16, 16), (16, 16, 16),                        # E-F outline
-]
-# GIOVANNI's npc_white index -> ours: skin stays skin, his greys become the black suit, his
-# brown shoes black, and his olive hair (showing at the collar from behind) dark brown.
-max_sprite_BODY = {0: 0, 1: 1, 2: 2, 3: 3, 4: 3, 5: 0xC, 6: 0xC, 7: 6, 8: 3, 9: 0xB,
-                   0xA: 0xF, 0xB: 9, 0xC: 0xA, 0xD: 0xB, 0xE: 7, 0xF: 0xF}
-max_sprite_HEAD_TOP = 8
-max_sprite_HEADS = {   # rows 8 down; '.' transparent; the body starts on the row after the last
-    'down': [
-        '....ff.ff.ff....',
-        '...f55f55f55f...',
-        '..f5454554545f..',
-        '..f4546446454f..',
-        '.f655645546556f.',
-        '.f655111111556f.',
-        '.f651111111156f.',
-        '.f6511f11f1156f.',
-        '.f6511f11f1156f.',
-        '..f6111111116f..',
-        '..f6211111126f..',
-        '..f66f7777f66f..',
-        '...f66ffff66f...',
-        '....ff6666ff....',
-    ],
-    'up': [
-        '....ff.ff.ff....',
-        '...f55f55f55f...',
-        '..f5454554545f..',
-        '..f4546446454f..',
-        '.f655645546556f.',
-        '.f654545545456f.',
-        '.f655454454556f.',
-        '.f654545545456f.',
-        '.f665454454566f.',
-        '..f6654554566f..',
-        '..f3666556663f..',
-        '...f66666666f...',
-        '....f322223f....',
-    ],
-    'left': [
-        '......ff.ff.....',
-        '.....f55f55ff...',
-        '....f545454555f.',
-        '...f4545464545f.',
-        '..f55454554656f.',
-        '..f11111554656f.',
-        '.f111111155466f.',
-        '.f11f111253366f.',
-        '.f11f111233366f.',
-        '..f1111122366f..',
-        '..f677f11666f...',
-        '..f66ff6666f....',
-        '...f666666f.....',
-        '....ff3322f.....',
-    ],
-}
-# FireRed frame -> facing, and how many rows the walking pose drops below the standing one
-max_sprite_FRAMES = ['down', 'up', 'left', 'down', 'down', 'up', 'up', 'left', 'left']
-max_sprite_TIE = [(7, 24, 0xC), (8, 24, 0xC), (7, 25, 0xD), (8, 25, 0xD), (10, 24, 7)]   # + flower
-
-
-def gen_max_sprite(argv: Sequence[str] = ()) -> None:
-    """Generate graphics/object_events/pics/people/executive_max.png (9 frames of 16x32) and
-    graphics/object_events/palettes/executive_max.pal: Max's hand-drawn head on GIOVANNI's body.
-    Max has his own palette (OBJ_EVENT_PAL_TAG_EXECUTIVE_MAX in the special NPC slot): the shared NPC
-    palettes have no black."""
-    import os
-    from PIL import Image
-    from tbd import GAME
-    people = os.path.join(GAME, 'graphics/object_events/pics/people/')
-    body = Image.open(os.path.join(people, 'giovanni.png'))
-    rgb = [v for c in max_sprite_PALETTE for v in c]
-    out = Image.new('P', body.size, 0)
-    out.putpalette(rgb)
-    top = [min(y for y in range(32) for x in range(16) if body.getpixel((f * 16 + x, y)))
-           for f in range(len(max_sprite_FRAMES))]
-    for f, facing in enumerate(max_sprite_FRAMES):
-        head = max_sprite_HEADS[facing]
-        assert all(len(r) == 16 for r in head), facing
-        drop = top[f] - 11                       # GIOVANNI's standing frames start on row 11
-        y0 = max_sprite_HEAD_TOP + drop
-        for y in range(y0 + len(head), 32):      # the body below the head
-            for x in range(16):
-                out.putpixel((f * 16 + x, y), max_sprite_BODY[body.getpixel((f * 16 + x, y))])
-        for dy, row in enumerate(head):
-            for x, c in enumerate(row):
-                if c != '.':
-                    out.putpixel((f * 16 + x, y0 + dy), int(c, 16))
-        if facing == 'down':
-            for x in range(16):                  # the neck under the beard becomes a white collar
-                if body.getpixel((f * 16 + x, 22 + drop)) in (3, 4):
-                    out.putpixel((f * 16 + x, 22 + drop), 7)
-            for x, y, c in max_sprite_TIE:
-                out.putpixel((f * 16 + x, y + drop), c)
-    out.save(os.path.join(people, 'executive_max.png'), bits=4, transparency=0)
-    write_pal(os.path.join(GAME, 'graphics/object_events/palettes/executive_max.pal'), rgb)
-    print('wrote executive_max.png, executive_max.pal')
+def gen_max_sprite(argv=()):
+    source = Image.open(ART / 'walking.png').convert('RGBA')
+    out = Image.new('P', (9 * 16, 32))
+    # FireRed mirrors west for east. Both north steps in the reference lift the
+    # same foot, so mirror one north step to complete the alternating stride.
+    poses = [(0, 0), (1, 0), (2, 0), (0, 1), (0, 2), (1, 1), (1, 1), (2, 1), (2, 2)]
+    for frame, (row, col) in enumerate(poses):
+        box = (col * source.width // 3, row * source.height // 4,
+               (col + 1) * source.width // 3, (row + 1) * source.height // 4)
+        figure = indexed_figure(source.crop(box), 21)
+        if frame == 6:
+            figure = ImageOps.mirror(figure)
+        assert figure.width <= 16, 'walking pose exceeds the FireRed frame'
+        out.paste(figure, (16 * frame + (16 - figure.width) // 2, 31 - figure.height))
+    # The eyes, moustache, smile and collar are only one or two pixels wide.
+    # Keep their position stable while the arms and feet alternate.
+    for frame in (0, 3, 4):
+        x = frame * 16
+        detail(out, x + 5, 16, ['9aaaa9', '65aa56', 'b1aa1b', '91aa19',
+                                '665566', '6bbbb6', ' 5665 '])
+        detail(out, x + 6, 23, ['b5b b', '3cb b', ' c   '])
+    for frame in (2, 7, 8):
+        detail(out, frame * 16 + 3, 17, ['9aa8', 'b1a9', '91a8', '6566', 'bb65'])
+    save(out, 'object_events/pics/people/executive_max.png', 'object_events/palettes/executive_max.pal')
