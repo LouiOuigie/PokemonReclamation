@@ -50,9 +50,9 @@ Editing
 
 Playing
     play ROM [--fresh-save]         open a ROM in the mGBA app (keeps its save unless --fresh-save)
-    serve [--lan] [--port N]        the ROMs in roms/ for a phone browser (EmulatorJS); from the phone,
-                                    over Tailscale: `tailscale serve --bg 8137` once, open its https
-                                    address, Share > Add to Home Screen. Saves stay in the phone's browser.
+    serve [--lan] [--port N]        the ROMs in roms/ for a phone browser (EmulatorJS). Use HTTPS on
+                                    iPhone: `tailscale serve --bg 8137` or `serve --certfile PEM`.
+                                    Saves stay in the phone's browser and are scoped to the site address.
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
                                     (tools/tbd.py emu -h)
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
@@ -444,7 +444,7 @@ def cmd_play(a: argparse.Namespace) -> int:
 # ---------------------------------------------------------------------------------------------
 # Playing on a phone: a small web server with the ROMs in roms/, played in the browser by
 # EmulatorJS (its mGBA core, loaded from the EmulatorJS CDN; the ROM never leaves this Mac and
-# the phone). Reach it over Tailscale (`tailscale serve PORT`) or, with --lan, on home Wi-Fi.
+# the phone). Use HTTPS on iPhone so Safari can compile the WebAssembly core at full speed.
 # Saves live in the phone's browser, one per ROM name, so they carry over to a rebuilt ROM.
 
 EJS_DATA = 'https://cdn.emulatorjs.org/stable/data/'
@@ -469,6 +469,9 @@ def playable_roms() -> list[tuple[str, str]]:
 
 def cmd_serve(a: argparse.Namespace) -> int:
     import http.server
+    if a.keyfile and not a.certfile:
+        die('--keyfile requires --certfile')
+
     class Handler(http.server.BaseHTTPRequestHandler):
         def reply(self, body: bytes, kind: str) -> None:
             self.send_response(200)
@@ -502,9 +505,16 @@ def cmd_serve(a: argparse.Namespace) -> int:
                 self.send_error(404)
 
     host = '0.0.0.0' if a.lan else '127.0.0.1'
-    print(f'serving roms/ on http://{host}:{a.port}  (Ctrl-C stops)\n'
-          f'  phone over Tailscale: run `tailscale serve --bg {a.port}` once, then open the https address it prints')
-    http.server.ThreadingHTTPServer((host, a.port), Handler).serve_forever()
+    if a.certfile:
+        server = http.server.ThreadingHTTPSServer((host, a.port), Handler, certfile=a.certfile, keyfile=a.keyfile)
+        print(f'serving roms/ over HTTPS on port {a.port}  (Ctrl-C stops)\n'
+              '  open the hostname on your certificate')
+    else:
+        server = http.server.ThreadingHTTPServer((host, a.port), Handler)
+        print(f'serving roms/ on http://{host}:{a.port}  (Ctrl-C stops)\n'
+              f'  for full speed on iPhone, use HTTPS: `tailscale serve --bg {a.port}` or `serve --certfile PEM`')
+    with server:
+        server.serve_forever()
     return 0
 
 
@@ -1813,6 +1823,8 @@ def parser() -> argparse.ArgumentParser:
     sv = s.add_parser('serve', help='serve the ROMs to a phone browser (EmulatorJS); see the Playing section')
     sv.add_argument('--port', type=int, default=8137)
     sv.add_argument('--lan', action='store_true', help='also answer other devices on this network (home Wi-Fi)')
+    sv.add_argument('--certfile', help='trusted PEM certificate chain for HTTPS, including the private key if combined')
+    sv.add_argument('--keyfile', help='private key for HTTPS when stored separately from the certificate')
     pl = s.add_parser('play', help='open a ROM in the mGBA app')
     pl.add_argument('rom')
     pl.add_argument('--fresh-save', action='store_true', help="delete the ROM's save first (kept by default)")
