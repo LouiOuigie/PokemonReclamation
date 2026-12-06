@@ -59,7 +59,7 @@ ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 (sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym ->
 roms/pokefirered-debug-NAME.gba).
 """
-import argparse, collections, difflib, functools, glob, hashlib, importlib, json, os, re, shutil, struct
+import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
 
 # This file runs as __main__; registering it as `tbd` lets tools/gen/*.py, tools/crystal_music.py
@@ -696,6 +696,86 @@ MB_USED_FROM_BELOW = {0x83: 'PC', 0x85: 'Town Map'}      # MB_PC, MB_REGION_MAP
 OUTDOORS = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE')
 MB_JUMPS = {0x38: (1, 0), 0x39: (-1, 0), 0x3A: (0, -1), 0x3B: (0, 1)}   # MB_JUMP_EAST/WEST/NORTH/SOUTH
 STEPS = ((1, 0), (-1, 0), (0, 1), (0, -1))
+# The General tileset's tree is two cells tall and its pieces overlap: a crown's lower part is drawn
+# on the cell of the trunk above it. A piece above another is right if FireRed's own maps draw that
+# pairing, or if it is one our generators draw (tools/gen/common.py Map.tree, which ends a tree
+# with crown 00E/00F where FireRed uses a third, tip cell). Anything else is a half-drawn tree.
+TREE_TOP_FREE = {0x00E, 0x00F}                  # a crown with sky above
+TREE_TOP_OVER = {0x01C, 0x01D, 0x01E, 0x01F}    # a crown, with the trunk of the tree above in the same cell
+TREE_BOT_CONT = {0x014, 0x015, 0x016, 0x017}    # a trunk whose cell continues into the crown below
+TREE_BOT_END = {0x024, 0x025, 0x026, 0x027}     # a trunk standing on the ground
+TREE_TILES = TREE_TOP_FREE | TREE_TOP_OVER | TREE_BOT_CONT | TREE_BOT_END
+
+
+def tree_fits(a: int, b: int) -> bool:
+    """May tile A sit directly above tile B, by the generators' way of drawing trees?"""
+    if a in TREE_TOP_FREE | TREE_TOP_OVER:
+        return b in TREE_BOT_CONT | TREE_BOT_END
+    if a in TREE_BOT_CONT:
+        return b in TREE_TOP_OVER
+    return b not in TREE_BOT_CONT | TREE_BOT_END | TREE_TOP_OVER     # a is ground, or a trunk on the ground
+
+
+def project_maps() -> set[str]:
+    """Names of the maps this project added or changed (not FireRed's own)."""
+    base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'    # last upstream FireRed commit before PokemonTBD's first
+    diff = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps', 'data/layouts'],
+                          capture_output=True, text=True)
+    if diff.returncode:
+        die(f'Cannot compare maps with FireRed baseline {base[:9]}: {diff.stderr.strip()}\n'
+            'To lint specific maps, run tools/tbd.py lint Route35 Route35_GoldenrodGate Route35_NationalParkGate')
+    changed = diff.stdout.split()
+    changed += subprocess.run(['git', '-C', GAME, 'ls-files', '--others', '--exclude-standard', 'data/maps', 'data/layouts'],
+                              capture_output=True, text=True, check=True).stdout.split()
+    return {p.split('/')[2] for p in changed if p.count('/') >= 3}
+
+
+@functools.cache
+def firered_tree_pairs() -> set[tuple[int, int]]:
+    """Every (tile, tile below it) with a tree piece in it that FireRed's untouched outdoor maps use."""
+    ours, pairs = project_maps(), set()
+    for rec in map_table():
+        if rec.group is None or rec.name in ours or rec.layout['primary_tileset'] != 'gTileset_General':
+            continue
+        for y in range(rec.h - 1):
+            for x in range(rec.w):
+                a, b = rec.own(x, y) & 0x3FF, rec.own(x, y + 1) & 0x3FF
+                if a in TREE_TILES or b in TREE_TILES:
+                    pairs.add((a, b))
+    return pairs
+
+
+def cut_trees(rec: MapRecord, standable: set[tuple[int, int]]) -> list[str]:
+    """Half trees the player can see: cells past the map's edge come from the neighbouring map or
+    the border filler (rec.view), where most cut trees used to be. The screen shows 7 cells to
+    each side of the player and 5 above and below, so a spot nobody can stand near is not judged."""
+    if rec.layout['primary_tileset'] != 'gTileset_General':
+        return []
+    ok, out = firered_tree_pairs(), []
+    for y in range(-1, rec.h):
+        for x in range(rec.w):
+            a, b = rec.view(x, y)[0] & 0x3FF, rec.view(x, y + 1)[0] & 0x3FF
+            # pieces of the town's own tileset (640 and up: buildings, our added tiles) are not judged
+            if ((a in TREE_TILES or b in TREE_TILES) and a < 640 and b < 640 and (a, b) not in ok and not tree_fits(a, b)
+                    and any((x + dx, y + dy) in standable for dx in range(-7, 8) for dy in range(-5, 7))):
+                out.append(f'cut tree at ({x}, {y}): tile {a:03X} above {b:03X} leaves half a tree')
+    return out
+
+
+# Lint problems that are on purpose: (map, pattern the problem text matches, why). An entry that
+# matches nothing is itself reported, so this list cannot outlive what it excuses.
+LINT_INTENDED = [
+    ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
+    ('EcruteakCity_WiseTriosRoom', r'warp [01] leads out', "one-way out, as docs/johto-status.md says: the room is reached from the Tin Tower grounds"),
+    ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
+    ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
+    ('OlivineLighthouse_[35]F', r'no other exit', "Crystal's layout: a ladder pocket reached from the floor above"),
+    ('TeamRocketBase_B2F', r'from warp 3 no other exit', "Crystal's layout: the item room is reached only by the stairs from B3F"),
+    ('GoldenrodUnderground_SwitchRooms', r'no other exit|cannot be reached',
+     'the shutters are opened by the switches (C code, special UndergroundDrawDoors), which lint cannot read'),
+    ('RadioTower_5F', r'no other exit', "Crystal's layout: the floor is two halves, each with its own stairs"),
+    ('Route46', r'cannot be reached', 'above the one-way ledges: reached from Route 45, which is not built yet'),
+]
 
 
 @functools.cache
@@ -721,6 +801,10 @@ class Grid:
                 self.elev[x, y] = b >> 12
                 # Water counts as walkable (the player may have Surf); so does a warp tile.
                 self.free[x, y] = not b & 0xC00 or (x, y) in self.warps
+        # A door or shutter some script of this map opens (setmetatile X, Y, ID, FALSE) can be passed.
+        scripts = game('data/maps', rec.name, 'scripts.inc')
+        for x, y in re.findall(r'setmetatile (\d+), (\d+), \w+, (?:FALSE|0)\b', read(scripts) if os.path.exists(scripts) else ''):
+            self.free[int(x), int(y)] = True
 
     @staticmethod
     def fires(rec: MapRecord, w: Json) -> bool:
@@ -835,9 +919,11 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         blocked = cells | {(o['x'], o['y']) for o in d.get('object_events', [])
                            if not re.search('WANDER|WALK', o.get('movement_type', ''))}
         around = {n for x, y in cells for n in g.steps(x, y) if n not in blocked}
-        if len(around) > 1 and around <= g.reach([min(around)], avoid=blocked):
-            problems.append(f'trigger {script} ({len(cells)} tile{"s" * (len(cells) > 1)}) can be walked around')
-    return problems
+        # People standing right behind the trigger are what blocks the way (sages who push you back).
+        guarded = any(n in blocked - cells for x, y in cells for n in g.steps(x, y))
+        if not guarded and len(around) > 1 and around <= g.reach([min(around)], avoid=blocked):
+            problems.append(f'trigger {script} at {sorted(cells)} can be walked around')
+    return problems + cut_trees(rec, anywhere or {p for p, f in g.free.items() if f})
 
 
 def cmd_lint(a: argparse.Namespace) -> int:
@@ -847,26 +933,23 @@ def cmd_lint(a: argparse.Namespace) -> int:
         recs = [r for r in table if r.group is not None]
     elif a.maps:
         recs = [find_map(m) for m in a.maps]
-    else:                                    # the maps this project added or changed (not FireRed's own)
-        # Last upstream FireRed commit before the first PokemonTBD change.
-        base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'
-        diff = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps'],
-                              capture_output=True, text=True)
-        if diff.returncode:
-            die(f'Cannot compare maps with FireRed baseline {base[:9]}: {diff.stderr.strip()}\n'
-                'To lint specific maps, run tools/tbd.py lint Route35 Route35_GoldenrodGate Route35_NationalParkGate')
-        changed = diff.stdout.split()
-        changed += subprocess.run(['git', '-C', GAME, 'ls-files', '--others', '--exclude-standard', 'data/maps'],
-                                  capture_output=True, text=True, check=True).stdout.split()
-        names = {p.split('/')[2] for p in changed if p.count('/') >= 3}
+    else:
+        names = project_maps()
         recs = [r for r in table if r.group is not None and r.name in names]
-    bad = 0
+    bad, used = 0, set()
     for rec in recs:
-        problems = lint_map(rec, by_id)
-        bad += len(problems)
-        for p in problems:
-            print(f'{rec.name}: {p}')
-    print(f'{bad} problem(s) in {len(recs)} map(s)')
+        for p in lint_map(rec, by_id):
+            hit = [i for i, (m, pat, _) in enumerate(LINT_INTENDED) if re.fullmatch(m, rec.name) and re.search(pat, p)]
+            used.update(hit)
+            if not hit or a.intended:
+                bad += not hit
+                print(f'{rec.name}: {p}' + (f'   [intended: {LINT_INTENDED[hit[0]][2]}]' if hit else ''))
+    names = {r.name for r in recs}
+    for i, (m, pat, _) in enumerate(LINT_INTENDED):       # only judged when its map was linted
+        if i not in used and any(re.fullmatch(m, n) for n in names):
+            bad += 1
+            print(f'LINT_INTENDED entry ({m!r}, {pat!r}) matches no problem any more: delete it from tools/tbd.py')
+    print(f'{bad} problem(s) in {len(recs)} map(s); {len(used)} kind(s) marked intended (--intended lists them)')
     return 1 if bad else 0
 
 
@@ -1070,11 +1153,12 @@ def cmd_py(argv: list[str]) -> int:
         sys.argv = ['-c'] + argv[2:]
         exec(compile(argv[1], '<tbd py -c>', 'exec'), g)
         return 0
-    if not argv:
-        die('usage: tbd.py py -c CODE | FILE [args]')
+    if not argv or argv[0] in ('-h', '--help'):
+        print('usage: tbd.py py -c CODE [args] | FILE [args] | - [args]   (- reads the script from standard input)')
+        return 0 if argv else 2
     sys.argv = list(argv)
     g = {'__name__': '__main__', '__file__': os.path.abspath(argv[0]), '__builtins__': __builtins__}
-    exec(compile(read(argv[0]), argv[0], 'exec'), g)
+    exec(compile(sys.stdin.read() if argv[0] == '-' else read(argv[0]), argv[0], 'exec'), g)
     return 0
 
 
@@ -1783,6 +1867,7 @@ def parser() -> argparse.ArgumentParser:
     m.add_argument('map')
     li = s.add_parser('lint', help='static map checks: doors, warps, exits, people on solid tiles, triggers')
     li.add_argument('maps', nargs='*', help='maps to check, or all (default: the maps this project added or changed)')
+    li.add_argument('--intended', action='store_true', help='also list the problems marked as on purpose, with the reason')
     co = s.add_parser('compare', help="a map's terrain (walk, grass, water, ledge, solid) against Crystal's, "
                                       'differences marked on a render')
     co.add_argument('map')
@@ -1847,7 +1932,7 @@ def parser() -> argparse.ArgumentParser:
     est.add_argument('--vars', help='every saved var whose name matches this regex')
     est.add_argument('--json', action='store_true')
 
-    for name, fn in PASSTHROUGH.items():
+    for name, (fn, _) in PASSTHROUGH.items():
         s.add_parser(name, help=f'({fn.__name__}; arguments pass through)', add_help=False)
     s.add_parser('gen', help='run a generator: gen list | gen NAME [args] | gen all', add_help=False)
     s.add_parser('py', help='run Python with `import tbd` giving this file\'s functions', add_help=False)
@@ -1874,7 +1959,11 @@ def main(argv: list[str]) -> int:
     sys.stdout.reconfigure(line_buffering=True)   # show progress lines as they happen, even through a pipe
     try:
         if argv and argv[0] in PASSTHROUGH:
-            return PASSTHROUGH[argv[0]](argv[1:]) or 0
+            fn, least = PASSTHROUGH[argv[0]]
+            if least is not None and (len(argv) - 1 < least or argv[1] in ('-h', '--help')):
+                print(inspect.cleandoc(fn.__doc__))
+                return 0 if argv[1:2] in (['-h'], ['--help']) else 2
+            return fn(argv[1:]) or 0
         if argv and argv[0] == 'gen':
             return cmd_gen(argv[1:])
         if argv and argv[0] == 'py':
@@ -2856,14 +2945,15 @@ def cmd_seams(argv: Sequence[str] = ()) -> None:
 # ---------------------------------------------------------------------------------------------
 # Command tables (after every function they name)
 
-# Subcommands that hand their arguments straight to a tool function.
+# Subcommands that hand their arguments straight to a tool function, with the fewest arguments
+# each needs: given fewer, or -h, the function's docstring is printed. None: it parses its own.
 PASSTHROUGH = {
-    'encounters': cmd_encounters,
-    'render': cmd_render,
-    'render-crystal': cmd_render_crystal,
-    'metatiles': cmd_metatiles,
-    'seams': cmd_seams,
-    'music': lambda argv: importlib.import_module('crystal_music').cmd_music(argv),
+    'encounters': (cmd_encounters, 3),
+    'render': (cmd_render, None),
+    'render-crystal': (cmd_render_crystal, 5),
+    'metatiles': (cmd_metatiles, 3),
+    'seams': (cmd_seams, None),
+    'music': (lambda argv: importlib.import_module('crystal_music').cmd_music(argv), None),
 }
 
 # `gen NAME` generators, in `gen all` order: tilesets first, then maps, then art. Each is the

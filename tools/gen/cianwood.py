@@ -49,9 +49,8 @@ SEA_BORDER = [0x12B | SOLID] * 4
 
 
 def write(mp: SeaMap, name: str, lid: str) -> None:
+    mp.check()
     write_layout_bins(name, mp.m, SEA_BORDER)
-    for w in mp.warnings:
-        print('WARNING', w)
     print('wrote', name, mp.W, 'x', mp.H)
     layouts_json_upsert([layout_entry(name, lid, mp.m, 'gTileset_General', 'gTileset_ViridianCity')])
 

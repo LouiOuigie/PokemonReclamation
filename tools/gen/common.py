@@ -95,6 +95,7 @@ class Map:
             assert len(r) == self.W, ('row length', i, len(r))
         self.pathlike = set()
         self.warnings = []
+        self.stamped = set()     # cells a building was stamped over
         self.m = None
 
     def at(self, x: int, y: int, outside: str = 'T') -> str:
@@ -216,11 +217,20 @@ class Map:
         for j in range(h):
             for i in range(w):
                 self.m[y + j][x + i] = src[sy + j][sx + i]
+                self.stamped.add((x + i, y + j))
+
+    def check(self) -> None:
+        """Stop if the plan has a spot FireRed's tiles can't draw cleanly. These used to be printed
+        and ignored, and reached play-tests as missing shorelines. Water above a stamped building
+        is fine: the building hides where the lip would be."""
+        bad = [w for w in self.warnings
+               if not (w[0] == 'water above non-grass' and (w[1], w[2] + 1) in self.stamped)]
+        if bad:
+            raise SystemExit(f'the map plan needs fixing at (problem, x, y): {bad}')
 
     def write(self, name: str) -> None:
+        self.check()
         out = write_layout_bins(name, self.m, TREE_BORDER)
-        for w in self.warnings:
-            print('WARNING', w)
         print('wrote', out, self.W, 'x', self.H)
 
 

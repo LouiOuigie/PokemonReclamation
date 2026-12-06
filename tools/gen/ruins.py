@@ -241,8 +241,7 @@ def outside() -> list[list[int]]:
     mp.stamp(load('Route5', 48), 22, 33, 6, 7, *NORTH_GATE)
     for x, y in OSIGNS:
         mp.m[y][x] = 0x002 | SOLID
-    for w in mp.warnings:
-        print('WARNING', w)
+    mp.check()
     return mp.m
 
 
