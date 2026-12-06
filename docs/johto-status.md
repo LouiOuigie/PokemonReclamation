@@ -31,7 +31,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The warehouse's way out (17,2) leads up into the Department Store's 1F entrance (one way): Crystal's Department Store B1F is not built.
 - Route 44: the man on Mahogany's east road leaves once the tower is cleared, but the road ends at the map's edge until Route 44 is built.
 - Left out for now (no Pokégear, BLUE CARD or LUCKY NUMBER show): the radio quiz, the Lucky Number man, BUENA and her prize desk, DJ MARY's PINK BOW (not in Gen 3), the bargain merchant and the haircut brothers. Crystal's hidden items in the Underground are left out (no hidden-item flags left).
-- Burglars use FireRed's MAN overworld sprite, Super Nerds the BOY sprite; the executives and Max use the grunt sprites, the false DIRECTOR the GENTLEMAN.
+- Burglars use FireRed's MAN overworld sprite, Super Nerds the BOY sprite; the executives use the grunt sprites, Max his own (ADR 0010), the false DIRECTOR the GENTLEMAN.
 
 ## Mahogany's souvenir shop, Team Rocket's hideout, HM09 and Pryce's Gym (built 2026-12-05)
 
@@ -310,7 +310,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Max sends the ace (highest level) last; the switch AI holds it back while another of his Pokémon stands.
 - Refusals (#29): 30% + 12% per Max Pokémon fainted, the ace 90%, each with its own line pointing at the player (`REFUSAL_PERCENT_*` in `src/theft.c`). The project owner play-tested this tuning and it felt right (2026-12-06).
 - After the win the lockout ends: the Stolen Party goes to the first free PC slots, the Sealed boxes, bag, TMs and money come back.
-- Placeholders: Max's sprite (a Rocket Grunt), the room and its music, the refusal lines' wording. Not checked: losing and retrying.
+- Placeholders: the room and its music, the refusal lines' wording. Not checked: losing and retrying.
 - Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (47-54, RED GYARADOS), eight Johto badges, in front of Max.
 
 ## Johto battle portraits and Executive Max's look (2026-12-06)
