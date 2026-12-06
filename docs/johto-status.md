@@ -308,10 +308,10 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 - A test room only (ReclamationRoom: Lost Cave's room with Victory Road's music), not its place in the story: the battle with Max (TRAINER_EXECUTIVE_MAX_RECLAMATION) against the Stolen Party, ADR 0006.
 - Max sends the ace (highest level) last; the switch AI holds it back while another of his Pokémon stands.
-- Refusals (#29): 30% + 12% per Max Pokémon fainted, the ace 90%, each with its own line pointing at the player (`REFUSAL_PERCENT_*` in `src/theft.c`). The project owner play-tested this tuning and it felt right (2026-12-06).
+- Refusals (#29): 10% + 5% per Max Pokémon fainted, the ace 40%, each with its own line pointing at the player (`REFUSAL_PERCENT_*` in `src/theft.c`). Tuned with `tools/reclamation_trials.py` (20 fights played by a script) so that a level-60 Johto team without items wins about one in three; with many healing items the player wins almost always (ADR 0006).
 - After the win the lockout ends: the Stolen Party goes to the first free PC slots, the Sealed boxes, bag, TMs and money come back.
 - Placeholders: the room and its music, the refusal lines' wording. Not checked: losing and retrying.
-- Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (47-54, RED GYARADOS), eight Johto badges, in front of Max.
+- Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (57-64, trained EVs, RED GYARADOS), eight Johto badges, in front of Max.
 
 ## Johto battle portraits and Executive Max's look (2026-12-06)
 
