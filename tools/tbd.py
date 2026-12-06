@@ -922,10 +922,14 @@ def cmd_lint(a: argparse.Namespace) -> int:
     elif a.maps:
         recs = [find_map(m) for m in a.maps]
     else:                                    # the maps this project added or changed (not FireRed's own)
-        base = subprocess.run(['git', '-C', GAME, 'merge-base', 'HEAD', 'origin/master'],
-                              capture_output=True, text=True, check=True).stdout.strip()
-        changed = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps'],
-                                 capture_output=True, text=True, check=True).stdout.split()
+        # Last upstream FireRed commit before the first PokemonTBD change.
+        base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'
+        diff = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps'],
+                              capture_output=True, text=True)
+        if diff.returncode:
+            die(f'Cannot compare maps with FireRed baseline {base[:9]}: {diff.stderr.strip()}\n'
+                'To lint specific maps, run tools/tbd.py lint Route35 Route35_GoldenrodGate Route35_NationalParkGate')
+        changed = diff.stdout.split()
         changed += subprocess.run(['git', '-C', GAME, 'ls-files', '--others', '--exclude-standard', 'data/maps'],
                                   capture_output=True, text=True, check=True).stdout.split()
         names = {p.split('/')[2] for p in changed if p.count('/') >= 3}
