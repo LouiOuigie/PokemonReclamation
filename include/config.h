@@ -9,8 +9,8 @@
 // Both must stay commented out for releases.
 //
 // DEBUG_START_AT_SENDOFF: Summons already received; start at Vermilion harbour
-//   facing Oak, with a level-100 party, items, money and a few boxed Pokemon,
-//   so the Send-off and the Theft can be tested.
+//   facing Oak, with the test team (ADR 0006), items, money and a few boxed
+//   Pokemon, so the Send-off and the Theft can be tested.
 //#define DEBUG_START_AT_SENDOFF
 // DEBUG_START_AT_VIOLET_CITY: the egg delivered and Silver met; start outside
 //   Violet City's Pokemon Center with a level-12 Cyndaquil and a Pidgey, to
@@ -47,6 +47,10 @@
 // and HM01; start at Ecruteak's east edge, team at about Route 42's and the Lake of Rage's levels
 // (TYPHLOSION knows CUT).
 //#define DEBUG_START_AT_ROUTE_42
+// DEBUG_START_AT_RECLAMATION: the test team stolen (with items, money and boxed Pokemon), the
+// Johto test team (TYPHLOSION, the RED GYARADOS) and eight Johto badges; start facing Executive
+// Max in a stand-in room for the Reclamation.
+//#define DEBUG_START_AT_RECLAMATION
 
 // DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,
 // RED SCALE, Lance asked for help); start in Mahogany outside the souvenir shop, where Lance waits,
@@ -77,7 +81,7 @@
 #define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
 #endif
 
-#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 

@@ -384,8 +384,12 @@
 #define STRINGID_TRAINER1WINTEXT 383
 #define STRINGID_TRAINER1MON2COMEBACK 384
 #define STRINGID_TRAINER1MON1AND2COMEBACK 385
+#define STRINGID_STOLENMONLOOKSATPLAYER 386
+#define STRINGID_STOLENMONWONTATTACKPLAYER 387
+#define STRINGID_STOLENMONIGNORESMAX 388
+#define STRINGID_STOLENACEFIGHTSFORPLAYER 389
 
-#define BATTLESTRINGS_COUNT     386
+#define BATTLESTRINGS_COUNT     390
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,
@@ -546,6 +550,13 @@
 #define B_MSG_TURNED_AWAY        2
 #define B_MSG_PRETEND_NOT_NOTICE 3
 #define NUM_LOAF_STRINGS         4 // For randomly selecting a disobey string
+
+// gStolenMonRefusalStringIds: the Stolen Party refusing Max at the Reclamation,
+// from the first doubt to the ace's pride (StolenMonRefusesMax).
+#define B_MSG_STOLEN_LOOKS_AT_PLAYER      0
+#define B_MSG_STOLEN_WONT_ATTACK_PLAYER   1
+#define B_MSG_STOLEN_IGNORES_MAX          2
+#define B_MSG_STOLEN_ACE_FIGHTS_FOR_PLAYER 3
 
 // gSafariGetNearStringIds
 #define B_MSG_CREPT_CLOSER    0

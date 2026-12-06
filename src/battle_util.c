@@ -1,4 +1,5 @@
 #include "global.h"
+#include "theft.h"
 #include "item.h"
 #include "text.h"
 #include "util.h"
@@ -3149,7 +3150,12 @@ u8 IsMonDisobedient(void)
     if ((gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_POKEDUDE)))
         return 0;
     if (GetBattlerSide(gBattlerAttacker) == B_SIDE_OPPONENT)
-        return 0;
+    {
+        if (!StolenMonRefusesMax())
+            return 0;
+        gBattlescriptCurrInstr = BattleScript_StolenMonRefuses;
+        return 1;
+    }
 
     if (IsBattlerModernFatefulEncounter(gBattlerAttacker)) // only false if illegal Mew or Deoxys
     {

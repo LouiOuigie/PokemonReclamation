@@ -364,6 +364,10 @@ static const u8 sText_ButNoPPLeft[] = _("But there was no PP left\nfor the move!
 static const u8 sText_PkmnIgnoresAsleep[] = _("{B_ATK_NAME_WITH_PREFIX} ignored\norders while asleep!");
 static const u8 sText_PkmnIgnoredOrders[] = _("{B_ATK_NAME_WITH_PREFIX} ignored\norders!");
 static const u8 sText_PkmnBeganToNap[] = _("{B_ATK_NAME_WITH_PREFIX} began to nap!");
+static const u8 sText_StolenMonLooksAtPlayer[] = _("{B_OPPONENT_MON1_NAME} looked over\nat {B_PLAYER_NAME}…");
+static const u8 sText_StolenMonWontAttackPlayer[] = _("{B_OPPONENT_MON1_NAME} hesitated.\nIt won't attack {B_PLAYER_NAME}!");
+static const u8 sText_StolenMonIgnoresMax[] = _("{B_OPPONENT_MON1_NAME} ignored\n{B_TRAINER1_NAME}'s order!");
+static const u8 sText_StolenAceFightsForPlayer[] = _("{B_OPPONENT_MON1_NAME} remembers\nwho it fights for!");
 static const u8 sText_PkmnLoafing[] = _("{B_ATK_NAME_WITH_PREFIX} is\nloafing around!");
 static const u8 sText_PkmnWontObey[] = _("{B_ATK_NAME_WITH_PREFIX} won't\nobey!");
 static const u8 sText_PkmnTurnedAway[] = _("{B_ATK_NAME_WITH_PREFIX} turned away!");
@@ -889,7 +893,11 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_TRAINER1MON1COMEBACK - BATTLESTRINGS_TABLE_START]          = sText_Trainer1RecallPkmn1,
     [STRINGID_TRAINER1WINTEXT - BATTLESTRINGS_TABLE_START]               = sText_Trainer1WinText,
     [STRINGID_TRAINER1MON2COMEBACK - BATTLESTRINGS_TABLE_START]          = sText_Trainer1RecallPkmn2,
-    [STRINGID_TRAINER1MON1AND2COMEBACK - BATTLESTRINGS_TABLE_START]      = sText_Trainer1RecallBoth
+    [STRINGID_TRAINER1MON1AND2COMEBACK - BATTLESTRINGS_TABLE_START]      = sText_Trainer1RecallBoth,
+    [STRINGID_STOLENMONLOOKSATPLAYER - BATTLESTRINGS_TABLE_START]        = sText_StolenMonLooksAtPlayer,
+    [STRINGID_STOLENMONWONTATTACKPLAYER - BATTLESTRINGS_TABLE_START]     = sText_StolenMonWontAttackPlayer,
+    [STRINGID_STOLENMONIGNORESMAX - BATTLESTRINGS_TABLE_START]           = sText_StolenMonIgnoresMax,
+    [STRINGID_STOLENACEFIGHTSFORPLAYER - BATTLESTRINGS_TABLE_START]      = sText_StolenAceFightsForPlayer
 };
 
 const u16 gMissStringIds[] =
@@ -1184,6 +1192,14 @@ const u16 gInobedientStringIds[] =
     [B_MSG_WONT_OBEY]          = STRINGID_PKMNWONTOBEY,
     [B_MSG_TURNED_AWAY]        = STRINGID_PKMNTURNEDAWAY,
     [B_MSG_PRETEND_NOT_NOTICE] = STRINGID_PKMNPRETENDNOTNOTICE
+};
+
+const u16 gStolenMonRefusalStringIds[] =
+{
+    [B_MSG_STOLEN_LOOKS_AT_PLAYER]       = STRINGID_STOLENMONLOOKSATPLAYER,
+    [B_MSG_STOLEN_WONT_ATTACK_PLAYER]    = STRINGID_STOLENMONWONTATTACKPLAYER,
+    [B_MSG_STOLEN_IGNORES_MAX]           = STRINGID_STOLENMONIGNORESMAX,
+    [B_MSG_STOLEN_ACE_FIGHTS_FOR_PLAYER] = STRINGID_STOLENACEFIGHTSFORPLAYER
 };
 
 const u16 gSafariReactionStringIds[NUM_SAFARI_REACTIONS] =

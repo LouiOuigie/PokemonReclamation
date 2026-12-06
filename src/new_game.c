@@ -121,18 +121,44 @@ void ResetMenuAndMonGlobals(void)
 
 #ifdef DEBUG_START
 #define DEBUG_OWNED_COUNT 80
-#ifdef DEBUG_START_AT_SENDOFF
-#define DEBUG_PARTY_LEVEL 100
-#else
-#define DEBUG_PARTY_LEVEL 70
-#endif
+
+// The Send-off's test team (ADR 0006): the party the Theft takes in every debug
+// start. A real playthrough uses the player's own team; nothing may assume this one.
+struct DebugMon
+{
+    u16 species;
+    u8 level;
+    u8 nickname[POKEMON_NAME_LENGTH + 1];
+    u16 moves[MAX_MON_MOVES];
+};
+
+static const struct DebugMon sDebugParty[PARTY_SIZE] = {
+    {SPECIES_CHARIZARD, 74, _("BLAZE"),  {MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE}},
+    {SPECIES_LAPRAS,    70, _("NESSIE"), {MOVE_SURF, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_CONFUSE_RAY}},
+    {SPECIES_SNORLAX,   69, _("LAZLO"),  {MOVE_BODY_SLAM, MOVE_HYPER_BEAM, MOVE_SHADOW_BALL, MOVE_REST}},
+    {SPECIES_JOLTEON,   68, _("SPARKY"), {MOVE_THUNDERBOLT, MOVE_PIN_MISSILE, MOVE_DOUBLE_KICK, MOVE_QUICK_ATTACK}},
+    {SPECIES_NIDOKING,  68, _("REX"),    {MOVE_MEGAHORN, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_DOUBLE_KICK}},
+    {SPECIES_DRAGONITE, 66, _("SKY"),    {MOVE_OUTRAGE, MOVE_FLY, MOVE_ICE_BEAM, MOVE_THUNDER_WAVE}},
+};
+
+static void DebugGiveMon(u16 species, u8 level, const u8 *nickname, const u16 *moves, bool8 shiny)
+{
+    struct Pokemon mon;
+    u32 i;
+    // Shiny when the personality's halves XOR to the trainer ID's.
+    u32 otId = T1_READ_32(gSaveBlock2Ptr->playerTrainerId);
+    u32 personality = (otId >> 16) ^ (otId & 0xFFFF);
+
+    CreateMon(&mon, species, level, 31, shiny, personality, OT_ID_PLAYER_ID, 0);
+    if (nickname != NULL)
+        SetMonData(&mon, MON_DATA_NICKNAME, nickname);
+    for (i = 0; moves != NULL && i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(&mon, moves[i], i);
+    GiveMonToPlayer(&mon);
+}
 
 static void DebugSetUpSummonsState(void)
 {
-    static const u16 sParty[PARTY_SIZE] = {
-        SPECIES_CHARIZARD, SPECIES_SNORLAX, SPECIES_LAPRAS,
-        SPECIES_ALAKAZAM, SPECIES_JOLTEON, SPECIES_DRAGONITE,
-    };
     u16 i;
     struct Pokemon mon;
 
@@ -167,15 +193,7 @@ static void DebugSetUpSummonsState(void)
     }
 
     for (i = 0; i < PARTY_SIZE; i++)
-    {
-        CreateMon(&mon, sParty[i], DEBUG_PARTY_LEVEL, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-        if (sParty[i] == SPECIES_DRAGONITE)
-            SetMonMoveSlot(&mon, MOVE_FLY, 1);
-#ifdef DEBUG_START_AT_SENDOFF
-        SetMonMoveSlot(&mon, MOVE_RETURN, 0); // mashing A wins the Send-off
-#endif
-        GiveMonToPlayer(&mon);
-    }
+        DebugGiveMon(sDebugParty[i].species, sDebugParty[i].level, sDebugParty[i].nickname, sDebugParty[i].moves, FALSE);
 
 #ifdef DEBUG_START_AT_SENDOFF
     {
@@ -200,6 +218,49 @@ static void DebugSetUpSummonsState(void)
             gPokemonStoragePtr->boxes[sBoxed[i][1]][sBoxed[i][2]] = mon.box;
         }
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
+        WarpIntoMap();
+    }
+#elif defined(DEBUG_START_AT_RECLAMATION)
+    {
+        // As just before the Reclamation (ADR 0006): the test team stolen with a
+        // bag, money and boxed Pokemon to return, the Johto test team, eight
+        // Johto badges. Max waits in a stand-in room.
+        static const u16 sBoxed[] = {SPECIES_PIDGEY, SPECIES_RATTATA, SPECIES_ZUBAT};
+        static const u16 sTyphlosionMoves[] = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK, MOVE_SWIFT};
+        static const u16 sAmpharosMoves[] = {MOVE_THUNDERBOLT, MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE};
+        static const u16 sGyaradosMoves[] = {MOVE_WATERFALL, MOVE_ICE_BEAM, MOVE_DRAGON_RAGE, MOVE_THRASH};
+        static const u16 sPiloswineMoves[] = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_TAKE_DOWN, MOVE_MIST};
+        static const u16 sSudowoodoMoves[] = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_LOW_KICK, MOVE_MIMIC};
+        static const u16 sNoctowlMoves[] = {MOVE_PSYCHIC, MOVE_HYPNOSIS, MOVE_PECK, MOVE_AERIAL_ACE};
+
+        FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+        AddBagItem(ITEM_POTION, 5);
+        AddBagItem(ITEM_ULTRA_BALL, 10);
+        AddBagItem(ITEM_ORAN_BERRY, 3);
+        AddBagItem(ITEM_TM26, 1);
+        AddBagItem(ITEM_BICYCLE, 1); // a key item: the Theft leaves it
+        SetMoney(&gSaveBlock1Ptr->money, 50000);
+        for (i = 0; i < ARRAY_COUNT(sBoxed); i++)
+        {
+            CreateMon(&mon, sBoxed[i], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+            gPokemonStoragePtr->boxes[0][i] = mon.box;
+        }
+        TheftTakeEverything();
+
+        DebugGiveMon(SPECIES_TYPHLOSION, 54, NULL, sTyphlosionMoves, FALSE);
+        DebugGiveMon(SPECIES_AMPHAROS, 51, NULL, sAmpharosMoves, FALSE);
+        DebugGiveMon(SPECIES_GYARADOS, 50, NULL, sGyaradosMoves, TRUE); // the RED GYARADOS
+        DebugGiveMon(SPECIES_PILOSWINE, 49, NULL, sPiloswineMoves, FALSE);
+        DebugGiveMon(SPECIES_SUDOWOODO, 48, NULL, sSudowoodoMoves, FALSE);
+        DebugGiveMon(SPECIES_NOCTOWL, 47, NULL, sNoctowlMoves, FALSE);
+        FlagSet(FLAG_SYS_POKEMON_GET);
+        AddBagItem(ITEM_HYPER_POTION, 10);
+        AddBagItem(ITEM_FULL_RESTORE, 5);
+        AddBagItem(ITEM_REVIVE, 5);
+        for (i = FLAG_JOHTO_BADGE01_GET; i <= FLAG_JOHTO_BADGE08_GET; i++)
+            FlagSet(i);
+        SetLastHealLocationWarp(HEAL_LOCATION_MAHOGANY_TOWN);
+        SetWarpDestination(MAP_GROUP(MAP_RECLAMATION_ROOM), MAP_NUM(MAP_RECLAMATION_ROOM), WARP_ID_NONE, 5, 5);
         WarpIntoMap();
     }
 #elif defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)

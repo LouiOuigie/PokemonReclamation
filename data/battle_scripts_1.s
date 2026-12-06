@@ -4191,6 +4191,13 @@ BattleScript_MoveUsedLoafingAround::
 	moveendto MOVEEND_NEXT_TARGET
 	end
 
+@ The Reclamation: a Stolen Party Pokemon refuses Max (StolenMonRefusesMax).
+BattleScript_StolenMonRefuses::
+	printfromtable gStolenMonRefusalStringIds
+	waitmessage B_WAIT_TIME_LONG
+	moveendto MOVEEND_NEXT_TARGET
+	end
+
 BattleScript_IgnoresAndFallsAsleep::
 	printstring STRINGID_PKMNBEGANTONAP
 	waitmessage B_WAIT_TIME_LONG

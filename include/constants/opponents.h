@@ -1038,7 +1038,8 @@
 #define TRAINER_BOARDER_DOUGLAS                          983
 #define TRAINER_LEADER_PRYCE                             984
 
-#define NUM_TRAINERS                             985
+#define TRAINER_EXECUTIVE_MAX_RECLAMATION                985
+#define NUM_TRAINERS                             986
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

@@ -3,6 +3,7 @@
 #include "battle_anim.h"
 #include "battle_controllers.h"
 #include "random.h"
+#include "theft.h"
 #include "util.h"
 #include "constants/abilities.h"
 #include "constants/item_effects.h"
@@ -434,6 +435,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
     s32 i, j;
     u8 invalidMons;
     u16 move;
+    u8 heldBack = StolenPartyHeldBackMon();
 
     if (*(gBattleStruct->monToSwitchIntoId + gActiveBattler) != PARTY_SIZE)
         return *(gBattleStruct->monToSwitchIntoId + gActiveBattler);
@@ -467,6 +469,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
             if (species != SPECIES_NONE
                 && GetMonData(&gEnemyParty[i], MON_DATA_HP) != 0
                 && !(gBitTable[i] & invalidMons)
+                && i != heldBack
                 && gBattlerPartyIndexes[battlerIn1] != i
                 && gBattlerPartyIndexes[battlerIn2] != i
                 && i != *(gBattleStruct->monToSwitchIntoId + battlerIn1)
@@ -519,6 +522,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
     {
         if (((u16)(GetMonData(&gEnemyParty[i], MON_DATA_SPECIES)) == SPECIES_NONE)
          || (GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
+         || i == heldBack
          || (gBattlerPartyIndexes[battlerIn1] == i)
          || (gBattlerPartyIndexes[battlerIn2] == i)
          || (i == *(gBattleStruct->monToSwitchIntoId + battlerIn1))

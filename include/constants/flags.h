@@ -1003,7 +1003,7 @@
 #define FLAG_0x3CD               0x3CD
 #define FLAG_0x3CE               0x3CE
 #define FLAG_0x3CF               0x3CF
-#define FLAG_0x3D0               0x3D0
+#define FLAG_HIDE_RECLAMATION_MAX 0x3D0 // the Reclamation test room (DEBUG_START_AT_RECLAMATION)
 #define FLAG_0x3D1               0x3D1
 #define FLAG_0x3D2               0x3D2
 #define FLAG_0x3D3               0x3D3
