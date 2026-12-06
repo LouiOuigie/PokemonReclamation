@@ -38,7 +38,7 @@ _Avoid_: Oak fight, gate battle, test
 ### The Rocket plot
 
 **Theft**:
-The event on the way to Johto in which Team Rocket takes the player's party, bag items (key items stay) and most of their money, and seals the PC boxes holding their Kanto Pokémon. The PC itself stays usable for Johto Pokémon.
+The event on the way to Johto in which Team Rocket takes the player's party, bag items (key items stay; TMs and HMs go, the project owner 2026-12-06: the Champion does not keep his HMs for now, issue #31) and most of their money, and seals the PC boxes holding their Kanto Pokémon. The PC itself stays usable for Johto Pokémon.
 _Avoid_: Robbery, heist, wipe, reset
 
 **Executive Max**:

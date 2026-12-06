@@ -310,7 +310,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Max sends the ace (highest level) last; the switch AI holds it back while another of his Pokémon stands.
 - Refusals (#29): 10% + 5% per Max Pokémon fainted, the ace 80%, each with its own line pointing at the player (`REFUSAL_PERCENT_*` in `src/theft.c`). Max carries two FULL RESTOREs and a REVIVE (the trainer AI can now revive). If the ace is out while another of his Pokémon can still fight, its first refusal makes Max call it back with an angry line. `tools/reclamation_trials.py` plays the fight 20 times: the level-60 Johto team won 5 of 20 without items and 20 of 20 with the debug start's bag (ADR 0006).
 - After the win the lockout ends: the Stolen Party goes to the first free PC slots, the Sealed boxes, bag, TMs and money come back.
-- Placeholders: the room and its music, the refusal lines' wording. Not checked: losing and retrying.
+- Placeholders: the room and its music, the refusal lines' wording. Losing leaves the player in the room, the team healed, Max still there and the Lockout on, so they can try again (checked 2026-12-06).
 - Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (57-64, trained EVs, RED GYARADOS), eight Johto badges, in front of Max.
 
 ## Johto battle portraits and Executive Max's look (2026-12-06)
