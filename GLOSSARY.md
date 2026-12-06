@@ -52,8 +52,12 @@ _Avoid_: Original team, old party, Kanto team
 The period between the Theft and the Reclamation, during which the player's pre-Theft Pokémon and items are unavailable and Kanto cannot be reached.
 _Avoid_: Stranding, lock
 
+**Johto League**:
+The Elite Four and Champion at the Indigo Plateau that end the Johto campaign: Will, Dori, Andrew, Karen and Champion Silver (ADR 0009). The Reclamation follows it.
+_Avoid_: Indigo League, Johto Elite Four (for the whole League)
+
 **Reclamation**:
-The battle at the end of Victory Road against Executive Max, who uses the Stolen Party at its real levels; winning it ends the Lockout (see ADR 0006).
+The battle against Executive Max after the player wins the Johto League, in which Max uses the Stolen Party at its real levels; winning it ends the Lockout (see ADR 0006 and ADR 0009).
 _Avoid_: Final Rocket battle, rematch, recovery
 
 **Sealed boxes**:

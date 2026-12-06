@@ -275,6 +275,15 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The PC is switched off only if every box was sealed.
 - The Reclamation's design is ADR 0006.
 
+## The Reclamation (test build 2026-12-06)
+
+- A test room only (ReclamationRoom: Lost Cave's room with Victory Road's music), not its place in the story: the battle with Max (TRAINER_EXECUTIVE_MAX_RECLAMATION) against the Stolen Party, ADR 0006.
+- Max sends the ace (highest level) last; the switch AI holds it back while another of his Pokémon stands.
+- Refusals (#29): 30% + 12% per Max Pokémon fainted, the ace 90%, each with its own line pointing at the player (`REFUSAL_PERCENT_*` in `src/theft.c`). The project owner play-tested this tuning and it felt right (2026-12-06).
+- After the win the lockout ends: the Stolen Party goes to the first free PC slots, the Sealed boxes, bag, TMs and money come back.
+- Placeholders: Max's sprite (a Rocket Grunt), the room and its music, the refusal lines' wording. Not checked: losing and retrying.
+- Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (47-54, RED GYARADOS), eight Johto badges, in front of Max.
+
 ## Still open, everywhere
 
 - Johto badges are not shown on the trainer card.

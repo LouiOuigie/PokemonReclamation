@@ -1,0 +1,208 @@
+# The Reclamation (ADR 0006, issue #27): Executive Max fights with the Stolen Party (the test team,
+# BLAZE the ace sent last); winning returns the team to the PC, the bag and the money, and opens
+# the sealed boxes.
+# Run:  tools/tbd.py emu run reclamation --script tools/scenarios/reclamation.txt --no-save --sheet --video
+# Expect:
+#   - the debug start stands in the stand-in room (5,5), Max at (5,3); the party is the Johto test
+#     team (TYPHLOSION 54 ... the shiny GYARADOS 50); money 3000.
+#   - the player switches TYPHLOSION and AMPHAROS a few times before each knockout, so Max's
+#     POKEMON get turns: they refuse him more and more ("looked over at", "won't attack",
+#     "ignored MAX's order", the ace "remembers who it fights for"), else their moves do nothing
+#     (FLAG_CHEAT_NO_DAMAGE).
+#   - Max's POKEMON come in party order with CHARIZARD (BLAZE, the highest level) last:
+#     LAPRAS, SNORLAX, JOLTEON, NIDOKING, DRAGONITE, CHARIZARD (species 131, 143, 135, 34, 149, 6).
+#   - after the win: Max gone (FLAG_HIDE_RECLAMATION_MAX), the fanfare, money 50000,
+#     FLAG_LOCKOUT_ACTIVE clear, the Johto team still in the party.
+#   - the PC (Mahogany's Pokemon Center) shows box 1 with the Kanto boxed POKEMON and the test team.
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+state
+flag FLAG_LOCKOUT_ACTIVE
+shot
+clip
+# Max (5,3), from below. Fixed random seed, so the refusals come out the same each run.
+walk up 1
+w32 gRngValue 0x7
+press UP 2 10
+press A 4 40
+mash B 8 40
+# Max's POKEMON 1: two turns to act, then knocked out.
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+r16 gBattleMons+0x58
+frames 30
+press A 4 20
+wait move-menu 300
+frames 20
+press A 4 20
+mash B 10 30
+# Max's POKEMON 2: two turns to act, then knocked out.
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+r16 gBattleMons+0x58
+frames 30
+press A 4 20
+wait move-menu 300
+frames 20
+press A 4 20
+mash B 10 30
+# Max's POKEMON 3: two turns to act, then knocked out.
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+r16 gBattleMons+0x58
+frames 30
+press A 4 20
+wait move-menu 300
+frames 20
+press A 4 20
+mash B 10 30
+# Max's POKEMON 4: two turns to act, then knocked out.
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+r16 gBattleMons+0x58
+frames 30
+press A 4 20
+wait move-menu 300
+frames 20
+press A 4 20
+mash B 10 30
+# Max's POKEMON 5: two turns to act, then knocked out.
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+r16 gBattleMons+0x58
+frames 30
+press A 4 20
+wait move-menu 300
+frames 20
+press A 4 20
+mash B 10 30
+# Max's POKEMON 6 (the ace): four turns to act, then knocked out.
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+frames 30
+press DOWN 4 10
+press A 4 60
+frames 40
+press DOWN 8 30
+press A 4 30
+press A 4 30
+wait battle-menu 3000
+r16 gBattleMons+0x58
+frames 30
+press A 4 20
+wait move-menu 300
+frames 20
+press A 4 20
+mash B 10 30
+mash B 30 30
+frames 300
+shot
+mash B 20 40
+frames 60
+shot
+mash B 20 40
+frames 200
+shot
+clip end
+state
+flag FLAG_LOCKOUT_ACTIVE
+flag FLAG_HIDE_RECLAMATION_MAX
