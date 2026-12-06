@@ -198,10 +198,12 @@ u8 StolenPartyHeldBackMon(void)
 
 // The Stolen Party resists Max (ADR 0006): each time one of its Pokemon is
 // ordered to move it may refuse, more often the more of Max's Pokemon are
-// already down, and the ace (sent out last) most of all. Tune here (#29).
-#define REFUSAL_PERCENT_FIRST   30 // Max's first Pokemon
-#define REFUSAL_PERCENT_PER_KO  12 // added for each of Max's fainted Pokemon
-#define REFUSAL_PERCENT_ACE     90
+// already down, and the ace (sent out last) most of all. Tuned (#29) with
+// tools/reclamation_trials.py: a Johto team around level 60 that uses no items
+// wins about one fight in three (7 of 20); refusing never, it won none of 20.
+#define REFUSAL_PERCENT_FIRST   10 // Max's first Pokemon
+#define REFUSAL_PERCENT_PER_KO  5  // added for each of Max's fainted Pokemon
+#define REFUSAL_PERCENT_ACE     40
 
 // TRUE if the attacking Pokemon refuses; MULTISTRING_CHOOSER then picks its
 // line, which moves from doubt to pride as the battle goes on.

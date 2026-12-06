@@ -145,6 +145,7 @@ static void DebugGiveMon(u16 species, u8 level, const u8 *nickname, const u16 *m
 {
     struct Pokemon mon;
     u32 i;
+    u8 ev = 85;
     // Shiny when the personality's halves XOR to the trainer ID's.
     u32 otId = T1_READ_32(gSaveBlock2Ptr->playerTrainerId);
     u32 personality = (otId >> 16) ^ (otId & 0xFFFF);
@@ -154,6 +155,11 @@ static void DebugGiveMon(u16 species, u8 level, const u8 *nickname, const u16 *m
         SetMonData(&mon, MON_DATA_NICKNAME, nickname);
     for (i = 0; moves != NULL && i < MAX_MON_MOVES; i++)
         SetMonMoveSlot(&mon, moves[i], i);
+    // Trained like a team that was played with: by these levels a POKeMON has long reached the
+    // 510-EV cap, spread over what it happened to fight (85 in each stat here).
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(&mon, MON_DATA_HP_EV + i, &ev);
+    CalculateMonStats(&mon);
     GiveMonToPlayer(&mon);
 }
 
@@ -247,12 +253,12 @@ static void DebugSetUpSummonsState(void)
         }
         TheftTakeEverything();
 
-        DebugGiveMon(SPECIES_TYPHLOSION, 54, NULL, sTyphlosionMoves, FALSE);
-        DebugGiveMon(SPECIES_AMPHAROS, 51, NULL, sAmpharosMoves, FALSE);
-        DebugGiveMon(SPECIES_GYARADOS, 50, NULL, sGyaradosMoves, TRUE); // the RED GYARADOS
-        DebugGiveMon(SPECIES_PILOSWINE, 49, NULL, sPiloswineMoves, FALSE);
-        DebugGiveMon(SPECIES_SUDOWOODO, 48, NULL, sSudowoodoMoves, FALSE);
-        DebugGiveMon(SPECIES_NOCTOWL, 47, NULL, sNoctowlMoves, FALSE);
+        DebugGiveMon(SPECIES_TYPHLOSION, 64, NULL, sTyphlosionMoves, FALSE);
+        DebugGiveMon(SPECIES_AMPHAROS, 61, NULL, sAmpharosMoves, FALSE);
+        DebugGiveMon(SPECIES_GYARADOS, 60, NULL, sGyaradosMoves, TRUE); // the RED GYARADOS
+        DebugGiveMon(SPECIES_PILOSWINE, 59, NULL, sPiloswineMoves, FALSE);
+        DebugGiveMon(SPECIES_SUDOWOODO, 58, NULL, sSudowoodoMoves, FALSE);
+        DebugGiveMon(SPECIES_NOCTOWL, 57, NULL, sNoctowlMoves, FALSE);
         FlagSet(FLAG_SYS_POKEMON_GET);
         AddBagItem(ITEM_HYPER_POTION, 10);
         AddBagItem(ITEM_FULL_RESTORE, 5);
