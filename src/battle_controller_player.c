@@ -19,6 +19,7 @@
 #include "battle_interface.h"
 #include "battle_message.h"
 #include "battle_script_commands.h"
+#include "cheats.h"
 #include "reshow_battle_screen.h"
 #include "constants/battle_anim.h"
 #include "constants/items.h"
@@ -224,6 +225,8 @@ static void HandleInputChooseAction(void)
 
     DoBounceEffect(gActiveBattler, BOUNCE_HEALTHBOX, 7, 1);
     DoBounceEffect(gActiveBattler, BOUNCE_MON, 7, 1);
+    if (CheatToggleOneHitKoInBattle()) // before A: in the L=A button mode, L toggles
+        return;
     if (JOY_NEW(A_BUTTON))
     {
         PlaySE(SE_SELECT);

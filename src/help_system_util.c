@@ -47,6 +47,10 @@ u8 RunHelpSystemCallback(void)
         sInHelpSystem = 0;
         if (gSaveBlock2Ptr->optionsButtonMode != OPTIONS_BUTTON_MODE_HELP)
             return 0;
+#ifdef DEBUG_START
+        if (gMain.inBattle) // L and R toggle 1-HIT KO in debug builds (cheats.c)
+            return 0;
+#endif
         if (JOY_NEW(R_BUTTON) && gHelpSystemToggleWithRButtonDisabled == TRUE)
             return 0;
         if (JOY_NEW(L_BUTTON | R_BUTTON))

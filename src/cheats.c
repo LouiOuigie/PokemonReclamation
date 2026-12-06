@@ -2,6 +2,7 @@
 #include "gflib.h"
 #include "battle.h"
 #include "battle_anim.h"
+#include "battle_message.h"
 #include "cheats.h"
 #include "event_data.h"
 #include "event_object_lock.h"
@@ -116,6 +117,31 @@ void CheatAdjustDamage(u8 battler)
     {
         gBattleMoveDamage = gBattleMons[battler].hp;
     }
+}
+
+static const u8 sText_OneHitKoOn[] = _("1-HIT KO: ON");
+static const u8 sText_OneHitKoOff[] = _("1-HIT KO: OFF");
+
+// L or R while the player picks FIGHT, BAG, POKeMON or RUN flips 1-HIT KO and says which way in
+// the prompt box. Returns TRUE if it took the press. (In the L=A button mode, L does this rather
+// than act as A here; the help system gives up L and R in battle, see help_system_util.c.)
+bool8 CheatToggleOneHitKoInBattle(void)
+{
+    if (!JOY_NEW(L_BUTTON | R_BUTTON))
+        return FALSE;
+    if (FlagGet(FLAG_CHEAT_ONE_HIT_KO))
+    {
+        FlagClear(FLAG_CHEAT_ONE_HIT_KO);
+        PlaySE(SE_FAILURE);
+        BattlePutTextOnWindow(sText_OneHitKoOff, B_WIN_ACTION_PROMPT);
+    }
+    else
+    {
+        FlagSet(FLAG_CHEAT_ONE_HIT_KO);
+        PlaySE(SE_SUCCESS);
+        BattlePutTextOnWindow(sText_OneHitKoOn, B_WIN_ACTION_PROMPT);
+    }
+    return TRUE;
 }
 
 #endif // DEBUG_START
