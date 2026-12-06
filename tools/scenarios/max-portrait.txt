@@ -1,0 +1,12 @@
+# Executive Max's overworld sprite and battle intro, from a fresh Reclamation start.
+# tools/tbd.py emu run reclamation --script tools/scenarios/max-portrait.txt --no-save --video
+boot
+shot
+clip
+walk up 1
+press UP 2 10
+press A 4 40
+mash B 27 20
+frames 120
+shot
+clip end
