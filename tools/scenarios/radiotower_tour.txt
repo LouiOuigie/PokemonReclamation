@@ -1,0 +1,47 @@
+# A look at every Radio Tower floor and the Underground's side passage: one picture a spot, for the
+# sheet. Staircases, wall ends, bookshelves, desks and the card-key door are what to look at.
+# Run:  tools/tbd.py emu run radiotower --script tools/scenarios/radiotower_tour.txt --no-save --sheet
+boot
+clearflag FLAG_RADIO_TOWER_TAKEOVER
+warp RadioTower_1F 4 4
+frames 60
+shot
+warp RadioTower_1F 13 5
+frames 60
+shot
+warp RadioTower_2F 4 4
+frames 60
+shot
+warp RadioTower_2F 13 6
+frames 60
+shot
+warp RadioTower_3F 5 4
+frames 60
+shot
+warp RadioTower_3F 13 7
+frames 60
+shot
+warp RadioTower_3F 15 4
+frames 60
+shot
+warp RadioTower_4F 5 4
+frames 60
+shot
+warp RadioTower_4F 13 6
+frames 60
+shot
+warp RadioTower_5F 3 5
+frames 60
+shot
+warp RadioTower_5F 12 4
+frames 60
+shot
+warp RadioTower_5F 12 8
+frames 60
+shot
+warp GoldenrodUnderground 5 8
+frames 60
+shot
+warp GoldenrodUnderground 10 10
+frames 60
+shot

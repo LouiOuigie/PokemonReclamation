@@ -874,6 +874,14 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
             v = dest.json['warp_events'][int(w['dest_warp_id'])]
             problems.append(f"warp {i} leads out to {dest.name} ({v['x']}, {v['y']}), but that tile is not a "
                             f'door or warp tile, so the player cannot come back in')
+        if dest is not None and int(w['dest_warp_id']) < len(dest.json.get('warp_events', [])):
+            v = dest.json['warp_events'][int(w['dest_warp_id'])]
+            q = (v['x'], v['y'])       # the warehouse's back door once landed below the store's doormat
+            gd = Grid.of(dest)         # (the row under a room's floor, where only its own door-mat sends the player)
+            if (q in gd.mb and dest.own(*q) & 0xC00 and g.mb[p] not in (0x62, 0x63, 0x64, 0x65)   # not from an arrow warp
+                    and not any(gd.free.get((q[0], y)) and (q[0], y) not in gd.warps for y in range(q[1] + 1, gd.h))):
+                problems.append(f"warp {i} leads to {dest.name} ({v['x']}, {v['y']}), the row under the floor: the "
+                                f'player lands outside the room')
     signs = {(b['x'], b['y']) for b in d.get('bg_events', [])}
     for p, mb in g.mb.items():
         if mb == MB_WARP_DOOR and p not in g.warps and p not in signs:      # a sign on it: a locked door
