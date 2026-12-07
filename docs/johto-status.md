@@ -18,7 +18,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Tin Tower 2F-9F, the roof and HO-OH wait for the Johto League (Crystal: the RAINBOW WING, after the Elite Four, to a player who owns all three beasts); the stairs on 1F are not there.
 - The sages use FireRed's EXPERT class and portrait (no Sage in FireRed). Eusine's Tin Tower lines and the sages' lines on 1F are new text.
 - The Pokédex's area page does not show the beasts in Johto (it shows Kanto only).
-- Trainer ids: two left below FireRed's cap of 1023 (TRAINER_EUSINE_CIANWOOD is 1021); the next areas need the cap raised.
 
 ## The Whirl Islands (built 2026-12-06)
 
@@ -355,6 +354,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Executive Max has his own portrait and walking sprite (`gen max_pic`, `gen max_sprite`, OBJ_EVENT_GFX_EXECUTIVE_MAX with its own palette), from the project owner's generated pictures in `tools/gen/max/`: a black suit, olive tie, white flower, no Rocket uniform. Used in Slowpoke Well and the Reclamation room.
 
 ## Still open, everywhere
+- Trainer ids go up to 1279 (raised 2026-12-06 from 1023): ids from 768 up keep their beaten flag in SaveBlock1's `extraTrainerFlags` (512 bits), and FireRed's unused secret-base trainer id moved from 0x400 to 0x500, past them. The last id used is 1021 (TRAINER_EUSINE_CIANWOOD); checked with a trainer at 1270.
 
 - Johto badges are not shown on the trainer card.
 - Johto trainers other than Gold, Silver, the Gym Leaders and Max use FireRed class portraits.
