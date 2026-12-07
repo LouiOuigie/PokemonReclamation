@@ -62,6 +62,14 @@
 // Radio Tower, team at about the Radio Tower's levels.
 //#define DEBUG_START_AT_RADIO_TOWER
 
+// DEBUG_START_AT_WHIRL_ISLANDS: as DEBUG_START_AT_RADIO_TOWER, but POLIWRATH also knows WHIRLPOOL, the
+// bag holds the SILVER WING, and the start is outside Cianwood's Pokemon Center, near the Whirl Islands.
+//#define DEBUG_START_AT_WHIRL_ISLANDS
+
+#ifdef DEBUG_START_AT_WHIRL_ISLANDS
+#define DEBUG_START_AT_RADIO_TOWER // the same story state; new_game.c changes the team and the place
+#endif
+
 #ifdef DEBUG_START_AT_RADIO_TOWER
 #define DEBUG_START_AT_MAHOGANY // the story up to the hideout; new_game.c adds the hideout and Pryce on top
 #endif

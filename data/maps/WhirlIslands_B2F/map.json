@@ -1,0 +1,181 @@
+{
+  "id": "MAP_WHIRL_ISLANDS_B2F",
+  "name": "WhirlIslands_B2F",
+  "layout": "LAYOUT_WHIRL_ISLANDS_B2F",
+  "music": "MUS_UNION_CAVE",
+  "region_map_section": "MAPSEC_WHIRL_ISLANDS",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": true,
+  "allow_running": false,
+  "show_map_name": false,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 10,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "WhirlIslandsB2FFullRestore_EventScript_Item",
+      "flag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 6,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "WhirlIslandsB2FMaxRevive_EventScript_Item",
+      "flag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_REVIVE"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 5,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "WhirlIslandsB2FMaxElixir_EventScript_Item",
+      "flag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_ELIXIR"
+    },
+    {
+      "local_id": "LOCALID_WHIRL_ISLANDS_SABRINA",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SABRINA",
+      "x": 7,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_TEMP_1"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 5,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_B1F",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 7,
+      "y": 11,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_B1F",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 7,
+      "y": 25,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_LUGIA_CHAMBER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 13,
+      "y": 31,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_SW",
+      "dest_warp_id": "4"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 26,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 26,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 26,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 26,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 27,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_WHIRL_ISLANDS_B2F",
+      "var_value": "0",
+      "script": "WhirlIslands_B2F_EventScript_Sabrina"
+    }
+  ],
+  "bg_events": []
+}

@@ -99,6 +99,9 @@ RadioTower_5F_EventScript_Boss::
 	msgbox RadioTower_5F_Text_DirectorThanks
 	giveitem ITEM_CLEAR_BELL
 	msgbox RadioTower_5F_Text_ClearBell
+	msgbox RadioTower_5F_Text_SilverWing    @ PokemonTBD: as in Pokemon Silver; Lugia waits for it (Whirl Islands)
+	giveitem ITEM_SILVER_WING
+	msgbox RadioTower_5F_Text_SilverWingAbout
 	closemessage
 	applymovement LOCALID_RADIO_TOWER_5F_DIRECTOR, RadioTower_5F_EventScript_BossMovement_DirectorLeaves
 	waitmovement 0

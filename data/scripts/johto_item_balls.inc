@@ -246,3 +246,43 @@ GoldenrodUnderground_Warehouse_UltraBall_EventScript_Item::
 RadioTower_5F_UltraBall_EventScript_Item::
 	finditem ITEM_ULTRA_BALL
 	end
+
+WhirlIslandsNEUltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+WhirlIslandsSWUltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+WhirlIslandsB1FFullRestore_EventScript_Item::
+	finditem ITEM_FULL_RESTORE
+	end
+
+WhirlIslandsB1FCarbos_EventScript_Item::
+	finditem ITEM_CARBOS
+	end
+
+WhirlIslandsB1FCalcium_EventScript_Item::
+	finditem ITEM_CALCIUM
+	end
+
+WhirlIslandsB1FNugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end
+
+WhirlIslandsB1FEscapeRope_EventScript_Item::
+	finditem ITEM_ESCAPE_ROPE
+	end
+
+WhirlIslandsB2FFullRestore_EventScript_Item::
+	finditem ITEM_FULL_RESTORE
+	end
+
+WhirlIslandsB2FMaxRevive_EventScript_Item::
+	finditem ITEM_MAX_REVIVE
+	end
+
+WhirlIslandsB2FMaxElixir_EventScript_Item::
+	finditem ITEM_MAX_ELIXIR
+	end

@@ -291,7 +291,7 @@
 #define ITEM_METEORITE 280
 #define ITEM_KEYCARD 281 // PokemonTBD: was RM. 1 KEY
 #define ITEM_CLEAR_BELL 282 // PokemonTBD: was RM. 2 KEY
-#define ITEM_ROOM_4_KEY 283
+#define ITEM_SILVER_WING 283 // PokemonTBD: was RM. 4 KEY
 #define ITEM_ROOM_6_KEY 284
 #define ITEM_STORAGE_KEY 285
 #define ITEM_ROOT_FOSSIL 286

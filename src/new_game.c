@@ -291,6 +291,9 @@ static void DebugSetUpSummonsState(void)
     CreateMon(&mon, SPECIES_POLIWRATH, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     SetMonMoveSlot(&mon, MOVE_SURF, 2);
     SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+#ifdef DEBUG_START_AT_WHIRL_ISLANDS
+    SetMonMoveSlot(&mon, MOVE_WHIRLPOOL, 1);
+#endif
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_PILOSWINE, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
@@ -539,8 +542,14 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HYPER_POTION, 5);
     AddBagItem(ITEM_REVIVE, 3);
     SetMoney(&gSaveBlock1Ptr->money, 20000);
+#ifdef DEBUG_START_AT_WHIRL_ISLANDS
+    AddBagItem(ITEM_SILVER_WING, 1);       // the Radio Tower DIRECTOR's, so Lugia shows itself
+    SetLastHealLocationWarp(HEAL_LOCATION_CIANWOOD_CITY);
+    SetWarpDestination(MAP_GROUP(MAP_CIANWOOD_CITY), MAP_NUM(MAP_CIANWOOD_CITY), WARP_ID_NONE, 23, 44);
+#else
     SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
     SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 5, 16);
+#endif
 #else
     SetWarpDestination(MAP_GROUP(MAP_MAHOGANY_TOWN), MAP_NUM(MAP_MAHOGANY_TOWN), WARP_ID_NONE, 11, 8);
 #endif

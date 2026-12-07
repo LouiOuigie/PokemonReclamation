@@ -48,7 +48,7 @@
 #define FLAG_CHEAT_NO_DAMAGE     0x021
 #define FLAG_CHEAT_MONEY         0x022
 #define FLAG_CHEAT_REPEL         0x023
-#define FLAG_0x024               0x024
+#define FLAG_HIDE_WHIRL_ISLANDS_LUGIA 0x024 // PokemonTBD: caught, or beaten and flown away
 #define FLAG_0x025               0x025
 #define FLAG_0x026               0x026
 #define FLAG_0x027               0x027
@@ -277,16 +277,16 @@
 #define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_ULTRA_BALL 0x102 // PokemonTBD
 #define FLAG_ITEM_RADIO_TOWER_5F_ULTRA_BALL 0x103 // PokemonTBD
 #define FLAG_GOT_TM11_FROM_RADIO_TOWER 0x104 // PokemonTBD
-#define FLAG_0x105               0x105
-#define FLAG_0x106               0x106
-#define FLAG_0x107               0x107
-#define FLAG_0x108               0x108
-#define FLAG_0x109               0x109
-#define FLAG_0x10A               0x10A
-#define FLAG_0x10B               0x10B
-#define FLAG_0x10C               0x10C
-#define FLAG_0x10D               0x10D
-#define FLAG_0x10E               0x10E
+#define FLAG_ITEM_WHIRL_ISLANDS_NE_ULTRA_BALL 0x105 // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_SW_ULTRA_BALL 0x106 // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE 0x107 // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_CARBOS 0x108 // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_CALCIUM 0x109 // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_NUGGET 0x10A // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_ESCAPE_ROPE 0x10B // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE 0x10C // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_REVIVE 0x10D // PokemonTBD
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_ELIXIR 0x10E // PokemonTBD
 #define FLAG_0x10F               0x10F
 #define FLAG_0x110               0x110
 #define FLAG_0x111               0x111

@@ -117,5 +117,19 @@ RadioTower_5F_Text_ClearBell::
     .string "Apparently, something is going on\n"
     .string "at the TIN TOWER.\p"
     .string "I have no idea what is happening,\n"
-    .string "but you might look into it.\p"
+    .string "but you might look into it.$"
+
+RadioTower_5F_Text_SilverWing::
+    .string "Oh, and please take this, too.\p"
+    .string "A fisherman found it floating near\n"
+    .string "the WHIRL ISLANDS and brought it\l"
+    .string "to the station.$"
+
+RadioTower_5F_Text_SilverWingAbout::
+    .string "It shines like silver, doesn't it?\p"
+    .string "The old sailors say a POKéMON\n"
+    .string "sleeps deep in the WHIRL ISLANDS,\l"
+    .string "and that it answers to that feather.\p"
+    .string "The islands lie off CIANWOOD, behind\n"
+    .string "the whirlpools of ROUTE 41.\p"
     .string "OK, I better go to my OFFICE.$"
