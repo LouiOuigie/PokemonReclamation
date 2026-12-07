@@ -193,7 +193,7 @@
 // Special Trainer Ids.
 #define TRAINER_UNION_ROOM          0xC00
 #define TRAINER_LINK_OPPONENT       0x800
-#define TRAINER_SECRET_BASE         0x400
+#define TRAINER_SECRET_BASE         0x500  // PokemonTBD: was 0x400; moved past TRAINERS_LIMIT so trainer ids can reach 1279
 
 #define TRAINER_CLASS_NONE                0
 #define TRAINER_CLASS_PKMN_TRAINER_UNUSED 1

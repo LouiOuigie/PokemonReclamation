@@ -706,6 +706,7 @@ void SetTrainerFlag(u16 trainerId);
 void ClearTrainerFlag(u16 trainerId);
 
 STATIC_ASSERT(NUM_TRAINERS <= TRAINERS_LIMIT, TrainerIdsMustStayBelowSecretBase);
+STATIC_ASSERT(TRAINER_SECRET_BASE >= TRAINERS_LIMIT, SecretBaseIdMustNotBeATrainerId);
 STATIC_ASSERT(TRAINERS_LIMIT <= MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8, ExtraTrainerFlagsTooSmall);
 STATIC_ASSERT(sizeof(((struct SaveBlock1 *)0)->extraTrainerFlags) == EXTRA_TRAINER_FLAG_BYTES, ExtraTrainerFlagsSizeMismatch);
 
