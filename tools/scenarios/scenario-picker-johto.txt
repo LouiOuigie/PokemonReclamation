@@ -1,0 +1,38 @@
+# Build with tools/tbd.py build-playtest radiotower.
+# Run: tools/tbd.py emu run playtest --script tools/scenarios/scenario-picker-johto.txt --no-save --sheet
+# Radio Tower boots outside the tower at (5,16) with seven badges, 20000 money
+# and Typhlosion leading the party. The takeover is underway, Pryce and the
+# hideout are cleared, and the tower itself is still occupied.
+# Route 34 loads at (14,41) with two badges, 3000 money, and Quilava leading.
+# The Radio Tower and hideout progress should disappear, then return when the
+# Radio Tower scenario is selected again.
+clip
+frames 300
+state
+flag FLAG_RADIO_TOWER_TAKEOVER FLAG_CLEARED_ROCKET_HIDEOUT FLAG_JOHTO_BADGE07_GET FLAG_CLEARED_RADIO_TOWER
+shot
+press START 4 30
+press UP
+press UP
+press A 4 40
+press UP
+press A 4 40
+shot
+press UP
+press A 4 40
+frames 240
+state
+flag FLAG_HIDE_SLOWPOKE_WELL_ROCKETS FLAG_JOHTO_BADGE02_GET FLAG_JOHTO_BADGE03_GET FLAG_RADIO_TOWER_TAKEOVER FLAG_CLEARED_ROCKET_HIDEOUT
+shot
+press START 4 30
+press A 4 40
+press UP
+press A 4 40
+press DOWN
+press DOWN
+press A 4 40
+frames 240
+state
+flag FLAG_RADIO_TOWER_TAKEOVER FLAG_CLEARED_ROCKET_HIDEOUT FLAG_JOHTO_BADGE07_GET
+shot
+clip end

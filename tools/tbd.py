@@ -1937,7 +1937,7 @@ def parser() -> argparse.ArgumentParser:
     b.add_argument('make_args', nargs='*')
 
     ptest = s.add_parser('build-playtest', help='build one ROM that opens the selected scenario on launch')
-    ptest.add_argument('scenario', nargs='?', choices=('summons', 'reclamation'), default='summons')
+    ptest.add_argument('scenario', nargs='?', choices=('summons', 'reclamation', 'radiotower', 'route34'), default='summons')
 
     r = s.add_parser('rebuild-all', help='every debug ROM then the normal ROM')
     r.add_argument('names', nargs='*', help='only these debug starts (default all)')
