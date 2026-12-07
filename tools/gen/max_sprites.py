@@ -95,9 +95,34 @@ def gen_max_sprite(argv=()):
     # Keep their position stable while the arms and feet alternate.
     for frame in (0, 3, 4):
         x = frame * 16
-        detail(out, x + 5, 16, ['9aaaa9', '65aa56', 'b1aa1b', '91aa19',
+        detail(out, x + 5, 16, ['9aaaa9', '65aa56', 'a1aa1a', '91aa19',
                                 '665566', '6bbbb6', ' 5665 '])
         detail(out, x + 6, 23, ['b5b b', '3cb b', ' c   '])
     for frame in (2, 7, 8):
         detail(out, frame * 16 + 3, 17, ['9aa8', 'b1a9', '91a8', '6566', 'bb65'])
+    # Model the jacket with a lit lapel and two hem panels above the trousers.
+    for frame in (0, 3, 4):
+        x = frame * 16
+        detail(out, x + 2, 22, ['13       31'])
+        detail(out, x + 5, 25, ['32 23', '32 22', '22122'])
+    detail(out, 5, 28, ['22132', '22122'])
+
+    # Keep a single light patch in the curls as the back walk alternates.
+    for frame in (1, 5, 6):
+        x = frame * 16
+        detail(out, x + 4, 12, ['6777766', '7777666', '6666665',
+                                 '6666555', '6555555', '5555555'])
+        detail(out, x + 5, 23, ['33322', '33222', '32222', '22212'])
+
+    # A single eye, a projecting nose and a short beard contour in profile.
+    for frame in (2, 7, 8):
+        x = frame * 16
+        detail(out, x + 3, 16, ['69a955', '9aa955', '91aa95'])
+        detail(out, x + 1, 19, [' 9aaa965', '  565655', '  5b6555'])
+        # Extend the rear seam of the jacket, tapering back at the waist.
+        for y in range(22, 27):
+            edge = max(col for col in range(16) if out.getpixel((x + col, y)))
+            out.putpixel((x + edge + 1, y), 1)
+            if out.getpixel((x + edge, y)) == 1:
+                out.putpixel((x + edge, y), 2)
     save(out, 'object_events/pics/people/executive_max.png', 'object_events/palettes/executive_max.pal')
