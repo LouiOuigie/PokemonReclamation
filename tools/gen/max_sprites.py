@@ -1,7 +1,7 @@
 """Convert Max's supplied artwork to FireRed's indexed overworld and battle graphics."""
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageOps
 from tbd import GAME, TOOLS
 
 ART = Path(TOOLS) / 'gen/max'
@@ -77,62 +77,52 @@ def gen_max_pic(argv=()):
     save(out, 'trainers/front_pics/executive_max_front_pic.png', 'trainers/palettes/executive_max.pal')
 
 
-# --- The overworld sprite: drawn by hand to FireRed's conventions --------------------------------
-# Shrinking walking.png (the design reference) to 16x32 gave a lopsided face, noisy hair and a
-# black suit that merged with its own outline. So the head is drawn here pixel by pixel, and the
-# body and walking poses are FireRed's GIOVANNI (the one man in a suit FireRed draws), recoloured.
-# FireRed's rules, kept here: facing-down and facing-up frames are mirror-symmetric (only the left
-# half is written below), a closed near-black outline, clothes lighter than the outline, shading
-# in clusters of two or three tones, eyes as two-pixel black bars.
-# Palette: 1 outline, 2-4 suit dark to light, 5-7 hair dark to light, 8-A skin, B white, C-D tie.
-SPRITE_HEAD_TOP = 10   # one row above GIOVANNI's: Max's hair is bigger
-HALF_HEADS = {         # rows 10-21, left half; the right half is its mirror image
-    'down': ['......11', '....1176', '...17667', '..176676', '.1566666', '.1565AAA',
-             '.1559AAA', '..19A1AA', '..19A1AA', '..1569A5', '..1556BB', '...15566'],
-    'up':   ['......11', '....1176', '...17667', '..176676', '.1566656', '.1567666',
-             '.1566676', '.1556666', '.1555666', '..155566', '...15556', '....1899'],
-}
-SIDE_HEAD = [          # rows 10-22, facing west (FireRed flips it for east)
-    '......1111......', '....11767711....', '...1767667671...', '..176676676661..',
-    '..1566676666651.', '..15AAA96676651.', '..5AAAA96666651.', '..5A1AA98666551.',
-    '..5A1AA99866551.', '..55AA9555661...', '..15B55555551...', '...155555551....',
-    '....1111111.....',
-]
-# GIOVANNI's npc_white index -> Max's: f outline; d/c/b suit grey -> charcoal 2/3 and white;
-# e (shirt front) the olive tie; skin 1-3 -> A-8 and its dark edge 4 -> hair brown 5;
-# brown shoes 9/8 -> dark brown 5/6.
-SPRITE_BODY = {0: 0, 1: 0xA, 2: 9, 3: 8, 4: 5, 5: 7, 6: 6, 7: 5, 8: 6, 9: 5, 0xA: 1,
-               0xB: 0xB, 0xC: 3, 0xD: 2, 0xE: 0xD, 0xF: 1}
-SPRITE_FACING = ['down', 'up', 'left', 'down', 'down', 'up', 'up', 'left', 'left']
-
-
-def sprite_head(facing):
-    if facing == 'left':
-        rows = SIDE_HEAD
-    else:
-        rows = [half + half[::-1] for half in HALF_HEADS[facing]]
-    assert all(len(r) == 16 for r in rows), facing
-    return rows
-
-
 def gen_max_sprite(argv=()):
-    """Generate graphics/object_events/pics/people/executive_max.png (9 frames of 16x32) and its
-    palette: Max's hand-drawn head on GIOVANNI's recoloured body."""
-    body = Image.open(GFX / 'object_events/pics/people/giovanni.png')
-    out = Image.new('P', body.size)
-    for f, facing in enumerate(SPRITE_FACING):
-        x0 = 16 * f
-        top = min(y for y in range(32) for x in range(16) if body.getpixel((x0 + x, y)))
-        drop = top - 11                           # GIOVANNI's walking frames sit a row lower
-        for y in range(32):
-            for x in range(16):
-                out.putpixel((x0 + x, y), SPRITE_BODY[body.getpixel((x0 + x, y))])
-        head = sprite_head(facing)
-        y0 = SPRITE_HEAD_TOP + drop
-        for y in range(y0, y0 + len(head)):     # clear GIOVANNI's head, then draw Max's
-            for x in range(16):
-                out.putpixel((x0 + x, y), 0)
-        detail(out, x0, y0, [r.replace('.', ' ') for r in head])
-        if facing == 'down':                      # beard tip over the neck, white collar, tie knot
-            detail(out, x0 + 5, 22 + drop, ['155551', ' BDDB '])
+    source = Image.open(ART / 'walking.png').convert('RGBA')
+    out = Image.new('P', (9 * 16, 32))
+    # FireRed mirrors west for east. Both north steps in the reference lift the
+    # same foot, so mirror one north step to complete the alternating stride.
+    poses = [(0, 0), (1, 0), (2, 0), (0, 1), (0, 2), (1, 1), (1, 1), (2, 1), (2, 2)]
+    for frame, (row, col) in enumerate(poses):
+        box = (col * source.width // 3, row * source.height // 4,
+               (col + 1) * source.width // 3, (row + 1) * source.height // 4)
+        figure = indexed_figure(source.crop(box), 21)
+        if frame == 6:
+            figure = ImageOps.mirror(figure)
+        assert figure.width <= 16, 'walking pose exceeds the FireRed frame'
+        out.paste(figure, (16 * frame + (16 - figure.width) // 2, 31 - figure.height))
+    # The eyes, moustache, smile and collar are only one or two pixels wide.
+    # Keep their position stable while the arms and feet alternate.
+    for frame in (0, 3, 4):
+        x = frame * 16
+        detail(out, x + 5, 16, ['9aaaa9', '65aa56', 'a1aa1a', '91aa19',
+                                '665566', '6bbbb6', ' 5665 '])
+        detail(out, x + 6, 23, ['b5b b', '3cb b', ' c   '])
+    for frame in (2, 7, 8):
+        detail(out, frame * 16 + 3, 17, ['9aa8', 'b1a9', '91a8', '6566', 'bb65'])
+    # Model the jacket with a lit lapel and two hem panels above the trousers.
+    for frame in (0, 3, 4):
+        x = frame * 16
+        detail(out, x + 2, 22, ['13       31'])
+        detail(out, x + 5, 25, ['32 23', '32 22', '22122'])
+    detail(out, 5, 28, ['22132', '22122'])
+
+    # Keep a single light patch in the curls as the back walk alternates.
+    for frame in (1, 5, 6):
+        x = frame * 16
+        detail(out, x + 4, 12, ['6777766', '7777666', '6666665',
+                                 '6666555', '6555555', '5555555'])
+        detail(out, x + 5, 23, ['33322', '33222', '32222', '22212'])
+
+    # A single eye, a projecting nose and a short beard contour in profile.
+    for frame in (2, 7, 8):
+        x = frame * 16
+        detail(out, x + 3, 16, ['69a955', '9aa955', '91aa95'])
+        detail(out, x + 1, 19, [' 9aaa965', '  565655', '  5b6555'])
+        # Extend the rear seam of the jacket, tapering back at the waist.
+        for y in range(22, 27):
+            edge = max(col for col in range(16) if out.getpixel((x + col, y)))
+            out.putpixel((x + edge + 1, y), 1)
+            if out.getpixel((x + edge, y)) == 1:
+                out.putpixel((x + edge, y), 2)
     save(out, 'object_events/pics/people/executive_max.png', 'object_events/palettes/executive_max.pal')
