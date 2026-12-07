@@ -11,4 +11,17 @@ void NewGameInitData(void);
 void ResetMenuAndMonGlobals(void);
 void Sav2_ClearSetDefault(void);
 
+#ifdef DEBUG_START
+enum DebugScenario
+{
+    DEBUG_SCENARIO_DEFAULT,
+    DEBUG_SCENARIO_SUMMONS,
+    DEBUG_SCENARIO_RECLAMATION,
+    DEBUG_SCENARIO_RADIO_TOWER,
+    DEBUG_SCENARIO_ROUTE_34,
+};
+
+void DebugQueueScenario(enum DebugScenario scenario);
+#endif
+
 #endif // GUARD_NEW_GAME_H

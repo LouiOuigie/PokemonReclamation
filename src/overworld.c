@@ -1552,12 +1552,12 @@ void CB2_NewGame(void)
     NewGameInitData();
     ResetInitialPlayerAvatarState();
 #ifdef DEBUG_START
-#ifdef DEBUG_START_AT_SENDOFF
-    sInitialPlayerAvatarState.direction = DIR_EAST; // face Prof. Oak at the dock
-#else
-    sInitialPlayerAvatarState.direction = DIR_NORTH; // face Prof. Oak in his lab
-#endif
-    sInitialPlayerAvatarState.hasDirectionSet = TRUE;
+    // Face Oak at the Send-off, or north at the other debug starts.
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_VERMILION_CITY)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_VERMILION_CITY))
+        SetInitialPlayerAvatarStateWithDirection(DIR_EAST);
+    else
+        SetInitialPlayerAvatarStateWithDirection(DIR_NORTH);
 #endif
     PlayTimeCounter_Start();
     ScriptContext_Init();

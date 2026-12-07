@@ -16,6 +16,11 @@
 #include "save_failed_screen.h"
 #include "quest_log.h"
 #include "sloopsvc.h"
+#ifdef DEBUG_AUTO_START_SCENARIO
+#include "new_game.h"
+#include "oak_speech.h"
+#include "save.h"
+#endif
 
 extern u32 intr_main[];
 
@@ -174,6 +179,15 @@ void AgbMain()
 #endif
 
     gLinkTransferringData = FALSE;
+
+#ifdef DEBUG_AUTO_START_SCENARIO
+    // Start a fresh test run even if this ROM has a cartridge save.
+    SetSaveBlocksPointers();
+    ResetMenuAndMonGlobals();
+    Save_ResetSaveCounters();
+    Sav2_ClearSetDefault();
+    StartNewGameScene();
+#endif
 
     for (;;)
     {

@@ -1,5 +1,6 @@
 #include "global.h"
 #include "gflib.h"
+#include "new_game.h"
 #include "random.h"
 #include "overworld.h"
 #include "constants/maps.h"
@@ -122,6 +123,13 @@ void ResetMenuAndMonGlobals(void)
 #ifdef DEBUG_START
 #define DEBUG_OWNED_COUNT 80
 
+static EWRAM_DATA enum DebugScenario sNextScenario = DEBUG_SCENARIO_DEFAULT;
+
+void DebugQueueScenario(enum DebugScenario scenario)
+{
+    sNextScenario = scenario;
+}
+
 // The Send-off's test team (ADR 0006): the party the Theft takes in every debug
 // start. A real playthrough uses the player's own team; nothing may assume this one.
 // One nickname (BLAZE) is enough to show that nicknames survive the Theft.
@@ -164,10 +172,9 @@ static void DebugGiveMon(u16 species, u8 level, const u8 *nickname, const u16 *m
     GiveMonToPlayer(&mon);
 }
 
-static void DebugSetUpSummonsState(void)
+static void DebugSetUpKantoChampion(void)
 {
     u16 i;
-    struct Pokemon mon;
 
     // Story progress
     FlagSet(FLAG_SYS_POKEMON_GET);
@@ -202,207 +209,246 @@ static void DebugSetUpSummonsState(void)
     for (i = 0; i < PARTY_SIZE; i++)
         DebugGiveMon(sDebugParty[i].species, sDebugParty[i].level,
                      sDebugParty[i].nickname[0] != EOS ? sDebugParty[i].nickname : NULL, sDebugParty[i].moves, FALSE);
+}
 
-#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_SUMMONS)
+static void DebugSetUpSummons(bool8 sendOff)
+{
+    u16 i;
+    struct Pokemon mon;
+
+    // Things for the Theft to take: items, money, and boxed Pokemon
+    // scattered across boxes so that compaction can be checked.
+    static const u16 sBoxed[][3] = { // species, box, slot
+        {SPECIES_PIDGEY, 0, 4}, {SPECIES_RATTATA, 2, 7}, {SPECIES_ZUBAT, 5, 29},
+    };
+    gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
+    if (sendOff)
     {
-        // Things for the Theft to take: items, money, and boxed Pokemon
-        // scattered across boxes so that compaction can be checked.
-        static const u16 sBoxed[][3] = { // species, box, slot
-            {SPECIES_PIDGEY, 0, 4}, {SPECIES_RATTATA, 2, 7}, {SPECIES_ZUBAT, 5, 29},
-        };
-        gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
-#ifdef DEBUG_START_AT_SENDOFF
         FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
         FlagClear(FLAG_HIDE_VERMILION_CITY_PROF_OAK);
-        // Options that let a test get through the battle by pressing A only
+        // Options that let a test get through the battle by pressing A only.
         gSaveBlock2Ptr->optionsBattleStyle = OPTIONS_BATTLE_STYLE_SET;
         gSaveBlock2Ptr->optionsBattleSceneOff = TRUE;
-#endif
-        AddBagItem(ITEM_POTION, 5);
-        AddBagItem(ITEM_ULTRA_BALL, 10);
-        AddBagItem(ITEM_BICYCLE, 1);
-        SetMoney(&gSaveBlock1Ptr->money, 50000);
-        for (i = 0; i < ARRAY_COUNT(sBoxed); i++)
-        {
-            CreateMon(&mon, sBoxed[i][0], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-            gPokemonStoragePtr->boxes[sBoxed[i][1]][sBoxed[i][2]] = mon.box;
-        }
-#ifdef DEBUG_START_AT_SUMMONS
-        // The whole journey from here: in Oak's lab facing him (A: the Summons), then FLY or walk
-        // to Vermilion for the Send-off, the Theft and every built part of Johto in story order.
-        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
-#else
-        SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
-#endif
-        WarpIntoMap();
     }
-#elif defined(DEBUG_START_AT_RECLAMATION)
-    {
-        // As just before the Reclamation (ADR 0006): the test team stolen with a
-        // bag, money and boxed Pokemon to return, the Johto test team, eight
-        // Johto badges. Max waits in a stand-in room.
-        static const u16 sBoxed[] = {SPECIES_PIDGEY, SPECIES_RATTATA, SPECIES_ZUBAT};
-        static const u16 sTyphlosionMoves[] = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK, MOVE_SWIFT};
-        static const u16 sAmpharosMoves[] = {MOVE_THUNDERBOLT, MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE};
-        static const u16 sGyaradosMoves[] = {MOVE_WATERFALL, MOVE_ICE_BEAM, MOVE_DRAGON_RAGE, MOVE_THRASH};
-        static const u16 sPiloswineMoves[] = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_TAKE_DOWN, MOVE_MIST};
-        static const u16 sSudowoodoMoves[] = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_LOW_KICK, MOVE_MIMIC};
-        static const u16 sNoctowlMoves[] = {MOVE_PSYCHIC, MOVE_HYPNOSIS, MOVE_PECK, MOVE_AERIAL_ACE};
-
-        FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
-        AddBagItem(ITEM_POTION, 5);
-        AddBagItem(ITEM_ULTRA_BALL, 10);
-        AddBagItem(ITEM_ORAN_BERRY, 3);
-        AddBagItem(ITEM_TM26, 1);
-        AddBagItem(ITEM_BICYCLE, 1); // a key item: the Theft leaves it
-        SetMoney(&gSaveBlock1Ptr->money, 50000);
-        for (i = 0; i < ARRAY_COUNT(sBoxed); i++)
-        {
-            CreateMon(&mon, sBoxed[i], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-            gPokemonStoragePtr->boxes[0][i] = mon.box;
-        }
-        TheftTakeEverything();
-
-        DebugGiveMon(SPECIES_TYPHLOSION, 64, NULL, sTyphlosionMoves, FALSE);
-        DebugGiveMon(SPECIES_AMPHAROS, 61, NULL, sAmpharosMoves, FALSE);
-        DebugGiveMon(SPECIES_GYARADOS, 60, NULL, sGyaradosMoves, TRUE); // the RED GYARADOS
-        DebugGiveMon(SPECIES_PILOSWINE, 59, NULL, sPiloswineMoves, FALSE);
-        DebugGiveMon(SPECIES_SUDOWOODO, 58, NULL, sSudowoodoMoves, FALSE);
-        DebugGiveMon(SPECIES_NOCTOWL, 57, NULL, sNoctowlMoves, FALSE);
-        FlagSet(FLAG_SYS_POKEMON_GET);
-        AddBagItem(ITEM_HYPER_POTION, 10);
-        AddBagItem(ITEM_FULL_RESTORE, 5);
-        AddBagItem(ITEM_REVIVE, 5);
-        for (i = FLAG_JOHTO_BADGE01_GET; i <= FLAG_JOHTO_BADGE08_GET; i++)
-            FlagSet(i);
-        SetLastHealLocationWarp(HEAL_LOCATION_MAHOGANY_TOWN);
-        SetWarpDestination(MAP_GROUP(MAP_RECLAMATION_ROOM), MAP_NUM(MAP_RECLAMATION_ROOM), WARP_ID_NONE, 5, 5);
-        WarpIntoMap();
-    }
-#elif defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+    AddBagItem(ITEM_POTION, 5);
+    AddBagItem(ITEM_ULTRA_BALL, 10);
+    AddBagItem(ITEM_BICYCLE, 1);
     SetMoney(&gSaveBlock1Ptr->money, 50000);
+    for (i = 0; i < ARRAY_COUNT(sBoxed); i++)
+    {
+        CreateMon(&mon, sBoxed[i][0], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        gPokemonStoragePtr->boxes[sBoxed[i][1]][sBoxed[i][2]] = mon.box;
+    }
+    if (sendOff)
+        SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
+    else
+        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
+    WarpIntoMap();
+}
+
+static void DebugSetUpReclamation(void)
+{
+    u16 i;
+    struct Pokemon mon;
+
+    // As just before the Reclamation (ADR 0006): the test team stolen with a
+    // bag, money and boxed Pokemon to return, the Johto test team, eight
+    // Johto badges. Max waits in a stand-in room.
+    static const u16 sBoxed[] = {SPECIES_PIDGEY, SPECIES_RATTATA, SPECIES_ZUBAT};
+    static const u16 sTyphlosionMoves[] = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK, MOVE_SWIFT};
+    static const u16 sAmpharosMoves[] = {MOVE_THUNDERBOLT, MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE};
+    static const u16 sGyaradosMoves[] = {MOVE_WATERFALL, MOVE_ICE_BEAM, MOVE_DRAGON_RAGE, MOVE_THRASH};
+    static const u16 sPiloswineMoves[] = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_TAKE_DOWN, MOVE_MIST};
+    static const u16 sSudowoodoMoves[] = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_LOW_KICK, MOVE_MIMIC};
+    static const u16 sNoctowlMoves[] = {MOVE_PSYCHIC, MOVE_HYPNOSIS, MOVE_PECK, MOVE_AERIAL_ACE};
+
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+    AddBagItem(ITEM_POTION, 5);
+    AddBagItem(ITEM_ULTRA_BALL, 10);
+    AddBagItem(ITEM_ORAN_BERRY, 3);
+    AddBagItem(ITEM_TM26, 1);
+    AddBagItem(ITEM_BICYCLE, 1); // a key item: the Theft leaves it
+    SetMoney(&gSaveBlock1Ptr->money, 50000);
+    for (i = 0; i < ARRAY_COUNT(sBoxed); i++)
+    {
+        CreateMon(&mon, sBoxed[i], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        gPokemonStoragePtr->boxes[0][i] = mon.box;
+    }
     TheftTakeEverything();
-#if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
-#ifdef DEBUG_START_AT_ROUTE_37
-#ifdef DEBUG_START_AT_RADIO_TOWER
-    // As after Pryce: about the Radio Tower's Rockets (Crystal +16, 37-43), its executives (44-48)
-    // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs.
-    CreateMon(&mon, SPECIES_TYPHLOSION, 49, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_CUT, 3);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOT, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_AMPHAROS, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_POLIWRATH, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_SURF, 2);
-    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
-#ifdef DEBUG_START_AT_WHIRL_ISLANDS
-    SetMonMoveSlot(&mon, MOVE_WHIRLPOOL, 1);
-#endif
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PILOSWINE, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-#elif defined(DEBUG_START_AT_MAHOGANY)
-    // As after the Lake of Rage: about the hideout's Rockets (Crystal +15, 31-38), its executives
-    // (40-44) and Pryce (42-45). POLIWRATH surfs and is the Water-type for HM09.
-    CreateMon(&mon, SPECIES_TYPHLOSION, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_CUT, 3);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOT, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_AMPHAROS, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_POLIWRATH, 43, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_SURF, 2);
-    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
-    GiveMonToPlayer(&mon);
-#elif defined(DEBUG_START_AT_ROUTE_42)
-    // As after Jasmine: about Route 42's and 43's trainers (Crystal +15, 38-42) and the RED
-    // GYARADOS (42). TYPHLOSION cuts, POLIWRATH surfs.
-    CreateMon(&mon, SPECIES_TYPHLOSION, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_CUT, 3);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOT, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_AMPHAROS, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_POLIWRATH, 41, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_SURF, 2);
-    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
-    GiveMonToPlayer(&mon);
-#elif defined(DEBUG_START_AT_OLIVINE_GYM)
-    // As after Cianwood and Chuck: about Jasmine's levels (39-42).
-    CreateMon(&mon, SPECIES_TYPHLOSION, 40, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOT, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_AMPHAROS, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_POLIWHIRL, 37, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_SURF, 2);
-    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
-    GiveMonToPlayer(&mon);
-#elif defined(DEBUG_START_AT_ROUTE_40)
-    // As after Olivine: about Route 40's swimmers (Crystal +14, 34-36); POLIWHIRL surfs.
-    CreateMon(&mon, SPECIES_QUILAVA, 35, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOTTO, 34, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_FLAAFFY, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_POLIWHIRL, 32, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    SetMonMoveSlot(&mon, MOVE_SURF, 2);
-    SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
-    GiveMonToPlayer(&mon);
-#elif defined(DEBUG_START_AT_ROUTE_38)
-    // As after Morty: about the Lighthouse trainers' levels (Crystal +10) and Gold's (30-33).
-    CreateMon(&mon, SPECIES_QUILAVA, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOTTO, 31, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_FLAAFFY, 30, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-#elif defined(DEBUG_START_AT_ECRUTEAK_GYM)
-    // As after the Burned Tower: a few levels from Route 37, Silver and its wild POKEMON.
-    CreateMon(&mon, SPECIES_QUILAVA, 30, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOTTO, 28, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_FLAAFFY, 27, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-#else
-    // As after Goldenrod and Route 36: Whitney beaten, the Sudowoodo cleared.
-    CreateMon(&mon, SPECIES_QUILAVA, 27, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOTTO, 26, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_FLAAFFY, 25, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-#endif
-#else
-    // As after Azalea: the well cleared, Bugsy and Silver beaten.
-    CreateMon(&mon, SPECIES_QUILAVA, 22, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOTTO, 21, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_FLAAFFY, 20, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-#endif
-#else
-    // As on arriving from Route 33: Cyndaquil chosen, Falkner and Gold beaten.
-    CreateMon(&mon, SPECIES_QUILAVA, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_PIDGEOTTO, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-    CreateMon(&mon, SPECIES_MAREEP, 16, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
-    GiveMonToPlayer(&mon);
-#endif
+
+    DebugGiveMon(SPECIES_TYPHLOSION, 64, NULL, sTyphlosionMoves, FALSE);
+    DebugGiveMon(SPECIES_AMPHAROS, 61, NULL, sAmpharosMoves, FALSE);
+    DebugGiveMon(SPECIES_GYARADOS, 60, NULL, sGyaradosMoves, TRUE); // the RED GYARADOS
+    DebugGiveMon(SPECIES_PILOSWINE, 59, NULL, sPiloswineMoves, FALSE);
+    DebugGiveMon(SPECIES_SUDOWOODO, 58, NULL, sSudowoodoMoves, FALSE);
+    DebugGiveMon(SPECIES_NOCTOWL, 57, NULL, sNoctowlMoves, FALSE);
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    AddBagItem(ITEM_HYPER_POTION, 10);
+    AddBagItem(ITEM_FULL_RESTORE, 5);
+    AddBagItem(ITEM_REVIVE, 5);
+    for (i = FLAG_JOHTO_BADGE01_GET; i <= FLAG_JOHTO_BADGE08_GET; i++)
+        FlagSet(i);
+    SetLastHealLocationWarp(HEAL_LOCATION_MAHOGANY_TOWN);
+    SetWarpDestination(MAP_GROUP(MAP_RECLAMATION_ROOM), MAP_NUM(MAP_RECLAMATION_ROOM), WARP_ID_NONE, 5, 5);
+    WarpIntoMap();
+}
+
+// Starts are ordered by story progress for DebugSetUpJohtoStory.
+enum DebugJohtoStart
+{
+    DEBUG_JOHTO_AZALEA_TOWN,
+    DEBUG_JOHTO_ILEX_FOREST,
+    DEBUG_JOHTO_ROUTE_34,
+    DEBUG_JOHTO_ROUTE_37,
+    DEBUG_JOHTO_ECRUTEAK_GYM,
+    DEBUG_JOHTO_ROUTE_38,
+    DEBUG_JOHTO_ROUTE_40,
+    DEBUG_JOHTO_OLIVINE_GYM,
+    DEBUG_JOHTO_ROUTE_42,
+    DEBUG_JOHTO_MAHOGANY,
+    DEBUG_JOHTO_RADIO_TOWER,
+    DEBUG_JOHTO_WHIRL_ISLANDS,
+    DEBUG_JOHTO_TIN_TOWER,
+};
+
+static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
+{
+    struct Pokemon mon;
+
+    switch (start)
+    {
+    case DEBUG_JOHTO_TIN_TOWER:
+    case DEBUG_JOHTO_WHIRL_ISLANDS:
+    case DEBUG_JOHTO_RADIO_TOWER:
+        // As after Pryce: about the Radio Tower's Rockets (Crystal +16, 37-43), its executives (44-48)
+        // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs.
+        CreateMon(&mon, SPECIES_TYPHLOSION, 49, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_CUT, 3);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOT, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_AMPHAROS, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_POLIWRATH, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_SURF, 2);
+        SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+        if (start >= DEBUG_JOHTO_WHIRL_ISLANDS)
+            SetMonMoveSlot(&mon, MOVE_WHIRLPOOL, 1);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PILOSWINE, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_MAHOGANY:
+        // As after the Lake of Rage: about the hideout's Rockets (Crystal +15, 31-38), its executives
+        // (40-44) and Pryce (42-45). POLIWRATH surfs and is the Water-type for HM09.
+        CreateMon(&mon, SPECIES_TYPHLOSION, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_CUT, 3);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOT, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_AMPHAROS, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_POLIWRATH, 43, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_SURF, 2);
+        SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_ROUTE_42:
+        // As after Jasmine: about Route 42's and 43's trainers (Crystal +15, 38-42) and the RED
+        // GYARADOS (42). TYPHLOSION cuts, POLIWRATH surfs.
+        CreateMon(&mon, SPECIES_TYPHLOSION, 44, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_CUT, 3);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOT, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_AMPHAROS, 42, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_POLIWRATH, 41, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_SURF, 2);
+        SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_OLIVINE_GYM:
+        // As after Cianwood and Chuck: about Jasmine's levels (39-42).
+        CreateMon(&mon, SPECIES_TYPHLOSION, 40, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOT, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_AMPHAROS, 38, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_POLIWHIRL, 37, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_SURF, 2);
+        SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_ROUTE_40:
+        // As after Olivine: about Route 40's swimmers (Crystal +14, 34-36); POLIWHIRL surfs.
+        CreateMon(&mon, SPECIES_QUILAVA, 35, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOTTO, 34, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_FLAAFFY, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_POLIWHIRL, 32, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        SetMonMoveSlot(&mon, MOVE_SURF, 2);
+        SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_ROUTE_38:
+        // As after Morty: about the Lighthouse trainers' levels (Crystal +10) and Gold's (30-33).
+        CreateMon(&mon, SPECIES_QUILAVA, 33, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOTTO, 31, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_FLAAFFY, 30, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_ECRUTEAK_GYM:
+        // As after the Burned Tower: a few levels from Route 37, Silver and its wild POKEMON.
+        CreateMon(&mon, SPECIES_QUILAVA, 30, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOTTO, 28, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_FLAAFFY, 27, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_ROUTE_37:
+        // As after Goldenrod and Route 36: Whitney beaten, the Sudowoodo cleared.
+        CreateMon(&mon, SPECIES_QUILAVA, 27, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOTTO, 26, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_FLAAFFY, 25, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_ROUTE_34:
+    case DEBUG_JOHTO_ILEX_FOREST:
+        // As after Azalea: the well cleared, Bugsy and Silver beaten.
+        CreateMon(&mon, SPECIES_QUILAVA, 22, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOTTO, 21, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_FLAAFFY, 20, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        break;
+    case DEBUG_JOHTO_AZALEA_TOWN:
+        // As on arriving from Route 33: Cyndaquil chosen, Falkner and Gold beaten.
+        CreateMon(&mon, SPECIES_QUILAVA, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_PIDGEOTTO, 18, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        CreateMon(&mon, SPECIES_MAREEP, 16, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        GiveMonToPlayer(&mon);
+        break;
+    }
+}
+
+static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
+{
     FlagSet(FLAG_SYS_POKEMON_GET);
     AddBagItem(ITEM_POKE_BALL, 10);
     AddBagItem(ITEM_POTION, 5);
@@ -420,12 +466,14 @@ static void DebugSetUpSummonsState(void)
     VarSet(VAR_MAP_SCENE_VIOLET_CITY, 2);
     FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
     VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);
-    SetLastHealLocationWarp(HEAL_LOCATION_AZALEA_TOWN);
     FlagSet(FLAG_WORLD_MAP_NEW_BARK_TOWN);
     FlagSet(FLAG_WORLD_MAP_CHERRYGROVE_CITY);
     FlagSet(FLAG_WORLD_MAP_VIOLET_CITY);
     FlagSet(FLAG_WORLD_MAP_AZALEA_TOWN);
-#if defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+
+    if (start < DEBUG_JOHTO_ILEX_FOREST)
+        return;
+
     // Slowpoke Well cleared (as SlowpokeWell_B1F's ending does)
     FlagSet(FLAG_HIDE_SLOWPOKE_WELL_ROCKETS);
     FlagSet(FLAG_HIDE_SLOWPOKE_WELL_KURT);
@@ -447,7 +495,10 @@ static void DebugSetUpSummonsState(void)
     SetTrainerFlag(TRAINER_BUG_CATCHER_JOSH);
     // Silver fought at the west exit
     VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
-#ifdef DEBUG_START_AT_ROUTE_37
+
+    if (start < DEBUG_JOHTO_ROUTE_37)
+        return;
+
     // Whitney and her Gym, Floria and the SQUIRTBOTTLE, the Sudowoodo
     FlagSet(FLAG_WORLD_MAP_GOLDENROD_CITY);
     FlagSet(FLAG_JOHTO_BADGE03_GET);
@@ -458,7 +509,10 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_GOT_SQUIRTBOTTLE);
     AddBagItem(ITEM_SQUIRTBOTTLE, 1);
     FlagSet(FLAG_FOUGHT_SUDOWOODO);
-#ifdef DEBUG_START_AT_ECRUTEAK_GYM
+
+    if (start < DEBUG_JOHTO_ECRUTEAK_GYM)
+        return;
+
     // The Burned Tower: Silver beaten (he has Chikorita: VAR_JOHTO_STARTER 0), the beasts gone,
     // so the Gym's old man has left
     FlagSet(FLAG_BEAT_BURNED_TOWER_RIVAL);
@@ -467,16 +521,21 @@ static void DebugSetUpSummonsState(void)
     InitRoamer();                    // RAIKOU and ENTEI roam, as after the Burned Tower
     AddBagItem(ITEM_SUPER_POTION, 5);
     AddBagItem(ITEM_AWAKENING, 3);
-    SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
     FlagSet(FLAG_WORLD_MAP_ECRUTEAK_CITY);
-#ifdef DEBUG_START_AT_ROUTE_38
+
+    if (start < DEBUG_JOHTO_ROUTE_38)
+        return;
+
     // Morty beaten: the FOGBADGE and TM30.
     FlagSet(FLAG_JOHTO_BADGE04_GET);
     SetTrainerFlag(TRAINER_LEADER_MORTY);
     FlagSet(FLAG_GOT_TM30_FROM_MORTY);
     AddBagItem(ITEM_TM30, 1);
     AddBagItem(ITEM_ORAN_BERRY, 1); // with Route 38's and 39's, the three for Moomoo
-#ifdef DEBUG_START_AT_ROUTE_40
+
+    if (start < DEBUG_JOHTO_ROUTE_40)
+        return;
+
     // Olivine: Silver and Gold met, the HMs, Jasmine waiting for medicine for AMPHY.
     FlagSet(FLAG_GOT_HM03_FROM_DANCE_THEATER);
     AddBagItem(ITEM_HM03, 1);
@@ -488,9 +547,11 @@ static void DebugSetUpSummonsState(void)
     VarSet(VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD, 1);
     FlagSet(FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS);
     AddBagItem(ITEM_SUPER_POTION, 5);
-    SetLastHealLocationWarp(HEAL_LOCATION_OLIVINE_CITY);
     FlagSet(FLAG_WORLD_MAP_OLIVINE_CITY);
-#ifdef DEBUG_START_AT_OLIVINE_GYM
+
+    if (start < DEBUG_JOHTO_OLIVINE_GYM)
+        return;
+
     // Cianwood: Suicune and Eusine seen, the SECRETPOTION used on AMPHY, Chuck beaten.
     FlagSet(FLAG_WORLD_MAP_CIANWOOD_CITY);
     VarSet(VAR_MAP_SCENE_CIANWOOD_CITY, 1);
@@ -509,7 +570,10 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HM02, 1);
     AddBagItem(ITEM_HYPER_POTION, 5);
     AddBagItem(ITEM_FULL_HEAL, 3);
-#ifdef DEBUG_START_AT_ROUTE_42
+
+    if (start < DEBUG_JOHTO_ROUTE_42)
+        return;
+
     // Jasmine beaten: the MINERALBADGE and TM23; HM01 (from Ilex Forest) for Route 42's Cut tree.
     FlagSet(FLAG_JOHTO_BADGE06_GET);
     SetTrainerFlag(TRAINER_LEADER_JASMINE);
@@ -519,7 +583,10 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HM01, 1);
     AddBagItem(ITEM_ULTRA_BALL, 10);
     SetMoney(&gSaveBlock1Ptr->money, 5000); // enough for Team Rocket's toll, five times over
-#ifdef DEBUG_START_AT_MAHOGANY
+
+    if (start < DEBUG_JOHTO_MAHOGANY)
+        return;
+
     // The Lake of Rage: Suicune ran off Route 42, the RED GYARADOS beaten, Lance waits in the shop.
     FlagSet(FLAG_WORLD_MAP_MAHOGANY_TOWN);
     VarSet(VAR_MAP_SCENE_ROUTE42, 1);
@@ -531,7 +598,10 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_HIDE_LAKE_OF_RAGE_LANCE);
     VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 1);
     AddBagItem(ITEM_FULL_RESTORE, 3);
-#ifdef DEBUG_START_AT_RADIO_TOWER
+
+    if (start < DEBUG_JOHTO_RADIO_TOWER)
+        return;
+
     // The hideout cleared (Lance gone, HM09), Pryce beaten (GLACIERBADGE, TM13), the broadcast heard.
     FlagSet(FLAG_UNCOVERED_MAHOGANY_MART_STAIRS);
     VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 2);
@@ -551,54 +621,60 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HYPER_POTION, 5);
     AddBagItem(ITEM_REVIVE, 3);
     SetMoney(&gSaveBlock1Ptr->money, 20000);
-#ifdef DEBUG_START_AT_TIN_TOWER
-    // The Radio Tower cleared: the DIRECTOR's CLEAR BELL and SILVER WING, the visitors back.
-    FlagSet(FLAG_CLEARED_RADIO_TOWER);
-    VarSet(VAR_MAP_SCENE_RADIO_TOWER_5F, 2);
-    AddBagItem(ITEM_CLEAR_BELL, 1);
-    AddBagItem(ITEM_SILVER_WING, 1);
-    SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
-    SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 18, 12);
-#elif defined(DEBUG_START_AT_WHIRL_ISLANDS)
-    AddBagItem(ITEM_SILVER_WING, 1);       // the Radio Tower DIRECTOR's, so Lugia shows itself
-    SetLastHealLocationWarp(HEAL_LOCATION_CIANWOOD_CITY);
-    SetWarpDestination(MAP_GROUP(MAP_CIANWOOD_CITY), MAP_NUM(MAP_CIANWOOD_CITY), WARP_ID_NONE, 23, 44);
-#else
-    SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
-    SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 5, 16);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_MAHOGANY_TOWN), MAP_NUM(MAP_MAHOGANY_TOWN), WARP_ID_NONE, 11, 8);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 38, 26);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 10, 12);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_OLIVINE_CITY), MAP_NUM(MAP_OLIVINE_CITY), WARP_ID_NONE, 1, 23);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_ROUTE38), MAP_NUM(MAP_ROUTE38), WARP_ID_NONE, 31, 8);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 7, 28);
-#endif
-#else
-    SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
-    SetWarpDestination(MAP_GROUP(MAP_ROUTE37), MAP_NUM(MAP_ROUTE37), WARP_ID_NONE, 8, 16);
-#endif
-#elif defined(DEBUG_START_AT_ROUTE_34)
-    SetWarpDestination(MAP_GROUP(MAP_ROUTE34), MAP_NUM(MAP_ROUTE34), WARP_ID_NONE, 14, 41);
-#else
-    SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 6, 12);
-#endif
-#else
-    SetWarpDestination(MAP_GROUP(MAP_AZALEA_TOWN), MAP_NUM(MAP_AZALEA_TOWN), WARP_ID_NONE, 18, 19);
-#endif
+
+    if (start == DEBUG_JOHTO_TIN_TOWER)
+    {
+        // The Radio Tower cleared: the Director's Clear Bell and Silver Wing.
+        FlagSet(FLAG_CLEARED_RADIO_TOWER);
+        VarSet(VAR_MAP_SCENE_RADIO_TOWER_5F, 2);
+        AddBagItem(ITEM_CLEAR_BELL, 1);
+    }
+    if (start >= DEBUG_JOHTO_WHIRL_ISLANDS)
+        AddBagItem(ITEM_SILVER_WING, 1);
+}
+
+static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
+{
+    static const struct
+    {
+        u16 map;
+        s8 x;
+        s8 y;
+        u8 healLocation;
+    } sStarts[] = {
+        [DEBUG_JOHTO_AZALEA_TOWN] = { MAP_AZALEA_TOWN, 18, 19, HEAL_LOCATION_AZALEA_TOWN },
+        [DEBUG_JOHTO_ILEX_FOREST] = { MAP_AZALEA_TOWN, 6, 12, HEAL_LOCATION_AZALEA_TOWN },
+        [DEBUG_JOHTO_ROUTE_34] = { MAP_ROUTE34, 14, 41, HEAL_LOCATION_AZALEA_TOWN },
+        [DEBUG_JOHTO_ROUTE_37] = { MAP_ROUTE37, 8, 16, HEAL_LOCATION_GOLDENROD_CITY },
+        [DEBUG_JOHTO_ECRUTEAK_GYM] = { MAP_ECRUTEAK_CITY, 7, 28, HEAL_LOCATION_ECRUTEAK_CITY },
+        [DEBUG_JOHTO_ROUTE_38] = { MAP_ROUTE38, 31, 8, HEAL_LOCATION_ECRUTEAK_CITY },
+        [DEBUG_JOHTO_ROUTE_40] = { MAP_OLIVINE_CITY, 1, 23, HEAL_LOCATION_OLIVINE_CITY },
+        [DEBUG_JOHTO_OLIVINE_GYM] = { MAP_OLIVINE_CITY, 10, 12, HEAL_LOCATION_OLIVINE_CITY },
+        [DEBUG_JOHTO_ROUTE_42] = { MAP_ECRUTEAK_CITY, 38, 26, HEAL_LOCATION_OLIVINE_CITY },
+        [DEBUG_JOHTO_MAHOGANY] = { MAP_MAHOGANY_TOWN, 11, 8, HEAL_LOCATION_OLIVINE_CITY },
+        [DEBUG_JOHTO_RADIO_TOWER] = { MAP_GOLDENROD_CITY, 5, 16, HEAL_LOCATION_GOLDENROD_CITY },
+        [DEBUG_JOHTO_WHIRL_ISLANDS] = { MAP_CIANWOOD_CITY, 23, 44, HEAL_LOCATION_CIANWOOD_CITY },
+        [DEBUG_JOHTO_TIN_TOWER] = { MAP_ECRUTEAK_CITY, 18, 12, HEAL_LOCATION_ECRUTEAK_CITY },
+    };
+    u16 map = sStarts[start].map;
+
+    SetMoney(&gSaveBlock1Ptr->money, 50000);
+    FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
+    TheftTakeEverything();
+    DebugSetUpJohtoParty(start);
+    DebugSetUpJohtoStory(start);
+    SetLastHealLocationWarp(sStarts[start].healLocation);
+    SetWarpDestination(MAP_GROUP(map), MAP_NUM(map), WARP_ID_NONE, sStarts[start].x, sStarts[start].y);
     WarpIntoMap();
+}
+
+static void DebugSetUpLegacyStart(void)
+{
+#if defined(DEBUG_START_AT_SENDOFF)
+    DebugSetUpSummons(TRUE);
 #elif defined(DEBUG_START_AT_VIOLET_CITY)
+    struct Pokemon mon;
+
     SetMoney(&gSaveBlock1Ptr->money, 50000);
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
     TheftTakeEverything();
@@ -622,7 +698,86 @@ static void DebugSetUpSummonsState(void)
     SetLastHealLocationWarp(HEAL_LOCATION_VIOLET_CITY);
     SetWarpDestination(MAP_GROUP(MAP_VIOLET_CITY), MAP_NUM(MAP_VIOLET_CITY), WARP_ID_NONE, 31, 31);
     WarpIntoMap();
+#elif defined(DEBUG_START_AT_TIN_TOWER)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_TIN_TOWER);
+#elif defined(DEBUG_START_AT_WHIRL_ISLANDS)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_WHIRL_ISLANDS);
+#elif defined(DEBUG_START_AT_MAHOGANY)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_MAHOGANY);
+#elif defined(DEBUG_START_AT_ROUTE_42)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_42);
+#elif defined(DEBUG_START_AT_OLIVINE_GYM)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_OLIVINE_GYM);
+#elif defined(DEBUG_START_AT_ROUTE_40)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_40);
+#elif defined(DEBUG_START_AT_ROUTE_38)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_38);
+#elif defined(DEBUG_START_AT_ECRUTEAK_GYM)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_ECRUTEAK_GYM);
+#elif defined(DEBUG_START_AT_ROUTE_37)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_37);
+#elif defined(DEBUG_START_AT_ILEX_FOREST)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_ILEX_FOREST);
+#elif defined(DEBUG_START_AT_AZALEA_TOWN)
+    DebugSetUpJohtoStart(DEBUG_JOHTO_AZALEA_TOWN);
 #endif
+}
+
+static void DebugResetScenarioData(void)
+{
+    u8 playerName[PLAYER_NAME_LENGTH + 1];
+    u8 gender = gSaveBlock2Ptr->playerGender;
+
+    // Clear the playthrough while keeping the trainer's display name and sprite.
+    StringCopy(playerName, gSaveBlock2Ptr->playerName);
+    ResetMenuAndMonGlobals();
+    Sav2_ClearSetDefault();
+    StringCopy(gSaveBlock2Ptr->playerName, playerName);
+    gSaveBlock2Ptr->playerGender = gender;
+}
+
+static enum DebugScenario DebugDefaultScenario(void)
+{
+#if defined(DEBUG_START_AT_SUMMONS)
+    return DEBUG_SCENARIO_SUMMONS;
+#elif defined(DEBUG_START_AT_RECLAMATION)
+    return DEBUG_SCENARIO_RECLAMATION;
+#elif defined(DEBUG_START_AT_RADIO_TOWER) && !defined(DEBUG_START_AT_WHIRL_ISLANDS)
+    return DEBUG_SCENARIO_RADIO_TOWER;
+#elif defined(DEBUG_START_AT_ROUTE_34)
+    return DEBUG_SCENARIO_ROUTE_34;
+#else
+    return DEBUG_SCENARIO_DEFAULT;
+#endif
+}
+
+static void DebugSetUpStart(void)
+{
+    enum DebugScenario scenario = sNextScenario;
+
+    sNextScenario = DEBUG_SCENARIO_DEFAULT;
+    if (scenario == DEBUG_SCENARIO_DEFAULT)
+        scenario = DebugDefaultScenario();
+
+    DebugSetUpKantoChampion();
+    switch (scenario)
+    {
+    case DEBUG_SCENARIO_SUMMONS:
+        DebugSetUpSummons(FALSE);
+        break;
+    case DEBUG_SCENARIO_RECLAMATION:
+        DebugSetUpReclamation();
+        break;
+    case DEBUG_SCENARIO_RADIO_TOWER:
+        DebugSetUpJohtoStart(DEBUG_JOHTO_RADIO_TOWER);
+        break;
+    case DEBUG_SCENARIO_ROUTE_34:
+        DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_34);
+        break;
+    default:
+        DebugSetUpLegacyStart();
+        break;
+    }
 }
 #endif // DEBUG_START
 
@@ -631,6 +786,10 @@ void NewGameInitData(void)
     u8 rivalName[PLAYER_NAME_LENGTH + 1];
 
     StringCopy(rivalName, gSaveBlock1Ptr->rivalName);
+#ifdef DEBUG_START
+    if (sNextScenario != DEBUG_SCENARIO_DEFAULT)
+        DebugResetScenarioData();
+#endif
     gDifferentSaveFile = TRUE;
     gSaveBlock2Ptr->encryptionKey = 0;
     ZeroPlayerPartyMons();
@@ -673,7 +832,7 @@ void NewGameInitData(void)
     StringCopy(gSaveBlock1Ptr->rivalName, rivalName);
     ResetTrainerTowerResults();
 #ifdef DEBUG_START
-    DebugSetUpSummonsState();
+    DebugSetUpStart();
 #endif
 }
 
