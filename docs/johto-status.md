@@ -2,6 +2,8 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+**The whole journey:** debug start `summons` (`roms/pokefirered-debug-summons.gba`) begins in Oak's lab with Kanto done, facing Oak: press A for the Summons, FLY or walk to Vermilion for the Send-off and the Theft, then every built part of Johto in story order, with no step skipped (`tools/scenarios/summons.txt` plays it to Elm's lab). No story flag, item or trainer the other debug starts set is missing from real play: each is set by a game script too (checked 2026-12-06 by searching the scripts for every `FlagSet`, `VarSet`, `SetTrainerFlag` and `AddBagItem` in the debug starts). Not checked: playing every area back to back in one run.
+
 ## The Whirl Islands (built 2026-12-06)
 
 **Built:**

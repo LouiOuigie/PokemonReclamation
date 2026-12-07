@@ -56,7 +56,7 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
-(sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
+(summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
 route42, mahogany, radiotower, whirlislands, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
@@ -87,7 +87,7 @@ MGBA_SRC = os.path.join(ROOT, 'mgba-src')
 BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build in this tree
 ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
-DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
+DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),

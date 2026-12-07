@@ -1,0 +1,28 @@
+# The whole journey's first steps, from the `summons` debug start: the Summons in Oak's lab, Oak at
+# Vermilion harbour, the Send-off battle (won with the 1-HIT KO cheat) and the Theft, ending in Johto.
+# tools/tbd.py emu run summons --script tools/scenarios/summons.txt --no-save --sheet
+# Expect: FLAG_RECEIVED_JOHTO_SUMMONS=True after Oak's talk; at the end FLAG_LOCKOUT_ACTIVE=True,
+# the player in Johto with no party (the Theft), in the first Johto map.
+boot
+state
+shot
+press A 4 60
+mash B 40 40
+frames 60
+shot
+flag FLAG_RECEIVED_JOHTO_SUMMONS FLAG_HIDE_VERMILION_CITY_PROF_OAK
+setflag FLAG_CHEAT_ONE_HIT_KO
+# by FLY in play; here a warp to the harbour, beside Oak
+warp VermilionCity 24 30
+frames 60
+shot
+press RIGHT 2 10
+# Oak: "Ready to sail?" YES (A), then the battle
+press A 4 60
+mash A 6 50
+win
+mash B 200 40
+frames 300
+shot
+state
+flag FLAG_LOCKOUT_ACTIVE
