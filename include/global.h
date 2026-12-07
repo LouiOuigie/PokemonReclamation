@@ -819,7 +819,8 @@ struct SaveBlock1
     /*0x2CD0*/ struct Mail mail[MAIL_COUNT];
     /*0x2F10*/ u8 additionalPhrases[NUM_ADDITIONAL_PHRASE_BYTES];
     /*0x2F18*/ OldMan oldMan; // unused
-    /*0x2F54*/ struct DewfordTrend dewfordTrends[5]; // unused
+    /*0x2F54*/ struct Roamer roamer2;   // PokemonTBD: ENTEI (ROAMER_ENTEI); was the unused dewfordTrends[5]
+               u8 unused_2F70[sizeof(struct DewfordTrend) * 5 - sizeof(struct Roamer)];
     /*0x2F80*/ struct DayCare daycare;
     /*0x309C*/ u8 giftRibbons[GIFT_RIBBONS_COUNT];
     /*0x30A7*/ struct ExternalEventData externalEventData;

@@ -70,6 +70,14 @@
 // bag holds the SILVER WING, and the start is outside Cianwood's Pokemon Center, near the Whirl Islands.
 //#define DEBUG_START_AT_WHIRL_ISLANDS
 
+// DEBUG_START_AT_TIN_TOWER: as DEBUG_START_AT_RADIO_TOWER plus the Radio Tower cleared (CLEAR BELL,
+// SILVER WING); start in Ecruteak outside the Tin Tower's entrance building, POLIWRATH with WHIRLPOOL.
+//#define DEBUG_START_AT_TIN_TOWER
+
+#ifdef DEBUG_START_AT_TIN_TOWER
+#define DEBUG_START_AT_WHIRL_ISLANDS // the same team and story state; new_game.c adds the Radio Tower and the place
+#endif
+
 #ifdef DEBUG_START_AT_WHIRL_ISLANDS
 #define DEBUG_START_AT_RADIO_TOWER // the same story state; new_game.c changes the team and the place
 #endif

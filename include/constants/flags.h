@@ -49,8 +49,8 @@
 #define FLAG_CHEAT_MONEY         0x022
 #define FLAG_CHEAT_REPEL         0x023
 #define FLAG_HIDE_WHIRL_ISLANDS_LUGIA 0x024 // PokemonTBD: caught, or beaten and flown away
-#define FLAG_0x025               0x025
-#define FLAG_0x026               0x026
+#define FLAG_FOUGHT_SUICUNE 0x025 // PokemonTBD: the Tin Tower battle (caught, beaten or run from: it is gone)
+#define FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER 0x026 // PokemonTBD: the Wise Trio let the player through
 #define FLAG_0x027               0x027
 
 // Hide/show flags

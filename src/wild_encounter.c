@@ -428,7 +428,7 @@ bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetatileBehavior)
 
             else if (TryStartRoamerEncounter() == TRUE)
             {
-                roamer = &gSaveBlock1Ptr->roamer;
+                roamer = GetEncounterRoamer();
                 if (!IsWildLevelAllowedByRepel(roamer->level))
                 {
                     return FALSE;
@@ -467,7 +467,7 @@ bool8 StandardWildEncounter(u32 currMetatileAttrs, u16 previousMetatileBehavior)
 
             if (TryStartRoamerEncounter() == TRUE)
             {
-                roamer = &gSaveBlock1Ptr->roamer;
+                roamer = GetEncounterRoamer();
                 if (!IsWildLevelAllowedByRepel(roamer->level))
                 {
                     return FALSE;

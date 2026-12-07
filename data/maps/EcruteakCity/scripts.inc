@@ -56,6 +56,3 @@ EcruteakCity_EventScript_BurnedTowerSign::
 
 @ Routes 38 and 42 are not built yet: their gates are closed.
 @ The TIN TOWER is not built yet.
-EcruteakCity_EventScript_TinTowerDoor::
-	msgbox EcruteakCity_Text_TinTowerDoor, MSGBOX_SIGN
-	end

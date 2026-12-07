@@ -200,7 +200,7 @@
 #define VAR_MAP_SCENE_SLOWPOKE_WELL_B1F 0x4092 // 0: Gold waits at the entrance, 1: met him
 #define VAR_ILEX_FOREST_FARFETCHD  0x4093 // where the lost Farfetch'd is: 0 or 1 at the start, 10 back with the apprentice (Crystal's wFarfetchdPosition)
 #define VAR_MAP_SCENE_WHIRL_ISLANDS_B2F 0x4094 // PokemonTBD: 1 once Sabrina has left Lugia's chamber
-#define VAR_0x4095                 0x4095
+#define VAR_MAP_SCENE_TIN_TOWER_1F 0x4095 // PokemonTBD: 1 once the Suicune scene has played
 #define VAR_0x4096                 0x4096
 #define VAR_0x4097                 0x4097
 #define VAR_0x4098                 0x4098

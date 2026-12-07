@@ -84,5 +84,3 @@ EcruteakCity_Text_BurnedTowerSign::
     .string "mysterious fire.\p"
     .string "Please stay away, as it is unsafe.$"
 
-EcruteakCity_Text_TinTowerDoor::
-    .string "The door is shut tight.$"

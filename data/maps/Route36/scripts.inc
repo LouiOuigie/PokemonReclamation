@@ -7,6 +7,8 @@ Route36_MapScripts::
 @ back after the player has talked to her there, and leaves for good once her sister has lent
 @ the SQUIRTBOTTLE (Crystal's EVENT_FLORIA_AT_SUDOWOODO, worked out on entry).
 Route36_OnTransition::
+	setflag FLAG_TEMP_3                              @ Suicune, there after Route 42's sighting
+	call_if_eq VAR_MAP_SCENE_ROUTE42, 1, Route36_EventScript_ShowSuicune
 	setflag FLAG_HIDE_ROUTE36_FLORIA
 	goto_if_set FLAG_GOT_SQUIRTBOTTLE, Route36_EventScript_End
 	goto_if_set FLAG_TALKED_TO_FLORIA_AT_FLOWER_SHOP, Route36_EventScript_ShowFloria
@@ -226,3 +228,39 @@ Route36_EventScript_TrainerTips1::
 Route36_EventScript_TrainerTips2::
 	msgbox Route36_Text_TrainerTips2, MSGBOX_SIGN
 	end
+
+Route36_EventScript_ShowSuicune::
+	clearflag FLAG_TEMP_3
+	return
+
+@ PokemonTBD: Crystal's Route 36 sighting (after Route 42's): Suicune bounds away; it goes back to
+@ Cianwood (VAR_MAP_SCENE_CIANWOOD_CITY 2, no Eusine this time) and the loop starts again.
+Route36_EventScript_Suicune::
+	lockall
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	playse SE_WARP_OUT
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	applymovement LOCALID_ROUTE36_SUICUNE, Route36_Movement_SuicuneBoundsAway
+	waitmovement LOCALID_ROUTE36_SUICUNE
+	removeobject LOCALID_ROUTE36_SUICUNE
+	setflag FLAG_TEMP_3
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	setvar VAR_MAP_SCENE_ROUTE42, 0
+	setvar VAR_MAP_SCENE_CIANWOOD_CITY, 2
+	clearflag FLAG_HIDE_CIANWOOD_CITY_SUICUNE
+	delay 10
+	releaseall
+	end
+
+@ Crystal's: three fast jumps down and three right, over the trees.
+Route36_Movement_SuicuneBoundsAway::
+	jump_down
+	jump_down
+	jump_down
+	jump_right
+	jump_right
+	jump_right
+	step_end

@@ -102,3 +102,9 @@ EcruteakCity_WiseTriosRoom_Text_SageKojiAfterBattleFinal::
     .string "Please, do go on.\p"
     .string "SUICUNE will put you to the test.$"
 
+
+EcruteakCity_WiseTriosRoom_Text_TrioStops::
+    .string "Hold it! The CLEAR BELL alone does\n"
+    .string "not open TIN TOWER.\p"
+    .string "Show the WISE TRIO the strength of\n"
+    .string "your soul first!$"

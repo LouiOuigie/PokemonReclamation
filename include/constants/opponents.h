@@ -1071,7 +1071,10 @@
 #define TRAINER_SILVER_UNDERGROUND_CHIKORITA             1015
 #define TRAINER_SILVER_UNDERGROUND_CYNDAQUIL             1016
 #define TRAINER_SILVER_UNDERGROUND_TOTODILE              1017
-#define NUM_TRAINERS                             1018
+#define TRAINER_SAGE_GAKU                                1018  // the Wise Trio (Ecruteak)
+#define TRAINER_SAGE_MASA                                1019
+#define TRAINER_SAGE_KOJI                                1020
+#define NUM_TRAINERS                             1021
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more; ids are capped at 1023 for now
 #define TRAINERS_LIMIT                           1024 // TRAINER_SECRET_BASE

@@ -55,6 +55,9 @@ CianwoodCity_EventScript_ChucksWifeGotFly::
 	release
 	end
 
+@ Suicune comes back after Route 36's sighting (VAR_MAP_SCENE_CIANWOOD_CITY 2): the same scene,
+@ without Eusine.
+CianwoodCity_EventScript_SuicuneAgain::
 CianwoodCity_EventScript_Suicune::
 	lockall
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
@@ -72,6 +75,7 @@ CianwoodCity_EventScript_Suicune::
 	waitmovement 0
 	removeobject LOCALID_CIANWOOD_CITY_SUICUNE
 	setflag FLAG_HIDE_CIANWOOD_CITY_SUICUNE
+	goto_if_eq VAR_MAP_SCENE_CIANWOOD_CITY, 2, CianwoodCity_EventScript_SuicuneGoneAgain
 	setvar VAR_MAP_SCENE_CIANWOOD_CITY, 1
 	delay 10
 	playbgm MUS_ENCOUNTER_JOHTO_RIVAL, 0
@@ -87,6 +91,11 @@ CianwoodCity_EventScript_Suicune::
 	removeobject LOCALID_CIANWOOD_CITY_EUSINE
 	setflag FLAG_HIDE_CIANWOOD_CITY_EUSINE
 	fadedefaultbgm
+	releaseall
+	end
+
+CianwoodCity_EventScript_SuicuneGoneAgain::
+	setvar VAR_MAP_SCENE_CIANWOOD_CITY, 1
 	releaseall
 	end
 

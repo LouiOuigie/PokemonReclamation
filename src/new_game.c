@@ -464,6 +464,7 @@ static void DebugSetUpSummonsState(void)
     FlagSet(FLAG_BEAT_BURNED_TOWER_RIVAL);
     SetTrainerFlag(TRAINER_SILVER_BURNED_TOWER_CHIKORITA);
     FlagSet(FLAG_RELEASED_THE_BEASTS);
+    InitRoamer();                    // RAIKOU and ENTEI roam, as after the Burned Tower
     AddBagItem(ITEM_SUPER_POTION, 5);
     AddBagItem(ITEM_AWAKENING, 3);
     SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
@@ -550,7 +551,15 @@ static void DebugSetUpSummonsState(void)
     AddBagItem(ITEM_HYPER_POTION, 5);
     AddBagItem(ITEM_REVIVE, 3);
     SetMoney(&gSaveBlock1Ptr->money, 20000);
-#ifdef DEBUG_START_AT_WHIRL_ISLANDS
+#ifdef DEBUG_START_AT_TIN_TOWER
+    // The Radio Tower cleared: the DIRECTOR's CLEAR BELL and SILVER WING, the visitors back.
+    FlagSet(FLAG_CLEARED_RADIO_TOWER);
+    VarSet(VAR_MAP_SCENE_RADIO_TOWER_5F, 2);
+    AddBagItem(ITEM_CLEAR_BELL, 1);
+    AddBagItem(ITEM_SILVER_WING, 1);
+    SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
+    SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 18, 12);
+#elif defined(DEBUG_START_AT_WHIRL_ISLANDS)
     AddBagItem(ITEM_SILVER_WING, 1);       // the Radio Tower DIRECTOR's, so Lugia shows itself
     SetLastHealLocationWarp(HEAL_LOCATION_CIANWOOD_CITY);
     SetWarpDestination(MAP_GROUP(MAP_CIANWOOD_CITY), MAP_NUM(MAP_CIANWOOD_CITY), WARP_ID_NONE, 23, 44);

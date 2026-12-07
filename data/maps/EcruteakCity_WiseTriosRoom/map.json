@@ -27,7 +27,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_WiseTriosRoom_EventScript_Sage1",
-      "flag": "0"
+      "flag": "FLAG_TEMP_1"
     },
     {
       "type": "object",
@@ -41,7 +41,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_WiseTriosRoom_EventScript_Sage2",
-      "flag": "0"
+      "flag": "FLAG_TEMP_1"
     },
     {
       "type": "object",
@@ -55,7 +55,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_WiseTriosRoom_EventScript_Sage3",
-      "flag": "0"
+      "flag": "FLAG_TEMP_1"
     },
     {
       "type": "object",
@@ -66,10 +66,11 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
       "script": "EcruteakCity_WiseTriosRoom_EventScript_Gaku",
-      "flag": "0"
+      "flag": "FLAG_TEMP_2",
+      "local_id": "LOCALID_WISE_TRIO_GAKU"
     },
     {
       "type": "object",
@@ -80,10 +81,11 @@
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
       "script": "EcruteakCity_WiseTriosRoom_EventScript_Masa",
-      "flag": "0"
+      "flag": "FLAG_TEMP_2",
+      "local_id": "LOCALID_WISE_TRIO_MASA"
     },
     {
       "type": "object",
@@ -94,10 +96,11 @@
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
       "script": "EcruteakCity_WiseTriosRoom_EventScript_Koji",
-      "flag": "0"
+      "flag": "FLAG_TEMP_2",
+      "local_id": "LOCALID_WISE_TRIO_KOJI"
     }
   ],
   "warp_events": [
@@ -128,6 +131,15 @@
       "type": "trigger",
       "x": 7,
       "y": 4,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "EcruteakCity_WiseTriosRoom_EventScript_CannotEnter"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 5,
       "elevation": 3,
       "var": "VAR_TEMP_1",
       "var_value": "0",

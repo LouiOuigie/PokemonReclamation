@@ -130,6 +130,21 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route36_EventScript_Floria",
       "flag": "FLAG_HIDE_ROUTE36_FLORIA"
+    },
+    {
+      "local_id": "LOCALID_ROUTE36_SUICUNE",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_SUICUNE",
+      "x": 23,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_TEMP_3"
     }
   ],
   "warp_events": [
@@ -155,7 +170,26 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 22,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE42",
+      "var_value": "1",
+      "script": "Route36_EventScript_Suicune"
+    },
+    {
+      "type": "trigger",
+      "x": 24,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_MAP_SCENE_ROUTE42",
+      "var_value": "1",
+      "script": "Route36_EventScript_Suicune"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",

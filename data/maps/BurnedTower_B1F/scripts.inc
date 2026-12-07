@@ -53,6 +53,7 @@ BurnedTower_B1F_EventScript_ReleaseTheBeasts::
 	waitmovement LOCALID_BURNED_TOWER_SUICUNE
 	removeobject LOCALID_BURNED_TOWER_SUICUNE
 	setflag FLAG_RELEASED_THE_BEASTS
+	special InitRoamer               @ RAIKOU and ENTEI roam Johto from now on (roamer.c)
 	clearflag FLAG_HIDE_BURNED_TOWER_B1F_EUSINE
 	addobject LOCALID_BURNED_TOWER_B1F_EUSINE
 	setvar VAR_TEMP_1, 1

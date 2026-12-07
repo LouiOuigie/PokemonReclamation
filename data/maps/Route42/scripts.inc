@@ -2,11 +2,12 @@ Route42_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route42_OnTransition
 	.byte 0
 
-@ Suicune waits here once it has run from Cianwood (VAR_MAP_SCENE_CIANWOOD_CITY), until the player
-@ has seen it here (VAR_MAP_SCENE_ROUTE42).
+@ Suicune waits here once it has run from Cianwood (VAR_MAP_SCENE_CIANWOOD_CITY 1), until the player
+@ has seen it here (VAR_MAP_SCENE_ROUTE42 1; then it waits on Route 36). Crystal's loop: Cianwood,
+@ Route 42, Route 36, Cianwood again..., until the player battles it in the Tin Tower (ROUTE42 2).
 Route42_OnTransition::
 	setflag FLAG_HIDE_ROUTE42_SUICUNE
-	goto_if_eq VAR_MAP_SCENE_CIANWOOD_CITY, 0, Route42_EventScript_End
+	goto_if_ne VAR_MAP_SCENE_CIANWOOD_CITY, 1, Route42_EventScript_End
 	goto_if_ne VAR_MAP_SCENE_ROUTE42, 0, Route42_EventScript_End
 	clearflag FLAG_HIDE_ROUTE42_SUICUNE
 Route42_EventScript_End::

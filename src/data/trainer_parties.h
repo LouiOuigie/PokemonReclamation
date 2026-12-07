@@ -15095,3 +15095,43 @@ static const struct TrainerMonNoItemCustomMoves sParty_SilverUndergroundTotodile
         .moves = {MOVE_SURF, MOVE_BITE, MOVE_SLASH, MOVE_SCARY_FACE},
     },
 };
+
+// The Wise Trio: Crystal's teams at +16 (ADR 0004: after the Radio Tower)
+static const struct TrainerMonNoItemDefaultMoves sParty_SageGaku[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_NOCTOWL,
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_FLAREON,
+    },
+};
+// The Wise Trio: Crystal's teams at +16 (ADR 0004: after the Radio Tower)
+static const struct TrainerMonNoItemDefaultMoves sParty_SageMasa[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_NOCTOWL,
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_JOLTEON,
+    },
+};
+// The Wise Trio: Crystal's teams at +16 (ADR 0004: after the Radio Tower)
+static const struct TrainerMonNoItemDefaultMoves sParty_SageKoji[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_NOCTOWL,
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_VAPOREON,
+    },
+};

@@ -153,10 +153,10 @@ static const struct
     { sDexAreas_Sevii7, ARRAY_COUNT(sDexAreas_Sevii7) }
 };
 
+// PokemonTBD: RAIKOU and ENTEI roam Johto whatever the starter (roamer.c); SUICUNE does not roam.
 static const struct RoamerPair sRoamerPairs[] = {
-    { SPECIES_ENTEI,   SPECIES_BULBASAUR  },
-    { SPECIES_SUICUNE, SPECIES_CHARMANDER },
-    { SPECIES_RAIKOU,  SPECIES_SQUIRTLE   }
+    { SPECIES_ENTEI,   SPECIES_NONE },
+    { SPECIES_RAIKOU,  SPECIES_NONE },
 };
 
 // Scans for the given species and populates 'subsprites' with the area markers.
@@ -243,10 +243,8 @@ static s32 GetRoamerPokedexAreaMarkers(u16 species, struct Subsprite * subsprite
     roamerIdx = GetRoamerIndex(species);
     if (roamerIdx < 0)
         return 0;
-    if (sRoamerPairs[roamerIdx].starter != GetStarterSpecies())
-        return 0;
 
-    mapSecId = GetRoamerLocationMapSectionId();
+    mapSecId = GetRoamerLocationMapSectionId(species);
     tableIndex = 0;
     if (FindDexAreaByMapSec(mapSecId, sDexAreas_Kanto, ARRAY_COUNT(sDexAreas_Kanto), &tableIndex, &dexArea))
     {

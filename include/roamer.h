@@ -3,6 +3,8 @@
 
 #include "global.h"
 
+enum { ROAMER_RAIKOU, ROAMER_ENTEI, NUM_ROAMERS };   // PokemonTBD: Crystal's two roaming beasts
+
 void ClearRoamerData(void);
 void ClearRoamerLocationData(void);
 void InitRoamer(void);
@@ -11,10 +13,12 @@ void RoamerMoveToOtherLocationSet(void);
 void RoamerMove(void);
 bool8 IsRoamerAt(u8 mapGroup, u8 mapNum);
 void CreateRoamerMonInstance(void);
-u8 TryStartRoamerEncounter(void);
+bool8 TryStartRoamerEncounter(void);
 void UpdateRoamerHPStatus(struct Pokemon *mon);
 void SetRoamerInactive(void);
 void GetRoamerLocation(u8 *mapGroup, u8 *mapNum);
-u16 GetRoamerLocationMapSectionId(void);
+u16 GetRoamerLocationMapSectionId(u16 species);
+struct Roamer *GetEncounterRoamer(void);
+bool8 IsRoamerActive(void);
 
 #endif // GUARD_ROAMER_H
