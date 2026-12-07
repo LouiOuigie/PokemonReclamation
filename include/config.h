@@ -8,6 +8,10 @@
 // National Dex with 80 owned, Elite Four rematch beaten, a strong party).
 // Both must stay commented out for releases.
 //
+// DEBUG_START_AT_SUMMONS: the whole journey for play-testing: Kanto done (as below), start in Oak's
+//   lab facing him; press A for the Summons, then the Send-off, the Theft and all of Johto that is
+//   built, with no story step skipped.
+//#define DEBUG_START_AT_SUMMONS
 // DEBUG_START_AT_SENDOFF: Summons already received; start at Vermilion harbour
 //   facing Oak, with the test team (ADR 0006), items, money and a few boxed
 //   Pokemon, so the Send-off and the Theft can be tested.
@@ -98,7 +102,7 @@
 #define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
 #endif
 
-#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 

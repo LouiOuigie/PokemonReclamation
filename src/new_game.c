@@ -203,19 +203,21 @@ static void DebugSetUpSummonsState(void)
         DebugGiveMon(sDebugParty[i].species, sDebugParty[i].level,
                      sDebugParty[i].nickname[0] != EOS ? sDebugParty[i].nickname : NULL, sDebugParty[i].moves, FALSE);
 
-#ifdef DEBUG_START_AT_SENDOFF
+#if defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_SUMMONS)
     {
         // Things for the Theft to take: items, money, and boxed Pokemon
         // scattered across boxes so that compaction can be checked.
         static const u16 sBoxed[][3] = { // species, box, slot
             {SPECIES_PIDGEY, 0, 4}, {SPECIES_RATTATA, 2, 7}, {SPECIES_ZUBAT, 5, 29},
         };
+        gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
+#ifdef DEBUG_START_AT_SENDOFF
         FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
         FlagClear(FLAG_HIDE_VERMILION_CITY_PROF_OAK);
         // Options that let a test get through the battle by pressing A only
         gSaveBlock2Ptr->optionsBattleStyle = OPTIONS_BATTLE_STYLE_SET;
         gSaveBlock2Ptr->optionsBattleSceneOff = TRUE;
-        gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
+#endif
         AddBagItem(ITEM_POTION, 5);
         AddBagItem(ITEM_ULTRA_BALL, 10);
         AddBagItem(ITEM_BICYCLE, 1);
@@ -225,7 +227,13 @@ static void DebugSetUpSummonsState(void)
             CreateMon(&mon, sBoxed[i][0], 5, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
             gPokemonStoragePtr->boxes[sBoxed[i][1]][sBoxed[i][2]] = mon.box;
         }
+#ifdef DEBUG_START_AT_SUMMONS
+        // The whole journey from here: in Oak's lab facing him (A: the Summons), then FLY or walk
+        // to Vermilion for the Send-off, the Theft and every built part of Johto in story order.
+        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
+#else
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
+#endif
         WarpIntoMap();
     }
 #elif defined(DEBUG_START_AT_RECLAMATION)
