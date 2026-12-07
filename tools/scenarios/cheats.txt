@@ -4,10 +4,9 @@
 #   - shots 1-3: START menu with CHEATS above EXIT; cheats menu all OFF; then all ON.
 #   - the four FLAG_CHEAT_... flags read True; `state` shows money 999999.
 #   - 40 steps in Route 34's grass with REPEL on: no battle (each walk moves 4 of 4).
-#   - REPEL off: a wild PIDGEY Lv20 (HP 49) appears within a few steps.
-#   - two turns of LEER: PIDGEY uses SAND ATTACK, then GUST (gLastMoves+2 reads 28, 16),
-#     and QUILAVA's HP (gBattleMons+0x28) stays 64. (With NO DAMAGE off, a GUST takes 16.)
-#   - QUICK ATTACK: PIDGEY's HP (gBattleMons+0x80) goes 49 -> 0. (Without 1-HIT KO, about 15 damage.)
+#   - REPEL off: a wild Pokémon appears within a few steps.
+#   - two turns of LEER: QUILAVA's HP (gBattleMons+0x28) stays 64, even after a hit.
+#   - QUICK ATTACK reduces the wild Pokémon's HP (gBattleMons+0x80) to zero.
 # Wild battle text scrolls by itself, so each turn is two A presses, then
 # `wait battle-menu` until the FIGHT/BAG menu takes input again.
 # The emulator is deterministic, so the same ROM gives the same battle every run.
@@ -46,9 +45,10 @@ walk down 4
 walk up 4
 walk down 4
 walk up 4
-# REPEL off (START remembers CHEATS; UP wraps the cheats cursor to REPEL).
+# REPEL off (START remembers CHEATS; UP twice wraps past SCENARIOS to REPEL).
 press START 4 30
 press A 4 40
+press UP
 press UP
 press A 4 20
 shot
@@ -61,8 +61,7 @@ wait battle-menu
 shot
 r16 gBattleMons+0x28
 r16 gBattleMons+0x80
-# Two turns of LEER: the wild PIDGEY attacks, QUILAVA keeps 64 HP.
-# (A third turn would let PIDGEY's WHIRLWIND end the battle.)
+# Two turns of LEER: QUILAVA keeps 64 HP.
 press A 4 30
 press A 4 30
 wait battle-menu

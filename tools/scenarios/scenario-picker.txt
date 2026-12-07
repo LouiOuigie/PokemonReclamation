@@ -1,0 +1,50 @@
+# Run: tools/tbd.py emu run playtest --script tools/scenarios/scenario-picker.txt --no-save --sheet
+# Build with tools/tbd.py build-playtest summons.
+# Let the ROM open Oak's Summons without input, then receive it and turn on max money.
+# Choose Reclamation and expect (5,5), Typhlosion leading the party, 3000 money,
+# the Theft active, eight Johto badges, Max present, and the money cheat off.
+# Then choose Oak's Summons and expect (6,4), Charizard leading the party,
+# 50000 money, and the Summons, Theft and Johto badge flags cleared.
+frames 300
+state
+press A 4 60
+mash B 40 40
+flag FLAG_RECEIVED_JOHTO_SUMMONS
+press START 4 30
+press UP
+press UP
+press A 4 40
+press DOWN
+press DOWN
+press A 4 30
+flag FLAG_CHEAT_MONEY
+clip
+press DOWN
+press DOWN
+press A 4 40
+shot
+# Cancel once and reopen before selecting Reclamation.
+press B 4 40
+press UP
+press A 4 40
+press DOWN
+press A 4 40
+frames 240
+shot
+state
+flag FLAG_LOCKOUT_ACTIVE FLAG_CHEAT_MONEY FLAG_HIDE_RECLAMATION_MAX
+# The START menu still has CHEATS selected after the reset.
+press START 4 30
+press A 4 40
+press UP
+press A 4 40
+press A 4 40
+frames 240
+shot
+clip end
+state
+flag FLAG_RECEIVED_JOHTO_SUMMONS FLAG_LOCKOUT_ACTIVE FLAG_JOHTO_BADGE08_GET
+# Confirm the Summons plays again after the reset.
+press A 4 60
+mash B 40 40
+flag FLAG_RECEIVED_JOHTO_SUMMONS

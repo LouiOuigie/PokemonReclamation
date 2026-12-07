@@ -17,6 +17,7 @@ They import what they need with `from tbd import ...`.
 
 Building
     build [--quiet] [make args]     build the ROM (takes the shared build lock)
+    build-playtest [SCENARIO]       one ROM that opens the default scenario on launch
     rebuild-all [NAME...]           every debug ROM, then the normal ROM; config.h always restored;
                                     saves kept (--fresh-saves clears the rebuilt ones)
     test                            compile and run tools/tests/*.c
@@ -55,7 +56,7 @@ Playing
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
-ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
+ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
 route42, mahogany, radiotower, whirlislands, tintower, reclamation ->
 roms/pokefirered-debug-NAME.gba).
@@ -289,6 +290,8 @@ def rom_path(name: str) -> str:
         return os.path.abspath(name)
     if name == 'release':
         return game('pokefirered.gba')
+    if name == 'playtest':
+        return debug_rom('playtest')
     for _, n in DEBUG_STARTS:
         if name == n:
             return debug_rom(n)
@@ -331,7 +334,7 @@ def restore_release(keep: str, had: list[str]) -> None:
             os.remove(game(f))
 
 
-def cmd_rebuild_all(a: argparse.Namespace) -> int:
+def cmd_rebuild_all(a: argparse.Namespace, *, playtest: bool = False) -> int:
     config = game('include', 'config.h')
     original = read(config)
     wanted = [(d, n) for d, n in DEBUG_STARTS if not a.names or n in a.names]
@@ -340,6 +343,15 @@ def cmd_rebuild_all(a: argparse.Namespace) -> int:
     on = [d for d, _ in DEBUG_STARTS if re.search(rf'^#define DEBUG_START_AT_{d}\s*$', original, re.M)]
     if on:
         die(f'config.h has {on} switched on; comment it out first so the normal ROM is right')
+    auto_start = '//#define DEBUG_AUTO_START_SCENARIO\n'
+    if auto_start[2:] in original.splitlines(keepends=True):
+        die('config.h has DEBUG_AUTO_START_SCENARIO switched on; comment it out before building')
+    config_for_build = original
+    if playtest:
+        if original.count(auto_start) != 1:
+            die(f'config.h should contain exactly one line {auto_start.strip()!r}')
+        config_for_build = original.replace(auto_start, auto_start[2:])
+
     failed = 0
     built = []
     keep, had = keep_release()
@@ -348,7 +360,9 @@ def cmd_rebuild_all(a: argparse.Namespace) -> int:
             off = f'//#define DEBUG_START_AT_{define}\n'
             if original.count(off) != 1:
                 die(f'config.h should contain exactly one line {off.strip()!r}')
-            write_config(config, original.replace(off, off[2:]))
+            write_config(config, config_for_build.replace(off, off[2:]))
+            if playtest:
+                name = 'playtest'
             rc, log = make(quiet=True, log_name=f'build-{name}.log')
             if rc == 0:
                 os.makedirs(ROMS, exist_ok=True)
@@ -396,6 +410,11 @@ def cmd_rebuild_all(a: argparse.Namespace) -> int:
                 os.remove(sav)
                 print(f'cleared pokefirered-debug-{name}.sav')
     return 1 if failed else 0
+
+
+def cmd_build_playtest(a: argparse.Namespace) -> int:
+    options = argparse.Namespace(names=[a.scenario], no_release=True, keep_going=False, fresh_saves=False)
+    return cmd_rebuild_all(options, playtest=True)
 
 
 def cmd_test(a: argparse.Namespace) -> int:
@@ -1917,6 +1936,9 @@ def parser() -> argparse.ArgumentParser:
     b.add_argument('-q', '--quiet', action='store_true', help='log to .tbd/build.log; print exit code, errors, undefined labels')
     b.add_argument('make_args', nargs='*')
 
+    ptest = s.add_parser('build-playtest', help='build one ROM that opens the selected scenario on launch')
+    ptest.add_argument('scenario', nargs='?', choices=('summons', 'reclamation'), default='summons')
+
     r = s.add_parser('rebuild-all', help='every debug ROM then the normal ROM')
     r.add_argument('names', nargs='*', help='only these debug starts (default all)')
     r.add_argument('--no-release', action='store_true', help='skip the normal ROM (the existing one is kept)')
@@ -2052,7 +2074,7 @@ def main(argv: list[str]) -> int:
             return 0
         if a.cmd == 'crystal':
             return cmd_crystal_trainer(a) if a.crystal_cmd == 'trainer' else cmd_crystal_map(a)
-        return {'build': cmd_build, 'rebuild-all': cmd_rebuild_all, 'test': cmd_test, 'play': cmd_play,
+        return {'build': cmd_build, 'build-playtest': cmd_build_playtest, 'rebuild-all': cmd_rebuild_all, 'test': cmd_test, 'play': cmd_play,
                 'mapinfo': cmd_mapinfo, 'lint': cmd_lint, 'compare': cmd_compare, 'free-ids': cmd_free_ids, 'offsetof': cmd_offsetof,
                 'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
     except ToolError as e:
