@@ -816,7 +816,6 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
-    ('EcruteakCity_WiseTriosRoom', r'warp [01] leads out', "one-way out, as docs/johto-status.md says: the room is reached from the Tin Tower grounds"),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
     ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
     ('OlivineLighthouse_[35]F', r'no other exit', "Crystal's layout: a ladder pocket reached from the floor above"),

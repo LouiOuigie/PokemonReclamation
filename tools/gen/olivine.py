@@ -340,8 +340,8 @@ def whirlpool_pixels() -> list[list[int]]:
 
 
 def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
-    """Append the Olivine Lighthouse's 56 metatiles, SMALL_ROCK and WHIRLPOOL to the Viridian City
-    tileset (after its own 95 metatiles and 112 tiles) and write renders/Lighthouse.png."""
+    """Append the Olivine Lighthouse's 56 metatiles, SMALL_ROCK, WHIRLPOOL and two GRASS_WEST_EXIT to the
+    Viridian City tileset (after its own 95 metatiles and 112 tiles) and write renders/Lighthouse.png."""
     import struct
     from gen.common import append_tileset
     from PIL import Image
@@ -392,6 +392,12 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
         tiles.append([row[x0:x0 + 8] for row in wp[y0:y0 + 8]])
     metas += entries(lighthouse_SEA)[:4] + top
     attrs.append(struct.unpack_from('<I', gen_attrs, r[0][0] * 4)[0] & ~0x1FF | MB_WHIRLPOOL)
+    # GRASS_WEST_EXIT (two, for General's grass 0x008 and 0x010): grass that leads into the building to
+    # its west when the player presses left (MB_WEST_ARROW_WARP): Ecruteak's way back into the Wise
+    # Trio's room, whose house has no door on that side
+    for g in (0x008, 0x010):
+        metas += entries(g)
+        attrs.append(struct.unpack_from('<I', gen_attrs, g * 4)[0] & ~0x1FF | 0x63)
     append_tileset(lighthouse_TS, lighthouse_ORIG_TILES, lighthouse_ORIG_METATILES, tiles, metas, attrs)
     pal = [tuple(map(int, l.split())) for l in
            open('pokeTBD/data/tilesets/primary/general/palettes/02.pal').read().split('\n')[3:19]]

@@ -81,6 +81,8 @@ CLOSED = [(39, 9), (39, 10), (39, 11)]                       # the east edge by 
 # The road east to Route 42: Crystal's gate (a separate map) is entered at (35,26-27); here the
 # road runs on to the edge, and Route 42's gate building stands at Route 42's west end.
 ROAD_EAST = [(x, y) for x in range(35, 40) for y in (26, 27)]
+# The two GRASS_WEST_EXIT metatiles that `gen lighthouse_tiles` appends after WHIRLPOOL (0x318)
+GRASS_WEST_EXIT = 0x319
 STARTS = [(17, 35), (21, 2)]     # from Route 37; the Tin Tower's grounds, reached through the Wise Trio's room
 
 
@@ -152,6 +154,9 @@ def gen_ecruteak(argv: Sequence[str] = ()) -> None:
     assert (36, 7) in tower_seen and not tower_seen & seen
     # Route 37 is drawn below with Ecruteak's tilesets and the other way round: same pair.
     assert all(t & 0x3FF < 0x280 for row in mp.m[28:] for t in row), 'Ecruteak seam uses a secondary metatile'
+    for y, grass in ((2, 0x008), (3, 0x010)):      # Crystal's way back into the Wise Trio's room
+        assert mp.m[y][20] & 0x3FF == grass, ('not grass beside the Wise Trio house', y, hex(mp.m[y][20]))
+        mp.m[y][20] = (GRASS_WEST_EXIT + (y - 2)) | WALK
     mp.write('EcruteakCity')
     layouts_json_upsert([layout_entry('EcruteakCity', 'LAYOUT_ECRUTEAK_CITY', mp.m,
                                       'gTileset_General', 'gTileset_ViridianCity')])
