@@ -411,7 +411,8 @@ def olivine_plan() -> list[str]:
 
 def gen_olivine(argv: Sequence[str] = ()) -> None:
     """Generate pokeTBD/data/layouts/OlivineCity (General + ViridianCity tilesets, as Ecruteak)."""
-    mp = SeaMap(olivine_plan(), up=(route39_plan(), 10))
+    from gen.cianwood import route40_plan
+    mp = SeaMap(olivine_plan(), up=(route39_plan(), 10), left=(route40_plan(), 18))
     mp.build()
     stamp_all(mp, olivine_buildings())
     for row in mp.plan:

@@ -2,6 +2,25 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
+## The Whirl Islands (built 2026-12-06)
+
+**Built:**
+- Crystal's eight maps cell for cell (`tools/tbd.py gen whirl_islands`, `tools/gen/whirlislands.py`, drawn like Union Cave): the four island caves (NW, NE, SW, SE), the inner cave, B1F, B2F and Lugia's chamber, with Crystal's warps between them and Route 41's four cave doors (`gen route41` draws the mounds).
+- New for these maps (in `tools/gen/unioncave.py`'s `cave_floor`): ledges that hop south and west, an opening in a wall's face (B1F to the inner cave, B2F to the chamber) and B2F's waterfall, which carries a surfer down by itself and cannot be climbed, as in Crystal.
+- Crystal's ten item balls (ULTRA BALL x2, FULL RESTORE x2, CARBOS, CALCIUM, NUGGET, ESCAPE ROPE, MAX REVIVE, MAX ELIXIR) and B1F's STRENGTH boulder.
+- Wild Pokémon: Crystal's tables (KRABBY, ZUBAT, SEEL, GOLBAT; HORSEA, TENTACRUEL, SEADRA on the water; Crystal's fishing group) at +20, so 42-47 (ADR 0004; the player comes here after Pryce).
+- Town Map: WHIRL ISLANDS (MAPSEC_WHIRL_ISLANDS); the four island caves show the name on entering.
+- Sabrina (the project owner's scene, 2026-12-06): the first time the player reaches the landing in front of Lugia's chamber on B2F, she walks out of it, says she is surprised to see the player so far from Kanto, that since the player beat her she has travelled to strengthen her psychic powers and was drawn here, notices the player's Pokémon are not the ones she remembers, and teleports away (fade to black). VAR_MAP_SCENE_WHIRL_ISLANDS_B2F 1 afterwards. Plot point for later: Lugia is her ace in the Kanto Gym Leader rematches (not built).
+- Lugia waits in its pool (level 50, the project owner's choice) for a player carrying the SILVER WING, as in Crystal; the Radio Tower's DIRECTOR gives the Wing, as in Pokémon Silver (the project owner, 2026-12-06). Without it the pool is empty; caught or beaten it is gone (FLAG_HIDE_WHIRL_ISLANDS_LUGIA), run from it stays. Catching it does not stop Sabrina's later Lugia (the project owner's choice: two Lugias can exist).
+- Check the scene with `tools/scenarios/whirl-islands-sabrina.txt`.
+- Check it with `tools/scenarios/whirl-islands.txt`. Debug start `whirlislands` (`roms/pokefirered-debug-whirlislands.gba`): the Radio Tower start's story state, outside Cianwood's Pokémon Center, POLIWRATH with SURF, WHIRLPOOL and STRENGTH.
+
+**Closed or placeholder:**
+- The caves are lit. Crystal's are dark and need FLASH, and Johto has no FLASH to give yet (Crystal's comes from Sprout Tower).
+- B1F's three hidden items (RARE CANDY, ULTRA BALL, FULL RESTORE) are left out: FireRed's hidden-item flags are used up.
+- Crystal's ladders look the same going up or down; here each is a hole or a ladder. Two pairs join rooms on one level in Crystal (NW and SW; NW and the inner cave), so one end of each is drawn as a way down and the other as a way up.
+- Not checked in the emulator: the surf from Cianwood through a whirlpool to an island's door in one run (each piece is checked on its own), fishing, and the wild tables in play.
+
 ## FLY in Johto (built 2026-12-06)
 
 - Each Johto town is a FLY destination once the player has entered it (the town or any map in it, such as a house or the Underground), as Kanto's towns are. FLY lands just below the town's POKéMON CENTER door; in New Bark, below ELM's LAB (the HEAL_LOCATION_* spots in `src/data/heal_locations.json`). The Route 32 POKéMON CENTER is not a destination, as in Crystal.
@@ -21,11 +40,11 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The switch rooms and the warehouse (`gen goldenrod_switch_rooms`, `gen goldenrod_warehouse`): Crystal's terrain cell for cell in the hideout's look. The eleven shutters and three switches plus the emergency switch follow Crystal's table: which shutters are open depends on the order the switches are flipped (specials `UndergroundFlipSwitch`, `UndergroundSwitchIsOn`, `UndergroundDrawDoors` in `src/field_specials.c`; VAR_UNDERGROUND_SWITCHES, VAR_UNDERGROUND_DOORS). Silver comes down the stairs behind the player and battles (VAR_MAP_SCENE_GOLDENROD_UNDERGROUND_SWITCH_ROOMS). The DIRECTOR in the warehouse gives the KEYCARD (FLAG_RESCUED_RADIO_DIRECTOR). Items: SMOKE BALL, FULL HEAL, MAX ETHER, TM35 (Crystal's TM35 by number: FLAMETHROWER in Gen 3), ULTRA BALL.
 - The Radio Tower (`gen radio_tower_1f` .. `5f`): Crystal's floor plans (the rooms, where the staircases and studios are) laid out the way FireRed lays out its own office building, Celadon's Condominiums (Building + Condominiums), not Crystal's cells: 18x10, the top wall two cells high, a staircase's landing on the first floor row (x, 2) with its picture in rows 1-3, inner walls two cells thick, bookshelves and pictures in the wall faces, desks three cells wide. Crystal's cell-for-cell plan cut that furniture in pieces (the project owner's playtest, 2026-12-06). Mirrored staircases, the 1F reception counter (the player talks to the receptionist across it), 1F's rug and 3F's open doorway are metatiles appended to the tileset (`gen radio_tower_tiles`, existing tiles only). 1F also has HeartGold's rug, staff stools and a visitors' table with two armchairs. Every staircase leans on a side wall or on the staircase next to it (the generator stops otherwise). 3F's east stairs are in a room of their own behind a wall; the KEYCARD reader (14,6) opens an archway in it at (16,5)-(16,6) (FLAG_USED_KEYCARD), which the player walks under (the project owner's choice over a warping door): an appended metatile draws the wall's upper face over the player. 4F's east staircases stand side by side with their landings together, as FireRed's do. The COOLTRAINER on 3F gives TM11 SUNNY DAY after the tower is cleared. `tools/scenarios/radiotower_tour.txt` photographs every floor.
 - The warehouse's back door comes out in front of the Department Store's lift on 1F, at (6,2), an arrival-only warp (Crystal: the store's basement, which is not built).
-- 5F: the false DIRECTOR is the hideout's male executive (the anime's James team, WEEZING 45, VICTREEBEL 44, GYARADOS 46): he walks up as the player comes off the west stairs (0,3), battles, and gives the BASEMENT KEY (VAR_MAP_SCENE_RADIO_TOWER_5F 1). Jessie (ARBOK 45, WOBBUFFET 45, LICKITUNG 47) guards the east side. The boss is a new executive in Crystal's Archer role: GOLBAT 45, MUK 45, MIGHTYENA 46, NIDOKING 46, HOUNDOOM 48 (SITRUS BERRY; two HYPER POTIONs). Executive Max runs the broadcast from the studio, watches his executive lose, says his piece and leaves with the Rockets without a battle, still holding the Stolen Party (the project owner: Max fighting with a weaker team than the one he stole would make no sense). The DIRECTOR then comes up the east stairs and gives the CLEAR BELL (item 282; a key item that does nothing yet, kept for the Tin Tower) (FLAG_CLEARED_RADIO_TOWER).
+- 5F: the false DIRECTOR is the hideout's male executive (the anime's James team, WEEZING 45, VICTREEBEL 44, GYARADOS 46): he walks up as the player comes off the west stairs (0,3), battles, and gives the BASEMENT KEY (VAR_MAP_SCENE_RADIO_TOWER_5F 1). Jessie (ARBOK 45, WOBBUFFET 45, LICKITUNG 47) guards the east side. The boss is a new executive in Crystal's Archer role: GOLBAT 45, MUK 45, MIGHTYENA 46, NIDOKING 46, HOUNDOOM 48 (SITRUS BERRY; two HYPER POTIONs). Executive Max runs the broadcast from the studio, watches his executive lose, says his piece and leaves with the Rockets without a battle, still holding the Stolen Party (the project owner: Max fighting with a weaker team than the one he stole would make no sense). The DIRECTOR then comes up the east stairs and gives the CLEAR BELL (item 282; a key item that does nothing yet, kept for the Tin Tower) and the SILVER WING (item 283, for Lugia in the Whirl Islands, as in Pokémon Silver) (FLAG_CLEARED_RADIO_TOWER).
 - 4F: a new executive (RATICATE 43, HYPNO 44, GOLBAT 45) below the east stairs, in Crystal's Executivem2's place.
 - Levels: ordinary trainers at Crystal's +16 (37-43; the project owner: building experience towards the Reclamation), the executives 44-48, Silver SNEASEL 44, GOLBAT 45, MAGNETON 45, HAUNTER 45, KADABRA 45 and his final-form starter, the one weak to the player's, at 47. No VS Seeker rematches.
 - Every battle with Silver or Gold now whites out on a loss like any trainer's (lose money, back to the last Pokémon Center): Cherrygrove, Azalea, Violet, the Burned Tower, Olivine and the Underground (the project owner, 2026-12-06). Two stay free losses: Max at the Slowpoke Well, and Silver's first battle in Elm's lab, which runs inside the starter-choosing script and would strand the story if it whited out.
-- New items in FireRed's unused slots: KEYCARD (281, was RM. 1 KEY; FireRed's own CARD KEY stays Silph Co.'s), CLEAR BELL (282, was RM. 2 KEY, with the SOOTHE BELL's icon); the BASEMENT KEY (271) has a new description.
+- New items in FireRed's unused slots: KEYCARD (281, was RM. 1 KEY; FireRed's own CARD KEY stays Silph Co.'s), CLEAR BELL (282, was RM. 2 KEY, with the SOOTHE BELL's icon); SILVER WING (283, was RM. 4 KEY, with the SHARP BEAK's icon as a stand-in: FireRed has no wing icon); the BASEMENT KEY (271) has a new description.
 - Check it with `tools/scenarios/radiotower.txt` (the whole arc, battles won with the 1-HIT KO cheat and the new `win` scenario command). Debug start `radiotower` (`roms/pokefirered-debug-radiotower.gba`): the hideout cleared, Pryce beaten, the broadcast heard; outside the Radio Tower, team at 46-49.
 
 **Closed or placeholder:**
@@ -52,7 +71,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Check it with `tools/scenarios/hideout.txt` (the scenes between battles). Debug start `mahogany` (`roms/pokefirered-debug-mahogany.gba`): the Lake done (RED SCALE, Lance asked for help), outside the souvenir shop, team at 43-46.
 
 **Closed or placeholder:**
-- The Whirl Islands' caves are still shut; only Route 41's whirlpools are open.
 - Skiers and Boarders are COOLTRAINER classes and pictures, with the BEAUTY and ROCKER overworld sprites (FireRed has no Skier or Boarder).
 - The ELECTRODE use the VOLTORB overworld sprite; MURKROW uses SPEAROW's; the executives use the grunt sprites.
 - Crystal's hidden REVIVE (B1F) and FULL HEAL (B2F) are left out: no hidden-item flags left.
@@ -85,7 +103,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 **Scope chosen by the project owner:**
 - Route 40 (the beach and sea west of Olivine), Route 41 (open sea), Cianwood City and its buildings, Chuck's Gym; then back to Olivine: the pharmacist's SECRETPOTION heals AMPHY, and Jasmine goes back to her Gym and battles.
 - Maps from Crystal's terrain (`tools/tbd.py gen route40`, `route41`, `cianwood`, `cianwood_gym`; `tools/gen/cianwood.py`). Crystal's buoys are one-cell rocks; its whirlpools are a new WHIRLPOOL metatile (solid; appended by `gen lighthouse_tiles`); its cliffs (UP_WALL) are solid, so the mountains behind them are trees.
-- The Whirl Islands are scenery: each gap in their rock fences holds a whirlpool, which HM09 WHIRLPOOL calms (docs/adr/0008); the islands' caves are still shut.
+- Each gap in the Whirl Islands' rock fences holds a whirlpool, which HM09 WHIRLPOOL calms (docs/adr/0008). Each island's rocky mound is drawn as FireRed draws the Seafoam Islands on Route 20, with a cave door into the Whirl Islands (below).
 - Swimmers at Crystal's +14, all with VS Seeker rematches; Chuck's Black Belts at +12 (no rematches, as Morty's Gym). Wild sea Pokémon +14, with Crystal's fishing groups. Route 41's Denise is `TRAINER_SWIMMER_FEMALE_DENISE_JOHTO` (FireRed has a Denise already).
 - Chuck (the project owner's team): PRIMEAPE 37, HITMONTOP 38, MACHOKE 38, POLIWRATH 40 (SITRUS BERRY); PRIMEAPE and MACHOKE know FOCUS PUNCH. He throws his boulder aside before the battle, as in Crystal. Prize: STORMBADGE and TM01 FOCUS PUNCH (Crystal: DYNAMICPUNCH). Three Strength boulders bar the way to him.
 - Suicune watches from north of the town; stepping on (11,16) it bounds past and away over the sea, then Eusine walks up, talks and leaves (no battle: the project owner's choice).
@@ -101,7 +119,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The Photo Studio's photographer only talks (his camera is broken).
 - Chuck uses the BLACK BELT sprite; Eusine's Cianwood text is shortened from Crystal's (no battle).
 - Mania's SHUCKLE has no nickname or Mania OT; Mania never asks for it back.
-- The Whirl Islands' caves and their hidden items wait to be built (HM09 now crosses Route 41's whirlpools).
 
 ## Routes 38 and 39, Olivine City and the Lighthouse (built 2026-12-05)
 

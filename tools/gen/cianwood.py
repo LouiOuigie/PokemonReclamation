@@ -1,7 +1,7 @@
 """Route 40, Route 41 and Cianwood City generator: Crystal's sea west of Olivine, cell for cell."""
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, viridian, write_layout_bins
-from gen.olivine import SeaMap, boxes, house4, olivine_room, part, stamp_all, terrain_plan
+from gen.olivine import SeaMap, olivine_plan, boxes, house4, olivine_room, part, stamp_all, terrain_plan
 from tbd import crystal_collision
 
 
@@ -73,7 +73,7 @@ def route40_plan() -> list[str]:
 
 def gen_route40(argv: Sequence[str] = ()) -> None:
     """Generate pokeTBD/data/layouts/Route40 (General + ViridianCity tilesets, as Olivine)."""
-    mp = SeaMap(route40_plan(), down=(route41_plan(), -30))
+    mp = SeaMap(route40_plan(), down=(route41_plan(), -30), right=(olivine_plan(), -18))
     mp.build()
     gate = [r[:] for r in house4()]
     gate[3][1] = (gate[3][1] & 0x3FF) | SOLID          # shut: its door is the sign
@@ -90,23 +90,46 @@ def gen_route40(argv: Sequence[str] = ()) -> None:
 # gen_route41
 
 # Route 41 (50x54): open sea with the four Whirl Islands, each fenced by a line of rocks with a
-# whirlpool in its one gap. The islands are scenery until HM09 and the Whirl Islands are built:
-# their beaches stay, their rocky mounds are bushes and trees.
+# whirlpool in its one gap, which HM09 calms (ADR 0008). Each island's rocky mound (Crystal's
+# mountain, 8x4 with the cave mouth in its south face) is drawn as FireRed draws the Seafoam
+# Islands on Route 20: General's rock mound with a cave door.
+WHIRL_ISLAND_CAVES = [(12, 17), (36, 19), (12, 37), (36, 45)]      # Crystal's warps, NW NE SW SE
+MOUND = [(0x06B, 0x06C, 0x06D),      # the top's outline: west end, middle, east end
+         (0x073, 0x071, 0x075),      # the top
+         (0x07B, 0x07C, 0x07D),      # its south rim
+         (0x078, 0x079, 0x07A)]      # the face
+MOUND_DOOR = 0x0A9                   # MB_CAVE_DOOR
+
+
 def route41_plan() -> list[str]:
     return shore_lips([''.join(r) for r in sea_plan('Route41', [(0, 1)])])
 
 
+def whirl_island_mound(mp: SeaMap, cave: tuple[int, int]) -> None:
+    """Draw the mound over the island's 8x4 block of 'F' cells whose south row holds CAVE."""
+    cx, cy = cave
+    x0 = min(x for x in range(cx, -1, -1) if all(mp.plan[cy][i] == 'F' for i in range(x, cx + 1)))
+    x1 = max(x for x in range(cx, mp.W) if all(mp.plan[cy][i] == 'F' for i in range(cx, x + 1)))
+    assert (x1 - x0 + 1, mp.plan[cy - 3][x0], mp.plan[cy - 4][x0] != 'F') == (8, 'F', True), ('mound shape', cave)
+    for row, tiles in zip(range(cy - 3, cy + 1), MOUND):
+        for x in range(x0, x1 + 1):
+            mp.m[row][x] = SOLID | tiles[0 if x == x0 else 2 if x == x1 else 1]
+    mp.m[cy][cx] = WALK | MOUND_DOOR
+
+
 def gen_route41(argv: Sequence[str] = ()) -> None:
     """Generate pokeTBD/data/layouts/Route41 (General + ViridianCity tilesets)."""
-    mp = SeaMap(route41_plan(), up=(route40_plan(), 30))
+    mp = SeaMap(route41_plan(), up=(route40_plan(), 30), left=(cianwood_plan(), 0))
     mp.build()
     for row in mp.plan:
         print(row)
+    for cave in WHIRL_ISLAND_CAVES:
+        whirl_island_mound(mp, cave)
     seen = surf_reach(mp.m, (0, 1))
     for spot in [(32, 1), (0, 20), (25, 30), (40, 52)]:       # Route 40, Cianwood, the middle, the south
         assert spot in seen, ('cut off', spot)
-    for spot in [(12, 18), (36, 20), (12, 38), (36, 46)]:     # the islands: shut off by their whirlpools
-        assert spot not in seen, ('island reachable without HM09', spot)
+    for x, y in WHIRL_ISLAND_CAVES:                           # the islands: shut off by their whirlpools
+        assert (x, y + 1) not in seen, ('island reachable without HM09', (x, y))
     write(mp, 'Route41', 'LAYOUT_ROUTE41')
 
 
@@ -144,7 +167,7 @@ def cianwood_plan() -> list[str]:
 
 def gen_cianwood(argv: Sequence[str] = ()) -> None:
     """Generate pokeTBD/data/layouts/CianwoodCity (General + ViridianCity tilesets, as Olivine)."""
-    mp = SeaMap(cianwood_plan())
+    mp = SeaMap(cianwood_plan(), right=(route41_plan(), 0))
     mp.build()
     stamp_all(mp, cianwood_buildings())
     for row in mp.plan:

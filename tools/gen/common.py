@@ -84,12 +84,14 @@ GROUND = {
 
 class Map:
     def __init__(self, plan: list[str], ground: str = 'pallet',
-                 up: tuple[list[str], int] | None = None, down: tuple[list[str], int] | None = None) -> None:
-        """up/down: the plan of the map connected above/below and its connection offset (its x 0 is
-        our x OFFSET), so trees at the seam continue into it or end, as they do on the map itself."""
+                 up: tuple[list[str], int] | None = None, down: tuple[list[str], int] | None = None,
+                 left: tuple[list[str], int] | None = None, right: tuple[list[str], int] | None = None) -> None:
+        """up/down/left/right: the plan of the connected map on that side and its connection offset
+        (as in map.json: above or below, its x 0 is our x OFFSET; left or right, its y 0 is our y
+        OFFSET), so trees and shores at the seam continue into it or end, as they do on the map."""
         self.g = GROUND[ground]
         self.plan = plan
-        self.up, self.down = up, down
+        self.up, self.down, self.left, self.right = up, down, left, right
         self.W, self.H = len(plan[0]), len(plan)
         for i, r in enumerate(plan):
             assert len(r) == self.W, ('row length', i, len(r))
@@ -107,6 +109,12 @@ class Map:
             plan, off = side
             if 0 <= ny < len(plan) and 0 <= x - off < len(plan[0]):
                 return plan[ny][x - off]
+        side, nx = (self.left, x + len(self.left[0][0])) if x < 0 and self.left else \
+            (self.right, x - self.W) if x >= self.W and self.right else (None, 0)
+        if side and 0 <= y < self.H:
+            plan, off = side
+            if 0 <= y - off < len(plan) and 0 <= nx < len(plan[0]):
+                return plan[y - off][nx]
         return outside
 
     # --- trees -----------------------------------------------------------

@@ -1,0 +1,79 @@
+# The Whirl Islands: Route 41's cave doors, the ladders between the eight maps, the opening to the
+# inner cave, B2F's waterfall and Lugia's chamber.
+# tools/tbd.py emu run whirlislands --script tools/scenarios/whirl-islands.txt --no-save --sheet
+# Expect: each `state` names the map the comment before it says; the last one is Route41 (12,19).
+boot
+setflag FLAG_CHEAT_REPEL
+# 1. Route 41, below the north-west island's door -> WhirlIslands_NW (5,7)
+warp Route41 12 18
+frames 40
+shot
+walk up 1
+press UP 4 120
+state
+shot
+# 2. up the passage to the way down -> WhirlIslands_B1F (5,5)
+walk up 4
+press UP 4 120
+state
+shot
+# 3. B1F: the opening in the wall -> WhirlIslands_Cave (7,5)
+warp WhirlIslands_B1F 17 22
+frames 40
+shot
+walk up 1
+press UP 4 120
+state
+shot
+# 4. the inner cave's ladder -> WhirlIslands_NW (7,15), then west to (3,15) -> WhirlIslands_SW (3,15)
+warp WhirlIslands_Cave 2 13
+frames 40
+walk right 1
+press RIGHT 4 120
+state
+shot
+walk left 4
+press LEFT 4 120
+state
+shot
+# 5. B2F from B1F's ladder: surf south, ride the waterfall down, land, the opening -> the chamber
+warp WhirlIslands_B2F 10 5
+frames 40
+shot
+walk down 1
+press A 4 60
+mash A 6 40
+frames 120
+state
+shot
+walk down 3
+walk right 3
+walk down 5
+frames 400
+state
+shot
+walk down 2
+walk left 4
+frames 60
+state
+shot
+walk left 2
+walk up 2
+press UP 4 120
+state
+shot
+# 6. Lugia's chamber: surf up to where Lugia waits in Crystal
+walk up 1
+press A 4 60
+mash A 6 40
+frames 120
+walk up 5
+state
+shot
+# 7. back out of the north-west island -> Route41 (12,18)
+warp WhirlIslands_NW 5 6
+frames 40
+walk down 2
+press DOWN 4 120
+state
+shot
