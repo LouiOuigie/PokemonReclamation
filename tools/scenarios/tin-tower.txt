@@ -1,0 +1,59 @@
+# The Tin Tower and the end of the Suicune story, from the `tintower` debug start (CLEAR BELL in the
+# bag): the sages at the entrance let the player by, the Wise Trio battle (each with a NOCTOWL and an
+# Eeveelution at 48) and KOJI steps aside, then Tin Tower 1F: RAIKOU and ENTEI look in and run, and
+# SUICUNE (level 50) battles; EUSINE comes in.
+# tools/tbd.py emu run tintower --script tools/scenarios/tin-tower.txt --no-save --sheet --video
+# Expect: FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER=True after the trio; out of the room at EcruteakCity
+# (20,2); at the door (36,7); then TinTower_1F, FLAG_FOUGHT_SUICUNE=True, VAR_MAP_SCENE_TIN_TOWER_1F=1.
+# Battles are won with QUICK ATTACK (`win move 2`: FLAREON's FLASH FIRE takes TYPHLOSION's EMBER).
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+# 1. the entrance building: the right-hand sage has stepped aside
+walk up 1
+walk up 1
+walk right 1
+walk up 14
+shot
+walk up 13
+walk up 13
+state
+# 2. the Wise Trio: GAKU and MASA see the player at (4,4), then KOJI; each battle with QUICK ATTACK
+walk right 6
+win move 2
+win move 2
+walk right 1
+win move 2
+mash B 30 50
+frames 60
+shot
+flag FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER
+walk right 3
+press RIGHT 4 120
+state
+# 3. across the grounds to the Tin Tower's door (36,6)
+walk right 9
+walk down 2
+walk right 3
+walk down 3
+walk right 4
+state
+clip
+walk up 1
+press UP 4 120
+frames 300
+shot
+mash A 6 60
+frames 200
+shot
+win move 2
+frames 120
+shot
+mash B 30 60
+frames 300
+shot
+clip end
+state
+flag FLAG_FOUGHT_SUICUNE
+var VAR_MAP_SCENE_TIN_TOWER_1F

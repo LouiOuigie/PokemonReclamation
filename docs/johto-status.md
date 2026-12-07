@@ -4,6 +4,22 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **The whole journey:** debug start `summons` (`roms/pokefirered-debug-summons.gba`) begins in Oak's lab with Kanto done, facing Oak: press A for the Summons, FLY or walk to Vermilion for the Send-off and the Theft, then every built part of Johto in story order, with no step skipped (`tools/scenarios/summons.txt` plays it to Elm's lab). No story flag, item or trainer the other debug starts set is missing from real play: each is set by a game script too (checked 2026-12-06 by searching the scripts for every `FlagSet`, `VarSet`, `SetTrainerFlag` and `AddBagItem` in the debug starts). Not checked: playing every area back to back in one run.
 
+## The Tin Tower and the end of the Suicune story (built 2026-12-06)
+
+**Built:**
+- Roaming RAIKOU and ENTEI (the project owner chose Crystal's way): from the Burned Tower on, each roams Johto's built routes on its own (Crystal's RoamMaps without the unbuilt Routes 44 and 45; Routes 40 and 41 are sea), level 50. On the route a beast is on, a quarter of the grass encounters are that beast; it flees on its first turn and keeps its HP and status; caught or knocked out it is gone. `src/roamer.c` (FireRed's one-roamer code made two; the second roamer lives in SaveBlock1's unused `dewfordTrends`, so the save layout is unchanged); the Burned Tower calls `special InitRoamer`. FireRed's own Kanto roamer is gone. Where each beast is is not saved (as in FireRed): after loading, each is on a random route.
+- Suicune's sightings loop as in Crystal: Cianwood (with Eusine the first time) -> Route 42 -> Route 36 (new, by the sign north of the National Park gate) -> Cianwood again (no Eusine) -> ..., until the Tin Tower (VAR_MAP_SCENE_CIANWOOD_CITY 0/1/2, VAR_MAP_SCENE_ROUTE42 0/1/2).
+- The Tin Tower's entrance: with the CLEAR BELL the right-hand sage has stepped aside (talking to them, the bell's chime). The Wise Trio's room: with the bell, GAKU, MASA and KOJI battle (NOCTOWL and FLAREON, JOLTEON or VAPOREON, all 48: Crystal's +16, as the Radio Tower); KOJI, beaten, steps aside (FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER). The room's east exits now take the player out (a new east-arrow tower mat, `TOWER_MAT_EAST`, in the Pewter Gym tileset).
+- Ecruteak's Tin Tower door opens onto Tin Tower 1F (Crystal's map, `gen ecruteak_interiors`; the walled middle is a dais). The first time: the player walks in, RAIKOU and ENTEI (each only while it still roams) look in and run, SUICUNE battles (level 50, the project owner's choice; legendary music). Run from, it stays at the dais's edge to be battled again; caught or beaten it is gone (FLAG_FOUGHT_SUICUNE) and its sightings end. Then EUSINE comes in, talks and leaves; three sages stay on later visits.
+- Debug start `tintower` (`roms/pokefirered-debug-tintower.gba`): as `radiotower` with the Radio Tower cleared (CLEAR BELL, SILVER WING), outside the Tin Tower's entrance building. Check it with `tools/scenarios/tin-tower.txt` (the whole way in, the trio, the scene) and `tools/scenarios/suicune-sightings.txt` (the loop).
+- The scenario command `win` takes `move N` (the Wise Trio's FLAREON takes EMBER with FLASH FIRE).
+
+**Closed or placeholder:**
+- Tin Tower 2F-9F, the roof and HO-OH wait for the Johto League (Crystal: the RAINBOW WING, after the Elite Four, to a player who owns all three beasts); the stairs on 1F are not there.
+- The sages use FireRed's EXPERT class and portrait (no Sage in FireRed). Eusine's Tin Tower lines and the sages' lines on 1F are new text.
+- The Pokédex's area page does not show the beasts in Johto (it shows Kanto only).
+- Trainer ids: three left below FireRed's cap of 1023 (TRAINER_SAGE_KOJI is 1020).
+
 ## The Whirl Islands (built 2026-12-06)
 
 **Built:**
@@ -155,13 +171,13 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Burned Tower: Silver at (8,9) battles when you step beside him (team by starter, Crystal +4; every trainer named SILVER gets his battle music); then the floor gives way at (10,9) into B1F. Three steps up in B1F the three beasts cry and run (FLAG_RELEASED_THE_BEASTS); Eusine waits in B1F and leaves in a fade to black once talked to; 1F is empty after, as in Crystal, where Morty and Eusine have gone (his own overworld sprite: `tools/tbd.py gen eusine_sprite`, a repaint of rich_boy with a purple suit, red bow tie, white cape). Items: HP UP, TM20 (stands in for ENDURE), the hidden ETHER and ULTRA BALL; Rock Smash rock and Strength boulder at Crystal's spots. Wild tables +8. Music: Ecruteak City, Burned Tower, Dancing Hall, ported from Crystal.
 - Morty's Gym: the old man blocks the door until the beasts are released. The maze floor is all darkness; a step onto a pit drops the player back to the entrance (4,14) (the door's warning triggers, across row 16, use VAR_TEMP_2 so they can't switch the pits off). Four trainers and Morty, the FOGBADGE and TM30. Morty's team is the project owner's: HAUNTER 25, MISDREAVUS 26 (SPELL TAG), STANTLER 27, GENGAR 29 (SITRUS BERRY; ADR 0004).
 - Held items for the earlier leaders (chosen 2026-12-05; each has a type booster or a berry, growing with the order): Falkner PIDGEY SHARP BEAK, NOCTOWL ORAN BERRY; Bugsy BUTTERFREE TWISTED SPOON (its CONFUSION), SCYTHER ORAN BERRY; Whitney MILTANK SILK SCARF (its STOMP).
-- Tin Tower entrance: the sages push the player back. The Wise Trio's room is reached only from the Tin Tower grounds (one-way warps into the city).
+- Tin Tower entrance: the sages push the player back until the player carries the CLEAR BELL (see The Tin Tower and Suicune).
 - Check it with `tools/scenarios/ecruteak.txt`. Debug start `ecruteakgym` (`roms/pokefirered-debug-ecruteakgym.gba`): after the Burned Tower, at the Gym door.
 
 **Closed or placeholder:**
 - The Route 42 exit is closed with a bush and a sign (Route 38 opened with Olivine).
-- The Tin Tower itself and the roaming beasts wait. The beasts' scene is short (they cry and vanish).
-- The Tin Tower door is shut (sign text). Crystal's five houses without a door have none here either (a wall where the door would be).
+- The beasts' scene is short (they cry and vanish); RAIKOU and ENTEI then roam (see The Tin Tower and Suicune).
+- Crystal's five houses without a door have none here either (a wall where the door would be).
 - Morty's overworld sprite is his own (`tools/tbd.py gen morty_sprite`, a repaint of Silver's: blond hair, purple headband and scarf, dark clothes); the Kimono Girls are LADY.
 - The music has not been listened to.
 
@@ -241,7 +257,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 **Closed or placeholder:**
 - The National Park gate is open (see National Park).
 - Route 37's guard at the top is gone; Route 36 connects up to Route 37.
-- Deferred: the Suicune sighting; no fruit tree (no berry trees yet).
+- No fruit tree (no berry trees yet). Suicune's sighting is built (see The Tin Tower and Suicune).
 
 ## Route 35 (built 2026-12-04)
 

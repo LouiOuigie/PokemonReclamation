@@ -57,7 +57,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, radiotower, whirlislands, reclamation ->
+route42, mahogany, radiotower, whirlislands, tintower, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -91,7 +91,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -825,6 +825,7 @@ LINT_INTENDED = [
      'the shutters are opened by the switches (C code, special UndergroundDrawDoors), which lint cannot read'),
     ('RadioTower_5F', r'no other exit', "Crystal's layout: the floor is two halves, each with its own stairs"),
     ('Route46', r'cannot be reached', 'above the one-way ledges: reached from Route 45, which is not built yet'),
+    ('TinTower_1F', r'\((SUICUNE|RAIKOU|ENTEI)\) (stands on a solid tile|at \(9, 9\) cannot be reached)', "the beasts stand on the dais in the middle; run from, SUICUNE waits at its front edge (9,10)"),
     ('Route41', r'from warp [0-3] no other exit', "each Whirl Island is fenced by rocks and a whirlpool, which HM09 calms (C code, ADR 0008); lint reads it as solid"),
     ('WhirlIslands_NE', r'from warp [12] no other exit', "Crystal's layout: the ledges hop east only, so the two ladders' side has no way back to the cave mouth"),
     ('WhirlIslands_B2F', r'from warp 1 no other exit', "Crystal's layout: a walled item room reached only by its ladder from B1F"),
@@ -1570,7 +1571,7 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   flag NAME | var NAME       one flag or var from flags.h / vars.h
   setflag NAME | clearflag NAME   set a flag (skip ahead in a story: a badge, an event; TRAINER_X: beaten)
   setvar NAME VALUE               set a saved var (0x4000-0x40FF), e.g. a map's scene
-  win [MAX]                       B through the text up to a battle, then FIGHT with the first move
+  win [MAX] [move N]              B through the text up to a battle, then FIGHT with the first move (or move N)
                                   each turn until it is over (with the 1-HIT KO cheat on)
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
@@ -1686,10 +1687,15 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
             else:
                 emu.raw('frames 10')
         return f'{args[0]} at frame {emu.frame()}'
-    if c == 'win':              # needs a cheat that makes the first move win (1-HIT KO)
+    if c == 'win':              # needs a cheat that makes the move win (1-HIT KO); `win [MAX] [move N]`
+        slot = 0
+        if 'move' in args:
+            i = args.index('move')
+            slot, args = int(args[i + 1]) - 1, args[:i] + args[i + 2:]
         limit = int(args[0]) if args else 30000
         start = emu.frame()
         menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
+        moves = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
         while not in_battle(emu):                       # the text before the battle
             if emu.frame() - start > limit:
                 die(f'no battle within {limit} frames')
@@ -1699,7 +1705,12 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
                 die(f'battle not over within {limit} frames')
             if emu.r32('gBattlerControllerFuncs') in menu:
                 emu.raw('press A 4 30')                 # FIGHT
-                emu.raw('press A 4 30')                 # the first move
+                for _ in range(30):
+                    if emu.r32('gBattlerControllerFuncs') in moves:
+                        break
+                    emu.raw('frames 5')
+                emu.raw(f'w8 {emu.addr("gMoveSelectionCursor")} {slot}')
+                emu.raw('press A 4 30')                 # the move (the first, or `move N`)
             else:
                 emu.raw('press B 4 20')                 # text, level-up boxes, NO to yes/no
         return f'battle over at frame {emu.frame()}'

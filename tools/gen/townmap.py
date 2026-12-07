@@ -48,6 +48,10 @@ def crystal_cells() -> list[list[str]]:
     return rows
 
 
+# Ecruteak's two towers share one Town Map cell, which the Burned Tower keeps; the Tin Tower only
+# names itself on entering (its x, y in region_map_sections.json are the Burned Tower's).
+SHARES_A_CELL = {'MAPSEC_TIN_TOWER'}
+
 def landmarks() -> list[tuple[str, int, int]]:
     """(MAPSEC_ name, Crystal cell x, y) for every Johto landmark."""
     out = []
@@ -96,7 +100,7 @@ def build() -> tuple[list[int], list[list[str]], list[list[str]], dict[str, list
             where.setdefault(ms, []).append((gx, gy))
     for ms, cx, cy in marks:
         gx, gy = cx + DX, cy + DY
-        if kind(ms) == 'dungeon' and ms in have:
+        if kind(ms) == 'dungeon' and ms in have and ms not in SHARES_A_CELL:
             assert dungeon[gy][gx] == 'MAPSEC_NONE', ('two places on one cell', ms, dungeon[gy][gx])
             dungeon[gy][gx] = ms
             where[ms] = [(gx, gy)]

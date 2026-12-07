@@ -26,4 +26,5 @@ Everything between two Gyms rises with them, so the player is not forced to grin
 - The Radio Tower takeover (after Pryce): ordinary trainers at Crystal's +16 (37-43), the executives 44-48 (the boss's ace HOUNDOOM 48, ADR 0009's proposed 48), Silver 44-47: the project owner's choice on 2026-12-06.
 - Every Johto Gym Leader carries two healing items suited to their level (Potions of the right strength, FULL HEAL or FULL RESTORE): the project owner's choice on 2026-12-05.
 - Route 46's three trainers keep Crystal's levels (13 to 17) for now; they are only reachable from the Blackthorn side and must be raised to fit Clair's range when that area is built.
+- The legendary Pokémon after the Radio Tower: Lugia, Suicune and the roaming RAIKOU and ENTEI at 50 (Crystal has all at 40 or 60); the Wise Trio at Crystal's +16 (48): the project owner's choice on 2026-12-06.
 - After Pryce the curve climbs faster than FireRed's, up to a Johto League ending at Lance 63, so the Johto team nears the Stolen Party's levels before the Reclamation (ADR 0009, 2026-12-06).

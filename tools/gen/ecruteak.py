@@ -177,8 +177,29 @@ INTERIORS = {  # layout: Crystal map
     'EcruteakCity_DanceTheater': 'DanceTheater',
     'EcruteakCity_TinTowerEntrance': 'EcruteakTinTowerEntrance',
     'EcruteakCity_WiseTriosRoom': 'WiseTriosRoom',
+    'TinTower_1F': 'TinTower1F',      # Crystal's stairs up (10,2) are floor: 2F-9F wait (Crystal hides them too)
 }
 GYM_MAZE = {(x, y) for x in range(2, 8) for y in range(4, 14)}
+# TOWER_MAT's picture as an east exit (MB_EAST_ARROW_WARP), appended to the Pewter Gym tileset: the
+# tower mat (MB_SOUTH_ARROW_WARP) only takes the player out by pressing down.
+TOWER_MAT_EAST = 0x2FA
+PEWTER_GYM = 'data/tilesets/secondary/pewter_gym/'
+
+
+def tower_mat_east() -> None:
+    """Write metatile TOWER_MAT_EAST: TOWER_MAT's tiles, behaviour MB_EAST_ARROW_WARP (0x62)."""
+    import struct
+    from gen.common import tower_tiles_METATILE as T
+    from tbd import game
+    metas, attrs = (open(game(PEWTER_GYM + f), 'rb').read() for f in ('metatiles.bin', 'metatile_attributes.bin'))
+    n = TOWER_MAT_EAST - 0x280
+    assert len(attrs) // 4 in (n, n + 1), 'the Pewter Gym tileset grew: move TOWER_MAT_EAST'
+    mat = T['TOWER_MAT'] - 0x280
+    metas = metas[:n * 16] + metas[mat * 16:mat * 16 + 16]
+    attr = struct.unpack('<I', attrs[mat * 4:mat * 4 + 4])[0] & ~0x1FF | 0x62
+    attrs = attrs[:n * 4] + struct.pack('<I', attr)
+    for f, data in (('metatiles.bin', metas), ('metatile_attributes.bin', attrs)):
+        open(game(PEWTER_GYM + f), 'wb').write(data)
 GYM_STATUES = [(3, 15), (6, 15)]
 THEATER_PANELS = [(5, 6), (6, 6)]
 
@@ -197,6 +218,11 @@ def tower_room(layout: str) -> list[list[int]]:
     stage = {(x, y) for x in range(12) for y in (1, 2, 3)} if layout == 'EcruteakCity_DanceTheater' else set()
     solid_extra = set(GYM_STATUES if layout == 'EcruteakCity_Gym' else THEATER_PANELS if stage else [])
     walk -= solid_extra
+    # Tin Tower 1F: the walled middle is a dais the beasts stand on; Crystal's stairs up (10,2) appear
+    # only with the RAINBOW WING (floors 2F-9F are not built), so they are floor
+    dais = ({(x, y) for x in range(7, 13) for y in range(5, 10) if coll[x, y] == 'FLOOR'}
+            if layout == 'TinTower_1F' else set())
+    stairs_hidden = {(10, 2)} if layout == 'TinTower_1F' else set()
     rows = []
     for y in range(h):
         row = []
@@ -204,12 +230,16 @@ def tower_room(layout: str) -> list[list[int]]:
             c = coll[x, y]
             if (x, y) in solid_extra:
                 row.append(T['TOWER_STATUE'] | SOLID)
+            elif (x, y) in dais:
+                row.append(T['TOWER_DAIS'] | SOLID)     # the walled dais in the middle, where the beasts wait
             elif (x, y) not in walk:
-                near = any((x + dx, y + dy) in walk for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+                near = any((x + dx, y + dy) in walk | dais for dx in (-1, 0, 1) for dy in (-1, 0, 1))
                 row.append((T['TOWER_POSTS'] if near else T['TOWER_VOID']) | SOLID)
+            elif c == 'WARP_CARPET_RIGHT':           # the Wise Trio's way out east, to the Tin Tower's grounds
+                row.append(TOWER_MAT_EAST | WALK)
             elif c.startswith('WARP_CARPET'):
                 row.append(T['TOWER_MAT'] | WALK)
-            elif c == 'LADDER':
+            elif c == 'LADDER' and (x, y) not in stairs_hidden:
                 row.append(T['TOWER_LADDER'] | WALK)
             elif layout == 'EcruteakCity_Gym' and (x, y) in GYM_MAZE:
                 row.append(T['TOWER_VOID'] | WALK)
@@ -222,10 +252,11 @@ def tower_room(layout: str) -> list[list[int]]:
 
 
 def gen_ecruteak_interiors(argv: Sequence[str] = ()) -> None:
-    """Generate the Ecruteak Gym, Burned Tower 1F/B1F, Dance Theater, Tin Tower entrance and Wise
-    Trio's room layouts (Building + PewterGym tilesets, Sprout Tower's tower metatiles).
+    """Generate the Ecruteak Gym, Burned Tower 1F/B1F, Dance Theater, Tin Tower entrance, Wise
+    Trio's room and Tin Tower 1F layouts (Building + PewterGym tilesets, Sprout Tower's tower metatiles).
     """
     from gen.common import tower_tiles_METATILE as T, write_layout_bins
+    tower_mat_east()
     for layout in INTERIORS:
         rows = tower_room(layout)
         write_layout_bins(layout, rows, [T['TOWER_VOID'] | SOLID] * 4)
