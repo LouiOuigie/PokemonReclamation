@@ -138,7 +138,10 @@ def hideout_floor(layout: str, spec: tuple | None = None, height: int | None = N
     floor no warp reaches (behind the Radio Tower's reception counter)."""
     L = HIDEOUT_LOOK | (look or {})
     cmap, furniture, door, door_open = spec or FLOORS[layout]
-    coll = crystal_collision(cmap)[0]
+    if isinstance(cmap, str):
+        coll, cwarps = crystal_collision(cmap)[0], crystal_warps(cmap)
+    else:                                                   # a plan of our own (the Radio Tower), in Crystal's terms
+        (coll, cwarps), cmap = cmap, layout
     W, H = max(coll)[0] + 1, (height or max(coll)[1] + 1) + top
     coll = {(x, y + top): c for (x, y), c in coll.items() if y + top < H}
     coll |= {(x, y): 'WALL' for x in range(W) for y in range(top)}
@@ -146,7 +149,7 @@ def hideout_floor(layout: str, spec: tuple | None = None, height: int | None = N
     steps = ('LADDER', 'WARP_PANEL', 'DOOR', 'WARP_CARPET_DOWN', 'STAIRCASE')
     crystal_walk = {p for p, c in coll.items() if c == 'FLOOR' or c in steps}
     assert set(coll.values()) <= {'FLOOR', 'WALL', 'COUNTER', 'BOOKSHELF', 'PC', *steps}, cmap
-    warps = [(x, y + top) for x, y in crystal_warps(cmap) if y + top < H]
+    warps = [(x, y + top) for x, y in cwarps if y + top < H]
     pads = [p for p in warps if coll[p] != 'FLOOR']          # stairs and the panel; the rest only land you
     assert all(p not in crystal_walk for p in door), ('door not shut in Crystal', cmap)
     walk = (flood(crystal_walk | set(door), warps) | islands) - set(door)

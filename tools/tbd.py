@@ -56,7 +56,8 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba) or a debug start name
-(sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym ->
+(summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
+route42, mahogany, radiotower, whirlislands, tintower, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -86,11 +87,11 @@ MGBA_SRC = os.path.join(ROOT, 'mgba-src')
 BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build in this tree
 ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
-DEBUG_STARTS = [('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
+DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RADIO_TOWER', 'radiotower'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -762,11 +763,59 @@ def cut_trees(rec: MapRecord, standable: set[tuple[int, int]]) -> list[str]:
     return out
 
 
+# General's sea tiles and the sides their rocky lip runs along (the near bank, land to the south, has
+# none in FireRed). Land beside water on a side without a lip looks like grass floating on the sea.
+SEA_LIPS = {0x12B: '', 0x123: 'n', 0x122: 'nw', 0x121: 'ne', 0x12A: 'w', 0x129: 'w', 0x12C: 'e', 0x128: 'e',
+            0x131: '', 0x130: ''}
+
+
+def seam_shores(rec: MapRecord) -> list[str]:
+    """Land (ground or trees) at the map's edge beside the next map's sea, where neither map draws the shore's lip
+    (a generator sees only its own map; Cianwood's east edge against Route 41 once had none)."""
+    if rec.layout['primary_tileset'] != 'gTileset_General':
+        return []
+    out = []
+    for x in range(rec.w):
+        for y in range(rec.h):
+            b = rec.own(x, y)
+            if not (b >> 12 == 3 or (b & 0x3FF) in TREE_TILES):   # land: ground or trees (not sea rocks)
+                continue
+            for dx, dy, side in ((1, 0, 'w'), (-1, 0, 'e'), (0, 1, 'n')):
+                q = (x + dx, y + dy)
+                if rec.own(*q) is not None:
+                    continue
+                v, src = rec.view(*q)
+                if src != 'map' and v is not None and v >> 12 == 1 and (v & 0x3FF) in SEA_LIPS \
+                        and side not in SEA_LIPS[v & 0x3FF]:
+                    out.append(f'shore at ({x}, {y}): the sea at {q} in {src} has no lip facing this land')
+    return out
+
+
+# FireRed's cave rock (gTileset_Cave): tiles whose top is the light rock top, the edge of a mass of
+# rock (rims, corners, the rock top itself) and ledges drawn on the light top. One alone in the
+# floor shows as a light patch (Whirl Islands B1F once had a ledge end and a cliff piece like that).
+CAVE_LIGHT_TOPS = {0x291, 0x299, 0x289, 0x292, 0x290, 0x29A, 0x298, 0x28A, 0x288, 0x29B, 0x29C, 0x2A3, 0x2A4,
+                   0x2BE, 0x2BF, 0x2C2}
+
+
+def cave_light_patches(rec: MapRecord) -> list[str]:
+    if rec.layout.get('secondary_tileset') != 'gTileset_Cave':
+        return []
+    out = []
+    for y in range(rec.h):
+        for x in range(rec.w):
+            if rec.own(x, y) & 0x3FF not in CAVE_LIGHT_TOPS:
+                continue
+            near = [rec.own(x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
+            if None not in near and not any(b & 0x3FF in CAVE_LIGHT_TOPS | {0x28E, 0x294} for b in near):   # + a ladder's top, a door
+                out.append(f'light patch at ({x}, {y}): cave rock top {rec.own(x, y) & 0x3FF:03X} with no rock beside it')
+    return out
+
+
 # Lint problems that are on purpose: (map, pattern the problem text matches, why). An entry that
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
-    ('EcruteakCity_WiseTriosRoom', r'warp [01] leads out', "one-way out, as docs/johto-status.md says: the room is reached from the Tin Tower grounds"),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
     ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
     ('OlivineLighthouse_[35]F', r'no other exit', "Crystal's layout: a ladder pocket reached from the floor above"),
@@ -775,6 +824,10 @@ LINT_INTENDED = [
      'the shutters are opened by the switches (C code, special UndergroundDrawDoors), which lint cannot read'),
     ('RadioTower_5F', r'no other exit', "Crystal's layout: the floor is two halves, each with its own stairs"),
     ('Route46', r'cannot be reached', 'above the one-way ledges: reached from Route 45, which is not built yet'),
+    ('TinTower_1F', r'\((SUICUNE|RAIKOU|ENTEI)\) (stands on a solid tile|at \(9, 9\) cannot be reached)', "the beasts stand on the dais in the middle; run from, SUICUNE waits at its front edge (9,10)"),
+    ('Route41', r'from warp [0-3] no other exit', "each Whirl Island is fenced by rocks and a whirlpool, which HM09 calms (C code, ADR 0008); lint reads it as solid"),
+    ('WhirlIslands_NE', r'from warp [12] no other exit', "Crystal's layout: the ledges hop east only, so the two ladders' side has no way back to the cave mouth"),
+    ('WhirlIslands_B2F', r'from warp 1 no other exit', "Crystal's layout: a walled item room reached only by its ladder from B1F"),
 ]
 
 
@@ -874,6 +927,14 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
             v = dest.json['warp_events'][int(w['dest_warp_id'])]
             problems.append(f"warp {i} leads out to {dest.name} ({v['x']}, {v['y']}), but that tile is not a "
                             f'door or warp tile, so the player cannot come back in')
+        if dest is not None and int(w['dest_warp_id']) < len(dest.json.get('warp_events', [])):
+            v = dest.json['warp_events'][int(w['dest_warp_id'])]
+            q = (v['x'], v['y'])       # the warehouse's back door once landed below the store's doormat
+            gd = Grid.of(dest)         # (the row under a room's floor, where only its own door-mat sends the player)
+            if (q in gd.mb and dest.own(*q) & 0xC00 and g.mb[p] not in (0x62, 0x63, 0x64, 0x65)   # not from an arrow warp
+                    and not any(gd.free.get((q[0], y)) and (q[0], y) not in gd.warps for y in range(q[1] + 1, gd.h))):
+                problems.append(f"warp {i} leads to {dest.name} ({v['x']}, {v['y']}), the row under the floor: the "
+                                f'player lands outside the room')
     signs = {(b['x'], b['y']) for b in d.get('bg_events', [])}
     for p, mb in g.mb.items():
         if mb == MB_WARP_DOOR and p not in g.warps and p not in signs:      # a sign on it: a locked door
@@ -923,7 +984,7 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         guarded = any(n in blocked - cells for x, y in cells for n in g.steps(x, y))
         if not guarded and len(around) > 1 and around <= g.reach([min(around)], avoid=blocked):
             problems.append(f'trigger {script} at {sorted(cells)} can be walked around')
-    return problems + cut_trees(rec, anywhere or {p for p, f in g.free.items() if f})
+    return problems + cut_trees(rec, anywhere or {p for p, f in g.free.items() if f}) + seam_shores(rec) + cave_light_patches(rec)
 
 
 def cmd_lint(a: argparse.Namespace) -> int:
@@ -1509,7 +1570,7 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   flag NAME | var NAME       one flag or var from flags.h / vars.h
   setflag NAME | clearflag NAME   set a flag (skip ahead in a story: a badge, an event; TRAINER_X: beaten)
   setvar NAME VALUE               set a saved var (0x4000-0x40FF), e.g. a map's scene
-  win [MAX]                       B through the text up to a battle, then FIGHT with the first move
+  win [MAX] [move N]              B through the text up to a battle, then FIGHT with the first move (or move N)
                                   each turn until it is over (with the 1-HIT KO cheat on)
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
@@ -1625,10 +1686,15 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
             else:
                 emu.raw('frames 10')
         return f'{args[0]} at frame {emu.frame()}'
-    if c == 'win':              # needs a cheat that makes the first move win (1-HIT KO)
+    if c == 'win':              # needs a cheat that makes the move win (1-HIT KO); `win [MAX] [move N]`
+        slot = 0
+        if 'move' in args:
+            i = args.index('move')
+            slot, args = int(args[i + 1]) - 1, args[:i] + args[i + 2:]
         limit = int(args[0]) if args else 30000
         start = emu.frame()
         menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
+        moves = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
         while not in_battle(emu):                       # the text before the battle
             if emu.frame() - start > limit:
                 die(f'no battle within {limit} frames')
@@ -1638,7 +1704,12 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
                 die(f'battle not over within {limit} frames')
             if emu.r32('gBattlerControllerFuncs') in menu:
                 emu.raw('press A 4 30')                 # FIGHT
-                emu.raw('press A 4 30')                 # the first move
+                for _ in range(30):
+                    if emu.r32('gBattlerControllerFuncs') in moves:
+                        break
+                    emu.raw('frames 5')
+                emu.raw(f'w8 {emu.addr("gMoveSelectionCursor")} {slot}')
+                emu.raw('press A 4 30')                 # the move (the first, or `move N`)
             else:
                 emu.raw('press B 4 20')                 # text, level-up boxes, NO to yes/no
         return f'battle over at frame {emu.frame()}'
@@ -2408,6 +2479,14 @@ LEVEL_BONUS = {
     "MAP_ROUTE42": 20,
     "MAP_ROUTE43": 20,
     "MAP_LAKE_OF_RAGE": 20,
+    "MAP_WHIRL_ISLANDS_NW": 20,
+    "MAP_WHIRL_ISLANDS_NE": 20,
+    "MAP_WHIRL_ISLANDS_SW": 20,
+    "MAP_WHIRL_ISLANDS_SE": 20,
+    "MAP_WHIRL_ISLANDS_CAVE": 20,
+    "MAP_WHIRL_ISLANDS_B1F": 20,
+    "MAP_WHIRL_ISLANDS_B2F": 20,
+    "MAP_WHIRL_ISLANDS_LUGIA_CHAMBER": 20,
 }
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
@@ -2967,6 +3046,7 @@ GENERATORS = {
     'route36': 'route36',
     'route37': 'route37',
     'union_cave': 'unioncave',
+    'whirl_islands': 'whirlislands',
     'ecruteak': 'ecruteak',
     'ecruteak_interiors': 'ecruteak',
     'eusine_sprite': 'ecruteak',

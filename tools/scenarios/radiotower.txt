@@ -10,11 +10,14 @@
 #      a grunt by the stairs, the receptionist behind her counter).
 #   3. 5F west stairs: the false DIRECTOR (the hideout's male executive) walks up, battles, gives
 #      the BASEMENT KEY (VAR_MAP_SCENE_RADIO_TOWER_5F 1).
-#   4. The Underground: the basement stairs (4,9) open with the key; down them, the switch rooms.
+#   4. The Underground: the door in the side passage (13,8) opens with the key; through it, the
+#      switch rooms.
 #   5. Two steps in, Silver comes down the stairs and battles (six POKéMON), then leaves (VAR 1).
 #   6. Switch 1 opens shutters 1, 7 and 10 (VAR_UNDERGROUND_DOORS 0x241).
-#   7. The warehouse: the DIRECTOR gives the KEYCARD (FLAG_RESCUED_RADIO_DIRECTOR).
-#   8. 3F: the KEYCARD slot opens the shutter (15,4)-(15,6) (FLAG_USED_KEYCARD).
+#   7. The warehouse: the DIRECTOR gives the KEYCARD (FLAG_RESCUED_RADIO_DIRECTOR); its back door
+#      comes out in front of the Department Store's lift on 1F (6,2).
+#   8. 3F: the KEYCARD reader (14,6) opens an archway (16,5)-(16,6) in the wall
+#      (FLAG_USED_KEYCARD); the player walks under it to (16,4). 4F east: past the grunt in the passage down to (13,9).
 #   9. 5F east: the boss executive battles (five POKéMON); Max walks over, talks, and the Rockets
 #      leave in a fade; the DIRECTOR comes up the east stairs with the CLEAR BELL
 #      (FLAG_CLEARED_RADIO_TOWER, VAR_MAP_SCENE_RADIO_TOWER_5F 2).
@@ -42,7 +45,7 @@ walk up 1
 frames 200
 shot
 # 3. the false DIRECTOR
-warp RadioTower_5F 0 2
+warp RadioTower_5F 2 2
 frames 60
 walk down 1
 frames 30
@@ -54,8 +57,8 @@ mash B 40 40
 frames 60
 var VAR_MAP_SCENE_RADIO_TOWER_5F
 state
-# 4. the basement stairs
-warp GoldenrodUnderground 4 10
+# 4. the basement door
+warp GoldenrodUnderground 13 9
 frames 60
 press UP 4 20
 press A 4 60
@@ -64,7 +67,6 @@ frames 30
 shot
 flag FLAG_USED_BASEMENT_KEY
 walk up 1
-walk right 1
 frames 120
 state
 # 5. Silver
@@ -104,8 +106,20 @@ press A 4 60
 mash B 70 40
 frames 60
 flag FLAG_RESCUED_RADIO_DIRECTOR
-# 8. the KEYCARD shutter
-warp RadioTower_3F 14 4
+warp GoldenrodUnderground_Warehouse 17 3
+# the grunt at (14,3) sees the player here
+frames 120
+mash B 6 40
+frames 200
+win
+mash B 20 40
+frames 60
+walk up 1
+frames 200
+state
+shot
+# 8. the KEYCARD door
+warp RadioTower_3F 14 7
 frames 60
 press UP 4 20
 press A 4 60
@@ -113,8 +127,35 @@ mash B 15 40
 frames 60
 shot
 flag FLAG_USED_KEYCARD
+warp RadioTower_3F 16 7
+# the grunt at (16,8) sees the player here
+frames 120
+mash B 6 40
+frames 200
+win
+mash B 20 40
+frames 60
+walk up 1
+shot
+walk up 1
+shot
+walk up 1
+state
+shot
+warp RadioTower_4F 13 4
+frames 60
+walk down 2
+frames 60
+mash B 4 40
+frames 200
+win
+mash B 20 40
+frames 60
+walk down 3
+state
+shot
 # 9. the boss and Max
-warp RadioTower_5F 16 5
+warp RadioTower_5F 17 6
 frames 60
 clip
 walk down 1
@@ -133,7 +174,7 @@ shot
 flag FLAG_CLEARED_RADIO_TOWER
 var VAR_MAP_SCENE_RADIO_TOWER_5F
 # 10. afterwards
-warp RadioTower_1F 3 7
+warp RadioTower_1F 3 8
 frames 60
 shot
 state

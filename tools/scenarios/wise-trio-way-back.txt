@@ -1,0 +1,21 @@
+# The way back into the Wise Trio's room from the Tin Tower's grounds: the grass beside the house
+# (20,2-3) leads in when the player presses left (GRASS_WEST_EXIT).
+# tools/tbd.py emu run tintower --script tools/scenarios/wise-trio-way-back.txt --no-save --sheet
+# Expect: EcruteakCity (20,2), then EcruteakCity_WiseTriosRoom (7,4), then EcruteakCity (20,2).
+boot
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER
+setflag TRAINER_SAGE_GAKU
+setflag TRAINER_SAGE_MASA
+setflag TRAINER_SAGE_KOJI
+warp EcruteakCity_WiseTriosRoom 5 4
+frames 40
+walk right 2
+press RIGHT 4 120
+state
+shot
+press LEFT 4 120
+state
+shot
+press RIGHT 4 120
+state
