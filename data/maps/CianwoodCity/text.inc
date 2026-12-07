@@ -71,7 +71,19 @@ CianwoodCity_Text_Eusine::
     .string "it races through towns and roads at\l"
     .string "simply awesome speeds. It's\l"
     .string "wonderful...\p"
-    .string "I want to see SUICUNE up close...\n"
-    .string "I'm going to keep searching for it.\p"
-    .string "I'm sure we'll see each other\n"
+    .string "Why does SUICUNE keep appearing\n"
+    .string "near you, {PLAYER}?\p"
+    .string "I've studied SUICUNE for ten years.\n"
+    .string "I won't lose to a newcomer!\p"
+    .string "Show me what kind of trainer\n"
+    .string "SUICUNE is interested in!$"
+
+CianwoodCity_Text_EusineDefeat::
+    .string "I see… So that's your strength.$"
+
+CianwoodCity_Text_EusineAfter::
+    .string "EUSINE: I understand now why\n"
+    .string "SUICUNE takes an interest in you.\p"
+    .string "I'm going to keep searching for it.\n"
+    .string "I'm sure we'll see each other\l"
     .string "again. See you around!$"

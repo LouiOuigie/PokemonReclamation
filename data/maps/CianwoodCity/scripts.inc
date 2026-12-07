@@ -85,6 +85,10 @@ CianwoodCity_EventScript_Suicune::
 	waitmovement 0
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox CianwoodCity_Text_Eusine
+	@ Crystal's one battle with EUSINE (the project owner, 2026-12-06; once: this is the first sighting)
+	trainerbattle_no_intro TRAINER_EUSINE_CIANWOOD, CianwoodCity_Text_EusineDefeat
+	playbgm MUS_ENCOUNTER_JOHTO_RIVAL, 0
+	msgbox CianwoodCity_Text_EusineAfter
 	closemessage
 	applymovement LOCALID_CIANWOOD_CITY_EUSINE, CianwoodCity_Movement_EusineDepart
 	waitmovement 0

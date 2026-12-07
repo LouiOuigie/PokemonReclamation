@@ -15135,3 +15135,25 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SageKoji[] = {
         .species = SPECIES_VAPOREON,
     },
 };
+
+// EUSINE at Cianwood: Crystal's team (MYSTICALMAN EUSINE) at Crystal's +14, as Cianwood's other trainers
+static const struct TrainerMonNoItemCustomMoves sParty_MysticalmanEusine[] = {
+    {
+        .iv = 100,
+        .lvl = 37,
+        .species = SPECIES_DROWZEE,
+        .moves = {MOVE_DREAM_EATER, MOVE_HYPNOSIS, MOVE_DISABLE, MOVE_CONFUSION},
+    },
+    {
+        .iv = 100,
+        .lvl = 37,
+        .species = SPECIES_HAUNTER,
+        .moves = {MOVE_LICK, MOVE_HYPNOSIS, MOVE_MEAN_LOOK, MOVE_CURSE},
+    },
+    {
+        .iv = 100,
+        .lvl = 39,
+        .species = SPECIES_ELECTRODE,
+        .moves = {MOVE_SCREECH, MOVE_SONIC_BOOM, MOVE_THUNDER, MOVE_ROLLOUT},
+    },
+};
