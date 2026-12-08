@@ -1,0 +1,93 @@
+# Route 45 and Route 46 from the ROUTE 45 scenario (Clair beaten, eight badges, Blackthorn's south
+# edge): south out of the city, down the mountain road's ledges past the pond, west onto Route 46's
+# upper half, down its ledges and into the Route 29 gate.
+# tools/tbd.py build-playtest route45, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/route45.txt --no-save --sheet --video
+# Expect: the start at BlackthornCity (10,33) with Johto badges 1-8; Route45 (10,0); Route46 (19,6);
+# the end inside Route29_Route46Gate. (The walk is the shortest way down and picks nothing up:
+# FLAG_ITEM_ROUTE45_ELIXIR stays False.)
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag TRAINER_HIKER_ERIK
+setflag TRAINER_HIKER_MICHAEL
+setflag TRAINER_HIKER_PARRY
+setflag TRAINER_HIKER_TIMOTHY
+setflag TRAINER_BLACK_BELT_KENJI
+setflag TRAINER_COOLTRAINER_RYAN
+setflag TRAINER_COOLTRAINER_KELLY
+setflag TRAINER_HIKER_BAILEY
+setflag TRAINER_CAMPER_TED
+setflag TRAINER_PICNICKER_ERIN
+state
+flag FLAG_JOHTO_BADGE08_GET FLAG_GOT_TM02_FROM_CLAIR FLAG_HIDE_BLACKTHORN_CITY_GRAMPS
+shot
+clip
+walk down 3
+frames 30
+state
+shot
+walk down 3
+walk right 1
+walk down 5
+walk down 1
+walk down 2
+walk down 1
+walk down 2
+walk down 1
+walk down 5
+walk right 1
+walk down 1
+walk down 1
+walk down 2
+walk down 1
+walk down 3
+walk left 1
+walk down 1
+walk down 1
+walk down 8
+walk down 1
+walk down 1
+walk down 1
+walk left 1
+walk down 3
+walk down 1
+walk down 3
+walk left 1
+walk down 1
+walk down 1
+walk down 1
+walk down 2
+walk left 1
+walk down 5
+walk left 1
+walk down 2
+walk left 2
+walk down 5
+walk down 1
+walk left 5
+walk left 1
+frames 30
+state
+shot
+walk down 3
+walk left 4
+walk down 1
+walk down 1
+walk down 1
+walk left 4
+walk down 1
+walk down 1
+walk down 6
+walk down 1
+walk down 7
+walk left 2
+walk down 1
+walk left 2
+shot
+walk down 1
+# the gate's entry is an arrow tile: step onto it, then on into it
+walk down 1
+frames 90
+clip end
+state
+flag FLAG_ITEM_ROUTE45_ELIXIR

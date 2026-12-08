@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, reclamation ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -93,7 +93,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -836,6 +836,7 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
+    ('Route45', r'from left edge \(MAP_ROUTE46\) no other exit', "Crystal's layout: the mountain road is one-way, down the ledges; from Route 46 only Route 45's foot is reached"),
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
     ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
@@ -844,7 +845,6 @@ LINT_INTENDED = [
     ('GoldenrodUnderground_SwitchRooms', r'no other exit|cannot be reached',
      'the shutters are opened by the switches (C code, special UndergroundDrawDoors), which lint cannot read'),
     ('RadioTower_5F', r'no other exit', "Crystal's layout: the floor is two halves, each with its own stairs"),
-    ('Route46', r'cannot be reached', 'above the one-way ledges: reached from Route 45, which is not built yet'),
     ('TinTower_1F', r'\((SUICUNE|RAIKOU|ENTEI)\) (stands on a solid tile|at \(9, 9\) cannot be reached)', "the beasts stand on the dais in the middle; run from, SUICUNE waits at its front edge (9,10)"),
     ('Route41', r'from warp [0-3] no other exit', "each Whirl Island is fenced by rocks and a whirlpool, which HM09 calms (C code, ADR 0008); lint reads it as solid"),
     ('WhirlIslands_NE', r'from warp [12] no other exit', "Crystal's layout: the ledges hop east only, so the two ladders' side has no way back to the cave mouth"),
@@ -2517,6 +2517,7 @@ LEVEL_BONUS = {
     "MAP_LAKE_OF_RAGE": 20,
     "MAP_ROUTE44": 23,
     "MAP_BLACKTHORN_CITY": 23,
+    "MAP_ROUTE45": 23,
     "MAP_DRAGONS_DEN_1F": 23,
     "MAP_DRAGONS_DEN_B1F": 23,
     "MAP_ICE_PATH_1F": 24,
@@ -2536,7 +2537,7 @@ LEVEL_BONUS = {
 
 # Highest fishing level on these maps: Crystal's Super Rod levels plus the bonus run far above the
 # map's other wild Pokémon (the project owner's choice, 2026-12-07).
-FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48}
+FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48}
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
 # project owner decided for these; the others average all three games and times of day.
@@ -3102,6 +3103,8 @@ GENERATORS = {
     'whirl_islands': 'whirlislands',
     'ice_path': 'icepath',
     'route44': 'mahogany',
+    'route45': 'route45',
+    'route46': 'route45',
     'blackthorn': 'blackthorn',
     'blackthorn_gym_tiles': 'blackthorn',
     'blackthorn_gym': 'blackthorn',

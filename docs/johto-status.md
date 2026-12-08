@@ -2,9 +2,20 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
-**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order three to a row under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Route 40, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
+**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order three to a row under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Route 40, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
 
 **The whole journey:** debug start `summons` (`roms/pokefirered-debug-summons.gba`) begins in Oak's lab with Kanto done, facing Oak: press A for the Summons, FLY or walk to Vermilion for the Send-off and the Theft, then every built part of Johto in story order, with no step skipped (`tools/scenarios/summons.txt` plays it to Elm's lab). No story flag, item or trainer the other debug starts set is missing from real play: each is set by a game script too (checked 2026-12-06 by searching the scripts for every `FlagSet`, `VarSet`, `SetTrainerFlag` and `AddBagItem` in the debug starts). Not checked: playing every area back to back in one run.
+
+## Routes 45 and 46 (built 2026-12-07)
+
+**Built:**
+- Route 45 (`tools/tbd.py gen route45`, `tools/gen/route45.py`): Crystal's mountain road south from Blackthorn (now connected), 20x90, its ledges as ledges, and its mountain as General's rock plateau, Route 10's (`rock_walls`: the project owner chose it over trees from a side-by-side picture; Route 44 and Blackthorn keep their trees, and Blackthorn's bottom row of trees ends whole above Route 45's rock). One-way, as in Crystal: down the ledges to the pond, round its foot and west onto Route 46. Crystal's eight trainers at Crystal's +20 (44-50; the project owner chose three below +23, and evolved Pokémon where the level allows: MACHOKE, GRAVELER, DUGTRIO, AZUMARILL, BLASTOISE): Hikers ERIK, MICHAEL, PARRY (a VS Seeker rematch, as Crystal's phone rematch) and TIMOTHY, Black Belt KENJI, Cooltrainers RYAN and KELLY, Camper QUENTIN (talked to, as in Crystal). Items: NUGGET, REVIVE, ELIXIR, MAX POTION; a hidden PP UP in the pond. Wild Pokémon at +23 (GRAVELER, GEODUDE, GLIGAR, PHANPY, TEDDIURSA, SKARMORY, DONPHAN; the pond's fishing capped at 48).
+- Route 46 is redrawn from Crystal's map (`gen route46`; before, an early hand-drawn layout that did not match Crystal's cells), so its east edge meets Route 45's foot (Route 46's y 0 is Route 45's y 72). Its upper half, above the one-way ledges, is now reached. Its three trainers there are raised to Clair's range (Crystal +32, evolved: BAILEY's five GRAVELER 45, TED's PRIMEAPE 49, ERIN's two RAPIDASH 48; ERIN is a VS Seeker rematch). New: the X SPEED. The Route 29 gate building stands whole on the map (six rows more than Crystal's), entry at Crystal's cells. Its grass, below the ledges, keeps its early wild Pokémon.
+- Playtest scenario `route45` (ROUTE 45 in the picker): as `blackthorn`, plus Clair beaten and the elder's test passed (RISINGBADGE, TM02), at Blackthorn's south edge. `tools/scenarios/route45.txt` walks both routes down to the Route 29 gate.
+
+**Closed or placeholder:**
+- The Dark Cave is not built: its mouths on Route 45 and Route 46 are shut rock mounds.
+- Left out: Kenji's and Parry's phone calls and gifts, Erin's phone gift; the three fruit trees are bushes (Route 46's two say so when read).
 
 ## Blackthorn City, Clair's Gym and the Dragon's Den (built 2026-12-06, Den 2026-12-07)
 
@@ -21,7 +32,6 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - The Ice Path's B1F boulders now have their own flags (`FLAG_HIDE_ICE_PATH_B1F_BOULDER_1-4`): FireRed sets a fallen boulder's own flag, so without one a fallen boulder came back on re-entry.
 
 **Closed or placeholder:**
-- Route 45 (south) is not built: the road ends in trees (the project owner's choice until it is built).
 - Left out of the Den (the project owner's choice 2026-12-07): Clair's scene on B1F (she gives TM02 at the Gym instead), the lake's buoys and whirlpool (open water), the elder's and Silver's Mt. Moon lines (Mt. Moon's rival battle isn't built).
 
 ## Route 44 and the Ice Path (built 2026-12-06)
@@ -389,5 +399,5 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Johto badges are not shown on the trainer card.
 - Johto trainers other than Gold, Silver, the Gym Leaders and Max use FireRed class portraits.
 - The Mystery Egg.
-- Route 46's trainer levels must rise to Clair's range when Route 45 is built (ADR 0004): until then its north half is out of reach.
+- Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
 - Day and night, planned for version 2.

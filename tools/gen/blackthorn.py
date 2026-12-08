@@ -13,13 +13,12 @@ from gen.olivine import SeaMap, boxes, house4, part, stamp_all
 # in the pond, 4 rows tall; ours is 5, so it covers the walkway in front (its door moves down a row
 # and right one, to (19,12)). The Mart's door moves right one, to (16,29). The way in is the Ice
 # Path's door, a rock mound in the cliff (36,9), as on Route 44. The Dragon's Den is another
-# mound with a door, across the pond (GRAMPS stands in its mouth until Clair is beaten). Shut for
-# now (the project owner, 2026-12-06): Route 45 (the road south ends in trees) and the mountain
-# tops Crystal leaves walkable (they would lead round to Route 44's far side): trees.
+# mound with a door, across the pond (GRAMPS stands in its mouth until Clair is beaten). The road
+# south (x 8-13) leads onto Route 45. The mountain tops Crystal leaves walkable (they would lead
+# round to Route 44's far side) are trees.
 BLACKTHORN_SIGNS = [(34, 24), (17, 13), (7, 31), (21, 3), (5, 25)]
 BLACKTHORN_ICE_PATH = (36, 9)
 BLACKTHORN_DEN = (20, 2)                 # the Dragon's Den's door, in its mound
-BLACKTHORN_SOUTH_ROAD = [(x, y) for x in range(8, 14) for y in (34, 35)]   # Route 45: trees
 # Crystal's mountain tops: the cave mouths and the ridge (row 8) that joins them to the town's east road
 BLACKTHORN_MOUNTAIN = [(x, 8) for x in range(32, 40)] + [(20, 1), (36, 9)]
 
@@ -45,14 +44,17 @@ def mounds() -> list[tuple[int, int, int, int]]:
 
 
 def blackthorn_plan() -> list[str]:
-    rows = sea_plan('BlackthornCity', [(36, 10), (20, 3), (21, 30)], BLACKTHORN_SIGNS, BLACKTHORN_MOUNTAIN + BLACKTHORN_SOUTH_ROAD)
+    rows = sea_plan('BlackthornCity', [(36, 10), (20, 3), (21, 30)], BLACKTHORN_SIGNS, BLACKTHORN_MOUNTAIN)
     b = boxes(blackthorn_buildings()) + mounds()
     return shore_lips(no_single_ledges(no_cut_trees([''.join(r) for r in rows], b), b), b)
 
 
 def gen_blackthorn(argv: Sequence[str] = ()) -> None:
     """Generate pokeTBD/data/layouts/BlackthornCity (General + ViridianCity tilesets, as Mahogany)."""
-    mp = SeaMap(blackthorn_plan())
+    from gen.route45 import route45_plan
+    # Route 45's mountain is rock (route45.rock_walls), not trees: Blackthorn's bottom row of trees
+    # must end whole there, so the neighbour's trees are given as bushes ('F': solid, not a tree)
+    mp = SeaMap(blackthorn_plan(), down=([r.replace('T', 'F') for r in route45_plan()], 0))
     mp.build()
     stamp_all(mp, blackthorn_buildings())
     x, y = BLACKTHORN_ICE_PATH
