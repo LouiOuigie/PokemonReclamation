@@ -4,39 +4,35 @@ from collections.abc import Sequence
 PEOPLE = 'graphics/object_events/pics/people/'
 POKEMON = 'graphics/object_events/pics/pokemon/'
 
-# PRYCE's overworld sheet, drawn for this project (npc_blue, as CLAIR's): E white hair swept back
-# with 8 shadows, white brows and mustache, 8 pale scarf, 9 blue coat, A navy trousers, 1-3 skin,
-# a 7 brown cane in his right hand, F black outline. Rows are columns 2-13 of rows 7-30 of the
-# south, north and west standing frames; the walking frames are made as LANCE's are.
-pryce_sprite_SOUTH = ['............','............','...FFFFFF...','.FFEEEEEEFF.','FEEEEEEEEEEF','FE8EEEEEE8EF',
- 'FEE8EEEE8EEF','FE11111111EF','F1EE1111EE1F','F11F1111F11F','F1111221111F','.F1EEEEEE1F.',
- '.F3EE33EE3F.','..FF3333FF..','.F88888888F.','F9F888888F9F','F9F999999F9F','F9F999999F9F',
- 'F1F999999F1F','7FF999999FF.','7.FAAAAAAF..','7.FAAFFAAF..','7.FAAFFAAF..','7.FFF..FFF..']
-pryce_sprite_NORTH = ['............','............','...FFFFFF...','.FFEEEEEEFF.','FEEEEEEEEEEF','FEEEEEEEEEEF',
- 'FE8EEEEEE8EF','FEE8EEEE8EEF','FEEE8888EEEF','F8EEEEEEEE8F','F18EEEEEE81F','.F38888883F.',
- '.FF333333FF.','..FF8888FF..','.F88888888F.','F9F888888F9F','F9F999999F9F','F9F999999F9F',
- 'F1F999999F1F','.FF999999FF7','..FAAAAAAF.7','..FAAFFAAF.7','..FAAFFAAF.7','..FFF..FFF.7']
-pryce_sprite_WEST = ['............','............','...FFFFFF...','..FEEEEEEFF.','.FEEEEEEEEEF','.FEEEEEEE8EF',
- '.FE1111EE8EF','.F1EE11EEEEF','.F1F111E8EEF','.F11111EE8F.','FEEE1111EF..','.FEE1113F...',
- '..FF333F....','..F8888F....','..F88889F...','..F99999F...','..F9F999F...','..F9F999F...',
- '..F1F999F...','.7FFF999F...','.7.FAAAAF...','.7.FAAAF....','.7.FAAAF....','.7.FFFFF....']
+# PRYCE's overworld sheet (the project owner's pick of three, 2026-12-07): FireRed's OLD_MAN_2 (white
+# hair at the sides, white mustache) with a full head of white hair and an ice-blue coat, so he
+# keeps the shading of the game's other people. Drawn in npc_pink, the one NPC palette with ice
+# blues (8-A) as well as greys (B-D), which the hair already uses: the coat's golds (5-7) become
+# the blues, and the bald crown (skin in the head's top three rows) becomes hair.
+pryce_sprite_COAT = {5: 0x8, 6: 0x9, 7: 0xA}
+pryce_sprite_CROWN = {1: 0xE, 2: 0xE, 3: 0xB, 4: 0xC}
+pryce_sprite_CROWN_ROWS = 3
 
 
 def gen_pryce_sprite(argv: Sequence[str] = ()) -> None:
-    """Generate graphics/object_events/pics/people/pryce.png (9 frames, 16x32, npc_blue): three
-    drawn standing frames and six walking frames (OBJ_EVENT_GFX_PRYCE)."""
+    """Generate graphics/object_events/pics/people/pryce.png (9 frames, 16x32, npc_pink) from
+    FireRed's old_man_2.png (OBJ_EVENT_GFX_PRYCE)."""
     import os
-    from gen.goldenrod import read_pal, sprite_sheet
-    from gen.olivine_sprite import lance_sprite_walk
+    from PIL import Image
+    from gen.goldenrod import read_pal
     from tbd import GAME
-    def frame(rows):
-        rows = ['.' * 16] * 7 + ['..' + r + '..' for r in rows] + ['.' * 16]
-        assert len(rows) == 32 and all(len(r) == 16 for r in rows)
-        return [[0 if c == '.' else int(c, 16) for c in r] for r in rows]
-    stand = [frame(r) for r in (pryce_sprite_SOUTH, pryce_sprite_NORTH, pryce_sprite_WEST)]
-    frames = stand + [lance_sprite_walk(stand[f], s, f == 2) for f in range(3) for s in (0, 1)]
+    src = Image.open(os.path.join(GAME, PEOPLE, 'old_man_2.png'))
+    out = src.copy()
+    out.putpalette(read_pal('npc_pink') + [0] * (768 - 48))
+    for f in range(src.width // 16):
+        top = min(y for y in range(32) if any(src.getpixel((f * 16 + x, y)) for x in range(16)))
+        for y in range(32):
+            for x in range(f * 16, f * 16 + 16):
+                c = src.getpixel((x, y))
+                crown = y < top + pryce_sprite_CROWN_ROWS and c in pryce_sprite_CROWN
+                out.putpixel((x, y), pryce_sprite_CROWN[c] if crown else pryce_sprite_COAT.get(c, c))
     path = os.path.join(GAME, PEOPLE, 'pryce.png')
-    sprite_sheet(frames, read_pal('npc_blue')).save(path, bits=4, transparency=0)
+    out.save(path, bits=4, transparency=0)
     print('wrote', path)
 
 

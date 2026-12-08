@@ -218,36 +218,35 @@ def gen_blackthorn_gym(argv: Sequence[str] = ()) -> None:
 # ---------------------------------------------------------------------------------------------
 # gen_clair_sprite
 
-# CLAIR's overworld sheet, drawn for this project (npc_blue): 8-9 blue hair tied up with a gold (5)
-# band, A navy cape, D dark bodysuit, 1-3 skin, F black outline. Rows are columns 2-13 of rows 7-30
-# of the south, north and west standing frames; the walking frames are made as LANCE's are.
-clair_sprite_TUFT = ['......FF....','.....F89F...','....F899F...','...FF95FF...']
-clair_sprite_SOUTH = clair_sprite_TUFT + ['..FF8999FF..','.F88999999F.','F8899999999F','F8999999999F','F99AA99AA99F','F9111111119F',
- 'F91F1111F19F','F91F1111F19F','F9111111119F','FA11122111AF','.FA111111AF.','..FF3333FF..',
- '.FAAFDDFAAF.','FAAAFDDFAAAF','FAAFDDDDFAAF','FAF3FDDF3FAF','FAF33DD33FAF','FAAFDDDDFAAF','.FFFDFFDFFF.','...FF..FF...']
-clair_sprite_NORTH = clair_sprite_TUFT + ['..FF8999FF..','.F88999999F.','F8899999999F','F8999999999F','F9999999999F','F9999999999F',
- 'F9999999999F','F9A999999A9F','F9999999999F','FA99999999AF','.FAA9999AAF.','..FFAAAAFF..',
- '.FAAAAAAAAF.','FAAAAAAAAAAF','FAAAAAAAAAAF','F3AAAAAAAA3F','F3AAAAAAAA3F','FAAAAAAAAAAF','.FFFAFFAFFF.','...FF..FF...']
-clair_sprite_WEST = ['........FF..','.......F89F.','......F899F.','.....FF95F..','...FF8999F..','..F8899999F.','.F889999999F','F8899999999F',
- 'F8AA9999999F','F1111A99999F','F1F11A9999F.','F1F11A9999F.','F1111A999F..','F1221FA9AF..','.F111FAAF...','..F33F......',
- '..FDDFAAAF..','..FDDFAAAAF.','..FDDFAAAAAF','..F3DFAAAAAF','..F33FAAAAF.','..FDDFAAAF..','..FDFFFFF...','...FF.FF....']
+# CLAIR's overworld sheet (the project owner's pick of three, 2026-12-07): FireRed's LORELEI (a
+# ponytail) without her glasses, so she keeps the shading of the game's other people. Drawn in
+# npc_pink, where LORELEI's red hair (8-A) is ice blue: the face rows lose the glasses (frames and
+# lenses become eyes and skin), the grey suit (C) and its trim (7) become navy (A), her ribbon (B)
+# and the lenses' shine elsewhere (E) hair blues.
+clair_sprite_FACE_ROWS = range(17, 25)
+clair_sprite_GLASSES = [('FEEFFEEF', '32F11F23'), ('FFEEF', '1F223'), ('E', '1'), ('B', 'A'), ('7', '3')]
+clair_sprite_SUIT = [('C', 'A'), ('7', 'A'), ('B', '9'), ('E', '8')]
 
 
 def gen_clair_sprite(argv: Sequence[str] = ()) -> None:
-    """Generate graphics/object_events/pics/people/clair.png (9 frames, 16x32, npc_blue):
-    three drawn standing frames and six walking frames (OBJ_EVENT_GFX_CLAIR)."""
+    """Generate graphics/object_events/pics/people/clair.png (9 frames, 16x32, npc_pink) from
+    FireRed's lorelei.png (OBJ_EVENT_GFX_CLAIR)."""
     import os
-    from gen.goldenrod import read_pal, sprite_sheet
-    from gen.olivine_sprite import lance_sprite_walk
+    from PIL import Image
+    from gen.goldenrod import read_pal
     from tbd import GAME
-    def frame(rows):
-        rows = ['.' * 16] * 7 + ['..' + r + '..' for r in rows] + ['.' * 16]
-        assert len(rows) == 32 and all(len(r) == 16 for r in rows)
-        return [[0 if c == '.' else int(c, 16) for c in r] for r in rows]
-    stand = [frame(r) for r in (clair_sprite_SOUTH, clair_sprite_NORTH, clair_sprite_WEST)]
-    frames = stand + [lance_sprite_walk(stand[f], s, f == 2) for f in range(3) for s in (0, 1)]
-    path = os.path.join(GAME, 'graphics/object_events/pics/people/clair.png')
-    sprite_sheet(frames, read_pal('npc_blue')).save(path, bits=4, transparency=0)
+    people = os.path.join(GAME, 'graphics/object_events/pics/people')
+    src = Image.open(os.path.join(people, 'lorelei.png'))
+    out = src.copy()
+    out.putpalette(read_pal('npc_pink') + [0] * (768 - 48))
+    for y in range(32):
+        row = ''.join('%X' % src.getpixel((x, y)) for x in range(src.width))
+        for a, b in (clair_sprite_GLASSES if y in clair_sprite_FACE_ROWS else []) + clair_sprite_SUIT:
+            row = row.replace(a, b)
+        for x, c in enumerate(row):
+            out.putpixel((x, y), int(c, 16))
+    path = os.path.join(people, 'clair.png')
+    out.save(path, bits=4, transparency=0)
     print('wrote', path)
 
 
