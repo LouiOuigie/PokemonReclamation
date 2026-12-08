@@ -289,6 +289,20 @@ static bool8 ForcedMovement_None(void)
     return FALSE;
 }
 
+// PokemonTBD: a trainer who spots the player mid-slide (Pryce's Gym has trainers on its ice; FireRed's
+// ice has none) stops them with the step's frozen frame, a stride that looks like running. Stand
+// the player up as the end of a slide does.
+void PlayerStopForcedMovement(void)
+{
+    struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+
+    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED))
+        return;
+    ForcedMovement_None();
+    npc_clear_strange_bits(playerObjEvent);
+    ObjectEventTurn(playerObjEvent, playerObjEvent->facingDirection);
+}
+
 static u8 DoForcedMovement(u8 direction, MovementAction movementAction)
 {
     struct PlayerAvatar *playerAvatar = &gPlayerAvatar;
