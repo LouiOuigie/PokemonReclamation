@@ -39,19 +39,32 @@ return function(game, name)
   end
 
   -- Clip frames: every second frame while a clip is open (run at --speed 1).
-  local clip, clipFrame, tick = nil, 0, 0
+  local clip, clipFrame, tick, recording = nil, 0, 0, false
+  local fast = game.driverSpeed
+  -- L.clip(name) starts a clip; L.clipPause() and L.clipResume() cut scenes out of
+  -- it. While frames are recorded the game runs at real speed.
   function L.clip(clipName)
     clip, clipFrame = dir .. "/frames-" .. clipName, 0
     os.execute('rm -rf "' .. clip .. '" && mkdir -p "' .. clip .. '"')
+    L.clipResume()
+  end
+  function L.clipPause()
+    if recording then U.wait(3) end
+    recording = false
+    game.driverSpeed = fast
+  end
+  function L.clipResume()
+    recording = clip ~= nil
+    if recording then game.driverSpeed = 1 end
   end
   function L.clipEnd()
-    if clip then U.wait(3) end
+    L.clipPause()
     clip = nil
   end
   function L.wait(n)
     for _ = 1, n or 1 do
       tick = tick + 1
-      if clip and tick % 2 == 0 and not game.capturePath then
+      if recording and tick % 2 == 0 and not game.capturePath then
         clipFrame = clipFrame + 1
         game.capturePath = ("%s/%05d.png"):format(clip, clipFrame)
       end
@@ -63,10 +76,10 @@ return function(game, name)
     L.wait(1)
   end
   function L.shot(file)
-    local keep = clip
-    clip = nil
+    local keep = recording
+    recording = false
     U.still(game, dir .. "/" .. file)
-    clip = keep
+    recording = keep
   end
 
   function L.session() return game.session end
@@ -74,12 +87,10 @@ return function(game, name)
 
   -- Boot to the field: "new" skips the title and the intro, "continue" loads the save.
   function L.boot(how)
-    for _ = 1, 900 do if game.phase == "boot" and game.boot then break end U.wait(1) end
+    for _ = 1, 900 do if game.phase == "field" or (game.phase == "boot" and game.boot) then break end U.wait(1) end
     if how == "continue" then
       game:_handleBootAction({ action = "continue" })
-    else
-      game:_handleBootAction({ action = "new_game", name = "LOUIE", gender = 0 })
-    end
+    end -- "new": with no save the mod starts the test room by itself
     for _ = 1, 4000 do if game.phase == "field" then break end U.wait(1) end
     L.wait(60)
     return L.check(game.phase == "field" and game.session ~= nil, "reached the field (" .. how .. ")")
@@ -247,10 +258,19 @@ return function(game, name)
     L.tap("a") -- FIGHT
     for _ = 1, 60 do if Ui._mode ~= "menu" then break end L.wait(1) end
     L.wait(8)
-    -- The cursor remembers the last move: go to the top-left first.
-    L.tap("up"); L.wait(4); L.tap("left"); L.wait(4)
-    if slot == 2 or slot == 4 then L.tap("right"); L.wait(4) end
-    if slot >= 3 then L.tap("down"); L.wait(4) end
+    -- The cursor remembers the last move: steer it by where it is (1 2 over 3 4).
+    for _ = 1, 8 do
+      local at = Ui._moveIndex or 1
+      if at == slot then break end
+      local atColumn, column = (at - 1) % 2, (slot - 1) % 2
+      if atColumn ~= column then
+        L.tap(column > atColumn and "right" or "left")
+      else
+        L.tap(slot > at and "down" or "up")
+      end
+      L.wait(4)
+    end
+    if Ui._moveIndex ~= slot then L.check(false, "move cursor reached slot " .. slot) end
     L.tap("a")
     L.wait(10)
   end

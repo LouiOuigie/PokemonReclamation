@@ -89,6 +89,7 @@ return function(game)
     L.check(names(sess.party) == "TYPHLOSION 64, AMPHAROS 61, GYARADOS 60, PILOSWINE 59, SUDOWOODO 58, NOCTOWL 57",
       "the Johto team: " .. names(sess.party))
     L.check(Pokemon.isShiny(sess.party[3]), "the RED GYARADOS is shiny")
+    L.check(table.concat(sess.party[1].pp, ",") == "15,10,30,20", "TYPHLOSION's PP: " .. table.concat(sess.party[1].pp, ","))
     L.check(Bag.has(sess.bag, tbd.item("BICYCLE"), 1), "the BICYCLE (a key item) stays")
     L.check(not Bag.has(sess.bag, tbd.item("POTION"), 1) and not Bag.has(sess.bag, tbd.item("ULTRA_BALL"), 1)
       and not Bag.has(sess.bag, tbd.item("TM26"), 1) and not Bag.has(sess.bag, tbd.item("ORAN_BERRY"), 1),
@@ -159,9 +160,12 @@ return function(game)
       L.toCommand()
       local st = L.battle()
       tbd.forceRefusal = false
-      for i, mon in ipairs(st.playerParty) do mon.hp = i == st.player.partyIndex and 1 or 0 end
-      st.player.mon.hp = 1
-      L.useMove(4)
+      for _ = 1, 8 do -- until one of Max's attacks lands
+        for i, mon in ipairs(st.playerParty) do mon.hp = i == st.player.partyIndex and 1 or 0 end
+        st.player.mon.hp = 1
+        L.useMove(4)
+        if not L.toCommand() then break end
+      end
       L.through(function() return tbd.lostScenes == 1 end, "a", 9000)
       local lines = L.lines()
       L.check(L.said(lines, "Still not enough!"), "lost: Max's line in battle")
@@ -173,7 +177,6 @@ return function(game)
     end
 
     -- Max again.
-    L.clip("refusal")
     L.talkToMax()
     L.through(function() return require("src.core.game3.battle").isActive() or tbd.battleRefused end, "a", 3000, true)
     local intro = L.lines()
@@ -234,7 +237,7 @@ return function(game)
       local more = L.toCommand()
       local lines = L.lines()
       for _, line in ipairs(lines) do seen.lines[#seen.lines + 1] = line end
-      if L.said(lines, "MAX used REVIVE!") and L.said(lines, "is back on its feet!") then seen.revive = true end
+      if L.said(lines, "MAX used") and L.said(lines, "REVIVE!") and L.said(lines, "is back on its feet!") then seen.revive = true end
       if more and st.enemy.mon ~= before then sent[#sent + 1] = L.foeName() end
       return more, lines
     end
@@ -263,7 +266,9 @@ return function(game)
       elseif not seen.aloneRefusal then
         L.shot("04-the-ace-alone.png")
         tbd.forceRefusal = true
+        L.clip("refusal") -- the clip: the ace's refusal, then (below) the PC
         local _, lines = turn(4)
+        L.clipPause()
         L.check(L.said(lines, aceName .. " remembers who it fights for!") and not L.said(lines, "Get back here"),
           "alone, the ace refuses and stays")
         L.check(st.enemy.mon == ace, "the ace is still out")
@@ -303,9 +308,12 @@ return function(game)
     L.check(Bag.has(sess.bag, tbd.item("POTION"), 5) and Bag.has(sess.bag, tbd.item("ULTRA_BALL"), 10)
       and Bag.has(sess.bag, tbd.item("TM26"), 1) and Bag.has(sess.bag, tbd.item("ORAN_BERRY"), 3)
       and Bag.has(sess.bag, tbd.item("BICYCLE"), 1), "the bag is back")
+    L.wait(30)
+    L.check(require("src.core.game3.objects").at(4, 5) == nil, "Max has left the room")
     L.shot("07-after-win.png")
 
     -- Open the PC as a player does: walk to it and press A.
+    L.clipResume()
     local Player = require("src.core.game3.player")
     L.walk("up", Player.cellY - 4)
     L.walk("right", 11 - Player.cellX)

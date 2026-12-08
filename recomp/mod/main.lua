@@ -150,6 +150,12 @@ return function(mod)
     },
   })
 
+  -- His overworld sprite (graphics/object_events/pics/people/executive_max.png,
+  -- rearranged by `recomp/clip.py max-sprite`).
+  mod.content.sprites:register("TBD_EXECUTIVE_MAX", {
+    image = "mods/pokemontbd/max_overworld.png", frames = 6, frameWidth = 16, frameHeight = 32,
+  })
+
   -- TrainerUsesStolenParty: Max fights with the Stolen Party itself.
   mod.hooks:wrap("trainer.party", function(next, class, trainerId, party)
     if tonumber(trainerId) == MAX_TRAINER and Theft.active(state()) then
@@ -260,7 +266,7 @@ return function(mod)
     mon.hp = math.floor(mon.maxHp / 2)
     mon.status, mon.sleep = nil, nil
     adapter:pushEvent({ kind = "item_use", battler = 1, side = "enemy", item = act.item, se = "SE_USE_ITEM" })
-    adapter:say("MAX used\nREVIVE!")
+    adapter:sayText("STRINGID_TRAINER1USEDITEM", { scrActive = st.enemy, atk = st.enemy, lastItem = act.item })
     local name = (mon.nickname and mon.nickname ~= "") and mon.nickname or Pokemon.name(mon.species)
     adapter:say(("%s is back\non its feet!"):format(name))
     return true
@@ -282,7 +288,7 @@ return function(mod)
     for _, c in ipairs(candidates) do if c == pick then slot = pick end end
     local nb = Engine.performSwitch(st, adapter, "enemy", slot, { reason = "baton_pass" })
     if not nb then return end
-    adapter:say(("MAX sent\nout %s!"):format(State.displayName(nb)))
+    adapter:say(("TEAM ROCKET MAX sent\nout %s!"):format(State.displayName(nb)))
     Engine.switchInEffects(st, adapter, nb, { spikes = true })
   end
 
@@ -448,10 +454,10 @@ return function(mod)
     if wanted and not maxNpc then
       maxNpc = world:spawnNpc(ROOM, {
         x = MAX_SPOT.x, y = MAX_SPOT.y, facing = "down", name = "tbd_max",
-        graphicsId = Constants:require("event_objects", "OBJ_EVENT_GFX_ROCKET_M"),
+        sprite = "TBD_EXECUTIVE_MAX",
       })
     elseif maxNpc and not wanted then
-      if world:removeNpc(ROOM, maxNpc) then maxNpc = nil end -- refused while the world is busy: tried again
+      if world:removeNpc(maxNpc) then maxNpc = nil end -- refused while the world is busy: tried again
     end
   end
   out.ensureMax = ensureMax
@@ -476,5 +482,12 @@ return function(mod)
     state().testRoom = true
     setUpChampion(e.save)
   end)
-  mod.events:on("game.ready", function(e) game = e.game end)
+  -- With no save yet the title screen and the intro are skipped, as a ROM debug
+  -- start skips them. With a save the title screen offers CONTINUE and NEW GAME.
+  mod.events:on("game.ready", function(e)
+    game = e.game
+    if not game:_hasContinueSave() then
+      game:_handleBootAction({ action = "new_game", name = "LOUIE", gender = 0 })
+    end
+  end)
 end

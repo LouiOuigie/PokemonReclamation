@@ -1,0 +1,117 @@
+# Native Theft and Reclamation on Gen1Recomp: handoff
+
+An experiment, started 2026-12-07: PokemonTBD's Theft, Lockout and Reclamation played on
+[bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp)'s FireRed runtime (a native
+re-implementation in Lua on the LÖVE engine, fed from a clean FireRed ROM) instead of the ROM hack.
+The question it answers: is a port of the whole mod worth it? The ROM hack in `pokeTBD/` stays the
+reference for mechanics, tuning and dialogue.
+
+## Where things are
+
+| | |
+|---|---|
+| Worktree | `/Users/Admin/PokemonTBD-gen1recomp`, branch `experiment/gen1recomp` (local only, not pushed) |
+| Parent at the start | `380ae68` (main) |
+| `pokeTBD/` at the start | `f410561` (unchanged) |
+| `gen1recomp/` at the start | `a2a5d73f` (`v0.3.95-67`), **unchanged: no engine commits were needed** |
+| Campaign mod | `recomp/mod/` (`theft.lua` is the port of `pokeTBD/src/theft.c`; `main.lua` the test room, scenes and Max's battle) |
+| Automated play-throughs | `recomp/drivers/` (`reclamation.lua` is the native `tools/scenarios/reclamation.txt`) |
+| LÖVE 11.5 | `.tbd/love/love.app` (git-ignored; the official `love-11.5-macos.zip` from github.com/love2d/love/releases, sha256 `6795bb3a…6913`). Homebrew's cask is disabled since 2026-09-01. `/Applications/love.app` is used if present. |
+| Imported FireRed data | `~/Library/Application Support/LOVE/pokemontbd-experiment/firered` (61 MB, made once from `~/PokemonTBD/Pokemon - FireRed PokemonTBD.gba`, a clean FireRed 1.0) |
+
+## Commands (from the worktree root)
+
+```sh
+recomp/play.sh                 # play; --new starts over. Save: LOVE identity "pokemontbd-play"
+recomp/run.sh reclamation      # the whole sequence in three launches, off-screen, about a minute
+TBD_VARIANT=changed recomp/run.sh reclamation   # another nickname, another ace, a shiny Gen III lead
+recomp/run.sh probe            # the first risk: save a nicknamed Pokemon, reload, field it as Max's
+recomp/clip.py sheet .tbd/recomp/reclamation    # the screenshots in one picture
+recomp/clip.py clip .tbd/recomp/reclamation/frames-refusal .tbd/clips/native-reclamation
+```
+
+`run.sh` prints `PASS`/`FAIL` lines and keeps each launch's full log, screenshots and clip frames in
+`.tbd/recomp/NAME/`. Test runs start in the background and do not take the keyboard
+(`SDL_MAC_BACKGROUND_APP=1`; checked with `lsappinfo front`).
+
+## What is built, and how
+
+- **The test room** is Viridian's Pokemon Center (it has a PC and a nurse). A new game starts there
+  as LOUIE with the `sendoff` debug start's Champion team (BLAZE the ace), bag, ¥50000 and three boxed
+  Pokemon. With no save the title and intro are skipped; with a save the title offers CONTINUE.
+- **The Theft**: talk to Max, answer YES. `Theft.takeEverything` takes the party carried at that
+  moment, the bag except key items, all but ¥3000, and seals the boxed Pokemon. Then the marked
+  shortcut gives the `reclamation` debug start's Johto team and bag.
+- **The Lockout** lives in the save file itself (`session.modData.pokemontbd.state`), so it is
+  written and read back with the party, the PC and the bag.
+- **The Reclamation**: Max (trainer 985, his ROM picture and overworld sprite) fields healed copies
+  of the Stolen Party through the engine's `trainer.party` hook: ace (highest level, earlier slot on
+  a tie) last. Refusals use theft.c's odds and lines; his REVIVE and "Useless! Get back here" call-back
+  are ported. A loss costs nothing and he waits; a win returns everything once.
+
+Engine seams used, most to least official:
+
+| Need | How |
+|---|---|
+| Max's party | hook `trainer.party` (mod API, api 2: rows pass through whole) |
+| Max the trainer, his picture, items, overworld sprite | registries `trainers`, `sprites` |
+| Refusal spends the turn, with its line | registry `statuses`: a mod status whose `beforeMove` returns false |
+| REVIVE decision | hook `battle.enemy_switch_or_item` |
+| Scenes, NPC, YES/NO, fades, music | `src.mods.UnifiedWorld` (`queueScript`, `spawnNpc`), built by hand because an api 2 mod does not get it |
+| Saved state | `mod.save` |
+| REVIVE carried out on a party Pokemon | **wraps** `BattleItems.enemyUse` |
+| Ace held back when Max picks his next Pokemon | **wraps** `Engine.mostSuitableMon` |
+| Call-back switch in the middle of a turn | calls `Engine.performSwitch` as BATON PASS does |
+
+The mod needs the manifest permission `engine_internals` for the last five rows.
+
+## Gaps found in the engine (candidates for upstream issues or local engine commits)
+
+1. **The lead enemy loses fields.** `battle_bridge.lua` copies only `LEAD_FIELDS` from party row 1
+   to the lead, so its original trainer (and with it shininess) is lost. Worked around in
+   `battle.started` (main.lua). The clean fix is one line in the engine.
+2. **An api 3 mod cannot do this at all**: its `trainer.party` rows drop personality, IVs, EVs,
+   trainer ids; its trainer records refuse `class`. Hence api 2.
+3. **Drivers skip the `core.update` hook** (`main.lua`, `if driverCo`), so mod scripts never
+   advance under a driver. `recomp/drivers/lib.lua` routes `game.update` through the hook.
+4. **No hook for the enemy's next Pokemon, and none for obedience on the enemy side.** Both are
+   wrapped functions here; they will break silently if the engine renames them.
+5. **No way to hide PC boxes.** The sealed Pokemon leave the PC for the save's mod data instead.
+6. A log line at every start: `pokemontbd: requires src.script.Commands…`. It comes from the
+   script module's own validation running under the mod's name. Harmless.
+7. `example_mew_starter` (shipped in `gen1recomp/mods/`) also loads for FireRed. It did not affect
+   this scene; a full port should switch it off.
+
+## Differences from the ROM a player would notice
+
+- The room: a Pokemon Center instead of the ship cabin and the cave room, so the battle has the
+  indoor background. No grunts walk in; the Theft is started by talking to Max.
+- Text boxes page every two lines where the ROM scrolls a third line.
+- During the Lockout the PC opens on "BOX 1" (empty); the ROM hides the sealed boxes and opens on
+  the first open one. After the win the result is the same: sealed Pokemon first, the Stolen Party
+  after them in box 1, Lockout-era Pokemon behind the sealed boxes in the same slot.
+- After the win the money is ¥3000 + ¥47000 + Max's prize (¥2048). The ROM's value could not be
+  compared: see the next section.
+- No CHEATS menu and no L/R one-hit KO: the drivers cheat by writing HP instead.
+- Not checked by ear or eye: music and sound (test runs are muted), the look of the call-back
+  switch and of the shiny sparkle on Max's Pokemon (the data is checked, the animation is not).
+
+## The reference ROM scenario does not finish
+
+`tools/tbd.py emu run reclamation --script tools/scenarios/reclamation.txt --no-save --sheet --video`
+on `roms/pokefirered-debug-reclamation.gba` (built 2026-12-06 16:53) ends with BLAZE still standing
+and `FLAG_LOCKOUT_ACTIVE` set: its fixed button presses no longer reach the win (Max's FULL RESTOREs,
+REVIVE and call-back were added after it was written). Its header's "money 50000" is therefore
+unverified. Worth an issue on LouiOuigie/PokemonTBD.
+
+## Next, for a full port
+
+- Decide the port's shape with the project owner (the grilling session that follows this handoff):
+  which engine gaps to fix upstream, which locally, and what to do about maps (Johto needs new maps;
+  this experiment added none).
+- If the engine must change: inside `gen1recomp/`, `git switch --create pokemontbd`, commit there,
+  then commit the new submodule pointer in the parent. The fork has no remote of ours yet, so such
+  commits exist only in this worktree's `.git/modules/gen1recomp`; push them to a fork before
+  removing the worktree. (Today there are none.)
+- Give `reclamation.lua` a fixed random seed (`require("src.core.game3.rng").SeedRng`) once a test
+  needs the same battle twice; today it reacts to whatever Max's AI does.

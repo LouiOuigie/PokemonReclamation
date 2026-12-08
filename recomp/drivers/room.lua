@@ -1,13 +1,11 @@
--- First look at the test room: new game, where things stand, a screenshot.
-local U = require("tests.drivers.util")
-local F = require("tests.drivers.em_fa_util")
-local S = F.new("room", os.getenv("POKEPORT_SHOT_DIR"))
+-- A look at the test room: the game is started with no save and no button pressed,
+-- as recomp/play.sh starts it the first time. Run: recomp/run.sh room
 return function(game)
-  for _ = 1, 900 do if game.phase == "boot" and game.boot then break end U.wait(1) end
-  game:_handleBootAction({ action = "new_game", name = "LOUIE", gender = 0 })
-  U.wait(60); F.settle(game, 600)
-  local s = game.session
-  print("ROOM map", s.map, s.x, s.y, "party", #s.party, s.party[1] and s.party[1].nickname, "money", s.money)
-  S.still(game, "room.png")
-  S.finish()
+  local L = dofile(os.getenv("TBD_ROOT") .. "/recomp/drivers/lib.lua")(game, "room")
+  if not L.boot("new") then return L.finish() end
+  local s = L.session()
+  L.check(s.map == L.tbd().ROOM and s.name == "LOUIE" and #s.party == 6 and s.party[1].nickname == "BLAZE",
+    "the test room, as LOUIE with the Champion team")
+  L.shot("room.png")
+  L.finish()
 end

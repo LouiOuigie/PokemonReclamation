@@ -6,8 +6,9 @@ LOVE_DATA="$HOME/Library/Application Support/LOVE"
 # The identity whose folder holds the imported FireRed data (61 MB, made once).
 BASE_IDENTITY="pokemontbd-experiment"
 
-LOVE="$ROOT/.tbd/love/love.app/Contents/MacOS/love"
-[ -x "$LOVE" ] || LOVE="/Applications/love.app/Contents/MacOS/love"
+LOVE_APP="$ROOT/.tbd/love/love.app"
+[ -d "$LOVE_APP" ] || LOVE_APP="/Applications/love.app"
+LOVE="$LOVE_APP/Contents/MacOS/love"
 [ -x "$LOVE" ] || { echo "LOVE 11.5 not found: unpack love.app into .tbd/love/ (see recomp/HANDOFF.md)" >&2; exit 1; }
 
 # Imports the FireRed ROM once (about 25 s). The ROM is the clean FireRed 1.0
