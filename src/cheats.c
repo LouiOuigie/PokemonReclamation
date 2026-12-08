@@ -8,7 +8,9 @@
 #include "event_object_lock.h"
 #include "field_player_avatar.h"
 #include "field_weather.h"
+#include "list_menu.h"
 #include "menu.h"
+#include "menu_indicators.h"
 #include "new_game.h"
 #include "money.h"
 #include "new_menu_helpers.h"
@@ -40,56 +42,84 @@ static const u8 *const sCheatNames[] = {
     sText_Scenarios,
 };
 
-// Every scenario, in story order (enum DebugScenario), three to a row.
-#define SCENARIO_COLUMNS 3
-#define SCENARIO_ROWS ((DEBUG_SCENARIO_COUNT - 1 + SCENARIO_COLUMNS - 1) / SCENARIO_COLUMNS)
-#define SCENARIO_WIDTH 64   // pixels per column
+// Every scenario, in story order (enum DebugScenario), as a scrolling list: SCENARIO_ROWS show at once.
+#define SCENARIO_ROWS 7
+#define SCENARIO_WIDTH 15   // tiles
+#define TAG_SCENARIO_ARROWS 110
 
-static const u8 sText_ScenarioSummons[] = _("SUMMONS");
+static const u8 sText_ScenarioSummons[] = _("OAK'S SUMMONS");
 static const u8 sText_ScenarioSendoff[] = _("SEND-OFF");
-static const u8 sText_ScenarioVioletCity[] = _("VIOLET");
-static const u8 sText_ScenarioAzaleaTown[] = _("AZALEA");
-static const u8 sText_ScenarioIlexForest[] = _("ILEX");
+static const u8 sText_ScenarioVioletCity[] = _("VIOLET CITY");
+static const u8 sText_ScenarioAzaleaTown[] = _("AZALEA TOWN");
+static const u8 sText_ScenarioIlexForest[] = _("ILEX FOREST");
 static const u8 sText_ScenarioRoute34[] = _("ROUTE 34");
 static const u8 sText_ScenarioRoute37[] = _("ROUTE 37");
-static const u8 sText_ScenarioEcruteakGym[] = _("ECRUTEAK");
+static const u8 sText_ScenarioEcruteakGym[] = _("ECRUTEAK GYM");
 static const u8 sText_ScenarioRoute38[] = _("ROUTE 38");
 static const u8 sText_ScenarioRoute40[] = _("ROUTE 40");
-static const u8 sText_ScenarioOlivineGym[] = _("OLIVINE");
+static const u8 sText_ScenarioOlivineGym[] = _("OLIVINE GYM");
 static const u8 sText_ScenarioRoute42[] = _("ROUTE 42");
-static const u8 sText_ScenarioMahogany[] = _("MAHOGANY");
-static const u8 sText_ScenarioMahoganyGym[] = _("PRYCE GYM");
-static const u8 sText_ScenarioRadioTower[] = _("RADIO TWR");
-static const u8 sText_ScenarioWhirlIslands[] = _("WHIRL ISL");
+static const u8 sText_ScenarioMahogany[] = _("MAHOGANY TOWN");
+static const u8 sText_ScenarioMahoganyGym[] = _("PRYCE'S GYM");
+static const u8 sText_ScenarioRadioTower[] = _("RADIO TOWER");
+static const u8 sText_ScenarioWhirlIslands[] = _("WHIRL ISLANDS");
 static const u8 sText_ScenarioTinTower[] = _("TIN TOWER");
 static const u8 sText_ScenarioIcePath[] = _("ICE PATH");
-static const u8 sText_ScenarioBlackthorn[] = _("BLACKTHRN");
+static const u8 sText_ScenarioBlackthorn[] = _("BLACKTHORN CITY");
 static const u8 sText_ScenarioRoute45[] = _("ROUTE 45");
-static const u8 sText_ScenarioReclamation[] = _("RECLAIM");
+static const u8 sText_ScenarioReclamation[] = _("RECLAMATION");
 
-static const u8 *const sScenarioNames[DEBUG_SCENARIO_COUNT - 1] = {
-    [DEBUG_SCENARIO_SUMMONS - 1] = sText_ScenarioSummons,
-    [DEBUG_SCENARIO_SENDOFF - 1] = sText_ScenarioSendoff,
-    [DEBUG_SCENARIO_VIOLET_CITY - 1] = sText_ScenarioVioletCity,
-    [DEBUG_SCENARIO_AZALEA_TOWN - 1] = sText_ScenarioAzaleaTown,
-    [DEBUG_SCENARIO_ILEX_FOREST - 1] = sText_ScenarioIlexForest,
-    [DEBUG_SCENARIO_ROUTE_34 - 1] = sText_ScenarioRoute34,
-    [DEBUG_SCENARIO_ROUTE_37 - 1] = sText_ScenarioRoute37,
-    [DEBUG_SCENARIO_ECRUTEAK_GYM - 1] = sText_ScenarioEcruteakGym,
-    [DEBUG_SCENARIO_ROUTE_38 - 1] = sText_ScenarioRoute38,
-    [DEBUG_SCENARIO_ROUTE_40 - 1] = sText_ScenarioRoute40,
-    [DEBUG_SCENARIO_OLIVINE_GYM - 1] = sText_ScenarioOlivineGym,
-    [DEBUG_SCENARIO_ROUTE_42 - 1] = sText_ScenarioRoute42,
-    [DEBUG_SCENARIO_MAHOGANY - 1] = sText_ScenarioMahogany,
-    [DEBUG_SCENARIO_MAHOGANY_GYM - 1] = sText_ScenarioMahoganyGym,
-    [DEBUG_SCENARIO_RADIO_TOWER - 1] = sText_ScenarioRadioTower,
-    [DEBUG_SCENARIO_WHIRL_ISLANDS - 1] = sText_ScenarioWhirlIslands,
-    [DEBUG_SCENARIO_TIN_TOWER - 1] = sText_ScenarioTinTower,
-    [DEBUG_SCENARIO_ICE_PATH - 1] = sText_ScenarioIcePath,
-    [DEBUG_SCENARIO_BLACKTHORN - 1] = sText_ScenarioBlackthorn,
-    [DEBUG_SCENARIO_ROUTE_45 - 1] = sText_ScenarioRoute45,
-    [DEBUG_SCENARIO_RECLAMATION - 1] = sText_ScenarioReclamation,
+static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
+    {sText_ScenarioSummons, DEBUG_SCENARIO_SUMMONS},
+    {sText_ScenarioSendoff, DEBUG_SCENARIO_SENDOFF},
+    {sText_ScenarioVioletCity, DEBUG_SCENARIO_VIOLET_CITY},
+    {sText_ScenarioAzaleaTown, DEBUG_SCENARIO_AZALEA_TOWN},
+    {sText_ScenarioIlexForest, DEBUG_SCENARIO_ILEX_FOREST},
+    {sText_ScenarioRoute34, DEBUG_SCENARIO_ROUTE_34},
+    {sText_ScenarioRoute37, DEBUG_SCENARIO_ROUTE_37},
+    {sText_ScenarioEcruteakGym, DEBUG_SCENARIO_ECRUTEAK_GYM},
+    {sText_ScenarioRoute38, DEBUG_SCENARIO_ROUTE_38},
+    {sText_ScenarioRoute40, DEBUG_SCENARIO_ROUTE_40},
+    {sText_ScenarioOlivineGym, DEBUG_SCENARIO_OLIVINE_GYM},
+    {sText_ScenarioRoute42, DEBUG_SCENARIO_ROUTE_42},
+    {sText_ScenarioMahogany, DEBUG_SCENARIO_MAHOGANY},
+    {sText_ScenarioMahoganyGym, DEBUG_SCENARIO_MAHOGANY_GYM},
+    {sText_ScenarioRadioTower, DEBUG_SCENARIO_RADIO_TOWER},
+    {sText_ScenarioWhirlIslands, DEBUG_SCENARIO_WHIRL_ISLANDS},
+    {sText_ScenarioTinTower, DEBUG_SCENARIO_TIN_TOWER},
+    {sText_ScenarioIcePath, DEBUG_SCENARIO_ICE_PATH},
+    {sText_ScenarioBlackthorn, DEBUG_SCENARIO_BLACKTHORN},
+    {sText_ScenarioRoute45, DEBUG_SCENARIO_ROUTE_45},
+    {sText_ScenarioReclamation, DEBUG_SCENARIO_RECLAMATION},
 };
+
+static const struct ListMenuTemplate sScenarioListTemplate = {
+    .items = sScenarioItems,
+    .moveCursorFunc = ListMenuDefaultCursorMoveFunc,
+    .itemPrintFunc = NULL,
+    .totalItems = ARRAY_COUNT(sScenarioItems),
+    .maxShowed = SCENARIO_ROWS,
+    .windowId = 0,
+    .header_X = 0,
+    .item_X = 8,
+    .cursor_X = 0,
+    .upText_Y = 2,
+    .cursorPal = 2,
+    .fillValue = 1,
+    .cursorShadowPal = 3,
+    .lettersSpacing = 0,
+    .itemVerticalPadding = 2,
+    .scrollMultiple = LIST_NO_MULTIPLE_SCROLL,
+    .fontId = FONT_NORMAL,
+    .cursorKind = 0,
+};
+
+// The list's place, which the scroll arrows read. The menu always opens at the top.
+static EWRAM_DATA u16 sScenarioScroll = 0;
+static EWRAM_DATA u16 sScenarioRow = 0;
+
+static void Task_ScenarioMenu(u8 taskId);
+static void Task_ScenarioMenuOpened(u8 taskId);
 
 static const u8 sText_On[] = _("ON");
 static const u8 sText_Off[] = _("OFF");
@@ -124,22 +154,35 @@ static u8 OpenMenuWindow(const u8 *const *names, u8 count)
     return windowId;
 }
 
-static u8 OpenScenarioWindow(void)
-{
-    struct WindowTemplate template = sCheatsWindowTemplate;
-    u8 windowId;
-    u8 i;
+#define tWindowId data[0]
+#define tListTaskId data[1]
+#define tArrowsId data[2]
 
-    template.width = SCENARIO_COLUMNS * SCENARIO_WIDTH / 8 + 1;   // a margin after the last column
-    template.height = SCENARIO_ROWS * 2;
-    windowId = AddWindow(&template);
-    DrawStdWindowFrame(windowId, FALSE);
-    for (i = 0; i < ARRAY_COUNT(sScenarioNames); i++)   // the last row may be short: its other cells stay blank
-        AddTextPrinterParameterized(windowId, FONT_NORMAL, sScenarioNames[i], (i % SCENARIO_COLUMNS) * SCENARIO_WIDTH + 8,
-                                    (i / SCENARIO_COLUMNS) * 16 + 2, TEXT_SKIP_DRAW, NULL);
-    MultichoiceGrid_InitCursor(windowId, FONT_NORMAL, 0, 2, SCENARIO_WIDTH, SCENARIO_COLUMNS, SCENARIO_ROWS, 0);
-    CopyWindowToVram(windowId, COPYWIN_FULL);
-    return windowId;
+static void OpenScenarioMenu(void)
+{
+    struct WindowTemplate window = sCheatsWindowTemplate;
+    struct ListMenuTemplate list = sScenarioListTemplate;
+    u8 taskId;
+
+    window.width = SCENARIO_WIDTH;
+    window.height = SCENARIO_ROWS * 2;
+    sScenarioScroll = sScenarioRow = 0;
+    list.windowId = AddWindow(&window);
+    DrawStdWindowFrame(list.windowId, FALSE);
+    taskId = CreateTask(Task_ScenarioMenuOpened, 80);
+    gTasks[taskId].tWindowId = list.windowId;
+    gTasks[taskId].tListTaskId = ListMenuInit(&list, sScenarioScroll, sScenarioRow);
+    // arrows above and below the window while there is more of the list that way
+    gTasks[taskId].tArrowsId = AddScrollIndicatorArrowPairParameterized(SCROLL_ARROW_UP, (window.tilemapLeft + SCENARIO_WIDTH / 2) * 8,
+        window.tilemapTop * 8 - 4, (window.tilemapTop + window.height) * 8 + 4,
+        ARRAY_COUNT(sScenarioItems) - SCENARIO_ROWS, TAG_SCENARIO_ARROWS, TAG_SCENARIO_ARROWS, &sScenarioScroll);
+    CopyWindowToVram(list.windowId, COPYWIN_FULL);
+}
+
+static void CloseScenarioList(u8 taskId)
+{
+    RemoveScrollIndicatorArrowPair(gTasks[taskId].tArrowsId);
+    DestroyListMenuTask(gTasks[taskId].tListTaskId, &sScenarioScroll, &sScenarioRow);
 }
 
 static void CloseCheatsWindow(u8 taskId)
@@ -162,19 +205,30 @@ static void Task_StartScenario(u8 taskId)
     }
 }
 
+// The new task runs in the frame that created it, when the A press that opened the menu is still
+// new: reading input then would pick the first scenario at once.
+static void Task_ScenarioMenuOpened(u8 taskId)
+{
+    gTasks[taskId].func = Task_ScenarioMenu;
+}
+
 static void Task_ScenarioMenu(u8 taskId)
 {
-    s8 input = Menu_ProcessInputGridLayout();
+    s32 input = ListMenu_ProcessInput(gTasks[taskId].tListTaskId);
 
-    if (input == MENU_B_PRESSED)
+    ListMenuGetScrollAndRow(gTasks[taskId].tListTaskId, &sScenarioScroll, &sScenarioRow);
+    if (input == LIST_CANCEL)
     {
         PlaySE(SE_SELECT);
+        CloseScenarioList(taskId);
         CloseCheatsWindow(taskId);
         OpenCheatsMenu();
     }
-    else if (input >= 0 && input < DEBUG_SCENARIO_COUNT - 1)   // the blank cells do nothing
+    else if (input != LIST_NOTHING_CHOSEN)
     {
-        DebugQueueScenario(input + 1);
+        PlaySE(SE_SELECT);
+        CloseScenarioList(taskId);
+        DebugQueueScenario(input);
         FadeScreen(FADE_TO_BLACK, 0);
         gTasks[taskId].func = Task_StartScenario;
     }
@@ -195,8 +249,7 @@ static void Task_CheatsMenu(u8 taskId)
     else if (input == ARRAY_COUNT(sCheatFlags))
     {
         CloseCheatsWindow(taskId);
-        windowId = OpenScenarioWindow();
-        gTasks[CreateTask(Task_ScenarioMenu, 80)].data[0] = windowId;
+        OpenScenarioMenu();
     }
     else if (input >= 0)
     {
