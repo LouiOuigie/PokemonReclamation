@@ -62,18 +62,12 @@ def gen_max_pic(argv=()):
     figure = indexed_figure(Image.open(ART / 'portrait.png').convert('RGBA'), 64)
     out = Image.new('P', (64, 64))
     out.paste(figure, ((64 - figure.width) // 2, 0))
-    detail(out, 30, 6, [
-        '9aaaaa99', 'a655aa65', 'aab1aa1a', 'aab1aa1a',
-        '9aaa98aa', '69965665', '669bbbb6', '56789976', ' 566665 ',
-    ])
-    detail(out, 17, 12, [' 1eee1', '1ebfee1', '1eeeee1', '111b111',
-                          '1bb4bb1', ' 4bbb4', '  111'])
-    # Outline the tiny knot and blade explicitly so brown skin tones do not
-    # bleed into the olive tie when the collar is downsampled.
-    detail(out, 33, 17, ['bb4b', '3dccb', '4bc4b', '34dc4',
-                         ' 4cdc', '  cdc', '  2cdc', '   cc', '   2c',
-                         '    c', '    2'])
-    detail(out, 39, 19, [' b ', 'bbb', ' 4 '])
+    # Keep the eyes aimed left and the ball's button legible after downsampling.
+    detail(out, 29, 10, [' 1b', ' 1b'])
+    detail(out, 26, 11, ['b1'])
+    detail(out, 18, 18, ['beef', ' eee', '11b11', '4bbb4'])
+    # Retain the original portrait's fullness at the waist in the new pose.
+    detail(out, 24, 30, [' 12', ' 122', '122', '122', '12', '12'])
     save(out, 'trainers/front_pics/executive_max_front_pic.png', 'trainers/palettes/executive_max.pal')
 
 
