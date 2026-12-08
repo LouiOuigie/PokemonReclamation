@@ -198,11 +198,11 @@ def tower_mat_east() -> None:
     from tbd import game
     metas, attrs = (open(game(PEWTER_GYM + f), 'rb').read() for f in ('metatiles.bin', 'metatile_attributes.bin'))
     n = TOWER_MAT_EAST - 0x280
-    assert len(attrs) // 4 in (n, n + 1), 'the Pewter Gym tileset grew: move TOWER_MAT_EAST'
+    assert len(attrs) // 4 >= n, 'the Pewter Gym tileset shrank: move TOWER_MAT_EAST'
     mat = T['TOWER_MAT'] - 0x280
-    metas = metas[:n * 16] + metas[mat * 16:mat * 16 + 16]
+    metas = metas[:n * 16] + metas[mat * 16:mat * 16 + 16] + metas[(n + 1) * 16:]   # Clair's Gym's follow
     attr = struct.unpack('<I', attrs[mat * 4:mat * 4 + 4])[0] & ~0x1FF | 0x62
-    attrs = attrs[:n * 4] + struct.pack('<I', attr)
+    attrs = attrs[:n * 4] + struct.pack('<I', attr) + attrs[(n + 1) * 4:]
     for f, data in (('metatiles.bin', metas), ('metatile_attributes.bin', attrs)):
         open(game(PEWTER_GYM + f), 'wb').write(data)
 GYM_STATUES = [(3, 15), (6, 15)]

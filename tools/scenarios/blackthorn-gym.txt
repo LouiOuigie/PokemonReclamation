@@ -1,0 +1,47 @@
+# Clair's Gym: a 2F boulder pushed into a hole fills the 1F lava below, then Clair's battle. She
+# won't hand over the RISINGBADGE: she sends the player to the Dragon's Den (dragon-shrine.txt).
+# tools/tbd.py build-playtest blackthorn, then: tools/tbd.py emu run playtest --script tools/scenarios/blackthorn-gym.txt --no-save --sheet --video
+# Expect: shot 1 boulder above the hole; shot 2 the boulder gone; shot 3 on 1F the sunk rock in the
+# lava by the landing spot; then Clair's battle and her "go to the Dragon's Den";
+# FLAG_HIDE_BLACKTHORN_GYM_BOULDER_2 and FLAG_HIDE_BLACKTHORN_CITY_GRAMPS True (the elder steps
+# away from the Den), FLAG_JOHTO_BADGE08_GET and FLAG_GOT_TM02_FROM_CLAIR still False.
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag TRAINER_COOLTRAINER_MIKE
+setflag TRAINER_COOLTRAINER_PAUL_BLACKTHORN
+setflag TRAINER_COOLTRAINER_LOLA
+setflag TRAINER_COOLTRAINER_CODY
+setflag TRAINER_COOLTRAINER_FRAN
+warp BlackthornGym_2F 2 2
+frames 40
+setflag FLAG_SYS_USE_STRENGTH
+clip
+shot
+walk down 1
+frames 30
+walk down 1
+frames 90
+shot
+walk down 1
+frames 200
+shot
+state
+flag FLAG_HIDE_BLACKTHORN_GYM_BOULDER_2
+clip end
+warp BlackthornGym_1F 5 5
+frames 40
+clip
+walk up 1
+press A 4 60
+mash A 10 50
+win
+frames 60
+mash A 45 50
+frames 60
+shot
+clip end
+flag FLAG_HIDE_BLACKTHORN_CITY_GRAMPS
+flag FLAG_JOHTO_BADGE08_GET
+flag FLAG_GOT_TM02_FROM_CLAIR
+state

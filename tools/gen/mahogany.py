@@ -118,7 +118,7 @@ def mahogany_plan() -> list[str]:
 
 def gen_mahogany(argv: Sequence[str] = ()) -> None:
     """Generate pokeTBD/data/layouts/MahoganyTown (General + ViridianCity tilesets, as Olivine)."""
-    mp = SeaMap(mahogany_plan(), up=(route43_plan(), 0))
+    mp = SeaMap(mahogany_plan(), up=(route43_plan(), 0), right=(route44_plan(), 0))
     mp.build()
     stamp_all(mp, mahogany_buildings())
     for row in mp.plan:
@@ -218,7 +218,13 @@ def gen_lake_of_rage(argv: Sequence[str] = ()) -> None:
 # with Icefall Cave's patch of daylight under the exit, so the way out shows (the project owner
 # found no clear exit).
 GYM_WALL, GYM_LIGHT = 0x289, [0x2C8, 0x2C9, 0x2C9, 0x2CA]  # the light spans x3-6, under the exit
-GYM_ICE, GYM_FLOOR, GYM_ROCK, GYM_FACE, GYM_EXIT, GYM_DARK = 0x34B, 0x281, 0x33F, 0x299, 0x287, 0x291
+GYM_ICE, GYM_FLOOR, GYM_ROCK, GYM_FACE, GYM_EXIT, GYM_TOP = 0x34B, 0x281, 0x33F, 0x299, 0x287, 0x291
+# Crystal's ice runs to both side edges, where FireRed would show the border (the rock top, plain
+# white like snow). One more column of rock on each side (GYM_PAD: every x is Crystal's plus one)
+# gives the room side walls as the Seafoam Islands have: a rim facing the ice, its corners where it
+# meets the top wall's foot and the bottom wall, the rock top beyond.
+GYM_PAD = 1
+GYM_SIDE = {'w': (0x292, 0x29B, 0x2A3), 'e': (0x290, 0x29C, 0x2A4)}   # (rim, corner under the top wall, corner on the bottom wall)
 
 
 def gen_mahogany_gym(argv: Sequence[str] = ()) -> None:
@@ -229,9 +235,13 @@ def gen_mahogany_gym(argv: Sequence[str] = ()) -> None:
     rows = [[(GYM_FACE | SOLID) if y < 2 else tile.get(col[x, y], GYM_ROCK | SOLID) for x in range(w)]
             for y in range(h)]
     rows.append([(GYM_LIGHT[x - 3] if 3 <= x <= 6 else GYM_WALL) | SOLID for x in range(w)])
+    for y, row in enumerate(rows):          # the side walls
+        k = 0 if 2 <= y < h else 1 if y == 1 else 2 if y == h else None
+        rows[y] = ([SOLID | (GYM_TOP if k is None else GYM_SIDE['w'][k])] * GYM_PAD + row
+                   + [SOLID | (GYM_TOP if k is None else GYM_SIDE['e'][k])] * GYM_PAD)
     for row in rows:
         print(' '.join('%03x%s' % (b & 0x3FF, '#' if b & SOLID else ' ') for b in row))
-    write_layout_bins('MahoganyGym', rows, [GYM_DARK | SOLID] * 4)
+    write_layout_bins('MahoganyGym', rows, [GYM_TOP | SOLID] * 4)
     layouts_json_upsert([layout_entry('MahoganyGym', 'LAYOUT_MAHOGANY_GYM', rows, 'gTileset_General',
                                       'gTileset_SeafoamIslands')])
 
@@ -287,3 +297,36 @@ def gen_mahogany_mart_tiles(argv: Sequence[str] = ()) -> None:
     append_tileset(ts('secondary/mart'), mart_tiles_ORIG_TILES, mart_tiles_ORIG_METATILES, tiles, metas, attrs)
     shutil.copyfile(ts('secondary/condominiums/palettes/12.pal'), ts('secondary/mart/palettes/12.pal'))
     print('appended %d tiles, %d metatiles; stairs entry metatile 0x%X' % (len(tiles), len(attrs), MART_STAIRS_ENTRY))
+
+
+# ---------------------------------------------------------------------------------------------
+# gen_route44
+
+# Route 44 (60x18): east from Mahogany to the Ice Path and Blackthorn, Crystal's terrain. The Ice
+# Path's mouth (56,7) is General's 3x3 rock mound with its cave door. As in Crystal, Blackthorn is
+# reached only through the Ice Path: the route's east strip (beyond the cliffs) belongs to
+# Blackthorn's side and is trees here. Crystal's fruit tree (9,5) is a bush (no berry trees yet).
+R44_SIGNS = [(53, 7), (6, 10)]                  # Crystal's Ice Path and route signs
+R44_ICE_PATH = (56, 7)
+ICE_PATH_MOUND = [[0x068, 0x069, 0x06A], [0x070, 0x071, 0x072], [0x078, 0x0A9, 0x07A]]
+
+
+def route44_plan() -> list[str]:
+    rows = sea_plan('Route44', [(0, 8)], R44_SIGNS, [R44_ICE_PATH, (9, 5)])
+    x, y = R44_ICE_PATH
+    return shore_lips(no_cut_trees([''.join(r) for r in rows], [(x - 1, y - 2, 3, 3)]))
+
+
+def gen_route44(argv: Sequence[str] = ()) -> None:
+    """Generate pokeTBD/data/layouts/Route44 (General + ViridianCity tilesets, as Route 42)."""
+    mp = SeaMap(route44_plan(), left=(mahogany_plan(), 0))
+    mp.build()
+    x, y = R44_ICE_PATH
+    mp.stamp([[t | (WALK if t == 0x0A9 else SOLID) for t in row] for row in ICE_PATH_MOUND], 0, 0, 3, 3, x - 1, y - 2)
+    for row in mp.plan:
+        print(row)
+    seen = surf_reach(mp.m, (0, 8))
+    for spot in [(x, y + 1), (53, 14), (30, 8), (6, 11)]:
+        assert spot in seen, ('cut off', spot)
+    assert not any((59, yy) in seen for yy in range(18)), 'Blackthorn is reachable'
+    write(mp, 'Route44', 'LAYOUT_ROUTE44')

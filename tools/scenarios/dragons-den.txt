@@ -1,0 +1,45 @@
+# The Dragon's Den: in from Blackthorn once Clair has sent the player (the elder by the mound is
+# gone), down the ladder, the B1F lake with its trainers, and the twins' double battle.
+# tools/tbd.py build-playtest blackthorn, then: tools/tbd.py emu run playtest --script tools/scenarios/dragons-den.txt --no-save --sheet
+# Expect: shot 1 the mound's door open with no one in front; shot 2 the Den's 1F; shot 3 B1F;
+# shot 4 Lea and Pia; TRAINER_TWINS_LEA_AND_PIA beaten (True); then before the island in front of
+# the shrine: shot 6 no Silver (no RISINGBADGE yet), shot 7 Silver there once it is won, shot 8 his line (he wanders, so he may have stepped out of reach).
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_HIDE_BLACKTHORN_CITY_GRAMPS
+warp BlackthornCity 20 5
+frames 40
+shot
+walk up 3
+frames 120
+frames 60
+shot
+state
+warp DragonsDen_B1F 1
+frames 60
+shot
+warp DragonsDen_B1F 6 17
+frames 40
+walk left 1
+frames 20
+shot
+# They see the player at once. A double battle: A picks FIGHT, the move and its target.
+mash A 300 30
+flag TRAINER_TWINS_LEA_AND_PIA
+shot
+state
+mash B 10 30
+warp DragonsDen_B1F 20 25
+frames 40
+shot
+setflag FLAG_JOHTO_BADGE08_GET
+warp DragonsDen_B1F 20 25
+frames 20
+shot
+# Silver wanders two cells around (20,23); from (20,24) he is in reach only if he hasn't moved.
+walk up 1
+press A 4 40
+frames 120
+shot
+mash B 20 30

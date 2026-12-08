@@ -38,6 +38,7 @@ JUMP_EAST, JUMP_WEST = 0x2A9, 0x2A8
 # a south ledge on the dark floor, by which sides it runs on (west end, east end, middle); Cave's
 # 0x2BE/0x2BF/0x2C2 are the same ledge on the light rock top, which looks out of place here
 JUMP_SOUTH = {'': 0x2C1, 'e': 0x2BC, 'w': 0x2BD, 'ew': 0x2C1}
+HOLE, ICE = 0x286, 0x34B                                              # MB_FALL_WARP; Seafoam Islands' ice (MB_ICE)
 CAVE_DOOR = 0x294                                                     # an opening in a wall's face
 FALL_TOP, FALL, FALL_FOOT = 0x127, 0x12F, 0x137                       # General's waterfall
 # rim: which sides (n, s, e, w) are floor -> metatile (Victory Road's)
@@ -102,14 +103,23 @@ def union_cave_floor(layout: str) -> tuple[list[list[int]], set[tuple[int, int]]
     return cave_floor(layout, *FLOORS[layout])
 
 
-def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[tuple[int, int]]
-               ) -> tuple[list[list[int]], set[tuple[int, int]]]:
+def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[tuple[int, int]],
+               remap: dict[str, str] | None = None, pad: int = 0) -> tuple[list[list[int]], set[tuple[int, int]]]:
     """The block grid of one cave floor, and the cells a player can stand on or surf. DOWNS and UPS
-    say which of Crystal's ladder warps lead down and up (they look different in FireRed)."""
+    say which of Crystal's ladder warps lead down and up (they look different in FireRed). REMAP
+    turns other collision kinds into cave ones, for a cave Crystal draws with an outdoor tileset
+    (the Dragon's Den's B1F); its round rocks are then not read. PAD adds that many cells of rock
+    around Crystal's map, so floor that runs to Crystal's edge gets a rim like any other; the grid
+    and the cells returned are then PAD further right and down than Crystal's coordinates."""
     coll, ts = crystal_collision(cmap)
-    assert ts in ('CAVE', 'DARK_CAVE'), ts
-    w, h = max(x for x, _ in coll) + 1, max(y for _, y in coll) + 1
-    warps = crystal_warps(cmap)
+    coll = {p: (remap or {}).get(c, c) for p, c in coll.items()}
+    assert ts in ('CAVE', 'DARK_CAVE', 'ICE_PATH') or remap, ts
+    w0 = max(x for x, _ in coll) + 1
+    w, h = w0 + 2 * pad, max(y for _, y in coll) + 1 + 2 * pad
+    shift = lambda cells: [(x + pad, y + pad) for x, y in cells]
+    coll = {(x, y): 'WALL' for x in range(w) for y in range(h)} | {(x + pad, y + pad): c for (x, y), c in coll.items()}
+    downs, ups = shift(downs), shift(ups)
+    warps = shift(crystal_warps(cmap))
     reach = reachable(coll, warps)
     falls = {p for p in reach if coll[p] == 'WATERFALL'}
     water = {p for p in reach if coll[p] == 'WATER'} | falls
@@ -131,12 +141,15 @@ def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[t
     open_ = floor | water | set(jumps)       # the cells you stand or surf on
     exits = [p for p in warps if coll[p] == 'WARP_CARPET_DOWN']
     doors = [p for p in warps if coll[p] == 'CAVE']
+    pits = [p for p in warps if coll[p] == 'PIT']                      # holes the player falls through
+    landings = [p for p in warps if coll[p] in ('FLOOR', 'ICE')]       # where a fall from above lands
+    ice = {p for p in floor if coll[p] == 'ICE'}
     mats = {(x, y + 1) for x, y in exits}
-    assert set(warps) == set(downs) | set(ups) | set(exits) | set(doors), (cmap, warps)
+    assert set(warps) == set(downs) | set(ups) | set(exits) | set(doors) | set(pits) | set(landings), (cmap, warps)
     assert all(coll[p] == 'LADDER' for p in downs + ups)
 
     # Crystal's rocks beside the floor stay rocks, and the rims around them treat them as floor
-    rocks = {(x, y) for x, y in crystal_rocks(cmap, w) - open_
+    rocks = {(x, y) for x, y in (set() if remap else set(shift(crystal_rocks(cmap, w0)))) - open_
              if any((x + dx, y + dy) in open_ for dx in (-1, 0, 1) for dy in (-1, 0, 1))}
 
     def is_open(x: int, y: int) -> bool:
@@ -201,6 +214,10 @@ def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[t
                 b = SOLID | EXIT_MAT
             elif p in doors:
                 b = WALK | CAVE_DOOR
+            elif p in pits:
+                b = WALK | HOLE
+            elif p in ice:
+                b = WALK | ICE
             elif p in jumps:                    # FireRed's ledges are solid; the jump crosses them
                 if jumps[p] == S:
                     b = SOLID | JUMP_SOUTH[''.join(k for k, dx in (('e', 1), ('w', -1)) if jumps.get((x + dx, y)) == S)]

@@ -17,7 +17,8 @@ They import what they need with `from tbd import ...`.
 
 Building
     build [--quiet] [make args]     build the ROM (takes the shared build lock)
-    build-playtest [SCENARIO]       one ROM that opens the default scenario on launch
+    build-playtest [SCENARIO]       one ROM that opens SCENARIO (a debug start name) on launch; every
+                                    other start is under Start -> Cheats -> Scenarios
     rebuild-all [NAME...]           every debug ROM, then the normal ROM; config.h always restored;
                                     saves kept (--fresh-saves clears the rebuilt ones)
     test                            compile and run tools/tests/*.c
@@ -58,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, radiotower, whirlislands, tintower, reclamation ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -92,7 +93,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -834,6 +835,7 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 # Lint problems that are on purpose: (map, pattern the problem text matches, why). An entry that
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
+    ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
     ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
@@ -954,6 +956,14 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
                     and not any(gd.free.get((q[0], y)) and (q[0], y) not in gd.warps for y in range(q[1] + 1, gd.h))):
                 problems.append(f"warp {i} leads to {dest.name} ({v['x']}, {v['y']}), the row under the floor: the "
                                 f'player lands outside the room')
+    # A cave whose floor runs to the map's edge shows its border there. The Cave and Seafoam
+    # tilesets' rock top (0x291) is as light as floor (Seafoam's is white), so the cave looks open.
+    if (rec.layout.get('secondary_tileset') in ('gTileset_Cave', 'gTileset_SeafoamIslands')
+            and 0x291 in {v & 0x3FF for v in rec.border}):
+        edge = [q for q, ok in g.free.items() if ok and (q[0] in (0, g.w - 1) or q[1] in (0, g.h - 1))]
+        if edge:
+            problems.append(f"floor at the map's edge (e.g. {edge[0]}) with a rock-top border: the screen past "
+                            f'the edge looks like open floor, not rock')
     signs = {(b['x'], b['y']) for b in d.get('bg_events', [])}
     for p, mb in g.mb.items():
         if mb == MB_WARP_DOOR and p not in g.warps and p not in signs:      # a sign on it: a locked door
@@ -1522,6 +1532,18 @@ def _names(header: str, prefix: str) -> dict[int, str]:
     return out
 
 
+def flag_address(emu: Emu, d: dict[str, int], name: str) -> tuple[int, int]:
+    """The byte address and bit of a flag. A TRAINER_* name is that trainer's 'beaten' flag; trainers
+    from MAX_TRAINERS_COUNT up keep theirs in SaveBlock1's extraTrainerFlags (battle_setup.c,
+    HasTrainerBeenFought)."""
+    sb1 = emu.r32('gSaveBlock1Ptr')
+    if name.startswith('TRAINER_') and d[name] >= d['MAX_TRAINERS_COUNT']:
+        fid = d[name] - d['MAX_TRAINERS_COUNT']
+        return sb1 + SB1_EXTRA_TRAINER_FLAGS + fid // 8, fid % 8
+    fid = d['TRAINER_FLAGS_START'] + d[name] if name.startswith('TRAINER_') else d[name]
+    return sb1 + SB1_FLAGS + fid // 8, fid % 8
+
+
 def game_state(emu: Emu, flags: Iterable[str] = (), vars_: Iterable[str] = (), var_match: str | None = None) -> dict[str, Any]:  # Any: mixed-type state record (ints, strs, lists, dicts) read by key and dumped as JSON
     fl = defines('include/constants/flags.h', 'include/constants/opponents.h')  # opponents.h: MAX_TRAINERS_COUNT, under SYS_FLAGS
     vr = defines('include/constants/vars.h')
@@ -1544,7 +1566,8 @@ def game_state(emu: Emu, flags: Iterable[str] = (), vars_: Iterable[str] = (), v
     for f in flags:
         if fl.get(f) is None:
             die(f'unknown flag {f}')
-        st['flags'][f] = emu.flag(fl[f])
+        a, bit = flag_address(emu, fl, f)
+        st['flags'][f] = bool(emu.r8(a) >> bit & 1)
     st['vars'] = {}
     names = list(vars_)
     if var_match:
@@ -1733,18 +1756,9 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
                 emu.raw('press B 4 20')                 # text, level-up boxes, NO to yes/no
         return f'battle over at frame {emu.frame()}'
     if c in ('setflag', 'clearflag'):
-        # A TRAINER_* name is that trainer's 'beaten' flag; trainers from MAX_TRAINERS_COUNT up keep
-        # theirs in SaveBlock1's extraTrainerFlags (battle_setup.c, HasTrainerBeenFought).
-        d = defines('include/constants/flags.h', 'include/constants/opponents.h')
-        sb1 = emu.r32('gSaveBlock1Ptr')
-        if args[0].startswith('TRAINER_') and d[args[0]] >= d['MAX_TRAINERS_COUNT']:
-            fid = d[args[0]] - d['MAX_TRAINERS_COUNT']
-            a = sb1 + SB1_EXTRA_TRAINER_FLAGS + fid // 8
-        else:
-            fid = d['TRAINER_FLAGS_START'] + d[args[0]] if args[0].startswith('TRAINER_') else d[args[0]]
-            a = sb1 + SB1_FLAGS + fid // 8
+        a, bit = flag_address(emu, defines('include/constants/flags.h', 'include/constants/opponents.h'), args[0])
         b = emu.r8(a)
-        emu.raw(f'w8 {a} {b | 1 << fid % 8 if c == "setflag" else b & ~(1 << fid % 8)}')
+        emu.raw(f'w8 {a} {b | 1 << bit if c == "setflag" else b & ~(1 << bit)}')
         return f'{args[0]}={c == "setflag"}'
     if c == 'setvar':
         vid, value = defines('include/constants/vars.h')[args[0]], int(args[1], 0)
@@ -1937,7 +1951,7 @@ def parser() -> argparse.ArgumentParser:
     b.add_argument('make_args', nargs='*')
 
     ptest = s.add_parser('build-playtest', help='build one ROM that opens the selected scenario on launch')
-    ptest.add_argument('scenario', nargs='?', choices=('summons', 'route34', 'radiotower', 'reclamation'), default='summons')
+    ptest.add_argument('scenario', nargs='?', choices=[n for _, n in DEBUG_STARTS], default='summons')
 
     r = s.add_parser('rebuild-all', help='every debug ROM then the normal ROM')
     r.add_argument('names', nargs='*', help='only these debug starts (default all)')
@@ -2501,6 +2515,15 @@ LEVEL_BONUS = {
     "MAP_ROUTE42": 20,
     "MAP_ROUTE43": 20,
     "MAP_LAKE_OF_RAGE": 20,
+    "MAP_ROUTE44": 23,
+    "MAP_BLACKTHORN_CITY": 23,
+    "MAP_DRAGONS_DEN_1F": 23,
+    "MAP_DRAGONS_DEN_B1F": 23,
+    "MAP_ICE_PATH_1F": 24,
+    "MAP_ICE_PATH_B1F": 24,
+    "MAP_ICE_PATH_B2F_MAHOGANY_SIDE": 24,
+    "MAP_ICE_PATH_B2F_BLACKTHORN_SIDE": 24,
+    "MAP_ICE_PATH_B3F": 24,
     "MAP_WHIRL_ISLANDS_NW": 20,
     "MAP_WHIRL_ISLANDS_NE": 20,
     "MAP_WHIRL_ISLANDS_SW": 20,
@@ -2510,6 +2533,10 @@ LEVEL_BONUS = {
     "MAP_WHIRL_ISLANDS_B2F": 20,
     "MAP_WHIRL_ISLANDS_LUGIA_CHAMBER": 20,
 }
+
+# Highest fishing level on these maps: Crystal's Super Rod levels plus the bonus run far above the
+# map's other wild Pokémon (the project owner's choice, 2026-12-07).
+FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48}
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
 # project owner decided for these; the others average all three games and times of day.
@@ -2546,6 +2573,10 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
     bonus = LEVEL_BONUS.get(fr_map, 0)  # steeper level curve, see docs/adr/0004
     water = wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map)
     fishing = fishing_mons(gsc_map, bonus)
+    if fishing and fr_map in FISHING_CAP:
+        cap = FISHING_CAP[fr_map]
+        for m in fishing["mons"]:
+            m["min_level"], m["max_level"] = min(m["min_level"], cap), min(m["max_level"], cap)
     if not (tables or water or fishing):
         sys.exit(f"no wild Pokemon for {gsc_map}")
     target, levels = {}, {}
@@ -3069,6 +3100,14 @@ GENERATORS = {
     'route37': 'route37',
     'union_cave': 'unioncave',
     'whirl_islands': 'whirlislands',
+    'ice_path': 'icepath',
+    'route44': 'mahogany',
+    'blackthorn': 'blackthorn',
+    'blackthorn_gym_tiles': 'blackthorn',
+    'blackthorn_gym': 'blackthorn',
+    'clair_sprite': 'blackthorn',
+    'dratini_sprite': 'blackthorn',
+    'dragons_den': 'dragonsden',
     'ecruteak': 'ecruteak',
     'ecruteak_interiors': 'ecruteak',
     'eusine_sprite': 'ecruteak',

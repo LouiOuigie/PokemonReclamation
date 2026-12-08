@@ -49,8 +49,9 @@ def crystal_cells() -> list[list[str]]:
 
 
 # Ecruteak's two towers share one Town Map cell, which the Burned Tower keeps; the Tin Tower only
-# names itself on entering (its x, y in region_map_sections.json are the Burned Tower's).
-SHARES_A_CELL = {'MAPSEC_TIN_TOWER'}
+# names itself on entering (its x, y in region_map_sections.json are the Burned Tower's). The
+# Dragon's Den shares the Ice Path's cell the same way.
+SHARES_A_CELL = {'MAPSEC_TIN_TOWER', 'MAPSEC_DRAGONS_DEN'}
 
 def landmarks() -> list[tuple[str, int, int]]:
     """(MAPSEC_ name, Crystal cell x, y) for every Johto landmark."""

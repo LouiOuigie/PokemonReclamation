@@ -1,0 +1,56 @@
+# The Dragon Shrine test: Clair sends the player into the Dragon's Den; the elder's five questions,
+# Clair hands over the RISINGBADGE, and on the next visit the elder gives a DRATINI with EXTREMESPEED
+# (every answer right). Then TM02 back at the Gym.
+# tools/tbd.py build-playtest blackthorn, then: tools/tbd.py emu run playtest --script tools/scenarios/dragon-shrine.txt --no-save --sheet --video
+# Expect: shots 1-5 the five question menus; shot 6 Clair walking out; FLAG_JOHTO_BADGE08_GET True,
+# FLAG_ANSWERED_DRAGON_QUIZ_WRONG False; after coming back the party's last mon is DRATINI Lv30
+# knowing EXTREME SPEED; FLAG_GOT_TM02_FROM_CLAIR True at the end.
+# The question menus ignore B, so B pages through the text and only A answers.
+boot
+setflag TRAINER_LEADER_CLAIR
+warp DragonShrine 0
+clip
+frames 200
+mash B 30 30
+shot
+press A 4 40
+mash B 12 30
+shot
+press A 4 40
+mash B 12 30
+shot
+press DOWN 4 20
+press A 4 40
+mash B 12 30
+shot
+press A 4 40
+mash B 12 30
+shot
+press DOWN 4 20
+press A 4 40
+mash B 60 30
+shot
+mash B 80 30
+clip end
+flag FLAG_JOHTO_BADGE08_GET
+flag FLAG_ANSWERED_DRAGON_QUIZ_WRONG
+var VAR_MAP_SCENE_DRAGON_SHRINE
+frames 10
+walk down 7
+warp DragonShrine 0
+frames 60
+walk up 3
+walk right 1
+walk up 4
+press A 4 40
+mash B 30 30
+shot
+flag FLAG_GOT_DRATINI_FROM_ELDER
+state
+warp BlackthornGym_1F 5 5
+frames 40
+walk up 1
+press A 4 60
+mash B 40 40
+shot
+flag FLAG_GOT_TM02_FROM_CLAIR

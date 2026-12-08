@@ -221,7 +221,7 @@ def pokemon_sprite_preview() -> None:
     from PIL import Image
     from tbd import GAME, render_path
     sheets = []
-    for name in ('miltank', 'ampharos', 'red_gyarados', 'dragonite'):
+    for name in ('miltank', 'ampharos', 'red_gyarados', 'dragonite', 'dratini'):
         path = os.path.join(GAME, POKEMON_DIR, name + '.png')
         if os.path.exists(path):
             sheets.append(Image.open(path).convert('RGBA'))

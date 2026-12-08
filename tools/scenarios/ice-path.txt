@@ -1,0 +1,36 @@
+# Route 44 from Mahogany to the Ice Path, then the Ice Path: ice, a boulder through a hole, the shut exit.
+# tools/tbd.py emu run icepath --script tools/scenarios/ice-path.txt --no-save --sheet
+boot
+setflag FLAG_CHEAT_REPEL
+setflag TRAINER_BIRD_KEEPER_VANCE
+setflag TRAINER_PSYCHIC_PHIL
+setflag TRAINER_FISHERMAN_WILTON
+setflag TRAINER_FISHERMAN_EDGAR
+setflag TRAINER_COOLTRAINER_CYBIL
+setflag TRAINER_POKEMANIAC_ZACH
+setflag TRAINER_COOLTRAINER_ALLEN
+walk down 1
+walk right 2
+walk right 9
+walk down 1
+walk right 5
+walk down 1
+walk right 2
+walk down 1
+walk right 2
+walk down 2
+walk right 12
+walk down 1
+walk right 10
+walk up 1
+walk right 9
+walk up 7
+walk right 3
+walk down 1
+walk right 4
+state
+shot
+walk up 1
+press UP 4 120
+state
+shot

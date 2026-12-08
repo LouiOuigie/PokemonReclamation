@@ -1,0 +1,47 @@
+# Build with tools/tbd.py build-playtest blackthorn.
+# Run: tools/tbd.py emu run playtest --script tools/scenarios/scenario-picker-blackthorn.txt --no-save --sheet
+# Blackthorn boots outside the Pokemon Center at (21,30): seven badges, the Radio Tower cleared,
+# HM07, TYPHLOSION 53 leading, PILOSWINE with ROCK SMASH.
+# Start -> Cheats -> Scenarios -> ICE PATH loads Mahogany's east edge (18,8): the same story, no
+# HM07, TYPHLOSION 49. Choosing BLACKTHORN again brings back (21,30) and HM07's level-53 team.
+clip
+frames 300
+state
+flag FLAG_CLEARED_RADIO_TOWER FLAG_JOHTO_BADGE07_GET FLAG_JOHTO_BADGE08_GET
+shot
+press START 4 30
+press UP
+press UP
+press A 4 40
+press UP
+press A 4 40
+shot
+# Three scenarios to a row, in story order: ICE PATH is the sixth row's third.
+press DOWN
+press DOWN
+press DOWN
+press DOWN
+press DOWN
+press RIGHT
+press RIGHT
+press A 4 40
+frames 240
+state
+flag FLAG_CLEARED_RADIO_TOWER FLAG_JOHTO_BADGE07_GET
+shot
+press START 4 30
+press A 4 40
+press UP
+press A 4 40
+# BLACKTHRN is the seventh row's first.
+press DOWN
+press DOWN
+press DOWN
+press DOWN
+press DOWN
+press DOWN
+press A 4 40
+frames 240
+state
+shot
+clip end

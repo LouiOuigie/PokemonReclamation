@@ -1,0 +1,42 @@
+# Pryce's Gym from the PRYCE GYM scenario: the hideout is cleared, so nobody stands in front of the
+# Gym door; in through it, the sliding puzzle up to Pryce, his battle.
+# tools/tbd.py build-playtest mahoganygym, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/pryce-gym.txt --no-save --sheet --video
+# Expect: the start at Mahogany (6,14) with six Johto badges and no man by the door; inside at
+# (5,17); the slides end at (6,4) below Pryce; shot 3 his battle; FLAG_JOHTO_BADGE07_GET True.
+frames 300
+state
+flag FLAG_HIDE_MAHOGANY_TOWN_FISHER FLAG_CLEARED_ROCKET_HIDEOUT FLAG_JOHTO_BADGE07_GET
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag TRAINER_SKIER_ROXANNE
+setflag TRAINER_BOARDER_BRAD
+setflag TRAINER_BOARDER_DOUGLAS
+shot
+clip
+walk up 1
+frames 90
+state
+walk up 1
+walk up 1
+walk up 1
+walk up 1
+walk left 1
+walk up 1
+walk right 1
+walk down 1
+walk left 1
+walk up 1
+walk right 1
+frames 30
+state
+shot
+press UP 8 30
+press A 4 120
+mash A 10 50
+frames 200
+shot
+win
+mash A 40 50
+clip end
+flag FLAG_JOHTO_BADGE07_GET
