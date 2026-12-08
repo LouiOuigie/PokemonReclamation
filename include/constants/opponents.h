@@ -1075,7 +1075,23 @@
 #define TRAINER_SAGE_MASA                                1019
 #define TRAINER_SAGE_KOJI                                1020
 #define TRAINER_EUSINE_CIANWOOD                          1021  // after Suicune's first sighting
-#define NUM_TRAINERS                             1022
+#define TRAINER_BIRD_KEEPER_VANCE                        1022  // Route 44
+#define TRAINER_PSYCHIC_PHIL                             1023
+#define TRAINER_FISHERMAN_WILTON                         1024
+#define TRAINER_FISHERMAN_EDGAR                          1025
+#define TRAINER_COOLTRAINER_CYBIL                        1026
+#define TRAINER_POKEMANIAC_ZACH                          1027
+#define TRAINER_COOLTRAINER_ALLEN                        1028
+#define TRAINER_COOLTRAINER_PAUL_BLACKTHORN              1029  // Clair's Gym
+#define TRAINER_COOLTRAINER_MIKE                         1030
+#define TRAINER_COOLTRAINER_CODY                         1031
+#define TRAINER_COOLTRAINER_LOLA                         1032
+#define TRAINER_COOLTRAINER_FRAN                         1033
+#define TRAINER_LEADER_CLAIR                             1034
+#define TRAINER_COOLTRAINER_DARIN                        1035  // the Dragon's Den
+#define TRAINER_COOLTRAINER_CARA                         1036
+#define TRAINER_TWINS_LEA_AND_PIA                        1037
+#define NUM_TRAINERS                             1038
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

@@ -1,0 +1,13 @@
+BlackthornGym_2F_MapScripts::
+	.byte 0
+
+BlackthornGym_2F_EventScript_Cody::
+	trainerbattle_single TRAINER_COOLTRAINER_CODY, BlackthornGym_2F_Text_CodySeen, BlackthornGym_2F_Text_CodyBeaten
+	msgbox BlackthornGym_2F_Text_CodyAfter, MSGBOX_AUTOCLOSE
+	end
+
+BlackthornGym_2F_EventScript_Fran::
+	trainerbattle_single TRAINER_COOLTRAINER_FRAN, BlackthornGym_2F_Text_FranSeen, BlackthornGym_2F_Text_FranBeaten
+	msgbox BlackthornGym_2F_Text_FranAfter, MSGBOX_AUTOCLOSE
+	end
+

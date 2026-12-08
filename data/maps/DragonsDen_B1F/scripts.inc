@@ -1,0 +1,56 @@
+DragonsDen_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, DragonsDen_B1F_OnTransition
+	.byte 0
+
+@ Crystal's trainers at Crystal's +15; Crystal's two LEA & PIA trainers are one double battle, as
+@ FireRed's twins are. Clair's TM scene is left out (she gives TM02 at the Gym).
+@ Silver trains here once the RISINGBADGE is won (Crystal: Tuesdays and Thursdays until he is beaten
+@ at Mt. Moon; here every day, like the weekday siblings). He doesn't battle. FLAG_TEMP_1 hides him,
+@ FLAG_TEMP_2 marks that he has spoken on this visit.
+DragonsDen_B1F_OnTransition::
+	call_if_unset FLAG_JOHTO_BADGE08_GET, DragonsDen_B1F_EventScript_HideSilver
+	end
+
+DragonsDen_B1F_EventScript_HideSilver::
+	setflag FLAG_TEMP_1
+	return
+
+DragonsDen_B1F_EventScript_Silver::
+	lock
+	faceplayer
+	playbgm MUS_ENCOUNTER_JOHTO_RIVAL, 0
+	goto_if_set FLAG_TEMP_2, DragonsDen_B1F_EventScript_SilverAgain
+	msgbox DragonsDen_B1F_Text_SilverTraining1
+	setflag FLAG_TEMP_2
+	fadedefaultbgm
+	release
+	end
+
+DragonsDen_B1F_EventScript_SilverAgain::
+	msgbox DragonsDen_B1F_Text_SilverTraining2
+	fadedefaultbgm
+	release
+	end
+DragonsDen_B1F_EventScript_Darin::
+	trainerbattle_single TRAINER_COOLTRAINER_DARIN, DragonsDen_B1F_Text_DarinSeen, DragonsDen_B1F_Text_DarinBeaten
+	msgbox DragonsDen_B1F_Text_DarinAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_Cara::
+	trainerbattle_single TRAINER_COOLTRAINER_CARA, DragonsDen_B1F_Text_CaraSeen, DragonsDen_B1F_Text_CaraBeaten
+	msgbox DragonsDen_B1F_Text_CaraAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_Lea::
+	trainerbattle_double TRAINER_TWINS_LEA_AND_PIA, DragonsDen_B1F_Text_LeaSeen, DragonsDen_B1F_Text_LeaBeaten, DragonsDen_B1F_Text_LeaNotEnoughMons
+	msgbox DragonsDen_B1F_Text_LeaAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_Pia::
+	trainerbattle_double TRAINER_TWINS_LEA_AND_PIA, DragonsDen_B1F_Text_PiaSeen, DragonsDen_B1F_Text_PiaBeaten, DragonsDen_B1F_Text_PiaNotEnoughMons
+	msgbox DragonsDen_B1F_Text_PiaAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_ShrineSign::
+	msgbox DragonsDen_B1F_Text_ShrineSign, MSGBOX_SIGN
+	end

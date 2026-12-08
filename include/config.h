@@ -64,7 +64,11 @@
 // team at about the hideout's and Pryce's levels.
 //#define DEBUG_START_AT_MAHOGANY
 
-// DEBUG_START_AT_RADIO_TOWER: as DEBUG_START_AT_MAHOGANY, plus the Rocket hideout cleared and
+// DEBUG_START_AT_MAHOGANY_GYM: as DEBUG_START_AT_MAHOGANY, plus the Rocket hideout cleared (HM09), so
+// the man in front of the Gym is gone; start in Mahogany outside the Gym's door, Pryce not yet fought.
+//#define DEBUG_START_AT_MAHOGANY_GYM
+
+// DEBUG_START_AT_RADIO_TOWER: as DEBUG_START_AT_MAHOGANY_GYM, plus
 // Pryce beaten (GLACIERBADGE); the Rockets' broadcast has played. Start in Goldenrod outside the
 // Radio Tower, team at about the Radio Tower's levels.
 //#define DEBUG_START_AT_RADIO_TOWER
@@ -77,6 +81,22 @@
 // SILVER WING); start in Ecruteak outside the Tin Tower's entrance building, POLIWRATH with WHIRLPOOL.
 //#define DEBUG_START_AT_TIN_TOWER
 
+// DEBUG_START_AT_ICE_PATH: as DEBUG_START_AT_TIN_TOWER, but at Mahogany's east edge for Route 44
+// and the Ice Path; PILOSWINE also knows ROCK SMASH.
+//#define DEBUG_START_AT_ICE_PATH
+
+// DEBUG_START_AT_BLACKTHORN: as DEBUG_START_AT_ICE_PATH, team four levels higher (about Route 44's and
+// the Ice Path's end) with HM07; start in Blackthorn City outside the Pokemon Center, for Clair's Gym.
+//#define DEBUG_START_AT_BLACKTHORN
+
+#ifdef DEBUG_START_AT_BLACKTHORN
+#define DEBUG_START_AT_ICE_PATH // the same story state; new_game.c changes the levels and the place
+#endif
+
+#ifdef DEBUG_START_AT_ICE_PATH
+#define DEBUG_START_AT_TIN_TOWER // the same story state; new_game.c changes the place
+#endif
+
 #ifdef DEBUG_START_AT_TIN_TOWER
 #define DEBUG_START_AT_WHIRL_ISLANDS // the same team and story state; new_game.c adds the Radio Tower and the place
 #endif
@@ -86,7 +106,11 @@
 #endif
 
 #ifdef DEBUG_START_AT_RADIO_TOWER
-#define DEBUG_START_AT_MAHOGANY // the story up to the hideout; new_game.c adds the hideout and Pryce on top
+#define DEBUG_START_AT_MAHOGANY_GYM // the story up to Pryce's Gym; new_game.c adds Pryce on top
+#endif
+
+#ifdef DEBUG_START_AT_MAHOGANY_GYM
+#define DEBUG_START_AT_MAHOGANY // the story up to the hideout; new_game.c adds the hideout on top
 #endif
 
 #ifdef DEBUG_START_AT_MAHOGANY

@@ -15157,3 +15157,240 @@ static const struct TrainerMonNoItemCustomMoves sParty_MysticalmanEusine[] = {
         .moves = {MOVE_SCREECH, MOVE_SONIC_BOOM, MOVE_THUNDER, MOVE_ROLLOUT},
     },
 };
+
+// Route 44: Crystal's teams at +23 (ADR 0004: 46-50, between the Radio Tower and Clair)
+static const struct TrainerMonNoItemDefaultMoves sParty_BirdKeeperVance[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_PIDGEOTTO,
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_PIDGEOTTO,
+    },
+};
+static const struct TrainerMonNoItemCustomMoves sParty_PsychicTPhil[] = {
+    {
+        .iv = 100,
+        .lvl = 47,
+        .species = SPECIES_NATU,
+        .moves = {MOVE_LEER, MOVE_NIGHT_SHADE, MOVE_FUTURE_SIGHT, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 100,
+        .lvl = 49,
+        .species = SPECIES_KADABRA,
+        .moves = {MOVE_DISABLE, MOVE_PSYBEAM, MOVE_RECOVER, MOVE_FUTURE_SIGHT},
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_FisherWilton[] = {
+    {
+        .iv = 100,
+        .lvl = 46,
+        .species = SPECIES_GOLDEEN,
+    },
+    {
+        .iv = 100,
+        .lvl = 46,
+        .species = SPECIES_GOLDEEN,
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_SEAKING,
+    },
+};
+static const struct TrainerMonNoItemCustomMoves sParty_FisherEdgar[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_REMORAID,
+        .moves = {MOVE_LOCK_ON, MOVE_PSYBEAM, MOVE_AURORA_BEAM, MOVE_BUBBLE_BEAM},
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_REMORAID,
+        .moves = {MOVE_LOCK_ON, MOVE_PSYBEAM, MOVE_AURORA_BEAM, MOVE_BUBBLE_BEAM},
+    },
+};
+static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerfCybil[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_BUTTERFREE,
+        .moves = {MOVE_CONFUSION, MOVE_SLEEP_POWDER, MOVE_WHIRLWIND, MOVE_GUST},
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_BELLOSSOM,
+        .moves = {MOVE_ABSORB, MOVE_STUN_SPORE, MOVE_ACID, MOVE_SOLAR_BEAM},
+    },
+};
+static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacZach[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_RHYHORN,
+    },
+};
+static const struct TrainerMonNoItemCustomMoves sParty_CooltrainermAllen[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_CHARMELEON,
+        .moves = {MOVE_EMBER, MOVE_SMOKESCREEN, MOVE_RAGE, MOVE_SCARY_FACE},
+    },
+};
+
+// Clair's Gym (Crystal +13).
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainermPaul[] = {
+    {
+        .iv = 100,
+        .lvl = 49,
+        .species = SPECIES_DRATINI,
+    },
+    {
+        .iv = 100,
+        .lvl = 49,
+        .species = SPECIES_DRATINI,
+    },
+    {
+        .iv = 100,
+        .lvl = 49,
+        .species = SPECIES_DRATINI,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainermMike[] = {
+    {
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_DRAGONAIR,
+    },
+};
+
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainermCody[] = {
+    {
+        .iv = 100,
+        .lvl = 49,
+        .species = SPECIES_HORSEA,
+    },
+    {
+        .iv = 100,
+        .lvl = 51,
+        .species = SPECIES_SEADRA,
+    },
+};
+
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerfLola[] = {
+    {
+        .iv = 100,
+        .lvl = 49,
+        .species = SPECIES_DRATINI,
+    },
+    {
+        .iv = 100,
+        .lvl = 51,
+        .species = SPECIES_DRAGONAIR,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerfFran[] = {
+    {
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_SEADRA,
+    },
+};
+
+// Clair (the project owner's team, 2026-12-06): Crystal's ace KINGDRA at ADR 0009's 53, sent out last.
+static const struct TrainerMonItemCustomMoves sParty_LeaderClair[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_DRAGON_DANCE, MOVE_HYDRO_PUMP, MOVE_EARTHQUAKE, MOVE_DOUBLE_EDGE},
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_DRAGONAIR,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_SURF, MOVE_SLAM, MOVE_DRAGON_BREATH},
+    },
+    {
+        .iv = 100,
+        .lvl = 51,
+        .species = SPECIES_DRAGONAIR,
+        .heldItem = ITEM_QUICK_CLAW,
+        .moves = {MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_DRAGON_BREATH, MOVE_AGILITY},
+    },
+    {
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_SURF, MOVE_DRAGON_BREATH, MOVE_ICE_BEAM, MOVE_SMOKESCREEN},
+    },
+};
+
+// The Dragon's Den's trainers: Crystal's teams at Crystal's +15, as Clair's Gym (docs/adr/0004).
+static const struct TrainerMonNoItemCustomMoves sParty_CooltrainermDarin[] = {
+    {
+        .iv = 100,
+        .lvl = 52,
+        .species = SPECIES_DRAGONAIR,
+        .moves = {MOVE_WRAP, MOVE_SURF, MOVE_DRAGON_RAGE, MOVE_SLAM},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerfCara[] = {
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_HORSEA,
+        .moves = {MOVE_SMOKESCREEN, MOVE_LEER, MOVE_WHIRLPOOL, MOVE_TWISTER},
+    },
+    {
+        .iv = 100,
+        .lvl = 48,
+        .species = SPECIES_HORSEA,
+        .moves = {MOVE_SMOKESCREEN, MOVE_LEER, MOVE_WHIRLPOOL, MOVE_TWISTER},
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_SEADRA,
+        .moves = {MOVE_SWIFT, MOVE_LEER, MOVE_WATERFALL, MOVE_TWISTER},
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_TwinsLeaAndPia[] = {
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_DRATINI,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_TWISTER, MOVE_FLAMETHROWER, MOVE_HEADBUTT},
+    },
+    {
+        .iv = 100,
+        .lvl = 50,
+        .species = SPECIES_DRATINI,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_TWISTER, MOVE_ICE_BEAM, MOVE_HEADBUTT},
+    },
+};

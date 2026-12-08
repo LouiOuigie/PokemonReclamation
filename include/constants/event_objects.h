@@ -173,8 +173,10 @@
 #define OBJ_EVENT_GFX_ELECTRODE 167
 #define OBJ_EVENT_GFX_PRYCE 168
 #define OBJ_EVENT_GFX_EXECUTIVE_MAX 169
+#define OBJ_EVENT_GFX_CLAIR 170
+#define OBJ_EVENT_GFX_DRATINI 171
 
-#define NUM_OBJ_EVENT_GFX     170
+#define NUM_OBJ_EVENT_GFX     172
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

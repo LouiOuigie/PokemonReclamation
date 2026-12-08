@@ -286,3 +286,59 @@ WhirlIslandsB2FMaxRevive_EventScript_Item::
 WhirlIslandsB2FMaxElixir_EventScript_Item::
 	finditem ITEM_MAX_ELIXIR
 	end
+
+Route44MaxRevive_EventScript_Item::
+	finditem ITEM_MAX_REVIVE
+	end
+
+Route44UltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+Route44MaxRepel_EventScript_Item::
+	finditem ITEM_MAX_REPEL
+	end
+
+IcePath1FHm07_EventScript_Item::
+	finditem ITEM_HM07
+	end
+
+IcePath1FPpUp_EventScript_Item::
+	finditem ITEM_PP_UP
+	end
+
+IcePath1FProtein_EventScript_Item::
+	finditem ITEM_PROTEIN
+	end
+
+IcePathB1FIron_EventScript_Item::
+	finditem ITEM_IRON
+	end
+
+IcePathB2FMahoganySideFullHeal_EventScript_Item::
+	finditem ITEM_FULL_HEAL
+	end
+
+IcePathB2FMahoganySideMaxPotion_EventScript_Item::
+	finditem ITEM_MAX_POTION
+	end
+
+IcePathB2FBlackthornSideTm44_EventScript_Item::
+	finditem ITEM_TM44
+	end
+
+IcePathB3FNeverMeltIce_EventScript_Item::
+	finditem ITEM_NEVER_MELT_ICE
+	end
+
+DragonsDenB1FDragonFang_EventScript_Item::
+	finditem ITEM_DRAGON_FANG
+	end
+
+DragonsDenB1FCalcium_EventScript_Item::
+	finditem ITEM_CALCIUM
+	end
+
+DragonsDenB1FMaxElixir_EventScript_Item::
+	finditem ITEM_MAX_ELIXIR
+	end

@@ -306,39 +306,50 @@ enum DebugJohtoStart
     DEBUG_JOHTO_OLIVINE_GYM,
     DEBUG_JOHTO_ROUTE_42,
     DEBUG_JOHTO_MAHOGANY,
+    DEBUG_JOHTO_MAHOGANY_GYM,
     DEBUG_JOHTO_RADIO_TOWER,
     DEBUG_JOHTO_WHIRL_ISLANDS,
     DEBUG_JOHTO_TIN_TOWER,
+    DEBUG_JOHTO_ICE_PATH,
+    DEBUG_JOHTO_BLACKTHORN,
 };
 
 static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
 {
     struct Pokemon mon;
+    u8 bonus;
 
     switch (start)
     {
+    case DEBUG_JOHTO_BLACKTHORN:
+    case DEBUG_JOHTO_ICE_PATH:
     case DEBUG_JOHTO_TIN_TOWER:
     case DEBUG_JOHTO_WHIRL_ISLANDS:
     case DEBUG_JOHTO_RADIO_TOWER:
         // As after Pryce: about the Radio Tower's Rockets (Crystal +16, 37-43), its executives (44-48)
-        // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs.
-        CreateMon(&mon, SPECIES_TYPHLOSION, 49, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs. Blackthorn's team is four levels higher:
+        // after Route 44 (46-50) and the Ice Path, ready for Clair (50-53).
+        bonus = (start == DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
+        CreateMon(&mon, SPECIES_TYPHLOSION, 49 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_CUT, 3);
         GiveMonToPlayer(&mon);
-        CreateMon(&mon, SPECIES_PIDGEOT, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        CreateMon(&mon, SPECIES_PIDGEOT, 47 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
         GiveMonToPlayer(&mon);
-        CreateMon(&mon, SPECIES_AMPHAROS, 47, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        CreateMon(&mon, SPECIES_AMPHAROS, 47 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         GiveMonToPlayer(&mon);
-        CreateMon(&mon, SPECIES_POLIWRATH, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        CreateMon(&mon, SPECIES_POLIWRATH, 46 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_SURF, 2);
         SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
         if (start >= DEBUG_JOHTO_WHIRL_ISLANDS)
             SetMonMoveSlot(&mon, MOVE_WHIRLPOOL, 1);
         GiveMonToPlayer(&mon);
-        CreateMon(&mon, SPECIES_PILOSWINE, 46, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        CreateMon(&mon, SPECIES_PILOSWINE, 46 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
+        if (start >= DEBUG_JOHTO_ICE_PATH)
+            SetMonMoveSlot(&mon, MOVE_ROCK_SMASH, 3);
         GiveMonToPlayer(&mon);
         break;
+    case DEBUG_JOHTO_MAHOGANY_GYM:
     case DEBUG_JOHTO_MAHOGANY:
         // As after the Lake of Rage: about the hideout's Rockets (Crystal +15, 31-38), its executives
         // (40-44) and Pryce (42-45). POLIWRATH surfs and is the Water-type for HM09.
@@ -599,10 +610,10 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 1);
     AddBagItem(ITEM_FULL_RESTORE, 3);
 
-    if (start < DEBUG_JOHTO_RADIO_TOWER)
+    if (start < DEBUG_JOHTO_MAHOGANY_GYM)
         return;
 
-    // The hideout cleared (Lance gone, HM09), Pryce beaten (GLACIERBADGE, TM13), the broadcast heard.
+    // The hideout cleared (Lance gone, HM09): the way into Pryce's Gym is free.
     FlagSet(FLAG_UNCOVERED_MAHOGANY_MART_STAIRS);
     VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 2);
     FlagSet(FLAG_HIDE_MAHOGANY_MART_LANCE);
@@ -610,8 +621,27 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     VarSet(VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F, 3);
     FlagSet(FLAG_HIDE_ROUTE43_GATE_ROCKETS);
     FlagSet(FLAG_CLEARED_ROCKET_HIDEOUT);
+    FlagSet(FLAG_HIDE_MAHOGANY_TOWN_FISHER);   // he stood in front of the Gym door, sending the player to the lake
+    // the hideout as the player leaves it: nobody left inside, the cameras off, the doors open
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B3F_LANCE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B3F_EXECUTIVE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_SILVER);
+    FlagSet(FLAG_TURNED_OFF_SECURITY_CAMERAS);
+    FlagSet(FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE);
+    FlagSet(FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER);
+    FlagSet(FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1);
+    FlagSet(FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2);
+    FlagSet(FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3);
     FlagSet(FLAG_GOT_HM09);
     AddBagItem(ITEM_HM09, 1);
+
+    if (start < DEBUG_JOHTO_RADIO_TOWER)
+        return;
+
+    // Pryce beaten (GLACIERBADGE, TM13), the broadcast heard.
     FlagSet(FLAG_JOHTO_BADGE07_GET);
     SetTrainerFlag(TRAINER_LEADER_PRYCE);
     FlagSet(FLAG_GOT_TM13_FROM_PRYCE);
@@ -622,7 +652,7 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     AddBagItem(ITEM_REVIVE, 3);
     SetMoney(&gSaveBlock1Ptr->money, 20000);
 
-    if (start == DEBUG_JOHTO_TIN_TOWER)
+    if (start >= DEBUG_JOHTO_TIN_TOWER)
     {
         // The Radio Tower cleared: the Director's Clear Bell and Silver Wing.
         FlagSet(FLAG_CLEARED_RADIO_TOWER);
@@ -631,6 +661,8 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     }
     if (start >= DEBUG_JOHTO_WHIRL_ISLANDS)
         AddBagItem(ITEM_SILVER_WING, 1);
+    if (start == DEBUG_JOHTO_BLACKTHORN)
+        AddBagItem(ITEM_HM07, 1);              // the Ice Path's
 }
 
 static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
@@ -652,9 +684,12 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
         [DEBUG_JOHTO_OLIVINE_GYM] = { MAP_OLIVINE_CITY, 10, 12, HEAL_LOCATION_OLIVINE_CITY },
         [DEBUG_JOHTO_ROUTE_42] = { MAP_ECRUTEAK_CITY, 38, 26, HEAL_LOCATION_OLIVINE_CITY },
         [DEBUG_JOHTO_MAHOGANY] = { MAP_MAHOGANY_TOWN, 11, 8, HEAL_LOCATION_OLIVINE_CITY },
+        [DEBUG_JOHTO_MAHOGANY_GYM] = { MAP_MAHOGANY_TOWN, 6, 14, HEAL_LOCATION_MAHOGANY_TOWN },
         [DEBUG_JOHTO_RADIO_TOWER] = { MAP_GOLDENROD_CITY, 5, 16, HEAL_LOCATION_GOLDENROD_CITY },
         [DEBUG_JOHTO_WHIRL_ISLANDS] = { MAP_CIANWOOD_CITY, 23, 44, HEAL_LOCATION_CIANWOOD_CITY },
         [DEBUG_JOHTO_TIN_TOWER] = { MAP_ECRUTEAK_CITY, 18, 12, HEAL_LOCATION_ECRUTEAK_CITY },
+        [DEBUG_JOHTO_ICE_PATH] = { MAP_MAHOGANY_TOWN, 18, 8, HEAL_LOCATION_MAHOGANY_TOWN },
+        [DEBUG_JOHTO_BLACKTHORN] = { MAP_BLACKTHORN_CITY, 21, 30, HEAL_LOCATION_BLACKTHORN_CITY },
     };
     u16 map = sStarts[start].map;
 
@@ -668,18 +703,15 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
     WarpIntoMap();
 }
 
-static void DebugSetUpLegacyStart(void)
+// As after Silver's theft was reported: Cyndaquil chosen, Gold has Totodile, Silver has Chikorita,
+// the egg is with Elm.
+static void DebugSetUpVioletCity(void)
 {
-#if defined(DEBUG_START_AT_SENDOFF)
-    DebugSetUpSummons(TRUE);
-#elif defined(DEBUG_START_AT_VIOLET_CITY)
     struct Pokemon mon;
 
     SetMoney(&gSaveBlock1Ptr->money, 50000);
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
     TheftTakeEverything();
-    // As after Silver's theft was reported: Cyndaquil chosen, Gold has Totodile,
-    // Silver has Chikorita, the egg is with Elm.
     CreateMon(&mon, SPECIES_CYNDAQUIL, 12, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
     GiveMonToPlayer(&mon);
     CreateMon(&mon, SPECIES_PIDGEY, 9, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
@@ -698,29 +730,6 @@ static void DebugSetUpLegacyStart(void)
     SetLastHealLocationWarp(HEAL_LOCATION_VIOLET_CITY);
     SetWarpDestination(MAP_GROUP(MAP_VIOLET_CITY), MAP_NUM(MAP_VIOLET_CITY), WARP_ID_NONE, 31, 31);
     WarpIntoMap();
-#elif defined(DEBUG_START_AT_TIN_TOWER)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_TIN_TOWER);
-#elif defined(DEBUG_START_AT_WHIRL_ISLANDS)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_WHIRL_ISLANDS);
-#elif defined(DEBUG_START_AT_MAHOGANY)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_MAHOGANY);
-#elif defined(DEBUG_START_AT_ROUTE_42)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_42);
-#elif defined(DEBUG_START_AT_OLIVINE_GYM)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_OLIVINE_GYM);
-#elif defined(DEBUG_START_AT_ROUTE_40)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_40);
-#elif defined(DEBUG_START_AT_ROUTE_38)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_38);
-#elif defined(DEBUG_START_AT_ECRUTEAK_GYM)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_ECRUTEAK_GYM);
-#elif defined(DEBUG_START_AT_ROUTE_37)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_37);
-#elif defined(DEBUG_START_AT_ILEX_FOREST)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_ILEX_FOREST);
-#elif defined(DEBUG_START_AT_AZALEA_TOWN)
-    DebugSetUpJohtoStart(DEBUG_JOHTO_AZALEA_TOWN);
-#endif
 }
 
 static void DebugResetScenarioData(void)
@@ -736,23 +745,75 @@ static void DebugResetScenarioData(void)
     gSaveBlock2Ptr->playerGender = gender;
 }
 
+// The scenario a debug build opens with: its DEBUG_START_AT_* switch. config.h switches on every
+// earlier start along with a later one (BLACKTHORN turns on ICE_PATH, which turns on TIN_TOWER, ...),
+// so the latest is tested first.
 static enum DebugScenario DebugDefaultScenario(void)
 {
-#if defined(DEBUG_START_AT_SUMMONS)
-    return DEBUG_SCENARIO_SUMMONS;
-#elif defined(DEBUG_START_AT_RECLAMATION)
-    return DEBUG_SCENARIO_RECLAMATION;
-#elif defined(DEBUG_START_AT_RADIO_TOWER) && !defined(DEBUG_START_AT_WHIRL_ISLANDS)
+#if defined(DEBUG_START_AT_BLACKTHORN)
+    return DEBUG_SCENARIO_BLACKTHORN;
+#elif defined(DEBUG_START_AT_ICE_PATH)
+    return DEBUG_SCENARIO_ICE_PATH;
+#elif defined(DEBUG_START_AT_TIN_TOWER)
+    return DEBUG_SCENARIO_TIN_TOWER;
+#elif defined(DEBUG_START_AT_WHIRL_ISLANDS)
+    return DEBUG_SCENARIO_WHIRL_ISLANDS;
+#elif defined(DEBUG_START_AT_RADIO_TOWER)
     return DEBUG_SCENARIO_RADIO_TOWER;
+#elif defined(DEBUG_START_AT_MAHOGANY_GYM)
+    return DEBUG_SCENARIO_MAHOGANY_GYM;
+#elif defined(DEBUG_START_AT_MAHOGANY)
+    return DEBUG_SCENARIO_MAHOGANY;
+#elif defined(DEBUG_START_AT_ROUTE_42)
+    return DEBUG_SCENARIO_ROUTE_42;
+#elif defined(DEBUG_START_AT_OLIVINE_GYM)
+    return DEBUG_SCENARIO_OLIVINE_GYM;
+#elif defined(DEBUG_START_AT_ROUTE_40)
+    return DEBUG_SCENARIO_ROUTE_40;
+#elif defined(DEBUG_START_AT_ROUTE_38)
+    return DEBUG_SCENARIO_ROUTE_38;
+#elif defined(DEBUG_START_AT_ECRUTEAK_GYM)
+    return DEBUG_SCENARIO_ECRUTEAK_GYM;
+#elif defined(DEBUG_START_AT_ROUTE_37)
+    return DEBUG_SCENARIO_ROUTE_37;
 #elif defined(DEBUG_START_AT_ROUTE_34)
     return DEBUG_SCENARIO_ROUTE_34;
+#elif defined(DEBUG_START_AT_ILEX_FOREST)
+    return DEBUG_SCENARIO_ILEX_FOREST;
+#elif defined(DEBUG_START_AT_AZALEA_TOWN)
+    return DEBUG_SCENARIO_AZALEA_TOWN;
+#elif defined(DEBUG_START_AT_VIOLET_CITY)
+    return DEBUG_SCENARIO_VIOLET_CITY;
+#elif defined(DEBUG_START_AT_SENDOFF)
+    return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_RECLAMATION)
+    return DEBUG_SCENARIO_RECLAMATION;
 #else
-    return DEBUG_SCENARIO_DEFAULT;
+    return DEBUG_SCENARIO_SUMMONS;
 #endif
 }
 
 static void DebugSetUpStart(void)
 {
+    // The Johto starts from Azalea to Blackthorn, in the same order as enum DebugJohtoStart.
+    static const u8 sJohtoStarts[DEBUG_SCENARIO_COUNT] = {
+        [DEBUG_SCENARIO_AZALEA_TOWN] = DEBUG_JOHTO_AZALEA_TOWN,
+        [DEBUG_SCENARIO_ILEX_FOREST] = DEBUG_JOHTO_ILEX_FOREST,
+        [DEBUG_SCENARIO_ROUTE_34] = DEBUG_JOHTO_ROUTE_34,
+        [DEBUG_SCENARIO_ROUTE_37] = DEBUG_JOHTO_ROUTE_37,
+        [DEBUG_SCENARIO_ECRUTEAK_GYM] = DEBUG_JOHTO_ECRUTEAK_GYM,
+        [DEBUG_SCENARIO_ROUTE_38] = DEBUG_JOHTO_ROUTE_38,
+        [DEBUG_SCENARIO_ROUTE_40] = DEBUG_JOHTO_ROUTE_40,
+        [DEBUG_SCENARIO_OLIVINE_GYM] = DEBUG_JOHTO_OLIVINE_GYM,
+        [DEBUG_SCENARIO_ROUTE_42] = DEBUG_JOHTO_ROUTE_42,
+        [DEBUG_SCENARIO_MAHOGANY] = DEBUG_JOHTO_MAHOGANY,
+        [DEBUG_SCENARIO_MAHOGANY_GYM] = DEBUG_JOHTO_MAHOGANY_GYM,
+        [DEBUG_SCENARIO_RADIO_TOWER] = DEBUG_JOHTO_RADIO_TOWER,
+        [DEBUG_SCENARIO_WHIRL_ISLANDS] = DEBUG_JOHTO_WHIRL_ISLANDS,
+        [DEBUG_SCENARIO_TIN_TOWER] = DEBUG_JOHTO_TIN_TOWER,
+        [DEBUG_SCENARIO_ICE_PATH] = DEBUG_JOHTO_ICE_PATH,
+        [DEBUG_SCENARIO_BLACKTHORN] = DEBUG_JOHTO_BLACKTHORN,
+    };
     enum DebugScenario scenario = sNextScenario;
 
     sNextScenario = DEBUG_SCENARIO_DEFAULT;
@@ -765,17 +826,17 @@ static void DebugSetUpStart(void)
     case DEBUG_SCENARIO_SUMMONS:
         DebugSetUpSummons(FALSE);
         break;
+    case DEBUG_SCENARIO_SENDOFF:
+        DebugSetUpSummons(TRUE);
+        break;
+    case DEBUG_SCENARIO_VIOLET_CITY:
+        DebugSetUpVioletCity();
+        break;
     case DEBUG_SCENARIO_RECLAMATION:
         DebugSetUpReclamation();
         break;
-    case DEBUG_SCENARIO_RADIO_TOWER:
-        DebugSetUpJohtoStart(DEBUG_JOHTO_RADIO_TOWER);
-        break;
-    case DEBUG_SCENARIO_ROUTE_34:
-        DebugSetUpJohtoStart(DEBUG_JOHTO_ROUTE_34);
-        break;
     default:
-        DebugSetUpLegacyStart();
+        DebugSetUpJohtoStart(sJohtoStarts[scenario]);
         break;
     }
 }

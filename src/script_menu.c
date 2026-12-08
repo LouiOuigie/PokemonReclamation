@@ -512,6 +512,53 @@ static const struct MenuAction sMultichoiceList_GoldenrodMonPrizes[] = {
     { gText_NoThanks },
 };
 
+// The Dragon Shrine's five questions (Crystal's answers).
+static const u8 sText_DragonQuiz1_0[] = _("PAL");
+static const u8 sText_DragonQuiz1_1[] = _("UNDERLING");
+static const u8 sText_DragonQuiz1_2[] = _("FRIEND");
+static const u8 sText_DragonQuiz2_0[] = _("STRATEGY");
+static const u8 sText_DragonQuiz2_1[] = _("RAISING");
+static const u8 sText_DragonQuiz2_2[] = _("CHEATING");
+static const u8 sText_DragonQuiz3_0[] = _("WEAK PERSON");
+static const u8 sText_DragonQuiz3_1[] = _("TOUGH PERSON");
+static const u8 sText_DragonQuiz3_2[] = _("ANYBODY");
+static const u8 sText_DragonQuiz4_0[] = _("LOVE");
+static const u8 sText_DragonQuiz4_1[] = _("VIOLENCE");
+static const u8 sText_DragonQuiz4_2[] = _("KNOWLEDGE");
+static const u8 sText_DragonQuiz5_0[] = _("TOUGH");
+static const u8 sText_DragonQuiz5_1[] = _("BOTH");
+static const u8 sText_DragonQuiz5_2[] = _("WEAK");
+
+static const struct MenuAction sMultichoiceList_DragonQuiz1[] = {
+    { sText_DragonQuiz1_0 },
+    { sText_DragonQuiz1_1 },
+    { sText_DragonQuiz1_2 },
+};
+
+static const struct MenuAction sMultichoiceList_DragonQuiz2[] = {
+    { sText_DragonQuiz2_0 },
+    { sText_DragonQuiz2_1 },
+    { sText_DragonQuiz2_2 },
+};
+
+static const struct MenuAction sMultichoiceList_DragonQuiz3[] = {
+    { sText_DragonQuiz3_0 },
+    { sText_DragonQuiz3_1 },
+    { sText_DragonQuiz3_2 },
+};
+
+static const struct MenuAction sMultichoiceList_DragonQuiz4[] = {
+    { sText_DragonQuiz4_0 },
+    { sText_DragonQuiz4_1 },
+    { sText_DragonQuiz4_2 },
+};
+
+static const struct MenuAction sMultichoiceList_DragonQuiz5[] = {
+    { sText_DragonQuiz5_0 },
+    { sText_DragonQuiz5_1 },
+    { sText_DragonQuiz5_2 },
+};
+
 static const struct MenuAction sMultichoiceList_TrainerTowerMode[] = {
     { gOtherText_Single },
     { gOtherText_Double },
@@ -592,6 +639,11 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_TRAINER_TOWER_MODE]                         = MULTICHOICE(sMultichoiceList_TrainerTowerMode),
     [MULTICHOICE_GOLDENROD_TM_PRIZES]                        = MULTICHOICE(sMultichoiceList_GoldenrodTMPrizes),
     [MULTICHOICE_GOLDENROD_MON_PRIZES]                       = MULTICHOICE(sMultichoiceList_GoldenrodMonPrizes),
+    [MULTICHOICE_DRAGON_QUIZ_1]                              = MULTICHOICE(sMultichoiceList_DragonQuiz1),
+    [MULTICHOICE_DRAGON_QUIZ_2]                              = MULTICHOICE(sMultichoiceList_DragonQuiz2),
+    [MULTICHOICE_DRAGON_QUIZ_3]                              = MULTICHOICE(sMultichoiceList_DragonQuiz3),
+    [MULTICHOICE_DRAGON_QUIZ_4]                              = MULTICHOICE(sMultichoiceList_DragonQuiz4),
+    [MULTICHOICE_DRAGON_QUIZ_5]                              = MULTICHOICE(sMultichoiceList_DragonQuiz5),
 };
 
 // From Cool to Berries goes unused

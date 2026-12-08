@@ -216,6 +216,23 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_KRABBY
+    },
+    // Emy's DORIS, a BAGON (the project owner's choice; Crystal's is a DODRIO), female, holding a SMOKE BALL.
+    [INGAME_TRADE_BAGON] =
+    {
+        .nickname = _("DORIS"),
+        .species = SPECIES_BAGON,
+        .ivs = {14, 14, 12, 12, 12, 12},
+        .abilityNum = 0,
+        .otId = 283,
+        .conditions = {5, 5, 30, 5, 5},
+        .personality = 0x2a1c0f10,
+        .heldItem = ITEM_SMOKE_BALL,
+        .mailNum = 255,
+        .otName = _("EMY"),
+        .otGender = FEMALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_DRATINI
     }
 };
 

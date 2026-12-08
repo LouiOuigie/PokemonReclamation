@@ -287,40 +287,40 @@
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE 0x10C // PokemonTBD
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_REVIVE 0x10D // PokemonTBD
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_ELIXIR 0x10E // PokemonTBD
-#define FLAG_0x10F               0x10F
-#define FLAG_0x110               0x110
-#define FLAG_0x111               0x111
-#define FLAG_0x112               0x112
-#define FLAG_0x113               0x113
-#define FLAG_0x114               0x114
-#define FLAG_0x115               0x115
-#define FLAG_0x116               0x116
-#define FLAG_0x117               0x117
-#define FLAG_0x118               0x118
-#define FLAG_0x119               0x119
-#define FLAG_0x11A               0x11A
-#define FLAG_0x11B               0x11B
-#define FLAG_0x11C               0x11C
-#define FLAG_0x11D               0x11D
-#define FLAG_0x11E               0x11E
-#define FLAG_0x11F               0x11F
-#define FLAG_0x120               0x120
-#define FLAG_0x121               0x121
-#define FLAG_0x122               0x122
-#define FLAG_0x123               0x123
-#define FLAG_0x124               0x124
-#define FLAG_0x125               0x125
-#define FLAG_0x126               0x126
-#define FLAG_0x127               0x127
-#define FLAG_0x128               0x128
-#define FLAG_0x129               0x129
-#define FLAG_0x12A               0x12A
-#define FLAG_0x12B               0x12B
-#define FLAG_0x12C               0x12C
-#define FLAG_0x12D               0x12D
-#define FLAG_0x12E               0x12E
-#define FLAG_0x12F               0x12F
-#define FLAG_0x130               0x130
+#define FLAG_ITEM_ROUTE44_MAX_REVIVE 0x10F // PokemonTBD
+#define FLAG_ITEM_ROUTE44_ULTRA_BALL 0x110 // PokemonTBD
+#define FLAG_ITEM_ROUTE44_MAX_REPEL 0x111 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_1F_HM07 0x112 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_1F_PP_UP 0x113 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_1F_PROTEIN 0x114 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_B1F_IRON 0x115 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_FULL_HEAL 0x116 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_MAX_POTION 0x117 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_B2F_BLACKTHORN_SIDE_TM44 0x118 // PokemonTBD
+#define FLAG_ITEM_ICE_PATH_B3F_NEVER_MELT_ICE 0x119 // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_1 0x11A // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_2 0x11B // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_3 0x11C // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_4 0x11D // PokemonTBD
+#define FLAG_ICE_PATH_BOULDERS_READY 0x11E // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_1 0x11F // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_2 0x120 // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_3 0x121 // PokemonTBD
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_4 0x122 // PokemonTBD
+#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_1 0x123 // PokemonTBD
+#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_2 0x124 // PokemonTBD
+#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_3 0x125 // PokemonTBD
+#define FLAG_GOT_TM02_FROM_CLAIR 0x126 // PokemonTBD
+#define FLAG_DID_DORIS_TRADE 0x127 // PokemonTBD
+#define FLAG_MET_SANTOS 0x128 // PokemonTBD
+#define FLAG_GOT_SPELL_TAG_FROM_SANTOS 0x129 // PokemonTBD
+#define FLAG_HIDE_BLACKTHORN_CITY_GRAMPS 0x12A // PokemonTBD
+#define FLAG_HIDE_DRAGON_SHRINE_CLAIR 0x12B // PokemonTBD
+#define FLAG_GOT_DRATINI_FROM_ELDER 0x12C // PokemonTBD
+#define FLAG_ANSWERED_DRAGON_QUIZ_WRONG 0x12D // PokemonTBD
+#define FLAG_ITEM_DRAGONS_DEN_B1F_DRAGON_FANG 0x12E // PokemonTBD
+#define FLAG_ITEM_DRAGONS_DEN_B1F_CALCIUM 0x12F // PokemonTBD
+#define FLAG_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR 0x130 // PokemonTBD
 #define FLAG_0x131               0x131
 #define FLAG_0x132               0x132
 #define FLAG_0x133               0x133
@@ -1254,13 +1254,13 @@
 #define FLAG_DEFEATED_CHAMP           0x4BC
 
 // Unused?
-#define FLAG_0x4BD               0x4BD
-#define FLAG_0x4BE               0x4BE
-#define FLAG_0x4BF               0x4BF
-#define FLAG_0x4C0               0x4C0
-#define FLAG_0x4C1               0x4C1
-#define FLAG_0x4C2               0x4C2
-#define FLAG_0x4C3               0x4C3
+#define FLAG_HIDDEN_ITEM_ROUTE44_ELIXIR (FLAG_HIDDEN_ITEMS_START + 213) // PokemonTBD (0x4BD): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_ICE_PATH_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 214) // PokemonTBD (0x4BE): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_CARBOS (FLAG_HIDDEN_ITEMS_START + 215) // PokemonTBD (0x4BF): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_ICE_PATH_B2F_BLACKTHORN_SIDE_ICE_HEAL (FLAG_HIDDEN_ITEMS_START + 216) // PokemonTBD (0x4C0): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 217) // PokemonTBD (0x4C1)
+#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 218) // PokemonTBD (0x4C2)
+#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR (FLAG_HIDDEN_ITEMS_START + 219) // PokemonTBD (0x4C3)
 #define FLAG_0x4C4               0x4C4
 #define FLAG_0x4C5               0x4C5
 #define FLAG_0x4C6               0x4C6
@@ -1476,7 +1476,7 @@
 #define FLAG_WORLD_MAP_OLIVINE_CITY                                 (SYS_FLAGS + 0xC9) // PokemonTBD: Johto FLY
 #define FLAG_WORLD_MAP_CIANWOOD_CITY                                (SYS_FLAGS + 0xCA) // PokemonTBD: Johto FLY
 #define FLAG_WORLD_MAP_MAHOGANY_TOWN                                (SYS_FLAGS + 0xCB) // PokemonTBD: Johto FLY
-#define FLAG_0x8CC                                                  (SYS_FLAGS + 0xCC)
+#define FLAG_WORLD_MAP_BLACKTHORN_CITY                              (SYS_FLAGS + 0xCC) // PokemonTBD: Johto FLY
 #define FLAG_0x8CD                                                  (SYS_FLAGS + 0xCD)
 #define FLAG_0x8CE                                                  (SYS_FLAGS + 0xCE)
 #define FLAG_0x8CF                                                  (SYS_FLAGS + 0xCF)

@@ -201,7 +201,7 @@
 #define VAR_ILEX_FOREST_FARFETCHD  0x4093 // where the lost Farfetch'd is: 0 or 1 at the start, 10 back with the apprentice (Crystal's wFarfetchdPosition)
 #define VAR_MAP_SCENE_WHIRL_ISLANDS_B2F 0x4094 // PokemonTBD: 1 once Sabrina has left Lugia's chamber
 #define VAR_MAP_SCENE_TIN_TOWER_1F 0x4095 // PokemonTBD: 1 once the Suicune scene has played
-#define VAR_0x4096                 0x4096
+#define VAR_MAP_SCENE_DRAGON_SHRINE 0x4096 // PokemonTBD: 1 once the elder's test is passed
 #define VAR_0x4097                 0x4097
 #define VAR_0x4098                 0x4098
 #define VAR_0x4099                 0x4099
