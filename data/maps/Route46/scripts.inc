@@ -19,7 +19,15 @@ Route46_EventScript_Ted::
 	msgbox Route46_Text_TedPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+@ ERIN, Crystal's phone rematch, is a VS Seeker rematch here.
 Route46_EventScript_Erin::
 	trainerbattle_single TRAINER_PICNICKER_ERIN, Route46_Text_ErinIntro, Route46_Text_ErinDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route46_EventScript_ErinRematch
+	msgbox Route46_Text_ErinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route46_EventScript_ErinRematch::
+	trainerbattle_rematch TRAINER_PICNICKER_ERIN, Route46_Text_ErinIntro, Route46_Text_ErinDefeat
 	msgbox Route46_Text_ErinPostBattle, MSGBOX_AUTOCLOSE
 	end

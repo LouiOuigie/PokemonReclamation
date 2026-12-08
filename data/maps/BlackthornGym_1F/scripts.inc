@@ -63,8 +63,6 @@ BlackthornGym_1F_EventScript_GymGuideWon::
 	release
 	end
 
-@ Crystal's CLAIR sends the player to the DRAGON'S DEN for the badge; the Den is not built yet
-@ (the project owner, 2026-12-06), so she hands it over herself, grudgingly.
 @ Clair (Crystal's story): beaten, she keeps the badge and sends the player to the elder's test at
 @ the Dragon Shrine; the badge comes there (DragonShrine). Back here she gives TM02 DRAGON CLAW.
 BlackthornGym_1F_EventScript_Clair::

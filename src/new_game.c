@@ -312,6 +312,7 @@ enum DebugJohtoStart
     DEBUG_JOHTO_TIN_TOWER,
     DEBUG_JOHTO_ICE_PATH,
     DEBUG_JOHTO_BLACKTHORN,
+    DEBUG_JOHTO_ROUTE_45,
 };
 
 static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
@@ -321,6 +322,7 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
 
     switch (start)
     {
+    case DEBUG_JOHTO_ROUTE_45:
     case DEBUG_JOHTO_BLACKTHORN:
     case DEBUG_JOHTO_ICE_PATH:
     case DEBUG_JOHTO_TIN_TOWER:
@@ -329,7 +331,7 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
         // As after Pryce: about the Radio Tower's Rockets (Crystal +16, 37-43), its executives (44-48)
         // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs. Blackthorn's team is four levels higher:
         // after Route 44 (46-50) and the Ice Path, ready for Clair (50-53).
-        bonus = (start == DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
+        bonus = (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
         CreateMon(&mon, SPECIES_TYPHLOSION, 49 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_CUT, 3);
         GiveMonToPlayer(&mon);
@@ -661,8 +663,25 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     }
     if (start >= DEBUG_JOHTO_WHIRL_ISLANDS)
         AddBagItem(ITEM_SILVER_WING, 1);
-    if (start == DEBUG_JOHTO_BLACKTHORN)
+    if (start >= DEBUG_JOHTO_BLACKTHORN)
         AddBagItem(ITEM_HM07, 1);              // the Ice Path's
+
+    if (start < DEBUG_JOHTO_ROUTE_45)
+        return;
+
+    // Clair beaten (her Gym's trainers with her, the old man gone from the Den's door), the elder's
+    // test passed: the RISINGBADGE, then TM02 from Clair. The elder's DRATINI is still to collect.
+    SetTrainerFlag(TRAINER_LEADER_CLAIR);
+    SetTrainerFlag(TRAINER_COOLTRAINER_PAUL_BLACKTHORN);
+    SetTrainerFlag(TRAINER_COOLTRAINER_MIKE);
+    SetTrainerFlag(TRAINER_COOLTRAINER_CODY);
+    SetTrainerFlag(TRAINER_COOLTRAINER_LOLA);
+    SetTrainerFlag(TRAINER_COOLTRAINER_FRAN);
+    FlagSet(FLAG_HIDE_BLACKTHORN_CITY_GRAMPS);
+    VarSet(VAR_MAP_SCENE_DRAGON_SHRINE, 1);
+    FlagSet(FLAG_JOHTO_BADGE08_GET);
+    FlagSet(FLAG_GOT_TM02_FROM_CLAIR);
+    AddBagItem(ITEM_TM02, 1);
 }
 
 static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
@@ -690,6 +709,7 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
         [DEBUG_JOHTO_TIN_TOWER] = { MAP_ECRUTEAK_CITY, 18, 12, HEAL_LOCATION_ECRUTEAK_CITY },
         [DEBUG_JOHTO_ICE_PATH] = { MAP_MAHOGANY_TOWN, 18, 8, HEAL_LOCATION_MAHOGANY_TOWN },
         [DEBUG_JOHTO_BLACKTHORN] = { MAP_BLACKTHORN_CITY, 21, 30, HEAL_LOCATION_BLACKTHORN_CITY },
+        [DEBUG_JOHTO_ROUTE_45] = { MAP_BLACKTHORN_CITY, 10, 33, HEAL_LOCATION_BLACKTHORN_CITY },
     };
     u16 map = sStarts[start].map;
 
@@ -750,7 +770,9 @@ static void DebugResetScenarioData(void)
 // so the latest is tested first.
 static enum DebugScenario DebugDefaultScenario(void)
 {
-#if defined(DEBUG_START_AT_BLACKTHORN)
+#if defined(DEBUG_START_AT_ROUTE_45)
+    return DEBUG_SCENARIO_ROUTE_45;
+#elif defined(DEBUG_START_AT_BLACKTHORN)
     return DEBUG_SCENARIO_BLACKTHORN;
 #elif defined(DEBUG_START_AT_ICE_PATH)
     return DEBUG_SCENARIO_ICE_PATH;
@@ -813,6 +835,7 @@ static void DebugSetUpStart(void)
         [DEBUG_SCENARIO_TIN_TOWER] = DEBUG_JOHTO_TIN_TOWER,
         [DEBUG_SCENARIO_ICE_PATH] = DEBUG_JOHTO_ICE_PATH,
         [DEBUG_SCENARIO_BLACKTHORN] = DEBUG_JOHTO_BLACKTHORN,
+        [DEBUG_SCENARIO_ROUTE_45] = DEBUG_JOHTO_ROUTE_45,
     };
     enum DebugScenario scenario = sNextScenario;
 

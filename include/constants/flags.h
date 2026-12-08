@@ -321,11 +321,11 @@
 #define FLAG_ITEM_DRAGONS_DEN_B1F_DRAGON_FANG 0x12E // PokemonTBD
 #define FLAG_ITEM_DRAGONS_DEN_B1F_CALCIUM 0x12F // PokemonTBD
 #define FLAG_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR 0x130 // PokemonTBD
-#define FLAG_0x131               0x131
-#define FLAG_0x132               0x132
-#define FLAG_0x133               0x133
-#define FLAG_0x134               0x134
-#define FLAG_0x135               0x135
+#define FLAG_ITEM_ROUTE45_NUGGET 0x131 // PokemonTBD
+#define FLAG_ITEM_ROUTE45_REVIVE 0x132 // PokemonTBD
+#define FLAG_ITEM_ROUTE45_ELIXIR 0x133 // PokemonTBD
+#define FLAG_ITEM_ROUTE45_MAX_POTION 0x134 // PokemonTBD
+#define FLAG_ITEM_ROUTE46_X_SPEED 0x135 // PokemonTBD
 #define FLAG_0x136               0x136
 #define FLAG_0x137               0x137
 #define FLAG_0x138               0x138
@@ -1261,7 +1261,7 @@
 #define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 217) // PokemonTBD (0x4C1)
 #define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 218) // PokemonTBD (0x4C2)
 #define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR (FLAG_HIDDEN_ITEMS_START + 219) // PokemonTBD (0x4C3)
-#define FLAG_0x4C4               0x4C4
+#define FLAG_HIDDEN_ITEM_ROUTE45_PP_UP (FLAG_HIDDEN_ITEMS_START + 220) // PokemonTBD (0x4C4)
 #define FLAG_0x4C5               0x4C5
 #define FLAG_0x4C6               0x4C6
 #define FLAG_0x4C7               0x4C7

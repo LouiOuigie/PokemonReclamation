@@ -11078,47 +11078,47 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SilverCherrygroveTotodil
 static const struct TrainerMonNoItemDefaultMoves sParty_PicnickerErin[] = {
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_PONYTA,
+        .lvl = 48,
+        .species = SPECIES_RAPIDASH,
     },
     {
         .iv = 0,
-        .lvl = 16,
-        .species = SPECIES_PONYTA,
+        .lvl = 48,
+        .species = SPECIES_RAPIDASH,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_HikerBailey[] = {
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_GEODUDE,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
     },
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_GEODUDE,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
     },
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_GEODUDE,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
     },
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_GEODUDE,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
     },
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_GEODUDE,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
     },
 };
 static const struct TrainerMonNoItemDefaultMoves sParty_CamperTed[] = {
     {
         .iv = 0,
-        .lvl = 17,
-        .species = SPECIES_MANKEY,
+        .lvl = 49,
+        .species = SPECIES_PRIMEAPE,
     },
 };
 
@@ -15392,5 +15392,124 @@ static const struct TrainerMonNoItemCustomMoves sParty_TwinsLeaAndPia[] = {
         .lvl = 50,
         .species = SPECIES_DRATINI,
         .moves = {MOVE_THUNDER_WAVE, MOVE_TWISTER, MOVE_ICE_BEAM, MOVE_HEADBUTT},
+    },
+};
+
+// Route 45 (Crystal +20, ADR 0004; evolved where the level allows: the project owner, 2026-12-07).
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerErik[] = {
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_MACHOKE,
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_GRAVELER,
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_MACHOKE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerMichael[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
+    },
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_GRAVELER,
+    },
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_GOLEM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerParry[] = {
+    {
+        .iv = 0,
+        .lvl = 49,
+        .species = SPECIES_ONIX,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_HikerTimothy[] = {
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_DUGTRIO,
+        .moves = {MOVE_MAGNITUDE, MOVE_DIG, MOVE_SAND_ATTACK, MOVE_SLASH},
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_DUGTRIO,
+        .moves = {MOVE_MAGNITUDE, MOVE_DIG, MOVE_SAND_ATTACK, MOVE_SLASH},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BlackBeltKenji[] = {
+    {
+        .iv = 0,
+        .lvl = 48,
+        .species = SPECIES_MACHOKE,
+    },
+};
+
+static const struct TrainerMonNoItemCustomMoves sParty_CooltrainerRyan[] = {
+    {
+        .iv = 0,
+        .lvl = 45,
+        .species = SPECIES_PIDGEOT,
+        .moves = {MOVE_SAND_ATTACK, MOVE_QUICK_ATTACK, MOVE_WHIRLWIND, MOVE_WING_ATTACK},
+    },
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_ELECTABUZZ,
+        .moves = {MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_SWIFT, MOVE_SCREECH},
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerKelly[] = {
+    {
+        .iv = 0,
+        .lvl = 47,
+        .species = SPECIES_AZUMARILL,
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_BLASTOISE,
+    },
+    {
+        .iv = 0,
+        .lvl = 44,
+        .species = SPECIES_BLASTOISE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CamperQuentin[] = {
+    {
+        .iv = 0,
+        .lvl = 50,
+        .species = SPECIES_FEAROW,
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
+        .species = SPECIES_PRIMEAPE,
+    },
+    {
+        .iv = 0,
+        .lvl = 50,
+        .species = SPECIES_TAUROS,
     },
 };

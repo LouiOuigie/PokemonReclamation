@@ -1091,7 +1091,15 @@
 #define TRAINER_COOLTRAINER_DARIN                        1035  // the Dragon's Den
 #define TRAINER_COOLTRAINER_CARA                         1036
 #define TRAINER_TWINS_LEA_AND_PIA                        1037
-#define NUM_TRAINERS                             1038
+#define TRAINER_HIKER_ERIK                               1038  // Route 45
+#define TRAINER_HIKER_MICHAEL                            1039
+#define TRAINER_HIKER_PARRY                              1040
+#define TRAINER_HIKER_TIMOTHY                            1041
+#define TRAINER_BLACK_BELT_KENJI                         1042
+#define TRAINER_COOLTRAINER_RYAN                         1043
+#define TRAINER_COOLTRAINER_KELLY                        1044
+#define TRAINER_CAMPER_QUENTIN                           1045
+#define NUM_TRAINERS                             1046
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

@@ -40,7 +40,7 @@ static const u8 *const sCheatNames[] = {
     sText_Scenarios,
 };
 
-// Every scenario, in story order (enum DebugScenario), three to a row; blank cells pad the last row.
+// Every scenario, in story order (enum DebugScenario), three to a row.
 #define SCENARIO_COLUMNS 3
 #define SCENARIO_ROWS ((DEBUG_SCENARIO_COUNT - 1 + SCENARIO_COLUMNS - 1) / SCENARIO_COLUMNS)
 #define SCENARIO_WIDTH 64   // pixels per column
@@ -64,31 +64,31 @@ static const u8 sText_ScenarioWhirlIslands[] = _("WHIRL ISL");
 static const u8 sText_ScenarioTinTower[] = _("TIN TOWER");
 static const u8 sText_ScenarioIcePath[] = _("ICE PATH");
 static const u8 sText_ScenarioBlackthorn[] = _("BLACKTHRN");
+static const u8 sText_ScenarioRoute45[] = _("ROUTE 45");
 static const u8 sText_ScenarioReclamation[] = _("RECLAIM");
-static const u8 sText_ScenarioNone[] = _("");
 
-static const struct MenuAction sScenarioNames[SCENARIO_COLUMNS * SCENARIO_ROWS] = {
-    [DEBUG_SCENARIO_SUMMONS - 1] = {sText_ScenarioSummons},
-    [DEBUG_SCENARIO_SENDOFF - 1] = {sText_ScenarioSendoff},
-    [DEBUG_SCENARIO_VIOLET_CITY - 1] = {sText_ScenarioVioletCity},
-    [DEBUG_SCENARIO_AZALEA_TOWN - 1] = {sText_ScenarioAzaleaTown},
-    [DEBUG_SCENARIO_ILEX_FOREST - 1] = {sText_ScenarioIlexForest},
-    [DEBUG_SCENARIO_ROUTE_34 - 1] = {sText_ScenarioRoute34},
-    [DEBUG_SCENARIO_ROUTE_37 - 1] = {sText_ScenarioRoute37},
-    [DEBUG_SCENARIO_ECRUTEAK_GYM - 1] = {sText_ScenarioEcruteakGym},
-    [DEBUG_SCENARIO_ROUTE_38 - 1] = {sText_ScenarioRoute38},
-    [DEBUG_SCENARIO_ROUTE_40 - 1] = {sText_ScenarioRoute40},
-    [DEBUG_SCENARIO_OLIVINE_GYM - 1] = {sText_ScenarioOlivineGym},
-    [DEBUG_SCENARIO_ROUTE_42 - 1] = {sText_ScenarioRoute42},
-    [DEBUG_SCENARIO_MAHOGANY - 1] = {sText_ScenarioMahogany},
-    [DEBUG_SCENARIO_MAHOGANY_GYM - 1] = {sText_ScenarioMahoganyGym},
-    [DEBUG_SCENARIO_RADIO_TOWER - 1] = {sText_ScenarioRadioTower},
-    [DEBUG_SCENARIO_WHIRL_ISLANDS - 1] = {sText_ScenarioWhirlIslands},
-    [DEBUG_SCENARIO_TIN_TOWER - 1] = {sText_ScenarioTinTower},
-    [DEBUG_SCENARIO_ICE_PATH - 1] = {sText_ScenarioIcePath},
-    [DEBUG_SCENARIO_BLACKTHORN - 1] = {sText_ScenarioBlackthorn},
-    [DEBUG_SCENARIO_RECLAMATION - 1] = {sText_ScenarioReclamation},
-    [DEBUG_SCENARIO_COUNT - 1 ... SCENARIO_COLUMNS * SCENARIO_ROWS - 1] = {sText_ScenarioNone},
+static const u8 *const sScenarioNames[DEBUG_SCENARIO_COUNT - 1] = {
+    [DEBUG_SCENARIO_SUMMONS - 1] = sText_ScenarioSummons,
+    [DEBUG_SCENARIO_SENDOFF - 1] = sText_ScenarioSendoff,
+    [DEBUG_SCENARIO_VIOLET_CITY - 1] = sText_ScenarioVioletCity,
+    [DEBUG_SCENARIO_AZALEA_TOWN - 1] = sText_ScenarioAzaleaTown,
+    [DEBUG_SCENARIO_ILEX_FOREST - 1] = sText_ScenarioIlexForest,
+    [DEBUG_SCENARIO_ROUTE_34 - 1] = sText_ScenarioRoute34,
+    [DEBUG_SCENARIO_ROUTE_37 - 1] = sText_ScenarioRoute37,
+    [DEBUG_SCENARIO_ECRUTEAK_GYM - 1] = sText_ScenarioEcruteakGym,
+    [DEBUG_SCENARIO_ROUTE_38 - 1] = sText_ScenarioRoute38,
+    [DEBUG_SCENARIO_ROUTE_40 - 1] = sText_ScenarioRoute40,
+    [DEBUG_SCENARIO_OLIVINE_GYM - 1] = sText_ScenarioOlivineGym,
+    [DEBUG_SCENARIO_ROUTE_42 - 1] = sText_ScenarioRoute42,
+    [DEBUG_SCENARIO_MAHOGANY - 1] = sText_ScenarioMahogany,
+    [DEBUG_SCENARIO_MAHOGANY_GYM - 1] = sText_ScenarioMahoganyGym,
+    [DEBUG_SCENARIO_RADIO_TOWER - 1] = sText_ScenarioRadioTower,
+    [DEBUG_SCENARIO_WHIRL_ISLANDS - 1] = sText_ScenarioWhirlIslands,
+    [DEBUG_SCENARIO_TIN_TOWER - 1] = sText_ScenarioTinTower,
+    [DEBUG_SCENARIO_ICE_PATH - 1] = sText_ScenarioIcePath,
+    [DEBUG_SCENARIO_BLACKTHORN - 1] = sText_ScenarioBlackthorn,
+    [DEBUG_SCENARIO_ROUTE_45 - 1] = sText_ScenarioRoute45,
+    [DEBUG_SCENARIO_RECLAMATION - 1] = sText_ScenarioReclamation,
 };
 
 static const u8 sText_On[] = _("ON");
@@ -128,12 +128,15 @@ static u8 OpenScenarioWindow(void)
 {
     struct WindowTemplate template = sCheatsWindowTemplate;
     u8 windowId;
+    u8 i;
 
     template.width = SCENARIO_COLUMNS * SCENARIO_WIDTH / 8 + 1;   // a margin after the last column
     template.height = SCENARIO_ROWS * 2;
     windowId = AddWindow(&template);
     DrawStdWindowFrame(windowId, FALSE);
-    MultichoiceGrid_PrintItems(windowId, FONT_NORMAL, SCENARIO_WIDTH, 16, SCENARIO_COLUMNS, SCENARIO_ROWS, sScenarioNames);
+    for (i = 0; i < ARRAY_COUNT(sScenarioNames); i++)   // the last row may be short: its other cells stay blank
+        AddTextPrinterParameterized(windowId, FONT_NORMAL, sScenarioNames[i], (i % SCENARIO_COLUMNS) * SCENARIO_WIDTH + 8,
+                                    (i / SCENARIO_COLUMNS) * 16 + 2, TEXT_SKIP_DRAW, NULL);
     MultichoiceGrid_InitCursor(windowId, FONT_NORMAL, 0, 2, SCENARIO_WIDTH, SCENARIO_COLUMNS, SCENARIO_ROWS, 0);
     CopyWindowToVram(windowId, COPYWIN_FULL);
     return windowId;

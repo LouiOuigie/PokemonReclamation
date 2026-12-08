@@ -89,6 +89,14 @@
 // the Ice Path's end) with HM07; start in Blackthorn City outside the Pokemon Center, for Clair's Gym.
 //#define DEBUG_START_AT_BLACKTHORN
 
+// DEBUG_START_AT_ROUTE_45: as DEBUG_START_AT_BLACKTHORN, plus Clair beaten and the elder's test passed
+// (RISINGBADGE, TM02); start at Blackthorn's south edge, where Route 45 begins.
+//#define DEBUG_START_AT_ROUTE_45
+
+#ifdef DEBUG_START_AT_ROUTE_45
+#define DEBUG_START_AT_BLACKTHORN // the same team and story state; new_game.c adds Clair and the place
+#endif
+
 #ifdef DEBUG_START_AT_BLACKTHORN
 #define DEBUG_START_AT_ICE_PATH // the same story state; new_game.c changes the levels and the place
 #endif

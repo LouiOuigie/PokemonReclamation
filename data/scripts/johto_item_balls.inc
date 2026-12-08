@@ -342,3 +342,23 @@ DragonsDenB1FCalcium_EventScript_Item::
 DragonsDenB1FMaxElixir_EventScript_Item::
 	finditem ITEM_MAX_ELIXIR
 	end
+
+Route45Nugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end
+
+Route45Revive_EventScript_Item::
+	finditem ITEM_REVIVE
+	end
+
+Route45Elixir_EventScript_Item::
+	finditem ITEM_ELIXIR
+	end
+
+Route45MaxPotion_EventScript_Item::
+	finditem ITEM_MAX_POTION
+	end
+
+Route46XSpeed_EventScript_Item::
+	finditem ITEM_X_SPEED
+	end
