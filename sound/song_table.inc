@@ -370,6 +370,7 @@ gSongTable::
 	song mus_dancing_hall, 0, 0
 	song mus_lighthouse, 0, 0
 	song mus_route26, 0, 0
+	song mus_vs_johto_champion, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

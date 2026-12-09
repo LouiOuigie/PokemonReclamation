@@ -692,7 +692,18 @@ static void Task_Hof_HandleExit(u8 taskId)
         if (sHofMonPtr != NULL)
         FREE_AND_SET_NULL(sHofMonPtr);
 
-        SetWarpsToRollCredits();
+        // PokemonTBD: the Johto League ends at the Plateau's POKeMON CENTER, without credits:
+        // the story goes on to the Reclamation (ADR 0009)
+        if (FlagGet(FLAG_LOCKOUT_ACTIVE))
+        {
+            SetWarpDestination(MAP_GROUP(MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F), MAP_NUM(MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F), -1, 4, 4);
+            DoWarp();
+            ResetInitialPlayerAvatarState();
+        }
+        else
+        {
+            SetWarpsToRollCredits();
+        }
     }
 }
 

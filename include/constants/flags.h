@@ -340,7 +340,7 @@
 #define FLAG_HIDE_VICTORY_ROAD_GOLD 0x141 // PokemonTBD
 #define FLAG_HIDE_INDIGO_PLATEAU_GOLD 0x142 // PokemonTBD
 #define FLAG_HIDE_ROUTE23_CAVE_GUARD 0x143 // PokemonTBD: cleared by Route 23 while the Lockout lasts
-#define FLAG_0x144               0x144
+#define FLAG_BEAT_JOHTO_LEAGUE 0x144 // PokemonTBD: the Johto team is in the Hall of Fame
 #define FLAG_0x145               0x145
 #define FLAG_0x146               0x146
 #define FLAG_0x147               0x147

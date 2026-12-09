@@ -30,7 +30,8 @@ bool8 EnterHallOfFame(void)
         SetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME, (gSaveBlock2Ptr->playTimeHours << 16) | (gSaveBlock2Ptr->playTimeMinutes << 8) | gSaveBlock2Ptr->playTimeSeconds);
     }
     SetContinueGameWarpStatus();
-    SetContinueGameWarpToHealLocation(HEAL_LOCATION_PALLET_TOWN);
+    // PokemonTBD: the Johto League's Hall of Fame leaves the player at the Plateau, not at home
+    SetContinueGameWarpToHealLocation(FlagGet(FLAG_LOCKOUT_ACTIVE) ? HEAL_LOCATION_INDIGO_PLATEAU : HEAL_LOCATION_PALLET_TOWN);
     gaveAtLeastOneRibbon = FALSE;
     for (i = 0, r7 = &ribbonState; i < PARTY_SIZE; i++)
     {
@@ -52,7 +53,7 @@ bool8 EnterHallOfFame(void)
         // The player has entered the Hall of Fame for the first time.
         // (At least, this is probably what was intended, except giving at least one Champion Ribbon does not imply first Hall of Fame entry)
         // Give the event tickets, and the flags for obtaining them, if required.
-        if (!CheckBagHasItem(ITEM_AURORA_TICKET, 1))
+        if (!CheckBagHasItem(ITEM_AURORA_TICKET, 1) && !FlagGet(FLAG_LOCKOUT_ACTIVE)) // PokemonTBD: the tickets are with the stolen bag
         {
              AddBagItem(ITEM_AURORA_TICKET, 1);
              FlagSet(FLAG_ENABLE_SHIP_BIRTH_ISLAND);

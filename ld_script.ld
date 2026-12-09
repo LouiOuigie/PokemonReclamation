@@ -995,6 +995,7 @@ SECTIONS {
         sound/songs/midi/mus_dancing_hall.o(.rodata);
         sound/songs/midi/mus_lighthouse.o(.rodata);
         sound/songs/midi/mus_route26.o(.rodata);
+        sound/songs/midi/mus_vs_johto_champion.o(.rodata);
     } > ROM =0
 
     lib_rodata :

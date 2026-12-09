@@ -62,3 +62,23 @@ PokemonLeague_Movement_ForcePlayerIn::
 PokemonLeague_EventScript_DoLightingEffect::
 	special DoPokemonLeagueLightingEffect
 	return
+
+@ PokemonTBD: the Johto League's own rooms (Will's, Dori's, Karen's) are three rows deeper than
+@ FireRed's, so their entry is at rows 14-15. The door is where FireRed's is.
+JohtoLeague_EventScript_EnterRoom::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp5
+	waitmovement 0
+	setflag FLAG_TEMP_2
+	playse SE_UNLOCK
+	call JohtoLeague_EventScript_CloseEntry
+	special DrawWholeMapView
+	return
+
+JohtoLeague_EventScript_CloseEntry::
+	setmetatile 5, 14, METATILE_PokemonLeague_Entry_TopLeft_Closed, 1
+	setmetatile 6, 14, METATILE_PokemonLeague_Entry_TopMid_Closed, 1
+	setmetatile 7, 14, METATILE_PokemonLeague_Entry_TopRight_Closed, 1
+	setmetatile 5, 15, METATILE_PokemonLeague_Entry_BottomLeft_Closed, 1
+	setmetatile 6, 15, METATILE_PokemonLeague_Entry_BottomMid_Closed, 1
+	setmetatile 7, 15, METATILE_PokemonLeague_Entry_BottomRight_Closed, 1
+	return

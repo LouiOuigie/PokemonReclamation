@@ -101,6 +101,14 @@
 // the top of Route 26, below the League's reception gate.
 //#define DEBUG_START_AT_VICTORY_ROAD
 
+// DEBUG_START_AT_LEAGUE: as DEBUG_START_AT_VICTORY_ROAD, the team two levels higher again, GOLD beaten
+// in Victory Road; start in the Indigo Plateau's POKeMON CENTER, below the League's door.
+//#define DEBUG_START_AT_LEAGUE
+
+#ifdef DEBUG_START_AT_LEAGUE
+#define DEBUG_START_AT_VICTORY_ROAD // the same story state; new_game.c changes the levels and the place
+#endif
+
 #ifdef DEBUG_START_AT_VICTORY_ROAD
 #define DEBUG_START_AT_ROUTE_27 // the same story state; new_game.c changes the levels and the place
 #endif

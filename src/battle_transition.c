@@ -16,6 +16,10 @@
 #include "trainer_pokemon_sprites.h"
 #include "scanline_effect.h"
 #include "event_object_movement.h"
+#include "battle.h"
+#include "battle_setup.h"
+#include "data.h"
+#include "constants/opponents.h"
 #include "constants/songs.h"
 
 #define PALTAG_UNUSED_MUGSHOT 0x100A
@@ -2153,7 +2157,9 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
 
     gReservedSpritePaletteCount = 10;
     mugshotId = task->tMugshotId;
-    task->tOpponentSpriteId = CreateTrainerSprite(sMugshotsTrainerPicIDsTable[mugshotId],
+    // PokemonTBD: the Johto League's five borrow Kanto's mugshot transitions with their own portraits
+    task->tOpponentSpriteId = CreateTrainerSprite((gTrainerBattleOpponent_A >= TRAINER_ELITE_FOUR_WILL && gTrainerBattleOpponent_A <= TRAINER_CHAMPION_SILVER_BLAZIKEN)
+                                                  ? gTrainers[gTrainerBattleOpponent_A].trainerPic : sMugshotsTrainerPicIDsTable[mugshotId],
                                                   sMugshotsOpponentCoords[mugshotId][0] - 32,
                                                   sMugshotsOpponentCoords[mugshotId][1] + 42,
                                                   0, gDecompressionBuffer);

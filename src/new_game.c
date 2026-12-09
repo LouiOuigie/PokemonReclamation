@@ -315,6 +315,7 @@ enum DebugJohtoStart
     DEBUG_JOHTO_ROUTE_45,
     DEBUG_JOHTO_ROUTE_27,
     DEBUG_JOHTO_VICTORY_ROAD,
+    DEBUG_JOHTO_LEAGUE,
 };
 
 static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
@@ -324,6 +325,7 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
 
     switch (start)
     {
+    case DEBUG_JOHTO_LEAGUE:
     case DEBUG_JOHTO_VICTORY_ROAD:
     case DEBUG_JOHTO_ROUTE_27:
     case DEBUG_JOHTO_ROUTE_45:
@@ -337,7 +339,8 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
         // after Route 44 (46-50) and the Ice Path, ready for Clair (50-53). Route 27's is six higher:
         // after Clair, for the road to the League (49-55), and POLIWRATH climbs waterfalls.
         // Victory Road's is eight higher (54-57), for its trainers (54-56) and GOLD (54-57).
-        bonus = (start >= DEBUG_JOHTO_VICTORY_ROAD) ? 8 : (start >= DEBUG_JOHTO_ROUTE_27) ? 6 : (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
+        // The League's is ten higher (56-59), for Will (54-57) to Champion SILVER (59-63).
+        bonus = (start >= DEBUG_JOHTO_LEAGUE) ? 10 : (start >= DEBUG_JOHTO_VICTORY_ROAD) ? 8 : (start >= DEBUG_JOHTO_ROUTE_27) ? 6 : (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
         CreateMon(&mon, SPECIES_TYPHLOSION, 49 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_CUT, 3);
         if (start >= DEBUG_JOHTO_ROUTE_27)
@@ -725,6 +728,7 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
         [DEBUG_JOHTO_ROUTE_45] = { MAP_BLACKTHORN_CITY, 10, 33, HEAL_LOCATION_BLACKTHORN_CITY },
         [DEBUG_JOHTO_ROUTE_27] = { MAP_NEW_BARK_TOWN, 19, 9, HEAL_LOCATION_NEW_BARK_TOWN },
         [DEBUG_JOHTO_VICTORY_ROAD] = { MAP_ROUTE26, 7, 7, HEAL_LOCATION_NEW_BARK_TOWN },
+        [DEBUG_JOHTO_LEAGUE] = { MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F, 4, 4, HEAL_LOCATION_INDIGO_PLATEAU },
     };
     u16 map = sStarts[start].map;
 
@@ -733,6 +737,16 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
     TheftTakeEverything();
     DebugSetUpJohtoParty(start);
     DebugSetUpJohtoStory(start);
+    if (start == DEBUG_JOHTO_LEAGUE)
+    {
+        // Through the gate and Victory Road: the badges checked, GOLD beaten (he has TOTODILE), the Plateau reached
+        VarSet(VAR_MAP_SCENE_VICTORY_ROAD_GATE, 1);
+        VarSet(VAR_MAP_SCENE_VICTORY_ROAD_JOHTO, 1);
+        SetTrainerFlag(TRAINER_GOLD_VICTORY_ROAD_TOTODILE);
+        FlagSet(FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO);
+        AddBagItem(ITEM_FULL_RESTORE, 10);
+        AddBagItem(ITEM_REVIVE, 5);
+    }
     SetLastHealLocationWarp(sStarts[start].healLocation);
     SetWarpDestination(MAP_GROUP(map), MAP_NUM(map), WARP_ID_NONE, sStarts[start].x, sStarts[start].y);
     WarpIntoMap();
@@ -785,7 +799,9 @@ static void DebugResetScenarioData(void)
 // so the latest is tested first.
 static enum DebugScenario DebugDefaultScenario(void)
 {
-#if defined(DEBUG_START_AT_VICTORY_ROAD)
+#if defined(DEBUG_START_AT_LEAGUE)
+    return DEBUG_SCENARIO_LEAGUE;
+#elif defined(DEBUG_START_AT_VICTORY_ROAD)
     return DEBUG_SCENARIO_VICTORY_ROAD;
 #elif defined(DEBUG_START_AT_ROUTE_27)
     return DEBUG_SCENARIO_ROUTE_27;
@@ -857,6 +873,7 @@ static void DebugSetUpStart(void)
         [DEBUG_SCENARIO_ROUTE_45] = DEBUG_JOHTO_ROUTE_45,
         [DEBUG_SCENARIO_ROUTE_27] = DEBUG_JOHTO_ROUTE_27,
         [DEBUG_SCENARIO_VICTORY_ROAD] = DEBUG_JOHTO_VICTORY_ROAD,
+        [DEBUG_SCENARIO_LEAGUE] = DEBUG_JOHTO_LEAGUE,
     };
     enum DebugScenario scenario = sNextScenario;
 

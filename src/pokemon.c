@@ -5869,7 +5869,12 @@ static u16 GetBattleBGM(void)
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
         if (IsSilverBattle(gTrainerBattleOpponent_A))
+        {
+            // Champion Silver gets Crystal's Champion theme (Lance's and Red's)
+            if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_CHAMPION)
+                return MUS_VS_JOHTO_CHAMPION;
             return MUS_VS_JOHTO_RIVAL;
+        }
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:

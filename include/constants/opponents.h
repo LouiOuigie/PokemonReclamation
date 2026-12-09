@@ -1121,7 +1121,14 @@
 #define TRAINER_GOLD_VICTORY_ROAD_TOTODILE               1065
 #define TRAINER_GOLD_VICTORY_ROAD_CHIKORITA              1066
 #define TRAINER_GOLD_VICTORY_ROAD_CYNDAQUIL              1067
-#define NUM_TRAINERS                             1068
+#define TRAINER_ELITE_FOUR_WILL                                  1068
+#define TRAINER_ELITE_FOUR_DORI                                  1069
+#define TRAINER_ELITE_FOUR_ANDREW                                1070
+#define TRAINER_ELITE_FOUR_KAREN                                 1071
+#define TRAINER_CHAMPION_SILVER_SWAMPERT                         1072
+#define TRAINER_CHAMPION_SILVER_SCEPTILE                         1073
+#define TRAINER_CHAMPION_SILVER_BLAZIKEN                         1074
+#define NUM_TRAINERS                             1075
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

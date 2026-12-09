@@ -69,6 +69,7 @@ static const u8 sText_ScenarioBlackthorn[] = _("BLACKTHORN CITY");
 static const u8 sText_ScenarioRoute45[] = _("ROUTE 45");
 static const u8 sText_ScenarioRoute27[] = _("ROUTE 27");
 static const u8 sText_ScenarioVictoryRoad[] = _("VICTORY RD");
+static const u8 sText_ScenarioLeague[] = _("JOHTO LEAGUE");
 static const u8 sText_ScenarioReclamation[] = _("RECLAMATION");
 
 static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
@@ -94,6 +95,7 @@ static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioRoute45, DEBUG_SCENARIO_ROUTE_45},
     {sText_ScenarioRoute27, DEBUG_SCENARIO_ROUTE_27},
     {sText_ScenarioVictoryRoad, DEBUG_SCENARIO_VICTORY_ROAD},
+    {sText_ScenarioLeague, DEBUG_SCENARIO_LEAGUE},
     {sText_ScenarioReclamation, DEBUG_SCENARIO_RECLAMATION},
 };
 
