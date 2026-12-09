@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, reclamation ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -93,7 +93,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -839,6 +839,8 @@ LINT_INTENDED = [
     ('Route27', r'cut tree at \(\d+, 25\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
     ('Route26', r'cut tree at \(\d+, 115\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
     ('Route27', r'at \((58, 13|60, 12)\) cannot be reached', "behind Crystal's whirlpool (66,14), which HM09 calms: JOSE and TM22"),
+    (r'JohtoLeague_\w+', r'warp 1 leads to JohtoLeague_\w+ \(6, 1[25]\), the row under the floor', "FireRed's League rooms: the player arrives in the entry and the room's script walks them in and shuts it"),
+    ('IndigoPlateau_PokemonCenter_1F', r'object [68] \(0\) stands on a solid tile at \(2[23], 9\)', "FireRed's own unseen objects on the counter"),
     ('VictoryRoad_Johto', r'warp 9 leads out to Route23 \(15, 0\)', "Route 23's script draws the door there from the Theft on (its layout stays FireRed's)"),
     ('VictoryRoad_Johto', r'from warp 6 no other exit', "Crystal's layout: the top level's east pocket is entered over a one-way ledge and left by this ladder"),
     ('VictoryRoad_Johto', r'at \(4, 29\) cannot be reached', "Crystal's layout: TM26 is reached by falling through the pit on the top level"),
@@ -1743,13 +1745,16 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
         start = emu.frame()
         menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
         moves = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
+        shown = emu.addr('gDisplayedStringBattle')
         while not in_battle(emu):                       # the text before the battle
             if emu.frame() - start > limit:
                 die(f'no battle within {limit} frames')
             emu.raw('press B 4 20')
         while in_battle(emu):
             if emu.frame() - start > limit:
-                die(f'battle not over within {limit} frames')
+                stuck = os.path.join(emu.shot_dir, f'{label}-stuck.png')
+                emu.raw(f'shot {stuck}')
+                die(f'battle not over within {limit} frames; the screen is in {stuck}')
             if emu.r32('gBattlerControllerFuncs') in menu:
                 emu.raw('press A 4 30')                 # FIGHT
                 for _ in range(30):
@@ -1758,6 +1763,8 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
                     emu.raw('frames 5')
                 emu.raw(f'w8 {emu.addr("gMoveSelectionCursor")} {slot}')
                 emu.raw('press A 4 30')                 # the move (the first, or `move N`)
+            elif b'\xCD\xE8\xE3\xE4' in emu.read(shown, 12):   # 'Stop', after a pause code
+                emu.raw('press A 4 20')                 # "Stop learning ...?" YES (NO asks again for ever)
             else:
                 emu.raw('press B 4 20')                 # text, level-up boxes, NO to yes/no
         return f'battle over at frame {emu.frame()}'
@@ -3125,6 +3132,7 @@ GENERATORS = {
     'victory_road_gate': 'victoryroad',
     'victory_road_johto': 'victoryroad',
     'plateau_mouth': 'victoryroad',
+    'johto_league': 'johtoleague',
     'blackthorn': 'blackthorn',
     'blackthorn_gym_tiles': 'blackthorn',
     'blackthorn_gym': 'blackthorn',

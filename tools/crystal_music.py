@@ -490,6 +490,37 @@ PROFILES = {
                   "program": 33},
         },
     },
+    # Champion battle (Crystal's Lance and Red; ours is Champion Silver) on
+    # voicegroup158 (mus_vs_champion's), with that song's own lead voices:
+    # trumpet for the short stabs and overdrive guitar for the held lead,
+    # low distortion guitar / strings harmony, PSG square bass.  Three channels
+    # in Crystal, no noise channel, so no percussion track.
+    "firered-championbattle": {
+        "midi_cfg": "-E -R50 -G158 -V090",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [29]},
+        "channels": {
+            "1": {"name": "Dist guitar / Strings", "volume": 56, "pan": -24,
+                  "velocity": {"base": 72, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 48, "volume": 72, "level_add": 6,
+                       "velocity": {"base": 56, "per": 4}},
+                      {"fade_min": 1, "fade_max": 5, "program": 62},
+                      {"program": 48, "volume": 72, "velocity": {"base": 56, "per": 4}},
+                  ]},
+            "2": {"name": "Trumpet / Overdrive", "volume": 88, "pan": 8,
+                  "velocity": {"base": 56, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 29, "level_add": 6},
+                      {"fade_min": 1, "fade_max": 5, "program": 56, "volume": 92},
+                      {"program": 29},
+                  ]},
+            "3": {"name": "Square bass", "volume": 84, "pan": 0,
+                  "velocity": {"base": 120, "per": 0},
+                  "program": 81},
+        },
+    },
     # Elm's Lab on voicegroup173: Oak's Lab's guitar / bass voices plus a noise hat.
     "firered-elmslab": {
         "midi_cfg": "-E -R50 -G173 -V090",

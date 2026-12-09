@@ -1,0 +1,118 @@
+# The Johto League from the JOHTO LEAGUE scenario (as VICTORY RD, the team at 56-59, GOLD beaten, in
+# the Plateau's POKeMON CENTER below the League's door).
+# tools/tbd.py build-playtest league, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/johto-league.txt --no-save --sheet --video
+# (the clip is KAREN's door opening, the Champion's room and SILVER's challenge)
+# Expect: JohtoLeague_WillsRoom (6,10) through the Center's door; each of WILL, DORI, ANDREW and KAREN
+# beaten in turn (FLAG_DEFEATED_LORELEI, BRUNO, AGATHA, LANCE) and the door behind them open;
+# Champion SILVER beaten (FLAG_DEFEATED_CHAMP, his SWAMPERT team against the scenario's TYPHLOSION);
+# OAK walks in; the Hall of Fame records the team; then IndigoPlateau_PokemonCenter_1F (4,4) with no
+# credits, FLAG_BEAT_JOHTO_LEAGUE True and the League's flags clear again.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+state
+shot
+walk up 3
+frames 400
+state
+shot
+# WILL (EMBER has 25 PP: the last three battles use FLAME WHEEL)
+walk up 4
+press A 4 150
+shot
+mash B 14 90
+win
+frames 200
+mash B 10 90
+frames 120
+flag FLAG_DEFEATED_LORELEI
+shot
+walk left 1
+walk up 3
+walk right 1
+walk up 1
+frames 400
+state
+shot
+# DORI
+walk up 4
+press A 4 150
+shot
+mash B 14 90
+win
+frames 200
+mash B 10 90
+frames 120
+flag FLAG_DEFEATED_BRUNO
+walk left 1
+walk up 3
+walk right 1
+walk up 1
+frames 400
+state
+shot
+# ANDREW (Bruno's room)
+walk up 1
+press A 4 150
+shot
+mash B 14 90
+win move 3
+frames 200
+mash B 10 90
+frames 120
+flag FLAG_DEFEATED_AGATHA
+walk left 1
+walk up 3
+walk right 1
+walk up 1
+frames 400
+state
+shot
+# KAREN
+walk up 4
+press A 4 150
+shot
+mash B 14 90
+win move 3
+frames 200
+mash B 10 90
+frames 120
+flag FLAG_DEFEATED_LANCE
+shot
+clip
+walk left 1
+walk up 3
+walk right 1
+walk up 1
+# Champion SILVER: the room's own scene walks the player up to him
+frames 700
+state
+shot
+mash B 30 90
+shot
+frames 500
+clip end
+win move 3
+frames 300
+shot
+mash B 60 90
+frames 600
+state
+shot
+flag FLAG_DEFEATED_CHAMP TRAINER_CHAMPION_SILVER_SWAMPERT
+# the Hall of Fame: OAK's speech, the record, the screen itself, then the Center
+mash B 20 90
+frames 600
+shot
+mash A 60 120
+frames 600
+shot
+mash A 30 120
+frames 600
+state
+shot
+flag FLAG_BEAT_JOHTO_LEAGUE FLAG_DEFEATED_LORELEI FLAG_DEFEATED_CHAMP TRAINER_CHAMPION_SILVER_SWAMPERT
+var VAR_MAP_SCENE_POKEMON_LEAGUE
+walk down 2
+state

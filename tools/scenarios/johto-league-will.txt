@@ -1,0 +1,15 @@
+# The Johto League's first room, for a clip: through the Center's door into WILL's room, his
+# challenge and the start of his battle (his own portrait in the League's mugshot transition).
+# tools/tbd.py build-playtest league, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/johto-league-will.txt --no-save --sheet --video
+frames 300
+clip
+walk up 3
+frames 400
+state
+walk up 4
+press A 4 150
+mash B 14 90
+frames 700
+shot
+clip end

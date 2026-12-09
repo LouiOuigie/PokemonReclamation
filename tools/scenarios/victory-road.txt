@@ -6,7 +6,7 @@
 # battle at the north mouth (VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 1); Route23 (15,1) out of Johto's own
 # mouth, right of the Plateau's steps, which leads back in; a guard stands in front of Kanto's cave door (18,28)
 # while the Lockout lasts (talked to from (19,29));
-# the Plateau's POKeMON CENTER with GOLD beside the League door and the attendant in the doorway;
+# the Plateau's POKeMON CENTER with the attendant right of the League door and GOLD left of it;
 # FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO True; the FLY map is Johto's, the cursor on INDIGO PLATEAU.
 frames 300
 setflag FLAG_CHEAT_REPEL
@@ -79,6 +79,7 @@ shot
 mash B 8 90
 walk left 1
 walk up 1
+walk left 1
 press A 4 150
 shot
 mash B 8 90

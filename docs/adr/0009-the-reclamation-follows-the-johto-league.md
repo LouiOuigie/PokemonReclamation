@@ -40,7 +40,7 @@ Koga, Bruno and Lance stay out of the Johto League: they matter after the Reclam
 4. **Karen**, Dark (Crystal's).
 5. **Silver**, Champion: the rival takes the seat Lance holds in Crystal.
 
-Teams, portraits (Will and Karen have none in FireRed; Dori and Andrew need new ones) and where Lance is during the League are open.
+Built on 2026-12-09 (`docs/johto-status.md`, The Johto League). The project owner's choices then: Professor Oak walks in after Silver's defeat, as in FireRed; the team enters the Hall of Fame and the League ends there without credits; Dori's and Andrew's portraits are FireRed's Aroma Lady and Gentleman until pictures are supplied; Dori's room is after Koga's in Crystal, Andrew's is Bruno's in FireRed, Karen's after hers in Crystal. Where Lance is during the League is still open.
 
 ## Draft teams (2026-12-06, revised by the project owner; to be play-tested)
 
