@@ -90,6 +90,14 @@ _Avoid_: Locked PC, lost boxes
 A build of the game whose new game begins at a later story point with a prepared party, flags and position (`roms/pokefirered-debug-NAME.gba`, chosen in `include/config.h`). Used for play-testing a stretch without replaying everything before it. The `summons` debug start plays the whole journey from the Summons on. Only debug starts have the START menu's CHEATS entry (1-hit KO, no damage, max money, repel), stored in flags 0x020–0x023. In a debug start's battles, L or R at the FIGHT/BAG menu also turns 1-hit KO on or off (the help system gives up L and R there).
 _Avoid_: Save file, cheat ROM
 
+**Native version**:
+The experiment that plays PokemonTBD on Gen1Recomp's FireRed runtime instead of in an emulator (branch `experiment/gen1recomp`, ADR 0011). It follows the ROM hack and is not what ships.
+_Avoid_: The port (nothing is decided), the recomp, the remake
+
+**Driver**:
+The native version's Scenario: a committed script in `recomp/drivers/` that plays a feature through on the native runtime and prints the facts it checked.
+_Avoid_: Test, bot, macro
+
 **Scenario**:
 A committed emulator script in `tools/scenarios/` that plays one feature through from a debug start and ends with the facts to check (a flag, a position, screenshots).
 _Avoid_: Test script, macro
