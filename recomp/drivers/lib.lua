@@ -108,6 +108,7 @@ return function(game, name)
     local dy = direction == "up" and -1 or direction == "down" and 1 or 0
     for _ = 1, tiles or 1 do
       local x, y = Player.cellX + dx, Player.cellY + dy
+      local map = game.session.map
       -- Hold the direction until the step starts, then let go and let it finish.
       for _ = 1, 40 do
         if Player.moving or (Player.cellX == x and Player.cellY == y) then break end
@@ -120,7 +121,8 @@ return function(game, name)
         L.wait(1)
       end
       L.wait(2)
-      if not (Player.cellX == x and Player.cellY == y) then
+      -- Walking off the edge onto a connected map changes the coordinates: fine.
+      if game.session.map == map and not (Player.cellX == x and Player.cellY == y) then
         return L.check(false, ("walk %s reached %d,%d (at %d,%d)"):format(direction, x, y, Player.cellX, Player.cellY))
       end
     end

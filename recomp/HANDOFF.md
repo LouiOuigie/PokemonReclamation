@@ -110,10 +110,23 @@ Decided 2026-12-08: build New Bark Town on the native runtime with PokemonTBD's 
 characters, events and music, then walk onto Route 29 and back, in four sessions. The engine may be
 forked freely; upstream patches come after the port.
 
-- **Tiles are the first wall.** The engine has no mod tilesets for FireRed (`Schemas.lua`,
-  `tilesets = false`; art, palettes and behaviours are baked per tileset pair into atlases, see
-  `src/core/game3/mod_layout.lua` and the `tileset_native` code). Feed it the FireRed-format
-  tilesets `pokeTBD/` already builds from Crystal's, not Crystal's originals.
+- **Checkpoint 1 (2026-12-08): both maps are walkable with no engine change.** New Bark Town and
+  Route 29 are built in the ROM hack from FireRed's own tilesets (General + Pallet Town), which the
+  engine already has as the pair `pallet_outdoor`. `recomp/export_maps.py` turns the ROM hack's
+  `map.json`, `map.bin`, `border.bin`, `scripts.inc` and `text.inc` into `recomp/mod/johto_maps.lua`
+  (grid, border, people, signs, connections, message-only scripts); `recomp/drivers/newbark.lua`
+  walks them. The second map cost nothing beyond adding its name to `MAPS` in the exporter.
+  The way in is a debug door: the test room's exit leads to New Bark, Gold's house door leads back.
+- **Still to do on these two maps**: Silver and the west-exit trigger (scripts that do more than
+  show a message; the exporter lists them as skipped), the map-name popup, wild Pokemon on
+  Route 29, the four houses and the Route 46 gate (warps skipped), and the music.
+- **Tiles become a wall later, not here.** From Route 34 on the ROM hack appends its own metatiles
+  to FireRed's secondary tilesets (`tools/gen/common.py`, `append_tileset`). The engine has no mod
+  tilesets for FireRed (`Schemas.lua`, `tilesets = false`). The cheapest seam found by reading the
+  engine: build the pair's files (`mids.idx`, `mids_over.idx`, `mids_mid.idx`, `palettes.bin`) at
+  mod load with the importer's own functions (`src/import/gba/tileset.lua`, `native_pack.lua`) from
+  pret-format files, and fill `Interaction.behaviors[pair]`. Watch `collision_frlg.lua`: it has
+  hard-coded metatile lists for the General tileset.
 - **Map-wide scripts** (on load, on frame) are read only from the ROM's bundle
   (`src/core/game3/scripting/space.lua`); a new map needs them from its own record or from events.
 - **Music** plays from audio files (`src/core/game3/mod_audio.lua`), not GBA song data: render

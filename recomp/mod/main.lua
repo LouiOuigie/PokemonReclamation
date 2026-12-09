@@ -133,6 +133,27 @@ return function(mod)
   end
   out.johtoShortcut = johtoShortcut
 
+  ---------------------------------------------------------------- Johto's maps
+
+  -- johto_maps.lua is written by recomp/export_maps.py from the ROM hack's files.
+  local Johto = require("mods.pokemontbd.johto_maps")
+  -- A debug way in until the houses are built: the test room's exit leads to
+  -- New Bark Town, and the door of Gold's house leads back.
+  Johto.maps.FR_NEW_BARK_TOWN.warps = { { x = 14, y = 7, destMap = "FR_VIRIDIAN_CITY_POKEMON_CENTER_1F", destWarp = 2 } }
+  mod.content.maps:patch("FR_VIRIDIAN_CITY_POKEMON_CENTER_1F", { warps = {
+    { x = 6, y = 8, destMap = "FR_NEW_BARK_TOWN", destWarp = 1 },
+    { x = 7, y = 8, destMap = "FR_NEW_BARK_TOWN", destWarp = 1 },
+    { x = 8, y = 8, destMap = "FR_NEW_BARK_TOWN", destWarp = 1 },
+    { x = 1, y = 6, destMap = "FR_VIRIDIAN_CITY_POKEMON_CENTER_2F", destWarp = 1 },
+  } })
+  for id, record in pairs(Johto.maps) do
+    record.id = id
+    mod.content.maps:register(id, record)
+  end
+  for key, line in pairs(Johto.text) do mod.content.text:register(key, line) end
+  for key, rows in pairs(Johto.scripts) do mod.content.map_scripts:register(key, rows) end
+  out.Johto = Johto
+
   ---------------------------------------------------------------- Max, the trainer
 
   -- src/data/trainers.h. His listed party is the stand-in for when nothing was stolen.
