@@ -134,25 +134,31 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE26_DAY_OF_WEEK_SIBLINGS_HOUSE",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_VICTORY_ROAD_GATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_VICTORY_ROAD_GATE",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],
   "bg_events": [
     {
       "type": "sign",
-      "x": 8,
-      "y": 6,
+      "x": 10,
+      "y": 8,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route26_EventScript_Sign"
-    },
-    {
-      "type": "sign",
-      "x": 7,
-      "y": 5,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Route26_EventScript_GateDoor"
     }
   ]
 }

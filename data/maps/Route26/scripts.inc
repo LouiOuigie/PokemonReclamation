@@ -50,8 +50,3 @@ Route26_EventScript_Scott::
 Route26_EventScript_Sign::
 	msgbox Route26_Text_Sign, MSGBOX_SIGN
 	end
-
-@ The League's gate is a shut house until Victory Road is built.
-Route26_EventScript_GateDoor::
-	msgbox Route26_Text_GateDoor, MSGBOX_SIGN
-	end

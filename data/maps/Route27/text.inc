@@ -5,7 +5,6 @@ Route27_Text_Fisher::
     .string "Do you know what you just did?\p"
     .string "You've taken your first step into\n"
     .string "KANTO.\p"
-    .string "Check your TOWN MAP and see.\p"
     .string "…Huh? You're from KANTO?\p"
     .string "Then welcome home, I guess!$"
 

@@ -5,6 +5,10 @@ IndigoPlateau_PokemonCenter_1F_MapScripts::
 
 IndigoPlateau_PokemonCenter_1F_OnTransition::
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
+	@ PokemonTBD: during the Lockout the room is the Johto campaign's: the League door is shut
+	@ (the Johto League is not built) and GOLD waits beside it once he has battled in Victory Road
+	setflag FLAG_HIDE_INDIGO_PLATEAU_GOLD
+	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTransition
 	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	call_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor
 	end
@@ -14,9 +18,20 @@ IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
 	setobjectxyperm LOCALID_LEAGUE_DOOR_GUARD, 4, 2
 	return
 
+IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTransition::
+	setobjectxyperm LOCALID_LEAGUE_DOOR_GUARD, 4, 2
+	goto_if_ne VAR_MAP_SCENE_VICTORY_ROAD_JOHTO, 1, EventScript_Return
+	clearflag FLAG_HIDE_INDIGO_PLATEAU_GOLD
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_Gold::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_GoldGoodLuck, MSGBOX_NPC
+	end
+
 IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	lock
 	faceplayer
+	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_PokemonCenter_1F_EventScript_JohtoLeagueNotReady
 	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	goto_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck
@@ -66,5 +81,10 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 	lock
 	faceplayer
 	call EventScript_PkmnCenterNurse
+	release
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_JohtoLeagueNotReady::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_JohtoLeagueNotReady
 	release
 	end

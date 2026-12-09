@@ -1111,7 +1111,17 @@
 #define TRAINER_COOLTRAINER_BETH                         1055
 #define TRAINER_PSYCHIC_RICHARD                          1056
 #define TRAINER_FISHERMAN_SCOTT                          1057
-#define NUM_TRAINERS                             1058
+#define TRAINER_COOLTRAINER_VINCE                        1058
+#define TRAINER_COOLTRAINER_TESSA                        1059
+#define TRAINER_BLACK_BELT_ROWAN                         1060
+#define TRAINER_PSYCHIC_OSWIN                            1061
+#define TRAINER_COOLTRAINER_MARCUS                       1062
+#define TRAINER_COOLTRAINER_NADIA                        1063
+#define TRAINER_HIKER_OSCAR                              1064
+#define TRAINER_GOLD_VICTORY_ROAD_TOTODILE               1065
+#define TRAINER_GOLD_VICTORY_ROAD_CHIKORITA              1066
+#define TRAINER_GOLD_VICTORY_ROAD_CYNDAQUIL              1067
+#define NUM_TRAINERS                             1068
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

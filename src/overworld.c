@@ -756,6 +756,9 @@ static void SetJohtoTownVisited(void)
     u16 flag = GetJohtoTownFlag(gMapHeader.regionMapSectionId);
     if (flag)
         FlagSet(flag);
+    // the Indigo Plateau, reached from Johto: a FLY point on Johto's map (ADR 0011)
+    if (gMapHeader.regionMapSectionId == MAPSEC_INDIGO_PLATEAU && FlagGet(FLAG_LOCKOUT_ACTIVE))
+        FlagSet(FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO);
 }
 
 void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)

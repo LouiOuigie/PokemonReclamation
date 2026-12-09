@@ -97,6 +97,14 @@
 // knowing WATERFALL; start in New Bark Town beside the pond that leads east onto Route 27.
 //#define DEBUG_START_AT_ROUTE_27
 
+// DEBUG_START_AT_VICTORY_ROAD: as DEBUG_START_AT_ROUTE_27, the team two levels higher again; start at
+// the top of Route 26, below the League's reception gate.
+//#define DEBUG_START_AT_VICTORY_ROAD
+
+#ifdef DEBUG_START_AT_VICTORY_ROAD
+#define DEBUG_START_AT_ROUTE_27 // the same story state; new_game.c changes the levels and the place
+#endif
+
 #ifdef DEBUG_START_AT_ROUTE_27
 #define DEBUG_START_AT_ROUTE_45 // the same story state; new_game.c changes the levels and the place
 #endif

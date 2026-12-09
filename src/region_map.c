@@ -895,6 +895,7 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_CIANWOOD_CITY       - KANTO_MAPSEC_START] = {MAP(MAP_CIANWOOD_CITY),                  HEAL_LOCATION_CIANWOOD_CITY},
     [MAPSEC_MAHOGANY_TOWN       - KANTO_MAPSEC_START] = {MAP(MAP_MAHOGANY_TOWN),                  HEAL_LOCATION_MAHOGANY_TOWN},
     [MAPSEC_BLACKTHORN_CITY     - KANTO_MAPSEC_START] = {MAP(MAP_BLACKTHORN_CITY),                HEAL_LOCATION_BLACKTHORN_CITY},
+    [MAPSEC_INDIGO_PLATEAU_JOHTO - KANTO_MAPSEC_START] = {MAP(MAP_INDIGO_PLATEAU_EXTERIOR),       HEAL_LOCATION_INDIGO_PLATEAU},
     [MAPSEC_ONE_ISLAND          - KANTO_MAPSEC_START] = {MAP(MAP_ONE_ISLAND),                            HEAL_LOCATION_ONE_ISLAND},
     [MAPSEC_TWO_ISLAND          - KANTO_MAPSEC_START] = {MAP(MAP_TWO_ISLAND),                            HEAL_LOCATION_TWO_ISLAND},
     [MAPSEC_THREE_ISLAND        - KANTO_MAPSEC_START] = {MAP(MAP_THREE_ISLAND),                          HEAL_LOCATION_THREE_ISLAND},
@@ -1043,7 +1044,9 @@ static void InitRegionMapType(void)
         sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
     region = REGIONMAP_KANTO;
     j = REGIONMAP_KANTO;
-    if (gMapHeader.regionMapSectionId >= JOHTO_MAPSEC_START && gMapHeader.regionMapSectionId < SEVII_MAPSEC_START)
+    // PokemonTBD: until the Reclamation the map is always Johto's, the Indigo Plateau included (ADR 0011)
+    if ((gMapHeader.regionMapSectionId >= JOHTO_MAPSEC_START && gMapHeader.regionMapSectionId < SEVII_MAPSEC_START)
+     || FlagGet(FLAG_LOCKOUT_ACTIVE))
     {
         // Johto shows only its own map: no switching to Kanto, and no dungeon previews (they are Kanto's)
         region = REGIONMAP_JOHTO;
@@ -2986,6 +2989,7 @@ static const u16 sJohtoTownFlags[SEVII_MAPSEC_START - JOHTO_MAPSEC_START] = {
     [MAPSEC_CIANWOOD_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_CIANWOOD_CITY,
     [MAPSEC_MAHOGANY_TOWN - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_MAHOGANY_TOWN,
     [MAPSEC_BLACKTHORN_CITY - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_BLACKTHORN_CITY,
+    [MAPSEC_INDIGO_PLATEAU_JOHTO - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO,
 };
 
 // The town's visit flag, or 0 when the map section is not a Johto town.
@@ -3203,6 +3207,10 @@ static void GetPlayerPositionOnRegionMap(void)
         break;
     }
 
+    // PokemonTBD: on Johto's map (shown everywhere during the Lockout) the Plateau and the road up to
+    // it are the one cell at its east edge
+    if (FlagGet(FLAG_LOCKOUT_ACTIVE) && sMapCursor->selectedMapsec < JOHTO_MAPSEC_START)
+        sMapCursor->selectedMapsec = MAPSEC_INDIGO_PLATEAU_JOHTO;
     sMapCursor->selectedMapsec -= KANTO_MAPSEC_START;
     divisor = width / sMapSectionDimensions[sMapCursor->selectedMapsec][0];
     if (divisor == 0)

@@ -82,8 +82,3 @@ Route26_Text_ScottPostBattle::
 Route26_Text_Sign::
     .string "ROUTE 26\p"
     .string "POKéMON LEAGUE RECEPTION GATE$"
-
-Route26_Text_GateDoor::
-    .string "POKéMON LEAGUE RECEPTION GATE\p"
-    .string "It's locked tight.$"
-

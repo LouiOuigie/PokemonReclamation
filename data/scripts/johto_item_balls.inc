@@ -378,3 +378,23 @@ Route26MaxElixir_EventScript_Item::
 TohjoFallsMoonStone_EventScript_Item::
 	finditem ITEM_MOON_STONE
 	end
+
+VictoryRoadJohtoTm26_EventScript_Item::
+	finditem ITEM_TM26
+	end
+
+VictoryRoadJohtoMaxRevive_EventScript_Item::
+	finditem ITEM_MAX_REVIVE
+	end
+
+VictoryRoadJohtoFullRestore_EventScript_Item::
+	finditem ITEM_FULL_RESTORE
+	end
+
+VictoryRoadJohtoFullHeal_EventScript_Item::
+	finditem ITEM_FULL_HEAL
+	end
+
+VictoryRoadJohtoHpUp_EventScript_Item::
+	finditem ITEM_HP_UP
+	end

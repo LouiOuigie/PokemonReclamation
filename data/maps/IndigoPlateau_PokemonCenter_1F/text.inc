@@ -41,3 +41,17 @@ IndigoPlateau_PokemonCenter_1F_Text_LancesCousinGymLeaderFarAway::
     .string "a cousin who's a GYM LEADER\l"
     .string "somewhere far away.$"
 
+
+IndigoPlateau_PokemonCenter_1F_Text_JohtoLeagueNotReady::
+    .string "Welcome to the POKéMON LEAGUE.\p"
+    .string "The ELITE FOUR are still preparing\n"
+    .string "for the next challenger.\p"
+    .string "Please rest here until the doors\n"
+    .string "open.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_GoldGoodLuck::
+    .string "GOLD: This is it, {PLAYER}.\p"
+    .string "Everything since NEW BARK TOWN\n"
+    .string "comes down to what's past that\l"
+    .string "door.\p"
+    .string "Good luck. I mean it!$"

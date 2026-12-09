@@ -1,6 +1,19 @@
 Route23_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, Route23_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, Route23_OnLoad
 	.byte 0
+
+@ PokemonTBD: Johto's Victory Road comes out by a door in the rock face right of the Plateau's
+@ steps (15,0). The face is plain rock until the Theft, so the Kanto campaign has no cave there;
+@ from the Theft on the door is drawn (while the Lockout lasts, and for good once Kanto is open).
+Route23_OnLoad::
+	goto_if_set FLAG_LOCKOUT_ACTIVE, Route23_EventScript_OpenJohtoMouth
+	goto_if_eq VAR_KANTO_OPEN, 1, Route23_EventScript_OpenJohtoMouth
+	end
+
+Route23_EventScript_OpenJohtoMouth::
+	setmetatile 15, 0, 0x0A9, 0             @ General's cave door, as Kanto's at (18,28)
+	end
 
 Route23_OnTransition::
 	clearflag FLAG_HIDE_VICTORY_ROAD_3F_BOULDER
@@ -9,6 +22,14 @@ Route23_OnTransition::
 	setvar VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER1, 0
 	setvar VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER2, 0
 	setvar VAR_MAP_SCENE_VICTORY_ROAD_3F, 0
+	@ PokemonTBD: a guard shuts Kanto's cave door below the Plateau while the Lockout lasts (ADR 0011)
+	setflag FLAG_HIDE_ROUTE23_CAVE_GUARD
+	goto_if_unset FLAG_LOCKOUT_ACTIVE, EventScript_Return
+	clearflag FLAG_HIDE_ROUTE23_CAVE_GUARD
+	end
+
+Route23_EventScript_CaveGuard::
+	msgbox Route23_Text_CaveGuard, MSGBOX_NPC
 	end
 
 Route23_EventScript_CascadeBadgeGuard::

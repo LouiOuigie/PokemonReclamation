@@ -130,6 +130,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route23_EventScript_EarthBadgeGuard",
       "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_POLICEMAN",
+      "x": 18,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route23_EventScript_CaveGuard",
+      "flag": "FLAG_HIDE_ROUTE23_CAVE_GUARD"
     }
   ],
   "warp_events": [
@@ -160,6 +174,13 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE22_NORTH_ENTRANCE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 0,
+      "elevation": 3,
+      "dest_map": "MAP_VICTORY_ROAD_JOHTO",
+      "dest_warp_id": "9"
     }
   ],
   "coord_events": [

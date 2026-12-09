@@ -314,6 +314,7 @@ enum DebugJohtoStart
     DEBUG_JOHTO_BLACKTHORN,
     DEBUG_JOHTO_ROUTE_45,
     DEBUG_JOHTO_ROUTE_27,
+    DEBUG_JOHTO_VICTORY_ROAD,
 };
 
 static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
@@ -323,6 +324,7 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
 
     switch (start)
     {
+    case DEBUG_JOHTO_VICTORY_ROAD:
     case DEBUG_JOHTO_ROUTE_27:
     case DEBUG_JOHTO_ROUTE_45:
     case DEBUG_JOHTO_BLACKTHORN:
@@ -334,7 +336,8 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
         // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs. Blackthorn's team is four levels higher:
         // after Route 44 (46-50) and the Ice Path, ready for Clair (50-53). Route 27's is six higher:
         // after Clair, for the road to the League (49-55), and POLIWRATH climbs waterfalls.
-        bonus = (start >= DEBUG_JOHTO_ROUTE_27) ? 6 : (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
+        // Victory Road's is eight higher (54-57), for its trainers (54-56) and GOLD (54-57).
+        bonus = (start >= DEBUG_JOHTO_VICTORY_ROAD) ? 8 : (start >= DEBUG_JOHTO_ROUTE_27) ? 6 : (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
         CreateMon(&mon, SPECIES_TYPHLOSION, 49 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_CUT, 3);
         if (start >= DEBUG_JOHTO_ROUTE_27)
@@ -721,6 +724,7 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
         [DEBUG_JOHTO_BLACKTHORN] = { MAP_BLACKTHORN_CITY, 21, 30, HEAL_LOCATION_BLACKTHORN_CITY },
         [DEBUG_JOHTO_ROUTE_45] = { MAP_BLACKTHORN_CITY, 10, 33, HEAL_LOCATION_BLACKTHORN_CITY },
         [DEBUG_JOHTO_ROUTE_27] = { MAP_NEW_BARK_TOWN, 19, 9, HEAL_LOCATION_NEW_BARK_TOWN },
+        [DEBUG_JOHTO_VICTORY_ROAD] = { MAP_ROUTE26, 7, 7, HEAL_LOCATION_NEW_BARK_TOWN },
     };
     u16 map = sStarts[start].map;
 
@@ -781,7 +785,9 @@ static void DebugResetScenarioData(void)
 // so the latest is tested first.
 static enum DebugScenario DebugDefaultScenario(void)
 {
-#if defined(DEBUG_START_AT_ROUTE_27)
+#if defined(DEBUG_START_AT_VICTORY_ROAD)
+    return DEBUG_SCENARIO_VICTORY_ROAD;
+#elif defined(DEBUG_START_AT_ROUTE_27)
     return DEBUG_SCENARIO_ROUTE_27;
 #elif defined(DEBUG_START_AT_ROUTE_45)
     return DEBUG_SCENARIO_ROUTE_45;
@@ -850,6 +856,7 @@ static void DebugSetUpStart(void)
         [DEBUG_SCENARIO_BLACKTHORN] = DEBUG_JOHTO_BLACKTHORN,
         [DEBUG_SCENARIO_ROUTE_45] = DEBUG_JOHTO_ROUTE_45,
         [DEBUG_SCENARIO_ROUTE_27] = DEBUG_JOHTO_ROUTE_27,
+        [DEBUG_SCENARIO_VICTORY_ROAD] = DEBUG_JOHTO_VICTORY_ROAD,
     };
     enum DebugScenario scenario = sNextScenario;
 

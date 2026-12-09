@@ -15694,3 +15694,264 @@ static const struct TrainerMonNoItemDefaultMoves sParty_FisherScott[] = {
         .species = SPECIES_SEAKING,
     },
 };
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerVince[] = {
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_MACHAMP,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_RHYDON,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerTessa[] = {
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_NINETALES,
+    },
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_VAPOREON,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_JOLTEON,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_BlackBeltRowan[] = {
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_HITMONTOP,
+    },
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_PRIMEAPE,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_HITMONLEE,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_PsychicOswin[] = {
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_HYPNO,
+    },
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_XATU,
+    },
+    {
+        .iv = 0,
+        .lvl = 56,
+        .species = SPECIES_ALAKAZAM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerMarcus[] = {
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_SKARMORY,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_LANTURN,
+    },
+    {
+        .iv = 0,
+        .lvl = 56,
+        .species = SPECIES_HOUNDOOM,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerNadia[] = {
+    {
+        .iv = 0,
+        .lvl = 54,
+        .species = SPECIES_MILTANK,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_DONPHAN,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_MISDREAVUS,
+    },
+    {
+        .iv = 0,
+        .lvl = 56,
+        .species = SPECIES_SCIZOR,
+    },
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_HikerOscar[] = {
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_GOLEM,
+    },
+    {
+        .iv = 0,
+        .lvl = 55,
+        .species = SPECIES_STEELIX,
+    },
+    {
+        .iv = 0,
+        .lvl = 56,
+        .species = SPECIES_PILOSWINE,
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_GoldVictoryRoadTotodile[] = {
+    {
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_TOXIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 56,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 57,
+        .species = SPECIES_FERALIGATR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SURF, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_ICE_BEAM},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_GoldVictoryRoadChikorita[] = {
+    {
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_TOXIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 56,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 57,
+        .species = SPECIES_MEGANIUM,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_RAZOR_LEAF, MOVE_EARTHQUAKE, MOVE_BODY_SLAM, MOVE_SYNTHESIS},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_GoldVictoryRoadCyndaquil[] = {
+    {
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_TOXIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 54,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 100,
+        .lvl = 55,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 100,
+        .lvl = 56,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 100,
+        .lvl = 57,
+        .species = SPECIES_TYPHLOSION,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_SWIFT, MOVE_QUICK_ATTACK},
+    },
+};

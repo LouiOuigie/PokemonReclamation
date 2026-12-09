@@ -203,9 +203,9 @@
 #define VAR_MAP_SCENE_TIN_TOWER_1F 0x4095 // PokemonTBD: 1 once the Suicune scene has played
 #define VAR_MAP_SCENE_DRAGON_SHRINE 0x4096 // PokemonTBD: 1 once the elder's test is passed
 #define VAR_MAP_SCENE_ROUTE27 0x4097 // PokemonTBD: 1 once the fisherman has told the player this is KANTO
-#define VAR_0x4098                 0x4098
-#define VAR_0x4099                 0x4099
-#define VAR_0x409A                 0x409A
+#define VAR_MAP_SCENE_VICTORY_ROAD_GATE 0x4098 // PokemonTBD: 1 once the officer has seen the eight Johto badges
+#define VAR_KANTO_OPEN 0x4099 // PokemonTBD: 1 once the Reclamation is won (ADR 0011)
+#define VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 0x409A // PokemonTBD: 1 once GOLD has battled at the north mouth
 #define VAR_0x409B                 0x409B
 #define VAR_0x409C                 0x409C
 #define VAR_0x409D                 0x409D

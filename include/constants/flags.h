@@ -331,15 +331,15 @@
 #define FLAG_ITEM_ROUTE26_MAX_ELIXIR 0x138 // PokemonTBD
 #define FLAG_ITEM_TOHJOFALLS_MOON_STONE 0x139 // PokemonTBD
 #define FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE 0x13A // PokemonTBD
-#define FLAG_0x13B               0x13B
-#define FLAG_0x13C               0x13C
-#define FLAG_0x13D               0x13D
-#define FLAG_0x13E               0x13E
-#define FLAG_0x13F               0x13F
-#define FLAG_0x140               0x140
-#define FLAG_0x141               0x141
-#define FLAG_0x142               0x142
-#define FLAG_0x143               0x143
+#define FLAG_HIDE_KANTO_BLOCKERS 0x13B // PokemonTBD: set when the Reclamation is won (ADR 0011)
+#define FLAG_ITEM_VICTORYROADJOHTO_TM26 0x13C // PokemonTBD
+#define FLAG_ITEM_VICTORYROADJOHTO_MAX_REVIVE 0x13D // PokemonTBD
+#define FLAG_ITEM_VICTORYROADJOHTO_FULL_RESTORE 0x13E // PokemonTBD
+#define FLAG_ITEM_VICTORYROADJOHTO_FULL_HEAL 0x13F // PokemonTBD
+#define FLAG_ITEM_VICTORYROADJOHTO_HP_UP 0x140 // PokemonTBD
+#define FLAG_HIDE_VICTORY_ROAD_GOLD 0x141 // PokemonTBD
+#define FLAG_HIDE_INDIGO_PLATEAU_GOLD 0x142 // PokemonTBD
+#define FLAG_HIDE_ROUTE23_CAVE_GUARD 0x143 // PokemonTBD: cleared by Route 23 while the Lockout lasts
 #define FLAG_0x144               0x144
 #define FLAG_0x145               0x145
 #define FLAG_0x146               0x146
@@ -1262,8 +1262,8 @@
 #define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 218) // PokemonTBD (0x4C2)
 #define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR (FLAG_HIDDEN_ITEMS_START + 219) // PokemonTBD (0x4C3)
 #define FLAG_HIDDEN_ITEM_ROUTE45_PP_UP (FLAG_HIDDEN_ITEMS_START + 220) // PokemonTBD (0x4C4)
-#define FLAG_0x4C5               0x4C5
-#define FLAG_0x4C6               0x4C6
+#define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 221) // PokemonTBD (0x4C5)
+#define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 222) // PokemonTBD (0x4C6)
 #define FLAG_0x4C7               0x4C7
 #define FLAG_0x4C8               0x4C8
 #define FLAG_0x4C9               0x4C9
@@ -1477,7 +1477,7 @@
 #define FLAG_WORLD_MAP_CIANWOOD_CITY                                (SYS_FLAGS + 0xCA) // PokemonTBD: Johto FLY
 #define FLAG_WORLD_MAP_MAHOGANY_TOWN                                (SYS_FLAGS + 0xCB) // PokemonTBD: Johto FLY
 #define FLAG_WORLD_MAP_BLACKTHORN_CITY                              (SYS_FLAGS + 0xCC) // PokemonTBD: Johto FLY
-#define FLAG_0x8CD                                                  (SYS_FLAGS + 0xCD)
+#define FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO                         (SYS_FLAGS + 0xCD) // PokemonTBD: reached from Johto during the Lockout; a FLY point on Johto's map
 #define FLAG_0x8CE                                                  (SYS_FLAGS + 0xCE)
 #define FLAG_0x8CF                                                  (SYS_FLAGS + 0xCF)
 #define FLAG_0x8D0                                                  (SYS_FLAGS + 0xD0)
