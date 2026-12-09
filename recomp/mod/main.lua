@@ -359,33 +359,36 @@ return function(mod)
     end)
   end
 
+  -- Text is never shown while the screen is faded out: the engine draws the fade
+  -- over the text box, so the player would see only black.
   theftBody = function()
-    run(say({
-      { "fade", "out" },
-      { "show_text", text("The ship left VERMILION HARBOR\nand sailed west through the night.") },
-      { "show_text", text("{PLAYER} was resting in the cabin\nwhen the engines went quiet…") },
-      { "play_music", song("MUS_ENCOUNTER_ROCKET") },
-      { "fade", "in" },
-    }, {
-      "So this is the CHAMPION of KANTO.",
-      "I am MAX, an EXECUTIVE of\nTEAM ROCKET.",
-      "This ship is ours now. And so,\nI think, is everything you carry.",
-      "Don't reach for those POKé BALLS.\nThere are far more of us aboard\nthan there are of you.",
-      "We already have your Trainer ID.\nYour PC BOXES are locked. Every\nPOKéMON you ever caught is ours.",
-      "Take it. All of it.",
+    run(say({}, {
+      "The ship left VERMILION HARBOR\nand sailed west through the night.",
+      "{PLAYER} was resting in the cabin\nwhen the engines went quiet…",
     }), function()
-      Theft.takeEverything(session(), state())
-      run(say({ { "play_sound", Constants:require("songs", "SE_M_TAKE_DOWN") } }, {
-        "The GRUNTS took {PLAYER}'s\nPOKéMON, items and money!",
-        "MAX: A CHAMPION with no POKéMON\nis just a kid on a boat.",
-        "Put this one over the side.\nWe are close enough to shore.",
+      run(say({ { "play_music", song("MUS_ENCOUNTER_ROCKET") } }, {
+        "So this is the CHAMPION of KANTO.",
+        "I am MAX, an EXECUTIVE of\nTEAM ROCKET.",
+        "This ship is ours now. And so,\nI think, is everything you carry.",
+        "Don't reach for those POKé BALLS.\nThere are far more of us aboard\nthan there are of you.",
+        "We already have your Trainer ID.\nYour PC BOXES are locked. Every\nPOKéMON you ever caught is ours.",
+        "Take it. All of it.",
       }), function()
-        johtoShortcut()
-        run(say({ { "fade", "out" }, { "play_default_music" } }, {
-          "[DEBUG SHORTCUT ACROSS JOHTO]\nEight badges and a LEAGUE later…",
-          "{PLAYER} has the prepared JOHTO\nteam, a new BAG and ¥3000.",
-          "The KANTO POKéMON are sealed away.\nMAX is waiting. Save, use the PC,\nthen talk to him.",
-        }), function() run({ { "fade", "in" } }, function() state().sceneDone = "theft" end) end)
+        Theft.takeEverything(session(), state())
+        run(say({ { "play_sound", Constants:require("songs", "SE_M_TAKE_DOWN") } }, {
+          "The GRUNTS took {PLAYER}'s\nPOKéMON, items and money!",
+          "MAX: A CHAMPION with no POKéMON\nis just a kid on a boat.",
+          "Put this one over the side.\nWe are close enough to shore.",
+        }), function()
+          run({ { "fade", "out" } }, function()
+            johtoShortcut()
+            run(say({ { "play_default_music" }, { "fade", "in" } }, {
+              "[DEBUG SHORTCUT ACROSS JOHTO]\nEight badges and a LEAGUE later…",
+              "{PLAYER} has the prepared JOHTO\nteam, a new BAG and ¥3000.",
+              "The KANTO POKéMON are sealed away.\nMAX is waiting. Save, use the PC,\nthen talk to him.",
+            }), function() state().sceneDone = "theft" end)
+          end)
+        end)
       end)
     end)
   end

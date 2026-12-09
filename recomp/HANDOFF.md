@@ -10,9 +10,9 @@ reference for mechanics, tuning and dialogue.
 
 | | |
 |---|---|
-| Worktree | `/Users/Admin/PokemonTBD-gen1recomp`, branch `experiment/gen1recomp` (local only, not pushed) |
-| Parent at the start | `380ae68` (main) |
-| `pokeTBD/` at the start | `f410561` (unchanged) |
+| Worktree | `/Users/Admin/PokemonTBD-gen1recomp`, branch `experiment/gen1recomp` (pushed to LouiOuigie/PokemonTBD at each checkpoint) |
+| Parent at the start | `380ae68` (main); rebased onto `c35ec1d` on 2026-12-08 |
+| `pokeTBD/` at the start | `f410561`; `0c5b3eb` after the rebase (Max's refined sprite) |
 | `gen1recomp/` at the start | `a2a5d73f` (`v0.3.95-67`), **unchanged: no engine commits were needed** |
 | Campaign mod | `recomp/mod/` (`theft.lua` is the port of `pokeTBD/src/theft.c`; `main.lua` the test room, scenes and Max's battle) |
 | Automated play-throughs | `recomp/drivers/` (`reclamation.lua` is the native `tools/scenarios/reclamation.txt`) |
@@ -104,14 +104,26 @@ and `FLAG_LOCKOUT_ACTIVE` set: its fixed button presses no longer reach the win 
 REVIVE and call-back were added after it was written). Its header's "money 50000" is therefore
 unverified. Worth an issue on LouiOuigie/PokemonTBD.
 
-## Next, for a full port
+## Next: New Bark Town and Route 29 (ADR 0011)
 
-- Decide the port's shape with the project owner (the grilling session that follows this handoff):
-  which engine gaps to fix upstream, which locally, and what to do about maps (Johto needs new maps;
-  this experiment added none).
-- If the engine must change: inside `gen1recomp/`, `git switch --create pokemontbd`, commit there,
-  then commit the new submodule pointer in the parent. The fork has no remote of ours yet, so such
-  commits exist only in this worktree's `.git/modules/gen1recomp`; push them to a fork before
-  removing the worktree. (Today there are none.)
+Decided 2026-12-08: build New Bark Town on the native runtime with PokemonTBD's actual tiles,
+characters, events and music, then walk onto Route 29 and back, in four sessions. The engine may be
+forked freely; upstream patches come after the port.
+
+- **Tiles are the first wall.** The engine has no mod tilesets for FireRed (`Schemas.lua`,
+  `tilesets = false`; art, palettes and behaviours are baked per tileset pair into atlases, see
+  `src/core/game3/mod_layout.lua` and the `tileset_native` code). Feed it the FireRed-format
+  tilesets `pokeTBD/` already builds from Crystal's, not Crystal's originals.
+- **Map-wide scripts** (on load, on frame) are read only from the ROM's bundle
+  (`src/core/game3/scripting/space.lua`); a new map needs them from its own record or from events.
+- **Music** plays from audio files (`src/core/game3/mod_audio.lua`), not GBA song data: render
+  the ROM hack's Johto songs, or teach the engine's m4a player to take mod songs.
+- **Engine commits**: inside `gen1recomp/`, `git switch --create pokemontbd`, commit, push to our
+  fork (to be created under LouiOuigie on the first engine change, and set as the submodule's URL),
+  then commit and push the parent's new pin. Today there are none.
+- **Checkpoints**: after each playable stage push `experiment/gen1recomp` and give the launch
+  command and one thing to try.
 - Give `reclamation.lua` a fixed random seed (`require("src.core.game3.rng").SeedRng`) once a test
   needs the same battle twice; today it reacts to whatever Max's AI does.
+- A scene's text must never be shown while the screen is faded out: the engine draws the fade over
+  the text box. `reclamation.lua` takes screenshots in the middle of the Theft for this reason.

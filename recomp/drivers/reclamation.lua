@@ -76,6 +76,15 @@ return function(game)
     L.shot("01-test-room.png")
 
     L.talkToMax()
+    -- Pictures in the middle of the scene: its text must be readable, not under a fade.
+    local Message = require("src.ui.game3.message")
+    local function shown(needle)
+      return Message.isOpen() and not Message.isTyping() and tostring(Message.currentPage() or ""):find(needle, 1, true) ~= nil
+    end
+    L.through(function() return shown("engines went quiet") end, "a", 3000, true)
+    L.shot("01b-theft-text.png")
+    L.through(function() return shown("DEBUG SHORTCUT") end, "a", 6000, true)
+    L.shot("01c-shortcut-text.png")
     L.through(function() return tbd.state().sceneDone == "theft" end)
     local lines = L.lines()
     L.check(L.said(lines, "Begin the THEFT?"), "the Theft is asked for")
