@@ -117,9 +117,23 @@ forked freely; upstream patches come after the port.
   (grid, border, people, signs, connections, message-only scripts); `recomp/drivers/newbark.lua`
   walks them. The second map cost nothing beyond adding its name to `MAPS` in the exporter.
   The way in is a debug door: the test room's exit leads to New Bark, Gold's house door leads back.
-- **Still to do on these two maps**: Silver and the west-exit trigger (scripts that do more than
-  show a message; the exporter lists them as skipped), the map-name popup, wild Pokemon on
-  Route 29, the four houses and the Route 46 gate (warps skipped), and the music.
+- **Checkpoint 2 (2026-12-08): people, events and music.** Still no engine change.
+  - *Music*: `recomp/export_music.py` records each song from the ROM hack in the headless emulator
+    (three minutes on its map), measures the loop from the recording and writes
+    `recomp/mod/music/NAME_intro.wav` and `NAME_loop.wav` (git-ignored, about 40 MB; `play.sh` makes
+    them when missing). The mod registers them with `music` and `map_songs`. Heard by nobody yet:
+    the driver only checks that the engine selects the right song on each map.
+  - *Longer scripts*: the exporter translates the commands it knows (`msgbox`, `faceplayer`,
+    `applymovement` of the player or of the person spoken to) into rows for the mod's script
+    runner (`staged` in `johto_maps.lua`); a script with any other command is reported as skipped.
+  - *People with new sprites* (`actors`): put on the map by the mod (`ensureActors` in `main.lua`),
+    hidden by their flag. Add the sheet to `SPRITES` in `recomp/clip.py` and to `NEW_SPRITES` in the
+    exporter. *Step triggers* (`triggers`) run from the `world.stepped` event.
+  - Not carried over: `textcolor` (Silver's text is not blue), so far.
+- **Still to do on these two maps**: the map-name popup, wild Pokemon on Route 29, the four houses
+  and the Route 46 gate (warps skipped), Cherrygrove (connection skipped).
+- **Cost of the second map**: Route 29 needed one line (its name in `MAPS`) and no new code;
+  its song one line in `SONGS` and one in `main.lua`.
 - **Tiles become a wall later, not here.** From Route 34 on the ROM hack appends its own metatiles
   to FireRed's secondary tilesets (`tools/gen/common.py`, `append_tileset`). The engine has no mod
   tilesets for FireRed (`Schemas.lua`, `tilesets = false`). The cheapest seam found by reading the

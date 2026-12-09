@@ -50,6 +50,8 @@ return function(game)
     return L.finish()
   end
   L.lines()
+  local ModAudio = require("src.core.game3.mod_audio")
+  L.check(ModAudio.playing() == "TBD_NEW_BARK_TOWN", "New Bark Town's song is playing: " .. tostring(ModAudio.playing()))
   L.shot("01-new-bark-town.png")
 
   L.walk("right", 1)
@@ -70,19 +72,47 @@ return function(game)
   L.face("left")
   read("It's dangerous to go out without", "the teacher's warning", "02b-teacher.png")
 
-  -- West along the lane onto Route 29, and back.
+  -- Silver watches the lab from 2,6: a new sprite and a script with staging.
   L.walk("up", 1)
-  L.walk("left", 9)
+  L.walk("left", 7)
+  L.walk("up", 1)
+  L.check(at("FR_NEW_BARK_TOWN", 2, 7), "below Silver: " .. where())
+  L.check(require("src.core.game3.objects").at(2, 6) ~= nil, "Silver stands at 2,6")
+  L.face("up")
+  L.shot("02c-silver.png")
+  L.tap("a")
+  L.through(function() return true end)
+  local lines = L.lines()
+  L.check(L.said(lines, "So this is the famous ELM POKéMON") and L.said(lines, "What are you staring at?"), "Silver's two lines")
+  L.wait(20)
+  L.shot("02d-silver-after.png")
+
+  -- Before the player has a starter (the lab's scene variable is 1) the west exit turns them back.
+  local Flags = require("src.core.game3.scripting.flags")
+  local Space = require("src.core.game3.scripting.space")
+  Flags.setVar(Space.store, nil, 16524, 1)
+  L.walk("down", 1)
+  L.walk("left", 1)
+  L.through(function() return at("FR_NEW_BARK_TOWN", 2, 8) end)
+  L.check(L.said(L.lines(), "Wild POKéMON live in the tall grass") and at("FR_NEW_BARK_TOWN", 2, 8),
+    "the west exit turns the player back: " .. where())
+  Flags.setVar(Space.store, nil, 16524, 2) -- starter received
+
+  -- West along the lane onto Route 29, and back.
+  L.walk("left", 2)
   L.check(at("FR_NEW_BARK_TOWN", 0, 8), "at the town's west edge: " .. where())
   L.shot("03-west-edge.png")
   L.walk("left", 3)
   L.check(L.session().map == "FR_ROUTE29", "walked onto Route 29: " .. where())
   L.wait(30)
+  L.check(ModAudio.playing() == "TBD_ROUTE29", "Route 29's song is playing: " .. tostring(ModAudio.playing()))
   L.shot("04-route29.png")
   L.walk("left", 4)
   L.shot("05-route29-further.png")
   L.walk("right", 8)
   L.check(L.session().map == "FR_NEW_BARK_TOWN", "and back into New Bark Town: " .. where())
+  L.wait(30)
+  L.check(ModAudio.playing() == "TBD_NEW_BARK_TOWN", "back in town, its song again: " .. tostring(ModAudio.playing()))
 
   -- The pond (x 20 to 23) is water: walking east along the lane stops at its bank.
   L.walkToWall("right")

@@ -639,22 +639,52 @@ return {
       },
     },
   },
-  skipped = {
+  staged = {
+    NewBarkTown_EventScript_Silver = {
+      { "show_text", "NewBarkTown_Text_SilverSoThisIsTheLab" },
+      { "face_player" },
+      { "show_text", "NewBarkTown_Text_SilverWhatAreYouStaringAt" },
+      { "face", "right" },
+    },
+    NewBarkTown_EventScript_StopAtWestExit = {
+      { "show_text", "NewBarkTown_Text_NoPokemonTurnBack" },
+      { "move_player", "right", 1 },
+    },
+  },
+  actors = {
     FR_NEW_BARK_TOWN = {
-      "script NewBarkTown_EventScript_Silver (more than a message)",
-      "script NewBarkTown_EventScript_StopAtWestExit (more than a message)",
-      "person OBJ_EVENT_GFX_SILVER at 2,6 (NewBarkTown_EventScript_Silver)",
-      "trigger at 1,8 (NewBarkTown_EventScript_StopAtWestExit)",
-      "trigger at 1,9 (NewBarkTown_EventScript_StopAtWestExit)",
-      "warp at 6,7 to MAP_NEW_BARK_TOWN_ELMS_LAB",
-      "warp at 14,7 to MAP_NEW_BARK_TOWN_GOLDS_HOUSE_1F",
-      "warp at 6,15 to MAP_NEW_BARK_TOWN_NEIGHBORS_HOUSE",
-      "warp at 14,15 to MAP_NEW_BARK_TOWN_ELMS_HOUSE",
+      {
+        x = 2,
+        y = 6,
+        sprite = "TBD_SILVER",
+        facing = "right",
+        hideFlag = 771,
+        script = "NewBarkTown_EventScript_Silver",
+      },
     },
-    FR_ROUTE29 = {
-      "warp at 26,5 to MAP_ROUTE29_ROUTE46_GATE",
-      "warp at 27,5 to MAP_ROUTE29_ROUTE46_GATE",
-      "connection left to CHERRYGROVE_CITY",
+    FR_ROUTE29 = {},
+  },
+  triggers = {
+    FR_NEW_BARK_TOWN = {
+      {
+        x = 1,
+        y = 8,
+        var = 16524,
+        value = 1,
+        script = "NewBarkTown_EventScript_StopAtWestExit",
+      },
+      {
+        x = 1,
+        y = 9,
+        var = 16524,
+        value = 1,
+        script = "NewBarkTown_EventScript_StopAtWestExit",
+      },
     },
+    FR_ROUTE29 = {},
+  },
+  skipped = {
+    FR_NEW_BARK_TOWN = { "warp at 6,7 to MAP_NEW_BARK_TOWN_ELMS_LAB", "warp at 14,7 to MAP_NEW_BARK_TOWN_GOLDS_HOUSE_1F", "warp at 6,15 to MAP_NEW_BARK_TOWN_NEIGHBORS_HOUSE", "warp at 14,15 to MAP_NEW_BARK_TOWN_ELMS_HOUSE" },
+    FR_ROUTE29 = { "warp at 26,5 to MAP_ROUTE29_ROUTE46_GATE", "warp at 27,5 to MAP_ROUTE29_ROUTE46_GATE", "connection left to CHERRYGROVE_CITY" },
   },
 }

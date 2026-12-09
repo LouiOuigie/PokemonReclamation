@@ -152,6 +152,16 @@ return function(mod)
   end
   for key, line in pairs(Johto.text) do mod.content.text:register(key, line) end
   for key, rows in pairs(Johto.scripts) do mod.content.map_scripts:register(key, rows) end
+  -- Their songs, recorded from the ROM hack (recomp/export_music.py): a part
+  -- played once, then the loop.
+  for id, song in pairs({ FR_NEW_BARK_TOWN = "new_bark_town", FR_ROUTE29 = "route29" }) do
+    local key = "TBD_" .. song:upper()
+    mod.content.music:register(key, {
+      file = ("mods/pokemontbd/music/%s_intro.wav"):format(song),
+      loopFile = ("mods/pokemontbd/music/%s_loop.wav"):format(song),
+    })
+    mod.content.map_songs:register(id, key)
+  end
   out.Johto = Johto
 
   ---------------------------------------------------------------- Max, the trainer
@@ -172,9 +182,12 @@ return function(mod)
   })
 
   -- His overworld sprite (graphics/object_events/pics/people/executive_max.png,
-  -- rearranged by `recomp/clip.py max-sprite`).
+  -- rearranged by `recomp/clip.py sprites`).
   mod.content.sprites:register("TBD_EXECUTIVE_MAX", {
     image = "mods/pokemontbd/max_overworld.png", frames = 6, frameWidth = 16, frameHeight = 32,
+  })
+  mod.content.sprites:register("TBD_SILVER", {
+    image = "mods/pokemontbd/silver_overworld.png", frames = 6, frameWidth = 16, frameHeight = 32,
   })
 
   -- TrainerUsesStolenParty: Max fights with the Stolen Party itself.
@@ -456,7 +469,60 @@ return function(mod)
     end)
   end
 
+  ---------------------------------------------------------------- Johto's people and step triggers
+
+  -- From johto_maps.lua: people the mod puts on a map itself (a new sprite, a
+  -- script with staging) and the tiles that start a script when stepped on.
+  local Flags = require("src.core.game3.scripting.flags")
+  local Space = require("src.core.game3.scripting.space")
+  local function flagSet(id) return id ~= 0 and Flags.getFlag(Space.store, nil, id) == true end
+  local function var(id) return tonumber(Flags.getVar(Space.store, nil, id)) or 0 end
+  local actorOf = {} -- npc id -> actor, on the map the player is on
+
+  local function ensureActors()
+    local sess = session()
+    for _, actor in ipairs(sess and Johto.actors[sess.map] or {}) do
+      local hidden = flagSet(actor.hideFlag)
+      if not actor.npc and not hidden then
+        actor.npc = world:spawnNpc(sess.map, { x = actor.x, y = actor.y, facing = actor.facing, sprite = actor.sprite })
+        if actor.npc then actorOf[actor.npc] = actor end
+      elseif actor.npc and hidden and world:removeNpc(actor.npc) then
+        actorOf[actor.npc], actor.npc = nil, nil
+      end
+    end
+  end
+  local function forgetActors()
+    actorOf = {}
+    for _, actors in pairs(Johto.actors) do
+      for _, actor in ipairs(actors) do actor.npc = nil end
+    end
+  end
+
+  local stagedRunning = false
+  local function runStaged(label, npc)
+    if stagedRunning then return end
+    stagedRunning = true
+    local overworld = world:overworld()
+    overworld.talkNpc = npc -- lets "face_player" and "face" find the person spoken to
+    run(Theft.deepCopy(Johto.staged[label]), function()
+      overworld.talkNpc = nil
+      stagedRunning = false
+    end)
+  end
+
+  mod.events:on("world.stepped", function()
+    local sess = session()
+    local Player = require("src.core.game3.player")
+    for _, trigger in ipairs(sess and Johto.triggers[sess.map] or {}) do
+      if Player.cellX == trigger.x and Player.cellY == trigger.y and var(trigger.var) == trigger.value then
+        runStaged(trigger.script)
+      end
+    end
+  end)
+
   mod.hooks:wrap("world.talk", function(next, g, eo)
+    local actor = eo and (actorOf[eo.id] or actorOf[eo.publicId])
+    if actor then return runStaged(actor.script, eo) end
     if not (maxNpc and eo and (eo.id == maxNpc or eo.publicId == maxNpc)) then return next(g, eo) end
     local Player = require("src.core.game3.player")
     local dx, dy = Player.cellX - MAX_SPOT.x, Player.cellY - MAX_SPOT.y
@@ -485,11 +551,15 @@ return function(mod)
     end
   end
   out.ensureMax = ensureMax
-  mod.events:on("map.entered", function() maxNpc = nil end)
+  mod.events:on("map.entered", function()
+    maxNpc = nil
+    forgetActors()
+  end)
   mod.events:on("world.stepped", ensureMax)
   mod.hooks:wrap("input.step", function(next, g, dt)
     startWaiting()
     ensureMax()
+    ensureActors()
     return next(g, dt)
   end)
 

@@ -8,9 +8,11 @@ scripts.inc and text.inc and writes what the engine's `maps`, `text` and `map_sc
 registries take. Run it again whenever those files change. Plain Python, no packages.
 
 What is carried over: the block grid (metatile, collision, elevation), the border, people,
-signs, connections between exported maps, and scripts that only show a message (msgbox).
-What is not, and is listed in the output under `skipped`: warps to maps that are not exported,
-connections to maps that are not exported, and scripts that do more than show a message.
+signs, connections between exported maps, scripts that only show a message (as the engine's own
+script rows), and longer scripts made of the commands this file knows (as rows for the mod's
+script runner, with the people and step triggers that use them).
+What is not, and is listed in the output under `skipped`: warps and connections to maps that are
+not exported, and scripts with a command this file does not know.
 """
 import json
 import os
@@ -27,6 +29,8 @@ MAPS = {'NewBarkTown': 'FR_NEW_BARK_TOWN', 'Route29': 'FR_ROUTE29'}
 PAIRS = {('gTileset_General', 'gTileset_PalletTown'): ('pallet_outdoor', 'FR_PALLET_OUTDOOR')}
 DIRECTIONS = {'left': 'west', 'right': 'east', 'up': 'north', 'down': 'south'}
 MSGBOX_STD = {'MSGBOX_NPC': 2, 'MSGBOX_SIGN': 3, 'MSGBOX_DEFAULT': 4}
+# People the ROM hack added: graphics id -> the mod sprite `recomp/clip.py sprites` makes for it.
+NEW_SPRITES = {'OBJ_EVENT_GFX_SILVER': 'TBD_SILVER'}
 
 
 def read(path: str) -> str:
@@ -67,29 +71,60 @@ def texts(name: str) -> dict[str, str]:
     return out
 
 
-def scripts(name: str) -> tuple[dict[str, list], list[str]]:
-    """scripts.inc: the scripts that are one msgbox and `end`, as the engine's script rows."""
-    rows, skipped = {}, []
-    for label, body in re.findall(r'^(\w+)::\n((?:\t.*\n?)+)', read(f'data/maps/{name}/scripts.inc'), re.M):
-        lines = [line.strip() for line in body.splitlines() if line.strip() and not line.strip().startswith('@')]
-        if lines in (['.byte 0'], ['walk_right', 'step_end']):
-            continue  # an empty map-script table; a movement
+FACING = {'Common_Movement_FaceRight': 'right', 'Common_Movement_FaceLeft': 'left',
+          'Common_Movement_FaceUp': 'up', 'Common_Movement_FaceDown': 'down'}
+# Commands the mod's script runner does by itself (it locks the world and closes its text).
+IMPLIED = {'lock', 'lockall', 'release', 'releaseall', 'end', 'closemessage', 'waitmovement', 'textcolor'}
+
+
+def scripts(name: str) -> tuple[dict[str, list], dict[str, list], list[str]]:
+    """scripts.inc, in two kinds. A script that is one msgbox and `end` becomes the engine's own
+    script rows (`native`). A longer one becomes rows for the mod's script runner (`staged`), when
+    every command in it is known here; otherwise it is reported as skipped."""
+    blocks = {label: [line.strip() for line in body.splitlines() if line.strip() and not line.strip().startswith('@')]
+              for label, body in re.findall(r'^(\w+)::\n((?:\t.*\n?)+)', read(f'data/maps/{name}/scripts.inc'), re.M)}
+    movements = {label: [line.removeprefix('walk_') for line in lines[:-1]]
+                 for label, lines in blocks.items() if lines[-1] == 'step_end'}
+    native, staged, skipped = {}, {}, []
+    for label, lines in blocks.items():
+        if lines == ['.byte 0'] or label in movements:
+            continue
         match = re.fullmatch(r'msgbox (\w+), (MSGBOX_\w+)', lines[0])
         if len(lines) == 2 and match and lines[1] == 'end':
-            rows[label] = [{'op': 'loadword', 'dest': 0, 'value': match[1]},
-                           {'op': 'callstd', 'std': MSGBOX_STD[match[2]]}, {'op': 'end'}]
-        else:
-            skipped.append(f'script {label} (more than a message)')
-    return rows, skipped
+            native[label] = [{'op': 'loadword', 'dest': 0, 'value': match[1]},
+                             {'op': 'callstd', 'std': MSGBOX_STD[match[2]]}, {'op': 'end'}]
+            continue
+        rows = []
+        for line in lines:
+            command, _, rest = line.partition(' ')
+            args = [a.strip() for a in rest.split(',')] if rest else []
+            if command in IMPLIED:
+                continue
+            if command == 'msgbox' and len(args) == 1:
+                rows.append(['show_text', args[0]])
+            elif command == 'faceplayer':
+                rows.append(['face_player'])
+            elif command == 'applymovement' and args[0] == 'VAR_LAST_TALKED' and args[1] in FACING:
+                rows.append(['face', FACING[args[1]]])
+            elif command == 'applymovement' and args[0] == 'LOCALID_PLAYER' and args[1] in movements:
+                rows += [['move_player', direction, 1] for direction in movements[args[1]]]
+            else:
+                rows = None
+                skipped.append(f'script {label} (command not known to the exporter: {line})')
+                break
+        if rows:
+            staged[label] = rows
+    return native, staged, skipped
 
 
-def export(name: str, layouts: dict) -> tuple[dict, dict, dict, list[str]]:
+def export(name: str, layouts: dict) -> tuple:
     info = json.loads(read(f'data/maps/{name}/map.json'))
     layout = layouts[info['layout']]
     pair, tileset = PAIRS[(layout['primary_tileset'], layout['secondary_tileset'])]
     blocks = words(layout['blockdata_filepath'])
     assert len(blocks) == layout['width'] * layout['height'], name
-    text, (rows, skipped) = texts(name), scripts(name)
+    text, (rows, staged, skipped) = texts(name), scripts(name)
+    actors, triggers = [], []
 
     record = {
         'name': name, 'width': layout['width'], 'height': layout['height'], 'pair': pair, 'tileset': tileset,
@@ -102,9 +137,14 @@ def export(name: str, layouts: dict) -> tuple[dict, dict, dict, list[str]]:
         'objects': [], 'bgEvents': [], 'coordEvents': [], 'warps': [], 'connections': [],
     }
     for i, o in enumerate(info['object_events'], 1):
-        if o['graphics_id'] not in CONSTANTS or o['script'] not in rows:
-            skipped.append(f'person {o["graphics_id"]} at {o["x"]},{o["y"]} ({o["script"]})')
+        if o['script'] in staged or o['graphics_id'] in NEW_SPRITES:
+            # A person the mod puts on the map itself: a new sprite, or a script with staging.
+            assert o['script'] in staged and o['graphics_id'] in NEW_SPRITES, o
+            actors.append({'x': o['x'], 'y': o['y'], 'sprite': NEW_SPRITES[o['graphics_id']],
+                           'facing': o['movement_type'].removeprefix('MOVEMENT_TYPE_FACE_').lower(),
+                           'hideFlag': constant(o['flag']), 'script': o['script']})
             continue
+        assert o['script'] in rows, o
         record['objects'].append({
             'index': i, 'localId': i, 'kind': 0, 'x': o['x'], 'y': o['y'], 'elevation': o['elevation'],
             'graphicsId': constant(o['graphics_id']), 'graphics': constant(o['graphics_id']),
@@ -118,7 +158,9 @@ def export(name: str, layouts: dict) -> tuple[dict, dict, dict, list[str]]:
         record['bgEvents'].append({'type': 'sign', 'kind': 0, 'x': b['x'], 'y': b['y'],
                                    'elevation': b['elevation'], 'scriptKey': b['script']})
     for c in info.get('coord_events', []):
-        skipped.append(f'trigger at {c["x"]},{c["y"]} ({c["script"]})')
+        assert c['script'] in staged, c
+        triggers.append({'x': c['x'], 'y': c['y'], 'var': constant(c['var']), 'value': constant(c['var_value']),
+                         'script': c['script']})
     for w in info['warp_events']:
         skipped.append(f'warp at {w["x"]},{w["y"]} to {w["dest_map"]}')
     for c in info.get('connections') or []:
@@ -128,7 +170,7 @@ def export(name: str, layouts: dict) -> tuple[dict, dict, dict, list[str]]:
             record['connections'].append({'dir': DIRECTIONS[c['direction']], 'offset': c['offset'], 'map': target})
         else:
             skipped.append(f'connection {c["direction"]} to {other}')
-    return record, text, rows, skipped
+    return record, text, rows, staged, actors, triggers, skipped
 
 
 def lua_key(key: str) -> str:
@@ -143,6 +185,8 @@ def lua(value, indent: int = 0) -> str:
     if isinstance(value, list):
         if not value:
             return '{}'
+        if all(isinstance(item, (int, str)) for item in value) and any(isinstance(item, str) for item in value):
+            return '{ ' + ', '.join(lua(item) for item in value) + ' }'  # one script row
         if all(isinstance(item, int) for item in value):  # block grids: 16 to a line
             chunks = [', '.join(map(str, value[i:i + 16])) for i in range(0, len(value), 16)]
             return '{ ' + chunks[0] + ' }' if len(chunks) <= 1 else '{\n' + ''.join(f'{pad}  {c},\n' for c in chunks) + pad + '}'
@@ -154,12 +198,15 @@ def lua(value, indent: int = 0) -> str:
 
 def main() -> None:
     layouts = {entry['id']: entry for entry in json.loads(read('data/layouts/layouts.json'))['layouts'] if entry}
-    out = {'maps': {}, 'text': {}, 'scripts': {}, 'skipped': {}}
+    out = {'maps': {}, 'text': {}, 'scripts': {}, 'staged': {}, 'actors': {}, 'triggers': {}, 'skipped': {}}
     for name, map_id in MAPS.items():
-        record, text, rows, skipped = export(name, layouts)
+        record, text, rows, staged, actors, triggers, skipped = export(name, layouts)
         out['maps'][map_id] = record
         out['text'] |= text
         out['scripts'] |= rows
+        out['staged'] |= staged
+        out['actors'][map_id] = actors
+        out['triggers'][map_id] = triggers
         out['skipped'][map_id] = skipped
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('-- Written by recomp/export_maps.py from pokeTBD/. Do not edit: change the ROM hack and export again.\n')

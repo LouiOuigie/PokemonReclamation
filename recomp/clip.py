@@ -7,7 +7,7 @@
 
     recomp/clip.py sheet DIR [OUT.png]     the numbered screenshots of DIR in one picture
     recomp/clip.py clip FRAMES_DIR OUT     the frames a driver recorded -> OUT.mp4 and OUT.gif
-    recomp/clip.py max-sprite              recomp/mod/max_overworld.png from the ROM hack's sheet
+    recomp/clip.py sprites                 recomp/mod/*_overworld.png from the ROM hack's sheets
 
 A driver's screenshot is the whole 1024x768 window; the game is the 240x160 picture
 drawn at 4x in its middle. The MP4 is encoded by tools/tbd-mp4.swift, as the ROM's clips are
@@ -65,23 +65,28 @@ def clip(frames_dir: str, out: str) -> None:
     print(out + '.mp4', out + '.gif', f'{len(frames) / 30:.0f} s')
 
 
-def max_sprite() -> None:
-    """The ROM hack's Executive Max overworld sheet (9 frames of 16x32 side by side, colour 0 the
-    background) as the mod sprite sheet the engine reads: one column of frames in the order
-    down, up, left, then one walking frame of each, with a transparent background."""
-    src = Image.open(os.path.join(ROOT, 'pokeTBD/graphics/object_events/pics/people/executive_max.png'))
-    rgba = src.convert('RGBA')
-    pixels, indexed = rgba.load(), src.load()
-    for y in range(src.height):
-        for x in range(src.width):
-            if indexed[x, y] == 0:
-                pixels[x, y] = (0, 0, 0, 0)
-    out = Image.new('RGBA', (16, 32 * 6))
-    for row, frame in enumerate([0, 1, 2, 3, 5, 7]):  # FireRed order: 3 standing, then two walking frames each
-        out.paste(rgba.crop((frame * 16, 0, frame * 16 + 16, 32)), (0, row * 32))
-    path = os.path.join(ROOT, 'recomp/mod/max_overworld.png')
-    out.save(path)
-    print(path)
+# Mod sprite sheets made from the ROM hack's overworld sheets.
+SPRITES = {'max_overworld': 'executive_max', 'silver_overworld': 'silver'}
+
+
+def sprites() -> None:
+    """A ROM hack overworld sheet (9 frames of 16x32 side by side, colour 0 the background) as the
+    mod sprite sheet the engine reads: one column of frames in the order down, up, left, then one
+    walking frame of each, with a transparent background."""
+    for out_name, source in SPRITES.items():
+        src = Image.open(os.path.join(ROOT, f'pokeTBD/graphics/object_events/pics/people/{source}.png'))
+        rgba = src.convert('RGBA')
+        pixels, indexed = rgba.load(), src.load()
+        for y in range(src.height):
+            for x in range(src.width):
+                if indexed[x, y] == 0:
+                    pixels[x, y] = (0, 0, 0, 0)
+        out = Image.new('RGBA', (16, 32 * 6))
+        for row, frame in enumerate([0, 1, 2, 3, 5, 7]):  # FireRed order: 3 standing, then two walking frames each
+            out.paste(rgba.crop((frame * 16, 0, frame * 16 + 16, 32)), (0, row * 32))
+        path = os.path.join(ROOT, f'recomp/mod/{out_name}.png')
+        out.save(path)
+        print(path)
 
 
 if __name__ == '__main__':
@@ -90,7 +95,7 @@ if __name__ == '__main__':
         sheet(args[0], args[1] if len(args) > 1 else os.path.join(args[0], 'sheet.png'))
     elif command == 'clip':
         clip(args[0], args[1])
-    elif command == 'max-sprite':
-        max_sprite()
+    elif command == 'sprites':
+        sprites()
     else:
         sys.exit(__doc__)
