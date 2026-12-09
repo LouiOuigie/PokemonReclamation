@@ -261,6 +261,45 @@ PROFILES = {
                   }},
         },
     },
+    # Route 26 (the road to the League: Routes 26 and 27), a march like Route 36:
+    # the same band on voicegroup152, with drum kit 4's own instruments.
+    "firered-route26": {
+        "midi_cfg": "-E -R50 -G152 -V086",
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [56]},
+        "channels": {
+            "1": {"name": "Strings", "volume": 56, "pan": -24,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"fade_negative": True, "program": 48, "level_add": 5},
+                      {"program": 48},
+                  ]},
+            "2": {"name": "Trumpet", "volume": 96, "pan": 8,
+                  "velocity": {"base": 52, "per": 4},
+                  "program": 56},
+            "3": {"name": "Square bass", "volume": 80, "pan": 0,
+                  "velocity": {"base": 110, "per": 0},
+                  "program": 81},
+            # Snare9/10/11 are one hiss at volume 9 / 7 / 6: the orchestra snare
+            # (kit key 40, what Route 24 uses) at three velocities, well under
+            # Route 24's track volume of 119.  HiHat3 (vol 10 fade 2, freq $11 =
+            # 131072 Hz clock = gNoiseTable $02 = key 78) stays on the noise voice.
+            "4": {"name": "Snare + noise hat", "volume": 80, "pan": 0,
+                  "drums": {
+                      "Snare9": {"program": 0, "key": 40, "velocity": 96, "gate": 12},
+                      "Snare10": {"program": 0, "key": 40, "velocity": 72, "gate": 12},
+                      "Snare11": {"program": 0, "key": 40, "velocity": 56, "gate": 12},
+                      "HiHat3": {"program": 126, "key": 78, "velocity": 84, "gate": 12},
+                      # kit 4: Snare13 (soft) and Snare14 are the march's snare here, not
+                      # the noise tick other songs use them for; Drum33 the accent
+                      "Snare13": {"program": 0, "key": 40, "velocity": 60, "gate": 12},
+                      "Snare14": {"program": 0, "key": 40, "velocity": 84, "gate": 12},
+                      "Drum33": {"program": 0, "key": 40, "velocity": 104, "gate": 12},
+                      "Crash1": {"program": 0, "key": 49, "velocity": 64, "gate": 48},
+                  }},
+        },
+    },
     # Johto gym leader battle on voicegroup155 (mus_vs_gym_leader's): horn /
     # organ lead, EP / strings harmony, PSG square bass.  The Crystal song has
     # three channels and no noise channel, so there is no percussion track.

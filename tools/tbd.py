@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, reclamation ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -93,7 +93,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -836,6 +836,9 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
+    ('Route27', r'cut tree at \(\d+, 25\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
+    ('Route26', r'cut tree at \(\d+, 115\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
+    ('Route27', r'at \((58, 13|60, 12)\) cannot be reached', "behind Crystal's whirlpool (66,14), which HM09 calms: JOSE and TM22"),
     ('Route45', r'from left edge \(MAP_ROUTE46\) no other exit', "Crystal's layout: the mountain road is one-way, down the ledges; from Route 46 only Route 45's foot is reached"),
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
@@ -2518,6 +2521,9 @@ LEVEL_BONUS = {
     "MAP_ROUTE44": 23,
     "MAP_BLACKTHORN_CITY": 23,
     "MAP_ROUTE45": 23,
+    "MAP_ROUTE27": 18,
+    "MAP_ROUTE26": 18,
+    "MAP_TOHJO_FALLS": 26,
     "MAP_DRAGONS_DEN_1F": 23,
     "MAP_DRAGONS_DEN_B1F": 23,
     "MAP_ICE_PATH_1F": 24,
@@ -2537,7 +2543,8 @@ LEVEL_BONUS = {
 
 # Highest fishing level on these maps: Crystal's Super Rod levels plus the bonus run far above the
 # map's other wild Pokémon (the project owner's choice, 2026-12-07).
-FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48}
+FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
+               "MAP_ROUTE27": 48, "MAP_ROUTE26": 48, "MAP_TOHJO_FALLS": 48}
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
 # project owner decided for these; the others average all three games and times of day.
@@ -2564,7 +2571,9 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
         sources = sources[:1]
     tables = []
     for repo, defines in sources:
-        t = wild_table("grass", 21, os.path.join(ROOT, repo, "data/wild/johto_grass.asm"), defines, gsc_map)
+        # Routes 26 and 27 and Tohjo Falls are in Crystal's Kanto files
+        t = wild_table("grass", 21, os.path.join(ROOT, repo, "data/wild/johto_grass.asm"), defines, gsc_map) or \
+            wild_table("grass", 21, os.path.join(ROOT, repo, "data/wild/kanto_grass.asm"), defines, gsc_map)
         if t:
             percent, mons = t
             times = [mons[0:7], mons[7:14], mons[14:21]]
@@ -2572,7 +2581,8 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
                 times = times[:2]  # morning and day
             tables.append((percent, times))
     bonus = LEVEL_BONUS.get(fr_map, 0)  # steeper level curve, see docs/adr/0004
-    water = wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map)
+    water = wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map) or \
+        wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/kanto_water.asm"), {"_CRYSTAL"}, gsc_map)
     fishing = fishing_mons(gsc_map, bonus)
     if fishing and fr_map in FISHING_CAP:
         cap = FISHING_CAP[fr_map]
@@ -3105,6 +3115,9 @@ GENERATORS = {
     'route44': 'mahogany',
     'route45': 'route45',
     'route46': 'route45',
+    'route27': 'route27',
+    'route26': 'route27',
+    'tohjo_falls': 'route27',
     'blackthorn': 'blackthorn',
     'blackthorn_gym_tiles': 'blackthorn',
     'blackthorn_gym': 'blackthorn',

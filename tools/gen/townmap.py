@@ -52,6 +52,10 @@ def crystal_cells() -> list[list[str]]:
 # names itself on entering (its x, y in region_map_sections.json are the Burned Tower's). The
 # Dragon's Den shares the Ice Path's cell the same way.
 SHARES_A_CELL = {'MAPSEC_TIN_TOWER', 'MAPSEC_DRAGONS_DEN'}
+# Crystal counts the road east of New Bark Town as Kanto, so its Johto landmarks leave it out. Its
+# one cell on Johto's map (the road running off the east edge) is Route 27; Tohjo Falls and
+# Route 26, further along it, only name themselves on entering (their x, y are Route 27's).
+EAST_ROAD = ('MAPSEC_ROUTE_27', 18, 12)
 
 def landmarks() -> list[tuple[str, int, int]]:
     """(MAPSEC_ name, Crystal cell x, y) for every Johto landmark."""
@@ -61,6 +65,7 @@ def landmarks() -> list[tuple[str, int, int]]:
         if name in ('Special', 'FastShip') or int(y) < 0:
             continue
         if name == 'PalletTown':             # Kanto's landmarks follow; Johto's end here
+            out.append(EAST_ROAD)
             break
         out.append(('MAPSEC_' + re.sub(r'(?<!^)(?=[A-Z])|(?<=[a-z])(?=\d)', '_', name).upper(), int(x) // 8, int(y) // 8))
     return out

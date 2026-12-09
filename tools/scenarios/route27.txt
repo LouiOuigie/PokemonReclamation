@@ -1,0 +1,170 @@
+# Routes 27 and 26 and Tohjo Falls from the ROUTE 27 scenario (Clair beaten, eight badges, POLIWRATH
+# with SURF, WATERFALL and WHIRLPOOL, New Bark Town beside the pond): surf east onto Route 27, land
+# where the fisherman says this is KANTO, into Tohjo Falls, up one waterfall and down the other, out
+# of the east mouth, MEGAN's battle; then the Sandstorm house, the seam onto Route 26, the heal house,
+# the note in the Siblings' house and the League gate's shut door.
+# tools/tbd.py build-playtest route27, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/route27.txt --no-save --sheet --video
+# Expect: the start at NewBarkTown (19,9); Route27 (0,8) after six tiles east; VAR_MAP_SCENE_ROUTE27 1
+# after the fisherman; TohjoFalls (13,15) -> (9,7) above the west fall -> (20,10) below the east one ->
+# Route27 (36,6); TRAINER_COOLTRAINER_MEGAN True; FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE True (the
+# scenario's TYPHLOSION has full friendship); Route26 (0,100) from Route27 (79,10); the heal house's
+# teacher heals; the table's note; the gate door's "locked tight".
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+state
+shot
+clip
+# SURF from the pond's west bank
+press RIGHT 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+walk down 1
+walk right 6
+state
+shot
+walk right 18
+shot
+# ashore at (18,10); the first step from there brings the fisherman
+walk down 2
+walk down 1
+frames 200
+shot
+mash B 12 90
+frames 60
+var VAR_MAP_SCENE_ROUTE27
+walk up 1
+walk right 8
+walk up 4
+shot
+walk up 1
+frames 120
+state
+shot
+# Tohjo Falls: SURF, then WATERFALL up the west fall
+walk left 2
+press LEFT 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+walk up 3
+frames 30
+press A 4 20
+frames 240
+shot
+press A 4 10
+frames 180
+shot
+press A 4 10
+frames 300
+state
+shot
+# across the top pool and down the east fall
+walk up 2
+walk right 11
+shot
+walk down 1
+frames 300
+state
+shot
+walk down 4
+walk right 2
+walk right 3
+walk down 1
+shot
+walk down 1
+frames 120
+state
+shot
+# MEGAN, beside the east mouth
+walk down 1
+frames 120
+win
+frames 120
+mash B 6 60
+clip end
+state
+flag TRAINER_COOLTRAINER_MEGAN
+# the Sandstorm house, west of the mouth: TM37 for a trusting lead POKeMON
+walk down 2
+walk left 4
+shot
+walk up 1
+frames 120
+state
+shot
+walk up 3
+walk left 1
+press A 4 60
+mash B 12 90
+shot
+mash B 18 90
+frames 60
+flag FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE
+shot
+walk down 3
+walk down 1
+frames 120
+state
+# the seam onto Route 26
+warp Route27 76 10
+frames 30
+shot
+walk right 4
+state
+shot
+walk right 4
+shot
+# the heal house
+warp Route26 15 58
+frames 30
+shot
+walk up 1
+frames 120
+state
+walk up 4
+walk left 1
+press A 4 60
+shot
+mash B 10 90
+frames 240
+shot
+# the Day-of-the-Week Siblings' house: the note on the table
+warp Route26 5 72
+frames 30
+shot
+walk up 1
+frames 120
+state
+walk up 1
+walk right 2
+press UP 2 10
+press A 4 90
+shot
+press A 4 60
+mash B 8 90
+shot
+press A 4 60
+mash B 16 90
+frames 60
+# the League gate: shut until Victory Road is built
+warp Route26 7 6
+frames 30
+press UP 2 10
+press A 4 120
+shot
+press B 4 60
+press B 4 60
+shot
+state

@@ -74,9 +74,9 @@ def crystal_rocks(cmap: str, w: int) -> set[tuple[int, int]]:
     return out
 
 
-def reachable(coll: dict[tuple[int, int], str], starts: list[tuple[int, int]]) -> set[tuple[int, int]]:
+def reachable(coll: dict[tuple[int, int], str], starts: list[tuple[int, int]], climb: bool = False) -> set[tuple[int, int]]:
     """Cells a player reaches from STARTS under Crystal's rules (walls, UP_WALL edges, ledges
-    hopped one way, waterfalls ridden down only, surfing allowed)."""
+    hopped one way, waterfalls ridden down only unless CLIMB (HM07), surfing allowed)."""
     def step(p: tuple[int, int], d: tuple[int, int]) -> tuple[int, int] | None:
         q = (p[0] + d[0], p[1] + d[1])
         if d in HOPS.get(coll[p], ()):
@@ -85,7 +85,7 @@ def reachable(coll: dict[tuple[int, int], str], starts: list[tuple[int, int]]) -
             return None
         if d == S and coll[q] == 'UP_WALL' or d == N and coll[p] == 'UP_WALL':
             return None
-        if d == N and coll[q] == 'WATERFALL':
+        if d == N and coll[q] == 'WATERFALL' and not climb:
             return None
         return q
     seen, todo = set(starts), list(starts)
@@ -104,13 +104,15 @@ def union_cave_floor(layout: str) -> tuple[list[list[int]], set[tuple[int, int]]
 
 
 def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[tuple[int, int]],
-               remap: dict[str, str] | None = None, pad: int = 0) -> tuple[list[list[int]], set[tuple[int, int]]]:
+               remap: dict[str, str] | None = None, pad: int = 0, climb: bool = False
+               ) -> tuple[list[list[int]], set[tuple[int, int]]]:
     """The block grid of one cave floor, and the cells a player can stand on or surf. DOWNS and UPS
     say which of Crystal's ladder warps lead down and up (they look different in FireRed). REMAP
     turns other collision kinds into cave ones, for a cave Crystal draws with an outdoor tileset
     (the Dragon's Den's B1F); its round rocks are then not read. PAD adds that many cells of rock
     around Crystal's map, so floor that runs to Crystal's edge gets a rim like any other; the grid
-    and the cells returned are then PAD further right and down than Crystal's coordinates."""
+    and the cells returned are then PAD further right and down than Crystal's coordinates. CLIMB: the
+    player has HM07, so what lies above a waterfall is reached (Tohjo Falls)."""
     coll, ts = crystal_collision(cmap)
     coll = {p: (remap or {}).get(c, c) for p, c in coll.items()}
     assert ts in ('CAVE', 'DARK_CAVE', 'ICE_PATH') or remap, ts
@@ -120,7 +122,7 @@ def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[t
     coll = {(x, y): 'WALL' for x in range(w) for y in range(h)} | {(x + pad, y + pad): c for (x, y), c in coll.items()}
     downs, ups = shift(downs), shift(ups)
     warps = shift(crystal_warps(cmap))
-    reach = reachable(coll, warps)
+    reach = reachable(coll, warps, climb)
     falls = {p for p in reach if coll[p] == 'WATERFALL'}
     water = {p for p in reach if coll[p] == 'WATER'} | falls
     floor = reach - water
