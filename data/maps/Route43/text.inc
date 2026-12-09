@@ -24,7 +24,7 @@ Route43_Text_BrentPostBattle::
 
 Route43_Text_RonIntro::
     .string "Would you get this?\p"
-    .string "Some {RIVAL} guy made fun of my\n"
+    .string "Some SILVER guy made fun of my\n"
     .string "POKéMON!\p"
     .string "Darn it! My POKéMON's great!$"
 

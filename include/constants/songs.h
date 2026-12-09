@@ -375,6 +375,7 @@
 #define MUS_BURNED_TOWER           367 // Crystal: Burned Tower, FireRed instruments
 #define MUS_DANCING_HALL           368 // Crystal: Dancing Hall (Kimono Girls), FireRed instruments
 #define MUS_LIGHTHOUSE             369 // Crystal: Olivine Lighthouse, FireRed instruments
+#define MUS_ROUTE26                370 // Crystal: Routes 26 and 27, FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

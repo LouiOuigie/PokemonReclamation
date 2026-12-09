@@ -67,6 +67,7 @@ static const u8 sText_ScenarioTinTower[] = _("TIN TOWER");
 static const u8 sText_ScenarioIcePath[] = _("ICE PATH");
 static const u8 sText_ScenarioBlackthorn[] = _("BLACKTHORN CITY");
 static const u8 sText_ScenarioRoute45[] = _("ROUTE 45");
+static const u8 sText_ScenarioRoute27[] = _("ROUTE 27");
 static const u8 sText_ScenarioReclamation[] = _("RECLAMATION");
 
 static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
@@ -90,6 +91,7 @@ static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioIcePath, DEBUG_SCENARIO_ICE_PATH},
     {sText_ScenarioBlackthorn, DEBUG_SCENARIO_BLACKTHORN},
     {sText_ScenarioRoute45, DEBUG_SCENARIO_ROUTE_45},
+    {sText_ScenarioRoute27, DEBUG_SCENARIO_ROUTE_27},
     {sText_ScenarioReclamation, DEBUG_SCENARIO_RECLAMATION},
 };
 

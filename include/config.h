@@ -93,6 +93,14 @@
 // (RISINGBADGE, TM02); start at Blackthorn's south edge, where Route 45 begins.
 //#define DEBUG_START_AT_ROUTE_45
 
+// DEBUG_START_AT_ROUTE_27: as DEBUG_START_AT_ROUTE_45, the team two levels higher and POLIWRATH
+// knowing WATERFALL; start in New Bark Town beside the pond that leads east onto Route 27.
+//#define DEBUG_START_AT_ROUTE_27
+
+#ifdef DEBUG_START_AT_ROUTE_27
+#define DEBUG_START_AT_ROUTE_45 // the same story state; new_game.c changes the levels and the place
+#endif
+
 #ifdef DEBUG_START_AT_ROUTE_45
 #define DEBUG_START_AT_BLACKTHORN // the same team and story state; new_game.c adds Clair and the place
 #endif

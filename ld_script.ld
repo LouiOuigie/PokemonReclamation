@@ -994,6 +994,7 @@ SECTIONS {
         sound/songs/midi/mus_burned_tower.o(.rodata);
         sound/songs/midi/mus_dancing_hall.o(.rodata);
         sound/songs/midi/mus_lighthouse.o(.rodata);
+        sound/songs/midi/mus_route26.o(.rodata);
     } > ROM =0
 
     lib_rodata :

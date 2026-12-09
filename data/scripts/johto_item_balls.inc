@@ -362,3 +362,19 @@ Route45MaxPotion_EventScript_Item::
 Route46XSpeed_EventScript_Item::
 	finditem ITEM_X_SPEED
 	end
+
+Route27Tm22_EventScript_Item::
+	finditem ITEM_TM22
+	end
+
+Route27RareCandy_EventScript_Item::
+	finditem ITEM_RARE_CANDY
+	end
+
+Route26MaxElixir_EventScript_Item::
+	finditem ITEM_MAX_ELIXIR
+	end
+
+TohjoFallsMoonStone_EventScript_Item::
+	finditem ITEM_MOON_STONE
+	end

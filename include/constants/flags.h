@@ -326,11 +326,11 @@
 #define FLAG_ITEM_ROUTE45_ELIXIR 0x133 // PokemonTBD
 #define FLAG_ITEM_ROUTE45_MAX_POTION 0x134 // PokemonTBD
 #define FLAG_ITEM_ROUTE46_X_SPEED 0x135 // PokemonTBD
-#define FLAG_0x136               0x136
-#define FLAG_0x137               0x137
-#define FLAG_0x138               0x138
-#define FLAG_0x139               0x139
-#define FLAG_0x13A               0x13A
+#define FLAG_ITEM_ROUTE27_TM22 0x136 // PokemonTBD
+#define FLAG_ITEM_ROUTE27_RARE_CANDY 0x137 // PokemonTBD
+#define FLAG_ITEM_ROUTE26_MAX_ELIXIR 0x138 // PokemonTBD
+#define FLAG_ITEM_TOHJOFALLS_MOON_STONE 0x139 // PokemonTBD
+#define FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE 0x13A // PokemonTBD
 #define FLAG_0x13B               0x13B
 #define FLAG_0x13C               0x13C
 #define FLAG_0x13D               0x13D

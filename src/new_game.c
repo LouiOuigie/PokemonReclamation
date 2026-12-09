@@ -313,6 +313,7 @@ enum DebugJohtoStart
     DEBUG_JOHTO_ICE_PATH,
     DEBUG_JOHTO_BLACKTHORN,
     DEBUG_JOHTO_ROUTE_45,
+    DEBUG_JOHTO_ROUTE_27,
 };
 
 static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
@@ -322,6 +323,7 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
 
     switch (start)
     {
+    case DEBUG_JOHTO_ROUTE_27:
     case DEBUG_JOHTO_ROUTE_45:
     case DEBUG_JOHTO_BLACKTHORN:
     case DEBUG_JOHTO_ICE_PATH:
@@ -330,10 +332,16 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
     case DEBUG_JOHTO_RADIO_TOWER:
         // As after Pryce: about the Radio Tower's Rockets (Crystal +16, 37-43), its executives (44-48)
         // and Silver (44-47). TYPHLOSION cuts, POLIWRATH surfs. Blackthorn's team is four levels higher:
-        // after Route 44 (46-50) and the Ice Path, ready for Clair (50-53).
-        bonus = (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
+        // after Route 44 (46-50) and the Ice Path, ready for Clair (50-53). Route 27's is six higher:
+        // after Clair, for the road to the League (49-55), and POLIWRATH climbs waterfalls.
+        bonus = (start >= DEBUG_JOHTO_ROUTE_27) ? 6 : (start >= DEBUG_JOHTO_BLACKTHORN) ? 4 : 0;
         CreateMon(&mon, SPECIES_TYPHLOSION, 49 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_CUT, 3);
+        if (start >= DEBUG_JOHTO_ROUTE_27)
+        {
+            u8 friendship = MAX_FRIENDSHIP;    // the Sandstorm house on Route 27 gives its TM for a trusting lead
+            SetMonData(&mon, MON_DATA_FRIENDSHIP, &friendship);
+        }
         GiveMonToPlayer(&mon);
         CreateMon(&mon, SPECIES_PIDGEOT, 47 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_FLY, 3); // HM02 is Chuck's wife's
@@ -345,6 +353,8 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
         SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
         if (start >= DEBUG_JOHTO_WHIRL_ISLANDS)
             SetMonMoveSlot(&mon, MOVE_WHIRLPOOL, 1);
+        if (start >= DEBUG_JOHTO_ROUTE_27)
+            SetMonMoveSlot(&mon, MOVE_WATERFALL, 0);
         GiveMonToPlayer(&mon);
         CreateMon(&mon, SPECIES_PILOSWINE, 46 + bonus, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         if (start >= DEBUG_JOHTO_ICE_PATH)
@@ -710,6 +720,7 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
         [DEBUG_JOHTO_ICE_PATH] = { MAP_MAHOGANY_TOWN, 18, 8, HEAL_LOCATION_MAHOGANY_TOWN },
         [DEBUG_JOHTO_BLACKTHORN] = { MAP_BLACKTHORN_CITY, 21, 30, HEAL_LOCATION_BLACKTHORN_CITY },
         [DEBUG_JOHTO_ROUTE_45] = { MAP_BLACKTHORN_CITY, 10, 33, HEAL_LOCATION_BLACKTHORN_CITY },
+        [DEBUG_JOHTO_ROUTE_27] = { MAP_NEW_BARK_TOWN, 19, 9, HEAL_LOCATION_NEW_BARK_TOWN },
     };
     u16 map = sStarts[start].map;
 
@@ -770,7 +781,9 @@ static void DebugResetScenarioData(void)
 // so the latest is tested first.
 static enum DebugScenario DebugDefaultScenario(void)
 {
-#if defined(DEBUG_START_AT_ROUTE_45)
+#if defined(DEBUG_START_AT_ROUTE_27)
+    return DEBUG_SCENARIO_ROUTE_27;
+#elif defined(DEBUG_START_AT_ROUTE_45)
     return DEBUG_SCENARIO_ROUTE_45;
 #elif defined(DEBUG_START_AT_BLACKTHORN)
     return DEBUG_SCENARIO_BLACKTHORN;
@@ -836,6 +849,7 @@ static void DebugSetUpStart(void)
         [DEBUG_SCENARIO_ICE_PATH] = DEBUG_JOHTO_ICE_PATH,
         [DEBUG_SCENARIO_BLACKTHORN] = DEBUG_JOHTO_BLACKTHORN,
         [DEBUG_SCENARIO_ROUTE_45] = DEBUG_JOHTO_ROUTE_45,
+        [DEBUG_SCENARIO_ROUTE_27] = DEBUG_JOHTO_ROUTE_27,
     };
     enum DebugScenario scenario = sNextScenario;
 
