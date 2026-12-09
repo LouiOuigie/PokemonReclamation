@@ -4,7 +4,7 @@ import json, os, struct
 from collections.abc import Sequence
 from gen.cianwood import sea_plan, surf_reach
 from gen.common import SOLID, TREE_BORDER, WALK, WATER, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, write_layout_bins
-from gen.mahogany import ICE_PATH_MOUND, no_single_ledges
+from gen.mahogany import ICE_PATH_MOUND, gate_ns, no_single_ledges
 from gen.olivine import SeaMap, house4, house4_shut
 from gen.route45 import item, obj, sign, write_map
 from gen.unioncave import ROCK_TOP, cave_floor
@@ -22,7 +22,9 @@ from tbd import GAME
 # rows tall where Crystal's are two: each stands on Crystal's door, covering the two rows above.
 # The Day-of-the-Week Siblings' house would shut the grass path beside it, so the path runs round
 # through two tree blocks (R26_OPENED). Crystal's fruit tree on Route 26 is under the heal house.
-# The League's gate (Victory Road is not built) is a shut house on Crystal's door.
+# The League's reception gate is FireRed's north-south gate building (`mahogany.gate_ns`, 6x8)
+# against the top edge: its door (7,6) (8,6) is a row below Crystal's (7,5), and Crystal's sign
+# (8,6), which would be under it, stands at (10,8). Inside is VictoryRoadGate (gen/victoryroad.py).
 # Beyond the maps' edges are trees (the border), but Crystal's sea runs off Route 27's bottom edge
 # and Route 26's bottom and east edges. Each map is therefore bigger than Crystal's by SEA_PAD cells
 # of that sea (rows below both, columns east of Route 26; trees where the edge has trees), further
@@ -33,8 +35,8 @@ R27_CAVES = [(26, 5), (36, 5)]                # Tohjo Falls' west and east mouth
 R27_HOUSE = (31, 4)                           # door (32,7): a cell west of Crystal's, clear of the east mound
 R27_AT_NEW_BARK = 2                           # New Bark's y of Route 27's y 0
 R26_AT_R27 = 90                               # Crystal's connection: 45 blocks down Route 26
-R26_SIGNS = [(8, 6), (7, 5)]                  # Crystal's sign, and the shut gate's door
-R26_GATE = (6, 2)                             # door (7,5)
+R26_SIGNS = [(10, 8)]
+R26_GATE = (5, 0)                             # gate_ns: door (7,6) (8,6), walkway row 7
 R26_HEAL_HOUSE = (14, 54)                     # door (15,57)
 R26_SIBLINGS_HOUSE = (4, 68)                  # door (5,71)
 R26_OPENED = [(x, y) for x in range(6, 10) for y in (66, 67)]
@@ -47,7 +49,7 @@ def boxes27() -> list[tuple[int, int, int, int]]:
 
 
 def boxes26() -> list[tuple[int, int, int, int]]:
-    return [(*p, 4, 4) for p in (R26_GATE, R26_HEAL_HOUSE, R26_SIBLINGS_HOUSE)]
+    return [(*R26_GATE, 6, 8)] + [(*p, 4, 4) for p in (R26_HEAL_HOUSE, R26_SIBLINGS_HOUSE)]
 
 
 def new_bark_plan() -> list[str]:
@@ -164,22 +166,24 @@ def gen_route26(argv: Sequence[str] = ()) -> None:
     its two houses' map.json."""
     mp = SeaMap(route26_plan(), left=(route27_plan(), R26_AT_R27))
     mp.build()
-    stamp_house(mp, R26_GATE, shut=True)
+    gate_ns(mp, *R26_GATE)
     stamp_house(mp, R26_HEAL_HOUSE)
     stamp_house(mp, R26_SIBLINGS_HOUSE)
     for row in mp.plan:
         print(row)
-    seen = surf_reach(mp.m, (0, 100)) | reach(mp.m, (7, 6))[0]      # up the east side; down the west side's ledges
+    gx, gy = R26_GATE[0] + 2, R26_GATE[1] + 6       # the gate's door; the walkway is the row below
+    seen = surf_reach(mp.m, (0, 100)) | reach(mp.m, (gx, gy + 1))[0]      # up the east side; down the west side's ledges
     heal, sib = door(R26_HEAL_HOUSE), door(R26_SIBLINGS_HOUSE)
-    for spot in [(7, 6), (heal[0], heal[1] + 1), (sib[0], sib[1] + 1), (0, 94), (14, 24), (9, 38), (10, 56), (5, 8),
+    for spot in [(gx, gy + 1), (heal[0], heal[1] + 1), (sib[0], sib[1] + 1), (0, 94), (14, 24), (9, 38), (10, 56), (5, 8),
                  (13, 79), (10, 92), (9, 15)]:
         assert spot in seen, ('cut off', spot)
-    assert (7, 6) in reach(mp.m, (0, 100), jumps=False)[0], 'the gate cannot be reached on foot from Route 27'
+    assert (gx, gy + 1) in reach(mp.m, (0, 100), jumps=False)[0], 'the gate cannot be reached on foot from Route 27'
     write(mp, 'Route26', 'LAYOUT_ROUTE26')
-    warps = [warp(*heal, 'MAP_ROUTE26_HEAL_HOUSE', 1), warp(*sib, 'MAP_ROUTE26_DAY_OF_WEEK_SIBLINGS_HOUSE', 1)]
+    warps = [warp(*heal, 'MAP_ROUTE26_HEAL_HOUSE', 1), warp(*sib, 'MAP_ROUTE26_DAY_OF_WEEK_SIBLINGS_HOUSE', 1),
+             warp(gx, gy, 'MAP_VICTORY_ROAD_GATE', 1), warp(gx + 1, gy, 'MAP_VICTORY_ROAD_GATE', 1)]
     write_map('Route26', 'MAPSEC_ROUTE_26', [{"map": "MAP_ROUTE27", "offset": R26_AT_R27, "direction": "left"}],
               R26_OBJECTS, warps,
-              [sign(8, 6, 'Route26_EventScript_Sign'), sign(7, 5, 'Route26_EventScript_GateDoor')], seen)
+              [sign(*R26_SIGNS[0], 'Route26_EventScript_Sign')], seen)
     set_map('Route26', music='MUS_ROUTE26')
     write_house('Route26_HealHouse', 'MAPSEC_ROUTE_26', 'MAP_ROUTE26', 0,
                 [obj('WOMAN_2', 2, 3, 'Route26_HealHouse_EventScript_Teacher')])

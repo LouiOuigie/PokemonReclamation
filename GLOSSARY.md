@@ -50,7 +50,7 @@ The Pokémon that were in the player's party at the moment of the Theft: the tea
 _Avoid_: Original team, old party, Kanto team
 
 **Lockout**:
-The period between the Theft and the Reclamation, during which the player's pre-Theft Pokémon and items are unavailable and Kanto cannot be reached.
+The period between the Theft and the Reclamation, during which nothing the player had before the Theft is available: the Stolen Party, the sealed boxes and the items taken. It is about what the player has, not where the player can go.
 _Avoid_: Stranding, lock
 
 **Johto League**:

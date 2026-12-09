@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, reclamation ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, reclamation ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -93,7 +93,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
-                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'),
+                ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'),
                 ('RECLAMATION', 'reclamation')]
 
 
@@ -839,6 +839,9 @@ LINT_INTENDED = [
     ('Route27', r'cut tree at \(\d+, 25\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
     ('Route26', r'cut tree at \(\d+, 115\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
     ('Route27', r'at \((58, 13|60, 12)\) cannot be reached', "behind Crystal's whirlpool (66,14), which HM09 calms: JOSE and TM22"),
+    ('VictoryRoad_Johto', r'warp 9 leads out to Route23 \(15, 0\)', "Route 23's script draws the door there from the Theft on (its layout stays FireRed's)"),
+    ('VictoryRoad_Johto', r'from warp 6 no other exit', "Crystal's layout: the top level's east pocket is entered over a one-way ledge and left by this ladder"),
+    ('VictoryRoad_Johto', r'at \(4, 29\) cannot be reached', "Crystal's layout: TM26 is reached by falling through the pit on the top level"),
     ('Route45', r'from left edge \(MAP_ROUTE46\) no other exit', "Crystal's layout: the mountain road is one-way, down the ledges; from Route 46 only Route 45's foot is reached"),
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
@@ -2524,6 +2527,7 @@ LEVEL_BONUS = {
     "MAP_ROUTE27": 18,
     "MAP_ROUTE26": 18,
     "MAP_TOHJO_FALLS": 26,
+    "MAP_VICTORY_ROAD_JOHTO": 17,
     "MAP_DRAGONS_DEN_1F": 23,
     "MAP_DRAGONS_DEN_B1F": 23,
     "MAP_ICE_PATH_1F": 24,
@@ -3118,6 +3122,9 @@ GENERATORS = {
     'route27': 'route27',
     'route26': 'route27',
     'tohjo_falls': 'route27',
+    'victory_road_gate': 'victoryroad',
+    'victory_road_johto': 'victoryroad',
+    'plateau_mouth': 'victoryroad',
     'blackthorn': 'blackthorn',
     'blackthorn_gym_tiles': 'blackthorn',
     'blackthorn_gym': 'blackthorn',

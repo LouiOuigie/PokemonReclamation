@@ -104,17 +104,18 @@ def union_cave_floor(layout: str) -> tuple[list[list[int]], set[tuple[int, int]]
 
 
 def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[tuple[int, int]],
-               remap: dict[str, str] | None = None, pad: int = 0, climb: bool = False
-               ) -> tuple[list[list[int]], set[tuple[int, int]]]:
+               remap: dict[str, str] | None = None, pad: int = 0, climb: bool = False,
+               walls: Sequence[tuple[int, int]] = ()) -> tuple[list[list[int]], set[tuple[int, int]]]:
     """The block grid of one cave floor, and the cells a player can stand on or surf. DOWNS and UPS
     say which of Crystal's ladder warps lead down and up (they look different in FireRed). REMAP
     turns other collision kinds into cave ones, for a cave Crystal draws with an outdoor tileset
     (the Dragon's Den's B1F); its round rocks are then not read. PAD adds that many cells of rock
     around Crystal's map, so floor that runs to Crystal's edge gets a rim like any other; the grid
     and the cells returned are then PAD further right and down than Crystal's coordinates. CLIMB: the
-    player has HM07, so what lies above a waterfall is reached (Tohjo Falls)."""
+    player has HM07, so what lies above a waterfall is reached (Tohjo Falls). WALLS: Crystal cells to
+    read as rock (the open ground Crystal draws outside a cave's mouth, Victory Road)."""
     coll, ts = crystal_collision(cmap)
-    coll = {p: (remap or {}).get(c, c) for p, c in coll.items()}
+    coll = {p: 'WALL' if p in set(walls) else (remap or {}).get(c, c) for p, c in coll.items()}
     assert ts in ('CAVE', 'DARK_CAVE', 'ICE_PATH') or remap, ts
     w0 = max(x for x, _ in coll) + 1
     w, h = w0 + 2 * pad, max(y for _, y in coll) + 1 + 2 * pad

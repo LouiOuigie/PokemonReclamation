@@ -51,11 +51,14 @@ def crystal_cells() -> list[list[str]]:
 # Ecruteak's two towers share one Town Map cell, which the Burned Tower keeps; the Tin Tower only
 # names itself on entering (its x, y in region_map_sections.json are the Burned Tower's). The
 # Dragon's Den shares the Ice Path's cell the same way.
-SHARES_A_CELL = {'MAPSEC_TIN_TOWER', 'MAPSEC_DRAGONS_DEN'}
+SHARES_A_CELL = {'MAPSEC_TIN_TOWER', 'MAPSEC_DRAGONS_DEN', 'MAPSEC_VICTORY_ROAD_JOHTO'}
 # Crystal counts the road east of New Bark Town as Kanto, so its Johto landmarks leave it out. Its
 # one cell on Johto's map (the road running off the east edge) is Route 27; Tohjo Falls and
 # Route 26, further along it, only name themselves on entering (their x, y are Route 27's).
 EAST_ROAD = ('MAPSEC_ROUTE_27', 18, 12)
+# The Indigo Plateau, reached from Johto during the Lockout, is a FLY point just past the road's end
+# (ADR 0011): a town cell beyond Crystal's border.
+PLATEAU = ('MAPSEC_INDIGO_PLATEAU_JOHTO', 19, 12)
 
 def landmarks() -> list[tuple[str, int, int]]:
     """(MAPSEC_ name, Crystal cell x, y) for every Johto landmark."""
@@ -65,14 +68,14 @@ def landmarks() -> list[tuple[str, int, int]]:
         if name in ('Special', 'FastShip') or int(y) < 0:
             continue
         if name == 'PalletTown':             # Kanto's landmarks follow; Johto's end here
-            out.append(EAST_ROAD)
+            out += [EAST_ROAD, PLATEAU]
             break
         out.append(('MAPSEC_' + re.sub(r'(?<!^)(?=[A-Z])|(?<=[a-z])(?=\d)', '_', name).upper(), int(x) // 8, int(y) // 8))
     return out
 
 
 def kind(mapsec: str) -> str:
-    return 'route' if mapsec.startswith('MAPSEC_ROUTE_') else 'town' if re.search('_(TOWN|CITY)$', mapsec) else 'dungeon'
+    return 'route' if mapsec.startswith('MAPSEC_ROUTE_') else 'town' if re.search('_(TOWN|CITY)$', mapsec) or mapsec == PLATEAU[0] else 'dungeon'
 
 
 def build() -> tuple[list[int], list[list[str]], list[list[str]], dict[str, list[tuple[int, int]]]]:
@@ -120,6 +123,7 @@ def build() -> tuple[list[int], list[list[str]], list[list[str]], dict[str, list
             if not (1 <= cx <= 18 and 1 <= cy <= 16) and c in ('road', 'city'):
                 c = 'earth'                  # roads stop at Crystal's edge
             tilemap[ty * 30 + tx] = FR[c]
+    tilemap[(PLATEAU[2] + DY + 4) * 30 + PLATEAU[1] + DX + 4] = FR['city']
     return tilemap, grid, dungeon, where
 
 

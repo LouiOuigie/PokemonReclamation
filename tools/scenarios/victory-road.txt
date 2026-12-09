@@ -1,0 +1,90 @@
+# The League's gate, Victory Road, GOLD and the Indigo Plateau from the VICTORY RD scenario (as
+# ROUTE 27, the team at 54-57, at the top of Route 26).
+# tools/tbd.py build-playtest victoryroad, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/victory-road.txt --no-save --sheet --video
+# Expect: VictoryRoadGate (8,10); VictoryRoad_Johto (10,68) through the gate's north door; GOLD's
+# battle at the north mouth (VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 1); Route23 (15,1) out of Johto's own
+# mouth, right of the Plateau's steps, which leads back in; a guard stands in front of Kanto's cave door (18,28)
+# while the Lockout lasts (talked to from (19,29));
+# the Plateau's POKeMON CENTER with GOLD beside the League door and the attendant in the doorway;
+# FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO True; the FLY map is Johto's, the cursor on INDIGO PLATEAU.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+state
+clip
+walk up 1
+frames 150
+mash B 10 90
+walk up 9
+frames 120
+state
+shot
+walk up 2
+frames 30
+# GOLD stops the player below the north mouth (the walk through the cave is skipped)
+warp VictoryRoad_Johto 14 11
+frames 30
+shot
+walk up 2
+frames 240
+shot
+mash B 20 90
+win
+frames 200
+shot
+mash B 20 90
+frames 300
+state
+var VAR_MAP_SCENE_VICTORY_ROAD_JOHTO
+flag TRAINER_GOLD_VICTORY_ROAD_TOTODILE TRAINER_GOLD_VICTORY_ROAD_CHIKORITA TRAINER_GOLD_VICTORY_ROAD_CYNDAQUIL
+walk up 3
+frames 150
+state
+shot
+clip end
+# back in by the same mouth, and out again
+walk up 1
+frames 150
+state
+walk up 1
+frames 150
+state
+# Kanto's cave door, down the plaza and round the mountain's east side: the guard
+warp Route23 21 21
+frames 30
+walk down 8
+walk left 2
+walk left 1
+state
+shot
+press A 4 150
+shot
+mash B 8 90
+# up to the Plateau and into its POKeMON CENTER
+warp IndigoPlateau_Exterior 11 7
+frames 30
+shot
+walk up 1
+frames 150
+state
+shot
+walk up 4
+walk left 6
+walk up 8
+shot
+press A 4 150
+shot
+mash B 8 90
+walk left 1
+walk up 1
+press A 4 150
+shot
+mash B 8 90
+state
+flag FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO
+# FLY from the party menu: Johto's map, the cursor on INDIGO PLATEAU
+walk down 3
+press START 4 30
+shot
