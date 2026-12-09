@@ -284,9 +284,11 @@ return function(game, name)
     local present = Anim.present("enemy")
     if present then present.displayHp = 1 end
   end
+  -- More HP than any hit takes (a critical SURF knocks a healthy TYPHLOSION out in
+  -- one turn, and the driver's moves belong to the Pokemon in front).
   function L.healPlayer()
     local st = Battle.getState()
-    st.player.mon.hp = st.player.mon.maxHp
+    st.player.mon.hp = 999
     local present = Anim.present("player")
     if present then present.displayHp = st.player.mon.hp end
   end
