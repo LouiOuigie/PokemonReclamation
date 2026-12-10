@@ -3,6 +3,8 @@
 # tools/tbd.py build-playtest league, then:
 # tools/tbd.py emu run playtest --script tools/scenarios/johto-league.txt --no-save --sheet --video
 # (the clip is KAREN's door opening, the Champion's room and SILVER's challenge)
+# After each ELITE FOUR battle is won (the team stays in memory), two reads: the fifth POKeMON's level (the ace: 57, 58, 59, 60)
+# and the sixth's (0: they have five each).
 # Expect: JohtoLeague_WillsRoom (6,10) through the Center's door; each of WILL, DORI, ANDREW and KAREN
 # beaten in turn (FLAG_DEFEATED_LORELEI, BRUNO, AGATHA, LANCE) and the door behind them open;
 # Champion SILVER beaten (FLAG_DEFEATED_CHAMP, his SWAMPERT team against the scenario's TYPHLOSION);
@@ -23,6 +25,8 @@ press A 4 150
 shot
 mash B 14 90
 win
+r8 gEnemyParty+0x1E4
+r8 gEnemyParty+0x248
 frames 200
 mash B 10 90
 frames 120
@@ -41,6 +45,8 @@ press A 4 150
 shot
 mash B 14 90
 win
+r8 gEnemyParty+0x1E4
+r8 gEnemyParty+0x248
 frames 200
 mash B 10 90
 frames 120
@@ -58,6 +64,8 @@ press A 4 150
 shot
 mash B 14 90
 win move 3
+r8 gEnemyParty+0x1E4
+r8 gEnemyParty+0x248
 frames 200
 mash B 10 90
 frames 120
@@ -75,6 +83,8 @@ press A 4 150
 shot
 mash B 14 90
 win move 3
+r8 gEnemyParty+0x1E4
+r8 gEnemyParty+0x248
 frames 200
 mash B 10 90
 frames 120
