@@ -10,7 +10,15 @@ TeamRocketBase_B3F_OnTransition::
 	setflag FLAG_HIDE_TEAM_ROCKET_BASE_SILVER
 	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B3F_LANCE
 	call_if_eq VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F, 0, TeamRocketBase_B3F_EventScript_ShowLance
+	@ the Reclamation: MAX is at GIOVANNI's desk once LANCE has said so; GIOVANNI is added by the scene
+	setflag FLAG_HIDE_RECLAMATION_GIOVANNI
+	setflag FLAG_HIDE_RECLAMATION_MAX
+	call_if_eq VAR_RECLAMATION_SCENE, 2, TeamRocketBase_B3F_EventScript_ShowMax
 	end
+
+TeamRocketBase_B3F_EventScript_ShowMax::
+	clearflag FLAG_HIDE_RECLAMATION_MAX
+	return
 
 TeamRocketBase_B3F_EventScript_ShowLance::
 	clearflag FLAG_HIDE_TEAM_ROCKET_BASE_B3F_LANCE
@@ -276,3 +284,137 @@ TeamRocketBase_B3F_EventScript_End::
 TeamRocketBase_B3F_EventScript_Oath::
 	msgbox TeamRocketBase_Text_Oath, MSGBOX_SIGN
 	end
+
+@ PokemonTBD, the Reclamation (ADR 0006, ADR 0009): after the Johto League, MAX is in GIOVANNI's
+@ office with the Stolen Party (TrainerUsesStolenParty; the ace last; the refusals). The player
+@ walks in as they did on the hideout's executive. A loss costs nothing: the party is healed and
+@ the player is put outside the office door to walk in again. After the win MAX still refuses to
+@ give the team back; GIOVANNI walks into his own office and orders him to (the project owner's
+@ story, 2026-12-09). Then the Lockout ends (TheftReturnEverything) and KANTO opens (ADR 0011).
+TeamRocketBase_B3F_EventScript_ReclamationLeft::
+	lockall
+	applymovement LOCALID_PLAYER, TeamRocketBase_B3F_EventScript_Boss_Movement_PlayerLeft
+	waitmovement 0
+	goto TeamRocketBase_B3F_EventScript_Reclamation
+
+TeamRocketBase_B3F_EventScript_ReclamationRight::
+	lockall
+	applymovement LOCALID_PLAYER, TeamRocketBase_B3F_EventScript_Boss_Movement_PlayerRight
+	waitmovement 0
+TeamRocketBase_B3F_EventScript_Reclamation::
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox TeamRocketBase_B3F_Text_MaxCallsGiovanni
+	closemessage
+	delay 30
+	playse SE_PIN
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, Common_Movement_ExclamationMark
+	waitmovement 0
+	playbgm MUS_ENCOUNTER_ROCKET, 0
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, Common_Movement_FaceDown
+	waitmovement 0
+	msgbox TeamRocketBase_B3F_Text_MaxIntro
+	closemessage
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, TeamRocketBase_B3F_EventScript_Boss_Movement_ExecutiveSteps
+	waitmovement 0
+	trainerbattle_earlyrival TRAINER_EXECUTIVE_MAX_RECLAMATION, RIVAL_BATTLE_HEAL_AFTER, TeamRocketBase_B3F_Text_MaxDefeat, TeamRocketBase_B3F_Text_MaxVictory
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, TeamRocketBase_B3F_EventScript_MaxBeaten
+	msgbox TeamRocketBase_B3F_Text_MaxAgain
+	closemessage
+	warp MAP_TEAM_ROCKET_BASE_B3F, 10, 10
+	waitstate
+	releaseall
+	end
+
+TeamRocketBase_B3F_EventScript_MaxBeaten::
+	msgbox TeamRocketBase_B3F_Text_MaxRefuses
+	closemessage
+	fadeoutbgm 0
+	playse SE_EXIT
+	delay 40
+	msgbox TeamRocketBase_B3F_Text_GiovanniVoice
+	closemessage
+	addobject LOCALID_ROCKET_BASE_B3F_GIOVANNI
+	playse SE_PIN
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, Common_Movement_FaceRight
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_ROCKET_BASE_B3F_GIOVANNI, TeamRocketBase_B3F_Movement_GiovanniEnters
+	waitmovement 0
+	msgbox TeamRocketBase_B3F_Text_MaxGreetsBoss
+	msgbox TeamRocketBase_B3F_Text_GiovanniJudges
+	msgbox TeamRocketBase_B3F_Text_MaxProtests
+	msgbox TeamRocketBase_B3F_Text_GiovanniOrders
+	closemessage
+	delay 40
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, Common_Movement_FaceDown
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox TeamRocketBase_B3F_Text_MaxObeys
+	closemessage
+	special TheftReturnEverything
+	setflag FLAG_HIDE_KANTO_BLOCKERS
+	setvar VAR_KANTO_OPEN, 1
+	setvar VAR_RECLAMATION_SCENE, 3
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	msgbox TeamRocketBase_B3F_Text_TeamBack
+	waitfanfare
+	msgbox TeamRocketBase_B3F_Text_SentToPC
+	msgbox TeamRocketBase_B3F_Text_MaxGivesUp
+	closemessage
+	applymovement LOCALID_ROCKET_BASE_B3F_MAX, TeamRocketBase_B3F_Movement_MaxLeaves
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B3F_MAX
+	setflag FLAG_HIDE_RECLAMATION_MAX
+	applymovement LOCALID_ROCKET_BASE_B3F_GIOVANNI, TeamRocketBase_B3F_Movement_GiovanniToPlayer
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox TeamRocketBase_B3F_Text_GiovanniFarewell
+	closemessage
+	applymovement LOCALID_ROCKET_BASE_B3F_GIOVANNI, TeamRocketBase_B3F_Movement_GiovanniLeaves
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B3F_GIOVANNI
+	playse SE_EXIT
+	fadedefaultbgm
+	releaseall
+	end
+
+@ from the office door (10,8) to MAX's right (9,4)
+TeamRocketBase_B3F_Movement_GiovanniEnters::
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_left
+	step_end
+
+@ MAX (8,4) goes round the player and out of the door
+TeamRocketBase_B3F_Movement_MaxLeaves::
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	step_end
+
+@ to the player's right (9,5)
+TeamRocketBase_B3F_Movement_GiovanniToPlayer::
+	walk_down
+	face_left
+	step_end
+
+TeamRocketBase_B3F_Movement_GiovanniLeaves::
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end

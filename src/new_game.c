@@ -253,7 +253,8 @@ static void DebugSetUpReclamation(void)
 
     // As just before the Reclamation (ADR 0006): the test team stolen with a
     // bag, money and boxed Pokemon to return, the Johto test team, eight
-    // Johto badges. Max waits in a stand-in room.
+    // Johto badges, the Johto League won and LANCE's lead heard. Max waits in
+    // GIOVANNI's office in the hideout; the player stands below its door.
     static const u16 sBoxed[] = {SPECIES_PIDGEY, SPECIES_RATTATA, SPECIES_ZUBAT};
     static const u16 sTyphlosionMoves[] = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK, MOVE_SWIFT};
     static const u16 sAmpharosMoves[] = {MOVE_THUNDERBOLT, MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE};
@@ -289,7 +290,21 @@ static void DebugSetUpReclamation(void)
     for (i = FLAG_JOHTO_BADGE01_GET; i <= FLAG_JOHTO_BADGE08_GET; i++)
         FlagSet(i);
     SetLastHealLocationWarp(HEAL_LOCATION_MAHOGANY_TOWN);
-    SetWarpDestination(MAP_GROUP(MAP_RECLAMATION_ROOM), MAP_NUM(MAP_RECLAMATION_ROOM), WARP_ID_NONE, 5, 5);
+    FlagSet(FLAG_BEAT_JOHTO_LEAGUE);
+    VarSet(VAR_RECLAMATION_SCENE, 2);
+    FlagSet(FLAG_UNCOVERED_MAHOGANY_MART_STAIRS);
+    VarSet(VAR_MAP_SCENE_MAHOGANY_MART, 2);
+    FlagSet(FLAG_HIDE_MAHOGANY_MART_LANCE);
+    VarSet(VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 3);
+    VarSet(VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F, 3);
+    FlagSet(FLAG_CLEARED_ROCKET_HIDEOUT);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE);
+    FlagSet(FLAG_HIDE_TEAM_ROCKET_BASE_B3F_EXECUTIVE);
+    FlagSet(FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE);
+    FlagSet(FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER);
+    SetWarpDestination(MAP_GROUP(MAP_TEAM_ROCKET_BASE_B3F), MAP_NUM(MAP_TEAM_ROCKET_BASE_B3F), WARP_ID_NONE, 10, 10);
     WarpIntoMap();
 }
 

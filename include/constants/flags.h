@@ -341,8 +341,8 @@
 #define FLAG_HIDE_INDIGO_PLATEAU_GOLD 0x142 // PokemonTBD
 #define FLAG_HIDE_ROUTE23_CAVE_GUARD 0x143 // PokemonTBD: cleared by Route 23 while the Lockout lasts
 #define FLAG_BEAT_JOHTO_LEAGUE 0x144 // PokemonTBD: the Johto team is in the Hall of Fame
-#define FLAG_0x145               0x145
-#define FLAG_0x146               0x146
+#define FLAG_HIDE_INDIGO_PLATEAU_LANCE 0x145 // PokemonTBD: shown from the Johto League's end to the Reclamation
+#define FLAG_HIDE_RECLAMATION_GIOVANNI 0x146 // PokemonTBD: always set; the Reclamation's scene adds him
 #define FLAG_0x147               0x147
 #define FLAG_0x148               0x148
 #define FLAG_0x149               0x149
@@ -1003,7 +1003,7 @@
 #define FLAG_0x3CD               0x3CD
 #define FLAG_0x3CE               0x3CE
 #define FLAG_0x3CF               0x3CF
-#define FLAG_HIDE_RECLAMATION_MAX 0x3D0 // the Reclamation test room (DEBUG_START_AT_RECLAMATION)
+#define FLAG_HIDE_RECLAMATION_MAX 0x3D0 // MAX in GIOVANNI's office (TeamRocketBase_B3F) for the Reclamation
 #define FLAG_0x3D1               0x3D1
 #define FLAG_0x3D2               0x3D2
 #define FLAG_0x3D3               0x3D3

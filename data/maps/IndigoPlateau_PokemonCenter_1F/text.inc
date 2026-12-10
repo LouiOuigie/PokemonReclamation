@@ -48,3 +48,37 @@ IndigoPlateau_PokemonCenter_1F_Text_GoldGoodLuck::
     .string "comes down to what's past that\l"
     .string "door.\p"
     .string "Good luck. I mean it!$"
+
+@ PokemonTBD: LANCE's lead to the Reclamation (the agent's words, to be adjusted after play)
+IndigoPlateau_PokemonCenter_1F_Text_LanceFoundMax::
+    .string "LANCE: {PLAYER}! The CHAMPION\n"
+    .string "of JOHTO!\p"
+    .string "Forgive me. I should have been\n"
+    .string "here to see it.\p"
+    .string "I was hunting. Since the RADIO\n"
+    .string "TOWER I have followed MAX, and\l"
+    .string "now I have found him.\p"
+    .string "He went back to the hideout under\n"
+    .string "MAHOGANY's shop. He sits in\l"
+    .string "GIOVANNI's old office with your\l"
+    .string "POKéMON.\p"
+    .string "I could go in myself. But they\n"
+    .string "are your team. I think only you\l"
+    .string "can bring them home.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceWhereMaxIs::
+    .string "LANCE: MAX is in GIOVANNI's old\n"
+    .string "office, in the hideout under\l"
+    .string "MAHOGANY's shop.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceOffer::
+    .string "My DRAGONITE can carry you to\n"
+    .string "MAHOGANY TOWN. Shall we go?$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceHoldOn::
+    .string "LANCE: Then hold on tight!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceWaits::
+    .string "LANCE: Then heal your team and\n"
+    .string "find me here. Remember, you will\l"
+    .string "face a CHAMPION's POKéMON.$"

@@ -213,6 +213,36 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "TeamRocketBase_B3F_UltraBall_EventScript_Item",
       "flag": "FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ULTRA_BALL"
+    },
+    {
+      "local_id": "LOCALID_ROCKET_BASE_B3F_MAX",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_EXECUTIVE_MAX",
+      "x": 8,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_HIDE_RECLAMATION_MAX"
+    },
+    {
+      "local_id": "LOCALID_ROCKET_BASE_B3F_GIOVANNI",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_GIOVANNI",
+      "x": 10,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_HIDE_RECLAMATION_GIOVANNI"
     }
   ],
   "warp_events": [
@@ -272,6 +302,24 @@
       "var": "VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F",
       "var_value": "2",
       "script": "TeamRocketBase_B3F_EventScript_BossRight"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_RECLAMATION_SCENE",
+      "var_value": "2",
+      "script": "TeamRocketBase_B3F_EventScript_ReclamationLeft"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 8,
+      "elevation": 3,
+      "var": "VAR_RECLAMATION_SCENE",
+      "var_value": "2",
+      "script": "TeamRocketBase_B3F_EventScript_ReclamationRight"
     }
   ],
   "bg_events": [

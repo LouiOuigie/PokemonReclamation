@@ -56,7 +56,7 @@
 //#define DEBUG_START_AT_ROUTE_42
 // DEBUG_START_AT_RECLAMATION: the test team stolen (with items, money and boxed Pokemon), the
 // Johto test team (TYPHLOSION, the RED GYARADOS) and eight Johto badges; start facing Executive
-// Max in a stand-in room for the Reclamation.
+// Max in GIOVANNI's office in the hideout, the player below its door.
 //#define DEBUG_START_AT_RECLAMATION
 
 // DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,

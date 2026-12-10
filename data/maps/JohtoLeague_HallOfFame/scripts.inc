@@ -34,6 +34,8 @@ JohtoLeague_HallOfFame_EventScript_EnterRoom::
 	delay 40
 	setvar VAR_TEMP_1, 1
 	setflag FLAG_BEAT_JOHTO_LEAGUE
+	@ the first time, LANCE is waiting in the Plateau's POKeMON CENTER with news of MAX
+	call_if_eq VAR_RECLAMATION_SCENE, 0, JohtoLeague_HallOfFame_EventScript_StartReclamation
 	call EventScript_ResetEliteFour
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
 	fadescreenspeed FADE_TO_BLACK, 24
@@ -41,3 +43,7 @@ JohtoLeague_HallOfFame_EventScript_EnterRoom::
 	waitstate
 	releaseall
 	end
+
+JohtoLeague_HallOfFame_EventScript_StartReclamation::
+	setvar VAR_RECLAMATION_SCENE, 1
+	return

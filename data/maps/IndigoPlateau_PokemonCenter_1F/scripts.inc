@@ -1,6 +1,7 @@
 IndigoPlateau_PokemonCenter_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, IndigoPlateau_PokemonCenter_1F_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, IndigoPlateau_PokemonCenter_1F_OnFrame
 	.byte 0
 
 IndigoPlateau_PokemonCenter_1F_OnTransition::
@@ -10,6 +11,7 @@ IndigoPlateau_PokemonCenter_1F_OnTransition::
 	@ has battled in Victory Road
 	setdynamicwarp MAP_POKEMON_LEAGUE_LORELEIS_ROOM, 255, 6, 12
 	setflag FLAG_HIDE_INDIGO_PLATEAU_GOLD
+	setflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTransition
 	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	call_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor
@@ -22,8 +24,62 @@ IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
 
 IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTransition::
 	setdynamicwarp MAP_JOHTO_LEAGUE_WILLS_ROOM, 255, 6, 15
+	call_if_eq VAR_RECLAMATION_SCENE, 1, IndigoPlateau_PokemonCenter_1F_EventScript_ShowLance
+	call_if_eq VAR_RECLAMATION_SCENE, 2, IndigoPlateau_PokemonCenter_1F_EventScript_ShowLance
 	goto_if_ne VAR_MAP_SCENE_VICTORY_ROAD_JOHTO, 1, EventScript_Return
 	clearflag FLAG_HIDE_INDIGO_PLATEAU_GOLD
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_ShowLance::
+	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
+	return
+
+@ PokemonTBD, the lead to the Reclamation: the player comes out of the Hall of Fame at (4,4)
+@ (VAR_RECLAMATION_SCENE 1) and LANCE, who missed the League hunting MAX, walks up and says where
+@ he is; his DRAGONITE carries the player to MAHOGANY TOWN if they like. He waits here, offering
+@ the flight, until the Reclamation is won.
+IndigoPlateau_PokemonCenter_1F_OnFrame::
+	map_script_2 VAR_RECLAMATION_SCENE, 1, IndigoPlateau_PokemonCenter_1F_EventScript_LanceScene
+	.2byte 0
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceScene::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_INDIGO_PLATEAU_LANCE, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_INDIGO_PLATEAU_LANCE, IndigoPlateau_PokemonCenter_1F_Movement_LanceToPlayer
+	waitmovement 0
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceFoundMax
+	setvar VAR_RECLAMATION_SCENE, 2
+	goto IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer
+
+IndigoPlateau_PokemonCenter_1F_Movement_LanceToPlayer::
+	walk_up
+	walk_up
+	step_end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_Lance::
+	lock
+	faceplayer
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceWhereMaxIs
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, IndigoPlateau_PokemonCenter_1F_EventScript_LanceWaits
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceHoldOn
+	closemessage
+	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
+	waitmoncry
+	warp MAP_MAHOGANY_TOWN, 11, 8
+	waitstate
+	releaseall
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceWaits::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceWaits
+	releaseall
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_Gold::

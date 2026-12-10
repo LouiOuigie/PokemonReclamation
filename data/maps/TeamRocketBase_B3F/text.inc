@@ -123,3 +123,99 @@ TeamRocketBase_B3F_Text_BossBefore::
     .string "That's why we're standing guard.\p"
     .string "I won't let anyone disturb this\n"
     .string "place!$"
+
+@ PokemonTBD, the Reclamation. MAX's lines before and during the battle are the test room's; the
+@ rest (the agent's words, to be adjusted after play) is the project owner's turn of events.
+TeamRocketBase_B3F_Text_MaxCallsGiovanni::
+    .string "MAX: …This is MAHOGANY. Calling\n"
+    .string "GIOVANNI. BOSS, please answer.\p"
+    .string "We have the CHAMPION's POKéMON.\n"
+    .string "TEAM ROCKET is ready for you…$"
+
+TeamRocketBase_B3F_Text_MaxIntro::
+    .string "MAX: So you came all this way.\p"
+    .string "Look at them, CHAMPION. Your old\n"
+    .string "team. They answer to me now.\p"
+    .string "Let's see you beat the POKéMON\n"
+    .string "that made you!$"
+
+TeamRocketBase_B3F_Text_MaxDefeat::
+    .string "No… They held back.\n"
+    .string "For you.$"
+
+TeamRocketBase_B3F_Text_MaxVictory::
+    .string "Still not enough!$"
+
+TeamRocketBase_B3F_Text_MaxAgain::
+    .string "MAX: Come back when you're\n"
+    .string "ready to lose again.$"
+
+TeamRocketBase_B3F_Text_MaxRefuses::
+    .string "MAX: So they held back.\n"
+    .string "So you won. It changes nothing.\p"
+    .string "They are in my POKé BALLS,\n"
+    .string "CHAMPION. TEAM ROCKET keeps\l"
+    .string "what it takes.\p"
+    .string "Now get out of the BOSS's office!$"
+
+TeamRocketBase_B3F_Text_GiovanniVoice::
+    .string "???: It is my office, MAX.\p"
+    .string "I will say who leaves it.$"
+
+TeamRocketBase_B3F_Text_MaxGreetsBoss::
+    .string "MAX: B-BOSS! GIOVANNI, sir!\p"
+    .string "You heard us! The RADIO TOWER,\n"
+    .string "the broadcast: it was all to\l"
+    .string "bring you back!$"
+
+TeamRocketBase_B3F_Text_GiovanniJudges::
+    .string "GIOVANNI: I heard. All of JOHTO\n"
+    .string "heard.\p"
+    .string "So I came to see what had become\n"
+    .string "of my TEAM ROCKET.\p"
+    .string "I find a man who stole a\n"
+    .string "CHAMPION's POKéMON and cannot\l"
+    .string "make them fight for him.\p"
+    .string "I battled this trainer, MAX.\n"
+    .string "In my own GYM, with all I had.\l"
+    .string "I lost.\p"
+    .string "I gave my word that TEAM ROCKET\n"
+    .string "was finished. You have made a\l"
+    .string "liar of me in two regions.$"
+
+TeamRocketBase_B3F_Text_MaxProtests::
+    .string "MAX: But BOSS! With this team\n"
+    .string "we could rule all of…$"
+
+TeamRocketBase_B3F_Text_GiovanniOrders::
+    .string "GIOVANNI: They refused you\n"
+    .string "because they were never yours.\p"
+    .string "Strength that is stolen obeys\n"
+    .string "no one.\p"
+    .string "Return them. The POKéMON, the\n"
+    .string "items, the money. Everything.\p"
+    .string "That is an order.$"
+
+TeamRocketBase_B3F_Text_MaxObeys::
+    .string "MAX: …\p"
+    .string "…Yes, sir.$"
+
+TeamRocketBase_B3F_Text_TeamBack::
+    .string "{PLAYER}'s POKéMON came home!$"
+
+TeamRocketBase_B3F_Text_SentToPC::
+    .string "They were sent to the PC.\n"
+    .string "The sealed BOXES are open again,\l"
+    .string "and the BAG and money are back.$"
+
+TeamRocketBase_B3F_Text_MaxGivesUp::
+    .string "MAX: …They never stopped being\n"
+    .string "yours, did they?$"
+
+TeamRocketBase_B3F_Text_GiovanniFarewell::
+    .string "GIOVANNI: {PLAYER}.\p"
+    .string "Do not mistake this for kindness.\n"
+    .string "I pay my debts. Nothing more.\p"
+    .string "Go home, CHAMPION. KANTO has not\n"
+    .string "stood still while you were away.\p"
+    .string "…Neither have I.$"
