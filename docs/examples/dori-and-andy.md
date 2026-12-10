@@ -1,5 +1,7 @@
 # Dori and Andy sprite assets
 
+Please delete this document once Dori and Andy’s sprites are in use in the game.
+
 The three 64×64 trainer portraits live in `graphics/trainers/front_pics/` and each has a matching palette in `graphics/trainers/palettes/`. Use `dori_and_andy_front_pic.png` to show both trainers in a single battle-introduction sprite.
 
 The overworld sheets in `graphics/object_events/pics/people/` both use `graphics/object_events/palettes/dori_and_andy.pal` so the two characters can stand together with one palette slot. Each sheet has nine 16×32 frames in FireRed order. Convert each sheet with `gbagfx` using `-mwidth 2 -mheight 4` to keep each frame’s tiles together.
