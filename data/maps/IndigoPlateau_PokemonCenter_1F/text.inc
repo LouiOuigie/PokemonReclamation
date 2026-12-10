@@ -82,3 +82,17 @@ IndigoPlateau_PokemonCenter_1F_Text_LanceWaits::
     .string "LANCE: Then heal your team and\n"
     .string "find me here. Remember, you will\l"
     .string "face a CHAMPION's POKéMON.$"
+
+@ PokemonTBD: the attendant's question (the agent's words, to be adjusted after play)
+IndigoPlateau_PokemonCenter_1F_Text_WhichEliteFour::
+    .string "Welcome back, {PLAYER}.\n"
+    .string "Which ELITE FOUR will you face?$"
+
+IndigoPlateau_PokemonCenter_1F_Text_JohtoAwaits::
+    .string "The JOHTO ELITE FOUR are waiting.\n"
+    .string "They have trained hard since you\l"
+    .string "beat them. Good luck!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_KantoAwaits::
+    .string "The KANTO ELITE FOUR are waiting.\n"
+    .string "Good luck!$"

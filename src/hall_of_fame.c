@@ -694,7 +694,9 @@ static void Task_Hof_HandleExit(u8 taskId)
 
         // PokemonTBD: the Johto League ends at the Plateau's POKeMON CENTER, without credits:
         // the story goes on to the Reclamation (ADR 0009)
-        if (FlagGet(FLAG_LOCKOUT_ACTIVE))
+        // (told by the map: the Johto League's own Hall of Fame; a rematch after the Reclamation ends the same way)
+        if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_HALL_OF_FAME)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_HALL_OF_FAME))
         {
             SetWarpDestination(MAP_GROUP(MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F), MAP_NUM(MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F), -1, 4, 4);
             DoWarp();

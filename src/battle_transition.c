@@ -2158,7 +2158,7 @@ static void Mugshots_CreateTrainerPics(struct Task *task)
     gReservedSpritePaletteCount = 10;
     mugshotId = task->tMugshotId;
     // PokemonTBD: the Johto League's five borrow Kanto's mugshot transitions with their own portraits
-    task->tOpponentSpriteId = CreateTrainerSprite((gTrainerBattleOpponent_A >= TRAINER_ELITE_FOUR_WILL && gTrainerBattleOpponent_A <= TRAINER_CHAMPION_SILVER_BLAZIKEN)
+    task->tOpponentSpriteId = CreateTrainerSprite((gTrainerBattleOpponent_A >= TRAINER_ELITE_FOUR_WILL && gTrainerBattleOpponent_A <= TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH)
                                                   ? gTrainers[gTrainerBattleOpponent_A].trainerPic : sMugshotsTrainerPicIDsTable[mugshotId],
                                                   sMugshotsOpponentCoords[mugshotId][0] - 32,
                                                   sMugshotsOpponentCoords[mugshotId][1] + 42,

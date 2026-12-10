@@ -44,7 +44,9 @@ JohtoLeague_DorisRoom_EventScript_Dori::
 	msgbox JohtoLeague_DorisRoom_Text_Intro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_DORI, JohtoLeague_DorisRoom_Text_Defeat
+	@ the rematch team (63 to 73) once the Reclamation is won: until then the first team, however often
+	call_if_set FLAG_LOCKOUT_ACTIVE, JohtoLeague_DorisRoom_EventScript_Battle
+	call_if_unset FLAG_LOCKOUT_ACTIVE, JohtoLeague_DorisRoom_EventScript_Rematch
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_BRUNO
 	call PokemonLeague_EventScript_OpenDoor
@@ -56,3 +58,11 @@ JohtoLeague_DorisRoom_EventScript_PostBattle::
 	msgbox JohtoLeague_DorisRoom_Text_PostBattle
 	release
 	end
+
+JohtoLeague_DorisRoom_EventScript_Battle::
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_DORI, JohtoLeague_DorisRoom_Text_Defeat
+	return
+
+JohtoLeague_DorisRoom_EventScript_Rematch::
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_DORI_REMATCH, JohtoLeague_DorisRoom_Text_Defeat
+	return

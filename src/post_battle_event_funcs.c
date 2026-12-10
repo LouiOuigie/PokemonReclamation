@@ -9,6 +9,7 @@
 #include "item.h"
 #include "constants/heal_locations.h"
 #include "constants/items.h"
+#include "constants/maps.h"
 
 bool8 EnterHallOfFame(void)
 {
@@ -32,7 +33,9 @@ bool8 EnterHallOfFame(void)
     }
     SetContinueGameWarpStatus();
     // PokemonTBD: the Johto League's Hall of Fame leaves the player at the Plateau, not at home
-    SetContinueGameWarpToHealLocation(FlagGet(FLAG_LOCKOUT_ACTIVE) ? HEAL_LOCATION_INDIGO_PLATEAU : HEAL_LOCATION_PALLET_TOWN);
+    SetContinueGameWarpToHealLocation((gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_HALL_OF_FAME)
+                                       && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_HALL_OF_FAME))
+                                      ? HEAL_LOCATION_INDIGO_PLATEAU : HEAL_LOCATION_PALLET_TOWN);
     gaveAtLeastOneRibbon = FALSE;
     for (i = 0, r7 = &ribbonState; i < PARTY_SIZE; i++)
     {

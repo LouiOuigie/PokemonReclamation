@@ -1128,7 +1128,15 @@
 #define TRAINER_CHAMPION_SILVER_SWAMPERT                         1072
 #define TRAINER_CHAMPION_SILVER_SCEPTILE                         1073
 #define TRAINER_CHAMPION_SILVER_BLAZIKEN                         1074
-#define NUM_TRAINERS                             1075
+// the Johto League's rematch (the project owner, 2026-12-09: levels 63 to 73); kept in the first run's order
+#define TRAINER_ELITE_FOUR_WILL_REMATCH                          1075
+#define TRAINER_ELITE_FOUR_DORI_REMATCH                          1076
+#define TRAINER_ELITE_FOUR_ANDREW_REMATCH                        1077
+#define TRAINER_ELITE_FOUR_KAREN_REMATCH                         1078
+#define TRAINER_CHAMPION_SILVER_SWAMPERT_REMATCH                 1079
+#define TRAINER_CHAMPION_SILVER_SCEPTILE_REMATCH                 1080
+#define TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH                 1081
+#define NUM_TRAINERS                             1082
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

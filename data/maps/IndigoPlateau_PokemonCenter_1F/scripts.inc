@@ -90,6 +90,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	lock
 	faceplayer
 	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete
+	goto_if_set FLAG_BEAT_JOHTO_LEAGUE, IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeague
 	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	goto_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck
@@ -140,4 +141,40 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 	faceplayer
 	call EventScript_PkmnCenterNurse
 	release
+	end
+
+@ PokemonTBD, the attendant's question (the project owner, 2026-12-09): once both Leagues are open
+@ (the Lockout over, the Johto League won once) she asks which ELITE FOUR the player is here for
+@ and the door (this map's dynamic warp) leads there. She asks when spoken to, and the first time
+@ the player steps up to the door on each visit (4,2), so the door never leads somewhere unasked.
+@ On entering the Center it leads to KANTO's, as before. The Johto League fields its rematch
+@ teams from the Reclamation on (its rooms' scripts) and ends in its Hall of Fame and back here, as the first time.
+IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeagueTrigger::
+	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_PokemonCenter_1F_EventScript_NoQuestion
+	goto_if_unset FLAG_BEAT_JOHTO_LEAGUE, IndigoPlateau_PokemonCenter_1F_EventScript_NoQuestion
+	lockall
+	applymovement LOCALID_LEAGUE_DOOR_GUARD, Common_Movement_FacePlayer
+	waitmovement 0
+IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeague::
+	textcolor NPC_TEXT_COLOR_FEMALE
+	message IndigoPlateau_PokemonCenter_1F_Text_WhichEliteFour
+	waitmessage
+	multichoice 18, 6, MULTICHOICE_JOHTO_KANTO, TRUE
+	setvar VAR_TEMP_1, 1
+	goto_if_eq VAR_RESULT, 0, IndigoPlateau_PokemonCenter_1F_EventScript_ChoseJohto
+	setdynamicwarp MAP_POKEMON_LEAGUE_LORELEIS_ROOM, 255, 6, 12
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoAwaits
+	releaseall
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_ChoseJohto::
+	setdynamicwarp MAP_JOHTO_LEAGUE_WILLS_ROOM, 255, 6, 15
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_JohtoAwaits
+	releaseall
+	end
+
+@ A trigger that changes nothing fires again every frame the player stands on it, and they could
+@ not step off: so it is switched off for this visit (neither flag changes inside the Center).
+IndigoPlateau_PokemonCenter_1F_EventScript_NoQuestion::
+	setvar VAR_TEMP_1, 1
 	end

@@ -44,7 +44,9 @@ JohtoLeague_AndrewsRoom_EventScript_Andrew::
 	msgbox JohtoLeague_AndrewsRoom_Text_Intro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_ANDREW, JohtoLeague_AndrewsRoom_Text_Defeat
+	@ the rematch team (63 to 73) once the Reclamation is won: until then the first team, however often
+	call_if_set FLAG_LOCKOUT_ACTIVE, JohtoLeague_AndrewsRoom_EventScript_Battle
+	call_if_unset FLAG_LOCKOUT_ACTIVE, JohtoLeague_AndrewsRoom_EventScript_Rematch
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_AGATHA
 	call PokemonLeague_EventScript_OpenDoor
@@ -56,3 +58,11 @@ JohtoLeague_AndrewsRoom_EventScript_PostBattle::
 	msgbox JohtoLeague_AndrewsRoom_Text_PostBattle
 	release
 	end
+
+JohtoLeague_AndrewsRoom_EventScript_Battle::
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_ANDREW, JohtoLeague_AndrewsRoom_Text_Defeat
+	return
+
+JohtoLeague_AndrewsRoom_EventScript_Rematch::
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_ANDREW_REMATCH, JohtoLeague_AndrewsRoom_Text_Defeat
+	return

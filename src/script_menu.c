@@ -529,6 +529,14 @@ static const u8 sText_DragonQuiz5_0[] = _("TOUGH");
 static const u8 sText_DragonQuiz5_1[] = _("BOTH");
 static const u8 sText_DragonQuiz5_2[] = _("WEAK");
 
+static const u8 sText_LeagueJohto[] = _("JOHTO");
+static const u8 sText_LeagueKanto[] = _("KANTO");
+
+static const struct MenuAction sMultichoiceList_JohtoKanto[] = {
+    { sText_LeagueJohto },
+    { sText_LeagueKanto },
+};
+
 static const struct MenuAction sMultichoiceList_DragonQuiz1[] = {
     { sText_DragonQuiz1_0 },
     { sText_DragonQuiz1_1 },
@@ -644,6 +652,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_DRAGON_QUIZ_3]                              = MULTICHOICE(sMultichoiceList_DragonQuiz3),
     [MULTICHOICE_DRAGON_QUIZ_4]                              = MULTICHOICE(sMultichoiceList_DragonQuiz4),
     [MULTICHOICE_DRAGON_QUIZ_5]                              = MULTICHOICE(sMultichoiceList_DragonQuiz5),
+    [MULTICHOICE_JOHTO_KANTO]                                = MULTICHOICE(sMultichoiceList_JohtoKanto),
 };
 
 // From Cool to Berries goes unused
