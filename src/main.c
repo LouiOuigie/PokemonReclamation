@@ -20,6 +20,7 @@
 #include "new_game.h"
 #include "oak_speech.h"
 #include "save.h"
+#include "event_data.h"
 #endif
 
 extern u32 intr_main[];
@@ -181,12 +182,22 @@ void AgbMain()
     gLinkTransferringData = FALSE;
 
 #ifdef DEBUG_AUTO_START_SCENARIO
-    // Start a fresh test run even if this ROM has a cartridge save.
+    // Start a fresh test run even if this ROM has a cartridge save. One exception: the
+    // homecoming's credits end in a reset, and the game saved just before them goes on (MOM has
+    // yet to welcome the player, VAR_RECLAMATION_SCENE 6), as CONTINUE would in a release.
     SetSaveBlocksPointers();
     ResetMenuAndMonGlobals();
     Save_ResetSaveCounters();
-    Sav2_ClearSetDefault();
-    StartNewGameScene();
+    LoadGameSave(SAVE_NORMAL);
+    if (gSaveFileStatus == SAVE_STATUS_OK && VarGet(VAR_RECLAMATION_SCENE) == 6)
+    {
+        SetMainCallback2(CB2_ContinueSavedGame);
+    }
+    else
+    {
+        Sav2_ClearSetDefault();
+        StartNewGameScene();
+    }
 #endif
 
     for (;;)

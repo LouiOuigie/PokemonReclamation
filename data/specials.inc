@@ -475,6 +475,7 @@ gSpecials::
 	def_special PokeSeer_ReadMon
 	def_special MakeScriptedWildMonShiny
 	def_special NpcFlyAway
+	def_special HomecomingSave
 	def_special UndergroundDrawDoors
 	def_special UndergroundSwitchIsOn
 	def_special UndergroundFlipSwitch

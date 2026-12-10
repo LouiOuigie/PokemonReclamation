@@ -343,8 +343,8 @@
 #define FLAG_BEAT_JOHTO_LEAGUE 0x144 // PokemonTBD: the Johto team is in the Hall of Fame
 #define FLAG_HIDE_INDIGO_PLATEAU_LANCE 0x145 // PokemonTBD: shown from the Johto League's end to the Reclamation
 #define FLAG_HIDE_RECLAMATION_GIOVANNI 0x146 // PokemonTBD: always set; the Reclamation's scene adds him
-#define FLAG_0x147               0x147
-#define FLAG_0x148               0x148
+#define FLAG_HIDE_MAHOGANY_HOMECOMING 0x147 // PokemonTBD: OAK, LANCE and DRAGONITE outside the shop after the Reclamation
+#define FLAG_HIDE_PALLET_TOWN_LANCE 0x148 // PokemonTBD: shown only for the homecoming
 #define FLAG_0x149               0x149
 #define FLAG_0x14A               0x14A
 #define FLAG_0x14B               0x14B

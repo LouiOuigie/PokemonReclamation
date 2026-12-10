@@ -1,5 +1,31 @@
 PalletTown_PlayersHouse_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, PalletTown_PlayersHouse_1F_OnFrame
 	.byte 0
+
+@ PokemonTBD, the homecoming: the first time in after the credits (VAR_RECLAMATION_SCENE 6), MOM
+@ welcomes the player home and rests the team.
+PalletTown_PlayersHouse_1F_OnFrame::
+	map_script_2 VAR_RECLAMATION_SCENE, 6, PalletTown_PlayersHouse_1F_EventScript_MomWelcomeHome
+	.2byte 0
+
+PalletTown_PlayersHouse_1F_EventScript_MomWelcomeHome::
+	lockall
+	textcolor NPC_TEXT_COLOR_FEMALE
+	playse SE_PIN
+	applymovement LOCALID_MOM, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_MOM, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox PalletTown_PlayersHouse_1F_Text_MomWelcomeHome
+	closemessage
+	call EventScript_OutOfCenterPartyHeal
+	msgbox PalletTown_PlayersHouse_1F_Text_MomRoomAsYouLeftIt
+	closemessage
+	applymovement LOCALID_MOM, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	setvar VAR_RECLAMATION_SCENE, 7
+	releaseall
+	end
 
 PalletTown_PlayersHouse_1F_EventScript_Mom::
 	lock

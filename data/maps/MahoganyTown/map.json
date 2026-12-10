@@ -101,6 +101,51 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "MahoganyTown_EventScript_RoadBlocker",
       "flag": "FLAG_TEMP_1"
+    },
+    {
+      "local_id": "LOCALID_MAHOGANY_PROF_OAK",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_PROF_OAK",
+      "x": 11,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_EventScript_HomecomingOak",
+      "flag": "FLAG_HIDE_MAHOGANY_HOMECOMING"
+    },
+    {
+      "local_id": "LOCALID_MAHOGANY_LANCE",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_LANCE",
+      "x": 10,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_EventScript_HomecomingLance",
+      "flag": "FLAG_HIDE_MAHOGANY_HOMECOMING"
+    },
+    {
+      "local_id": "LOCALID_MAHOGANY_DRAGONITE",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_DRAGONITE",
+      "x": 12,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_EventScript_HomecomingDragonite",
+      "flag": "FLAG_HIDE_MAHOGANY_HOMECOMING"
     }
   ],
   "warp_events": [

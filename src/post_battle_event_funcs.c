@@ -5,6 +5,7 @@
 #include "overworld.h"
 #include "hall_of_fame.h"
 #include "load_save.h"
+#include "save.h"
 #include "item.h"
 #include "constants/heal_locations.h"
 #include "constants/items.h"
@@ -66,6 +67,16 @@ bool8 EnterHallOfFame(void)
     }
     SetMainCallback2(CB2_DoHallOfFameScreen);
     return FALSE;
+}
+
+// PokemonTBD, special: the homecoming's credits end in a reset, as FireRed's do, so the game is
+// saved first (the Hall of Fame does the same) with CONTINUE set to start in front of the
+// player's house in PALLET TOWN.
+void HomecomingSave(void)
+{
+    SetContinueGameWarpStatus();
+    SetContinueGameWarpToHealLocation(HEAL_LOCATION_PALLET_TOWN);
+    TrySavingData(SAVE_NORMAL);
 }
 
 bool8 SetCB2WhiteOut(void)

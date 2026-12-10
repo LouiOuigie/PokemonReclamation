@@ -53,3 +53,40 @@ MahoganyTown_Text_RoadBlocker::
     .string "watch.\p"
     .string "If you want to help, GOLDENROD is\n"
     .string "back west.$"
+
+@ PokemonTBD: the way home (the agent's words, to be adjusted after play)
+MahoganyTown_Text_OakFoundYou::
+    .string "OAK: {PLAYER}! There you are!\p"
+    .string "LANCE called me the moment he\n"
+    .string "found where MAX was hiding.\p"
+    .string "…You have them back. I can see it\n"
+    .string "in your face.\p"
+    .string "I sent you to JOHTO to see what a\n"
+    .string "CHAMPION could still learn. I\l"
+    .string "never meant it to cost you\l"
+    .string "everything. I am sorry.\p"
+    .string "But look what you did with\n"
+    .string "nothing! Eight BADGES. A LEAGUE.\l"
+    .string "A whole team raised from its\l"
+    .string "first step.$"
+
+MahoganyTown_Text_LanceRocketsFinished::
+    .string "LANCE: TEAM ROCKET is finished in\n"
+    .string "JOHTO. That is your doing,\l"
+    .string "CHAMPION.$"
+
+MahoganyTown_Text_OakShallWeGoHome::
+    .string "OAK: Your mother asks after you\n"
+    .string "every day. LANCE's DRAGONITE can\l"
+    .string "carry us all to PALLET TOWN.\p"
+    .string "Shall we go home?$"
+
+MahoganyTown_Text_LanceHoldOn::
+    .string "LANCE: Then hold on tight!$"
+
+MahoganyTown_Text_OakWeWillWait::
+    .string "OAK: Of course. Finish what you\n"
+    .string "need to here. We will wait.$"
+
+MahoganyTown_Text_Dragonite::
+    .string "DRAGONITE: Bawoo!$"

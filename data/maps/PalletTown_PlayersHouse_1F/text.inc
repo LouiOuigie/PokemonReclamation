@@ -36,3 +36,19 @@ PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
     .string "Oops, wrong side…$"
 
+
+@ PokemonTBD: the homecoming (the agent's words, to be adjusted after play)
+PalletTown_PlayersHouse_1F_Text_MomWelcomeHome::
+    .string "MOM: {PLAYER}! You're home!\p"
+    .string "PROF. OAK told me everything. The\n"
+    .string "ship, TEAM ROCKET, all of it.\p"
+    .string "And you went and became CHAMPION\n"
+    .string "of JOHTO anyway. Of course you\l"
+    .string "did.\p"
+    .string "Now sit down. Nobody leaves this\n"
+    .string "house until they've eaten.$"
+
+PalletTown_PlayersHouse_1F_Text_MomRoomAsYouLeftIt::
+    .string "MOM: There. That's better.\p"
+    .string "Your room is just as you left it.\n"
+    .string "Welcome home, dear.$"

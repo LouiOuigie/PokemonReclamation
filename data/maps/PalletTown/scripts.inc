@@ -7,6 +7,9 @@ PalletTown_MapScripts::
 
 PalletTown_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_PALLET_TOWN
+	@ PokemonTBD, the homecoming: OAK and LANCE have flown in with the player
+	setflag FLAG_HIDE_PALLET_TOWN_LANCE
+	call_if_eq VAR_RECLAMATION_SCENE, 5, PalletTown_EventScript_ShowHomecoming
 	call_if_set FLAG_PALLET_LADY_NOT_BLOCKING_SIGN, PalletTown_EventScript_TryReadySignLady
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 0, PalletTown_EventScript_SetSignLadyPos
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1, PalletTown_EventScript_SetSignLadyDone
@@ -35,6 +38,7 @@ PalletTown_EventScript_MoveSignLadyToRouteEntrance::
 	return
 
 PalletTown_OnFrame::
+	map_script_2 VAR_RECLAMATION_SCENE, 5, PalletTown_EventScript_Homecoming
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_OAK, 2, PalletTown_EventScript_OakRatingScene
 	.2byte 0
 
@@ -447,3 +451,91 @@ PalletTown_EventScript_SignLadyStartShowSign::
 	call PalletTown_EventScript_SignLadyShowSign
 	release
 	end
+
+@ ---- PokemonTBD, the homecoming (the project owner's, 2026-12-09): the player lands in front of
+@ their house (6,8) with OAK to the right and LANCE to the left. OAK welcomes them home, LANCE
+@ flies off, OAK walks to his LAB, and the credits roll: the end of the Johto story. The game is
+@ saved first, as the Hall of Fame saves before FireRed's credits, because the credits end in a
+@ reset: CONTINUE then starts here, in front of the house, with MOM still to greet (6). ----
+PalletTown_EventScript_ShowHomecoming::
+	clearflag FLAG_HIDE_PALLET_TOWN_LANCE
+	setobjectxyperm LOCALID_PALLET_PROF_OAK, 7, 8
+	setobjectmovementtype LOCALID_PALLET_PROF_OAK, MOVEMENT_TYPE_FACE_LEFT
+	clearflag FLAG_HIDE_OAK_IN_PALLET_TOWN
+	return
+
+PalletTown_EventScript_Homecoming::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	delay 30
+	msgbox PalletTown_Text_OakWelcomeHome
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox PalletTown_Text_LanceFarewell
+	closemessage
+	setvar VAR_0x8004, LOCALID_PALLET_LANCE
+	setvar VAR_0x8005, SPECIES_DRAGONITE
+	special NpcFlyAway
+	waitstate
+	removeobject LOCALID_PALLET_LANCE
+	setflag FLAG_HIDE_PALLET_TOWN_LANCE
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox PalletTown_Text_OakRestNow
+	closemessage
+	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakGoesToLab
+	waitmovement 0
+	removeobject LOCALID_PALLET_PROF_OAK
+	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	delay 40
+	setvar VAR_RECLAMATION_SCENE, 6
+	setrespawn HEAL_LOCATION_PALLET_TOWN
+	special HealPlayerParty
+	playbgm MUS_CREDITS, 0
+	fadescreenspeed FADE_TO_BLACK, 24
+	special HomecomingSave
+	special DoCredits
+	waitstate
+	releaseall
+	end
+
+PalletTown_Movement_OakGoesToLab::
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+PalletTown_Text_OakWelcomeHome::
+    .string "OAK: PALLET TOWN. Nothing here\n"
+    .string "has changed, has it?\p"
+    .string "…Except you.\p"
+    .string "You left a CHAMPION with nothing\n"
+    .string "left to prove. You come back one\l"
+    .string "who did it all again, from\l"
+    .string "nothing.$"
+
+PalletTown_Text_LanceFarewell::
+    .string "LANCE: I must get back to the\n"
+    .string "LEAGUE. It has grown restless\l"
+    .string "without its CHAMPION.\p"
+    .string "Until we meet there, {PLAYER}.$"
+
+PalletTown_Text_OakRestNow::
+    .string "OAK: He is right, you know.\p"
+    .string "KANTO has been busy while you\n"
+    .string "were away. The GYM LEADERS have\l"
+    .string "been training, and the LEAGUE is\l"
+    .string "not what it was.\p"
+    .string "But that is for another day.\n"
+    .string "Go in. Your mother is waiting.\p"
+    .string "Welcome home, {PLAYER}.$"
