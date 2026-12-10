@@ -20,7 +20,7 @@ ADR 0009's League: its members, teams, levels and items are as decided there. Ch
 - Playtest scenario `league` (JOHTO LEAGUE in the picker): as `victoryroad`, the team at 56-59, GOLD beaten, ten FULL RESTOREs and five REVIVEs, in the Center below the League door. `tools/scenarios/johto-league.txt` plays the whole League with the 1-HIT KO cheat; `johto-league-will.txt` is the first room for a clip.
 
 **Closed or placeholder:**
-- DORI and ANDREW have no art of their own: the AROMA LADY's and the GENTLEMAN's portraits (the project owner's choice, until pictures are supplied), and the WOMAN's and GENTLEMAN's walking sprites. WILL and KAREN walk as the COOLTRAINER and the BEAUTY (their portraits are their own).
+- DORI and ANDREW have their own portraits and walking sprites (art from pokefirered-tbd pull request 9, wired in 2026-12-10; the art's files call ANDREW 'andy'). The two walking sprites share one palette in the special NPC palette slot, as MAX's does, so neither can stand on a map with MAX or another special-palette sprite. The pull request's paired portrait (dori_and_andy_front_pic.png) is not used. WILL and KAREN walk as the COOLTRAINER and the BEAUTY (their portraits are their own). Check: `tools/scenarios/johto-league-dori-andrew.txt`.
 - Every line spoken in the League is the agent's, to be adjusted after play.
 - The Reclamation follows the first Hall of Fame (see The Reclamation). The Tin Tower's upper floors and HO-OH, and the VS Seeker's fifth rematch tier, still wait.
 - Lance is away from the League hunting MAX, and meets the player in the Center afterwards (see The Reclamation).

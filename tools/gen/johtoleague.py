@@ -201,8 +201,8 @@ NAMES = {'wills_room': 'WillsRoom', 'doris_room': 'DorisRoom', 'andrews_room': '
          'champions_room': 'ChampionsRoom', 'hall_of_fame': 'HallOfFame'}
 # Walking sprites are FireRed stand-ins (none of the four has one of their own).
 MEMBERS = [('wills_room', 'Will', 'COOLTRAINER_M', 'MUS_GYM', 'LORELEI'),
-           ('doris_room', 'Dori', 'WOMAN_1', 'MUS_GYM', 'LANCE'),
-           ('andrews_room', 'Andrew', 'GENTLEMAN', 'MUS_ROCKET_HIDEOUT', 'BRUNO'),
+           ('doris_room', 'Dori', 'DORI', 'MUS_GYM', 'LANCE'),
+           ('andrews_room', 'Andrew', 'ANDREW', 'MUS_ROCKET_HIDEOUT', 'BRUNO'),
            ('karens_room', 'Karen', 'BEAUTY', 'MUS_VICTORY_ROAD', 'AGATHA')]
 
 
