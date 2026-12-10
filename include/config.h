@@ -58,6 +58,9 @@
 // Johto test team (TYPHLOSION, the RED GYARADOS) and eight Johto badges; start facing Executive
 // Max in GIOVANNI's office in the hideout, the player below its door.
 //#define DEBUG_START_AT_RECLAMATION
+// DEBUG_START_AT_MAGNET_TRAIN: as DEBUG_START_AT_RECLAMATION with the story done (the Reclamation won,
+// the credits rolled, MOM seen): the old team in the PC, KANTO open; start outside GOLDENROD's station.
+//#define DEBUG_START_AT_MAGNET_TRAIN
 
 // DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,
 // RED SCALE, Lance asked for help); start in Mahogany outside the souvenir shop, where Lance waits,
@@ -169,7 +172,7 @@
 #define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
 #endif
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 

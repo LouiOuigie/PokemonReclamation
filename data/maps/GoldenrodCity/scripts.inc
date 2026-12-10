@@ -54,10 +54,6 @@ GoldenrodCity_EventScript_FlowerShopSign::
 	msgbox GoldenrodCity_Text_FlowerShopSign, MSGBOX_SIGN
 	end
 
-GoldenrodCity_EventScript_StationClosed::
-	msgbox GoldenrodCity_Text_StationClosed, MSGBOX_SIGN
-	end
-
 GoldenrodCity_EventScript_PokefanM::
 	msgbox GoldenrodCity_Text_PokefanM, MSGBOX_NPC
 	end

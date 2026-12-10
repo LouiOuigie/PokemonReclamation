@@ -55,11 +55,6 @@ GoldenrodCity_Text_FlowerShopSign::
     .string "Blooming Beautiful\n"
     .string "FLOWER SHOP$"
 
-GoldenrodCity_Text_StationClosed::
-    .string "The door is locked.\p"
-    .string "A notice says: “MAGNET TRAIN\n"
-    .string "service is not running at this\l"
-    .string "time.”$"
 
 GoldenrodCity_Text_PokefanM::
     .string "They built the new RADIO TOWER to\n"

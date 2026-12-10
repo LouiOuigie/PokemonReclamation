@@ -1,0 +1,42 @@
+SaffronCity_MagnetTrainStation_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SaffronCity_MagnetTrainStation_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SaffronCity_MagnetTrainStation_OnFrame
+	.byte 0
+
+SaffronCity_MagnetTrainStation_OnTransition::
+	goto_if_ne VAR_MAGNET_TRAIN_ARRIVAL, 1, EventScript_Return
+	setvar VAR_0x8004, LOCALID_SAFFRON_STATION_OFFICER
+	goto MagnetTrain_EventScript_OfficerByTheTrain
+
+SaffronCity_MagnetTrainStation_OnFrame::
+	map_script_2 VAR_MAGNET_TRAIN_ARRIVAL, 1, SaffronCity_MagnetTrainStation_EventScript_Arrive
+	.2byte 0
+
+SaffronCity_MagnetTrainStation_EventScript_Arrive::
+	lockall
+	setvar VAR_0x8004, LOCALID_SAFFRON_STATION_OFFICER
+	call MagnetTrain_EventScript_Alight
+	msgbox SaffronCity_MagnetTrainStation_Text_Arrived
+	releaseall
+	end
+
+SaffronCity_MagnetTrainStation_EventScript_Officer::
+	lock
+	faceplayer
+	setvar VAR_0x8004, LOCALID_SAFFRON_STATION_OFFICER
+	goto_if_lt VAR_RECLAMATION_SCENE, 6, MagnetTrain_EventScript_NotRunning
+	msgbox SaffronCity_MagnetTrainStation_Text_Ride, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MagnetTrain_EventScript_ComeAgain
+	call MagnetTrain_EventScript_Board
+	warp MAP_GOLDENROD_CITY_MAGNET_TRAIN_STATION, 11, 6
+	waitstate
+	release
+	end
+
+SaffronCity_MagnetTrainStation_EventScript_GymGuy::
+	msgbox SaffronCity_MagnetTrainStation_Text_GymGuy, MSGBOX_NPC
+	end
+
+SaffronCity_MagnetTrainStation_EventScript_Teacher::
+	msgbox SaffronCity_MagnetTrainStation_Text_Teacher, MSGBOX_NPC
+	end

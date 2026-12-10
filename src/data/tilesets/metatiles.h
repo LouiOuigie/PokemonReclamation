@@ -202,5 +202,8 @@ const u32 gMetatileAttributes_PokemonLeague[] = INCBIN_U32("data/tilesets/second
 const u16 gMetatiles_JohtoLeague[] = INCBIN_U16("data/tilesets/secondary/johto_league/metatiles.bin");
 const u32 gMetatileAttributes_JohtoLeague[] = INCBIN_U32("data/tilesets/secondary/johto_league/metatile_attributes.bin");
 
+const u16 gMetatiles_MagnetTrain[] = INCBIN_U16("data/tilesets/secondary/magnet_train/metatiles.bin");
+const u32 gMetatileAttributes_MagnetTrain[] = INCBIN_U32("data/tilesets/secondary/magnet_train/metatile_attributes.bin");
+
 const u16 gMetatiles_HallOfFame[] = INCBIN_U16("data/tilesets/secondary/hall_of_fame/metatiles.bin");
 const u32 gMetatileAttributes_HallOfFame[] = INCBIN_U32("data/tilesets/secondary/hall_of_fame/metatile_attributes.bin");

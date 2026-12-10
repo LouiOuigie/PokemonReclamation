@@ -189,6 +189,10 @@ static void DebugSetUpKantoChampion(void)
     for (i = FLAG_WORLD_MAP_PALLET_TOWN; i <= FLAG_WORLD_MAP_SAFFRON_CITY; i++)
         FlagSet(i);
 
+    // Saffron City as it is once Silph Co is freed: its people back, the Rockets gone
+    FlagSet(FLAG_HIDE_SAFFRON_ROCKETS);
+    FlagClear(FLAG_HIDE_SAFFRON_CIVILIANS);
+
     // Pallet Town and Oak's lab as they are after the National Dex scene
     VarSet(VAR_MAP_SCENE_PALLET_TOWN_OAK, 3);
     VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9);
@@ -246,7 +250,8 @@ static void DebugSetUpSummons(bool8 sendOff)
     WarpIntoMap();
 }
 
-static void DebugSetUpReclamation(void)
+// DONE: the story finished instead (the MAGNET TRAIN start).
+static void DebugSetUpReclamation(bool32 done)
 {
     u16 i;
     struct Pokemon mon;
@@ -305,6 +310,16 @@ static void DebugSetUpReclamation(void)
     FlagSet(FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE);
     FlagSet(FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER);
     SetWarpDestination(MAP_GROUP(MAP_TEAM_ROCKET_BASE_B3F), MAP_NUM(MAP_TEAM_ROCKET_BASE_B3F), WARP_ID_NONE, 10, 10);
+    if (done)
+    {
+        // The Reclamation won, home by DRAGONITE, the credits rolled, MOM seen: outside GOLDENROD's station
+        TheftReturnEverything();
+        FlagSet(FLAG_HIDE_KANTO_BLOCKERS);
+        VarSet(VAR_KANTO_OPEN, 1);
+        VarSet(VAR_RECLAMATION_SCENE, 7);
+        SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
+        SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 11, 16);
+    }
     WarpIntoMap();
 }
 
@@ -858,6 +873,8 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_VIOLET_CITY;
 #elif defined(DEBUG_START_AT_SENDOFF)
     return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_MAGNET_TRAIN)
+    return DEBUG_SCENARIO_MAGNET_TRAIN;
 #elif defined(DEBUG_START_AT_RECLAMATION)
     return DEBUG_SCENARIO_RECLAMATION;
 #else
@@ -909,7 +926,10 @@ static void DebugSetUpStart(void)
         DebugSetUpVioletCity();
         break;
     case DEBUG_SCENARIO_RECLAMATION:
-        DebugSetUpReclamation();
+        DebugSetUpReclamation(FALSE);
+        break;
+    case DEBUG_SCENARIO_MAGNET_TRAIN:
+        DebugSetUpReclamation(TRUE);
         break;
     default:
         DebugSetUpJohtoStart(sJohtoStarts[scenario]);

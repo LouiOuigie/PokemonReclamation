@@ -265,6 +265,13 @@
       "elevation": 3,
       "dest_map": "MAP_GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_GOLDENROD_CITY_MAGNET_TRAIN_STATION",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -364,14 +371,6 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "GoldenrodCity_EventScript_FlowerShopSign"
-    },
-    {
-      "type": "sign",
-      "x": 11,
-      "y": 15,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "GoldenrodCity_EventScript_StationClosed"
     }
   ]
 }

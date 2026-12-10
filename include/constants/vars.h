@@ -207,7 +207,7 @@
 #define VAR_KANTO_OPEN 0x4099 // PokemonTBD: 1 once the Reclamation is won (ADR 0011)
 #define VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 0x409A // PokemonTBD: 1 once GOLD has battled at the north mouth
 #define VAR_RECLAMATION_SCENE 0x409B // PokemonTBD: 1 the Johto League is won, 2 LANCE has said where MAX is, 3 the Reclamation is won, 4 OAK's offer of the way home heard and put off, 5 flown to PALLET TOWN, 6 the credits have rolled, 7 MOM has welcomed the player
-#define VAR_0x409C                 0x409C
+#define VAR_MAGNET_TRAIN_ARRIVAL 0x409C // PokemonTBD: 1 while the player rides: the station they arrive in walks them off the train
 #define VAR_0x409D                 0x409D
 #define VAR_0x409E                 0x409E
 #define VAR_0x409F                 0x409F

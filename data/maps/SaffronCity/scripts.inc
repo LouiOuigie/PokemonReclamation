@@ -122,3 +122,8 @@ SaffronCity_EventScript_SilphProductSign::
 SaffronCity_EventScript_TrainerFanClubSign::
 	msgbox SaffronCity_Text_TrainerFanClubSign, MSGBOX_SIGN
 	end
+
+@ PokemonTBD: the Magnet Train station (tools/tbd.py gen magnet_train gives the north-west house its door)
+SaffronCity_EventScript_StationSign::
+	msgbox SaffronCity_Text_StationSign, MSGBOX_SIGN
+	end

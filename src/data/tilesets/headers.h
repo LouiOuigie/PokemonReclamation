@@ -746,6 +746,17 @@ const struct Tileset gTileset_JohtoLeague =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_MagnetTrain =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MagnetTrain,
+    .palettes = gTilesetPalettes_MagnetTrain,
+    .metatiles = gMetatiles_MagnetTrain,
+    .metatileAttributes = gMetatileAttributes_MagnetTrain,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_HallOfFame =
 {
     .isCompressed = TRUE,
