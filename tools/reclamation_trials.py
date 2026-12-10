@@ -214,10 +214,9 @@ class Bot:
     def run(self):
         e = self.emu
         emu_run_line(e, 'boot')
-        emu_run_line(e, 'walk up 1')
+        emu_run_line(e, 'walk up 2')                          # through the office door: the scene begins
+        e.raw('frames 150')
         e.raw(f'w32 {e.addr("gRngValue")} {self.seed * 2654435761 % 2**32}')
-        self.press('UP', 10)
-        self.press('A', 40)
         for _ in range(100):                                  # Max's speech
             if in_battle(e):
                 break

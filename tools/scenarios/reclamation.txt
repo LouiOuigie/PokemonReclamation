@@ -3,7 +3,8 @@
 # the sealed boxes.
 # Run:  tools/tbd.py emu run reclamation --script tools/scenarios/reclamation.txt --no-save --sheet --video
 # Expect:
-#   - the debug start stands in the stand-in room (5,5), Max at (5,3); the party is the Johto test
+#   - the debug start stands below the door of GIOVANNI's office (TeamRocketBase_B3F (10,10)), Max at
+#     his desk (8,3); the party is the Johto test
 #     team (TYPHLOSION 64 ... the shiny GYARADOS 60); money 3000.
 #   - the player switches TYPHLOSION and AMPHAROS a few times before each knockout, so Max's
 #     POKEMON get turns: they refuse him more and more ("looked over at", "won't attack",
@@ -11,7 +12,8 @@
 #     (FLAG_CHEAT_NO_DAMAGE).
 #   - Max's POKEMON come in party order with CHARIZARD (BLAZE, the highest level) last:
 #     LAPRAS, SNORLAX, JOLTEON, NIDOKING, DRAGONITE, CHARIZARD (species 131, 143, 135, 34, 149, 6).
-#   - after the win: Max gone (FLAG_HIDE_RECLAMATION_MAX), the fanfare, money 50000,
+#   - after the win: MAX refuses, GIOVANNI walks in and orders him (reclamation-giovanni.txt has that
+#     scene as a clip), both leave (FLAG_HIDE_RECLAMATION_MAX), the fanfare, money 50000,
 #     FLAG_LOCKOUT_ACTIVE clear, the Johto team still in the party.
 #   - the PC (Mahogany's Pokemon Center) shows box 1 with the Kanto boxed POKEMON and the test team.
 boot
@@ -21,14 +23,14 @@ state
 flag FLAG_LOCKOUT_ACTIVE
 shot
 clip
-# Max (5,3), from below. Fixed random seed, so the refusals come out the same each run.
-walk up 1
-w32 gRngValue 0x7
-press UP 2 10
-press A 4 40
-mash B 8 40
+# Through the door: the room's scene walks the player up to Max. The random seed is fixed at the
+# first battle menu, so the refusals come out the same each run.
+walk up 2
+frames 150
+mash B 12 40
 # Max's POKEMON 1: two turns to act, then knocked out.
 wait battle-menu 3000
+w32 gRngValue 0x7
 frames 30
 press DOWN 4 10
 press A 4 60
@@ -192,8 +194,8 @@ press A 4 20
 wait move-menu 300
 frames 20
 press A 4 20
-mash B 10 30
-mash B 30 30
+# a full paralysis or MAX's REVIVE can leave the battle unfinished: fight on until it is won
+win 30000
 frames 300
 shot
 mash B 20 40
@@ -202,7 +204,15 @@ shot
 mash B 20 40
 frames 200
 shot
+mash B 60 40
+frames 300
+shot
+mash B 40 40
+frames 400
+shot
 clip end
 state
 flag FLAG_LOCKOUT_ACTIVE
 flag FLAG_HIDE_RECLAMATION_MAX
+var VAR_RECLAMATION_SCENE
+var VAR_KANTO_OPEN

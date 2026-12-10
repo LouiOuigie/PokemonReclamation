@@ -22,10 +22,15 @@ ADR 0009's League: its members, teams, levels and items are as decided there. Ch
 **Closed or placeholder:**
 - DORI and ANDREW have no art of their own: the AROMA LADY's and the GENTLEMAN's portraits (the project owner's choice, until pictures are supplied), and the WOMAN's and GENTLEMAN's walking sprites. WILL and KAREN walk as the COOLTRAINER and the BEAUTY (their portraits are their own).
 - Every line spoken in the League is the agent's, to be adjusted after play.
-- Nothing yet follows from FLAG_BEAT_JOHTO_LEAGUE: the Reclamation, the Tin Tower's upper floors and HO-OH, and the VS Seeker's fifth rematch tier all wait for it.
-- Where Lance is during the League is still open (OAK walks in, not Lance).
+- The Reclamation follows the first Hall of Fame (see The Reclamation). The Tin Tower's upper floors and HO-OH, and the VS Seeker's fifth rematch tier, still wait.
+- Lance is away from the League hunting MAX, and meets the player in the Center afterwards (see The Reclamation).
 - Champion SILVER's battle plays Crystal's Champion theme, LANCE's and RED's, on FireRed's Champion-battle instruments (MUS_VS_JOHTO_CHAMPION; `tools/tbd.py music ... --profile firered-championbattle`: trumpet and overdrive guitar lead, distortion guitar and strings, square bass; no drums, Crystal's song has none): the project owner asked for it on 2026-12-09. His earlier battles keep the rival theme. Scenario `johto-league-champion-music.txt`. It has not been listened to.
 - The rooms' music is FireRed's (Gym, Gym, Bruno's room's, Victory Road's); the battle backgrounds are Lorelei's, Lance's, Bruno's and Agatha's.
+
+**Deferred (the project owner's decisions, 2026-12-09):**
+- Once both Leagues are open (after the Reclamation), the attendant beside the League door asks whether the player is here for the JOHTO or the KANTO ELITE FOUR, and her answer sets the door's dynamic warp. Until then she says her usual line and the door leads to the Johto League, so ADR 0011 holds. As built today the door leads to Kanto's League for good once the Lockout ends, and the Johto League cannot be fought again.
+- A Johto League rematch is stronger: levels 63 to 73 (the first run is 54 to 63): WILL's weakest at 63 up to Champion SILVER's ace at 73, confirmed by the project owner. The teams themselves are to be decided when it is built.
+- A rematch win ends in the Hall of Fame, as the first does.
 
 **Not checked in play:** every battle was won with the 1-HIT KO cheat, against SILVER's SWAMPERT team only: the teams' strength, the AI's use of its moves and items, and losing part-way (the whiteout back to the Plateau) are untested. The Kanto campaign's door was checked to lead to Lorelei's room with the Lockout flag cleared; a Kanto League run was not played.
 
@@ -443,14 +448,26 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - The PC is switched off only if every box was sealed.
 - The Reclamation's design is ADR 0006.
 
-## The Reclamation (test build 2026-12-06)
+## The Reclamation (built 2026-12-09)
 
-- A test room only (ReclamationRoom: Lost Cave's room with Victory Road's music), not its place in the story: the battle with Max (TRAINER_EXECUTIVE_MAX_RECLAMATION) against the Stolen Party, ADR 0006.
-- Max sends the ace (highest level) last; the switch AI holds it back while another of his Pokémon stands.
-- Refusals (#29): 10% + 5% per Max Pokémon fainted, the ace 80%, each with its own line pointing at the player (`REFUSAL_PERCENT_*` in `src/theft.c`). Max carries two FULL RESTOREs and a REVIVE (the trainer AI can now revive). If the ace is out while another of his Pokémon can still fight, its first refusal makes Max call it back with an angry line. `tools/reclamation_trials.py` plays the fight 20 times: the level-60 Johto team won 5 of 20 without items and 20 of 20 with the debug start's bag (ADR 0006).
-- After the win the lockout ends: the Stolen Party goes to the first free PC slots, the Sealed boxes, bag, TMs and money come back.
-- Placeholders: the room and its music, the refusal lines' wording. Losing leaves the player in the room, the team healed, Max still there and the Lockout on, so they can try again (checked 2026-12-06).
-- Check it with `tools/scenarios/reclamation.txt`. Debug start `reclamation` (`roms/pokefirered-debug-reclamation.gba`): the Theft done on the BLAZE test team, the Typhlosion Johto team (57-64, trained EVs, RED GYARADOS), eight Johto badges, in front of Max.
+Its place in the story is the project owner's (2026-12-09): the Rocket hideout under Mahogany's shop, reopened; and after the battle MAX still refuses to give the team back, until GIOVANNI himself walks in and orders him to return the POKéMON and items. The lead (LANCE), MAX's and GIOVANNI's reasons and every line are the agent's, to be adjusted after play.
+
+**Built:**
+- The lead: the first Johto Hall of Fame sets VAR_RECLAMATION_SCENE 1. The player comes out in the Plateau's POKéMON CENTER and LANCE walks up: he missed the League because he has followed MAX since the Radio Tower, and has found him in GIOVANNI's old office under MAHOGANY's shop (this settles where Lance was during the League). His DRAGONITE carries the player to MAHOGANY TOWN (below the shop's door) if they say yes. He stays in the Center, offering the flight, until the Reclamation is won (VAR 2).
+- The hideout is as the player left it: empty, its doors open. MAX stands at GIOVANNI's desk (TeamRocketBase_B3F (8,3)) only while VAR_RECLAMATION_SCENE is 2. Walking through the office door starts the scene: MAX is calling GIOVANNI on the radio ("We have the CHAMPION's POKéMON"), turns, and battles (TRAINER_EXECUTIVE_MAX_RECLAMATION with the Stolen Party, ADR 0006: the ace last, the refusals, two FULL RESTOREs and a REVIVE).
+- A loss costs nothing: the party is healed and the player is put outside the office door, MAX back at the desk, to walk in again.
+- After the win MAX refuses ("They are in my POKé BALLS. TEAM ROCKET keeps what it takes."). GIOVANNI walks into his own office: he heard the broadcast, came to see what had become of his TEAM ROCKET, and found a thief who cannot command what he stole; he lost to the player in his own GYM and gave his word that TEAM ROCKET was finished. He orders MAX to return everything. MAX obeys and leaves; GIOVANNI tells the player it is a debt paid, not kindness, that KANTO has not stood still, "…Neither have I", and leaves.
+- Then the Lockout ends (`TheftReturnEverything`: the Stolen Party to the first free PC slots, the Sealed boxes, bag, TMs and money back), and KANTO opens (FLAG_HIDE_KANTO_BLOCKERS, VAR_KANTO_OPEN 1, ADR 0011; VAR_RECLAMATION_SCENE 3). The Plateau's League door then leads to Kanto's League.
+- The test room (ReclamationRoom) is gone. Debug start `reclamation` (RECLAMATION in the picker): the Theft done on the BLAZE test team, the Typhlosion Johto team (57-64, trained EVs, RED GYARADOS), eight Johto badges, the League won and LANCE heard, below the office door at TeamRocketBase_B3F (10,10).
+- Checks: `tools/scenarios/reclamation.txt` (the battle with its refusals, then the ending), `reclamation-giovanni.txt` (the ending as a clip), `reclamation-lance.txt` (the lead, the flight, the shop's stairs), `reclamation-loss.txt` (a loss), `tools/tests/check_max_sprite.py` (MAX's sprite, now compared only where it draws), `tools/reclamation_trials.py` (the fight many times: 4 of 4 with the start's bag on 2026-12-09).
+
+**Placeholder or open:**
+- The hideout is empty on the way down: no Rockets have come back with MAX.
+- GIOVANNI is FireRed's walking sprite and has no battle; what "Neither have I" leads to in KANTO is version 2's.
+- The refusal lines' wording (ADR 0006).
+- Nothing yet follows the Reclamation in play: the way home to KANTO, the Tin Tower's upper floors and HO-OH, the VS Seeker's fifth tier, the League door attendant's JOHTO-or-KANTO question (see The Johto League, Deferred).
+
+**Not checked in play:** walking the hideout's three floors from the shop to the office after the League (each floor was walked when it was built; the scenario starts at the office door); LANCE's scene straight after a real Hall of Fame (the scenario sets the var and warps to the spot); the summons ROM.
 
 ## Johto battle portraits and Executive Max's look (2026-12-06)
 

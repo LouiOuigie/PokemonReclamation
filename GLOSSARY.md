@@ -58,7 +58,7 @@ The Elite Four and Champion at the Indigo Plateau that end the Johto campaign: W
 _Avoid_: Indigo League, Johto Elite Four (for the whole League)
 
 **Reclamation**:
-The battle against Executive Max after the player wins the Johto League, in which Max uses the Stolen Party at its real levels; winning it ends the Lockout (see ADR 0006 and ADR 0009).
+The battle against Executive Max after the player wins the Johto League, in Giovanni's office in the Rocket hideout under Mahogany, in which Max uses the Stolen Party at its real levels. Max refuses to return it even beaten; Giovanni orders him to, and that ends the Lockout (see ADR 0006 and ADR 0009).
 _Avoid_: Final Rocket battle, rematch, recovery
 
 **Sealed boxes**:

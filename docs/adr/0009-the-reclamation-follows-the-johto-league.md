@@ -40,7 +40,7 @@ Koga, Bruno and Lance stay out of the Johto League: they matter after the Reclam
 4. **Karen**, Dark (Crystal's).
 5. **Silver**, Champion: the rival takes the seat Lance holds in Crystal.
 
-Built on 2026-12-09 (`docs/johto-status.md`, The Johto League). The project owner's choices then: Professor Oak walks in after Silver's defeat, as in FireRed; the team enters the Hall of Fame and the League ends there without credits; Dori's and Andrew's portraits are FireRed's Aroma Lady and Gentleman until pictures are supplied; Dori's room is after Koga's in Crystal, Andrew's is Bruno's in FireRed, Karen's after hers in Crystal. Where Lance is during the League is still open.
+Built on 2026-12-09 (`docs/johto-status.md`, The Johto League). The project owner's choices then: Professor Oak walks in after Silver's defeat, as in FireRed; the team enters the Hall of Fame and the League ends there without credits; Dori's and Andrew's portraits are FireRed's Aroma Lady and Gentleman until pictures are supplied; Dori's room is after Koga's in Crystal, Andrew's is Bruno's in FireRed, Karen's after hers in Crystal. Lance is away hunting Max (see Consequences).
 
 ## Draft teams (2026-12-06, revised by the project owner; to be play-tested)
 
@@ -55,7 +55,7 @@ Six Pokémon each (the project owner's rule, for challenge); the ace last. Every
 ## Consequences
 
 - Silver's Victory Road battle in Crystal needs rethinking now that he waits as Champion.
-- GLOSSARY's Reclamation moves to after the Johto League; where exactly Max confronts the player there is open.
+- GLOSSARY's Reclamation moves to after the Johto League. Where Max is (the project owner, 2026-12-09): the Rocket hideout under Mahogany's shop, reopened, in Giovanni's office. After the battle Max still refuses to return the team, and Giovanni himself walks in and orders him to return the Pokémon and items. Built the same day; Lance gives the lead in the Plateau's Pokémon Center, which is also where he was during the League (the agent's choice). `docs/johto-status.md`, The Reclamation.
 - At the Radio Tower (built 2026-12-06) Max does not battle: he runs the broadcast, watches his executive (the tower's boss, ace at 48) lose, and leaves still holding the Stolen Party. The project owner's reasoning: Max fighting with a weaker team than the one he stole would make no sense; the Reclamation stays his one real battle.
 - ADR 0004's table gets the new rows when each area is built; routes, wild Pokémon and Route 46 rise with them.
 - Done 2026-12-06 (ADR 0006: 10% + 5% per knockout, ace 40%; the debug start's team is 57-64). Before: ADR 0006's refusal tuning (30% + 12% per knockout, ace 90%) was play-tested with a Johto team at 47-54. With a team around 61-63 the fight is easier, so the odds must be re-tested, and the `reclamation` debug start's Johto team raised to match.
