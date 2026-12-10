@@ -1,0 +1,74 @@
+# The League door attendant's question, from the MAGNET TRAIN scenario (both Leagues open: the Lockout
+# over, the Johto League won once).
+# tools/tbd.py build-playtest magnettrain, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/league-choice.txt --no-save --sheet --video
+# (the clip is the question, JOHTO, and the start of WILL's rematch)
+# Expect: stepping up to the door (4,2) she asks; JOHTO leads to JohtoLeague_WillsRoom, where WILL's
+# first POKeMON is level 63 (r8 gEnemyParty+0x54; the first run's is 54). Then, the other three marked
+# beaten, Champion SILVER's rematch: his ace (gEnemyParty+0x248) level 73; OAK, the Hall of Fame, and
+# back in IndigoPlateau_PokemonCenter_1F (4,4) with no credits. Asked again, KANTO leads to
+# PokemonLeague_LoreleisRoom.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+warp IndigoPlateau_PokemonCenter_1F 4 5
+clip
+walk up 3
+# the question prints by itself; the choices open under it
+frames 300
+shot
+# JOHTO is the first choice
+press A 4 60
+frames 200
+shot
+mash B 6 50
+walk up 1
+frames 400
+state
+walk up 4
+press A 4 150
+mash B 14 90
+wait battle-menu 3000
+r8 gEnemyParty+0x54
+shot
+clip end
+win
+frames 200
+mash B 10 90
+flag FLAG_DEFEATED_LORELEI
+# the other three as beaten; on to the Champion's room
+setflag FLAG_DEFEATED_BRUNO
+setflag FLAG_DEFEATED_AGATHA
+setflag FLAG_DEFEATED_LANCE
+warp JohtoLeague_ChampionsRoom 0
+frames 500
+mash B 30 90
+wait battle-menu 3000
+r8 gEnemyParty+0x248
+shot
+win
+frames 300
+mash B 60 90
+frames 600
+mash B 20 90
+frames 600
+mash A 60 120
+frames 600
+mash A 30 120
+frames 900
+state
+shot
+flag FLAG_DEFEATED_CHAMP FLAG_DEFEATED_LORELEI
+# asked again: KANTO
+walk up 2
+frames 300
+press DOWN 4 30
+shot
+press A 4 60
+frames 200
+shot
+mash B 6 50
+walk up 1
+frames 400
+state
+shot

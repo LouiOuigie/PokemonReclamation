@@ -27,10 +27,11 @@ ADR 0009's League: its members, teams, levels and items are as decided there. Ch
 - Champion SILVER's battle plays Crystal's Champion theme, LANCE's and RED's, on FireRed's Champion-battle instruments (MUS_VS_JOHTO_CHAMPION; `tools/tbd.py music ... --profile firered-championbattle`: trumpet and overdrive guitar lead, distortion guitar and strings, square bass; no drums, Crystal's song has none): the project owner asked for it on 2026-12-09. His earlier battles keep the rival theme. Scenario `johto-league-champion-music.txt`. It has not been listened to.
 - The rooms' music is FireRed's (Gym, Gym, Bruno's room's, Victory Road's); the battle backgrounds are Lorelei's, Lance's, Bruno's and Agatha's.
 
-**Deferred (the project owner's decisions, 2026-12-09):**
-- Once both Leagues are open (after the Reclamation), the attendant beside the League door asks whether the player is here for the JOHTO or the KANTO ELITE FOUR, and her answer sets the door's dynamic warp. Until then she says her usual line and the door leads to the Johto League, so ADR 0011 holds. As built today the door leads to Kanto's League for good once the Lockout ends, and the Johto League cannot be fought again.
-- A Johto League rematch is stronger: levels 63 to 73 (the first run is 54 to 63): WILL's weakest at 63 up to Champion SILVER's ace at 73, confirmed by the project owner. The teams themselves are to be decided when it is built.
-- A rematch win ends in the Hall of Fame, as the first does.
+**The rematch and the attendant's question (built 2026-12-09, the project owner's decisions):**
+- Once both Leagues are open (the Lockout over and the Johto League won once), the attendant beside the League door asks "Which ELITE FOUR will you face?" (she does not call the player CHAMPION: beyond the ELITE FOUR there is a Champion still to beat; the project owner, 2026-12-09) with the choices JOHTO and KANTO, and the door (the Center's dynamic warp) leads there. She asks when spoken to and the first time the player steps up to the door on each visit; on entering the Center the door leads to KANTO's. Before the Reclamation she says her usual line and the door leads to the Johto League (ADR 0011).
+- Once the Reclamation is won (the Lockout over), the Johto League's five field rematch teams at levels 63 to 73; challenged again before that, they field the first teams (the project owner, 2026-12-09): WILL's weakest 63, Champion SILVER's ace 73 (trainers 1075-1081). **A stand-in:** they are the first run's teams nine levels higher (SILVER's ace ten), same POKéMON, moves and items; the project owner will decide the rematch teams themselves.
+- A rematch win ends as the first does: OAK, the Hall of Fame, and back in the Plateau's POKéMON CENTER with no credits (told by the Johto League's own Hall of Fame map, not by the Lockout).
+- Check: `tools/scenarios/league-choice.txt` (the question, JOHTO, WILL's XATU at 63, SILVER's ace at 73, the Hall of Fame and the Center, then KANTO and Lorelei's room).
 
 **Not checked in play:** every battle was won with the 1-HIT KO cheat, against SILVER's SWAMPERT team only: the teams' strength, the AI's use of its moves and items, and losing part-way (the whiteout back to the Plateau) are untested. The Kanto campaign's door was checked to lead to Lorelei's room with the Lockout flag cleared; a Kanto League run was not played.
 
@@ -505,7 +506,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - The hideout is empty on the way down: no Rockets have come back with MAX.
 - GIOVANNI is FireRed's walking sprite and has no battle; what "Neither have I" leads to in KANTO is version 2's.
 - The refusal lines' wording (ADR 0006).
-- The way home follows (see The way home). Still waiting: the Tin Tower's upper floors and HO-OH, the VS Seeker's fifth tier, the League door attendant's JOHTO-or-KANTO question (see The Johto League, Deferred).
+- The way home follows (see The way home). Still waiting: the Tin Tower's upper floors and HO-OH, the VS Seeker's fifth tier, the Johto League's rematch teams (a stand-in, see The Johto League).
 
 **Not checked in play:** walking the hideout's three floors from the shop to the office after the League (each floor was walked when it was built; the scenario starts at the office door); LANCE's scene straight after a real Hall of Fame (the scenario sets the var and warps to the spot); the summons ROM.
 
