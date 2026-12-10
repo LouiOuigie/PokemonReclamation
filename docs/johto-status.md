@@ -391,7 +391,7 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - **VS Seeker:** a Pokémon Center aide gives it, and every Johto trainer built so far (Routes 29–34) has Kanto-style rematch teams. Rematch tiers 2–4 unlock at Johto badges 4, 6 and 8; tier 5 waits for the Johto League. Check it with `tools/scenarios/goldenrod-vs-seeker.txt`.
 
 **Closed or placeholder:**
-- Radio Tower, the Underground (both huts) and the Magnet Train station are locked doors with sign text. The Radio Tower uses Celadon's condo style, and no Magnet Train rails are drawn.
+- (2026-12-09: the Magnet Train station is built, see The Magnet Train.) Radio Tower, the Underground (both huts) and the Magnet Train station were locked doors with sign text. The Radio Tower uses Celadon's condo style, and no Magnet Train rails are drawn.
 - Bill is away from his family's house until the player meets him in Ecruteak; then he gives an EEVEE there.
 - The Flower Shop lends the SQUIRTBOTTLE (see Route 36); Floria comes and goes as in Crystal.
 - Her overworld sprite (OBJ_EVENT_GFX_WHITNEY) is drawn.
@@ -448,6 +448,27 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - The PC is switched off only if every box was sealed.
 - The Reclamation's design is ADR 0006.
 
+## The Magnet Train (built 2026-12-09)
+
+The project owner's (2026-12-09): the way between KANTO and JOHTO once the credits have rolled. Where the choices below are not marked, they are the agent's.
+
+**Built:**
+- One station room (`tools/tbd.py gen magnet_train`, `tools/gen/magnettrain.py`), Crystal's cell for cell, used by two maps: `GoldenrodCity_MagnetTrainStation` and `SaffronCity_MagnetTrainStation`. The hall is FireRed's office look (the Radio Tower's). FireRed has no train: the wall, platforms, track, train, fence, gate and seats are Crystal's own pixels in colours of ours (`gTileset_MagnetTrain`, a copy of the Condominiums tileset with those tiles added).
+- GOLDENROD's station door, a locked door with a notice until now, opens. SAFFRON has no station in FireRed: the west house of its north-west row (Crystal's station stands in that corner) gets a door and a sign.
+- The officer stands in the fence's gate. Before the credits (VAR_RECLAMATION_SCENE under 6) the train is "not in service". After: "Will you ride?"; YES and he steps aside, the player walks to the train's door and in, the screen goes dark, and the player walks off the train in the other city. No PASS is needed: he simply lets the player board (the project owner, 2026-12-09: he does not call the player CHAMPION).
+- Crystal's people: the PRESIDENT in GOLDENROD's hall, the GYM GUY and a woman in SAFFRON's.
+- Playtest scenario `magnettrain` (MAGNET TRAIN in the picker, the last): the `reclamation` start with the story done (the Reclamation won, the credits rolled, MOM seen, the old team in the PC, KANTO open), outside GOLDENROD's station. `tools/scenarios/magnet-train.txt` rides both ways and walks out into each city.
+- Debug starts now have SAFFRON as it is once Silph Co is freed (its Rockets were still standing there).
+
+**Placeholder or open:**
+- The ride itself is a fade to black with a chime: Crystal's scene of the train crossing the screen is not built.
+- SAFFRON's station looks like the house beside it; it has no station building of its own.
+- The train is Crystal's drawing recoloured: four shades, flatter than FireRed's art around it.
+- No PASS; Crystal's comes from COPYCAT for her lost doll.
+- GOLDENROD's map still draws no rails outside the station.
+
+**Not checked in play:** walking to SAFFRON's station from elsewhere in KANTO; the ride with the old team in the party.
+
 ## The way home (built 2026-12-09)
 
 The project owner's (2026-12-09): after the Reclamation PROF. OAK and LANCE meet the player outside the hideout and take them home to PALLET TOWN; it is an offer, not forced; the credits roll at home; MOM has a scene. Every line is the agent's, to be adjusted after play.
@@ -459,9 +480,6 @@ The project owner's (2026-12-09): after the Reclamation PROF. OAK and LANCE meet
 - The first time into the house MOM welcomes the player home and rests the team.
 - VAR_RECLAMATION_SCENE goes on: 4 the offer heard and put off, 5 flown to PALLET, 6 the credits have rolled, 7 MOM has welcomed the player.
 - Check: `tools/scenarios/homecoming.txt` (MAX beaten with the cheat, then all of the above through the credits and MOM).
-
-**Deferred (the project owner, 2026-12-09):**
-- The Magnet Train, after the credits, as the way between KANTO and JOHTO (Crystal's runs between SAFFRON and GOLDENROD). Until it is built the only way back to JOHTO is on foot through the League's gate; FLY shows only the region the player stands in.
 
 **Placeholder or open:**
 - The credits are FireRed's own staff roll with FireRed's pictures; nothing in them names this hack.

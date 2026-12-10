@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -94,7 +94,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
-                ('RECLAMATION', 'reclamation')]
+                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain')]
 
 
 class ToolError(Exception):
@@ -835,6 +835,7 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 # Lint problems that are on purpose: (map, pattern the problem text matches, why). An entry that
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
+    ('SaffronCity', r'cut tree at|no other exit can be reached', "FireRed's own map (ours is only the station's door): its tree border, and its roads leave through gatehouses"),
     ('PalletTown', r'trigger VAR_TEMP_2 at \[\(13, 2\)\]', "FireRed's own: the sign lady's trigger beside the road north, not a gate"),
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
     ('Route27', r'cut tree at \(\d+, 25\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
@@ -3185,6 +3186,7 @@ GENERATORS = {
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',
+    'magnet_train': 'magnettrain',
     'goldenrod': 'goldenrod',
     'goldenrod_gym': 'goldenrod',
     'goldenrod_game_corner': 'goldenrod',

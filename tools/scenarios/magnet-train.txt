@@ -1,0 +1,63 @@
+# The Magnet Train, from the MAGNET TRAIN scenario (the story done: the Reclamation won, the credits
+# rolled; the old team in the PC; outside GOLDENROD's station).
+# tools/tbd.py build-playtest magnettrain, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/magnet-train.txt --no-save --sheet --video
+# Expect: GoldenrodCity (11,16); the station's door leads to GoldenrodCity_MagnetTrainStation (8,17) or
+# (9,17); the officer at the gate (9,9); YES, he steps aside, the player walks into the train; then
+# SaffronCity_MagnetTrainStation, the player walks off to (9,10), VAR_MAGNET_TRAIN_ARRIVAL 0; out of the
+# door into SaffronCity (18,15), the north-west house; back in and the ride the other way ends at
+# GoldenrodCity_MagnetTrainStation (9,10).
+frames 300
+state
+var VAR_RECLAMATION_SCENE
+flag FLAG_LOCKOUT_ACTIVE
+shot
+clip
+walk up 1
+frames 200
+state
+shot
+walk right 1
+walk up 7
+shot
+# the officer: YES
+press A 4 60
+mash A 10 60
+shot
+frames 40
+shot
+frames 40
+shot
+frames 780
+state
+var VAR_MAGNET_TRAIN_ARRIVAL
+shot
+mash B 6 50
+clip end
+# out through the mat into SAFFRON
+walk down 7
+walk down 1
+frames 200
+state
+shot
+# back again
+walk up 1
+frames 200
+walk right 1
+walk up 7
+press A 4 60
+mash A 10 60
+shot
+frames 40
+shot
+frames 40
+shot
+frames 780
+state
+var VAR_MAGNET_TRAIN_ARRIVAL
+shot
+mash B 6 50
+walk down 7
+walk down 1
+frames 200
+state
