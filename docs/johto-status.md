@@ -448,6 +448,28 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - The PC is switched off only if every box was sealed.
 - The Reclamation's design is ADR 0006.
 
+## The way home (built 2026-12-09)
+
+The project owner's (2026-12-09): after the Reclamation PROF. OAK and LANCE meet the player outside the hideout and take them home to PALLET TOWN; it is an offer, not forced; the credits roll at home; MOM has a scene. Every line is the agent's, to be adjusted after play.
+
+**Built:**
+- Outside MAHOGANY's shop (the hideout's way out), the first time out after the Reclamation: OAK walks up (LANCE called him; he is sorry the trip cost the player everything, and proud of what they did from nothing), LANCE says TEAM ROCKET is finished in JOHTO, and OAK asks "Shall we go home?". NO: OAK, LANCE and DRAGONITE wait there and either asks again. YES: LANCE's DRAGONITE carries all three to PALLET TOWN.
+- PALLET TOWN, in front of the player's house: OAK's welcome, LANCE flies back to the LEAGUE ("grown restless without its CHAMPION"), OAK says KANTO's GYM LEADERS have been training and the LEAGUE is not what it was (the hook for version 2), and walks to his LAB. The team is healed, the game is saved (`special HomecomingSave`, as the Hall of Fame saves before FireRed's credits) and FireRed's credits roll, unchanged.
+- The credits end in a reset, as FireRed's do. CONTINUE starts in front of the house. The playtest ROM, which otherwise starts its scenario afresh on every launch, goes on from that save this once (`src/main.c`).
+- The first time into the house MOM welcomes the player home and rests the team.
+- VAR_RECLAMATION_SCENE goes on: 4 the offer heard and put off, 5 flown to PALLET, 6 the credits have rolled, 7 MOM has welcomed the player.
+- Check: `tools/scenarios/homecoming.txt` (MAX beaten with the cheat, then all of the above through the credits and MOM).
+
+**Deferred (the project owner, 2026-12-09):**
+- The Magnet Train, after the credits, as the way between KANTO and JOHTO (Crystal's runs between SAFFRON and GOLDENROD). Until it is built the only way back to JOHTO is on foot through the League's gate; FLY shows only the region the player stands in.
+
+**Placeholder or open:**
+- The credits are FireRed's own staff roll with FireRed's pictures; nothing in them names this hack.
+- The credits music starts when the screen fades, not timed to the roll as FireRed's Plateau scene is.
+- If the player puts the offer off, OAK and LANCE wait in MAHOGANY for good; nothing else takes the player home but the walk.
+
+**Not checked in play:** saying NO and coming back; the scene when the player leaves the shop by a way other than its door (there is none today); a release build's title screen and CONTINUE after the credits (only the playtest ROM's was run).
+
 ## The Reclamation (built 2026-12-09)
 
 Its place in the story is the project owner's (2026-12-09): the Rocket hideout under Mahogany's shop, reopened; and after the battle MAX still refuses to give the team back, until GIOVANNI himself walks in and orders him to return the POKéMON and items. The lead (LANCE), MAX's and GIOVANNI's reasons and every line are the agent's, to be adjusted after play.
@@ -465,7 +487,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - The hideout is empty on the way down: no Rockets have come back with MAX.
 - GIOVANNI is FireRed's walking sprite and has no battle; what "Neither have I" leads to in KANTO is version 2's.
 - The refusal lines' wording (ADR 0006).
-- Nothing yet follows the Reclamation in play: the way home to KANTO, the Tin Tower's upper floors and HO-OH, the VS Seeker's fifth tier, the League door attendant's JOHTO-or-KANTO question (see The Johto League, Deferred).
+- The way home follows (see The way home). Still waiting: the Tin Tower's upper floors and HO-OH, the VS Seeker's fifth tier, the League door attendant's JOHTO-or-KANTO question (see The Johto League, Deferred).
 
 **Not checked in play:** walking the hideout's three floors from the shop to the office after the League (each floor was walked when it was built; the scenario starts at the office door); LANCE's scene straight after a real Hall of Fame (the scenario sets the var and warps to the spot); the summons ROM.
 

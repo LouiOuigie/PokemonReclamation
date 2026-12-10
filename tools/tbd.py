@@ -835,6 +835,7 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 # Lint problems that are on purpose: (map, pattern the problem text matches, why). An entry that
 # matches nothing is itself reported, so this list cannot outlive what it excuses.
 LINT_INTENDED = [
+    ('PalletTown', r'trigger VAR_TEMP_2 at \[\(13, 2\)\]', "FireRed's own: the sign lady's trigger beside the road north, not a gate"),
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
     ('Route27', r'cut tree at \(\d+, 25\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),
     ('Route26', r'cut tree at \(\d+, 115\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),

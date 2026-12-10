@@ -1,0 +1,61 @@
+# The way home after the Reclamation: PROF. OAK and LANCE outside MAHOGANY's shop, the flight to
+# PALLET TOWN, OAK's welcome, LANCE flying off, the credits, and (after the credits' reset)
+# MOM's welcome in the player's house.
+# tools/tbd.py build-playtest reclamation, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/homecoming.txt --no-save --sheet --video
+# (the clip is MAHOGANY to the start of the credits)
+# Expect: after MAX (1-HIT KO) VAR_RECLAMATION_SCENE 3; outside the shop OAK walks up, YES, then
+# PalletTown (6,8) and VAR 5; after the scene VAR 6 and the credits; after the reset the game goes on at
+# PalletTown (6,8), FLAG_LOCKOUT_ACTIVE False; in the house MOM speaks and VAR is 7.
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+walk up 2
+frames 150
+mash B 12 40
+win
+mash B 150 40
+frames 400
+var VAR_RECLAMATION_SCENE
+# the hideout's way out is the shop: stand where its door puts the player
+warp MahoganyTown 11 8
+clip
+frames 200
+shot
+# A through OAK's and LANCE's words; at SHALL WE GO HOME? it answers YES
+mash A 20 50
+shot
+mash A 25 50
+frames 500
+state
+var VAR_RECLAMATION_SCENE
+shot
+# PALLET TOWN: OAK, LANCE flies off, OAK again and off to his LAB
+mash A 12 50
+shot
+mash A 10 50
+frames 300
+shot
+mash A 20 50
+shot
+frames 700
+shot
+clip end
+var VAR_RECLAMATION_SCENE
+# the credits (about four minutes) end in a reset; the playtest ROM then goes on from the save made
+# before them (src/main.c), as CONTINUE does in a release
+frames 14500
+state
+flag FLAG_LOCKOUT_ACTIVE
+var VAR_RECLAMATION_SCENE
+shot
+# into the house: MOM
+walk up 1
+frames 300
+shot
+mash A 20 50
+frames 500
+mash A 10 50
+state
+var VAR_RECLAMATION_SCENE
+shot
