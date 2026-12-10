@@ -162,6 +162,8 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 1},
     {.size = 8, .y_offset = 1},
     {.size = 8, .y_offset = 1},
+    {.size = 8, .y_offset = 1}, // ELITE_FOUR_DORI
+    {.size = 8, .y_offset = 1}, // ELITE_FOUR_ANDREW
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -328,6 +330,8 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(ELITE_FOUR_WILL, gTrainerFrontPic_EliteFourWill, 0x800),
     TRAINER_SPRITE(ELITE_FOUR_KAREN, gTrainerFrontPic_EliteFourKaren, 0x800),
     TRAINER_SPRITE(EXECUTIVE_MAX, gTrainerFrontPic_ExecutiveMax, 0x800),
+    TRAINER_SPRITE(ELITE_FOUR_DORI, gTrainerFrontPic_EliteFourDori, 0x800),
+    TRAINER_SPRITE(ELITE_FOUR_ANDREW, gTrainerFrontPic_EliteFourAndrew, 0x800),
 };
 
 const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
@@ -494,4 +498,10 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(ELITE_FOUR_WILL, gTrainerPalette_EliteFourWill),
     TRAINER_PAL(ELITE_FOUR_KAREN, gTrainerPalette_EliteFourKaren),
     TRAINER_PAL(EXECUTIVE_MAX, gTrainerPalette_ExecutiveMax),
+    TRAINER_PAL(ELITE_FOUR_DORI, gTrainerPalette_EliteFourDori),
+    TRAINER_PAL(ELITE_FOUR_ANDREW, gTrainerPalette_EliteFourAndrew),
 };
+
+// PokemonTBD: a portrait without an entry in gTrainerFrontPicCoords is drawn off the top of the battle screen
+STATIC_ASSERT(ARRAY_COUNT(gTrainerFrontPicCoords) == ARRAY_COUNT(gTrainerFrontPicTable), TrainerFrontPicCoordsCoverEveryPic);
+STATIC_ASSERT(ARRAY_COUNT(gTrainerFrontPicPaletteTable) == ARRAY_COUNT(gTrainerFrontPicTable), TrainerFrontPicPalettesCoverEveryPic);

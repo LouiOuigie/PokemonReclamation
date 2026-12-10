@@ -176,7 +176,10 @@
 #define OBJ_EVENT_GFX_CLAIR 170
 #define OBJ_EVENT_GFX_DRATINI 171
 
-#define NUM_OBJ_EVENT_GFX     172
+#define OBJ_EVENT_GFX_DORI 172
+#define OBJ_EVENT_GFX_ANDREW 173
+
+#define NUM_OBJ_EVENT_GFX     174
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

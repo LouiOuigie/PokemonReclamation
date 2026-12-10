@@ -170,6 +170,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pryce;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clair;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dratini;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ExecutiveMax;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dori;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Andrew;
 
 
 const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
@@ -345,4 +347,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_EXECUTIVE_MAX]            = &gObjectEventGraphicsInfo_ExecutiveMax,
     [OBJ_EVENT_GFX_CLAIR]                    = &gObjectEventGraphicsInfo_Clair,
     [OBJ_EVENT_GFX_DRATINI]                  = &gObjectEventGraphicsInfo_Dratini,
+    [OBJ_EVENT_GFX_DORI]                     = &gObjectEventGraphicsInfo_Dori,
+    [OBJ_EVENT_GFX_ANDREW]                   = &gObjectEventGraphicsInfo_Andrew,
 };

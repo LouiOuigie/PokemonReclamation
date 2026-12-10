@@ -808,6 +808,16 @@ static const union AnimCmd *const sAnims_ExecutiveMax[] =
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_EliteFourDori[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_EliteFourAndrew[] =
+{
+    sAnim_GeneralFrame0,
+};
+
 const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
 {
     [TRAINER_PIC_AQUA_LEADER_ARCHIE]    = sAnims_AquaLeaderArchie,
@@ -972,4 +982,6 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_ELITE_FOUR_WILL] = sAnims_EliteFourWill,
     [TRAINER_PIC_ELITE_FOUR_KAREN] = sAnims_EliteFourKaren,
     [TRAINER_PIC_EXECUTIVE_MAX] = sAnims_ExecutiveMax,
+    [TRAINER_PIC_ELITE_FOUR_DORI] = sAnims_EliteFourDori,
+    [TRAINER_PIC_ELITE_FOUR_ANDREW] = sAnims_EliteFourAndrew,
 };

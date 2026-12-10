@@ -181,6 +181,8 @@
 #define TRAINER_PIC_ELITE_FOUR_WILL          159
 #define TRAINER_PIC_ELITE_FOUR_KAREN         160
 #define TRAINER_PIC_EXECUTIVE_MAX            161 // tools/tbd.py gen max_pic
+#define TRAINER_PIC_ELITE_FOUR_DORI          162
+#define TRAINER_PIC_ELITE_FOUR_ANDREW        163
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
