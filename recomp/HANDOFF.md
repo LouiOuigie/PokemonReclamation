@@ -154,3 +154,46 @@ forked freely; upstream patches come after the port.
   needs the same battle twice; today it reacts to whatever Max's AI does.
 - A scene's text must never be shown while the screen is faded out: the engine draws the fade over
   the text box. `reclamation.lua` takes screenshots in the middle of the Theft for this reason.
+
+## What the ROM hack has gained since this branch began (for a full port)
+
+Read `docs/johto-status.md` and `docs/adr/0011-kanto-stays-closed-until-the-reclamation.md` on
+main before porting any of this; as of 2026-12-11 the ROM plays through the Johto League, the
+Reclamation and the return to Kanto. What differs from what this branch built:
+
+- **The Reclamation has a place and an ending now.** It happens in the Rocket hideout under
+  Mahogany's shop (TeamRocketBase_B3F), reached with LANCE after the first Johto Hall of Fame
+  (VAR_RECLAMATION_SCENE 1 to 3). After the win MAX refuses to hand the team over until GIOVANNI
+  walks in and orders it. The test room here (a Pokemon Center, MAX giving everything back at
+  once) is the older design; `theft.lua`'s rules are unchanged.
+- **Winning it opens Kanto**: FLAG_HIDE_KANTO_BLOCKERS, VAR_KANTO_OPEN (ADR 0011). Nothing of
+  that exists natively.
+- **The Lockout no longer means "kept out of Kanto"**, only that nothing owned before the Theft
+  is available (GLOSSARY on main).
+- The sealed boxes are hidden boxes in the ROM (boxes below `stolen.sealedBoxCount` while
+  FLAG_LOCKOUT_ACTIVE); here the sealed Pokemon leave the PC (kept, by the project owner's word,
+  2026-12-08).
+- The Johto League (WILL, DORI, ANDREW, KAREN, SILVER; ids 1068 to 1074), Victory Road, Routes
+  26, 27, 45, 46, the Magnet Train and the way home are built in the ROM and untouched here.
+  DORI and ANDREW exist natively only as two trainers for the portrait comparison.
+- New Bark Town now connects east to Route 27 (the exporter lists it as skipped).
+
+## Checkpoints 3 and 4 (2026-12-11)
+
+- **Day and night** (`recomp/mod/daynight.lua`, issue #56): one clock for the light outdoors and
+  the grass. The exporter splits the ROM's single Route 29 table by Crystal's three times of day
+  (`encounters` in `johto_maps.lua`). `recomp/drivers/daynight.lua` sets the hour and meets a
+  SENTRET at noon and a HOOTHOOT at 22:00. The light is one multiply-blended rectangle drawn after
+  the world (`FieldView.draw` wrapped): it does not touch text boxes, and does not tint battles.
+- **Map names** on arrival come from the exporter (`landmarks`, engine section indexes from 230).
+- **Portraits** (`recomp/mod/portraits.lua`, `recomp/export_art.py`): the engine composes the
+  battle at 240x160 and shrinks any mod portrait to 64x64 (`Gen3Compat.centredEntry`), so the full
+  pictures are drawn over the finished frame from the `render.hud` hook, at window resolution.
+  Anything drawn that way is on top of the whole battle picture; it works because the portrait
+  stands where nothing overlaps it.
+- **The wide view**: `require("src.render.Zoom").offset = -2` (keys `-` and `=` in play).
+- **Exporter spot check on later maps** (not built): Route 34 uses stock tiles and first breaks on
+  `MSGBOX_AUTOCLOSE`, then on its trainers (`trainerbattle` scripts). Route 35 is the first map
+  with a custom metatile (0x2D9, appended to the Pallet Town tileset); it too breaks on trainers
+  before tiles. So the next wall for the exporter is trainer scripts, then appended metatiles.
+- Questions waiting for the project owner: `recomp/QUESTIONS.md`.

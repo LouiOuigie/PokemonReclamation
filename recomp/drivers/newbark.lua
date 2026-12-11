@@ -7,6 +7,7 @@ return function(game)
   if not L.boot("new") then return L.finish() end
   local Player = require("src.core.game3.player")
   local tbd = L.tbd()
+  tbd.DayNight.override = 12 -- noon, whatever the computer's clock says: the pictures must not depend on when the test runs
   local function at(map, x, y)
     return L.session().map == map and Player.cellX == x and Player.cellY == y
   end
