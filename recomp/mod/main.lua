@@ -103,12 +103,22 @@ return function(mod)
   out.giveTeam = giveTeam
 
   -- The `sendoff` debug start: the Champion with things for the Theft to take.
-  local function setUpChampion(sess)
+  -- Story progress of a Champion. The flags live in the script engine's store,
+  -- which exists only once the field runs, so they are set on the first frame
+  -- there (startingFlags, below), not while the save is being made.
+  local function startingFlags()
+    if state().flagsSet or not state().testRoom then return end
+    local Space = require("src.core.game3.scripting.space")
+    if not Space.store then return end
     local Rse = require("src.core.game3.rse.init")
     for _, flag in ipairs({ "FLAG_SYS_POKEMON_GET", "FLAG_SYS_POKEDEX_GET", "FLAG_SYS_B_DASH", "FLAG_SYS_GAME_CLEAR" }) do
-      Rse.setFlag(flag, true, sess)
+      Rse.setFlag(flag, true, session())
     end
-    for i = 1, 8 do Rse.setFlag(("FLAG_BADGE%02d_GET"):format(i), true, sess) end
+    for i = 1, 8 do Rse.setFlag(("FLAG_BADGE%02d_GET"):format(i), true, session()) end
+    state().flagsSet = true
+  end
+
+  local function setUpChampion(sess)
     -- Boxed Pokemon scattered across boxes, so that compaction can be checked.
     local storage = Storage.ensure(sess)
     sess.party = {}
@@ -155,16 +165,44 @@ return function(mod)
   end
   for key, line in pairs(Johto.text) do mod.content.text:register(key, line) end
   for key, rows in pairs(Johto.scripts) do mod.content.map_scripts:register(key, rows) end
-  -- Their songs, recorded from the ROM hack (recomp/export_music.py): a part
-  -- played once, then the loop.
-  for id, song in pairs({ FR_NEW_BARK_TOWN = "new_bark_town", FR_ROUTE29 = "route29" }) do
-    local key = "TBD_" .. song:upper()
-    mod.content.music:register(key, {
-      file = ("mods/pokemontbd/music/%s_intro.wav"):format(song),
-      loopFile = ("mods/pokemontbd/music/%s_loop.wav"):format(song),
-    })
-    mod.content.map_songs:register(id, key)
+  -- Their songs, in two arrangements made by recomp/export_music.py, each a part
+  -- played once and then a loop: "TBD" is PokemonTBD's (Crystal's notes on
+  -- FireRed's instruments), recorded from the ROM hack; "HGSS" is HeartGold's
+  -- own, rendered from the pokeheartgold reference. START > MUSIC switches.
+  local SONGS = { FR_NEW_BARK_TOWN = "new_bark_town", FR_ROUTE29 = "route29" }
+  local PREFIX = { TBD = "", HGSS = "hgss_" }
+  for id, song in pairs(SONGS) do
+    for style, prefix in pairs(PREFIX) do
+      mod.content.music:register(style .. "_" .. song:upper(), {
+        file = ("mods/pokemontbd/music/%s%s_intro.wav"):format(prefix, song),
+        loopFile = ("mods/pokemontbd/music/%s%s_loop.wav"):format(prefix, song),
+      })
+    end
+    mod.content.map_songs:register(id, "TBD_" .. song:upper())
   end
+  local musicStyle = "TBD"
+  local function setMusic(style)
+    local ModAudio = require("src.core.game3.mod_audio")
+    if not (PREFIX[style] and ModAudio.data) then return end
+    for id, song in pairs(SONGS) do ModAudio.data.audio.mapSongs[id] = style .. "_" .. song:upper() end
+    musicStyle = style
+    local Audio = require("src.core.game3.audio")
+    local here = game and game.session and SONGS[game.session.map]
+    if here then Audio.playMapSong(style .. "_" .. here:upper()) end -- the map's song, as Map.load starts it
+  end
+  out.setMusic = setMusic
+  mod.hooks:wrap("ui.start_menu.items", function(next, g, items)
+    items = next(g, items)
+    table.insert(items, #items, {
+      id = "tbd_music", label = musicStyle == "TBD" and "BGM:GBA" or "BGM:DS",
+      onSelect = function()
+        setMusic(musicStyle == "TBD" and "HGSS" or "TBD")
+        mod.save:set("music", musicStyle)
+        require("src.ui.game3.start_menu").close()
+      end,
+    })
+    return items
+  end)
   out.Johto = Johto
 
   -- Day and night on the maps that have a table for each time of day.
@@ -611,6 +649,9 @@ return function(mod)
   mod.events:on("world.stepped", ensureMax)
   mod.hooks:wrap("input.step", function(next, g, dt)
     startWaiting()
+    startingFlags()
+    local saved = mod.save:get("music")
+    if saved and saved ~= musicStyle then setMusic(saved) end -- the arrangement chosen in this save
     ensureMax()
     ensureActors()
     return next(g, dt)

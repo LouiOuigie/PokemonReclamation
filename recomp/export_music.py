@@ -5,7 +5,8 @@
 # ///
 """Record the ROM hack's Johto songs for the native mod.
 
-    recomp/export_music.py           writes recomp/mod/music/NAME_intro.wav and NAME_loop.wav
+    recomp/export_music.py           writes recomp/mod/music/NAME_intro.wav and NAME_loop.wav,
+                                     and hgss_NAME_intro.wav and hgss_NAME_loop.wav
 
 The engine plays a mod's song from audio files, not from GBA song data, so each song is
 recorded from the ROM hack itself in the headless emulator (three minutes on its map), the
@@ -78,5 +79,19 @@ def main() -> None:
         print(f'{name}: loop {period / RATE:.2f} s; the second and third pass match {match:.3f} (1.000 is identical)')
 
 
+# song -> HeartGold's sequence for the same place (pokeheartgold/src/data/map_headers.h)
+HGSS = {'new_bark_town': 'SEQ_GS_T_WAKABA', 'route29': 'SEQ_GS_R_1_29'}
+
+
+def heartgold() -> None:
+    """HeartGold's own arrangement of each song, rendered by recomp/sdat.py from the sound archive
+    in the pokeheartgold reference and matched in loudness to the ROM hack's recording."""
+    for name, sequence in HGSS.items():
+        ours = [os.path.join(OUT, f'{name}_{part}.wav') for part in ('intro', 'loop')]
+        subprocess.check_call([os.path.join(ROOT, 'recomp', 'sdat.py'), 'render', sequence,
+                               os.path.join(OUT, f'hgss_{name}'), '--match', *ours])
+
+
 if __name__ == '__main__':
     main()
+    heartgold()
