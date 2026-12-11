@@ -8,8 +8,7 @@
     recomp/clip.py sheet DIR [OUT.png]     the numbered screenshots of DIR in one picture
     recomp/clip.py clip FRAMES_DIR OUT     the frames a driver recorded -> OUT.mp4 and OUT.gif
     recomp/clip.py clip FRAMES_DIR OUT --window   the whole window (for the pulled-back camera, and for joining)
-    recomp/clip.py title 'TEXT|LINE 2' OUT a title card as a clip
-    recomp/clip.py join OUT.mp4 A.mp4 ...  clips one after another
+    recomp/clip.py film OUT.mp4 ITEM...    frames folders and 'card:LINE|LINE 2' title cards, one after another
     recomp/clip.py sprites                 recomp/mod/*_overworld.png from the ROM hack's sheets
 
 A driver's screenshot is the whole 1024x768 window; the game is the 240x160 picture
@@ -88,26 +87,57 @@ def clip(frames_dir: str, out: str, window: bool = False) -> None:
     big[0].save(out + '.gif', save_all=True, append_images=big[1:], loop=0, duration=70)
 
 
-def title(text: str, out: str, seconds: float = 2.5) -> None:
-    """A card of white text on black, as a silent clip of the window's size, to put between clips."""
-    card = Image.new('RGB', WINDOW, 'black')
-    draw = ImageDraw.Draw(card)
-    font = ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc', 22)
-    lines = text.split('|')
-    y = WINDOW[1] // 2 - 16 * len(lines)
-    for line in lines:
-        width = draw.textlength(line, font=font)
-        draw.text(((WINDOW[0] - width) / 2, y), line, fill='white', font=font)
-        y += 32
-    encode((card for _ in range(round(seconds * 30))), WINDOW, 2, None, out)
+def film(out: str, items: list[str]) -> None:
+    """Clips and title cards one after another, encoded once into one MP4 with one continuous
+    picture track and one sound track. (Joining finished MP4s with AVFoundation leaves the sound
+    as an edit list of pieces, which `afinfo` and some players read only the first of.)
+    Each item is a frames folder (with its audio.pcm from recomp/mix.py) or 'card:LINE|LINE 2'."""
+    def card(text: str) -> Image.Image:
+        picture = Image.new('RGB', WINDOW, 'black')
+        draw = ImageDraw.Draw(picture)
+        font = ImageFont.truetype('/System/Library/Fonts/Helvetica.ttc', 22)
+        lines = text.split('|')
+        y = WINDOW[1] // 2 - 16 * len(lines)
+        for line in lines:
+            draw.text(((WINDOW[0] - draw.textlength(line, font=font)) / 2, y), line, fill='white', font=font)
+            y += 32
+        return picture
 
+    def silence(pictures: int) -> bytes:  # as long as that many pictures, two GBA frames each
+        return bytes(4 * round(pictures * 2 * 280896 / 16777216 * 48000))
 
-def join(out: str, clips: list[str]) -> None:
-    """Clips one after another in one MP4 (recomp/concat.swift)."""
-    tool = os.path.join(ROOT, '.tbd', 'concat')
-    if not os.path.exists(tool):
-        subprocess.check_call(['swiftc', '-O', os.path.join(ROOT, 'recomp', 'concat.swift'), '-o', tool])
-    subprocess.check_call([tool, out, *clips])
+    sound = bytearray()
+
+    def frames():
+        for item in items:
+            if item.startswith('card:'):
+                picture = card(item[5:])
+                for _ in range(75):  # two and a half seconds
+                    yield picture
+                sound.extend(silence(75))
+                continue
+            files = sorted(glob.glob(os.path.join(item, '*.png')))
+            assert files, f'no frames in {item}'
+            for f in files:
+                yield Image.open(f).convert('RGB').resize(WINDOW, Image.BOX)
+            track = os.path.join(item, 'audio.pcm')
+            sound.extend(open(track, 'rb').read() if os.path.exists(track) else silence(len(files)))
+
+    raw = out + '.raw'
+    count = 0
+    with open(raw + '.rgb', 'wb') as f:
+        for frame in frames():
+            f.write(frame.convert('RGBX').tobytes())
+            count += 1
+    with open(raw + '.pcm', 'wb') as f:
+        f.write(sound)
+    encoder = os.path.join(ROOT, '.tbd', 'recomp-mp4')
+    if not os.path.exists(encoder):  # tools/tbd-mp4.swift, reading its input mapped instead of whole
+        subprocess.check_call(['swiftc', '-O', os.path.join(ROOT, 'recomp', 'mp4.swift'), '-o', encoder])
+    subprocess.check_call([encoder, raw, str(WINDOW[0]), str(WINDOW[1]), '2', '2', out], stdout=subprocess.DEVNULL)
+    os.remove(raw + '.rgb')
+    os.remove(raw + '.pcm')
+    print(out, f'{count / 30:.0f} s')
 
 
 # Mod sprite sheets made from the ROM hack's overworld sheets.
@@ -140,10 +170,8 @@ if __name__ == '__main__':
         sheet(args[0], args[1] if len(args) > 1 else os.path.join(args[0], 'sheet.png'))
     elif command == 'clip':
         clip(args[0], args[1], window='--window' in args)
-    elif command == 'title':
-        title(args[0], args[1])
-    elif command == 'join':
-        join(args[0], args[1:])
+    elif command == 'film':
+        film(args[0], args[1:])
     elif command == 'sprites':
         sprites()
     else:

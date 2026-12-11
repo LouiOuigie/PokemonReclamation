@@ -19,11 +19,10 @@ day="$(grep --only-matching "USE 3-day [^ ]*" "$FRAMES/only.log" | cut -d' ' -f3
 night="$(grep --only-matching "USE 6-night [^ ]*" "$FRAMES/only.log" | cut -d' ' -f3)"
 
 parts=()
-card() { recomp/clip.py title "$2" "$OUT/card-$1" >/dev/null; parts+=("$OUT/card-$1.mp4"); }
+card() { parts+=("card:$2"); }
 clip() {
   recomp/mix.py "$FRAMES/frames-$1" > "$OUT/$1.sound.txt"
-  recomp/clip.py clip "$FRAMES/frames-$1" "$OUT/$1" --window >/dev/null
-  parts+=("$OUT/$1.mp4")
+  parts+=("$FRAMES/frames-$1")
 }
 card 0 "PokemonTBD on the native engine|New Bark Town - Route 29 - New Bark Town"
 card 1 "1. Out of the door: New Bark Town|its name, its song, a sign, Silver"; clip 1-town
@@ -40,4 +39,4 @@ if [ -d .tbd/recomp/reclamation/frames-refusal ]; then
   FRAMES=".tbd/recomp/reclamation"
   card 10 "10. The Reclamation|BLAZE refuses Max, then the PC after the win"; clip refusal
 fi
-recomp/clip.py join .tbd/clips/native-tour.mp4 "${parts[@]}"
+recomp/clip.py film .tbd/clips/native-tour.mp4 "${parts[@]}"
