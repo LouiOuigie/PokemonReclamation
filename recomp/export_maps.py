@@ -3,7 +3,7 @@
 
     recomp/export_maps.py            writes recomp/mod/johto_maps.lua
 
-The ROM hack stays the source of truth (ADR 0011): this reads its map.json, layout bins,
+The ROM hack stays the source of truth (the native decision record): this reads its map.json, layout bins,
 scripts.inc and text.inc and writes what the engine's `maps`, `text` and `map_scripts`
 registries take. Run it again whenever those files change. Plain Python, no packages.
 

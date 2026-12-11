@@ -1,4 +1,4 @@
-# The native version is an experiment that follows the ROM hack
+# Native experiment: the native version follows the ROM hack (unnumbered: main owns the ADR numbers)
 
 The story is the important part of PokemonTBD; FireRed was picked because it was a good way to tell it. On 2026-12-07 the Theft and the Reclamation were rebuilt on Gen1Recomp's FireRed runtime (a native re-implementation of the game, fed from a clean FireRed ROM) to find out whether a Gen1Recomp fork or mod gives players a better experience, or makes the game easier to build (`recomp/HANDOFF.md`). The scene works with no engine change. What a full port would cost is decided by content: the engine cannot import the ROM hack, accepts no new tilesets for FireRed, and plays a mod's music only from audio files. The project owner decided the following on 2026-12-08.
 

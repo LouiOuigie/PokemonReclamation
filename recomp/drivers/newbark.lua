@@ -1,4 +1,4 @@
--- New Bark Town and Route 29 on the native runtime (ADR 0011's second experiment):
+-- New Bark Town and Route 29 on the native runtime (the native decision record's second experiment):
 -- out of the test room's door into New Bark Town, its walls, a person, a sign,
 -- west onto Route 29 and back, and home through the door of Gold's house.
 -- Run: recomp/run.sh newbark

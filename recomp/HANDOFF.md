@@ -104,7 +104,7 @@ and `FLAG_LOCKOUT_ACTIVE` set: its fixed button presses no longer reach the win 
 REVIVE and call-back were added after it was written). Its header's "money 50000" is therefore
 unverified. Worth an issue on LouiOuigie/PokemonTBD.
 
-## Next: New Bark Town and Route 29 (ADR 0011)
+## Next: New Bark Town and Route 29 (the native decision record)
 
 Decided 2026-12-08: build New Bark Town on the native runtime with PokemonTBD's actual tiles,
 characters, events and music, then walk onto Route 29 and back, in four sessions. The engine may be

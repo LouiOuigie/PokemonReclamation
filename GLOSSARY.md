@@ -91,7 +91,7 @@ A build of the game whose new game begins at a later story point with a prepared
 _Avoid_: Save file, cheat ROM
 
 **Native version**:
-The experiment that plays PokemonTBD on Gen1Recomp's FireRed runtime instead of in an emulator (branch `experiment/gen1recomp`, ADR 0011). It follows the ROM hack and is not what ships.
+The experiment that plays PokemonTBD on Gen1Recomp's FireRed runtime instead of in an emulator (branch `experiment/gen1recomp`, the native decision record (`docs/adr/native-experiment-on-gen1recomp.md`)). It follows the ROM hack and is not what ships.
 _Avoid_: The port (nothing is decided), the recomp, the remake
 
 **Driver**:
