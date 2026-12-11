@@ -39,4 +39,9 @@ if [ -d .tbd/recomp/reclamation/frames-refusal ]; then
   FRAMES=".tbd/recomp/reclamation"
   card 10 "10. The Reclamation|BLAZE refuses Max, then the PC after the win"; clip refusal
 fi
+# The ROM hack's own ROM, imported by the engine fork (recomp/hackimport.sh hackclip).
+if [ -d .tbd/recomp/hackimport/frames-hack ]; then
+  FRAMES=".tbd/recomp/hackimport"
+  card 11 "11. No exporter: the ROM hack's own ROM, imported|its songs on the engine's GBA synthesiser, a real door"; clip hack
+fi
 recomp/clip.py film .tbd/clips/native-tour.mp4 "${parts[@]}"
