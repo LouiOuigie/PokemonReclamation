@@ -194,6 +194,10 @@ return function(mod)
   mod.content.sprites:register("TBD_EXECUTIVE_MAX", {
     image = "mods/pokemontbd/max_overworld.png", frames = 6, frameWidth = 16, frameHeight = 32,
   })
+  -- Crystal's own rival sprite at twice its size, for the same comparison.
+  mod.content.sprites:register("TBD_SILVER_CRYSTAL", {
+    image = "mods/pokemontbd/silver_crystal_2x.png", frames = 6, frameWidth = 32, frameHeight = 32,
+  })
   mod.content.sprites:register("TBD_SILVER", {
     image = "mods/pokemontbd/silver_overworld.png", frames = 6, frameWidth = 16, frameHeight = 32,
   })
@@ -228,7 +232,14 @@ return function(mod)
 
   -- The project owner's pictures at full resolution over the 64x64 portraits.
   local Portraits = require("mods.pokemontbd.portraits")
-  Portraits.install(mod, { [MAX_TRAINER] = "max", [1069] = "dori", [1070] = "andrew" })
+  -- Chuck, for one comparison of sources (recomp/drivers/art.lua): the ROM shrinks
+  -- his HeartGold portrait into 64x64; here it can be shown at its own 80x80.
+  mod.content.trainers:register("1002", {
+    name = "CHUCK", class = Constants:require("trainer_classes", "TRAINER_CLASS_LEADER"), className = "LEADER",
+    pic = "mods/pokemontbd/portraits/chuck_64.png", aiFlags = 7,
+    party = { { species = "PRIMEAPE", level = 37 }, { species = "HITMONTOP", level = 38 } },
+  })
+  Portraits.install(mod, { [MAX_TRAINER] = "max", [1069] = "dori", [1070] = "andrew", [1002] = { "chuck_80", pixels = 80 } })
   out.Portraits = Portraits
 
   -- TrainerUsesStolenParty: Max fights with the Stolen Party itself.
@@ -592,6 +603,7 @@ return function(mod)
     end
   end
   out.ensureMax = ensureMax
+  out.world = world
   mod.events:on("map.entered", function()
     maxNpc = nil
     forgetActors()

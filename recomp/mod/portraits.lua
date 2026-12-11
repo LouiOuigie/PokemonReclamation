@@ -8,7 +8,10 @@ local Portraits = {}
 
 Portraits.enabled = true -- false shows the ROM's 64x64 portraits (and is how the two are compared)
 
--- `byTrainer`: trainer id -> name of the picture in mods/pokemontbd/portraits/.
+-- `byTrainer`: trainer id -> name of the picture in mods/pokemontbd/portraits/,
+-- or { name, pixels = N } for pixel art that is N game pixels a side (a HeartGold
+-- portrait is 80): it is drawn pixel for pixel, standing on the frame's bottom
+-- edge, instead of being fitted into the 64x64 frame.
 function Portraits.install(mod, byTrainer)
   local Battle = require("src.core.game3.battle")
   local Anim = require("src.core.game3.battle.anim")
@@ -34,19 +37,22 @@ function Portraits.install(mod, byTrainer)
     next(game, viewport)
     if not (Portraits.enabled and Battle.isActive()) then return end
     local st = Battle.getState()
-    local name = st and byTrainer[tonumber(st.trainerId)]
+    local entry = st and byTrainer[tonumber(st.trainerId)]
+    local name = type(entry) == "table" and entry[1] or entry
+    local side = type(entry) == "table" and entry.pixels or 64
     local stage = Anim.stage and Anim.stage()
     local trainer = stage and stage.trainer and stage.trainer.enemy
     if not (name and trainer and trainer.visible and image(name)) then return end
     -- The portrait's 64x64 place in the 240x160 picture (battle/ui.lua, draw_enemy_trainer).
-    local x = (trainer.x or 176) + (trainer.ox or 0) - 32
-    local y = 40 + (trainer.oy or 0) - 32
+    local x = (trainer.x or 176) + (trainer.ox or 0) - side / 2
+    local y = 40 + (trainer.oy or 0) + 32 - side
     local pixel = viewport.gameWidth / 240
     local picture = image(name)
+    if side ~= 64 then picture:setFilter("nearest", "nearest") end
     love.graphics.setScissor(viewport.gameX, viewport.gameY, viewport.gameWidth, viewport.gameHeight)
     love.graphics.setColor(1, 1, 1, 1)
     love.graphics.draw(picture, viewport.gameX + x * pixel, viewport.gameY + y * pixel, 0,
-      64 * pixel / picture:getWidth(), 64 * pixel / picture:getHeight())
+      side * pixel / picture:getWidth(), side * pixel / picture:getHeight())
     love.graphics.setScissor()
   end)
 end

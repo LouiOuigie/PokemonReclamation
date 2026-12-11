@@ -52,5 +52,39 @@ def main() -> None:
         print(name, canvas.size, rgba.size)
 
 
+def transparent(image: Image.Image) -> Image.Image:
+    """An indexed picture as RGBA, colour 0 (the background) transparent."""
+    rgba = image.convert('RGBA')
+    pixels, indexed = rgba.load(), image.load()
+    for y in range(image.height):
+        for x in range(image.width):
+            if indexed[x, y] == 0:
+                pixels[x, y] = (0, 0, 0, 0)
+    return rgba
+
+
+def comparisons() -> None:
+    """Art for one side-by-side look at 'which source suits a Gen III picture' (recomp/drivers/art.lua).
+    - Chuck's HeartGold portrait at its own 80x80 (the ROM shrinks it to fit FireRed's 64x64 frame,
+      ADR 0010) beside the ROM's shrunk one.
+    - Crystal's rival sprite scaled up 2x, in Crystal's red palette, to stand beside PokemonTBD's
+      Silver, which was redrawn at FireRed's 16x32."""
+    chuck = Image.open(os.path.join(ROOT, 'tools/gen/hgss/chuck.png'))
+    transparent(chuck).save(os.path.join(OUT, 'chuck_80.png'))
+    transparent(Image.open(os.path.join(ROOT, 'pokeTBD/graphics/trainers/front_pics/leader_chuck_front_pic.png'))) \
+        .save(os.path.join(OUT, 'chuck_64.png'))
+
+    sheet = Image.open(os.path.join(ROOT, 'pokecrystal/gfx/sprites/rival.png')).convert('L')
+    # Crystal's sprite colours, lightest to darkest: background, skin, the palette's colour, black
+    # (gfx/overworld/npc_sprites.pal, 'red', day; 5 bits a channel).
+    shades = sorted(set(sheet.get_flattened_data()), reverse=True)
+    colours = [(0, 0, 0, 0), (255, 156, 82, 255), (255, 58, 8, 255), (0, 0, 0, 255)]
+    rgba = Image.new('RGBA', sheet.size)
+    rgba.putdata([colours[shades.index(value)] for value in sheet.get_flattened_data()])
+    rgba.resize((sheet.width * 2, sheet.height * 2), Image.NEAREST).save(os.path.join(ROOT, 'recomp/mod/silver_crystal_2x.png'))
+    print('chuck_80, chuck_64, silver_crystal_2x', sheet.size)
+
+
 if __name__ == '__main__':
     main()
+    comparisons()
