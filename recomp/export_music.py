@@ -26,6 +26,9 @@ OUT = os.path.join(ROOT, 'recomp', 'mod', 'music')
 ROM = 'violetcity'
 RATE = 48000
 FRAMES = 10800  # three minutes of game time
+# The engine plays a mod's song file at 0.7 of full volume, which left these songs about half as
+# loud as its own music (measured in a recorded clip: RMS 0.037 against 0.08). Doubled here.
+GAIN = 2.0
 # song -> where it plays in the ROM hack
 SONGS = {'new_bark_town': 'NewBarkTown 6 8', 'route29': 'Route29 50 12'}
 
@@ -61,7 +64,7 @@ def write(path: str, sound: np.ndarray) -> None:
         f.setnchannels(2)
         f.setsampwidth(2)
         f.setframerate(RATE)
-        f.writeframes(sound.astype('<i2').tobytes())
+        f.writeframes(np.clip(sound * GAIN, -32768, 32767).astype('<i2').tobytes())
 
 
 def main() -> None:

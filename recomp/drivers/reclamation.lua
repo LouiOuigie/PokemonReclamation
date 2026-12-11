@@ -11,8 +11,11 @@ local root = os.getenv("TBD_ROOT")
 local phase = os.getenv("TBD_PHASE")
 local variant = os.getenv("TBD_VARIANT") or "blaze"
 
+local record = dofile(root .. "/recomp/drivers/rec.lua") -- the clip's sound; must load before the game does
+
 return function(game)
   local L = dofile(root .. "/recomp/drivers/lib.lua")(game, "reclamation-" .. phase)
+  record(game, L)
   local Storage = require("src.core.game3.storage")
   local Bag = require("src.core.game3.bag")
   local Pokemon = require("src.core.game3.pokemon")
