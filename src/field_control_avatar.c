@@ -1,6 +1,7 @@
 #include "global.h"
 #include "gflib.h"
 #include "bike.h"
+#include "cheats.h"
 #include "coord_event_weather.h"
 #include "daycare.h"
 #include "event_data.h"
@@ -101,6 +102,11 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
     u8 tileTransitionState = gPlayerAvatar.tileTransitionState;
     bool8 forcedMove = MetatileBehavior_IsForcedMovementTile(GetPlayerCurMetatileBehavior());
 
+#ifdef DEBUG_START
+    // Accept a press between tiles too, so R works while walking or cycling.
+    if (!forcedMove && !(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED) && !QL_IS_PLAYBACK_STATE && (newKeys & R_BUTTON))
+        input->pressedRButton = TRUE;
+#endif
     if (!ScriptContext_IsEnabled() && IsQuestLogInputDpad() == TRUE)
     {
         QuestLogOverrideJoyVars(input, &newKeys, &heldKeys);
@@ -293,6 +299,21 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
         ShowStartMenu();
         return TRUE;
     }
+#ifdef DEBUG_START
+    if (input->pressedRButton)
+    {
+        if (FlagGet(FLAG_CHEAT_REPEL))
+        {
+            FlagClear(FLAG_CHEAT_REPEL);
+            PlaySE(SE_FAILURE);
+        }
+        else
+        {
+            FlagSet(FLAG_CHEAT_REPEL);
+            PlaySE(SE_SUCCESS);
+        }
+    }
+#endif
     if (input->pressedSelectButton && UseRegisteredKeyItemOnField() == TRUE)
     {
         gFieldInputRecord.pressedSelectButton = TRUE;

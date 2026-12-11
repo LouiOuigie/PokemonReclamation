@@ -5,6 +5,8 @@
 #include "event_data.h"
 #include "help_system.h"
 #include "list_menu.h"
+#include "overworld.h"
+#include "script.h"
 #include "strings.h"
 #include "constants/songs.h"
 
@@ -50,6 +52,8 @@ u8 RunHelpSystemCallback(void)
 #ifdef DEBUG_START
         if (gMain.inBattle) // L and R toggle 1-HIT KO in debug builds (cheats.c)
             return 0;
+        if (JOY_NEW(R_BUTTON) && gMain.callback1 == CB1_Overworld && !ArePlayerFieldControlsLocked())
+            return 0; // R toggles Repel while the player controls the overworld.
 #endif
         if (JOY_NEW(R_BUTTON) && gHelpSystemToggleWithRButtonDisabled == TRUE)
             return 0;
