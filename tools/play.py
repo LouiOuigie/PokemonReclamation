@@ -15,6 +15,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   fight N              choose FIGHT and move N (1-4), then run to your next choice; prints the battle text
   auto [N|best] [HP%]  repeat `fight` (move N, or the strongest move) until the battle ends, something
                        asks a question, or your POKeMON is below HP% (default 25)
+  switch N             send out party member N (from the action menu, or when the party screen asks)
   run                  choose RUN
   grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
                        battles (default 10), at a question, or below HP% (default 35)
@@ -47,7 +48,7 @@ def charmap():
     return table
 
 
-CHARS = charmap()
+CHARS = charmap() | {0x53: 'PK', 0x54: 'MN'}
 CONTROL_ARGS = {1: 1, 2: 1, 3: 1, 4: 3, 5: 1, 6: 1, 8: 1, 11: 2, 12: 1, 13: 1, 14: 1, 16: 2, 17: 1, 18: 1, 19: 1, 20: 1}
 
 
@@ -435,7 +436,7 @@ class Play:
             if not self.battle_screen():
                 e.raw('frames 30')
                 if self.battle() and not self.battle_screen():
-                    return 'another screen is open (party, bag, summary or a move to forget): look at a shot and use presses', log
+                    return 'another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses', log
                 continue
             f = e.r32('gBattlerControllerFuncs')
             if f in self.menu:
@@ -515,6 +516,33 @@ class Play:
                 break
         return '\n'.join(out)
 
+    def switch(self, n):
+        """In the party screen (opened by a faint, or by POKeMON in the action menu): send out party member n."""
+        e = self.emu
+        why = None
+        if self.battle() and self.battle_screen():           # at the action menu: open POKeMON first
+            why, log = self.bwait()
+            if why != 'menu':
+                return '\n'.join(log + ['-> ' + why])
+            e.raw(f'w8 {e.addr("gActionSelectionCursor")} 2')
+            e.raw('frames 2')
+            e.raw('press A 4 90')
+        slot = e.addr('gPartyMenu') + 9
+        for _ in range(12):
+            cur = e.r8(slot)
+            if cur == n - 1:
+                break
+            e.raw('press DOWN 4 12' if cur < n - 1 or cur > 5 else 'press UP 4 12')
+        else:
+            return 'the party cursor did not reach that slot (look at a shot)'
+        e.raw('press A 4 40')                                # the POKeMON: opens SHIFT/SEND OUT, SUMMARY, CANCEL
+        e.raw('press A 4 60')                                # SHIFT / SEND OUT
+        if not self.battle():
+            return 'chosen (not in a battle: look at a shot)'
+        why, log = self.bwait()
+        me = self.battler(0)
+        return '\n'.join(log + [f"-> {why}; out now: {me['species']} {me['hp']}/{me['max']}"])
+
     def run(self):
         e = self.emu
         why, log = self.bwait()
@@ -566,6 +594,8 @@ class Play:
     def command(self, line):
         parts = line.split()
         c, a = parts[0].lower(), parts[1:]
+        if c == 'shot':
+            self.emu.raw('frames 2')                # a state just loaded has no picture until a frame is drawn
         if c == 'look':
             return self.look()
         if c == 'map':
@@ -580,6 +610,8 @@ class Play:
             return self.fight(int(a[0]))
         if c == 'auto':
             return self.auto(a[0] if a else 'best', int(a[1]) if len(a) > 1 else 25)
+        if c == 'switch':
+            return self.switch(int(a[0]))
         if c == 'run':
             return self.run()
         if c == 'grind':
