@@ -27,6 +27,8 @@ OUT = os.path.join(ROOT, 'recomp', 'mod', 'johto_maps.lua')
 MAPS = {'NewBarkTown': 'FR_NEW_BARK_TOWN', 'Route29': 'FR_ROUTE29'}
 # The engine names a pair of tilesets after the vanilla maps that use it.
 PAIRS = {('gTileset_General', 'gTileset_PalletTown'): ('pallet_outdoor', 'FR_PALLET_OUTDOOR')}
+# ROM hack map name -> Crystal's name for its grass (pokecrystal/data/wild/johto_grass.asm).
+CRYSTAL_GRASS = {'Route29': 'ROUTE_29'}
 DIRECTIONS = {'left': 'west', 'right': 'east', 'up': 'north', 'down': 'south'}
 MSGBOX_STD = {'MSGBOX_NPC': 2, 'MSGBOX_SIGN': 3, 'MSGBOX_DEFAULT': 4}
 # People the ROM hack added: graphics id -> the mod sprite `recomp/clip.py sprites` makes for it.
@@ -117,6 +119,40 @@ def scripts(name: str) -> tuple[dict[str, list], dict[str, list], list[str]]:
     return native, staged, skipped
 
 
+PERIODS = ('morn', 'day', 'nite')  # Crystal's three times of day
+
+
+def crystal_times(crystal_map: str) -> dict[str, list[str]]:
+    """Crystal's species in the grass of a map, for each of its three times of day."""
+    with open(os.path.join(ROOT, 'pokecrystal/data/wild/johto_grass.asm'), encoding='utf-8') as f:
+        block = re.search(rf'def_grass_wildmons {crystal_map}\n(.*?)end_grass_wildmons', f.read(), re.S)[1]
+    species = re.findall(r'db \d+, (\w+)', block)
+    assert len(species) == 21, crystal_map  # 7 slots for each of the three times
+    return {period: species[i * 7:i * 7 + 7] for i, period in enumerate(PERIODS)}
+
+
+def encounters(info: dict) -> dict | None:
+    """The ROM hack's grass table, split by time of day (issue #56). The ROM has one table that
+    mixes Crystal's daytime and night-time species. Here each time of day keeps the ROM's slots,
+    levels and rate, and a slot whose species Crystal does not have at that time takes the species
+    Crystal has in the same place of its own list."""
+    crystal_map = CRYSTAL_GRASS.get(info['name'])
+    if not crystal_map:
+        return None
+    groups = json.loads(read('src/data/wild_encounters.json'))['wild_encounter_groups']
+    table = next(e for g in groups for e in g.get('encounters', [])
+                 if e.get('map') == info['id'] and e['base_label'].endswith('_FireRed'))['land_mons']
+    times = crystal_times(crystal_map)
+    out = {}
+    for period in PERIODS:
+        allowed = times[period]
+        out[period] = {'rate': table['encounter_rate'], 'slots': [
+            {'species': (mon['species'].removeprefix('SPECIES_') if mon['species'].removeprefix('SPECIES_') in allowed
+                         else allowed[i % len(allowed)]),
+             'minLevel': mon['min_level'], 'maxLevel': mon['max_level']} for i, mon in enumerate(table['mons'])]}
+    return out
+
+
 def export(name: str, layouts: dict) -> tuple:
     info = json.loads(read(f'data/maps/{name}/map.json'))
     layout = layouts[info['layout']]
@@ -170,7 +206,7 @@ def export(name: str, layouts: dict) -> tuple:
             record['connections'].append({'dir': DIRECTIONS[c['direction']], 'offset': c['offset'], 'map': target})
         else:
             skipped.append(f'connection {c["direction"]} to {other}')
-    return record, text, rows, staged, actors, triggers, skipped
+    return record, text, rows, staged, actors, triggers, encounters(info), skipped
 
 
 def lua_key(key: str) -> str:
@@ -198,15 +234,17 @@ def lua(value, indent: int = 0) -> str:
 
 def main() -> None:
     layouts = {entry['id']: entry for entry in json.loads(read('data/layouts/layouts.json'))['layouts'] if entry}
-    out = {'maps': {}, 'text': {}, 'scripts': {}, 'staged': {}, 'actors': {}, 'triggers': {}, 'skipped': {}}
+    out = {'maps': {}, 'text': {}, 'scripts': {}, 'staged': {}, 'actors': {}, 'triggers': {}, 'encounters': {}, 'skipped': {}}
     for name, map_id in MAPS.items():
-        record, text, rows, staged, actors, triggers, skipped = export(name, layouts)
+        record, text, rows, staged, actors, triggers, wild, skipped = export(name, layouts)
         out['maps'][map_id] = record
         out['text'] |= text
         out['scripts'] |= rows
         out['staged'] |= staged
         out['actors'][map_id] = actors
         out['triggers'][map_id] = triggers
+        if wild:
+            out['encounters'][map_id] = wild
         out['skipped'][map_id] = skipped
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('-- Written by recomp/export_maps.py from pokeTBD/. Do not edit: change the ROM hack and export again.\n')

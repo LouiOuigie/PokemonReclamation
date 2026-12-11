@@ -164,6 +164,11 @@ return function(mod)
   end
   out.Johto = Johto
 
+  -- Day and night on the maps that have a table for each time of day.
+  local DayNight = require("mods.pokemontbd.daynight")
+  DayNight.install(mod, Johto.encounters, function() return game and game.session and game.session.map end)
+  out.DayNight = DayNight
+
   ---------------------------------------------------------------- Max, the trainer
 
   -- src/data/trainers.h. His listed party is the stand-in for when nothing was stolen.

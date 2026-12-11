@@ -20,16 +20,16 @@ return {
         1683, 1682, 1682, 1684, 12949, 12951, 1046, 1045, 1044, 1045, 1044, 1045, 1052, 1055, 12305, 1728,
         1729, 1744, 1730, 1731, 1732, 1733, 12974, 12951, 12965, 1688, 1689, 1690, 1691, 1692, 12949, 12951,
         1054, 1053, 1052, 1053, 1052, 1053, 1060, 1063, 12305, 1736, 1737, 1752, 1708, 1739, 1740, 1741,
-        12974, 12951, 1709, 1696, 1699, 1698, 1697, 1700, 12949, 12951, 1062, 1061, 1060, 1061, 1044, 1045,
+        12974, 12951, 1709, 1696, 1699, 1698, 1697, 1700, 12949, 12951, 1062, 1061, 1060, 1061, 1060, 1061,
         12296, 12297, 12966, 12942, 12942, 12990, 12950, 12991, 12942, 12942, 12990, 12991, 12942, 12990, 12950, 12991,
-        12942, 12942, 12990, 12951, 4386, 4387, 4387, 4385, 1054, 1053, 12304, 12305, 12974, 12999, 12958, 12998,
+        12942, 12942, 12990, 12951, 4386, 4387, 4387, 4387, 4387, 4387, 12304, 12305, 12974, 12999, 12958, 12998,
         12950, 12950, 12950, 12999, 12958, 12998, 12950, 12950, 12950, 12950, 12950, 12950, 12950, 12951, 4394, 4395,
-        4395, 4396, 1046, 1045, 1038, 1039, 12974, 12944, 1026, 12936, 12950, 12950, 12950, 12944, 1026, 12936,
-        12950, 12950, 12950, 12950, 12950, 12950, 12950, 12951, 4394, 4395, 4395, 4396, 1054, 1053, 1044, 1047,
+        4395, 4395, 4395, 4395, 1038, 1039, 12974, 12944, 1026, 12936, 12950, 12950, 12950, 12944, 1026, 12936,
+        12950, 12950, 12950, 12950, 12950, 12950, 12950, 12951, 4394, 4395, 4395, 4395, 4395, 4395, 1044, 1047,
         12974, 12950, 12950, 12929, 12930, 12930, 12930, 12931, 12950, 12950, 12950, 12929, 12930, 12930, 12930, 12931,
-        12950, 12951, 4394, 4395, 4395, 4396, 1046, 1045, 1052, 1055, 12974, 12999, 12958, 1673, 1674, 1674,
+        12950, 12951, 4394, 4395, 4395, 4396, 12595, 12595, 1052, 1055, 12974, 12999, 12958, 1673, 1674, 1674,
         1674, 1675, 12998, 12999, 12958, 1673, 1674, 1674, 1674, 1675, 12998, 12951, 4394, 4395, 4395, 4396,
-        1054, 1053, 1044, 1047, 12974, 12951, 12305, 1681, 1683, 1682, 1682, 1684, 12949, 12951, 12305, 1681,
+        1038, 1039, 1044, 1047, 12974, 12951, 12305, 1681, 1683, 1682, 1682, 1684, 12949, 12951, 12305, 1681,
         1683, 1682, 1682, 1684, 12949, 12951, 4394, 4395, 4395, 4396, 1046, 1045, 1052, 1055, 12974, 12951,
         12965, 1688, 1689, 1690, 1691, 1692, 12949, 12951, 12965, 1688, 1689, 1690, 1691, 1692, 12949, 12951,
         4394, 4395, 4395, 4396, 1054, 1053, 1044, 1047, 12974, 12951, 1709, 1696, 1699, 1698, 1697, 1700,
@@ -683,8 +683,207 @@ return {
     },
     FR_ROUTE29 = {},
   },
+  encounters = {
+    FR_ROUTE29 = {
+      morn = {
+        rate = 21,
+        slots = {
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "HOPPIP",
+            minLevel = 3,
+            maxLevel = 3,
+          },
+        },
+      },
+      day = {
+        rate = 21,
+        slots = {
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "PIDGEY",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "SENTRET",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "HOPPIP",
+            minLevel = 3,
+            maxLevel = 3,
+          },
+        },
+      },
+      nite = {
+        rate = 21,
+        slots = {
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "HOOTHOOT",
+            minLevel = 2,
+            maxLevel = 3,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 2,
+            maxLevel = 4,
+          },
+          {
+            species = "RATTATA",
+            minLevel = 3,
+            maxLevel = 3,
+          },
+        },
+      },
+    },
+  },
   skipped = {
-    FR_NEW_BARK_TOWN = { "warp at 6,7 to MAP_NEW_BARK_TOWN_ELMS_LAB", "warp at 14,7 to MAP_NEW_BARK_TOWN_GOLDS_HOUSE_1F", "warp at 6,15 to MAP_NEW_BARK_TOWN_NEIGHBORS_HOUSE", "warp at 14,15 to MAP_NEW_BARK_TOWN_ELMS_HOUSE" },
+    FR_NEW_BARK_TOWN = { "warp at 6,7 to MAP_NEW_BARK_TOWN_ELMS_LAB", "warp at 14,7 to MAP_NEW_BARK_TOWN_GOLDS_HOUSE_1F", "warp at 6,15 to MAP_NEW_BARK_TOWN_NEIGHBORS_HOUSE", "warp at 14,15 to MAP_NEW_BARK_TOWN_ELMS_HOUSE", "connection right to ROUTE27" },
     FR_ROUTE29 = { "warp at 26,5 to MAP_ROUTE29_ROUTE46_GATE", "warp at 27,5 to MAP_ROUTE29_ROUTE46_GATE", "connection left to CHERRYGROVE_CITY" },
   },
 }
