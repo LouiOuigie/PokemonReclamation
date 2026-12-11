@@ -463,6 +463,7 @@ The project owner's (2026-12-09): the way between KANTO and JOHTO once the credi
 - The officer stands in the fence's gate. Before the credits (VAR_RECLAMATION_SCENE under 6) the train is "not in service". After: "Will you ride?"; YES and he steps aside, the player walks to the train's door and in, the screen goes dark, and the player walks off the train in the other city. No PASS is needed: he simply lets the player board (the project owner, 2026-12-09: he does not call the player CHAMPION).
 - Crystal's people: the PRESIDENT in GOLDENROD's hall, the GYM GUY and a woman in SAFFRON's.
 - Playtest scenario `magnettrain` (MAGNET TRAIN in the picker, the last): the `reclamation` start with the story done (the Reclamation won, the credits rolled, MOM seen, the old team in the PC, KANTO open), outside GOLDENROD's station. `tools/scenarios/magnet-train.txt` rides both ways and walks out into each city.
+- RECLAMATION and MAGNET TRAIN start with HM01–HM09 and all Johto Fly destinations marked visited. Typhlosion knows Cut, Ampharos knows Flash, Gyarados knows Surf, Waterfall, and Whirlpool, Sudowoodo knows Strength and Rock Smash, and Noctowl knows Fly. Ride the Magnet Train to switch regions.
 - Debug starts now have SAFFRON as it is once Silph Co is freed (its Rockets were still standing there).
 
 **Placeholder or open:**
