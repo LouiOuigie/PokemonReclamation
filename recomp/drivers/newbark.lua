@@ -44,7 +44,9 @@ return function(game)
   end
   game.input.state.down = false
   L.through(function() return true end)
-  L.wait(60)
+  L.wait(40)
+  L.shot("00-arrival-name.png") -- the map's name slides in on arrival
+  L.wait(20)
   if not L.check(at("FR_NEW_BARK_TOWN", 14, 8), "out of the door of Gold's house: " .. where()) then
     L.shot("stuck.png")
     return L.finish()

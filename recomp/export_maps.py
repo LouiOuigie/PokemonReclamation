@@ -119,6 +119,20 @@ def scripts(name: str) -> tuple[dict[str, list], dict[str, list], list[str]]:
     return native, staged, skipped
 
 
+LANDMARKS: dict[str, dict] = {}  # map section -> the engine's landmark record, filled as maps are exported
+FIRST_LANDMARK = 230              # the engine's FireRed sections end below this; ours count up from it
+
+
+def landmark(section: str) -> dict:
+    """The name shown when a map is entered. The ROM hack's Johto sections are new, so each gets
+    the next free index in the engine."""
+    if section not in LANDMARKS:
+        sections = json.loads(read('src/data/region_map/region_map_sections.json'))['map_sections']
+        name = next(entry['name'] for entry in sections if entry['id'] == section)
+        LANDMARKS[section] = {'id': section, 'name': name, 'index': FIRST_LANDMARK + len(LANDMARKS)}
+    return LANDMARKS[section]
+
+
 PERIODS = ('morn', 'day', 'nite')  # Crystal's three times of day
 
 
@@ -169,7 +183,8 @@ def export(name: str, layouts: dict) -> tuple:
         'borderWidth': layout.get('border_width', 2), 'borderHeight': layout.get('border_height', 2),
         'mapType': constant(info['map_type']), 'weather': constant(info['weather']),
         'allowRunning': int(info['allow_running']), 'bikingAllowed': int(info['allow_cycling']),
-        'allowEscaping': int(info['allow_escaping']), 'floorNum': info['floor_number'], 'showMapName': 0,
+        'allowEscaping': int(info['allow_escaping']), 'floorNum': info['floor_number'],
+        'showMapName': int(info['show_map_name']), 'regionMapSectionId': landmark(info['region_map_section'])['index'],
         'objects': [], 'bgEvents': [], 'coordEvents': [], 'warps': [], 'connections': [],
     }
     for i, o in enumerate(info['object_events'], 1):
@@ -246,6 +261,7 @@ def main() -> None:
         if wild:
             out['encounters'][map_id] = wild
         out['skipped'][map_id] = skipped
+    out['landmarks'] = list(LANDMARKS.values())
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('-- Written by recomp/export_maps.py from pokeTBD/. Do not edit: change the ROM hack and export again.\n')
         f.write('return ' + lua(out) + '\n')

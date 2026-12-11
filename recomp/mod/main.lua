@@ -150,6 +150,9 @@ return function(mod)
     record.id = id
     mod.content.maps:register(id, record)
   end
+  for _, landmark in ipairs(Johto.landmarks) do -- the names shown on entering a map
+    mod.content.landmarks:register(landmark.id, { name = landmark.name, index = landmark.index })
+  end
   for key, line in pairs(Johto.text) do mod.content.text:register(key, line) end
   for key, rows in pairs(Johto.scripts) do mod.content.map_scripts:register(key, rows) end
   -- Their songs, recorded from the ROM hack (recomp/export_music.py): a part

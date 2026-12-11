@@ -51,7 +51,8 @@ return {
       bikingAllowed = 1,
       allowEscaping = 0,
       floorNum = 0,
-      showMapName = 0,
+      showMapName = 1,
+      regionMapSectionId = 230,
       objects = {
         {
           index = 1,
@@ -257,7 +258,8 @@ return {
       bikingAllowed = 1,
       allowEscaping = 0,
       floorNum = 0,
-      showMapName = 0,
+      showMapName = 1,
+      regionMapSectionId = 231,
       objects = {
         {
           index = 1,
@@ -885,5 +887,17 @@ return {
   skipped = {
     FR_NEW_BARK_TOWN = { "warp at 6,7 to MAP_NEW_BARK_TOWN_ELMS_LAB", "warp at 14,7 to MAP_NEW_BARK_TOWN_GOLDS_HOUSE_1F", "warp at 6,15 to MAP_NEW_BARK_TOWN_NEIGHBORS_HOUSE", "warp at 14,15 to MAP_NEW_BARK_TOWN_ELMS_HOUSE", "connection right to ROUTE27" },
     FR_ROUTE29 = { "warp at 26,5 to MAP_ROUTE29_ROUTE46_GATE", "warp at 27,5 to MAP_ROUTE29_ROUTE46_GATE", "connection left to CHERRYGROVE_CITY" },
+  },
+  landmarks = {
+    {
+      id = "MAPSEC_NEW_BARK_TOWN",
+      name = "NEW BARK TOWN",
+      index = 230,
+    },
+    {
+      id = "MAPSEC_ROUTE_29",
+      name = "ROUTE 29",
+      index = 231,
+    },
   },
 }
