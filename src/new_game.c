@@ -266,12 +266,12 @@ static void DebugSetUpReclamation(bool32 done)
     // Johto badges, the Johto League won and LANCE's lead heard. Max waits in
     // GIOVANNI's office in the hideout; the player stands below its door.
     static const u16 sBoxed[] = {SPECIES_PIDGEY, SPECIES_RATTATA, SPECIES_ZUBAT};
-    static const u16 sTyphlosionMoves[] = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK, MOVE_SWIFT};
-    static const u16 sAmpharosMoves[] = {MOVE_THUNDERBOLT, MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE};
-    static const u16 sGyaradosMoves[] = {MOVE_WATERFALL, MOVE_ICE_BEAM, MOVE_DRAGON_RAGE, MOVE_THRASH};
+    static const u16 sTyphlosionMoves[] = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK, MOVE_CUT};
+    static const u16 sAmpharosMoves[] = {MOVE_THUNDERBOLT, MOVE_FLASH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE};
+    static const u16 sGyaradosMoves[] = {MOVE_WATERFALL, MOVE_ICE_BEAM, MOVE_SURF, MOVE_WHIRLPOOL};
     static const u16 sPiloswineMoves[] = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_TAKE_DOWN, MOVE_MIST};
-    static const u16 sSudowoodoMoves[] = {MOVE_ROCK_SLIDE, MOVE_ROCK_THROW, MOVE_LOW_KICK, MOVE_MIMIC};
-    static const u16 sNoctowlMoves[] = {MOVE_PSYCHIC, MOVE_HYPNOSIS, MOVE_PECK, MOVE_AERIAL_ACE};
+    static const u16 sSudowoodoMoves[] = {MOVE_ROCK_SLIDE, MOVE_STRENGTH, MOVE_LOW_KICK, MOVE_ROCK_SMASH};
+    static const u16 sNoctowlMoves[] = {MOVE_PSYCHIC, MOVE_HYPNOSIS, MOVE_FLY, MOVE_AERIAL_ACE};
 
     FlagSet(FLAG_RECEIVED_JOHTO_SUMMONS);
     AddBagItem(ITEM_POTION, 5);
@@ -298,6 +298,11 @@ static void DebugSetUpReclamation(bool32 done)
     AddBagItem(ITEM_FULL_RESTORE, 5);
     AddBagItem(ITEM_REVIVE, 5);
     for (i = FLAG_JOHTO_BADGE01_GET; i <= FLAG_JOHTO_BADGE08_GET; i++)
+        FlagSet(i);
+    // These late checkpoints are for testing the whole Johto map.
+    for (i = ITEM_HM01; i <= ITEM_HM09; i++)
+        AddBagItem(i, 1);
+    for (i = FLAG_WORLD_MAP_NEW_BARK_TOWN; i <= FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO; i++)
         FlagSet(i);
     SetLastHealLocationWarp(HEAL_LOCATION_MAHOGANY_TOWN);
     FlagSet(FLAG_BEAT_JOHTO_LEAGUE);
