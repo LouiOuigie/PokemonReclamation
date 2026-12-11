@@ -197,3 +197,52 @@ Reclamation and the return to Kanto. What differs from what this branch built:
   with a custom metatile (0x2D9, appended to the Pallet Town tileset); it too breaks on trainers
   before tiles. So the next wall for the exporter is trainer scripts, then appended metatiles.
 - Questions waiting for the project owner: `recomp/QUESTIONS.md`.
+
+## Checkpoints 5 and 6 (2026-12-11): the film, the survey, and two ways to bring the game across
+
+**Recording.** `recomp/drivers/rec.lua` records what every sound source does during a clip;
+`recomp/mix.py` rebuilds the soundtrack; `recomp/tour.sh` plays the tour and writes
+`.tbd/clips/native-tour.mp4` (one encode: `recomp/clip.py film`). Inspect a recording, not only
+the PASS lines: the Theft's black screen, the missing POKeMON row in START and the film's sound
+stored as an edit list were all invisible to the checks that read game state.
+
+**Music.** `recomp/sdat.py` renders HeartGold's songs from the sound archive in the pokeheartgold
+reference; START > BGM switches between that and PokemonTBD's arrangement. Nobody has heard
+either through the native engine yet.
+
+**Survey** (`recomp/survey.py`): of the 200 maps the ROM hack added, 144 use stock FireRed tiles,
+51 appended metatiles, 5 a tileset the hack made; of 1713 scripts, 650 export today and 1063 need
+trainer battles, flags and jumps.
+
+**Route A, the mod with exporters (what checkpoints 1 to 5 built).**
+- Tiles are solved without an engine change: `recomp/mod/tilesets.lua` + `recomp/export_tiles.py`
+  (spot check: `recomp/drivers/tiles.lua`, needs the second mod `recomp/mod_tiles_demo` linked by
+  hand, see the driver's header). Not adopted by `main.lua`; the lines to adopt it are in the
+  commit "Spot check: the ROM hack's own tiles".
+- Scripts: the engine's own script machine runs ROM-hack scripts with flags and jumps by name
+  (`recomp/drivers/scriptprobe.lua`), so the remaining 1063 need an assembler from `scripts.inc`
+  to the engine's rows, plus trainers registered from `src/data/trainers.h`. Not built.
+
+**Route B, importing the ROM hack's own ROM (checkpoint 6, the recommended one).**
+- The engine fork (`gen1recomp/`, branch `pokemontbd` on LouiOuigie/gen1recomp, commits
+  `319e2f2f` and `53fb9e0c`, 384 lines) makes the FireRed importer symbol-driven when
+  `TBD_ROM_SYMBOLS` is set: every hard-coded address is translated from pret's FireRed symbol
+  table (`.tbd/vanilla.sym`, from the `symbols` branch of pret/pokefirered) to the ROM hack's
+  `.sym`, and counts are derived from the ROM. Without the variable the engine is upstream's.
+- `recomp/hackimport.sh import` imports `roms/pokefirered-debug-playtest.gba` in about 22 s into
+  the LOVE identity `pokemontbd-hackimport`: 625 maps, 1082 trainers, 372 songs.
+  `recomp/hackimport.sh` runs `recomp/drivers/hackimport.lua` on it (no mod): New Bark Town, a
+  sign, a person, the door of Gold's house, Route 29, a trainer battle on Route 35, hack-made
+  tiles and sprites. `recomp/hackimport.sh hackimport_sweep` loads all 200 added maps.
+  `recomp/hackimport.sh hackclip` records the clip in the film; the engine's synthesiser plays
+  the hack's songs with the same notes as the ROM (pitch profile 0.999 and 0.993).
+- What does not come across is the ROM hack's C code: 27 script specials FireRed lacks (Theft,
+  Bug Contest, Underground switches, Headbutt, Whirlpool...), the new-game start and scenario
+  picker, battle changes (the Reclamation's refusals, REVIVE), the save additions. The engine
+  logs and skips an unknown special. `recomp/mod/theft.lua` and the battle part of
+  `recomp/mod/main.lua` already are that port for the Theft and the Reclamation; they were written
+  against vanilla data and have not been run on the imported hack.
+- Next steps on this route: bake the map groups and special ids into the cache so playing needs
+  no variables; start a new game at the hack's start; load the mod on the imported data and move
+  the Theft and Reclamation onto the hack's real maps; real map-section names; then walk the game.
+- Risk: upstream changes to `versions_frlg.lua` and the SHA-1 checks will conflict with the fork.

@@ -22,7 +22,11 @@ meantime. Each is answered "as built" until you say otherwise.
 5. **HeartGold portraits at their own size.** The ROM shrinks the larger HeartGold portraits to fit
    FireRed's 64x64 frame (ADR 0010). Natively they can be shown at 80x80, pixel for pixel (tried
    on Chuck: crisper, and larger than FireRed's own trainers). Do that for all thirteen?
-6. **Music: PokemonTBD's arrangement or HeartGold's.** See the comparison in the final report.
+6. **Music: PokemonTBD's arrangement or HeartGold's.** Both are in the game (START > BGM) and in
+   the film (part 8). I cannot hear them, so this one is yours. What I can measure: same key and
+   notes; HeartGold's has a 7.5 s opening before its loop and a 52.5 s loop against 37.8 s; its
+   render comes from my own synthesiser for the DS format, whose balance and note tails are
+   approximations. Which fits the game?
 7. **The camera.** Pulling back works today (keys `-` and `=`). Free rotation does not exist for
    FireRed in the engine or in any mod found; it would be our own engine work. Worth a session?
 8. **What to export next.** The four houses, Elm's lab and the Route 46 gate are closed doors
@@ -33,3 +37,11 @@ meantime. Each is answered "as built" until you say otherwise.
    pointer to the branch.
 10. **numpy.** `recomp/export_music.py` (loop detection) and the HeartGold music renderer use
     numpy, fetched by `uv` on first run. Acceptable as a tool dependency?
+11. **Which route.** Importing the ROM hack's own ROM through the engine fork works (checkpoint
+    6) and makes the per-map exporter unnecessary. Agree to make that the route, keep the exporter
+    work as a record, and spend the next sessions on running the Theft and Reclamation mod on the
+    imported game?
+12. **The engine fork is public** (github.com/LouiOuigie/gen1recomp, branch `pokemontbd`), as
+    forks of a public repository are. It contains no ROM data, only importer code. Fine to leave
+    public?
+13. **Lighting inside battles and the map-name frame** follow FireRed today. Leave as is?

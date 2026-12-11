@@ -31,3 +31,14 @@ Free rotation around the characters does not exist for FireRed at engine commit 
 - The facts about the engine in `recomp/HANDOFF.md` come from reading its source at `a2a5d73f`; they must be re-checked when the submodule moves.
 - The engine's licence (GPLv3 with extra terms) requires a credit line in any fork and forbids reusing its launcher; a fork of ours needs its own way to start the game (today: `recomp/play.sh`).
 - iPhone, flagged: the engine's iPhone route is a sideloaded app re-signed every 7 days on a free Apple ID. A fork of ours would have to be built and signed by us.
+
+## What the New Bark Town and Route 29 experiment found (2026-12-11)
+
+The round trip is playable and was built twice. First as a mod fed by exporters from the ROM
+hack's files (two maps, their people, events and music; Route 29 cost one line once New Bark Town
+worked). Then, after measuring that 966 of the 970 addresses hard-coded in the engine's FireRed
+importer are named symbols present in the ROM hack's build, by importing the ROM hack's own ROM
+through a 384-line change in our engine fork: all 200 added maps, 1082 trainers and 372 songs in
+22 seconds, with doors, scripts and trainer battles working as data. What stays hand work on
+either route is the ROM hack's C code. Details and commands: `recomp/HANDOFF.md`; open questions:
+`recomp/QUESTIONS.md`. No decision is recorded here yet: the project owner chooses the route.
