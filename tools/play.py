@@ -1,0 +1,618 @@
+"""play: commands for playing a ROM by hand (or by agent) through the headless emulator.
+
+    tools/tbd.py py tools/play.py SESSION "look" "goto 5 7" "text" ...
+
+Every command of `tbd.py emu run` works here too (press, walk, mash, shot, state, frames, ...).
+Added for play, reading the game's memory instead of screenshots where that is quicker:
+
+  look                 where you are: a map of the tiles around you, people, doors, signs, the last text
+  map                  the whole map
+  goto X Y             walk to X Y by the shortest way (to the tile beside it, facing it, if X Y is solid
+                       or a person); stops at a battle, a script or a door
+  text [MAX]           press A through a conversation until you can move again, printing each message;
+                       stops at a question (answer it: press A = YES / first choice, press B = NO)
+  b                    the battle: both sides, your moves with PP and effectiveness, your party
+  fight N              choose FIGHT and move N (1-4), then run to your next choice; prints the battle text
+  auto [N|best] [HP%]  repeat `fight` (move N, or the strongest move) until the battle ends, something
+                       asks a question, or your POKeMON is below HP% (default 25)
+  run                  choose RUN
+  grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
+                       battles (default 10), at a question, or below HP% (default 35)
+  bag                  the bag's contents
+
+The session's state is saved after the commands (as `tbd.py emu run SESSION`)."""
+import collections, json, os, re, struct, sys
+
+import tbd
+from tbd import (MAIN_CALLBACK2, MAP_OFFSET, OBJECT_EVENT_COORDS, OBJECT_EVENT_SIZE, PLAYER_AVATAR_OBJECT_ID, SB2_ENCRYPTION_KEY,
+                 decode_text, emu_run_line, game, map_name, open_target, session_dir, _names)
+
+DIRS = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}
+FACING = {1: 'DOWN', 2: 'UP', 3: 'LEFT', 4: 'RIGHT'}
+LEDGE = {0x38: 'RIGHT', 0x39: 'LEFT', 0x3A: 'UP', 0x3B: 'DOWN'}
+WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
+TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
+         'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
+STATUS = [(7, 'SLP'), (8, 'PSN'), (16, 'BRN'), (32, 'FRZ'), (64, 'PAR'), (128, 'TOX')]
+POCKETS = ['ITEMS', 'KEY ITEMS', 'POKE BALLS', 'TMs', 'BERRIES']
+
+
+def charmap():
+    """byte -> character, from the game's charmap.txt (single characters only)."""
+    table = {}
+    for line in tbd.read(game('charmap.txt')).splitlines():
+        m = re.match(r"^'(\\?.)'\s*=\s*([0-9A-F]{2})\s*(@.*)?$", line)
+        if m:
+            table.setdefault(int(m.group(2), 16), m.group(1)[-1])
+    return table
+
+
+CHARS = charmap()
+CONTROL_ARGS = {1: 1, 2: 1, 3: 1, 4: 3, 5: 1, 6: 1, 8: 1, 11: 2, 12: 1, 13: 1, 14: 1, 16: 2, 17: 1, 18: 1, 19: 1, 20: 1}
+
+
+def decode(b):
+    """Game text as plain text: line breaks become spaces, a new page ' / '."""
+    out, i = [], 0
+    while i < len(b) and b[i] != 0xFF:
+        c = b[i]
+        i += 1
+        if c == 0xFC:                               # a control code and its arguments
+            i += 1 + CONTROL_ARGS.get(b[i] if i < len(b) else 0, 0)
+        elif c == 0xFD:
+            i += 1
+        elif c == 0xFB:
+            out.append(' / ')
+        elif c in (0xFA, 0xFE):
+            out.append(' ')
+        else:
+            out.append(CHARS.get(c, '?'))
+    return ' '.join(''.join(out).split())
+
+
+class Play:
+    def __init__(self, emu, label):
+        self.emu, self.label = emu, label
+        self.species = _names('include/constants/species.h', 'SPECIES_')
+        self.moves = _names('include/constants/moves.h', 'MOVE_')
+        self.items = _names('include/constants/items.h', 'ITEM_')
+        self.menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
+        self.move_menu = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
+        self.text_wait = {x | 1 for x in emu.addrs('CompleteOnInactiveTextPrinter2')}
+
+    # --- what the game is doing
+    def battle(self):
+        return bool(self.emu.r8(self.emu.addr('gMain') + 0x439) >> 1 & 1)
+
+    def battle_screen(self):
+        return self.emu.r32(self.emu.addr('gMain') + MAIN_CALLBACK2) == (self.emu.addr('BattleMainCB2') | 1)
+
+    def scripted(self):
+        return self.emu.r8('sGlobalScriptContextStatus') == 0 or self.emu.r8('sLockFieldControls') != 0
+
+    def mode(self):
+        if self.battle():
+            return 'battle' if self.battle_screen() else 'battle (another screen: party, bag, summary)'
+        if not self.emu.in_overworld():
+            return 'a menu or scene, not the overworld (look at a shot)'
+        return 'script or conversation running (use text)' if self.scripted() else 'free to move'
+
+    def field_text(self):
+        return decode(self.emu.read('gStringVar4', 600))
+
+    def battle_text(self):
+        return decode(self.emu.read('gDisplayedStringBattle', 300))
+
+    # --- the map
+    def grid(self):
+        e = self.emu
+        w, h, ptr = struct.unpack('<iiI', e.read('VMap', 12))
+        blocks = struct.unpack(f'<{w * h}H', e.read(ptr, w * h * 2))
+        layout = e.r32('gMapHeader')
+        prim, sec = struct.unpack('<II', e.read(layout + 16, 8))
+        attrs = []
+        for ts, n in ((prim, 640), (sec, 384)):
+            a = e.r32(ts + 20)
+            attrs += struct.unpack(f'<{n}I', e.read(a, n * 4))
+        return w, h, blocks, attrs
+
+    def objects(self):
+        """Live people and things: {(x, y): local id}, without the player."""
+        e = self.emu
+        base = e.addr('gObjectEvents')
+        me = e.r8(e.addr('gPlayerAvatar') + PLAYER_AVATAR_OBJECT_ID)
+        raw = e.read(base, OBJECT_EVENT_SIZE * 16)
+        out = {}
+        for i in range(16):
+            o = raw[i * OBJECT_EVENT_SIZE:][:OBJECT_EVENT_SIZE]
+            if o[0] & 1 and i != me:
+                x, y = struct.unpack('<hh', o[OBJECT_EVENT_COORDS:OBJECT_EVENT_COORDS + 4])
+                out[(x - MAP_OFFSET, y - MAP_OFFSET)] = o[8]
+        return out
+
+    def me(self):
+        e = self.emu
+        base = e.addr('gObjectEvents') + e.r8(e.addr('gPlayerAvatar') + PLAYER_AVATAR_OBJECT_ID) * OBJECT_EVENT_SIZE
+        o = e.read(base, OBJECT_EVENT_SIZE)
+        x, y = struct.unpack('<hh', o[OBJECT_EVENT_COORDS:OBJECT_EVENT_COORDS + 4])
+        surfing = bool(e.r8('gPlayerAvatar') & 8)
+        return x - MAP_OFFSET, y - MAP_OFFSET, o[11] & 15, FACING.get(o[24] & 15, '?'), surfing
+
+    def map_json(self):
+        g, n = self.emu.player()[:2]
+        path = game('data', 'maps', map_name(g, n), 'map.json')
+        return json.load(open(path)) if os.path.exists(path) else {}
+
+    def cell(self, grid, x, y):
+        w, h, blocks, attrs = grid
+        gx, gy = x + MAP_OFFSET, y + MAP_OFFSET
+        if not (0 <= gx < w and 0 <= gy < h):
+            return None
+        b = blocks[gx + gy * w]
+        tile = b & 0x3FF
+        return (b >> 10) & 3, b >> 12, attrs[tile] & 0x1FF if tile < len(attrs) else 0     # collision, elevation, behaviour
+
+    def step(self, grid, people, warps, x, y, elev, d, surfing, goal=None):
+        """Where one step in direction d from (x, y, elev) ends, or None if it can't be taken."""
+        dx, dy = DIRS[d]
+        there = self.cell(grid, x + dx, y + dy)
+        if there is None:
+            return None
+        col, el, beh = there
+        if LEDGE.get(beh) == d:
+            land = self.cell(grid, x + 2 * dx, y + 2 * dy)
+            if land and land[0] == 0 and (x + 2 * dx, y + 2 * dy) not in people:
+                return x + 2 * dx, y + 2 * dy, land[1] if land[1] not in (0, 15) else elev
+            return None
+        if col or (x + dx, y + dy) in people:
+            return None
+        if beh in WATER and not surfing:
+            return None
+        if elev and el not in (0, 15) and el != elev:
+            return None
+        if (x + dx, y + dy) in warps and (x + dx, y + dy) != goal:
+            return None
+        return x + dx, y + dy, el if el not in (0, 15) else elev
+
+    def path(self, tx, ty):
+        """(directions, exact): the shortest walk to (tx, ty), or to a tile beside it when it can't be stood on."""
+        grid, people = self.grid(), self.objects()
+        warps = {(w['x'], w['y']) for w in self.map_json().get('warp_events', [])}
+        x, y, elev, _, surfing = self.me()
+        seen = {(x, y, elev): None}
+        queue = collections.deque([(x, y, elev)])
+        best = None
+        while queue:
+            cur = queue.popleft()
+            if cur[:2] == (tx, ty):
+                best = cur
+                break
+            if best is None and abs(cur[0] - tx) + abs(cur[1] - ty) == 1:
+                best = cur                      # beside the goal: kept in case the goal itself can't be reached
+            for d in DIRS:
+                nxt = self.step(grid, people, warps, *cur, d, surfing, (tx, ty))
+                if nxt and nxt not in seen:
+                    seen[nxt] = (cur, d)
+                    queue.append(nxt)
+        if best is None:
+            return None, False
+        dirs, cur = [], best
+        while seen[cur]:
+            cur, d = seen[cur]
+            dirs.append(d)
+        return dirs[::-1], best[:2] == (tx, ty)
+
+    def take_step(self, d):
+        """Hold d until the player has moved. Returns None, or why not."""
+        e = self.emu
+        g0 = e.player()
+        e.raw(f'hold {d}+B')
+        try:
+            for _ in range(40):
+                e.raw('frames 1')
+                g = e.player()
+                if g[:2] != g0[:2]:
+                    return 'map'
+                if g[2:] != g0[2:]:
+                    return None
+                if self.battle() or not e.in_overworld():
+                    return 'stopped'
+        finally:
+            e.raw(f'release {d}+B')
+        return 'stopped' if self.scripted() else 'blocked'
+
+    def settle(self):
+        """Let a step, door or battle start finish. Says what stopped the walk."""
+        e = self.emu
+        for _ in range(60):
+            e.raw('frames 10')
+            if self.battle() and self.battle_screen():
+                return 'a battle started (b shows it)'
+            if e.in_overworld() and not self.battle():
+                break
+        e.raw('frames 30')
+        if self.battle():
+            return 'a battle started (b shows it)'
+        if self.scripted():
+            return 'a script or conversation started (use text): ' + self.field_text()[:200]
+        return None
+
+    def goto(self, tx, ty):
+        e = self.emu
+        if self.mode() != 'free to move':
+            return 'cannot walk now: ' + self.mode()
+        for attempt in range(8):
+            dirs, exact = self.path(tx, ty)
+            if dirs is None:
+                return f'no way found from {self.me()[:2]} to ({tx},{ty}) (water needs SURF; `map` shows the tiles)'
+            start_map = e.player()[:2]
+            why = None
+            for d in dirs:
+                why = self.take_step(d)
+                if why:
+                    break
+            if why == 'map' or e.player()[:2] != start_map:
+                self.settle()
+                g, n, x, y = e.player()
+                return f'went through a door or map edge: now in {map_name(g, n)} ({x},{y})'
+            if why == 'stopped':
+                return f'stopped at {self.me()[:2]}: ' + (self.settle() or 'something took control for a moment; look')
+            if why == 'blocked':
+                e.raw('frames 20')
+                continue                           # somebody walked into the way: plan again
+            e.raw('frames 16')
+            stopped = self.settle() if (self.battle() or self.scripted() or not e.in_overworld()) else None
+            if stopped:
+                return f'stopped at {self.me()[:2]}: {stopped}'
+            x, y = self.me()[:2]
+            if exact:
+                return f'at ({x},{y})'
+            for d, (dx, dy) in DIRS.items():       # beside it: turn to face it
+                if (x + dx, y + dy) == (tx, ty):
+                    if self.me()[3] != d:
+                        e.raw(f'press {d} 2 14')
+                    return f'at ({x},{y}), facing {d} toward ({tx},{ty}) (press A to talk or read)'
+            return f'at ({x},{y}), as near as the way goes'
+        return f'blocked at {self.me()[:2]} (people keep standing in the way?)'
+
+    def draw(self, radius=None):
+        grid, people = self.grid(), self.objects()
+        mj = self.map_json()
+        warps = {(w['x'], w['y']): i for i, w in enumerate(mj.get('warp_events', []))}
+        signs = {(s['x'], s['y']) for s in mj.get('bg_events', [])}
+        px, py = self.me()[:2]
+        w, h = grid[0] - 15, grid[1] - 14
+        x0, x1, y0, y1 = (0, w - 1, 0, h - 1) if radius is None else (px - radius[0], px + radius[0], py - radius[1], py + radius[1])
+        x0, y0, x1, y1 = max(x0, -1), max(y0, -1), min(x1, w), min(y1, h)
+        rows = ['     ' + ''.join(str(x // 10 % 10) if x % 10 == 0 and x >= 0 else ' ' for x in range(x0, x1 + 1)),
+                '     ' + ''.join(str(x % 10) if x >= 0 else ' ' for x in range(x0, x1 + 1))]
+        for y in range(y0, y1 + 1):
+            row = ''
+            for x in range(x0, x1 + 1):
+                c = self.cell(grid, x, y)
+                if (x, y) == (px, py):
+                    ch = '@'
+                elif (x, y) in people:
+                    ch = 'N'
+                elif (x, y) in warps:
+                    ch = 'D'
+                elif (x, y) in signs:
+                    ch = 'S'
+                elif c is None or not (0 <= x < w and 0 <= y < h):
+                    ch = ' ' if c is None or c[0] else '+'       # + : open ground past the map's edge (a connection)
+                elif c[2] in LEDGE:
+                    ch = {'RIGHT': '>', 'LEFT': '<', 'UP': '^', 'DOWN': 'v'}[LEDGE[c[2]]]
+                elif c[2] in WATER:
+                    ch = '~'
+                elif c[0]:
+                    ch = '#'
+                else:
+                    ch = ',' if c[2] == 2 else '.'
+                row += ch
+            rows.append(f'{y:4} ' + row)
+        return '\n'.join(rows)
+
+    def look(self, whole=False):
+        e = self.emu
+        g, n, x, y = e.player()
+        _, _, elev, facing, surfing = self.me()
+        mj = self.map_json()
+        out = [f'{map_name(g, n)} ({x},{y}) facing {facing}{" SURFING" if surfing else ""}; {self.mode()}',
+               self.draw(None if whole else (14, 9)),
+               'legend: @ you  . floor  , tall grass  # solid  ~ water  N person/object  D door/warp  S sign  v<>^ ledge  + map edge you can cross']
+        live = {lid: pos for pos, lid in self.objects().items()}
+        ppl = []
+        for i, o in enumerate(mj.get('object_events', []), 1):
+            if i in live:
+                gfx = o.get('graphics_id', '').replace('OBJ_EVENT_GFX_', '')
+                trainer = '' if o.get('trainer_type') in (None, '0', 'TRAINER_TYPE_NONE') else f' TRAINER sight {o.get("trainer_sight_or_berry_tree_id")}'
+                ppl.append(f'  {live[i]} {gfx}{trainer}')
+        if ppl:
+            out.append('people/objects:\n' + '\n'.join(ppl))
+        if mj.get('warp_events'):
+            out.append('doors/warps: ' + '; '.join(f"({w['x']},{w['y']})->{w['dest_map'].replace('MAP_', '')}" for w in mj['warp_events']))
+        if mj.get('bg_events'):
+            out.append('signs/hidden: ' + ' '.join(f"({s['x']},{s['y']})" for s in mj['bg_events']))
+        if mj.get('connections'):
+            out.append('connections: ' + '; '.join(f"{c['direction']}->{c['map'].replace('MAP_', '')}" for c in mj['connections']))
+        if self.scripted():
+            out.append('text: ' + self.field_text()[:400])
+        return '\n'.join(out)
+
+    # --- conversations
+    def text(self, limit=40):
+        e = self.emu
+        out, last, same = [], None, 0
+        for i in range(limit):
+            if self.battle():
+                out.append('-> a battle started (b shows it)')
+                break
+            if not e.in_overworld():
+                e.raw('frames 60')
+                if not e.in_overworld() and not self.battle():
+                    out.append('-> a menu or scene opened (look at a shot)')
+                    break
+                continue
+            if not self.scripted():
+                out.append('-> free to move')
+                break
+            t = self.field_text()
+            if t != last:
+                if t:
+                    out.append('"' + t + '"')
+                last, same = t, 0
+                if t.rstrip().endswith('?') and i:
+                    out.append('-> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again')
+                    break
+            else:
+                same += 1
+                if same >= 20:
+                    out.append('-> still busy and the text has not changed: a menu or choice is probably open (look at a shot)')
+                    break
+            e.raw('press A 4 36')
+        else:
+            out.append(f'-> still talking after {limit} presses; `text` again')
+        return '\n'.join(out)
+
+    # --- battles
+    def battler(self, i):
+        b = self.emu.read(self.emu.addr('gBattleMons') + i * 0x58, 0x58)
+        species, = struct.unpack('<H', b[0:2])
+        moves = struct.unpack('<4H', b[0x0C:0x14])
+        hp, = struct.unpack('<H', b[0x28:0x2A])
+        maxhp, = struct.unpack('<H', b[0x2C:0x2E])
+        status, = struct.unpack('<I', b[0x4C:0x50])
+        st = next((n for mask, n in STATUS if status & mask), '')
+        return {'species': self.species.get(species, str(species)), 'level': b[0x2A], 'hp': hp, 'max': maxhp, 'status': st,
+                'types': (b[0x21], b[0x22]), 'moves': moves, 'pp': b[0x24:0x28]}
+
+    def effectiveness(self, move_type, types):
+        table = self.emu.read('gTypeEffectiveness', 400)
+        mult = 1.0
+        for t in set(types):
+            for i in range(0, len(table), 3):
+                a, d, m = table[i:i + 3]
+                if a == 0xFF:
+                    break
+                if a == move_type and d == t:
+                    mult *= m / 10
+        return mult
+
+    def move_info(self, me, foe):
+        out = []
+        for slot, m in enumerate(me['moves']):
+            if not m:
+                continue
+            effect, power, mtype = self.emu.read(self.emu.addr('gBattleMoves') + m * 12, 3)
+            eff = self.effectiveness(mtype, foe['types'])
+            score = power * eff * (1.5 if mtype in me['types'] else 1) if power > 1 else 0
+            out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
+                        'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] else -1})
+        return out
+
+    def b(self):
+        if not self.battle():
+            return 'not in a battle'
+        flags = self.emu.r32('gBattleTypeFlags')
+        me, foe = self.battler(0), self.battler(1)
+        out = [('TRAINER battle' if flags & 8 else 'WILD battle') + (' (double)' if flags & 1 else '') + '; ' + self.mode()]
+        for who, m in (('you', me), ('foe', foe)):
+            out.append(f"  {who}: {m['species']} lv{m['level']} hp {m['hp']}/{m['max']} {m['status']} "
+                       f"[{'/'.join(sorted({TYPES[t] for t in m['types']}))}]")
+        for mv in self.move_info(me, foe):
+            out.append(f"    move {mv['slot']}: {mv['name']:14} pp {mv['pp']:2}  power {mv['power']:3} {mv['type']:7} x{mv['eff']:g}")
+        out.append('  party: ' + ', '.join(f"{self.species.get(m['species'], m['species'])} lv{m['level']} {m['hp']}/{m['max_hp']}" for m in self.emu.party()))
+        out.append('  last text: ' + self.battle_text()[:200])
+        return '\n'.join(out)
+
+    def bwait(self, limit=6000):
+        """Run the battle until the player must choose. Returns (why, [battle text])."""
+        e = self.emu
+        log, last, lastf, still, start = [], None, None, e.frame(), e.frame()
+        while e.frame() - start < limit:
+            if not self.battle():
+                return self.after_battle(log)
+            if not self.battle_screen():
+                e.raw('frames 30')
+                if self.battle() and not self.battle_screen():
+                    return 'another screen is open (party, bag, summary or a move to forget): look at a shot and use presses', log
+                continue
+            f = e.r32('gBattlerControllerFuncs')
+            if f in self.menu:
+                return 'menu', log
+            t = self.battle_text()
+            if t and t != last:
+                log.append(t)
+                last = t
+                if 'make room' in t or 'Delete' in t:
+                    return 'a new move, and four known: press A to pick one to forget, or B then A to give the new move up', log
+                if 'Use next' in t or 'switch POK' in t:
+                    return 'a question (use the next POKeMON / switch?): press A for YES or B for NO', log
+            if f != lastf:
+                lastf, still = f, e.frame()
+            if f in self.text_wait or e.frame() - still > 90:
+                e.raw('press B 4 10')
+                still = e.frame()
+            else:
+                e.raw('frames 10')
+        return f'the battle did not reach a choice in {limit} frames (look at a shot)', log
+
+    def after_battle(self, log):
+        e = self.emu
+        idle = 0
+        for _ in range(400):
+            if e.in_overworld():
+                e.raw('frames 30')
+                return 'battle over' + ('; a script is running (use text): ' + self.field_text()[:150] if self.scripted() else ''), log
+            e.raw('frames 20')
+            idle += 1
+            if idle % 12 == 0:                  # an evolution or a new move waits for A (B would stop the evolution)
+                e.raw('press A 4 20')
+        return 'battle over, but another scene is still showing (look at a shot)', log
+
+    def fight(self, slot):
+        e = self.emu
+        why, log = self.bwait()
+        if why != 'menu':
+            return '\n'.join(log + ['-> ' + why])
+        e.raw(f'w8 {e.addr("gActionSelectionCursor")} 0')
+        e.raw('press A 4 30')
+        for _ in range(40):
+            if e.r32('gBattlerControllerFuncs') in self.move_menu:
+                break
+            e.raw('frames 5')
+        e.raw(f'w8 {e.addr("gMoveSelectionCursor")} {slot - 1}')
+        e.raw('frames 2')
+        e.raw('press A 4 30')
+        why, log = self.bwait()
+        me, foe = self.battler(0), self.battler(1)
+        tail = f"-> {why}" + (f"; you {me['species']} {me['hp']}/{me['max']} {me['status']}, foe {foe['species']} lv{foe['level']} {foe['hp']}/{foe['max']} {foe['status']}" if why == 'menu' else '')
+        return '\n'.join(log + [tail])
+
+    def best(self):
+        info = self.move_info(self.battler(0), self.battler(1))
+        return max(info, key=lambda m: m['score'])
+
+    def auto(self, which='best', floor=25):
+        out = []
+        for _ in range(60):
+            why, log = self.bwait()
+            out += log
+            if why != 'menu':
+                out.append('-> ' + why)
+                break
+            me = self.battler(0)
+            if me['hp'] * 100 < floor * me['max']:
+                out.append(f"-> stopped: {me['species']} is at {me['hp']}/{me['max']} (below {floor}%); your choice (b shows the battle)")
+                break
+            mv = self.best() if which == 'best' else {'slot': int(which), 'score': 1, 'name': ''}
+            if mv['score'] <= 0:
+                out.append('-> stopped: no damaging move with PP left; your choice (b shows the battle)')
+                break
+            r = self.fight(mv['slot'])
+            out.append(r)
+            if '-> menu' not in r:
+                break
+        return '\n'.join(out)
+
+    def run(self):
+        e = self.emu
+        why, log = self.bwait()
+        if why != 'menu':
+            return '\n'.join(log + ['-> ' + why])
+        e.raw(f'w8 {e.addr("gActionSelectionCursor")} 3')
+        e.raw('frames 2')
+        e.raw('press A 4 30')
+        why, log = self.bwait()
+        return '\n'.join(log + ['-> ' + why])
+
+    def grind(self, a, b, count=10, floor=35):
+        out, fights = [], 0
+        for lap in range(400):
+            r = self.goto(*(a if lap % 2 == 0 else b))
+            if 'battle' in r:
+                self.bwait()                        # to the first choice: the foe is in memory by then
+                foe = self.battler(1)
+                res = self.auto('best', floor)
+                last = res.splitlines()[-1]
+                fights += 1
+                me = self.emu.party()[0]
+                out.append(f"{fights}. {foe['species']} lv{foe['level']}: {last}  (lead lv{me['level']} {me['hp']}/{me['max_hp']})")
+                if 'battle over' not in last or 'script' in last:
+                    out.append(res)
+                    break
+                if me['hp'] * 100 < floor * me['max_hp']:
+                    out.append(f'-> stopped: the lead is below {floor}% HP')
+                    break
+                if fights >= count:
+                    break
+            elif not r.startswith('at ('):
+                out.append('-> ' + r)
+                break
+        return '\n'.join(out) or 'no battles'
+
+    def bag(self):
+        e = self.emu
+        key = e.r32(e.r32('gSaveBlock2Ptr') + SB2_ENCRYPTION_KEY) & 0xFFFF
+        out = []
+        for i, name in enumerate(POCKETS):
+            ptr, cap = struct.unpack('<IB', e.read(e.addr('gBagPockets') + i * 8, 5))
+            raw = e.read(ptr, cap * 4)
+            slots = [struct.unpack('<HH', raw[j * 4:j * 4 + 4]) for j in range(cap)]
+            items = [f"{self.items.get(item, item)} x{q ^ key}" for item, q in slots if item]
+            out.append(f'{name}: ' + (', '.join(items) or '-'))
+        return '\n'.join(out)
+
+    def command(self, line):
+        parts = line.split()
+        c, a = parts[0].lower(), parts[1:]
+        if c == 'look':
+            return self.look()
+        if c == 'map':
+            return self.look(whole=True)
+        if c == 'goto':
+            return self.goto(int(a[0]), int(a[1]))
+        if c == 'text':
+            return self.text(int(a[0]) if a else 40)
+        if c == 'b':
+            return self.b()
+        if c == 'fight':
+            return self.fight(int(a[0]))
+        if c == 'auto':
+            return self.auto(a[0] if a else 'best', int(a[1]) if len(a) > 1 else 25)
+        if c == 'run':
+            return self.run()
+        if c == 'grind':
+            return self.grind((int(a[0]), int(a[1])), (int(a[2]), int(a[3])), int(a[4]) if len(a) > 4 else 10, int(a[5]) if len(a) > 5 else 35)
+        if c == 'bag':
+            return self.bag()
+        return emu_run_line(self.emu, line, self.label)
+
+
+def main(argv):
+    if len(argv) < 2:
+        print(__doc__)
+        return 2
+    emu, session = open_target(argv[0])
+    assert session, f'{argv[0]} is not a session (make one with tbd.py emu new)'
+    emu.shot_dir = os.path.join(session_dir(session), 'shots')
+    os.makedirs(emu.shot_dir, exist_ok=True)
+    play = Play(emu, session)
+    try:
+        for line in argv[1:]:
+            print(f'> {line}')
+            try:
+                out = play.command(line)
+            except (tbd.ToolError, AssertionError, IndexError, ValueError) as err:
+                out = f'error: {err}'
+            if out:
+                print('  ' + str(out).replace('\n', '\n  '))
+        g, n, x, y = emu.player()
+        print(f'[{map_name(g, n)} ({x},{y}) facing {play.me()[3]}; {play.mode()}]')
+        emu.raw(f"savestate {os.path.join(session_dir(session), 'state.ss')}")
+    finally:
+        emu.close()
+    return 0
+
+
+sys.exit(main(sys.argv[1:]))
