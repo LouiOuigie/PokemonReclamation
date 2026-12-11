@@ -418,6 +418,9 @@ $(OBJEVENTGFXDIR)/pokemon/electrode.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/pryce.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/louie.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 $(OBJEVENTGFXDIR)/people/executive_max.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 

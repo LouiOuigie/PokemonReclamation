@@ -16566,3 +16566,48 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionSilverBlazikenRemat
         .moves = {MOVE_FLAMETHROWER, MOVE_SKY_UPPERCUT, MOVE_ROCK_SLIDE, MOVE_BULK_UP},
     },
 };
+
+static const struct TrainerMonItemCustomMoves sParty_ScientistLouie[] = {
+    {
+        .iv = 255,
+        .lvl = 65,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_REFLECT, MOVE_TRI_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 65,
+        .species = SPECIES_WEEZING,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_HAZE},
+    },
+    {
+        .iv = 255,
+        .lvl = 66,
+        .species = SPECIES_PORYGON2,
+        .heldItem = ITEM_LUM_BERRY,
+        .moves = {MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_RECOVER, MOVE_TRI_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 66,
+        .species = SPECIES_STARMIE,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_RECOVER},
+    },
+    {
+        .iv = 255,
+        .lvl = 67,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_QUICK_CLAW,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_SHADOW_BALL},
+    },
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_URSARING,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_FACADE, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BULK_UP},
+    },
+};

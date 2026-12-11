@@ -164,6 +164,7 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 1},
     {.size = 8, .y_offset = 1}, // ELITE_FOUR_DORI
     {.size = 8, .y_offset = 1}, // ELITE_FOUR_ANDREW
+    {.size = 8, .y_offset = 1}, // LOUIE
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -330,6 +331,7 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(ELITE_FOUR_WILL, gTrainerFrontPic_EliteFourWill, 0x800),
     TRAINER_SPRITE(ELITE_FOUR_KAREN, gTrainerFrontPic_EliteFourKaren, 0x800),
     TRAINER_SPRITE(EXECUTIVE_MAX, gTrainerFrontPic_ExecutiveMax, 0x800),
+    TRAINER_SPRITE(LOUIE, gTrainerFrontPic_Louie, 0x800),
     TRAINER_SPRITE(ELITE_FOUR_DORI, gTrainerFrontPic_EliteFourDori, 0x800),
     TRAINER_SPRITE(ELITE_FOUR_ANDREW, gTrainerFrontPic_EliteFourAndrew, 0x800),
 };
@@ -498,6 +500,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(ELITE_FOUR_WILL, gTrainerPalette_EliteFourWill),
     TRAINER_PAL(ELITE_FOUR_KAREN, gTrainerPalette_EliteFourKaren),
     TRAINER_PAL(EXECUTIVE_MAX, gTrainerPalette_ExecutiveMax),
+    TRAINER_PAL(LOUIE, gTrainerPalette_Louie),
     TRAINER_PAL(ELITE_FOUR_DORI, gTrainerPalette_EliteFourDori),
     TRAINER_PAL(ELITE_FOUR_ANDREW, gTrainerPalette_EliteFourAndrew),
 };

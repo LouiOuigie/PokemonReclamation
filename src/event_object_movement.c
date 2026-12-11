@@ -469,6 +469,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_RS_GROUDON_REFLECTION       0x111A
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_EXECUTIVE_MAX               0x111C // PokemonTBD
+#define OBJ_EVENT_PAL_TAG_LOUIE               0x111E // PokemonTBD
 #define OBJ_EVENT_PAL_TAG_DORI_AND_ANDREW             0x111D // PokemonTBD
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
@@ -500,6 +501,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_SSAnne,                  OBJ_EVENT_PAL_TAG_SS_ANNE},
     {gObjectEventPal_Seagallop,               OBJ_EVENT_PAL_TAG_SEAGALLOP},
     {gObjectEventPal_ExecutiveMax,            OBJ_EVENT_PAL_TAG_EXECUTIVE_MAX},
+    {gObjectEventPal_Louie,            OBJ_EVENT_PAL_TAG_LOUIE},
     {gObjectEventPal_DoriAndAndrew,           OBJ_EVENT_PAL_TAG_DORI_AND_ANDREW},
     {},
 };
@@ -1550,9 +1552,37 @@ void Unref_RemoveAllObjectEventsExceptPlayer(void)
     }
 }
 
+// The four developers normally share one special slot. In this room the
+// regular NPC slots are free, and Dori and Andrew use the same colors.
+static u8 LoadFieldObjectPalette(const struct ObjectEvent *objectEvent, const struct ObjectEventGraphicsInfo *info)
+{
+    u8 slot = info->paletteSlot;
+
+    if (slot == PALSLOT_PLAYER)
+        LoadPlayerObjectReflectionPalette(info->paletteTag, slot);
+    else if (slot == PALSLOT_NPC_SPECIAL)
+    {
+        if (objectEvent->mapGroup == MAP_GROUP(MAP_CELADON_CITY_CONDOMINIUMS_3F)
+         && objectEvent->mapNum == MAP_NUM(MAP_CELADON_CITY_CONDOMINIUMS_3F))
+        {
+            if (info->paletteTag == OBJ_EVENT_PAL_TAG_EXECUTIVE_MAX)
+                slot = PALSLOT_NPC_1;
+            else if (info->paletteTag == OBJ_EVENT_PAL_TAG_DORI_AND_ANDREW)
+                slot = PALSLOT_NPC_2;
+        }
+
+        if (slot == PALSLOT_NPC_SPECIAL)
+            LoadSpecialObjectReflectionPalette(info->paletteTag, slot);
+        else
+            PatchObjectPalette(info->paletteTag, slot);
+    }
+    return slot;
+}
+
 static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEventTemplate, struct SpriteTemplate *spriteTemplate, u8 mapNum, u8 mapGroup, s16 cameraX, s16 cameraY)
 {
     u8 spriteId;
+    u8 paletteSlot;
     u8 objectEventId;
     struct Sprite *sprite;
     struct ObjectEvent *objectEvent;
@@ -1564,11 +1594,7 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
 
     objectEvent = &gObjectEvents[objectEventId];
     graphicsInfo = GetObjectEventGraphicsInfo(objectEvent->graphicsId);
-    if (graphicsInfo->paletteSlot == PALSLOT_PLAYER)
-        LoadPlayerObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
-    else if (graphicsInfo->paletteSlot == PALSLOT_NPC_SPECIAL)
-        LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
-
+    paletteSlot = LoadFieldObjectPalette(objectEvent, graphicsInfo);
 
     if (objectEvent->movementType == MOVEMENT_TYPE_INVISIBLE)
         objectEvent->invisible = TRUE;
@@ -1587,7 +1613,7 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
     sprite->centerToCornerVecY = -(graphicsInfo->height >> 1);
     sprite->x += 8;
     sprite->y += 16 + sprite->centerToCornerVecY;
-    sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+    sprite->oam.paletteNum = paletteSlot;
     sprite->coordOffsetEnabled = TRUE;
     sprite->data[0] = objectEventId;
     objectEvent->spriteId = spriteId;
@@ -1874,6 +1900,7 @@ void SpawnObjectEventsOnReturnToField(s16 x, s16 y)
 static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
 {
     u8 spriteId;
+    u8 paletteSlot;
     struct Sprite *sprite;
     struct ObjectEvent *objectEvent;
     struct SpriteTemplate spriteTemplate;
@@ -1898,11 +1925,7 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
     spriteTemplate.images = &spriteFrameImage;
 
     *(u16 *)&spriteTemplate.paletteTag = TAG_NONE;
-    if (graphicsInfo->paletteSlot == PALSLOT_PLAYER)
-        LoadPlayerObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
-
-    if (graphicsInfo->paletteSlot >= PALSLOT_NPC_SPECIAL)
-        LoadSpecialObjectReflectionPalette(graphicsInfo->paletteTag, graphicsInfo->paletteSlot);
+    paletteSlot = LoadFieldObjectPalette(objectEvent, graphicsInfo);
 
     *(u16 *)&spriteTemplate.paletteTag = TAG_NONE;
     spriteId = CreateSprite(&spriteTemplate, 0, 0, 0);
@@ -1923,7 +1946,7 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
         if (subspriteTables != NULL)
             SetSubspriteTables(sprite, subspriteTables);
 
-        sprite->oam.paletteNum = graphicsInfo->paletteSlot;
+        sprite->oam.paletteNum = paletteSlot;
         sprite->coordOffsetEnabled = TRUE;
         sprite->data[0] = objectEventId;
         objectEvent->spriteId = spriteId;

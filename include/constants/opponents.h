@@ -1136,7 +1136,8 @@
 #define TRAINER_CHAMPION_SILVER_SWAMPERT_REMATCH                 1079
 #define TRAINER_CHAMPION_SILVER_SCEPTILE_REMATCH                 1080
 #define TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH                 1081
-#define NUM_TRAINERS                             1082
+#define TRAINER_SCIENTIST_LOUIE                          1082
+#define NUM_TRAINERS                             1083
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

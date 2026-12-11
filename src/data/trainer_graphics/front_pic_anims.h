@@ -982,6 +982,7 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_ELITE_FOUR_WILL] = sAnims_EliteFourWill,
     [TRAINER_PIC_ELITE_FOUR_KAREN] = sAnims_EliteFourKaren,
     [TRAINER_PIC_EXECUTIVE_MAX] = sAnims_ExecutiveMax,
+    [TRAINER_PIC_LOUIE] = sAnims_Scientist,
     [TRAINER_PIC_ELITE_FOUR_DORI] = sAnims_EliteFourDori,
     [TRAINER_PIC_ELITE_FOUR_ANDREW] = sAnims_EliteFourAndrew,
 };
