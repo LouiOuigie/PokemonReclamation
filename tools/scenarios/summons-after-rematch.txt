@@ -1,0 +1,54 @@
+# The Summons' real trigger, on the `summons` debug start (tools/tbd.py rebuild-all summons --no-release):
+# the ELITE FOUR rematch's Champion beaten -> Hall of Fame -> credits -> CONTINUE -> OAK walks up
+# outside the player's house.
+# tools/tbd.py emu run summons --script tools/scenarios/summons-after-rematch.txt --no-save --sheet
+# The debug start opens with that walk-up already due, so it is played through first and the Summons
+# then taken back (clearflag), to see the Champion's room set it up again.
+# Expect: VAR_MAP_SCENE_PALLET_TOWN_OAK 3 after the first Summons, 4 once the Champion is beaten;
+# after the credits and CONTINUE, PalletTown (6,8) and OAK walking up; then the lab (6,4) and
+# FLAG_RECEIVED_JOHTO_SUMMONS True again.
+boot
+frames 330
+mash B 16 60
+frames 820
+mash B 30 40
+frames 60
+flag FLAG_RECEIVED_JOHTO_SUMMONS
+clearflag FLAG_RECEIVED_JOHTO_SUMMONS
+setflag FLAG_HIDE_VERMILION_CITY_PROF_OAK
+var VAR_MAP_SCENE_PALLET_TOWN_OAK
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+warp PokemonLeague_ChampionsRoom
+frames 400
+state
+shot
+mash B 20 60
+win
+mash B 60 60
+var VAR_MAP_SCENE_PALLET_TOWN_OAK
+flag FLAG_BEAT_ELITE_FOUR_REMATCH
+frames 600
+shot
+mash A 60 120
+frames 600
+shot
+mash A 30 120
+frames 14500
+shot
+# CONTINUE replays the quest log first ("Previously on your quest..."); B skips it
+boot
+mash B 6 60
+frames 240
+state
+var VAR_MAP_SCENE_PALLET_TOWN_OAK
+frames 200
+shot
+mash B 16 60
+frames 820
+mash B 30 40
+frames 60
+shot
+state
+flag FLAG_RECEIVED_JOHTO_SUMMONS
+var VAR_MAP_SCENE_PALLET_TOWN_OAK VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB

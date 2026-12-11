@@ -28,7 +28,7 @@ One of Cyndaquil, Totodile and Chikorita. The player chooses first, Gold takes t
 _Avoid_: Starter (alone, when the Kanto starter could be meant)
 
 **Summons**:
-Professor Oak's invitation to travel to Johto, offered once the Kanto campaign is complete and 80 species are owned.
+Professor Oak's invitation to travel to Johto. After the credits of the Kanto Elite Four rematch he walks up to the player outside their house and looks at the Pokédex; with 80 species owned he leads them to his lab and gives the invitation there.
 _Avoid_: Trigger, unlock
 
 **Send-off**:

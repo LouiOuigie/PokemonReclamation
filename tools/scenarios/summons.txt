@@ -1,16 +1,38 @@
-# The whole journey's first steps, from the `summons` debug start: the Summons in Oak's lab, Oak at
-# Vermilion harbour, the Send-off battle (won with the 1-HIT KO cheat) and the Theft, ending in Johto.
-# tools/tbd.py emu run summons --script tools/scenarios/summons.txt --no-save --sheet
-# Expect: FLAG_RECEIVED_JOHTO_SUMMONS=True after Oak's talk; at the end FLAG_LOCKOUT_ACTIVE=True,
-# the player in Johto with no party (the Theft), in the first Johto map.
+# The whole journey's first steps, from the `summons` debug start: outside the player's house as after
+# the ELITE FOUR rematch's credits, OAK walks up and looks at the POKeDEX (80 owned), leads the player
+# to his lab and gives the Summons there; then Oak at Vermilion harbour, the Send-off battle (won with
+# the 1-HIT KO cheat) and the Theft, ending in Johto.
+# tools/tbd.py emu run summons --script tools/scenarios/summons.txt --no-save --sheet --video
+# Expect: PalletTown (6,8) and VAR_MAP_SCENE_PALLET_TOWN_OAK 4 at the start; then OAK below the player,
+# the walk to the lab, PalletTown_ProfessorOaksLab (6,4) facing OAK, FLAG_RECEIVED_JOHTO_SUMMONS True,
+# VAR_MAP_SCENE_PALLET_TOWN_OAK 3 and the lab's scene 9; at the end FLAG_LOCKOUT_ACTIVE=True, the
+# player in Johto with no party (the Theft), in the first Johto map.
 boot
 state
+var VAR_MAP_SCENE_PALLET_TOWN_OAK
+clip
+frames 330
 shot
-press A 4 60
-mash B 40 40
+mash B 8 60
+shot
+mash B 8 60
+shot
+frames 420
+shot
+frames 400
+shot
+mash B 30 40
 frames 60
 shot
+clip end
+state
 flag FLAG_RECEIVED_JOHTO_SUMMONS FLAG_HIDE_VERMILION_CITY_PROF_OAK
+var VAR_MAP_SCENE_PALLET_TOWN_OAK VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB
+# OAK spoken to again: the reminder, not a second Summons
+press A 2 60
+shot
+mash B 60 40
+frames 60
 setflag FLAG_CHEAT_ONE_HIT_KO
 # by FLY in play; here a warp to the harbour, beside Oak
 warp VermilionCity 24 30
