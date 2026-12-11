@@ -494,6 +494,10 @@ The project owner's (2026-12-09): after the Reclamation PROF. OAK and LANCE meet
 
 **Not checked in play:** saying NO and coming back; the scene when the player leaves the shop by a way other than its door (there is none today); a release build's title screen and CONTINUE after the credits (only the playtest ROM's was run).
 
+## A surprise from Max
+
+[Implementation and playtest notes](surprise-spoilers.md) contain spoilers for Louie.
+
 ## The Reclamation (built 2026-12-09)
 
 Its place in the story is the project owner's (2026-12-09): the Rocket hideout under Mahogany's shop, reopened; and after the battle MAX still refuses to give the team back, until GIOVANNI himself walks in and orders him to return the POKéMON and items. The lead (LANCE), MAX's and GIOVANNI's reasons and every line are the agent's, to be adjusted after play.

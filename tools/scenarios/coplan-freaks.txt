@@ -1,0 +1,78 @@
+# Magnet Train playtest, after the Reclamation. Read the sign and talk to all four developers.
+frames 300
+# Simulate the story flags before Johto, then during the Lockout.
+warp CeladonCity_Condominiums_3F 0 11
+press UP 3 20
+setvar VAR_RECLAMATION_SCENE 0
+clearflag FLAG_LOCKOUT_ACTIVE
+press A 4 95
+shot
+press B 4 40
+setflag FLAG_LOCKOUT_ACTIVE
+press A 4 235
+shot
+press A 4 210
+shot
+press A 4 100
+shot
+press B 4 40
+clearflag FLAG_LOCKOUT_ACTIVE
+setvar VAR_RECLAMATION_SCENE 3
+warp CeladonCity_Condominiums_3F 7 13
+press UP 3 20
+clip
+press A 4 190
+shot
+press B 4 40
+walk down 1
+walk left 7
+press UP 3 20
+# Andrew
+press A 4 180
+shot
+press A 4 225
+shot
+press A 4 165
+shot
+press B 4 40
+walk right 4
+walk up 3
+walk left 4
+press UP 3 20
+# Max
+press A 4 170
+shot
+press A 4 195
+shot
+press A 4 220
+shot
+press A 4 195
+shot
+press A 4 270
+shot
+press A 4 260
+shot
+press A 4 285
+shot
+press A 4 310
+shot
+press B 4 40
+walk right 4
+press UP 3 20
+# Dori
+press A 4 180
+shot
+press A 4 275
+shot
+press A 4 160
+shot
+press A 4 110
+shot
+press B 4 40
+walk left 1
+walk up 2
+press UP 3 20
+# Louie
+press A 4 205
+shot
+clip end

@@ -1,0 +1,31 @@
+# Summons playtest. Finish Oak's invitation, then visit Louie before the Theft.
+frames 630
+mash B 16 60
+frames 820
+mash B 30 40
+frames 60
+flag FLAG_LOCKOUT_ACTIVE
+var VAR_RECLAMATION_SCENE
+warp CeladonCity_Condominiums_3F 3 9
+press UP 3 25
+clip
+frames 30
+press A 4 195
+shot
+press A 4 260
+shot
+press A 4 245
+shot
+press B 4 45
+clip end
+# Simulate the Reclamation win. Expect the battle offer instead of the hint.
+setvar VAR_RECLAMATION_SCENE 3
+press A 4 200
+press A 4 260
+shot
+press A 4 165
+press A 4 260
+shot
+press A 4 310
+r16 gTrainerBattleOpponent_A
+shot

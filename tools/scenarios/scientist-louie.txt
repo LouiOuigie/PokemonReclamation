@@ -1,0 +1,38 @@
+# tools/tbd.py emu run playtest --script tools/scenarios/scientist-louie.txt --no-save --sheet
+# MAGNET TRAIN. Immediately before the win Louie only checks the Pokedex.
+frames 300
+warp CeladonCity_Condominiums_3F 3 9
+press UP 3 30
+setvar VAR_RECLAMATION_SCENE 2
+press A 4 200
+press A 4 225
+shot
+press B 4 50
+# Scene 3 is the first unlocked scene. Expect SCIENTIST LOUIE (1082).
+setvar VAR_RECLAMATION_SCENE 3
+clip
+frames 30
+press A 4 205
+shot
+press A 4 275
+shot
+press A 4 170
+shot
+press A 4 265
+shot
+press A 4 180
+frames 100
+shot
+r16 gTrainerBattleOpponent_A
+mash B 17 30
+shot
+clip end
+# Speed through the fight. Expect the beaten flag and no new challenge.
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+win 18000
+mash B 28 25
+flag TRAINER_SCIENTIST_LOUIE
+press A 4 205
+press A 4 250
+shot
