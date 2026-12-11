@@ -203,6 +203,24 @@ return function(mod)
     })
     return items
   end)
+  -- A probe of the engine's own script machine (recomp/drivers/scriptprobe.lua):
+  -- flags and a jump to another script by its name, written as the ROM hack's
+  -- scripts are, not as the mod's staged rows.
+  mod.content.text:register("TBD_Probe_Text_First", "The first reading.")
+  mod.content.text:register("TBD_Probe_Text_Again", "Read before: the flag was set.")
+  mod.content.map_scripts:register("TBD_Probe_Sign", {
+    { op = "checkflag", flag = 0x2F0 },
+    { op = "goto_if", cond = 1, target = "TBD_Probe_Again" },
+    { op = "setflag", flag = 0x2F0 },
+    { op = "loadword", dest = 0, value = "TBD_Probe_Text_First" },
+    { op = "callstd", std = 3 },
+    { op = "end" },
+  })
+  mod.content.map_scripts:register("TBD_Probe_Again", {
+    { op = "loadword", dest = 0, value = "TBD_Probe_Text_Again" },
+    { op = "callstd", std = 3 },
+    { op = "end" },
+  })
   out.Johto = Johto
 
   -- Day and night on the maps that have a table for each time of day.
