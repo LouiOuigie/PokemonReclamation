@@ -116,6 +116,9 @@ PokemonLeague_ChampionsRoom_EventScript_Rematch::
 @ Unlike FLAG_DEFEATED_CHAMP, this is never cleared. It is one of the Summons conditions.
 PokemonLeague_ChampionsRoom_EventScript_SetBeatRematch::
 	setflag FLAG_BEAT_ELITE_FOUR_REMATCH
+	@ PokemonTBD, the Summons: after the credits OAK walks up to the player in PALLET TOWN
+	goto_if_set FLAG_RECEIVED_JOHTO_SUMMONS, EventScript_Return
+	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 4
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Intro::

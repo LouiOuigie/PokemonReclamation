@@ -48,6 +48,15 @@ PalletTown_Text_CaughtXPuttingInHonestEffort::
     .string "When you manage to fill it some\n"
     .string "more, come show me, please.$"
 
+PalletTown_Text_CaughtXComeToLabWithMore::
+    .string "You've caught {STR_VAR_2}…\p"
+    .string "A fine start, CHAMPION, but I know\n"
+    .string "you can do better.\p"
+    .string "When you have caught 80 kinds,\n"
+    .string "come and see me at my LAB.\p"
+    .string "I will have something to ask\n"
+    .string "of you then.$"
+
 PalletTown_Text_CaughtXImpressiveFollowMe::
     .string "You've caught… {STR_VAR_2}!?\n"
     .string "Now, this is impressive!\p"

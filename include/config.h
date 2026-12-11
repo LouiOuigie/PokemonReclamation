@@ -11,8 +11,8 @@
 // Skip the title screen for a distributed playtest ROM. Select a scenario start below.
 //#define DEBUG_AUTO_START_SCENARIO
 
-// DEBUG_START_AT_SUMMONS: the whole journey for play-testing: Kanto done (as below), start in Oak's
-//   lab facing him; press A for the Summons, then the Send-off, the Theft and all of Johto that is
+// DEBUG_START_AT_SUMMONS: the whole journey for play-testing: Kanto done (as below), start outside the
+//   player's house as after the rematch's credits; OAK walks up for the Summons, then the Send-off, the Theft and all of Johto that is
 //   built, with no story step skipped.
 //#define DEBUG_START_AT_SUMMONS
 // DEBUG_START_AT_SENDOFF: Summons already received; start at Vermilion harbour

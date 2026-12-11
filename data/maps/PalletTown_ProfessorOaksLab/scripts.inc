@@ -16,6 +16,7 @@ PalletTown_ProfessorOaksLab_OnTransition::
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1, PalletTown_ProfessorOaksLab_EventScript_ReadyOakForStarterScene
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 7, PalletTown_ProfessorOaksLab_EventScript_ReadyOakForNationalDexScene
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_SetNationalDexSceneFinished
+	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 10, PalletTown_ProfessorOaksLab_EventScript_ReadyOakForNationalDexScene
 	call_if_set FLAG_GOT_POKEBALLS_FROM_OAK_AFTER_22_RIVAL, PalletTown_ProfessorOaksLab_EventScript_SetSkipPokeBallCheck
 	end
 
@@ -49,7 +50,31 @@ PalletTown_ProfessorOaksLab_EventScript_ReadyPlayerForStarterScene::
 PalletTown_ProfessorOaksLab_OnFrame::
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 1, PalletTown_ProfessorOaksLab_ChooseStarterScene
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 7, PalletTown_ProfessorOaksLab_EventScript_EnterForNationalDexScene
+	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 10, PalletTown_ProfessorOaksLab_EventScript_EnterForSummons
 	.2byte 0
+
+@ PokemonTBD, the Summons: OAK has led the player here from their house (PalletTown's
+@ OakSummonsScene set the lab's scene to 10); he walks to his desk, the player after him, and he
+@ tells them of JOHTO. The lab's scene goes back to 9, as after the National Dex.
+PalletTown_ProfessorOaksLab_EventScript_EnterForSummons::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	applymovement LOCALID_OAKS_LAB_PROF_OAK, PalletTown_ProfessorOaksLab_Movement_OakEnter
+	waitmovement 0
+	removeobject LOCALID_OAKS_LAB_PROF_OAK
+	setobjectxyperm LOCALID_OAKS_LAB_PROF_OAK, 6, 3
+	setobjectmovementtype LOCALID_OAKS_LAB_PROF_OAK, MOVEMENT_TYPE_FACE_DOWN
+	clearflag FLAG_HIDE_OAK_IN_HIS_LAB
+	applymovement LOCALID_PLAYER, PalletTown_ProfessorOaksLab_Movement_PlayerEnter
+	waitmovement 0
+	fadedefaultbgm
+	special QuestLog_CutRecording
+	msgbox PalletTown_ProfessorOaksLab_Text_Summons
+	setflag FLAG_RECEIVED_JOHTO_SUMMONS
+	clearflag FLAG_HIDE_VERMILION_CITY_PROF_OAK
+	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9
+	releaseall
+	end
 
 PalletTown_ProfessorOaksLab_EventScript_EnterForNationalDexScene:: @ 8169002 
 	lockall
@@ -580,9 +605,10 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	release
 	end
 
-@ The Summons: Oak invites the player to Johto once the Elite Four rematch
-@ is beaten and SUMMONS_OWNED_COUNT species are owned in the National Dex.
-.set SUMMONS_OWNED_COUNT, 80
+@ The Summons when OAK is spoken to in the lab: for a player who had fewer than
+@ SUMMONS_OWNED_COUNT species when he came to their house after the rematch's credits
+@ (PalletTown's OakSummonsScene, which leads the player here when they have enough, and which sets
+@ SUMMONS_OWNED_COUNT).
 
 PalletTown_ProfessorOaksLab_EventScript_TrySummons::
 	goto_if_set FLAG_RECEIVED_JOHTO_SUMMONS, PalletTown_ProfessorOaksLab_EventScript_SummonsReminder

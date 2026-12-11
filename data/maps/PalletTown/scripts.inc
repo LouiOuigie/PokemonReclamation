@@ -40,6 +40,7 @@ PalletTown_EventScript_MoveSignLadyToRouteEntrance::
 PalletTown_OnFrame::
 	map_script_2 VAR_RECLAMATION_SCENE, 5, PalletTown_EventScript_Homecoming
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_OAK, 2, PalletTown_EventScript_OakRatingScene
+	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_OAK, 4, PalletTown_EventScript_OakSummonsScene
 	.2byte 0
 
 @ Oak approaches player after exiting their house post Elite Four to check if they should receieve the National Dex
@@ -79,6 +80,55 @@ PalletTown_EventScript_OakRatingScene::
 	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6, 12
 	waitstate
 	releaseall
+	end
+
+@ PokemonTBD, the Summons: after the credits of the ELITE FOUR rematch (the Champion's room sets
+@ VAR_MAP_SCENE_PALLET_TOWN_OAK to 4) OAK walks up to the player outside their house, as he does for
+@ the National Dex, and looks at the POKeDEX. With SUMMONS_OWNED_COUNT species owned he leads the
+@ player to his lab, where he tells them of JOHTO; with fewer he asks them to come to the lab once
+@ they have (talking to him there then gives the Summons). The lab's scripts use SUMMONS_OWNED_COUNT too:
+@ it is set here because this file is assembled before the lab's.
+.set SUMMONS_OWNED_COUNT, 80
+
+PalletTown_EventScript_OakSummonsScene::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	setobjectxyperm LOCALID_PALLET_PROF_OAK, 14, 14
+	setobjectmovementtype LOCALID_PALLET_PROF_OAK, MOVEMENT_TYPE_FACE_LEFT
+	addobject LOCALID_PALLET_PROF_OAK
+	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakWalkToPlayersDoor
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	msgbox PalletTown_Text_OakLetMeSeePokedex
+	setvar VAR_0x8004, 1
+	specialvar VAR_RESULT, GetPokedexCount
+	buffernumberstring STR_VAR_2, VAR_0x8006
+	goto_if_lt VAR_0x8006, SUMMONS_OWNED_COUNT, PalletTown_EventScript_NotEnoughMonsForSummons
+	msgbox PalletTown_Text_CaughtXImpressiveFollowMe
+	closemessage
+	playbgm MUS_FOLLOW_ME, 0
+	applymovement LOCALID_PLAYER, PalletTown_Movement_PlayerWalkToLabFromHouse
+	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakWalkToLabFromHouse
+	waitmovement 0
+	opendoor 16, 13
+	waitdooranim
+	applymovement LOCALID_PALLET_PROF_OAK, PalletTown_Movement_OakEnterLab
+	applymovement LOCALID_PLAYER, PalletTown_Movement_PlayerEnterLab
+	waitmovement 0
+	closedoor 16, 13
+	waitdooranim
+	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 10
+	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 3
+	setflag FLAG_HIDE_OAK_IN_PALLET_TOWN
+	warp MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6, 12
+	waitstate
+	releaseall
+	end
+
+PalletTown_EventScript_NotEnoughMonsForSummons::
+	msgbox PalletTown_Text_CaughtXComeToLabWithMore
+	goto PalletTown_EventScript_EndOakRatingScene
 	end
 
 PalletTown_EventScript_EndOakRatingScene::

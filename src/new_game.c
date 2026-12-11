@@ -246,7 +246,12 @@ static void DebugSetUpSummons(bool8 sendOff)
     if (sendOff)
         SetWarpDestination(MAP_GROUP(MAP_VERMILION_CITY), MAP_NUM(MAP_VERMILION_CITY), WARP_ID_NONE, 24, 30);
     else
-        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
+    {
+        // As when the game is continued after the rematch's credits: outside the player's house,
+        // OAK about to walk up (the Champion's room sets this once the rematch is won).
+        VarSet(VAR_MAP_SCENE_PALLET_TOWN_OAK, 4);
+        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN), MAP_NUM(MAP_PALLET_TOWN), WARP_ID_NONE, 6, 8);
+    }
     WarpIntoMap();
 }
 
