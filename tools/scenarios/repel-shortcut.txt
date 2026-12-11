@@ -1,0 +1,28 @@
+# In a debug build, R toggles the same REPEL flag as the Cheats menu.
+# Start on Route 34; R turns REPEL on, then off, then on again.
+boot
+frames 60
+clearflag FLAG_CHEAT_REPEL
+flag FLAG_CHEAT_REPEL
+clip
+press R 4 30
+flag FLAG_CHEAT_REPEL
+press R 4 30
+flag FLAG_CHEAT_REPEL
+press R 4 30
+flag FLAG_CHEAT_REPEL
+clip end
+# A single-frame press while moving also toggles it.
+hold UP
+frames 5
+press R 1 1
+release UP
+frames 30
+flag FLAG_CHEAT_REPEL
+press R 4 30
+flag FLAG_CHEAT_REPEL
+press START 4 30
+press UP
+press UP 4 20
+press A 4 40
+shot
