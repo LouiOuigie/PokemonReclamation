@@ -511,6 +511,9 @@ class Play:
 
     def auto(self, which='best', floor=25):
         out = []
+        if self.battle() and self.emu.r32('gBattleTypeFlags') & 1:
+            return ('a double battle: `auto`/`fight` cannot play it. Each turn, for each of your two POKeMON: press A (FIGHT), '
+                    'arrows + A for the move, arrows + A for the target; `b` and a shot show the field')
         for _ in range(60):
             why, log = self.bwait()
             out += log
@@ -616,6 +619,8 @@ class Play:
 
     def grind(self, a, b, count=10, floor=35):
         out, fights = [], 0
+        if self.emu.party()[0]['hp'] == 0:
+            return 'the first POKeMON in the party has fainted: heal it or put a healthy one first (Start -> POKeMON -> SWITCH)'
         for lap in range(400):
             r = self.goto(*(a if lap % 2 == 0 else b))
             if 'battle' in r:
