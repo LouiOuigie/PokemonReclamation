@@ -249,11 +249,11 @@ class Play:
     def goto(self, tx, ty):
         e = self.emu
         if self.mode() != 'free to move':
-            return 'cannot walk now: ' + self.mode()
+            return 'cannot walk now: ' + self.mode() + ' (if a menu is still open, press B until it closes)'
         for attempt in range(8):
             dirs, exact = self.path(tx, ty)
             if dirs is None:
-                return f'no way found from {self.me()[:2]} to ({tx},{ty}) (water needs SURF; `map` shows the tiles)'
+                return f'no way found from {self.me()[:2]} to ({tx},{ty}): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles; stairs and ladders are D tiles'
             start_map = e.player()[:2]
             why = None
             for d in dirs:
@@ -540,9 +540,14 @@ class Play:
                 e.raw(f'w8 {e.addr("gActionSelectionCursor")} 2')
                 e.raw('frames 2')
                 e.raw('press A 4 90')
+            elif 'use the next' in why:
+                e.raw('press A 4 90')                        # "Use next POKeMON?" YES: opens the party screen
             elif self.battle_screen() or not self.battle():
                 return '\n'.join(log + ['-> ' + why])
             e.raw('frames 30')
+        party = e.party()
+        if not 1 <= n <= len(party) or party[n - 1]['hp'] == 0:
+            return f'party member {n} cannot fight (fainted or no such slot); `b` lists the party in order'
         slot = e.addr('gPartyMenu') + 9
         for _ in range(12):
             cur = e.r8(slot)
@@ -635,6 +640,9 @@ class Play:
         c, a = parts[0].lower(), parts[1:]
         if c == 'shot':
             self.emu.raw('frames 2')                # a state just loaded has no picture until a frame is drawn
+            if not a:                               # a name of its own, so no viewer shows an older picture
+                import time
+                line = 'shot ' + os.path.join(self.emu.shot_dir, f'{self.label}-{time.time_ns() // 1000000}.png')
         if c == 'look':
             return self.look()
         if c == 'map':
