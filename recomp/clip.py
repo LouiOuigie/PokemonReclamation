@@ -11,7 +11,9 @@
 
 A driver's screenshot is the whole 1024x768 window; the game is the 240x160 picture
 drawn at 4x in its middle. The MP4 is encoded by tools/tbd-mp4.swift, as the ROM's clips are
-(macOS's AVFoundation, nothing to download); it is silent, because drivers run muted.
+(macOS's AVFoundation, nothing to download). Drivers run muted: the MP4 is silent unless
+the driver recorded its sound (recomp/drivers/rec.lua) and recomp/mix.py made
+FRAMES_DIR/audio.pcm of it.
 """
 import glob
 import os
@@ -51,8 +53,9 @@ def clip(frames_dir: str, out: str) -> None:
     with open(raw + '.rgb', 'wb') as f:
         for frame in frames:
             f.write(frame.convert('RGBX').tobytes())
-    with open(raw + '.pcm', 'wb') as f:  # silence: 16-bit stereo at 48000 Hz, one frame per 1/30 s
-        f.write(bytes(4 * 1600 * len(frames)))
+    sound = os.path.join(frames_dir, 'audio.pcm')  # from recomp/mix.py
+    with open(raw + '.pcm', 'wb') as f:  # 16-bit stereo at 48000 Hz; silence is one frame per 1/30 s
+        f.write(open(sound, 'rb').read() if os.path.exists(sound) else bytes(4 * 1600 * len(frames)))
     encoder = os.path.join(ROOT, '.tbd', 'tbd-mp4')
     if not os.path.exists(encoder):
         subprocess.check_call(['swiftc', '-O', os.path.join(ROOT, 'tools', 'tbd-mp4.swift'), '-o', encoder])

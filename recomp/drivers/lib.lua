@@ -80,8 +80,11 @@ return function(game, name)
       U.wait(1)
     end
   end
+  -- U.tap, with its frame counted (and recorded, in a clip) like any other.
   function L.tap(button)
-    U.tap(game, button)
+    table.insert(game.input.pressQueue, button)
+    L.wait(1)
+    game.input.state[button] = false
     L.wait(1)
   end
   function L.shot(file)

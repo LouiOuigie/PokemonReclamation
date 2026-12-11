@@ -1,5 +1,5 @@
 -- A clip with its sound (rec.lua): a few seconds in the Pokemon Center, out of
--- the door into New Bark Town, the town sign, west onto Route 29 and a few steps back.
+-- the door into New Bark Town, a bump into a wall, the town sign, west onto Route 29 and a few steps back.
 -- Run: recomp/run.sh rectest
 --      recomp/mix.py .tbd/recomp/rectest/frames-rectest
 --      recomp/clip.py clip .tbd/recomp/rectest/frames-rectest .tbd/clips/rectest
@@ -32,16 +32,23 @@ return function(game)
   L.check(L.session().map == "FR_NEW_BARK_TOWN", "out of the door into New Bark Town: " .. where())
   L.check(ModAudio.playing() == "TBD_NEW_BARK_TOWN", "New Bark Town's song is playing: " .. tostring(ModAudio.playing()))
 
-  -- The town sign at 10,10, read from below; each page stays up for a second.
+  -- Into the wall of Gold's house (the bump sound).
+  L.walk("right", 1)
+  L.face("up")
+  game.input.state.up = true
+  L.wait(40)
+  game.input.state.up = false
+  L.wait(20)
+  L.walk("left", 1)
+
+  -- The town sign at 10,10, read from below.
   L.walk("down", 3)
   L.walk("left", 4)
   L.face("up")
   L.lines()
   L.tap("a")
-  for _ = 1, 600 do
-    if not Message.isOpen() then break end
-    if Message.isTyping() then L.wait(1) else L.wait(60) L.tap("a") end
-  end
+  L.through(function() return Message.isOpen() and not Message.isTyping() end, "a", 300, true)
+  L.wait(60) -- the first page stays up for a second
   L.through(function() return true end)
   L.check(L.said(L.lines(), "NEW BARK TOWN"), "the town sign")
 

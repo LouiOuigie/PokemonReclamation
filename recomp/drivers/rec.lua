@@ -18,6 +18,17 @@
 -- sample, how loud and at what pitch, and the samples themselves are saved once.
 -- All of it goes into the clip's folder: audio.log plus audio-*.raw.
 --
+-- The log's lines:
+--   source ID file PATH | data FILE RATE BITS CHANNELS | queue FILE RATE BITS CHANNELS FIRST
+--          (FIRST: the place in the Source's stream of the file's first sample)
+--   frame UPDATE SECONDS PICTURE MAP    one recorded game frame: the count of game
+--          updates, the clock, the number of the picture taken of it or "-"
+--   play ID SAMPLE VOLUME PITCH LOOPING a Source heard during that frame
+--
+-- The soundtrack is laid out along the real clock, so a clip must run at real
+-- speed. The engine's screenshot code compresses each picture between two frames,
+-- which slows the game to 40 frames a second; here that work goes to a thread.
+--
 -- Not captured: a Source's low-pass filter (the options menu's music filter).
 local sources = setmetatable({}, { __mode = "k" }) -- Source -> what it plays
 local count = 0
@@ -59,7 +70,7 @@ do
   end
 end
 
-local dir, log, clipNumber, frame = nil, nil, 0, nil
+local dir, log, clipNumber = nil, nil, 0
 local filtered, unknown = false, false
 
 -- All Sources share one method table.
@@ -77,7 +88,8 @@ methods.queue = function(self, data, ...)
   assert(q and select("#", ...) == 0, "the engine queues whole SoundData objects")
   local accepted = queue(self, data)
   if accepted then
-    if not log then -- outside a clip keep only the buffers that are still to be played
+    -- Until a clip hears this Source keep only the buffers that are still to be played.
+    if not (log and q.clip == clipNumber) then
       while #q.chunks >= q.buffers do table.remove(q.chunks, 1) end
     end
     q.chunks[#q.chunks + 1] = data:getString()
@@ -127,7 +139,6 @@ return function(game, L)
       log:write(("source %d data %s %d %d %d\n"):format(what.id, known.name,
         data:getSampleRate(), data:getBitDepth(), data:getChannelCount()))
     elseif what.kind == "queue" then
-      -- The file holds the stream from the oldest sample still in memory.
       local first = what.starts[#what.starts - #what.chunks + 1] or what.queued
       log:write(("source %d queue audio-queue-%d.raw %d %d %d %d\n"):format(what.id, what.id,
         what.rate, what.bits, what.channels, first))
@@ -137,12 +148,17 @@ return function(game, L)
     what.clip = clipNumber
   end
 
+  local updates, picture, wanted = 0, nil, false
+  local first, last, frames -- the clock at the clip's first and latest frame
   local function record()
-    local session = game.session
-    log:write(("frame %.6f %s %s\n"):format(love.timer.getTime(), frame.picture or "-",
-      tostring(session and session.map)))
+    local now, session = love.timer.getTime(), game.session
+    first, last, frames = first or now, now, frames + 1
+    log:write(("frame %d %.6f %s %s\n"):format(updates, now, picture or "-", tostring(session and session.map)))
     for source, what in pairs(sources) do
-      if source:isPlaying() then
+      local alive, playing = pcall(source.isPlaying, source)
+      if not alive then
+        sources[source] = nil -- the engine released it
+      elseif playing then
         if what.clip ~= clipNumber then describe(what) end
         local at = what.kind == "queue" and queuePosition(source, what) or source:tell("samples")
         log:write(("play %d %d %.4f %.4f %d\n"):format(what.id, at, source:getVolume(), source:getPitch(),
@@ -155,12 +171,22 @@ return function(game, L)
     end
   end
 
+  -- A clip's pictures are taken here instead of by the engine, and compressed
+  -- and written by a thread.
+  local jobs = love.thread.getChannel("tbd-rec-pictures")
+  local writer
+
   local step = game.update
   game.update = function(self, dt)
     local result = step(self, dt)
-    if log and frame then
+    updates = updates + 1
+    if wanted then
+      wanted = false
       record()
-      frame = nil
+      if picture then
+        local path = ("%s/%05d.png"):format(dir, picture)
+        love.graphics.captureScreenshot(function(image) jobs:push({ image, path }) end)
+      end
     end
     return result
   end
@@ -168,12 +194,32 @@ return function(game, L)
   function L.onClip(event, value)
     if event == "start" then
       dir, clipNumber, filtered, unknown = value, clipNumber + 1, false, false
+      first, frames = nil, 0
       log = assert(io.open(dir .. "/audio.log", "w"))
+      writer = love.thread.newThread([[
+        require("love.image")
+        local jobs = love.thread.getChannel("tbd-rec-pictures")
+        while true do
+          local job = jobs:demand()
+          if job == "end" then return end
+          local file = assert(io.open(job[2], "wb"))
+          file:write(job[1]:encode("png"):getString())
+          file:close()
+        end
+      ]])
+      writer:start()
     elseif event == "frame" then
-      frame = { picture = value }
+      wanted, picture = true, value
+      if picture then game.capturePath = nil end -- lib.lua just asked the engine for it
     elseif event == "end" then
       log:close()
       log = nil
+      jobs:push("end")
+      writer:wait()
+      assert(not writer:getError(), writer:getError())
+      -- mix.py lays the sound along the clock, so the game must have kept to it.
+      local each = frames > 1 and (last - first) / (frames - 1) * 1000 or 0
+      L.note(("sound: %d frames recorded, %.2f ms each by the clock (60 a second is 16.67)"):format(frames, each))
       if filtered then L.note("sound: a low-pass filter was set during the clip; the soundtrack has the unfiltered sound") end
       if unknown then L.note("sound: a Source made from neither a file path nor SoundData played; it is missing from the soundtrack") end
     end
