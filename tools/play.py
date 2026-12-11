@@ -17,6 +17,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
                        asks a question, or your POKeMON is below HP% (default 25)
   switch N             send out party member N (from the action menu, or when the party screen asks)
   ball                 throw the first BALL of the BALLS pocket at a wild POKeMON
+  pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
   run                  choose RUN
   grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
                        battles (default 10), at a question, or below HP% (default 35)
@@ -587,6 +588,21 @@ class Play:
         caught = e.r8('gPlayerPartyCount') > before
         return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
 
+    def pick(self, n):
+        """On any party screen (using an item, SWITCH, a TM): move the cursor to party member n and press A."""
+        e = self.emu
+        slot = e.addr('gPartyMenu') + 9
+        for _ in range(12):
+            cur = e.r8(slot)
+            if cur == n - 1:
+                break
+            e.raw('press DOWN 4 12' if cur < n - 1 or cur > 5 else 'press UP 4 12')
+        else:
+            return 'the party cursor did not reach that slot (is a party screen open? look at a shot)'
+        e.raw('press A 4 60')
+        m = e.party()[n - 1]
+        return f"pressed A on party member {n}: {self.species.get(m['species'], m['species'])} lv{m['level']} {m['hp']}/{m['max_hp']}"
+
     def run(self):
         e = self.emu
         why, log = self.bwait()
@@ -661,6 +677,8 @@ class Play:
             return self.switch(int(a[0]))
         if c == 'ball':
             return self.ball()
+        if c == 'pick':
+            return self.pick(int(a[0]))
         if c == 'run':
             return self.run()
         if c == 'grind':
