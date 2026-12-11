@@ -16,6 +16,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   auto [N|best] [HP%]  repeat `fight` (move N, or the strongest move) until the battle ends, something
                        asks a question, or your POKeMON is below HP% (default 25)
   switch N             send out party member N (from the action menu, or when the party screen asks)
+  ball                 throw the first BALL of the BALLS pocket at a wild POKeMON
   run                  choose RUN
   grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
                        battles (default 10), at a question, or below HP% (default 35)
@@ -31,6 +32,7 @@ from tbd import (MAIN_CALLBACK2, MAP_OFFSET, OBJECT_EVENT_COORDS, OBJECT_EVENT_S
 DIRS = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}
 FACING = {1: 'DOWN', 2: 'UP', 3: 'LEFT', 4: 'RIGHT'}
 LEDGE = {0x38: 'RIGHT', 0x39: 'LEFT', 0x3A: 'UP', 0x3B: 'DOWN'}
+ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN'}
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
          'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
@@ -183,13 +185,19 @@ class Play:
         seen = {(x, y, elev): None}
         queue = collections.deque([(x, y, elev)])
         best = None
+        beside = set()                          # where the goal can be talked to from: next to it, or across a counter
+        for dx, dy in DIRS.values():
+            beside.add((tx + dx, ty + dy))
+            c = self.cell(grid, tx + dx, ty + dy)
+            if c and c[2] == 0x80:
+                beside.add((tx + 2 * dx, ty + 2 * dy))
         while queue:
             cur = queue.popleft()
             if cur[:2] == (tx, ty):
                 best = cur
                 break
-            if best is None and abs(cur[0] - tx) + abs(cur[1] - ty) == 1:
-                best = cur                      # beside the goal: kept in case the goal itself can't be reached
+            if best is None and cur[:2] in beside:
+                best = cur                      # kept in case the goal itself can't be stood on
             for d in DIRS:
                 nxt = self.step(grid, people, warps, *cur, d, surfing, (tx, ty))
                 if nxt and nxt not in seen:
@@ -267,9 +275,15 @@ class Play:
                 return f'stopped at {self.me()[:2]}: {stopped}'
             x, y = self.me()[:2]
             if exact:
+                beh = self.cell(self.grid(), x, y)[2]
+                if beh in ARROW_WARP:              # an exit mat: it takes you out when you walk on in its direction
+                    e.raw(f'press {ARROW_WARP[beh]} 24 10')
+                    self.settle()
+                    g, n, x, y = e.player()
+                    return f'went out over the mat: now in {map_name(g, n)} ({x},{y})'
                 return f'at ({x},{y})'
-            for d, (dx, dy) in DIRS.items():       # beside it: turn to face it
-                if (x + dx, y + dy) == (tx, ty):
+            for d, (dx, dy) in DIRS.items():       # beside it (or across a counter): turn to face it
+                if (x + dx, y + dy) == (tx, ty) or (x + 2 * dx, y + 2 * dy) == (tx, ty):
                     if self.me()[3] != d:
                         e.raw(f'press {d} 2 14')
                     return f'at ({x},{y}), facing {d} toward ({tx},{ty}) (press A to talk or read)'
@@ -522,11 +536,13 @@ class Play:
         why = None
         if self.battle() and self.battle_screen():           # at the action menu: open POKeMON first
             why, log = self.bwait()
-            if why != 'menu':
+            if why == 'menu':
+                e.raw(f'w8 {e.addr("gActionSelectionCursor")} 2')
+                e.raw('frames 2')
+                e.raw('press A 4 90')
+            elif self.battle_screen() or not self.battle():
                 return '\n'.join(log + ['-> ' + why])
-            e.raw(f'w8 {e.addr("gActionSelectionCursor")} 2')
-            e.raw('frames 2')
-            e.raw('press A 4 90')
+            e.raw('frames 30')
         slot = e.addr('gPartyMenu') + 9
         for _ in range(12):
             cur = e.r8(slot)
@@ -542,6 +558,29 @@ class Play:
         why, log = self.bwait()
         me = self.battler(0)
         return '\n'.join(log + [f"-> {why}; out now: {me['species']} {me['hp']}/{me['max']}"])
+
+    def ball(self):
+        """Throw the first BALL in the BALLS pocket (wild battles)."""
+        e = self.emu
+        why, log = self.bwait()
+        if why != 'menu':
+            return '\n'.join(log + ['-> ' + why])
+        before = e.r8('gPlayerPartyCount')
+        e.raw(f'w8 {e.addr("gActionSelectionCursor")} 1')
+        e.raw('frames 2')
+        e.raw('press A 4 90')
+        pocket = e.addr('gBagMenuState') + 6
+        for _ in range(4):
+            if e.r16(pocket) == 2:
+                break
+            e.raw('press RIGHT 4 40')
+        else:
+            return 'could not reach the POKe BALLS pocket (look at a shot; B leaves the bag)'
+        e.raw('press A 4 30')                   # the ball
+        e.raw('press A 4 60')                   # USE
+        why, log = self.bwait()
+        caught = e.r8('gPlayerPartyCount') > before
+        return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
 
     def run(self):
         e = self.emu
@@ -612,6 +651,8 @@ class Play:
             return self.auto(a[0] if a else 'best', int(a[1]) if len(a) > 1 else 25)
         if c == 'switch':
             return self.switch(int(a[0]))
+        if c == 'ball':
+            return self.ball()
         if c == 'run':
             return self.run()
         if c == 'grind':
