@@ -43,9 +43,12 @@ return function(game, name)
   local fast = game.driverSpeed
   -- L.clip(name) starts a clip; L.clipPause() and L.clipResume() cut scenes out of
   -- it. While frames are recorded the game runs at real speed.
+  -- A sound recorder (rec.lua) listens through L.onClip(event, ...):
+  -- "start", folder; "frame", picture number or nil, before each recorded frame; "end".
   function L.clip(clipName)
     clip, clipFrame = dir .. "/frames-" .. clipName, 0
     os.execute('rm -rf "' .. clip .. '" && mkdir -p "' .. clip .. '"')
+    if L.onClip then L.onClip("start", clip) end
     L.clipResume()
   end
   function L.clipPause()
@@ -59,14 +62,20 @@ return function(game, name)
   end
   function L.clipEnd()
     L.clipPause()
+    if clip and L.onClip then L.onClip("end") end
     clip = nil
   end
   function L.wait(n)
     for _ = 1, n or 1 do
       tick = tick + 1
-      if recording and tick % 2 == 0 and not game.capturePath then
-        clipFrame = clipFrame + 1
-        game.capturePath = ("%s/%05d.png"):format(clip, clipFrame)
+      if recording then
+        local picture
+        if tick % 2 == 0 and not game.capturePath then
+          clipFrame = clipFrame + 1
+          picture = clipFrame
+          game.capturePath = ("%s/%05d.png"):format(clip, clipFrame)
+        end
+        if L.onClip then L.onClip("frame", picture) end
       end
       U.wait(1)
     end

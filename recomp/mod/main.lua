@@ -179,7 +179,7 @@ return function(mod)
     name = "MAX",
     class = Constants:require("trainer_classes", "TRAINER_CLASS_TEAM_ROCKET"),
     className = "TEAM ROCKET",
-    pic = "mods/pokemontbd/max.png",
+    pic = "mods/pokemontbd/portraits/max_64.png",
     aiFlags = 7, -- CHECK_BAD_MOVE | TRY_TO_FAINT | CHECK_VIABILITY
     items = { item("FULL_RESTORE"), item("FULL_RESTORE"), item("REVIVE"), 0 },
     party = {
@@ -197,6 +197,39 @@ return function(mod)
   mod.content.sprites:register("TBD_SILVER", {
     image = "mods/pokemontbd/silver_overworld.png", frames = 6, frameWidth = 16, frameHeight = 32,
   })
+
+  -- Dori and Andrew of the Johto League (src/data/trainers.h, ids 1069 and 1070),
+  -- here so that their portraits can be seen; the League itself is not ported.
+  local ELITE_FOUR = Constants:require("trainer_classes", "TRAINER_CLASS_ELITE_FOUR")
+  mod.content.trainers:register("1069", {
+    name = "DORI", class = ELITE_FOUR, className = "ELITE FOUR", gender = 1, aiFlags = 7,
+    pic = "mods/pokemontbd/portraits/dori_64.png",
+    items = { item("FULL_RESTORE"), item("FULL_RESTORE"), 0, 0 },
+    party = {
+      { species = "VICTREEBEL", level = 55, heldItem = "LEFTOVERS", moves = { "RAZOR_LEAF", "SLUDGE_BOMB", "TOXIC", "GROWTH" } },
+      { species = "VENOMOTH", level = 55, heldItem = "SILVER_POWDER", moves = { "SLEEP_POWDER", "PSYCHIC", "SILVER_WIND", "SLUDGE_BOMB" } },
+      { species = "JUMPLUFF", level = 56, heldItem = "BRIGHT_POWDER", moves = { "STUN_SPORE", "LEECH_SEED", "GIGA_DRAIN", "COTTON_SPORE" } },
+      { species = "VILEPLUME", level = 57, heldItem = "SITRUS_BERRY", moves = { "PETAL_DANCE", "SLUDGE_BOMB", "POISON_POWDER", "MOONLIGHT" } },
+      { species = "VENUSAUR", level = 58, heldItem = "MIRACLE_SEED", moves = { "GIGA_DRAIN", "SLEEP_POWDER", "LEECH_SEED", "SLUDGE_BOMB" } },
+    },
+  })
+  mod.content.trainers:register("1070", {
+    name = "ANDREW", class = ELITE_FOUR, className = "ELITE FOUR", aiFlags = 7,
+    pic = "mods/pokemontbd/portraits/andrew_64.png",
+    items = { item("FULL_RESTORE"), item("FULL_RESTORE"), 0, 0 },
+    party = {
+      { species = "FEAROW", level = 56, heldItem = "SHARP_BEAK", moves = { "DRILL_PECK", "DOUBLE_EDGE", "STEEL_WING", "AGILITY" } },
+      { species = "TAUROS", level = 56, heldItem = "QUICK_CLAW", moves = { "DOUBLE_EDGE", "EARTHQUAKE", "IRON_TAIL", "SCARY_FACE" } },
+      { species = "KANGASKHAN", level = 57, heldItem = "SHELL_BELL", moves = { "DOUBLE_EDGE", "EARTHQUAKE", "SHADOW_BALL", "FAKE_OUT" } },
+      { species = "GRANBULL", level = 58, heldItem = "SILK_SCARF", moves = { "BODY_SLAM", "EARTHQUAKE", "SHADOW_BALL", "BULK_UP" } },
+      { species = "URSARING", level = 59, heldItem = "KINGS_ROCK", moves = { "SLASH", "EARTHQUAKE", "ROCK_SLIDE", "FACADE" } },
+    },
+  })
+
+  -- The project owner's pictures at full resolution over the 64x64 portraits.
+  local Portraits = require("mods.pokemontbd.portraits")
+  Portraits.install(mod, { [MAX_TRAINER] = "max", [1069] = "dori", [1070] = "andrew" })
+  out.Portraits = Portraits
 
   -- TrainerUsesStolenParty: Max fights with the Stolen Party itself.
   mod.hooks:wrap("trainer.party", function(next, class, trainerId, party)
