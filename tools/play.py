@@ -502,7 +502,8 @@ class Play:
         status, = struct.unpack('<I', b[0x4C:0x50])
         st = next((n for mask, n in STATUS if status & mask), '')
         return {'species': self.species.get(species, str(species)), 'level': b[0x2A], 'hp': hp, 'max': maxhp, 'status': st,
-                'types': (b[0x21], b[0x22]), 'moves': moves, 'pp': b[0x24:0x28]}
+                'types': (b[0x21], b[0x22]), 'moves': moves, 'pp': b[0x24:0x28],
+                'stats': struct.unpack('<5H', b[2:12])}      # attack, defense, speed, sp. attack, sp. defense
 
     def effectiveness(self, move_type, types):
         table = self.emu.read('gTypeEffectiveness', 400)
@@ -526,7 +527,9 @@ class Play:
             if effect == 126:                     # MAGNITUDE: power 10-150 at random, 71 on average
                 power = 71
             eff = self.effectiveness(mtype, foe['types'])
-            score = power * eff * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
+            atk, dfn = (0, 1) if mtype < 9 else (3, 4)          # Gen 3: the type decides physical (below FIRE) or special
+            ratio = me['stats'][atk] / max(1, foe['stats'][dfn])
+            score = power * eff * ratio * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
             out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
                         'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] and m != disabled and self.moves.get(m) not in ('FUTURE_SIGHT', 'DOOM_DESIRE') else -1})
             if self.moves.get(m) in TWO_TURN and out[-1]['score'] > 0:
