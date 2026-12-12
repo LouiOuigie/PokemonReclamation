@@ -16,7 +16,8 @@ Added for play, reading the game's memory instead of screenshots where that is q
   auto [N|best] [HP%]  repeat `fight` (move N, or the strongest move) until the battle ends, something
                        asks a question, or your POKeMON is below HP% (default 25)
   switch N             send out party member N (from the action menu, or when the party screen asks)
-  ball                 throw the first BALL of the BALLS pocket at a wild POKeMON
+  ball [KIND]          throw a ball at a wild POKeMON: POKE_BALL, or GREAT, ULTRA_BALL, ...
+  use ITEM [WHO]       use a bag item, in battle or the field, on party member WHO (name or place)
   pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
   travel X Y           goto, running from every wild battle on the way
   lead NAME            put NAME first in the party (from the overworld)
