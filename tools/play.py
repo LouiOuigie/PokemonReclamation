@@ -8,7 +8,8 @@ Added for play, reading the game's memory instead of screenshots where that is q
   look                 where you are: a map of the tiles around you, people, doors, signs, the last text
   map                  the whole map
   goto X Y             walk to X Y by the shortest way (to the tile beside it, facing it, if X Y is solid
-                       or a person); stops at a battle, a script or a door
+                       or a person); slides on ice, uses SURF and WATERFALL itself when the party knows
+                       them; stops at a battle, a script or a door
   text [MAX]           press A through a conversation until you can move again, printing each message;
                        stops at a question (answer it: press A = YES / first choice, press B = NO)
   b                    the battle: both sides, your moves with PP and effectiveness, your party
@@ -18,6 +19,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   switch N             send out party member N (from the action menu, or when the party screen asks)
   ball [KIND]          throw a ball at a wild POKeMON: POKE_BALL, or GREAT, ULTRA_BALL, ...
   use ITEM [WHO]       use a bag item, in battle or the field, on party member WHO (name or place)
+  teach TM WHO [MOVE]  teach a TM/HM from the TM CASE to WHO, forgetting MOVE if it knows four
   pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
   travel X Y           goto, running from every wild battle on the way
   lead NAME            put NAME first in the party (from the overworld)
@@ -42,6 +44,7 @@ ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN',     # exit 
               0x6C: 'RIGHT', 0x6D: 'LEFT', 0x6E: 'RIGHT', 0x6F: 'LEFT'}    # side staircases
 STARTMENU_POKEMON, STARTMENU_BAG, STARTMENU_SAVE = 1, 2, 4
 ICE = {0x23, 0x26, 0x27}
+MB_WATERFALL = 0x13
 MB_ICE = 0x23                             # the sliding kind
 TWO_TURN = {'DIG', 'FLY', 'DIVE', 'BOUNCE', 'SOLAR_BEAM', 'SKY_ATTACK', 'SKULL_BASH', 'RAZOR_WIND', 'HYPER_BEAM', 'BLAST_BURN', 'HYDRO_CANNON', 'FRENZY_PLANT'}
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
@@ -182,11 +185,28 @@ class Play:
             return None
         if beh in WATER and not surfing:
             return None
-        if elev and el not in (0, 15) and el != elev:
+        if beh == MB_WATERFALL and (d in ('LEFT', 'RIGHT') or d == 'UP' and not self.knows('WATERFALL')):
+            return None
+        if elev and el not in (0, 1, 15) and elev != 1 and el != elev:      # 1: the water's level, joins any
             return None
         if (x + dx, y + dy) in warps and (x + dx, y + dy) != goal:
             return None
         return x + dx, y + dy, el if el not in (0, 15) else elev
+
+    def knows(self, move):
+        return any(str(self.moves.get(v)) == move for m in self.emu.party() if m['hp'] for v in m['moves'])
+
+    def field_move(self, d):
+        """Face d and press A: SURF onto the water ahead, or WATERFALL up the falls; answer YES, ride it out."""
+        e = self.emu
+        e.raw(f'press {d} 3 10')
+        e.raw('press A 4 40')
+        for _ in range(8):                      # "The water is calm. Would you like to use SURF?" YES ...
+            if not self.scripted() and e.in_overworld():
+                break
+            e.raw('press A 4 40')
+        self.wait_still()
+        e.raw('frames 20')
 
     def live_warps(self, grid):
         """The warps that take you somewhere when stepped on. A warp on plain floor or ice is only where a
@@ -199,6 +219,7 @@ class Play:
         grid, people = self.grid(), self.objects()
         warps = self.live_warps(grid)
         x, y, elev, _, surfing = self.me()
+        surfing = surfing or self.knows('SURF')  # goto starts SURF itself
         seen = {(x, y, elev): None}
         queue = collections.deque([(x, y, elev)])
         best = None
@@ -276,13 +297,20 @@ class Play:
             e.raw('press B 4 30')
         if self.mode() != 'free to move':
             return 'cannot walk now: ' + self.mode() + ' (if a menu is still open, press B until it closes)'
-        for attempt in range(8):
+        for attempt in range(12):
             dirs, exact = self.path(tx, ty)
             if dirs is None:
                 return f'no way found from {self.me()[:2]} to ({tx},{ty}): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles; stairs and ladders are D tiles'
             start_map = e.player()[:2]
             why = None
             for d in dirs:
+                px, py, _, _, surf_now = self.me()
+                ahead = self.cell(self.grid(), px + DIRS[d][0], py + DIRS[d][1])
+                if ahead and (ahead[2] in WATER and not surf_now or ahead[2] == MB_WATERFALL and d == 'UP'
+                              and self.cell(self.grid(), px, py)[2] != MB_WATERFALL):
+                    self.field_move(d)          # SURF or WATERFALL, then plan again from where it left us
+                    why = 'field move' if self.me()[:2] != (px, py) or self.me()[4] != surf_now else 'blocked'
+                    break
                 why = self.take_step(d)
                 if why:
                     break
@@ -303,9 +331,9 @@ class Play:
                 return f'went through a door or map edge: now in {map_name(g, n)} ({x},{y})'
             if why == 'stopped':
                 return f'stopped at {self.me()[:2]}: ' + (self.settle() or 'something took control for a moment; look')
-            if why == 'blocked':
+            if why in ('blocked', 'field move'):
                 e.raw('frames 20')
-                continue                           # somebody walked into the way: plan again
+                continue                           # somebody walked into the way, or SURF/WATERFALL: plan again
             e.raw('frames 16')
             stopped = self.settle() if (self.battle() or self.scripted() or not e.in_overworld()) else None
             if stopped and not self.battle():   # maybe a warp under the last step, still fading out
@@ -689,6 +717,84 @@ class Play:
             e.raw('frames 10')
         return False
 
+    def teach(self, tm, who, forget=None):
+        """Teach a TM or HM from the TM CASE (field only) to party member WHO, forgetting FORGET if it knows four."""
+        e = self.emu
+        tm = tm.upper()
+        b = self.bag()
+        held = re.findall(r'(HM\d\d|TM\d\d)', b.split('TMs:')[1].split('\n')[0]) if 'TMs:' in b else []
+        if tm not in held:
+            return f'no {tm} in the TM CASE: ' + ', '.join(held)
+        order = sorted(h for h in held if h.startswith('HM')) + sorted(h for h in held if h.startswith('TM'))
+        if self.mode() != 'free to move':
+            return 'teach from the overworld only: ' + self.mode()
+        party = e.party()
+        names = [str(self.species.get(m['species'], m['species'])) for m in party]
+        mon = party[int(who) - 1] if str(who).isdigit() else party[names.index(who.upper())] if who.upper() in names else None
+        if mon is None:
+            return f'no {who} in the party: ' + ', '.join(names)
+        known = [str(self.moves.get(v, v)) for v in mon['moves']]
+        if len(known) == 4 and (not forget or forget.upper() not in known):
+            return f'{who} knows four moves ({", ".join(known)}): name the one to forget, as `teach {tm} {who} MOVE`'
+        self.start_menu(STARTMENU_BAG)
+        if not self.wait_cb2('CB2_BagMenuRun'):
+            return 'the bag did not open (look at a shot)'
+        state = e.addr('gBagMenuState')
+        for _ in range(4):
+            if e.r16(state + 6) == 1:
+                break
+            e.raw('press RIGHT 4 40' if e.r16(state + 6) < 1 else 'press LEFT 4 40')
+        _, idx = self.find_item('TM_CASE')
+        for _ in range(30):
+            cur = e.r16(state + 10) + e.r16(state + 16)
+            if cur == idx:
+                break
+            e.raw('press DOWN 4 10' if cur < idx else 'press UP 4 10')
+        e.raw('press A 4 40')                   # TM CASE: OPEN
+        e.raw('press A 4 120')
+        e.raw('frames 60')
+        for _ in range(len(order) + 2):         # the case remembers its cursor: go to the top (the HMs)
+            e.raw('press UP 4 8')
+        for _ in range(order.index(tm)):
+            e.raw('press DOWN 4 8')
+        e.raw('press A 4 40')                   # the TM: USE
+        e.raw('press A 4 60')
+        if not self.wait_cb2('CB2_UpdatePartyMenu', 200):
+            return f'{tm}: no party screen opened (look at a shot)'
+        before = [m['moves'] for m in e.party()]
+        r = self.pick(who)
+        out = [r]
+        for _ in range(80):                     # "Booted up a TM", "Teach X to Y?", the forget question
+            e.raw('frames 15')
+            cb = e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1
+            if cb == e.addr('CB2_RunPokemonSummaryScreen') | 1:
+                if forget:                      # the forget screen: the cursor starts on the first move
+                    e.raw('frames 60')
+                    for _ in range(known.index(forget.upper())):
+                        e.raw('press DOWN 4 20')
+                    e.raw('press A 4 60')
+                    forget = None
+                continue                        # (still closing)
+            if e.in_overworld() and not self.scripted():
+                break
+            if [m['moves'] for m in e.party()] != before or cb == e.addr('CB2_BagMenuRun') | 1:
+                e.raw('press B 4 40')           # learned: B closes the messages, the TM CASE and the bag
+            else:
+                e.raw('press A 4 20')
+        for _ in range(10):
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 40')
+        e.raw('frames 60')
+        after = [m['moves'] for m in e.party()]
+        changed = [i for i in range(len(after)) if after[i] != before[i]]
+        if changed:
+            m = e.party()[changed[0]]
+            out.append(f"-> {self.species.get(m['species'])} now knows " + ', '.join(str(self.moves.get(v, v)) for v in m['moves']))
+        else:
+            out.append('-> no move changed (it cannot learn it, or teaching was cancelled)')
+        return '\n'.join(out)
+
     def use(self, name, target=None):
         """Use an item from the bag, in battle or in the field: a ball, or a medicine on a party member (name or place)."""
         e = self.emu
@@ -986,6 +1092,8 @@ class Play:
             return self.switch(a[0])
         if c == 'ball':
             return self.ball(*a[:1])
+        if c == 'teach':
+            return self.teach(a[0], a[1], a[2] if len(a) > 2 else None)
         if c == 'use':
             return self.use(a[0], a[1] if len(a) > 1 else None)
         if c == 'pick':
