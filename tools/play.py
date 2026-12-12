@@ -286,10 +286,14 @@ class Play:
                     # A warp that did not take you by itself: an exit mat or a staircase, which work when you
                     # walk on in their direction. Try the mat's own direction, then the way you came, then the rest.
                     beh = self.cell(self.grid(), x, y)[2]
-                    for d in dict.fromkeys([ARROW_WARP.get(beh), dirs[-1] if dirs else None, 'DOWN', 'RIGHT', 'LEFT', 'UP']):
+                    for d in dict.fromkeys([ARROW_WARP.get(beh), dirs[-1] if dirs else None, 'RIGHT', 'LEFT', 'UP', 'DOWN']):
                         if d is None:
                             continue
                         e.raw(f'press {d} 24 10')
+                        for _ in range(12):
+                            if e.player()[:2] != start_map:
+                                break
+                            e.raw('frames 10')
                         self.settle()
                         if e.player()[:2] != start_map:
                             g, n, x, y = e.player()
@@ -300,6 +304,16 @@ class Play:
                 return f'at ({x},{y})'
             for d, (dx, dy) in DIRS.items():       # beside it (or across a counter): turn to face it
                 if (x + dx, y + dy) == (tx, ty) or (x + 2 * dx, y + 2 * dy) == (tx, ty):
+                    if (tx, ty) in {(w['x'], w['y']) for w in self.map_json().get('warp_events', [])} and (x + dx, y + dy) == (tx, ty):
+                        e.raw(f'press {d} 24 10')      # a door drawn as solid: walking into it opens it
+                        for _ in range(12):
+                            if e.player()[:2] != start_map:
+                                break
+                            e.raw('frames 10')
+                        self.settle()
+                        if e.player()[:2] != start_map:
+                            g, n, x, y = e.player()
+                            return f'went through the door: now in {map_name(g, n)} ({x},{y})'
                     if self.me()[3] != d:
                         e.raw(f'press {d} 2 14')
                     return f'at ({x},{y}), facing {d} toward ({tx},{ty}) (press A to talk or read)'
