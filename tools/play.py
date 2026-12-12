@@ -147,6 +147,17 @@ class Play:
             if o[0] & 1 and i != me:
                 x, y = struct.unpack('<hh', o[OBJECT_EVENT_COORDS:OBJECT_EVENT_COORDS + 4])
                 out[(x - MAP_OFFSET, y - MAP_OFFSET)] = o[8]
+        # The game only spawns objects near the camera; the rest of the map's people and boulders are still
+        # there, in SaveBlock1's object templates (24 bytes: localId, gfx, kind, x, y, ..., flagId at 20).
+        live = set(out.values())
+        count = e.r8(e.r32(e.addr('gMapHeader') + 4))
+        tpl = e.read(e.r32('gSaveBlock1Ptr') + 0x8E0, 24 * count)
+        for i in range(count):
+            t = tpl[i * 24:][:24]
+            x, y = struct.unpack('<hh', t[4:8])
+            fid = struct.unpack('<H', t[20:22])[0]
+            if t[0] not in live and t[2] == 0 and not (fid and e.flag(fid)):
+                out.setdefault((x, y), t[0])
         return out
 
     def me(self):
