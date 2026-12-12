@@ -41,6 +41,7 @@ ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN',     # exit 
               0x6C: 'RIGHT', 0x6D: 'LEFT', 0x6E: 'RIGHT', 0x6F: 'LEFT'}    # side staircases
 STARTMENU_POKEMON, STARTMENU_SAVE = 1, 4
 ICE = {0x23, 0x26, 0x27}
+MB_ICE = 0x23                             # the sliding kind
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
          'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
@@ -208,6 +209,11 @@ class Play:
                 best = cur                      # kept in case the goal itself can't be stood on
             for d in DIRS:
                 nxt = self.step(grid, people, warps, *cur, d, surfing, (tx, ty))
+                while nxt and self.cell(grid, *nxt[:2])[2] == MB_ICE:      # on ice you slide on till something stops you
+                    further = self.step(grid, people, warps, *nxt, d, surfing, (tx, ty))
+                    if not further:
+                        break
+                    nxt = further
                 if nxt and nxt not in seen:
                     seen[nxt] = (cur, d)
                     queue.append(nxt)
@@ -272,8 +278,19 @@ class Play:
                 why = self.take_step(d)
                 if why:
                     break
+                if self.cell(self.grid(), *self.me()[:2])[2] == MB_ICE:
+                    self.wait_still()           # ride the slide out before the next step
+            if why == 'stopped':                # a warp's fade locks the controls before the map changes
+                for _ in range(12):
+                    if e.player()[:2] != start_map:
+                        break
+                    e.raw('frames 10')
             if why == 'map' or e.player()[:2] != start_map:
                 self.settle()
+                for _ in range(20):             # the new map's fade-in also locks the controls
+                    if not self.scripted():
+                        break
+                    e.raw('frames 10')
                 g, n, x, y = e.player()
                 return f'went through a door or map edge: now in {map_name(g, n)} ({x},{y})'
             if why == 'stopped':
@@ -283,6 +300,18 @@ class Play:
                 continue                           # somebody walked into the way: plan again
             e.raw('frames 16')
             stopped = self.settle() if (self.battle() or self.scripted() or not e.in_overworld()) else None
+            if stopped and not self.battle():   # maybe a warp under the last step, still fading out
+                for _ in range(12):
+                    if e.player()[:2] != start_map:
+                        break
+                    e.raw('frames 10')
+                if e.player()[:2] != start_map:
+                    for _ in range(20):
+                        if not self.scripted():
+                            break
+                        e.raw('frames 10')
+                    g, n, x, y = e.player()
+                    return f'went through a door or stairs: now in {map_name(g, n)} ({x},{y})'
             if stopped:
                 return f'stopped at {self.me()[:2]}: {stopped}'
             x, y = self.me()[:2]
@@ -719,6 +748,21 @@ class Play:
         names = [str(self.species.get(m['species'], m['species'])) for m in e.party()]
         return 'party now: ' + ', '.join(names)
 
+    def wait_still(self):
+        """Wait until the player has stopped moving (the end of a slide)."""
+        e = self.emu
+        last, still = None, 0
+        for _ in range(120):
+            e.raw('frames 4')
+            pos = e.player()
+            if pos == last and not self.scripted():
+                still += 1
+                if still >= 4:
+                    return
+            else:
+                still = 0
+            last = pos
+
     def slide(self, d):
         """One step in direction d; on ice, ride the slide to its end. Prints where you stop."""
         e = self.emu
@@ -733,17 +777,7 @@ class Play:
             if self.me()[:2] != (x0, y0) or e.player()[:2] != g0:
                 break
         e.raw(f'release {d}')
-        last, still = None, 0
-        for _ in range(120):
-            e.raw('frames 4')
-            pos = e.player()
-            if pos == last and not self.scripted():
-                still += 1
-                if still >= 4:
-                    break
-            else:
-                still = 0
-            last = pos
+        self.wait_still()
         e.raw('frames 10')
         if self.battle():
             return 'a battle started (b shows it)'
