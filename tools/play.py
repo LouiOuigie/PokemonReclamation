@@ -548,6 +548,11 @@ class Play:
         """In the party screen (opened by a faint, or by POKeMON in the action menu): send out party member n."""
         e = self.emu
         why = None
+        want = None                                          # by number: the POKeMON `b` lists at that place now
+        if str(n).isdigit():
+            before = e.party()
+            if 1 <= int(n) <= len(before):
+                want = before[int(n) - 1]['personality']
         if self.battle() and self.battle_screen():           # at the action menu: open POKeMON first
             why, log = self.bwait()
             if why == 'menu':
@@ -559,9 +564,13 @@ class Play:
             elif self.battle_screen() or not self.battle():
                 return '\n'.join(log + ['-> ' + why])
             e.raw('frames 30')
-        party = e.party()
-        if not 1 <= n <= len(party) or party[n - 1]['hp'] == 0:
-            return f'party member {n} cannot fight (fainted or no such slot); `b` lists the party in order'
+        party = e.party()                                    # the party screen's own order, which the battle changes
+        names = [str(self.species.get(m['species'], m['species'])) for m in party]
+        found = [i for i, m in enumerate(party) if m['hp'] and (m['personality'] == want or names[i] == str(n).upper())]
+        if not found:
+            return (f'{n} cannot be sent out (fainted, or not in the party). The party screen shows: '
+                    + ', '.join(f"{nm} {m['hp']}/{m['max_hp']}" for nm, m in zip(names, party)))
+        n = found[0] + 1
         slot = e.addr('gPartyMenu') + 9
         for _ in range(12):
             cur = e.r8(slot)
@@ -602,8 +611,16 @@ class Play:
         return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
 
     def pick(self, n):
-        """On any party screen (using an item, SWITCH, a TM): move the cursor to party member n and press A."""
+        """On any party screen (using an item, SWITCH, a TM): move the cursor to party member n (a name, or its place on that screen) and press A."""
         e = self.emu
+        party = e.party()
+        names = [str(self.species.get(m['species'], m['species'])) for m in party]
+        if str(n).isdigit():
+            n = int(n)
+        elif str(n).upper() in names:
+            n = names.index(str(n).upper()) + 1
+        else:
+            return f'no {n} in the party: ' + ', '.join(names)
         slot = e.addr('gPartyMenu') + 9
         for _ in range(12):
             cur = e.r8(slot)
@@ -689,11 +706,11 @@ class Play:
         if c == 'auto':
             return self.auto(a[0] if a else 'best', int(a[1]) if len(a) > 1 else 25)
         if c == 'switch':
-            return self.switch(int(a[0]))
+            return self.switch(a[0])
         if c == 'ball':
             return self.ball()
         if c == 'pick':
-            return self.pick(int(a[0]))
+            return self.pick(a[0])
         if c == 'run':
             return self.run()
         if c == 'grind':
