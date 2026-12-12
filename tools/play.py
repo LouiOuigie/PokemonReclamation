@@ -572,8 +572,9 @@ class Play:
                 last = t
                 if 'make room' in t or 'Delete' in t:
                     return 'a new move, and four known: press A to pick one to forget, or B then A to give the new move up', log
-                if 'Use next' in t or 'switch POK' in t or 'change POK' in t:
-                    return 'a question (use the next POKeMON / switch?): press A for YES or B for NO', log
+                if ('Use next' in t or 'switch POK' in t or 'change POK' in t) and t != getattr(self, 'asked', None):
+                    self.asked = t              # asked again, the B presses below answer NO
+                    return 'a question (use the next POKeMON / switch?): `switch NAME` for YES, or carry on (fight, auto) for NO', log
             if f != lastf:
                 lastf, still = f, e.frame()
             if f in self.text_wait or e.frame() - still > 90:
@@ -602,6 +603,9 @@ class Play:
     def fight(self, slot):
         e = self.emu
         why, log = self.bwait()
+        if why.startswith('a question (use the next'):   # fighting on means NO
+            why, more = self.bwait()
+            log += more
         if why != 'menu':
             return '\n'.join(log + ['-> ' + why])
         e.raw(f'w8 {e.addr("gActionSelectionCursor")} 0')
@@ -672,7 +676,12 @@ class Play:
             if 1 <= int(n) <= len(before):
                 want = before[int(n) - 1]['personality']
         if self.battle() and self.battle_screen():           # at the action menu: open POKeMON first
-            why, log = self.bwait()
+            t = self.battle_text()
+            if 'Use next' in t or 'change POK' in t:         # a question already reported: YES, a free switch
+                self.asked = t
+                why, log = 'use the next', []
+            else:
+                why, log = self.bwait()
             if why == 'menu':
                 e.raw(f'w8 {e.addr("gActionSelectionCursor")} 2')
                 e.raw('frames 2')
