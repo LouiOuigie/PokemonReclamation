@@ -352,7 +352,7 @@ class Play:
                     ch = ' ' if c is None or c[0] else '+'       # + : open ground past the map's edge (a connection)
                 elif c[2] in LEDGE:
                     ch = {'RIGHT': '>', 'LEFT': '<', 'UP': '^', 'DOWN': 'v'}[LEDGE[c[2]]]
-                elif c[2] in WATER:
+                elif c[2] in WATER and not c[0]:
                     ch = '~'
                 elif c[2] in ICE:
                     ch = '='
@@ -457,6 +457,8 @@ class Play:
             if not m:
                 continue
             effect, power, mtype, acc = self.emu.read(self.emu.addr('gBattleMoves') + m * 12, 4)
+            if effect == 126:                     # MAGNITUDE: power 10-150 at random, 71 on average
+                power = 71
             eff = self.effectiveness(mtype, foe['types'])
             score = power * eff * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
             out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
@@ -876,6 +878,9 @@ class Play:
             return self.grind((int(a[0]), int(a[1])), (int(a[2]), int(a[3])), int(a[4]) if len(a) > 4 else 10, int(a[5]) if len(a) > 5 else 35)
         if c == 'bag':
             return self.bag()
+        if c == 'cells':          # debug: collision, elevation, behaviour of a row of cells
+            g = self.grid()
+            return ' '.join(f'{x}:{self.cell(g, x, int(a[1]))}' for x in range(int(a[0]), int(a[2]) + 1))
         return emu_run_line(self.emu, line, self.label)
 
 
