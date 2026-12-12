@@ -251,6 +251,10 @@ class Play:
 
     def goto(self, tx, ty):
         e = self.emu
+        for _ in range(3):                      # a message left open (a nurse's goodbye, a sign): close it with B
+            if self.mode() != 'script or conversation running (use text)':
+                break
+            e.raw('press B 4 30')
         if self.mode() != 'free to move':
             return 'cannot walk now: ' + self.mode() + ' (if a menu is still open, press B until it closes)'
         for attempt in range(8):
