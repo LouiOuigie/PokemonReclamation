@@ -416,6 +416,7 @@ class Play:
 
     def move_info(self, me, foe):
         out = []
+        disabled = self.emu.r16(self.emu.addr('gDisableStructs') + 4)      # the player's move under DISABLE
         for slot, m in enumerate(me['moves']):
             if not m:
                 continue
@@ -423,7 +424,7 @@ class Play:
             eff = self.effectiveness(mtype, foe['types'])
             score = power * eff * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
             out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
-                        'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] else -1})
+                        'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] and m != disabled else -1})
         return out
 
     def b(self):
