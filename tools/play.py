@@ -806,8 +806,9 @@ class Play:
             out.append('-> no move changed (it cannot learn it, or teaching was cancelled)')
         return '\n'.join(out)
 
-    def use(self, name, target=None):
-        """Use an item from the bag, in battle or in the field: a ball, or a medicine on a party member (name or place)."""
+    def use(self, name, target=None, move=None):
+        """Use an item from the bag, in battle or in the field: a ball, or a medicine on a party member (name or place).
+        An ETHER or MAX_ETHER also takes the move to fill (default: the one with the fewest PP)."""
         e = self.emu
         name = name.upper().replace(' ', '_').replace('POKEBALL', 'POKE_BALL')
         pocket, idx = self.find_item(name)
@@ -851,13 +852,23 @@ class Play:
             return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
         if not self.wait_cb2('CB2_UpdatePartyMenu', 200):
             return f'{name}: no party screen opened (this item may not need a target; look at a shot)'
-        before_hp = [(m['hp'], m['status'] if 'status' in m else 0) for m in e.party()]
+        look = lambda: [(m['hp'], m.get('status', 0), m['pp']) for m in e.party()]
+        before_hp = look()
         r = self.pick(target or 1)
+        if name in ('ETHER', 'MAX_ETHER'):      # a list of the four moves opens: pick one
+            mon = e.party()[self.picked]
+            names = [str(self.moves.get(v, v)) for v in mon['moves']]
+            k = names.index(move.upper()) if move and move.upper() in names else mon['pp'].index(min(mon['pp']))
+            e.raw('frames 30')
+            for _ in range(k):
+                e.raw('press DOWN 4 12')
+            e.raw('press A 4 30')
+            r += f' ({names[k]})'
         for _ in range(12):                     # the HP bar fills before the party screen closes
             e.raw('frames 20')
-            if [(m['hp'], m['status'] if 'status' in m else 0) for m in e.party()] != before_hp:
+            if look() != before_hp:
                 break
-        changed = [(m['hp'], m['status'] if 'status' in m else 0) for m in e.party()] != before_hp
+        changed = look() != before_hp
         if not changed and e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1 == e.addr('CB2_UpdatePartyMenu') | 1:
             for _ in range(6):                  # "It won't have any effect.": back out to where we came from
                 if (self.battle_screen() if in_battle else e.in_overworld() and not self.scripted()):
@@ -900,8 +911,9 @@ class Play:
         else:
             return 'the party cursor did not reach that slot (is a party screen open? look at a shot)'
         e.raw('press A 4 60')
+        self.picked = n - 1
         m = e.party()[n - 1]
-        return f"pressed A on party member {n}: {self.species.get(m['species'], m['species'])} lv{m['level']} {m['hp']}/{m['max_hp']}"
+        return f"chose party member {n}: {self.species.get(m['species'], m['species'])} lv{m['level']}"
 
     def travel(self, tx, ty):
         """goto, running from wild battles on the way (trainers and scripts still stop it)."""
@@ -1106,7 +1118,7 @@ class Play:
         if c == 'teach':
             return self.teach(a[0], a[1], a[2] if len(a) > 2 else None)
         if c == 'use':
-            return self.use(a[0], a[1] if len(a) > 1 else None)
+            return self.use(a[0], a[1] if len(a) > 1 else None, a[2] if len(a) > 2 else None)
         if c == 'pick':
             return self.pick(a[0])
         if c == 'travel':

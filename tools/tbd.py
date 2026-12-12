@@ -1530,7 +1530,8 @@ class Emu:
             moves = struct.unpack('<HHHH', at[:8])
             level, hp, maxhp = b[MON_LEVEL], *struct.unpack('<HH', b[MON_HP:MON_HP + 4])
             mons.append({'personality': pid, 'nickname': decode_text(b[8:18]), 'species': species, 'level': level,
-                         'hp': hp, 'max_hp': maxhp, 'item': item, 'moves': [m for m in moves if m]})
+                         'hp': hp, 'max_hp': maxhp, 'item': item, 'moves': [m for m in moves if m],
+                         'pp': list(at[8:8 + sum(1 for m in moves if m)])})
         return mons
 
 
