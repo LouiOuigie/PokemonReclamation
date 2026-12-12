@@ -276,12 +276,21 @@ class Play:
                 return f'stopped at {self.me()[:2]}: {stopped}'
             x, y = self.me()[:2]
             if exact:
-                beh = self.cell(self.grid(), x, y)[2]
-                if beh in ARROW_WARP:              # an exit mat: it takes you out when you walk on in its direction
-                    e.raw(f'press {ARROW_WARP[beh]} 24 10')
-                    self.settle()
-                    g, n, x, y = e.player()
-                    return f'went out over the mat: now in {map_name(g, n)} ({x},{y})'
+                if (x, y) in {(w['x'], w['y']) for w in self.map_json().get('warp_events', [])}:
+                    # A warp that did not take you by itself: an exit mat or a staircase, which work when you
+                    # walk on in their direction. Try the mat's own direction, then the way you came, then the rest.
+                    beh = self.cell(self.grid(), x, y)[2]
+                    for d in dict.fromkeys([ARROW_WARP.get(beh), dirs[-1] if dirs else None, 'DOWN', 'RIGHT', 'LEFT', 'UP']):
+                        if d is None:
+                            continue
+                        e.raw(f'press {d} 24 10')
+                        self.settle()
+                        if e.player()[:2] != start_map:
+                            g, n, x, y = e.player()
+                            return f'went through (walking {d}): now in {map_name(g, n)} ({x},{y})'
+                        if e.player()[2:] != (x, y):
+                            return f'at {self.me()[:2]}: stepped off the warp at ({x},{y}) without going through'
+                    return f'at ({x},{y}), on a warp that did not take you anywhere'
                 return f'at ({x},{y})'
             for d, (dx, dy) in DIRS.items():       # beside it (or across a counter): turn to face it
                 if (x + dx, y + dy) == (tx, ty) or (x + 2 * dx, y + 2 * dy) == (tx, ty):
