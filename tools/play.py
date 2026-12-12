@@ -18,6 +18,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   switch N             send out party member N (from the action menu, or when the party screen asks)
   ball                 throw the first BALL of the BALLS pocket at a wild POKeMON
   pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
+  travel X Y           goto, running from every wild battle on the way
   run                  choose RUN
   grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
                        battles (default 10), at a question, or below HP% (default 35)
@@ -307,7 +308,7 @@ class Play:
         signs = {(s['x'], s['y']) for s in mj.get('bg_events', [])}
         px, py = self.me()[:2]
         w, h = grid[0] - 15, grid[1] - 14
-        x0, x1, y0, y1 = (0, w - 1, 0, h - 1) if radius is None else (px - radius[0], px + radius[0], py - radius[1], py + radius[1])
+        x0, x1, y0, y1 = (-1, w, -1, h) if radius is None else (px - radius[0], px + radius[0], py - radius[1], py + radius[1])
         x0, y0, x1, y1 = max(x0, -1), max(y0, -1), min(x1, w), min(y1, h)
         rows = ['     ' + ''.join(str(x // 10 % 10) if x % 10 == 0 and x >= 0 else ' ' for x in range(x0, x1 + 1)),
                 '     ' + ''.join(str(x % 10) if x >= 0 else ' ' for x in range(x0, x1 + 1))]
@@ -633,6 +634,23 @@ class Play:
         m = e.party()[n - 1]
         return f"pressed A on party member {n}: {self.species.get(m['species'], m['species'])} lv{m['level']} {m['hp']}/{m['max_hp']}"
 
+    def travel(self, tx, ty):
+        """goto, running from wild battles on the way (trainers and scripts still stop it)."""
+        out = []
+        for _ in range(30):
+            r = self.goto(tx, ty)
+            if 'battle started' in r and self.battle() and not self.emu.r32('gBattleTypeFlags') & 8:
+                foe = self.battler(1)
+                last = self.run().splitlines()[-1]
+                out.append(f"ran from {foe['species']} lv{foe['level']}: {last}")
+                if 'battle over' not in last:
+                    out.append('-> could not run; the battle is yours (b shows it)')
+                    break
+                continue
+            out.append(r)
+            break
+        return '\n'.join(out)
+
     def run(self):
         e = self.emu
         why, log = self.bwait()
@@ -711,6 +729,8 @@ class Play:
             return self.ball()
         if c == 'pick':
             return self.pick(a[0])
+        if c == 'travel':
+            return self.travel(int(a[0]), int(a[1]))
         if c == 'run':
             return self.run()
         if c == 'grind':
