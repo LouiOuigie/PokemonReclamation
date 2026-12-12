@@ -39,7 +39,7 @@ FACING = {1: 'DOWN', 2: 'UP', 3: 'LEFT', 4: 'RIGHT'}
 LEDGE = {0x38: 'RIGHT', 0x39: 'LEFT', 0x3A: 'UP', 0x3B: 'DOWN'}
 ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN',     # exit mats
               0x6C: 'RIGHT', 0x6D: 'LEFT', 0x6E: 'RIGHT', 0x6F: 'LEFT'}    # side staircases
-STARTMENU_POKEMON, STARTMENU_SAVE = 1, 4
+STARTMENU_POKEMON, STARTMENU_BAG, STARTMENU_SAVE = 1, 2, 4
 ICE = {0x23, 0x26, 0x27}
 MB_ICE = 0x23                             # the sliding kind
 TWO_TURN = {'DIG', 'FLY', 'DIVE', 'BOUNCE', 'SOLAR_BEAM', 'SKY_ATTACK', 'SKULL_BASH', 'RAZOR_WIND', 'HYPER_BEAM', 'BLAST_BURN', 'HYDRO_CANNON', 'FRENZY_PLANT'}
@@ -632,11 +632,10 @@ class Play:
                 e.raw('frames 2')
                 e.raw('press A 4 90')
             elif 'use the next' in why:
-                e.raw('press A 4 30')                        # "Use next POKeMON?" YES: opens the party screen
-                for _ in range(20):
-                    if not self.battle_screen():
+                for _ in range(6):                           # "Use next POKeMON?" YES: opens the party screen
+                    e.raw('press A 4 30')                    # (an A pressed before the question is ready is lost)
+                    if self.wait_cb2('CB2_UpdatePartyMenu', 120):
                         break
-                    e.raw('frames 10')
             elif self.battle_screen() or not self.battle():
                 return '\n'.join(log + ['-> ' + why])
             e.raw('frames 30')
@@ -663,28 +662,95 @@ class Play:
         me = self.battler(0)
         return '\n'.join(log + [f"-> {why}; out now: {me['species']} {me['hp']}/{me['max']}"])
 
-    def ball(self):
-        """Throw the first BALL in the BALLS pocket (wild battles)."""
+    def ball(self, name='POKE_BALL'):
+        """Throw a ball (wild battles): POKE_BALL unless another is named."""
+        return self.use(name if name.upper().endswith('BALL') else name + '_BALL')
+
+    def find_item(self, name):
+        """(pocket, place in its list) of an item in the bag's ITEMS, KEY ITEMS or POKE BALLS pocket."""
         e = self.emu
-        why, log = self.bwait()
-        if why != 'menu':
-            return '\n'.join(log + ['-> ' + why])
-        before = e.r8('gPlayerPartyCount')
-        e.raw(f'w8 {e.addr("gActionSelectionCursor")} 1')
-        e.raw('frames 2')
-        e.raw('press A 4 90')
-        pocket = e.addr('gBagMenuState') + 6
-        for _ in range(4):
-            if e.r16(pocket) == 2:
-                break
-            e.raw('press RIGHT 4 40')
+        for p in range(3):
+            ptr, cap = struct.unpack('<IB', e.read(e.addr('gBagPockets') + p * 8, 5))
+            raw = e.read(ptr, cap * 4)
+            items = [struct.unpack('<H', raw[j * 4:j * 4 + 2])[0] for j in range(cap)]
+            items = [str(self.items.get(i, i)) for i in items if i]
+            if name in items:
+                return p, items.index(name)
+        return None, None
+
+    def wait_cb2(self, func, frames=300):
+        e = self.emu
+        want = e.addr(func) | 1
+        for _ in range(frames // 10):
+            if e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1 == want:
+                e.raw('frames 20')
+                return True
+            e.raw('frames 10')
+        return False
+
+    def use(self, name, target=None):
+        """Use an item from the bag, in battle or in the field: a ball, or a medicine on a party member (name or place)."""
+        e = self.emu
+        name = name.upper().replace(' ', '_').replace('POKEBALL', 'POKE_BALL')
+        pocket, idx = self.find_item(name)
+        if pocket is None:
+            return f'no {name} in the ITEMS, KEY ITEMS or POKE BALLS pockets (`bag` lists them)'
+        in_battle = self.battle()
+        if in_battle:
+            why, log = self.bwait()
+            if why != 'menu':
+                return '\n'.join(log + ['-> ' + why])
+            before = e.r8('gPlayerPartyCount')
+            e.raw(f'w8 {e.addr("gActionSelectionCursor")} 1')
+            e.raw('frames 2')
+            e.raw('press A 4 30')
         else:
-            return 'could not reach the POKe BALLS pocket (look at a shot; B leaves the bag)'
-        e.raw('press A 4 30')                   # the ball
+            if pocket == 2:
+                return 'balls are thrown in wild battles'
+            if self.mode() != 'free to move':
+                return 'cannot open the bag now: ' + self.mode()
+            self.start_menu(STARTMENU_BAG)
+        if not self.wait_cb2('CB2_BagMenuRun'):
+            return 'the bag did not open (look at a shot)'
+        state = e.addr('gBagMenuState')
+        for _ in range(4):
+            cur = e.r16(state + 6)
+            if cur == pocket:
+                break
+            e.raw('press RIGHT 4 40' if cur < pocket else 'press LEFT 4 40')
+        for _ in range(40):
+            cur = e.r16(state + 8 + 2 * pocket) + e.r16(state + 14 + 2 * pocket)
+            if cur == idx:
+                break
+            e.raw('press DOWN 4 10' if cur < idx else 'press UP 4 10')
+        else:
+            return 'the bag cursor did not reach the item (look at a shot)'
+        e.raw('press A 4 40')                   # the item: USE / CANCEL (the field adds GIVE and TOSS)
         e.raw('press A 4 60')                   # USE
-        why, log = self.bwait()
-        caught = e.r8('gPlayerPartyCount') > before
-        return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
+        if pocket == 2:
+            why, log = self.bwait()
+            caught = e.r8('gPlayerPartyCount') > before
+            return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
+        if not self.wait_cb2('CB2_UpdatePartyMenu', 200):
+            return f'{name}: no party screen opened (this item may not need a target; look at a shot)'
+        r = self.pick(target or 1)
+        e.raw('frames 90')
+        if e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1 == e.addr('CB2_UpdatePartyMenu') | 1:
+            for _ in range(6):                  # "It won't have any effect.": back out to where we came from
+                if (self.battle_screen() if in_battle else e.in_overworld() and not self.scripted()):
+                    break
+                e.raw('press B 4 60')
+            return r + f'\n-> {name} would have no effect: nothing used'
+        if in_battle:
+            why, log = self.bwait()
+            return '\n'.join([r] + log + ['-> ' + why])
+        for _ in range(10):                     # the message, then out of the bag and the Start menu
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 40')
+        e.raw('frames 60')
+        m = e.party()[[str(self.species.get(x['species'], x['species'])) for x in e.party()].index(str(target).upper()) if target and not str(target).isdigit() else int(target or 1) - 1]
+        return r + f"\n-> now {self.species.get(m['species'], m['species'])} {m['hp']}/{m['max_hp']}"
 
     def pick(self, n):
         """On any party screen (using an item, SWITCH, a TM): move the cursor to party member n (a name, or its place on that screen) and press A."""
@@ -909,7 +975,9 @@ class Play:
         if c == 'switch':
             return self.switch(a[0])
         if c == 'ball':
-            return self.ball()
+            return self.ball(*a[:1])
+        if c == 'use':
+            return self.use(a[0], a[1] if len(a) > 1 else None)
         if c == 'pick':
             return self.pick(a[0])
         if c == 'travel':
