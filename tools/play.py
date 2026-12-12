@@ -41,7 +41,8 @@ ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN',     # exit 
               0x6C: 'RIGHT', 0x6D: 'LEFT', 0x6E: 'RIGHT', 0x6F: 'LEFT'}    # side staircases
 STARTMENU_POKEMON, STARTMENU_SAVE = 1, 4
 ICE = {0x23, 0x26, 0x27}
-MB_ICE = 0x23                             # the sliding kind
+MB_ICE = 0x23
+TWO_TURN = {'DIG', 'FLY', 'DIVE', 'BOUNCE', 'SOLAR_BEAM', 'SKY_ATTACK', 'SKULL_BASH', 'RAZOR_WIND', 'HYPER_BEAM', 'BLAST_BURN', 'HYDRO_CANNON', 'FRENZY_PLANT'}                             # the sliding kind
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
          'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
@@ -358,7 +359,7 @@ class Play:
                         e.raw(f'press {d} 2 14')
                     return f'at ({x},{y}), facing {d} toward ({tx},{ty}) (press A to talk or read)'
             return f'at ({x},{y}), as near as the way goes'
-        return f'blocked at {self.me()[:2]} (people keep standing in the way?)'
+        return f'blocked at {self.me()[:2]}: a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)'
 
     def draw(self, radius=None):
         grid, people = self.grid(), self.objects()
@@ -499,6 +500,8 @@ class Play:
             score = power * eff * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
             out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
                         'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] and m != disabled and self.moves.get(m) not in ('FUTURE_SIGHT', 'DOOM_DESIRE') else -1})
+            if self.moves.get(m) in TWO_TURN and out[-1]['score'] > 0:
+                out[-1]['score'] /= 2            # a turn spent charging or underground: the foe hits first
         return out
 
     def b(self):
