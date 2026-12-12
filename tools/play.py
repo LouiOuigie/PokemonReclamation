@@ -571,7 +571,7 @@ class Play:
                 log.append(t)
                 last = t
                 if 'make room' in t or 'Delete' in t:
-                    return 'a new move, and four known: press A to pick one to forget, or B then A to give the new move up', log
+                    return 'a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it', log
                 if ('Use next' in t or 'switch POK' in t or 'change POK' in t) and t != getattr(self, 'asked', None):
                     self.asked = t              # asked again, the B presses below answer NO
                     return 'a question (use the next POKeMON / switch?): `switch NAME` for YES, or carry on (fight, auto) for NO', log
@@ -974,6 +974,32 @@ class Play:
             e.raw('frames 20')
         return '\n'.join(out)
 
+    def learn(self, choice):
+        """At "Delete a move to make room for X?" in battle: `no` keeps the old moves, or MOVE is forgotten for X."""
+        e = self.emu
+        e.raw('frames 60')                      # the question finishes printing and the YES/NO box opens
+        choice = choice.upper().replace(' ', '_')
+        if choice == 'NO':
+            e.raw('press B 4 60')               # NO: "Stop learning X?"
+            e.raw('frames 60')
+            e.raw('press A 4 60')               # YES
+        else:
+            who = [m for m in e.party() if choice in [str(self.moves.get(v, v)) for v in m['moves']]]
+            if not who:
+                return f'no POKeMON in the party knows {choice}: name one of the four moves of the one learning, or `learn no`'
+            k = [str(self.moves.get(v, v)) for v in who[0]['moves']].index(choice)
+            e.raw('press A 4 60')               # YES: "Which move should be forgotten?"
+            if not self.wait_cb2('CB2_RunPokemonSummaryScreen', 400):
+                e.raw('press A 4 30')
+                if not self.wait_cb2('CB2_RunPokemonSummaryScreen', 300):
+                    return 'the move list did not open (look at a shot)'
+            e.raw('frames 60')
+            for _ in range(k):
+                e.raw('press DOWN 4 20')
+            e.raw('press A 4 60')
+        why, log = self.bwait()
+        return '\n'.join(log + ['-> ' + why])
+
     def items_id(self, name):
         return next(k for k, v in self.items.items() if v == name)
 
@@ -1256,6 +1282,8 @@ class Play:
             return self.teach(a[0], a[1], a[2] if len(a) > 2 else None)
         if c == 'use':
             return self.use(a[0], a[1] if len(a) > 1 else None, a[2] if len(a) > 2 else None)
+        if c == 'learn':
+            return self.learn(a[0])
         if c == 'buy':
             return self.buy(a[0], a[1] if len(a) > 1 else 1)
         if c == 'hold':
