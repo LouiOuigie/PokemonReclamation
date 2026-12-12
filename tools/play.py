@@ -734,15 +734,24 @@ class Play:
             return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
         if not self.wait_cb2('CB2_UpdatePartyMenu', 200):
             return f'{name}: no party screen opened (this item may not need a target; look at a shot)'
+        before_hp = [(m['hp'], m['status'] if 'status' in m else 0) for m in e.party()]
         r = self.pick(target or 1)
-        e.raw('frames 90')
-        if e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1 == e.addr('CB2_UpdatePartyMenu') | 1:
+        for _ in range(12):                     # the HP bar fills before the party screen closes
+            e.raw('frames 20')
+            if [(m['hp'], m['status'] if 'status' in m else 0) for m in e.party()] != before_hp:
+                break
+        changed = [(m['hp'], m['status'] if 'status' in m else 0) for m in e.party()] != before_hp
+        if not changed and e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1 == e.addr('CB2_UpdatePartyMenu') | 1:
             for _ in range(6):                  # "It won't have any effect.": back out to where we came from
                 if (self.battle_screen() if in_battle else e.in_overworld() and not self.scripted()):
                     break
                 e.raw('press B 4 60')
             return r + f'\n-> {name} would have no effect: nothing used'
         if in_battle:
+            for _ in range(12):                 # "...'s HP was restored": A closes it and the party screen
+                if self.battle_screen():
+                    break
+                e.raw('press A 4 40')
             why, log = self.bwait()
             return '\n'.join([r] + log + ['-> ' + why])
         for _ in range(10):                     # the message, then out of the bag and the Start menu
