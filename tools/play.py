@@ -186,10 +186,16 @@ class Play:
             return None
         return x + dx, y + dy, el if el not in (0, 15) else elev
 
+    def live_warps(self, grid):
+        """The warps that take you somewhere when stepped on. A warp on plain floor or ice is only where a
+        fall lands you (the hole above leads to it): the game ignores it underfoot."""
+        return {(w['x'], w['y']) for w in self.map_json().get('warp_events', [])
+                if (self.cell(grid, w['x'], w['y']) or (0, 0, 0))[2] not in (0, MB_ICE)}
+
     def path(self, tx, ty):
         """(directions, exact): the shortest walk to (tx, ty), or to a tile beside it when it can't be stood on."""
         grid, people = self.grid(), self.objects()
-        warps = {(w['x'], w['y']) for w in self.map_json().get('warp_events', [])}
+        warps = self.live_warps(grid)
         x, y, elev, _, surfing = self.me()
         seen = {(x, y, elev): None}
         queue = collections.deque([(x, y, elev)])
@@ -357,7 +363,7 @@ class Play:
     def draw(self, radius=None):
         grid, people = self.grid(), self.objects()
         mj = self.map_json()
-        warps = {(w['x'], w['y']): i for i, w in enumerate(mj.get('warp_events', []))}
+        warps = self.live_warps(grid)
         signs = {(s['x'], s['y']) for s in mj.get('bg_events', [])}
         px, py = self.me()[:2]
         w, h = grid[0] - 15, grid[1] - 14
@@ -411,7 +417,8 @@ class Play:
         if ppl:
             out.append('people/objects:\n' + '\n'.join(ppl))
         if mj.get('warp_events'):
-            out.append('doors/warps: ' + '; '.join(f"({w['x']},{w['y']})->{w['dest_map'].replace('MAP_', '')}" for w in mj['warp_events']))
+            live_w = self.live_warps(self.grid())
+            out.append('doors/warps: ' + '; '.join(f"({w['x']},{w['y']})->{w['dest_map'].replace('MAP_', '')}" for w in mj['warp_events'] if (w['x'], w['y']) in live_w))
         if mj.get('bg_events'):
             out.append('signs/hidden: ' + ' '.join(f"({s['x']},{s['y']})" for s in mj['bg_events']))
         if mj.get('connections'):
