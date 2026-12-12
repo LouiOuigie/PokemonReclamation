@@ -1330,6 +1330,11 @@ def main(argv):
                 out = play.command(line)
             except (tbd.ToolError, AssertionError, IndexError, ValueError) as err:
                 out = f'error: {err}'
+            if out and 'went through a warp to' in str(out) and emu.in_overworld():
+                px, py = play.me()[:2]
+                here = play.cell(play.grid(), px, py)
+                if here and here[2] in ARROW_WARP:   # a map edge left us on a gate's door mat
+                    out = f'{out}\n(you stand on a door mat: `goto {px} {py}` goes through it, walking {ARROW_WARP[here[2]]})'
             if out:
                 print('  ' + str(out).replace('\n', '\n  '))
             if re.match(r'error:|.*(cannot be sent out|did not reach|no way found|cannot open the bag|a menu is still open|^no \S+ in the)', str(out).split('\n')[-1]):
