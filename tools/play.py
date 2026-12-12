@@ -19,6 +19,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   ball                 throw the first BALL of the BALLS pocket at a wild POKeMON
   pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
   travel X Y           goto, running from every wild battle on the way
+  lead NAME            put NAME first in the party (from the overworld)
   run                  choose RUN
   grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
                        battles (default 10), at a question, or below HP% (default 35)
@@ -434,7 +435,7 @@ class Play:
             eff = self.effectiveness(mtype, foe['types'])
             score = power * eff * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
             out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
-                        'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] and m != disabled else -1})
+                        'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] and m != disabled and self.moves.get(m) not in ('FUTURE_SIGHT', 'DOOM_DESIRE') else -1})
         return out
 
     def b(self):
@@ -561,7 +562,11 @@ class Play:
                 e.raw('frames 2')
                 e.raw('press A 4 90')
             elif 'use the next' in why:
-                e.raw('press A 4 90')                        # "Use next POKeMON?" YES: opens the party screen
+                e.raw('press A 4 30')                        # "Use next POKeMON?" YES: opens the party screen
+                for _ in range(20):
+                    if not self.battle_screen():
+                        break
+                    e.raw('frames 10')
             elif self.battle_screen() or not self.battle():
                 return '\n'.join(log + ['-> ' + why])
             e.raw('frames 30')
@@ -622,7 +627,8 @@ class Play:
             n = names.index(str(n).upper()) + 1
         else:
             return f'no {n} in the party: ' + ', '.join(names)
-        slot = e.addr('gPartyMenu') + 9
+        moving = e.r8(e.addr('gPartyMenu') + 11) == 8      # PARTY_ACTION_SWITCH: "Move to where?"
+        slot = e.addr('gPartyMenu') + (10 if moving else 9)
         for _ in range(12):
             cur = e.r8(slot)
             if cur == n - 1:
@@ -650,6 +656,47 @@ class Play:
             out.append(r)
             break
         return '\n'.join(out)
+
+    def lead(self, name):
+        """Put a POKeMON first in the party (Start -> POKeMON -> it -> SWITCH -> the first slot)."""
+        e = self.emu
+        party = e.party()
+        names = [str(self.species.get(m['species'], m['species'])) for m in party]
+        if name.upper() not in names:
+            return f'no {name} in the party: ' + ', '.join(names)
+        if names.index(name.upper()) == 0:
+            return f'{name.upper()} is already first'
+        if self.mode() != 'free to move':
+            return 'lead works from the overworld only: ' + self.mode()
+        e.raw('press START 4 30')
+        e.raw(f'w8 {e.addr("sStartMenuCursorPos")} 1')     # POKeMON: the second entry
+        e.raw('press UP 4 10')
+        e.raw('press DOWN 4 10')
+        e.raw('press A 4 90')
+        if e.in_overworld():
+            return 'the party screen did not open (look at a shot)'
+        self.pick(name)                                     # its submenu: SUMMARY, SWITCH, ...
+        for _ in range(4):
+            if e.r8(e.addr('gPartyMenu') + 11) == 8:
+                break
+            e.raw('press DOWN 4 12')
+            e.raw('press A 4 30')
+            if e.r8(e.addr('gPartyMenu') + 11) != 8:
+                e.raw('press B 4 20')
+                self.pick(name)
+                for _ in range(2):
+                    e.raw('press DOWN 4 12')
+                e.raw('press A 4 30')
+        if e.r8(e.addr('gPartyMenu') + 11) != 8:
+            return 'could not choose SWITCH (look at a shot)'
+        self.pick(1)
+        e.raw('frames 60')
+        for _ in range(8):                                  # out of the party screen and the Start menu
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 40')
+        names = [str(self.species.get(m['species'], m['species'])) for m in e.party()]
+        return 'party now: ' + ', '.join(names)
 
     def run(self):
         e = self.emu
@@ -731,6 +778,8 @@ class Play:
             return self.pick(a[0])
         if c == 'travel':
             return self.travel(int(a[0]), int(a[1]))
+        if c == 'lead':
+            return self.lead(a[0])
         if c == 'run':
             return self.run()
         if c == 'grind':
