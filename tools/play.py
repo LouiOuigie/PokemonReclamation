@@ -41,8 +41,8 @@ ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN',     # exit 
               0x6C: 'RIGHT', 0x6D: 'LEFT', 0x6E: 'RIGHT', 0x6F: 'LEFT'}    # side staircases
 STARTMENU_POKEMON, STARTMENU_SAVE = 1, 4
 ICE = {0x23, 0x26, 0x27}
-MB_ICE = 0x23
-TWO_TURN = {'DIG', 'FLY', 'DIVE', 'BOUNCE', 'SOLAR_BEAM', 'SKY_ATTACK', 'SKULL_BASH', 'RAZOR_WIND', 'HYPER_BEAM', 'BLAST_BURN', 'HYDRO_CANNON', 'FRENZY_PLANT'}                             # the sliding kind
+MB_ICE = 0x23                             # the sliding kind
+TWO_TURN = {'DIG', 'FLY', 'DIVE', 'BOUNCE', 'SOLAR_BEAM', 'SKY_ATTACK', 'SKULL_BASH', 'RAZOR_WIND', 'HYPER_BEAM', 'BLAST_BURN', 'HYDRO_CANNON', 'FRENZY_PLANT'}
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
          'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
