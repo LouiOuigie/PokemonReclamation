@@ -638,6 +638,9 @@ class Play:
                     'arrows + A for the move, arrows + A for the target; `b` and a shot show the field')
         for _ in range(60):
             why, log = self.bwait()
+            if why.startswith('a question (use the next'):   # fighting on means NO
+                out += log
+                why, log = self.bwait()
             out += log
             if why != 'menu':
                 out.append('-> ' + why)
