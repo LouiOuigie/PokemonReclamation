@@ -911,6 +911,59 @@ class Play:
         m = e.party()[[str(self.species.get(x['species'], x['species'])) for x in e.party()].index(str(target).upper()) if target and not str(target).isdigit() else int(target or 1) - 1]
         return r + f"\n-> now {self.species.get(m['species'], m['species'])} {m['hp']}/{m['max_hp']}"
 
+    def items_id(self, name):
+        return next(k for k, v in self.items.items() if v == name)
+
+    def hold(self, name, target):
+        """In the field: give a party member an item to hold (bag -> item -> GIVE -> the POKeMON)."""
+        e = self.emu
+        name = name.upper().replace(' ', '_').replace('.', '')
+        pocket, idx = self.find_item(name)
+        if pocket is None:
+            return f'no {name} in the bag (`bag` lists it)'
+        if self.mode() != 'free to move':
+            return 'cannot open the bag now: ' + self.mode()
+        self.start_menu(STARTMENU_BAG)
+        if not self.wait_cb2('CB2_BagMenuRun'):
+            return 'the bag did not open (look at a shot)'
+        state = e.addr('gBagMenuState')
+        for _ in range(4):
+            cur = e.r16(state + 6)
+            if cur == pocket:
+                break
+            e.raw('press RIGHT 4 40' if cur < pocket else 'press LEFT 4 40')
+        for _ in range(40):
+            cur = e.r16(state + 8 + 2 * pocket) + e.r16(state + 14 + 2 * pocket)
+            if cur == idx:
+                break
+            e.raw('press DOWN 4 10' if cur < idx else 'press UP 4 10')
+        e.raw('press A 4 40')                   # the item's menu: USE / GIVE / TOSS / CANCEL, or a shorter one
+        ptr, n = e.r32('sContextMenuItemsPtr'), e.r8('sContextMenuNumItems')
+        actions = list(e.read(ptr, n))
+        if 3 not in actions:                    # ITEMMENUACTION_GIVE
+            e.raw('press B 4 30'); e.raw('press B 4 30'); e.raw('press B 4 60')
+            return f'{name} cannot be given to a POKeMON'
+        for _ in range(actions.index(3)):
+            e.raw('press DOWN 4 12')
+        e.raw('press A 4 60')
+        if not self.wait_cb2('CB2_UpdatePartyMenu', 200):
+            return 'no party screen opened (look at a shot)'
+        r = self.pick(target)
+        want = self.items_id(name)
+        for i in range(8):                      # "was given ... to hold"; or "switch the two items?": YES
+            e.raw('frames 30')
+            if e.party()[self.picked]['item'] == want:
+                break
+            if i == 3:
+                e.raw('press A 4 30')
+        for _ in range(20):                     # the message, the bag, the Start menu
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 30')
+            e.raw('frames 10')
+        m = e.party()[self.picked]
+        return r + f"\n-> {self.species.get(m['species'], m['species'])} holds {self.items.get(m['item'], m['item'])}"
+
     def pick(self, n):
         """On any party screen (using an item, SWITCH, a TM): move the cursor to party member n (a name, or its place on that screen) and press A."""
         e = self.emu
@@ -1140,6 +1193,8 @@ class Play:
             return self.teach(a[0], a[1], a[2] if len(a) > 2 else None)
         if c == 'use':
             return self.use(a[0], a[1] if len(a) > 1 else None, a[2] if len(a) > 2 else None)
+        if c == 'hold':
+            return self.hold(a[0], a[1])
         if c == 'pick':
             return self.pick(a[0])
         if c == 'travel':
