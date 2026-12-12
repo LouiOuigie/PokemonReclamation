@@ -622,6 +622,7 @@ class Play:
 
     def auto(self, which='best', floor=25):
         out = []
+        useless = set()
         if self.battle() and self.emu.r32('gBattleTypeFlags') & 1:
             return ('a double battle: `auto`/`fight` cannot play it. Each turn, for each of your two POKeMON: press A (FIGHT), '
                     'arrows + A for the move, arrows + A for the target; `b` and a shot show the field')
@@ -635,12 +636,19 @@ class Play:
             if me['hp'] * 100 < floor * me['max']:
                 out.append(f"-> stopped: {me['species']} is at {me['hp']}/{me['max']} (below {floor}%); your choice (b shows the battle)")
                 break
-            mv = self.best() if which == 'best' else {'slot': int(which), 'score': 1, 'name': ''}
+            if which == 'best':                 # skip moves this foe has shown it shrugs off (Flash Fire, immunities)
+                info = [m for m in self.move_info(self.battler(0), self.battler(1)) if m['slot'] not in useless]
+                mv = max(info, key=lambda m: m['score']) if info else {'slot': 1, 'score': 0, 'name': ''}
+            else:
+                mv = {'slot': int(which), 'score': 1, 'name': ''}
             if mv['score'] <= 0:
                 out.append('-> stopped: no damaging move with PP left; your choice (b shows the battle)')
                 break
+            foe = self.battler(1)['species']
             r = self.fight(mv['slot'])
             out.append(r)
+            if re.search(r"doesn.t affect|had no effect|FIRE-type moves|ineffective|It failed|absorbed|restored HP using", r) and self.battle() and self.battler(1)['species'] == foe:
+                useless.add(mv['slot'])
             if '-> menu' not in r:
                 break
         return '\n'.join(out)
