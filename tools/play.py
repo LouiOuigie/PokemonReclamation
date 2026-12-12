@@ -37,7 +37,8 @@ from tbd import (MAIN_CALLBACK2, MAP_OFFSET, OBJECT_EVENT_COORDS, OBJECT_EVENT_S
 DIRS = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}
 FACING = {1: 'DOWN', 2: 'UP', 3: 'LEFT', 4: 'RIGHT'}
 LEDGE = {0x38: 'RIGHT', 0x39: 'LEFT', 0x3A: 'UP', 0x3B: 'DOWN'}
-ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN'}
+ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN',     # exit mats
+              0x6C: 'RIGHT', 0x6D: 'LEFT', 0x6E: 'RIGHT', 0x6F: 'LEFT'}    # side staircases
 STARTMENU_POKEMON, STARTMENU_SAVE = 1, 4
 ICE = {0x23, 0x26, 0x27}
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
