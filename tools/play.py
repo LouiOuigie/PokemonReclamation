@@ -738,6 +738,14 @@ def main(argv):
                 out = f'error: {err}'
             if out:
                 print('  ' + str(out).replace('\n', '\n  '))
+        # A save the game is writing must finish in this process: a state stored part-way through a
+        # flash write and loaded by the next call leaves the game stuck on "SAVING..." for good.
+        writing = {emu.addr(f) | 1 for f in ('SaveDialogCB_PrintSavingDontTurnOffPower', 'SaveDialogCB_DoSave',
+                                             'SaveDialogCB_PrintSaveResult')}
+        for _ in range(100):
+            if (emu.r32('sSaveDialogCB') | 1) not in writing or emu.r32('sStartMenuCallback') | 1 != emu.addr('StartCB_Save2') | 1:
+                break
+            emu.raw('frames 10')
         g, n, x, y = emu.player()
         print(f'[{map_name(g, n)} ({x},{y}) facing {play.me()[3]}; {play.mode()}]')
         emu.raw(f"savestate {os.path.join(session_dir(session), 'state.ss')}")
