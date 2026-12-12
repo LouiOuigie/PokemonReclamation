@@ -478,7 +478,7 @@ static void InitStartingPosData(void)
 {
     ClearSavedCursorPos();
     sInPartyMenu = gStorage->boxOption == OPTION_DEPOSIT;
-    sDepositBoxId = 0;
+    sDepositBoxId = StorageGetCurrentBox(); // never a sealed (pre-Theft) box
 }
 
 static void SetMonIconTransparency(void)
