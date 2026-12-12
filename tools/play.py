@@ -300,7 +300,7 @@ class Play:
         for attempt in range(12):
             dirs, exact = self.path(tx, ty)
             if dirs is None:
-                return f'no way found from {self.me()[:2]} to ({tx},{ty}): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles; stairs and ladders are D tiles'
+                return f'no way found from {self.me()[:2]} to ({tx},{ty}): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side'
             start_map = e.player()[:2]
             why = None
             for d in dirs:
