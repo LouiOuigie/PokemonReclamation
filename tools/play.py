@@ -633,9 +633,20 @@ class Play:
     def auto(self, which='best', floor=25):
         out = []
         useless = set()
-        if self.battle() and self.emu.r32('gBattleTypeFlags') & 1:
-            return ('a double battle: `auto`/`fight` cannot play it. Each turn, for each of your two POKeMON: press A (FIGHT), '
-                    'arrows + A for the move, arrows + A for the target; `b` and a shot show the field')
+        e = self.emu
+        for _ in range(60):                     # the battle may still be fading in
+            if self.battle():
+                break
+            e.raw('frames 10')
+        if self.battle() and e.r32('gBattleTypeFlags') & 1:
+            # a double battle: A picks FIGHT, each POKeMON's first move and the first target, and turns the text
+            for _ in range(600):
+                if not self.battle():
+                    break
+                e.raw('press A 4 20')
+                e.raw('frames 10')
+            why, log = self.after_battle([])
+            return 'a double battle, played with each POKeMON\'s FIRST move (put the move you want first, or play it by hand)\n-> ' + why
         for _ in range(60):
             why, log = self.bwait()
             if why.startswith('a question (use the next'):   # fighting on means NO
@@ -910,6 +921,58 @@ class Play:
         e.raw('frames 60')
         m = e.party()[[str(self.species.get(x['species'], x['species'])) for x in e.party()].index(str(target).upper()) if target and not str(target).isdigit() else int(target or 1) - 1]
         return r + f"\n-> now {self.species.get(m['species'], m['species'])} {m['hp']}/{m['max_hp']}"
+
+    def buy(self, name, n=1):
+        """Facing a shop clerk: buy N of an item, and leave the shop."""
+        e = self.emu
+        name, n = name.upper().replace(' ', '_'), int(n)
+        money = tbd.game_state(e)['money']
+        e.raw('press A 4 30')
+        listing = {e.addr(f) | 1 for f in ('CB2_InitBuyMenu', 'CB2_BuyMenu')}
+        for _ in range(20):                     # the greeting, then BUY (the menu opens on it)
+            e.raw('frames 30')
+            if (e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1) in listing:
+                if self.wait_cb2('CB2_BuyMenu', 300):
+                    break
+            e.raw('press A 4 30')
+        else:
+            return 'no shop list opened: stand facing the clerk (`goto` him) and try again'
+        e.raw('frames 30')
+        shop = e.addr('sShopData')
+        ptr = e.r32(shop + 4)
+        stock = []
+        for j in range(40):
+            it = e.r16(ptr + 2 * j)
+            if it == 0 or it == 0xFFFF:
+                break
+            stock.append(str(self.items.get(it, it)))
+        out = []
+        if name not in stock:
+            out.append(f'{name} is not sold here. This shop sells: ' + ', '.join(stock))
+        else:
+            k = stock.index(name)
+            for _ in range(40):
+                cur = e.r16(shop + 0xC) + e.r16(shop + 0xE)
+                if cur == k:
+                    break
+                e.raw('press DOWN 4 12' if cur < k else 'press UP 4 12')
+            e.raw('press A 4 30')
+            e.raw('frames 200')                 # "... How many would you like?" prints slowly, then the quantity box
+            for _ in range(n - 1):
+                e.raw('press UP 4 10')
+            e.raw('press A 4 30')               # "..., and you want N. That will be ... OK?"
+            e.raw('frames 200')
+            e.raw('press A 4 30')               # YES
+            e.raw('frames 120')
+            e.raw('press A 4 60')               # "Here you are!"
+            spent = money - tbd.game_state(e)['money']
+            out.append(f'bought {name}: spent {spent}, money now {money - spent}' if spent else f'nothing bought (not enough money? {money})')
+        for _ in range(20):                     # out of the list, SEE YA, "Please come again"
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 30')
+            e.raw('frames 20')
+        return '\n'.join(out)
 
     def items_id(self, name):
         return next(k for k, v in self.items.items() if v == name)
@@ -1193,6 +1256,8 @@ class Play:
             return self.teach(a[0], a[1], a[2] if len(a) > 2 else None)
         if c == 'use':
             return self.use(a[0], a[1] if len(a) > 1 else None, a[2] if len(a) > 2 else None)
+        if c == 'buy':
+            return self.buy(a[0], a[1] if len(a) > 1 else 1)
         if c == 'hold':
             return self.hold(a[0], a[1])
         if c == 'pick':
