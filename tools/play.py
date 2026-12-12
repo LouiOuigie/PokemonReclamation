@@ -888,10 +888,13 @@ class Play:
                 e.raw('press A 4 40')
             why, log = self.bwait()
             return '\n'.join([r] + log + ['-> ' + why])
-        for _ in range(10):                     # the message, then out of the bag and the Start menu
+        for _ in range(30):                     # the message (a FULL RESTORE's is two), then out of the bag and the Start menu
             if e.in_overworld() and not self.scripted():
                 break
             e.raw('press B 4 40')
+            e.raw('frames 20')
+        else:
+            return r + '\n-> the item was used, but a menu is still open: press B until it closes (look at a shot)'
         e.raw('frames 60')
         m = e.party()[[str(self.species.get(x['species'], x['species'])) for x in e.party()].index(str(target).upper()) if target and not str(target).isdigit() else int(target or 1) - 1]
         return r + f"\n-> now {self.species.get(m['species'], m['species'])} {m['hp']}/{m['max_hp']}"
@@ -1165,7 +1168,7 @@ def main(argv):
                 out = f'error: {err}'
             if out:
                 print('  ' + str(out).replace('\n', '\n  '))
-            if re.match(r'error:|.*(cannot be sent out|did not reach|no way found|^no \S+ in the)', str(out).split('\n')[-1]):
+            if re.match(r'error:|.*(cannot be sent out|did not reach|no way found|cannot open the bag|a menu is still open|^no \S+ in the)', str(out).split('\n')[-1]):
                 print('  (that failed: the rest of this call is skipped)')
                 break
         # A save the game is writing must finish in this process: a state stored part-way through a
