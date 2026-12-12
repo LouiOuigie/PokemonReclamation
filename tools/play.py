@@ -20,6 +20,8 @@ Added for play, reading the game's memory instead of screenshots where that is q
   pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
   travel X Y           goto, running from every wild battle on the way
   lead NAME            put NAME first in the party (from the overworld)
+  slide DIR            one step; on ice (=) ride the slide to its end and say where you stopped
+  save                 save the game (Start -> SAVE -> YES), waiting until it is written
   run                  choose RUN
   grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
                        battles (default 10), at a question, or below HP% (default 35)
@@ -36,6 +38,8 @@ DIRS = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}
 FACING = {1: 'DOWN', 2: 'UP', 3: 'LEFT', 4: 'RIGHT'}
 LEDGE = {0x38: 'RIGHT', 0x39: 'LEFT', 0x3A: 'UP', 0x3B: 'DOWN'}
 ARROW_WARP = {0x62: 'RIGHT', 0x63: 'LEFT', 0x64: 'UP', 0x65: 'DOWN'}
+STARTMENU_POKEMON, STARTMENU_SAVE = 1, 4
+ICE = {0x23, 0x26, 0x27}
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
          'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
@@ -349,6 +353,8 @@ class Play:
                     ch = {'RIGHT': '>', 'LEFT': '<', 'UP': '^', 'DOWN': 'v'}[LEDGE[c[2]]]
                 elif c[2] in WATER:
                     ch = '~'
+                elif c[2] in ICE:
+                    ch = '='
                 elif c[0]:
                     ch = '#'
                 else:
@@ -364,7 +370,7 @@ class Play:
         mj = self.map_json()
         out = [f'{map_name(g, n)} ({x},{y}) facing {facing}{" SURFING" if surfing else ""}; {self.mode()}',
                self.draw(None if whole else (14, 9)),
-               'legend: @ you  . floor  , tall grass  # solid  ~ water  N person/object  D door/warp  S sign  v<>^ ledge  + map edge you can cross']
+               'legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  v<>^ ledge  + map edge you can cross']
         live = {lid: pos for pos, lid in self.objects().items()}
         ppl = []
         for i, o in enumerate(mj.get('object_events', []), 1):
@@ -686,25 +692,19 @@ class Play:
             return f'{name.upper()} is already first'
         if self.mode() != 'free to move':
             return 'lead works from the overworld only: ' + self.mode()
-        e.raw('press START 4 30')
-        e.raw(f'w8 {e.addr("sStartMenuCursorPos")} 1')     # POKeMON: the second entry
-        e.raw('press UP 4 10')
-        e.raw('press DOWN 4 10')
-        e.raw('press A 4 90')
+        self.start_menu(STARTMENU_POKEMON)
         if e.in_overworld():
             return 'the party screen did not open (look at a shot)'
-        self.pick(name)                                     # its submenu: SUMMARY, SWITCH, ...
-        for _ in range(4):
-            if e.r8(e.addr('gPartyMenu') + 11) == 8:
-                break
+        self.pick(name)                                     # its submenu: SUMMARY, field moves, SWITCH, ITEM, CANCEL
+        e.raw('frames 20')
+        internal = e.r32('sPartyMenuInternal')
+        actions = list(e.read(internal + 15, 9))
+        if 1 not in actions[:actions[8]]:                   # CURSOR_OPTION_SWITCH
+            e.raw('press B 4 30')
+            return 'its menu has no SWITCH (look at a shot)'
+        for _ in range(actions.index(1)):
             e.raw('press DOWN 4 12')
-            e.raw('press A 4 30')
-            if e.r8(e.addr('gPartyMenu') + 11) != 8:
-                e.raw('press B 4 20')
-                self.pick(name)
-                for _ in range(2):
-                    e.raw('press DOWN 4 12')
-                e.raw('press A 4 30')
+        e.raw('press A 4 30')
         if e.r8(e.addr('gPartyMenu') + 11) != 8:
             return 'could not choose SWITCH (look at a shot)'
         self.pick(1)
@@ -715,6 +715,73 @@ class Play:
             e.raw('press B 4 40')
         names = [str(self.species.get(m['species'], m['species'])) for m in e.party()]
         return 'party now: ' + ', '.join(names)
+
+    def slide(self, d):
+        """One step in direction d; on ice, ride the slide to its end. Prints where you stop."""
+        e = self.emu
+        d = d.upper()
+        if self.mode() != 'free to move':
+            return 'cannot move now: ' + self.mode()
+        g0 = e.player()[:2]
+        x0, y0 = self.me()[:2]
+        e.raw(f'hold {d}')                      # held until the step starts (a tap only turns you)
+        for _ in range(24):
+            e.raw('frames 1')
+            if self.me()[:2] != (x0, y0) or e.player()[:2] != g0:
+                break
+        e.raw(f'release {d}')
+        last, still = None, 0
+        for _ in range(120):
+            e.raw('frames 4')
+            pos = e.player()
+            if pos == last and not self.scripted():
+                still += 1
+                if still >= 4:
+                    break
+            else:
+                still = 0
+            last = pos
+        e.raw('frames 10')
+        if self.battle():
+            return 'a battle started (b shows it)'
+        g, n, x, y = e.player()
+        if (g, n) != g0:
+            return f'went through to {map_name(g, n)} ({x},{y})'
+        return f'from ({x0},{y0}) slid {d} to ({x},{y})' + ('' if (x, y) != (x0, y0) else ' (did not move: blocked)')
+
+    def start_menu(self, option):
+        """Open the Start menu and choose an entry (STARTMENU_*), from wherever its cursor was left."""
+        e = self.emu
+        e.raw('press START 4 30')
+        order = list(e.read('sStartMenuOrder', e.r8('sNumStartMenuItems')))
+        want = order.index(option)
+        for _ in range(8):
+            cur = e.r8('sStartMenuCursorPos')
+            if cur == want:
+                break
+            e.raw('press DOWN 4 10' if want > cur else 'press UP 4 10')
+        e.raw('press A 4 90')
+
+    def save(self):
+        """Start -> SAVE -> YES (-> YES to overwrite), and wait for it to finish."""
+        e = self.emu
+        if self.mode() != 'free to move':
+            return 'save from the overworld only: ' + self.mode()
+        self.start_menu(STARTMENU_SAVE)
+        for _ in range(12):
+            e.raw('press A 4 50')
+            if e.addr('SaveDialogCB_DoSave') | 1 == e.r32('sSaveDialogCB') | 1:
+                break
+        for _ in range(100):
+            if e.r32('sSaveDialogCB') | 1 == e.addr('SaveDialogCB_ReturnSuccess') | 1 or e.in_overworld() and not self.scripted():
+                break
+            e.raw('frames 10')
+        e.raw('frames 60')
+        for _ in range(4):
+            if not self.scripted():
+                break
+            e.raw('press B 4 20')
+        return 'saved' if 'saved' in self.field_text() or not self.scripted() else 'the save did not finish (look at a shot)'
 
     def run(self):
         e = self.emu
@@ -798,6 +865,10 @@ class Play:
             return self.travel(int(a[0]), int(a[1]))
         if c == 'lead':
             return self.lead(a[0])
+        if c == 'slide':
+            return self.slide(a[0])
+        if c == 'save':
+            return self.save()
         if c == 'run':
             return self.run()
         if c == 'grind':
