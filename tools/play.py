@@ -575,9 +575,13 @@ class Play:
             if e.r32('gBattlerControllerFuncs') in self.move_menu:
                 break
             e.raw('frames 5')
-        e.raw(f'w8 {e.addr("gMoveSelectionCursor")} {slot - 1}')
-        e.raw('frames 2')
-        e.raw('press A 4 30')
+        e.raw('frames 10')                      # the move menu sets its cursor as it opens: write after that
+        for _ in range(3):                      # an A pressed while the menu is still drawing is lost
+            e.raw(f'w8 {e.addr("gMoveSelectionCursor")} {slot - 1}')
+            e.raw('frames 2')
+            e.raw('press A 4 30')
+            if e.r32('gBattlerControllerFuncs') not in self.move_menu:
+                break
         why, log = self.bwait()
         me, foe = self.battler(0), self.battler(1)
         tail = f"-> {why}" + (f"; you {me['species']} {me['hp']}/{me['max']} {me['status']}, foe {foe['species']} lv{foe['level']} {foe['hp']}/{foe['max']} {foe['status']}" if why == 'menu' else '')
