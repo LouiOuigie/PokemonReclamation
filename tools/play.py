@@ -981,8 +981,12 @@ class Play:
         choice = choice.upper().replace(' ', '_')
         if choice == 'NO':
             e.raw('press B 4 60')               # NO: "Stop learning X?"
-            e.raw('frames 60')
-            e.raw('press A 4 60')               # YES
+            for _ in range(5):                  # YES, once its box is up ("X did not learn Y.")
+                e.raw('frames 60')
+                e.raw('press A 4 30')
+                e.raw('frames 30')
+                if 'did not learn' in self.battle_text() or 'Stop learning' not in self.battle_text():
+                    break
         else:
             who = [m for m in e.party() if choice in [str(self.moves.get(v, v)) for v in m['moves']]]
             if not who:
