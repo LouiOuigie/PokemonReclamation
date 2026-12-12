@@ -572,7 +572,7 @@ class Play:
                 last = t
                 if 'make room' in t or 'Delete' in t:
                     return 'a new move, and four known: press A to pick one to forget, or B then A to give the new move up', log
-                if 'Use next' in t or 'switch POK' in t:
+                if 'Use next' in t or 'switch POK' in t or 'change POK' in t:
                     return 'a question (use the next POKeMON / switch?): press A for YES or B for NO', log
             if f != lastf:
                 lastf, still = f, e.frame()
@@ -587,6 +587,9 @@ class Play:
         e = self.emu
         idle = 0
         for _ in range(400):
+            if self.battle():                   # it was the fade INTO a battle, not out of one
+                why, more = self.bwait()
+                return why, log + more
             if e.in_overworld():
                 e.raw('frames 30')
                 return 'battle over' + ('; a script is running (use text): ' + self.field_text()[:150] if self.scripted() else ''), log
@@ -653,6 +656,9 @@ class Play:
             if re.search(r"doesn.t affect|had no effect|FIRE-type moves|ineffective|It failed|absorbed|restored HP using", r) and self.battle() and self.battler(1)['species'] == foe:
                 useless.add(mv['slot'])
             if '-> menu' not in r:
+                break
+            if self.battler(1)['species'] != foe:   # a new foe: the best move may have changed
+                out.append(f"-> stopped: the foe sent out {self.battler(1)['species']}; your choice (b shows the battle)")
                 break
         return '\n'.join(out)
 
@@ -1159,6 +1165,9 @@ def main(argv):
                 out = f'error: {err}'
             if out:
                 print('  ' + str(out).replace('\n', '\n  '))
+            if re.match(r'error:|.*(cannot be sent out|did not reach|no way found|^no \S+ in the)', str(out).split('\n')[-1]):
+                print('  (that failed: the rest of this call is skipped)')
+                break
         # A save the game is writing must finish in this process: a state stored part-way through a
         # flash write and loaded by the next call leaves the game stuck on "SAVING..." for good.
         writing = {emu.addr(f) | 1 for f in ('SaveDialogCB_PrintSavingDontTurnOffPower', 'SaveDialogCB_DoSave',
