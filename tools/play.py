@@ -980,7 +980,12 @@ class Play:
         e.raw('frames 60')                      # the question finishes printing and the YES/NO box opens
         choice = choice.upper().replace(' ', '_')
         if choice == 'NO':
-            e.raw('press B 4 60')               # NO: "Stop learning X?"
+            for _ in range(12):                 # NO (B, also backs out of the move list) until "Stop learning X?"
+                e.raw('press B 4 60')           # pressing A before then would answer YES to "Delete a move?"
+                if 'Stop learning' in self.battle_text():
+                    break
+            else:
+                return 'did not reach "Stop learning?" (look at a shot)'
             for _ in range(5):                  # YES, once its box is up ("X did not learn Y.")
                 e.raw('frames 60')
                 e.raw('press A 4 30')
