@@ -426,6 +426,8 @@ class Play:
                     ch = 'D'
                 elif (x, y) in signs:
                     ch = 'S'
+                elif c is not None and c[2] == 0x83:                      # MB_PC: face it and press A
+                    ch = 'P'
                 elif c is None or not (0 <= x < w and 0 <= y < h):
                     ch = ' ' if c is None or c[0] else '+'       # + : open ground past the map's edge (a connection)
                 elif c[2] in LEDGE:
@@ -449,7 +451,7 @@ class Play:
         mj = self.map_json()
         out = [f'{map_name(g, n)} ({x},{y}) facing {facing}{" SURFING" if surfing else ""}; {self.mode()}',
                self.draw(None if whole else (14, 9)),
-               'legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  v<>^ ledge  + map edge you can cross']
+               'legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross']
         live = {lid: pos for pos, lid in self.objects().items()}
         ppl = []
         for i, o in enumerate(mj.get('object_events', []), 1):
