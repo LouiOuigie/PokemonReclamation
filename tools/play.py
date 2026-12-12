@@ -20,6 +20,8 @@ Added for play, reading the game's memory instead of screenshots where that is q
   ball [KIND]          throw a ball at a wild POKeMON: POKE_BALL, or GREAT, ULTRA_BALL, ...
   use ITEM [WHO]       use a bag item, in battle or the field, on party member WHO (name or place)
   teach TM WHO [MOVE]  teach a TM/HM from the TM CASE to WHO, forgetting MOVE if it knows four
+  hold ITEM WHO        give WHO an item to hold (taken first from whoever holds it)
+  take WHO             take back the item WHO holds
   pick N               on a party screen (item use, SWITCH, TM): cursor to party member N, then A
   travel X Y           goto, running from every wild battle on the way
   lead NAME            put NAME first in the party (from the overworld)
@@ -1017,10 +1019,17 @@ class Play:
         e = self.emu
         name = name.upper().replace(' ', '_').replace('.', '')
         pocket, idx = self.find_item(name)
+        took = ''
         if pocket is None:
-            return f'no {name} in the bag (`bag` lists it)'
+            holders = [m for m in e.party() if self.items.get(m['item']) == name]
+            if not holders:
+                return f'no {name} in the bag (`bag` lists it)'
+            took = self.take(str(self.species.get(holders[0]['species'], holders[0]['species']))) + '\n'
+            pocket, idx = self.find_item(name)
+            if pocket is None:
+                return took + f'could not take {name} back (look at a shot)'
         if self.mode() != 'free to move':
-            return 'cannot open the bag now: ' + self.mode()
+            return took + 'cannot open the bag now: ' + self.mode()
         self.start_menu(STARTMENU_BAG)
         if not self.wait_cb2('CB2_BagMenuRun'):
             return 'the bag did not open (look at a shot)'
@@ -1060,7 +1069,45 @@ class Play:
             e.raw('press B 4 30')
             e.raw('frames 10')
         m = e.party()[self.picked]
-        return r + f"\n-> {self.species.get(m['species'], m['species'])} holds {self.items.get(m['item'], m['item'])}"
+        return took + r + f"\n-> {self.species.get(m['species'], m['species'])} holds {self.items.get(m['item'], m['item'])}"
+
+    def take(self, name):
+        """In the field: take a party member's held item back into the bag (Start -> POKeMON -> it -> ITEM -> TAKE)."""
+        e = self.emu
+        names = [str(self.species.get(m['species'], m['species'])) for m in e.party()]
+        if name.upper() not in names:
+            return f'no {name} in the party: ' + ', '.join(names)
+        k = names.index(name.upper())
+        item = e.party()[k]['item']
+        if not item:
+            return f'{name.upper()} holds nothing'
+        if self.mode() != 'free to move':
+            return 'take works from the overworld only: ' + self.mode()
+        self.start_menu(STARTMENU_POKEMON)
+        if e.in_overworld():
+            return 'the party screen did not open (look at a shot)'
+        self.pick(k + 1)                                    # its submenu: SUMMARY, field moves, SWITCH, ITEM, CANCEL
+        for opt in (3, 5):                                  # CURSOR_OPTION_ITEM, then CURSOR_OPTION_TAKE_ITEM
+            e.raw('frames 20')
+            internal = e.r32('sPartyMenuInternal')
+            actions = list(e.read(internal + 15, 9))
+            if opt not in actions[:actions[8]]:
+                e.raw('press B 4 30')
+                return 'its menu has no ' + ('ITEM' if opt == 3 else 'TAKE') + ' (look at a shot)'
+            for _ in range(actions.index(opt)):
+                e.raw('press DOWN 4 12')
+            e.raw('press A 4 30')
+        for _ in range(10):                                 # "Received X from Y.", then out of the menus
+            e.raw('frames 30')
+            if not e.party()[k]['item']:
+                break
+        for _ in range(12):
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 40')
+        if e.party()[k]['item']:
+            return f'{name.upper()} still holds {self.items.get(item, item)} (look at a shot)'
+        return f'took {self.items.get(item, item)} from {name.upper()} into the bag'
 
     def pick(self, n):
         """On any party screen (using an item, SWITCH, a TM): move the cursor to party member n (a name, or its place on that screen) and press A."""
@@ -1297,6 +1344,8 @@ class Play:
             return self.buy(a[0], a[1] if len(a) > 1 else 1)
         if c == 'hold':
             return self.hold(a[0], a[1])
+        if c == 'take':
+            return self.take(a[0])
         if c == 'pick':
             return self.pick(a[0])
         if c == 'travel':
