@@ -635,7 +635,7 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     FlagSet(FLAG_HIDE_CIANWOOD_GYM_BOULDER);
     FlagSet(FLAG_GOT_TM01_FROM_CHUCK);
     AddBagItem(ITEM_TM01, 1);
-    FlagSet(FLAG_GOT_HM02);
+    FlagSet(FLAG_GOT_HM02_FROM_CHUCKS_WIFE);
     AddBagItem(ITEM_HM02, 1);
     AddBagItem(ITEM_HYPER_POTION, 5);
     AddBagItem(ITEM_FULL_HEAL, 3);

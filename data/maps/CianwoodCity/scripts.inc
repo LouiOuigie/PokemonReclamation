@@ -33,10 +33,11 @@ CianwoodCity_EventScript_SeerSign::
 	msgbox CianwoodCity_Text_SeerSign, MSGBOX_SIGN
 	end
 
+@ Her own flag: a player who was given FLY in KANTO (FLAG_GOT_HM02) lost it in the Theft.
 CianwoodCity_EventScript_ChucksWife::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_HM02, CianwoodCity_EventScript_ChucksWifeGotFly
+	goto_if_set FLAG_GOT_HM02_FROM_CHUCKS_WIFE, CianwoodCity_EventScript_ChucksWifeGotFly
 	msgbox CianwoodCity_Text_EasierToFly
 	goto_if_set FLAG_JOHTO_BADGE05_GET, CianwoodCity_EventScript_ChucksWifeBeatChuck
 	msgbox CianwoodCity_Text_BeatChuck
@@ -48,7 +49,7 @@ CianwoodCity_EventScript_ChucksWifeBeatChuck::
 	checkitemspace ITEM_HM02
 	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
 	giveitem ITEM_HM02
-	setflag FLAG_GOT_HM02
+	setflag FLAG_GOT_HM02_FROM_CHUCKS_WIFE
 	msgbox CianwoodCity_Text_FlySpeech
 CianwoodCity_EventScript_ChucksWifeGotFly::
 	msgbox CianwoodCity_Text_Chubby
