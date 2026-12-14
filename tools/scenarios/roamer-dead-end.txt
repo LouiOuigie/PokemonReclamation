@@ -1,0 +1,39 @@
+# The roaming beasts must not hang the game on a map change (issues #71 and #73). On every map change
+# each beast runs to a route next to its own, but never to the map the player was on two changes ago.
+# Routes 39, 43 and 46 each have one neighbour; with a beast there and the player two maps past that
+# neighbour, the old code drew again for ever: the game stopped dead in the middle of the crossing.
+# A playtest froze three times surfing from New Bark Town into Route 27 after walking in from Route 29
+# (a beast on Route 46, whose one neighbour is Route 29), and once around Route 38 (a beast on Route 39).
+# Any build after the fix, from a start past the Burned Tower with a SURF user (here `victoryroad`):
+# tools/tbd.py emu run playtest --script tools/scenarios/roamer-dead-end.txt --no-save
+# Expect: the beasts are loosed (sRoamerMap is not 0), both are put on Route 46 (0x2C05), and the walk
+# east goes through to Route27 (0,6), with the beasts moved on to Route 29 (0x2C00). Before the fix the
+# walk ends at 'Route27 (26,8)': the map has changed but the player never arrives, and no key works.
+frames 300
+setflag FLAG_CHEAT_REPEL
+clearflag FLAG_RELEASED_THE_BEASTS
+warp BurnedTower_B1F 10 9
+frames 40
+walk up 3
+frames 1200
+r16 sRoamerMap
+warp NewBarkTown 2 8
+frames 40
+walk left 3
+frames 40
+walk right 3
+frames 40
+state
+walk right 19
+walk right 1
+press A 4 90
+mash A 6 60
+frames 300
+state
+w16 sRoamerMap 0x2C05
+w16 sRoamerMap+2 0x2C05
+read sLocationHistory 6
+walk right 8
+frames 60
+state
+r16 sRoamerMap
