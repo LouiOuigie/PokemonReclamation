@@ -1,0 +1,90 @@
+# The VS SEEKER in a cave (Mt. Mortar): the aide in Goldenrod gives it, 108 steps charge it, GORO battles again.
+# tools/tbd.py build-playtest mtmortar, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/cave-vs-seeker.txt --no-save --sheet
+# Expect: GORO with a "!!" over his head, his battle again, money 3720. A trainer says yes 7 times in
+# 10 at random: if he says no after another build, change the 'frames 23' line.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+flag FLAG_GOT_VS_SEEKER
+warp GoldenrodCity 15 31
+frames 60
+walk up 1
+frames 90
+walk up 3
+walk left 1
+press UP
+press A 4 40
+mash A 18 40
+mash B 30 50
+flag FLAG_GOT_VS_SEEKER
+setflag TRAINER_BLACK_BELT_GORO
+warp MtMortar_1F_Outside 5 24
+frames 30
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+walk left 3
+walk down 2
+shot
+frames 23
+press START 4 40
+shot
+press DOWN 4 20
+press DOWN 4 20
+press A 4 120
+shot
+press RIGHT 4 60
+shot
+press DOWN 4 20
+press DOWN 4 20
+press DOWN 4 20
+press A 4 40
+press A 4 150
+shot
+frames 100
+shot
+frames 200
+shot
+mash B 4 40
+walk right 2
+press A 4 60
+shot
+win 30000 move 4
+frames 200
+shot
+mash B 20 40
+state

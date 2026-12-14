@@ -1,0 +1,105 @@
+# Mt. Mortar part 1: the left mouth, KIYO's followers in the front caves, HANK and the boulder, KIYO.
+# tools/tbd.py build-playtest mtmortar, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/mt-mortar.txt --no-save --sheet --video
+# Expect: in from Route 42 by the left mouth; HANK asks for three, then one, then battles and pushes
+# the boulder to (23,43); the way in is open at (21,43), also after leaving and coming back; KIYO's
+# flag, TYROGUE level 25 in the party; out by the right mouth onto Route 42 (46,8).
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+state
+shot
+walk up 2
+frames 120
+shot
+state
+# the boulder, then HANK with nobody beaten: three to go
+warp MtMortar_1F_Inside 21 44
+frames 60
+press UP 4 20
+press A 4 60
+shot
+mash B 6 40
+walk left 1
+press UP 4 20
+press A 4 60
+mash A 4 60
+shot
+mash B 10 40
+# GORO sees the player cross in front of him
+warp MtMortar_1F_Outside 5 28
+frames 30
+walk up 2
+win 30000 move 2
+mash B 20 40
+flag TRAINER_BLACK_BELT_GORO
+shot
+setflag TRAINER_BLACK_BELT_DAIKI
+warp MtMortar_1F_Inside 20 44
+frames 60
+press UP 4 20
+press A 4 60
+mash A 4 60
+shot
+mash B 10 40
+setflag TRAINER_CRUSH_GIRL_MIKA
+press A 4 60
+win 30000 move 2
+clip
+frames 120
+shot
+mash A 4 40
+frames 60
+shot
+frames 120
+shot
+mash B 10 40
+shot
+clip end
+flag FLAG_MOVED_MT_MORTAR_BOULDER
+walk right 1
+walk up 1
+walk right 1
+state
+shot
+# out and back: the boulder stays aside
+warp MtMortar_1F_Outside 11 22
+frames 30
+walk up 1
+frames 90
+state
+warp MtMortar_1F_Inside 21 44
+frames 60
+shot
+walk up 1
+walk right 1
+walk up 1
+state
+# KIYO
+warp MtMortar_1F_Inside 25 26
+frames 60
+press UP 4 20
+press A 4 60
+shot
+win 30000 move 2
+frames 90
+shot
+mash A 12 60
+shot
+mash B 20 40
+flag TRAINER_KARATE_KING_KIYO
+flag FLAG_GOT_TYROGUE_FROM_KIYO
+state
+press UP 4 20
+press A 4 60
+shot
+mash B 16 50
+# out by the right mouth
+warp MtMortar_1F_Outside 37 32
+frames 60
+walk down 1
+press DOWN 16 120
+frames 60
+shot
+state

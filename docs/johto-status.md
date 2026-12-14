@@ -2,7 +2,7 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
-**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order, a scrolling list of seven at a time (the project owner's choice over a three-column grid, 2026-12-07) under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Route 40, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Route 27, Victory Rd, Johto League, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
+**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order, a scrolling list of seven at a time (the project owner's choice over a three-column grid, 2026-12-07) under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Mt. Mortar, Route 40, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Route 27, Victory Rd, Johto League, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
 
 **Debug shortcut:** press R in the overworld to toggle the REPEL cheat. A success sound means on; a failure sound means off. The same setting appears under Start → Cheats. `tools/scenarios/repel-shortcut.txt` checks the toggle and menu.
 
@@ -237,7 +237,7 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - Check it with `tools/scenarios/mahogany.txt`. Debug start `route42` (`roms/pokefirered-debug-route42.gba`): Jasmine beaten, HM01, at Ecruteak's east edge, team at 41-44 (TYPHLOSION cuts, POLIWRATH surfs), ¥5000.
 
 **Closed or placeholder:**
-- Mt. Mortar is not built: its three mouths on Route 42 are shut rock mounds. Its outside passage doesn't join Route 42's halves (they are joined by Surf), so it waits with the rest of the mountain.
+- Mt. Mortar's middle mouth is a shut rock mound until the mountain's second part is built. The left and right mouths are open (next section).
 - Mahogany's Gym is blocked by the Fisher until the Hideout is cleared, as in Crystal (built in the next round, above).
 - The RAGECANDYBAR man has no candy ("the new batch isn't ready"): FireRed has no RAGECANDYBAR item. The fishing guru doesn't measure MAGIKARP yet.
 - Music: Mahogany uses Cherrygrove's theme, the routes and the Lake Route 36's (Crystal's Mahogany and Lake of Rage themes are not converted).
@@ -245,6 +245,19 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - Route 42's Apricorn trees are left out (FireRed has no Apricorns).
 - Lance uses FireRed's Lance sprite, with walking frames added (see the hideout).
 - The RED SCALE does nothing (Mr. Pokémon trades it for the EXP. SHARE in Crystal; here PROF. ELM's aide gives that after FALKNER).
+
+## Mt. Mortar, part 1: the KARATE KING's followers (built 2026-12-14)
+
+**Side story (the project owner's idea, for issue #69; plan and part 2: `docs/mt-mortar-plan.md`):** KIYO trains inside Mt. Mortar and his followers train around him. The teams, places and lines are the agent's.
+- 1F outside and 1F inside, Crystal's cell for cell (`tools/tbd.py gen mt_mortar`, `tools/gen/mtmortar.py`), with Route 42's left and right mouths. They are joined on foot, so Mahogany can be reached without SURF, as in Crystal.
+- HANK stands at Crystal's STRENGTH boulder. Once GORO, DAIKI and MIKA are beaten he battles, then pushes the boulder aside for good (HM04 is only in Olivine). Crystal's MILLER and MARKUS keep their places and lines. Teams 29-30 in front, 32-35 in the hall.
+- KIYO (HITMONLEE 36, HITMONCHAN 36, MACHAMP 38) stands in the hall, not in B1F behind the waterfall as in Crystal, and gives TYROGUE at level 25 (Crystal: 10).
+- Everyone but HANK and KIYO is a VS Seeker rematch; the VS Seeker now works in every cave, not only in towns and on routes.
+- Crystal's six item balls there and the hidden HYPER POTION; wild POKéMON at Crystal's +14 (27-30), fishing capped at 33 outside.
+- `tools/tbd.py lint` now also reports a trainer standing on, or walking onto, the only cell to a dead end with someone or something in it: RENA first stood on the one cell to the whole hall.
+- Debug start `mtmortar` (picker: MT.MORTAR): MORTY beaten, outside the left mouth. Checks: `tools/scenarios/mt-mortar.txt`, `mt-mortar-followers.txt`, `cave-vs-seeker.txt`.
+
+**Closed or placeholder:** the middle mouth, the lake, the waterfall, 2F and B1F (no player can reach their doors and ladders on 1F). FireRed has no SUPER NERD sprite, so MARKUS uses the SCIENTIST's, as FireRed's own SUPER NERDs do. The music is Union Cave's.
 
 ## Routes 40 and 41, Cianwood City and Chuck's Gym (built 2026-12-05)
 

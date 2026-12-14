@@ -1,0 +1,172 @@
+# Mt. Mortar part 1: every follower sees the player, battles and is marked beaten; then the walk from
+# the boulder to KIYO over the ledges and back, with everyone in place. (The VS SEEKER: cave-vs-seeker.txt.)
+# tools/tbd.py build-playtest mtmortar, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/mt-mortar-followers.txt --no-save --sheet
+# Expect: each TRAINER_ flag and the hidden item's True; (25,26) and then (22,42) at the two 'state' lines of the walk.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+setflag TRAINER_BLACK_BELT_HANK
+setflag FLAG_MOVED_MT_MORTAR_BOULDER
+warp MtMortar_1F_Outside 9 16
+frames 30
+walk right 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_BLACK_BELT_DAIKI
+warp MtMortar_1F_Outside 32 14
+frames 30
+walk up 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_CRUSH_GIRL_MIKA
+warp MtMortar_1F_Inside 30 42
+frames 30
+walk down 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_POKEMANIAC_MILLER
+warp MtMortar_1F_Inside 24 38
+frames 30
+walk up 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_CRUSH_GIRL_RENA
+warp MtMortar_1F_Inside 10 28
+frames 30
+walk right 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_HIKER_DENZO
+warp MtMortar_1F_Inside 17 32
+frames 30
+walk left 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_BLACK_BELT_TAKEO
+warp MtMortar_1F_Inside 16 20
+frames 30
+walk up 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_COOLTRAINER_SHIN
+warp MtMortar_1F_Inside 24 23
+frames 30
+walk right 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_COOLTRAINER_AYA
+warp MtMortar_1F_Inside 32 17
+frames 30
+walk down 1
+frames 100
+shot
+win 30000 move 2
+frames 60
+mash B 40 40
+flag TRAINER_CRUSH_GIRL_TOMOE
+warp MtMortar_1F_Inside 27 29
+frames 30
+walk down 1
+frames 100
+shot
+win 30000 move 4
+frames 60
+mash B 40 40
+flag TRAINER_BLACK_BELT_BENKEI
+warp MtMortar_1F_Inside 24 29
+frames 30
+press UP 4 20
+press A 4 40
+frames 100
+shot
+win 30000 move 4
+frames 60
+mash B 40 40
+flag TRAINER_SUPER_NERD_MARKUS
+warp MtMortar_1F_Inside 22 42
+frames 30
+walk right 3
+walk up 4
+walk left 1
+walk up 1
+walk left 3
+walk up 1
+walk left 1
+walk up 3
+walk left 1
+walk up 1
+walk left 5
+walk up 5
+walk right 1
+walk up 2
+walk right 7
+walk up 1
+walk right 1
+walk up 1
+walk right 7
+walk down 1
+walk down 1
+walk down 4
+walk down 1
+walk left 2
+walk up 2
+walk left 3
+walk up 4
+state
+walk right 1
+walk down 2
+walk right 2
+walk down 4
+walk left 1
+walk down 1
+walk left 3
+walk down 1
+walk down 1
+walk down 2
+walk right 1
+walk down 3
+walk left 1
+walk down 1
+walk left 2
+state
+warp MtMortar_1F_Outside 5 28
+frames 30
+walk up 2
+win 30000 move 4
+mash B 40 40
+flag TRAINER_BLACK_BELT_GORO
+# the hidden HYPER POTION in the rock at (25,22)
+warp MtMortar_1F_Outside 27 22
+frames 30
+walk left 1
+press LEFT 4 20
+press A 4 60
+shot
+mash B 8 40
+flag FLAG_HIDDEN_ITEM_MT_MORTAR_HYPER_POTION

@@ -58,7 +58,7 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
-(summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, route40, olivinegym,
+(summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, olivinegym,
 route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain ->
 roms/pokefirered-debug-NAME.gba).
 """
@@ -92,7 +92,7 @@ ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
-                ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
+                ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
                 ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain')]
 
@@ -848,6 +848,7 @@ LINT_INTENDED = [
     ('VictoryRoad_Johto', r'from warp 6 no other exit', "Crystal's layout: the top level's east pocket is entered over a one-way ledge and left by this ladder"),
     ('VictoryRoad_Johto', r'at \(4, 29\) cannot be reached', "Crystal's layout: TM26 is reached by falling through the pit on the top level"),
     ('Route45', r'from left edge \(MAP_ROUTE46\) no other exit', "Crystal's layout: the mountain road is one-way, down the ledges; from Route 46 only Route 45's foot is reached"),
+    ('MtMortar_1F_Outside', r'from warp [45] no other exit', "Crystal's layout: the two upper rooms (DAIKI, MIKA) are dead ends, entered and left by one ladder"),
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
     ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
@@ -1095,6 +1096,15 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
                 if lost:
                     problems.append(f'{what} at {p} is a trainer who {how} on {q}, the only way from {lost[0][0]} '
                                     f'to {lost[0][1]}: after the battle the way is shut')
+                    break
+                # The same for what lies in a dead end (Mt. Mortar's RENA once stood on the one cell to KIYO).
+                left = set().union(*(g.reach(cells, avoid={q}) for cells in exits.values()))
+                shut = [(v['x'], v['y']) for v in d['object_events'] if v is not o and v.get('script') not in (None, '0x0', '0', 'NULL')
+                        and any((v['x'] + dx, v['y'] + dy) in anywhere for dx, dy in STEPS)
+                        and not any((v['x'] + dx, v['y'] + dy) in left for dx, dy in STEPS)]
+                if shut and not lost:
+                    problems.append(f'{what} at {p} is a trainer who {how} on {q}, the only way to whoever or '
+                                    f'whatever is at {shut[0]}: after the battle it cannot be reached')
                     break
     # The next map's people are not loaded until the player crosses into it, so someone standing in
     # sight of the seam pops up out of nowhere. FireRed lists them in the neighbour's map too, as a
@@ -2648,6 +2658,8 @@ LEVEL_BONUS = {
     "MAP_ROUTE40": 14,
     "MAP_ROUTE41": 14,
     "MAP_CIANWOOD_CITY": 14,
+    "MAP_MT_MORTAR_1F_OUTSIDE": 14,
+    "MAP_MT_MORTAR_1F_INSIDE": 14,
     "MAP_ROUTE42": 20,
     "MAP_ROUTE43": 20,
     "MAP_LAKE_OF_RAGE": 20,
@@ -2681,7 +2693,7 @@ LEVEL_BONUS = {
 # the rod the player keeps from Kanto is the best one without outclassing the party.
 FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
                "MAP_ROUTE27": 48, "MAP_ROUTE26": 48, "MAP_TOHJO_FALLS": 48,
-               "MAP_OLIVINE_CITY": 33, "MAP_ROUTE40": 37, "MAP_ROUTE41": 37, "MAP_CIANWOOD_CITY": 37,
+               "MAP_OLIVINE_CITY": 33, "MAP_MT_MORTAR_1F_OUTSIDE": 33, "MAP_ROUTE40": 37, "MAP_ROUTE41": 37, "MAP_CIANWOOD_CITY": 37,
                "MAP_ROUTE42": 43, "MAP_ROUTE43": 43, "MAP_LAKE_OF_RAGE": 43,
                **{f"MAP_WHIRL_ISLANDS_{k}": 50 for k in ("NW", "NE", "SW", "SE", "CAVE", "B1F", "B2F", "LUGIA_CHAMBER")},
                **{f"MAP_ICE_PATH_{k}": 53 for k in ("1F", "B1F", "B2F_MAHOGANY_SIDE", "B2F_BLACKTHORN_SIDE", "B3F")}}
@@ -3251,6 +3263,7 @@ GENERATORS = {
     'route37': 'route37',
     'union_cave': 'unioncave',
     'whirl_islands': 'whirlislands',
+    'mt_mortar': 'mtmortar',
     'ice_path': 'icepath',
     'route44': 'mahogany',
     'route45': 'route45',
