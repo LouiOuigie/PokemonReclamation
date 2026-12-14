@@ -7,13 +7,13 @@ These are three save states and the start save, kept so the timing baseline can 
 | `ckpt-r2-leg45` | Indigo Plateau Center (13,12), run 2. This is where the League attempts began and where leg 45 started (157 tool calls, 7.0 min, 182,826 tokens). It is the overworld half of the 30-command replay. | `5a927b6`. In the playtest this was `rom-run2.gba`, sha1 `77afc79802e7e874aa7f895b9a51324a3ebfd61a` |
 | `ckpt-r2-l43-karen-2-stopped` | Karen's room, mid-battle: Butterfree 61 against a sleeping Umbreon 57. The battle half of the replay. | `5a927b6` (same ROM) |
 | `ckpt-00-summons` | Oak's lab at the Summons, Kanto finished. Run 2 started here. | `7e6228a` (release build, the EXP. SHARE experiment). Run 1's own `ckpt-00-summons` (Pallet Town, 12-11) was on `609d52c` and is not included. |
-| `kanto-done.sav` | The 128 KB battery save at Kanto's end. Every checkpoint's `session.json` points at it. Once a state is loaded, the battery save no longer matters. | |
+| `kanto-done.sav` | **Not in Git** (the repo ignores `*.sav`, so it never left the playtest container). It is not needed: a save state holds the whole machine, and `session.json` here names only the ROM. Checked on 2026-12-13: `ckpt-r2-leg45` opens and plays without it. | |
 
 A save state holds the whole machine, including return addresses into the code. So **load each state on the build it was made on**, a release ROM built with `tools/tbd.py build`. A build where only map data changed would probably work too, but that has not been checked.
 
 ## Opening a checkpoint as a session
 
-Run these from the project root, with `pokeTBD/pokefirered.gba` built at the commit in the table. `session.json` gives the ROM and the battery save as paths relative to the project root.
+Run these from the project root, with `pokeTBD/pokefirered.gba` built at the commit in the table. `session.json` gives the ROM as a path relative to the project root.
 
 ```bash
 mkdir -p .tbd/emu/bench
@@ -23,16 +23,26 @@ uv run --quiet --script tools/tbd.py py tools/play.py bench state look
 
 ## The replay
 
-`timing30.sh` is the exact script behind `../timing-replay-30.tsv`. It copies the two checkpoints from `.tbd/playthrough/` (the playtest container's layout). To run it elsewhere, change the `cp .tbd/playthrough/$2/...` line in `reset()` to `cp docs/playtest-2026-12/bench/$2/...`. It runs two passes:
+`timing30.sh` times 30 mixed helper commands: 24 in the overworld from `ckpt-r2-leg45` and 6 in a battle
+from `ckpt-r2-l43-karen-2-stopped`. Pass 1 runs each command as its own call; pass 2 runs the same commands
+as one call per checkpoint. The difference is the fixed cost of a call. It runs from any directory, on macOS
+and Linux, and needs `pokeTBD/pokefirered.gba` built at game commit `5a927b6`:
 
-- **Pass 1:** each of the 30 commands as its own `./p` call. These are 24 overworld commands from `ckpt-r2-leg45` and 6 battle commands from `ckpt-r2-l43-karen-2-stopped`.
-- **Pass 2:** the same commands as one call per checkpoint.
+```bash
+git -C pokeTBD checkout 5a927b617
+uv run --quiet --script tools/tbd.py build --quiet
+bash docs/playtest-2026-12/bench/timing30.sh
+```
 
-Results on 2026-12-14, in the cloud container:
-
-| Set | Separate calls | One call |
+| Set | Cloud container, 2026-12-14 | This Mac, 2026-12-13 |
 |---|---|---|
-| Overworld, 24 commands | 8.81 s | 1.75 s |
-| Battle, 6 commands | 5.35 s | 3.76 s |
+| Overworld, 24 separate calls | 8.81 s | 6.37 s |
+| Overworld, one call | 1.75 s | 0.90 s |
+| Battle, 6 separate calls | 5.35 s | 3.31 s |
+| Battle, one call | 3.76 s | 2.07 s |
+| Fixed cost per call | about 0.31 s | about 0.24 s |
+| One `fight` turn | about 1.7 s | about 1.2 s |
 
-That gives a fixed cost of about 0.31 s per call. The cost per command is about 0.02 s for `look`, `text`, `bag` and `b`, about 0.25 s for `goto`, and about 1.7 s for `fight`. `../timing-replay.md` has the details.
+Raw numbers: `../timing-replay-30.tsv` (cloud) and `timing-replay-30-macos.tsv` (this Mac). The Mac's ROM
+built from `5a927b6` has a different sha1 from the playtest's `rom-run2.gba` (another toolchain), and the
+states still load and play on it.

@@ -14,7 +14,7 @@ benchmark checkpoints.
 
 **Returned.** Both repos were already clean and pushed (project `bd82b26`, game `0829dab`). Then
 `ada38f5` and `a9759aa`: this folder. Messages with the Vince and PC evidence and the Linux setup.
-The roamer check came back after this was first written (below, section 3). Not yet answered: the benchmark checkpoints.
+The roamer check came back after this was first written (below, section 3). The benchmark checkpoints came too (`bench/`, merged).
 
 **Checked here.** The branch tips and their ancestry; the helper (smoke test, section 3); Vince and the PC
 fix (section 3); the timing claim's arithmetic. Not checked: anything that needs the cloud's checkpoints.
@@ -203,8 +203,8 @@ change to the helper. **Second:** a stop rule for the supervisor (three losses, 
 instead of 11 attempts.
 
 **Benchmark:** the League leg from `ckpt-r2-leg45` (157 calls, 7.0 min, 183k tokens as run), and the cloud's
-30-command replay. I asked the cloud session to push those checkpoints to `bench/` in this folder; until it
-does, the baseline is not runnable outside its container.
+30-command replay. Both checkpoints are in `bench/` and the replay runs outside the cloud: checked here on a
+build of game `5a927b6` (fixed cost about 0.24 s a call on this Mac against 0.31 s in the cloud; `bench/README.md`).
 
 **Unknown:** per-leg times before leg 37, the exact usage pause, the split of calls by kind.
 
@@ -250,7 +250,7 @@ Owner L = Louie and this session, M = Max.
 | 81 Scenario runner | **Drop as a build.** | The debug starts and checkpoints are the scenario runner. What is missing is the brief (#80). |
 | 82 Reclamation matrix | **Change to a pilot of 3, by hand.** P1, L | 30 cells answer a question nobody has asked yet. First: one person who has not read the code plays the `reclamation` start and says what they think happened. Then at most three contrasting teams. #81 does not block this. |
 | 89 Statistics | **Defer.** | `checkpoints.tsv` already is the comparison. Revisit after a second set of runs. |
-| 77 Profiling | **Close after the checkpoints are pushed.** M | The measurement exists (section 4). Remaining work is the parallel-legs change, which is its own small issue. |
+| 77 Profiling | **Close: the baseline is published and runnable.** M | The measurement exists (section 4). Remaining work is the parallel-legs change, which is its own small issue. |
 | 85 Puzzle fidelity | **Drop as an audit.** | The issue itself doubts there is a game problem. Keep one item: nothing in Johto warns that no early Pokémon learns Waterfall before Tohjo Falls. |
 | 83 Chuck's boulders | **Investigate for 10 minutes, likely close.** L | The boulders reset on leaving the room (run 1 solved it after re-entering). A failed attempt, not a trap, unless the player cannot walk out; that is the one thing to check. |
 | 55 Badge display | **Needs a description.** | Empty body. Ask Max what he saw. |
@@ -280,7 +280,7 @@ Nothing here blocks anything else except where said.
 - #76 Linux build of the emulator. #59 make the Reclamation scenario fail loudly. #68 time `lint all` plus tests.
 - Both briefs for #80.
 
-**After the benchmark checkpoints are pushed, Max**
+**Next for Max (the benchmark is in `bench/`)**
 - Parallel legs (the one change worth making for speed), then #79's stop rules and #88's `buy` check, each
   measured on the leg 45 workload.
 

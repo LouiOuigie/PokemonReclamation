@@ -1,15 +1,19 @@
 #!/bin/bash
-# 30 mixed commands: 24 in the overworld (ckpt-r2-leg45) + 6 in a battle (ckpt-r2-l43-karen-2-stopped).
-# Pass 1: each command is its own ./p call. Pass 2: the same commands as ONE call per checkpoint.
-cd /home/user/PokemonTBD
+# 30 mixed helper commands, timed: 24 in the overworld (ckpt-r2-leg45) and 6 in a battle
+# (ckpt-r2-l43-karen-2-stopped). Pass 1: each command is its own call. Pass 2: the same commands as
+# ONE call per checkpoint. The difference is the fixed cost of a call (uv, Python, load and save state).
+# Run from anywhere, with pokeTBD/pokefirered.gba built at game commit 5a927b6 (see README.md).
+# Works on macOS and Linux (perl for the clock: macOS's date has no nanoseconds).
+cd "$(dirname "$0")/../../.." || exit 1
+BENCH=docs/playtest-2026-12/bench
 OW=(look text bag "goto 3 12" look "goto 13 12" bag text look "goto 7 13" b look "goto 13 12" text bag look "goto 3 12" look text bag "goto 13 12" look b text)
 BT=(b "fight 2" b "fight 4" b text)
-reset() { rm --recursive --force .tbd/emu/$1; mkdir --parents .tbd/emu/$1; cp .tbd/playthrough/$2/{state.ss,session.json} .tbd/emu/$1/; }
-t() { local s=$(date +%s.%N); uv run --quiet --script tools/tbd.py py tools/play.py "$@" > /tmp/claude-0/s/813019594203/scratchpad/ho/last.txt 2>&1; printf '%.3f' "$(echo "$(date +%s.%N) - $s" | bc)"; }
-echo "pass	checkpoint	command	seconds"
-reset tm ckpt-r2-leg45; for c in "${OW[@]}"; do echo "separate	leg45	$c	$(t tm "$c")"; done
-reset tm ckpt-r2-l43-karen-2-stopped; for c in "${BT[@]}"; do echo "separate	karen	$c	$(t tm "$c")"; done
-reset tm ckpt-r2-leg45; echo "one-call	leg45	(24 commands)	$(t tm "${OW[@]}")"
-reset tm ckpt-r2-l43-karen-2-stopped; echo "one-call	karen	(6 commands)	$(t tm "${BT[@]}")"
-grep --count '^> ' /tmp/claude-0/s/813019594203/scratchpad/ho/last.txt >&2
-rm --recursive --force .tbd/emu/tm .tbd/emu/tb
+now() { perl -MTime::HiRes=time -e 'printf "%.3f\n", time'; }
+reset() { rm -rf ".tbd/emu/$1"; mkdir -p ".tbd/emu/$1"; cp "$BENCH/$2/state.ss" "$BENCH/$2/session.json" ".tbd/emu/$1/"; }
+t() { local s; s=$(now); uv run --quiet --script tools/tbd.py py tools/play.py "$@" > /dev/null 2>&1; perl -e 'printf "%.3f", $ARGV[0] - $ARGV[1]' "$(now)" "$s"; }
+printf 'pass\tcheckpoint\tcommand\tseconds\n'
+reset tm ckpt-r2-leg45; for c in "${OW[@]}"; do printf 'separate\tleg45\t%s\t%s\n' "$c" "$(t tm "$c")"; done
+reset tm ckpt-r2-l43-karen-2-stopped; for c in "${BT[@]}"; do printf 'separate\tkaren\t%s\t%s\n' "$c" "$(t tm "$c")"; done
+reset tm ckpt-r2-leg45; printf 'one-call\tleg45\t(24 commands)\t%s\n' "$(t tm "${OW[@]}")"
+reset tm ckpt-r2-l43-karen-2-stopped; printf 'one-call\tkaren\t(6 commands)\t%s\n' "$(t tm "${BT[@]}")"
+rm -rf .tbd/emu/tm
