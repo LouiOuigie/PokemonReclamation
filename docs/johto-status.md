@@ -452,6 +452,7 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 
 - The Sealed boxes are done (game commit 0a1cb180a). Boxes below `stolen.sealedBoxCount` are hidden while FLAG_LOCKOUT_ACTIVE is set, so the Reclamation only has to clear that flag for them to come back.
 - The PC is switched off only if every box was sealed.
+- DEPOSIT during the Lockout (issue #74, 2026-12-13): the box chooser once opened on BOX1, a sealed box, so a POKéMON deposited with A at the offered box was hidden until the Reclamation. It now opens on the current box, which is never sealed (outside the Lockout too: FireRed itself always offers BOX1). LEFT and RIGHT in the chooser, the box a caught POKéMON is sent to, and the box list already skipped sealed boxes. Check: `tools/scenarios/pc-deposit-lockout.txt` on the `reclamation` start (deposit, leave the PC, withdraw).
 - The Reclamation's design is ADR 0006.
 
 ## The Magnet Train (built 2026-12-09)

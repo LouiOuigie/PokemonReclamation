@@ -1,0 +1,50 @@
+# The PC during the Lockout (issue #74): DEPOSIT must not put a POKeMON into a sealed pre-Theft box.
+# The box chooser once opened on BOX1, which is sealed and hidden while the Lockout lasts, so the
+# POKeMON vanished until the Reclamation. It now opens on the current box, which is never sealed.
+# The `reclamation` start has one sealed box (three boxed Kanto POKeMON went through the Theft).
+# tools/tbd.py build-playtest reclamation, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/pc-deposit-lockout.txt --no-save --sheet
+# Expect: FLAG_LOCKOUT_ACTIVE True; the party one smaller after the deposit (its first POKeMON gone);
+# the shot in WITHDRAW mode shows that POKeMON in BOX2; after the withdrawal the party is whole
+# again, the POKeMON last.
+frames 300
+flag FLAG_LOCKOUT_ACTIVE
+warp IndigoPlateau_PokemonCenter_1F 17 10
+frames 60
+state
+press UP 4 20
+# boot the PC, SOMEONE'S PC, the storage menu; DEPOSIT, the first party POKeMON, DEPOSIT, A on the offered box
+press A 4 90
+mash A 3 70
+press A 4 250
+press A 4 250
+press A 4 250
+frames 60
+press DOWN 4 60
+press A 4 300
+press A 4 90
+press A 4 150
+r8 sDepositBoxId
+shot
+press A 4 240
+# leave the PC altogether
+press B 4 150
+press A 4 250
+mash B 6 150
+state
+# back in: WITHDRAW, the POKeMON under the cursor, WITHDRAW
+press A 4 90
+mash A 3 70
+press A 4 250
+press A 4 250
+press A 4 250
+frames 60
+press A 4 300
+shot
+press A 4 90
+press A 4 300
+frames 200
+press B 4 150
+press A 4 250
+mash B 6 150
+state
