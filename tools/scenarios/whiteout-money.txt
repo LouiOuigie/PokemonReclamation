@@ -1,0 +1,25 @@
+# Money lost on a whiteout during the Lockout is priced by JOHTO badges (issue #75). FireRed takes the
+# highest party level x 4 x a factor set by the badge count (2, 4, 6, 9, 12, 16, 20, 25, 30 for 0-8
+# badges), up to all the player has. With the eight KANTO badges that was level x 120 from the first
+# battle in JOHTO; while FLAG_LOCKOUT_ACTIVE is set the JOHTO badges are counted instead.
+# tools/tbd.py build-playtest violetcity (CYNDAQUIL 12 leads, money 3000, no JOHTO badge), then:
+# tools/tbd.py emu run playtest --script tools/scenarios/whiteout-money.txt --no-save
+# The party is poisoned at 1 HP and walks until it faints.
+# Expect: money 2904 at the end (12 x 4 x 2 = 96 lost), in Violet City's POKeMON CENTER.
+# Checked by hand on 2026-12-13 too: with `setflag FLAG_JOHTO_BADGE01_GET` first, 192 is lost;
+# with `clearflag FLAG_LOCKOUT_ACTIVE` first (KANTO's eight badges count), 1440.
+frames 300
+setflag FLAG_CHEAT_REPEL
+w32 gPlayerParty+0x50 8
+w16 gPlayerParty+0x56 1
+w32 gPlayerParty+0xB4 8
+w16 gPlayerParty+0xBA 1
+walk left 3
+walk right 3
+walk left 3
+walk right 3
+mash A 12 60
+frames 400
+mash A 6 60
+frames 200
+state
