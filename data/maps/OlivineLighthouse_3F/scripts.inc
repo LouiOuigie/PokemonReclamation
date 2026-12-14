@@ -3,20 +3,24 @@ OlivineLighthouse_3F_MapScripts::
 
 OlivineLighthouse_3F_EventScript_Fall16_11::
 	lockall
+	delay 20
+	applymovement LOCALID_PLAYER, Movement_SetInvisible
+	waitmovement 0
 	playse SE_FALL
-	waitse
-	warp MAP_OLIVINE_LIGHTHOUSE_2F, 16, 11
+	delay 60
+	warphole MAP_OLIVINE_LIGHTHOUSE_2F
 	waitstate
-	releaseall
 	end
 
 OlivineLighthouse_3F_EventScript_Fall17_11::
 	lockall
+	delay 20
+	applymovement LOCALID_PLAYER, Movement_SetInvisible
+	waitmovement 0
 	playse SE_FALL
-	waitse
-	warp MAP_OLIVINE_LIGHTHOUSE_2F, 17, 11
+	delay 60
+	warphole MAP_OLIVINE_LIGHTHOUSE_2F
 	waitstate
-	releaseall
 	end
 
 OlivineLighthouse_3F_EventScript_Terrell::
