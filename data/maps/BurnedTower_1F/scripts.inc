@@ -5,7 +5,14 @@ BurnedTower_1F_MapScripts::
 @ Crystal's pit (10, 9) is plain floor until Silver's battle breaks it open.
 BurnedTower_1F_OnLoad::
 	call_if_set FLAG_BEAT_BURNED_TOWER_RIVAL, BurnedTower_1F_EventScript_OpenHole
+	call_if_unset FLAG_BEAT_BURNED_TOWER_RIVAL, BurnedTower_1F_EventScript_HideLadder
 	end
+
+@ The ladder to the basement (7, 15) is plain floor too until then (the project owner, 2026-12-14):
+@ Crystal leaves it open, so the beasts, and with them Morty's Gym, could be reached without Silver.
+BurnedTower_1F_EventScript_HideLadder::
+	setmetatile 7, 15, 0x2E5, FALSE
+	return
 
 BurnedTower_1F_EventScript_OpenHole::
 	setmetatile 10, 9, 0x2E8, FALSE
