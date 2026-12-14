@@ -940,6 +940,66 @@ class Grid:
         return out
 
 
+PLAYER_IDS = ('LOCALID_PLAYER', 'OBJ_EVENT_ID_PLAYER')
+
+
+def stuck_trigger_paths(rec: MapRecord, script: str, var: str) -> str | None:
+    """A step trigger's script starts while the player's step is still finishing. If it ends without
+    lock or lockall (which wait for the step), without moving the player and without changing the
+    trigger's variable, the step never finishes and the trigger fires again every frame: the game
+    freezes (the League door, a spent hideout camera and the Burned Tower's basement all did this).
+    Returns the labels of one such path, or None.
+    Follows goto and goto_if within the map's own scripts.inc; a call, or a jump out of the file
+    (shared scripts), is taken to be fine."""
+    path = game('data/maps', rec.name, 'scripts.inc')
+    if not os.path.exists(path):
+        return None
+    blocks, name = {}, None
+    for line in read(path).splitlines():
+        line = line.split('@')[0].strip()
+        m = re.match(r'^(\w+)::?$', line)
+        if m:
+            name = m.group(1)
+            blocks[name] = []
+        elif line and name:
+            blocks[name].append(line)
+    order = list(blocks)
+    moves = {n for n, body in blocks.items() if any(re.match(r'(walk|jump|slide|ride|player_run|fly)', c)
+                                                    and 'in_place' not in c for c in body)}
+
+    def walk(label: str, trail: tuple[str, ...]) -> tuple[str, ...] | None:
+        if label not in blocks or label in trail:
+            return None
+        trail += (label,)
+        for cmd in blocks[label]:
+            op, _, rest = cmd.partition(' ')
+            args = [a.strip() for a in rest.split(',')]
+            if op in ('setvar', 'addvar', 'subvar', 'copyvar') and args[0] == var:
+                return None
+            if op in ('lock', 'lockall', 'release', 'releaseall'):
+                return None                  # lock waits for the step to finish; a release ends it
+            if op.startswith('warp') or op in ('trainerbattle_no_intro', 'special', 'waitstate', 'call', 'call_if_eq',
+                                               'call_if_set', 'call_if_unset', 'call_if_ne', 'call_if_lt', 'call_if_ge',
+                                               'call_if_gt', 'call_if_le') or op.startswith('trainerbattle'):
+                return None                  # leaves the map, or too much to follow: taken to be fine
+            if op == 'applymovement' and args[0] in PLAYER_IDS and args[1] in moves:
+                return None
+            if op.startswith('goto_if'):
+                found = walk(args[-1], trail)
+                if found:
+                    return found
+            elif op == 'goto':
+                return walk(args[0], trail)
+            elif op in ('end', 'return'):
+                return trail
+        nxt = order.index(label) + 1          # falls through into the next label
+        return walk(order[nxt], trail) if nxt < len(order) else trail
+
+    found = walk(script, ())
+    return ' -> '.join(found) if found else None
+
+
+
 def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
     d, g = rec.json, Grid.of(rec)
     problems = []
@@ -1034,6 +1094,11 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         if p in g.elev and c['elevation'] not in (0, g.elev[p]) and g.elev[p] not in (0, 15):
             problems.append(f'trigger {c["script"]} at {p} has elevation {c["elevation"]} but its tile has '
                             f'{g.elev[p]}: it never fires')
+        if c.get('var') and c.get('script'):
+            stuck = stuck_trigger_paths(rec, c['script'], c['var'])
+            if stuck:
+                problems.append(f"trigger {c['script']} at {p} can end without lock, moving the player or "
+                                f"changing {c['var']}: it fires again every frame and the game freezes ({stuck})")
         # Triggers waiting on the same var value guard the same thing (Left/Mid/Right tiles of one gate).
         triggers[(c.get('var'), str(c.get('var_value'))) if c.get('var') else (c['script'], '')].add(p)
     for (script, _), cells in triggers.items():

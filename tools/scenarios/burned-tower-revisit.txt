@@ -1,0 +1,47 @@
+# The Burned Tower must not freeze on a second visit (issue #70). Its three step triggers each had a
+# path that did nothing and ended with a bare `end`; a step trigger that ends without lock, release,
+# moving the player or changing its variable fires again every frame, and the game freezes.
+#   - basement (10,6), where the beasts flee: any visit after they have fled (the project owner took
+#     the ladder first, saw them flee, then fought SILVER upstairs and fell back down: frozen);
+#   - 1F (11,9), beside SILVER: any visit after his battle;
+#   - 1F (10,9), the pit: any visit before his battle.
+# Any build after the fix, from a start past Ecruteak (here the playtest ROM at `victoryroad`):
+# tools/tbd.py emu run playtest --script tools/scenarios/burned-tower-revisit.txt --no-save
+# Expect: every walk below moves its full count (before the fix the first stops at (10,6) and the
+# walk down moves 0).
+frames 300
+setflag FLAG_CHEAT_REPEL
+flag FLAG_RELEASED_THE_BEASTS FLAG_BEAT_BURNED_TOWER_RIVAL
+setflag FLAG_RELEASED_THE_BEASTS
+warp BurnedTower_B1F 10 9
+frames 40
+walk up 3
+frames 60
+walk down 2
+state
+# upstairs after SILVER's battle: the cell beside the pit
+setflag FLAG_BEAT_BURNED_TOWER_RIVAL
+warp BurnedTower_1F 12 9
+frames 40
+walk left 1
+frames 60
+walk right 1
+state
+# upstairs before SILVER's battle: the pit's cell, reached from the left so his trigger is not crossed
+clearflag FLAG_BEAT_BURNED_TOWER_RIVAL
+warp BurnedTower_1F 9 9
+frames 40
+walk right 1
+frames 60
+walk left 1
+state
+# Route 42 (24,14), where SUICUNE waits after Cianwood: stepping there before Cianwood's sighting
+# froze the same way.
+setvar VAR_MAP_SCENE_CIANWOOD_CITY 0
+setvar VAR_MAP_SCENE_ROUTE42 0
+warp Route42 25 14
+frames 40
+walk left 1
+frames 60
+walk right 1
+state
