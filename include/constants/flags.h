@@ -347,14 +347,14 @@
 #define FLAG_HIDE_PALLET_TOWN_LANCE 0x148 // PokemonTBD: shown only for the homecoming
 #define FLAG_GOT_HM02_FROM_CHUCKS_WIFE 0x149 // PokemonTBD: FLAG_GOT_HM02 is KANTO's, from Route 16
 #define FLAG_HIDE_VIOLET_CITY_ELMS_AIDE 0x14A // PokemonTBD: shown only while he gives the EXP. SHARE
-#define FLAG_0x14B               0x14B
-#define FLAG_0x14C               0x14C
-#define FLAG_0x14D               0x14D
-#define FLAG_0x14E               0x14E
-#define FLAG_0x14F               0x14F
-#define FLAG_0x150               0x150
-#define FLAG_0x151               0x151
-#define FLAG_0x152               0x152
+#define FLAG_ITEM_MTMORTAR_ETHER 0x14B // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_REVIVE 0x14C // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_ESCAPE_ROPE 0x14D // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_HYPER_POTION 0x14E // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_NUGGET 0x14F // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_ULTRA_BALL 0x150 // PokemonTBD
+#define FLAG_MOVED_MT_MORTAR_BOULDER 0x151 // PokemonTBD
+#define FLAG_GOT_TYROGUE_FROM_KIYO 0x152 // PokemonTBD
 #define FLAG_0x153               0x153
 
 // Item ball hide/show
@@ -1264,7 +1264,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE45_PP_UP (FLAG_HIDDEN_ITEMS_START + 220) // PokemonTBD (0x4C4)
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 221) // PokemonTBD (0x4C5)
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 222) // PokemonTBD (0x4C6)
-#define FLAG_0x4C7               0x4C7
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 223) // PokemonTBD (0x4C7)
 #define FLAG_0x4C8               0x4C8
 #define FLAG_0x4C9               0x4C9
 #define FLAG_0x4CA               0x4CA

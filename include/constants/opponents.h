@@ -1137,7 +1137,21 @@
 #define TRAINER_CHAMPION_SILVER_SCEPTILE_REMATCH                 1080
 #define TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH                 1081
 #define TRAINER_SCIENTIST_LOUIE                          1082
-#define NUM_TRAINERS                             1083
+#define TRAINER_BLACK_BELT_GORO                          1083  // Mt. Mortar
+#define TRAINER_BLACK_BELT_DAIKI                         1084
+#define TRAINER_CRUSH_GIRL_MIKA                          1085
+#define TRAINER_POKEMANIAC_MILLER                        1086
+#define TRAINER_BLACK_BELT_HANK                          1087
+#define TRAINER_CRUSH_GIRL_RENA                          1088
+#define TRAINER_HIKER_DENZO                              1089
+#define TRAINER_BLACK_BELT_TAKEO                         1090
+#define TRAINER_COOLTRAINER_SHIN                         1091
+#define TRAINER_COOLTRAINER_AYA                          1092
+#define TRAINER_CRUSH_GIRL_TOMOE                         1093
+#define TRAINER_BLACK_BELT_BENKEI                        1094
+#define TRAINER_SUPER_NERD_MARKUS                        1095
+#define TRAINER_KARATE_KING_KIYO                         1096
+#define NUM_TRAINERS                             1097
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

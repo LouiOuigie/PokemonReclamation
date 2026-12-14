@@ -720,7 +720,8 @@ void FieldUseFunc_VsSeeker(u8 taskId)
 {
     if ((gMapHeader.mapType != MAP_TYPE_ROUTE
       && gMapHeader.mapType != MAP_TYPE_TOWN
-      && gMapHeader.mapType != MAP_TYPE_CITY)
+      && gMapHeader.mapType != MAP_TYPE_CITY
+      && gMapHeader.mapType != MAP_TYPE_UNDERGROUND) // PokemonTBD: caves too, for Mt. Mortar's trainers
      || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_VIRIDIAN_FOREST)
       && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_VIRIDIAN_FOREST)
        || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_MT_EMBER_EXTERIOR)

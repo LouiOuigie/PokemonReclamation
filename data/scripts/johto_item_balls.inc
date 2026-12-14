@@ -398,3 +398,27 @@ VictoryRoadJohtoFullHeal_EventScript_Item::
 VictoryRoadJohtoHpUp_EventScript_Item::
 	finditem ITEM_HP_UP
 	end
+
+MtMortarEther_EventScript_Item::
+	finditem ITEM_ETHER
+	end
+
+MtMortarRevive_EventScript_Item::
+	finditem ITEM_REVIVE
+	end
+
+MtMortarEscapeRope_EventScript_Item::
+	finditem ITEM_ESCAPE_ROPE
+	end
+
+MtMortarHyperPotion_EventScript_Item::
+	finditem ITEM_HYPER_POTION
+	end
+
+MtMortarNugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end
+
+MtMortarUltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end

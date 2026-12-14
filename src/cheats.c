@@ -56,6 +56,7 @@ static const u8 sText_ScenarioRoute34[] = _("ROUTE 34");
 static const u8 sText_ScenarioRoute37[] = _("ROUTE 37");
 static const u8 sText_ScenarioEcruteakGym[] = _("ECRUTEAK GYM");
 static const u8 sText_ScenarioRoute38[] = _("ROUTE 38");
+static const u8 sText_ScenarioMtMortar[] = _("MT.MORTAR");
 static const u8 sText_ScenarioRoute40[] = _("ROUTE 40");
 static const u8 sText_ScenarioOlivineGym[] = _("OLIVINE GYM");
 static const u8 sText_ScenarioRoute42[] = _("ROUTE 42");
@@ -83,6 +84,7 @@ static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioRoute37, DEBUG_SCENARIO_ROUTE_37},
     {sText_ScenarioEcruteakGym, DEBUG_SCENARIO_ECRUTEAK_GYM},
     {sText_ScenarioRoute38, DEBUG_SCENARIO_ROUTE_38},
+    {sText_ScenarioMtMortar, DEBUG_SCENARIO_MT_MORTAR},
     {sText_ScenarioRoute40, DEBUG_SCENARIO_ROUTE_40},
     {sText_ScenarioOlivineGym, DEBUG_SCENARIO_OLIVINE_GYM},
     {sText_ScenarioRoute42, DEBUG_SCENARIO_ROUTE_42},
