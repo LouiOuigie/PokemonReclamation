@@ -1,8 +1,9 @@
 EcruteakCity_PokemonCenter_1F_Text_Bill::
-    .string "Hi, I'm BILL. And who are you?\p"
-    .string "Hmm, {PLAYER}, huh? You've come at\n"
-    .string "the right time.\p"
-    .string "I just finished some work on the\n"
+    .string "BILL: Well, if it isn't {PLAYER}!\n"
+    .string "Fancy meeting you in JOHTO!\p"
+    .string "PROF. ELM told me what happened to\n"
+    .string "your POKéMON. I'm so sorry, pal.\p"
+    .string "Me? I just finished some work on the\n"
     .string "PC here.\p"
     .string "I have to hurry on back to\n"
     .string "GOLDENROD and see my folks.\p"

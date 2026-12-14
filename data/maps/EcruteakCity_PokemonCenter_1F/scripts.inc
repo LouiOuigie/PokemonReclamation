@@ -21,12 +21,45 @@ EcruteakCity_PokemonCenter_1F_EventScript_Bill::
 	faceplayer
 	msgbox EcruteakCity_PokemonCenter_1F_Text_Bill
 	closemessage
+	@ out by the door, round the player if they stand in his way
+	call_if_eq VAR_FACING, DIR_WEST, EcruteakCity_PokemonCenter_1F_EventScript_BillLeavesRound
+	call_if_ne VAR_FACING, DIR_WEST, EcruteakCity_PokemonCenter_1F_EventScript_BillLeaves
 	playse SE_EXIT
 	removeobject LOCALID_ECRUTEAK_BILL
 	setflag FLAG_MET_BILL_IN_ECRUTEAK
 	waitse
 	release
 	end
+
+EcruteakCity_PokemonCenter_1F_EventScript_BillLeaves::
+	applymovement LOCALID_ECRUTEAK_BILL, EcruteakCity_PokemonCenter_1F_Movement_BillLeaves
+	waitmovement 0
+	return
+
+EcruteakCity_PokemonCenter_1F_EventScript_BillLeavesRound::
+	applymovement LOCALID_ECRUTEAK_BILL, EcruteakCity_PokemonCenter_1F_Movement_BillLeavesRound
+	waitmovement 0
+	return
+
+EcruteakCity_PokemonCenter_1F_Movement_BillLeaves::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	step_end
+
+EcruteakCity_PokemonCenter_1F_Movement_BillLeavesRound::
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	step_end
 
 EcruteakCity_PokemonCenter_1F_EventScript_PokefanM::
 	msgbox EcruteakCity_PokemonCenter_1F_Text_PokefanM, MSGBOX_NPC
