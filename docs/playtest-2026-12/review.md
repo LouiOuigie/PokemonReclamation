@@ -151,8 +151,7 @@ resume in a new call, two calls at once on one session (the second waits), an un
 unreachable `goto` (both stop the batch and keep the session).
 
 **Still open**
-- #70: the freeze is fixed. Open question for Louie: the ladder lets the player reach the beasts, and so open
-  Morty's Gym, without battling Silver.
+- #70: the freeze is fixed, and the ladder is shut until Silver is beaten (Louie's decision, 2026-12-14).
 - #73 is closed: the leg 9 save shows the same hang, with a beast on Route 43 (see the table below).
 - #72 is closed: Vince, Mikey and every other standing trainer in the game are covered. Trainers who wander
   are not checked (there are none on a one-cell passage that I know of).
@@ -217,7 +216,7 @@ Owner L = Louie and this session, M = Max.
 
 | # | Decision | Notes |
 |---|---|---|
-| 70 Burned Tower | **Fixed; one design question left** | Q real, human-found. S the trigger now releases. Au lint rule added. Louie: close the ladder route before Silver, or leave it? |
+| 70 Burned Tower | **Done** | Q real, human-found. S the trigger now releases. Au lint rule added. Louie chose to shut the ladder until Silver is beaten. |
 | 71 Route 27 freeze | **Done** | Q real, in the game (roamer). Au `roamer-dead-end.txt`. |
 | 72 Trainers blocking | **Done** | Q real. S sight 1 instead of moving people. Au lint rule; it found two the playtests had not. |
 | 73 Route 38 freeze | **Done** | Q one report, no tile. D the same roamer bug: the save shows a beast on Route 43, whose one neighbour is Route 42, the map the tester was on two changes before. |
@@ -271,7 +270,7 @@ Owner L = Louie and this session, M = Max.
 Nothing here blocks anything else except where said.
 
 **Now, Louie and this session**
-1. Decide: the Burned Tower ladder (#70), key items, the Super Rod rule, which foreshadowing (#67).
+1. Decide: key items, the Super Rod rule, which foreshadowing (#67).
 2. #69: choose the experience lever with `exp_budget.py`, change it, play Morty to Jasmine.
 3. The notes batch already written (evolutions, Whitney, TM01 text, two Rocket lines), then the bugs in the notes.
 4. One person who has not read the code plays the Reclamation (#82 pilot).

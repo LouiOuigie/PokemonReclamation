@@ -1,0 +1,52 @@
+# The Burned Tower's ladder stays shut until SILVER is beaten (issue #70; the project owner,
+# 2026-12-14). In Crystal it is open from the start, so the beasts in the basement, and with them
+# MORTY's Gym, could be reached without battling him. Until then 1F (7,15) is plain floor.
+# tools/tbd.py build-playtest route37 (before Ecruteak: SILVER not beaten, the beasts still there), then:
+# tools/tbd.py emu run playtest --script tools/scenarios/burned-tower-ladder.txt --no-save --sheet --video
+# Expect: the first walk crosses (7,15) and stays in BurnedTower_1F; after SILVER's battle the player
+# falls to BurnedTower_B1F (10,9); the ladder there leads up to BurnedTower_1F (7,15), where it can
+# now be seen, and down again to BurnedTower_B1F (7,15).
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+flag FLAG_BEAT_BURNED_TOWER_RIVAL FLAG_RELEASED_THE_BEASTS
+warp BurnedTower_1F 9 14
+frames 60
+clip
+walk left 2
+shot
+walk down 1
+frames 90
+state
+shot
+walk left 1
+walk right 2
+state
+clip end
+# SILVER
+warp BurnedTower_1F 12 8
+frames 40
+walk down 1
+walk left 1
+frames 200
+mash B 12 90
+win 30000 move 3
+mash B 20 90
+frames 400
+state
+flag FLAG_BEAT_BURNED_TOWER_RIVAL FLAG_RELEASED_THE_BEASTS
+shot
+# out by the ladder, without going up to the beasts
+walk down 5
+walk left 3
+walk down 1
+frames 120
+state
+shot
+walk up 1
+frames 30
+shot
+walk down 1
+frames 120
+state
