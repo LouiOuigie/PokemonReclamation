@@ -1,5 +1,5 @@
 VioletCity_PokemonCenter_1F_Text_JusticePrevailed::
-    .string "It was around three years ago.\p"
+    .string "TEAM ROCKET was recently disbanded.\p"
     .string "TEAM ROCKET was up to no good with\n"
     .string "POKéMON.\p"
     .string "But justice prevailed--a young kid\n"

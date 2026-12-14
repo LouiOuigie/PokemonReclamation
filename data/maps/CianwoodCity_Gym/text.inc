@@ -90,7 +90,7 @@ CianwoodCity_Gym_Text_ExplainBadge::
     .string "Here, take this too!$"
 
 CianwoodCity_Gym_Text_ReceivedTM::
-    .string "{PLAYER} received TM01 FOCUS PUNCH\n"
+    .string "{PLAYER} received TM01\n"
     .string "from CHUCK.$"
 
 CianwoodCity_Gym_Text_ExplainTM::

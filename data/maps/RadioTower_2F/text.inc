@@ -11,7 +11,7 @@ RadioTower_2F_Text_TeacherRockets::
     .string "the RADIO TOWER?$"
 
 RadioTower_2F_Text_GruntM4Seen::
-    .string "Three years ago, TEAM ROCKET was\n"
+    .string "Recently, TEAM ROCKET was\n"
     .string "forced to disband.\p"
     .string "But we're making a comeback here!$"
 
