@@ -111,7 +111,7 @@ static int GetRematchIdx(const struct RematchData * vsSeekerData, u16 trainerFla
 static bool32 IsThisTrainerRematchable(u32 localId);
 static void ClearAllTrainerRematchStates(void);
 static bool8 IsTrainerVisibleOnScreen(struct VsSeekerTrainerInfo * trainerInfo);
-static u8 GetNextAvailableRematchTrainer(const struct RematchData * vsSeekerData, u16 trainerFlagNo, u8 * idxPtr);
+static u8 GetNextAvailableRematchTrainer(const struct RematchData * vsSeekerData, u16 trainerFlagNo, int *idxPtr);
 static u8 GetRematchableTrainerLocalId(void);
 static void StartTrainerObjectMovementScript(struct VsSeekerTrainerInfo * trainerInfo, const u8 * script);
 static u8 GetCurVsSeekerResponse(s32 vsSeekerIdx, u16 trainerIdx);
@@ -563,7 +563,8 @@ static const struct RematchData sRematches[] = {
    // PokemonTBD: Johto. Tiers unlock by Johto badges, not Kanto progress (see
    // IsRematchTierUnlocked): 1 VS Seeker, 2 badge 4, 3 badge 6, 4 badge 8.
    // Crystal's phone-rematch trainers get Crystal's later teams; everyone else
-   // rematches with the same team.
+   // rematches with the same team. All are raised to the Johto badges the player
+   // has (GetJohtoRematchLevelBoost).
    { {TRAINER_BUG_CATCHER_DON, TRAINER_BUG_CATCHER_DON},
       MAP(MAP_ROUTE30) },
    { {TRAINER_YOUNGSTER_JOEY_ROUTE30, TRAINER_YOUNGSTER_JOEY_ROUTE30_2, TRAINER_YOUNGSTER_JOEY_ROUTE30_3, TRAINER_YOUNGSTER_JOEY_ROUTE30_4, TRAINER_YOUNGSTER_JOEY_ROUTE30_5},
@@ -1073,7 +1074,7 @@ static u8 GetVsSeekerResponseInArea(const struct RematchData * vsSeekerData)
     u16 trainerIdx = 0;
     u16 rval = 0;
     u8 rematchTrainerIdx;
-    u8 unusedIdx = 0;
+    int unusedIdx = 0;
     u8 response = 0;
     s32 vsSeekerIdx = 0;
 
@@ -1220,6 +1221,27 @@ static bool8 IsRematchTierUnlocked(const struct RematchData *rematch, u8 rematch
     }
 }
 
+// How many levels a Johto trainer's rematch team is raised, so that it is stronger than the first time
+// and keeps up with the player: its strongest POKeMON comes to four levels below the last Gym Leader's,
+// by the number of Johto badges (after the Johto League, below the Elite Four's). A trainer who fields
+// the first team again gets at least two levels.
+u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
+{
+    static const u8 sTopLevelByBadges[NUM_BADGES + 1] = {0, 10, 17, 20, 25, 36, 38, 41, 49};
+    int i, target, boost, badges = 0;
+    int idx = LookupVsSeekerOpponentInArray(sRematches, trainerId);
+
+    if (idx == -1 || !IsJohtoRematch(&sRematches[idx]))
+        return 0;
+    for (i = 0; i < NUM_BADGES; i++)
+        badges += FlagGet(FLAG_JOHTO_BADGE01_GET + i);
+    target = FlagGet(FLAG_BEAT_JOHTO_LEAGUE) ? 56 : sTopLevelByBadges[badges];
+    boost = sRematches[idx].trainerIdxs[0] == trainerId ? 2 : 0;
+    if (target - topLevel > boost)
+        boost = target - topLevel;
+    return boost;
+}
+
 static void TryGetRematchTrainerIdGivenGameState(const struct RematchData *rematch, u8 * rematchIdx_p)
 {
     if (*rematchIdx_p != 0 && !IsRematchTierUnlocked(rematch, *rematchIdx_p))
@@ -1301,7 +1323,7 @@ static int LookupVsSeekerOpponentInArray(const struct RematchData * array, u16 t
 
 int GetRematchTrainerId(u16 trainerId)
 {
-    u8 i;
+    int i; // PokemonTBD: the table has more than 256 rows; a u8 here gave the last 64 trainers someone else's team
     u8 j;
     j = GetNextAvailableRematchTrainer(sRematches, trainerId, &i);
     if (!j)
@@ -1459,7 +1481,7 @@ static bool8 IsTrainerVisibleOnScreen(struct VsSeekerTrainerInfo * trainerInfo)
     return FALSE;
 }
 
-static u8 GetNextAvailableRematchTrainer(const struct RematchData * vsSeekerData, u16 trainerFlagNo, u8 * idxPtr)
+static u8 GetNextAvailableRematchTrainer(const struct RematchData * vsSeekerData, u16 trainerFlagNo, int *idxPtr)
 {
     int i, j;
 
@@ -1488,7 +1510,7 @@ static u8 GetNextAvailableRematchTrainer(const struct RematchData * vsSeekerData
 
 static u8 GetRematchableTrainerLocalId(void)
 {
-    u8 idx;
+    int idx;
     u8 i;
 
     for (i = 0; sVsSeeker->trainerInfo[i].localId != NO_REMATCH_LOCALID; i++)
@@ -1531,7 +1553,7 @@ static u8 GetCurVsSeekerResponse(s32 vsSeekerIdx, u16 trainerIdx)
 
 static void StartAllRespondantIdleMovements(void)
 {
-    u8 dummy = 0;
+    int dummy = 0;
     s32 i;
     s32 j;
 

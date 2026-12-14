@@ -1537,6 +1537,41 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
     }
 }
 
+// PokemonTBD: a Johto trainer's VS Seeker rematch team is raised by GetJohtoRematchLevelBoost levels,
+// evolving where the new level allows, with the moves of its new level unless the team has its own.
+static void StrengthenRematchParty(struct Pokemon *party, u16 trainerNum)
+{
+    u32 i, j, exp;
+    u16 species, none = MOVE_NONE;
+    u8 boost, top = 0;
+
+    for (i = 0; i < gTrainers[trainerNum].partySize; i++)
+        top = max(top, GetMonData(&party[i], MON_DATA_LEVEL));
+    boost = GetJohtoRematchLevelBoost(trainerNum, top);
+    if (boost == 0)
+        return;
+    for (i = 0; i < gTrainers[trainerNum].partySize; i++)
+    {
+        species = GetMonData(&party[i], MON_DATA_SPECIES);
+        // at most level 59 plus 2, or the target level: never near MAX_LEVEL
+        exp = gExperienceTables[gSpeciesInfo[species].growthRate][GetMonData(&party[i], MON_DATA_LEVEL) + boost];
+        SetMonData(&party[i], MON_DATA_EXP, &exp);
+        CalculateMonStats(&party[i]);
+        while ((species = GetEvolutionTargetSpecies(&party[i], EVO_MODE_NORMAL, ITEM_NONE)) != SPECIES_NONE)
+        {
+            SetMonData(&party[i], MON_DATA_SPECIES, &species);
+            SetMonData(&party[i], MON_DATA_NICKNAME, gSpeciesNames[species]);
+            CalculateMonStats(&party[i]);
+        }
+        if (!(gTrainers[trainerNum].partyFlags & F_TRAINER_PARTY_CUSTOM_MOVESET))
+        {
+            for (j = 0; j < MAX_MON_MOVES; j++)
+                SetMonData(&party[i], MON_DATA_MOVE1 + j, &none);
+            GiveMonInitialMoveset(&party[i]);
+        }
+    }
+}
+
 static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 {
     u32 nameHash = 0;
@@ -1634,6 +1669,9 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
             }
             }
         }
+
+        if (GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH || GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH_DOUBLE)
+            StrengthenRematchParty(party, trainerNum);
 
         gBattleTypeFlags |= gTrainers[trainerNum].doubleBattle;
     }
