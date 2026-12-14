@@ -532,7 +532,8 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     VarSet(VAR_MAP_SCENE_CHERRYGROVE_CITY, 2);
     FlagSet(FLAG_JOHTO_BADGE01_GET);
     FlagSet(FLAG_GOT_TM_FROM_FALKNER);
-    VarSet(VAR_MAP_SCENE_VIOLET_CITY, 2);
+    AddBagItem(ITEM_EXP_SHARE, 1);
+    VarSet(VAR_MAP_SCENE_VIOLET_CITY, 3);
     FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
     VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);
     FlagSet(FLAG_WORLD_MAP_NEW_BARK_TOWN);

@@ -194,7 +194,7 @@
 #define VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 0x408C
 #define VAR_JOHTO_STARTER          0x408D // 0: Cyndaquil, 1: Totodile, 2: Chikorita
 #define VAR_MAP_SCENE_CHERRYGROVE_CITY 0x408E // 1: Silver waits to ambush the player, 2: done
-#define VAR_MAP_SCENE_VIOLET_CITY  0x408F // 1: Gold stops the player in the south exit lane, 2: done
+#define VAR_MAP_SCENE_VIOLET_CITY  0x408F // 1: Falkner beaten, Elm's aide comes outside the Gym, 2: Gold stops the player in the south exit lane, 3: done
 #define VAR_MAP_SCENE_SPROUT_TOWER_3F 0x4090 // 0: Silver is with the Elder, 1: he has left
 #define VAR_MAP_SCENE_AZALEA_TOWN  0x4091 // 0: Rockets hold the well, 1: Kurt has gone to the well, 2: Max beat the player (waking in the Center), 3: well cleared, 4: Silver fought
 #define VAR_MAP_SCENE_SLOWPOKE_WELL_B1F 0x4092 // 0: Gold waits at the entrance, 1: met him

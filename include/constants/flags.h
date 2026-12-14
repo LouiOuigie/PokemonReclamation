@@ -346,7 +346,7 @@
 #define FLAG_HIDE_MAHOGANY_HOMECOMING 0x147 // PokemonTBD: OAK, LANCE and DRAGONITE outside the shop after the Reclamation
 #define FLAG_HIDE_PALLET_TOWN_LANCE 0x148 // PokemonTBD: shown only for the homecoming
 #define FLAG_GOT_HM02_FROM_CHUCKS_WIFE 0x149 // PokemonTBD: FLAG_GOT_HM02 is KANTO's, from Route 16
-#define FLAG_0x14A               0x14A
+#define FLAG_HIDE_VIOLET_CITY_ELMS_AIDE 0x14A // PokemonTBD: shown only while he gives the EXP. SHARE
 #define FLAG_0x14B               0x14B
 #define FLAG_0x14C               0x14C
 #define FLAG_0x14D               0x14D

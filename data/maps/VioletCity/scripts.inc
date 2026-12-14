@@ -1,5 +1,57 @@
 VioletCity_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, VioletCity_OnFrame
 	.byte 0
+
+VioletCity_OnFrame::
+	map_script_2 VAR_MAP_SCENE_VIOLET_CITY, 1, VioletCity_EventScript_ElmsAide
+	.2byte 0
+
+@ The player comes out of the Gym with the ZEPHYRBADGE (the only way here with the scene at 1), so
+@ stands at (21, 20). PROF. ELM's aide hurries in from out of view in the east along row 21, gives
+@ the EXP. SHARE and goes back the same way. The Theft emptied the bag a Badge ago: there is room.
+VioletCity_EventScript_ElmsAide::
+	lockall
+	addobject LOCALID_VIOLET_CITY_ELMS_AIDE
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_Text_ElmsAideThereYouAre
+	closemessage
+	applymovement LOCALID_VIOLET_CITY_ELMS_AIDE, VioletCity_Movement_ElmsAideArrive
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_Text_ElmsAideGive
+	giveitem ITEM_EXP_SHARE
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_Text_ElmsAideExplain
+	closemessage
+	applymovement LOCALID_VIOLET_CITY_ELMS_AIDE, VioletCity_Movement_ElmsAideLeave
+	waitmovement 0
+	removeobject LOCALID_VIOLET_CITY_ELMS_AIDE
+	setvar VAR_MAP_SCENE_VIOLET_CITY, 2
+	releaseall
+	end
+
+VioletCity_Movement_ElmsAideArrive::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_in_place_faster_up
+	step_end
+
+VioletCity_Movement_ElmsAideLeave::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
 
 VioletCity_EventScript_Earl::
 	msgbox VioletCity_Text_Earl, MSGBOX_NPC
@@ -77,7 +129,7 @@ VioletCity_EventScript_GoldAtExit::
 	call_if_eq VAR_0x8004, 15, VioletCity_EventScript_GoldLeavesByWestColumn
 	removeobject LOCALID_VIOLET_CITY_GOLD
 	setflag FLAG_HIDE_VIOLET_CITY_GOLD
-	setvar VAR_MAP_SCENE_VIOLET_CITY, 2
+	setvar VAR_MAP_SCENE_VIOLET_CITY, 3
 	releaseall
 	end
 

@@ -81,3 +81,22 @@ VioletCity_Text_GoldAfterBattle::
 VioletCity_Text_Route32Sign::
     .string "ROUTE 32 AHEAD\n"
     .string "UNION CAVE - AZALEA TOWN$"
+
+VioletCity_Text_ElmsAideThereYouAre::
+    .string "{PLAYER}! There you are!$"
+
+VioletCity_Text_ElmsAideGive::
+    .string "I'm PROF. ELM's aide. So you beat\n"
+    .string "FALKNER! Congratulations!\p"
+    .string "Raising a new team from nothing is\n"
+    .string "hard work, so the PROFESSOR asked\l"
+    .string "me to bring you this.$"
+
+VioletCity_Text_ElmsAideExplain::
+    .string "Give the EXP. SHARE to a POKéMON\n"
+    .string "that has fallen behind.\p"
+    .string "It gets half of the EXP. Points\n"
+    .string "from every battle, even if it\l"
+    .string "never comes out of its BALL.\p"
+    .string "We're all rooting for you back at\n"
+    .string "the LAB. Good luck!$"
