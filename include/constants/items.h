@@ -460,6 +460,12 @@
 #define SUPER_ROD 2
 
 // Check if the item is one that can be used on a Pokemon.
-#define IS_POKEMON_ITEM(item) ((item) >= ITEM_POTION && (item) <= MAX_BERRY_INDEX)
+// PokemonTBD: the held items that evolve a POKeMON by trade in other games; here they are used on it
+// like an evolution stone (gEvolutionTable's EVO_ITEM entries).
+#define IS_TRADE_EVOLUTION_ITEM(item) ((item) == ITEM_KINGS_ROCK || (item) == ITEM_METAL_COAT || (item) == ITEM_DRAGON_SCALE \
+                                    || (item) == ITEM_UP_GRADE || (item) == ITEM_DEEP_SEA_TOOTH || (item) == ITEM_DEEP_SEA_SCALE)
+
+// Items with an entry in gItemEffectTable.
+#define IS_POKEMON_ITEM(item) (((item) >= ITEM_POTION && (item) <= MAX_BERRY_INDEX) || IS_TRADE_EVOLUTION_ITEM(item))
 
 #endif  // GUARD_CONSTANTS_ITEMS_H
