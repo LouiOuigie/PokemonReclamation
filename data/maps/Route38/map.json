@@ -97,6 +97,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_ROUTE38_OLIVIA",
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
       "x": 5,
@@ -123,6 +124,14 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route38_OranBerry_EventScript_Item",
       "flag": "FLAG_ITEM_ROUTE38_ORAN_BERRY"
+    },
+    {
+      "type": "clone",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": -7,
+      "y": 7,
+      "target_local_id": "LOCALID_ROUTE39_NORMAN",
+      "target_map": "MAP_ROUTE39"
     }
   ],
   "warp_events": [
