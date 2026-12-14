@@ -11919,6 +11919,13 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderWhitney[] = {
         .moves = {MOVE_DOUBLE_SLAP, MOVE_MIMIC, MOVE_ENCORE, MOVE_METRONOME},
     },
     {
+        .iv = 100,
+        .lvl = 23,
+        .species = SPECIES_TEDDIURSA,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_FURY_SWIPES, MOVE_LICK, MOVE_LEER, MOVE_SCRATCH},
+    },
+    {
         .iv = 150,
         .lvl = 24,
         .species = SPECIES_MILTANK,
