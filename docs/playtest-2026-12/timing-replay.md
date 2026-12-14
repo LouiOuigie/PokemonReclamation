@@ -37,3 +37,57 @@ for k in 1 2 3; do echo "5x shot in one call	1	5	$(t shot shot shot shot shot)";
 s=$(date +%s.%N); timeout 60 uv run --quiet --script tools/tbd.py emu state tm > /dev/null 2>&1; echo "tbd.py emu state (no play.py)	1	1	$(echo "$(date +%s.%N) - $s" | bc)"
 rm --recursive --force .tbd/emu/tm
 ```
+
+# Matched replay: 30 mixed commands, run as separate calls and as one call (2026-12-14)
+
+- **The commands.** 24 overworld commands from `ckpt-r2-leg45` (Indigo Center): `look`, `text`, `bag`, `goto` and `b`. 6 battle commands from `ckpt-r2-l43-karen-2-stopped` (Butterfree vs Karen's Umbreon): `b`, `fight 2`, `b`, `fight 4`, `b`, `text`. The battle part needs its own checkpoint, because `fight` only works in a battle.
+- **Pass 1:** each command is its own `./p` call, run in sequence, so each call starts from the previous one's saved state.
+- **Pass 2:** the same commands as one call per checkpoint, starting again from the checkpoint.
+- **Raw numbers** are in `timing-replay-30.tsv`, timed with `date +%s.%N` around each call. The script is `timing30.sh`, below.
+
+| | Calls | Total seconds |
+|---|---|---|
+| Overworld, 24 separate calls | 24 | 8.81 |
+| Overworld, one call with 24 commands | 1 | 1.75 |
+| Battle, 6 separate calls | 6 | 5.35 |
+| Battle, one call with 6 commands | 1 | 3.76 |
+
+Single calls:
+
+| Command | Seconds per call |
+|---|---|
+| `look`, `text`, `bag`, `b` | 0.29–0.33 |
+| `goto` (5–10 tiles) | 0.48–0.60 |
+| `fight` (a whole turn, with its battle text) | 1.99–2.16 |
+
+**Fixed cost per call.** (8.81 − 1.75) / 23 ≈ 0.31 s for the overworld set, and (5.35 − 3.76) / 5 ≈ 0.32 s for the battle set. That is starting `uv` and Python, loading the 0.5 MB state, and writing it back.
+
+**Cost per command, inside one call:**
+
+| Command | Seconds |
+|---|---|
+| `look`, `text`, `bag`, `b` | about 0.02 |
+| `goto` | about 0.25 |
+| `fight` | about 1.7 (emulating the turn's animations and text) |
+
+**Measured against the run.** A tester's tool call took 2.7–4.2 s on average in legs 37–45 (from the usage lines). Even a `fight` uses only about half of that, and a `look` about a tenth. The rest is model time.
+
+## timing30.sh
+
+```bash
+#!/bin/bash
+# 30 mixed commands: 24 in the overworld (ckpt-r2-leg45) + 6 in a battle (ckpt-r2-l43-karen-2-stopped).
+# Pass 1: each command is its own ./p call. Pass 2: the same commands as ONE call per checkpoint.
+cd /home/user/PokemonTBD
+OW=(look text bag "goto 3 12" look "goto 13 12" bag text look "goto 7 13" b look "goto 13 12" text bag look "goto 3 12" look text bag "goto 13 12" look b text)
+BT=(b "fight 2" b "fight 4" b text)
+reset() { rm --recursive --force .tbd/emu/$1; mkdir --parents .tbd/emu/$1; cp .tbd/playthrough/$2/{state.ss,session.json} .tbd/emu/$1/; }
+t() { local s=$(date +%s.%N); uv run --quiet --script tools/tbd.py py tools/play.py "$@" > /tmp/claude-0/s/813019594203/scratchpad/ho/last.txt 2>&1; printf '%.3f' "$(echo "$(date +%s.%N) - $s" | bc)"; }
+echo "pass	checkpoint	command	seconds"
+reset tm ckpt-r2-leg45; for c in "${OW[@]}"; do echo "separate	leg45	$c	$(t tm "$c")"; done
+reset tm ckpt-r2-l43-karen-2-stopped; for c in "${BT[@]}"; do echo "separate	karen	$c	$(t tm "$c")"; done
+reset tm ckpt-r2-leg45; echo "one-call	leg45	(24 commands)	$(t tm "${OW[@]}")"
+reset tm ckpt-r2-l43-karen-2-stopped; echo "one-call	karen	(6 commands)	$(t tm "${BT[@]}")"
+grep --count '^> ' /tmp/claude-0/s/813019594203/scratchpad/ho/last.txt >&2
+rm --recursive --force .tbd/emu/tm .tbd/emu/tb
+```

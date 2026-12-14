@@ -147,3 +147,52 @@ What is known without the transcripts:
   - per-command time.
 
   A matched replay of mixed commands from one checkpoint is in `timing-replay.md`. Result: about 0.4 s per `./p` call plus about 0.05 s per command, so nearly all of a leg's time is model turn time.
+
+## Run 1's ending: who did what, and the save afterwards
+
+All of this comes from `run1-notes.md` (legs 33–37), the checkpoints, and a fresh read of `ckpt-reclamation-done`.
+
+- **Karen: Haiku testers.**
+  - Leg 33 lost twice and reset to `ckpt-before-karen` (Andrew's room, Andrew beaten).
+  - Leg 34 beat her, then lost to Silver.
+  - The resets reloaded a checkpoint before Karen, the same treatment as run 2's leg 44.
+  - The testers chose moves themselves, or with `auto best`.
+- **Silver: Haiku testers lost at least 5 times**, mostly to Swampert:
+  - leg 34: 1;
+  - leg 35: 2 recorded (headed "of 6"; the rest are not in the notes);
+  - leg 36: attempts 3 and 4, at levels 58–60. Then the **supervisor**:
+  - fed 38 Rare Candies (all five non-Typhlosion members to 66);
+  - **played Silver itself** and won.
+
+  Its moves, from the notes: Full Restore on Weepinbell; Typhlosion's Flamethrower on Sneasel; Weepinbell's Razor Leaf ×2 on Swampert; Quagsire's Earthquake and Typhlosion on Alakazam; Kadabra's Psychic on Gengar; Typhlosion on Crobat and Magneton.
+- **The Hall of Fame, Lance's lead, the walk through the Rocket hideout, and Executive Max: all the supervisor.** No blind tester saw the ending.
+- **The Reclamation battle against Max**, from the notes:
+  - Max's team: LAPRAS 70, NIDOKING 68, SNORLAX 69, JOLTEON 68, DRAGONITE, and CHARIZARD "BLAZE" 74 as his ace, last. He has 2 Full Restores and a Revive.
+  - Won on the first try with Kadabra, Quagsire, Graveler, Jynx and Weepinbell.
+  - The stolen Pokémon refuse Max: "SNORLAX hesitated", "LAPRAS ignored MAX's order", "BLAZE remembers who it fights for!". The supervisor called these the best moment of the game.
+  - Then the Giovanni scene: he orders Max to return the team and the items.
+  - I can't confirm here the detail "Graveler at 21 HP" (presumably from my run-1 summary). The notes don't record HP during that battle, and the save shows Graveler at 159/159 afterwards.
+- **The save afterwards (`ckpt-reclamation-done`, 12-12 08:36 UTC):**
+  - **Position:** TeamRocketBase_B3F (8,5), facing right, free to move. Money 64228. All 16 badges.
+  - **Flags and vars:** FLAG_LOCKOUT_ACTIVE clear; VAR_RECLAMATION_SCENE 3; VAR_KANTO_OPEN 1.
+  - **Party, not healed after the battle:**
+
+    | Pokémon | Level | HP | Held item | Moves |
+    |---|---|---|---|---|
+    | Typhlosion | 69 | 0/214 | Antidote | Flame Wheel, Dig, Aerial Ace, Flamethrower |
+    | Graveler | 66 | 159/159 | | Earthquake, Strength, Magnitude, Rock Throw |
+    | Weepinbell | 66 | 0/180 | | Vine Whip, Razor Leaf, Cut, Sleep Powder |
+    | Quagsire | 66 | 0/214 | | Ice Beam, Earthquake, Waterfall, Surf |
+    | Kadabra | 66 | 0/134 | | Psychic, Psybeam, Reflect, Recover |
+    | Jynx | 66 | 94/174 | | Double Slap, Ice Punch, Body Slam, Attract |
+
+  - **PC:**
+    - BOX1 holds Pidgey, Rattata, Zubat, Rattata, Gastly, and then the returned Stolen Party: BLAZE (Charizard), Lapras, Snorlax, Jolteon, Nidoking, Dragonite.
+    - BOX2 starts with Swinub.
+    - `currentBox` is 0.
+  - **Bag:**
+    - Items: Antidote, Super Repel, Awakening ×3, Guard Spec., X Special, Protein, Ice Heal, Full Heal ×5, Paralyze Heal, Iron, PP Up, Nugget, HP Up, Elixir, Max Elixir, Revive ×2, Potion ×5.
+    - Key items include the RED SCALE.
+    - Poké Balls 8, Great Balls 3, Ultra Balls 10.
+    - TM case: HM01/03/04/07/09; TM01, 23, 30, 47.
+    - Berry pouch: Oran Berry.
