@@ -74,8 +74,10 @@ BurnedTower_1F_EventScript_Hole::
 	waitse
 	warp MAP_BURNED_TOWER_B1F, 10, 9
 	waitstate
-	releaseall
+@ A step trigger with nothing to do must still release: a bare `end` leaves the step unfinished and
+@ the trigger fires again every frame (the game freezes). tools/tbd.py lint checks for it.
 BurnedTower_1F_EventScript_End::
+	releaseall
 	end
 
 BurnedTower_1F_EventScript_Silver::

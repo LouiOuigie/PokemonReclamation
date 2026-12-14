@@ -13,6 +13,12 @@ Route42_OnTransition::
 Route42_EventScript_End::
 	end
 
+@ A step trigger with nothing to do must still release: a bare `end` leaves the step unfinished and
+@ the trigger fires again every frame (the game freezes). tools/tbd.py lint checks for it.
+Route42_EventScript_Release::
+	releaseall
+	end
+
 Route42_EventScript_Tully::
 	trainerbattle_single TRAINER_FISHERMAN_TULLY, Route42_Text_TullyIntro, Route42_Text_TullyDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
@@ -66,7 +72,7 @@ Route42_EventScript_Sign2::
 	end
 
 Route42_EventScript_Suicune::
-	goto_if_eq VAR_MAP_SCENE_CIANWOOD_CITY, 0, Route42_EventScript_End
+	goto_if_eq VAR_MAP_SCENE_CIANWOOD_CITY, 0, Route42_EventScript_Release
 	lockall
 	playse SE_PIN
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark

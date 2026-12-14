@@ -58,8 +58,10 @@ BurnedTower_B1F_EventScript_ReleaseTheBeasts::
 	addobject LOCALID_BURNED_TOWER_B1F_EUSINE
 	setvar VAR_TEMP_1, 1
 	fadeinbgm 0
-	releaseall
+@ A step trigger with nothing to do must still release: a bare `end` leaves the step unfinished and
+@ the trigger fires again every frame (the game freezes). tools/tbd.py lint checks for it.
 BurnedTower_B1F_EventScript_End::
+	releaseall
 	end
 
 BurnedTower_B1F_EventScript_Eusine::
