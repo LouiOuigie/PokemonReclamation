@@ -1,0 +1,22 @@
+# WHITNEY's team: CLEFAIRY 22, TEDDIURSA 23, MILTANK 24 (the project owner, 2026-12-14).
+# tools/tbd.py build-playtest route37 (or any later start), then:
+# tools/tbd.py emu run playtest --script tools/scenarios/whitney-teddiursa.txt --no-save --sheet
+# Expect: three enemy levels 22, 23, 24 and no fourth; the battle ends in a win.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+clearflag TRAINER_LEADER_WHITNEY
+clearflag FLAG_JOHTO_BADGE03_GET
+setvar VAR_MAP_SCENE_GOLDENROD_GYM 0
+warp GoldenrodCity_Gym 8 4
+frames 60
+state
+press UP 4 20
+press A 4 90
+mash B 14 90
+frames 300
+shot
+r8 gEnemyParty+0x54
+r8 gEnemyParty+0xB8
+r8 gEnemyParty+0x11C
+r8 gEnemyParty+0x180

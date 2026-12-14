@@ -926,10 +926,12 @@ class Play:
                 e.raw('press A 4 40')
             why, log = self.bwait()
             return '\n'.join([r] + log + ['-> ' + why])
-        for _ in range(30):                     # the message (a FULL RESTORE's is two), then out of the bag and the Start menu
+        for _ in range(60):                     # the message (a FULL RESTORE's is two), then out of the bag and the Start menu
             if e.in_overworld() and not self.scripted():
                 break
-            e.raw('press B 4 40')
+            # B would stop the evolution a RARE CANDY can bring; back in the bag, A would use another
+            bag = e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1 == e.addr('CB2_BagMenuRun') | 1
+            e.raw('press A 4 40' if name == 'RARE_CANDY' and not bag else 'press B 4 40')
             e.raw('frames 20')
         else:
             return r + '\n-> the item was used, but a menu is still open: press B until it closes (look at a shot)'

@@ -10,6 +10,12 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 **The Summons (remade 2026-12-10, the project owner's design).** Once the Kanto ELITE FOUR rematch's Champion is beaten (and the Summons not yet given) the Champion's room sets `VAR_MAP_SCENE_PALLET_TOWN_OAK` to 4. After the credits the game is continued outside the player's house, where OAK walks up as he does for the National Dex in FireRed and asks to see the POKéDEX. With 80 species owned he leads the player to his lab and tells them of JOHTO there (`FLAG_RECEIVED_JOHTO_SUMMONS`, OAK appears at Vermilion harbour). With fewer he says to come to the lab with 80; talking to him there then gives the Summons, as it did before this change. He walks up once per rematch won. Checks: `tools/scenarios/summons.txt` (the walk-up to the Theft) and `summons-after-rematch.txt` (the Champion's rematch, the Hall of Fame, the credits, CONTINUE, the walk-up). The under-80 answer and the lab's Summons after it were checked by hand in the emulator (the POKéDEX's owned flags cleared in memory), not by a saved scenario.
 
+## The project owner's play-through notes of 2026-12-13 (being worked through)
+
+- **Evolutions without trading.** KADABRA, MACHOKE, GRAVELER and HAUNTER evolve at level 42. The six items that evolve a POKéMON by trade in other games (KING'S ROCK, METAL COAT, DRAGON SCALE, UP-GRADE, DEEPSEATOOTH, DEEPSEASCALE) are used on it from the bag like an evolution stone, and are used up; they can still be held. Check: `tools/tests/check_trade_evolutions.py` (all twelve evolutions through the real bag menu, one level too low, and one POKéMON the item does nothing for).
+- **WHITNEY**: CLEFAIRY 22, TEDDIURSA 23 (Fury Swipes, Lick, Leer, Scratch), MILTANK 24. Check: `tools/scenarios/whitney-teddiursa.txt`.
+- CHUCK's "received TM01" no longer names the move. TEAM ROCKET disbanded "recently", not three years ago (PROF. ELM after the Theft, Violet City's POKéMON CENTER, Radio Tower 2F; issue #90). PROF. OAK's "three years ago" at Route 35's gate is about the POKéDEX and stays.
+
 ## The Johto League (built 2026-12-09)
 
 ADR 0009's League: its members, teams, levels and items are as decided there. Choices made with the project owner on 2026-12-09 are marked.
