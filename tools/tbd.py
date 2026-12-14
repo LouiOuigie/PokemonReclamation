@@ -717,6 +717,7 @@ MB_USED_FROM_BELOW = {0x83: 'PC', 0x85: 'Town Map'}      # MB_PC, MB_REGION_MAP
 OUTDOORS = ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE')
 MB_JUMPS = {0x38: (1, 0), 0x39: (-1, 0), 0x3A: (0, -1), 0x3B: (0, 1)}   # MB_JUMP_EAST/WEST/NORTH/SOUTH
 STEPS = ((1, 0), (-1, 0), (0, 1), (0, -1))
+SIDES = {'left': (-1, 0), 'right': (1, 0), 'up': (0, -1), 'down': (0, 1)}
 # The General tileset's tree is two cells tall and its pieces overlap: a crown's lower part is drawn
 # on the cell of the trunk above it. A piece above another is right if FireRed's own maps draw that
 # pairing, or if it is one our generators draw (tools/gen/common.py Map.tree, which ends a tree
@@ -1088,6 +1089,26 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
                     problems.append(f'{what} at {p} is a trainer who {how} on {q}, the only way from {lost[0][0]} '
                                     f'to {lost[0][1]}: after the battle the way is shut')
                     break
+    # The next map's people are not loaded until the player crosses into it, so someone standing in
+    # sight of the seam pops up out of nowhere. FireRed lists them in the neighbour's map too, as a
+    # clone at the same spot past its edge. (Cut trees and rocks: FireRed leaves some of its own out.)
+    for c in rec.conns:
+        there = by_id.get(c['map'])
+        if there is None or c['direction'] not in SIDES:
+            continue
+        off, (dx, dy) = int(c['offset']), SIDES[c['direction']]
+        ox, oy = (off, -there.h if dy < 0 else g.h) if dy else (-there.w if dx < 0 else g.w, off)
+        edge = [(x, y) for x, y in g.free if g.free[x, y] and ((dx and x == (0 if dx < 0 else g.w - 1))
+                                                               or (dy and y == (0 if dy < 0 else g.h - 1)))]
+        stand = [(x + dx, y + dy) for x, y in edge if Grid.of(there).free.get((x + dx - ox, y + dy - oy))]
+        clones = {(o['x'] + ox, o['y'] + oy) for o in there.json.get('object_events', []) if o.get('type') == 'clone'}
+        for i, o in enumerate(d.get('object_events', []), 1):
+            p = (o['x'], o['y'])
+            if (o.get('type') != 'clone' and o.get('flag') in (None, '0') and p not in clones
+                    and not any(k in o['graphics_id'] for k in ('CUT_TREE', 'ROCK_SMASH', 'BOULDER'))
+                    and any(abs(p[0] - x) <= 7 and abs(p[1] - y) <= 5 for x, y in stand)):
+                problems.append(f"object {i} ({o['graphics_id'].replace('OBJ_EVENT_GFX_', '')}) at {p} is in sight of the "
+                                f"seam with {there.name} and has no clone there: it appears only once the player crosses")
     triggers = collections.defaultdict(set)
     for c in d.get('coord_events', []):
         p = (c['x'], c['y'])

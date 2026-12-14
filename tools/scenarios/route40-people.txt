@@ -1,0 +1,22 @@
+# Route 40's trainers are in sight before the player crosses from Olivine (FireRed's clones: the same
+# people listed in OlivineCity's map past its edge). Before, they popped up one step after the seam.
+# tools/tbd.py build-playtest route40, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/route40-people.txt --no-save --sheet --video
+# Expect: the YOUNGSTER is on screen in the first shots, still in OlivineCity, and in the same place
+# after the crossing; no second copy of him.
+frames 300
+setflag FLAG_CHEAT_REPEL
+warp OlivineCity 6 27
+frames 60
+clip
+walk left 4
+shot
+walk left 2
+state
+shot
+walk left 1
+state
+shot
+walk left 1
+shot
+clip end
