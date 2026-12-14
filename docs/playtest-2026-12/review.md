@@ -14,7 +14,7 @@ benchmark checkpoints.
 
 **Returned.** Both repos were already clean and pushed (project `bd82b26`, game `0829dab`). Then
 `ada38f5` and `a9759aa`: this folder. Messages with the Vince and PC evidence and the Linux setup.
-Not yet answered when this was written: the roamer check on the frozen saves, and the benchmark checkpoints.
+The roamer check came back after this was first written (below, section 3). Not yet answered: the benchmark checkpoints.
 
 **Checked here.** The branch tips and their ancestry; the helper (smoke test, section 3); Vince and the PC
 fix (section 3); the timing claim's arithmetic. Not checked: anything that needs the cloud's checkpoints.
@@ -153,11 +153,22 @@ unreachable `goto` (both stop the batch and keep the session).
 **Still open**
 - #70: the freeze is fixed. Open question for Louie: the ladder lets the player reach the beasts, and so open
   Morty's Gym, without battling Silver.
-- #73: fits a beast on Route 39, not confirmed from the leg 9 save.
+- #73 is closed: the leg 9 save shows the same hang, with a beast on Route 43 (see the table below).
 - #72 is closed: Vince, Mikey and every other standing trainer in the game are covered. Trainers who wander
   are not checked (there are none on a one-cell passage that I know of).
 - PC: nothing known. Manual box choice, the box a caught Pokémon goes to and the box list already skipped
   sealed boxes; the default was the only way in.
+
+**The roamer bug, confirmed from the cloud's four frozen saves** (raw reads by the cloud session, on the
+builds that made them):
+
+| Save | Player's last three maps | Beasts on | Matches |
+|---|---|---|---|
+| leg 33, Route 27 | Route 27, New Bark Town, Route 29 | Route 46, Route 30 | Route 46's one neighbour is Route 29 |
+| leg 34, Route 27 | Route 27, New Bark Town, Route 29 | Route 46, Route 46 | the same |
+| leg 36, Route 27 | Route 27, New Bark Town, Route 29 | Route 36, Route 46 | the same |
+| leg 9, Route 38 | Route 38, Ecruteak City, Route 42 | Route 43, Route 37 | Route 43's one neighbour is Route 42 |
+| control (crossed) | Route 27, New Bark Town, Cherrygrove Center (a warp) | Route 38, Route 36 | no beast on a one-neighbour route |
 
 **For Max:** build from project `main` at `4e63960` or later. Nothing on main depends on cloud-only files.
 The Linux emulator build is **not** fixed: `tools/tbd.py` still passes `-framework CoreFoundation` and
@@ -209,7 +220,7 @@ Owner L = Louie and this session, M = Max.
 | 70 Burned Tower | **Fixed; one design question left** | Q real, human-found. S the trigger now releases. Au lint rule added. Louie: close the ladder route before Silver, or leave it? |
 | 71 Route 27 freeze | **Done** | Q real, in the game (roamer). Au `roamer-dead-end.txt`. |
 | 72 Trainers blocking | **Done** | Q real. S sight 1 instead of moving people. Au lint rule; it found two the playtests had not. |
-| 73 Route 38 freeze | **Probably done; confirm** | Q one report, no tile. D likely the same roamer bug (Route 39 has one neighbour). A one memory read of `ckpt-r2-leg9-glitched`. Close if it matches. |
+| 73 Route 38 freeze | **Done** | Q one report, no tile. D the same roamer bug: the save shows a beast on Route 43, whose one neighbour is Route 42, the map the tester was on two changes before. |
 | 74 Sealed PC boxes | **Done** | Checked in the emulator, which the original fix never was. |
 | 75 Whiteout money | **Done** | Q real: level x 120 from the first Johto battle. S one condition. |
 | 90 "Three years ago" | **Nearly done** | Two lines found and reworded (Radio Tower 2F grunt, Violet City Center woman); waiting in my uncommitted notes batch for Louie's wording. Oak's "three years ago" on Route 35 is about the Pokédex and stays. No audit needed beyond that search. |
