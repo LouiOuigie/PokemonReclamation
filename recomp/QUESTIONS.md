@@ -1,5 +1,27 @@
 # Questions for the project owner
 
+## Working decisions given on 2026-12-13 (questions 1 to 13 below are answered by these)
+
+- **Day and night**: Crystal's time bands and encounter splits as a starting point where the routes
+  correspond; PokemonTBD's authored encounters, rates and difficulty are preserved. The system
+  clock with a test override; gradual lighting with the warm evening. FireRed's battle lighting and
+  map-name frame stay for now; night battle lighting may be tried where it improves a scene and
+  keeps it readable.
+- **Portraits**: the original full-resolution portraits for Max, Dori and Andrew; the original
+  80x80 HeartGold portraits wherever PokemonTBD uses that set.
+- **Music**: from the pinned HeartGold/SoulSilver reference; PokemonTBD's original tracks stay
+  where it has them.
+- **Camera**: the wider view stays; free rotation gets a bounded trial if a specific scene would
+  benefit enough to show the difference.
+- **Where things live**: the native decision, glossary and work stay on the experiment branch,
+  with no pointer from main for now. Engine code in the existing public fork, with ROMs, extracted
+  assets and saves kept out of it. NumPy and other packages are fine as development-tool
+  dependencies where they earn their place.
+- **Route**: direct ROM import is the native game's foundation; the map exporter is a record.
+
+## The earlier questions, as asked on 2026-12-11
+
+
 Collected while building the New Bark Town and Route 29 experiment, with what was built in the
 meantime. Each is answered "as built" until you say otherwise.
 
