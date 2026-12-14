@@ -72,13 +72,13 @@ VR_ITEMS = [(3, 28, 'TM26'), (12, 48, 'MAX_REVIVE'), (18, 29, 'FULL_RESTORE'), (
 VR_HIDDEN = [(3, 29, 'MAX_POTION'), (3, 65, 'FULL_HEAL')]
 # our cells (already padded): sprite, x, y, script name, facing, sight
 VR_TRAINERS = [
-    ('COOLTRAINER_M', 8, 57, 'Vince', 'FACE_DOWN', 3),
+    ('COOLTRAINER_M', 6, 58, 'Vince', 'FACE_UP', 1),  # off the one-tile link to the League door (8,57): see 5a927b617
     ('COOLTRAINER_F', 12, 54, 'Tessa', 'FACE_LEFT', 4),
     ('BLACK_BELT', 12, 29, 'Rowan', 'FACE_DOWN', 2),
     ('YOUNGSTER', 15, 37, 'Oswin', 'FACE_UP', 3),
     ('COOLTRAINER_M', 12, 40, 'Marcus', 'FACE_LEFT', 3),
     ('COOLTRAINER_F', 14, 15, 'Nadia', 'FACE_DOWN', 3),
-    ('HIKER', 4, 11, 'Oscar', 'FACE_RIGHT', 3),
+    ('HIKER', 4, 11, 'Oscar', 'FACE_RIGHT', 1),  # sight 1: a step to (5,11) would shut the one-tile way (lint)
 ]
 VR_GOLD = (14, 12)
 VR_GOLD_TRIGGERS = [(13, 9), (14, 9)]             # Crystal's (12,8) (13,8), where Silver stops the player

@@ -99,7 +99,7 @@ R27_OBJECTS = [
     obj('COOLTRAINER_M', 48, 7, 'Route27_EventScript_Blake', 'FACE_UP', 3),
     obj('COOLTRAINER_M', 58, 6, 'Route27_EventScript_Brian', 'FACE_RIGHT', 4),
     obj('COOLTRAINER_F', 72, 10, 'Route27_EventScript_Reena', 'FACE_UP', 4),
-    obj('COOLTRAINER_F', 37, 6, 'Route27_EventScript_Megan', 'ROTATE_CLOCKWISE', 2),
+    obj('COOLTRAINER_F', 37, 6, 'Route27_EventScript_Megan', 'ROTATE_CLOCKWISE', 1),   # sight 1: a step to (36,6) would shut the way to the falls (lint)
     obj('YOUNGSTER', 65, 7, 'Route27_EventScript_Gilbert', 'FACE_LEFT', 3),
     obj('YOUNGSTER', 58, 13, 'Route27_EventScript_Jose', 'FACE_RIGHT', 3),
     item('Route27', 60, 12, 'TM22'),

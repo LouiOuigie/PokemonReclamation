@@ -868,6 +868,9 @@ def tileset_attrs(sym: str) -> tuple[int, ...]:
     return struct.unpack('<%dI' % (len(data) // 4), data)
 
 
+FACES = {'FACE_UP': (0, -1), 'FACE_DOWN': (0, 1), 'FACE_LEFT': (-1, 0), 'FACE_RIGHT': (1, 0)}
+
+
 class Grid:
     """A map's cells as the player meets them: behaviour, elevation, and where a step leads."""
 
@@ -1004,6 +1007,27 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
                 if k == 1 or g.mb.get((p[0] + dx, p[1] + dy)) == MB_COUNTER}
         if p not in anywhere and not near & anywhere:
             problems.append(f'{what} at {p} cannot be reached from any exit')
+        # A trainer stays where the battle left them: where they stand, or as far along their line of
+        # sight as they walked to meet the player. On the only cell between two exits they shut the
+        # way (Victory Road's VINCE once did, on the way to the League; a walk lasts until the map reloads).
+        if (o.get('trainer_type', 'TRAINER_TYPE_NONE') != 'TRAINER_TYPE_NONE' and o.get('flag') in (None, '0')
+                and not re.search('WANDER|WALK', o.get('movement_type', ''))):
+            faces = [v for k, v in FACES.items() if k in o.get('movement_type', '')] or list(STEPS)
+            sight = int(o.get('trainer_sight_or_berry_tree_id') or 0)
+            spots = {p: 'stands'}
+            for dx, dy in faces:
+                for k in range(1, sight):
+                    q = (p[0] + dx * k, p[1] + dy * k)
+                    if not g.free.get(q):
+                        break
+                    spots.setdefault(q, 'can walk')
+            for q, how in spots.items():
+                lost = [(name, n) for name, seen in reached.items() for n, cells in exits.items()
+                        if n != name and seen & set(cells) and not g.reach(exits[name], avoid={q}) & set(cells)]
+                if lost:
+                    problems.append(f'{what} at {p} is a trainer who {how} on {q}, the only way from {lost[0][0]} '
+                                    f'to {lost[0][1]}: after the battle the way is shut')
+                    break
     triggers = collections.defaultdict(set)
     for c in d.get('coord_events', []):
         p = (c['x'], c['y'])

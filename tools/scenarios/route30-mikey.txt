@@ -1,0 +1,25 @@
+# Route 30's MIKEY must not shut the way north (issue #72). He stands at (7,23) looking down; with
+# sight 3 he walked down to meet the player and stayed on (7,25), the one-cell gap between Cherrygrove
+# and Route 31, until the map was loaded again (before the fix this scenario ends at (6,26), shut in). His sight is now 1, so he never leaves (7,23).
+# Any build after the fix (here the playtest ROM at any start), then:
+# tools/tbd.py emu run playtest --script tools/scenarios/route30-mikey.txt --no-save
+# Expect: the battle starts with the player on (7,24); after it the walk north goes on past him
+# (left of him, ending at (6,22)) with nothing in the way.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+clearflag TRAINER_YOUNGSTER_MIKEY
+warp Route30 7 27
+frames 40
+walk up 3
+frames 200
+state
+mash B 10 90
+win
+mash B 12 90
+frames 120
+flag TRAINER_YOUNGSTER_MIKEY
+state
+walk left 1
+walk up 2
+state
