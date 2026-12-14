@@ -1,0 +1,36 @@
+# BILL in Ecruteak's POKeMON CENTER knows the player (they met in KANTO) and walks out by the door
+# instead of vanishing; if the player stands in his way he goes round.
+# tools/tbd.py build-playtest route37, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/ecruteak-bill.txt --no-save --sheet --video
+# Expect: "Well, if it isn't DEBUG!"; BILL on his way to the mat and then gone, FLAG_MET_BILL_IN_ECRUTEAK
+# True, and the player free to move; the same from his right side.
+frames 300
+clearflag FLAG_MET_BILL_IN_ECRUTEAK
+warp EcruteakCity_PokemonCenter_1F 2 7
+frames 40
+clip
+press UP 4 20
+press A 4 110
+shot
+mash B 26 60
+frames 60
+shot
+frames 240
+shot
+clip end
+flag FLAG_MET_BILL_IN_ECRUTEAK
+walk right 1
+warp VioletCity 31 31
+clearflag FLAG_MET_BILL_IN_ECRUTEAK
+frames 10
+warp EcruteakCity_PokemonCenter_1F 3 6
+frames 40
+press LEFT 4 20
+press A 4 110
+mash B 26 60
+frames 60
+shot
+frames 260
+shot
+flag FLAG_MET_BILL_IN_ECRUTEAK
+walk right 1

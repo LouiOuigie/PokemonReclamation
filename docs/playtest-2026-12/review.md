@@ -270,7 +270,7 @@ Owner L = Louie and this session, M = Max.
 Nothing here blocks anything else except where said.
 
 **Now, Louie and this session**
-1. Decide: key items, the Super Rod rule, which foreshadowing (#67).
+1. Decide: which foreshadowing (#67). (Key Items stay; the Super Rod is capped near each area's level: 2026-12-14.)
 2. #69: choose the experience lever with `exp_budget.py`, change it, play Morty to Jasmine.
 3. The notes batch already written (evolutions, Whitney, TM01 text, two Rocket lines), then the bugs in the notes.
 4. One person who has not read the code plays the Reclamation (#82 pilot).

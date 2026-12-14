@@ -1,0 +1,30 @@
+# The Olivine Lighthouse's pits drop the player as FireRed's holes do (Victory Road, Icefall Cave): the
+# player vanishes into the floor and lands from above on the same cell a floor down.
+# And the Goldenrod Underground's house puts the player on its door mat, not beside it.
+# tools/tbd.py build-playtest route37, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/lighthouse-fall.txt --no-save --sheet --video
+# Expect: OlivineLighthouse_3F (16,9) after the fall from 4F, free to move; then
+# GoldenrodCity_UndergroundNorthEntrance (6,8).
+frames 300
+setflag FLAG_CHEAT_REPEL
+warp OlivineLighthouse_4F 16 8
+frames 40
+clip
+walk down 1
+frames 45
+shot
+frames 60
+shot
+frames 40
+shot
+frames 200
+state
+shot
+clip end
+walk up 1
+warp GoldenrodCity 10 8
+frames 40
+walk up 1
+frames 120
+state
+shot

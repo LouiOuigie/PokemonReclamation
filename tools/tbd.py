@@ -1022,6 +1022,13 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
             v = dest.json['warp_events'][int(w['dest_warp_id'])]
             problems.append(f"warp {i} leads out to {dest.name} ({v['x']}, {v['y']}), but that tile is not a "
                             f'door or warp tile, so the player cannot come back in')
+        # A building's way out is often three warps wide with the door mat on the middle one only.
+        if (dest is not None and d.get('map_type') in OUTDOORS and dest.json.get('map_type') not in OUTDOORS
+                and int(w['dest_warp_id']) < len(dest.json.get('warp_events', []))):
+            v, gd = dest.json['warp_events'][int(w['dest_warp_id'])], Grid.of(dest)
+            q = (v['x'], v['y'])
+            if gd.mb.get(q) not in MB_WARPS and any(gd.mb.get((q[0] + dx, q[1])) == 0x65 for dx in (-1, 1)):
+                problems.append(f'warp {i} leads to {dest.name} {q}, beside the door mat, not on it')
         if dest is not None and int(w['dest_warp_id']) < len(dest.json.get('warp_events', [])):
             v = dest.json['warp_events'][int(w['dest_warp_id'])]
             q = (v['x'], v['y'])       # the warehouse's back door once landed below the store's doormat
@@ -2020,6 +2027,9 @@ def cmd_emu(a: argparse.Namespace) -> int:
             if a.load:
                 emu.raw(f'loadstate {os.path.abspath(a.load)}')
             shots, before = [], ''          # (screenshot, the command before it) for --sheet
+            old = os.path.join(emu.shot_dir, f'{label}-sheet.png')
+            if a.sheet and os.path.exists(old):
+                os.remove(old)              # a run that stops early must not leave the last run's picture
             clip = os.path.join(STATE_DIR, 'clips', label)
             if a.video:                     # record from a `clip` line, or from the start if there is none
                 os.makedirs(os.path.dirname(clip), exist_ok=True)
@@ -2666,9 +2676,15 @@ LEVEL_BONUS = {
 }
 
 # Highest fishing level on these maps: Crystal's Super Rod levels plus the bonus run far above the
-# map's other wild Pokémon (the project owner's choice, 2026-12-07).
+# map's other wild Pokémon (the project owner's choice, 2026-12-07). Since 2026-12-14 the whole
+# of Johto: about three levels above the strongest wild Pokémon of the map or its neighbours, so
+# the rod the player keeps from Kanto is the best one without outclassing the party.
 FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
-               "MAP_ROUTE27": 48, "MAP_ROUTE26": 48, "MAP_TOHJO_FALLS": 48}
+               "MAP_ROUTE27": 48, "MAP_ROUTE26": 48, "MAP_TOHJO_FALLS": 48,
+               "MAP_OLIVINE_CITY": 33, "MAP_ROUTE40": 37, "MAP_ROUTE41": 37, "MAP_CIANWOOD_CITY": 37,
+               "MAP_ROUTE42": 43, "MAP_ROUTE43": 43, "MAP_LAKE_OF_RAGE": 43,
+               **{f"MAP_WHIRL_ISLANDS_{k}": 50 for k in ("NW", "NE", "SW", "SE", "CAVE", "B1F", "B2F", "LUGIA_CHAMBER")},
+               **{f"MAP_ICE_PATH_{k}": 53 for k in ("1F", "B1F", "B2F_MAHOGANY_SIDE", "B2F_BLACKTHORN_SIDE", "B3F")}}
 
 # Maps whose table is Crystal's morning/day table alone (no Gold/Silver, no night), as the
 # project owner decided for these; the others average all three games and times of day.
