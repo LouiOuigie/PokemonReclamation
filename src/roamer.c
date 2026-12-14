@@ -142,12 +142,20 @@ void RoamerMove(void)
         {
             if (sRoamerLocations[set][0] == sRoamerMap[i])
             {
-                u16 map;
+                // Draw among the neighbours the player was not on two maps ago. Routes 39, 43 and 46
+                // have one neighbour: when that is the one to avoid, the beast goes there all the
+                // same. (Drawing again until a neighbour fitted never ended in that case, and the
+                // game hung in the middle of the map change.)
+                u16 choices[ARRAY_COUNT(sRoamerLocations[0]) - 1];
+                u32 k, n = 0;
 
-                do
-                    map = sRoamerLocations[set][1 + Random() % (ARRAY_COUNT(sRoamerLocations[0]) - 1)];
-                while (map == 0xFFFF || map == sLocationHistory[2]);
-                sRoamerMap[i] = map;
+                for (k = 1; k < ARRAY_COUNT(sRoamerLocations[0]); k++)
+                {
+                    if (sRoamerLocations[set][k] != 0xFFFF && sRoamerLocations[set][k] != sLocationHistory[2])
+                        choices[n++] = sRoamerLocations[set][k];
+                }
+                // Every route has a neighbour: the table's rows each name at least one.
+                sRoamerMap[i] = n != 0 ? choices[Random() % n] : sRoamerLocations[set][1];
                 break;
             }
         }
