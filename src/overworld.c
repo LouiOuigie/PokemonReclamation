@@ -275,13 +275,16 @@ void OverworldWhiteOutGetMoneyLoss(void)
     ConvertIntToDecimalStringN(gStringVar1, losings, STR_CONV_MODE_LEFT_ALIGN, CountDigits(losings));
 }
 
+// PokemonTBD: during the Lockout the player is rebuilding in Johto with little money, so a loss is
+// priced by the Johto badges won so far. With the eight Kanto badges it cost the highest level x 120
+// from the first Johto battle on (a level 20 team: 2400 of the 3000 the Theft leaves).
 static u8 CountBadgesForOverworldWhiteOutLossCalculation(void)
 {
     int i;
     u8 nbadges = 0;
     for (i = 0; i < NELEMS(sWhiteOutMoneyLossBadgeFlagIDs); i++)
     {
-        if (FlagGet(sWhiteOutMoneyLossBadgeFlagIDs[i]))
+        if (FlagGet(FlagGet(FLAG_LOCKOUT_ACTIVE) ? FLAG_JOHTO_BADGE01_GET + i : sWhiteOutMoneyLossBadgeFlagIDs[i]))
             nbadges++;
     }
     return nbadges;
