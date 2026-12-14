@@ -1,0 +1,25 @@
+kind	calls	cmds_per_call	seconds_each_call
+one 'state' (startup+load+save)	1	1	.552177650
+one 'state' (startup+load+save)	1	1	.402872684
+one 'state' (startup+load+save)	1	1	.369739838
+one 'state' (startup+load+save)	1	1	.385230582
+one 'state' (startup+load+save)	1	1	.374396744
+10x state in one call	1	10	.945767335
+10x state in one call	1	10	.790488540
+10x state in one call	1	10	.809406414
+10x frames 60 in one call	1	10	.814222541
+10x frames 60 in one call	1	10	.789016479
+10x frames 60 in one call	1	10	.838946692
+5x look in one call	1	5	.323354253
+5x look in one call	1	5	.323853306
+5x look in one call	1	5	.331500918
+10 one-tile walks in one call	1	10	.801340384
+10 one-tile walks in one call	1	10	.797948558
+10 one-tile walks in one call	1	10	.832029163
+goto across the room and back	1	2	.834212610
+goto across the room and back	1	2	.803798236
+goto across the room and back	1	2	.834156139
+5x shot in one call	1	5	.332033669
+5x shot in one call	1	5	.364468722
+5x shot in one call	1	5	.380108513
+tbd.py emu state (no play.py)	1	1	.353152378
