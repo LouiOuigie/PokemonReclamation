@@ -1,0 +1,30 @@
+# The Unown-dex prize: the Ruins of Alph scientist counts the UNOWN letters caught and gives a BELDUM for all 26.
+# tools/tbd.py build-playtest route34, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/unown-prize.txt --no-save --video
+# Expect: "25 of the 26 kinds", then (one more letter set) BELDUM, level 20, in the party.
+frames 300
+setvar VAR_UNOWN_CAUGHT_A_TO_P 0xFFFF
+setvar VAR_UNOWN_CAUGHT_Q_TO_Z 0x1FF
+warp RuinsOfAlph_ResearchCenter 12 9
+frames 30
+clip
+press UP 4 10
+frames 40
+press A 4 150
+press A 4 150
+press A 4 150
+press A 4 150
+mash B 6 40
+setvar VAR_UNOWN_CAUGHT_Q_TO_Z 0x3FF
+press A 4 150
+press A 4 150
+press A 4 150
+press A 4 150
+press A 4 150
+frames 250
+press A 4 150
+press A 4 150
+press A 4 150
+frames 60
+clip end
+state
