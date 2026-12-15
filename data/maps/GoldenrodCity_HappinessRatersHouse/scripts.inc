@@ -1,44 +1,50 @@
 GoldenrodCity_HappinessRatersHouse_MapScripts::
 	.byte 0
 
+@ PokemonTBD: Gen 3's seven ratings (Emerald's Verdanturf friendship rater; the project owner's request).
 GoldenrodCity_HappinessRatersHouse_EventScript_Rater::
 	lock
 	faceplayer
-	bufferleadmonspeciesname STR_VAR_1
 	msgbox GoldenrodCity_HappinessRatersHouse_Text_LetMeSee
 	specialvar VAR_RESULT, GetLeadMonFriendship
 	switch VAR_RESULT
-	case 6, GoldenrodCity_HappinessRatersHouse_EventScript_LovesYou
-	case 5, GoldenrodCity_HappinessRatersHouse_EventScript_Trusts
-	case 4, GoldenrodCity_HappinessRatersHouse_EventScript_SortOfHappy
-	case 3, GoldenrodCity_HappinessRatersHouse_EventScript_QuiteCute
+	case 6, GoldenrodCity_HappinessRatersHouse_EventScript_AdoresYou
+	case 5, GoldenrodCity_HappinessRatersHouse_EventScript_VeryHappy
+	case 4, GoldenrodCity_HappinessRatersHouse_EventScript_LikesYouQuiteALot
+	case 3, GoldenrodCity_HappinessRatersHouse_EventScript_GettingUsedToYou
 	case 2, GoldenrodCity_HappinessRatersHouse_EventScript_NotUsedToYou
-	msgbox GoldenrodCity_HappinessRatersHouse_Text_LooksMean
+	case 1, GoldenrodCity_HappinessRatersHouse_EventScript_VeryWary
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_DetestsYou
 	release
 	end
 
-GoldenrodCity_HappinessRatersHouse_EventScript_LovesYou::
-	msgbox GoldenrodCity_HappinessRatersHouse_Text_LovesYou
+GoldenrodCity_HappinessRatersHouse_EventScript_AdoresYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_AdoresYou
 	release
 	end
 
-GoldenrodCity_HappinessRatersHouse_EventScript_Trusts::
-	msgbox GoldenrodCity_HappinessRatersHouse_Text_Trusts
+GoldenrodCity_HappinessRatersHouse_EventScript_VeryHappy::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_VeryHappy
 	release
 	end
 
-GoldenrodCity_HappinessRatersHouse_EventScript_SortOfHappy::
-	msgbox GoldenrodCity_HappinessRatersHouse_Text_SortOfHappy
+GoldenrodCity_HappinessRatersHouse_EventScript_LikesYouQuiteALot::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_LikesYouQuiteALot
 	release
 	end
 
-GoldenrodCity_HappinessRatersHouse_EventScript_QuiteCute::
-	msgbox GoldenrodCity_HappinessRatersHouse_Text_QuiteCute
+GoldenrodCity_HappinessRatersHouse_EventScript_GettingUsedToYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_GettingUsedToYou
 	release
 	end
 
 GoldenrodCity_HappinessRatersHouse_EventScript_NotUsedToYou::
 	msgbox GoldenrodCity_HappinessRatersHouse_Text_NotUsedToYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_VeryWary::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_VeryWary
 	release
 	end
 

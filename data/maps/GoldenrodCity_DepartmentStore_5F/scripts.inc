@@ -79,3 +79,39 @@ GoldenrodCity_DepartmentStore_5F_EventScript_ReceptionistDone::
 	msgbox GoldenrodCity_DepartmentStore_5F_Text_ReceptionistPerfectTMs
 	release
 	end
+
+@ Mike trades his MAKUHITA MUSCLE for an ABRA (Crystal's Mike gives a MACHOP;
+@ trades here give Gen 2 or 3 POKéMON, the project owner's rule).
+GoldenrodCity_DepartmentStore_5F_EventScript_Mike::
+	lock
+	faceplayer
+	setvar VAR_0x8008, INGAME_TRADE_MAKUHITA
+	call EventScript_GetInGameTradeSpeciesInfo
+	goto_if_set FLAG_DID_MUSCLE_TRADE, GoldenrodCity_DepartmentStore_5F_EventScript_MikeAlreadyTraded
+	msgbox Trade_Text_LookingForMonWannaTradeForMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_DepartmentStore_5F_EventScript_MikeDecline
+	call EventScript_ChooseMonForInGameTrade
+	goto_if_ge VAR_0x8004, PARTY_SIZE, GoldenrodCity_DepartmentStore_5F_EventScript_MikeDecline
+	call EventScript_GetInGameTradeSpecies
+	goto_if_ne VAR_RESULT, VAR_0x8009, GoldenrodCity_DepartmentStore_5F_EventScript_MikeNotRequestedMon
+	call EventScript_DoInGameTrade
+	msgbox Trade_Text_HeyThanks
+	setflag FLAG_DID_MUSCLE_TRADE
+	release
+	end
+
+GoldenrodCity_DepartmentStore_5F_EventScript_MikeDecline::
+	msgbox Trade_Text_AwwOhWell
+	release
+	end
+
+GoldenrodCity_DepartmentStore_5F_EventScript_MikeNotRequestedMon::
+	bufferspeciesname STR_VAR_1, VAR_0x8009
+	msgbox Trade_Text_WhatThatsNoMon
+	release
+	end
+
+GoldenrodCity_DepartmentStore_5F_EventScript_MikeAlreadyTraded::
+	msgbox Trade_Text_IsntMyOldMonGreat
+	release
+	end

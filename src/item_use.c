@@ -716,12 +716,32 @@ static void Task_UseFameCheckerFromField(u8 taskId)
     }
 }
 
+// PokemonTBD: the VS Seeker works indoors and in caves too, but not in a
+// Gym (the project owner's request).
+static const u16 sVsSeekerGymMaps[] = {
+    MAP_PEWTER_CITY_GYM, MAP_CERULEAN_CITY_GYM, MAP_VERMILION_CITY_GYM, MAP_CELADON_CITY_GYM,
+    MAP_FUCHSIA_CITY_GYM, MAP_SAFFRON_CITY_GYM, MAP_CINNABAR_ISLAND_GYM, MAP_VIRIDIAN_CITY_GYM,
+    MAP_VIOLET_CITY_GYM, MAP_AZALEA_TOWN_GYM, MAP_GOLDENROD_CITY_GYM, MAP_ECRUTEAK_CITY_GYM,
+    MAP_CIANWOOD_CITY_GYM, MAP_OLIVINE_CITY_GYM, MAP_MAHOGANY_GYM, MAP_BLACKTHORN_GYM_1F,
+    MAP_BLACKTHORN_GYM_2F,
+};
+
+static bool8 IsVsSeekerGymMap(void)
+{
+    u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sVsSeekerGymMaps); i++)
+    {
+        if (sVsSeekerGymMaps[i] == map)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 void FieldUseFunc_VsSeeker(u8 taskId)
 {
-    if ((gMapHeader.mapType != MAP_TYPE_ROUTE
-      && gMapHeader.mapType != MAP_TYPE_TOWN
-      && gMapHeader.mapType != MAP_TYPE_CITY
-      && gMapHeader.mapType != MAP_TYPE_UNDERGROUND) // PokemonTBD: caves too, for Mt. Mortar's trainers
+    if (IsVsSeekerGymMap()
      || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_VIRIDIAN_FOREST)
       && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_VIRIDIAN_FOREST)
        || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_MT_EMBER_EXTERIOR)

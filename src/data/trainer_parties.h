@@ -14831,60 +14831,68 @@ static const struct TrainerMonNoItemCustomMoves sParty_BurglarEddie[] = {
     },
 };
 
+// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdEric[] = {
     {
         .iv = 0,
-        .lvl = 38,
-        .species = SPECIES_MUK,
+        .lvl = 19,
+        .species = SPECIES_GRIMER,
     },
     {
         .iv = 0,
-        .lvl = 38,
-        .species = SPECIES_MUK,
+        .lvl = 19,
+        .species = SPECIES_GRIMER,
     },
 };
 
+// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdTeru[] = {
     {
         .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_MAGNETON,
+        .lvl = 15,
+        .species = SPECIES_MAGNEMITE,
     },
     {
         .iv = 0,
-        .lvl = 39,
-        .species = SPECIES_ELECTRODE,
+        .lvl = 19,
+        .species = SPECIES_VOLTORB,
     },
     {
         .iv = 0,
-        .lvl = 37,
-        .species = SPECIES_MAGNETON,
+        .lvl = 15,
+        .species = SPECIES_MAGNEMITE,
     },
     {
         .iv = 0,
-        .lvl = 38,
-        .species = SPECIES_MAGNETON,
+        .lvl = 17,
+        .species = SPECIES_MAGNEMITE,
     },
 };
 
+// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacIssac[] = {
     {
         .iv = 0,
-        .lvl = 40,
+        .lvl = 20,
         .species = SPECIES_LICKITUNG,
     },
 };
 
+// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacDonald[] = {
     {
         .iv = 0,
-        .lvl = 38,
-        .species = SPECIES_SLOWBRO,
+        .lvl = 18,
+        .species = SPECIES_SLOWPOKE,
     },
     {
         .iv = 0,
-        .lvl = 38,
-        .species = SPECIES_SLOWKING,
+        .lvl = 18,
+        .species = SPECIES_SLOWPOKE,
     },
 };
 

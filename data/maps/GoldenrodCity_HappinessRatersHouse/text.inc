@@ -1,30 +1,39 @@
 GoldenrodCity_HappinessRatersHouse_Text_LetMeSee::
-    .string "If you treat your POKéMON nicely,\n"
-    .string "they will love you in return.\p"
-    .string "Oh? Let me see your {STR_VAR_1}…$"
+    .string "Let me see your POKéMON. I'll check\n"
+    .string "to see how much it likes you.\p"
+    .string "Oh.\n"
+    .string "Your POKéMON…$"
 
-GoldenrodCity_HappinessRatersHouse_Text_LovesYou::
-    .string "It looks really happy! It must love\n"
-    .string "you a lot.$"
+GoldenrodCity_HappinessRatersHouse_Text_AdoresYou::
+    .string "It adores you.\n"
+    .string "It can't possibly love you any more.\l"
+    .string "I even feel happy seeing it.$"
 
-GoldenrodCity_HappinessRatersHouse_Text_Trusts::
-    .string "I get the feeling that it really\n"
-    .string "trusts you.$"
+GoldenrodCity_HappinessRatersHouse_Text_VeryHappy::
+    .string "It seems to be very happy.\n"
+    .string "It obviously likes you a whole lot.$"
 
-GoldenrodCity_HappinessRatersHouse_Text_SortOfHappy::
-    .string "It's friendly toward you. It looks\n"
-    .string "sort of happy.$"
+GoldenrodCity_HappinessRatersHouse_Text_LikesYouQuiteALot::
+    .string "It likes you quite a lot. It seems\n"
+    .string "to want to be babied a little.$"
 
-GoldenrodCity_HappinessRatersHouse_Text_QuiteCute::
-    .string "It's quite cute.$"
+GoldenrodCity_HappinessRatersHouse_Text_GettingUsedToYou::
+    .string "It's getting used to you.\n"
+    .string "It seems to believe in you.$"
 
 GoldenrodCity_HappinessRatersHouse_Text_NotUsedToYou::
-    .string "You should treat it better. It's\n"
-    .string "not used to you.$"
+    .string "It's not very used to you yet.\n"
+    .string "It neither loves nor hates you.$"
 
-GoldenrodCity_HappinessRatersHouse_Text_LooksMean::
-    .string "It doesn't seem to like you at all.\n"
-    .string "It looks mean.$"
+GoldenrodCity_HappinessRatersHouse_Text_VeryWary::
+    .string "It's very wary.\n"
+    .string "It has scary viciousness in its eyes.\l"
+    .string "It doesn't like you much at all.$"
+
+GoldenrodCity_HappinessRatersHouse_Text_DetestsYou::
+    .string "This is a little hard for me to say…\p"
+    .string "Your POKéMON simply detests you.\n"
+    .string "Doesn't that make you uncomfortable?$"
 
 GoldenrodCity_HappinessRatersHouse_Text_PokefanM::
     .string "I keep losing in battles, and my\n"

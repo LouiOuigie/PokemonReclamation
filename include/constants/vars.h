@@ -208,8 +208,8 @@
 #define VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 0x409A // PokemonTBD: 1 once GOLD has battled at the north mouth
 #define VAR_RECLAMATION_SCENE 0x409B // PokemonTBD: 1 the Johto League is won, 2 LANCE has said where MAX is, 3 the Reclamation is won, 4 OAK's offer of the way home heard and put off, 5 flown to PALLET TOWN, 6 the credits have rolled, 7 MOM has welcomed the player
 #define VAR_MAGNET_TRAIN_ARRIVAL 0x409C // PokemonTBD: 1 while the player rides: the station they arrive in walks them off the train
-#define VAR_0x409D                 0x409D
-#define VAR_0x409E                 0x409E
+#define VAR_UNOWN_CAUGHT_A_TO_P 0x409D // PokemonTBD: bit n set once UNOWN letter n (A=0) is caught
+#define VAR_UNOWN_CAUGHT_Q_TO_Z 0x409E // PokemonTBD: bit n set once UNOWN letter 16+n is caught
 #define VAR_0x409F                 0x409F
 #define VAR_0x40A0                 0x40A0
 #define VAR_0x40A1                 0x40A1

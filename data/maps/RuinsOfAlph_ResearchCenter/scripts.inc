@@ -69,6 +69,38 @@ RuinsOfAlph_ResearchCenter_EventScript_Scientist2All::
 	release
 	end
 
+@ PokemonTBD: the Unown-dex prize (the project owner's request). He counts the
+@ UNOWN letters caught (special CountCaughtUnown) and gives a BELDUM for all 26.
 RuinsOfAlph_ResearchCenter_EventScript_Scientist3::
-	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist3, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_UNOWN_PRIZE, RuinsOfAlph_ResearchCenter_EventScript_Scientist3After
+	specialvar VAR_RESULT, CountCaughtUnown
+	goto_if_eq VAR_RESULT, 26, RuinsOfAlph_ResearchCenter_EventScript_Scientist3Prize
+	buffernumberstring STR_VAR_1, VAR_RESULT
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist3
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist3Prize::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist3AllCaught
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, RuinsOfAlph_ResearchCenter_EventScript_Scientist3PartyFull
+	givemon SPECIES_BELDUM, 20
+	setflag FLAG_GOT_UNOWN_PRIZE
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message RuinsOfAlph_ResearchCenter_Text_ReceivedBeldum
+	waitmessage
+	waitfanfare
+	waitbuttonpress
+	textcolor NPC_TEXT_COLOR_MALE
+RuinsOfAlph_ResearchCenter_EventScript_Scientist3After::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist3After
+	release
+	end
+
+RuinsOfAlph_ResearchCenter_EventScript_Scientist3PartyFull::
+	msgbox RuinsOfAlph_ResearchCenter_Text_Scientist3PartyFull
+	release
 	end

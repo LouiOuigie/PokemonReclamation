@@ -133,8 +133,8 @@
 #define FLAG_HIDE_TWO_ISLAND_GAME_CORNER_BIKER             0x074
 #define FLAG_HIDE_TWO_ISLAND_GAME_CORNER_LOSTELLE          0x075
 #define FLAG_HIDE_LOSTELLE_IN_HER_HOME                     0x076
-#define FLAG_0x077                                         0x077
-#define FLAG_0x078                                         0x078
+#define FLAG_DID_MUSCLE_TRADE                              0x077 // PokemonTBD
+#define FLAG_GOT_UNOWN_PRIZE                               0x078 // PokemonTBD: the Ruins of Alph's prize for all 26 UNOWN
 #define FLAG_HIDE_THREE_ISLAND_BIKERS                      0x079
 #define FLAG_HIDE_LOSTELLE_IN_BERRY_FOREST                 0x07A
 #define FLAG_HIDE_TWO_ISLAND_WOMAN                         0x07B
@@ -825,7 +825,7 @@
 #define FLAG_GOT_BALL_FROM_KURT 0x31B
 #define FLAG_HIDE_SLOWPOKE_WELL_GOLD 0x31C
 #define FLAG_GOT_MIRACLE_SEED_ROUTE32 0x31D
-#define FLAG_DID_ROCKY_TRADE 0x31E
+#define FLAG_DID_TRUNKS_TRADE 0x31E
 #define FLAG_HIDE_ILEX_FOREST_FARFETCHD 0x31F
 #define FLAG_HIDE_ILEX_FOREST_APPRENTICE 0x320
 #define FLAG_HIDE_ILEX_FOREST_CHARCOAL_MASTER 0x321

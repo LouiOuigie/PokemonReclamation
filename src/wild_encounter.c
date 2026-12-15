@@ -289,6 +289,29 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     }
 }
 
+// PokemonTBD: the Unown-dex. Each UNOWN letter A-Z caught sets a bit in two
+// vars (the Ruins of Alph's prize asks for all 26). Called for every catch.
+void RecordCaughtUnown(u32 personality)
+{
+    u8 letter = GET_UNOWN_LETTER(personality);
+
+    if (letter < 16)
+        VarSet(VAR_UNOWN_CAUGHT_A_TO_P, VarGet(VAR_UNOWN_CAUGHT_A_TO_P) | (1 << letter));
+    else if (letter < 26) // ! and ? (Tanoby's) are not part of it
+        VarSet(VAR_UNOWN_CAUGHT_Q_TO_Z, VarGet(VAR_UNOWN_CAUGHT_Q_TO_Z) | (1 << (letter - 16)));
+}
+
+// Special: how many of the 26 letters have been caught.
+u16 CountCaughtUnown(void)
+{
+    u32 bits = VarGet(VAR_UNOWN_CAUGHT_A_TO_P) | ((u32)VarGet(VAR_UNOWN_CAUGHT_Q_TO_Z) << 16);
+    u16 count = 0;
+
+    for (; bits != 0; bits >>= 1)
+        count += bits & 1;
+    return count;
+}
+
 static u32 GenerateUnownPersonalityByLetter(u8 letter)
 {
     u32 personality;

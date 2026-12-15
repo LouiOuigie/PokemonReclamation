@@ -47,6 +47,29 @@ RuinsOfAlph_ResearchCenter_Text_Scientist2All::
 	.string "The mystery deepens…$"
 
 RuinsOfAlph_ResearchCenter_Text_Scientist3::
-	.string "The UNOWN you catch will all be\n"
-	.string "recorded in your POKéDEX.\p"
-	.string "Check to see how many kinds exist.$"
+	.string "I'm recording every kind of UNOWN\n"
+	.string "you catch.\p"
+	.string "So far you've caught {STR_VAR_1} of the\n"
+	.string "26 kinds.\p"
+	.string "Catch them all, and I'll give you a\n"
+	.string "rare POKéMON as thanks!$"
+
+RuinsOfAlph_ResearchCenter_Text_Scientist3AllCaught::
+	.string "You've caught all 26 kinds of UNOWN!\p"
+	.string "Our research couldn't have come this\n"
+	.string "far without you.\p"
+	.string "As promised, please take this\n"
+	.string "POKéMON. It came to us from HOENN.$"
+
+RuinsOfAlph_ResearchCenter_Text_ReceivedBeldum::
+	.string "{PLAYER} received BELDUM!$"
+
+RuinsOfAlph_ResearchCenter_Text_Scientist3PartyFull::
+	.string "Oh, you have no room for it.\n"
+	.string "Come back when you do.$"
+
+RuinsOfAlph_ResearchCenter_Text_Scientist3After::
+	.string "Some say the UNOWN are a kind of\n"
+	.string "writing.\p"
+	.string "Take good care of that BELDUM.\n"
+	.string "It's said to be very strong.$"

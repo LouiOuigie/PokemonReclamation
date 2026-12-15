@@ -5,7 +5,7 @@ OlivineCity_TimsHouse_MapScripts::
 OlivineCity_TimsHouse_EventScript_Tim::
 	lock
 	faceplayer
-	setvar VAR_0x8008, INGAME_TRADE_VOLTORB
+	setvar VAR_0x8008, INGAME_TRADE_ELEKID
 	call EventScript_GetInGameTradeSpeciesInfo
 	goto_if_set FLAG_DID_VOLTY_TRADE, OlivineCity_TimsHouse_EventScript_TimAlreadyTraded
 	msgbox Trade_Text_LookingForMonWannaTradeForMon, MSGBOX_YESNO

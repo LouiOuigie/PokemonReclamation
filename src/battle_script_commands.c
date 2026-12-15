@@ -10,6 +10,7 @@
 #include "pokemon_icon.h"
 #include "mail.h"
 #include "event_data.h"
+#include "wild_encounter.h"
 #include "strings.h"
 #include "pokemon_special_anim.h"
 #include "pokemon_storage_system.h"
@@ -9648,6 +9649,8 @@ static void Cmd_givecaughtmon(void)
 
     gBattleResults.caughtMonSpecies = gBattleMons[gBattlerAttacker ^ BIT_SIDE].species;
     GetMonData(&gEnemyParty[gBattlerPartyIndexes[gBattlerAttacker ^ BIT_SIDE]], MON_DATA_NICKNAME, gBattleResults.caughtMonNick);
+    if (gBattleResults.caughtMonSpecies == SPECIES_UNOWN)
+        RecordCaughtUnown(GetMonData(&gEnemyParty[gBattlerPartyIndexes[gBattlerAttacker ^ BIT_SIDE]], MON_DATA_PERSONALITY));
 
     gBattlescriptCurrInstr++;
 }

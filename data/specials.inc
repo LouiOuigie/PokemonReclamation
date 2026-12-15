@@ -479,4 +479,5 @@ gSpecials::
 	def_special UndergroundDrawDoors
 	def_special UndergroundSwitchIsOn
 	def_special UndergroundFlipSwitch
+	def_special CountCaughtUnown
 gSpecialsEnd::

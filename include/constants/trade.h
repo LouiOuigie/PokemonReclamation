@@ -19,10 +19,11 @@
 #define INGAME_TRADE_ELECTRODE 6
 #define INGAME_TRADE_TANGELA   7
 #define INGAME_TRADE_SEEL      8
-#define INGAME_TRADE_ONIX      9  // Kyle in Violet City (Johto)
-#define INGAME_TRADE_VOLTORB  10  // Tim in Olivine City (Johto)
+#define INGAME_TRADE_PHANPY    9  // Kyle in Violet City (Johto)
+#define INGAME_TRADE_ELEKID   10  // Tim in Olivine City (Johto)
 #define INGAME_TRADE_BAGON    11  // Emy in Blackthorn City (Johto)
 #define INGAME_TRADE_CHINCHOU 12  // The photographer in Cianwood City (Johto)
+#define INGAME_TRADE_MAKUHITA 13  // Mike in Goldenrod's Department Store 5F (Johto)
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

@@ -179,13 +179,13 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
     },
-    // Kyle's ROCKY, as in Crystal. Crystal's Bitter Berry is a Persim Berry
-    // in Gen 3; IVs follow Crystal's DVs (attack 9, defense 6, speed 6,
-    // special 6) doubled.
-    [INGAME_TRADE_ONIX] =
+    // Kyle's TRUNKS, a PHANPY (the project owner's choice; Crystal's is the
+    // ONIX ROCKY). Crystal's Bitter Berry is a Persim Berry in Gen 3; IVs
+    // follow Crystal's DVs (attack 9, defense 6, speed 6, special 6) doubled.
+    [INGAME_TRADE_PHANPY] =
     {
-        .nickname = _("ROCKY"),
-        .species = SPECIES_ONIX,
+        .nickname = _("TRUNKS"),
+        .species = SPECIES_PHANPY,
         .ivs = {12, 18, 12, 12, 12, 12},
         .abilityNum = 0,
         .otId = 48926,
@@ -198,13 +198,14 @@ static const struct InGameTrade sInGameTrades[] = {
         .sheen = 10,
         .requestedSpecies = SPECIES_BELLSPROUT
     },
-    // Tim's VOLTY, as in Crystal. Crystal's PRZCUREBERRY is a Cheri Berry in
+    // Tim's VOLTY, an ELEKID (Crystal's is a VOLTORB: trades give Gen 2 or 3
+    // POKéMON, the project owner's rule). Crystal's PRZCUREBERRY is a Cheri Berry in
     // Gen 3; IVs follow Crystal's DVs (attack 9, defense 8, speed 8,
     // special 8; HP 8) doubled.
-    [INGAME_TRADE_VOLTORB] =
+    [INGAME_TRADE_ELEKID] =
     {
         .nickname = _("VOLTY"),
-        .species = SPECIES_VOLTORB,
+        .species = SPECIES_ELEKID,
         .ivs = {16, 18, 16, 16, 16, 16},
         .abilityNum = 0,
         .otId = 29189,
@@ -250,6 +251,25 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_TENTACOOL
+    },
+    // Mike's MUSCLE, a MAKUHITA for an ABRA (Crystal's is a MACHOP). Crystal's
+    // GOLD BERRY is a Sitrus Berry in Gen 3; IVs follow Crystal's DVs
+    // (attack 3, defense 7, speed 6, special 6) doubled.
+    [INGAME_TRADE_MAKUHITA] =
+    {
+        .nickname = _("MUSCLE"),
+        .species = SPECIES_MAKUHITA,
+        .ivs = {12, 6, 14, 12, 12, 12},
+        .abilityNum = 1,
+        .otId = 37460,
+        .conditions = {30, 5, 5, 5, 5},
+        .personality = 0x6e0a3b52,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .mailNum = 255,
+        .otName = _("MIKE"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_ABRA
     }
 };
 

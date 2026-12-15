@@ -5,13 +5,13 @@ VioletCity_KylesHouse_EventScript_Man::
 	msgbox VioletCity_KylesHouse_Text_TradedMonGrowsQuickly, MSGBOX_NPC
 	end
 
-@ Kyle trades his Onix ROCKY for a Bellsprout, as in Crystal.
+@ Kyle trades his PHANPY TRUNKS for a BELLSPROUT (the project owner's choice; Crystal's is an ONIX).
 VioletCity_KylesHouse_EventScript_Kyle::
 	lock
 	faceplayer
-	setvar VAR_0x8008, INGAME_TRADE_ONIX
+	setvar VAR_0x8008, INGAME_TRADE_PHANPY
 	call EventScript_GetInGameTradeSpeciesInfo
-	goto_if_set FLAG_DID_ROCKY_TRADE, VioletCity_KylesHouse_EventScript_AlreadyTraded
+	goto_if_set FLAG_DID_TRUNKS_TRADE, VioletCity_KylesHouse_EventScript_AlreadyTraded
 	msgbox Trade_Text_LookingForMonWannaTradeForMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VioletCity_KylesHouse_EventScript_DeclineTrade
 	call EventScript_ChooseMonForInGameTrade
@@ -20,7 +20,7 @@ VioletCity_KylesHouse_EventScript_Kyle::
 	goto_if_ne VAR_RESULT, VAR_0x8009, VioletCity_KylesHouse_EventScript_NotRequestedMon
 	call EventScript_DoInGameTrade
 	msgbox Trade_Text_HeyThanks
-	setflag FLAG_DID_ROCKY_TRADE
+	setflag FLAG_DID_TRUNKS_TRADE
 	release
 	end
 
