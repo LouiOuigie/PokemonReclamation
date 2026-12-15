@@ -480,4 +480,5 @@ gSpecials::
 	def_special UndergroundSwitchIsOn
 	def_special UndergroundFlipSwitch
 	def_special CountCaughtUnown
+	def_special GetDueStarterEgg
 gSpecialsEnd::

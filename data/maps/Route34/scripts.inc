@@ -46,12 +46,51 @@ Route34_Movement_DayCareManToDoor::
 	step_end
 
 Route34_EventScript_DayCareManTalk::
+	specialvar VAR_RESULT, GetDueStarterEgg
+	goto_if_ne VAR_RESULT, SPECIES_NONE, Route34_EventScript_DayCareStarterEgg
 	special GetDaycareMonNicknames
 	specialvar VAR_RESULT, GetDaycareState
 	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, Route34_EventScript_DayCareEggWaiting
 	goto_if_eq VAR_RESULT, DAYCARE_ONE_MON, Route34_EventScript_DayCareCheckOnOneMon
 	goto_if_eq VAR_RESULT, DAYCARE_TWO_MONS, Route34_EventScript_DayCareCheckOnTwoMons
 	msgbox DayCare_Text_ImDaycareManSpeakToMyWife
+	return
+
+@ The starters the player didn't pick (LC notes, 2026-12-13): two Johto Eggs
+@ from ELM, then two Kanto Eggs from OAK, one per two JOHTO badges
+@ (GetDueStarterEgg in src/daycare.c). Talking again gives the Day Care's own Egg.
+Route34_EventScript_DayCareStarterEgg::
+	copyvar VAR_0x8004, VAR_RESULT
+	call_if_lt VAR_STARTER_EGGS_GIVEN, 2, Route34_EventScript_DayCareElmEggText
+	call_if_ge VAR_STARTER_EGGS_GIVEN, 2, Route34_EventScript_DayCareOakEggText
+	specialvar VAR_RESULT, CalculatePlayerPartyCount
+	goto_if_eq VAR_RESULT, PARTY_SIZE, Route34_EventScript_DayCareStarterEggNoRoom
+	giveegg VAR_0x8004
+	addvar VAR_STARTER_EGGS_GIVEN, 1
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message DayCare_Text_ReceivedEgg
+	call EventScript_RestorePrevTextColor
+	playfanfare MUS_LEVEL_UP
+	waitfanfare
+	waitbuttonpress
+	goto_if_eq VAR_STARTER_EGGS_GIVEN, 4, Route34_EventScript_DayCareLastStarterEgg
+	msgbox Route34_Text_DayCareMoreEggsLater
+	return
+
+Route34_EventScript_DayCareLastStarterEgg::
+	msgbox DayCare_Text_TakeGoodCareOfIt
+	return
+
+Route34_EventScript_DayCareStarterEggNoRoom::
+	msgbox DayCare_Text_YouHaveNoRoomForIt
+	return
+
+Route34_EventScript_DayCareElmEggText::
+	msgbox Route34_Text_DayCareElmEgg
+	return
+
+Route34_EventScript_DayCareOakEggText::
+	msgbox Route34_Text_DayCareOakEgg
 	return
 
 Route34_EventScript_DayCareEggWaiting::

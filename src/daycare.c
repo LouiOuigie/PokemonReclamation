@@ -2153,3 +2153,26 @@ static void EggHatchPrintMessage(u8 windowId, u8 *string, u8 x, u8 y, u8 speed)
     sEggHatchData->textColor[2] = 6;
     AddTextPrinterParameterized4(windowId, FONT_NORMAL_COPY_2, x, y, 1, 1, sEggHatchData->textColor, speed, string);
 }
+
+// Special: the starter Egg the Route 34 Day-Care Man has for the player, or
+// SPECIES_NONE. Eggs 1 and 2 are the two Johto starters the player didn't pick,
+// eggs 3 and 4 the two Kanto ones; egg N is ready at 2N Johto badges.
+u16 GetDueStarterEgg(void)
+{
+    static const u16 sJohto[] = {SPECIES_CYNDAQUIL, SPECIES_TOTODILE, SPECIES_CHIKORITA}; // VAR_JOHTO_STARTER order
+    static const u16 sKanto[] = {SPECIES_BULBASAUR, SPECIES_SQUIRTLE, SPECIES_CHARMANDER}; // VAR_STARTER_MON order
+    u16 given = VarGet(VAR_STARTER_EGGS_GIVEN);
+    u16 badges = 0;
+    u16 own;
+    u16 i;
+
+    if (given >= 4)
+        return SPECIES_NONE;
+    for (i = FLAG_JOHTO_BADGE01_GET; i <= FLAG_JOHTO_BADGE08_GET; i++)
+        badges += FlagGet(i);
+    if (badges < 2 * (given + 1))
+        return SPECIES_NONE;
+    own = VarGet(given < 2 ? VAR_JOHTO_STARTER : VAR_STARTER_MON);
+    // The two not picked, in turn: own+1, then own+2 (mod 3).
+    return (given < 2 ? sJohto : sKanto)[(own + 1 + given % 2) % 3];
+}

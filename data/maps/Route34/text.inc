@@ -181,3 +181,20 @@ Route34_Text_TrainerTips::
     .string "and they may turn up with an EGG!\p"
     .string "Check back with the DAY-CARE MAN\n"
     .string "now and then.$"
+
+Route34_Text_DayCareElmEgg::
+	.string "Ah, {PLAYER}! PROF. ELM left an EGG\n"
+	.string "here for you.\p"
+	.string "He bred it from a POKéMON at his\n"
+	.string "lab, and he wants you to raise it.$"
+
+Route34_Text_DayCareOakEgg::
+	.string "Ah, {PLAYER}! PROF. OAK sent an EGG\n"
+	.string "all the way from KANTO for you.\p"
+	.string "He says it's one of the POKéMON\n"
+	.string "he gives to new TRAINERS.$"
+
+Route34_Text_DayCareMoreEggsLater::
+	.string "Take good care of it.\p"
+	.string "The PROFESSORS say there'll be more\n"
+	.string "EGGS for you as you earn BADGES.$"
