@@ -2703,6 +2703,22 @@ FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1
 CRYSTAL_DAY_ONLY = {"MAP_ILEX_FOREST"}
 
 
+# Maps with no water: Crystal gives every map a fishing group, used or not.
+NO_FISHING = {"MAP_BURNED_TOWER_1F", "MAP_ROUTE37", "MAP_ROUTE38", "MAP_ROUTE39"}
+
+# Wild Pokemon that are not there in Gold, Silver or Crystal (the project owner's notes, 2026-12-14):
+# HOUNDOUR and MURKROW, Kanto-only in Crystal, and LARVITAR, only on Mt. Silver. Each takes one slot
+# (its rate is FR_LAND_RATES[slot]) from a species that keeps another: (slot, species, min, max).
+EXTRA_WILD = {
+    "MAP_BURNED_TOWER_1F": (3, "HOUNDOUR", 22, 24),
+    "MAP_ROUTE37": (4, "HOUNDOUR", 22, 24),
+    "MAP_ROUTE38": (5, "MURKROW", 25, 26),
+    "MAP_ROUTE39": (5, "MURKROW", 26, 27),
+    "MAP_MT_MORTAR_1F_INSIDE": (6, "LARVITAR", 27, 28),
+    "MAP_ROUTE45": (7, "LARVITAR", 43, 43),
+}
+
+
 def cmd_encounters(argv: Sequence[str] = ()) -> None:
     """Build a Johto map's wild encounter table from Gold, Silver and Crystal.
 
@@ -2735,7 +2751,7 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
     bonus = LEVEL_BONUS.get(fr_map, 0)  # steeper level curve, see docs/adr/0004
     water = wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/johto_water.asm"), {"_CRYSTAL"}, gsc_map) or \
         wild_table("water", 3, os.path.join(CRYSTAL, "data/wild/kanto_water.asm"), {"_CRYSTAL"}, gsc_map)
-    fishing = fishing_mons(gsc_map, bonus)
+    fishing = None if fr_map in NO_FISHING else fishing_mons(gsc_map, bonus)
     if fishing and fr_map in FISHING_CAP:
         cap = FISHING_CAP[fr_map]
         for m in fishing["mons"]:
@@ -2759,10 +2775,16 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
         print(f"{fr_map}: no slot for {dropped} (rarest species; check they appear on a nearby map)")
     land = tables and {"encounter_rate": round(max(p for p, _ in tables) * 2.1),
                        "mons": fit(target, levels, FR_LAND_RATES)}
+    if fr_map in EXTRA_WILD:
+        slot, species, lo, hi = EXTRA_WILD[fr_map]
+        was = land["mons"][slot]["species"]
+        land["mons"][slot] = {"min_level": lo, "max_level": hi, "species": f"SPECIES_{species}"}
+        assert any(m["species"] == was for m in land["mons"]), f"{fr_map}: {was} has no other slot"
 
     path = game("src", "data", "wild_encounters.json")
     data = json.load(open(path))
     enc = data["wild_encounter_groups"][0]["encounters"]
+    at = next((i for i, e in enumerate(enc) if e["map"] == fr_map), len(enc))  # keep its place in the file
     enc[:] = [e for e in enc if e["map"] != fr_map]
     for version in ("FireRed", "LeafGreen"):
         entry = {"map": fr_map, "base_label": f"{label}_{version}"}
@@ -2772,7 +2794,8 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
             entry["water_mons"] = water_mons(water, bonus)
         if fishing:
             entry["fishing_mons"] = json.loads(json.dumps(fishing))
-        enc.append(entry)
+        enc.insert(at, entry)
+        at += 1
     if water:
         print("  water:", [(m["species"][8:], m["min_level"]) for m in water_mons(water, bonus)["mons"]])
     if fishing:

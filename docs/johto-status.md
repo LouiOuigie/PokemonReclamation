@@ -23,6 +23,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - **The Super Rod**, kept from KANTO, caught level 50 at Olivine and 60 from Route 42 to the Lake of Rage. Its catches are now about three levels above the strongest wild POKéMON around (the agent's rule): 33 at Olivine, 37 on Routes 40-41 and at Cianwood, 43 on Routes 42-43 and at the Lake, 50 in the Whirl Islands, 53 in the Ice Path (`FISHING_CAP` in `tools/tbd.py`). The other rods are as they were.
 - **BILL** in Ecruteak's POKéMON CENTER knows the player from KANTO and walks out by the door, round the player if need be. Check: `tools/scenarios/ecruteak-bill.txt`.
 - **The Olivine Lighthouse's pits** drop the player as FireRed's holes do (`warphole`). **Door mats:** thirteen Johto doors (the Underground's two houses, three Marts, KURT's house, the Game Corner, six gates) put the player beside the mat; they land on it now, and `tools/tbd.py lint` checks for it. Check of both: `tools/scenarios/lighthouse-fall.txt`.
+- **Added from the notes, 2026-12-14** (where, how often and which TMs are the agent's choices, for the project owner to review). Wild: HOUNDOUR 10% in the Burned Tower 1F and on Route 37 (22-24), MURKROW 10% on Routes 38 and 39 (25-27), LARVITAR 5% in Mt. Mortar 1F inside (27-28) and on Route 45 (43); `EXTRA_WILD` in `tools/tbd.py` keeps them when a table is regenerated. Goldenrod: the Game Corner's LARVITAR (level 22, 2,800 coins, as Celadon's DRATINI); the Department Store's 4F also sells the FIRE, THUNDER, WATER and LEAF STONES, its 5F also TM03, 05, 09, 16, 18, 32 and 43, which are found nowhere else in Johto. Still nowhere in Johto: TM06, 07, 08, 15, 19, 24, 31, 42, 49. Cianwood: the photographer trades his CHINCHOU "FLASH" for a TENTACOOL; the Poke Seer gives TM29 PSYCHIC. Check: `tools/tests/check_notes_additions.py`.
 
 ## The Johto League (built 2026-12-09)
 
@@ -277,7 +278,7 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 
 **Closed or placeholder:**
 - The Battle Tower gate on Route 40 is a shut house with a sign; its people talk about the Tower not being open.
-- The Photo Studio's photographer only talks (his camera is broken).
+- The Photo Studio's photographer takes no pictures (Crystal's go to the Game Boy Printer); he trades a CHINCHOU for a TENTACOOL.
 - Chuck uses the BLACK BELT sprite; Eusine's Cianwood text is shortened from Crystal's and its battle lines are new; he uses FireRed's PSYCHIC class (Crystal's MYSTICALMAN).
 - Mania's SHUCKLE has no nickname or Mania OT; Mania never asks for it back.
 
