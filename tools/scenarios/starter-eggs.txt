@@ -1,0 +1,44 @@
+# The other starters: the Route 34 Day-Care Man gives an Egg of each starter the player didn't pick,
+# two Johto ones from ELM, then two Kanto ones from OAK, one per two JOHTO badges.
+# tools/tbd.py build-playtest route34, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/starter-eggs.txt --no-save --video
+# The route34 start: CYNDAQUIL's line (VAR_JOHTO_STARTER 0), BULBASAUR in Kanto (VAR_STARTER_MON 0), 2 badges, 3 in the party.
+# Expect: a TOTODILE Egg at 2 badges, nothing more until 4 (CHIKORITA), a SQUIRTLE at 6,
+# then at 8 "no room" with a full party (the CHARMANDER waits). VAR_STARTER_EGGS_GIVEN ends at 3.
+frames 300
+warp Route34_DayCare 6 6
+frames 30
+clip
+press UP 4 20
+# 2 badges: ELM's first Egg (TOTODILE).
+press A 4 90
+shot
+mash B 14 45
+var VAR_STARTER_EGGS_GIVEN
+# Still 2 badges: the usual Day-Care greeting.
+press A 4 90
+shot
+mash B 12 45
+var VAR_STARTER_EGGS_GIVEN
+# 4 badges: ELM's second Egg (CHIKORITA).
+setflag FLAG_JOHTO_BADGE03_GET
+setflag FLAG_JOHTO_BADGE04_GET
+press A 4 90
+mash B 14 45
+var VAR_STARTER_EGGS_GIVEN
+# 8 badges: OAK's first Egg (SQUIRTLE), then no room for the CHARMANDER.
+setflag FLAG_JOHTO_BADGE05_GET
+setflag FLAG_JOHTO_BADGE06_GET
+setflag FLAG_JOHTO_BADGE07_GET
+setflag FLAG_JOHTO_BADGE08_GET
+press A 4 90
+shot
+mash B 14 45
+var VAR_STARTER_EGGS_GIVEN
+press A 4 90
+mash B 9 60
+shot
+mash B 6 45
+clip end
+state
+var VAR_STARTER_EGGS_GIVEN
