@@ -25,6 +25,7 @@ screenshots and clips in .tbd/native/.
 Every launch except `play` is off-screen and never takes the keyboard.
 """
 import argparse
+import fcntl
 import glob
 import hashlib
 import importlib.util
@@ -157,11 +158,18 @@ def offscreen(env: dict[str, str], log: str) -> None:
     command = ['open', '-n', '-g', '-j', '-W', '-a', LOVE_APP, '--stdout', log, '--stderr', log]
     for key, value in ({'SDL_MAC_BACKGROUND_APP': '1', 'POKEPORT_BACKGROUND': '1'} | env).items():
         command += ['--env', f'{key}={value}']
-    subprocess.call(command + ['--args', ENGINE])
+    try:
+        subprocess.call(command + ['--args', ENGINE], timeout=int(os.environ.get('TBD_TIMEOUT', '1800')))
+    except subprocess.TimeoutExpired:
+        die(f'timed out (the game may still be running: Activity Monitor, "love"): {os.path.relpath(log, ROOT)}')
 
 
 def stamp() -> str:
-    return f'{sha1(ROM)} {sha1(SYM)} {engine_commit()}'
+    # The engine's importer only (committed tree + uncommitted edits): a change elsewhere in the
+    # engine does not need a new import.
+    git = lambda *args: subprocess.run(['git', '-C', ENGINE, *args], capture_output=True, text=True).stdout
+    importer = git('rev-parse', 'HEAD:src/import').strip() + hashlib.sha1(git('diff', 'HEAD', '--', 'src/import').encode()).hexdigest()[:8]
+    return f'{sha1(ROM)} {sha1(SYM)} {importer}'
 
 
 def import_rom(force: bool = False) -> None:
@@ -171,6 +179,11 @@ def import_rom(force: bool = False) -> None:
     vanilla_symbols()
     folder = os.path.join(LOVE_DATA, BASE)
     mark = os.path.join(folder, 'tbd-import-stamp')
+    # One import at a time: several drivers may start at once, and a game launched while the cache
+    # is being rewritten waits for ever.
+    os.makedirs(OUT, exist_ok=True)
+    lock = open(os.path.join(OUT, 'import.lock'), 'w')
+    fcntl.flock(lock, fcntl.LOCK_EX)
     if not force and os.path.exists(mark) and open(mark).read() == stamp():
         return
     shutil.rmtree(folder, ignore_errors=True)
