@@ -233,6 +233,23 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_DRATINI
+    },
+    // The Cianwood photographer's CHINCHOU, FLASH (the project owner's choice; not in Crystal).
+    [INGAME_TRADE_CHINCHOU] =
+    {
+        .nickname = _("FLASH"),
+        .species = SPECIES_CHINCHOU,
+        .ivs = {16, 12, 12, 16, 18, 16},
+        .abilityNum = 0,
+        .otId = 35135,
+        .conditions = {5, 30, 5, 5, 5},
+        .personality = 0x41d7b6c8,
+        .heldItem = ITEM_NONE,
+        .mailNum = 255,
+        .otName = _("ANSEL"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_TENTACOOL
     }
 };
 

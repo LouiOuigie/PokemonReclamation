@@ -8,12 +8,14 @@ GoldenrodCity_DepartmentStore_4F_Text_BugCatcher::
     .string "DEFENSE.$"
 
 GoldenrodCity_DepartmentStore_4F_Text_GameboyKid::
-    .string "Some POKéMON evolve only by being\n"
-    .string "traded via a link cable.\p"
-    .string "I know of four: MACHOKE, KADABRA,\n"
-    .string "HAUNTER and, um, GRAVELER.\p"
-    .string "I heard there are others too.$"
+    .string "I know four POKéMON that evolve\n"
+    .string "late: MACHOKE, KADABRA, HAUNTER\l"
+    .string "and, um, GRAVELER.\p"
+    .string "You have to raise them all the way\n"
+    .string "to level 42!\p"
+    .string "Others need an item, like the\n"
+    .string "stones they sell right here.$"
 
 GoldenrodCity_DepartmentStore_4F_Text_FloorSign::
     .string "Let Us Pump Up Your POKéMON!\p"
-    .string "4F: MEDICINE BOX$"
+    .string "4F: MEDICINE BOX & STONES$"

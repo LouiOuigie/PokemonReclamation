@@ -22,6 +22,7 @@
 #define INGAME_TRADE_ONIX      9  // Kyle in Violet City (Johto)
 #define INGAME_TRADE_VOLTORB  10  // Tim in Olivine City (Johto)
 #define INGAME_TRADE_BAGON    11  // Emy in Blackthorn City (Johto)
+#define INGAME_TRADE_CHINCHOU 12  // The photographer in Cianwood City (Johto)
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

@@ -5,6 +5,7 @@ CianwoodCity_PokeSeersHouse_EventScript_Seer::
 	lock
 	faceplayer
 	msgbox CianwoodCity_PokeSeersHouse_Text_SeeAll
+	call_if_unset FLAG_GOT_TM29_FROM_POKE_SEER, CianwoodCity_PokeSeersHouse_EventScript_SeerGiveTM29
 	msgbox CianwoodCity_PokeSeersHouse_Text_WhichOne
 	special ChoosePartyMon
 	waitstate
@@ -17,6 +18,21 @@ CianwoodCity_PokeSeersHouse_EventScript_Seer::
 	case 3, CianwoodCity_PokeSeersHouse_EventScript_SeerTrade
 	msgbox CianwoodCity_PokeSeersHouse_Text_NoLocation
 	goto CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice
+
+@ TM29 PSYCHIC (the project owner's choice; in Crystal she gives nothing). With no room she offers it
+@ again the next time.
+CianwoodCity_PokeSeersHouse_EventScript_SeerGiveTM29::
+	msgbox CianwoodCity_PokeSeersHouse_Text_ForesawYou
+	checkitemspace ITEM_TM29
+	goto_if_eq VAR_RESULT, FALSE, CianwoodCity_PokeSeersHouse_EventScript_SeerNoRoom
+	giveitem ITEM_TM29
+	setflag FLAG_GOT_TM29_FROM_POKE_SEER
+	msgbox CianwoodCity_PokeSeersHouse_Text_ExplainTM29
+	return
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerNoRoom::
+	msgbox CianwoodCity_PokeSeersHouse_Text_NoRoom
+	return
 
 CianwoodCity_PokeSeersHouse_EventScript_SeerMet::
 	msgbox CianwoodCity_PokeSeersHouse_Text_Met

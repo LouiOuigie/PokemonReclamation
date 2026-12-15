@@ -51,7 +51,7 @@
 #define FLAG_HIDE_WHIRL_ISLANDS_LUGIA 0x024 // PokemonTBD: caught, or beaten and flown away
 #define FLAG_FOUGHT_SUICUNE 0x025 // PokemonTBD: the Tin Tower battle (caught, beaten or run from: it is gone)
 #define FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER 0x026 // PokemonTBD: the Wise Trio let the player through
-#define FLAG_0x027               0x027
+#define FLAG_DID_CHINCHOU_TRADE  0x027 // PokemonTBD
 
 // Hide/show flags
 #define FLAG_HIDE_BULBASAUR_BALL                           0x028
@@ -355,7 +355,7 @@
 #define FLAG_ITEM_MTMORTAR_ULTRA_BALL 0x150 // PokemonTBD
 #define FLAG_MOVED_MT_MORTAR_BOULDER 0x151 // PokemonTBD
 #define FLAG_GOT_TYROGUE_FROM_KIYO 0x152 // PokemonTBD
-#define FLAG_0x153               0x153
+#define FLAG_GOT_TM29_FROM_POKE_SEER 0x153 // PokemonTBD
 
 // Item ball hide/show
 #define FLAG_HIDE_ROUTE2_ETHER                                  0x154

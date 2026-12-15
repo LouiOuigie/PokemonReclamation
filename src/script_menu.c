@@ -497,6 +497,7 @@ static const u8 sText_GoldenrodTM38[] = _("TM38{CLEAR_TO 0x48}{FONT_SMALL}5,500 
 static const u8 sText_GoldenrodAbra[] = _("ABRA{CLEAR_TO 0x4B}{FONT_SMALL}   100 COINS");
 static const u8 sText_GoldenrodCubone[] = _("CUBONE{CLEAR_TO 0x4B}{FONT_SMALL}   800 COINS");
 static const u8 sText_GoldenrodWobbuffet[] = _("WOBBUFFET{CLEAR_TO 0x4B}{FONT_SMALL} 1,500 COINS");
+static const u8 sText_GoldenrodLarvitar[] = _("LARVITAR{CLEAR_TO 0x4B}{FONT_SMALL} 2,800 COINS");
 
 static const struct MenuAction sMultichoiceList_GoldenrodTMPrizes[] = {
     { sText_GoldenrodTM25 },
@@ -509,6 +510,7 @@ static const struct MenuAction sMultichoiceList_GoldenrodMonPrizes[] = {
     { sText_GoldenrodAbra },
     { sText_GoldenrodCubone },
     { sText_GoldenrodWobbuffet },
+    { sText_GoldenrodLarvitar },
     { gText_NoThanks },
 };
 

@@ -2,6 +2,21 @@ CianwoodCity_PokeSeersHouse_Text_SeeAll::
     .string "I see all. I know all...\p"
     .string "Certainly, I know of your POKéMON!$"
 
+CianwoodCity_PokeSeersHouse_Text_ForesawYou::
+    .string "I foresaw your visit, too! I kept\n"
+    .string "this ready for you.$"
+
+CianwoodCity_PokeSeersHouse_Text_ExplainTM29::
+    .string "TM29 is PSYCHIC. It strikes with\n"
+    .string "the power of the mind.\p"
+    .string "It may also lower the target's\n"
+    .string "SP. DEF.\p"
+    .string "And now, to your POKéMON...$"
+
+CianwoodCity_PokeSeersHouse_Text_NoRoom::
+    .string "But I did not foresee that your\n"
+    .string "BAG would be full!$"
+
 CianwoodCity_PokeSeersHouse_Text_WhichOne::
     .string "Which POKéMON shall I see into?$"
 

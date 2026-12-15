@@ -88,6 +88,7 @@ GoldenrodCity_GameCorner_EventScript_MonPrizes::
 	case 0, GoldenrodCity_GameCorner_EventScript_Abra
 	case 1, GoldenrodCity_GameCorner_EventScript_Cubone
 	case 2, GoldenrodCity_GameCorner_EventScript_Wobbuffet
+	case 3, GoldenrodCity_GameCorner_EventScript_Larvitar
 	goto GoldenrodCity_GameCorner_EventScript_Quit
 	end
 
@@ -106,6 +107,12 @@ GoldenrodCity_GameCorner_EventScript_Wobbuffet::
 	setvar VAR_TEMP_1, SPECIES_WOBBUFFET
 	setvar VAR_TEMP_2, 1500
 	setvar VAR_TEMP_3, 22
+	goto GoldenrodCity_GameCorner_EventScript_ConfirmMon
+@ Not in Crystal (the project owner's choice): priced as CELADON's DRATINI.
+GoldenrodCity_GameCorner_EventScript_Larvitar::
+	setvar VAR_TEMP_1, SPECIES_LARVITAR
+	setvar VAR_TEMP_2, 2800
+	setvar VAR_TEMP_3, 22
 GoldenrodCity_GameCorner_EventScript_ConfirmMon::
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
 	msgbox GoldenrodCity_GameCorner_Text_ConfirmPrize, MSGBOX_YESNO
@@ -115,6 +122,7 @@ GoldenrodCity_GameCorner_EventScript_ConfirmMon::
 	call_if_eq VAR_TEMP_1, SPECIES_ABRA, GoldenrodCity_GameCorner_EventScript_GiveAbra
 	call_if_eq VAR_TEMP_1, SPECIES_CUBONE, GoldenrodCity_GameCorner_EventScript_GiveCubone
 	call_if_eq VAR_TEMP_1, SPECIES_WOBBUFFET, GoldenrodCity_GameCorner_EventScript_GiveWobbuffet
+	call_if_eq VAR_TEMP_1, SPECIES_LARVITAR, GoldenrodCity_GameCorner_EventScript_GiveLarvitar
 	goto_if_eq VAR_RESULT, 2, GoldenrodCity_GameCorner_EventScript_NoRoom
 	removecoins VAR_TEMP_2
 	updatecoinsbox 0, 0
@@ -132,6 +140,9 @@ GoldenrodCity_GameCorner_EventScript_GiveCubone::
 	return
 GoldenrodCity_GameCorner_EventScript_GiveWobbuffet::
 	givemon SPECIES_WOBBUFFET, 22
+	return
+GoldenrodCity_GameCorner_EventScript_GiveLarvitar::
+	givemon SPECIES_LARVITAR, 22
 	return
 
 GoldenrodCity_GameCorner_EventScript_NeedMoreCoins::
