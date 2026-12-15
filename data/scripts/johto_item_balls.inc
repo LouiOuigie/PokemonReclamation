@@ -422,3 +422,27 @@ MtMortarNugget_EventScript_Item::
 MtMortarUltraBall_EventScript_Item::
 	finditem ITEM_ULTRA_BALL
 	end
+
+DarkCavePotion_EventScript_Item::
+	finditem ITEM_POTION
+	end
+
+DarkCaveFullHeal_EventScript_Item::
+	finditem ITEM_FULL_HEAL
+	end
+
+DarkCaveHyperPotion_EventScript_Item::
+	finditem ITEM_HYPER_POTION
+	end
+
+DarkCaveDireHit_EventScript_Item::
+	finditem ITEM_DIRE_HIT
+	end
+
+DarkCaveRevive_EventScript_Item::
+	finditem ITEM_REVIVE
+	end
+
+DarkCaveTm42_EventScript_Item::
+	finditem ITEM_TM42
+	end

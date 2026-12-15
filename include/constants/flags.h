@@ -532,13 +532,13 @@
 
 // Unused?
 #define FLAG_0x1FF               0x1FF
-#define FLAG_0x200               0x200
-#define FLAG_0x201               0x201
-#define FLAG_0x202               0x202
-#define FLAG_0x203               0x203
-#define FLAG_0x204               0x204
-#define FLAG_0x205               0x205
-#define FLAG_0x206               0x206
+#define FLAG_ITEM_DARKCAVE_POTION 0x200 // PokemonTBD
+#define FLAG_ITEM_DARKCAVE_FULL_HEAL 0x201 // PokemonTBD
+#define FLAG_ITEM_DARKCAVE_HYPER_POTION 0x202 // PokemonTBD
+#define FLAG_ITEM_DARKCAVE_DIRE_HIT 0x203 // PokemonTBD
+#define FLAG_ITEM_DARKCAVE_REVIVE 0x204 // PokemonTBD
+#define FLAG_ITEM_DARKCAVE_TM42 0x205 // PokemonTBD
+#define FLAG_GOT_BLACKGLASSES 0x206 // PokemonTBD
 #define FLAG_0x207               0x207
 #define FLAG_0x208               0x208
 #define FLAG_0x209               0x209
@@ -1265,7 +1265,7 @@
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 221) // PokemonTBD (0x4C5)
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 222) // PokemonTBD (0x4C6)
 #define FLAG_HIDDEN_ITEM_MT_MORTAR_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 223) // PokemonTBD (0x4C7)
-#define FLAG_0x4C8               0x4C8
+#define FLAG_HIDDEN_ITEM_DARK_CAVE_ELIXIR (FLAG_HIDDEN_ITEMS_START + 224) // PokemonTBD (0x4C8)
 #define FLAG_0x4C9               0x4C9
 #define FLAG_0x4CA               0x4CA
 #define FLAG_0x4CB               0x4CB

@@ -344,6 +344,7 @@ enum DebugJohtoStart
     DEBUG_JOHTO_ROUTE_38,
     DEBUG_JOHTO_MT_MORTAR,
     DEBUG_JOHTO_ROUTE_40,
+    DEBUG_JOHTO_DARK_CAVE,
     DEBUG_JOHTO_OLIVINE_GYM,
     DEBUG_JOHTO_ROUTE_42,
     DEBUG_JOHTO_MAHOGANY,
@@ -456,6 +457,7 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
         GiveMonToPlayer(&mon);
         break;
     case DEBUG_JOHTO_ROUTE_40:
+    case DEBUG_JOHTO_DARK_CAVE:
         // As after Olivine: about Route 40's swimmers (Crystal +14, 34-36); POLIWHIRL surfs.
         CreateMon(&mon, SPECIES_QUILAVA, 35, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         GiveMonToPlayer(&mon);
@@ -466,6 +468,8 @@ static void DebugSetUpJohtoParty(enum DebugJohtoStart start)
         CreateMon(&mon, SPECIES_POLIWHIRL, 32, 31, FALSE, 0, OT_ID_PLAYER_ID, 0);
         SetMonMoveSlot(&mon, MOVE_SURF, 2);
         SetMonMoveSlot(&mon, MOVE_STRENGTH, 3);
+        if (start == DEBUG_JOHTO_DARK_CAVE)
+            SetMonMoveSlot(&mon, MOVE_ROCK_SMASH, 1);
         GiveMonToPlayer(&mon);
         break;
     case DEBUG_JOHTO_MT_MORTAR:
@@ -760,6 +764,7 @@ static void DebugSetUpJohtoStart(enum DebugJohtoStart start)
         [DEBUG_JOHTO_ROUTE_38] = { MAP_ROUTE38, 31, 8, HEAL_LOCATION_ECRUTEAK_CITY },
         [DEBUG_JOHTO_MT_MORTAR] = { MAP_ROUTE42, 10, 7, HEAL_LOCATION_ECRUTEAK_CITY },
         [DEBUG_JOHTO_ROUTE_40] = { MAP_OLIVINE_CITY, 1, 23, HEAL_LOCATION_OLIVINE_CITY },
+        [DEBUG_JOHTO_DARK_CAVE] = { MAP_ROUTE31, 36, 6, HEAL_LOCATION_VIOLET_CITY },
         [DEBUG_JOHTO_OLIVINE_GYM] = { MAP_OLIVINE_CITY, 10, 12, HEAL_LOCATION_OLIVINE_CITY },
         [DEBUG_JOHTO_ROUTE_42] = { MAP_ECRUTEAK_CITY, 38, 26, HEAL_LOCATION_OLIVINE_CITY },
         [DEBUG_JOHTO_MAHOGANY] = { MAP_MAHOGANY_TOWN, 11, 8, HEAL_LOCATION_OLIVINE_CITY },
@@ -869,6 +874,8 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_ROUTE_42;
 #elif defined(DEBUG_START_AT_OLIVINE_GYM)
     return DEBUG_SCENARIO_OLIVINE_GYM;
+#elif defined(DEBUG_START_AT_DARK_CAVE)
+    return DEBUG_SCENARIO_DARK_CAVE;
 #elif defined(DEBUG_START_AT_ROUTE_40)
     return DEBUG_SCENARIO_ROUTE_40;
 #elif defined(DEBUG_START_AT_MT_MORTAR)
@@ -910,6 +917,7 @@ static void DebugSetUpStart(void)
         [DEBUG_SCENARIO_ROUTE_38] = DEBUG_JOHTO_ROUTE_38,
         [DEBUG_SCENARIO_MT_MORTAR] = DEBUG_JOHTO_MT_MORTAR,
         [DEBUG_SCENARIO_ROUTE_40] = DEBUG_JOHTO_ROUTE_40,
+        [DEBUG_SCENARIO_DARK_CAVE] = DEBUG_JOHTO_DARK_CAVE,
         [DEBUG_SCENARIO_OLIVINE_GYM] = DEBUG_JOHTO_OLIVINE_GYM,
         [DEBUG_SCENARIO_ROUTE_42] = DEBUG_JOHTO_ROUTE_42,
         [DEBUG_SCENARIO_MAHOGANY] = DEBUG_JOHTO_MAHOGANY,

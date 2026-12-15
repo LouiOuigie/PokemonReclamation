@@ -48,6 +48,9 @@
 // errand (Silver and Gold met, Jasmine has explained AMPHY's sickness, HM03 and HM04); start at
 // Olivine's west edge with a POLIWHIRL that knows SURF and STRENGTH, team at about Route 40's levels.
 //#define DEBUG_START_AT_ROUTE_40
+// DEBUG_START_AT_DARK_CAVE: as DEBUG_START_AT_ROUTE_40 (SURF, the POLIWHIRL also knows ROCK SMASH), but on
+// Route 31 in front of the Dark Cave.
+//#define DEBUG_START_AT_DARK_CAVE
 // DEBUG_START_AT_OLIVINE_GYM: as DEBUG_START_AT_ROUTE_40, plus Cianwood done (Suicune seen, Chuck
 // beaten: STORMBADGE, TM01, HM02) and AMPHY healed, so Jasmine is in her Gym; start outside its
 // door, team at about Jasmine's levels.
@@ -160,6 +163,10 @@
 
 #ifdef DEBUG_START_AT_OLIVINE_GYM
 #define DEBUG_START_AT_ROUTE_40 // the story up to Route 40; new_game.c adds Cianwood on top
+#endif
+
+#ifdef DEBUG_START_AT_DARK_CAVE
+#define DEBUG_START_AT_ROUTE_40 // the same team and story state; new_game.c changes the place
 #endif
 
 #ifdef DEBUG_START_AT_ROUTE_40
