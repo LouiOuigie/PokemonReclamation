@@ -55,3 +55,47 @@ Rules learned the hard way:
 - Parent commits: stage named paths only (several workers share this worktree).
 - `docs/surprise-spoilers.md` holds things the project owner asked not to be told without a
   warning. Do not put its content in reports, commit messages or file names.
+
+## What exists (2026-12-14)
+
+- `parts/theft.lua` + `theft_rules.lua`: the Theft's three script functions, Max's battle with the
+  Stolen Party; exports `Theft`, `forceRefusal`, `lastRefusal`, `theftTake`, `theftReturn`.
+- `parts/scenarios.lua`: the ROM hack's 25 debug starts. In a driver:
+  `local tbd = game.mods.exports.pokemontbd; tbd.freshGame(); tbd.scenario("reclamation")`
+  (see `native/drivers/scenarios.lua`). Several new games in one process: always `tbd.freshGame()`.
+- `parts/trainer_flags.lua`, `parts/new_game_flags.lua`: engine rules corrected for the hack.
+- `parts/daynight.lua`, `portraits.lua`, `music.lua`, `camera.lua`: the experience features.
+  A driver that needs daylight sets the test clock (see `native/drivers/experience_daynight.lua`).
+- `tools/native.py sheet DIR` wants screenshots named `NN-name.png`.
+
+## Porting and testing a story scene
+
+A scene on the imported game is the ROM's own script, text, movements and trainers, run by the
+engine's script interpreter. What can be missing or wrong: a script function the hack wrote in C
+(`special NAME`: register it with `ctx.special` in your part), C-side rules (battle rules, free
+losses, the Hall of Fame, FLY), an engine gap or bug in a script command, movement, fade, object
+show/hide, camera, sound, or something the importer reads wrongly. The job is to make the scene
+play as it does in the ROM hack, and to prove it:
+
+1. Read the scene in `pokeTBD/` (`data/maps/MAP/scripts.inc`, `text.inc`, `map.json`, the C it
+   calls) and write down what the player sees, in order: every line, movement, choice, battle,
+   and what is different afterwards (flags, vars, items, party, where the player is).
+2. Write the driver `native/drivers/scene_NAME.lua`: start from the scenario named for it, walk
+   to the trigger with real steps, press A through the scene, and check both the words
+   (`L.lines`/`L.said` against the source text, in order) and the consequences. Take a
+   screenshot at every beat (each speaker, each movement's end, each choice, the battle's
+   start, the screen after), then LOOK at them: who stands where, facing where, is the text
+   visible, is anybody missing or doubled, is the screen black when it should not be.
+   A driver reads text the player may not be able to see, so the pictures are the test.
+3. Exercise each choice both ways and each persistent consequence: leave the map and come
+   back, save, quit and continue (a second phase) where the scene changes the world for good.
+   Where a battle can be lost without a white-out, lose it once.
+4. Where the campaign connects two scenes, go through the real entrance (the door, the warp,
+   the script's own warp) instead of teleporting.
+5. Fix what is wrong: in your own part `native/mod/parts/NAME.lua` first; in the engine when the
+   engine is wrong (then every scene gains). Say in the report which it was.
+6. In the driver's header comment: `-- scene: NAME`, how it starts (`scenario X` or
+   `progression from Y`), and what it does not cover.
+
+Battles in scene drivers may be shortened (`L.foeToOneHp`, a strong party from the scenario)
+unless the scene's point is the battle. Never shorten the thing being tested.
