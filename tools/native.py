@@ -5,7 +5,9 @@
 # ///
 """native: PokemonTBD on the native engine (Gen1Recomp), one program.
 
-    tools/native.py play [--new]          build the ROM, import it if it changed, launch the game
+    tools/native.py play [--new] [--scenario NAME]
+                                          build the ROM, import it if it changed, launch the game
+                                          (NAME: a scenario start, e.g. summons, sendoff, reclamation)
     tools/native.py build                 the ROM and its symbol file, from pokeTBD/ in this worktree
     tools/native.py import [--force]      import the built ROM into the engine (about 25 s)
     tools/native.py run DRIVER [PHASE..]  play a driver (native/drivers/DRIVER.lua) off-screen
@@ -89,12 +91,14 @@ def constants() -> None:
                'layouts': 'layouts.h', 'event_objects': 'event_objects.h'}
     out = os.path.join(MOD, 'constants.lua')
     sources = [os.path.join(GAME, 'include/constants', h) for h in headers.values()] + [os.path.join(GAME, 'data/specials.inc')]
-    sources = [s for s in sources if os.path.exists(s)]
+    sources = [s for s in sources if os.path.exists(s)] + [os.path.join(GAME, 'data/event_scripts.s')]
     if os.path.exists(out) and os.path.getmtime(out) >= max(map(os.path.getmtime, sources + [__file__])):
         return
     known: dict[str, int] = {}
     tables: dict[str, dict[str, int]] = {}
-    for kind, header in headers.items():
+    # Twice: a header may use a name from a later one (flags.h: SYS_FLAGS needs opponents.h's
+    # MAX_TRAINERS_COUNT, and every badge, FLY and FLAG_SYS_* flag hangs off SYS_FLAGS).
+    for kind, header in list(headers.items()) * 2:
         path = os.path.join(GAME, 'include/constants', header)
         if not os.path.exists(path):
             continue
@@ -107,12 +111,22 @@ def constants() -> None:
                     known[name] = table[name] = int(eval(expression.replace('/', '//')))
                 except Exception:
                     pass
-    specials = re.findall(r'def_special (\w+)', open(os.path.join(GAME, 'data/specials.inc'), encoding='utf-8').read())
+        # A plain `enum { A, B, ... }` counts from 0 (heal_locations.h is generated that way).
+        for body in re.findall(r'^enum\s*\{(.*?)\}', text, re.M | re.S):
+            names = [n.strip() for n in re.sub(r'//[^\n]*', '', body).split(',') if n.strip()]
+            if all(re.fullmatch(r'\w+', n) for n in names):
+                for value, name in enumerate(names):
+                    known[name] = table[name] = value
+    # At the start of a line: `.macro def_special ptr` is not a special (it shifted every number by one).
+    specials = re.findall(r'^\s*def_special (\w+)', open(os.path.join(GAME, 'data/specials.inc'), encoding='utf-8').read(), re.M)
+    reset = re.search(r'^EventScript_ResetAllMapFlags::\n(.*?)^\tend$', open(sources[-1], encoding='utf-8').read(), re.M | re.S)[1]
     with open(out, 'w', encoding='utf-8') as f:
         f.write('-- Written by tools/native.py from pokeTBD/include/constants. Do not edit.\nreturn {\n')
         for kind, table in tables.items():
             f.write(f'  {kind} = {{\n' + ''.join(f'    {name} = {value},\n' for name, value in table.items()) + '  },\n')
-        f.write('  specials = {\n' + ''.join(f'    {name} = {i},\n' for i, name in enumerate(specials)) + '  },\n}\n')
+        f.write('  specials = {\n' + ''.join(f'    {name} = {i},\n' for i, name in enumerate(specials)) + '  },\n')
+        # The flags a new game sets (the people and things hidden until the story shows them).
+        f.write('  new_game_flags = {\n' + ''.join(f'    "{name}",\n' for name in re.findall(r'setflag (\w+)', reset)) + '  },\n}\n')
 
 
 def vanilla_symbols() -> None:
@@ -189,10 +203,20 @@ def identity(name: str, fresh: bool) -> str:
 
 # ------------------------------------------------------------------ playing
 
-def play(new: bool) -> None:
+def generate() -> None:
+    """The mod's generated data: encounters by time of day, portraits, HeartGold songs (cached)."""
+    for script in ('gen_encounters.py', 'gen_art.py', 'gen_music.py'):
+        subprocess.check_call([os.path.join(ROOT, 'native', script)], stdout=subprocess.DEVNULL)
+
+
+def play(new: bool, scenario: str = '') -> None:
     build()
     import_rom()
+    generate()
     name = identity(PLAY, fresh=new or not os.path.isdir(os.path.join(LOVE_DATA, PLAY)))
+    if scenario:  # the mod reads this once at launch and starts a new game in that scenario
+        with open(os.path.join(LOVE_DATA, PLAY, 'scenario.txt'), 'w') as f:
+            f.write(scenario)
     love = os.path.join(LOVE_APP, 'Contents/MacOS/love')
     os.execve(love, [love, ENGINE, '--game=firered'], os.environ | launch_env(name))
 
@@ -205,6 +229,7 @@ def run(driver: str, phases: list[str], speed: int = 20, variant: str = '') -> b
         die(f'no driver {script}')
     build()
     import_rom()
+    generate()
     declared = re.search(r'^-- phases: (.+)$', open(script, encoding='utf-8').read(), re.M)
     every = declared[1].split() if declared else ['only']
     tag = driver + (f'-{variant}' if variant else '')
@@ -283,7 +308,7 @@ def main() -> None:
     commands.add_parser('build')
     commands.add_parser('status')
     p = commands.add_parser('import'); p.add_argument('--force', action='store_true')
-    p = commands.add_parser('play'); p.add_argument('--new', action='store_true')
+    p = commands.add_parser('play'); p.add_argument('--new', action='store_true'); p.add_argument('--scenario', default='')
     p = commands.add_parser('run'); p.add_argument('driver'); p.add_argument('phases', nargs='*')
     p.add_argument('--speed', type=int, default=20); p.add_argument('--variant', default='')
     p = commands.add_parser('scenes'); p.add_argument('names', nargs='*')
@@ -295,7 +320,7 @@ def main() -> None:
     elif a.command == 'import':
         build(); import_rom(a.force)
     elif a.command == 'play':
-        play(a.new)
+        play(a.new, a.scenario)
     elif a.command == 'run':
         sys.exit(0 if run(a.driver, a.phases, a.speed, a.variant) else 1)
     elif a.command == 'scenes':
