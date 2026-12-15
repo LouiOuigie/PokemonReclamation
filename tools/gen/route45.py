@@ -2,7 +2,7 @@
 import json, os
 from collections.abc import Sequence
 from gen.cianwood import sea_plan, surf_reach
-from gen.common import SOLID, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, write_layout_bins
+from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, write_layout_bins
 from gen.mahogany import gate_ns, mound, no_single_ledges
 from gen.olivine import SeaMap
 from tbd import GAME
@@ -15,8 +15,8 @@ from tbd import GAME
 # from a side-by-side picture, 2026-12-07): see `rock_walls`. It is one-way, as in Crystal: the ledges
 # lead down to the pond, round its foot and west onto Route 46's upper half (Route 46's y 0 is
 # Route 45's y 72), which drops by more ledges to the Route 29 gate. Nobody walks back up.
-# The Dark Cave is not built: its two mouths (Route 45 (2,5), Route 46 (14,5)) are shut rock mounds,
-# and the ground Crystal leaves walkable behind them is trees. Crystal's fruit trees are bushes
+# The Dark Cave's two mouths (Route 45 (2,5), Route 46 (14,5)) are rock mounds with a cave door
+# (tools/gen/darkcave.py); the ground Crystal leaves walkable behind them is trees. Crystal's fruit trees are bushes
 # (Route 46's two say so when read, as before). Route 46 has six more rows than Crystal's map:
 # FireRed's north-south gate building (the Route 29 gate) stands whole on it, entry at Crystal's
 # warps (7,33) (8,33).
@@ -35,6 +35,11 @@ GROUP = 'gMapGroup_JohtoRoutes'
 ROCK_TOP, ROCK_N, ROCK_S, ROCK_W, ROCK_E = 0x071, 0x069, 0x079, 0x070, 0x072
 ROCK_OUTER = {('n', 'w'): 0x068, ('n', 'e'): 0x06A, ('s', 'w'): 0x078, ('s', 'e'): 0x07A}
 ROCK_INNER = {'ne': 0x0BA, 'nw': 0x0BB, 'se': 0x0B2, 'sw': 0x0B3}
+
+
+def cave_door(mp: SeaMap, x: int, y: int) -> None:
+    """The mound's middle bottom cell becomes its cave door (MB_CAVE_DOOR), as Route 42's."""
+    mp.m[y][x] = WALK | 0x0A9
 
 
 def rock_walls(mp: SeaMap, cave: tuple[int, int], trees_above: bool = False) -> None:
@@ -161,6 +166,7 @@ def gen_route45(argv: Sequence[str] = ()) -> None:
     mp.build()
     mound(mp, *R45_CAVE)
     rock_walls(mp, R45_CAVE, trees_above=True)
+    cave_door(mp, *R45_CAVE)
     for row in mp.plan:
         print(row)
     down, _ = reach(mp.m, (10, 0))            # on foot, hopping down the ledges
@@ -171,7 +177,9 @@ def gen_route45(argv: Sequence[str] = ()) -> None:
     write_map('Route45', 'MAPSEC_ROUTE_45',
               [{"map": "MAP_BLACKTHORN_CITY", "offset": 0, "direction": "up"},
                {"map": "MAP_ROUTE46", "offset": R46_AT_R45, "direction": "left"}],
-              R45_OBJECTS, [], R45_BG, surf_reach(mp.m, (10, 0)) | down)
+              R45_OBJECTS, [{"x": R45_CAVE[0], "y": R45_CAVE[1], "elevation": 3,
+                             "dest_map": "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE", "dest_warp_id": "0"}],
+              R45_BG, surf_reach(mp.m, (10, 0)) | down)
 
 
 def gen_route46(argv: Sequence[str] = ()) -> None:
@@ -181,6 +189,7 @@ def gen_route46(argv: Sequence[str] = ()) -> None:
     mound(mp, *R46_CAVE)
     gate_ns(mp, *R46_GATE)
     rock_walls(mp, R46_CAVE)
+    cave_door(mp, *R46_CAVE)
     for row in mp.plan:
         print(row)
     gx, gy = R46_GATE
@@ -192,5 +201,6 @@ def gen_route46(argv: Sequence[str] = ()) -> None:
     write(mp, 'Route46', 'LAYOUT_ROUTE46')
     warps = [{"x": gx + 2 + i, "y": gy, "elevation": 3, "dest_map": "MAP_ROUTE29_ROUTE46_GATE", "dest_warp_id": str(i)}
              for i in (0, 1)]
+    warps.append({"x": R46_CAVE[0], "y": R46_CAVE[1], "elevation": 3, "dest_map": "MAP_DARK_CAVE_VIOLET_ENTRANCE", "dest_warp_id": "2"})
     write_map('Route46', 'MAPSEC_ROUTE_46', [{"map": "MAP_ROUTE45", "offset": -R46_AT_R45, "direction": "right"}],
               R46_OBJECTS, warps, R46_BG, down)

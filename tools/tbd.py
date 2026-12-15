@@ -58,7 +58,7 @@ Playing
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
-(summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, olivinegym,
+(summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
 route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain ->
 roms/pokefirered-debug-NAME.gba).
 """
@@ -92,7 +92,7 @@ ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
-                ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('OLIVINE_GYM', 'olivinegym'),
+                ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('DARK_CAVE', 'darkcave'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
                 ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain')]
 
@@ -848,6 +848,7 @@ LINT_INTENDED = [
     ('VictoryRoad_Johto', r'from warp 6 no other exit', "Crystal's layout: the top level's east pocket is entered over a one-way ledge and left by this ladder"),
     ('VictoryRoad_Johto', r'at \(4, 29\) cannot be reached', "Crystal's layout: TM26 is reached by falling through the pit on the top level"),
     ('Route45', r'from left edge \(MAP_ROUTE46\) no other exit', "Crystal's layout: the mountain road is one-way, down the ledges; from Route 46 only Route 45's foot is reached"),
+    ('DarkCave_BlackthornEntrance', r'from warp 1 no other exit', "Crystal's layout: the Violet entrance's door leads up into a pocket below one-way ledges; the way through is down from Route 45"),
     ('MtMortar_1F_Outside', r'from warp [45] no other exit', "Crystal's layout: the two upper rooms (DAIKI, MIKA) are dead ends, entered and left by one ladder"),
     ('TheftShip_Cabin', r'door at \(2, 1\)', 'the cabin door is scenery: the theft cutscene never frees the player there'),
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
@@ -2634,6 +2635,7 @@ def fit(target: dict[str, float], levels: dict[str, tuple[int, int]], rates: lis
 LEVEL_BONUS = {
     "MAP_ROUTE30": 1,
     "MAP_ROUTE31": 2,
+    "MAP_DARK_CAVE_VIOLET_ENTRANCE": 2,         # as Route 31, whose mouth it is
     "MAP_VIOLET_CITY_SPROUT_TOWER_2F": 2,
     "MAP_VIOLET_CITY_SPROUT_TOWER_3F": 2,
     "MAP_ROUTE32": 6,
@@ -2666,6 +2668,7 @@ LEVEL_BONUS = {
     "MAP_ROUTE44": 23,
     "MAP_BLACKTHORN_CITY": 23,
     "MAP_ROUTE45": 23,
+    "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE": 23,    # as Route 45, whose mouth it is
     "MAP_ROUTE27": 18,
     "MAP_ROUTE26": 18,
     "MAP_TOHJO_FALLS": 26,
@@ -2691,7 +2694,7 @@ LEVEL_BONUS = {
 # map's other wild Pokémon (the project owner's choice, 2026-12-07). Since 2026-12-14 the whole
 # of Johto: about three levels above the strongest wild Pokémon of the map or its neighbours, so
 # the rod the player keeps from Kanto is the best one without outclassing the party.
-FISHING_CAP = {"MAP_ROUTE44": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
+FISHING_CAP = {"MAP_DARK_CAVE_VIOLET_ENTRANCE": 15, "MAP_ROUTE44": 48, "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
                "MAP_ROUTE27": 48, "MAP_ROUTE26": 48, "MAP_TOHJO_FALLS": 48,
                "MAP_OLIVINE_CITY": 33, "MAP_MT_MORTAR_1F_OUTSIDE": 33, "MAP_ROUTE40": 37, "MAP_ROUTE41": 37, "MAP_CIANWOOD_CITY": 37,
                "MAP_ROUTE42": 43, "MAP_ROUTE43": 43, "MAP_LAKE_OF_RAGE": 43,
@@ -3287,6 +3290,7 @@ GENERATORS = {
     'union_cave': 'unioncave',
     'whirl_islands': 'whirlislands',
     'mt_mortar': 'mtmortar',
+    'dark_cave': 'darkcave',
     'ice_path': 'icepath',
     'route44': 'mahogany',
     'route45': 'route45',

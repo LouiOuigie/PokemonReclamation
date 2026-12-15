@@ -2,7 +2,7 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
-**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order, a scrolling list of seven at a time (the project owner's choice over a three-column grid, 2026-12-07) under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Mt. Mortar, Route 40, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Route 27, Victory Rd, Johto League, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
+**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order, a scrolling list of seven at a time (the project owner's choice over a three-column grid, 2026-12-07) under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Mt. Mortar, Route 40, Dark Cave, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Route 27, Victory Rd, Johto League, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
 
 **Debug shortcut:** press R in the overworld to toggle the REPEL cheat. A success sound means on; a failure sound means off. The same setting appears under Start → Cheats. `tools/scenarios/repel-shortcut.txt` checks the toggle and menu.
 
@@ -113,8 +113,22 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - Playtest scenario `route45` (ROUTE 45 in the picker): as `blackthorn`, plus Clair beaten and the elder's test passed (RISINGBADGE, TM02), at Blackthorn's south edge. `tools/scenarios/route45.txt` walks both routes down to the Route 29 gate.
 
 **Closed or placeholder:**
-- The Dark Cave is not built: its mouths on Route 45 and Route 46 are shut rock mounds.
+- The Dark Cave's mouths on Route 45 and Route 46 open since 2026-12-15 (see the Dark Cave below).
 - Left out: Kenji's and Parry's phone calls and gifts, Erin's phone gift; the three fruit trees are bushes (Route 46's two say so when read).
+
+## The Dark Cave (built 2026-12-15, the LC notes)
+
+**Built:**
+- Crystal's two maps cell for cell (`tools/tbd.py gen dark_cave`, `tools/gen/darkcave.py`), drawn as the Union Cave is. The Violet entrance: Route 31's mouth (36,5) opens on a small pocket and the lake's west shore; SURF (from the FOGBADGE) crosses the lake to the cave door up to the Blackthorn entrance and to the south shore, then through ROCK SMASH rocks to Route 46's mouth (14,5). The Blackthorn entrance: Route 45's mouth (2,5), and one-way ledges down to the door into the Violet entrance; from the Violet side it is a pocket (Crystal's layout; the lint's dead-end report for it is marked intended). Crystal fills the Violet entrance's empty south-west with floor-coloured blocks: here it is rock.
+- Items at Crystal's cells: POTION, FULL HEAL, HYPER POTION, DIRE HIT, the hidden ELIXIR; REVIVE and TM42 FACADE (Crystal's TM13 SNORE is no TM in FireRed and our TM13 is Pryce's ICE BEAM; FACADE is the agent's choice). Crystal's four ROCK SMASH rocks. The man in BLACKGLASSES (FireRed's ROCKER sprite) gives a pair once (`FLAG_GOT_BLACKGLASSES`).
+- Wild Pokémon: the Violet entrance at Route 31's +2 (GEODUDE, ZUBAT 4-6, DUNSPARCE 6, TEDDIURSA 4; fishing capped at 15), the Blackthorn entrance at Route 45's +23 (43-53). Music: Crystal's Dark Cave. Town Map: DARK CAVE east of Route 31.
+- Playtest scenario `darkcave` (DARK CAVE in the picker): as `route40` (FOGBADGE, SURF; the POLIWHIRL also knows ROCK SMASH), on Route 31 in front of the mouth. Check: `tools/scenarios/dark-cave.txt` (every door both ways, the BLACKGLASSES, a ROCK SMASH rock).
+
+**Placeholder or left out:**
+- Lit, like every Johto cave here (Crystal's needs FLASH).
+- With SURF (the FOGBADGE) the player can cross from Route 31 to Route 46's upper half, whose three trainers are at Clair's levels (45-49); in Crystal they are early trainers. Kept at Clair's levels, an optional danger for a player who surfs there early (the project owner's choice, 2026-12-15, over lowering them to FOGBADGE levels or blocking the crossing).
+
+**Not checked in play:** surfing across the lake, the items, wild encounters.
 
 ## Blackthorn City, Clair's Gym and the Dragon's Den (built 2026-12-06, Den 2026-12-07)
 
