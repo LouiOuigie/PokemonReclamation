@@ -1,17 +1,46 @@
-# PROF. ELM points the way to the JOHTO LEAGUE once the player has all eight JOHTO badges, and
-# congratulates the CHAMPION after it is won (the project owner's notes). Any build past the Theft:
+# PROF. ELM asks after the GYM challenge from the 1st JOHTO badge to the 7th, points the way to the
+# JOHTO LEAGUE with all eight, and congratulates the CHAMPION after it is won (the project owner's
+# notes). Any build past the Theft:
 # tools/tbd.py emu run playtest --script tools/scenarios/elm-league.txt --no-save
-# Expect three shots: the League directions (8 badges), the Champion line (League won), and before
-# either, with the 8th badge cleared, the GYM advice.
+# Expect, in order: the way to VIOLET CITY's GYM (no badge), "How is the GYM challenge going" (the 1st
+# badge, then the 7th), the League directions (8 badges), the Champion line (League won).
 frames 300
 setflag FLAG_CHEAT_REPEL
 clearflag FLAG_BEAT_JOHTO_LEAGUE
+clearflag FLAG_JOHTO_BADGE01_GET
+clearflag FLAG_JOHTO_BADGE02_GET
+clearflag FLAG_JOHTO_BADGE03_GET
+clearflag FLAG_JOHTO_BADGE04_GET
+clearflag FLAG_JOHTO_BADGE05_GET
+clearflag FLAG_JOHTO_BADGE06_GET
+clearflag FLAG_JOHTO_BADGE07_GET
 clearflag FLAG_JOHTO_BADGE08_GET
 setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 5
 warp NewBarkTown_ElmsLab 6 4
 frames 60
 press UP 4 20
 press A 4 200
+shot
+mash B 30 40
+setflag FLAG_JOHTO_BADGE01_GET
+press A 4 260
+shot
+press A 4 260
+shot
+press A 4 260
+shot
+press A 4 260
+shot
+press A 4 260
+shot
+mash B 30 40
+setflag FLAG_JOHTO_BADGE02_GET
+setflag FLAG_JOHTO_BADGE03_GET
+setflag FLAG_JOHTO_BADGE04_GET
+setflag FLAG_JOHTO_BADGE05_GET
+setflag FLAG_JOHTO_BADGE06_GET
+setflag FLAG_JOHTO_BADGE07_GET
+press A 4 260
 shot
 mash B 30 40
 setflag FLAG_JOHTO_BADGE08_GET
