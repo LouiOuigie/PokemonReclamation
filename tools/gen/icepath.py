@@ -80,7 +80,7 @@ def objects(layout: str, ground: set[tuple[int, int]]) -> list[dict]:
         out += [obj('OBJ_EVENT_GFX_PUSHABLE_BOULDER', x, y, 'EventScript_StrengthBoulder', boulder_flag(i))
                 for i, (x, y) in enumerate(BOULDERS_B2F)]
     if layout == 'IcePath_B3F':
-        out.append(obj('OBJ_EVENT_GFX_ROCK_SMASH_ROCK', *ROCK_B3F, 'EventScript_RockSmash'))
+        out.append(obj('OBJ_EVENT_GFX_ROCK_SMASH_ROCK', *ROCK_B3F, 'EventScript_RockSmash', 'FLAG_TEMP_11'))  # a flag, or it comes back
     return out
 
 

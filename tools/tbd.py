@@ -1071,6 +1071,9 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         if g.mb.get((p[0], p[1] - 1)) in MB_USED_FROM_BELOW:
             problems.append(f'{what} at {p} stands in front of the {MB_USED_FROM_BELOW[g.mb[p[0], p[1] - 1]]}: '
                             'the player cannot use it')
+        # removeobject hides it by setting its flag: with none it is back once it scrolls off screen
+        if o.get('script') in ('EventScript_RockSmash', 'EventScript_CutTree') and o.get('flag') in (None, '0'):
+            problems.append(f'{what} at {p} has no flag: once smashed or cut it comes back as soon as it is off screen')
         if o.get('script') in (None, '0x0', '0', 'NULL') or not anywhere:
             continue
         near = {(p[0] + dx * k, p[1] + dy * k) for dx, dy in STEPS for k in (1, 2)

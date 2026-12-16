@@ -56,3 +56,15 @@ frames 200
 walk up 2
 state
 shot
+# The smashed rock stays gone after it scrolls off screen. Expect the last state at (36,32): without its
+# flag the rock came back and the walk stopped at (36,30).
+setflag FLAG_CHEAT_REPEL
+walk up 8
+walk right 1
+walk up 4
+state
+walk down 4
+walk left 1
+walk down 9
+state
+shot

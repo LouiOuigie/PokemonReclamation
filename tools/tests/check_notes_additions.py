@@ -109,12 +109,12 @@ def main():
 
     # The stores: the new stock
     run('warp GoldenrodCity_DepartmentStore_4F 3 11', 'frames 60', 'press DOWN 4 20', 'press A 4 120', 'press A 4 120')
-    run(*['press DOWN 4 12'] * 9)
+    run(*['press DOWN 4 12'] * 10)
     shot('stones')
     run('mash B 8 60')
     run('warp GoldenrodCity_DepartmentStore_5F 3 7', 'frames 60', 'press LEFT 4 20', 'press A 4 120', 'press A 4 120')
     shot('tms-1')
-    run(*['press DOWN 4 12'] * 9)
+    run(*['press DOWN 4 12'] * 13)
     shot('tms-2')
     run('mash B 8 60')
 

@@ -46,7 +46,10 @@ def gen_dark_cave(argv: Sequence[str] = ()) -> None:
         write_layout_bins(layout, rows, [SOLID | ROCK_TOP] * 4)
         layouts_json_upsert([layout_entry(layout, lid, rows, 'gTileset_General', 'gTileset_Cave')])
         objects = [item('DarkCave', x, y, name) for x, y, name in ITEMS[layout]]
-        objects += [obj('ROCK_SMASH_ROCK', x, y, 'EventScript_RockSmash') for x, y in ROCKS[layout]]
+        # A smashed rock is hidden by its flag; with none it comes back as soon as it scrolls off screen.
+        # Temporary flags are cleared on entering the map, so the rocks return then, as FireRed's do.
+        objects += [obj('ROCK_SMASH_ROCK', x, y, 'EventScript_RockSmash', flag=f'FLAG_TEMP_{0x11 + i:X}')
+                    for i, (x, y) in enumerate(ROCKS[layout])]
         objects += [obj(gfx, x, y, f'{layout}_EventScript_{name}', move) for gfx, x, y, name, move in PEOPLE[layout]]
         for o in objects:
             assert (o['x'], o['y']) in ground, ('object in rock', o['x'], o['y'], o['script'])
