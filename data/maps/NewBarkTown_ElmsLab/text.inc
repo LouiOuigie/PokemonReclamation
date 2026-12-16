@@ -205,6 +205,16 @@ NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain::
     .string "The nearest GYM is in VIOLET CITY,\n"
     .string "north of ROUTE 30 and ROUTE 31.$"
 
+NewBarkTown_ElmsLab_Text_ElmKeepGoing::
+    .string "ELM: How is the GYM challenge going,\n"
+    .string "{PLAYER}? Each BADGE is proof that\l"
+    .string "you're growing strong again.\p"
+    .string "JOHTO has eight GYMS, and every\n"
+    .string "LEADER hears what happens in their\l"
+    .string "town.\p"
+    .string "Come and see me when you have all\n"
+    .string "eight JOHTO BADGES.$"
+
 NewBarkTown_ElmsLab_Text_ElmGoToLeague::
     .string "ELM: All eight JOHTO BADGES?\n"
     .string "That's wonderful, {PLAYER}!\p"

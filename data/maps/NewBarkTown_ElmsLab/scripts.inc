@@ -503,7 +503,14 @@ EventScript_AfterWhiteOutElmHeal::
 NewBarkTown_ElmsLab_EventScript_ElmGymAdvice::
 	goto_if_set FLAG_BEAT_JOHTO_LEAGUE, NewBarkTown_ElmsLab_EventScript_ElmChampion
 	goto_if_set FLAG_JOHTO_BADGE08_GET, NewBarkTown_ElmsLab_EventScript_ElmGoToLeague
+	goto_if_set FLAG_JOHTO_BADGE01_GET, NewBarkTown_ElmsLab_EventScript_ElmKeepGoing
 	msgbox NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain
+	release
+	end
+
+@ From FALKNER's badge to the seventh: no more directions to VIOLET CITY.
+NewBarkTown_ElmsLab_EventScript_ElmKeepGoing::
+	msgbox NewBarkTown_ElmsLab_Text_ElmKeepGoing
 	release
 	end
 

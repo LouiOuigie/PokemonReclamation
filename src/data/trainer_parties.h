@@ -15727,7 +15727,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CooltrainerTessa[] = {
     {
         .iv = 0,
         .lvl = 54,
-        .species = SPECIES_NINETALES,
+        .species = SPECIES_FLAREON,
     },
     {
         .iv = 0,

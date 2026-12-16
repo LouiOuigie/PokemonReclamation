@@ -1,7 +1,20 @@
 IndigoPlateau_Exterior_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, IndigoPlateau_Exterior_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, IndigoPlateau_Exterior_OnLoad
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, IndigoPlateau_Exterior_OnFrame
 	.byte 0
+
+@ PokemonTBD: Route 23's script draws Johto's Victory Road door at its (15,0), but runs only once
+@ the player is on Route 23, when that cell is already on screen as plain rock. The Plateau is 20
+@ rows tall, so the same cell is its (15,20): draw the door from here too, on the same conditions.
+IndigoPlateau_Exterior_OnLoad::
+	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_Exterior_EventScript_DrawJohtoMouth
+	goto_if_eq VAR_KANTO_OPEN, 1, IndigoPlateau_Exterior_EventScript_DrawJohtoMouth
+	end
+
+IndigoPlateau_Exterior_EventScript_DrawJohtoMouth::
+	setmetatile 15, 20, 0x0A9, 0
+	end
 
 IndigoPlateau_Exterior_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_INDIGO_PLATEAU_EXTERIOR
