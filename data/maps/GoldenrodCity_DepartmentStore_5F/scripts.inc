@@ -19,6 +19,9 @@ GoldenrodCity_DepartmentStore_5F_EventScript_Clerk_Items::
 	.2byte ITEM_TM48
 	.2byte ITEM_TM03 @ from here on: TMs found nowhere else in Johto
 	.2byte ITEM_TM05
+	.2byte ITEM_TM06 @ TOXIC, HAIL, BULK UP: the project owner's choice, 2026-12-15
+	.2byte ITEM_TM07
+	.2byte ITEM_TM08
 	.2byte ITEM_TM09
 	.2byte ITEM_TM16
 	.2byte ITEM_TM18

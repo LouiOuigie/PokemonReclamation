@@ -23,6 +23,7 @@ GoldenrodCity_DepartmentStore_4F_EventScript_Clerk_Items::
 	.2byte ITEM_THUNDER_STONE
 	.2byte ITEM_WATER_STONE
 	.2byte ITEM_LEAF_STONE
+	.2byte ITEM_SUN_STONE @ the project owner's choice, 2026-12-15: Gen 2's stone
 	.2byte ITEM_NONE
 	release
 	end

@@ -204,3 +204,21 @@ NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain::
     .string "happens in their towns.\p"
     .string "The nearest GYM is in VIOLET CITY,\n"
     .string "north of ROUTE 30 and ROUTE 31.$"
+
+NewBarkTown_ElmsLab_Text_ElmGoToLeague::
+    .string "ELM: All eight JOHTO BADGES?\n"
+    .string "That's wonderful, {PLAYER}!\p"
+    .string "The POKéMON LEAGUE is waiting for\n"
+    .string "you at the INDIGO PLATEAU.\p"
+    .string "SURF east from NEW BARK TOWN along\n"
+    .string "ROUTE 27, then through TOHJO FALLS\l"
+    .string "and north up ROUTE 26 to the gate.\p"
+    .string "VICTORY ROAD lies beyond it.\n"
+    .string "Go and show them what you can do!$"
+
+NewBarkTown_ElmsLab_Text_ElmChampion::
+    .string "ELM: The JOHTO LEAGUE's new\n"
+    .string "CHAMPION! I knew you could do it.\p"
+    .string "You've come a long way since the\n"
+    .string "day you first walked into my LAB.\p"
+    .string "I'm so proud of you, {PLAYER}.$"

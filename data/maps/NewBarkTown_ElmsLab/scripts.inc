@@ -501,7 +501,20 @@ EventScript_AfterWhiteOutElmHeal::
 	end
 
 NewBarkTown_ElmsLab_EventScript_ElmGymAdvice::
+	goto_if_set FLAG_BEAT_JOHTO_LEAGUE, NewBarkTown_ElmsLab_EventScript_ElmChampion
+	goto_if_set FLAG_JOHTO_BADGE08_GET, NewBarkTown_ElmsLab_EventScript_ElmGoToLeague
 	msgbox NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain
+	release
+	end
+
+@ With all eight JOHTO badges, ELM points the way to the JOHTO LEAGUE (the project owner's notes).
+NewBarkTown_ElmsLab_EventScript_ElmGoToLeague::
+	msgbox NewBarkTown_ElmsLab_Text_ElmGoToLeague
+	release
+	end
+
+NewBarkTown_ElmsLab_EventScript_ElmChampion::
+	msgbox NewBarkTown_ElmsLab_Text_ElmChampion
 	release
 	end
 
