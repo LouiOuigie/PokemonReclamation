@@ -33,21 +33,49 @@ DragonsDen_B1F_EventScript_SilverAgain::
 	end
 DragonsDen_B1F_EventScript_Darin::
 	trainerbattle_single TRAINER_COOLTRAINER_DARIN, DragonsDen_B1F_Text_DarinSeen, DragonsDen_B1F_Text_DarinBeaten
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, DragonsDen_B1F_EventScript_DarinRematch
+	msgbox DragonsDen_B1F_Text_DarinAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_DarinRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_DARIN, DragonsDen_B1F_Text_DarinSeen, DragonsDen_B1F_Text_DarinBeaten
 	msgbox DragonsDen_B1F_Text_DarinAfter, MSGBOX_AUTOCLOSE
 	end
 
 DragonsDen_B1F_EventScript_Cara::
 	trainerbattle_single TRAINER_COOLTRAINER_CARA, DragonsDen_B1F_Text_CaraSeen, DragonsDen_B1F_Text_CaraBeaten
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, DragonsDen_B1F_EventScript_CaraRematch
+	msgbox DragonsDen_B1F_Text_CaraAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_CaraRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_CARA, DragonsDen_B1F_Text_CaraSeen, DragonsDen_B1F_Text_CaraBeaten
 	msgbox DragonsDen_B1F_Text_CaraAfter, MSGBOX_AUTOCLOSE
 	end
 
 DragonsDen_B1F_EventScript_Lea::
 	trainerbattle_double TRAINER_TWINS_LEA_AND_PIA, DragonsDen_B1F_Text_LeaSeen, DragonsDen_B1F_Text_LeaBeaten, DragonsDen_B1F_Text_LeaNotEnoughMons
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, DragonsDen_B1F_EventScript_LeaRematch
+	msgbox DragonsDen_B1F_Text_LeaAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_LeaRematch::
+	trainerbattle_rematch_double TRAINER_TWINS_LEA_AND_PIA, DragonsDen_B1F_Text_LeaSeen, DragonsDen_B1F_Text_LeaBeaten, DragonsDen_B1F_Text_LeaNotEnoughMons
 	msgbox DragonsDen_B1F_Text_LeaAfter, MSGBOX_AUTOCLOSE
 	end
 
 DragonsDen_B1F_EventScript_Pia::
 	trainerbattle_double TRAINER_TWINS_LEA_AND_PIA, DragonsDen_B1F_Text_PiaSeen, DragonsDen_B1F_Text_PiaBeaten, DragonsDen_B1F_Text_PiaNotEnoughMons
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, DragonsDen_B1F_EventScript_PiaRematch
+	msgbox DragonsDen_B1F_Text_PiaAfter, MSGBOX_AUTOCLOSE
+	end
+
+DragonsDen_B1F_EventScript_PiaRematch::
+	trainerbattle_rematch_double TRAINER_TWINS_LEA_AND_PIA, DragonsDen_B1F_Text_PiaSeen, DragonsDen_B1F_Text_PiaBeaten, DragonsDen_B1F_Text_PiaNotEnoughMons
 	msgbox DragonsDen_B1F_Text_PiaAfter, MSGBOX_AUTOCLOSE
 	end
 

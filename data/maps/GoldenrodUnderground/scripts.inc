@@ -12,21 +12,49 @@ GoldenrodUnderground_EventScript_OpenBasement::
 
 GoldenrodUnderground_EventScript_Donald::
 	trainerbattle_single TRAINER_POKEMANIAC_DONALD, GoldenrodUnderground_Text_DonaldSeen, GoldenrodUnderground_Text_DonaldBeaten
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodUnderground_EventScript_DonaldRematch
+	msgbox GoldenrodUnderground_Text_DonaldAfter, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_EventScript_DonaldRematch::
+	trainerbattle_rematch TRAINER_POKEMANIAC_DONALD, GoldenrodUnderground_Text_DonaldSeen, GoldenrodUnderground_Text_DonaldBeaten
 	msgbox GoldenrodUnderground_Text_DonaldAfter, MSGBOX_AUTOCLOSE
 	end
 
 GoldenrodUnderground_EventScript_Teru::
 	trainerbattle_single TRAINER_SUPER_NERD_TERU, GoldenrodUnderground_Text_TeruSeen, GoldenrodUnderground_Text_TeruBeaten
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodUnderground_EventScript_TeruRematch
+	msgbox GoldenrodUnderground_Text_TeruAfter, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_EventScript_TeruRematch::
+	trainerbattle_rematch TRAINER_SUPER_NERD_TERU, GoldenrodUnderground_Text_TeruSeen, GoldenrodUnderground_Text_TeruBeaten
 	msgbox GoldenrodUnderground_Text_TeruAfter, MSGBOX_AUTOCLOSE
 	end
 
 GoldenrodUnderground_EventScript_Issac::
 	trainerbattle_single TRAINER_POKEMANIAC_ISSAC, GoldenrodUnderground_Text_IssacSeen, GoldenrodUnderground_Text_IssacBeaten
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodUnderground_EventScript_IssacRematch
+	msgbox GoldenrodUnderground_Text_IssacAfter, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_EventScript_IssacRematch::
+	trainerbattle_rematch TRAINER_POKEMANIAC_ISSAC, GoldenrodUnderground_Text_IssacSeen, GoldenrodUnderground_Text_IssacBeaten
 	msgbox GoldenrodUnderground_Text_IssacAfter, MSGBOX_AUTOCLOSE
 	end
 
 GoldenrodUnderground_EventScript_Eric::
 	trainerbattle_single TRAINER_SUPER_NERD_ERIC, GoldenrodUnderground_Text_EricSeen, GoldenrodUnderground_Text_EricBeaten
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodUnderground_EventScript_EricRematch
+	msgbox GoldenrodUnderground_Text_EricAfter, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_EventScript_EricRematch::
+	trainerbattle_rematch TRAINER_SUPER_NERD_ERIC, GoldenrodUnderground_Text_EricSeen, GoldenrodUnderground_Text_EricBeaten
 	msgbox GoldenrodUnderground_Text_EricAfter, MSGBOX_AUTOCLOSE
 	end
 

@@ -10,36 +10,85 @@ VictoryRoad_Johto_OnTransition::
 @ Crystal's Victory Road has no trainers; these seven are this project's (ADR 0009: 54-56).
 VictoryRoad_Johto_EventScript_Vince::
 	trainerbattle_single TRAINER_COOLTRAINER_VINCE, VictoryRoad_Johto_Text_VinceIntro, VictoryRoad_Johto_Text_VinceDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_VinceRematch
+	msgbox VictoryRoad_Johto_Text_VincePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_VinceRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_VINCE, VictoryRoad_Johto_Text_VinceIntro, VictoryRoad_Johto_Text_VinceDefeat
 	msgbox VictoryRoad_Johto_Text_VincePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_Johto_EventScript_Tessa::
 	trainerbattle_single TRAINER_COOLTRAINER_TESSA, VictoryRoad_Johto_Text_TessaIntro, VictoryRoad_Johto_Text_TessaDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_TessaRematch
+	msgbox VictoryRoad_Johto_Text_TessaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_TessaRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_TESSA, VictoryRoad_Johto_Text_TessaIntro, VictoryRoad_Johto_Text_TessaDefeat
 	msgbox VictoryRoad_Johto_Text_TessaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_Johto_EventScript_Rowan::
 	trainerbattle_single TRAINER_BLACK_BELT_ROWAN, VictoryRoad_Johto_Text_RowanIntro, VictoryRoad_Johto_Text_RowanDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_RowanRematch
+	msgbox VictoryRoad_Johto_Text_RowanPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_RowanRematch::
+	trainerbattle_rematch TRAINER_BLACK_BELT_ROWAN, VictoryRoad_Johto_Text_RowanIntro, VictoryRoad_Johto_Text_RowanDefeat
 	msgbox VictoryRoad_Johto_Text_RowanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_Johto_EventScript_Oswin::
 	trainerbattle_single TRAINER_PSYCHIC_OSWIN, VictoryRoad_Johto_Text_OswinIntro, VictoryRoad_Johto_Text_OswinDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_OswinRematch
+	msgbox VictoryRoad_Johto_Text_OswinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_OswinRematch::
+	trainerbattle_rematch TRAINER_PSYCHIC_OSWIN, VictoryRoad_Johto_Text_OswinIntro, VictoryRoad_Johto_Text_OswinDefeat
 	msgbox VictoryRoad_Johto_Text_OswinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_Johto_EventScript_Marcus::
 	trainerbattle_single TRAINER_COOLTRAINER_MARCUS, VictoryRoad_Johto_Text_MarcusIntro, VictoryRoad_Johto_Text_MarcusDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_MarcusRematch
+	msgbox VictoryRoad_Johto_Text_MarcusPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_MarcusRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_MARCUS, VictoryRoad_Johto_Text_MarcusIntro, VictoryRoad_Johto_Text_MarcusDefeat
 	msgbox VictoryRoad_Johto_Text_MarcusPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_Johto_EventScript_Nadia::
 	trainerbattle_single TRAINER_COOLTRAINER_NADIA, VictoryRoad_Johto_Text_NadiaIntro, VictoryRoad_Johto_Text_NadiaDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_NadiaRematch
+	msgbox VictoryRoad_Johto_Text_NadiaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_NadiaRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_NADIA, VictoryRoad_Johto_Text_NadiaIntro, VictoryRoad_Johto_Text_NadiaDefeat
 	msgbox VictoryRoad_Johto_Text_NadiaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 VictoryRoad_Johto_EventScript_Oscar::
 	trainerbattle_single TRAINER_HIKER_OSCAR, VictoryRoad_Johto_Text_OscarIntro, VictoryRoad_Johto_Text_OscarDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_Johto_EventScript_OscarRematch
+	msgbox VictoryRoad_Johto_Text_OscarPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VictoryRoad_Johto_EventScript_OscarRematch::
+	trainerbattle_rematch TRAINER_HIKER_OSCAR, VictoryRoad_Johto_Text_OscarIntro, VictoryRoad_Johto_Text_OscarDefeat
 	msgbox VictoryRoad_Johto_Text_OscarPostBattle, MSGBOX_AUTOCLOSE
 	end
 

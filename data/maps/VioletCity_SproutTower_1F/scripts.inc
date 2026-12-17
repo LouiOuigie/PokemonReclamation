@@ -15,6 +15,13 @@ VioletCity_SproutTower_1F_EventScript_Granny::
 
 VioletCity_SproutTower_1F_EventScript_Chow::
 	trainerbattle_single TRAINER_SAGE_CHOW, VioletCity_SproutTower_1F_Text_ChowIntro, VioletCity_SproutTower_1F_Text_ChowDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, VioletCity_SproutTower_1F_EventScript_ChowRematch
+	msgbox VioletCity_SproutTower_1F_Text_ChowPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+VioletCity_SproutTower_1F_EventScript_ChowRematch::
+	trainerbattle_rematch TRAINER_SAGE_CHOW, VioletCity_SproutTower_1F_Text_ChowIntro, VioletCity_SproutTower_1F_Text_ChowDefeat
 	msgbox VioletCity_SproutTower_1F_Text_ChowPostBattle, MSGBOX_AUTOCLOSE
 	end
 
