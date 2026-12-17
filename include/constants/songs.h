@@ -377,6 +377,7 @@
 #define MUS_LIGHTHOUSE             369 // Crystal: Olivine Lighthouse, FireRed instruments
 #define MUS_ROUTE26                370 // Crystal: Routes 26 and 27, FireRed instruments
 #define MUS_VS_JOHTO_CHAMPION      371 // Crystal: Champion battle (Lance, Red), FireRed instruments
+#define MUS_MAGNET_TRAIN           372 // Crystal: the Magnet Train's ride (a jingle, no loop), FireRed instruments
 
 #define MUS_NONE                    0xFFFF
 

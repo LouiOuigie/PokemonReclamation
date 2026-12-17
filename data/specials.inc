@@ -400,6 +400,7 @@ gSpecials::
 	def_special GetNumLevelsGainedForRoute5DaycareMon
 	def_special TakePokemonFromRoute5Daycare
 	def_special DoSeagallopFerryScene
+	def_special DoMagnetTrainScene
 	def_special DoesPlayerPartyContainSpecies
 	def_special Script_SetHelpContext
 	def_special BackupHelpContext

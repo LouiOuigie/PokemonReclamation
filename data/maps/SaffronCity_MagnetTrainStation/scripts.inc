@@ -27,10 +27,7 @@ SaffronCity_MagnetTrainStation_EventScript_Officer::
 	goto_if_lt VAR_RECLAMATION_SCENE, 6, MagnetTrain_EventScript_NotRunning
 	msgbox SaffronCity_MagnetTrainStation_Text_Ride, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, MagnetTrain_EventScript_ComeAgain
-	call MagnetTrain_EventScript_Board
-	warp MAP_GOLDENROD_CITY_MAGNET_TRAIN_STATION, 11, 6
-	waitstate
-	release
+	goto MagnetTrain_EventScript_Board
 	end
 
 SaffronCity_MagnetTrainStation_EventScript_GymGuy::

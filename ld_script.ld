@@ -295,6 +295,7 @@ SECTIONS {
         src/mystery_gift_show_news.o(.text);
         src/wonder_news.o(.text);
         src/seagallop.o(.text);
+        src/magnet_train.o(.text);
         src/pokemon_jump.o(.text);
         src/berry_crush.o(.text);
         src/wireless_communication_status_screen.o(.text);
@@ -594,6 +595,7 @@ SECTIONS {
         src/wonder_news.o(.rodata);
         src/wonder_news.o(.rodata.str1.4);
         src/seagallop.o(.rodata);
+        src/magnet_train.o(.rodata);
         src/pokemon_jump.o(.rodata);
         src/berry_crush.o(.rodata);
         src/wireless_communication_status_screen.o(.rodata);
@@ -996,6 +998,7 @@ SECTIONS {
         sound/songs/midi/mus_lighthouse.o(.rodata);
         sound/songs/midi/mus_route26.o(.rodata);
         sound/songs/midi/mus_vs_johto_champion.o(.rodata);
+        sound/songs/midi/mus_magnet_train.o(.rodata);
     } > ROM =0
 
     lib_rodata :

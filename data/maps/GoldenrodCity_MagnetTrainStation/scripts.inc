@@ -27,10 +27,7 @@ GoldenrodCity_MagnetTrainStation_EventScript_Officer::
 	goto_if_lt VAR_RECLAMATION_SCENE, 6, MagnetTrain_EventScript_NotRunning
 	msgbox GoldenrodCity_MagnetTrainStation_Text_Ride, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, MagnetTrain_EventScript_ComeAgain
-	call MagnetTrain_EventScript_Board
-	warp MAP_SAFFRON_CITY_MAGNET_TRAIN_STATION, 11, 6
-	waitstate
-	release
+	goto MagnetTrain_EventScript_Board
 	end
 
 GoldenrodCity_MagnetTrainStation_EventScript_Gentleman::
@@ -40,7 +37,7 @@ GoldenrodCity_MagnetTrainStation_EventScript_Gentleman::
 @ ---- PokemonTBD, the Magnet Train (the project owner, 2026-12-09: the way between KANTO and JOHTO
 @ once the credits have rolled, VAR_RECLAMATION_SCENE 6 or more). Crystal's stations: the officer
 @ stands in the fence's gate (9,9) and is spoken to from below, (9,10). YES: he steps aside to
-@ (8,7), left of the player's way (up to (9,7), right to (11,7)), the player walks to the train's door (11,6) and in, the screen goes dark, and the other
+@ (8,7), left of the player's way (up to (9,7), right to (11,7)), the player walks to the train's door (11,6) and in, the ride plays (src/magnet_train.c), and the other
 @ station's map loads with VAR_MAGNET_TRAIN_ARRIVAL 1: its officer waits by the train, the player
 @ walks off and out through the gate, and he goes back to it. There is no PASS: once the
 @ train runs, the officer lets the player board. VAR_0x8004 is the station's officer. ----
@@ -64,10 +61,11 @@ MagnetTrain_EventScript_Board::
 	playse SE_DING_DONG
 	delay 50
 	setvar VAR_MAGNET_TRAIN_ARRIVAL, 1
+	special QuestLog_CutRecording
 	fadescreen FADE_TO_BLACK
-	playse SE_ELEVATOR
-	delay 110
-	return
+	special DoMagnetTrainScene      @ the ride, then the other station
+	waitstate
+	end
 
 MagnetTrain_EventScript_OfficerByTheTrain::
 	setobjectxyperm VAR_0x8004, 8, 7
