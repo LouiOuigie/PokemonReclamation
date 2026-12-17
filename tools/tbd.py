@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -94,7 +94,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('DARK_CAVE', 'darkcave'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
-                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain')]
+                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh')]
 
 
 class ToolError(Exception):
@@ -859,6 +859,9 @@ LINT_INTENDED = [
      'the shutters are opened by the switches (C code, special UndergroundDrawDoors), which lint cannot read'),
     ('RadioTower_5F', r'no other exit', "Crystal's layout: the floor is two halves, each with its own stairs"),
     ('TinTower_1F', r'\((SUICUNE|RAIKOU|ENTEI)\) (stands on a solid tile|at \(9, 9\) cannot be reached)', "the beasts stand on the dais in the middle; run from, SUICUNE waits at its front edge (9,10)"),
+    ('TinTower_5F', r'from warp [23] no other exit', "Crystal's layout: one-way gaps end at these two ladders, the way back down to 4F; tools/tests/check_tin_tower.py checks the whole climb"),
+    ('TinTower_8F', r'from warp [45] no other exit', "Crystal's layout: pockets entered and left by one warp panel"),
+    ('TinTower_Roof', r'\(HO_OH\) stands on a solid tile', "HO-OH waits out of sight over the ridge and flies down"),
     ('Route41', r'from warp [0-3] no other exit', "each Whirl Island is fenced by rocks and a whirlpool, which HM09 calms (C code, ADR 0008); lint reads it as solid"),
     ('WhirlIslands_NE', r'from warp [12] no other exit', "Crystal's layout: the ledges hop east only, so the two ladders' side has no way back to the cave mouth"),
     ('WhirlIslands_B2F', r'from warp 1 no other exit', "Crystal's layout: a walled item room reached only by its ladder from B1F"),
@@ -2696,7 +2699,11 @@ LEVEL_BONUS = {
     "MAP_WHIRL_ISLANDS_B1F": 20,
     "MAP_WHIRL_ISLANDS_B2F": 20,
     "MAP_WHIRL_ISLANDS_LUGIA_CHAMBER": 20,
+    **{f"MAP_TIN_TOWER_{n}F": 32 for n in range(2, 10)},    # after the Reclamation
 }
+
+# Wild Pokemon evolved where the bonus takes them far past the level they evolve at.
+EVOLVED_WILD = {f"MAP_TIN_TOWER_{n}F": {"RATTATA": "RATICATE", "GASTLY": "HAUNTER"} for n in range(2, 10)}
 
 # Highest fishing level on these maps: Crystal's Super Rod levels plus the bonus run far above the
 # map's other wild Pokémon (the project owner's choice, 2026-12-07). Since 2026-12-14 the whole
@@ -2715,7 +2722,7 @@ CRYSTAL_DAY_ONLY = {"MAP_ILEX_FOREST"}
 
 
 # Maps with no water: Crystal gives every map a fishing group, used or not.
-NO_FISHING = {"MAP_BURNED_TOWER_1F", "MAP_ROUTE37", "MAP_ROUTE38", "MAP_ROUTE39"}
+NO_FISHING = {"MAP_BURNED_TOWER_1F", "MAP_ROUTE37", "MAP_ROUTE38", "MAP_ROUTE39"} | set(EVOLVED_WILD)
 
 # Wild Pokemon that are not there in Gold, Silver or Crystal (the project owner's notes, 2026-12-14):
 # HOUNDOUR and MURKROW, Kanto-only in Crystal, and LARVITAR, only on Mt. Silver. Each takes one slot
@@ -2777,7 +2784,9 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
                 target[sp] = target.get(sp, 0) + rate / n
                 lo, hi = levels.get(sp, (lvl, lvl))
                 levels[sp] = (min(lo, lvl), max(hi, lvl))
-    levels = {sp: (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
+    evolved = EVOLVED_WILD.get(fr_map, {})
+    target = {evolved.get(sp, sp): rate for sp, rate in target.items()}
+    levels = {evolved.get(sp, sp): (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
     dropped = []
     while len(target) > len(FR_LAND_RATES):  # more species than slots: drop the rarest
         sp = min(target, key=lambda x: (target[x], x))
@@ -3318,6 +3327,9 @@ GENERATORS = {
     'dragons_den': 'dragonsden',
     'ecruteak': 'ecruteak',
     'ecruteak_interiors': 'ecruteak',
+    'tin_tower_tiles': 'tintower',
+    'tin_tower': 'tintower',
+    'rainbow_wing_icon': 'tintower',
     'eusine_sprite': 'ecruteak',
     'morty_sprite': 'ecruteak',
     'jasmine_sprite': 'olivine_sprite',

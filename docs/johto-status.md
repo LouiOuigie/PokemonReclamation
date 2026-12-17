@@ -2,7 +2,7 @@
 
 A living list, newest areas first. Update it in the same change that builds, replaces or defers something. Decisions that are hard to reverse go in `docs/adr/` instead.
 
-**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order, a scrolling list of seven at a time (the project owner's choice over a three-column grid, 2026-12-07) under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Mt. Mortar, Route 40, Dark Cave, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Route 27, Victory Rd, Johto League, Reclamation. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
+**Playtest ROM.** Run `tools/tbd.py build-playtest NAME` to write `roms/pokefirered-debug-playtest.gba` opening debug start NAME as soon as the ROM launches (with no argument, Oak’s Summons). Tell testers which scenario the build opens. Every debug start is a scenario, in story order, a scrolling list of seven at a time (the project owner's choice over a three-column grid, 2026-12-07) under **Start → Cheats → Scenarios**: Summons, Send-off, Violet, Azalea, Ilex, Route 34, Route 37, Ecruteak, Route 38, Mt. Mortar, Route 40, Dark Cave, Olivine, Route 42, Mahogany, Pryce Gym (`mahoganygym`: the hideout cleared, outside the Gym door, Pryce not yet fought; `tools/scenarios/pryce-gym.txt`), Radio Tower, Whirl Islands, Tin Tower, Ice Path, Blackthorn, Route 45, Route 27, Victory Rd, Johto League, Reclamation, Magnet Train, Rainbow Wing, Ho-Oh. Selecting one replaces the current run with the scenario’s party, items and story progress. `tools/scenarios/scenario-picker*.txt` check the menu; the starts from Pryce Gym on now also set what the hideout's last scene sets (the man in front of Mahogany's Gym gone, the hideout empty, its cameras off: before, he still blocked the Gym in every later start); on 2026-12-07 each of the then 19 picker entries matched its separate debug ROM's place, party and money (the Send-off ROM was older and still had nicknames on its whole team).
 
 **Debug shortcut:** press R in the overworld to toggle the REPEL cheat. A success sound means on; a failure sound means off. The same setting appears under Start → Cheats. `tools/scenarios/repel-shortcut.txt` checks the toggle and menu.
 
@@ -50,7 +50,7 @@ ADR 0009's League: its members, teams, levels and items are as decided there. Ch
 **Closed or placeholder:**
 - DORI and ANDREW have their own portraits and walking sprites (art from pokefirered-tbd pull request 9, wired in 2026-12-10; the art's files call ANDREW 'andy'). The two walking sprites share one palette in the special NPC palette slot, as MAX's does, so neither can stand on a map with MAX or another special-palette sprite. The pull request's paired portrait (dori_and_andy_front_pic.png) is not used. WILL and KAREN walk as the COOLTRAINER and the BEAUTY (their portraits are their own). Check: `tools/scenarios/johto-league-dori-andrew.txt`.
 - Every line spoken in the League is the agent's, to be adjusted after play.
-- The Reclamation follows the first Hall of Fame (see The Reclamation). The Tin Tower's upper floors and HO-OH, and the VS Seeker's fifth rematch tier, still wait.
+- The Reclamation follows the first Hall of Fame (see The Reclamation). HO-OH follows the Reclamation (see The RAINBOW WING and HO-OH). The VS Seeker's fifth rematch tier still waits.
 - Lance is away from the League hunting MAX, and meets the player in the Center afterwards (see The Reclamation).
 - Champion SILVER's battle plays Crystal's Champion theme, LANCE's and RED's, on FireRed's Champion-battle instruments (MUS_VS_JOHTO_CHAMPION; `tools/tbd.py music ... --profile firered-championbattle`: trumpet and overdrive guitar lead, distortion guitar and strings, square bass; no drums, Crystal's song has none): the project owner asked for it on 2026-12-09. His earlier battles keep the rival theme. Scenario `johto-league-champion-music.txt`. It has not been listened to.
 - The rooms' music is FireRed's (Gym, Gym, Bruno's room's, Victory Road's); the battle backgrounds are Lorelei's, Lance's, Bruno's and Agatha's.
@@ -170,9 +170,22 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - The scenario command `win` takes `move N` (the Wise Trio's FLAREON takes EMBER with FLASH FIRE).
 
 **Closed or placeholder:**
-- Tin Tower 2F-9F, the roof and HO-OH wait for the Johto League (Crystal: the RAINBOW WING, after the Elite Four, to a player who owns all three beasts); the stairs on 1F are not there.
+- Tin Tower 2F-9F, the roof and HO-OH are built (see The RAINBOW WING and HO-OH); the ladder on 1F is drawn once the player has the RAINBOW WING.
 - The sages use FireRed's EXPERT class and portrait (no Sage in FireRed). Eusine's Tin Tower lines and the sages' lines on 1F are new text.
 - The Pokédex's area page does not show the beasts in Johto (it shows Kanto only).
+
+## The RAINBOW WING and HO-OH (built 2026-12-16)
+
+The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING, so the player goes back to Johto for HO-OH. The details marked * are the agent's choices, for the project owner to review.
+
+- After the credits (VAR_RECLAMATION_SCENE 6 or more) OAK, in his LAB, gives the RAINBOW WING (item 284, was RM. 6 KEY; its icon is drawn for it)*. It came from an old man in PEWTER, as in Pokémon Gold*. MOM's scene at home sends the player to him*. Later he reminds the player, gives the hint about a League win, or admires HO-OH, then rates the POKéDEX.
+- Not needed: the three beasts (Crystal asks for all three)*. A player who has caught them hears a special line from the sage at (5,9) on 1F.
+- FLAG_RECEIVED_RAINBOW_WING opens the tower, not the item, so a full KEY ITEMS pocket locks nobody out.
+- 2F-9F and the roof (`tools/tbd.py gen tin_tower`, `tools/gen/tintower.py`): Crystal's floors cell for cell, with its one-way gaps (hopped over), warp panels, eleven item balls and three hidden items. 5F and 7F have one more wall row on top. The roof has four more rows at the bottom, so its edge is never on screen.
+- Wild Pokémon: RATICATE 52-56 and HAUNTER 52-54 (Crystal's RATTATA and GASTLY, evolved, at +32)*.
+- HO-OH on the roof: level 70 with the SACRED ASH*, after FireRed's own Navel Rock scene. Caught: gone for good. Run from: back on the next climb. Knocked out: gone until the next win at either LEAGUE*. It shares FireRed's flags with Navel Rock's HO-OH, so only one can exist (Navel Rock cannot be reached in this game).
+- Placeholder: the SILVER WING still has the SHARP BEAK's icon.
+- Playtest scenarios `rainbowwing` (in front of OAK) and `hooh` (the tower's door, with the WING). Checks: `tools/scenarios/rainbow-wing.txt`, `tools/scenarios/ho-oh.txt` (the whole climb), `tools/tests/check_tin_tower.py` (every item and the roof reachable, always a way back; `--route` prints the climb), `tools/tests/check_ho_oh.py` (the three endings).
 
 ## The Whirl Islands (built 2026-12-06)
 
@@ -517,7 +530,7 @@ The project owner's (2026-12-09): the way between KANTO and JOHTO once the credi
 - GOLDENROD's station door, a locked door with a notice until now, opens. SAFFRON has no station in FireRed: the west house of its north-west row (Crystal's station stands in that corner) gets a door and a sign.
 - The officer stands in the fence's gate. Before the credits (VAR_RECLAMATION_SCENE under 6) the train is "not in service". After: "Will you ride?"; YES and he steps aside, the player walks to the train's door and in, the screen goes dark, and the player walks off the train in the other city. No PASS is needed: he simply lets the player board (the project owner, 2026-12-09: he does not call the player CHAMPION).
 - Crystal's people: the PRESIDENT in GOLDENROD's hall, the GYM GUY and a woman in SAFFRON's.
-- Playtest scenario `magnettrain` (MAGNET TRAIN in the picker, the last): the `reclamation` start with the story done (the Reclamation won, the credits rolled, MOM seen, the old team in the PC, KANTO open), outside GOLDENROD's station. `tools/scenarios/magnet-train.txt` rides both ways and walks out into each city.
+- Playtest scenario `magnettrain` (MAGNET TRAIN in the picker): the `reclamation` start with the story done (the Reclamation won, the credits rolled, MOM seen, the old team in the PC, KANTO open), outside GOLDENROD's station. `tools/scenarios/magnet-train.txt` rides both ways and walks out into each city.
 - RECLAMATION and MAGNET TRAIN start with HM01–HM09 and all Johto Fly destinations marked visited. Typhlosion knows Cut, Ampharos knows Flash, Gyarados knows Surf, Waterfall, and Whirlpool, Sudowoodo knows Strength and Rock Smash, and Noctowl knows Fly. Ride the Magnet Train to switch regions.
 - Debug starts now have SAFFRON as it is once Silph Co is freed (its Rockets were still standing there).
 
@@ -570,7 +583,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - The hideout is empty on the way down: no Rockets have come back with MAX.
 - GIOVANNI is FireRed's walking sprite and has no battle; what "Neither have I" leads to in KANTO is version 2's.
 - The refusal lines' wording (ADR 0006).
-- The way home follows (see The way home). Still waiting: the Tin Tower's upper floors and HO-OH, the VS Seeker's fifth tier, the Johto League's rematch teams (a stand-in, see The Johto League).
+- The way home follows (see The way home). HO-OH is built (see The RAINBOW WING and HO-OH). Still waiting: the VS Seeker's fifth tier, the Johto League's rematch teams (a stand-in, see The Johto League).
 
 **Not checked in play:** walking the hideout's three floors from the shop to the office after the League (each floor was walked when it was built; the scenario starts at the office door); LANCE's scene straight after a real Hall of Fame (the scenario sets the var and warps to the spot); the summons ROM.
 

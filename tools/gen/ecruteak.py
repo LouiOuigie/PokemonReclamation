@@ -182,7 +182,7 @@ INTERIORS = {  # layout: Crystal map
     'EcruteakCity_DanceTheater': 'DanceTheater',
     'EcruteakCity_TinTowerEntrance': 'EcruteakTinTowerEntrance',
     'EcruteakCity_WiseTriosRoom': 'WiseTriosRoom',
-    'TinTower_1F': 'TinTower1F',      # Crystal's stairs up (10,2) are floor: 2F-9F wait (Crystal hides them too)
+    'TinTower_1F': 'TinTower1F',      # Crystal's stairs up (10,2) are floor: the map's script draws the ladder (RAINBOW WING)
 }
 GYM_MAZE = {(x, y) for x in range(2, 8) for y in range(4, 14)}
 # TOWER_MAT's picture as an east exit (MB_EAST_ARROW_WARP), appended to the Pewter Gym tileset: the
@@ -224,7 +224,7 @@ def tower_room(layout: str) -> list[list[int]]:
     solid_extra = set(GYM_STATUES if layout == 'EcruteakCity_Gym' else THEATER_PANELS if stage else [])
     walk -= solid_extra
     # Tin Tower 1F: the walled middle is a dais the beasts stand on; Crystal's stairs up (10,2) appear
-    # only with the RAINBOW WING (floors 2F-9F are not built), so they are floor
+    # only with the RAINBOW WING (the map's script), so they are floor
     dais = ({(x, y) for x in range(7, 13) for y in range(5, 10) if coll[x, y] == 'FLOOR'}
             if layout == 'TinTower_1F' else set())
     stairs_hidden = {(10, 2)} if layout == 'TinTower_1F' else set()

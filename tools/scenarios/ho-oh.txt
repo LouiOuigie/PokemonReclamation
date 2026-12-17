@@ -1,0 +1,157 @@
+# The Tin Tower's climb and HO-OH, from the HO-OH scenario (the RAINBOW WING given, at the tower's door).
+# tools/tbd.py build-playtest hooh, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/ho-oh.txt --no-save --sheet --video
+# The climb is the shortest (tools/tbd.py py tools/tests/check_tin_tower.py --route).
+# Expect: TinTower_1F with the ladder at (10,2); each floor at the cell its comment says; on the roof
+# HO-OH flies down at (8,9) and battles at level 70 (gEnemyParty). Won: it flies away,
+# FLAG_HO_OH_FLEW_AWAY True, FLAG_FOUGHT_HO_OH False, and the roof is empty when climbed again.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+state
+walk up 1
+walk up 1
+frames 60
+shot
+walk up 1
+walk right 2
+walk up 1
+walk right 4
+walk up 8
+walk left 1
+walk up 2
+walk left 4
+walk up 1
+# TIN_TOWER_2F (10, 2)
+frames 120
+shot
+walk right 1
+walk down 7
+walk left 1
+walk down 5
+# TIN_TOWER_3F (10, 14)
+frames 120
+shot
+walk right 1
+walk up 2
+walk right 5
+walk up 4
+walk left 5
+walk down 1
+walk left 3
+walk up 1
+walk left 5
+walk up 4
+walk right 13
+walk up 2
+# TIN_TOWER_4F (16, 2)
+frames 120
+shot
+walk left 1
+walk down 2
+walk left 4
+walk down 5
+walk left 3
+walk up 3
+walk left 6
+walk up 2
+# TIN_TOWER_5F (2, 5)
+frames 120
+shot
+walk right 1
+walk up 4
+walk right 7
+walk down 2
+walk left 5
+walk down 6
+walk right 1
+walk down 4
+walk right 4
+walk down 2
+walk right 1
+walk down 1
+# TIN_TOWER_6F (11, 15)
+frames 120
+shot
+walk up 7
+walk right 5
+walk up 7
+walk left 14
+walk down 7
+walk right 1
+walk down 1
+# TIN_TOWER_7F (3, 10)
+frames 120
+shot
+walk up 6
+walk right 4
+walk up 1
+walk right 8
+walk down 10
+walk left 5
+walk down 3
+# TIN_TOWER_8F (2, 5)
+frames 120
+shot
+walk down 6
+# TIN_TOWER_9F (12, 3)
+frames 120
+shot
+walk left 8
+walk down 1
+walk left 2
+walk down 1
+# TIN_TOWER_8F (16, 7)
+frames 120
+shot
+walk up 4
+walk left 6
+# TIN_TOWER_9F (12, 7)
+frames 120
+shot
+walk left 1
+walk down 2
+walk left 4
+# TIN_TOWER_ROOF (9, 13)
+frames 120
+shot
+state
+clip
+walk left 1
+walk up 3
+frames 60
+shot
+walk up 1
+frames 170
+shot
+frames 110
+shot
+frames 90
+shot
+frames 150
+shot
+wait battle-menu 2400
+shot
+r8 gEnemyParty+84
+win
+frames 200
+shot
+mash B 6 60
+shot
+clip end
+flag FLAG_FOUGHT_HO_OH
+flag FLAG_HO_OH_FLEW_AWAY
+state
+# down the ladder and up again: nobody there
+walk down 3
+walk right 1
+walk down 1
+frames 120
+state
+warp TinTower_Roof 8 10
+frames 60
+walk up 4
+frames 60
+shot
+state

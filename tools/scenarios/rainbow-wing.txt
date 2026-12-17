@@ -1,0 +1,95 @@
+# PROF. OAK gives the RAINBOW WING after the Reclamation, from the RAINBOW WING scenario (home, the credits
+# rolled; in front of OAK in his LAB).
+# tools/tbd.py build-playtest rainbowwing, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/rainbow-wing.txt --no-save --sheet --video
+# Expect: before, Tin Tower 1F has no ladder at (10,2). OAK's speech, FLAG_RECEIVED_RAINBOW_WING True.
+# Asked again: his reminder, then the POKeDEX rating; with FLAG_HO_OH_FLEW_AWAY, the LEAGUE hint. The ladder
+# is there, and the sage (14,6) says the way is open. MOM (VAR_RECLAMATION_SCENE 6) sends the player to OAK.
+# A win in the Johto League's Hall of Fame clears FLAG_HO_OH_FLEW_AWAY.
+frames 300
+state
+# 1. the tower before
+warp TinTower_1F 10 4
+frames 120
+shot
+walk up 2
+state
+# 2. MOM
+clearflag FLAG_RECEIVED_RAINBOW_WING
+setvar VAR_RECLAMATION_SCENE 6
+warp PalletTown_PlayersHouse_1F 4 7
+frames 200
+mash A 14 50
+frames 400
+mash A 4 80
+frames 120
+shot
+mash A 2 120
+shot
+mash A 1 150
+shot
+mash A 1 150
+shot
+mash B 20 60
+var VAR_RECLAMATION_SCENE
+# 3. OAK
+warp PalletTown_ProfessorOaksLab 6 5
+frames 120
+clip
+walk up 1
+press UP 4 20
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 150
+shot
+press A 4 150
+press A 4 150
+shot
+press A 4 150
+shot
+press A 4 200
+shot
+frames 200
+press A 4 150
+shot
+press A 4 150
+shot
+press A 4 150
+press A 4 150
+shot
+press A 4 150
+shot
+press A 4 150
+shot
+mash B 6 60
+clip end
+flag FLAG_RECEIVED_RAINBOW_WING
+# 4. asked again, and after HO-OH has flown away
+press A 4 150
+shot
+mash B 60 60
+setflag FLAG_HO_OH_FLEW_AWAY
+press A 4 150
+shot
+press A 4 150
+shot
+mash B 60 60
+# 5. the tower after
+warp TinTower_1F 10 4
+frames 120
+shot
+warp TinTower_1F 13 6
+frames 120
+walk right 1
+press RIGHT 4 20
+press A 4 150
+shot
+mash B 8 40
+# 6. the Johto League's Hall of Fame
+flag FLAG_HO_OH_FLEW_AWAY
+warp JohtoLeague_HallOfFame 5 12
+frames 200
+mash A 40 40
+flag FLAG_HO_OH_FLEW_AWAY
