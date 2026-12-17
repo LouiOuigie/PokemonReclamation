@@ -1,0 +1,134 @@
+# The VS SEEKER in Victory Road: the aide in Goldenrod gives it, 100 steps charge it, NADIA battles again.
+# tools/tbd.py build-playtest victoryroad, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/victory-road-vs-seeker.txt --no-save --sheet --video
+# Expect: NADIA with a "!!" over her head, then her battle again (MILTANK 56, not her after-battle
+# line), money up, and her after-battle line when talked to once more. A trainer says yes 7 times in
+# 10 at random: if she says no after another build, change the 'frames 23' line.
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+flag FLAG_GOT_VS_SEEKER
+warp GoldenrodCity 15 31
+frames 60
+walk up 1
+frames 90
+walk up 3
+walk left 1
+press UP
+press A 4 40
+mash A 18 40
+mash B 30 50
+flag FLAG_GOT_VS_SEEKER
+setflag TRAINER_COOLTRAINER_NADIA
+warp VictoryRoad_Johto 15 15
+frames 30
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+walk right 2
+walk left 2
+clip
+frames 23
+shot
+press START 4 40
+shot
+press DOWN 4 20
+press DOWN 4 20
+press A 4 120
+shot
+press RIGHT 4 60
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press DOWN 4 12
+press UP 4 20
+shot
+press A 4 40
+press A 4 150
+shot
+frames 100
+shot
+frames 200
+shot
+mash B 4 40
+press LEFT 4 20
+press A 4 60
+shot
+mash B 4 60
+frames 400
+shot
+clip end
+win 30000
+frames 200
+shot
+mash B 20 40
+frames 60
+state
+press A 4 100
+shot

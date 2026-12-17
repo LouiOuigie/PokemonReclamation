@@ -3,7 +3,7 @@
     tools/tbd.py build-playtest route40
     tools/tbd.py py tools/tests/check_rematches.py [ROM]
 
-Talks to the two Sailors of Routes 38 and 39 and to one trainer on either side of the table's 256th
+Talks to every indoor and cave trainer of JOHTO, to the two Sailors of Routes 38 and 39 and to one trainer on either side of the table's 256th
 row (the row number once did not fit its variable, and the last 64 trainers gave a KANTO trainer's
 battle), with the VS Seeker's answer and the first battle's flag set in memory. Reads who the battle
 is against and their team, and compares with trainer_parties.h. Exits 1 on a failure."""
@@ -17,6 +17,14 @@ DIRS = {'UP': (0, 1), 'DOWN': (0, -1), 'LEFT': (1, 0), 'RIGHT': (-1, 0)}   # fac
 CASES = [  # map, trainer's script, JOHTO badges
     ('Route30', 'Joey', 4), ('Route38', 'Harry', 4), ('Route39', 'Eugene', 4), ('Route39', 'Eugene', 8),
     ('Route40', 'Youngster', 5),
+    # the indoor and cave trainers, whose scripts once never started the rematch (2026-12-16)
+    *(('VioletCity_SproutTower_' + f, who, 8) for f, people in (('1F', ['Chow']), ('2F', ['Nico', 'Edmond']), ('3F', ['Jin', 'Troy', 'Neal'])) for who in people),
+    *(('UnionCave_' + f, who, 8) for f, people in (('1F', ['Russell', 'Daniel', 'Larry', 'Bill', 'Ray']), ('B1F', ['Phillip', 'Leonard', 'Andrew', 'Calvin']),
+                                                  ('B2F', ['Nick', 'Gwen', 'Emma'])) for who in people),
+    *(('GoldenrodUnderground', who, 8) for who in ('Donald', 'Teru', 'Issac', 'Eric')),
+    *(('EcruteakCity_DanceTheater', who, 8) for who in ('Naoko', 'Sayo', 'Zuki', 'Kuni', 'Miki')),
+    *(('DragonsDen_B1F', who, 8) for who in ('Darin', 'Cara', 'Lea', 'Pia')),
+    *(('VictoryRoad_Johto', who, 8) for who in ('Vince', 'Tessa', 'Rowan', 'Oswin', 'Marcus', 'Nadia', 'Oscar')),
 ]
 
 
@@ -49,7 +57,7 @@ def main():
         taken = {(o['x'], o['y']) for o in people}
         for key, (dx, dy) in DIRS.items():
             at = person['x'] + dx, person['y'] + dy
-            if grid.free.get(at) and at not in taken:
+            if grid.free.get(at) and at not in taken and grid.elev[at] == grid.elev[person['x'], person['y']]:
                 break
         run(f'warp {map_name} {at[0]} {at[1]}')
         run('frames 40')

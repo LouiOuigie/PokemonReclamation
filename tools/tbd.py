@@ -1074,6 +1074,11 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         # removeobject hides it by setting its flag: with none it is back once it scrolls off screen
         if o.get('script') in ('EventScript_RockSmash', 'EventScript_CutTree') and o.get('flag') in (None, '0'):
             problems.append(f'{what} at {p} has no flag: once smashed or cut it comes back as soon as it is off screen')
+        # The VS Seeker's table makes a trainer say yes; only their own script starts the rematch.
+        talk = re.search(rf"^{re.escape(o.get('script') or '-')}::\n(.*?)(?=^\w+::|\Z)", read(game('data/maps', rec.name, 'scripts.inc')), re.S | re.M)
+        fights = talk and re.search(r'\btrainerbattle_(?:single|double) (TRAINER_\w+)', talk[1])
+        if fights and 'ShouldTryRematchBattle' not in talk[1] and re.search(rf'\{{\s*{fights[1]}\b', read(game('src/vs_seeker.c'))):
+            problems.append(f'{what} at {p} answers the VS SEEKER but their script never starts the rematch')
         if o.get('script') in (None, '0x0', '0', 'NULL') or not anywhere:
             continue
         near = {(p[0] + dx * k, p[1] + dy * k) for dx, dy in STEPS for k in (1, 2)
