@@ -20,12 +20,17 @@ PalletTown_PlayersHouse_1F_EventScript_MomWelcomeHome::
 	closemessage
 	call EventScript_OutOfCenterPartyHeal
 	msgbox PalletTown_PlayersHouse_1F_Text_MomRoomAsYouLeftIt
+	call_if_unset FLAG_RECEIVED_RAINBOW_WING, PalletTown_PlayersHouse_1F_EventScript_MomOakAskedForYou
 	closemessage
 	applymovement LOCALID_MOM, Common_Movement_FaceOriginalDirection
 	waitmovement 0
 	setvar VAR_RECLAMATION_SCENE, 7
 	releaseall
 	end
+
+PalletTown_PlayersHouse_1F_EventScript_MomOakAskedForYou::
+	msgbox PalletTown_PlayersHouse_1F_Text_MomOakAskedForYou
+	return
 
 PalletTown_PlayersHouse_1F_EventScript_Mom::
 	lock

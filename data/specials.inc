@@ -317,6 +317,7 @@ gSpecials::
 	def_special Script_ClearHeldMovement
 	def_special InitRoamer
 	def_special IsRoamerActive
+	def_special HasCaughtLegendaryBeasts
 	def_special NullFieldSpecial
 	def_special PlayerHasGrassPokemonInParty
 	def_special NullFieldSpecial

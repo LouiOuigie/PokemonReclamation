@@ -4,6 +4,8 @@
 #include "field_specials.h"
 #include "roamer.h"
 #include "event_data.h"
+#include "pokedex.h"
+#include "pokemon.h"
 #include "constants/maps.h"
 #include "constants/region_map_sections.h"
 #include "constants/species.h"
@@ -250,4 +252,12 @@ u16 GetRoamerLocationMapSectionId(u16 species)
 bool8 IsRoamerActive(void)
 {
     return GetRoamer(gSpecialVar_0x8004)->active;
+}
+
+// Special: whether the player has caught RAIKOU, ENTEI and SUICUNE (the Tin Tower's sage).
+bool8 HasCaughtLegendaryBeasts(void)
+{
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_RAIKOU), FLAG_GET_CAUGHT)
+        && GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_ENTEI), FLAG_GET_CAUGHT)
+        && GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_SUICUNE), FLAG_GET_CAUGHT);
 }

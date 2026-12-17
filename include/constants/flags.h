@@ -539,18 +539,18 @@
 #define FLAG_ITEM_DARKCAVE_REVIVE 0x204 // PokemonTBD
 #define FLAG_ITEM_DARKCAVE_TM42 0x205 // PokemonTBD
 #define FLAG_GOT_BLACKGLASSES 0x206 // PokemonTBD
-#define FLAG_0x207               0x207
-#define FLAG_0x208               0x208
-#define FLAG_0x209               0x209
-#define FLAG_0x20A               0x20A
-#define FLAG_0x20B               0x20B
-#define FLAG_0x20C               0x20C
-#define FLAG_0x20D               0x20D
-#define FLAG_0x20E               0x20E
-#define FLAG_0x20F               0x20F
-#define FLAG_0x210               0x210
-#define FLAG_0x211               0x211
-#define FLAG_0x212               0x212
+#define FLAG_RECEIVED_RAINBOW_WING 0x207 // PokemonTBD
+#define FLAG_ITEM_TINTOWER_FULL_HEAL 0x208 // PokemonTBD
+#define FLAG_ITEM_TINTOWER_ULTRA_BALL 0x209 // PokemonTBD
+#define FLAG_ITEM_TINTOWER_PP_UP 0x20A // PokemonTBD
+#define FLAG_ITEM_TINTOWER_ESCAPE_ROPE 0x20B // PokemonTBD
+#define FLAG_ITEM_TINTOWER_RARE_CANDY 0x20C // PokemonTBD
+#define FLAG_ITEM_TINTOWER_MAX_POTION 0x20D // PokemonTBD
+#define FLAG_ITEM_TINTOWER_MAX_REVIVE 0x20E // PokemonTBD
+#define FLAG_ITEM_TINTOWER_NUGGET 0x20F // PokemonTBD
+#define FLAG_ITEM_TINTOWER_MAX_ELIXIR 0x210 // PokemonTBD
+#define FLAG_ITEM_TINTOWER_FULL_RESTORE 0x211 // PokemonTBD
+#define FLAG_ITEM_TINTOWER_HP_UP 0x212 // PokemonTBD
 #define FLAG_0x213               0x213
 #define FLAG_0x214               0x214
 #define FLAG_0x215               0x215
@@ -1266,9 +1266,9 @@
 #define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 222) // PokemonTBD (0x4C6)
 #define FLAG_HIDDEN_ITEM_MT_MORTAR_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 223) // PokemonTBD (0x4C7)
 #define FLAG_HIDDEN_ITEM_DARK_CAVE_ELIXIR (FLAG_HIDDEN_ITEMS_START + 224) // PokemonTBD (0x4C8)
-#define FLAG_0x4C9               0x4C9
-#define FLAG_0x4CA               0x4CA
-#define FLAG_0x4CB               0x4CB
+#define FLAG_HIDDEN_ITEM_TIN_TOWER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 225) // PokemonTBD (0x4C9)
+#define FLAG_HIDDEN_ITEM_TIN_TOWER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 226) // PokemonTBD (0x4CA)
+#define FLAG_HIDDEN_ITEM_TIN_TOWER_CARBOS (FLAG_HIDDEN_ITEMS_START + 227) // PokemonTBD (0x4CB)
 #define FLAG_0x4CC               0x4CC
 #define FLAG_0x4CD               0x4CD
 #define FLAG_0x4CE               0x4CE

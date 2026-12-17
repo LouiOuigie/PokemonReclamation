@@ -1,4 +1,5 @@
 TinTower_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, TinTower_1F_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, TinTower_1F_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, TinTower_1F_OnResume
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, TinTower_1F_OnFrame
@@ -8,8 +9,16 @@ TinTower_1F_MapScripts::
 @ let them through once they carry the CLEAR BELL), RAIKOU and ENTEI look in and run off (each only
 @ while it still roams), then SUICUNE tests the player: a battle, level 50 (the project owner).
 @ Afterwards EUSINE comes in. Run from, SUICUNE stays to be battled again (as Lugia); caught or
-@ beaten it is gone and its sightings end. The stairs up are not there yet: in Crystal they appear
-@ with the RAINBOW WING, after the Johto League.
+@ beaten it is gone and its sightings end. The ladder up appears, as Crystal's stairs do, once the
+@ player has the RAINBOW WING, which PROF. OAK gives after the Reclamation.
+TinTower_1F_OnLoad::
+	call_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_DrawLadder
+	end
+
+TinTower_1F_EventScript_DrawLadder::
+	setmetatile 10, 2, 0x2EF, 0     @ TOWER_LADDER (tools/gen/common.py)
+	return
+
 TinTower_1F_OnTransition::
 	setflag FLAG_TEMP_1     @ SUICUNE
 	setflag FLAG_TEMP_2     @ RAIKOU
@@ -172,14 +181,41 @@ TinTower_1F_EventScript_Eusine::
 	end
 
 TinTower_1F_EventScript_Sage1::
+	goto_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_Sage1Wing
 	msgbox TinTower_1F_Text_Sage1, MSGBOX_NPC
 	end
 
 TinTower_1F_EventScript_Sage2::
+	goto_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_Sage2Wing
 	msgbox TinTower_1F_Text_Sage2, MSGBOX_NPC
 	end
 
+@ With the RAINBOW WING. The first sage has more to say to a player who has caught all three beasts
+@ (Crystal asks for them before it gives the WING; here they are not needed).
+TinTower_1F_EventScript_Sage1Wing::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, HasCaughtLegendaryBeasts
+	goto_if_eq VAR_RESULT, TRUE, TinTower_1F_EventScript_Sage1Beasts
+	msgbox TinTower_1F_Text_Sage1Wing
+	release
+	end
+
+TinTower_1F_EventScript_Sage1Beasts::
+	msgbox TinTower_1F_Text_Sage1Beasts
+	release
+	end
+
+TinTower_1F_EventScript_Sage2Wing::
+	msgbox TinTower_1F_Text_Sage2Wing, MSGBOX_NPC
+	end
+
+TinTower_1F_EventScript_Sage3Wing::
+	msgbox TinTower_1F_Text_Sage3Wing, MSGBOX_NPC
+	end
+
 TinTower_1F_EventScript_Sage3::
+	goto_if_set FLAG_RECEIVED_RAINBOW_WING, TinTower_1F_EventScript_Sage3Wing
 	msgbox TinTower_1F_Text_Sage3, MSGBOX_NPC
 	end
 

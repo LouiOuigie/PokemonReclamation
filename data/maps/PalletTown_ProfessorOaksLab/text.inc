@@ -373,3 +373,48 @@ PalletTown_ProfessorOaksLab_Text_SummonsReminder::
     .string "OAK: The ship to JOHTO is waiting\n"
     .string "at VERMILION HARBOR, {PLAYER}.\p"
     .string "Bring your very best team.$"
+
+PalletTown_ProfessorOaksLab_Text_RainbowWing::
+    .string "OAK: Ah, {PLAYER}! Come in, come in.\p"
+    .string "An old man in PEWTER kept this for\n"
+    .string "most of his life. He asked me to\l"
+    .string "find a TRAINER for it: one whom\l"
+    .string "POKéMON truly trust.\p"
+    .string "You lost every POKéMON you had,\n"
+    .string "and a new team followed you all\l"
+    .string "the way to the top.\p"
+    .string "I need look no further.$"
+
+PalletTown_ProfessorOaksLab_Text_ReceivedRainbowWing::
+    .string "{PLAYER} received the RAINBOW WING\n"
+    .string "from PROF. OAK.$"
+
+PalletTown_ProfessorOaksLab_Text_RainbowWingGo::
+    .string "OAK: They say it fell from HO-OH,\n"
+    .string "the POKéMON that once perched on\l"
+    .string "the TIN TOWER in ECRUTEAK.\p"
+    .string "The tower's upper floors have been\n"
+    .string "sealed ever since it left. That\l"
+    .string "feather should open the way.\p"
+    .string "The MAGNET TRAIN in SAFFRON will\n"
+    .string "take you back to JOHTO.\p"
+    .string "When I was a boy, I would have\n"
+    .string "given anything to make that climb.\l"
+    .string "Go and see it for both of us!$"
+
+PalletTown_ProfessorOaksLab_Text_RainbowWingReminder::
+    .string "OAK: Have you been to the TIN TOWER\n"
+    .string "in ECRUTEAK yet, {PLAYER}?\p"
+    .string "Take the MAGNET TRAIN from SAFFRON,\n"
+    .string "and climb all the way to the roof.$"
+
+PalletTown_ProfessorOaksLab_Text_HoOhFlewAway::
+    .string "OAK: So HO-OH flew off… Don't lose\n"
+    .string "heart. It was testing you.\p"
+    .string "Win at a POKéMON LEAGUE once more,\n"
+    .string "and I'm sure it will return to the\l"
+    .string "TIN TOWER.$"
+
+PalletTown_ProfessorOaksLab_Text_CaughtHoOh::
+    .string "OAK: HO-OH itself chose you!\n"
+    .string "I never thought I'd see the day.$"

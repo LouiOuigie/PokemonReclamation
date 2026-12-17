@@ -255,8 +255,8 @@ static void DebugSetUpSummons(bool8 sendOff)
     WarpIntoMap();
 }
 
-// DONE: the story finished instead (the MAGNET TRAIN start).
-static void DebugSetUpReclamation(bool32 done)
+// SCENARIO: RECLAMATION, or a later start with the story finished (MAGNET TRAIN, RAINBOW WING, HO-OH).
+static void DebugSetUpReclamation(enum DebugScenario scenario)
 {
     u16 i;
     struct Pokemon mon;
@@ -320,7 +320,7 @@ static void DebugSetUpReclamation(bool32 done)
     FlagSet(FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE);
     FlagSet(FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER);
     SetWarpDestination(MAP_GROUP(MAP_TEAM_ROCKET_BASE_B3F), MAP_NUM(MAP_TEAM_ROCKET_BASE_B3F), WARP_ID_NONE, 10, 10);
-    if (done)
+    if (scenario != DEBUG_SCENARIO_RECLAMATION)
     {
         // The Reclamation won, home by DRAGONITE, the credits rolled, MOM seen: outside GOLDENROD's station
         TheftReturnEverything();
@@ -329,6 +329,28 @@ static void DebugSetUpReclamation(bool32 done)
         VarSet(VAR_RECLAMATION_SCENE, 7);
         SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
         SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 11, 16);
+    }
+    if (scenario == DEBUG_SCENARIO_RAINBOW_WING)
+    {
+        VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9);
+        FlagClear(FLAG_HIDE_OAK_IN_HIS_LAB);
+        SetLastHealLocationWarp(HEAL_LOCATION_PALLET_TOWN);
+        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 5);
+    }
+    if (scenario >= DEBUG_SCENARIO_RAINBOW_WING)
+    {
+        AddBagItem(ITEM_CLEAR_BELL, 1);
+        AddBagItem(ITEM_ULTRA_BALL, 30);
+        FlagSet(FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER);
+        FlagSet(FLAG_FOUGHT_SUICUNE);
+        VarSet(VAR_MAP_SCENE_TIN_TOWER_1F, 1);
+    }
+    if (scenario == DEBUG_SCENARIO_HO_OH)
+    {
+        AddBagItem(ITEM_RAINBOW_WING, 1);
+        FlagSet(FLAG_RECEIVED_RAINBOW_WING);
+        SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
+        SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 36, 7);
     }
     WarpIntoMap();
 }
@@ -896,6 +918,10 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_VIOLET_CITY;
 #elif defined(DEBUG_START_AT_SENDOFF)
     return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_HO_OH)
+    return DEBUG_SCENARIO_HO_OH;
+#elif defined(DEBUG_START_AT_RAINBOW_WING)
+    return DEBUG_SCENARIO_RAINBOW_WING;
 #elif defined(DEBUG_START_AT_MAGNET_TRAIN)
     return DEBUG_SCENARIO_MAGNET_TRAIN;
 #elif defined(DEBUG_START_AT_RECLAMATION)
@@ -951,10 +977,10 @@ static void DebugSetUpStart(void)
         DebugSetUpVioletCity();
         break;
     case DEBUG_SCENARIO_RECLAMATION:
-        DebugSetUpReclamation(FALSE);
-        break;
     case DEBUG_SCENARIO_MAGNET_TRAIN:
-        DebugSetUpReclamation(TRUE);
+    case DEBUG_SCENARIO_RAINBOW_WING:
+    case DEBUG_SCENARIO_HO_OH:
+        DebugSetUpReclamation(scenario);
         break;
     default:
         DebugSetUpJohtoStart(sJohtoStarts[scenario]);

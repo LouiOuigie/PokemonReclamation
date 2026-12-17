@@ -74,6 +74,8 @@ static const u8 sText_ScenarioVictoryRoad[] = _("VICTORY RD");
 static const u8 sText_ScenarioLeague[] = _("JOHTO LEAGUE");
 static const u8 sText_ScenarioReclamation[] = _("RECLAMATION");
 static const u8 sText_ScenarioMagnetTrain[] = _("MAGNET TRAIN");
+static const u8 sText_ScenarioRainbowWing[] = _("RAINBOW WING");
+static const u8 sText_ScenarioHoOh[] = _("HO-OH");
 
 static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioSummons, DEBUG_SCENARIO_SUMMONS},
@@ -103,6 +105,8 @@ static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioLeague, DEBUG_SCENARIO_LEAGUE},
     {sText_ScenarioReclamation, DEBUG_SCENARIO_RECLAMATION},
     {sText_ScenarioMagnetTrain, DEBUG_SCENARIO_MAGNET_TRAIN},
+    {sText_ScenarioRainbowWing, DEBUG_SCENARIO_RAINBOW_WING},
+    {sText_ScenarioHoOh, DEBUG_SCENARIO_HO_OH},
 };
 
 static const struct ListMenuTemplate sScenarioListTemplate = {

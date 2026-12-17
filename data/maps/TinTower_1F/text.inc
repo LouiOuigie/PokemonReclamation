@@ -25,3 +25,27 @@ TinTower_1F_Text_Sage3::
 	.string "The way up is sealed. Only one who\n"
 	.string "bears the RAINBOW WING may climb to\l"
 	.string "the top of the tower.$"
+
+TinTower_1F_Text_Sage1Wing::
+	.string "That feather… The RAINBOW WING!\p"
+	.string "It left this tower on the night\n"
+	.string "HO-OH flew away. Now it has come\l"
+	.string "home in your hands.$"
+
+TinTower_1F_Text_Sage1Beasts::
+	.string "RAIKOU, ENTEI and SUICUNE have\n"
+	.string "all chosen you, and now the\l"
+	.string "RAINBOW WING as well…\p"
+	.string "HO-OH gave those three their\n"
+	.string "lives. It must be calling you.$"
+
+TinTower_1F_Text_Sage2Wing::
+	.string "HO-OH left when people stopped\n"
+	.string "deserving it.\p"
+	.string "Show it that we have learned.$"
+
+TinTower_1F_Text_Sage3Wing::
+	.string "The way up is open. Mind the gaps\n"
+	.string "in the floor: they can be leapt\l"
+	.string "in one direction only.\p"
+	.string "Now, go.$"

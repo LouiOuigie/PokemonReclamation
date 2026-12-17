@@ -593,6 +593,7 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
+	goto_if_ge VAR_RECLAMATION_SCENE, 6, PalletTown_ProfessorOaksLab_EventScript_RainbowWing
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_TrySummons
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_TryStartNationalDexScene
@@ -627,6 +628,38 @@ PalletTown_ProfessorOaksLab_EventScript_TrySummons::
 PalletTown_ProfessorOaksLab_EventScript_SummonsReminder::
 	goto_if_questlog EventScript_ReleaseEnd
 	msgbox PalletTown_ProfessorOaksLab_Text_SummonsReminder
+	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
+	end
+
+@ PokemonTBD (the project owner, 2026-12-16): once the player is home after the Reclamation (the
+@ credits have rolled), OAK gives the RAINBOW WING, which opens the Tin Tower (TinTower_1F). Nothing
+@ reads the item itself, only the flag, so a full KEY ITEMS pocket cannot shut the player out.
+@ Afterwards he says where HO-OH stands, then rates the POKeDEX as before.
+PalletTown_ProfessorOaksLab_EventScript_RainbowWing::
+	goto_if_questlog EventScript_ReleaseEnd
+	goto_if_set FLAG_FOUGHT_HO_OH, PalletTown_ProfessorOaksLab_EventScript_CaughtHoOh
+	goto_if_set FLAG_RECEIVED_RAINBOW_WING, PalletTown_ProfessorOaksLab_EventScript_RainbowWingReminder
+	special QuestLog_CutRecording
+	msgbox PalletTown_ProfessorOaksLab_Text_RainbowWing
+	giveitem_msg PalletTown_ProfessorOaksLab_Text_ReceivedRainbowWing, ITEM_RAINBOW_WING, 1, MUS_OBTAIN_KEY_ITEM
+	setflag FLAG_RECEIVED_RAINBOW_WING
+	msgbox PalletTown_ProfessorOaksLab_Text_RainbowWingGo
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_RainbowWingReminder::
+	goto_if_set FLAG_HO_OH_FLEW_AWAY, PalletTown_ProfessorOaksLab_EventScript_HoOhFlewAway
+	msgbox PalletTown_ProfessorOaksLab_Text_RainbowWingReminder
+	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_HoOhFlewAway::
+	msgbox PalletTown_ProfessorOaksLab_Text_HoOhFlewAway
+	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_CaughtHoOh::
+	msgbox PalletTown_ProfessorOaksLab_Text_CaughtHoOh
 	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	end
 

@@ -3239,6 +3239,8 @@ extern const u32 gItemIcon_Room1Key[];
 extern const u32 gItemIconPalette_Key[];
 extern const u32 gItemIcon_Room2Key[];
 extern const u32 gItemIcon_Room4Key[];
+extern const u32 gItemIcon_RainbowWing[];
+extern const u32 gItemIconPalette_RainbowWing[];
 extern const u32 gItemIcon_Room6Key[];
 extern const u32 gItemIcon_StorageKey[];
 extern const u32 gItemIcon_RootFossil[];

@@ -37,6 +37,7 @@ JohtoLeague_HallOfFame_EventScript_EnterRoom::
 	@ the first time, LANCE is waiting in the Plateau's POKeMON CENTER with news of MAX
 	call_if_eq VAR_RECLAMATION_SCENE, 0, JohtoLeague_HallOfFame_EventScript_StartReclamation
 	call EventScript_ResetEliteFour
+	call EventScript_ResetLegendaries  @ HO-OH, knocked out, is back on the Tin Tower
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
 	fadescreenspeed FADE_TO_BLACK, 24
 	special EnterHallOfFame

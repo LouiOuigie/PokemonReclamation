@@ -52,3 +52,9 @@ PalletTown_PlayersHouse_1F_Text_MomRoomAsYouLeftIt::
     .string "MOM: There. That's better.\p"
     .string "Your room is just as you left it.\n"
     .string "Welcome home, dear.$"
+
+PalletTown_PlayersHouse_1F_Text_MomOakAskedForYou::
+    .string "MOM: Oh, and PROF. OAK has something\n"
+    .string "for you. He wouldn't say what!\p"
+    .string "Go and see him at his LAB once\n"
+    .string "you've rested.$"

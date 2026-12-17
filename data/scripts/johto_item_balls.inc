@@ -446,3 +446,47 @@ DarkCaveRevive_EventScript_Item::
 DarkCaveTm42_EventScript_Item::
 	finditem ITEM_TM42
 	end
+
+TinTowerFullHeal_EventScript_Item::
+	finditem ITEM_FULL_HEAL
+	end
+
+TinTowerUltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+TinTowerPpUp_EventScript_Item::
+	finditem ITEM_PP_UP
+	end
+
+TinTowerEscapeRope_EventScript_Item::
+	finditem ITEM_ESCAPE_ROPE
+	end
+
+TinTowerRareCandy_EventScript_Item::
+	finditem ITEM_RARE_CANDY
+	end
+
+TinTowerMaxPotion_EventScript_Item::
+	finditem ITEM_MAX_POTION
+	end
+
+TinTowerMaxRevive_EventScript_Item::
+	finditem ITEM_MAX_REVIVE
+	end
+
+TinTowerNugget_EventScript_Item::
+	finditem ITEM_NUGGET
+	end
+
+TinTowerMaxElixir_EventScript_Item::
+	finditem ITEM_MAX_ELIXIR
+	end
+
+TinTowerFullRestore_EventScript_Item::
+	finditem ITEM_FULL_RESTORE
+	end
+
+TinTowerHpUp_EventScript_Item::
+	finditem ITEM_HP_UP
+	end
