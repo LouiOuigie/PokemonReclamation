@@ -7,6 +7,11 @@ IlexForest_MapScripts::
 @ cleared (VAR_MAP_SCENE_AZALEA_TOWN >= 3). The Charcoal Master joins them when
 @ the bird is herded back, and all three go home once he has given HM01.
 IlexForest_OnTransition::
+	setflag FLAG_TEMP_2
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_4
+	call_if_eq VAR_CELEBI_SCENE, 5, IlexForest_EventScript_Restless
+	call_if_unset FLAG_MET_ERIKA_IN_ILEX_FOREST, IlexForest_EventScript_TryPlaceErika
 	setflag FLAG_HIDE_ILEX_FOREST_FARFETCHD
 	setflag FLAG_HIDE_ILEX_FOREST_APPRENTICE
 	setflag FLAG_HIDE_ILEX_FOREST_CHARCOAL_MASTER
@@ -18,6 +23,20 @@ IlexForest_OnTransition::
 	call IlexForest_EventScript_PlaceFarfetchd
 IlexForest_OnTransition_End:
 	end
+
+@ Crystal's trees sway; here the forest is dark until CELEBI has come. (Not fog: it is
+@ drawn under the treetops.)
+IlexForest_EventScript_Restless::
+	clearflag FLAG_TEMP_2
+	setweather WEATHER_SHADE
+	return
+
+@ Until the Reclamation's credits
+IlexForest_EventScript_TryPlaceErika::
+	goto_if_ge VAR_RECLAMATION_SCENE, 6, EventScript_Return
+	clearflag FLAG_TEMP_4
+	setvar VAR_TEMP_1, 1
+	return
 
 IlexForest_EventScript_ShowMaster::
 	clearflag FLAG_HIDE_ILEX_FOREST_CHARCOAL_MASTER
@@ -360,11 +379,221 @@ IlexForest_EventScript_Sign::
 	msgbox IlexForest_Text_Sign, MSGBOX_SIGN
 	end
 
-@ Crystal's Celebi event (the GS Ball) belongs to the post-game; for now the
-@ shrine can only be read.
-IlexForest_EventScript_Shrine::
-	msgbox IlexForest_Text_Shrine, MSGBOX_SIGN
+@ ---- ERIKA at the shrine (the project owner, 2026-12-16) ----
+@ She foreshadows CELEBI while the player is still looking for the Stolen Party. The way through the
+@ forest passes (10,26), below the shrine, from either side; she stands at (10,25).
+IlexForest_EventScript_Erika::
+	lockall
+	setvar VAR_TEMP_1, 0
+	setflag FLAG_MET_ERIKA_IN_ILEX_FOREST
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox IlexForest_Text_ErikaPraying
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_ILEX_FOREST_ERIKA, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ILEX_FOREST_ERIKA, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox IlexForest_Text_ErikaShrine
+	closemessage
+	applymovement LOCALID_ILEX_FOREST_ERIKA, IlexForest_Movement_ErikaFacesShrine
+	waitmovement 0
+	msgbox IlexForest_Text_ErikaLegend
+	closemessage
+	applymovement LOCALID_ILEX_FOREST_ERIKA, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox IlexForest_Text_ErikaGoodLuck
+	closemessage
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 10, IlexForest_EventScript_ErikaLeaves
+	call_if_eq VAR_0x8004, 9, IlexForest_EventScript_ErikaLeavesPastPlayer
+	removeobject LOCALID_ILEX_FOREST_ERIKA
+	releaseall
 	end
+
+IlexForest_EventScript_ErikaLeaves::
+	applymovement LOCALID_ILEX_FOREST_ERIKA, IlexForest_Movement_ErikaLeaves
+	applymovement LOCALID_PLAYER, IlexForest_Movement_PlayerWatchesErika
+	waitmovement 0
+	return
+
+@ The player spoke to her from (9,25), west of her.
+IlexForest_EventScript_ErikaLeavesPastPlayer::
+	applymovement LOCALID_ILEX_FOREST_ERIKA, IlexForest_Movement_ErikaLeavesPastPlayer
+	applymovement LOCALID_PLAYER, IlexForest_Movement_PlayerWatchesErikaBelow
+	waitmovement 0
+	return
+
+@ West along row 26, the way to the Route 34 gate, until out of sight
+IlexForest_Movement_ErikaLeaves::
+	walk_left
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+IlexForest_Movement_ErikaLeavesPastPlayer::
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+IlexForest_Movement_PlayerWatchesErika::
+	delay_16
+	delay_16
+	walk_in_place_faster_left
+	step_end
+
+IlexForest_Movement_PlayerWatchesErikaBelow::
+	delay_16
+	walk_in_place_faster_down
+	delay_16
+	walk_in_place_faster_left
+	step_end
+
+IlexForest_Movement_ErikaFacesShrine::
+	walk_in_place_faster_up
+	delay_16
+	step_end
+
+@ ---- CELEBI (the project owner, 2026-12-16) ----
+@ Crystal's event. VAR_CELEBI_SCENE 5: the forest is restless and the shrine takes the GS BALL; 6: the
+@ BALL is in the shrine. CELEBI, level 70: FLAG_CAUGHT_CELEBI once caught; FLAG_CELEBI_FLEW_AWAY when
+@ knocked out, which a win at either LEAGUE clears (EventScript_ResetLegendaries); run from, it is
+@ back on the next visit (VAR_TEMP_2).
+IlexForest_EventScript_Lass::
+	msgbox IlexForest_Text_Lass, MSGBOX_NPC
+	end
+
+IlexForest_EventScript_Shrine::
+	lockall
+	goto_if_eq VAR_CELEBI_SCENE, 5, IlexForest_EventScript_ShrineHole
+	goto_if_eq VAR_CELEBI_SCENE, 6, IlexForest_EventScript_ShrineWithBall
+	msgbox IlexForest_Text_Shrine
+	releaseall
+	end
+
+IlexForest_EventScript_ShrineHole::
+	msgbox IlexForest_Text_ShrineHole, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, IlexForest_EventScript_ShrineEnd
+	removeitem ITEM_GS_BALL
+	setvar VAR_CELEBI_SCENE, 6
+	msgbox IlexForest_Text_PutInGSBall
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ILEX_FOREST_LASS
+	setweather WEATHER_NONE	@ it is light again after the battle
+	fadescreen FADE_FROM_BLACK
+	goto IlexForest_EventScript_Celebi
+	end
+
+IlexForest_EventScript_ShrineWithBall::
+	goto_if_set FLAG_CAUGHT_CELEBI, IlexForest_EventScript_ShrineQuiet
+	goto_if_set FLAG_CELEBI_FLEW_AWAY, IlexForest_EventScript_ShrineQuiet
+	goto_if_eq VAR_TEMP_2, 1, IlexForest_EventScript_ShrineQuiet
+	msgbox IlexForest_Text_GSBallShaking
+	closemessage
+	goto IlexForest_EventScript_Celebi
+	end
+
+IlexForest_EventScript_ShrineQuiet::
+	msgbox IlexForest_Text_GSBallQuiet
+IlexForest_EventScript_ShrineEnd::
+	releaseall
+	end
+
+IlexForest_EventScript_Celebi::
+	setvar VAR_TEMP_2, 1
+	delay 20
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	fadeoutbgm 4
+	applymovement LOCALID_PLAYER, IlexForest_Movement_PlayerStepsBack
+	waitmovement 0
+	delay 30
+	special DoCelebiFlight
+	waitstate
+	waitse
+	playmoncry SPECIES_CELEBI, CRY_MODE_ENCOUNTER
+	message IlexForest_Text_Celebi
+	waitmessage
+	waitmoncry
+	delay 20
+	closemessage
+	seteventmon SPECIES_CELEBI, 70
+	special SetCelebiMoves
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, IlexForest_EventScript_CaughtCelebi
+	call_if_eq VAR_RESULT, B_OUTCOME_WON, IlexForest_EventScript_CelebiBeaten
+	bufferspeciesname STR_VAR_1, SPECIES_CELEBI
+	msgbox Text_MonFlewAway
+	releaseall
+	end
+
+IlexForest_EventScript_CelebiBeaten::
+	setflag FLAG_CELEBI_FLEW_AWAY
+	return
+
+@ Crystal's KURT walks up from below, where the Cut tree may stand; here he comes along row 26.
+IlexForest_EventScript_CaughtCelebi::
+	setflag FLAG_CAUGHT_CELEBI
+	delay 20
+	clearflag FLAG_TEMP_3
+	addobject LOCALID_ILEX_FOREST_KURT
+	applymovement LOCALID_ILEX_FOREST_KURT, IlexForest_Movement_KurtArrives
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox IlexForest_Text_KurtCaughtCelebi
+	closemessage
+	applymovement LOCALID_ILEX_FOREST_KURT, IlexForest_Movement_KurtLeaves
+	waitmovement 0
+	removeobject LOCALID_ILEX_FOREST_KURT
+	releaseall
+	end
+
+IlexForest_Movement_PlayerStepsBack::
+	lock_facing_direction
+	walk_slow_down
+	unlock_facing_direction
+	step_end
+
+IlexForest_Movement_KurtArrives::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+IlexForest_Movement_KurtLeaves::
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
 
 @ ---- The Farfetch'd's runs (Crystal's movement data; big_step = walk_fast,
 @ jump_step = jump, turn_head = face, step_sleep = delay). As in Crystal the

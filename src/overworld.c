@@ -2,6 +2,7 @@
 #include "gflib.h"
 #include "bg_regs.h"
 #include "cable_club.h"
+#include "celebi.h"
 #include "credits.h"
 #include "event_data.h"
 #include "event_object_movement.h"
@@ -783,6 +784,7 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
     SetDefaultFlashLevel();
     Overworld_ClearSavedMusic();
     SetJohtoTownVisited();
+    TryFinishKurtsCheck();
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     InitMap();
@@ -821,6 +823,7 @@ static void LoadMapFromWarp(bool32 unused)
     SetDefaultFlashLevel();
     Overworld_ClearSavedMusic();
     SetJohtoTownVisited();
+    TryFinishKurtsCheck();
     RunOnTransitionMapScript();
     TryRegenerateRenewableHiddenItems();
     UpdateLocationHistoryForRoamer();

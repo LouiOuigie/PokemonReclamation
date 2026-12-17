@@ -551,9 +551,9 @@
 #define FLAG_ITEM_TINTOWER_MAX_ELIXIR 0x210 // PokemonTBD
 #define FLAG_ITEM_TINTOWER_FULL_RESTORE 0x211 // PokemonTBD
 #define FLAG_ITEM_TINTOWER_HP_UP 0x212 // PokemonTBD
-#define FLAG_0x213               0x213
-#define FLAG_0x214               0x214
-#define FLAG_0x215               0x215
+#define FLAG_CAUGHT_CELEBI 0x213 // PokemonTBD
+#define FLAG_CELEBI_FLEW_AWAY 0x214 // PokemonTBD: knocked out; a win at either LEAGUE clears it
+#define FLAG_MET_ERIKA_IN_ILEX_FOREST 0x215 // PokemonTBD
 #define FLAG_0x216               0x216
 #define FLAG_0x217               0x217
 #define FLAG_0x218               0x218

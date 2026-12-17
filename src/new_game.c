@@ -255,7 +255,32 @@ static void DebugSetUpSummons(bool8 sendOff)
     WarpIntoMap();
 }
 
-// SCENARIO: RECLAMATION, or a later start with the story finished (MAGNET TRAIN, RAINBOW WING, HO-OH).
+static void DebugFinishAzaleaTown(void)
+{
+    // Slowpoke Well cleared (as SlowpokeWell_B1F's ending does)
+    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_ROCKETS);
+    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_KURT);
+    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_GOLD);
+    FlagSet(FLAG_HIDE_AZALEA_TOWN_WELL_GUARD);
+    FlagSet(FLAG_HIDE_AZALEA_TOWN_ROCKETS);
+    FlagClear(FLAG_HIDE_KURTS_HOUSE_KURT);
+    FlagClear(FLAG_HIDE_KURTS_HOUSE_SLOWPOKE);
+    FlagSet(FLAG_GOT_BALL_FROM_KURT);
+    VarSet(VAR_MAP_SCENE_SLOWPOKE_WELL_B1F, 1);
+    SetTrainerFlag(TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL);
+    // Bugsy and his Gym
+    FlagSet(FLAG_JOHTO_BADGE02_GET);
+    FlagSet(FLAG_GOT_TM_FROM_BUGSY);
+    SetTrainerFlag(TRAINER_LEADER_BUGSY);
+    SetTrainerFlag(TRAINER_TWINS_AMY_AND_MAY);
+    SetTrainerFlag(TRAINER_BUG_CATCHER_BENNY);
+    SetTrainerFlag(TRAINER_BUG_CATCHER_AL);
+    SetTrainerFlag(TRAINER_BUG_CATCHER_JOSH);
+    // Silver fought at the west exit
+    VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
+}
+
+// SCENARIO: RECLAMATION, or a later start with the story finished (MAGNET TRAIN, RAINBOW WING, HO-OH, CELEBI).
 static void DebugSetUpReclamation(enum DebugScenario scenario)
 {
     u16 i;
@@ -345,12 +370,21 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
         FlagSet(FLAG_FOUGHT_SUICUNE);
         VarSet(VAR_MAP_SCENE_TIN_TOWER_1F, 1);
     }
-    if (scenario == DEBUG_SCENARIO_HO_OH)
+    if (scenario >= DEBUG_SCENARIO_HO_OH)
     {
         AddBagItem(ITEM_RAINBOW_WING, 1);
         FlagSet(FLAG_RECEIVED_RAINBOW_WING);
         SetLastHealLocationWarp(HEAL_LOCATION_ECRUTEAK_CITY);
         SetWarpDestination(MAP_GROUP(MAP_ECRUTEAK_CITY), MAP_NUM(MAP_ECRUTEAK_CITY), WARP_ID_NONE, 36, 7);
+    }
+    if (scenario == DEBUG_SCENARIO_CELEBI)
+    {
+        DebugFinishAzaleaTown();
+        FlagSet(FLAG_HERDED_FARFETCHD);
+        FlagSet(FLAG_GOT_HM01_FROM_CHARCOAL_MASTER);
+        FlagSet(FLAG_MET_ERIKA_IN_ILEX_FOREST);
+        SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
+        SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 15, 31);
     }
     WarpIntoMap();
 }
@@ -572,27 +606,7 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     if (start < DEBUG_JOHTO_ILEX_FOREST)
         return;
 
-    // Slowpoke Well cleared (as SlowpokeWell_B1F's ending does)
-    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_ROCKETS);
-    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_KURT);
-    FlagSet(FLAG_HIDE_SLOWPOKE_WELL_GOLD);
-    FlagSet(FLAG_HIDE_AZALEA_TOWN_WELL_GUARD);
-    FlagSet(FLAG_HIDE_AZALEA_TOWN_ROCKETS);
-    FlagClear(FLAG_HIDE_KURTS_HOUSE_KURT);
-    FlagClear(FLAG_HIDE_KURTS_HOUSE_SLOWPOKE);
-    FlagSet(FLAG_GOT_BALL_FROM_KURT);
-    VarSet(VAR_MAP_SCENE_SLOWPOKE_WELL_B1F, 1);
-    SetTrainerFlag(TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL);
-    // Bugsy and his Gym
-    FlagSet(FLAG_JOHTO_BADGE02_GET);
-    FlagSet(FLAG_GOT_TM_FROM_BUGSY);
-    SetTrainerFlag(TRAINER_LEADER_BUGSY);
-    SetTrainerFlag(TRAINER_TWINS_AMY_AND_MAY);
-    SetTrainerFlag(TRAINER_BUG_CATCHER_BENNY);
-    SetTrainerFlag(TRAINER_BUG_CATCHER_AL);
-    SetTrainerFlag(TRAINER_BUG_CATCHER_JOSH);
-    // Silver fought at the west exit
-    VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
+    DebugFinishAzaleaTown();
 
     if (start < DEBUG_JOHTO_ROUTE_37)
         return;
@@ -918,6 +932,8 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_VIOLET_CITY;
 #elif defined(DEBUG_START_AT_SENDOFF)
     return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_CELEBI)
+    return DEBUG_SCENARIO_CELEBI;
 #elif defined(DEBUG_START_AT_HO_OH)
     return DEBUG_SCENARIO_HO_OH;
 #elif defined(DEBUG_START_AT_RAINBOW_WING)
@@ -980,6 +996,7 @@ static void DebugSetUpStart(void)
     case DEBUG_SCENARIO_MAGNET_TRAIN:
     case DEBUG_SCENARIO_RAINBOW_WING:
     case DEBUG_SCENARIO_HO_OH:
+    case DEBUG_SCENARIO_CELEBI:
         DebugSetUpReclamation(scenario);
         break;
     default:

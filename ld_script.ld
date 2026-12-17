@@ -296,6 +296,7 @@ SECTIONS {
         src/wonder_news.o(.text);
         src/seagallop.o(.text);
         src/magnet_train.o(.text);
+        src/celebi.o(.text);
         src/pokemon_jump.o(.text);
         src/berry_crush.o(.text);
         src/wireless_communication_status_screen.o(.text);
@@ -596,6 +597,7 @@ SECTIONS {
         src/wonder_news.o(.rodata.str1.4);
         src/seagallop.o(.rodata);
         src/magnet_train.o(.rodata);
+        src/celebi.o(.rodata);
         src/pokemon_jump.o(.rodata);
         src/berry_crush.o(.rodata);
         src/wireless_communication_status_screen.o(.rodata);

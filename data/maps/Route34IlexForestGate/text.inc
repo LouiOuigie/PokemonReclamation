@@ -26,3 +26,7 @@ Route34IlexForestGate_Text_Lass::
     .string "across time.\p"
     .string "I think that it must be a\n"
     .string "GRASS-type POKéMON.$"
+
+Route34IlexForestGate_Text_TeacherForestRestless::
+    .string "Something's wrong in ILEX FOREST…\p"
+    .string "You should stay away right now.$"

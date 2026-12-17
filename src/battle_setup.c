@@ -369,6 +369,7 @@ void StartLegendaryBattle(void)
     case SPECIES_HO_OH:
     case SPECIES_LUGIA:
     case SPECIES_SUICUNE:   // PokemonTBD: the Tin Tower
+    case SPECIES_CELEBI:    // PokemonTBD: the Ilex Forest shrine
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_VS_LEGEND);
         break;
     default:

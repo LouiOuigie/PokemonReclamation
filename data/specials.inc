@@ -465,6 +465,8 @@ gSpecials::
 	def_special UpdateLoreleiDollCollection
 	def_special LoopWingFlapSound
 	def_special CreateEnemyEventMon
+	def_special DoCelebiFlight
+	def_special SetCelebiMoves
 	def_special TheftTakeEverything
 	def_special BufferStolenPartyLead
 	def_special TheftReturnEverything

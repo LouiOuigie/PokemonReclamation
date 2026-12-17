@@ -27,7 +27,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route34IlexForestGate_EventScript_Teacher",
-      "flag": "0"
+      "flag": "FLAG_TEMP_2"
     },
     {
       "type": "object",
@@ -55,7 +55,22 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route34IlexForestGate_EventScript_Lass",
-      "flag": "0"
+      "flag": "FLAG_TEMP_2"
+    },
+    {
+      "local_id": "LOCALID_ROUTE34_ILEX_GATE_TEACHER",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1",
+      "x": 3,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route34IlexForestGate_EventScript_TeacherRestless",
+      "flag": "FLAG_TEMP_3"
     }
   ],
   "warp_events": [
@@ -88,6 +103,25 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "Route34IlexForestGate_EventScript_TeacherWarns"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 6,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "Route34IlexForestGate_EventScript_TeacherWarns"
+    }
+  ],
   "bg_events": []
 }

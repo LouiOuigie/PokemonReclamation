@@ -89,3 +89,15 @@ AzaleaTown_Text_SilverAfterBattle::
     .string "they're nothing.\p"
     .string "Stay out of my way. A weakling like\n"
     .string "you is only a distraction.$"
+
+AzaleaTown_Text_KurtForestRestless::
+    .string "KURT: ILEX FOREST is restless!\n"
+    .string "What is going on?\p"
+    .string "{PLAYER}, here's your GS BALL\n"
+    .string "back!$"
+
+AzaleaTown_Text_KurtGoSeeForest::
+    .string "KURT: Could you go see why ILEX\n"
+    .string "FOREST is so restless?\p"
+    .string "Take the GS BALL to the SHRINE.\n"
+    .string "It shakes harder facing that way.$"

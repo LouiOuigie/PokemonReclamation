@@ -72,6 +72,8 @@
 // DEBUG_START_AT_HO_OH: as DEBUG_START_AT_RAINBOW_WING with the WING given (and SUICUNE's scene done);
 // start at the Tin Tower's door, with ULTRA BALLs.
 //#define DEBUG_START_AT_HO_OH
+// DEBUG_START_AT_CELEBI: as DEBUG_START_AT_HO_OH, but outside GOLDENROD's POKéMON CENTER, where the GS BALL waits.
+//#define DEBUG_START_AT_CELEBI
 
 // DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,
 // RED SCALE, Lance asked for help); start in Mahogany outside the souvenir shop, where Lance waits,
@@ -191,7 +193,7 @@
 #define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
 #endif
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_RAINBOW_WING) || defined(DEBUG_START_AT_HO_OH) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_RAINBOW_WING) || defined(DEBUG_START_AT_HO_OH) || defined(DEBUG_START_AT_CELEBI) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 

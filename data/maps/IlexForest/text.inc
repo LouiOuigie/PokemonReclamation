@@ -91,3 +91,67 @@ IlexForest_Text_Shrine::
     .string "ILEX FOREST SHRINE…\p"
     .string "It's in honor of the forest's\n"
     .string "protector…$"
+
+IlexForest_Text_ShrineHole::
+    .string "ILEX FOREST SHRINE…\p"
+    .string "It's in honor of the forest's\n"
+    .string "protector…\p"
+    .string "Oh? What is this?\p"
+    .string "It's a hole. It looks like the\n"
+    .string "GS BALL would fit inside it.\p"
+    .string "Want to put the GS BALL here?$"
+
+IlexForest_Text_PutInGSBall::
+    .string "{PLAYER} put in the GS BALL.$"
+
+IlexForest_Text_GSBallShaking::
+    .string "The GS BALL is in the SHRINE.\p"
+    .string "It's shaking!$"
+
+IlexForest_Text_GSBallQuiet::
+    .string "The GS BALL is in the SHRINE.\n"
+    .string "It's perfectly still.$"
+
+IlexForest_Text_Celebi::
+    .string "Biii!$"
+
+IlexForest_Text_KurtCaughtCelebi::
+    .string "KURT: Whew, wasn't that something!\p"
+    .string "{PLAYER}, that was fantastic.\n"
+    .string "Thanks!\p"
+    .string "The legends about that SHRINE were\n"
+    .string "real after all.\p"
+    .string "I feel inspired by what I just\n"
+    .string "saw. It motivates me to make\l"
+    .string "better BALLS!\p"
+    .string "I'm going!$"
+
+IlexForest_Text_Lass::
+    .string "The trees are whispering, and the\n"
+    .string "SHRINE feels warm.\p"
+    .string "Do you think the protector is\n"
+    .string "coming home?$"
+
+IlexForest_Text_ErikaPraying::
+    .string "… … …$"
+
+IlexForest_Text_ErikaShrine::
+    .string "ERIKA: Oh! {PLAYER}? How lovely\n"
+    .string "to see you so far from CELADON.\p"
+    .string "I've come to pay my respects. This\n"
+    .string "SHRINE is for the one who protects\l"
+    .string "the forest.$"
+
+IlexForest_Text_ErikaLegend::
+    .string "They say it wanders through time,\n"
+    .string "and flowers bloom wherever it goes.\p"
+    .string "And when it shows itself, a bright\n"
+    .string "future is waiting for us.$"
+
+IlexForest_Text_ErikaGoodLuck::
+    .string "…I heard what TEAM ROCKET did.\n"
+    .string "Your POKéMON must miss you so.\p"
+    .string "I said a prayer for them, and one\n"
+    .string "for you.\p"
+    .string "Good luck, {PLAYER}. I know you\n"
+    .string "will bring them home.$"

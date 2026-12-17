@@ -1,5 +1,49 @@
 AzaleaTown_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AzaleaTown_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, AzaleaTown_OnFrame
 	.byte 0
+
+@ KURT is outside his house while the forest is restless.
+AzaleaTown_OnTransition::
+	setflag FLAG_TEMP_2
+	goto_if_eq VAR_CELEBI_SCENE, 4, AzaleaTown_EventScript_PlaceKurt
+	goto_if_eq VAR_CELEBI_SCENE, 5, AzaleaTown_EventScript_ShowKurt
+	end
+
+AzaleaTown_EventScript_PlaceKurt::
+	setobjectxyperm LOCALID_AZALEA_TOWN_KURT, 11, 8
+AzaleaTown_EventScript_ShowKurt::
+	clearflag FLAG_TEMP_2
+	end
+
+AzaleaTown_OnFrame::
+	map_script_2 VAR_CELEBI_SCENE, 4, AzaleaTown_EventScript_KurtReturnsGSBall
+	.2byte 0
+
+@ Crystal's scene: the player has followed KURT out and stands below the door (8,8).
+AzaleaTown_EventScript_KurtReturnsGSBall::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_AZALEA_TOWN_KURT, AzaleaTown_Movement_KurtApproach
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox AzaleaTown_Text_KurtForestRestless
+	giveitem ITEM_GS_BALL	@ cannot fail: KURT took it out of the BAG just before
+	setvar VAR_CELEBI_SCENE, 5
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox AzaleaTown_Text_KurtGoSeeForest
+	closemessage
+	releaseall
+	end
+
+AzaleaTown_EventScript_Kurt::
+	msgbox AzaleaTown_Text_KurtGoSeeForest, MSGBOX_NPC
+	end
+
+AzaleaTown_Movement_KurtApproach::
+	walk_left
+	walk_left
+	step_end
 
 AzaleaTown_EventScript_GymRocket::
 	msgbox AzaleaTown_Text_GymRocket, MSGBOX_NPC

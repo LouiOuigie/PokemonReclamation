@@ -32,3 +32,22 @@ GoldenrodCity_PokemonCenter_1F_Text_Lass::
     .string "disadvantage.\p"
     .string "I don't think there is a single\n"
     .string "POKéMON that is the toughest.$"
+
+GoldenrodCity_PokemonCenter_1F_Text_GSBall::
+    .string "Excuse me! You're {PLAYER}, aren't\n"
+    .string "you?\p"
+    .string "Congratulations, CHAMPION!\p"
+    .string "A parcel came for you. There was no\n"
+    .string "sender's name, only yours.\p"
+    .string "Please accept it!$"
+
+GoldenrodCity_PokemonCenter_1F_Text_GSBallAfter::
+    .string "It looks like a POKé BALL, but it\n"
+    .string "won't open, no matter what we try.\p"
+    .string "KURT in AZALEA TOWN has made BALLS\n"
+    .string "all his life. He may know more.\p"
+    .string "Please do come again!$"
+
+GoldenrodCity_PokemonCenter_1F_Text_GSBallBagFull::
+    .string "Oh, your BAG is full. I'll keep it\n"
+    .string "for you until you come back.$"
