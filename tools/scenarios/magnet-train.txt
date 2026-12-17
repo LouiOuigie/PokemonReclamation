@@ -3,7 +3,8 @@
 # tools/tbd.py build-playtest magnettrain, then:
 # tools/tbd.py emu run playtest --script tools/scenarios/magnet-train.txt --no-save --sheet --video
 # Expect: GoldenrodCity (11,16); the station's door leads to GoldenrodCity_MagnetTrainStation (8,17) or
-# (9,17); the officer at the gate (9,9); YES, he steps aside, the player walks into the train; then
+# (9,17); the officer at the gate (9,9); YES, he steps aside, the player walks into the train; the ride (src/magnet_train.c:
+# the train from the left towards SAFFRON, from the right towards GOLDENROD, the player in its window); then
 # SaffronCity_MagnetTrainStation, the player walks off to (9,10), VAR_MAGNET_TRAIN_ARRIVAL 0; out of the
 # door into SaffronCity (18,15), the north-west house; back in and the ride the other way ends at
 # GoldenrodCity_MagnetTrainStation (9,10).
@@ -23,12 +24,33 @@ shot
 # the officer: YES
 press A 4 60
 mash A 10 60
+frames 50
 shot
-frames 40
+frames 50
 shot
-frames 40
+frames 50
 shot
-frames 780
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 400
 state
 var VAR_MAGNET_TRAIN_ARRIVAL
 shot
@@ -47,12 +69,33 @@ walk right 1
 walk up 7
 press A 4 60
 mash A 10 60
+frames 50
 shot
-frames 40
+frames 50
 shot
-frames 40
+frames 50
 shot
-frames 780
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 50
+shot
+frames 400
 state
 var VAR_MAGNET_TRAIN_ARRIVAL
 shot

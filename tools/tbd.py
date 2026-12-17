@@ -3374,6 +3374,7 @@ GENERATORS = {
     'national_park': 'park',
     'townmap': 'townmap',
     'magnet_train': 'magnettrain',
+    'magnet_train_ride': 'magnettrain',
     'goldenrod': 'goldenrod',
     'goldenrod_gym': 'goldenrod',
     'goldenrod_game_corner': 'goldenrod',

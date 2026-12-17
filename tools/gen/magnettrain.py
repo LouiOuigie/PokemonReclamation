@@ -176,3 +176,133 @@ for _city, _door in (('GoldenrodCity', (11, 15)), ('SaffronCity', SAFFRON_DOOR))
         GOLDENROD_WARP = _n[0]
     else:
         SAFFRON_WARP = _n[0]
+
+
+# ---------------------------------------------------------------------------------------------
+# The ride (src/magnet_train.c): Crystal's scene, the train between two fences and rows of trees.
+#
+# Three pictures: the scenery (BG3, runs past), the cabin behind the train's window (BG1) and the train
+# (BG2, with a hole for the window); the player's sprite stands between the last two. Fence, track and
+# train are Crystal's pixels in the station's ramps; the trees are FireRed's. FireRed's player is taller
+# than Crystal's, so the middle car's window is 15 pixels high (Crystal's is 6).
+RIDE = 'graphics/magnet_train'
+TRAIN_Y = 64                                            # the train's top on the screen
+WINDOW = (56, 8, 104, 23)                               # the opening, on the train's 160x32 picture
+RAIL = 29                                               # the rail's row, drawn in another shade beside the train's nose
+CABIN = [(255, 238, 164), (246, 205, 98), (205, 131, 65)]         # lamp light, wall, seat backs
+
+
+def gen_magnet_train_ride(argv: Sequence[str] = ()) -> None:
+    """Generate the Magnet Train's ride scene: graphics/magnet_train (tiles, palettes, three tilemaps)."""
+    from PIL import Image
+    from tbd import CRYSTAL, Renderer
+    sheet = Image.open(os.path.join(CRYSTAL, 'gfx/tilesets/train_station.png')).convert('L')
+    shades = sorted(set(sheet.getdata()))
+    assert len(shades) == 4, shades
+
+    def crystal_tile(n: int) -> list[list[int]]:
+        return [[shades.index(sheet.getpixel((n % 16 * 8 + i, n // 16 * 8 + j))) for i in range(8)] for j in range(8)]
+
+    def tilemap(name: str) -> bytes:
+        with open(os.path.join(CRYSTAL, 'gfx/overworld', name), 'rb') as fh:
+            return fh.read()
+
+    # the scenery, 32 pixels that repeat: 3 cells of trees, fence, track, fence, 2 cells of trees
+    dirs = tileset_dirs()
+    trees = Renderer(Tileset(dirs['gTileset_General']), Tileset(dirs['gTileset_PalletTown']))
+    tree_px = {}
+    for cy, pair in ((0, (0x014, 0x015)), (1, (0x01C, 0x01D)), (2, (0x024, 0x025)), (8, (0x00E, 0x00F)), (9, (0x014, 0x015))):
+        for cx in (0, 1):
+            cell = trees.metatile(pair[cx])
+            tree_px.update({(cx * 16 + i, cy * 16 + j): cell.getpixel((i, j)) for j in range(16) for i in range(16)})
+    tree_cols = sorted(set(tree_px.values()))
+    assert len(tree_cols) <= 15, tree_cols
+    strip = tilemap('magnet_train_bg.tilemap')
+    rows = {y: [crystal_tile(strip[y * 2 + x]) for x in (0, 1)] for y in range(4, 14)}
+    track = [rows[6 + j // 8][0][j % 8][0] for j in range(32)]        # every track row is one shade
+
+    tiles: list[tuple] = [((0,) * 8,) * 8]
+
+    def entry(g: tuple, pal: int) -> int:
+        if g not in tiles:
+            tiles.append(g)
+        return tiles.index(g) | pal << 12
+
+    steel, body, cabin = 1, 1 + 4, 1 + 12
+    scenery = [[0] * 32 for _ in range(32)]
+    for ty in range(20):
+        for tx in range(32):
+            if 6 <= ty < 16:
+                g = tuple(tuple(steel + v for v in row) for row in rows[ty - 2][tx % 2])
+                scenery[ty][tx] = entry(g, 1)
+            else:
+                g = tuple(tuple(1 + tree_cols.index(tree_px[tx % 4 * 8 + i, ty * 8 + j]) for i in range(8)) for j in range(8))
+                scenery[ty][tx] = entry(g, 0)
+
+    # the train, clear in the window and outside its outline: from each side, the run of the track's shade
+    fg = tilemap('magnet_train_fg.tilemap')
+    px = [[0] * 160 for _ in range(32)]
+    for k, n in enumerate(fg):
+        for j, row in enumerate(crystal_tile(n)):
+            px[k // 20 * 8 + j][k % 20 * 8:k % 20 * 8 + 8] = row
+    clear = set()
+    for y in range(32):
+        for xs in (range(160), range(159, -1, -1)):
+            edge = px[y][xs[0]]
+            if edge == track[y] or y == RAIL:
+                for x in xs:
+                    if px[y][x] != edge:
+                        break
+                    clear.add((x, y))
+    x0, y0, x1, y1 = WINDOW
+    art = [[0 if (x, y) in clear else body + px[y][x] for x in range(160)] for y in range(32)]
+    behind = [[0] * 160 for _ in range(32)]
+    for y in range(y0 - 1, y1 + 1):
+        for x in range(x0, x1):
+            post = y in (y0 - 1, y1) or x in (x0, x0 + 15, x1 - 16, x1 - 1)
+            art[y][x] = body if post else 0
+            behind[y][x] = cabin + (0 if y < y0 + 4 else 1 if y < y1 - 5 else 2)
+
+    def layer(pic: list[list[int]]) -> list[list[int]]:
+        out = [[0] * 64 for _ in range(32)]
+        for ty in range(4):
+            for tx in range(20):
+                g = tuple(tuple(pic[ty * 8 + j][tx * 8:tx * 8 + 8]) for j in range(8))
+                out[TRAIN_Y // 8 + ty][tx] = entry(g, 1) if any(map(any, g)) else 0
+        return out
+
+    maps = {'scenery': scenery, 'train': layer(art), 'cabin': layer(behind)}
+    out = os.path.join(GAME, RIDE)
+    os.makedirs(out, exist_ok=True)
+    for name, m in maps.items():
+        with open(os.path.join(out, name + '.bin'), 'wb') as fh:
+            for block in range(0, len(m[0]), 32):           # a 64-wide map is two 32x32 blocks
+                fh.write(struct.pack('<1024H', *[v for row in m for v in row[block:block + 32]]))
+    ride_cols = [(255, 0, 255)] + RAMPS['steel'] + RAMPS['train'] + [(0, 0, 0)] * 4 + CABIN
+    pals = {'trees': [(255, 0, 255)] + tree_cols, 'train': ride_cols}
+    for name, cols in pals.items():
+        with open(os.path.join(out, name + '.pal'), 'w', newline='') as fh:
+            fh.write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % c for c in (cols + [(0, 0, 0)] * 16)[:16]))
+    png = Image.new('P', (128, (len(tiles) + 15) // 16 * 8))
+    png.putpalette([v for c in ride_cols for v in c])
+    for k, g in enumerate(tiles):
+        for j in range(8):
+            for i in range(8):
+                png.putpixel((k % 16 * 8 + i, k // 16 * 8 + j), g[j][i])
+    png.save(os.path.join(out, 'tiles.png'), bits=4)
+    print('magnet train ride: %d tiles' % len(tiles))
+
+    # a preview: the train in the middle of the GBA's screen
+    from tbd import render_path
+    shown = Image.new('RGB', (240, 160))
+    look = [(cols + [(0, 0, 0)] * 16)[:16] for cols in pals.values()]
+    for name, dx in (('scenery', 0), ('cabin', 40), ('train', 40)):
+        for ty in range(20):
+            for tx in range(30):
+                e = maps[name][ty][tx]
+                for j in range(8):
+                    for i in range(8):
+                        v, x = tiles[e & 0x3FF][j][i], tx * 8 + i + dx
+                        if v and x < 240:
+                            shown.putpixel((x, ty * 8 + j), look[e >> 12][v])
+    shown.resize((960, 640), 0).save(render_path('magnet_train_ride.png'))

@@ -300,6 +300,37 @@ PROFILES = {
                   }},
         },
     },
+    # The Magnet Train's ride (a jingle of 80 steps that ends, no loop) on voicegroup152, Route 36's band:
+    # the arpeggios on PSG squares as in Crystal, the low F a square bass, trumpets for the tune, a real kit.
+    "firered-magnettrain": {
+        "midi_cfg": "-E -R50 -G152 -V090",
+        "pan_width": 24,
+        "vibrato_scale": 0.6,
+        "channels": {
+            "1": {"name": "Arpeggio", "volume": 64, "pan": 20,
+                  "velocity": {"base": 64, "per": 4},
+                  "program": 80},
+            "2": {"name": "Bass / Trumpet", "volume": 92, "pan": 0,
+                  "velocity": {"base": 56, "per": 4},
+                  "rules": [
+                      {"key_max": 55, "program": 81, "volume": 84},
+                      {"program": 56},
+                  ]},
+            "3": {"name": "Run / Bass", "volume": 80, "pan": -8,
+                  "velocity": {"base": 100, "per": 0},
+                  "program": 81},
+            "4": {"name": "Drum kit", "volume": 84, "pan": 0,
+                  "drums": {
+                      "Kick1": {"program": 0, "key": 36, "velocity": 108, "gate": 12},
+                      "Kick2": {"program": 0, "key": 36, "velocity": 96, "gate": 12},
+                      "Snare14": {"program": 0, "key": 40, "velocity": 92, "gate": 12},
+                      "Drum27": {"program": 126, "key": 79, "velocity": 92, "gate": 8},
+                      "Drum28": {"program": 126, "key": 80, "velocity": 76, "gate": 4},
+                      "Drum29": {"program": 126, "key": 78, "velocity": 92, "gate": 8},
+                      "Crash2": {"program": 0, "key": 49, "velocity": 80, "gate": 48},
+                  }},
+        },
+    },
     # Johto gym leader battle on voicegroup155 (mus_vs_gym_leader's): horn /
     # organ lead, EP / strings harmony, PSG square bass.  The Crystal song has
     # three channels and no noise channel, so there is no percussion track.
