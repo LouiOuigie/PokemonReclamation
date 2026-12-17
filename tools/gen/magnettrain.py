@@ -35,8 +35,34 @@ RAMPS = {  # Crystal's four shades, darkest first
     'seat': [(74, 24, 32), (172, 49, 57), (238, 106, 98), (255, 222, 205)],
 }
 SEATS = [(x, y) for y in (10, 12) for x in range(4, 8)]
+TRAIN = (4, 4)                                          # the parked train's top left cell; it is 10x2
+WINDOW = (56, 8, 104, 23)                               # the opening, on the train's 160x32 picture
+RAIL = 29                                               # the rail's row, drawn in another shade beside the train's nose
+CABIN = [(255, 238, 164), (246, 205, 98), (205, 131, 65)]         # lamp light, wall, seat backs
 GATE = (9, 9)                                           # the officer's cell, the only way through the fence
 TRAIN_DOORS = [(6, 5), (11, 5)]
+
+
+def outside_train(px: list[list[int]], track: list[int]) -> set[tuple[int, int]]:
+    """The pixels of the train's 160x32 picture beside its outline: from each side, the run of the track's shade."""
+    out = set()
+    for y in range(32):
+        for xs in (range(160), range(159, -1, -1)):
+            edge = px[y][xs[0]]
+            if edge == track[y] or y == RAIL:
+                for x in xs:
+                    if px[y][x] != edge:
+                        break
+                    out.add((x, y))
+    return out
+
+
+def in_window(x: int, y: int) -> tuple[bool, int] | None:
+    """The middle car's window: (is it a post, the CABIN colour behind), or None outside it."""
+    x0, y0, x1, y1 = WINDOW
+    if not (x0 <= x < x1 and y0 - 1 <= y <= y1):
+        return None
+    return y in (y0 - 1, y1) or x in (x0, x0 + 15, x1 - 16, x1 - 1), 0 if y < y0 + 4 else 1 if y < y1 - 5 else 2
 
 
 def ramp(x: int, y: int) -> str:
@@ -49,7 +75,7 @@ def build() -> list[list[int]]:
     os.makedirs(os.path.join(dst, 'palettes'), exist_ok=True)
     for n in range(16):
         shutil.copyfile(os.path.join(src, 'palettes/%02d.pal' % n), os.path.join(dst, 'palettes/%02d.pal' % n))
-    cols = [(255, 0, 255)] + [c for r in RAMPS.values() for c in r] + [(0, 0, 0)] * 3
+    cols = [(255, 0, 255)] + [c for r in RAMPS.values() for c in r] + CABIN
     with open(os.path.join(dst, 'palettes/%02d.pal' % PAL), 'w', newline='') as fh:
         fh.write('JASC-PAL\r\n0100\r\n16\r\n' + ''.join('%d %d %d\r\n' % c for c in cols))
 
@@ -74,12 +100,28 @@ def build() -> list[list[int]]:
             tiles.append(g)
         return 640 + free[tiles.index(g)]
 
+    # the train as the ride draws it: the track beside its nose in steel, and the middle car's lit window
+    tx, ty = TRAIN[0] * 16, TRAIN[1] * 16
+    px_train = [[shades.index(shot.getpixel((tx + i, ty + j))) for i in range(160)] for j in range(32)]
+    track = [shades.index(shot.getpixel((tx + 160 + 8, ty + j))) for j in range(32)]
+    beside = outside_train(px_train, track)
+
+    def colour(i: int, j: int, base: int) -> int:
+        at = (i - tx, j - ty)
+        shade = shades.index(shot.getpixel((i, j)))
+        if not (0 <= at[0] < 160 and 0 <= at[1] < 32):
+            return base + shade
+        if at in beside:
+            return 1 + track[at[1]]
+        pane = in_window(*at)
+        return base + shade if not pane else base if pane[0] else 13 + pane[1]
+
     for y in range(H):
         for x in range(W):
             if y > 9 and (x, y) not in SEATS:
                 continue
             base = 1 + 4 * list(RAMPS).index(ramp(x, y))
-            g = tuple(tuple(base + shades.index(shot.getpixel((x * 16 + i, y * 16 + j))) for i in range(16)) for j in range(16))
+            g = tuple(tuple(colour(x * 16 + i, y * 16 + j, base) for i in range(16)) for j in range(16))
             if g not in seen:
                 seen[g] = 0x280 + kept + len(seen)
                 metas.extend(tile(tuple(row[qx:qx + 8] for row in g[qy:qy + 8])) | PAL << 12 for qy in (0, 8) for qx in (0, 8))
@@ -187,9 +229,6 @@ for _city, _door in (('GoldenrodCity', (11, 15)), ('SaffronCity', SAFFRON_DOOR))
 # than Crystal's, so the middle car's window is 15 pixels high (Crystal's is 6).
 RIDE = 'graphics/magnet_train'
 TRAIN_Y = 64                                            # the train's top on the screen
-WINDOW = (56, 8, 104, 23)                               # the opening, on the train's 160x32 picture
-RAIL = 29                                               # the rail's row, drawn in another shade beside the train's nose
-CABIN = [(255, 238, 164), (246, 205, 98), (205, 131, 65)]         # lamp light, wall, seat backs
 
 
 def gen_magnet_train_ride(argv: Sequence[str] = ()) -> None:
@@ -245,23 +284,15 @@ def gen_magnet_train_ride(argv: Sequence[str] = ()) -> None:
     for k, n in enumerate(fg):
         for j, row in enumerate(crystal_tile(n)):
             px[k // 20 * 8 + j][k % 20 * 8:k % 20 * 8 + 8] = row
-    clear = set()
-    for y in range(32):
-        for xs in (range(160), range(159, -1, -1)):
-            edge = px[y][xs[0]]
-            if edge == track[y] or y == RAIL:
-                for x in xs:
-                    if px[y][x] != edge:
-                        break
-                    clear.add((x, y))
-    x0, y0, x1, y1 = WINDOW
+    clear = outside_train(px, track)
     art = [[0 if (x, y) in clear else body + px[y][x] for x in range(160)] for y in range(32)]
     behind = [[0] * 160 for _ in range(32)]
-    for y in range(y0 - 1, y1 + 1):
-        for x in range(x0, x1):
-            post = y in (y0 - 1, y1) or x in (x0, x0 + 15, x1 - 16, x1 - 1)
-            art[y][x] = body if post else 0
-            behind[y][x] = cabin + (0 if y < y0 + 4 else 1 if y < y1 - 5 else 2)
+    for y in range(32):
+        for x in range(160):
+            pane = in_window(x, y)
+            if pane:
+                art[y][x] = body if pane[0] else 0
+                behind[y][x] = cabin + pane[1]
 
     def layer(pic: list[list[int]]) -> list[list[int]]:
         out = [[0] * 64 for _ in range(32)]
