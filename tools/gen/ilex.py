@@ -1,7 +1,7 @@
-"""Ilex Forest generator (the forest, its trees and shrine, and the Route 34 gate)."""
+"""Ilex Forest generator (the forest, its trees and shrine, the Route 34 gate, and the GS BALL's icon)."""
 import os, struct
 from collections.abc import Iterable, Sequence
-from tbd import CRYSTAL, GAME, Renderer, Tileset, tileset_dirs
+from tbd import CRYSTAL, GAME, Renderer, game, Tileset, tileset_dirs
 from gen.common import Map, SOLID, WALK, WATER, append_tileset, layout_entry, layouts_json_upsert, load, write_layout_bins
 
 
@@ -397,3 +397,40 @@ def gen_ilex_forest(argv: Sequence[str] = ()) -> None:
                  [t | SOLID for t in ROW_A + ROW_B])
     write_layout('Route34IlexForestGate', 'LAYOUT_ROUTE34_ILEX_FOREST_GATE', gate34(), 'gTileset_Building',
                  'gTileset_GenericBuilding2', 'SaffronCity_NorthSouthEntrance')
+
+
+# ---------------------------------------------------------------------------------------------
+# gen_gs_ball_icon
+
+GS_BALL_COLOURS = [(180, 180, 180), (56, 48, 40), (176, 120, 24), (232, 176, 40), (248, 224, 104), (255, 250, 216),
+                   (128, 136, 152), (184, 192, 208), (224, 232, 240), (255, 255, 255)] + [(0, 0, 0)] * 6
+GS_LETTERS = ('###.###', '#...#..', '#.#.###', '#.#...#', '###.###')      # on the gold half
+
+
+def gen_gs_ball_icon(argv: Sequence[str] = ()) -> None:
+    """Draw the GS BALL's bag icon: a gold half with the letters GS, a silver half, lit from the top left."""
+    from PIL import Image
+    px = [[0] * 24 for _ in range(24)]
+    for y in range(24):
+        for x in range(24):
+            dx, dy = x - 11.5, y - 11.5
+            r = (dx * dx + dy * dy) ** .5
+            if r > 10.6:
+                continue
+            light = (((dx + 3.5) ** 2 + (dy + 3.5) ** 2) ** .5)
+            shade = 0 if light > 10 else 1 if light > 6 else 2
+            px[y][x] = 1 if r > 9.6 or y in (12, 13) else (2 if y < 12 else 6) + shade
+            button = (dx * dx + (y - 12.5) ** 2) ** .5
+            if button < 2.6:
+                px[y][x] = 9 if button < 1.5 else 1
+    for y, row in enumerate(GS_LETTERS):
+        for x, c in enumerate(row):
+            if c == '#':
+                px[y + 4][x + 8] = 1
+    im = Image.new('P', (24, 24), 0)
+    im.putpalette([v for c in GS_BALL_COLOURS for v in c])
+    im.putdata([p for row in px for p in row])
+    im.save(game('graphics/items/icons/gs_ball.png'), bits=4)
+    with open(game('graphics/items/icon_palettes/gs_ball.pal'), 'w', newline='\r\n') as fh:
+        fh.write('JASC-PAL\n0100\n16\n' + ''.join('%d %d %d\n' % c for c in GS_BALL_COLOURS))
+    print('wrote graphics/items/icons/gs_ball.png')

@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -94,7 +94,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('DARK_CAVE', 'darkcave'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
-                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh')]
+                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi')]
 
 
 class ToolError(Exception):
@@ -3330,6 +3330,7 @@ GENERATORS = {
     'tin_tower_tiles': 'tintower',
     'tin_tower': 'tintower',
     'rainbow_wing_icon': 'tintower',
+    'gs_ball_icon': 'ilex',
     'eusine_sprite': 'ecruteak',
     'morty_sprite': 'ecruteak',
     'jasmine_sprite': 'olivine_sprite',

@@ -487,7 +487,15 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 
 ## Ilex Forest
 
-- The Celebi shrine is read-only. The GS Ball event, Kurt and the Lass in the forest, and the gate teacher's "forest is restless" scene wait for the post-game.
+- **ERIKA at the shrine (the project owner, 2026-12-16):** she foreshadows CELEBI. The first time the player passes below the shrine (10,26), from either side, before the Reclamation's credits, she is praying there; she tells of the protector who wanders through time, says she heard what TEAM ROCKET did, wishes the player luck in bringing the Stolen Party home, and leaves to the west. FLAG_MET_ERIKA_IN_ILEX_FOREST. Check: `tools/scenarios/erika-shrine.txt`. The wording is the agent's*.
+- **The GS BALL and CELEBI (built 2026-12-16),** Crystal's event. The plan's choices were approved by the project owner; * marks the agent's own details. VAR_CELEBI_SCENE:
+  - 0: after the Reclamation's credits the attendant of GOLDENROD's POKéMON CENTER meets the player at the door with the GS BALL (item 285, was STORAGE KEY; icon by `tools/tbd.py gen gs_ball_icon`).
+  - 1-3: KURT takes it to check. Crystal's one day becomes "until the player has left Azalea Town" (`TryFinishKurtsCheck` in `src/celebi.c`).
+  - 4-5: it shook; he runs out and gives it back in front of his house, where he stays. The forest is restless: dark* (Crystal's trees sway), the Lass by the shrine, the teacher in the Route 34 gate's passage with a warning. She warns once per visit and lets the player by*.
+  - 6: the GS BALL is in the shrine, and CELEBI flies down (`DoCelebiFlight`). Level 70, no item, with RECOVER, ANCIENTPOWER, FUTURE SIGHT and HEAL BELL: its own moves at that level include PERISH SONG, which could faint it before it is caught.
+  - Caught: KURT walks up and speaks; gone for good. Run from: back on the next visit. Knocked out: gone until a win at either LEAGUE (KURT hints at it*).
+  - The story gates on the variable, not the item. FireRed's own CELEBI sprite is used.
+  - Playtest scenario `celebi` (outside the Center). Checks: `tools/scenarios/celebi.txt` (the whole quest), `tools/tests/check_celebi.py` (the three endings).
 - The Route 34 gate's Butterfree uses OBJ_EVENT_GFX_CLEFAIRY. (The project owner dislikes placeholder Pokémon sprites: Farfetch'd got its own on 2026-12-02.)
 - There is no fishing yet: Crystal's pond has a fishing group, and `tools/tbd.py encounters` can now write it (not yet rerun here).
 - **Settled on 2026-12-02:**
@@ -531,14 +539,13 @@ The project owner's (2026-12-09): the way between KANTO and JOHTO once the credi
 - The officer stands in the fence's gate. Before the credits (VAR_RECLAMATION_SCENE under 6) the train is "not in service". After: "Will you ride?"; YES and he steps aside, the player walks to the train's door and in, the ride plays, and the player walks off the train in the other city. No PASS is needed: he simply lets the player board (the project owner, 2026-12-09: he does not call the player CHAMPION).
 - The ride (2026-12-16, the project owner asked for it; `src/magnet_train.c`, pictures by `tools/tbd.py gen magnet_train_ride`): Crystal's scene. The train slides in, keeps pace with the screen while trees and fences run past and the player (either gender) looks out of its window, then pulls ahead; about seven seconds. It runs right towards SAFFRON and left towards GOLDENROD. The agent's choices: FireRed's trees in place of Crystal's bushes; a taller, lit window, since FireRed's player is bigger; the train stops in the middle of the wider screen; the player stands still (Crystal's walks on the spot).
 - The train parked in the stations is drawn as in the ride (2026-12-16): the same lit window, empty here, and the track's colour beside its nose (it had blue corners).
-- The ride's music is Crystal's Magnet Train jingle on FireRed's instruments (MUS_MAGNET_TRAIN; `tools/tbd.py music ... --profile firered-magnettrain`: PSG arpeggios and bass, trumpets, the drum kit). It does not loop: the scene is timed to it. Nobody has listened to it yet.
+- The ride's music is Crystal's Magnet Train jingle on FireRed's instruments (MUS_MAGNET_TRAIN; `tools/tbd.py music ... --profile firered-magnettrain`: PSG arpeggios and bass, trumpets, the drum kit). It does not loop: the scene is timed to it. The project owner has heard it and likes it (2026-12-16).
 - Crystal's people: the PRESIDENT in GOLDENROD's hall, the GYM GUY and a woman in SAFFRON's.
 - Playtest scenario `magnettrain` (MAGNET TRAIN in the picker): the `reclamation` start with the story done (the Reclamation won, the credits rolled, MOM seen, the old team in the PC, KANTO open), outside GOLDENROD's station. `tools/scenarios/magnet-train.txt` rides both ways and walks out into each city.
 - RECLAMATION and MAGNET TRAIN start with HM01–HM09 and all Johto Fly destinations marked visited. Typhlosion knows Cut, Ampharos knows Flash, Gyarados knows Surf, Waterfall, and Whirlpool, Sudowoodo knows Strength and Rock Smash, and Noctowl knows Fly. Ride the Magnet Train to switch regions.
 - Debug starts now have SAFFRON as it is once Silph Co is freed (its Rockets were still standing there).
 
 **Placeholder or open:**
-- The ride itself is a fade to black with a chime: Crystal's scene of the train crossing the screen is not built.
 - SAFFRON's station looks like the house beside it; it has no station building of its own.
 - The train is Crystal's drawing recoloured: four shades, flatter than FireRed's art around it.
 - No PASS; Crystal's comes from COPYCAT for her lost doll.

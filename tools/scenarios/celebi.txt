@@ -1,0 +1,91 @@
+# The GS BALL and CELEBI, from the CELEBI scenario (outside GOLDENROD's POKéMON CENTER, the story done).
+# tools/tbd.py build-playtest celebi, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/celebi.txt --no-save --sheet --video
+# Expect VAR_CELEBI_SCENE: 1 after the Center, 2 after KURT takes the BALL, 3 after leaving Azalea
+# Town, 4 when he runs out, 5 outside his house, 6 once the BALL is in the shrine. Then CELEBI (species
+# 251, level 70) battles. The three endings: tools/tests/check_celebi.py.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+walk up 1
+# the attendant walks over
+frames 260
+shot
+mash B 60 20
+frames 200
+shot
+var VAR_CELEBI_SCENE
+warp AzaleaTown_KurtsHouse 3 4
+frames 60
+press UP
+press A 4 60
+shot
+mash B 60 20
+var VAR_CELEBI_SCENE
+press A 4 60
+shot
+mash B 40 20
+warp Route33 12 12
+frames 60
+var VAR_CELEBI_SCENE
+warp AzaleaTown_KurtsHouse 3 4
+frames 60
+press UP
+clip
+press A 4 60
+mash B 20 20
+frames 60
+shot
+frames 160
+shot
+var VAR_CELEBI_SCENE
+walk right 1
+walk down 4
+walk down 1
+frames 200
+shot
+mash B 60 20
+shot
+clip end
+var VAR_CELEBI_SCENE
+warp Route34IlexForestGate 4 3
+frames 60
+walk down 3
+frames 90
+shot
+mash B 40 20
+warp IlexForest 8 26
+frames 90
+shot
+walk right 2
+walk up 1
+press UP
+clip
+press A 4 60
+# the BALL goes in
+mash A 9 120
+var VAR_CELEBI_SCENE
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+wait battle-menu 2400
+shot
+clip end
+var VAR_CELEBI_SCENE
+state
