@@ -16853,3 +16853,49 @@ static const struct TrainerMonNoItemDefaultMoves sParty_KarateKingKiyo[] = {
         .species = SPECIES_MACHAMP,
     },
 };
+
+// The Masters League: the project owner's teams (docs/masters-league-plan.md). IV 17 of 31 is 140 here.
+static const struct TrainerMonItemCustomMoves sParty_LeaderBrockMasters[] = {
+    {
+        .iv = 140,
+        .lvl = 69,
+        .species = SPECIES_TYRANITAR,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DRAGON_DANCE},
+    },
+    {
+        .iv = 140,
+        .lvl = 65,
+        .species = SPECIES_GOLEM,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EXPLOSION, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 140,
+        .lvl = 66,
+        .species = SPECIES_CRADILY,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_RECOVER},
+    },
+    {
+        .iv = 140,
+        .lvl = 67,
+        .species = SPECIES_AERODACTYL,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_STEEL_WING, MOVE_ANCIENT_POWER, MOVE_WING_ATTACK, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 140,
+        .lvl = 68,
+        .species = SPECIES_OMASTAR,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ICE_BEAM, MOVE_SPIKES, MOVE_SURF, MOVE_ANCIENT_POWER},
+    },
+    {
+        .iv = 140,
+        .lvl = 70,
+        .species = SPECIES_REGIROCK,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_CURSE, MOVE_EARTHQUAKE, MOVE_ANCIENT_POWER},
+    },
+};

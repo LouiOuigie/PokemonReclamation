@@ -212,7 +212,7 @@
 #define VAR_UNOWN_CAUGHT_Q_TO_Z 0x409E // PokemonTBD: bit n set once UNOWN letter 16+n is caught
 #define VAR_STARTER_EGGS_GIVEN     0x409F // 0-4: Day-Care Man's starter Eggs (two Johto, then two Kanto)
 #define VAR_CELEBI_SCENE           0x40A0 // PokemonTBD: 1: has the GS BALL, 2: KURT checks it, 3: it shook, 4: KURT ran out, 5: he gave it back (the forest is restless), 6: it is in the shrine
-#define VAR_0x40A1                 0x40A1
+#define VAR_MASTERS_LEAGUE         0x40A1 // PokemonTBD: 1 GOLD has brought the news, 2 the summit is over and the League open, 3 a trainer has explained why they are stronger
 #define VAR_0x40A2                 0x40A2
 #define VAR_0x40A3                 0x40A3
 #define VAR_0x40A4                 0x40A4

@@ -1,0 +1,94 @@
+#include "global.h"
+#include "battle.h"
+#include "battle_setup.h"
+#include "event_data.h"
+#include "masters_league.h"
+#include "pokemon.h"
+#include "constants/opponents.h"
+#include "constants/trainers.h"
+#include "data/masters_league_levels.h"
+
+extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
+
+// PokemonTBD, the Masters League (docs/masters-league-plan.md): from the summit on, every ordinary
+// Kanto trainer fights with the team they always had, grown up, and every Leader's POKeMON is trained.
+
+#define KANTO_TRAINER_IV     10
+#define KANTO_LEVEL_SPREAD   3                       // the weakest of a team is at most this far below its strongest
+#define MASTERS_EV           (MAX_TOTAL_EVS / NUM_STATS) // the same in every stat
+
+bool8 IsPoweredUpKantoTrainer(u16 trainerId)
+{
+    return VarGet(VAR_MASTERS_LEAGUE) >= 2 && trainerId < MAX_TRAINERS_COUNT && sKantoTrainerLevels[trainerId] != 0;
+}
+
+// The last stage of a POKeMON, however it evolves. Of several ways to grow (EEVEE) each trainer's took one.
+static u16 GetLastStage(u16 species, u32 personality)
+{
+    u32 i, count;
+
+    while (TRUE)
+    {
+        for (count = 0; count < EVOS_PER_MON && gEvolutionTable[species][count].targetSpecies != SPECIES_NONE; count++)
+            ;
+        if (count == 0)
+            return species;
+        i = (personality >> 8) % count;
+        species = gEvolutionTable[species][i].targetSpecies;
+    }
+}
+
+void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count)
+{
+    u32 i, j, personality;
+    u8 ev = MASTERS_EV, top = 0, behind;
+
+    if (trainerId >= FIRST_MASTERS_TRAINER && trainerId <= LAST_MASTERS_TRAINER)
+    {
+        for (i = 0; i < count; i++)
+        {
+            for (j = 0; j < NUM_STATS; j++)
+                SetMonData(&party[i], MON_DATA_HP_EV + j, &ev);
+            CalculateMonStats(&party[i]);
+        }
+        return;
+    }
+    if (!IsPoweredUpKantoTrainer(trainerId))
+        return;
+    for (i = 0; i < count; i++)
+        top = max(top, GetMonData(&party[i], MON_DATA_LEVEL));
+    for (i = 0; i < count; i++)
+    {
+        personality = GetMonData(&party[i], MON_DATA_PERSONALITY);
+        behind = min(top - GetMonData(&party[i], MON_DATA_LEVEL), KANTO_LEVEL_SPREAD);
+        CreateMon(&party[i], GetLastStage(GetMonData(&party[i], MON_DATA_SPECIES), personality), sKantoTrainerLevels[trainerId] - behind,
+                  KANTO_TRAINER_IV, TRUE, personality, OT_ID_RANDOM_NO_SHINY, 0);
+    }
+}
+
+// Special, at the end of the summit: Kanto's trainers all want another battle.
+void OpenMastersLeague(void)
+{
+    u32 i;
+
+    for (i = 0; i < MAX_TRAINERS_COUNT; i++)
+    {
+        if (sKantoTrainerLevels[i] != 0)
+            ClearTrainerFlag(i);
+    }
+    VarSet(VAR_MASTERS_LEAGUE, 2);
+}
+
+// Special, in an OnTransition script: the player arrives at (VAR_0x8004, VAR_0x8005) instead. It runs
+// before the player is placed, so there is no jump on screen.
+void SetPlayerArrivalPos(void)
+{
+    gSaveBlock1Ptr->pos.x = gSpecialVar_0x8004;
+    gSaveBlock1Ptr->pos.y = gSpecialVar_0x8005;
+}
+
+// Special: whether the trainer about to battle is the first one met since the summit.
+bool8 TrainerShouldExplainMastersLeague(void)
+{
+    return VarGet(VAR_MASTERS_LEAGUE) == 2 && IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A);
+}

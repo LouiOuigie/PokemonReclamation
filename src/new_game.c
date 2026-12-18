@@ -280,7 +280,7 @@ static void DebugFinishAzaleaTown(void)
     VarSet(VAR_MAP_SCENE_AZALEA_TOWN, 4);
 }
 
-// SCENARIO: RECLAMATION, or a later start with the story finished (MAGNET TRAIN, RAINBOW WING, HO-OH, CELEBI).
+// SCENARIO: RECLAMATION, or a later start with the story finished (MAGNET TRAIN, RAINBOW WING, HO-OH, CELEBI, MASTERS).
 static void DebugSetUpReclamation(enum DebugScenario scenario)
 {
     u16 i;
@@ -385,6 +385,11 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
         FlagSet(FLAG_MET_ERIKA_IN_ILEX_FOREST);
         SetLastHealLocationWarp(HEAL_LOCATION_GOLDENROD_CITY);
         SetWarpDestination(MAP_GROUP(MAP_GOLDENROD_CITY), MAP_NUM(MAP_GOLDENROD_CITY), WARP_ID_NONE, 15, 31);
+    }
+    if (scenario == DEBUG_SCENARIO_MASTERS_LEAGUE)
+    {
+        SetLastHealLocationWarp(HEAL_LOCATION_PALLET_TOWN);
+        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_1F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_1F), WARP_ID_NONE, 4, 7);
     }
     WarpIntoMap();
 }
@@ -932,6 +937,8 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_VIOLET_CITY;
 #elif defined(DEBUG_START_AT_SENDOFF)
     return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_MASTERS_LEAGUE)
+    return DEBUG_SCENARIO_MASTERS_LEAGUE;
 #elif defined(DEBUG_START_AT_CELEBI)
     return DEBUG_SCENARIO_CELEBI;
 #elif defined(DEBUG_START_AT_HO_OH)
@@ -997,6 +1004,7 @@ static void DebugSetUpStart(void)
     case DEBUG_SCENARIO_RAINBOW_WING:
     case DEBUG_SCENARIO_HO_OH:
     case DEBUG_SCENARIO_CELEBI:
+    case DEBUG_SCENARIO_MASTERS_LEAGUE:
         DebugSetUpReclamation(scenario);
         break;
     default:

@@ -120,3 +120,50 @@ PewterCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+
+@ PokemonTBD, the Masters League (the agent's words, to be adjusted after play)
+PewterCity_Gym_Text_BrockMastersIntro::
+    .string "BROCK: There you are, {PLAYER}.\p"
+    .string "GEODUDE and ONIX. That was the\n"
+    .string "team you beat for your first\l"
+    .string "BADGE. A test for beginners.\p"
+    .string "You're no beginner now. And these\n"
+    .string "are the POKéMON I raised when the\l"
+    .string "GYM was closed.\p"
+    .string "Let the sand rise!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PewterCity_Gym_Text_BrockMastersDefeat::
+    .string "Even the mountain has crumbled…$"
+
+PewterCity_Gym_Text_BrockMastersAfter::
+    .string "BROCK: I held nothing back, and\n"
+    .string "still you stood.\p"
+    .string "That makes one of us eight. The\n"
+    .string "others won't be any easier.\p"
+    .string "Take this. You've earned it.$"
+
+PewterCity_Gym_Text_ReceivedTM37FromBrock::
+    .string "{PLAYER} received TM37\n"
+    .string "from BROCK.$"
+
+PewterCity_Gym_Text_ExplainTM37::
+    .string "BROCK: TM37 is SANDSTORM. It wears\n"
+    .string "down everything that isn't ROCK,\l"
+    .string "GROUND or STEEL.\p"
+    .string "But you felt that yourself.$"
+
+PewterCity_Gym_Text_BrockMastersAgain::
+    .string "BROCK: My POKéMON are rested, and\n"
+    .string "they haven't forgotten you.\p"
+    .string "Shall we go again?$"
+
+PewterCity_Gym_Text_BrockMastersReady::
+    .string "BROCK: Good. Full strength, as\n"
+    .string "always!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PewterCity_Gym_Text_BrockMastersAfterAgain::
+    .string "BROCK: Solid as ever, {PLAYER}.\n"
+    .string "Come back whenever you like.$"
+
+PewterCity_Gym_Text_BrockMastersNotNow::
+    .string "BROCK: A rock can wait.$"

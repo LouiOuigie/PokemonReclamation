@@ -21,6 +21,7 @@
 #include "link_rfu.h"
 #include "load_save.h"
 #include "m4a.h"
+#include "masters_league.h"
 #include "party_menu.h"
 #include "pokeball.h"
 #include "pokedex.h"
@@ -1672,6 +1673,7 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
 
         if (GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH || GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH_DOUBLE)
             StrengthenRematchParty(party, trainerNum);
+        StrengthenMastersLeagueParty(party, trainerNum, gTrainers[trainerNum].partySize);
 
         gBattleTypeFlags |= gTrainers[trainerNum].doubleBattle;
     }

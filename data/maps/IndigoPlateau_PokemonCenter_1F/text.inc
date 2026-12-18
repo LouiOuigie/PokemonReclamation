@@ -96,3 +96,24 @@ IndigoPlateau_PokemonCenter_1F_Text_JohtoAwaits::
 IndigoPlateau_PokemonCenter_1F_Text_KantoAwaits::
     .string "The KANTO ELITE FOUR are waiting.\n"
     .string "Good luck!$"
+
+@ PokemonTBD, the Masters League (the agent's words, to be adjusted after play)
+IndigoPlateau_PokemonCenter_1F_Text_KantoClosed::
+    .string "KANTO's ELITE FOUR are in training.\n"
+    .string "They will see only a TRAINER who\l"
+    .string "has beaten all eight GYM LEADERS\l"
+    .string "in the MASTERS LEAGUE.\p"
+    .string "The JOHTO ELITE FOUR are open to\n"
+    .string "you beyond this door. Good luck!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNone::
+    .string "LANCE: BROCK is waiting for you in\n"
+    .string "PEWTER CITY.\p"
+    .string "The other LEADERS are still making\n"
+    .string "ready. Start with him.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersOne::
+    .string "LANCE: So BROCK has fallen. One of\n"
+    .string "the eight.\p"
+    .string "The other LEADERS are still making\n"
+    .string "ready. Use the time, {PLAYER}.$"

@@ -554,7 +554,7 @@
 #define FLAG_CAUGHT_CELEBI 0x213 // PokemonTBD
 #define FLAG_CELEBI_FLEW_AWAY 0x214 // PokemonTBD: knocked out; a win at either LEAGUE clears it
 #define FLAG_MET_ERIKA_IN_ILEX_FOREST 0x215 // PokemonTBD
-#define FLAG_0x216               0x216
+#define FLAG_GOT_TM37_FROM_BROCK 0x216 // PokemonTBD: his Masters League prize
 #define FLAG_0x217               0x217
 #define FLAG_0x218               0x218
 #define FLAG_0x219               0x219

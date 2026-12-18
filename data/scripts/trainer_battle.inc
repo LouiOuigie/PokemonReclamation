@@ -107,6 +107,8 @@ Movement_RevealTrainer::
 	step_end
 
 EventScript_DoTrainerBattle::
+	specialvar VAR_RESULT, TrainerShouldExplainMastersLeague
+	call_if_eq VAR_RESULT, TRUE, EventScript_ExplainMastersLeague
 	special ShowTrainerIntroSpeech
 	waitmessage
 	waitbuttonpress
@@ -121,6 +123,22 @@ EventScript_DoTrainerBattle::
 EventScript_EndTrainerBattle::
 	releaseall
 	end
+
+@ PokemonTBD: the first Kanto trainer met after the summit says why everybody is so strong now.
+EventScript_ExplainMastersLeague::
+	message Text_KantoHasBeenTraining
+	waitmessage
+	waitbuttonpress
+	setvar VAR_MASTERS_LEAGUE, 3
+	return
+
+Text_KantoHasBeenTraining::
+	.string "It's you! The CHAMPION!\p"
+	.string "You remember my POKéMON, don't\n"
+	.string "you? Take another look.\p"
+	.string "When the LEADERS got serious, the\n"
+	.string "rest of us did too. All of KANTO's\l"
+	.string "been training for this!$"
 
 EventScript_EndTrainerBattleContinueScript::
 	gotobeatenscript

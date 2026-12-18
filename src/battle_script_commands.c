@@ -10,6 +10,7 @@
 #include "pokemon_icon.h"
 #include "mail.h"
 #include "event_data.h"
+#include "masters_league.h"
 #include "wild_encounter.h"
 #include "strings.h"
 #include "pokemon_special_anim.h"
@@ -5369,6 +5370,8 @@ static void Cmd_getmoneyreward(void)
                 }
                 break;
             }
+            if (IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A)) // PokemonTBD: the prize follows the new level
+                lastMonLevel = GetMonData(&gEnemyParty[gTrainers[gTrainerBattleOpponent_A].partySize - 1], MON_DATA_LEVEL);
             for (; gTrainerMoneyTable[i].classId != 0xFF; i++)
             {
                 if (gTrainerMoneyTable[i].classId == gTrainers[gTrainerBattleOpponent_A].trainerClass)

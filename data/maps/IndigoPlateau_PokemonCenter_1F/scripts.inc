@@ -13,8 +13,16 @@ IndigoPlateau_PokemonCenter_1F_OnTransition::
 	setflag FLAG_HIDE_INDIGO_PLATEAU_GOLD
 	setflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	goto_if_set FLAG_LOCKOUT_ACTIVE, IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTransition
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, IndigoPlateau_PokemonCenter_1F_EventScript_MastersTransition
 	specialvar VAR_RESULT, IsNationalPokedexEnabled
 	call_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor
+	end
+
+@ The Masters League: until all eight Leaders are beaten the door leads only to the Johto League.
+@ LANCE is here to say how the player stands.
+IndigoPlateau_PokemonCenter_1F_EventScript_MastersTransition::
+	setdynamicwarp MAP_JOHTO_LEAGUE_WILLS_ROOM, 255, 6, 15
+	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
@@ -64,6 +72,7 @@ IndigoPlateau_PokemonCenter_1F_Movement_LanceToPlayer::
 IndigoPlateau_PokemonCenter_1F_EventScript_Lance::
 	lock
 	faceplayer
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceWhereMaxIs
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceOffer, MSGBOX_YESNO
@@ -75,6 +84,18 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 	warp MAP_MAHOGANY_TOWN, 11, 8
 	waitstate
 	releaseall
+	end
+
+@ Part 1 of the plan: only BROCK's team is ready. Part 2 lists all eight.
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
+	goto_if_defeated TRAINER_LEADER_BROCK_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersOne
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNone
+	release
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersOne::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersOne
+	release
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceWaits::
@@ -157,6 +178,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeagueTrigger::
 	waitmovement 0
 IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeague::
 	textcolor NPC_TEXT_COLOR_FEMALE
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed
 	message IndigoPlateau_PokemonCenter_1F_Text_WhichEliteFour
 	waitmessage
 	multichoice 18, 6, MULTICHOICE_JOHTO_KANTO, TRUE
@@ -164,6 +186,12 @@ IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeague::
 	goto_if_eq VAR_RESULT, 0, IndigoPlateau_PokemonCenter_1F_EventScript_ChoseJohto
 	setdynamicwarp MAP_POKEMON_LEAGUE_LORELEIS_ROOM, 255, 6, 12
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoAwaits
+	releaseall
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed::
+	setvar VAR_TEMP_1, 1
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoClosed
 	releaseall
 	end
 

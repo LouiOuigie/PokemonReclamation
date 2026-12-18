@@ -10,6 +10,8 @@ PalletTown_OnTransition::
 	@ PokemonTBD, the homecoming: OAK and LANCE have flown in with the player
 	setflag FLAG_HIDE_PALLET_TOWN_LANCE
 	call_if_eq VAR_RECLAMATION_SCENE, 5, PalletTown_EventScript_ShowHomecoming
+	setflag FLAG_TEMP_3
+	call_if_eq VAR_RECLAMATION_SCENE, 7, PalletTown_EventScript_TryShowGold
 	call_if_set FLAG_PALLET_LADY_NOT_BLOCKING_SIGN, PalletTown_EventScript_TryReadySignLady
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 0, PalletTown_EventScript_SetSignLadyPos
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1, PalletTown_EventScript_SetSignLadyDone
@@ -39,6 +41,7 @@ PalletTown_EventScript_MoveSignLadyToRouteEntrance::
 
 PalletTown_OnFrame::
 	map_script_2 VAR_RECLAMATION_SCENE, 5, PalletTown_EventScript_Homecoming
+	map_script_2 VAR_TEMP_3, 1, PalletTown_EventScript_GoldVisits
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_OAK, 2, PalletTown_EventScript_OakRatingScene
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_OAK, 4, PalletTown_EventScript_OakSummonsScene
 	.2byte 0
@@ -589,3 +592,78 @@ PalletTown_Text_OakRestNow::
     .string "But that is for another day.\n"
     .string "Go in. Your mother is waiting.\p"
     .string "Welcome home, {PLAYER}.$"
+
+@ ---- PokemonTBD, the Masters League (the project owner's, 2026-12-17): once MOM has welcomed the player,
+@ GOLD is outside their house (6,8) the next time they come out of it, or land there. He came to see
+@ PALLET TOWN, heard of the LEAGUE's announcement on the way, and runs ahead to the Plateau. ----
+PalletTown_EventScript_TryShowGold::
+	goto_if_ne VAR_MASTERS_LEAGUE, 0, EventScript_Return
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 6, EventScript_Return
+	goto_if_lt VAR_0x8005, 7, EventScript_Return
+	goto_if_gt VAR_0x8005, 8, EventScript_Return
+	clearflag FLAG_TEMP_3
+	setvar VAR_TEMP_3, 1
+	return
+
+PalletTown_EventScript_GoldVisits::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	setvar VAR_TEMP_3, 2
+	playse SE_PIN
+	applymovement LOCALID_PALLET_GOLD, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_PALLET_GOLD, PalletTown_Movement_GoldToPlayer
+	waitmovement 0
+	msgbox PalletTown_Text_GoldVisits
+	closemessage
+	applymovement LOCALID_PLAYER, PalletTown_Movement_WatchGoldLeave
+	applymovement LOCALID_PALLET_GOLD, PalletTown_Movement_GoldLeaves
+	waitmovement 0
+	removeobject LOCALID_PALLET_GOLD
+	setvar VAR_MASTERS_LEAGUE, 1
+	releaseall
+	end
+
+PalletTown_Movement_GoldToPlayer::
+	walk_left
+	walk_left
+	step_end
+
+PalletTown_Movement_GoldLeaves::
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+PalletTown_Movement_WatchGoldLeave::
+	delay_16
+	delay_16
+	walk_in_place_faster_right
+	step_end
+
+PalletTown_Text_GoldVisits::
+    .string "GOLD: {PLAYER}! I found you!\p"
+    .string "So this is PALLET TOWN. I wanted\n"
+    .string "to see where you come from.\p"
+    .string "It's just like NEW BARK TOWN.\n"
+    .string "Quiet, and you can smell the sea.\p"
+    .string "I was going to make you show me\n"
+    .string "around. But on the way here, nobody\l"
+    .string "talked of anything but the LEAGUE!\p"
+    .string "It's on every radio. They have an\n"
+    .string "announcement for the whole nation,\l"
+    .string "up at the INDIGO PLATEAU!\p"
+    .string "And they're all waiting for a\n"
+    .string "certain CHAMPION, {PLAYER}.\p"
+    .string "I'm going! I'll see you there!$"

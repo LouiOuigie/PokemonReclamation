@@ -2,6 +2,7 @@ PewterCity_Gym_MapScripts::
 	.byte 0
 
 PewterCity_Gym_EventScript_Brock::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PewterCity_Gym_EventScript_BrockMasters
 	famechecker FAMECHECKER_BROCK, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_BROCK, PewterCity_Gym_Text_BrockIntro, PewterCity_Gym_Text_BrockDefeat, PewterCity_Gym_EventScript_DefeatedBrock, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM39_FROM_BROCK, PewterCity_Gym_EventScript_GiveTM39
@@ -79,4 +80,39 @@ PewterCity_Gym_EventScript_GymStatue::
 PewterCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox PewterCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ PokemonTBD, the Masters League: BROCK's real team, as often as the player likes. The first win gives
+@ TM37 (SANDSTORM), what his TYRANITAR opens with.
+PewterCity_Gym_EventScript_BrockMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_BROCK_MASTERS, PewterCity_Gym_EventScript_BrockMastersAgain
+	msgbox PewterCity_Gym_Text_BrockMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_BROCK_MASTERS, PewterCity_Gym_Text_BrockMastersDefeat
+	msgbox PewterCity_Gym_Text_BrockMastersAfter
+	goto PewterCity_Gym_EventScript_GiveTM37
+
+PewterCity_Gym_EventScript_GiveTM37::
+	checkitemspace ITEM_TM37
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Gym_EventScript_NoRoomForTM39
+	giveitem_msg PewterCity_Gym_Text_ReceivedTM37FromBrock, ITEM_TM37
+	setflag FLAG_GOT_TM37_FROM_BROCK
+	msgbox PewterCity_Gym_Text_ExplainTM37
+	release
+	end
+
+PewterCity_Gym_EventScript_BrockMastersAgain::
+	goto_if_unset FLAG_GOT_TM37_FROM_BROCK, PewterCity_Gym_EventScript_GiveTM37
+	msgbox PewterCity_Gym_Text_BrockMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_BrockMastersNotNow
+	msgbox PewterCity_Gym_Text_BrockMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_BROCK_MASTERS, PewterCity_Gym_Text_BrockMastersDefeat
+	msgbox PewterCity_Gym_Text_BrockMastersAfterAgain
+	release
+	end
+
+PewterCity_Gym_EventScript_BrockMastersNotNow::
+	msgbox PewterCity_Gym_Text_BrockMastersNotNow
+	release
 	end
