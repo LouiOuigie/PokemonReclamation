@@ -1,0 +1,44 @@
+# The summit when the player FLIES to the INDIGO PLATEAU (MASTERS scenario): they land by the arches at (11,12),
+# not behind LANCE by the door, then step up into the crowd; no fade. Expect x 11 y 11 and VAR_TEMP_4 4.
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-fly.txt --no-save --sheet --video
+frames 300
+setvar VAR_MASTERS_LEAGUE 1
+setflag FLAG_CHEAT_REPEL
+walk down 2
+frames 60
+press START 4 30
+shot
+press DOWN
+press A 4 60
+frames 60
+press DOWN 4 30
+press DOWN 4 30
+press DOWN 4 30
+press DOWN 4 30
+press DOWN 4 30
+press A 4 40
+press DOWN 4 30
+shot
+press A 4 150
+shot
+press UP 4 20
+press UP 4 20
+press UP 4 20
+press UP 4 20
+press UP 4 20
+press UP 4 20
+press UP 4 20
+press UP 4 20
+press LEFT 4 20
+press LEFT 4 20
+frames 30
+shot
+clip
+press A 4 30
+frames 400
+shot
+frames 200
+clip end
+shot
+var VAR_TEMP_4
+state

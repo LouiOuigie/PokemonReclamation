@@ -174,6 +174,20 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 - The sages use FireRed's EXPERT class and portrait (no Sage in FireRed). Eusine's Tin Tower lines and the sages' lines on 1F are new text.
 - The Pokédex's area page does not show the beasts in Johto (it shows Kanto only).
 
+## The Masters League, part 1 (built 2026-12-17)
+
+The plan for all four parts is docs/masters-league-plan.md.
+
+- **GOLD's visit:** outside the player's house in PALLET TOWN once MOM has welcomed them (VAR_RECLAMATION_SCENE 7). VAR_MASTERS_LEAGUE 1.
+- **The summit** in front of the INDIGO PLATEAU, from the stairs, by FLY (landing by the arches, not behind LANCE) or out of the POKéMON CENTER. It also plays if GOLD's visit was missed. VAR_MASTERS_LEAGUE 2.
+- **Kanto's trainers** (`src/masters_league.c`): 262 trainers, 355 teams with their VS SEEKER ones, at levels 50 to 66 (`tools/tbd.py gen masters_trainers`), fully evolved, IV 10, the moves of their level, prize money to match. Teammates are at most 3 levels below the strongest. A trainer whose team was already at level 60 or above keeps it. All count as unbeaten again. The first one met explains (VAR_MASTERS_LEAGUE 3).
+- **BROCK:** the owner's team, IV 17, EV 85, two FULL RESTOREs, unlimited rematches, TM37 (SANDSTORM) on the first win.
+- **The League:** the door leads only to the JOHTO LEAGUE, and the attendant says why.
+
+Placeholders: LANCE in the POKéMON CENTER names only BROCK; the other seven Leaders have nothing new to say; GIOVANNI is not in VIRIDIAN GYM. Until part 3, KANTO's ELITE FOUR cannot be fought once the summit is over. MIGUEL in MT. MOON does not battle again if his fossil was taken (his battle is part of that scene). The scenes' words are the agent's.
+
+Checks: `tools/tests/check_masters.py`, `tools/scenarios/masters-summit.txt`, `masters-after-summit.txt`, `masters-fly.txt`; scenario MASTERS.
+
 ## The RAINBOW WING and HO-OH (built 2026-12-16)
 
 The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING, so the player goes back to Johto for HO-OH. The details marked * are the agent's choices, for the project owner to review.

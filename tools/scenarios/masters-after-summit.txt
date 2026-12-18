@@ -1,0 +1,58 @@
+# The Masters League after the summit, from the MASTERS scenario: the summit reached on foot from Route 23,
+# LANCE and the attendant in the Center, a trainer who spots the player and explains, a double battle.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-after-summit.txt --no-save --sheet
+# Expect VAR_MASTERS_LEAGUE 2 after the summit and 3 after the explanation; the door leads to Will's room.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+warp Route23 11 3
+frames 60
+walk up 4
+shot
+walk up 6
+frames 120
+mash B 64 20
+frames 60
+shot
+frames 60
+shot
+frames 60
+shot
+mash B 12 20
+shot
+mash B 250 20
+frames 200
+shot
+var VAR_MASTERS_LEAGUE
+warp IndigoPlateau_PokemonCenter_1F 4 8
+frames 60
+press UP
+press A 4 100
+shot
+mash B 20 20
+warp IndigoPlateau_PokemonCenter_1F 4 3
+frames 60
+walk up 1
+frames 150
+shot
+mash B 30 20
+walk up 1
+frames 200
+state
+shot
+warp Route3 10 5
+frames 60
+walk right 7
+frames 200
+shot
+mash A 8 60
+shot
+mash A 6 60
+wait battle-menu 3000
+shot
+win
+mash B 10 40
+var VAR_MASTERS_LEAGUE
+state

@@ -61,6 +61,14 @@ _Avoid_: Indigo League, Johto Elite Four (for the whole League)
 The battle against Executive Max after the player wins the Johto League, in Giovanni's office in the Rocket hideout under Mahogany, in which Max uses the Stolen Party at its real levels. Max refuses to return it even beaten; Giovanni orders him to, and that ends the Lockout (see ADR 0006 and ADR 0009).
 _Avoid_: Final Rocket battle, rematch, recovery
 
+**Masters League**:
+The challenge that opens after the Reclamation: Kanto's eight Leaders at full strength, then its Elite Four, Champion Gold and, on Mt. Silver, Blue. Whoever beats them all is the Pokémon Master.
+_Avoid_: Pokémon Masters, Kanto rematch, second League
+
+**Summit**:
+The gathering in front of the Indigo Plateau at which Lance announces the Masters League. Kanto's trainers are stronger from its end on.
+_Avoid_: Announcement, meeting
+
 **Sealed boxes**:
 The PC boxes that held Pokémon at the Theft. They are hidden from the PC during the Lockout and come back at the Reclamation.
 _Avoid_: Locked PC, lost boxes

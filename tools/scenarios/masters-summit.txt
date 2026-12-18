@@ -1,0 +1,41 @@
+# The Masters League opens, from the MASTERS scenario (inside the player's house, MOM's welcome over).
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-summit.txt --no-save --sheet --video
+# GOLD is outside the house and runs off (VAR_MASTERS_LEAGUE 1); the summit, coming up the Plateau's
+# stairs (2); LANCE and the attendant in the Center.
+frames 300
+setflag FLAG_CHEAT_REPEL
+clip
+walk down 1
+walk down 1
+frames 160
+shot
+mash B 70 20
+frames 60
+shot
+frames 160
+shot
+var VAR_MASTERS_LEAGUE
+warp IndigoPlateau_Exterior 11 18
+frames 60
+shot
+walk up 5
+frames 120
+shot
+mash B 60 20
+shot
+mash B 50 20
+shot
+mash B 50 20
+shot
+mash B 60 20
+shot
+mash B 60 20
+shot
+mash B 60 20
+shot
+mash B 60 20
+frames 300
+shot
+clip end
+var VAR_MASTERS_LEAGUE
