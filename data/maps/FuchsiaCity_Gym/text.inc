@@ -154,3 +154,47 @@ FuchsiaCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+FuchsiaCity_Gym_Text_KogaMastersIntro::
+    .string "KOGA: Fwahahaha! So you have found\n"
+    .string "your way through the walls again.\p"
+    .string "A ninja learns more from one defeat\n"
+    .string "than from a hundred victories.\p"
+    .string "I have had a long time to study\n"
+    .string "mine. Every poison you shook off, I\l"
+    .string "have brewed again, and stronger.\p"
+    .string "Despair, {PLAYER}, as you wither in\n"
+    .string "my shadow!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+FuchsiaCity_Gym_Text_KogaMastersDefeat::
+    .string "Humph! You have no weakness left for\n"
+    .string "me to poison!$"
+
+FuchsiaCity_Gym_Text_KogaMastersAfter::
+    .string "KOGA: Fwahaha! Well fought. There is\n"
+    .string "no shame in losing to one who does\l"
+    .string "not falter.\p"
+    .string "Here, take this!$"
+
+FuchsiaCity_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM36\n"
+    .string "from KOGA.$"
+
+FuchsiaCity_Gym_Text_ExplainMastersTM::
+    .string "KOGA: TM36 is SLUDGE BOMB. It\n"
+    .string "strikes hard, and the poison may\l"
+    .string "linger after it.$"
+
+FuchsiaCity_Gym_Text_KogaMastersAgain::
+    .string "KOGA: A ninja is never truly beaten.\n"
+    .string "Only delayed.\p"
+    .string "Will you face my shadow again?$"
+
+FuchsiaCity_Gym_Text_KogaMastersReady::
+    .string "KOGA: Fwahahaha! Then, on guard!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+FuchsiaCity_Gym_Text_KogaMastersAfterAgain::
+    .string "KOGA: Again you slip through my\n"
+    .string "fingers. Return when you dare!$"
+
+FuchsiaCity_Gym_Text_KogaMastersNotNow::
+    .string "KOGA: Patience is a weapon, too.$"

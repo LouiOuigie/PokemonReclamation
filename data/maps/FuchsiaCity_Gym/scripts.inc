@@ -2,6 +2,7 @@ FuchsiaCity_Gym_MapScripts::
 	.byte 0
 
 FuchsiaCity_Gym_EventScript_Koga::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, FuchsiaCity_Gym_EventScript_KogaMasters
 	famechecker FAMECHECKER_KOGA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_KOGA, FuchsiaCity_Gym_Text_KogaIntro, FuchsiaCity_Gym_Text_KogaDefeat, FuchsiaCity_Gym_EventScript_DefeatedKoga, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM06_FROM_KOGA, FuchsiaCity_Gym_EventScript_GiveTM06
@@ -87,4 +88,40 @@ FuchsiaCity_Gym_EventScript_GymStatue::
 FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox FuchsiaCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ PokemonTBD, the Masters League
+FuchsiaCity_Gym_EventScript_KogaMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_KOGA_MASTERS, FuchsiaCity_Gym_EventScript_KogaMastersAgain
+	msgbox FuchsiaCity_Gym_Text_KogaMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_KOGA_MASTERS, FuchsiaCity_Gym_Text_KogaMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_FUCHSIA
+	call MastersLeague_EventScript_LeaderFell
+	msgbox FuchsiaCity_Gym_Text_KogaMastersAfter
+	goto FuchsiaCity_Gym_EventScript_GiveMastersTM
+
+FuchsiaCity_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM36
+	goto_if_eq VAR_RESULT, FALSE, FuchsiaCity_Gym_EventScript_NoRoomForTM06
+	giveitem_msg FuchsiaCity_Gym_Text_ReceivedMastersTM, ITEM_TM36
+	setflag FLAG_GOT_TM36_FROM_KOGA
+	msgbox FuchsiaCity_Gym_Text_ExplainMastersTM
+	release
+	end
+
+FuchsiaCity_Gym_EventScript_KogaMastersAgain::
+	goto_if_unset FLAG_GOT_TM36_FROM_KOGA, FuchsiaCity_Gym_EventScript_GiveMastersTM
+	msgbox FuchsiaCity_Gym_Text_KogaMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaMastersNotNow
+	msgbox FuchsiaCity_Gym_Text_KogaMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_KOGA_MASTERS, FuchsiaCity_Gym_Text_KogaMastersDefeat
+	msgbox FuchsiaCity_Gym_Text_KogaMastersAfterAgain
+	release
+	end
+
+FuchsiaCity_Gym_EventScript_KogaMastersNotNow::
+	msgbox FuchsiaCity_Gym_Text_KogaMastersNotNow
+	release
 	end

@@ -17267,3 +17267,229 @@ static const struct TrainerMonItemCustomMoves sParty_GoldMastersCyndaquil[] = {
         .moves = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_SWIFT, MOVE_QUICK_ATTACK},
     },
 };
+
+// The Masters League: ERIKA: the project owner's team, IV 23.
+static const struct TrainerMonItemCustomMoves sParty_LeaderErikaMasters[] = {
+    {
+        .iv = 190,
+        .lvl = 68,
+        .species = SPECIES_VILEPLUME,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_PETAL_DANCE, MOVE_MEGA_DRAIN, MOVE_ACID, MOVE_SLEEP_POWDER},
+    },
+    {
+        .iv = 190,
+        .lvl = 69,
+        .species = SPECIES_TROPIUS,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_AERIAL_ACE, MOVE_BODY_SLAM, MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM},
+    },
+    {
+        .iv = 190,
+        .lvl = 70,
+        .species = SPECIES_BRELOOM,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_BRICK_BREAK, MOVE_MEGA_DRAIN, MOVE_LEECH_SEED, MOVE_BULK_UP},
+    },
+    {
+        .iv = 190,
+        .lvl = 71,
+        .species = SPECIES_LUDICOLO,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_ICE_BEAM, MOVE_FURY_SWIPES, MOVE_GIGA_DRAIN, MOVE_SURF},
+    },
+    {
+        .iv = 190,
+        .lvl = 72,
+        .species = SPECIES_MEGANIUM,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_BODY_SLAM, MOVE_TOXIC, MOVE_RAZOR_LEAF, MOVE_LIGHT_SCREEN},
+    },
+    {
+        .iv = 190,
+        .lvl = 73,
+        .species = SPECIES_CELEBI,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_BATON_PASS, MOVE_GIGA_DRAIN},
+    },
+};
+
+// The Masters League: KOGA: the project owner's team, IV 25.
+static const struct TrainerMonItemCustomMoves sParty_LeaderKogaMasters[] = {
+    {
+        .iv = 206,
+        .lvl = 69,
+        .species = SPECIES_MUK,
+        .heldItem = ITEM_FOCUS_BAND,
+        .moves = {MOVE_TOXIC, MOVE_EXPLOSION, MOVE_MINIMIZE, MOVE_SLUDGE_BOMB},
+    },
+    {
+        .iv = 206,
+        .lvl = 70,
+        .species = SPECIES_TENTACRUEL,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_ICE_BEAM, MOVE_SUPERSONIC, MOVE_SURF, MOVE_SLUDGE_BOMB},
+    },
+    {
+        .iv = 206,
+        .lvl = 71,
+        .species = SPECIES_NIDOKING,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_THUNDERBOLT, MOVE_SLUDGE_BOMB, MOVE_TOXIC},
+    },
+    {
+        .iv = 206,
+        .lvl = 72,
+        .species = SPECIES_VENOMOTH,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_TOXIC, MOVE_PSYCHIC, MOVE_LEECH_LIFE, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 206,
+        .lvl = 73,
+        .species = SPECIES_GENGAR,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SLUDGE_BOMB, MOVE_CONFUSE_RAY, MOVE_SHADOW_BALL, MOVE_CURSE},
+    },
+    {
+        .iv = 206,
+        .lvl = 74,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_POISON_BARB,
+        .moves = {MOVE_POISON_FANG, MOVE_AIR_CUTTER, MOVE_CONFUSE_RAY, MOVE_BITE},
+    },
+};
+
+// The Masters League: BRENDAN, in CELADON GYM: the project owner's team, IV 31, with SLAKING for the DEOXYS he keeps for MT. SILVER.
+static const struct TrainerMonItemCustomMoves sParty_BrendanMastersBulbasaur[] = {
+    {
+        .iv = 255,
+        .lvl = 69,
+        .species = SPECIES_MANECTRIC,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_IRON_TAIL, MOVE_CRUNCH, MOVE_THUNDER_WAVE},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_ABSOL,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_SLASH, MOVE_SHADOW_BALL, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_GARDEVOIR,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_HYPNOSIS},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_SCEPTILE,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_LEAF_BLADE, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_LEECH_SEED},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SLAKING,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_BrendanMastersSquirtle[] = {
+    {
+        .iv = 255,
+        .lvl = 69,
+        .species = SPECIES_MANECTRIC,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_IRON_TAIL, MOVE_CRUNCH, MOVE_THUNDER_WAVE},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_ABSOL,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_SLASH, MOVE_SHADOW_BALL, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_GARDEVOIR,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_HYPNOSIS},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_SWAMPERT,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_EARTHQUAKE, MOVE_SURF, MOVE_ICE_BEAM, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SLAKING,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_BrendanMastersCharmander[] = {
+    {
+        .iv = 255,
+        .lvl = 69,
+        .species = SPECIES_MANECTRIC,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_IRON_TAIL, MOVE_CRUNCH, MOVE_THUNDER_WAVE},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_ABSOL,
+        .heldItem = ITEM_SCOPE_LENS,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_SLASH, MOVE_SHADOW_BALL, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_GARDEVOIR,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_THUNDERBOLT, MOVE_HYPNOSIS},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_CROBAT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_CONFUSE_RAY},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_BLAZIKEN,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_BLAZE_KICK, MOVE_SKY_UPPERCUT, MOVE_BULK_UP, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SLAKING,
+        .heldItem = ITEM_SILK_SCARF,
+        .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
+    },
+};

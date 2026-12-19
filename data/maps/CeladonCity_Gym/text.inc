@@ -150,3 +150,80 @@ CeladonCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+CeladonCity_Gym_Text_ErikaMastersIntro::
+    .string "ERIKA: Oh! {PLAYER}. Forgive me, I\n"
+    .string "was listening to the flowers.\p"
+    .string "They say that you have come far\n"
+    .string "since we last battled here.\p"
+    .string "So have I. I went to a forest, very\n"
+    .string "far away, and waited. And at last\l"
+    .string "something there answered.\p"
+    .string "I shall not doze off this time.\n"
+    .string "Please, let us begin!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+CeladonCity_Gym_Text_ErikaMastersDefeat::
+    .string "Oh! Even a whole season could not\n"
+    .string "hold you…$"
+
+CeladonCity_Gym_Text_ErikaMastersAfter::
+    .string "ERIKA: That was splendid. CELEBI\n"
+    .string "enjoyed it, too. I can tell.\p"
+    .string "Please, accept this with my\n"
+    .string "compliments.$"
+
+CeladonCity_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM19\n"
+    .string "from ERIKA.$"
+
+CeladonCity_Gym_Text_ExplainMastersTM::
+    .string "ERIKA: It is GIGA DRAIN once more.\n"
+    .string "A garden is never finished with\l"
+    .string "just one seed.$"
+
+CeladonCity_Gym_Text_ErikaMastersAgain::
+    .string "ERIKA: The garden has bloomed again.\p"
+    .string "Would you care for another battle?$"
+
+CeladonCity_Gym_Text_ErikaMastersReady::
+    .string "ERIKA: How delightful. Let us\n"
+    .string "begin!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+CeladonCity_Gym_Text_ErikaMastersAfterAgain::
+    .string "ERIKA: You are as fresh as the\n"
+    .string "morning, {PLAYER}. Do visit again.$"
+
+CeladonCity_Gym_Text_ErikaMastersNotNow::
+    .string "ERIKA: Then stay a while, and enjoy\n"
+    .string "the flowers.$"
+
+CeladonCity_Gym_Text_BrendanWait::
+    .string "Hey! {PLAYER}! Wait up!$"
+
+CeladonCity_Gym_Text_BrendanIntro::
+    .string "BRENDAN: I thought it was you going\n"
+    .string "in here!\p"
+    .string "I've beaten three of KANTO's GYMS\n"
+    .string "so far. This was going to be my\l"
+    .string "fourth.\p"
+    .string "But you know what? At the summit,\n"
+    .string "everyone was talking about you.\p"
+    .string "And I never got the chance to see\n"
+    .string "what you're all about!\p"
+    .string "ERIKA can wait a minute. Show me,\n"
+    .string "{PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_BOY}$"
+
+CeladonCity_Gym_Text_BrendanDefeat::
+    .string "So that's what you're all about!$"
+
+CeladonCity_Gym_Text_BrendanAfter::
+    .string "BRENDAN: Wow. I've battled all over\n"
+    .string "HOENN, and I've never met anyone\l"
+    .string "like you.\p"
+    .string "Here, I'll patch up your team.\n"
+    .string "ERIKA should see you at your best.$"
+
+CeladonCity_Gym_Text_BrendanLeaves::
+    .string "BRENDAN: I'd better rest mine, too.\n"
+    .string "I'll come back for my fourth GYM.\p"
+    .string "But you haven't seen everything I've\n"
+    .string "got. Next time, {PLAYER}!$"

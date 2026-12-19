@@ -1,7 +1,28 @@
 CeladonCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeladonCity_Gym_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, CeladonCity_Gym_OnFrame
 	.byte 0
 
+@ PokemonTBD, the Masters League: BRENDAN follows the player in, every time they enter until he is beaten.
+CeladonCity_Gym_OnTransition::
+	setflag FLAG_TEMP_2
+	goto_if_lt VAR_MASTERS_LEAGUE, 2, CeladonCity_Gym_EventScript_End
+	goto_if_defeated TRAINER_BRENDAN_MASTERS_BULBASAUR, CeladonCity_Gym_EventScript_End
+	goto_if_defeated TRAINER_BRENDAN_MASTERS_SQUIRTLE, CeladonCity_Gym_EventScript_End
+	goto_if_defeated TRAINER_BRENDAN_MASTERS_CHARMANDER, CeladonCity_Gym_EventScript_End
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 6, CeladonCity_Gym_EventScript_End
+	goto_if_ne VAR_0x8005, 18, CeladonCity_Gym_EventScript_End
+	setvar VAR_TEMP_2, 1
+CeladonCity_Gym_EventScript_End::
+	end
+
+CeladonCity_Gym_OnFrame::
+	map_script_2 VAR_TEMP_2, 1, CeladonCity_Gym_EventScript_BrendanFollows
+	.2byte 0
+
 CeladonCity_Gym_EventScript_Erika::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, CeladonCity_Gym_EventScript_ErikaMasters
 	famechecker FAMECHECKER_ERIKA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_ERIKA, CeladonCity_Gym_Text_ErikaIntro, CeladonCity_Gym_Text_ErikaDefeat, CeladonCity_Gym_EventScript_DefeatedErika, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM19_FROM_ERIKA, CeladonCity_Gym_EventScript_GiveTM19
@@ -82,3 +103,87 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox CeladonCity_Gym_Text_GymStatuePlayerWon
 	releaseall
 	end
+
+@ PokemonTBD, the Masters League
+CeladonCity_Gym_EventScript_ErikaMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_ERIKA_MASTERS, CeladonCity_Gym_EventScript_ErikaMastersAgain
+	msgbox CeladonCity_Gym_Text_ErikaMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_ERIKA_MASTERS, CeladonCity_Gym_Text_ErikaMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_CELADON
+	call MastersLeague_EventScript_LeaderFell
+	msgbox CeladonCity_Gym_Text_ErikaMastersAfter
+	goto CeladonCity_Gym_EventScript_GiveMastersTM
+
+CeladonCity_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM19
+	goto_if_eq VAR_RESULT, FALSE, CeladonCity_Gym_EventScript_NoRoomForTM19
+	giveitem_msg CeladonCity_Gym_Text_ReceivedMastersTM, ITEM_TM19
+	setflag FLAG_GOT_MASTERS_TM19_FROM_ERIKA
+	msgbox CeladonCity_Gym_Text_ExplainMastersTM
+	release
+	end
+
+CeladonCity_Gym_EventScript_ErikaMastersAgain::
+	goto_if_unset FLAG_GOT_MASTERS_TM19_FROM_ERIKA, CeladonCity_Gym_EventScript_GiveMastersTM
+	msgbox CeladonCity_Gym_Text_ErikaMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_EventScript_ErikaMastersNotNow
+	msgbox CeladonCity_Gym_Text_ErikaMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_ERIKA_MASTERS, CeladonCity_Gym_Text_ErikaMastersDefeat
+	msgbox CeladonCity_Gym_Text_ErikaMastersAfterAgain
+	release
+	end
+
+CeladonCity_Gym_EventScript_ErikaMastersNotNow::
+	msgbox CeladonCity_Gym_Text_ErikaMastersNotNow
+	release
+	end
+
+CeladonCity_Gym_EventScript_BrendanFollows::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	setvar VAR_TEMP_2, 2
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp2
+	waitmovement 0
+	playse SE_EXIT
+	clearflag FLAG_TEMP_2
+	addobject LOCALID_CELADON_GYM_BRENDAN
+	delay 30
+	msgbox CeladonCity_Gym_Text_BrendanWait
+	closemessage
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	applymovement LOCALID_CELADON_GYM_BRENDAN, Common_Movement_WalkUp
+	waitmovement 0
+	msgbox CeladonCity_Gym_Text_BrendanIntro
+	call_if_eq VAR_STARTER_MON, 0, CeladonCity_Gym_EventScript_BrendanBulbasaur
+	call_if_eq VAR_STARTER_MON, 1, CeladonCity_Gym_EventScript_BrendanSquirtle
+	call_if_eq VAR_STARTER_MON, 2, CeladonCity_Gym_EventScript_BrendanCharmander
+	msgbox CeladonCity_Gym_Text_BrendanAfter
+	closemessage
+	call EventScript_OutOfCenterPartyHeal
+	msgbox CeladonCity_Gym_Text_BrendanLeaves
+	closemessage
+	applymovement LOCALID_CELADON_GYM_BRENDAN, CeladonCity_Gym_Movement_BrendanLeaves
+	waitmovement 0
+	playse SE_EXIT
+	removeobject LOCALID_CELADON_GYM_BRENDAN
+	releaseall
+	end
+
+CeladonCity_Gym_EventScript_BrendanBulbasaur::
+	trainerbattle_no_intro TRAINER_BRENDAN_MASTERS_BULBASAUR, CeladonCity_Gym_Text_BrendanDefeat
+	return
+
+CeladonCity_Gym_EventScript_BrendanSquirtle::
+	trainerbattle_no_intro TRAINER_BRENDAN_MASTERS_SQUIRTLE, CeladonCity_Gym_Text_BrendanDefeat
+	return
+
+CeladonCity_Gym_EventScript_BrendanCharmander::
+	trainerbattle_no_intro TRAINER_BRENDAN_MASTERS_CHARMANDER, CeladonCity_Gym_Text_BrendanDefeat
+	return
+
+CeladonCity_Gym_Movement_BrendanLeaves::
+	walk_down
+	step_end

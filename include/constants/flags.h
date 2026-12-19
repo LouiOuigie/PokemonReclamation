@@ -557,8 +557,8 @@
 #define FLAG_GOT_TM37_FROM_BROCK 0x216 // PokemonTBD: his Masters League prize
 #define FLAG_GOT_TM13_FROM_MISTY 0x217 // PokemonTBD: her Masters League prize
 #define FLAG_GOT_TM24_FROM_SURGE 0x218 // PokemonTBD: his Masters League prize
-#define FLAG_0x219               0x219
-#define FLAG_0x21A               0x21A
+#define FLAG_GOT_MASTERS_TM19_FROM_ERIKA 0x219 // PokemonTBD: her Masters League prize, a second GIGA DRAIN
+#define FLAG_GOT_TM36_FROM_KOGA  0x21A // PokemonTBD: his Masters League prize
 #define FLAG_0x21B               0x21B
 #define FLAG_0x21C               0x21C
 #define FLAG_0x21D               0x21D

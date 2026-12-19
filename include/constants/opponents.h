@@ -1162,7 +1162,13 @@
 #define TRAINER_GOLD_MASTERS_TOTODILE                    1103
 #define TRAINER_GOLD_MASTERS_CHIKORITA                   1104
 #define TRAINER_GOLD_MASTERS_CYNDAQUIL                   1105
-#define NUM_TRAINERS                             1106
+#define TRAINER_LEADER_ERIKA_MASTERS                     1106
+#define TRAINER_LEADER_KOGA_MASTERS                      1107
+// his battle in CELADON GYM, by the player's KANTO starter
+#define TRAINER_BRENDAN_MASTERS_BULBASAUR                1108
+#define TRAINER_BRENDAN_MASTERS_SQUIRTLE                 1109
+#define TRAINER_BRENDAN_MASTERS_CHARMANDER               1110
+#define NUM_TRAINERS                             1111
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here
