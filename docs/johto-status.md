@@ -182,11 +182,12 @@ The plan for all four parts is docs/masters-league-plan.md.
 - **The summit** in front of the INDIGO PLATEAU, from the stairs, by FLY (landing by the arches, not behind LANCE) or out of the POKéMON CENTER. It also plays if GOLD's visit was missed. VAR_MASTERS_LEAGUE 2.
 - **Kanto's trainers** (`src/masters_league.c`): 262 trainers, 355 teams with their VS SEEKER ones, at levels 50 to 66 (`tools/tbd.py gen masters_trainers`), fully evolved, IV 10, the moves of their level, prize money to match. Teammates are at most 3 levels below the strongest. A trainer whose team was already at level 60 or above keeps it. All count as unbeaten again. The first one met explains (VAR_MASTERS_LEAGUE 3).
 - **BROCK:** the owner's team, IV 17, EV 85, two FULL RESTOREs, unlimited rematches, TM37 (SANDSTORM) on the first win.
+- **ROXANNE** (2026-12-18), the first of Hoenn's Leaders in Kanto's gyms: in BROCK's gym after the summit, nearest him, and BROCK waits until she is beaten. Rematches without limit. Her walking sprite is pokeemerald's, on the white palette, with walking frames made by `tools/gen/walk_frames.py` (Emerald's Leaders never walk). Check: `tools/tests/check_sprite_rules.py` (a sprite sheet without its conversion rule cut her head off).
 - **The League:** the door leads only to the JOHTO LEAGUE, and the attendant says why.
 
 Placeholders: LANCE in the POKéMON CENTER names only BROCK; the other seven Leaders have nothing new to say; GIOVANNI is not in VIRIDIAN GYM. Until part 3, KANTO's ELITE FOUR cannot be fought once the summit is over. MIGUEL in MT. MOON does not battle again if his fossil was taken (his battle is part of that scene). The scenes' words are the agent's.
 
-Checks: `tools/tests/check_masters.py`, `tools/scenarios/masters-summit.txt`, `masters-after-summit.txt`, `masters-fly.txt`; scenario MASTERS.
+Checks: `tools/tests/check_masters.py`, `tools/scenarios/masters-summit.txt`, `masters-after-summit.txt`, `masters-fly.txt`, `masters-roxanne.txt`; scenario MASTERS.
 
 ## The RAINBOW WING and HO-OH (built 2026-12-16)
 

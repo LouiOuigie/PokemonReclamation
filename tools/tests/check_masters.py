@@ -4,10 +4,10 @@ Run (the MASTERS scenario): tools/tbd.py build-playtest masters, then
   tools/tbd.py py tools/tests/check_masters.py
 Before the summit a Kanto trainer has his old team. After it: beaten trainers want another battle, the first
 one explains, every team is grown up at the table's level; the Sevii Islands' and Team Rocket's do not change.
-BROCK has the project owner's team with IV 17 and EV 85, gives TM37 once, and battles again when asked.
+ROXANNE stands before BROCK (who waits for her to be beaten). BROCK has the project owner's team with IV 17 and EV 85, gives TM37 once, and battles again when asked.
 """
 import re, sys
-from tbd import GAME, defines, emu_run_line, open_target, read
+from tbd import GAME, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/items.h', 'include/constants/species.h',
                 'include/constants/moves.h', 'include/constants/opponents.h', 'include/constants/vars.h')
@@ -28,7 +28,8 @@ def check(what: str, ok: bool, seen: object = '') -> None:
 
 
 def beaten(trainer: str) -> bool:
-    return bool(emu.flag(0x500 + CONST['TRAINER_' + trainer]))
+    addr, bit = flag_address(emu, CONST, 'TRAINER_' + trainer)
+    return bool(emu.r8(addr) >> bit & 1)
 
 
 def foes(n: int) -> list[tuple[str, int]]:
@@ -55,6 +56,13 @@ with emu:
     check('he explained first', emu.var(CONST['VAR_MASTERS_LEAGUE']) == 3)
     run('win', 'mash B 10 40')
     check('LIAM is beaten again', beaten('CAMPER_LIAM'))
+    run('warp PewterCity_Gym 5 5', 'frames 60', 'press RIGHT', 'press A 4 60', 'mash B 12 40')
+    check('BROCK sends the player to ROXANNE first', emu.in_overworld() and not beaten('LEADER_BROCK_MASTERS'))
+    run('warp PewterCity_Gym 5 6', 'frames 60', 'walk right 1', 'frames 200', 'mash A 14 60', 'wait battle-menu 3000')
+    team = foes(6)
+    check("ROXANNE spots the player and has her team", team == [('RELICANTH', 58), ('RHYDON', 59), ('ARMALDO', 60), ('KABUTOPS', 61), ('AGGRON', 62), ('NOSEPASS', 63)], team)
+    run('shot', 'win 60000 move 2', 'mash B 30 40')  # EARTHQUAKE: FLAMETHROWER's PP is for BROCK
+    check('ROXANNE is beaten', beaten('LEADER_ROXANNE_MASTERS'))
     talk('PewterCity_Gym 6 6', 'UP', 14)
     team = foes(6)
     check("BROCK's team", team == [('TYRANITAR', 69), ('GOLEM', 65), ('CRADILY', 66), ('AERODACTYL', 67), ('OMASTAR', 68), ('REGIROCK', 70)], team)

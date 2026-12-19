@@ -276,6 +276,33 @@ SILVER keeps the Pokémon, moves and items of his Johto League rematch, raised t
 
 BRENDAN and MAY use the Ruby and Sapphire art already in FireRed.
 
+## Hoenn's Leaders in Kanto's gyms
+
+The HOENN LEAGUE, which sent BRENDAN and MAY, also lends its Leaders to the Kanto gyms of their own type (the owner's idea, 2026-12-18). They are there only after the summit. Each takes the place of the trainer standing nearest the Leader; BROCK's gym has only one trainer, so ROXANNE stands as a second one. They must be beaten before the Leader, can be fought again without limit, and have the IVs of their Kanto Leader, no EVs and two FULL RESTOREs. Their strongest Pokémon is two levels below the Kanto Leader's weakest. Teams: their last rematch team in Emerald, grown to these levels (drafted by the agent when built, for the owner's review).
+
+| Gym | Hoenn Leader | Type | Strongest |
+|---|---|---|---|
+| BROCK, PEWTER | ROXANNE | Rock | 63 |
+| MISTY, CERULEAN | WALLACE (the Leader of Ruby and Sapphire) | Water | 64 |
+| LT. SURGE, VERMILION | WATTSON | Electric | 65 |
+| SABRINA, SAFFRON | TATE & LIZA, a double battle | Psychic | 68 |
+| BLAINE, CINNABAR | FLANNERY | Fire | 69 |
+
+ERIKA, KOGA and GIOVANNI have none: Hoenn has no Grass, Poison or Ground gym. Hoenn's Elite Four are left out here (some may stand among MT. SILVER's strong trainers).
+
+Art: the battle pictures are already in FireRed. The walking sprites come from pokeemerald, each recoloured to the nearest of FireRed's four shared palettes (ROXANNE white, WATTSON blue, the others pink), so they never need a palette of their own; in `graphics/object_events/pics/people/`, not used yet. Emerald's Leaders stand and turn but never walk (three frames, WALLACE apart); they get walking frames from `tools/gen/walk_frames.py`, since trainers walk up to the player.
+
+ROXANNE is built (2026-12-18), the other four come with their Leaders in part 2. Her team, the agent's draft: her last Emerald rematch team with RELICANTH, RHYDON and ARMALDO for the AERODACTYL, GOLEM and OMASTAR that BROCK has, and AGGRON for STEELIX (the owner's, after playing it).
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Relicanth | 58 | Hard Stone | AncientPower, Surf, Earthquake, Yawn |
+| Rhydon | 59 | Soft Sand | Rock Slide, Earthquake, Megahorn, Protect |
+| Armaldo | 60 | Hard Stone | Rock Blast, Slash, Earthquake, Protect |
+| Kabutops | 61 | Sitrus Berry | Swords Dance, Ice Beam, Surf, Rock Slide |
+| Aggron | 62 | Metal Coat | Iron Tail, Earthquake, Rock Slide, Dragon Claw |
+| Nosepass | 63 | Sitrus Berry | Double Team, Explosion, Protect, Rock Slide |
+
 ## Scenes along the way
 
 Between the summit and their battles, some of the Masters League's trainers can be met where their new ace lives, looking for it or training. Each stands there with a few words until the player has beaten them. Built with the Leader or Elite Four member's own part.
