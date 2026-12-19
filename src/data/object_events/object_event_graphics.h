@@ -182,6 +182,7 @@ const u16 gObjectEventPic_Electrode[] = INCBIN_U16("graphics/object_events/pics/
 const u16 gObjectEventPic_Pryce[] = INCBIN_U16("graphics/object_events/pics/people/pryce.4bpp"); // tools/tbd.py gen pryce_sprite
 const u16 gObjectEventPic_ExecutiveMax[] = INCBIN_U16("graphics/object_events/pics/people/executive_max.4bpp"); // tools/tbd.py gen max_sprite
 const u16 gObjectEventPic_Louie[] = INCBIN_U16("graphics/object_events/pics/people/louie.4bpp");
+const u16 gObjectEventPic_Roxanne[] = INCBIN_U16("graphics/object_events/pics/people/roxanne.4bpp"); // pokeemerald's, on the white palette, walking frames added (tools/gen/walk_frames.py)
 const u16 gObjectEventPic_Dori[] = INCBIN_U16("graphics/object_events/pics/people/dori.4bpp");
 const u16 gObjectEventPic_Andrew[] = INCBIN_U16("graphics/object_events/pics/people/andy.4bpp");
 const u16 gObjectEventPic_Clair[] = INCBIN_U16("graphics/object_events/pics/people/clair.4bpp"); // tools/tbd.py gen clair_sprite

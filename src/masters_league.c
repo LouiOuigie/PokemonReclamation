@@ -17,6 +17,23 @@ extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 #define KANTO_LEVEL_SPREAD   3                       // the weakest of a team is at most this far below its strongest
 #define MASTERS_EV           (MAX_TOTAL_EVS / NUM_STATS) // the same in every stat
 
+// The Leaders and everyone after them; Hoenn's Leaders in Kanto's gyms have none.
+static const u16 sFullEvTrainers[] = {
+    TRAINER_LEADER_BROCK_MASTERS,
+};
+
+static bool8 HasFullEvs(u16 trainerId)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sFullEvTrainers); i++)
+    {
+        if (sFullEvTrainers[i] == trainerId)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 bool8 IsPoweredUpKantoTrainer(u16 trainerId)
 {
     return VarGet(VAR_MASTERS_LEAGUE) >= 2 && trainerId < MAX_TRAINERS_COUNT && sKantoTrainerLevels[trainerId] != 0;
@@ -43,7 +60,7 @@ void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count
     u32 i, j, personality;
     u8 ev = MASTERS_EV, top = 0, behind;
 
-    if (trainerId >= FIRST_MASTERS_TRAINER && trainerId <= LAST_MASTERS_TRAINER)
+    if (HasFullEvs(trainerId))
     {
         for (i = 0; i < count; i++)
         {

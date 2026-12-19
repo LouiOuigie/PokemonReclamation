@@ -1151,11 +1151,10 @@
 #define TRAINER_BLACK_BELT_BENKEI                        1094
 #define TRAINER_SUPER_NERD_MARKUS                        1095
 #define TRAINER_KARATE_KING_KIYO                         1096
-// The Masters League (src/masters_league.c): everyone from the first to the last has full EVs.
+// The Masters League (src/masters_league.c, which says who has EVs)
 #define TRAINER_LEADER_BROCK_MASTERS                     1097
-#define FIRST_MASTERS_TRAINER                    TRAINER_LEADER_BROCK_MASTERS
-#define LAST_MASTERS_TRAINER                     TRAINER_LEADER_BROCK_MASTERS
-#define NUM_TRAINERS                             1098
+#define TRAINER_LEADER_ROXANNE_MASTERS                   1098
+#define NUM_TRAINERS                             1099
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

@@ -1,5 +1,15 @@
 PewterCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PewterCity_Gym_OnTransition
 	.byte 0
+
+@ PokemonTBD: ROXANNE is here only for the Masters League.
+PewterCity_Gym_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, PewterCity_Gym_EventScript_HideRoxanne
+	end
+
+PewterCity_Gym_EventScript_HideRoxanne::
+	setflag FLAG_TEMP_1
+	return
 
 PewterCity_Gym_EventScript_Brock::
 	goto_if_ge VAR_MASTERS_LEAGUE, 2, PewterCity_Gym_EventScript_BrockMasters
@@ -88,6 +98,7 @@ PewterCity_Gym_EventScript_BrockMasters::
 	lock
 	faceplayer
 	goto_if_defeated TRAINER_LEADER_BROCK_MASTERS, PewterCity_Gym_EventScript_BrockMastersAgain
+	goto_if_not_defeated TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_EventScript_BrockRoxanneFirst
 	msgbox PewterCity_Gym_Text_BrockMastersIntro
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_MASTERS, PewterCity_Gym_Text_BrockMastersDefeat
 	msgbox PewterCity_Gym_Text_BrockMastersAfter
@@ -114,5 +125,26 @@ PewterCity_Gym_EventScript_BrockMastersAgain::
 
 PewterCity_Gym_EventScript_BrockMastersNotNow::
 	msgbox PewterCity_Gym_Text_BrockMastersNotNow
+	release
+	end
+
+PewterCity_Gym_EventScript_BrockRoxanneFirst::
+	msgbox PewterCity_Gym_Text_BrockRoxanneFirst
+	release
+	end
+
+@ ROXANNE, the HOENN LEAGUE's Leader of RUSTBORO, stands before BROCK. Beaten, she battles again when asked.
+PewterCity_Gym_EventScript_Roxanne::
+	trainerbattle_single TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_Text_RoxanneIntro, PewterCity_Gym_Text_RoxanneDefeat
+	msgbox PewterCity_Gym_Text_RoxanneAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_RoxanneNotNow
+	msgbox PewterCity_Gym_Text_RoxanneReady
+	trainerbattle_no_intro TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_Text_RoxanneDefeat
+	msgbox PewterCity_Gym_Text_RoxannePostBattle
+	release
+	end
+
+PewterCity_Gym_EventScript_RoxanneNotNow::
+	msgbox PewterCity_Gym_Text_RoxannePostBattle
 	release
 	end

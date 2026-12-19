@@ -181,7 +181,10 @@
 
 #define OBJ_EVENT_GFX_LOUIE 174
 
-#define NUM_OBJ_EVENT_GFX     175
+// PokemonTBD, the Masters League: Hoenn's Leaders, from pokeemerald, recoloured to the shared palettes
+#define OBJ_EVENT_GFX_ROXANNE 175
+
+#define NUM_OBJ_EVENT_GFX     176
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

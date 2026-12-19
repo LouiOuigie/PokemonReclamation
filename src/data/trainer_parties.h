@@ -16899,3 +16899,50 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderBrockMasters[] = {
         .moves = {MOVE_ROCK_SLIDE, MOVE_CURSE, MOVE_EARTHQUAKE, MOVE_ANCIENT_POWER},
     },
 };
+
+// The Masters League: ROXANNE, from Hoenn. Her last Emerald rematch team, with RELICANTH, RHYDON and ARMALDO for the
+// AERODACTYL, GOLEM and OMASTAR that BROCK has, and AGGRON for STEELIX (the owner's). BROCK's IV 17, no EVs.
+static const struct TrainerMonItemCustomMoves sParty_LeaderRoxanneMasters[] = {
+    {
+        .iv = 140,
+        .lvl = 58,
+        .species = SPECIES_RELICANTH,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ANCIENT_POWER, MOVE_SURF, MOVE_EARTHQUAKE, MOVE_YAWN},
+    },
+    {
+        .iv = 140,
+        .lvl = 59,
+        .species = SPECIES_RHYDON,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_MEGAHORN, MOVE_PROTECT},
+    },
+    {
+        .iv = 140,
+        .lvl = 60,
+        .species = SPECIES_ARMALDO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_BLAST, MOVE_SLASH, MOVE_EARTHQUAKE, MOVE_PROTECT},
+    },
+    {
+        .iv = 140,
+        .lvl = 61,
+        .species = SPECIES_KABUTOPS,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SWORDS_DANCE, MOVE_ICE_BEAM, MOVE_SURF, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 140,
+        .lvl = 62,
+        .species = SPECIES_AGGRON,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_IRON_TAIL, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_DRAGON_CLAW},
+    },
+    {
+        .iv = 140,
+        .lvl = 63,
+        .species = SPECIES_NOSEPASS,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_DOUBLE_TEAM, MOVE_EXPLOSION, MOVE_PROTECT, MOVE_ROCK_SLIDE},
+    },
+};

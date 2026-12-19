@@ -167,3 +167,35 @@ PewterCity_Gym_Text_BrockMastersAfterAgain::
 
 PewterCity_Gym_Text_BrockMastersNotNow::
     .string "BROCK: A rock can wait.$"
+
+PewterCity_Gym_Text_BrockRoxanneFirst::
+    .string "BROCK: Not so fast, {PLAYER}.\p"
+    .string "ROXANNE came all the way from\n"
+    .string "HOENN. Show her what you can do\l"
+    .string "first. Then come and see me.$"
+
+PewterCity_Gym_Text_RoxanneIntro::
+    .string "I'm ROXANNE, the LEADER of\n"
+    .string "RUSTBORO's GYM in HOENN.\p"
+    .string "The HOENN LEAGUE sent me to stand\n"
+    .string "beside BROCK. Rock knows no\l"
+    .string "borders, after all.\p"
+    .string "Before you face him, let me see\n"
+    .string "what you have learned!$"
+
+PewterCity_Gym_Text_RoxanneDefeat::
+    .string "So this is a CHAMPION's\n"
+    .string "strength…$"
+
+PewterCity_Gym_Text_RoxanneAgain::
+    .string "ROXANNE: My POKéMON have studied\n"
+    .string "our last battle.\p"
+    .string "Shall we take the test again?$"
+
+PewterCity_Gym_Text_RoxanneReady::
+    .string "ROXANNE: Then, class is in\n"
+    .string "session!$"
+
+PewterCity_Gym_Text_RoxannePostBattle::
+    .string "ROXANNE: BROCK is waiting. He has\n"
+    .string "been looking forward to this.$"
