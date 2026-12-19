@@ -70,6 +70,50 @@ with emu:
     print('      BROCK, as the game stores him:', emu.party('gEnemyParty', 6)[0])
     run('win 60000', 'mash B 60 40', 'shot')
     check('BROCK gave TM37', bool(emu.flag(CONST['FLAG_GOT_TM37_FROM_BROCK'])))
-    run('press UP', 'press A 4 60', 'mash A 8 60', 'wait battle-menu 3000')
+    heal = ('warp CeruleanCity_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')
+    run(*heal)
+    talk('PewterCity_Gym 6 6', 'UP', 8)
     check('BROCK battles again', foes(1) == [('TYRANITAR', 69)], foes(1))
+
+    run('win 60000', 'mash B 30 40')
+    # Part 2, the first batch: GYM by GYM. MISTY is the second to fall, so GOLD is at her door.
+    def gym(hoenn: str, leader: str, hoenn_team: list, team: list, spot: tuple, talk_at: tuple, tm: str, side: tuple = ()) -> None:
+        run(*heal)
+        at, face = side or talk_at
+        run(f'warp {at}', 'frames 60', f'press {face}', 'press A 4 60', 'mash B 12 40')
+        check(f'{leader} sends the player to {hoenn} first', emu.in_overworld() and not beaten(f'LEADER_{leader}_MASTERS'))
+        run(f'warp {spot[0]}', 'frames 60', f'walk {spot[1]} 1', 'frames 200', 'mash A 16 60', 'wait battle-menu 3000', 'shot')
+        check(f'{hoenn} spots the player and has the team', foes(6) == hoenn_team, foes(6))
+        run('win 60000', 'mash B 30 40')
+        check(f'{hoenn} is beaten', beaten(f'LEADER_{hoenn}_MASTERS'))
+        run(*heal)
+        talk(*talk_at, 16)
+        check(f"{leader}'s team", foes(6) == team, foes(6))
+        first = emu.party('gEnemyParty', 6)[0]
+        print('     ', leader, 'as the game stores the first:', first)
+        run('shot', 'win 60000', 'mash B 60 40')
+        check(f'{leader} is beaten and gave the TM', beaten(f'LEADER_{leader}_MASTERS') and bool(emu.flag(CONST[tm])))
+
+    check('nobody waits after the first Leader', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
+    gym('WALLACE', 'MISTY',
+        [('WHISCASH', 59), ('TENTACRUEL', 60), ('LUDICOLO', 61), ('KINGDRA', 62), ('WAILORD', 63), ('MILOTIC', 64)],
+        [('GYARADOS', 66), ('POLIWRATH', 67), ('VAPOREON', 68), ('LAPRAS', 69), ('STARMIE', 70), ('KYOGRE', 71)],
+        ('CeruleanCity_Gym 9 7', 'left'), ('CeruleanCity_Gym 8 7', 'UP'), 'FLAG_GOT_TM13_FROM_MISTY',
+        side=('CeruleanCity_Gym 9 6', 'LEFT'))  # before her, WALLACE would see the player
+    check('GOLD waits in CERULEAN', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 2)
+    # GOLD has his VICTORY ROAD team, whose last is the starter he took; seen with each, then beaten.
+    for i, last in ((1, 'MEGANIUM'), (2, 'TYPHLOSION'), (0, 'FERALIGATR')):
+        starter = ('TOTODILE', 'CHIKORITA', 'CYNDAQUIL')[i]
+        run(*heal, f'setvar VAR_JOHTO_STARTER {i}', 'setvar VAR_MASTERS_RIVAL_PLACE 2')
+        run('warp CeruleanCity_Gym 8 17', 'frames 60', 'walk down 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
+        team = [('UMBREON', 67), ('PIDGEOT', 68), ('SUDOWOODO', 69), ('HERACROSS', 70), ('POLITOED', 71), (last, 72)]
+        check(f"GOLD's team at the GYM's door, {starter}", foes(6) == team, foes(6))
+        run('win 60000', 'mash B 60 40')
+        check('GOLD is beaten and gone', beaten(f'GOLD_MASTERS_{starter}') and emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
+    run('setflag FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES')
+    gym('WATTSON', 'LT_SURGE',
+        [('PLUSLE', 60), ('MINUN', 61), ('ELECTRODE', 62), ('MAGNETON', 63), ('RAICHU', 64), ('MANECTRIC', 65)],
+        [('MAGNETON', 67), ('AMPHAROS', 68), ('LANTURN', 69), ('ELECTABUZZ', 70), ('JOLTEON', 71), ('ZAPDOS', 72)],
+        ('VermilionCity_Gym 5 9', 'up'), ('VermilionCity_Gym 5 3', 'UP'), 'FLAG_GOT_TM24_FROM_SURGE')
+    check('GOLD does not come back for the third', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
 sys.exit(1 if bad else 0)

@@ -1,0 +1,76 @@
+# MISTY's and LT. SURGE's part of the Masters League, from the MASTERS scenario: WALLACE and WATTSON, MISTY on ROUTE 20,
+# LT. SURGE in the POWER PLANT, GOLD at the other two GYMs, and LANCE's list.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-water-electric.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES
+# before the summit: DIANA, TUCKER, nobody on the islet
+warp CeruleanCity_Gym 9 10
+frames 60
+shot
+warp VermilionCity_Gym 5 11
+frames 60
+shot
+warp Route20 31 14
+frames 60
+shot
+setvar VAR_MASTERS_LEAGUE 3
+warp Route20 31 14
+frames 60
+clip
+walk up 1
+press RIGHT
+press A 4 200
+shot
+mash A 5 100
+shot
+mash B 30 40
+clip end
+warp PowerPlant 4 12
+frames 120
+walk right 2
+press A 4 200
+shot
+mash A 4 100
+shot
+mash B 30 40
+setflag TRAINER_LEADER_BROCK_MASTERS
+warp IndigoPlateau_PokemonCenter_1F 4 8
+frames 60
+press UP
+press A 4 300
+mash A 3 120
+shot
+mash B 12 40
+setvar VAR_MASTERS_RIVAL_PLACE 1
+warp PewterCity_Gym 6 13
+walk down 2
+frames 200
+shot
+mash A 30 60
+wait battle-menu 4000
+win 60000
+mash B 30 40
+# GOLD waits where he is for a player who comes back another way (after a loss)
+setvar VAR_MASTERS_RIVAL_PLACE 3
+warp VermilionCity_Gym 5 18
+walk down 2
+frames 200
+shot
+mash A 30 60
+wait battle-menu 4000
+win 60000
+mash B 30 40
+setvar VAR_MASTERS_RIVAL_PLACE 3
+warp VermilionCity 10 28
+frames 60
+walk up 1
+press A 4 200
+shot
+mash A 30 60
+wait battle-menu 4000
+win 60000
+mash B 30 40
+shot

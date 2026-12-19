@@ -217,7 +217,7 @@ Entei: Fire Blast for Swagger, which raised the target's Attack (it cannot learn
 
 ## BRENDAN, MAY and GOLD
 
-The owner chose the Pokémon (2026-12-18); levels, items and moves are the agent's. Each battles once in KANTO (as the second, fourth and sixth Leader falls) and once more later: BRENDAN and MAY on MT. SILVER, GOLD as Champion. Same team both times, ace last, each Pokémon a level below the next. IV 31, EV 85 in every stat, two FULL RESTOREs.
+The owner chose the Pokémon (2026-12-18); levels, items and moves are the agent's. Each battles once in KANTO (as the second, fourth and sixth Leader falls) and once more later: BRENDAN and MAY on MT. SILVER, GOLD as Champion. Same team both times, except GOLD, ace last, each Pokémon a level below the next. IV 31, EV 85 in every stat, two FULL RESTOREs.
 
 The Hoenn starter follows the KANTO starter the player chose, as BLUE's team does (VAR_STARTER_MON; the owner's choice, 2026-12-18):
 
@@ -253,14 +253,16 @@ The owner gave her Pokémon in no order; the agent made METAGROSS her ace.
 
 **Gold**
 
-| Pokémon | Kanto | Champion | Item | Moves |
-|---|---|---|---|---|
-| Umbreon | 67 | 89 | Leftovers | Moonlight, Toxic, Confuse Ray, Faint Attack |
-| Meganium | 68 | 90 | Miracle Seed | Giga Drain, Earthquake, Leech Seed, Light Screen |
-| Feraligatr | 69 | 91 | Mystic Water | Surf, Ice Beam, Earthquake, Crunch |
-| Typhlosion | 70 | 92 | Charcoal | Flamethrower, Overheat, Earthquake, Brick Break |
-| Snorlax | 71 | 93 | Leftovers | Body Slam, Curse, Earthquake, Rest |
-| Ho-Oh | 72 | 94 | Charcoal | Sacred Fire, Calm Mind, Recover, Earthquake |
+In KANTO he has the team of his VICTORY ROAD battle, with the same items and moves, at level 67 to 72: UMBREON 67, PIDGEOT 68, SUDOWOODO 69, HERACROSS 70, POLITOED 71, his JOHTO starter 72 (the one he had there). The team below is for his second battle, as Champion, and must be a surprise: nothing he or anyone says before it may mention HO-OH (the owner, 2026-12-18).
+
+| Pokémon | Champion | Item | Moves |
+|---|---|---|---|
+| Umbreon | 89 | Leftovers | Moonlight, Toxic, Confuse Ray, Faint Attack |
+| Meganium | 90 | Miracle Seed | Giga Drain, Earthquake, Leech Seed, Light Screen |
+| Feraligatr | 91 | Mystic Water | Surf, Ice Beam, Earthquake, Crunch |
+| Typhlosion | 92 | Charcoal | Flamethrower, Overheat, Earthquake, Brick Break |
+| Snorlax | 93 | Leftovers | Body Slam, Curse, Earthquake, Rest |
+| Ho-Oh | 94 | Charcoal | Sacred Fire, Calm Mind, Recover, Earthquake |
 
 **Hoenn starters** (the same set for BRENDAN and MAY)
 
@@ -292,7 +294,7 @@ ERIKA, KOGA and GIOVANNI have none: Hoenn has no Grass, Poison or Ground gym. Ho
 
 Art: the battle pictures are already in FireRed. The walking sprites come from pokeemerald, each recoloured to the nearest of FireRed's four shared palettes (ROXANNE white, WATTSON blue, the others pink), so they never need a palette of their own; in `graphics/object_events/pics/people/`, not used yet. Emerald's Leaders stand and turn but never walk (three frames, WALLACE apart); they get walking frames from `tools/gen/walk_frames.py`, since trainers walk up to the player.
 
-ROXANNE is built (2026-12-18), the other four come with their Leaders in part 2. Her team, the agent's draft: her last Emerald rematch team with RELICANTH, RHYDON and ARMALDO for the AERODACTYL, GOLEM and OMASTAR that BROCK has, and AGGRON for STEELIX (the owner's, after playing it).
+ROXANNE is built (2026-12-18). Her team, the agent's draft: her last Emerald rematch team with RELICANTH, RHYDON and ARMALDO for the AERODACTYL, GOLEM and OMASTAR that BROCK has, and AGGRON for STEELIX (the owner's, after playing it).
 
 | Pokémon | Level | Item | Moves |
 |---|---|---|---|
@@ -303,26 +305,52 @@ ROXANNE is built (2026-12-18), the other four come with their Leaders in part 2.
 | Aggron | 62 | Metal Coat | Iron Tail, Earthquake, Rock Slide, Dragon Claw |
 | Nosepass | 63 | Sitrus Berry | Double Team, Explosion, Protect, Rock Slide |
 
+WALLACE and WATTSON are built (2026-12-18). The teams are the agent's drafts, for the owner's review.
+
+**Wallace**: his Emerald team, with JUAN's KINGDRA for the GYARADOS that MISTY has.
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Whiscash | 59 | Soft Sand | Earthquake, Surf, Amnesia, Hyper Beam |
+| Tentacruel | 60 | Poison Barb | Toxic, Hydro Pump, Sludge Bomb, Ice Beam |
+| Ludicolo | 61 | Miracle Seed | Giga Drain, Surf, Leech Seed, Double Team |
+| Kingdra | 62 | Dragon Fang | Rain Dance, Surf, Ice Beam, Dragonbreath |
+| Wailord | 63 | Mystic Water | Rain Dance, Water Spout, Double Edge, Blizzard |
+| Milotic | 64 | Sitrus Berry | Recover, Surf, Ice Beam, Toxic |
+
+**Wattson**: his last Emerald rematch team, with PLUSLE and MINUN for the ELECTABUZZ and AMPHAROS that LT. SURGE has.
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Plusle | 60 | Magnet | Thunderbolt, Thunder Wave, Iron Tail, Agility |
+| Minun | 61 | Magnet | Thunderbolt, Light Screen, Charm, Quick Attack |
+| Electrode | 62 | Magnet | Rain Dance, Thunder, Swift, Explosion |
+| Magneton | 63 | Metal Coat | Rain Dance, Thunder, Tri Attack, Supersonic |
+| Raichu | 64 | Magnet | Rain Dance, Thunder, Brick Break, Slam |
+| Manectric | 65 | Sitrus Berry | Thunder, Rain Dance, Crunch, Thunder Wave |
+
 ## Scenes along the way
 
 Between the summit and their battles, some of the Masters League's trainers can be met where their new ace lives, looking for it or training. Each stands there with a few words until the player has beaten them. Built with the Leader or Elite Four member's own part.
 
 | Who | Where | Ace | Status |
 |---|---|---|---|
-| LT. SURGE | the POWER PLANT, training | ZAPDOS | the owner's |
+| LT. SURGE | the POWER PLANT, training | ZAPDOS | the owner's, built |
 | AGATHA | CERULEAN CITY, at the mouth of CERULEAN CAVE (the agent's pick of the owner's two; CINNABAR's mansion is the other) | MEWTWO | the owner's |
 | SABRINA, ERIKA | the WHIRL ISLANDS and ILEX FOREST, in the Johto campaign | LUGIA, CELEBI | built |
 | LORELEI | the SEAFOAM ISLANDS, ARTICUNO's cave | ARTICUNO | the agent's, agreed |
 | BLAINE | the top of MT. EMBER on ONE ISLAND, MOLTRES's home | MOLTRES | the agent's, agreed |
 | LANCE | the DRAGON'S DEN in BLACKTHORN, at the shrine | RAYQUAZA | the agent's, agreed |
-| MISTY | the open sea of ROUTE 20, near the SEAFOAM ISLANDS | KYOGRE | the agent's, agreed |
+| MISTY | the open sea of ROUTE 20, near the SEAFOAM ISLANDS | KYOGRE | the agent's, agreed, built (the sand islet west of the SEAFOAM ISLANDS) |
 
 Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BRUNO (no legendary).
 
 ## Build order, each part play-tested
 
 1. GOLD's visit, the summit, Kanto's trainers, BROCK. **Built 2026-12-17** (docs/johto-status.md).
-2. The other seven Leaders and the three rival battles (needs the rivals' Kanto teams).
+2. The other seven Leaders and the three rival battles, a few GYMs at a time.
+   - MISTY, LT. SURGE, WALLACE, WATTSON, GOLD's battle, LANCE's list. **Built 2026-12-18.** GOLD waits at the door of the GYM where the second Leader falls, whichever it is, and heals the player's team first (the agent's). MISTY gives TM13 ICE BEAM, LT. SURGE TM24 THUNDERBOLT (the agent's).
+   - ERIKA, KOGA, SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, BRENDAN and MAY, BLAINE's scene: next.
 3. The Elite Four and GOLD.
 4. MT. SILVER, BLUE and the ending.
 

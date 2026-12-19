@@ -1,0 +1,32 @@
+# GOLD at the GYM's door when the second Leader falls, from the MASTERS scenario (CERULEAN; every GYM's is the same scene).
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-gold.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+setvar VAR_MASTERS_RIVAL_PLACE 2
+warp CeruleanCity_Gym 8 17
+frames 60
+clip
+walk down 2
+frames 60
+shot
+frames 100
+shot
+frames 100
+shot
+mash A 8 60
+frames 200
+shot
+mash A 6 60
+shot
+wait battle-menu 4000
+shot
+clip end
+win 60000
+shot
+mash B 24 40
+frames 120
+shot
+state

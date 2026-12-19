@@ -1,0 +1,32 @@
+# WALLACE, then MISTY, in CERULEAN GYM, from the MASTERS scenario.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-misty.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp CeruleanCity_Gym 12 7
+frames 60
+clip
+walk left 4
+frames 40
+shot
+frames 160
+shot
+mash A 16 70
+wait battle-menu 4000
+shot
+win 60000
+mash B 30 40
+press UP
+press A 4 200
+shot
+mash A 12 90
+wait battle-menu 4000
+shot
+clip end
+win 60000
+mash B 60 40
+shot
+press A 4 200
+shot
