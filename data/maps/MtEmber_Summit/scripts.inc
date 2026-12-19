@@ -14,6 +14,8 @@ MtEmber_Summit_EventScript_TryRemoveMoltres::
 	return
 
 MtEmber_Summit_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, MtEmber_Summit_EventScript_HideBlaine
+	call_if_defeated TRAINER_LEADER_BLAINE_MASTERS, MtEmber_Summit_EventScript_HideBlaine
 	call_if_unset FLAG_FOUGHT_MOLTRES, MtEmber_Summit_EventScript_ShowMoltres
 	end
 
@@ -56,3 +58,32 @@ MtEmber_Summit_EventScript_RanFromMoltres::
 	setvar VAR_0x8004, SPECIES_MOLTRES
 	goto EventScript_MonFlewAway
 	end
+
+@ PokemonTBD, the Masters League: until he is beaten BLAINE can be met here, with his MOLTRES.
+MtEmber_Summit_EventScript_HideBlaine::
+	setflag FLAG_TEMP_2
+	return
+
+MtEmber_Summit_EventScript_Blaine::
+	lock
+	faceplayer
+	msgbox MtEmber_Summit_Text_BlaineClimbed
+	closemessage
+	playmoncry SPECIES_MOLTRES, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox MtEmber_Summit_Text_BlaineReady
+	release
+	end
+
+MtEmber_Summit_Text_BlaineClimbed::
+    .string "BLAINE: Hah! {PLAYER}! You climbed\n"
+    .string "up here, too?\p"
+    .string "I live on a volcano, so I wanted to\n"
+    .string "see a proper one. And look who I\l"
+    .string "found at the top!$"
+
+MtEmber_Summit_Text_BlaineReady::
+    .string "BLAINE: Hah! MOLTRES! Hear that?\n"
+    .string "It wants a battle!\p"
+    .string "Not here, though. You'd melt! Come\n"
+    .string "to my GYM on CINNABAR ISLAND!$"

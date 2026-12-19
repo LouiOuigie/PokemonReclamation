@@ -169,3 +169,64 @@ ViridianCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+ViridianCity_Gym_Text_GymGuyMastersEmpty::
+    .string "Yo! CHAMP! The LEADER's still away.\p"
+    .string "LANCE says this GYM opens last. Go\n"
+    .string "and beat the other seven first!$"
+
+ViridianCity_Gym_Text_GymGuyMastersBack::
+    .string "Yo! CHAMP! He's back! GIOVANNI's\n"
+    .string "really back!\p"
+    .string "No TEAM ROCKET, no tricks. Just\n"
+    .string "GROUND-type POKéMON, and the best\l"
+    .string "he has. Good luck!$"
+
+ViridianCity_Gym_Text_GiovanniMastersIntro::
+    .string "GIOVANNI: So. Seven LEADERS have\n"
+    .string "fallen, and you have come for me.\p"
+    .string "The last time you stood here, you\n"
+    .string "beat a man who was thinking of his\l"
+    .string "business.\p"
+    .string "That man lost, and deserved to.\p"
+    .string "Today I have no organization, and\n"
+    .string "no schemes. Only this GYM, and\l"
+    .string "POKéMON I raised with my own hands.\p"
+    .string "Come, {PLAYER}. Face a LEADER!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+ViridianCity_Gym_Text_GiovanniMastersDefeat::
+    .string "Ha… That was a truly splendid\n"
+    .string "battle!$"
+
+ViridianCity_Gym_Text_GiovanniMastersAfter::
+    .string "GIOVANNI: GROUDON has never been\n"
+    .string "stopped before today.\p"
+    .string "I thought strength was something\n"
+    .string "to own. You always knew better.\p"
+    .string "That is all eight of us. LANCE will\n"
+    .string "be waiting at the INDIGO PLATEAU.\p"
+    .string "Take this. It is the last thing I\n"
+    .string "have to teach you.$"
+
+ViridianCity_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM26\n"
+    .string "from GIOVANNI.$"
+
+ViridianCity_Gym_Text_ExplainMastersTM::
+    .string "GIOVANNI: EARTHQUAKE once more. I\n"
+    .string "gave it to you as a loser. Today I\l"
+    .string "give it to you as a LEADER.$"
+
+ViridianCity_Gym_Text_GiovanniMastersAgain::
+    .string "GIOVANNI: A LEADER keeps his door\n"
+    .string "open.\p"
+    .string "Will you battle me again?$"
+
+ViridianCity_Gym_Text_GiovanniMastersReady::
+    .string "GIOVANNI: Then hold nothing back!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+ViridianCity_Gym_Text_GiovanniMastersAfterAgain::
+    .string "GIOVANNI: Splendid, as always. I\n"
+    .string "will be here.$"
+
+ViridianCity_Gym_Text_GiovanniMastersNotNow::
+    .string "GIOVANNI: As you wish.$"

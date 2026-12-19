@@ -185,8 +185,11 @@
 #define OBJ_EVENT_GFX_ROXANNE 175
 #define OBJ_EVENT_GFX_WALLACE 176
 #define OBJ_EVENT_GFX_WATTSON 177
+#define OBJ_EVENT_GFX_FLANNERY 178
+#define OBJ_EVENT_GFX_TATE 179
+#define OBJ_EVENT_GFX_LIZA 180
 
-#define NUM_OBJ_EVENT_GFX     178
+#define NUM_OBJ_EVENT_GFX     181
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

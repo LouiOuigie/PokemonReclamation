@@ -1,7 +1,18 @@
 SaffronCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SaffronCity_Gym_OnTransition
 	.byte 0
 
+@ PokemonTBD, the Masters League: TATE and LIZA stand before SABRINA from the summit on.
+SaffronCity_Gym_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, SaffronCity_Gym_EventScript_HideGuests
+	end
+
+SaffronCity_Gym_EventScript_HideGuests::
+	setflag FLAG_TEMP_2
+	return
+
 SaffronCity_Gym_EventScript_Sabrina::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, SaffronCity_Gym_EventScript_SabrinaMasters
 	famechecker FAMECHECKER_SABRINA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_SABRINA, SaffronCity_Gym_Text_SabrinaIntro, SaffronCity_Gym_Text_SabrinaDefeat, SaffronCity_Gym_EventScript_DefeatedSabrina, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM04_FROM_SABRINA, SaffronCity_Gym_EventScript_GiveTM04
@@ -93,4 +104,72 @@ SaffronCity_Gym_EventScript_GymStatue::
 SaffronCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox SaffronCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ PokemonTBD, the Masters League
+SaffronCity_Gym_EventScript_SabrinaMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_SABRINA_MASTERS, SaffronCity_Gym_EventScript_SabrinaMastersAgain
+	goto_if_not_defeated TRAINER_LEADER_TATE_LIZA_MASTERS, SaffronCity_Gym_EventScript_SabrinaTateLizaFirst
+	msgbox SaffronCity_Gym_Text_SabrinaMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_SABRINA_MASTERS, SaffronCity_Gym_Text_SabrinaMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_SAFFRON
+	call MastersLeague_EventScript_LeaderFell
+	msgbox SaffronCity_Gym_Text_SabrinaMastersAfter
+	goto SaffronCity_Gym_EventScript_GiveMastersTM
+
+SaffronCity_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM29
+	goto_if_eq VAR_RESULT, FALSE, SaffronCity_Gym_EventScript_NoRoomForTM04
+	giveitem_msg SaffronCity_Gym_Text_ReceivedMastersTM, ITEM_TM29
+	setflag FLAG_GOT_TM29_FROM_SABRINA
+	msgbox SaffronCity_Gym_Text_ExplainMastersTM
+	release
+	end
+
+SaffronCity_Gym_EventScript_SabrinaMastersAgain::
+	goto_if_unset FLAG_GOT_TM29_FROM_SABRINA, SaffronCity_Gym_EventScript_GiveMastersTM
+	msgbox SaffronCity_Gym_Text_SabrinaMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_EventScript_SabrinaMastersNotNow
+	msgbox SaffronCity_Gym_Text_SabrinaMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_SABRINA_MASTERS, SaffronCity_Gym_Text_SabrinaMastersDefeat
+	msgbox SaffronCity_Gym_Text_SabrinaMastersAfterAgain
+	release
+	end
+
+SaffronCity_Gym_EventScript_SabrinaMastersNotNow::
+	msgbox SaffronCity_Gym_Text_SabrinaMastersNotNow
+	release
+	end
+
+SaffronCity_Gym_EventScript_SabrinaTateLizaFirst::
+	msgbox SaffronCity_Gym_Text_SabrinaTateLizaFirst
+	release
+	end
+
+@ A double battle, the same from either twin.
+SaffronCity_Gym_EventScript_Tate::
+	trainerbattle_double TRAINER_LEADER_TATE_LIZA_MASTERS, SaffronCity_Gym_Text_TateLizaIntro, SaffronCity_Gym_Text_TateLizaDefeat, SaffronCity_Gym_Text_TateLizaNotEnough
+	goto SaffronCity_Gym_EventScript_TateLizaAgain
+
+SaffronCity_Gym_EventScript_Liza::
+	trainerbattle_double TRAINER_LEADER_TATE_LIZA_MASTERS, SaffronCity_Gym_Text_TateLizaIntro, SaffronCity_Gym_Text_TateLizaDefeat, SaffronCity_Gym_Text_TateLizaNotEnough
+	goto SaffronCity_Gym_EventScript_TateLizaAgain
+
+SaffronCity_Gym_EventScript_TateLizaAgain::
+	msgbox SaffronCity_Gym_Text_TateLizaAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_EventScript_TateLizaNotNow
+	special HasEnoughMonsForDoubleBattle
+	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, SaffronCity_Gym_EventScript_TateLizaNotEnough
+	msgbox SaffronCity_Gym_Text_TateLizaReady
+	trainerbattle_no_intro TRAINER_LEADER_TATE_LIZA_MASTERS, SaffronCity_Gym_Text_TateLizaDefeat
+SaffronCity_Gym_EventScript_TateLizaNotNow::
+	msgbox SaffronCity_Gym_Text_TateLizaPostBattle
+	release
+	end
+
+SaffronCity_Gym_EventScript_TateLizaNotEnough::
+	msgbox SaffronCity_Gym_Text_TateLizaNotEnough
+	release
 	end

@@ -90,15 +90,17 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 @ He says which Leaders are still to beat.
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
 	specialvar VAR_RESULT, BufferMastersLeadersLeft
-	goto_if_eq VAR_RESULT, 0, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersNoneReady
+	goto_if_eq VAR_RESULT, 0, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersAllFallen
+	specialvar VAR_RESULT, CountBeatenMastersLeaders
+	goto_if_eq VAR_RESULT, 7, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft
 	specialvar VAR_RESULT, BufferMastersLeadersLeft
 	msgbox gStringVar4
 	release
 	end
 
-IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersNoneReady::
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNoneReady
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersAllFallen::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersAllFallen
 	release
 	end
 
@@ -209,4 +211,9 @@ IndigoPlateau_PokemonCenter_1F_EventScript_ChoseJohto::
 @ not step off: so it is switched off for this visit (neither flag changes inside the Center).
 IndigoPlateau_PokemonCenter_1F_EventScript_NoQuestion::
 	setvar VAR_TEMP_1, 1
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni
+	release
 	end

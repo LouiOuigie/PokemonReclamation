@@ -559,9 +559,9 @@
 #define FLAG_GOT_TM24_FROM_SURGE 0x218 // PokemonTBD: his Masters League prize
 #define FLAG_GOT_MASTERS_TM19_FROM_ERIKA 0x219 // PokemonTBD: her Masters League prize, a second GIGA DRAIN
 #define FLAG_GOT_TM36_FROM_KOGA  0x21A // PokemonTBD: his Masters League prize
-#define FLAG_0x21B               0x21B
-#define FLAG_0x21C               0x21C
-#define FLAG_0x21D               0x21D
+#define FLAG_GOT_TM29_FROM_SABRINA    0x21B // PokemonTBD: her Masters League prize
+#define FLAG_GOT_TM35_FROM_BLAINE     0x21C // PokemonTBD: his Masters League prize
+#define FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI 0x21D // PokemonTBD: his Masters League prize, a second EARTHQUAKE
 #define FLAG_0x21E               0x21E
 #define FLAG_0x21F               0x21F
 #define FLAG_0x220               0x220

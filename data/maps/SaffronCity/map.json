@@ -247,6 +247,36 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "SaffronCity_EventScript_CrushGirl",
       "flag": "FLAG_HIDE_POSTGAME_GOSSIPERS"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_GOLD",
+      "x": 42,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MastersLeague_EventScript_GoldTalk",
+      "flag": "FLAG_TEMP_2",
+      "local_id": "LOCALID_SAFFRON_GOLD"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_RS_MAY",
+      "x": 46,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_TEMP_3",
+      "local_id": "LOCALID_SAFFRON_MAY"
     }
   ],
   "warp_events": [
@@ -363,7 +393,44 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 45,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_TEMP_4",
+      "var_value": "1",
+      "script": "SaffronCity_EventScript_MayLeft"
+    },
+    {
+      "type": "trigger",
+      "x": 46,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_TEMP_4",
+      "var_value": "1",
+      "script": "SaffronCity_EventScript_MayMiddle"
+    },
+    {
+      "type": "trigger",
+      "x": 47,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_TEMP_4",
+      "var_value": "1",
+      "script": "SaffronCity_EventScript_MayRight"
+    },
+    {
+      "type": "trigger",
+      "x": 44,
+      "y": 13,
+      "elevation": 3,
+      "var": "VAR_TEMP_4",
+      "var_value": "1",
+      "script": "SaffronCity_EventScript_MaySide"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",

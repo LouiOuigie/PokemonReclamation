@@ -26,12 +26,18 @@ static const u16 sFullEvTrainers[] = {
     TRAINER_LEADER_LT_SURGE_MASTERS,
     TRAINER_LEADER_ERIKA_MASTERS,
     TRAINER_LEADER_KOGA_MASTERS,
+    TRAINER_LEADER_SABRINA_MASTERS,
+    TRAINER_LEADER_BLAINE_MASTERS,
+    TRAINER_LEADER_GIOVANNI_MASTERS,
     TRAINER_GOLD_MASTERS_TOTODILE,
     TRAINER_GOLD_MASTERS_CHIKORITA,
     TRAINER_GOLD_MASTERS_CYNDAQUIL,
     TRAINER_BRENDAN_MASTERS_BULBASAUR,
     TRAINER_BRENDAN_MASTERS_SQUIRTLE,
     TRAINER_BRENDAN_MASTERS_CHARMANDER,
+    TRAINER_MAY_MASTERS_BULBASAUR,
+    TRAINER_MAY_MASTERS_SQUIRTLE,
+    TRAINER_MAY_MASTERS_CHARMANDER,
 };
 
 static bool8 HasFullEvs(u16 trainerId)
@@ -122,13 +128,16 @@ bool8 TrainerShouldExplainMastersLeague(void)
     return VarGet(VAR_MASTERS_LEAGUE) == 2 && IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A);
 }
 
-// The Leaders who are ready to battle (the others come with their own part of the build).
+// The eight Leaders. GIOVANNI comes last, once the other seven are beaten.
 static const u16 sMastersLeaders[] = {
     TRAINER_LEADER_BROCK_MASTERS,
     TRAINER_LEADER_MISTY_MASTERS,
     TRAINER_LEADER_LT_SURGE_MASTERS,
     TRAINER_LEADER_ERIKA_MASTERS,
     TRAINER_LEADER_KOGA_MASTERS,
+    TRAINER_LEADER_SABRINA_MASTERS,
+    TRAINER_LEADER_BLAINE_MASTERS,
+    TRAINER_LEADER_GIOVANNI_MASTERS,
 };
 
 // Special: how many of them the player has beaten.
@@ -141,7 +150,8 @@ u16 CountBeatenMastersLeaders(void)
     return count;
 }
 
-// Special, for LANCE: the names of those still to beat, three to a line, in gStringVar4. Returns how many.
+// Special, for LANCE: the names of those still to beat, three to a line, in gStringVar4; GIOVANNI only when he is
+// the last. Returns how many.
 u16 BufferMastersLeadersLeft(void)
 {
     static const u8 sText_Comma[] = _(", ");
@@ -152,7 +162,7 @@ u16 BufferMastersLeadersLeft(void)
     gStringVar4[0] = EOS;
     for (i = 0; i < ARRAY_COUNT(sMastersLeaders); i++)
     {
-        if (HasTrainerBeenFought(sMastersLeaders[i]))
+        if (HasTrainerBeenFought(sMastersLeaders[i]) || (sMastersLeaders[i] == TRAINER_LEADER_GIOVANNI_MASTERS && count != 0))
             continue;
         if (count != 0)
             StringAppend(gStringVar4, count % 3 == 0 ? sText_CommaNewLine : sText_Comma);

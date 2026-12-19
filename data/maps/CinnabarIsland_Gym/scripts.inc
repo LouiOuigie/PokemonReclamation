@@ -1,6 +1,16 @@
 CinnabarIsland_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, CinnabarIsland_Gym_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, CinnabarIsland_Gym_OnTransition
 	.byte 0
+
+@ PokemonTBD, the Masters League: FLANNERY stands before BLAINE from the summit on.
+CinnabarIsland_Gym_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, CinnabarIsland_Gym_EventScript_HideGuests
+	end
+
+CinnabarIsland_Gym_EventScript_HideGuests::
+	setflag FLAG_TEMP_2
+	return
 
 CinnabarIsland_Gym_OnLoad::
 	goto_if_set FLAG_DEFEATED_BLAINE, CinnabarIsland_Gym_OnLoadOpenAllDoors
@@ -46,6 +56,7 @@ CinnabarIsland_Gym_OnLoadOpenDoor6::
 	return
 
 CinnabarIsland_Gym_EventScript_Blaine::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, CinnabarIsland_Gym_EventScript_BlaineMasters
 	famechecker FAMECHECKER_BLAINE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_BLAINE, CinnabarIsland_Gym_Text_BlaineIntro, CinnabarIsland_Gym_Text_BlaineDefeat, CinnabarIsland_Gym_EventScript_DefeatedBlaine, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM38_FROM_BLAINE, CinnabarIsland_Gym_EventScript_GiveTM38
@@ -708,3 +719,56 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 	setmetatile  6, 10, METATILE_CinnabarGym_Floor, 0
 	setmetatile  7, 10, METATILE_CinnabarGym_Floor_ShadeDiagonal, 0
 	return
+
+@ PokemonTBD, the Masters League
+CinnabarIsland_Gym_EventScript_BlaineMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_BLAINE_MASTERS, CinnabarIsland_Gym_EventScript_BlaineMastersAgain
+	goto_if_not_defeated TRAINER_LEADER_FLANNERY_MASTERS, CinnabarIsland_Gym_EventScript_BlaineFlanneryFirst
+	msgbox CinnabarIsland_Gym_Text_BlaineMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_BLAINE_MASTERS, CinnabarIsland_Gym_Text_BlaineMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_CINNABAR
+	call MastersLeague_EventScript_LeaderFell
+	msgbox CinnabarIsland_Gym_Text_BlaineMastersAfter
+	goto CinnabarIsland_Gym_EventScript_GiveMastersTM
+
+CinnabarIsland_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM35
+	goto_if_eq VAR_RESULT, FALSE, CinnabarIsland_Gym_EventScript_NoRoomForTM38
+	giveitem_msg CinnabarIsland_Gym_Text_ReceivedMastersTM, ITEM_TM35
+	setflag FLAG_GOT_TM35_FROM_BLAINE
+	msgbox CinnabarIsland_Gym_Text_ExplainMastersTM
+	release
+	end
+
+CinnabarIsland_Gym_EventScript_BlaineMastersAgain::
+	goto_if_unset FLAG_GOT_TM35_FROM_BLAINE, CinnabarIsland_Gym_EventScript_GiveMastersTM
+	msgbox CinnabarIsland_Gym_Text_BlaineMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_BlaineMastersNotNow
+	msgbox CinnabarIsland_Gym_Text_BlaineMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_BLAINE_MASTERS, CinnabarIsland_Gym_Text_BlaineMastersDefeat
+	msgbox CinnabarIsland_Gym_Text_BlaineMastersAfterAgain
+	release
+	end
+
+CinnabarIsland_Gym_EventScript_BlaineMastersNotNow::
+	msgbox CinnabarIsland_Gym_Text_BlaineMastersNotNow
+	release
+	end
+
+CinnabarIsland_Gym_EventScript_BlaineFlanneryFirst::
+	msgbox CinnabarIsland_Gym_Text_BlaineFlanneryFirst
+	release
+	end
+
+CinnabarIsland_Gym_EventScript_Flannery::
+	trainerbattle_single TRAINER_LEADER_FLANNERY_MASTERS, CinnabarIsland_Gym_Text_FlanneryIntro, CinnabarIsland_Gym_Text_FlanneryDefeat
+	msgbox CinnabarIsland_Gym_Text_FlanneryAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_FlanneryNotNow
+	msgbox CinnabarIsland_Gym_Text_FlanneryReady
+	trainerbattle_no_intro TRAINER_LEADER_FLANNERY_MASTERS, CinnabarIsland_Gym_Text_FlanneryDefeat
+CinnabarIsland_Gym_EventScript_FlanneryNotNow::
+	msgbox CinnabarIsland_Gym_Text_FlanneryPostBattle
+	release
+	end

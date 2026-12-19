@@ -188,3 +188,79 @@ CinnabarIsland_Gym_Text_SorryBadCall::
     .string "Sorry!\n"
     .string "Bad call!$"
 
+CinnabarIsland_Gym_Text_BlaineFlanneryFirst::
+    .string "BLAINE: Hah! Not so fast!\p"
+    .string "FLANNERY came all the way from\n"
+    .string "HOENN to turn up the heat. Get past\l"
+    .string "her first, if you can stand it!$"
+
+CinnabarIsland_Gym_Text_BlaineMastersIntro::
+    .string "BLAINE: Hah! So you made it, and\n"
+    .string "not even singed!\p"
+    .string "Here's a quiz for you! What burns\n"
+    .string "hotter than a volcano?\p"
+    .string "An old man who climbed one! I went\n"
+    .string "up MT. EMBER, and I didn't come\l"
+    .string "down alone!\p"
+    .string "Hah! You'd better have brought all\n"
+    .string "the BURN HEALS in KANTO!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+CinnabarIsland_Gym_Text_BlaineMastersDefeat::
+    .string "I've burnt down to ashes!$"
+
+CinnabarIsland_Gym_Text_BlaineMastersAfter::
+    .string "BLAINE: Hah! You blew out MOLTRES\n"
+    .string "like a birthday candle!\p"
+    .string "I haven't burned like that in\n"
+    .string "years. You've earned this!$"
+
+CinnabarIsland_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM35\n"
+    .string "from BLAINE.$"
+
+CinnabarIsland_Gym_Text_ExplainMastersTM::
+    .string "BLAINE: TM35 is FLAMETHROWER! It\n"
+    .string "never misses, and it never lets\l"
+    .string "you down!$"
+
+CinnabarIsland_Gym_Text_BlaineMastersAgain::
+    .string "BLAINE: Hah! The embers are still\n"
+    .string "glowing!\p"
+    .string "Want to fan them again?$"
+
+CinnabarIsland_Gym_Text_BlaineMastersReady::
+    .string "BLAINE: Hah! That's the spirit! Burn\n"
+    .string "with me!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+CinnabarIsland_Gym_Text_BlaineMastersAfterAgain::
+    .string "BLAINE: Hah! What a blaze! Come\n"
+    .string "back before I cool off!$"
+
+CinnabarIsland_Gym_Text_BlaineMastersNotNow::
+    .string "BLAINE: Too hot for you? Hah!$"
+
+CinnabarIsland_Gym_Text_FlanneryIntro::
+    .string "Welcome to… No, wait! This isn't my\n"
+    .string "GYM. Let me start again.\p"
+    .string "I'm FLANNERY, the LEADER of\n"
+    .string "LAVARIDGE's GYM in HOENN!\p"
+    .string "BLAINE and my grandfather both say\n"
+    .string "I try too hard to sound tough.\p"
+    .string "So I'll just be me, and let my\n"
+    .string "POKéMON do the burning!$"
+
+CinnabarIsland_Gym_Text_FlanneryDefeat::
+    .string "Oh! I guess I was trying too hard\n"
+    .string "after all…$"
+
+CinnabarIsland_Gym_Text_FlanneryAgain::
+    .string "FLANNERY: I've cooled my head, and\n"
+    .string "warmed up my team.\p"
+    .string "Would you battle me again?$"
+
+CinnabarIsland_Gym_Text_FlanneryReady::
+    .string "FLANNERY: All right! Here we go!$"
+
+CinnabarIsland_Gym_Text_FlanneryPostBattle::
+    .string "FLANNERY: BLAINE's been laughing to\n"
+    .string "himself all day. Be careful!$"

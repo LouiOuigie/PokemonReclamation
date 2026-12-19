@@ -117,3 +117,35 @@ SaffronCity_Text_HowCanClubNotRecognizeLance::
 SaffronCity_Text_StationSign::
     .string "SAFFRON CITY\n"
     .string "MAGNET TRAIN STATION$"
+
+SaffronCity_Text_MaySix::
+    .string "MAY: Phew! We did it! That's six!$"
+
+SaffronCity_Text_MayIntro::
+    .string "MAY: Oh, {PLAYER}! Perfect timing!\p"
+    .string "I just beat SABRINA! That's my sixth\n"
+    .string "victory in KANTO!\p"
+    .string "She said she knew I'd win, but that\n"
+    .string "she had to try anyway. Isn't that\l"
+    .string "the coolest thing?\p"
+    .string "I should be worn out. But I'm ready\n"
+    .string "for another round, and look who\l"
+    .string "walks up!\p"
+    .string "What do you say? You and me, right\n"
+    .string "here!{PLAY_BGM}{MUS_ENCOUNTER_GIRL}$"
+
+SaffronCity_Text_MayDefeat::
+    .string "Aww! I really thought I had another\n"
+    .string "win in me!$"
+
+SaffronCity_Text_MayAfter::
+    .string "MAY: That was amazing! Now I see\n"
+    .string "why BRENDAN keeps talking about\l"
+    .string "you!\p"
+    .string "Let me patch up your team. You'll\n"
+    .string "need it for SABRINA!$"
+
+SaffronCity_Text_MayLeaves::
+    .string "MAY: Two more GYMS to go! I won't\n"
+    .string "let BRENDAN get there first!\p"
+    .string "See you, {PLAYER}!$"

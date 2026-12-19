@@ -1,7 +1,19 @@
 ViridianCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ViridianCity_Gym_OnTransition
 	.byte 0
 
+@ PokemonTBD, the Masters League: GIOVANNI is back once the other seven Leaders are beaten.
+ViridianCity_Gym_OnTransition::
+	goto_if_lt VAR_MASTERS_LEAGUE, 2, ViridianCity_Gym_EventScript_End
+	setflag FLAG_HIDE_VIRIDIAN_GIOVANNI
+	specialvar VAR_RESULT, CountBeatenMastersLeaders
+	goto_if_lt VAR_RESULT, 7, ViridianCity_Gym_EventScript_End
+	clearflag FLAG_HIDE_VIRIDIAN_GIOVANNI
+ViridianCity_Gym_EventScript_End::
+	end
+
 ViridianCity_Gym_EventScript_Giovanni::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, ViridianCity_Gym_EventScript_GiovanniMasters
 	famechecker FAMECHECKER_GIOVANNI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_GIOVANNI, ViridianCity_Gym_Text_GiovanniIntro, ViridianCity_Gym_Text_GiovanniDefeat, ViridianCity_Gym_EventScript_DefeatedGiovanni, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM26_FROM_GIOVANNI, ViridianCity_Gym_EventScript_GiveTM26
@@ -81,6 +93,7 @@ ViridianCity_Gym_EventScript_Warren::
 ViridianCity_Gym_EventScript_GymGuy::
 	lock
 	faceplayer
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, ViridianCity_Gym_EventScript_GymGuyMasters
 	goto_if_set FLAG_DEFEATED_LEADER_GIOVANNI, ViridianCity_Gym_EventScript_GymGuyPostVictory
 	msgbox ViridianCity_Gym_Text_GymGuyAdvice
 	release
@@ -102,4 +115,50 @@ ViridianCity_Gym_EventScript_GymStatue::
 ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox ViridianCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ PokemonTBD, the Masters League
+ViridianCity_Gym_EventScript_GiovanniMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_GIOVANNI_MASTERS, ViridianCity_Gym_EventScript_GiovanniMastersAgain
+	msgbox ViridianCity_Gym_Text_GiovanniMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_MASTERS, ViridianCity_Gym_Text_GiovanniMastersDefeat
+	msgbox ViridianCity_Gym_Text_GiovanniMastersAfter
+	goto ViridianCity_Gym_EventScript_GiveMastersTM
+
+ViridianCity_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM26
+	goto_if_eq VAR_RESULT, FALSE, ViridianCity_Gym_EventScript_NoRoomForTM26
+	giveitem_msg ViridianCity_Gym_Text_ReceivedMastersTM, ITEM_TM26
+	setflag FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI
+	msgbox ViridianCity_Gym_Text_ExplainMastersTM
+	release
+	end
+
+ViridianCity_Gym_EventScript_GiovanniMastersAgain::
+	goto_if_unset FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI, ViridianCity_Gym_EventScript_GiveMastersTM
+	msgbox ViridianCity_Gym_Text_GiovanniMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniMastersNotNow
+	msgbox ViridianCity_Gym_Text_GiovanniMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_MASTERS, ViridianCity_Gym_Text_GiovanniMastersDefeat
+	msgbox ViridianCity_Gym_Text_GiovanniMastersAfterAgain
+	release
+	end
+
+ViridianCity_Gym_EventScript_GiovanniMastersNotNow::
+	msgbox ViridianCity_Gym_Text_GiovanniMastersNotNow
+	release
+	end
+
+ViridianCity_Gym_EventScript_GymGuyMasters::
+	specialvar VAR_RESULT, CountBeatenMastersLeaders
+	goto_if_ge VAR_RESULT, 7, ViridianCity_Gym_EventScript_GymGuyMastersBack
+	msgbox ViridianCity_Gym_Text_GymGuyMastersEmpty
+	release
+	end
+
+ViridianCity_Gym_EventScript_GymGuyMastersBack::
+	msgbox ViridianCity_Gym_Text_GymGuyMastersBack
+	release
 	end

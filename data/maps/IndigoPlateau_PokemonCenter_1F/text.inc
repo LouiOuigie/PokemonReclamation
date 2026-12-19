@@ -112,8 +112,16 @@ IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft::
     .string "These are ready and waiting for\n"
     .string "you, {PLAYER}:$"
 
-IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNoneReady::
-    .string "LANCE: Every LEADER who was ready\n"
-    .string "has fallen to you.\p"
-    .string "The others are still training. Use\n"
-    .string "the time, {PLAYER}.$"
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni::
+    .string "LANCE: Seven LEADERS have fallen.\n"
+    .string "Only one is left.\p"
+    .string "GIOVANNI is back in VIRIDIAN GYM.\n"
+    .string "He has been waiting for this, I\l"
+    .string "think, for a long time.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersAllFallen::
+    .string "LANCE: All eight! I have never seen\n"
+    .string "anything like it.\p"
+    .string "The ELITE FOUR are making ready for\n"
+    .string "you. Use the time, {PLAYER}. You\l"
+    .string "will need it.$"

@@ -17493,3 +17493,367 @@ static const struct TrainerMonItemCustomMoves sParty_BrendanMastersCharmander[] 
         .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_HYPER_BEAM},
     },
 };
+
+// The Masters League: SABRINA: the project owner's team, IV 27.
+static const struct TrainerMonItemCustomMoves sParty_LeaderSabrinaMasters[] = {
+    {
+        .iv = 223,
+        .lvl = 70,
+        .species = SPECIES_JYNX,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_CALM_MIND, MOVE_LOVELY_KISS, MOVE_ICE_BEAM, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 223,
+        .lvl = 71,
+        .species = SPECIES_SLOWBRO,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_CALM_MIND},
+    },
+    {
+        .iv = 223,
+        .lvl = 72,
+        .species = SPECIES_GARDEVOIR,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_CALM_MIND, MOVE_PSYCHIC, MOVE_DOUBLE_TEAM, MOVE_THUNDERBOLT},
+    },
+    {
+        .iv = 223,
+        .lvl = 73,
+        .species = SPECIES_ALAKAZAM,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_CALM_MIND, MOVE_REFLECT, MOVE_SHADOW_BALL, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 223,
+        .lvl = 74,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_METEOR_MASH, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 223,
+        .lvl = 75,
+        .species = SPECIES_LUGIA,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_CALM_MIND, MOVE_PSYCHIC, MOVE_RECOVER, MOVE_AEROBLAST},
+    },
+};
+
+// The Masters League: TATE and LIZA, from Hoenn, a double battle: their last Emerald rematch team. SABRINA's IV 27, no EVs.
+static const struct TrainerMonItemCustomMoves sParty_LeaderTateLizaMasters[] = {
+    {
+        .iv = 223,
+        .lvl = 63,
+        .species = SPECIES_HYPNO,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_PSYCHIC, MOVE_PROTECT},
+    },
+    {
+        .iv = 223,
+        .lvl = 64,
+        .species = SPECIES_SLOWKING,
+        .heldItem = ITEM_TWISTED_SPOON,
+        .moves = {MOVE_YAWN, MOVE_PSYCHIC, MOVE_SURF, MOVE_PROTECT},
+    },
+    {
+        .iv = 223,
+        .lvl = 65,
+        .species = SPECIES_XATU,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_PSYCHIC, MOVE_CONFUSE_RAY, MOVE_REFLECT, MOVE_DRILL_PECK},
+    },
+    {
+        .iv = 223,
+        .lvl = 66,
+        .species = SPECIES_CLAYDOL,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_EXPLOSION, MOVE_PSYCHIC, MOVE_LIGHT_SCREEN},
+    },
+    {
+        .iv = 223,
+        .lvl = 67,
+        .species = SPECIES_LUNATONE,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_ICE_BEAM, MOVE_PSYCHIC, MOVE_CALM_MIND, MOVE_HYPNOSIS},
+    },
+    {
+        .iv = 223,
+        .lvl = 68,
+        .species = SPECIES_SOLROCK,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM, MOVE_PSYCHIC, MOVE_FLAMETHROWER},
+    },
+};
+
+// The Masters League: BLAINE: the project owner's team, IV 29.
+static const struct TrainerMonItemCustomMoves sParty_LeaderBlaineMasters[] = {
+    {
+        .iv = 239,
+        .lvl = 71,
+        .species = SPECIES_MAGMAR,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_THUNDER_PUNCH, MOVE_FLAMETHROWER, MOVE_SUNNY_DAY, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 239,
+        .lvl = 72,
+        .species = SPECIES_TYPHLOSION,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_THRASH, MOVE_FLAMETHROWER, MOVE_THUNDER_PUNCH, MOVE_CRUSH_CLAW},
+    },
+    {
+        .iv = 239,
+        .lvl = 73,
+        .species = SPECIES_HOUNDOOM,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_FAINT_ATTACK, MOVE_FIRE_BLAST, MOVE_CRUNCH},
+    },
+    {
+        .iv = 239,
+        .lvl = 74,
+        .species = SPECIES_BLAZIKEN,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_BRICK_BREAK, MOVE_BULK_UP, MOVE_FLAMETHROWER, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 239,
+        .lvl = 75,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_IRON_TAIL, MOVE_BODY_SLAM, MOVE_FLAMETHROWER, MOVE_EXTREME_SPEED},
+    },
+    {
+        .iv = 239,
+        .lvl = 76,
+        .species = SPECIES_MOLTRES,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_OVERHEAT, MOVE_STEEL_WING, MOVE_SUNNY_DAY},
+    },
+};
+
+// The Masters League: FLANNERY, from Hoenn: her last Emerald rematch team, with FLAREON and NINETALES for the ARCANINE and HOUNDOOM that BLAINE has. BLAINE's IV 29, no EVs.
+static const struct TrainerMonItemCustomMoves sParty_LeaderFlanneryMasters[] = {
+    {
+        .iv = 239,
+        .lvl = 64,
+        .species = SPECIES_FLAREON,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_SHADOW_BALL, MOVE_QUICK_ATTACK, MOVE_BITE},
+    },
+    {
+        .iv = 239,
+        .lvl = 65,
+        .species = SPECIES_NINETALES,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_CONFUSE_RAY, MOVE_WILL_O_WISP, MOVE_FLAMETHROWER, MOVE_SUNNY_DAY},
+    },
+    {
+        .iv = 239,
+        .lvl = 66,
+        .species = SPECIES_RAPIDASH,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_FLAMETHROWER, MOVE_SOLAR_BEAM, MOVE_BOUNCE, MOVE_AGILITY},
+    },
+    {
+        .iv = 239,
+        .lvl = 67,
+        .species = SPECIES_MAGCARGO,
+        .heldItem = ITEM_WHITE_HERB,
+        .moves = {MOVE_OVERHEAT, MOVE_ROCK_SLIDE, MOVE_LIGHT_SCREEN, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 239,
+        .lvl = 68,
+        .species = SPECIES_CAMERUPT,
+        .heldItem = ITEM_WHITE_HERB,
+        .moves = {MOVE_OVERHEAT, MOVE_SUNNY_DAY, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 239,
+        .lvl = 69,
+        .species = SPECIES_TORKOAL,
+        .heldItem = ITEM_WHITE_HERB,
+        .moves = {MOVE_OVERHEAT, MOVE_SUNNY_DAY, MOVE_EXPLOSION, MOVE_BODY_SLAM},
+    },
+};
+
+// The Masters League: GIOVANNI: the project owner's team, IV 31.
+static const struct TrainerMonItemCustomMoves sParty_LeaderGiovanniMasters[] = {
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_DONPHAN,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_BODY_SLAM, MOVE_EARTHQUAKE, MOVE_DEFENSE_CURL, MOVE_ROLLOUT},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_NIDOQUEEN,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_CRUNCH, MOVE_ICE_BEAM, MOVE_EARTHQUAKE, MOVE_FLAMETHROWER},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_NIDOKING,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_FLYGON,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_HYPER_BEAM, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_SWAMPERT,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_ICE_BEAM, MOVE_SURF, MOVE_BODY_SLAM, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_GROUDON,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_SLASH, MOVE_BULK_UP, MOVE_EARTHQUAKE, MOVE_FIRE_BLAST},
+    },
+};
+
+// The Masters League: MAY, outside SAFFRON GYM: the project owner's team, IV 31.
+static const struct TrainerMonItemCustomMoves sParty_MayMastersBulbasaur[] = {
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_BRELOOM,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_LEECH_SEED, MOVE_MACH_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_TRI_ATTACK, MOVE_REFLECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SALAMENCE,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_SWAMPERT,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_EARTHQUAKE, MOVE_SURF, MOVE_ICE_BEAM, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_AGILITY},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_MayMastersSquirtle[] = {
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_BRELOOM,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_LEECH_SEED, MOVE_MACH_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_TRI_ATTACK, MOVE_REFLECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SALAMENCE,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_BLAZIKEN,
+        .heldItem = ITEM_CHARCOAL,
+        .moves = {MOVE_BLAZE_KICK, MOVE_SKY_UPPERCUT, MOVE_BULK_UP, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_AGILITY},
+    },
+};
+static const struct TrainerMonItemCustomMoves sParty_MayMastersCharmander[] = {
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_BRELOOM,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_SPORE, MOVE_SKY_UPPERCUT, MOVE_LEECH_SEED, MOVE_MACH_PUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_TRI_ATTACK, MOVE_REFLECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_RECOVER, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_SALAMENCE,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_SCEPTILE,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_LEAF_BLADE, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_LEECH_SEED},
+    },
+    {
+        .iv = 255,
+        .lvl = 76,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_PSYCHIC, MOVE_AGILITY},
+    },
+};

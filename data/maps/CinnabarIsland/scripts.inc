@@ -4,6 +4,8 @@ CinnabarIsland_MapScripts::
 	.byte 0
 
 CinnabarIsland_OnTransition::
+	setflag FLAG_TEMP_4
+	call_if_eq VAR_MASTERS_RIVAL_PLACE, MASTERS_PLACE_CINNABAR, CinnabarIsland_EventScript_GoldWaits
 	setworldmapflag FLAG_WORLD_MAP_CINNABAR_ISLAND
 	call CinnabarIsland_EventScript_CheckUnlockGym
 	call_if_eq VAR_MAP_SCENE_CINNABAR_ISLAND, 1, CinnabarIsland_EventScript_ReadyObjectsSailToOneIsland
@@ -49,6 +51,7 @@ CinnabarIsland_OnFrame::
 	map_script_2 VAR_MAP_SCENE_CINNABAR_ISLAND_2, 1, CinnabarIsland_EventScript_ExitPokeCenterForOneIsland
 	map_script_2 VAR_MAP_SCENE_CINNABAR_ISLAND, 1, CinnabarIsland_EventScript_BillScene
 	map_script_2 VAR_MAP_SCENE_CINNABAR_ISLAND, 3, CinnabarIsland_EventScript_ReturnFromSeviiIslands
+	map_script_2 VAR_TEMP_2, 1, CinnabarIsland_EventScript_GoldMeetsPlayer
 	.2byte 0
 
 CinnabarIsland_EventScript_ExitPokeCenterForOneIsland::
@@ -350,3 +353,16 @@ CinnabarIsland_EventScript_GymSign::
 	msgbox CinnabarIsland_Text_GymSign
 	releaseall
 	end
+
+@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+CinnabarIsland_EventScript_GoldWaits::
+	clearflag FLAG_TEMP_4
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 20, EventScript_Return
+	goto_if_ne VAR_0x8005, 4, EventScript_Return
+	setvar VAR_TEMP_2, 1
+	return
+
+CinnabarIsland_EventScript_GoldMeetsPlayer::
+	setvar VAR_TEMP_3, LOCALID_CINNABAR_GOLD
+	goto MastersLeague_EventScript_GoldMeetsPlayer

@@ -158,3 +158,84 @@ SaffronCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+SaffronCity_Gym_Text_SabrinaTateLizaFirst::
+    .string "SABRINA: Not yet.\p"
+    .string "Two minds stand between us, and they\n"
+    .string "think as one. You will face them\l"
+    .string "first. I have already seen it.$"
+
+SaffronCity_Gym_Text_SabrinaMastersIntro::
+    .string "SABRINA: …{PLAYER}. You are exactly\n"
+    .string "on time.\p"
+    .string "Since we met beneath the WHIRL\n"
+    .string "ISLANDS, I have not been alone in\l"
+    .string "my thoughts.\p"
+    .string "I have foreseen this battle many\n"
+    .string "times. Each time, it ends before I\l"
+    .string "can see who is standing.\p"
+    .string "Show me what I cannot see!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+SaffronCity_Gym_Text_SabrinaMastersDefeat::
+    .string "So this is how it ends…$"
+
+SaffronCity_Gym_Text_SabrinaMastersAfter::
+    .string "SABRINA: Even with LUGIA beside me,\n"
+    .string "your will was stronger.\p"
+    .string "I once said I dislike battling. I\n"
+    .string "did not dislike this one.\p"
+    .string "Take this with you.$"
+
+SaffronCity_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM29\n"
+    .string "from SABRINA.$"
+
+SaffronCity_Gym_Text_ExplainMastersTM::
+    .string "SABRINA: TM29 is PSYCHIC. Bending a\n"
+    .string "spoon is only the beginning.$"
+
+SaffronCity_Gym_Text_SabrinaMastersAgain::
+    .string "SABRINA: You wish to battle again. I\n"
+    .string "knew before you did.\p"
+    .string "Shall we?$"
+
+SaffronCity_Gym_Text_SabrinaMastersReady::
+    .string "SABRINA: Then clear your mind!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+SaffronCity_Gym_Text_SabrinaMastersAfterAgain::
+    .string "SABRINA: You will return. Of that\n"
+    .string "much I am certain.$"
+
+SaffronCity_Gym_Text_SabrinaMastersNotNow::
+    .string "SABRINA: Yes. I foresaw that, too.$"
+
+SaffronCity_Gym_Text_TateLizaIntro::
+    .string "TATE: We're the LEADERS of\n"
+    .string "MOSSDEEP's GYM…\p"
+    .string "LIZA: …all the way from HOENN!\p"
+    .string "TATE: SABRINA heard us coming…\p"
+    .string "LIZA: …before we even left home!\p"
+    .string "TATE: Now let's see if you can\n"
+    .string "battle…\p"
+    .string "LIZA: …the two of us at once!$"
+
+SaffronCity_Gym_Text_TateLizaDefeat::
+    .string "TATE: We were in perfect step…\n"
+    .string "LIZA: …and you still beat us!$"
+
+SaffronCity_Gym_Text_TateLizaNotEnough::
+    .string "TATE: There are two of us…\p"
+    .string "LIZA: …so you need two POKéMON\n"
+    .string "that can battle!$"
+
+SaffronCity_Gym_Text_TateLizaAgain::
+    .string "TATE: Do you want to…\p"
+    .string "LIZA: …battle us again?$"
+
+SaffronCity_Gym_Text_TateLizaReady::
+    .string "TATE: Ready?\n"
+    .string "LIZA: Ready!$"
+
+SaffronCity_Gym_Text_TateLizaPostBattle::
+    .string "TATE: SABRINA already knows…\p"
+    .string "LIZA: …how it'll go. But she won't\n"
+    .string "tell us!$"

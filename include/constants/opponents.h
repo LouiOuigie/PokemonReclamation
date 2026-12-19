@@ -1168,7 +1168,16 @@
 #define TRAINER_BRENDAN_MASTERS_BULBASAUR                1108
 #define TRAINER_BRENDAN_MASTERS_SQUIRTLE                 1109
 #define TRAINER_BRENDAN_MASTERS_CHARMANDER               1110
-#define NUM_TRAINERS                             1111
+#define TRAINER_LEADER_SABRINA_MASTERS                   1111
+#define TRAINER_LEADER_TATE_LIZA_MASTERS                 1112
+#define TRAINER_LEADER_BLAINE_MASTERS                    1113
+#define TRAINER_LEADER_FLANNERY_MASTERS                  1114
+#define TRAINER_LEADER_GIOVANNI_MASTERS                  1115
+// her battle outside SAFFRON GYM, by the player's KANTO starter
+#define TRAINER_MAY_MASTERS_BULBASAUR                    1116
+#define TRAINER_MAY_MASTERS_SQUIRTLE                     1117
+#define TRAINER_MAY_MASTERS_CHARMANDER                   1118
+#define NUM_TRAINERS                             1119
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here
