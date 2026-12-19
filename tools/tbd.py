@@ -838,6 +838,8 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 LINT_INTENDED = [
     ('SaffronCity', r'cut tree at|no other exit can be reached', "FireRed's own map (ours is only the station's door): its tree border, and its roads leave through gatehouses"),
     ('CeruleanCity', r'from warp 8 no other exit', "FireRed's own map: the fenced garden behind the BADGE man's house, entered only through it"),
+    ('CinnabarIsland_Gym', r'cannot be reached from any exit', "FireRed's own quiz doors, opened by a right answer or a battle; BLAINE's room is behind the last"),
+    ('SaffronCity_Gym', r'from warp 20 no other exit', "FireRed's own teleport pads: SABRINA's room is entered and left by its one pad"),
     ('FuchsiaCity', r'from warp 8 no other exit', "FireRed's own map: the yard behind the fishing guru's house, entered only through it"),
     ('PalletTown', r'trigger VAR_TEMP_2 at \[\(13, 2\)\]', "FireRed's own: the sign lady's trigger beside the road north, not a gate"),
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
@@ -1889,7 +1891,12 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
         start = emu.frame()
         menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
         moves = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
+        targets = {x | 1 for x in emu.addrs('HandleInputChooseTarget')}
         shown = emu.addr('gDisplayedStringBattle')
+
+        def choosing(screen: set[int]) -> int | None:   # which of the player's side (0, and 2 in a double battle)
+            at = emu.addr('gBattlerControllerFuncs')
+            return next((i for i in (0, 2) if emu.r32(at + 4 * i) in screen), None)
         while not in_battle(emu):                       # the text before the battle
             if emu.frame() - start > limit:
                 die(f'no battle within {limit} frames')
@@ -1899,14 +1906,16 @@ def emu_run_line(emu: Emu, line: str, label: str = 'emu') -> str | None:
                 stuck = os.path.join(emu.shot_dir, f'{label}-stuck.png')
                 emu.raw(f'shot {stuck}')
                 die(f'battle not over within {limit} frames; the screen is in {stuck}')
-            if emu.r32('gBattlerControllerFuncs') in menu:
+            if (mine := choosing(menu)) is not None:
                 emu.raw('press A 4 30')                 # FIGHT
                 for _ in range(30):
-                    if emu.r32('gBattlerControllerFuncs') in moves:
+                    if choosing(moves) is not None:
                         break
                     emu.raw('frames 5')
-                emu.raw(f'w8 {emu.addr("gMoveSelectionCursor")} {slot}')
+                emu.raw(f'w8 {emu.addr("gMoveSelectionCursor") + mine} {slot}')
                 emu.raw('press A 4 30')                 # the move (the first, or `move N`)
+            elif choosing(targets) is not None:
+                emu.raw('press A 4 30')                 # a double battle: the foe it points at
             elif b'\xCD\xE8\xE3\xE4' in emu.read(shown, 12):   # 'Stop', after a pause code
                 emu.raw('press A 4 20')                 # "Stop learning ...?" YES (NO asks again for ever)
             else:

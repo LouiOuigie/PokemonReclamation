@@ -1,0 +1,28 @@
+# Losing to MAY outside SAFFRON GYM, from the MASTERS scenario: an ordinary whiteout, and she comes out again.
+# The party is down to one POKeMON with 1 HP (offset 86 of each 100-byte slot).
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-may-loss.txt --no-save --sheet
+frames 300
+setvar VAR_MASTERS_LEAGUE 3
+w16 gPlayerParty+86 1
+w16 gPlayerParty+186 0
+w16 gPlayerParty+286 0
+w16 gPlayerParty+386 0
+w16 gPlayerParty+486 0
+w16 gPlayerParty+586 0
+warp SaffronCity 46 17
+frames 60
+walk up 2
+frames 400
+mash A 30 60
+wait battle-menu 4000
+shot
+mash A 20 60
+mash B 80 60
+shot
+state
+warp SaffronCity 46 17
+frames 60
+walk up 2
+frames 200
+shot

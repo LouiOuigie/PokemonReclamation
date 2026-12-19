@@ -8,7 +8,7 @@ Version 2 (README.md) worked out with the project owner over four rounds of ques
 2. **The summit**, in front of the INDIGO PLATEAU. LANCE hosts; the eight Leaders, GOLD, BRENDAN and MAY (from the HOENN LEAGUE), SILVER (JOHTO's Champion) and BLUE attend. GIOVANNI arrives last. BLUE leaves first: he will prove he is the real POKéMON MASTER. Sixteen people at most fit in a scene, the player included.
 3. **Kanto powers up** as the summit ends; the first trainer met explains. Kanto's League door closes until all eight Leaders are beaten. The Johto League stays open.
 4. **The eight Leaders.** Seven in any order, GIOVANNI (back in VIRIDIAN GYM, TEAM ROCKET still finished) last. LANCE, at the Plateau, says who is left.
-5. **Three rivals on the way:** GOLD as the second Leader falls, BRENDAN when the player first enters CELADON GYM (the owner, 2026-12-19), MAY as the sixth falls.
+5. **Three rivals on the way:** GOLD as the second Leader falls, BRENDAN when the player first enters CELADON GYM (the owner, 2026-12-19), MAY as the player first walks up to SAFFRON GYM, the sixth (the owner, 2026-12-19).
 6. **The League:** LORELEI, BRUNO, AGATHA, LANCE, then GOLD (above LANCE), who got there just ahead and is Champion. Winning enters the Hall of Fame and opens the road to MT. SILVER.
 7. **MT. SILVER:** after Crystal (ROUTE 28, a POKéMON CENTER at the foot, three cave rooms; the League gate gets its west door). Three trainers carry BLUE's older teams, about six more are strong trainers, then BRENDAN, MAY and SILVER. BLUE is at the top.
 8. **The end:** a second Hall of Fame entry, the credits, the title POKéMON MASTER, and the AURORA TICKET (the owner's choice) for DEOXYS on BIRTH ISLAND.
@@ -217,7 +217,7 @@ Entei: Fire Blast for Swagger, which raised the target's Attack (it cannot learn
 
 ## BRENDAN, MAY and GOLD
 
-The owner chose the Pokémon (2026-12-18); levels, items and moves are the agent's. Each battles once in KANTO (GOLD as the second Leader falls, BRENDAN in CELADON GYM, MAY as the sixth falls) and once more later: BRENDAN and MAY on MT. SILVER, GOLD as Champion. Same team both times, except GOLD and BRENDAN, ace last, each Pokémon a level below the next. IV 31, EV 85 in every stat, two FULL RESTOREs.
+The owner chose the Pokémon (2026-12-18); levels, items and moves are the agent's. Each battles once in KANTO (GOLD as the second Leader falls, BRENDAN in CELADON GYM, MAY outside SAFFRON GYM) and once more later: BRENDAN and MAY on MT. SILVER, GOLD as Champion. Same team both times, except GOLD and BRENDAN, ace last, each Pokémon a level below the next. IV 31, EV 85 in every stat, two FULL RESTOREs.
 
 The Hoenn starter follows the KANTO starter the player chose, as BLUE's team does (VAR_STARTER_MON; the owner's choice, 2026-12-18):
 
@@ -294,7 +294,7 @@ The HOENN LEAGUE, which sent BRENDAN and MAY, also lends its Leaders to the Kant
 
 ERIKA, KOGA and GIOVANNI have none: Hoenn has no Grass, Poison or Ground gym. Hoenn's Elite Four are left out here (some may stand among MT. SILVER's strong trainers).
 
-Art: the battle pictures are already in FireRed. The walking sprites come from pokeemerald, each recoloured to the nearest of FireRed's four shared palettes (ROXANNE white, WATTSON blue, the others pink), so they never need a palette of their own; in `graphics/object_events/pics/people/`, not used yet. Emerald's Leaders stand and turn but never walk (three frames, WALLACE apart); they get walking frames from `tools/gen/walk_frames.py`, since trainers walk up to the player.
+Art: the battle pictures are already in FireRed. The walking sprites come from pokeemerald, each recoloured to the nearest of FireRed's four shared palettes (ROXANNE white, WATTSON blue, the others pink), so they never need a palette of their own; in `graphics/object_events/pics/people/`. Emerald's Leaders stand and turn but never walk (three frames, WALLACE apart); they get walking frames from `tools/gen/walk_frames.py`, since trainers walk up to the player.
 
 ROXANNE is built (2026-12-18). Her team, the agent's draft: her last Emerald rematch team with RELICANTH, RHYDON and ARMALDO for the AERODACTYL, GOLEM and OMASTAR that BROCK has, and AGGRON for STEELIX (the owner's, after playing it).
 
@@ -331,6 +331,30 @@ WALLACE and WATTSON are built (2026-12-18). The teams are the agent's drafts, fo
 | Raichu | 64 | Magnet | Rain Dance, Thunder, Brick Break, Slam |
 | Manectric | 65 | Sitrus Berry | Thunder, Rain Dance, Crunch, Thunder Wave |
 
+TATE & LIZA and FLANNERY are built (2026-12-19). The teams are the agent's drafts, for the owner's review.
+
+**Tate and Liza**, a double battle: their last Emerald rematch team, grown to these levels.
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Hypno | 63 | TwistedSpoon | Hypnosis, Dream Eater, Psychic, Protect |
+| Slowking | 64 | TwistedSpoon | Yawn, Psychic, Surf, Protect |
+| Xatu | 65 | Sitrus Berry | Psychic, Confuse Ray, Reflect, Drill Peck |
+| Claydol | 66 | Soft Sand | Earthquake, Explosion, Psychic, Light Screen |
+| Lunatone | 67 | Sitrus Berry | Ice Beam, Psychic, Calm Mind, Hypnosis |
+| Solrock | 68 | Sitrus Berry | Sunny Day, Solar Beam, Psychic, Flamethrower |
+
+**Flannery**: her last Emerald rematch team, with FLAREON and NINETALES for the ARCANINE and HOUNDOOM that BLAINE has.
+
+| Pokémon | Level | Item | Moves |
+|---|---|---|---|
+| Flareon | 64 | Charcoal | Flamethrower, Shadow Ball, Quick Attack, Bite |
+| Ninetales | 65 | Charcoal | Confuse Ray, Will-O-Wisp, Flamethrower, Sunny Day |
+| Rapidash | 66 | Charcoal | Flamethrower, Solar Beam, Bounce, Agility |
+| Magcargo | 67 | White Herb | Overheat, Rock Slide, Light Screen, Earthquake |
+| Camerupt | 68 | White Herb | Overheat, Sunny Day, Earthquake, Rock Slide |
+| Torkoal | 69 | White Herb | Overheat, Sunny Day, Explosion, Body Slam |
+
 ## Scenes along the way
 
 Between the summit and their battles, some of the Masters League's trainers can be met where their new ace lives, looking for it or training. Each stands there with a few words until the player has beaten them. Built with the Leader or Elite Four member's own part.
@@ -341,7 +365,7 @@ Between the summit and their battles, some of the Masters League's trainers can 
 | AGATHA | CERULEAN CITY, at the mouth of CERULEAN CAVE (the agent's pick of the owner's two; CINNABAR's mansion is the other) | MEWTWO | the owner's |
 | SABRINA, ERIKA | the WHIRL ISLANDS and ILEX FOREST, in the Johto campaign | LUGIA, CELEBI | built |
 | LORELEI | the SEAFOAM ISLANDS, ARTICUNO's cave | ARTICUNO | the agent's, agreed |
-| BLAINE | the top of MT. EMBER on ONE ISLAND, MOLTRES's home | MOLTRES | the agent's, agreed |
+| BLAINE | the top of MT. EMBER on ONE ISLAND, MOLTRES's home | MOLTRES | the agent's, agreed, built |
 | LANCE | the DRAGON'S DEN in BLACKTHORN, at the shrine | RAYQUAZA | the agent's, agreed |
 | MISTY | the open sea of ROUTE 20, near the SEAFOAM ISLANDS | KYOGRE | the agent's, agreed, built (the sand islet west of the SEAFOAM ISLANDS) |
 
@@ -353,7 +377,7 @@ Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BR
 2. The other seven Leaders and the three rival battles, a few GYMs at a time.
    - MISTY, LT. SURGE, WALLACE, WATTSON, GOLD's battle, LANCE's list. **Built 2026-12-18.** GOLD waits at the door of the GYM where the second Leader falls, whichever it is, and heals the player's team first (the agent's). MISTY gives TM13 ICE BEAM, LT. SURGE TM24 THUNDERBOLT (the agent's).
    - ERIKA, KOGA, BRENDAN's battle. **Built 2026-12-19.** ERIKA gives a second TM19 GIGA DRAIN, KOGA TM36 SLUDGE BOMB (the agent's).
-   - SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, MAY, BLAINE's scene: next.
+   - SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, MAY, BLAINE's scene. **Built 2026-12-19.** SABRINA gives TM29 PSYCHIC, BLAINE TM35 FLAMETHROWER, GIOVANNI a second TM26 EARTHQUAKE (the agent's). MAY heals the player's team after her battle (the agent's).
 3. The Elite Four and GOLD.
 4. MT. SILVER, BLUE and the ending.
 

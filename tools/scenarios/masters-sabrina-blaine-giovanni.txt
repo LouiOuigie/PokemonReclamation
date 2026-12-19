@@ -1,0 +1,89 @@
+# TATE and LIZA with SABRINA, FLANNERY with BLAINE, BLAINE on MT. EMBER, and GIOVANNI back in VIRIDIAN GYM.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-sabrina-blaine-giovanni.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp SaffronCity_Gym 17 14
+frames 60
+clip
+shot
+walk left 2
+frames 100
+shot
+mash A 12 70
+wait battle-menu 4000
+shot
+win 60000
+mash B 14 60
+shot
+warp SaffronCity_Gym 14 12
+frames 60
+press UP
+mash A 12 70
+wait battle-menu 4000
+shot
+win 60000
+mash B 50 50
+shot
+clip end
+warp CeruleanCity_PokemonCenter_1F 7 4
+frames 60
+press UP
+press A 4 60
+mash A 20 40
+mash B 12 40
+warp CinnabarIsland_Gym 5 7
+frames 60
+shot
+walk up 1
+frames 100
+shot
+mash A 12 70
+wait battle-menu 4000
+shot
+win 60000 move 3
+mash B 14 60
+warp CeruleanCity_PokemonCenter_1F 7 4
+frames 60
+press UP
+press A 4 60
+mash A 20 40
+mash B 12 40
+warp CinnabarIsland_Gym 5 5
+frames 60
+press UP
+shot
+mash A 14 70
+wait battle-menu 4000
+shot
+win 60000 move 3
+mash B 50 50
+shot
+setflag TRAINER_LEADER_BROCK_MASTERS
+setflag TRAINER_LEADER_MISTY_MASTERS
+setflag TRAINER_LEADER_LT_SURGE_MASTERS
+setflag TRAINER_LEADER_ERIKA_MASTERS
+setflag TRAINER_LEADER_KOGA_MASTERS
+warp ViridianCity_Gym 2 4
+frames 60
+walk up 1
+shot
+mash A 18 70
+wait battle-menu 4000
+shot
+win 60000 move 3
+mash B 50 50
+shot
+clearflag TRAINER_LEADER_BLAINE_MASTERS
+warp MtEmber_Summit 10 7
+frames 60
+press RIGHT
+shot
+press A
+frames 120
+shot
+mash A 8 60
+shot
+state

@@ -1,4 +1,4 @@
-"""The Masters League, part 1: who fights with what before and after the summit, and BROCK's rematch.
+"""The Masters League: who fights with what before and after the summit, and BROCK's rematch.
 
 Run (the MASTERS scenario): tools/tbd.py build-playtest masters, then
   tools/tbd.py py tools/tests/check_masters.py
@@ -77,21 +77,21 @@ with emu:
 
     run('win 60000', 'mash B 30 40')
     # Part 2, the first batch: GYM by GYM. MISTY is the second to fall, so GOLD is at her door.
-    def gym(hoenn: str, leader: str, hoenn_team: list, team: list, spot: tuple, talk_at: tuple, tm: str, side: tuple = ()) -> None:
+    def gym(hoenn: str, leader: str, hoenn_team: list, team: list, spot: tuple, talk_at: tuple, tm: str, side: tuple = (), win: int = 1) -> None:
         run(*heal)
         at, face = side or talk_at
         run(f'warp {at}', 'frames 60', f'press {face}', 'press A 4 60', 'mash B 12 40')
         check(f'{leader} sends the player to {hoenn} first', emu.in_overworld() and not beaten(f'LEADER_{leader}_MASTERS'))
         run(f'warp {spot[0]}', 'frames 60', f'walk {spot[1]} 1', 'frames 200', 'mash A 16 60', 'wait battle-menu 3000', 'shot')
         check(f'{hoenn} spots the player and has the team', foes(6) == hoenn_team, foes(6))
-        run('win 60000', 'mash B 30 40')
+        run(f'win 60000 move {win}', 'mash B 30 40')
         check(f'{hoenn} is beaten', beaten(f'LEADER_{hoenn}_MASTERS'))
         run(*heal)
         talk(*talk_at, 16)
         check(f"{leader}'s team", foes(6) == team, foes(6))
         first = emu.party('gEnemyParty', 6)[0]
         print('     ', leader, 'as the game stores the first:', first)
-        run('shot', 'win 60000', 'mash B 60 40')
+        run('shot', f'win 60000 move {win}', 'mash B 60 40')
         check(f'{leader} is beaten and gave the TM', beaten(f'LEADER_{leader}_MASTERS') and bool(emu.flag(CONST[tm])))
 
     check('nobody waits after the first Leader', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
@@ -139,4 +139,42 @@ with emu:
         print('     ', leader, 'as the game stores the first:', emu.party('gEnemyParty', 6)[0])
         run('shot', 'win 60000', 'mash B 60 40')
         check(f'{leader} is beaten and gave the TM', beaten(f'LEADER_{leader}_MASTERS') and bool(emu.flag(CONST[flag])))
+
+    # The last batch. MAY comes out of SAFFRON GYM, from each side she can be met.
+    for i, (starter, hoenn, walk) in enumerate((('BULBASAUR', 'SWAMPERT', ('SaffronCity 45 16', 'up')), ('SQUIRTLE', 'BLAZIKEN', ('SaffronCity 43 13', 'right')),
+                                               ('CHARMANDER', 'SCEPTILE', ('SaffronCity 47 16', 'up')))):
+        run(*heal, f'setvar VAR_STARTER_MON {i}', f'warp {walk[0]}', 'frames 60', f'walk {walk[1]} 1', 'frames 200', 'mash A 30 60', 'shot', 'wait battle-menu 4000')
+        team = [('BRELOOM', 71), ('MAGNETON', 72), ('MILOTIC', 73), ('SALAMENCE', 74), (hoenn, 75), ('METAGROSS', 76)]
+        check(f'MAY comes out of the GYM, {starter}', foes(6) == team, foes(6))
+        run('win 60000', 'mash B 60 40')
+        check('MAY is beaten, and the player can go on', beaten(f'MAY_MASTERS_{starter}') and emu.in_overworld())
+        if i < 2:
+            run(f'clearflag TRAINER_MAY_MASTERS_{starter}')
+    run('warp SaffronCity 46 16', 'frames 60', 'walk up 2')
+    check('she does not come back', emu.in_overworld())
+    gym('TATE_LIZA', 'SABRINA',
+        [('HYPNO', 63), ('SLOWKING', 64), ('XATU', 65), ('CLAYDOL', 66), ('LUNATONE', 67), ('SOLROCK', 68)],
+        [('JYNX', 70), ('SLOWBRO', 71), ('GARDEVOIR', 72), ('ALAKAZAM', 73), ('METAGROSS', 74), ('LUGIA', 75)],
+        ('SaffronCity_Gym 16 14', 'left'), ('SaffronCity_Gym 14 12', 'UP'), 'FLAG_GOT_TM29_FROM_SABRINA')
+    run('warp ViridianCity_Gym 2 4', 'frames 60', 'walk up 1', 'press A 4 60')
+    check('GIOVANNI is not back with one Leader left', emu.in_overworld())
+    run('setvar VAR_MASTERS_RIVAL_PLACE 6', 'clearflag TRAINER_GOLD_MASTERS_TOTODILE', 'warp SaffronCity_Gym 14 22', 'frames 60', 'walk down 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
+    check('GOLD can wait in SAFFRON', foes(1) == [('UMBREON', 67)], foes(1))
+    run('win 60000', 'mash B 60 40')
+    gym('FLANNERY', 'BLAINE',
+        [('FLAREON', 64), ('NINETALES', 65), ('RAPIDASH', 66), ('MAGCARGO', 67), ('CAMERUPT', 68), ('TORKOAL', 69)],
+        [('MAGMAR', 71), ('TYPHLOSION', 72), ('HOUNDOOM', 73), ('BLAZIKEN', 74), ('ARCANINE', 75), ('MOLTRES', 76)],
+        ('CinnabarIsland_Gym 5 7', 'up'), ('CinnabarIsland_Gym 5 5', 'UP'), 'FLAG_GOT_TM35_FROM_BLAINE', win=3)
+    run('setvar VAR_MASTERS_RIVAL_PLACE 7', 'clearflag TRAINER_GOLD_MASTERS_TOTODILE', *heal, 'warp CinnabarIsland_Gym 25 22', 'frames 60', 'walk down 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
+    check('GOLD can wait on CINNABAR', foes(1) == [('UMBREON', 67)], foes(1))
+    run('win 60000', 'mash B 60 40', *heal)
+    talk('ViridianCity_Gym 2 3', 'UP', 18)
+    check("GIOVANNI is back, with his team", foes(6) == [('DONPHAN', 72), ('NIDOQUEEN', 73), ('NIDOKING', 74), ('FLYGON', 75), ('SWAMPERT', 76), ('GROUDON', 77)], foes(6))
+    print('      GIOVANNI as the game stores the first:', emu.party('gEnemyParty', 6)[0])
+    run('shot', 'win 60000 move 3', 'mash B 60 40')
+    check('GIOVANNI is beaten and gave the TM', beaten('LEADER_GIOVANNI_MASTERS') and bool(emu.flag(CONST['FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI'])))
+    run('warp ViridianCity_Gym 2 3', 'frames 60', *heal)
+    talk('ViridianCity_Gym 2 3', 'UP', 8)
+    check('GIOVANNI stays, and battles again', foes(1) == [('DONPHAN', 72)], foes(1))
+    run('win 60000 move 3', 'mash B 30 40')
 sys.exit(1 if bad else 0)

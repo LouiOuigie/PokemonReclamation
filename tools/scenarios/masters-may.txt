@@ -1,0 +1,34 @@
+# MAY comes out of SAFFRON GYM as the player walks up, battles and leaves, from the MASTERS scenario.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-may.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp SaffronCity 46 17
+frames 60
+clip
+walk up 2
+frames 70
+shot
+frames 60
+shot
+mash A 2 60
+shot
+frames 60
+mash A 2 70
+shot
+mash A 18 70
+wait battle-menu 4000
+shot
+win 60000
+mash B 8 60
+shot
+mash B 20 60
+shot
+clip end
+walk up 1
+state
+walk up 1
+frames 200
+state
