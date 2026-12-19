@@ -1,0 +1,45 @@
+# ERIKA and KOGA, and GOLD at their GYMs' doors, from the MASTERS scenario.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-erika-koga.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+setflag TRAINER_BRENDAN_MASTERS_BULBASAUR
+warp CeladonCity_Gym 6 5
+frames 60
+press UP
+press A 4 200
+shot
+mash A 16 90
+wait battle-menu 4000
+shot
+win 60000
+mash B 60 40
+press A 4 200
+shot
+mash B 12 40
+warp FuchsiaCity_Gym 7 14
+frames 60
+press UP
+press A 4 200
+shot
+mash A 16 90
+wait battle-menu 4000
+shot
+win 60000
+mash B 60 40
+setvar VAR_MASTERS_RIVAL_PLACE 4
+warp CeladonCity_Gym 6 17
+walk down 2
+frames 200
+shot
+mash A 30 60
+wait battle-menu 4000
+win 60000
+mash B 40 40
+setvar VAR_MASTERS_RIVAL_PLACE 5
+warp FuchsiaCity_Gym 7 20
+walk down 2
+frames 200
+shot

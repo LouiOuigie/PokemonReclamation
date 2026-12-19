@@ -838,6 +838,7 @@ def cave_light_patches(rec: MapRecord) -> list[str]:
 LINT_INTENDED = [
     ('SaffronCity', r'cut tree at|no other exit can be reached', "FireRed's own map (ours is only the station's door): its tree border, and its roads leave through gatehouses"),
     ('CeruleanCity', r'from warp 8 no other exit', "FireRed's own map: the fenced garden behind the BADGE man's house, entered only through it"),
+    ('FuchsiaCity', r'from warp 8 no other exit', "FireRed's own map: the yard behind the fishing guru's house, entered only through it"),
     ('PalletTown', r'trigger VAR_TEMP_2 at \[\(13, 2\)\]', "FireRed's own: the sign lady's trigger beside the road north, not a gate"),
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),
     ('Route27', r'cut tree at \(\d+, 25\)', "the sea padding below Crystal's map (gen/route27.py SEA_PAD): the edge is further than the screen shows"),

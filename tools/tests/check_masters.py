@@ -116,4 +116,27 @@ with emu:
         [('MAGNETON', 67), ('AMPHAROS', 68), ('LANTURN', 69), ('ELECTABUZZ', 70), ('JOLTEON', 71), ('ZAPDOS', 72)],
         ('VermilionCity_Gym 5 9', 'up'), ('VermilionCity_Gym 5 3', 'UP'), 'FLAG_GOT_TM24_FROM_SURGE')
     check('GOLD does not come back for the third', emu.var(CONST['VAR_MASTERS_RIVAL_PLACE']) == 0)
+
+    # ERIKA and KOGA, who have nobody before them; BRENDAN follows the player into CELADON GYM.
+    for i, (starter, hoenn) in enumerate((('BULBASAUR', 'SCEPTILE'), ('SQUIRTLE', 'SWAMPERT'), ('CHARMANDER', 'BLAZIKEN'))):
+        run(*heal, f'setvar VAR_STARTER_MON {i}', 'warp CeladonCity 11 31', 'frames 60', 'walk up 2', 'frames 400', 'mash A 30 60', 'wait battle-menu 4000', 'shot')
+        team = [('MANECTRIC', 69), ('ABSOL', 70), ('GARDEVOIR', 71), ('CROBAT', 72), (hoenn, 73), ('SLAKING', 74)]
+        check(f"BRENDAN follows the player in, {starter}", foes(6) == team, foes(6))
+        run('win 60000', 'mash B 60 40', 'shot')
+        check('BRENDAN is beaten, and the player can go on', beaten(f'BRENDAN_MASTERS_{starter}') and emu.in_overworld())
+        if i < 2:
+            run(f'clearflag TRAINER_BRENDAN_MASTERS_{starter}')
+    run('warp CeladonCity 11 31', 'frames 60', 'walk up 2', 'frames 300', 'walk up 3')
+    check('he does not come back', emu.in_overworld())
+    for leader, spot, flag, team in (
+            ('ERIKA', 'CeladonCity_Gym 6 5', 'FLAG_GOT_MASTERS_TM19_FROM_ERIKA',
+             [('VILEPLUME', 68), ('TROPIUS', 69), ('BRELOOM', 70), ('LUDICOLO', 71), ('MEGANIUM', 72), ('CELEBI', 73)]),
+            ('KOGA', 'FuchsiaCity_Gym 7 14', 'FLAG_GOT_TM36_FROM_KOGA',
+             [('MUK', 69), ('TENTACRUEL', 70), ('NIDOKING', 71), ('VENOMOTH', 72), ('GENGAR', 73), ('CROBAT', 74)])):
+        run(*heal)
+        talk(spot, 'UP', 16)
+        check(f"{leader}'s team", foes(6) == team, foes(6))
+        print('     ', leader, 'as the game stores the first:', emu.party('gEnemyParty', 6)[0])
+        run('shot', 'win 60000', 'mash B 60 40')
+        check(f'{leader} is beaten and gave the TM', beaten(f'LEADER_{leader}_MASTERS') and bool(emu.flag(CONST[flag])))
 sys.exit(1 if bad else 0)

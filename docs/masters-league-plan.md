@@ -8,7 +8,7 @@ Version 2 (README.md) worked out with the project owner over four rounds of ques
 2. **The summit**, in front of the INDIGO PLATEAU. LANCE hosts; the eight Leaders, GOLD, BRENDAN and MAY (from the HOENN LEAGUE), SILVER (JOHTO's Champion) and BLUE attend. GIOVANNI arrives last. BLUE leaves first: he will prove he is the real POKéMON MASTER. Sixteen people at most fit in a scene, the player included.
 3. **Kanto powers up** as the summit ends; the first trainer met explains. Kanto's League door closes until all eight Leaders are beaten. The Johto League stays open.
 4. **The eight Leaders.** Seven in any order, GIOVANNI (back in VIRIDIAN GYM, TEAM ROCKET still finished) last. LANCE, at the Plateau, says who is left.
-5. **Three rivals on the way:** GOLD, BRENDAN and MAY each battle the player once, as the second, fourth and sixth Leader falls.
+5. **Three rivals on the way:** GOLD as the second Leader falls, BRENDAN when the player first enters CELADON GYM (the owner, 2026-12-19), MAY as the sixth falls.
 6. **The League:** LORELEI, BRUNO, AGATHA, LANCE, then GOLD (above LANCE), who got there just ahead and is Champion. Winning enters the Hall of Fame and opens the road to MT. SILVER.
 7. **MT. SILVER:** after Crystal (ROUTE 28, a POKéMON CENTER at the foot, three cave rooms; the League gate gets its west door). Three trainers carry BLUE's older teams, about six more are strong trainers, then BRENDAN, MAY and SILVER. BLUE is at the top.
 8. **The end:** a second Hall of Fame entry, the credits, the title POKéMON MASTER, and the AURORA TICKET (the owner's choice) for DEOXYS on BIRTH ISLAND.
@@ -217,7 +217,7 @@ Entei: Fire Blast for Swagger, which raised the target's Attack (it cannot learn
 
 ## BRENDAN, MAY and GOLD
 
-The owner chose the Pokémon (2026-12-18); levels, items and moves are the agent's. Each battles once in KANTO (as the second, fourth and sixth Leader falls) and once more later: BRENDAN and MAY on MT. SILVER, GOLD as Champion. Same team both times, except GOLD, ace last, each Pokémon a level below the next. IV 31, EV 85 in every stat, two FULL RESTOREs.
+The owner chose the Pokémon (2026-12-18); levels, items and moves are the agent's. Each battles once in KANTO (GOLD as the second Leader falls, BRENDAN in CELADON GYM, MAY as the sixth falls) and once more later: BRENDAN and MAY on MT. SILVER, GOLD as Champion. Same team both times, except GOLD and BRENDAN, ace last, each Pokémon a level below the next. IV 31, EV 85 in every stat, two FULL RESTOREs.
 
 The Hoenn starter follows the KANTO starter the player chose, as BLUE's team does (VAR_STARTER_MON; the owner's choice, 2026-12-18):
 
@@ -229,6 +229,8 @@ The Hoenn starter follows the KANTO starter the player chose, as BLUE's team doe
 
 **Brendan**
 
+In KANTO he has SLAKING at level 74 (Silk Scarf: Body Slam, Earthquake, Shadow Ball, Hyper Beam) in DEOXYS's place, the agent's pick of the owner's two, SHEDINJA being the other: HYPER BEAM's lost turn falls on the turn TRUANT costs it anyway. DEOXYS is for MT. SILVER, and nobody mentions it before. He walks in behind the player, who has taken two steps into CELADON GYM; he has beaten three GYMs and never had the chance to see what the player is all about (the owner, 2026-12-19). He comes every time until he is beaten, then heals the player's team (the agent's).
+
 | Pokémon | Kanto | Mt. Silver | Item | Moves |
 |---|---|---|---|---|
 | Manectric | 69 | 86 | Magnet | Thunderbolt, Iron Tail, Crunch, Thunder Wave |
@@ -236,7 +238,7 @@ The Hoenn starter follows the KANTO starter the player chose, as BLUE's team doe
 | Gardevoir | 71 | 88 | TwistedSpoon | Psychic, Calm Mind, Thunderbolt, Hypnosis |
 | Crobat | 72 | 89 | Sharp Beak | Aerial Ace, Sludge Bomb, Shadow Ball, Confuse Ray |
 | Hoenn starter | 73 | 90 | see below | see below |
-| Deoxys | 74 | 91 | TwistedSpoon | Psycho Boost, Superpower, Shadow Ball, Recover |
+| Deoxys (Slaking in Kanto) | 74 | 91 | TwistedSpoon | Psycho Boost, Superpower, Shadow Ball, Recover |
 
 **May**
 
@@ -350,7 +352,8 @@ Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BR
 1. GOLD's visit, the summit, Kanto's trainers, BROCK. **Built 2026-12-17** (docs/johto-status.md).
 2. The other seven Leaders and the three rival battles, a few GYMs at a time.
    - MISTY, LT. SURGE, WALLACE, WATTSON, GOLD's battle, LANCE's list. **Built 2026-12-18.** GOLD waits at the door of the GYM where the second Leader falls, whichever it is, and heals the player's team first (the agent's). MISTY gives TM13 ICE BEAM, LT. SURGE TM24 THUNDERBOLT (the agent's).
-   - ERIKA, KOGA, SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, BRENDAN and MAY, BLAINE's scene: next.
+   - ERIKA, KOGA, BRENDAN's battle. **Built 2026-12-19.** ERIKA gives a second TM19 GIGA DRAIN, KOGA TM36 SLUDGE BOMB (the agent's).
+   - SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, MAY, BLAINE's scene: next.
 3. The Elite Four and GOLD.
 4. MT. SILVER, BLUE and the ending.
 

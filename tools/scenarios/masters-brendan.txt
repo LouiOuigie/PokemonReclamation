@@ -1,0 +1,31 @@
+# BRENDAN follows the player into CELADON GYM and battles, then leaves, from the MASTERS scenario.
+# tools/tbd.py build-playtest masters, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-brendan.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setvar VAR_MASTERS_LEAGUE 3
+warp CeladonCity 11 32
+frames 60
+clip
+walk up 3
+frames 130
+shot
+mash A 1 40
+frames 60
+shot
+mash A 4 80
+shot
+mash A 14 80
+wait battle-menu 4000
+shot
+win 60000
+mash B 14 60
+shot
+mash B 6 60
+shot
+mash B 16 60
+shot
+clip end
+walk up 1
+state
