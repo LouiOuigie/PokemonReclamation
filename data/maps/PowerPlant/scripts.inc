@@ -14,6 +14,8 @@ PowerPlant_EventScript_TryRemoveStaticMon::
 	return
 
 PowerPlant_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, PowerPlant_EventScript_HideLtSurge
+	call_if_defeated TRAINER_LEADER_LT_SURGE_MASTERS, PowerPlant_EventScript_HideLtSurge
 	setworldmapflag FLAG_WORLD_MAP_POWER_PLANT
 	call_if_unset FLAG_FOUGHT_ZAPDOS, PowerPlant_EventScript_ShowZapdos
 	call_if_unset FLAG_FOUGHT_POWER_PLANT_ELECTRODE_1, PowerPlant_EventScript_ShowElectrode1
@@ -119,3 +121,31 @@ PowerPlant_EventScript_FoughtElectrode2::
 	setflag FLAG_FOUGHT_POWER_PLANT_ELECTRODE_2
 	goto EventScript_RemoveStaticMon
 	end
+
+@ PokemonTBD, the Masters League: until he is beaten LT. SURGE can be met here, training with his ZAPDOS.
+PowerPlant_EventScript_HideLtSurge::
+	setflag FLAG_TEMP_2
+	return
+
+PowerPlant_EventScript_LtSurge::
+	lock
+	faceplayer
+	msgbox PowerPlant_Text_LtSurgeTraining
+	closemessage
+	playmoncry SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox PowerPlant_Text_LtSurgeReady
+	release
+	end
+
+PowerPlant_Text_LtSurgeTraining::
+    .string "LT. SURGE: Hey, kid! Keep back from\n"
+    .string "the generator!\p"
+    .string "I'm running drills with my new\n"
+    .string "partner. Sound off, soldier!$"
+
+PowerPlant_Text_LtSurgeReady::
+    .string "LT. SURGE: Ha! That's ZAPDOS! This\n"
+    .string "place lights up when it's happy!\p"
+    .string "You want to see what it can do?\n"
+    .string "Come to my GYM in VERMILION!$"

@@ -470,6 +470,8 @@ gSpecials::
 	def_special OpenMastersLeague
 	def_special SetPlayerArrivalPos
 	def_special TrainerShouldExplainMastersLeague
+	def_special CountBeatenMastersLeaders
+	def_special BufferMastersLeadersLeft
 	def_special TheftTakeEverything
 	def_special BufferStolenPartyLead
 	def_special TheftReturnEverything

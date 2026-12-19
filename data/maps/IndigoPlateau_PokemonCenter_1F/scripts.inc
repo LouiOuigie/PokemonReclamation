@@ -87,14 +87,18 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 	end
 
 @ Part 1 of the plan: only BROCK's team is ready. Part 2 lists all eight.
+@ He says which Leaders are still to beat.
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
-	goto_if_defeated TRAINER_LEADER_BROCK_MASTERS, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersOne
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNone
+	specialvar VAR_RESULT, BufferMastersLeadersLeft
+	goto_if_eq VAR_RESULT, 0, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersNoneReady
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft
+	specialvar VAR_RESULT, BufferMastersLeadersLeft
+	msgbox gStringVar4
 	release
 	end
 
-IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersOne::
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersOne
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersNoneReady::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNoneReady
 	release
 	end
 

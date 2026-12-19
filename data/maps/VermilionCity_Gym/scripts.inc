@@ -40,6 +40,7 @@ VermilionCity_Gym_EventScript_SetBeamsOff::
 	return
 
 VermilionCity_Gym_OnTransition::
+	call VermilionCity_Gym_EventScript_PlaceMastersTrainers
 	call VermilionCity_Gym_EventScript_InitTrashCans
 	end
 
@@ -204,6 +205,7 @@ VermilionCity_Gym_EventScript_SetBeamsOn::
 	return
 
 VermilionCity_Gym_EventScript_LtSurge::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, VermilionCity_Gym_EventScript_LtSurgeMasters
 	famechecker FAMECHECKER_LTSURGE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_LT_SURGE, VermilionCity_Gym_Text_LtSurgeIntro, VermilionCity_Gym_Text_LtSurgeDefeat, VermilionCity_Gym_EventScript_DefeatedLtSurge, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM34_FROM_SURGE, VermilionCity_Gym_EventScript_GiveTM34
@@ -285,4 +287,70 @@ VermilionCity_Gym_EventScript_GymStatue::
 VermilionCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox VermilionCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ PokemonTBD, the Masters League: WATTSON, from HOENN, stands where TUCKER does before the summit.
+VermilionCity_Gym_EventScript_PlaceMastersTrainers::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, VermilionCity_Gym_EventScript_HideTucker
+	setflag FLAG_TEMP_2
+	return
+
+VermilionCity_Gym_EventScript_HideTucker::
+	setflag FLAG_TEMP_3
+	return
+
+VermilionCity_Gym_EventScript_LtSurgeMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_LT_SURGE_MASTERS, VermilionCity_Gym_EventScript_LtSurgeMastersAgain
+	goto_if_not_defeated TRAINER_LEADER_WATTSON_MASTERS, VermilionCity_Gym_EventScript_LtSurgeWattsonFirst
+	msgbox VermilionCity_Gym_Text_LtSurgeMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_MASTERS, VermilionCity_Gym_Text_LtSurgeMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_VERMILION
+	call MastersLeague_EventScript_LeaderFell
+	msgbox VermilionCity_Gym_Text_LtSurgeMastersAfter
+	goto VermilionCity_Gym_EventScript_GiveMastersTM
+
+VermilionCity_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM24
+	goto_if_eq VAR_RESULT, FALSE, VermilionCity_Gym_EventScript_NoRoomForTM34
+	giveitem_msg VermilionCity_Gym_Text_ReceivedMastersTM, ITEM_TM24
+	setflag FLAG_GOT_TM24_FROM_SURGE
+	msgbox VermilionCity_Gym_Text_ExplainMastersTM
+	release
+	end
+
+VermilionCity_Gym_EventScript_LtSurgeMastersAgain::
+	goto_if_unset FLAG_GOT_TM24_FROM_SURGE, VermilionCity_Gym_EventScript_GiveMastersTM
+	msgbox VermilionCity_Gym_Text_LtSurgeMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_LtSurgeMastersNotNow
+	msgbox VermilionCity_Gym_Text_LtSurgeMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_MASTERS, VermilionCity_Gym_Text_LtSurgeMastersDefeat
+	msgbox VermilionCity_Gym_Text_LtSurgeMastersAfterAgain
+	release
+	end
+
+VermilionCity_Gym_EventScript_LtSurgeMastersNotNow::
+	msgbox VermilionCity_Gym_Text_LtSurgeMastersNotNow
+	release
+	end
+
+VermilionCity_Gym_EventScript_LtSurgeWattsonFirst::
+	msgbox VermilionCity_Gym_Text_LtSurgeWattsonFirst
+	release
+	end
+
+VermilionCity_Gym_EventScript_Wattson::
+	trainerbattle_single TRAINER_LEADER_WATTSON_MASTERS, VermilionCity_Gym_Text_WattsonIntro, VermilionCity_Gym_Text_WattsonDefeat
+	msgbox VermilionCity_Gym_Text_WattsonAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_WattsonNotNow
+	msgbox VermilionCity_Gym_Text_WattsonReady
+	trainerbattle_no_intro TRAINER_LEADER_WATTSON_MASTERS, VermilionCity_Gym_Text_WattsonDefeat
+	msgbox VermilionCity_Gym_Text_WattsonPostBattle
+	release
+	end
+
+VermilionCity_Gym_EventScript_WattsonNotNow::
+	msgbox VermilionCity_Gym_Text_WattsonPostBattle
+	release
 	end

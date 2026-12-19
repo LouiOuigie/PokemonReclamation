@@ -101,6 +101,8 @@ PewterCity_Gym_EventScript_BrockMasters::
 	goto_if_not_defeated TRAINER_LEADER_ROXANNE_MASTERS, PewterCity_Gym_EventScript_BrockRoxanneFirst
 	msgbox PewterCity_Gym_Text_BrockMastersIntro
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_MASTERS, PewterCity_Gym_Text_BrockMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_PEWTER
+	call MastersLeague_EventScript_LeaderFell
 	msgbox PewterCity_Gym_Text_BrockMastersAfter
 	goto PewterCity_Gym_EventScript_GiveTM37
 

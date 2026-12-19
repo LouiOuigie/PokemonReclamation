@@ -90,3 +90,79 @@ CeruleanCity_Gym_Text_GymStatuePlayerWon::
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
 
+CeruleanCity_Gym_Text_MistyMastersIntro::
+    .string "MISTY: {PLAYER}! Took you long\n"
+    .string "enough!\p"
+    .string "Remember STARYU and STARMIE? You\n"
+    .string "got my BADGE, and I got to work.\p"
+    .string "I've swum every sea in KANTO since.\n"
+    .string "And something down there answered\l"
+    .string "me.\p"
+    .string "My policy hasn't changed. An\n"
+    .string "all-out offensive with WATER-type\l"
+    .string "POKéMON!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+CeruleanCity_Gym_Text_MistyMastersDefeat::
+    .string "You turned back the tide…$"
+
+CeruleanCity_Gym_Text_MistyMastersAfter::
+    .string "MISTY: Wow. You're really too much,\n"
+    .string "{PLAYER}.\p"
+    .string "KYOGRE raised the whole sea, and\n"
+    .string "you just kept coming.\p"
+    .string "All right, all right! You win this.\n"
+    .string "Take it!$"
+
+CeruleanCity_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM13\n"
+    .string "from MISTY.$"
+
+CeruleanCity_Gym_Text_ExplainMastersTM::
+    .string "MISTY: TM13 is ICE BEAM. It's what\n"
+    .string "GRASS-types get when they think\l"
+    .string "they can beat me.$"
+
+CeruleanCity_Gym_Text_MistyMastersAgain::
+    .string "MISTY: Back for another swim?\p"
+    .string "KYOGRE's been restless. Shall we\n"
+    .string "battle again?$"
+
+CeruleanCity_Gym_Text_MistyMastersReady::
+    .string "MISTY: Then no holding back!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+CeruleanCity_Gym_Text_MistyMastersAfterAgain::
+    .string "MISTY: One of these days I'll sink\n"
+    .string "you, {PLAYER}. Come back soon!$"
+
+CeruleanCity_Gym_Text_MistyMastersNotNow::
+    .string "MISTY: Don't get cold feet on me!$"
+
+CeruleanCity_Gym_Text_MistyWallaceFirst::
+    .string "MISTY: Hold it, {PLAYER}!\p"
+    .string "WALLACE crossed the ocean to be\n"
+    .string "here. Battle him first. Then you\l"
+    .string "get me!$"
+
+CeruleanCity_Gym_Text_WallaceIntro::
+    .string "I am WALLACE, the LEADER of\n"
+    .string "SOOTOPOLIS's GYM in HOENN.\p"
+    .string "Water shapes itself to any shore.\n"
+    .string "So I have come to share MISTY's.\p"
+    .string "Before you meet her, show me an\n"
+    .string "illusion of water as fine as mine!$"
+
+CeruleanCity_Gym_Text_WallaceDefeat::
+    .string "Bravo! You have washed my\n"
+    .string "illusions away…$"
+
+CeruleanCity_Gym_Text_WallaceAgain::
+    .string "WALLACE: The water is still again.\p"
+    .string "Shall we give it one more\n"
+    .string "performance?$"
+
+CeruleanCity_Gym_Text_WallaceReady::
+    .string "WALLACE: Then let the curtain rise!$"
+
+CeruleanCity_Gym_Text_WallacePostBattle::
+    .string "WALLACE: MISTY's art is wilder than\n"
+    .string "mine. Mind the waves.$"

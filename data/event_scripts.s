@@ -1,5 +1,6 @@
 #include "constants/global.h"
 #include "constants/flags.h"
+#include "constants/masters_league.h"
 #include "constants/event_objects.h"
 #include "constants/event_object_movement.h"
 #include "constants/decorations.h"
@@ -1488,6 +1489,7 @@ EventScript_ResetAllMapFlags::
 	end
 
 	.include "data/scripts/hall_of_fame.inc"
+	.include "data/scripts/masters_league.inc"
 	.include "data/scripts/pkmn_center_nurse.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"

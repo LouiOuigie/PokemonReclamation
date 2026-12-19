@@ -138,3 +138,76 @@ VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
     .string "Hey!\n"
     .string "The electric locks were reset!$"
 
+VermilionCity_Gym_Text_LtSurgeMastersIntro::
+    .string "LT. SURGE: Hey, kid! You're still\n"
+    .string "alive!\p"
+    .string "Last time I sent in recruits. That\n"
+    .string "was a drill.\p"
+    .string "Now you get the whole unit! And the\n"
+    .string "one I trained with at the POWER\l"
+    .string "PLANT!\p"
+    .string "You're in for a shock!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+VermilionCity_Gym_Text_LtSurgeMastersDefeat::
+    .string "Now that's a shocker! You're the\n"
+    .string "real deal, kid!$"
+
+VermilionCity_Gym_Text_LtSurgeMastersAfter::
+    .string "LT. SURGE: Whoa! ZAPDOS went down\n"
+    .string "swinging, and I'm still standing\l"
+    .string "here with my mouth open.\p"
+    .string "You've earned your stripes, kid!\n"
+    .string "Take this!$"
+
+VermilionCity_Gym_Text_ReceivedMastersTM::
+    .string "{PLAYER} received TM24\n"
+    .string "from LT. SURGE.$"
+
+VermilionCity_Gym_Text_ExplainMastersTM::
+    .string "LT. SURGE: TM24's THUNDERBOLT!\n"
+    .string "The best friend a soldier ever had!$"
+
+VermilionCity_Gym_Text_LtSurgeMastersAgain::
+    .string "LT. SURGE: My batteries are full\n"
+    .string "again, kid!\p"
+    .string "You up for another round?$"
+
+VermilionCity_Gym_Text_LtSurgeMastersReady::
+    .string "LT. SURGE: That's the spirit!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+VermilionCity_Gym_Text_LtSurgeMastersAfterAgain::
+    .string "LT. SURGE: Ha! I could do this all\n"
+    .string "day! Dismissed, kid!$"
+
+VermilionCity_Gym_Text_LtSurgeMastersNotNow::
+    .string "LT. SURGE: At ease, then. I'll be\n"
+    .string "right here.$"
+
+VermilionCity_Gym_Text_LtSurgeWattsonFirst::
+    .string "LT. SURGE: Halt, kid!\p"
+    .string "Old man WATTSON came a long way for\n"
+    .string "this. You get through him, then you\l"
+    .string "get me!$"
+
+VermilionCity_Gym_Text_WattsonIntro::
+    .string "Wahahaha! I'm WATTSON, the LEADER\n"
+    .string "of MAUVILLE's GYM in HOENN!\p"
+    .string "I rigged up trick doors back home.\n"
+    .string "And here they put the switches in\l"
+    .string "the trash! Wahahaha! I love it!\p"
+    .string "Let's see if you've got a spark of\n"
+    .string "your own!$"
+
+VermilionCity_Gym_Text_WattsonDefeat::
+    .string "Wahahaha! I've blown a fuse!$"
+
+VermilionCity_Gym_Text_WattsonAgain::
+    .string "WATTSON: Wahahaha! All charged up!\p"
+    .string "How about another one?$"
+
+VermilionCity_Gym_Text_WattsonReady::
+    .string "WATTSON: Here comes the current!$"
+
+VermilionCity_Gym_Text_WattsonPostBattle::
+    .string "WATTSON: Go on, young SURGE is\n"
+    .string "waiting! Wahahaha!$"

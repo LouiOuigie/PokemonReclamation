@@ -1,9 +1,11 @@
 #include "global.h"
 #include "battle.h"
 #include "battle_setup.h"
+#include "characters.h"
 #include "event_data.h"
 #include "masters_league.h"
 #include "pokemon.h"
+#include "string_util.h"
 #include "constants/opponents.h"
 #include "constants/trainers.h"
 #include "data/masters_league_levels.h"
@@ -20,6 +22,11 @@ extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 // The Leaders and everyone after them; Hoenn's Leaders in Kanto's gyms have none.
 static const u16 sFullEvTrainers[] = {
     TRAINER_LEADER_BROCK_MASTERS,
+    TRAINER_LEADER_MISTY_MASTERS,
+    TRAINER_LEADER_LT_SURGE_MASTERS,
+    TRAINER_GOLD_MASTERS_TOTODILE,
+    TRAINER_GOLD_MASTERS_CHIKORITA,
+    TRAINER_GOLD_MASTERS_CYNDAQUIL,
 };
 
 static bool8 HasFullEvs(u16 trainerId)
@@ -108,4 +115,43 @@ void SetPlayerArrivalPos(void)
 bool8 TrainerShouldExplainMastersLeague(void)
 {
     return VarGet(VAR_MASTERS_LEAGUE) == 2 && IsPoweredUpKantoTrainer(gTrainerBattleOpponent_A);
+}
+
+// The Leaders who are ready to battle (the others come with their own part of the build).
+static const u16 sMastersLeaders[] = {
+    TRAINER_LEADER_BROCK_MASTERS,
+    TRAINER_LEADER_MISTY_MASTERS,
+    TRAINER_LEADER_LT_SURGE_MASTERS,
+};
+
+// Special: how many of them the player has beaten.
+u16 CountBeatenMastersLeaders(void)
+{
+    u32 i, count = 0;
+
+    for (i = 0; i < ARRAY_COUNT(sMastersLeaders); i++)
+        count += HasTrainerBeenFought(sMastersLeaders[i]);
+    return count;
+}
+
+// Special, for LANCE: the names of those still to beat, three to a line, in gStringVar4. Returns how many.
+u16 BufferMastersLeadersLeft(void)
+{
+    static const u8 sText_Comma[] = _(", ");
+    static const u8 sText_CommaNewLine[] = _(",\n");
+    static const u8 sText_End[] = _(".");
+    u32 i, count = 0;
+
+    gStringVar4[0] = EOS;
+    for (i = 0; i < ARRAY_COUNT(sMastersLeaders); i++)
+    {
+        if (HasTrainerBeenFought(sMastersLeaders[i]))
+            continue;
+        if (count != 0)
+            StringAppend(gStringVar4, count % 3 == 0 ? sText_CommaNewLine : sText_Comma);
+        StringAppend(gStringVar4, gTrainers[sMastersLeaders[i]].trainerName);
+        count++;
+    }
+    StringAppend(gStringVar4, sText_End);
+    return count;
 }

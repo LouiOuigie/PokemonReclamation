@@ -16946,3 +16946,324 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderRoxanneMasters[] = {
         .moves = {MOVE_DOUBLE_TEAM, MOVE_EXPLOSION, MOVE_PROTECT, MOVE_ROCK_SLIDE},
     },
 };
+
+// The Masters League: MISTY: the project owner's team, IV 19.
+static const struct TrainerMonItemCustomMoves sParty_LeaderMistyMasters[] = {
+    {
+        .iv = 157,
+        .lvl = 66,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_HYPER_BEAM, MOVE_DRAGON_DANCE, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 157,
+        .lvl = 67,
+        .species = SPECIES_POLIWRATH,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_BULK_UP, MOVE_HYPNOSIS, MOVE_BRICK_BREAK, MOVE_WATERFALL},
+    },
+    {
+        .iv = 157,
+        .lvl = 68,
+        .species = SPECIES_VAPOREON,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_BITE, MOVE_TOXIC},
+    },
+    {
+        .iv = 157,
+        .lvl = 69,
+        .species = SPECIES_LAPRAS,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_THUNDERBOLT, MOVE_BODY_SLAM, MOVE_ICE_BEAM, MOVE_SURF},
+    },
+    {
+        .iv = 157,
+        .lvl = 70,
+        .species = SPECIES_STARMIE,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_RECOVER, MOVE_THUNDERBOLT},
+    },
+    {
+        .iv = 157,
+        .lvl = 71,
+        .species = SPECIES_KYOGRE,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_CALM_MIND, MOVE_ICE_BEAM, MOVE_SURF, MOVE_THUNDER},
+    },
+};
+
+// The Masters League: WALLACE, from Hoenn: his Emerald team, with JUAN's KINGDRA for the GYARADOS that MISTY has. MISTY's IV 19, no EVs.
+static const struct TrainerMonItemCustomMoves sParty_LeaderWallaceMasters[] = {
+    {
+        .iv = 157,
+        .lvl = 59,
+        .species = SPECIES_WHISCASH,
+        .heldItem = ITEM_SOFT_SAND,
+        .moves = {MOVE_EARTHQUAKE, MOVE_SURF, MOVE_AMNESIA, MOVE_HYPER_BEAM},
+    },
+    {
+        .iv = 157,
+        .lvl = 60,
+        .species = SPECIES_TENTACRUEL,
+        .heldItem = ITEM_POISON_BARB,
+        .moves = {MOVE_TOXIC, MOVE_HYDRO_PUMP, MOVE_SLUDGE_BOMB, MOVE_ICE_BEAM},
+    },
+    {
+        .iv = 157,
+        .lvl = 61,
+        .species = SPECIES_LUDICOLO,
+        .heldItem = ITEM_MIRACLE_SEED,
+        .moves = {MOVE_GIGA_DRAIN, MOVE_SURF, MOVE_LEECH_SEED, MOVE_DOUBLE_TEAM},
+    },
+    {
+        .iv = 157,
+        .lvl = 62,
+        .species = SPECIES_KINGDRA,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_RAIN_DANCE, MOVE_SURF, MOVE_ICE_BEAM, MOVE_DRAGON_BREATH},
+    },
+    {
+        .iv = 157,
+        .lvl = 63,
+        .species = SPECIES_WAILORD,
+        .heldItem = ITEM_MYSTIC_WATER,
+        .moves = {MOVE_RAIN_DANCE, MOVE_WATER_SPOUT, MOVE_DOUBLE_EDGE, MOVE_BLIZZARD},
+    },
+    {
+        .iv = 157,
+        .lvl = 64,
+        .species = SPECIES_MILOTIC,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_RECOVER, MOVE_SURF, MOVE_ICE_BEAM, MOVE_TOXIC},
+    },
+};
+
+// The Masters League: LT. SURGE: the project owner's team, IV 21.
+static const struct TrainerMonItemCustomMoves sParty_LeaderLtSurgeMasters[] = {
+    {
+        .iv = 173,
+        .lvl = 67,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_METAL_SOUND, MOVE_TRI_ATTACK, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE},
+    },
+    {
+        .iv = 173,
+        .lvl = 68,
+        .species = SPECIES_AMPHAROS,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_STRENGTH, MOVE_THUNDERBOLT, MOVE_IRON_TAIL},
+    },
+    {
+        .iv = 173,
+        .lvl = 69,
+        .species = SPECIES_LANTURN,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_ICE_BEAM, MOVE_SURF, MOVE_THUNDERBOLT},
+    },
+    {
+        .iv = 173,
+        .lvl = 70,
+        .species = SPECIES_ELECTABUZZ,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_LIGHT_SCREEN, MOVE_BRICK_BREAK},
+    },
+    {
+        .iv = 173,
+        .lvl = 71,
+        .species = SPECIES_JOLTEON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SHOCK_WAVE, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 173,
+        .lvl = 72,
+        .species = SPECIES_ZAPDOS,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDER_WAVE, MOVE_DRILL_PECK, MOVE_THUNDERBOLT, MOVE_STEEL_WING},
+    },
+};
+
+// The Masters League: WATTSON, from Hoenn: his last Emerald rematch team, with PLUSLE and MINUN for the ELECTABUZZ and AMPHAROS that LT. SURGE has. LT. SURGE's IV 21, no EVs.
+static const struct TrainerMonItemCustomMoves sParty_LeaderWattsonMasters[] = {
+    {
+        .iv = 173,
+        .lvl = 60,
+        .species = SPECIES_PLUSLE,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_IRON_TAIL, MOVE_AGILITY},
+    },
+    {
+        .iv = 173,
+        .lvl = 61,
+        .species = SPECIES_MINUN,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_LIGHT_SCREEN, MOVE_CHARM, MOVE_QUICK_ATTACK},
+    },
+    {
+        .iv = 173,
+        .lvl = 62,
+        .species = SPECIES_ELECTRODE,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_RAIN_DANCE, MOVE_THUNDER, MOVE_SWIFT, MOVE_EXPLOSION},
+    },
+    {
+        .iv = 173,
+        .lvl = 63,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_RAIN_DANCE, MOVE_THUNDER, MOVE_TRI_ATTACK, MOVE_SUPERSONIC},
+    },
+    {
+        .iv = 173,
+        .lvl = 64,
+        .species = SPECIES_RAICHU,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_RAIN_DANCE, MOVE_THUNDER, MOVE_BRICK_BREAK, MOVE_SLAM},
+    },
+    {
+        .iv = 173,
+        .lvl = 65,
+        .species = SPECIES_MANECTRIC,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_THUNDER, MOVE_RAIN_DANCE, MOVE_CRUNCH, MOVE_THUNDER_WAVE},
+    },
+};
+
+// The Masters League: GOLD, in Kanto. His VICTORY ROAD team with the same items and moves, IV 31: he keeps the team
+// he has as Champion for that battle (the project owner's, docs/masters-league-plan.md).
+static const struct TrainerMonItemCustomMoves sParty_GoldMastersTotodile[] = {
+    {
+        .iv = 255,
+        .lvl = 67,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 69,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_FERALIGATR,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_SURF, MOVE_CRUNCH, MOVE_EARTHQUAKE, MOVE_ICE_BEAM},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_GoldMastersChikorita[] = {
+    {
+        .iv = 255,
+        .lvl = 67,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 69,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_MEGANIUM,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_RAZOR_LEAF, MOVE_EARTHQUAKE, MOVE_BODY_SLAM, MOVE_SYNTHESIS},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_GoldMastersCyndaquil[] = {
+    {
+        .iv = 255,
+        .lvl = 67,
+        .species = SPECIES_UMBREON,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_FAINT_ATTACK, MOVE_CONFUSE_RAY, MOVE_MOONLIGHT, MOVE_TOXIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 68,
+        .species = SPECIES_PIDGEOT,
+        .heldItem = ITEM_SHARP_BEAK,
+        .moves = {MOVE_AERIAL_ACE, MOVE_STEEL_WING, MOVE_QUICK_ATTACK, MOVE_FEATHER_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 69,
+        .species = SPECIES_SUDOWOODO,
+        .heldItem = ITEM_HARD_STONE,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_FAINT_ATTACK},
+    },
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_HERACROSS,
+        .heldItem = ITEM_SILVER_POWDER,
+        .moves = {MOVE_MEGAHORN, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_POLITOED,
+        .heldItem = ITEM_KINGS_ROCK,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_TYPHLOSION,
+        .heldItem = ITEM_SITRUS_BERRY,
+        .moves = {MOVE_FLAMETHROWER, MOVE_EARTHQUAKE, MOVE_SWIFT, MOVE_QUICK_ATTACK},
+    },
+};

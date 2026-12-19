@@ -1,8 +1,11 @@
 PewterCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, PewterCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, PewterCity_OnFrame
 	.byte 0
 
 PewterCity_OnTransition::
+	setflag FLAG_TEMP_2
+	call_if_eq VAR_MASTERS_RIVAL_PLACE, MASTERS_PLACE_PEWTER, PewterCity_EventScript_GoldWaits
 	setworldmapflag FLAG_WORLD_MAP_PEWTER_CITY
 	setvar VAR_MAP_SCENE_PEWTER_CITY_MUSEUM_1F, 0
 	end
@@ -841,3 +844,20 @@ PewterCity_Movement_AideExit3::
 PewterCity_Movement_WalkInPlaceLeft::
 	walk_in_place_left
 	step_end
+
+PewterCity_OnFrame::
+	map_script_2 VAR_TEMP_2, 1, PewterCity_EventScript_GoldMeetsPlayer
+	.2byte 0
+
+@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+PewterCity_EventScript_GoldWaits::
+	clearflag FLAG_TEMP_2
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 15, EventScript_Return
+	goto_if_ne VAR_0x8005, 16, EventScript_Return
+	setvar VAR_TEMP_2, 1
+	return
+
+PewterCity_EventScript_GoldMeetsPlayer::
+	setvar VAR_TEMP_3, LOCALID_PEWTER_GOLD
+	goto MastersLeague_EventScript_GoldMeetsPlayer

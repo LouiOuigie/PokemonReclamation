@@ -5,6 +5,7 @@ VermilionCity_MapScripts::
 
 VermilionCity_OnFrame::
 	map_script_2 VAR_MAP_SCENE_VERMILION_CITY, 2, VermilionCity_EventScript_ExitSSAnne
+	map_script_2 VAR_TEMP_2, 1, VermilionCity_EventScript_GoldMeetsPlayer
 	.2byte 0
 
 VermilionCity_EventScript_ExitSSAnne::
@@ -21,6 +22,8 @@ VermilionCity_Movement_ExitSSAnne::
 	step_end
 
 VermilionCity_OnTransition::
+	setflag FLAG_TEMP_2
+	call_if_eq VAR_MASTERS_RIVAL_PLACE, MASTERS_PLACE_VERMILION, VermilionCity_EventScript_GoldWaits
 	setworldmapflag FLAG_WORLD_MAP_VERMILION_CITY
 	call_if_set FLAG_TALKED_TO_OAKS_AIDE_IN_VERMILION, VermilionCity_EventScript_HideOaksAide
 	end
@@ -314,3 +317,16 @@ VermilionCity_EventScript_OakSendOffLost::
 	msgbox VermilionCity_Text_OakTrainMore
 	release
 	end
+
+@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+VermilionCity_EventScript_GoldWaits::
+	clearflag FLAG_TEMP_2
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 14, EventScript_Return
+	goto_if_ne VAR_0x8005, 25, EventScript_Return
+	setvar VAR_TEMP_2, 1
+	return
+
+VermilionCity_EventScript_GoldMeetsPlayer::
+	setvar VAR_TEMP_3, LOCALID_VERMILION_GOLD
+	goto MastersLeague_EventScript_GoldMeetsPlayer

@@ -1154,7 +1154,15 @@
 // The Masters League (src/masters_league.c, which says who has EVs)
 #define TRAINER_LEADER_BROCK_MASTERS                     1097
 #define TRAINER_LEADER_ROXANNE_MASTERS                   1098
-#define NUM_TRAINERS                             1099
+#define TRAINER_LEADER_MISTY_MASTERS                     1099
+#define TRAINER_LEADER_WALLACE_MASTERS                   1100
+#define TRAINER_LEADER_LT_SURGE_MASTERS                  1101
+#define TRAINER_LEADER_WATTSON_MASTERS                   1102
+// his battle in Kanto, as the second Leader falls, by the player's JOHTO starter
+#define TRAINER_GOLD_MASTERS_TOTODILE                    1103
+#define TRAINER_GOLD_MASTERS_CHIKORITA                   1104
+#define TRAINER_GOLD_MASTERS_CYNDAQUIL                   1105
+#define NUM_TRAINERS                             1106
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

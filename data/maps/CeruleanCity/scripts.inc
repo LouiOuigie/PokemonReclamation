@@ -1,8 +1,11 @@
 CeruleanCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, CeruleanCity_OnFrame
 	.byte 0
 
 CeruleanCity_OnTransition::
+	setflag FLAG_TEMP_2
+	call_if_eq VAR_MASTERS_RIVAL_PLACE, MASTERS_PLACE_CERULEAN, CeruleanCity_EventScript_GoldWaits
 	setworldmapflag FLAG_WORLD_MAP_CERULEAN_CITY
 	call_if_unset FLAG_GOT_SS_TICKET, CeruleanCity_EventScript_BlockExits
 	end
@@ -356,3 +359,20 @@ CeruleanCity_EventScript_GymSign::
 	msgbox CeruleanCity_Text_GymSign
 	releaseall
 	end
+
+CeruleanCity_OnFrame::
+	map_script_2 VAR_TEMP_2, 1, CeruleanCity_EventScript_GoldMeetsPlayer
+	.2byte 0
+
+@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+CeruleanCity_EventScript_GoldWaits::
+	clearflag FLAG_TEMP_2
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 31, EventScript_Return
+	goto_if_ne VAR_0x8005, 21, EventScript_Return
+	setvar VAR_TEMP_2, 1
+	return
+
+CeruleanCity_EventScript_GoldMeetsPlayer::
+	setvar VAR_TEMP_3, LOCALID_CERULEAN_GOLD
+	goto MastersLeague_EventScript_GoldMeetsPlayer

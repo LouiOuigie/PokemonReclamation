@@ -106,14 +106,14 @@ IndigoPlateau_PokemonCenter_1F_Text_KantoClosed::
     .string "The JOHTO ELITE FOUR are open to\n"
     .string "you beyond this door. Good luck!$"
 
-IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNone::
-    .string "LANCE: BROCK is waiting for you in\n"
-    .string "PEWTER CITY.\p"
-    .string "The other LEADERS are still making\n"
-    .string "ready. Start with him.$"
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft::
+    .string "LANCE: My door opens when all eight\n"
+    .string "LEADERS have fallen.\p"
+    .string "These are ready and waiting for\n"
+    .string "you, {PLAYER}:$"
 
-IndigoPlateau_PokemonCenter_1F_Text_LanceMastersOne::
-    .string "LANCE: So BROCK has fallen. One of\n"
-    .string "the eight.\p"
-    .string "The other LEADERS are still making\n"
-    .string "ready. Use the time, {PLAYER}.$"
+IndigoPlateau_PokemonCenter_1F_Text_LanceMastersNoneReady::
+    .string "LANCE: Every LEADER who was ready\n"
+    .string "has fallen to you.\p"
+    .string "The others are still training. Use\n"
+    .string "the time, {PLAYER}.$"

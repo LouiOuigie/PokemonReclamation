@@ -118,3 +118,19 @@ Route20_Text_MistyTrainsHere::
     .string "are common sights in these parts.\p"
     .string "They say that MISTY of the\n"
     .string "CERULEAN GYM trains here.$"
+
+Route20_Text_MistyListen::
+    .string "MISTY: {PLAYER}? You came all the\n"
+    .string "way out here too?\p"
+    .string "Shh. Come and listen. It's down\n"
+    .string "there, in the deep water…$"
+
+Route20_Text_MistyAnswered::
+    .string "MISTY: There! That's KYOGRE!\p"
+    .string "They say it raised the seas in\n"
+    .string "HOENN, long ago. I swam out here\l"
+    .string "every day, and it came to me!\p"
+    .string "We're still learning to battle\n"
+    .string "together. When you come to my GYM\l"
+    .string "in CERULEAN, we'll be ready.\p"
+    .string "So you'd better bring a towel!$"

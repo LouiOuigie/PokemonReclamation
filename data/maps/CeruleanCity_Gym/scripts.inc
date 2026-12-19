@@ -1,7 +1,13 @@
 CeruleanCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_Gym_OnTransition
 	.byte 0
 
+CeruleanCity_Gym_OnTransition::
+	call CeruleanCity_Gym_EventScript_PlaceMastersTrainers
+	end
+
 CeruleanCity_Gym_EventScript_Misty::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, CeruleanCity_Gym_EventScript_MistyMasters
 	famechecker FAMECHECKER_MISTY, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_MISTY, CeruleanCity_Gym_Text_MistyIntro, CeruleanCity_Gym_Text_MistyDefeat, CeruleanCity_Gym_EventScript_MistyDefeated, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM03_FROM_MISTY, CeruleanCity_Gym_EventScript_GiveTM03
@@ -67,4 +73,70 @@ CeruleanCity_Gym_EventScript_GymStatue::
 CeruleanCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox CeruleanCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ PokemonTBD, the Masters League: WALLACE, from HOENN, stands where DIANA does before the summit.
+CeruleanCity_Gym_EventScript_PlaceMastersTrainers::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, CeruleanCity_Gym_EventScript_HideDiana
+	setflag FLAG_TEMP_2
+	return
+
+CeruleanCity_Gym_EventScript_HideDiana::
+	setflag FLAG_TEMP_3
+	return
+
+CeruleanCity_Gym_EventScript_MistyMasters::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_LEADER_MISTY_MASTERS, CeruleanCity_Gym_EventScript_MistyMastersAgain
+	goto_if_not_defeated TRAINER_LEADER_WALLACE_MASTERS, CeruleanCity_Gym_EventScript_MistyWallaceFirst
+	msgbox CeruleanCity_Gym_Text_MistyMastersIntro
+	trainerbattle_no_intro TRAINER_LEADER_MISTY_MASTERS, CeruleanCity_Gym_Text_MistyMastersDefeat
+	setvar VAR_0x8004, MASTERS_PLACE_CERULEAN
+	call MastersLeague_EventScript_LeaderFell
+	msgbox CeruleanCity_Gym_Text_MistyMastersAfter
+	goto CeruleanCity_Gym_EventScript_GiveMastersTM
+
+CeruleanCity_Gym_EventScript_GiveMastersTM::
+	checkitemspace ITEM_TM13
+	goto_if_eq VAR_RESULT, FALSE, CeruleanCity_Gym_EventScript_NoRoomForTM03
+	giveitem_msg CeruleanCity_Gym_Text_ReceivedMastersTM, ITEM_TM13
+	setflag FLAG_GOT_TM13_FROM_MISTY
+	msgbox CeruleanCity_Gym_Text_ExplainMastersTM
+	release
+	end
+
+CeruleanCity_Gym_EventScript_MistyMastersAgain::
+	goto_if_unset FLAG_GOT_TM13_FROM_MISTY, CeruleanCity_Gym_EventScript_GiveMastersTM
+	msgbox CeruleanCity_Gym_Text_MistyMastersAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeruleanCity_Gym_EventScript_MistyMastersNotNow
+	msgbox CeruleanCity_Gym_Text_MistyMastersReady
+	trainerbattle_no_intro TRAINER_LEADER_MISTY_MASTERS, CeruleanCity_Gym_Text_MistyMastersDefeat
+	msgbox CeruleanCity_Gym_Text_MistyMastersAfterAgain
+	release
+	end
+
+CeruleanCity_Gym_EventScript_MistyMastersNotNow::
+	msgbox CeruleanCity_Gym_Text_MistyMastersNotNow
+	release
+	end
+
+CeruleanCity_Gym_EventScript_MistyWallaceFirst::
+	msgbox CeruleanCity_Gym_Text_MistyWallaceFirst
+	release
+	end
+
+CeruleanCity_Gym_EventScript_Wallace::
+	trainerbattle_single TRAINER_LEADER_WALLACE_MASTERS, CeruleanCity_Gym_Text_WallaceIntro, CeruleanCity_Gym_Text_WallaceDefeat
+	msgbox CeruleanCity_Gym_Text_WallaceAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeruleanCity_Gym_EventScript_WallaceNotNow
+	msgbox CeruleanCity_Gym_Text_WallaceReady
+	trainerbattle_no_intro TRAINER_LEADER_WALLACE_MASTERS, CeruleanCity_Gym_Text_WallaceDefeat
+	msgbox CeruleanCity_Gym_Text_WallacePostBattle
+	release
+	end
+
+CeruleanCity_Gym_EventScript_WallaceNotNow::
+	msgbox CeruleanCity_Gym_Text_WallacePostBattle
+	release
 	end

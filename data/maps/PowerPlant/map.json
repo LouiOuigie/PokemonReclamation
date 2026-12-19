@@ -126,6 +126,21 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "PowerPlant_EventScript_Electrode1",
       "flag": "FLAG_HIDE_POWER_PLANT_ELECTRODE_1"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_LT_SURGE",
+      "x": 7,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PowerPlant_EventScript_LtSurge",
+      "flag": "FLAG_TEMP_2",
+      "local_id": "LOCALID_POWER_PLANT_LT_SURGE"
     }
   ],
   "warp_events": [
