@@ -72,7 +72,9 @@ def to_battle(presses: int = 60) -> None:
 
 def win() -> list[int]:
     """Win with the cheat, and say which of his party came out in what order."""
+    global revives
     seen: list[int] = []
+    revives = 0
     menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
     moves = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
     at = emu.addr('gBattlerControllerFuncs')
@@ -85,6 +87,7 @@ def win() -> list[int]:
             if i == 5:
                 run('shot', 'frames 40', 'shot', 'frames 60', 'shot')
         if emu.r32(at) in menu:
+            revives += (emu.r8(emu.addr('gChosenActionByBattler') + 1), emu.r16(emu.r32('gBattleStruct') + 192)) == (1, CONST['ITEM_REVIVE'])
             run('press A 4 30')
         elif emu.r32(at) in moves:
             run('press A 4 30')
@@ -144,6 +147,7 @@ with emu:
     to_battle()
     order = win()
     check('MEW comes out last', sorted(order) == [0, 1, 2, 3, 4, 5] and order[-1] == 5, order)
+    check('he used no more than two REVIVEs', revives <= 2, revives)
     run('frames 60', 'shot')
     talk_until_free(True)
     check('a full party: JIRACHI waits', flagged('FLAG_BEAT_OAK_LAST_BATTLE') and not flagged('FLAG_GOT_JIRACHI_FROM_OAK'))

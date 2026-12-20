@@ -1,4 +1,4 @@
-# PROF. OAK's last battle: his others fall (cheats; he revives two or three), MEW comes out, the win, and JIRACHI.
+# PROF. OAK's last battle: his others fall (cheats; he revives two), MEW comes out, the win, and JIRACHI.
 # tools/tbd.py build-playtest oak, then: tools/tbd.py emu run playtest --script THIS --no-save --video
 frames 300
 setflag FLAG_CHEAT_ONE_HIT_KO
@@ -57,16 +57,8 @@ wait battle-menu 9000
 press A 4 40
 press A 4 60
 wait battle-menu 9000
-press A 4 40
-press A 4 60
-wait battle-menu 9000
 clip
-press A 4 40
-press A 4 60
-wait battle-menu 9000
-shot
-press A 4 40
-press A 4 60
+win 30000
 mash B 62 100
 shot
 clip end

@@ -162,7 +162,7 @@ One module for OAK, in one new C file, switched on by an unused bit of the train
 Each stage can be played on its own, and stopping after any of them leaves a working battle.
 
 1. **Built 2026-12-20. The battle and the scene, with FireRed's AI.** Team, natures, EVs, MEW kept for last, OAK's LAB, dialogue, reward, an `oak` playtest scenario. `src/data/trainers.h`, `src/data/trainer_parties.h`, `include/constants/opponents.h`, `src/masters_league.c`, `data/maps/PalletTown_ProfessorOaksLab/`, `src/cheats.c`, `src/new_game.c`. In the lab's script the new check must come before the RAINBOW WING's, which catches every player past the Reclamation; a player who has not yet had the WING gets it first.
-2. **The simulator.** Extend `tools/reclamation_trials.py`'s player (already done as a throwaway for the numbers above) so it can switch, heal, set up and use status, with seven teams.
+2. **Built 2026-12-20. The simulator.** Extend `tools/reclamation_trials.py`'s player (already done as a throwaway for the numbers above) so it can switch, heal, set up and use status, with seven teams.
 3. **Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
 4. **Switching.** The largest gain in the numbers above.
 5. **Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
@@ -223,7 +223,7 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 
 # Decisions (the project owner, 2026-12-20)
 
-1. **Items from the BAG are allowed on both sides.** OAK has five FULL RESTOREs and five REVIVEs. (Proposed and declined: no items.)
+1. **Items from the BAG are allowed on both sides.** OAK has five FULL RESTOREs and two REVIVEs (five REVIVEs at first; cut the same day after the first measurements, where battles ran to a median of 76 turns). (Proposed and declined: no items.)
 2. **The "Will you switch?" offer stays** for now; the owner may change it after playing.
 3. **MEW:** THUNDERBOLT.
 4. **Reward:** JIRACHI, level 70.
@@ -239,4 +239,30 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 - With six POKéMON in the party, JIRACHI waits at OAK's until there is room. Beating him heals the team.
 - SHIFT style names MEW ("about to use MEW") before OAK's line about it.
 - **Measured** (`tools/oak_trials.py`, level 95 test team, an attacking script, 20 battles each): with items the player won 3, median 76 turns, OAK used 9 items a battle; without the player's items 0, median 20 turns. MEW never came early. The length is far past the 25 to 45 turns aimed at, and both BAGs cause it.
+
+# Stage 2 as built (2026-12-20)
+
+`tools/oak_trials.py` plays the battle with seven teams from `tools/oak_teams.py` (level 95, IVs 20, 85 EVs in every stat, neutral natures; every move checked against the game's tables before each run). The player scores every option each turn in shares of an HP bar (4 moves, 5 switches, the BAG) and takes the best; it answers the "Will you switch?" offer. It knows OAK's moves and stats, as a player who has fought him before, and never his choice. `--log SEED` explains one battle turn by turn.
+
+**Measured**: its damage estimates against what the game then did, over 14 battles: within about 15% for most pairs, once the BADGES' tenth on the player's stats was counted. BLASTOISE comes out 15 to 25% low (LEFTOVERS and PROTECT between hits).
+
+**Measured**, FireRed's AI, OAK with five FULL RESTOREs and two REVIVEs, 20 battles a team:
+
+| Team | Won, both BAGs | Median turns | Won, player without BAG | Median turns |
+|---|---|---|---|---|
+| Offense | 20 | 38 | 9 | 38 |
+| Recovery | 20 | 134 | 8 | 124 |
+| Setup | 20 | 28 | 20 | 26 |
+| Status | 4 | 120 | 0 | 40 |
+| Switching | 19 | 101 | 8 | 56 |
+| Ground | 1 | 54 | 0 | 19 |
+| Fighting | 1 | 43 | 2 | 28 |
+| All | 85 of 140 | 55 | 47 of 140 | 34 |
+
+- OAK had a POKéMON above half HP facing a knockout, with a safe one waiting, 369 times with both BAGs: he left 0 times (4 of 239 without the player's BAG). He switched by choice 0.28 times a battle. MEW never came early.
+- He used a status move on a target that could not get it 24 times in 774.
+- **The setup team wins every battle** in under 30 turns, BAG or not: nothing in FireRed's AI answers a POKéMON that raises its stats, though DRAGONITE has ROAR. Stage 5's first job.
+- **Ground and Fighting teams lose nearly always**, though Ground is the team's weak point on paper: BLASTOISE leads and SURF beats most of them, and they are frail against special attacks. A person may do better; the script does not plan around BLASTOISE.
+- **Length.** Two REVIVEs instead of five took the median from 60 turns (10 battles a team) to 55. The long battles are the slow teams': 40 of 140 last 100 turns or more, and 3 reached the 300-turn stop. The player's own healing is what stretches them, not OAK's.
+- Against the targets of section 5: five of seven teams win at least 1 in 5 with both BAGs (target: at least five), but three win 19 or 20 of 20 (target: the best at most 3 in 5). Stock OAK is too easy for some teams and too hard for others.
 
