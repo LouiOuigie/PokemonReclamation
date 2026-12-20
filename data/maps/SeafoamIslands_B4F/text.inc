@@ -27,3 +27,17 @@ SeafoamIslands_B4F_Text_DangerFastCurrent::
     .string "DANGER\n"
     .string "Fast current!$"
 
+SeafoamIslands_B4F_Text_LoreleiHere::
+    .string "LORELEI: Oh! I didn't expect anyone\n"
+    .string "down here, {PLAYER}.\p"
+    .string "I grew up on FOUR ISLAND, in the\n"
+    .string "ICEFALL CAVE. The cold is where I\l"
+    .string "think best.\p"
+    .string "And I'm not the only one.$"
+
+SeafoamIslands_B4F_Text_LoreleiReady::
+    .string "LORELEI: ARTICUNO. It let me walk\n"
+    .string "up to it, as if it had been\l"
+    .string "waiting.\p"
+    .string "Beat the eight LEADERS and come to\n"
+    .string "the PLATEAU. We'll both be there!$"

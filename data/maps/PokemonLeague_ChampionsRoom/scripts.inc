@@ -1,12 +1,24 @@
 PokemonLeague_ChampionsRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, PokemonLeague_ChampionsRoom_OnWarp
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonLeague_ChampionsRoom_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, PokemonLeague_ChampionsRoom_OnResume
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonLeague_ChampionsRoom_OnFrame
 	.byte 0
 
+@ PokemonTBD: in the Masters League GOLD is the Champion, and LANCE comes in OAK's place.
+PokemonLeague_ChampionsRoom_OnTransition::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLUE
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_PROF_OAK
+	goto_if_lt VAR_MASTERS_LEAGUE, 2, PokemonLeague_ChampionsRoom_EventScript_End
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GOLD
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_LANCE
+PokemonLeague_ChampionsRoom_EventScript_End::
+	end
+
 PokemonLeague_ChampionsRoom_OnResume::
 	setvar VAR_0x8004, 4
 	call PokemonLeague_EventScript_DoLightingEffect
+	call_if_defeated TRAINER_CHAMPION_GOLD, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
 	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerSquirtle
 	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerBulbasaur
 	call_if_eq VAR_STARTER_MON, 0, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerCharmander
@@ -50,6 +62,7 @@ PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerEnter
 	waitmovement 0
 	delay 20
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_ChampionsRoom_EventScript_Gold
 	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_Intro
 	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_RematchIntro
 	goto_if_questlog PokemonLeague_ChampionsRoom_EventScript_QuestLogEnd
@@ -233,3 +246,55 @@ PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter::
 	delay_16
 	walk_in_place_faster_left
 	step_end
+
+@ PokemonTBD, the Masters League: GOLD, who beat LANCE just before the player. The scene is FireRed's,
+@ its movements too, with LANCE for OAK. VAR_MASTERS_LEAGUE 4: GOLD has been beaten here.
+PokemonLeague_ChampionsRoom_EventScript_Gold::
+	call_if_lt VAR_MASTERS_LEAGUE, 4, PokemonLeague_ChampionsRoom_EventScript_GoldIntro
+	call_if_ge VAR_MASTERS_LEAGUE, 4, PokemonLeague_ChampionsRoom_EventScript_GoldIntroAgain
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	savebgm MUS_VICTORY_GYM_LEADER
+	trainerbattle_no_intro TRAINER_CHAMPION_GOLD, PokemonLeague_ChampionsRoom_Text_GoldDefeat
+	setflag FLAG_TEMP_4
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_CHAMP
+	msgbox PokemonLeague_ChampionsRoom_Text_GoldPostBattle
+	playbgm MUS_SLOW_PALLET, 0
+	addobject LOCALID_CHAMPIONS_ROOM_PROF_OAK
+	msgbox PokemonLeague_ChampionsRoom_Text_LancePlayer
+	closemessage
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerWatchOakEnter
+	applymovement LOCALID_CHAMPIONS_ROOM_RIVAL, PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter
+	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakEnter
+	waitmovement 0
+	delay 25
+	msgbox PokemonLeague_ChampionsRoom_Text_LanceCongratulations
+	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_CHAMPIONS_ROOM_RIVAL, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox PokemonLeague_ChampionsRoom_Text_LanceToGold
+	msgbox PokemonLeague_ChampionsRoom_Text_GoldReply
+	closemessage
+	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	delay 20
+	msgbox PokemonLeague_ChampionsRoom_Text_LanceComeWithMe
+	closemessage
+	delay 13
+	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakExit
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerExit
+	waitmovement 0
+	setvar VAR_TEMP_1, 1
+	warp MAP_POKEMON_LEAGUE_HALL_OF_FAME, 5, 12
+	waitstate
+	releaseall
+	end
+
+PokemonLeague_ChampionsRoom_EventScript_GoldIntro::
+	msgbox PokemonLeague_ChampionsRoom_Text_GoldIntro
+	return
+
+PokemonLeague_ChampionsRoom_EventScript_GoldIntroAgain::
+	msgbox PokemonLeague_ChampionsRoom_Text_GoldIntroAgain
+	return

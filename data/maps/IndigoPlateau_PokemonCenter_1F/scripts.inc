@@ -19,10 +19,15 @@ IndigoPlateau_PokemonCenter_1F_OnTransition::
 	end
 
 @ The Masters League: until all eight Leaders are beaten the door leads only to the Johto League.
-@ LANCE is here to say how the player stands.
+@ LANCE is here to say how the player stands; then he leaves for his own room.
 IndigoPlateau_PokemonCenter_1F_EventScript_MastersTransition::
+	specialvar VAR_RESULT, CountBeatenMastersLeaders
+	goto_if_ge VAR_RESULT, 8, IndigoPlateau_PokemonCenter_1F_EventScript_End
 	setdynamicwarp MAP_JOHTO_LEAGUE_WILLS_ROOM, 255, 6, 15
 	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_End::
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
@@ -86,21 +91,13 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 	releaseall
 	end
 
-@ Part 1 of the plan: only BROCK's team is ready. Part 2 lists all eight.
 @ He says which Leaders are still to beat.
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
-	specialvar VAR_RESULT, BufferMastersLeadersLeft
-	goto_if_eq VAR_RESULT, 0, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersAllFallen
 	specialvar VAR_RESULT, CountBeatenMastersLeaders
 	goto_if_eq VAR_RESULT, 7, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft
 	specialvar VAR_RESULT, BufferMastersLeadersLeft
 	msgbox gStringVar4
-	release
-	end
-
-IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersAllFallen::
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersAllFallen
 	release
 	end
 
@@ -184,7 +181,8 @@ IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeagueTrigger::
 	waitmovement 0
 IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeague::
 	textcolor NPC_TEXT_COLOR_FEMALE
-	goto_if_ge VAR_MASTERS_LEAGUE, 2, IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, IndigoPlateau_PokemonCenter_1F_EventScript_CheckMastersLeaders
+IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague::
 	message IndigoPlateau_PokemonCenter_1F_Text_WhichEliteFour
 	waitmessage
 	multichoice 18, 6, MULTICHOICE_JOHTO_KANTO, TRUE
@@ -194,6 +192,13 @@ IndigoPlateau_PokemonCenter_1F_EventScript_WhichLeague::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoAwaits
 	releaseall
 	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_CheckMastersLeaders::
+	specialvar VAR_RESULT, CountBeatenMastersLeaders
+	goto_if_lt VAR_RESULT, 8, IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoOpens
+	goto IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague
 
 IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed::
 	setvar VAR_TEMP_1, 1

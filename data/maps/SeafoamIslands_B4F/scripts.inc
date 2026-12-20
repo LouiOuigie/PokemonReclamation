@@ -19,6 +19,8 @@ SeafoamIslands_B4F_EventScript_TryRemoveArticuno::
 	return
 
 SeafoamIslands_B4F_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, SeafoamIslands_B4F_EventScript_HideLorelei
+	call_if_defeated TRAINER_ELITE_FOUR_LORELEI_MASTERS, SeafoamIslands_B4F_EventScript_HideLorelei
 	call_if_unset FLAG_FOUGHT_ARTICUNO, SeafoamIslands_B4F_EventScript_ShowArticuno
 	call_if_unset FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_CheckStoppedCurrent
 	call_if_set FLAG_STOPPED_SEAFOAM_B4F_CURRENT, SeafoamIslands_B4F_EventScript_SetNoCurrentLayout
@@ -193,4 +195,20 @@ SeafoamIslands_B4F_EventScript_BoulderHintSign::
 
 SeafoamIslands_B4F_EventScript_FastCurrentSign::
 	msgbox SeafoamIslands_B4F_Text_DangerFastCurrent, MSGBOX_SIGN
+	end
+
+@ PokemonTBD, the Masters League: until LORELEI is beaten, LORELEI can be met here.
+SeafoamIslands_B4F_EventScript_HideLorelei::
+	setflag FLAG_TEMP_2
+	return
+
+SeafoamIslands_B4F_EventScript_Lorelei::
+	lock
+	faceplayer
+	msgbox SeafoamIslands_B4F_Text_LoreleiHere
+	closemessage
+	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox SeafoamIslands_B4F_Text_LoreleiReady
+	release
 	end

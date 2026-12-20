@@ -47,6 +47,7 @@ PokemonLeague_BrunosRoom_EventScript_Bruno::
 	faceplayer
 	famechecker FAMECHECKER_BRUNO, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_BRUNO, PokemonLeague_BrunosRoom_EventScript_PostBattle
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_BrunosRoom_EventScript_Masters
 	famechecker FAMECHECKER_BRUNO, 0
 	famechecker FAMECHECKER_BRUNO, 1
 	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_BrunosRoom_EventScript_Intro
@@ -76,6 +77,7 @@ PokemonLeague_BrunosRoom_EventScript_Rematch::
 	return
 
 PokemonLeague_BrunosRoom_EventScript_PostBattle::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_BrunosRoom_EventScript_MastersPostBattle
 	msgbox PokemonLeague_BrunosRoom_Text_PostBattle
 	closemessage
 	call_if_eq VAR_FACING, DIR_NORTH, PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayRight
@@ -111,3 +113,17 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 	applymovement LOCALID_BRUNO, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	return
+
+@ PokemonTBD, the Masters League.
+PokemonLeague_BrunosRoom_EventScript_Masters::
+	msgbox PokemonLeague_BrunosRoom_Text_MastersIntro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_BRUNO_MASTERS, PokemonLeague_BrunosRoom_Text_MastersDefeat
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_BRUNO
+	call PokemonLeague_EventScript_OpenDoor
+PokemonLeague_BrunosRoom_EventScript_MastersPostBattle::
+	msgbox PokemonLeague_BrunosRoom_Text_MastersPostBattle
+	release
+	end

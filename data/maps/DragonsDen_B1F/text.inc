@@ -70,3 +70,18 @@ DragonsDen_B1F_Text_SilverTraining2::
     .string "…\p"
     .string "Whew…\p"
     .string "Learn to stay out of my way…$"
+
+DragonsDen_B1F_Text_LanceHere::
+    .string "LANCE: {PLAYER}! So all eight have\n"
+    .string "fallen. I expected no less.\p"
+    .string "I trained in this den as a boy. I\n"
+    .string "came back to finish something.\p"
+    .string "For days I called from this shore.\n"
+    .string "Last night, the clouds opened.$"
+
+DragonsDen_B1F_Text_LanceReady::
+    .string "LANCE: You heard it. Keep it to\n"
+    .string "yourself until we meet.\p"
+    .string "Go to the PLATEAU. I'll be in my\n"
+    .string "room before you reach it.\l"
+    .string "DRAGONITE is fast!$"

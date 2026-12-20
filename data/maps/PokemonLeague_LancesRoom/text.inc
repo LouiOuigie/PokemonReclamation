@@ -50,3 +50,28 @@ PokemonLeague_LancesRoom_Text_PostBattle::
     .string "He is the real POKéMON LEAGUE\n"
     .string "CHAMPION.$"
 
+PokemonLeague_LancesRoom_Text_MastersIntro::
+    .string "LANCE: I've been waiting for you,\n"
+    .string "{PLAYER}.\p"
+    .string "We fought side by side in the\n"
+    .string "hideout at MAHOGANY. I saw then how\l"
+    .string "your POKéMON trust you.\p"
+    .string "I opened the MASTERS LEAGUE to\n"
+    .string "find out which of us stands\l"
+    .string "higher.\p"
+    .string "There is a dragon that lives above\n"
+    .string "the clouds. Today it has come down\l"
+    .string "to see you.\p"
+    .string "No more words. Show me everything!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PokemonLeague_LancesRoom_Text_MastersDefeat::
+    .string "The sky itself has fallen…$"
+
+PokemonLeague_LancesRoom_Text_MastersPostBattle::
+    .string "LANCE: Magnificent. I have never\n"
+    .string "been beaten so completely…\p"
+    .string "…or rather, I had not, until this\n"
+    .string "morning. You are the second today.\p"
+    .string "Someone came through just ahead of\n"
+    .string "you. The CHAMPION's seat is taken.\p"
+    .string "You know him well. Go and see!$"

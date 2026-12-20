@@ -52,6 +52,7 @@ PokemonLeague_LoreleisRoom_EventScript_Lorelei::
 	faceplayer
 	famechecker FAMECHECKER_LORELEI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_LORELEI, PokemonLeague_LoreleisRoom_EventScript_PostBattle
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_LoreleisRoom_EventScript_Masters
 	famechecker FAMECHECKER_LORELEI, 0
 	famechecker FAMECHECKER_LORELEI, 1
 	call_if_unset FLAG_SYS_CAN_LINK_WITH_RS, PokemonLeague_LoreleisRoom_EventScript_Intro
@@ -81,6 +82,7 @@ PokemonLeague_LoreleisRoom_EventScript_Rematch::
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_PostBattle::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_LoreleisRoom_EventScript_MastersPostBattle
 	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
 	release
 	end
@@ -89,5 +91,19 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	setflag FLAG_DEFEATED_LORELEI
 	call PokemonLeague_EventScript_OpenDoor
 	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
+	release
+	end
+
+@ PokemonTBD, the Masters League.
+PokemonLeague_LoreleisRoom_EventScript_Masters::
+	msgbox PokemonLeague_LoreleisRoom_Text_MastersIntro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI_MASTERS, PokemonLeague_LoreleisRoom_Text_MastersDefeat
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_LORELEI
+	call PokemonLeague_EventScript_OpenDoor
+PokemonLeague_LoreleisRoom_EventScript_MastersPostBattle::
+	msgbox PokemonLeague_LoreleisRoom_Text_MastersPostBattle
 	release
 	end

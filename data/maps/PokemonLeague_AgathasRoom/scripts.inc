@@ -47,6 +47,7 @@ PokemonLeague_AgathasRoom_EventScript_Agatha::
 	faceplayer
 	famechecker FAMECHECKER_AGATHA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_AGATHA, PokemonLeague_AgathasRoom_EventScript_PostBattle
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_AgathasRoom_EventScript_Masters
 	famechecker FAMECHECKER_AGATHA, 0
 	famechecker FAMECHECKER_AGATHA, 4
 	famechecker FAMECHECKER_OAK, 4
@@ -77,6 +78,7 @@ PokemonLeague_AgathasRoom_EventScript_Rematch::
 	return
 
 PokemonLeague_AgathasRoom_EventScript_PostBattle::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_AgathasRoom_EventScript_MastersPostBattle
 	msgbox PokemonLeague_AgathasRoom_Text_PostBattle
 	release
 	end
@@ -85,5 +87,19 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 	setflag FLAG_DEFEATED_AGATHA
 	call PokemonLeague_EventScript_OpenDoor
 	msgbox PokemonLeague_AgathasRoom_Text_PostBattle
+	release
+	end
+
+@ PokemonTBD, the Masters League.
+PokemonLeague_AgathasRoom_EventScript_Masters::
+	msgbox PokemonLeague_AgathasRoom_Text_MastersIntro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_AGATHA_MASTERS, PokemonLeague_AgathasRoom_Text_MastersDefeat
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_AGATHA
+	call PokemonLeague_EventScript_OpenDoor
+PokemonLeague_AgathasRoom_EventScript_MastersPostBattle::
+	msgbox PokemonLeague_AgathasRoom_Text_MastersPostBattle
 	release
 	end

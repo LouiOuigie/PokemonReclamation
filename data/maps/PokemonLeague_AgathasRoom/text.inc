@@ -39,3 +39,23 @@ PokemonLeague_AgathasRoom_Text_PostBattle::
     .string "I have nothing else to say.\n"
     .string "Run along now, child!$"
 
+PokemonLeague_AgathasRoom_Text_MastersIntro::
+    .string "AGATHA: So, OAK's little errand\n"
+    .string "runner has grown up.\p"
+    .string "They locked CERULEAN CAVE because\n"
+    .string "of what was inside. I'm too old to\l"
+    .string "be told where I can't go.\p"
+    .string "It looked into my mind, child, and\n"
+    .string "I looked right back.\p"
+    .string "Come. Let an old woman show you\n"
+    .string "what real fear is!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PokemonLeague_AgathasRoom_Text_MastersDefeat::
+    .string "Oh, my! Even that couldn't scare\n"
+    .string "you!$"
+
+PokemonLeague_AgathasRoom_Text_MastersPostBattle::
+    .string "AGATHA: Hah! Wait until I tell that\n"
+    .string "old duff OAK!\p"
+    .string "LANCE is next. Don't let the cape\n"
+    .string "fool you, child.$"

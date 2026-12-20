@@ -31,3 +31,20 @@ PokemonLeague_LoreleisRoom_Text_PostBattle::
     .string "You only got a taste of the\n"
     .string "POKéMON LEAGUE's power.$"
 
+PokemonLeague_LoreleisRoom_Text_MastersIntro::
+    .string "LORELEI: Welcome back, {PLAYER}.\n"
+    .string "All eight LEADERS. I'm impressed.\p"
+    .string "When you came here before, I fought\n"
+    .string "the way the LEAGUE asks us to.\p"
+    .string "That was ice you could skate on.\n"
+    .string "This is ice that swallows ships.\p"
+    .string "I hope you've dressed warmly!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PokemonLeague_LoreleisRoom_Text_MastersDefeat::
+    .string "It's… melting…$"
+
+PokemonLeague_LoreleisRoom_Text_MastersPostBattle::
+    .string "LORELEI: ARTICUNO and I will feel\n"
+    .string "this one for a while.\p"
+    .string "Go on ahead. BRUNO has been\n"
+    .string "punching the walls since morning.$"

@@ -119,9 +119,11 @@ IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni::
     .string "He has been waiting for this, I\l"
     .string "think, for a long time.$"
 
-IndigoPlateau_PokemonCenter_1F_Text_LanceMastersAllFallen::
-    .string "LANCE: All eight! I have never seen\n"
-    .string "anything like it.\p"
-    .string "The ELITE FOUR are making ready for\n"
-    .string "you. Use the time, {PLAYER}. You\l"
-    .string "will need it.$"
+IndigoPlateau_PokemonCenter_1F_Text_KantoOpens::
+    .string "{PLAYER}! You've beaten all eight\n"
+    .string "LEADERS of the MASTERS LEAGUE!\p"
+    .string "KANTO's ELITE FOUR will see you\n"
+    .string "now, at their full strength.\p"
+    .string "LANCE went to the DRAGON'S DEN in\n"
+    .string "BLACKTHORN to train. He'll fly back\l"
+    .string "before you reach his room.$"

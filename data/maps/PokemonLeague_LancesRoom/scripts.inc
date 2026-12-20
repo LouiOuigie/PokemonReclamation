@@ -101,6 +101,7 @@ PokemonLeague_LancesRoom_EventScript_Lance::
 	faceplayer
 	famechecker FAMECHECKER_LANCE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_PostBattle
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_LancesRoom_EventScript_Masters
 	famechecker FAMECHECKER_LANCE, 0
 	famechecker FAMECHECKER_LANCE, 1
 	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_LancesRoom_EventScript_Intro
@@ -130,6 +131,7 @@ PokemonLeague_LancesRoom_EventScript_Rematch::
 	return
 
 PokemonLeague_LancesRoom_EventScript_PostBattle::
+	goto_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_LancesRoom_EventScript_MastersPostBattle
 	msgbox PokemonLeague_LancesRoom_Text_PostBattle
 	release
 	end
@@ -163,3 +165,19 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 	walk_right
 	walk_in_place_faster_left
 	step_end
+
+@ PokemonTBD, the Masters League.
+PokemonLeague_LancesRoom_EventScript_Masters::
+	msgbox PokemonLeague_LancesRoom_Text_MastersIntro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_ELITE_FOUR_LANCE_MASTERS, PokemonLeague_LancesRoom_Text_MastersDefeat
+	clearflag FLAG_TEMP_5
+	setvar VAR_0x8004, 0
+	special Script_TryGainNewFanFromCounter
+	setflag FLAG_DEFEATED_LANCE
+	call PokemonLeague_EventScript_OpenDoorLance
+PokemonLeague_LancesRoom_EventScript_MastersPostBattle::
+	msgbox PokemonLeague_LancesRoom_Text_MastersPostBattle
+	release
+	end

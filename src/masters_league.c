@@ -38,6 +38,11 @@ static const u16 sFullEvTrainers[] = {
     TRAINER_MAY_MASTERS_BULBASAUR,
     TRAINER_MAY_MASTERS_SQUIRTLE,
     TRAINER_MAY_MASTERS_CHARMANDER,
+    TRAINER_ELITE_FOUR_LORELEI_MASTERS,
+    TRAINER_ELITE_FOUR_BRUNO_MASTERS,
+    TRAINER_ELITE_FOUR_AGATHA_MASTERS,
+    TRAINER_ELITE_FOUR_LANCE_MASTERS,
+    TRAINER_CHAMPION_GOLD,
 };
 
 static bool8 HasFullEvs(u16 trainerId)
@@ -73,6 +78,22 @@ static u16 GetLastStage(u16 species, u32 personality)
     }
 }
 
+// LANCE's RAYQUAZA is shiny: the same POKeMON again, with an OT ID that makes its personality a shiny one.
+static void MakeTrainerMonShiny(struct Pokemon *mon)
+{
+    u32 i, personality = GetMonData(mon, MON_DATA_PERSONALITY);
+    u16 item = GetMonData(mon, MON_DATA_HELD_ITEM);
+    u16 moves[MAX_MON_MOVES];
+
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        moves[i] = GetMonData(mon, MON_DATA_MOVE1 + i);
+    CreateMon(mon, GetMonData(mon, MON_DATA_SPECIES), GetMonData(mon, MON_DATA_LEVEL), MAX_PER_STAT_IVS, TRUE, personality,
+              OT_ID_PRESET, HIHALF(personality) ^ LOHALF(personality));
+    SetMonData(mon, MON_DATA_HELD_ITEM, &item);
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(mon, moves[i], i);
+}
+
 void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count)
 {
     u32 i, j, personality;
@@ -82,6 +103,8 @@ void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count
     {
         for (i = 0; i < count; i++)
         {
+            if (trainerId == TRAINER_ELITE_FOUR_LANCE_MASTERS && GetMonData(&party[i], MON_DATA_SPECIES) == SPECIES_RAYQUAZA)
+                MakeTrainerMonShiny(&party[i]);
             for (j = 0; j < NUM_STATS; j++)
                 SetMonData(&party[i], MON_DATA_HP_EV + j, &ev);
             CalculateMonStats(&party[i]);

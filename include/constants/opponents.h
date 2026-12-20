@@ -1177,7 +1177,13 @@
 #define TRAINER_MAY_MASTERS_BULBASAUR                    1116
 #define TRAINER_MAY_MASTERS_SQUIRTLE                     1117
 #define TRAINER_MAY_MASTERS_CHARMANDER                   1118
-#define NUM_TRAINERS                             1119
+// the Masters League's ELITE FOUR, and GOLD as Champion
+#define TRAINER_ELITE_FOUR_LORELEI_MASTERS       1119
+#define TRAINER_ELITE_FOUR_BRUNO_MASTERS         1120
+#define TRAINER_ELITE_FOUR_AGATHA_MASTERS        1121
+#define TRAINER_ELITE_FOUR_LANCE_MASTERS         1122
+#define TRAINER_CHAMPION_GOLD                    1123
+#define NUM_TRAINERS                             1124
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

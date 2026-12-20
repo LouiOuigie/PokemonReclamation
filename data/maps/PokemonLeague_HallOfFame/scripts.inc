@@ -1,7 +1,16 @@
 PokemonLeague_HallOfFame_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonLeague_HallOfFame_OnFrame
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, PokemonLeague_HallOfFame_OnWarp
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonLeague_HallOfFame_OnTransition
 	.byte 0
+
+@ PokemonTBD: LANCE leads the player here in the Masters League.
+PokemonLeague_HallOfFame_OnTransition::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_PROF_OAK
+	goto_if_lt VAR_MASTERS_LEAGUE, 2, PokemonLeague_HallOfFame_EventScript_End
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_LANCE
+PokemonLeague_HallOfFame_EventScript_End::
+	end
 
 PokemonLeague_HallOfFame_OnWarp::
 	map_script_2 VAR_TEMP_1, 0, PokemonLeague_HallOfFame_EventScript_TurnPlayerNorth
@@ -24,7 +33,8 @@ PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	delay 18
-	msgbox PokemonLeague_HallOfFame_Text_OakCongratulations
+	call_if_lt VAR_MASTERS_LEAGUE, 2, PokemonLeague_HallOfFame_EventScript_OakSpeaks
+	call_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_HallOfFame_EventScript_LanceSpeaks
 	closemessage
 	applymovement LOCALID_HALL_OF_FAME_PROF_OAK, Common_Movement_WalkInPlaceFasterUp
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
@@ -36,6 +46,7 @@ PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	setvar VAR_TEMP_1, 1
 	call EventScript_SetDefeatedEliteFourFlagsVars
 	setrespawn HEAL_LOCATION_PALLET_TOWN
+	call_if_ge VAR_MASTERS_LEAGUE, 2, PokemonLeague_HallOfFame_EventScript_WonMastersLeague
 	fadescreenspeed FADE_TO_BLACK, 24
 	special EnterHallOfFame
 	waitstate
@@ -52,3 +63,17 @@ PokemonLeague_HallOfFame_Movement_EnterRoom::
 	walk_up
 	walk_up
 	step_end
+
+PokemonLeague_HallOfFame_EventScript_OakSpeaks::
+	msgbox PokemonLeague_HallOfFame_Text_OakCongratulations
+	return
+
+PokemonLeague_HallOfFame_EventScript_LanceSpeaks::
+	msgbox PokemonLeague_HallOfFame_Text_LanceCongratulations
+	return
+
+@ No credits follow: special EnterHallOfFame puts the player back in the Plateau's POKeMON CENTER.
+PokemonLeague_HallOfFame_EventScript_WonMastersLeague::
+	setvar VAR_MASTERS_LEAGUE, 4
+	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
+	return

@@ -13,3 +13,18 @@ PokemonLeague_HallOfFame_Text_OakCongratulations::
     .string "Congratulations, {PLAYER}, you and\n"
     .string "your POKéMON are HALL OF FAMERS!$"
 
+PokemonLeague_HallOfFame_Text_LanceCongratulations::
+    .string "LANCE: You know this floor well. But\n"
+    .string "today it is different.\p"
+    .string "For the first time, a CHAMPION of\n"
+    .string "the MASTERS LEAGUE stands here.\p"
+    .string "One thing troubles me. {RIVAL} has\n"
+    .string "not been seen since the summit.\p"
+    .string "He said he would prove that he is\n"
+    .string "the real POKéMON MASTER. And he\l"
+    .string "has never been one to give up.\p"
+    .string "When I learn where he is, you will\n"
+    .string "be the first to know.\p"
+    .string "But that is for another day. Today,\n"
+    .string "your POKéMON will be recorded in\l"
+    .string "the HALL OF FAME!$"

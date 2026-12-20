@@ -8,6 +8,9 @@ DragonsDen_B1F_MapScripts::
 @ at Mt. Moon; here every day, like the weekday siblings). He doesn't battle. FLAG_TEMP_1 hides him,
 @ FLAG_TEMP_2 marks that he has spoken on this visit.
 DragonsDen_B1F_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, DragonsDen_B1F_EventScript_HideLance
+	call_if_defeated TRAINER_ELITE_FOUR_LANCE_MASTERS, DragonsDen_B1F_EventScript_HideLance
+	call DragonsDen_B1F_EventScript_CheckLance
 	call_if_unset FLAG_JOHTO_BADGE08_GET, DragonsDen_B1F_EventScript_HideSilver
 	end
 
@@ -81,4 +84,25 @@ DragonsDen_B1F_EventScript_PiaRematch::
 
 DragonsDen_B1F_EventScript_ShrineSign::
 	msgbox DragonsDen_B1F_Text_ShrineSign, MSGBOX_SIGN
+	end
+
+@ PokemonTBD, the Masters League: once the eight Leaders are beaten and until he is, LANCE trains here.
+DragonsDen_B1F_EventScript_CheckLance::
+	specialvar VAR_RESULT, CountBeatenMastersLeaders
+	goto_if_lt VAR_RESULT, 8, DragonsDen_B1F_EventScript_HideLance
+	return
+
+DragonsDen_B1F_EventScript_HideLance::
+	setflag FLAG_TEMP_3
+	return
+
+DragonsDen_B1F_EventScript_Lance::
+	lock
+	faceplayer
+	msgbox DragonsDen_B1F_Text_LanceHere
+	closemessage
+	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox DragonsDen_B1F_Text_LanceReady
+	release
 	end

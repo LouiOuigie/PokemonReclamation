@@ -4,6 +4,8 @@ CeruleanCity_MapScripts::
 	.byte 0
 
 CeruleanCity_OnTransition::
+	call_if_lt VAR_MASTERS_LEAGUE, 2, CeruleanCity_EventScript_HideAgatha
+	call_if_defeated TRAINER_ELITE_FOUR_AGATHA_MASTERS, CeruleanCity_EventScript_HideAgatha
 	setflag FLAG_TEMP_2
 	call_if_eq VAR_MASTERS_RIVAL_PLACE, MASTERS_PLACE_CERULEAN, CeruleanCity_EventScript_GoldWaits
 	setworldmapflag FLAG_WORLD_MAP_CERULEAN_CITY
@@ -376,3 +378,19 @@ CeruleanCity_EventScript_GoldWaits::
 CeruleanCity_EventScript_GoldMeetsPlayer::
 	setvar VAR_TEMP_3, LOCALID_CERULEAN_GOLD
 	goto MastersLeague_EventScript_GoldMeetsPlayer
+
+@ PokemonTBD, the Masters League: until AGATHA is beaten, AGATHA can be met here.
+CeruleanCity_EventScript_HideAgatha::
+	setflag FLAG_TEMP_3
+	return
+
+CeruleanCity_EventScript_Agatha::
+	lock
+	faceplayer
+	msgbox CeruleanCity_Text_AgathaHere
+	closemessage
+	playmoncry SPECIES_MEWTWO, CRY_MODE_ENCOUNTER
+	waitmoncry
+	msgbox CeruleanCity_Text_AgathaReady
+	release
+	end

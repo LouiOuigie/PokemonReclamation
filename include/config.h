@@ -76,6 +76,8 @@
 //#define DEBUG_START_AT_CELEBI
 // DEBUG_START_AT_MASTERS_LEAGUE: as DEBUG_START_AT_HO_OH, but in the player's house with MOM's welcome over: GOLD waits outside.
 //#define DEBUG_START_AT_MASTERS_LEAGUE
+// DEBUG_START_AT_MASTERS_ELITE_FOUR: as DEBUG_START_AT_MASTERS_LEAGUE with the eight Leaders beaten and the team at level 85; at the League's door.
+//#define DEBUG_START_AT_MASTERS_ELITE_FOUR
 
 // DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,
 // RED SCALE, Lance asked for help); start in Mahogany outside the souvenir shop, where Lance waits,
@@ -195,7 +197,7 @@
 #define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
 #endif
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_RAINBOW_WING) || defined(DEBUG_START_AT_HO_OH) || defined(DEBUG_START_AT_CELEBI) || defined(DEBUG_START_AT_MASTERS_LEAGUE) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_RAINBOW_WING) || defined(DEBUG_START_AT_HO_OH) || defined(DEBUG_START_AT_CELEBI) || defined(DEBUG_START_AT_MASTERS_LEAGUE) || defined(DEBUG_START_AT_MASTERS_ELITE_FOUR) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 

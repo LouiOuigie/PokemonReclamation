@@ -180,3 +180,17 @@ CeruleanCity_Text_GymSign::
     .string "LEADER: MISTY\l"
     .string "The Tomboyish Mermaid!$"
 
+CeruleanCity_Text_AgathaHere::
+    .string "AGATHA: What are you staring at,\n"
+    .string "child? Can't an old woman take a\l"
+    .string "walk?\p"
+    .string "They say the thing in that cave is\n"
+    .string "too savage for any TRAINER.\p"
+    .string "Hah! They said that about me once.$"
+
+CeruleanCity_Text_AgathaReady::
+    .string "AGATHA: Hear that? It knows I'm\n"
+    .string "here. We understand each other.\p"
+    .string "Run along. If you reach my room at\n"
+    .string "the PLATEAU, you'll meet it\l"
+    .string "properly.$"

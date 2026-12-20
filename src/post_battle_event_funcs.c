@@ -11,6 +11,14 @@
 #include "constants/items.h"
 #include "constants/maps.h"
 
+// PokemonTBD: the Johto League and the Masters League leave the player at the Plateau, not at home.
+bool8 HallOfFameEndsAtPlateau(void)
+{
+    return VarGet(VAR_MASTERS_LEAGUE) >= 2
+        || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_HALL_OF_FAME)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_HALL_OF_FAME));
+}
+
 bool8 EnterHallOfFame(void)
 {
     bool8 ribbonState;
@@ -32,10 +40,7 @@ bool8 EnterHallOfFame(void)
         SetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME, (gSaveBlock2Ptr->playTimeHours << 16) | (gSaveBlock2Ptr->playTimeMinutes << 8) | gSaveBlock2Ptr->playTimeSeconds);
     }
     SetContinueGameWarpStatus();
-    // PokemonTBD: the Johto League's Hall of Fame leaves the player at the Plateau, not at home
-    SetContinueGameWarpToHealLocation((gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_HALL_OF_FAME)
-                                       && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_HALL_OF_FAME))
-                                      ? HEAL_LOCATION_INDIGO_PLATEAU : HEAL_LOCATION_PALLET_TOWN);
+    SetContinueGameWarpToHealLocation(HallOfFameEndsAtPlateau() ? HEAL_LOCATION_INDIGO_PLATEAU : HEAL_LOCATION_PALLET_TOWN);
     gaveAtLeastOneRibbon = FALSE;
     for (i = 0, r7 = &ribbonState; i < PARTY_SIZE; i++)
     {
