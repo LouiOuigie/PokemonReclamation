@@ -1,6 +1,17 @@
 VictoryRoadGate_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, VictoryRoadGate_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VictoryRoadGate_OnFrame
 	.byte 0
+
+@ PokemonTBD: the west door, to MT. SILVER, opens once GOLD has been beaten as CHAMPION.
+VictoryRoadGate_OnTransition::
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, VictoryRoadGate_EventScript_WestDoorOpen
+	setvar VAR_TEMP_2, 1
+	end
+
+VictoryRoadGate_EventScript_WestDoorOpen::
+	setflag FLAG_TEMP_2
+	end
 
 @ Crystal's officer checks for eight badges at a trigger by the south door. Here he calls out as the
 @ player first walks in (Route 26 cannot be reached without the RISINGBADGE, whose WATERFALL climbs
@@ -48,4 +59,22 @@ VictoryRoadGate_EventScript_EastOfficerStops::
 
 VictoryRoadGate_Movement_BackWest:
 	walk_left
+	step_end
+
+VictoryRoadGate_EventScript_WestOfficer::
+	msgbox VictoryRoadGate_Text_WestDoorClosed, MSGBOX_NPC
+	end
+
+VictoryRoadGate_EventScript_WestOfficerStops::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox VictoryRoadGate_Text_WestDoorClosed
+	applymovement LOCALID_PLAYER, VictoryRoadGate_Movement_BackEast
+	waitmovement 0
+	releaseall
+	end
+
+VictoryRoadGate_Movement_BackEast:
+	walk_right
 	step_end

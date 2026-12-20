@@ -79,6 +79,7 @@ static const u8 sText_ScenarioHoOh[] = _("HO-OH");
 static const u8 sText_ScenarioCelebi[] = _("CELEBI");
 static const u8 sText_ScenarioMastersLeague[] = _("MASTERS");
 static const u8 sText_ScenarioMastersEliteFour[] = _("MASTERS ELITE4");
+static const u8 sText_ScenarioMtSilver[] = _("MT. SILVER");
 
 static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioSummons, DEBUG_SCENARIO_SUMMONS},
@@ -113,6 +114,7 @@ static const struct ListMenuItem sScenarioItems[DEBUG_SCENARIO_COUNT - 1] = {
     {sText_ScenarioCelebi, DEBUG_SCENARIO_CELEBI},
     {sText_ScenarioMastersLeague, DEBUG_SCENARIO_MASTERS_LEAGUE},
     {sText_ScenarioMastersEliteFour, DEBUG_SCENARIO_MASTERS_ELITE_FOUR},
+    {sText_ScenarioMtSilver, DEBUG_SCENARIO_MT_SILVER},
 };
 
 static const struct ListMenuTemplate sScenarioListTemplate = {

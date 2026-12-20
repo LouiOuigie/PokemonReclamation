@@ -69,11 +69,33 @@ PokemonLeague_HallOfFame_EventScript_OakSpeaks::
 	return
 
 PokemonLeague_HallOfFame_EventScript_LanceSpeaks::
+	goto_if_eq VAR_MASTERS_LEAGUE, 5, PokemonLeague_HallOfFame_EventScript_LanceNamesMaster
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, PokemonLeague_HallOfFame_EventScript_LanceSpeaksAgain
 	msgbox PokemonLeague_HallOfFame_Text_LanceCongratulations
 	return
 
-@ No credits follow: special EnterHallOfFame puts the player back in the Plateau's POKeMON CENTER.
+PokemonLeague_HallOfFame_EventScript_LanceSpeaksAgain::
+	msgbox PokemonLeague_HallOfFame_Text_LanceAgain
+	return
+
+PokemonLeague_HallOfFame_EventScript_LanceNamesMaster::
+	msgbox PokemonLeague_HallOfFame_Text_LanceNamesMaster
+	playfanfare MUS_OBTAIN_BADGE
+	message PokemonLeague_HallOfFame_Text_PlayerIsMaster
+	waitfanfare
+	waitbuttonpress
+	return
+
+@ VAR_MASTERS_LEAGUE 5: BLUE has just been beaten. The credits roll (FLAG_TEMP_6, HallOfFameEndsAtPlateau)
+@ and CONTINUE starts at home. Every other win of the Masters League ends in the Plateau's POKeMON CENTER.
 PokemonLeague_HallOfFame_EventScript_WonMastersLeague::
-	setvar VAR_MASTERS_LEAGUE, 4
+	goto_if_eq VAR_MASTERS_LEAGUE, 5, PokemonLeague_HallOfFame_EventScript_PlayerIsMaster
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, EventScript_Return
+	setvar VAR_MASTERS_LEAGUE, 4
+	return
+
+PokemonLeague_HallOfFame_EventScript_PlayerIsMaster::
+	setvar VAR_MASTERS_LEAGUE, 6
+	setflag FLAG_TEMP_6
 	return

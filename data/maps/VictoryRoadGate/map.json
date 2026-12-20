@@ -44,6 +44,21 @@
       "script": "VictoryRoadGate_EventScript_EastOfficer",
       "flag": "FLAG_HIDE_KANTO_BLOCKERS",
       "local_id": "LOCALID_VICTORY_ROAD_GATE_EAST_OFFICER"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_POLICEMAN",
+      "x": 2,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "VictoryRoadGate_EventScript_WestOfficer",
+      "flag": "FLAG_TEMP_2",
+      "local_id": "LOCALID_VICTORY_ROAD_GATE_WEST_OFFICER"
     }
   ],
   "warp_events": [
@@ -74,6 +89,13 @@
       "elevation": 0,
       "dest_map": "MAP_VICTORY_ROAD_JOHTO",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE28",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [
@@ -94,6 +116,24 @@
       "var": "VAR_KANTO_OPEN",
       "var_value": "0",
       "script": "VictoryRoadGate_EventScript_EastOfficerStops"
+    },
+    {
+      "type": "trigger",
+      "x": 2,
+      "y": 5,
+      "elevation": 3,
+      "var": "VAR_TEMP_2",
+      "var_value": "1",
+      "script": "VictoryRoadGate_EventScript_WestOfficerStops"
+    },
+    {
+      "type": "trigger",
+      "x": 2,
+      "y": 7,
+      "elevation": 3,
+      "var": "VAR_TEMP_2",
+      "var_value": "1",
+      "script": "VictoryRoadGate_EventScript_WestOfficerStops"
     }
   ],
   "bg_events": []

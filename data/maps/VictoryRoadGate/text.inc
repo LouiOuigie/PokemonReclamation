@@ -17,3 +17,10 @@ VictoryRoadGate_Text_EastDoorClosed::
     .string "Sorry. The road east is closed to\n"
     .string "LEAGUE challengers until further\l"
     .string "notice.$"
+
+VictoryRoadGate_Text_WestDoorClosed::
+    .string "This way lies ROUTE 28 and MT.\n"
+    .string "SILVER.\p"
+    .string "The wild POKéMON there are too\n"
+    .string "strong. Nobody passes without\l"
+    .string "LANCE's leave.$"

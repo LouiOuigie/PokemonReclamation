@@ -562,17 +562,17 @@
 #define FLAG_GOT_TM29_FROM_SABRINA    0x21B // PokemonTBD: her Masters League prize
 #define FLAG_GOT_TM35_FROM_BLAINE     0x21C // PokemonTBD: his Masters League prize
 #define FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI 0x21D // PokemonTBD: his Masters League prize, a second EARTHQUAKE
-#define FLAG_0x21E               0x21E
-#define FLAG_0x21F               0x21F
-#define FLAG_0x220               0x220
-#define FLAG_0x221               0x221
-#define FLAG_0x222               0x222
-#define FLAG_0x223               0x223
-#define FLAG_0x224               0x224
-#define FLAG_0x225               0x225
-#define FLAG_0x226               0x226
-#define FLAG_0x227               0x227
-#define FLAG_0x228               0x228
+#define FLAG_ITEM_MTSILVER_MAX_ELIXIR 0x21E // PokemonTBD
+#define FLAG_ITEM_MTSILVER_PROTEIN 0x21F // PokemonTBD
+#define FLAG_ITEM_MTSILVER_ESCAPE_ROPE 0x220 // PokemonTBD
+#define FLAG_ITEM_MTSILVER_ULTRA_BALL 0x221 // PokemonTBD
+#define FLAG_ITEM_MTSILVER_CALCIUM 0x222 // PokemonTBD
+#define FLAG_ITEM_MTSILVER_2F_ULTRA_BALL 0x223 // PokemonTBD
+#define FLAG_ITEM_MTSILVER_PP_UP 0x224 // PokemonTBD
+#define FLAG_ITEM_MTSILVER_MAX_REVIVE 0x225 // PokemonTBD
+#define FLAG_ITEM_MTSILVER_FULL_RESTORE 0x226 // PokemonTBD
+#define FLAG_GOT_TM15_FROM_CELEBRITY 0x227 // PokemonTBD: Route 28's house
+#define FLAG_LANCE_TOLD_OF_MT_SILVER 0x228 // PokemonTBD: where BLUE is, at the Plateau
 #define FLAG_0x229               0x229
 #define FLAG_0x22A               0x22A
 #define FLAG_0x22B               0x22B
@@ -1269,11 +1269,11 @@
 #define FLAG_HIDDEN_ITEM_TIN_TOWER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 225) // PokemonTBD (0x4C9)
 #define FLAG_HIDDEN_ITEM_TIN_TOWER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 226) // PokemonTBD (0x4CA)
 #define FLAG_HIDDEN_ITEM_TIN_TOWER_CARBOS (FLAG_HIDDEN_ITEMS_START + 227) // PokemonTBD (0x4CB)
-#define FLAG_0x4CC               0x4CC
-#define FLAG_0x4CD               0x4CD
-#define FLAG_0x4CE               0x4CE
-#define FLAG_0x4CF               0x4CF
-#define FLAG_0x4D0               0x4D0
+#define FLAG_HIDDEN_ITEM_ROUTE28_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 228) // PokemonTBD (0x4CC)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 229) // PokemonTBD (0x4CD)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_DIRE_HIT (FLAG_HIDDEN_ITEMS_START + 230) // PokemonTBD (0x4CE)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 231) // PokemonTBD (0x4CF)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 232) // PokemonTBD (0x4D0)
 #define FLAG_0x4D1               0x4D1
 #define FLAG_0x4D2               0x4D2
 #define FLAG_0x4D3               0x4D3
@@ -1478,7 +1478,7 @@
 #define FLAG_WORLD_MAP_MAHOGANY_TOWN                                (SYS_FLAGS + 0xCB) // PokemonTBD: Johto FLY
 #define FLAG_WORLD_MAP_BLACKTHORN_CITY                              (SYS_FLAGS + 0xCC) // PokemonTBD: Johto FLY
 #define FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO                         (SYS_FLAGS + 0xCD) // PokemonTBD: reached from Johto during the Lockout; a FLY point on Johto's map
-#define FLAG_0x8CE                                                  (SYS_FLAGS + 0xCE)
+#define FLAG_WORLD_MAP_MT_SILVER                                    (SYS_FLAGS + 0xCE) // PokemonTBD: the POKeMON CENTER at the foot of the mountain
 #define FLAG_0x8CF                                                  (SYS_FLAGS + 0xCF)
 #define FLAG_0x8D0                                                  (SYS_FLAGS + 0xD0)
 #define FLAG_0x8D1                                                  (SYS_FLAGS + 0xD1)

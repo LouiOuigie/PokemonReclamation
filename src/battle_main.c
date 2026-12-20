@@ -1589,6 +1589,9 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
     if (gBattleTypeFlags & BATTLE_TYPE_TRAINER
      && !(gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER_TOWER)))
     {
+        const u16 metTrainer = trainerNum;     // whose rematch it is, whichever party they use
+
+        trainerNum = GetPartyTrainer(trainerNum);
         ZeroEnemyPartyMons();
         for (i = 0; i < gTrainers[trainerNum].partySize; i++)
         {
@@ -1672,7 +1675,7 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
         }
 
         if (GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH || GetTrainerBattleMode() == TRAINER_BATTLE_REMATCH_DOUBLE)
-            StrengthenRematchParty(party, trainerNum);
+            StrengthenRematchParty(party, metTrainer);
         StrengthenMastersLeagueParty(party, trainerNum, gTrainers[trainerNum].partySize);
 
         gBattleTypeFlags |= gTrainers[trainerNum].doubleBattle;

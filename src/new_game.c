@@ -392,14 +392,14 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
         SetLastHealLocationWarp(HEAL_LOCATION_PALLET_TOWN);
         SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_1F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_1F), WARP_ID_NONE, 4, 7);
     }
-    if (scenario == DEBUG_SCENARIO_MASTERS_ELITE_FOUR)
+    if (scenario >= DEBUG_SCENARIO_MASTERS_ELITE_FOUR)
     {
         // All eight Leaders beaten, the team at level 85, beside the League's attendant.
         for (i = TRAINER_LEADER_BROCK_MASTERS; i <= TRAINER_LEADER_GIOVANNI_MASTERS; i++)
             SetTrainerFlag(i);
         for (i = 0; i < gPlayerPartyCount; i++)
         {
-            u32 exp = gExperienceTables[gSpeciesInfo[GetMonData(&gPlayerParty[i], MON_DATA_SPECIES)].growthRate][85];
+            u32 exp = gExperienceTables[gSpeciesInfo[GetMonData(&gPlayerParty[i], MON_DATA_SPECIES)].growthRate][scenario == DEBUG_SCENARIO_MT_SILVER ? 95 : 85];
             SetMonData(&gPlayerParty[i], MON_DATA_EXP, &exp);
             CalculateMonStats(&gPlayerParty[i]);
         }
@@ -407,6 +407,13 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
         VarSet(VAR_MASTERS_LEAGUE, 3);
         SetLastHealLocationWarp(HEAL_LOCATION_INDIGO_PLATEAU);
         SetWarpDestination(MAP_GROUP(MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F), MAP_NUM(MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F), WARP_ID_NONE, 4, 6);
+    }
+    if (scenario == DEBUG_SCENARIO_MT_SILVER)
+    {
+        // GOLD beaten as CHAMPION, the team at level 95, in the League's gate by the door to MT. SILVER
+        VarSet(VAR_MASTERS_LEAGUE, 4);
+        VarSet(VAR_MAP_SCENE_VICTORY_ROAD_GATE, 1);
+        SetWarpDestination(MAP_GROUP(MAP_VICTORY_ROAD_GATE), MAP_NUM(MAP_VICTORY_ROAD_GATE), WARP_ID_NONE, 3, 6);
     }
     WarpIntoMap();
 }
@@ -954,6 +961,8 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_VIOLET_CITY;
 #elif defined(DEBUG_START_AT_SENDOFF)
     return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_MT_SILVER)
+    return DEBUG_SCENARIO_MT_SILVER;
 #elif defined(DEBUG_START_AT_MASTERS_ELITE_FOUR)
     return DEBUG_SCENARIO_MASTERS_ELITE_FOUR;
 #elif defined(DEBUG_START_AT_MASTERS_LEAGUE)
@@ -1025,6 +1034,7 @@ static void DebugSetUpStart(void)
     case DEBUG_SCENARIO_CELEBI:
     case DEBUG_SCENARIO_MASTERS_LEAGUE:
     case DEBUG_SCENARIO_MASTERS_ELITE_FOUR:
+    case DEBUG_SCENARIO_MT_SILVER:
         DebugSetUpReclamation(scenario);
         break;
     default:

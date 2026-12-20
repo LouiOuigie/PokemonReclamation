@@ -22,11 +22,21 @@ IndigoPlateau_PokemonCenter_1F_OnTransition::
 @ LANCE is here to say how the player stands; then he leaves for his own room.
 IndigoPlateau_PokemonCenter_1F_EventScript_MastersTransition::
 	specialvar VAR_RESULT, CountBeatenMastersLeaders
-	goto_if_ge VAR_RESULT, 8, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	goto_if_ge VAR_RESULT, 8, IndigoPlateau_PokemonCenter_1F_EventScript_MtSilverTransition
 	setdynamicwarp MAP_JOHTO_LEAGUE_WILLS_ROOM, 255, 6, 15
 	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	end
 
+@ GOLD beaten as CHAMPION: LANCE has found out where BLUE is. He walks up to the player who comes out
+@ of the HALL OF FAME at (4,4) (VAR_TEMP_2 1), and waits for one who comes later.
+IndigoPlateau_PokemonCenter_1F_EventScript_MtSilverTransition::
+	goto_if_lt VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	goto_if_set FLAG_LANCE_TOLD_OF_MT_SILVER, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 4, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	goto_if_ne VAR_0x8005, 4, IndigoPlateau_PokemonCenter_1F_EventScript_End
+	setvar VAR_TEMP_2, 1
 IndigoPlateau_PokemonCenter_1F_EventScript_End::
 	end
 
@@ -53,6 +63,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_ShowLance::
 @ the flight, until the Reclamation is won.
 IndigoPlateau_PokemonCenter_1F_OnFrame::
 	map_script_2 VAR_RECLAMATION_SCENE, 1, IndigoPlateau_PokemonCenter_1F_EventScript_LanceScene
+	map_script_2 VAR_TEMP_2, 1, IndigoPlateau_PokemonCenter_1F_EventScript_LanceFoundRival
 	.2byte 0
 
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceScene::
@@ -68,6 +79,28 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceScene::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceFoundMax
 	setvar VAR_RECLAMATION_SCENE, 2
 	goto IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceFoundRival::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	setvar VAR_TEMP_2, 2
+	applymovement LOCALID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	playse SE_PIN
+	applymovement LOCALID_INDIGO_PLATEAU_LANCE, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_INDIGO_PLATEAU_LANCE, IndigoPlateau_PokemonCenter_1F_Movement_LanceToPlayer
+	waitmovement 0
+	setflag FLAG_LANCE_TOLD_OF_MT_SILVER
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceFoundRival
+	releaseall
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_LanceMtSilver::
+	setflag FLAG_LANCE_TOLD_OF_MT_SILVER
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceFoundRival
+	release
+	end
 
 IndigoPlateau_PokemonCenter_1F_Movement_LanceToPlayer::
 	walk_up
@@ -93,6 +126,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceOffer::
 
 @ He says which Leaders are still to beat.
 IndigoPlateau_PokemonCenter_1F_EventScript_LanceMasters::
+	goto_if_ge VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMtSilver
 	specialvar VAR_RESULT, CountBeatenMastersLeaders
 	goto_if_eq VAR_RESULT, 7, IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersLeft
@@ -196,6 +230,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague::
 IndigoPlateau_PokemonCenter_1F_EventScript_CheckMastersLeaders::
 	specialvar VAR_RESULT, CountBeatenMastersLeaders
 	goto_if_lt VAR_RESULT, 8, IndigoPlateau_PokemonCenter_1F_EventScript_KantoClosed
+	goto_if_ge VAR_MASTERS_LEAGUE, 5, IndigoPlateau_PokemonCenter_1F_EventScript_WelcomeMaster
 	goto_if_ge VAR_MASTERS_LEAGUE, 4, IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_KantoOpens
 	goto IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague
@@ -222,3 +257,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceMastersGiovanni::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LanceMastersGiovanni
 	release
 	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_WelcomeMaster::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_WelcomeMaster
+	goto IndigoPlateau_PokemonCenter_1F_EventScript_AskWhichLeague

@@ -1183,7 +1183,34 @@
 #define TRAINER_ELITE_FOUR_AGATHA_MASTERS        1121
 #define TRAINER_ELITE_FOUR_LANCE_MASTERS         1122
 #define TRAINER_CHAMPION_GOLD                    1123
-#define NUM_TRAINERS                             1124
+// Route 28 and MT. SILVER; BRENDAN, MAY and BLUE by the starter of the first journey, SILVER by his own
+#define TRAINER_COOLTRAINER_CORWIN               1124
+#define TRAINER_COOLTRAINER_SABINE               1125
+#define TRAINER_BLACK_BELT_TORIN                 1126
+#define TRAINER_HIKER_BRAM                       1127
+#define TRAINER_COOLTRAINER_ANSEL                1128
+#define TRAINER_POKEMANIAC_GIDEON                1129
+#define TRAINER_COOLTRAINER_ODETTE               1130
+#define TRAINER_CHANNELER_YSOLDE                 1131
+#define TRAINER_COOLTRAINER_DORIAN               1132
+#define TRAINER_BRENDAN_MT_SILVER_BULBASAUR      1133
+#define TRAINER_BRENDAN_MT_SILVER_SQUIRTLE       1134
+#define TRAINER_BRENDAN_MT_SILVER_CHARMANDER     1135
+#define TRAINER_MAY_MT_SILVER_BULBASAUR          1136
+#define TRAINER_MAY_MT_SILVER_SQUIRTLE           1137
+#define TRAINER_MAY_MT_SILVER_CHARMANDER         1138
+#define TRAINER_SILVER_MT_SILVER_SWAMPERT        1139
+#define TRAINER_SILVER_MT_SILVER_SCEPTILE        1140
+#define TRAINER_SILVER_MT_SILVER_BLAZIKEN        1141
+#define TRAINER_BLUE_MT_SILVER_BULBASAUR         1142
+#define TRAINER_BLUE_MT_SILVER_SQUIRTLE          1143
+#define TRAINER_BLUE_MT_SILVER_CHARMANDER        1144
+// only their parties are used: GetPartyTrainer (src/masters_league.c)
+#define TRAINER_COOLTRAINER_ANSEL_SQUIRTLE       1145
+#define TRAINER_COOLTRAINER_ANSEL_CHARMANDER     1146
+#define TRAINER_COOLTRAINER_DORIAN_SQUIRTLE      1147
+#define TRAINER_COOLTRAINER_DORIAN_CHARMANDER    1148
+#define NUM_TRAINERS                             1149
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

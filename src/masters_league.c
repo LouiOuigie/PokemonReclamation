@@ -43,6 +43,18 @@ static const u16 sFullEvTrainers[] = {
     TRAINER_ELITE_FOUR_AGATHA_MASTERS,
     TRAINER_ELITE_FOUR_LANCE_MASTERS,
     TRAINER_CHAMPION_GOLD,
+    TRAINER_BRENDAN_MT_SILVER_BULBASAUR,
+    TRAINER_BRENDAN_MT_SILVER_SQUIRTLE,
+    TRAINER_BRENDAN_MT_SILVER_CHARMANDER,
+    TRAINER_MAY_MT_SILVER_BULBASAUR,
+    TRAINER_MAY_MT_SILVER_SQUIRTLE,
+    TRAINER_MAY_MT_SILVER_CHARMANDER,
+    TRAINER_SILVER_MT_SILVER_SWAMPERT,
+    TRAINER_SILVER_MT_SILVER_SCEPTILE,
+    TRAINER_SILVER_MT_SILVER_BLAZIKEN,
+    TRAINER_BLUE_MT_SILVER_BULBASAUR,
+    TRAINER_BLUE_MT_SILVER_SQUIRTLE,
+    TRAINER_BLUE_MT_SILVER_CHARMANDER,
 };
 
 static bool8 HasFullEvs(u16 trainerId)
@@ -55,6 +67,21 @@ static bool8 HasFullEvs(u16 trainerId)
             return TRUE;
     }
     return FALSE;
+}
+
+// ANSEL and DORIAN, on MT. SILVER, carry BLUE's teams as the player met them: which depends on the starter of the
+// first journey. Only the party is taken from the trainer returned. (One trainer each in the script, because the
+// VS SEEKER and a trainer's sight read the trainer from the script's first command.)
+u16 GetPartyTrainer(u16 trainerId)
+{
+    static const u16 sAnsel[] = {TRAINER_COOLTRAINER_ANSEL, TRAINER_COOLTRAINER_ANSEL_SQUIRTLE, TRAINER_COOLTRAINER_ANSEL_CHARMANDER};
+    static const u16 sDorian[] = {TRAINER_COOLTRAINER_DORIAN, TRAINER_COOLTRAINER_DORIAN_SQUIRTLE, TRAINER_COOLTRAINER_DORIAN_CHARMANDER};
+
+    if (trainerId == TRAINER_COOLTRAINER_ANSEL)
+        return sAnsel[VarGet(VAR_STARTER_MON)];
+    if (trainerId == TRAINER_COOLTRAINER_DORIAN)
+        return sDorian[VarGet(VAR_STARTER_MON)];
+    return trainerId;
 }
 
 bool8 IsPoweredUpKantoTrainer(u16 trainerId)

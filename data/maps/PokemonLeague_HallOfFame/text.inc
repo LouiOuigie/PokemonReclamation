@@ -28,3 +28,26 @@ PokemonLeague_HallOfFame_Text_LanceCongratulations::
     .string "But that is for another day. Today,\n"
     .string "your POKéMON will be recorded in\l"
     .string "the HALL OF FAME!$"
+
+PokemonLeague_HallOfFame_Text_LanceAgain::
+    .string "LANCE: Back again, {PLAYER}! The\n"
+    .string "MASTERS LEAGUE is never dull with\l"
+    .string "you around.\p"
+    .string "Let us record your POKéMON in the\n"
+    .string "HALL OF FAME once more!$"
+
+PokemonLeague_HallOfFame_Text_LanceNamesMaster::
+    .string "LANCE: So it is settled. {RIVAL}\n"
+    .string "sent word ahead of you.\p"
+    .string "He said only this: “It's {PLAYER}.\n"
+    .string "It was always {PLAYER}.”\p"
+    .string "Eight BADGES of KANTO and eight of\n"
+    .string "JOHTO. Two LEAGUES. The MASTERS\l"
+    .string "LEAGUE. And MT. SILVER.\p"
+    .string "There is no higher peak. By the\n"
+    .string "authority of the POKéMON LEAGUE, I\l"
+    .string "name you…$"
+
+PokemonLeague_HallOfFame_Text_PlayerIsMaster::
+    .string "{PLAYER} became the\n"
+    .string "POKéMON MASTER!$"

@@ -6,6 +6,7 @@
 #include "constants/masters_league.h"
 
 void StrengthenMastersLeagueParty(struct Pokemon *party, u16 trainerId, u8 count);
+u16 GetPartyTrainer(u16 trainerId);
 bool8 IsPoweredUpKantoTrainer(u16 trainerId);
 void OpenMastersLeague(void);
 void SetPlayerArrivalPos(void);

@@ -12,8 +12,11 @@
 #include "constants/maps.h"
 
 // PokemonTBD: the Johto League and the Masters League leave the player at the Plateau, not at home.
+// BLUE beaten on MT. SILVER (FLAG_TEMP_6, set in the Hall of Fame): the credits, then home.
 bool8 HallOfFameEndsAtPlateau(void)
 {
+    if (FlagGet(FLAG_TEMP_6))
+        return FALSE;
     return VarGet(VAR_MASTERS_LEAGUE) >= 2
         || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_HALL_OF_FAME)
          && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_HALL_OF_FAME));
@@ -61,12 +64,10 @@ bool8 EnterHallOfFame(void)
 #if REVISION >= 0xA
         // The player has entered the Hall of Fame for the first time.
         // (At least, this is probably what was intended, except giving at least one Champion Ribbon does not imply first Hall of Fame entry)
-        // Give the event tickets, and the flags for obtaining them, if required.
-        if (!CheckBagHasItem(ITEM_AURORA_TICKET, 1) && !FlagGet(FLAG_LOCKOUT_ACTIVE)) // PokemonTBD: the tickets are with the stolen bag
+        // Give the event ticket, and the flags for obtaining it, if required.
+        // PokemonTBD: not the AURORA TICKET, which is BLUE's prize on MT. SILVER; and the tickets are with the stolen bag in the Lockout
+        if (!CheckBagHasItem(ITEM_MYSTIC_TICKET, 1) && !FlagGet(FLAG_LOCKOUT_ACTIVE))
         {
-             AddBagItem(ITEM_AURORA_TICKET, 1);
-             FlagSet(FLAG_ENABLE_SHIP_BIRTH_ISLAND);
-             FlagSet(FLAG_RECEIVED_AURORA_TICKET);
              AddBagItem(ITEM_MYSTIC_TICKET, 1);
              FlagSet(FLAG_ENABLE_SHIP_NAVEL_ROCK);
              FlagSet(FLAG_RECEIVED_MYSTIC_TICKET);

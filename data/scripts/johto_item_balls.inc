@@ -490,3 +490,35 @@ TinTowerFullRestore_EventScript_Item::
 TinTowerHpUp_EventScript_Item::
 	finditem ITEM_HP_UP
 	end
+
+MtSilverMaxElixir_EventScript_Item::
+	finditem ITEM_MAX_ELIXIR
+	end
+
+MtSilverProtein_EventScript_Item::
+	finditem ITEM_PROTEIN
+	end
+
+MtSilverEscapeRope_EventScript_Item::
+	finditem ITEM_ESCAPE_ROPE
+	end
+
+MtSilverUltraBall_EventScript_Item::
+	finditem ITEM_ULTRA_BALL
+	end
+
+MtSilverCalcium_EventScript_Item::
+	finditem ITEM_CALCIUM
+	end
+
+MtSilverPpUp_EventScript_Item::
+	finditem ITEM_PP_UP
+	end
+
+MtSilverMaxRevive_EventScript_Item::
+	finditem ITEM_MAX_REVIVE
+	end
+
+MtSilverFullRestore_EventScript_Item::
+	finditem ITEM_FULL_RESTORE
+	end

@@ -979,6 +979,12 @@ void InitLinkBattleVsScreen(u8 taskId)
     }
 }
 
+// PokemonTBD: BLUE, class CHAMPION, battles on MT. SILVER
+static bool32 IsPlayerInCave(void)
+{
+    return gMapHeader.mapType == MAP_TYPE_UNDERGROUND;
+}
+
 void DrawBattleEntryBackground(void)
 {
     if (gBattleTypeFlags & BATTLE_TYPE_LINK)
@@ -1027,7 +1033,7 @@ void DrawBattleEntryBackground(void)
                 LoadBattleTerrainEntryGfx(BATTLE_TERRAIN_BUILDING);
                 return;
             }
-            else if (trainerClass == TRAINER_CLASS_CHAMPION)
+            else if (trainerClass == TRAINER_CLASS_CHAMPION && !IsPlayerInCave())
             {
                 LoadBattleTerrainEntryGfx(BATTLE_TERRAIN_BUILDING);
                 return;
@@ -1061,7 +1067,7 @@ static u8 GetBattleTerrainOverride(void)
     {
         if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_LEADER)
             return BATTLE_TERRAIN_LEADER;
-        else if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_CHAMPION)
+        else if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_CHAMPION && !IsPlayerInCave())
             return BATTLE_TERRAIN_CHAMPION;
     }
     battleScene = GetCurrentMapBattleScene();

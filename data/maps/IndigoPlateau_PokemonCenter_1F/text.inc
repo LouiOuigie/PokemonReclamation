@@ -127,3 +127,21 @@ IndigoPlateau_PokemonCenter_1F_Text_KantoOpens::
     .string "LANCE went to the DRAGON'S DEN in\n"
     .string "BLACKTHORN to train. He'll fly back\l"
     .string "before you reach his room.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_LanceFoundRival::
+    .string "LANCE: {PLAYER}! I have news of\n"
+    .string "{RIVAL}.\p"
+    .string "He was seen climbing MT. SILVER.\n"
+    .string "The wild POKéMON there are stronger\l"
+    .string "than any in KANTO or JOHTO.\p"
+    .string "Our reception gate, below JOHTO's\n"
+    .string "VICTORY ROAD, has a door to the\l"
+    .string "west. I've told the officer to open\l"
+    .string "it for you.\p"
+    .string "He is waiting for you. I'm sure of\n"
+    .string "it. Go and finish what the two of\l"
+    .string "you began!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_WelcomeMaster::
+    .string "It's the POKéMON MASTER! What an\n"
+    .string "honor, {PLAYER}!$"
