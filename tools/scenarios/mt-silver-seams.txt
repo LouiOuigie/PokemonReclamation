@@ -1,0 +1,72 @@
+# Every edge, door and water edge of ROUTE 28 and MT. SILVER in one sheet (map-handover skill).
+# tools/tbd.py build-playtest mtsilver, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-seams.txt --no-save --sheet
+frames 300
+setflag FLAG_CHEAT_REPEL
+setflag TRAINER_COOLTRAINER_CORWIN
+setflag TRAINER_COOLTRAINER_SABINE
+setflag TRAINER_BLACK_BELT_TORIN
+warp Route28 33 6
+shot
+warp Route28 31 14
+warp Route28 27 15
+shot
+warp Route28 20 3
+shot
+warp Route28 14 12
+shot
+# over the seam to the mountain's foot, and back
+warp Route28 2 12
+shot
+walk left 6
+frames 20
+shot
+state
+walk right 6
+frames 20
+state
+warp Route28 5 4
+shot
+warp MtSilver_Exterior 39 21
+shot
+warp MtSilver_Exterior 33 25
+shot
+warp MtSilver_Exterior 28 33
+shot
+warp MtSilver_Exterior 23 20
+shot
+warp MtSilver_Exterior 18 12
+shot
+warp MtSilver_Exterior 16 24
+warp MtSilver_Exterior 18 29
+shot
+warp MtSilver_Exterior 5 26
+shot
+warp MtSilver_2F 17 30
+shot
+warp MtSilver_2F 12 30
+warp MtSilver_2F 5 21
+shot
+warp MtSilver_2F 23 5
+shot
+warp MtSilver_2F 14 17
+shot
+warp MtSilver_2F 13 22
+walk up 1
+frames 60
+shot
+warp MtSilver_ItemRooms 7 14
+shot
+warp MtSilver_3F 9 32
+shot
+warp Route28_House 4 5
+shot
+# a door from outside: the Center
+warp MtSilver_Exterior 23 20
+walk up 1
+frames 100
+shot
+walk down 6
+frames 100
+shot
+state

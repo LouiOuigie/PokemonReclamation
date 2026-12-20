@@ -12,10 +12,11 @@ from tbd import GAME
 # east to Route 22 and west to Mt. Silver. Ours is FireRed's own League gate room
 # (Route22_NorthEntrance, 15x12: door north, mat south) a column wider on each side, with the east
 # doorway of FireRed's east-west gates (Saffron's) set in its east wall. An officer stands before
-# that doorway until Kanto opens (ADR 0011); it has no warp yet. The west wall has no doorway:
-# nothing lies beyond it.
+# that doorway until Kanto opens (ADR 0011); it has no warp yet. The west doorway, its mirror, leads to
+# Route 28 and Mt. Silver: an officer stands there until the Masters League is won.
 EAST_DOOR_ROWS = (5, 6, 7)
 EAST_DOOR = ((0x2EE, 0x2D3), (0x2DA, 0x2DB), (0x2E2, 0x2E3))     # doorway cell, frame; Saffron's gate, rows 4-6
+WEST_DOOR = ((0x2D1, 0x2D0), (0x2D9, 0x2D8), (0x2E1, 0x2E0))     # rows 4-6 again, the west side
 FILL = 0x008                                                        # beside the room, as Saffron's gate
 
 
@@ -26,6 +27,9 @@ def gen_victory_road_gate(argv: Sequence[str] = ()) -> None:
     for y, (cell, frame) in zip(EAST_DOOR_ROWS, EAST_DOOR):
         rows[y][15] = cell | WALK
         rows[y][16] = frame | SOLID
+    for y, (cell, frame) in zip(EAST_DOOR_ROWS, WEST_DOOR):
+        rows[y][1] = cell | WALK
+        rows[y][0] = frame | SOLID
     write_layout_bins('VictoryRoadGate', rows, [FILL | SOLID] * 4)
     layouts_json_upsert([layout_entry('VictoryRoadGate', 'LAYOUT_VICTORY_ROAD_GATE', rows, 'gTileset_Building', 'gTileset_GenericBuilding2')])
     officer = lambda x, y, script, move, local: obj('POLICEMAN', x, y, script, move) | {"local_id": local}
@@ -37,11 +41,14 @@ def gen_victory_road_gate(argv: Sequence[str] = ()) -> None:
          "object_events": [
              officer(6, 8, 'VictoryRoadGate_EventScript_Officer', 'FACE_RIGHT', 'LOCALID_VICTORY_ROAD_GATE_OFFICER'),
              officer(14, 6, 'VictoryRoadGate_EventScript_EastOfficer', 'FACE_LEFT', 'LOCALID_VICTORY_ROAD_GATE_EAST_OFFICER')
-             | {"flag": "FLAG_HIDE_KANTO_BLOCKERS"}],
+             | {"flag": "FLAG_HIDE_KANTO_BLOCKERS"},
+             officer(2, 6, 'VictoryRoadGate_EventScript_WestOfficer', 'FACE_RIGHT', 'LOCALID_VICTORY_ROAD_GATE_WEST_OFFICER')
+             | {"flag": "FLAG_TEMP_2"}],
          # the south mat (to Route 26's gate door), then the north door (Victory Road's south mouth)
-         "warp_events": [warp(x, 10, 'MAP_ROUTE26', 2) for x in (7, 8, 9)] + [warp(8, 1, 'MAP_VICTORY_ROAD_JOHTO', 0)],
+         "warp_events": [warp(x, 10, 'MAP_ROUTE26', 2) for x in (7, 8, 9)] + [warp(8, 1, 'MAP_VICTORY_ROAD_JOHTO', 0), warp(1, 6, 'MAP_ROUTE28', 0)],
          # the cells either side of the east officer: nobody slips past him
-         "coord_events": [trigger(14, y, 'VAR_KANTO_OPEN', 0, 'VictoryRoadGate_EventScript_EastOfficerStops') for y in (5, 7)],
+         "coord_events": [trigger(14, y, 'VAR_KANTO_OPEN', 0, 'VictoryRoadGate_EventScript_EastOfficerStops') for y in (5, 7)]
+         + [trigger(2, y, 'VAR_TEMP_2', 1, 'VictoryRoadGate_EventScript_WestOfficerStops') for y in (5, 7)],
          "bg_events": []}
     d = os.path.join(GAME, 'data/maps/VictoryRoadGate')
     os.makedirs(d, exist_ok=True)

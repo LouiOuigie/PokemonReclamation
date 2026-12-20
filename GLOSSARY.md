@@ -65,6 +65,10 @@ _Avoid_: Final Rocket battle, rematch, recovery
 The challenge that opens after the Reclamation: Kanto's eight Leaders at full strength, then its Elite Four, Champion Gold and, on Mt. Silver, Blue. Whoever beats them all is the Pokémon Master.
 _Avoid_: Pokémon Masters, Kanto rematch, second League
 
+**Pokémon Master**:
+The title of whoever beats Blue on Mt. Silver, the last battle of the Masters League. Lance gives it in the Hall of Fame.
+_Avoid_: Champion (a League's), Masters Champion
+
 **Summit**:
 The gathering in front of the Indigo Plateau at which Lance announces the Masters League. Kanto's trainers are stronger from its end on.
 _Avoid_: Announcement, meeting

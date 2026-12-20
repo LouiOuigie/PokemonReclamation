@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters, masterselite ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters, masterselite, mtsilver ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -94,7 +94,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('DARK_CAVE', 'darkcave'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
-                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi'), ('MASTERS_LEAGUE', 'masters'), ('MASTERS_ELITE_FOUR', 'masterselite')]
+                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi'), ('MASTERS_LEAGUE', 'masters'), ('MASTERS_ELITE_FOUR', 'masterselite'), ('MT_SILVER', 'mtsilver')]
 
 
 class ToolError(Exception):
@@ -860,6 +860,8 @@ LINT_INTENDED = [
     ('OlivineCity', r'trigger VAR_MAP_SCENE_OLIVINE_CITY', "Crystal's own trigger spot; Silver's Gym scene is missed by walking south round the Good Rod house"),
     ('OlivineLighthouse_[2356]F', r'trigger VAR_TEMP_1', 'pits: falling through is the point, there is nothing to guard'),
     ('OlivineLighthouse_[35]F', r'no other exit', "Crystal's layout: a ladder pocket reached from the floor above"),
+    ('MtSilver_ItemRooms', r'no other exit', "Crystal's layout: two separate item rooms on one map, each entered and left by its one door"),
+    ('BirthIsland_Exterior', r'object 2 .* solid tile', "FireRed's own map: DEOXYS, hidden in the rock until the puzzle is solved, then flying down from there"),
     ('TeamRocketBase_B2F', r'from warp 3 no other exit', "Crystal's layout: the item room is reached only by the stairs from B3F"),
     ('GoldenrodUnderground_SwitchRooms', r'no other exit|cannot be reached',
      'the shutters are opened by the switches (C code, special UndergroundDrawDoors), which lint cannot read'),
@@ -1664,10 +1666,14 @@ class Emu:
         base = self.addr(which)
         mons = []
         for i in range(min(count, 6)):
-            b = self.read(base + i * MON_SIZE, MON_SIZE)
-            pid, otid = struct.unpack('<II', b[:8])
-            key = pid ^ otid
-            sec = b''.join(struct.pack('<I', struct.unpack('<I', b[32 + j:36 + j])[0] ^ key) for j in range(0, 48, 4))
+            for _ in range(10):     # the game decrypts a mon in place while it reads it, and a frame can end there
+                b = self.read(base + i * MON_SIZE, MON_SIZE)
+                pid, otid = struct.unpack('<II', b[:8])
+                key = pid ^ otid
+                sec = b''.join(struct.pack('<I', struct.unpack('<I', b[32 + j:36 + j])[0] ^ key) for j in range(0, 48, 4))
+                if sum(struct.unpack('<24H', sec)) & 0xFFFF == struct.unpack('<H', b[28:30])[0]:    # its checksum
+                    break
+                self.raw('frames 1')
             order = SUBSTRUCT_ORDERS[pid % 24]
             g = sec[order.index('G') * 12:][:12]
             at = sec[order.index('A') * 12:][:12]
@@ -2713,7 +2719,11 @@ LEVEL_BONUS = {
     "MAP_WHIRL_ISLANDS_B2F": 20,
     "MAP_WHIRL_ISLANDS_LUGIA_CHAMBER": 20,
     **{f"MAP_TIN_TOWER_{n}F": 32 for n in range(2, 10)},    # after the Reclamation
+    **{m: 22 for m in ("MAP_ROUTE28", "MAP_MT_SILVER_EXTERIOR", "MAP_MT_SILVER_1F", "MAP_MT_SILVER_2F", "MAP_MT_SILVER_3F", "MAP_MT_SILVER_ITEM_ROOMS")},
 }
+# Mt. Silver belongs to the Masters League: nothing wild below 60 or above 70 (docs/masters-league-plan.md)
+LEVEL_RANGE = {m: (60, 70) for m in LEVEL_BONUS if m == "MAP_ROUTE28" or m.startswith("MAP_MT_SILVER_")}
+
 
 # Wild Pokemon evolved where the bonus takes them far past the level they evolve at.
 EVOLVED_WILD = {f"MAP_TIN_TOWER_{n}F": {"RATTATA": "RATICATE", "GASTLY": "HAUNTER"} for n in range(2, 10)}
@@ -2797,6 +2807,12 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
                 target[sp] = target.get(sp, 0) + rate / n
                 lo, hi = levels.get(sp, (lvl, lvl))
                 levels[sp] = (min(lo, lvl), max(hi, lvl))
+    water = water and water_mons(water, bonus)
+    if fr_map in LEVEL_RANGE:
+        low, high = LEVEL_RANGE[fr_map]
+        levels = {sp: tuple(min(max(v, low - bonus), high - bonus) for v in lv) for sp, lv in levels.items()}
+        for m in (water["mons"] if water else []) + (fishing["mons"] if fishing else []):
+            m["min_level"], m["max_level"] = (min(max(v, low), high) for v in (m["min_level"], m["max_level"]))
     evolved = EVOLVED_WILD.get(fr_map, {})
     target = {evolved.get(sp, sp): rate for sp, rate in target.items()}
     levels = {evolved.get(sp, sp): (lo + bonus, hi + bonus) for sp, (lo, hi) in levels.items()}
@@ -2824,13 +2840,13 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
         if land:
             entry["land_mons"] = json.loads(json.dumps(land))
         if water:
-            entry["water_mons"] = water_mons(water, bonus)
+            entry["water_mons"] = json.loads(json.dumps(water))
         if fishing:
             entry["fishing_mons"] = json.loads(json.dumps(fishing))
         enc.insert(at, entry)
         at += 1
     if water:
-        print("  water:", [(m["species"][8:], m["min_level"]) for m in water_mons(water, bonus)["mons"]])
+        print("  water:", [(m["species"][8:], m["min_level"]) for m in water["mons"]])
     if fishing:
         print("  fishing:", [(m["species"][8:], m["min_level"]) for m in fishing["mons"]])
     with open(path, "w") as f:
@@ -3331,6 +3347,9 @@ GENERATORS = {
     'victory_road_gate': 'victoryroad',
     'victory_road_johto': 'victoryroad',
     'plateau_mouth': 'victoryroad',
+    'route28': 'mtsilver',
+    'mt_silver': 'mtsilver',
+    'mt_silver_caves': 'mtsilver',
     'johto_league': 'johtoleague',
     'blackthorn': 'blackthorn',
     'blackthorn_gym_tiles': 'blackthorn',

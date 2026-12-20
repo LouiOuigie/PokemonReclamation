@@ -1,0 +1,16 @@
+# BRENDAN stops the player before Room 2, loses, heals the team and steps aside. MAY: mt-silver-may.txt.
+# tools/tbd.py build-playtest mtsilver, then: tools/tbd.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+warp MtSilver_1F 14 6
+frames 60
+clip
+walk up 2
+frames 200
+mash A 24 110
+clip end
+shot
+wait battle-menu 6000
+shot

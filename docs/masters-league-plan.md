@@ -379,7 +379,14 @@ Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BR
    - ERIKA, KOGA, BRENDAN's battle. **Built 2026-12-19.** ERIKA gives a second TM19 GIGA DRAIN, KOGA TM36 SLUDGE BOMB (the agent's).
    - SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, MAY, BLAINE's scene. **Built 2026-12-19.** SABRINA gives TM29 PSYCHIC, BLAINE TM35 FLAMETHROWER, GIOVANNI a second TM26 EARTHQUAKE (the agent's). MAY heals the player's team after her battle (the agent's).
 3. The Elite Four and GOLD. **Built 2026-12-19**, with the scenes of LORELEI, AGATHA and LANCE. The agent's choices: LANCE goes to the DRAGON'S DEN once all eight Leaders are beaten; he, not OAK, leads the player from GOLD to the Hall of Fame; no credits there (they are kept for BLUE); LANCE says that BLUE has not been seen since the summit.
-4. MT. SILVER, BLUE and the ending.
+4. MT. SILVER, BLUE and the ending. **Built 2026-12-20.** The agent's choices:
+   - The way there: LANCE is in the Plateau's lobby after the win over GOLD and says that BLUE was seen climbing MT. SILVER; the gate below JOHTO's VICTORY ROAD then opens its west door. The POKéMON CENTER at the mountain's foot is a FLY point on JOHTO's map.
+   - The nine trainers (IV 24, no EVs, VS SEEKER rematches two levels higher): CORWIN and SABINE (85) on ROUTE 28, TORIN (86) outside, BRAM (86), ANSEL (87) and GIDEON (87) in Room 1, ODETTE (88), YSOLDE (88) and DORIAN (90) in Room 2. ANSEL, ODETTE and DORIAN carry BLUE's teams of FireRed's first Champion battle, Yellow and the FireRed rematch, and say so. ANSEL's and DORIAN's are the versions BLUE had against the player's own starter (the owner's, 2026-12-20).
+   - BRENDAN, MAY and SILVER each guard the way up (Rooms 1, 2 and 3), lost to BLUE before the player came, heal the player's team when beaten, and stay to talk. They battle once.
+   - The last win: BLUE names the player POKéMON MASTER, LANCE does so again in the Hall of Fame, the credits roll, and CONTINUE starts in PALLET TOWN. The League's attendant uses the title from then on.
+   - The LEAGUE no longer gives the AURORA TICKET at the first Hall of Fame (FireRed 1.1 does); it still gives the MYSTIC TICKET. A game that already has the ticket hears another line from BLUE.
+   - The celebrity on ROUTE 28 gives TM15 HYPER BEAM, which had no place yet, for Crystal's STEEL WING, which is given elsewhere.
+   - SILVER battles as a PKMN TRAINER there, with his rival theme; BLUE as CHAMPION.
 
 ## Settled for part 4
 

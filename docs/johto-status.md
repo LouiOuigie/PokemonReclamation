@@ -192,6 +192,7 @@ The plan for all four parts is docs/masters-league-plan.md.
 Placeholders: LANCE's word about {RIVAL} leads nowhere until part 4 (MT. SILVER). MIGUEL in MT. MOON does not battle again if his fossil was taken (his battle is part of that scene). The scenes' words are the agent's.
 
 Checks: `tools/tests/check_masters.py`, `tools/scenarios/masters-summit.txt`, `masters-after-summit.txt`, `masters-fly.txt`, `masters-roxanne.txt`; scenario MASTERS.
+- **MT. SILVER and the end, part 4** (2026-12-20; `tools/gen/mtsilver.py`, choices in docs/masters-league-plan.md): ROUTE 28 and its house, the mountain's foot with its POKéMON CENTER, Rooms 1 to 3 and the item rooms, Crystal's maps cell for cell; wild POKéMON 60 to 70 (Gold, Silver and Crystal's species). `VAR_MAP_SCENE_MT_SILVER` counts BRENDAN, MAY, SILVER, BLUE (1 to 4). `VAR_MASTERS_LEAGUE` 5: BLUE beaten, on the way to the Hall of Fame; 6: POKéMON MASTER. Room 1 is dark (FLASH), as in Crystal; its stairs up are reached on foot, the items beyond water need SURF and WATERFALL. Check: `tools/tests/check_mt_silver.py` (the MT. SILVER scenario, `build-playtest mtsilver`); scenarios `tools/scenarios/mt-silver-*.txt`.
 
 ## The RAINBOW WING and HO-OH (built 2026-12-16)
 

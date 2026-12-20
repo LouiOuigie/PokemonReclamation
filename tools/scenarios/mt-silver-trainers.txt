@@ -1,0 +1,61 @@
+# ROUTE 28's house (TM15), a trainer who sees the player, an item ball, the signs and the Center's granny.
+# tools/tbd.py build-playtest mtsilver, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-trainers.txt --no-save --sheet
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+warp Route28_House 4 5
+frames 60
+walk up 1
+press UP
+press A 4 60
+mash A 6 60
+shot
+mash A 10 60
+mash B 20 60
+shot
+flag FLAG_GOT_TM15_FROM_CELEBRITY
+warp Route28_House 7 5
+frames 60
+press UP
+press A 4 90
+shot
+mash B 6 60
+# CORWIN sees the player two cells off
+warp Route28 30 6
+frames 60
+walk down 2
+frames 60
+shot
+win 60000 move 1
+mash B 20 60
+shot
+walk down 3
+shot
+warp Route28 31 6
+frames 60
+press UP
+press A 4 90
+shot
+mash B 5 60
+warp MtSilver_Exterior 17 14
+frames 60
+press UP
+press A 4 90
+shot
+mash B 5 60
+warp MtSilver_PokemonCenter_1F 10 6
+frames 60
+press UP
+press A 4 90
+shot
+mash B 12 60
+warp MtSilver_2F 5 20
+frames 60
+press LEFT
+press A 4 90
+mash A 3 60
+shot
+mash B 8 60
+flag FLAG_ITEM_MTSILVER_PP_UP

@@ -1,0 +1,18 @@
+# BLUE at the top: he turns round, speaks, and the battle begins. The end: mt-silver-ending.txt.
+# tools/tbd.py build-playtest mtsilver, then: tools/tbd.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+setvar VAR_MAP_SCENE_MT_SILVER 3
+warp MtSilver_3F 9 14
+frames 60
+clip
+walk up 3
+press UP
+press A 4 100
+mash A 34 110
+wait battle-menu 6000
+shot
+frames 120
+clip end

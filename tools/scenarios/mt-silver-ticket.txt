@@ -1,0 +1,34 @@
+# BLUE hands over the AURORA TICKET to a player who has none, the sailor in VERMILION takes it, and DEOXYS is level 70.
+# tools/tbd.py build-playtest mtsilver, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-ticket.txt --no-save --sheet
+frames 300
+setvar VAR_MAP_SCENE_MT_SILVER 4
+warp MtSilver_3F 9 11
+frames 60
+press UP
+press A 4 60
+mash A 12 60
+shot
+mash B 30 60
+shot
+setvar VAR_MAP_SCENE_VERMILION_CITY 3
+# the SEVII ISLANDS' errand done: only then does the ferry take the tickets
+setvar VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F 5
+warp VermilionCity 24 31
+frames 60
+walk down 1
+press DOWN
+press A 4 60
+shot
+mash A 3 90
+shot
+mash B 8 60
+warp BirthIsland_Exterior 15 13
+frames 60
+setvar VAR_DEOXYS_INTERACTION_NUM 10
+setvar VAR_DEOXYS_INTERACTION_STEP_COUNTER 0
+press UP
+press A 4 60
+frames 900
+wait battle-menu 4000
+shot

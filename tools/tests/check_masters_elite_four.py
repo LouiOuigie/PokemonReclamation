@@ -76,7 +76,7 @@ def league() -> None:
             run('shot')
         if where() == 'IndigoPlateau_PokemonCenter_1F':
             break
-    run('frames 300', 'mash B 5 40', 'shot')
+    run('frames 300', 'mash B 45 60', 'shot')               # after the first win LANCE says where BLUE is
     check('back in the lobby, without credits', where() == 'IndigoPlateau_PokemonCenter_1F' and emu.in_overworld(), where())
     check('VAR_MASTERS_LEAGUE says so', emu.var(CONST['VAR_MASTERS_LEAGUE']) == 4)
 

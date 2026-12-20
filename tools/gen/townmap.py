@@ -59,6 +59,12 @@ EAST_ROAD = ('MAPSEC_ROUTE_27', 18, 12)
 # The Indigo Plateau, reached from Johto during the Lockout, is a FLY point just past the road's end
 # (ADR 0011): a town cell beyond Crystal's border.
 PLATEAU = ('MAPSEC_INDIGO_PLATEAU_JOHTO', 19, 12)
+# Route 28, which Crystal counts as Kanto, runs east from Mt. Silver past Crystal's border. The mountain's
+# foot is a FLY point, as in Crystal, so it is a town cell here.
+ROUTE_28 = ('MAPSEC_ROUTE_28', 19, 8)
+SILVER = 'MAPSEC_SILVER_CAVE'
+# The Dark Cave is drawn at the end of Route 31's road, where its Violet mouth is (Crystal's point is off the road).
+DARK_CAVE = ('MAPSEC_DARK_CAVE', 13, 7)
 
 def landmarks() -> list[tuple[str, int, int]]:
     """(MAPSEC_ name, Crystal cell x, y) for every Johto landmark."""
@@ -68,14 +74,17 @@ def landmarks() -> list[tuple[str, int, int]]:
         if name in ('Special', 'FastShip') or int(y) < 0:
             continue
         if name == 'PalletTown':             # Kanto's landmarks follow; Johto's end here
-            out += [EAST_ROAD, PLATEAU]
+            out += [EAST_ROAD, PLATEAU, ROUTE_28]
             break
+        if name == 'DarkCave':
+            out.append(DARK_CAVE)
+            continue
         out.append(('MAPSEC_' + re.sub(r'(?<!^)(?=[A-Z])|(?<=[a-z])(?=\d)', '_', name).upper(), int(x) // 8, int(y) // 8))
     return out
 
 
 def kind(mapsec: str) -> str:
-    return 'route' if mapsec.startswith('MAPSEC_ROUTE_') else 'town' if re.search('_(TOWN|CITY)$', mapsec) or mapsec == PLATEAU[0] else 'dungeon'
+    return 'route' if mapsec.startswith('MAPSEC_ROUTE_') else 'town' if re.search('_(TOWN|CITY)$', mapsec) or mapsec in (PLATEAU[0], SILVER, DARK_CAVE[0]) else 'dungeon'
 
 
 def build() -> tuple[list[int], list[list[str]], list[list[str]], dict[str, list[tuple[int, int]]]]:
@@ -123,7 +132,8 @@ def build() -> tuple[list[int], list[list[str]], list[list[str]], dict[str, list
             if not (1 <= cx <= 18 and 1 <= cy <= 16) and c in ('road', 'city'):
                 c = 'earth'                  # roads stop at Crystal's edge
             tilemap[ty * 30 + tx] = FR[c]
-    tilemap[(PLATEAU[2] + DY + 4) * 30 + PLATEAU[1] + DX + 4] = FR['city']
+    for (ms, cx, cy), tile in [(PLATEAU, 'city'), (ROUTE_28, 'road')] + [(m, 'city') for m in marks if m[0] == SILVER]:
+        tilemap[(cy + DY + 4) * 30 + cx + DX + 4] = FR[tile]
     return tilemap, grid, dungeon, where
 
 

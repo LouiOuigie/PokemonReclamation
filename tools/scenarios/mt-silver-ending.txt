@@ -1,0 +1,23 @@
+# BLUE beaten: his words, the AURORA TICKET, the HALL OF FAME with LANCE, up to the start of the credits.
+# tools/tbd.py build-playtest mtsilver, then: tools/tbd.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+setvar VAR_MAP_SCENE_MT_SILVER 3
+warp MtSilver_3F 9 11
+frames 60
+press UP
+press A 4 60
+mash A 40 60
+wait battle-menu 6000
+win 60000 move 1
+clip
+mash A 66 110
+shot
+frames 400
+shot
+press A 4 60
+frames 1500
+shot
+clip end

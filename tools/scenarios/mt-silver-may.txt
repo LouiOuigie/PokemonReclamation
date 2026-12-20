@@ -1,0 +1,21 @@
+# MAY turns to the side the player comes from, battles in front of the way to Room 3, and steps aside.
+# tools/tbd.py build-playtest mtsilver, then: tools/tbd.py emu run playtest --script THIS --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+setflag FLAG_CHEAT_REPEL
+setvar VAR_MAP_SCENE_MT_SILVER 1
+warp MtSilver_2F 9 7
+frames 60
+walk up 1
+clip
+walk right 1
+frames 200
+mash A 20 110
+clip end
+wait battle-menu 6000
+shot
+win 60000 move 1
+mash B 40 60
+shot
+state
