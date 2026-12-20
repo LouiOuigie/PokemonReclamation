@@ -5875,6 +5875,8 @@ static u16 GetBattleBGM(void)
                 return MUS_VS_JOHTO_CHAMPION;
             return MUS_VS_JOHTO_RIVAL;
         }
+        if (gTrainerBattleOpponent_A == TRAINER_PKMN_PROF_OAK_LAST)
+            return MUS_VS_OAK;
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:

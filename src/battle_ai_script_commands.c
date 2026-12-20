@@ -4,6 +4,7 @@
 #include "util.h"
 #include "item.h"
 #include "random.h"
+#include "oak_battle.h"
 #include "battle_ai_script_commands.h"
 #include "constants/abilities.h"
 #include "constants/battle_ai.h"
@@ -278,6 +279,7 @@ void BattleAI_HandleItemUseBeforeAISetup(void)
             if (gTrainers[gTrainerBattleOpponent_A].items[i] != 0)
             {
                 BATTLE_HISTORY->trainerItems[BATTLE_HISTORY->itemsNo] = gTrainers[gTrainerBattleOpponent_A].items[i];
+                BATTLE_HISTORY->itemUses[BATTLE_HISTORY->itemsNo] = GetTrainerItemUses();
                 BATTLE_HISTORY->itemsNo++;
             }
         }

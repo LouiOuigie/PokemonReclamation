@@ -30,3 +30,7 @@ ProgrammableWaveData_10::
 
 ProgrammableWaveData_11::
 	.incbin "sound/programmable_wave_samples/11.pcm"
+
+@ the Game Boy games' wave 1
+ProgrammableWaveData_GameBoy1::
+	.incbin "sound/programmable_wave_samples/gb_01.pcm"

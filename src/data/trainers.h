@@ -11482,4 +11482,14 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
         .party = ITEM_CUSTOM_MOVES(sParty_DorianMtSilverCharmander),
     },
+    [TRAINER_PKMN_PROF_OAK_LAST] = {
+        .trainerClass = TRAINER_CLASS_PKMN_PROF,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerPic = TRAINER_PIC_PROFESSOR_OAK,
+        .trainerName = _("OAK"),
+        .items = {ITEM_FULL_RESTORE, ITEM_REVIVE}, // five of each: GetTrainerItemUses
+        .doubleBattle = FALSE,
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_ProfOakLast),
+    },
 };

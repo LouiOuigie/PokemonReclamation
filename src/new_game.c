@@ -399,7 +399,7 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
             SetTrainerFlag(i);
         for (i = 0; i < gPlayerPartyCount; i++)
         {
-            u32 exp = gExperienceTables[gSpeciesInfo[GetMonData(&gPlayerParty[i], MON_DATA_SPECIES)].growthRate][scenario == DEBUG_SCENARIO_MT_SILVER ? 95 : 85];
+            u32 exp = gExperienceTables[gSpeciesInfo[GetMonData(&gPlayerParty[i], MON_DATA_SPECIES)].growthRate][scenario >= DEBUG_SCENARIO_MT_SILVER ? 95 : 85];
             SetMonData(&gPlayerParty[i], MON_DATA_EXP, &exp);
             CalculateMonStats(&gPlayerParty[i]);
         }
@@ -414,6 +414,16 @@ static void DebugSetUpReclamation(enum DebugScenario scenario)
         VarSet(VAR_MASTERS_LEAGUE, 4);
         VarSet(VAR_MAP_SCENE_VICTORY_ROAD_GATE, 1);
         SetWarpDestination(MAP_GROUP(MAP_VICTORY_ROAD_GATE), MAP_NUM(MAP_VICTORY_ROAD_GATE), WARP_ID_NONE, 3, 6);
+    }
+    if (scenario == DEBUG_SCENARIO_OAK)
+    {
+        // POKeMON MASTER, in front of OAK
+        VarSet(VAR_MASTERS_LEAGUE, 6);
+        VarSet(VAR_MAP_SCENE_MT_SILVER, 4);
+        VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9);
+        FlagClear(FLAG_HIDE_OAK_IN_HIS_LAB);
+        SetLastHealLocationWarp(HEAL_LOCATION_PALLET_TOWN);
+        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 4);
     }
     WarpIntoMap();
 }
@@ -961,6 +971,8 @@ static enum DebugScenario DebugDefaultScenario(void)
     return DEBUG_SCENARIO_VIOLET_CITY;
 #elif defined(DEBUG_START_AT_SENDOFF)
     return DEBUG_SCENARIO_SENDOFF;
+#elif defined(DEBUG_START_AT_OAK)
+    return DEBUG_SCENARIO_OAK;
 #elif defined(DEBUG_START_AT_MT_SILVER)
     return DEBUG_SCENARIO_MT_SILVER;
 #elif defined(DEBUG_START_AT_MASTERS_ELITE_FOUR)
@@ -1035,6 +1047,7 @@ static void DebugSetUpStart(void)
     case DEBUG_SCENARIO_MASTERS_LEAGUE:
     case DEBUG_SCENARIO_MASTERS_ELITE_FOUR:
     case DEBUG_SCENARIO_MT_SILVER:
+    case DEBUG_SCENARIO_OAK:
         DebugSetUpReclamation(scenario);
         break;
     default:

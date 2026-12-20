@@ -573,9 +573,9 @@
 #define FLAG_ITEM_MTSILVER_FULL_RESTORE 0x226 // PokemonTBD
 #define FLAG_GOT_TM15_FROM_CELEBRITY 0x227 // PokemonTBD: Route 28's house
 #define FLAG_LANCE_TOLD_OF_MT_SILVER 0x228 // PokemonTBD: where BLUE is, at the Plateau
-#define FLAG_0x229               0x229
-#define FLAG_0x22A               0x22A
-#define FLAG_0x22B               0x22B
+#define FLAG_OAK_ASKED_FOR_LAST_BATTLE 0x229 // PokemonTBD: OAK has invited the POKeMON MASTER to battle him
+#define FLAG_BEAT_OAK_LAST_BATTLE 0x22A
+#define FLAG_GOT_JIRACHI_FROM_OAK 0x22B
 #define FLAG_0x22C               0x22C
 #define FLAG_0x22D               0x22D
 #define FLAG_0x22E               0x22E

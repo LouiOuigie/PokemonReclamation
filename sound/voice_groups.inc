@@ -8071,3 +8071,40 @@ voicegroup190::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_directsound_no_resample 64, 104, DirectSoundWaveData_ethnic_flavours_atarigane, 255, 0, 255, 0
 	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0
+
+	.align 2
+@ Game Boy voices for mus_vs_oak (tools/crystal_music.py, profile gameboy-finalbattle), 75% duty:
+@ 0-7 square 1 fading by that step time (0: held), 8-14 square 1 swelling by 1-7, 16-30 the same on square 2, 31 wave.
+voicegroup191::
+	voice_square_1 60, 0, 0, 3, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 0, 1, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 2, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 3, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 4, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 5, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 6, 0, 0
+	voice_square_1 60, 0, 0, 3, 0, 7, 0, 0
+	voice_square_1 60, 0, 0, 3, 1, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 2, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 3, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 4, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 5, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 6, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 7, 0, 15, 0
+	voice_square_1 60, 0, 0, 3, 0, 0, 15, 0 @ unused
+	voice_square_2 60, 0, 3, 0, 0, 15, 0
+	voice_square_2 60, 0, 3, 0, 1, 0, 0
+	voice_square_2 60, 0, 3, 0, 2, 0, 0
+	voice_square_2 60, 0, 3, 0, 3, 0, 0
+	voice_square_2 60, 0, 3, 0, 4, 0, 0
+	voice_square_2 60, 0, 3, 0, 5, 0, 0
+	voice_square_2 60, 0, 3, 0, 6, 0, 0
+	voice_square_2 60, 0, 3, 0, 7, 0, 0
+	voice_square_2 60, 0, 3, 1, 0, 15, 0
+	voice_square_2 60, 0, 3, 2, 0, 15, 0
+	voice_square_2 60, 0, 3, 3, 0, 15, 0
+	voice_square_2 60, 0, 3, 4, 0, 15, 0
+	voice_square_2 60, 0, 3, 5, 0, 15, 0
+	voice_square_2 60, 0, 3, 6, 0, 15, 0
+	voice_square_2 60, 0, 3, 7, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_GameBoy1, 0, 0, 15, 0

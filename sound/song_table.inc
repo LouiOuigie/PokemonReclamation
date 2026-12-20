@@ -372,6 +372,7 @@ gSongTable::
 	song mus_route26, 0, 0
 	song mus_vs_johto_champion, 0, 0
 	song mus_magnet_train, 0, 0
+	song mus_vs_oak, 0, 0
 
 dummy_song_header:
 	.byte 0, 0, 0, 0

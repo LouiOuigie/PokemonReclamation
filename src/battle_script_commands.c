@@ -4,6 +4,7 @@
 #include "gflib.h"
 #include "item.h"
 #include "util.h"
+#include "oak_battle.h"
 #include "random.h"
 #include "pokedex.h"
 #include "money.h"
@@ -6945,7 +6946,8 @@ static void Cmd_forcerandomswitch(void)
             {
                 if (GetMonData(&party[i], MON_DATA_SPECIES) != SPECIES_NONE
                  && !GetMonData(&party[i], MON_DATA_IS_EGG)
-                 && GetMonData(&party[i], MON_DATA_HP) != 0)
+                 && GetMonData(&party[i], MON_DATA_HP) != 0
+                 && !(party == gEnemyParty && i == OakHeldBackMon()))
                     ++valid;
             }
         }
@@ -6991,6 +6993,7 @@ static void Cmd_forcerandomswitch(void)
                         i = Random() % PARTY_SIZE;
                     }
                     while (i == gBattlerPartyIndexes[gBattlerTarget]
+                        || (party == gEnemyParty && i == OakHeldBackMon())
                         || !MON_CAN_BATTLE(&party[i]));
                 }
             }

@@ -19099,3 +19099,49 @@ static const struct TrainerMonItemCustomMoves sParty_BlueMtSilverCharmander[] = 
         .moves = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_SURF, MOVE_RAIN_DANCE},
     },
 };
+
+// PROF. OAK's last battle (docs/oak-battle-plan.md). Natures, EVs and MEW's other sets: src/oak_battle.c.
+static const struct TrainerMonItemCustomMoves sParty_ProfOakLast[] = {
+    {
+        .iv = 255,
+        .lvl = 94,
+        .species = SPECIES_BLASTOISE,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_TOXIC, MOVE_PROTECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 95,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_DRAGON_FANG,
+        .moves = {MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE, MOVE_ROAR},
+    },
+    {
+        .iv = 255,
+        .lvl = 96,
+        .species = SPECIES_MAGNETON,
+        .heldItem = ITEM_MAGNET,
+        .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_TOXIC, MOVE_REFLECT},
+    },
+    {
+        .iv = 255,
+        .lvl = 96,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_METEOR_MASH, MOVE_EARTHQUAKE, MOVE_SHADOW_BALL, MOVE_AGILITY},
+    },
+    {
+        .iv = 255,
+        .lvl = 97,
+        .species = SPECIES_SNORLAX,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_BODY_SLAM, MOVE_SHADOW_BALL, MOVE_REST, MOVE_SLEEP_TALK},
+    },
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_MEW,
+        .heldItem = ITEM_LUM_BERRY,
+        .moves = {MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_SOFT_BOILED},
+    },
+};

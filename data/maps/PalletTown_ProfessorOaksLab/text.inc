@@ -374,6 +374,86 @@ PalletTown_ProfessorOaksLab_Text_SummonsReminder::
     .string "at VERMILION HARBOR, {PLAYER}.\p"
     .string "Bring your very best team.$"
 
+PalletTown_ProfessorOaksLab_Text_LastBattleInvitation::
+    .string "OAK: {PLAYER}! So it was you {RIVAL}\n"
+    .string "was shouting about. I could nearly\l"
+    .string "hear him from here.\p"
+    .string "You came to this room with no\n"
+    .string "POKéMON at all. I have followed\l"
+    .string "every step since.\p"
+    .string "I have studied POKéMON all my life,\n"
+    .string "and still I wonder about one thing.\p"
+    .string "At the harbour I tested you, as a\n"
+    .string "PROFESSOR should.\p"
+    .string "Today I would like to be a TRAINER.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleAsk::
+    .string "OAK: No title. No crowd.\n"
+    .string "Will you battle an old man?$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleStart::
+    .string "OAK: Don't hold back, {PLAYER}.\n"
+    .string "I won't.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleDefeat::
+    .string "Splendid. Simply splendid!$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleVictory::
+    .string "Not quite yet, {PLAYER}.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleLost::
+    .string "OAK: You made me think harder than\n"
+    .string "anyone has in years.\p"
+    .string "I have healed your POKéMON. Look\n"
+    .string "back at what I did, and at what you\l"
+    .string "did about it.\p"
+    .string "Then come and try me again.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleNo::
+    .string "OAK: Of course. I'm not going\n"
+    .string "anywhere.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleWon::
+    .string "OAK: Fifty years of notes, and you\n"
+    .string "still surprised me.\p"
+    .string "I used to ask what a POKéMON is.\n"
+    .string "I should have asked what it becomes\l"
+    .string "beside somebody like you.$"
+
+PalletTown_ProfessorOaksLab_Text_Jirachi::
+    .string "OAK: I want you to have this one.\p"
+    .string "It wakes for seven days in a\n"
+    .string "thousand years, and they say it\l"
+    .string "grants a wish.\p"
+    .string "I have nothing left to wish for.$"
+
+PalletTown_ProfessorOaksLab_Text_ReceivedJirachi::
+    .string "{PLAYER} received JIRACHI!$"
+
+PalletTown_ProfessorOaksLab_Text_JirachiPartyFull::
+    .string "OAK: Ah, but you have six POKéMON\n"
+    .string "with you. It will wait here until\l"
+    .string "you have room.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleThankYou::
+    .string "OAK: There is nothing left for me to\n"
+    .string "teach.\p"
+    .string "From one POKéMON MASTER to another:\n"
+    .string "thank you, {PLAYER}.$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleAgain::
+    .string "OAK: Ah, {PLAYER}! I have been going\n"
+    .string "over my notes on our battle.\p"
+    .string "Would you help me test a new idea?$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleAgainStart::
+    .string "OAK: Now then. What would you say\n"
+    .string "MEW knows today?$"
+
+PalletTown_ProfessorOaksLab_Text_LastBattleAgainWon::
+    .string "OAK: Splendid! Back to my notes.\n"
+    .string "Come again whenever you like.$"
+
 PalletTown_ProfessorOaksLab_Text_RainbowWing::
     .string "OAK: Ah, {PLAYER}! Come in, come in.\p"
     .string "An old man in PEWTER kept this for\n"

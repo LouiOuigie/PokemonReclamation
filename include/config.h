@@ -80,6 +80,8 @@
 //#define DEBUG_START_AT_MASTERS_ELITE_FOUR
 // DEBUG_START_AT_MT_SILVER: as DEBUG_START_AT_MASTERS_ELITE_FOUR with GOLD beaten too and the team at level 95; in the gate by the door to ROUTE 28.
 //#define DEBUG_START_AT_MT_SILVER
+// DEBUG_START_AT_OAK: as DEBUG_START_AT_MT_SILVER with BLUE beaten and the credits seen; in front of PROF. OAK in his LAB.
+//#define DEBUG_START_AT_OAK
 
 // DEBUG_START_AT_MAHOGANY: as DEBUG_START_AT_ROUTE_42, plus the Lake of Rage done (RED GYARADOS,
 // RED SCALE, Lance asked for help); start in Mahogany outside the souvenir shop, where Lance waits,
@@ -199,7 +201,7 @@
 #define DEBUG_START_AT_ROUTE_37 // the story up to Route 37; new_game.c adds Ecruteak on top
 #endif
 
-#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_RAINBOW_WING) || defined(DEBUG_START_AT_HO_OH) || defined(DEBUG_START_AT_CELEBI) || defined(DEBUG_START_AT_MASTERS_LEAGUE) || defined(DEBUG_START_AT_MASTERS_ELITE_FOUR) || defined(DEBUG_START_AT_MT_SILVER) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
+#if defined(DEBUG_START_AT_SUMMONS) || defined(DEBUG_START_AT_SENDOFF) || defined(DEBUG_START_AT_RECLAMATION) || defined(DEBUG_START_AT_MAGNET_TRAIN) || defined(DEBUG_START_AT_RAINBOW_WING) || defined(DEBUG_START_AT_HO_OH) || defined(DEBUG_START_AT_CELEBI) || defined(DEBUG_START_AT_MASTERS_LEAGUE) || defined(DEBUG_START_AT_MASTERS_ELITE_FOUR) || defined(DEBUG_START_AT_MT_SILVER) || defined(DEBUG_START_AT_OAK) || defined(DEBUG_START_AT_VIOLET_CITY) || defined(DEBUG_START_AT_AZALEA_TOWN) || defined(DEBUG_START_AT_ILEX_FOREST) || defined(DEBUG_START_AT_ROUTE_34) || defined(DEBUG_START_AT_ROUTE_37)
 #define DEBUG_START
 #endif
 

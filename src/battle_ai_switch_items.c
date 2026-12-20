@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
+#include "oak_battle.h"
 #include "random.h"
 #include "theft.h"
 #include "util.h"
@@ -57,7 +58,8 @@ static bool8 ShouldSwitchIfWonderGuard(void)
             if (GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0
              || GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE
              || GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_EGG
-             || i == gBattlerPartyIndexes[gActiveBattler])
+             || i == gBattlerPartyIndexes[gActiveBattler]
+             || i == OakHeldBackMon())
                 continue;
             GetMonData(&gEnemyParty[i], MON_DATA_SPECIES); // Unused return value.
             GetMonData(&gEnemyParty[i], MON_DATA_ABILITY_NUM); // Unused return value.        
@@ -123,6 +125,7 @@ static bool8 FindMonThatAbsorbsOpponentsMove(void)
         if ((GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_EGG)
+         || (i == OakHeldBackMon())
          || (i == gBattlerPartyIndexes[battlerIn1])
          || (i == gBattlerPartyIndexes[battlerIn2])
          || (i == *(gBattleStruct->monToSwitchIntoId + battlerIn1))
@@ -268,6 +271,7 @@ static bool8 FindMonWithFlagsAndSuperEffective(u8 flags, u8 moduloPercent)
         if ((GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_EGG)
+         || (i == OakHeldBackMon())
          || (i == gBattlerPartyIndexes[battlerIn1])
          || (i == gBattlerPartyIndexes[battlerIn2])
          || (i == *(gBattleStruct->monToSwitchIntoId + battlerIn1))
@@ -333,6 +337,7 @@ static bool8 ShouldSwitch(void)
         if ((GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE)
          || (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES_OR_EGG) == SPECIES_EGG)
+         || (i == OakHeldBackMon())
          || (i == gBattlerPartyIndexes[battlerIn1])
          || (i == gBattlerPartyIndexes[battlerIn2])
          || (i == *(gBattleStruct->monToSwitchIntoId + battlerIn1))
@@ -435,7 +440,7 @@ u8 GetMostSuitableMonToSwitchInto(void)
     s32 i, j;
     u8 invalidMons;
     u16 move;
-    u8 heldBack = StolenPartyHeldBackMon();
+    u8 heldBack = IsOakLastBattle() ? OakHeldBackMon() : StolenPartyHeldBackMon();
 
     if (*(gBattleStruct->monToSwitchIntoId + gActiveBattler) != PARTY_SIZE)
         return *(gBattleStruct->monToSwitchIntoId + gActiveBattler);
@@ -583,7 +588,7 @@ static bool8 ShouldUseItem(void)
         u8 paramOffset;
         u8 battlerSide;
 
-        if (i && validMons > (gBattleResources->battleHistory->itemsNo - i) + 1)
+        if (!IsOakLastBattle() && i && validMons > (gBattleResources->battleHistory->itemsNo - i) + 1)
             continue;
         item = gBattleResources->battleHistory->trainerItems[i];
         if (item == ITEM_NONE || gItemEffectTable[item - ITEM_POTION] == NULL)
@@ -678,7 +683,7 @@ static bool8 ShouldUseItem(void)
                      && (best == PARTY_SIZE || GetMonData(&gEnemyParty[j], MON_DATA_LEVEL) > GetMonData(&gEnemyParty[best], MON_DATA_LEVEL)))
                         best = j;
                 }
-                if (best != PARTY_SIZE)
+                if (best != PARTY_SIZE && (!IsOakLastBattle() || OakShouldRevive()))
                 {
                     *(gBattleStruct->AI_itemFlags + gActiveBattler / 2) = best;
                     shouldUse = TRUE;
@@ -692,7 +697,8 @@ static bool8 ShouldUseItem(void)
         {
             BtlController_EmitTwoReturnValues(1, B_ACTION_USE_ITEM, 0);
             *(gBattleStruct->chosenItem + (gActiveBattler / 2) * 2) = item;
-            gBattleResources->battleHistory->trainerItems[i] = 0;
+            if (--gBattleResources->battleHistory->itemUses[i] == 0)
+                gBattleResources->battleHistory->trainerItems[i] = 0;
             return shouldUse;
         }
     }

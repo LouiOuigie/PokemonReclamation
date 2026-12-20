@@ -593,6 +593,7 @@ PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
+	goto_if_ge VAR_MASTERS_LEAGUE, 6, PalletTown_ProfessorOaksLab_EventScript_LastBattle
 	goto_if_ge VAR_RECLAMATION_SCENE, 6, PalletTown_ProfessorOaksLab_EventScript_RainbowWing
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_TrySummons
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
@@ -630,6 +631,89 @@ PalletTown_ProfessorOaksLab_EventScript_SummonsReminder::
 	msgbox PalletTown_ProfessorOaksLab_Text_SummonsReminder
 	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	end
+
+@ PokemonTBD: OAK's last battle (docs/oak-battle-plan.md), once the player is POKeMON MASTER. Nobody points to
+@ it. A player who has not had the RAINBOW WING gets that first; one who says no hears what OAK would have said
+@ anyway. A loss costs nothing. The first win brings JIRACHI, later ones nothing; MEW's moves then vary
+@ (TrainOakParty, src/oak_battle.c).
+PalletTown_ProfessorOaksLab_EventScript_LastBattle::
+	goto_if_unset FLAG_RECEIVED_RAINBOW_WING, PalletTown_ProfessorOaksLab_EventScript_RainbowWing
+	goto_if_questlog EventScript_ReleaseEnd
+	special QuestLog_CutRecording
+	goto_if_set FLAG_BEAT_OAK_LAST_BATTLE, PalletTown_ProfessorOaksLab_EventScript_LastBattleAgain
+	call_if_unset FLAG_OAK_ASKED_FOR_LAST_BATTLE, PalletTown_ProfessorOaksLab_EventScript_LastBattleInvitation
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_ProfessorOaksLab_EventScript_LastBattleNo
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleStart
+	call PalletTown_ProfessorOaksLab_EventScript_LastBattleFight
+	goto_if_eq VAR_RESULT, TRUE, PalletTown_ProfessorOaksLab_EventScript_LastBattleLost
+	setflag FLAG_BEAT_OAK_LAST_BATTLE
+	fadeoutbgm 4
+	delay 30
+	playbgm MUS_SLOW_PALLET, 0
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleWon
+	special HealPlayerParty
+	call PalletTown_ProfessorOaksLab_EventScript_OakGivesJirachi
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleThankYou
+	closemessage
+	fadedefaultbgm
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_LastBattleInvitation::
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleInvitation
+	setflag FLAG_OAK_ASKED_FOR_LAST_BATTLE
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_LastBattleFight::
+	trainerbattle_earlyrival TRAINER_PKMN_PROF_OAK_LAST, RIVAL_BATTLE_HEAL_AFTER, PalletTown_ProfessorOaksLab_Text_LastBattleDefeat, PalletTown_ProfessorOaksLab_Text_LastBattleVictory
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_LastBattleLost::
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleLost
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_LastBattleNo::
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleNo
+	goto PalletTown_ProfessorOaksLab_EventScript_RainbowWing
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_LastBattleAgain::
+	goto_if_unset FLAG_GOT_JIRACHI_FROM_OAK, PalletTown_ProfessorOaksLab_EventScript_JirachiStillWaits
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_ProfessorOaksLab_EventScript_LastBattleNo
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleAgainStart
+	call PalletTown_ProfessorOaksLab_EventScript_LastBattleFight
+	goto_if_eq VAR_RESULT, TRUE, PalletTown_ProfessorOaksLab_EventScript_LastBattleLost
+	special HealPlayerParty
+	msgbox PalletTown_ProfessorOaksLab_Text_LastBattleAgainWon
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_JirachiStillWaits::
+	call PalletTown_ProfessorOaksLab_EventScript_OakGivesJirachi
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_OakGivesJirachi::
+	msgbox PalletTown_ProfessorOaksLab_Text_Jirachi
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, PalletTown_ProfessorOaksLab_EventScript_JirachiPartyFull
+	givemon SPECIES_JIRACHI, 70
+	setflag FLAG_GOT_JIRACHI_FROM_OAK
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message PalletTown_ProfessorOaksLab_Text_ReceivedJirachi
+	waitmessage
+	waitfanfare
+	waitbuttonpress
+	textcolor NPC_TEXT_COLOR_MALE
+	return
+
+PalletTown_ProfessorOaksLab_EventScript_JirachiPartyFull::
+	msgbox PalletTown_ProfessorOaksLab_Text_JirachiPartyFull
+	return
 
 @ PokemonTBD (the project owner, 2026-12-16): once the player is home after the Reclamation (the
 @ credits have rolled), OAK gives the RAINBOW WING, which opens the Tin Tower (TinTower_1F). Nothing

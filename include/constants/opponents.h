@@ -1210,7 +1210,9 @@
 #define TRAINER_COOLTRAINER_ANSEL_CHARMANDER     1146
 #define TRAINER_COOLTRAINER_DORIAN_SQUIRTLE      1147
 #define TRAINER_COOLTRAINER_DORIAN_CHARMANDER    1148
-#define NUM_TRAINERS                             1149
+// The last battle, in his LAB (src/oak_battle.c).
+#define TRAINER_PKMN_PROF_OAK_LAST               1149
+#define NUM_TRAINERS                             1150
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here
