@@ -34,6 +34,11 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - Check of the five above: `tools/tests/check_notes_batch2.py` (after `build-playtest route34`).
 - **The project owner's three later notes (2026-12-15).** (31) **A smashed ROCK SMASH rock came back** as soon as it scrolled off screen: the Ice Path B3F's rock and the Dark Cave's four had no flag, so `removeobject` could not keep them hidden. They have temporary flags now (they return on re-entering the map, as FireRed's do), and `tools/tbd.py lint` reports a rock or cut tree without a flag. Check: `tools/scenarios/dark-cave.txt` (smash, walk 12 rows away and back through the rock's cell; without the flags the walk stops at the rock). (32) **PROF. ELM** asks after the GYM challenge from the 1st JOHTO badge to the 7th, instead of still sending the player to VIOLET CITY (the agent's lines); with all eight JOHTO badges he tells the player to go to the INDIGO PLATEAU (SURF east along Route 27, Tohjo Falls, Route 26, Victory Road); after the JOHTO LEAGUE is won he congratulates the CHAMPION without calling New Bark the player's home town (the agent's lines; the project owner's correction, 2026-12-15). Check: `tools/scenarios/elm-league.txt`. (33) **The freeze surfing from New Bark Town toward Tohjo Falls** was the roaming beasts' endless draw, fixed on 2026-12-13 (see the bug fixes below); `tools/scenarios/roamer-dead-end.txt` crosses into Route 27 on today's build.
 
+## PROF. OAK's last battle (stage 1 built 2026-12-20)
+
+- Built: after the credits (`VAR_MASTERS_LEAGUE` 6) OAK in his LAB asks the player to battle; nobody points to it, and the RAINBOW WING comes first. BLASTOISE, DRAGONITE, MAGNETON, METAGROSS, SNORLAX and MEW, 94 to 100, MEW always last; five FULL RESTOREs and five REVIVEs; Red and Blue's Champion theme with the Game Boy's sound. The first win brings JIRACHI, level 70; rematches without limit, MEW's moves varying. Design, decisions and measurements: `docs/oak-battle-plan.md`.
+- Deferred: OAK's own AI (stages 2 to 7 there). He plays with FireRed's trainer AI.
+
 ## The Johto League (built 2026-12-09)
 
 ADR 0009's League: its members, teams, levels and items are as decided there. Choices made with the project owner on 2026-12-09 are marked.

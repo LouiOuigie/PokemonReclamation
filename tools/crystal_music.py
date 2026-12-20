@@ -18,6 +18,7 @@ WAVE_LEVEL = {0: 0, 1: 15, 2: 8, 3: 4}     # ch3 volume code -> 0-15 nibble
 # playing a channel raises an error (nothing is dropped silently).
 IGNORED_WITH_WARNING = {
     "pitch_offset": "fine detune is not reproduced",
+    "toggle_perfect_pitch": "one register step (2 to 8 cents) up is not reproduced",
     "sfx_priority_on": "no effect on music conversion",
     "sfx_priority_off": "no effect on music conversion",
 }
@@ -813,6 +814,27 @@ PROFILES = {
 }
 
 
+# Red and Blue's last battle as the Game Boy played it, for PROF. OAK (an exception to ADR 0002): voicegroup191's
+# squares and wave.  Velocity 8 * level + 4 with both volumes at 127 starts the GBA's envelope at exactly that level.
+# A swell rises from silence on the GBA, so its step time is chosen to reach full volume when the Game Boy's would.
+def _gameboy_square(first: int) -> list[Json]:
+    swells = {-2: 1, -4: 3, -5: 3, -6: 4, -7: 7}        # the song's (4,-2) (4,-4) (5,-5) (5,-6) (1,-7)
+    return ([{"fade": f, "program": first + f} for f in range(8)]
+            + [{"fade": f, "program": first + 7 + t, "level_add": 15} for f, t in swells.items()])
+
+
+PROFILES["gameboy-finalbattle"] = {
+    "midi_cfg": "-E -R0 -G191 -V127",
+    "vibrato_scale": 1.0,
+    "channels": {
+        "1": {"name": "Square 1", "volume": 127, "pan": 0, "velocity": {"base": 4, "per": 8}, "rules": _gameboy_square(0)},
+        "2": {"name": "Square 2", "volume": 127, "pan": 0, "velocity": {"base": 4, "per": 8}, "rules": _gameboy_square(16)},
+        # the GBA's wave channel has the Game Boy's octave drop built in, hence +12
+        "3": {"name": "Wave", "volume": 127, "pan": 0, "transpose": 12, "velocity": {"base": 4, "per": 8}, "program": 31},
+    },
+}
+
+
 class ConvertError(Exception):
     pass
 
@@ -890,6 +912,10 @@ def find_songs(cmds: list[tuple[str, list[str], int, str | None]], labels: dict[
                 raise ConvertError("line %d: expected 'channel' in header of %s" % (lineno, name))
             chans[parse_int(args[0])] = args[1]
         songs[name] = chans
+    if not songs:                                   # pokered keeps its headers in another file: Music_X_Ch1, _Ch2, ...
+        for name in labels:
+            if m := re.fullmatch(r"(\w+)_Ch([1-4])", name):
+                songs.setdefault(m[1], {})[int(m[2])] = name
     return songs
 
 

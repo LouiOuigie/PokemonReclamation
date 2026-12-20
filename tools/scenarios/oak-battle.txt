@@ -1,0 +1,16 @@
+# PROF. OAK's last battle: his invitation in the LAB, and the start of the battle with the Champion's theme.
+# tools/tbd.py build-playtest oak, then: tools/tbd.py emu run playtest --script THIS --no-save --video
+# The end of it: oak-battle-mew.txt. Every path: tools/tests/check_oak_battle.py.
+frames 300
+setflag FLAG_RECEIVED_RAINBOW_WING
+warp PalletTown_ProfessorOaksLab 6 5
+frames 40
+clip
+walk up 1
+press UP
+press A 4 110
+mash A 18 110
+wait battle-menu 6000
+shot
+frames 1800
+clip end

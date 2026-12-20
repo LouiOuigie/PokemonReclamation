@@ -272,4 +272,5 @@ def main():
           f"average {sum(levels) / len(levels):.1f}; items {'off' if a.no_items else 'on'}")
 
 
-main()
+if __name__ == '__main__':
+    main()

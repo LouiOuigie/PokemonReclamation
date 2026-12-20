@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters, masterselite, mtsilver ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters, masterselite, mtsilver, oak ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -94,7 +94,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('DARK_CAVE', 'darkcave'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
-                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi'), ('MASTERS_LEAGUE', 'masters'), ('MASTERS_ELITE_FOUR', 'masterselite'), ('MT_SILVER', 'mtsilver')]
+                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi'), ('MASTERS_LEAGUE', 'masters'), ('MASTERS_ELITE_FOUR', 'masterselite'), ('MT_SILVER', 'mtsilver'), ('OAK', 'oak')]
 
 
 class ToolError(Exception):
@@ -1415,7 +1415,7 @@ def cmd_py(argv: list[str]) -> int:
 
 def offsetof(type_name: str, fields: Sequence[str] = ()) -> dict[str, int]:
     """{'sizeof': n, field: offset, ...} for a game type, computed by agbcc."""
-    lines = ['#include "global.h"', '#include "global.fieldmap.h"', '#include "main.h"',
+    lines = ['#include "global.h"', '#include "global.fieldmap.h"', '#include "main.h"', '#include "battle.h"',
              f'char tbd_sizeof[sizeof({type_name}) + 1];']
     for i, f in enumerate(fields):
         lines.append(f'char tbd_f{i}[(int)&(({type_name} *)0)->{f} + 1];')

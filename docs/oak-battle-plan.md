@@ -1,0 +1,242 @@
+# PROF. OAK's last battle: design and plan (2026-12-20; stage 1 built)
+
+The project owner's brief (2026-12-20): an optional, secret battle after BLUE on MT. SILVER, won by thinking, against an opponent who is hard because he decides well and not because his numbers are bigger. Stage 1 of the roadmap is built; stages 2 to 7 are not. The decisions at the end are the owner's, and where an earlier section says otherwise, they win.
+
+Labels: **Settled** = the owner's brief or an earlier decision. **Proposed** = the agent's recommendation. **Measured** = tried in the emulator. **Read** = seen in the source. **Unchecked** = an assumption. **New code** = does not exist yet.
+
+## Summary
+
+- Keep all six POKéMON. Their weaknesses interlock: every attacking type one of them fears, at least one other resists.
+- Two of MEW's proposed moves cannot be learned in FireRed: WILL-O-WISP and RECOVER. SOFT-BOILED replaces RECOVER exactly; THUNDER WAVE is the nearest to WILL-O-WISP.
+- FireRed's own trainer AI cannot play this battle. In 40 simulated battles it switched by choice once in 810 decisions.
+- The fix is one new module for OAK alone, hooked in at three places. No other trainer changes.
+- FireRed's AI already decides before the player does, so OAK cannot read the player's input even by accident.
+- OAK's levels may have to come *down*: even the simple AI won all 40 test battles with this team.
+
+## What already exists and must fit
+
+- **Settled.** OAK has battled the player once: the Send-off at VERMILION harbour, level 70 to 75 (TAUROS, EXEGGUTOR, ARCANINE, GYARADOS, DRAGONITE and a KANTO starter that follows the player's). The brief does not mention it. It helps: DRAGONITE returns, and the last battle can answer the first one's words.
+- **Conflict, small.** His Send-off starter is VENUSAUR, BLASTOISE or CHARIZARD, by the player's starter. The brief fixes BLASTOISE for the last battle. Proposed: keep BLASTOISE fixed, "my own first partner"; the harbour team was one he put together to test the player.
+- **Read.** `VAR_MASTERS_LEAGUE` is 6 once the credits have rolled, and CONTINUE starts in PALLET TOWN. That is the natural place and moment.
+- **Read.** The same POKéMON appear elsewhere in the Masters League: METAGROSS (SABRINA, and MAY's ace), MAGNETON (LT. SURGE, WATTSON, MAY, SILVER), SNORLAX (GOLD), DRAGONITE (LANCE). MEW is used by nobody. So four of OAK's six are familiar; *how he plays them* has to be the new thing.
+
+# 1. The team
+
+What each attacking type does to the six, from the game's own type chart (**measured** with a script; types nobody fears left out):
+
+| Attack | Weak | Safe to switch in |
+|---|---|---|
+| Ground | MAGNETON x4, METAGROSS x2 | DRAGONITE (immune) |
+| Fire | MAGNETON, METAGROSS | BLASTOISE, DRAGONITE |
+| Fighting | MAGNETON, SNORLAX | DRAGONITE, MEW |
+| Ice | DRAGONITE x4 | BLASTOISE, MAGNETON, METAGROSS |
+| Electric | BLASTOISE | MAGNETON |
+| Grass | BLASTOISE | DRAGONITE (x1/4), MAGNETON, METAGROSS |
+| Rock | DRAGONITE | MAGNETON, METAGROSS |
+| Dragon | DRAGONITE | MAGNETON, METAGROSS |
+| Ghost | MEW | SNORLAX (immune), MAGNETON |
+| Dark, Bug | MEW | MAGNETON (both), DRAGONITE (Bug) |
+
+| POKéMON | Strength | Weakness | Verdict |
+|---|---|---|---|
+| BLASTOISE | Solid on both sides, one type, sets the pace with TOXIC and PROTECT | Little damage; 22 of 118 strong species resist both WATER and ICE | Keep |
+| DRAGONITE | The only Ground immunity; attacks nothing resists | Ice x4, and no recovery | Keep; the team falls apart without it |
+| MAGNETON | Resists 12 types and is immune to Poison; MAGNET PULL stops Steel types from leaving | Ground x4, 50 base HP | Keep over GENGAR: GENGAR would leave Electric and Ice with fewer answers |
+| METAGROSS | Best attacker; nothing resists its three attacks together | Ground, Fire | Keep |
+| SNORLAX | Absorbs special attacks, outlasts status | Fighting; slow | Keep |
+| MEW | Unpredictable: it learns every TM | No resistance but Fighting and Psychic | Keep, last |
+
+**The main weak point is Ground.** Two are weak and only DRAGONITE is immune, and EARTHQUAKE with ICE BEAM hits the whole team. That is a fair puzzle rather than a fault: a player who sees it must still get past OAK's switching. Replacing a member would cost more than it gains.
+
+**Why this is OAK.** BLASTOISE is the partner he began with; DRAGONITE and SNORLAX are KANTO's old giants; MAGNETON is laboratory work, three magnets studied as one. METAGROSS is the one from far away, from a colleague in HOENN. MEW is the subject no one else ever finished. Nothing is there because it is strongest.
+
+# 2. Movesets
+
+All moves below are learnable in this game (**measured** against its level-up, TM, tutor and egg tables). In Generation 3 a move's *type* decides its side: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel are physical; the rest, Dragon and Dark included, are special.
+
+| POKéMON | Level | Item | Moves | Nature | EVs |
+|---|---|---|---|---|---|
+| BLASTOISE | 94 | Leftovers | Surf, Ice Beam, Toxic, Protect | Calm | HP 252, Def 128, SpD 128 |
+| DRAGONITE | 95 | Dragon Fang | Dragon Claw, Earthquake, Thunder Wave, Roar | Mild | HP 252, SpA 128, Spe 128 |
+| MAGNETON | 96 | Magnet | Thunderbolt, Thunder Wave, Toxic, Reflect | Modest | HP 252, SpA 252, Def 4 |
+| METAGROSS | 96 | Metal Coat | Meteor Mash, Earthquake, Shadow Ball, Agility | Adamant | Atk 252, HP 128, Spe 128 |
+| SNORLAX | 97 | Leftovers | Body Slam, Shadow Ball, Rest, Sleep Talk | Careful | Def 252, HP 128, SpD 128 |
+| MEW | 100 | Lum Berry | Psychic, **Thunderbolt**, **Thunder Wave**, **Soft-Boiled** | Timid | HP 252, SpA 128, Spe 128 |
+
+IV 31, as every trainer from GIOVANNI on. The EVs come to 508 of the 510 any player's POKéMON can have. The other Masters League trainers have 85 in every stat, the same total spread evenly. **New code:** trainer data has no field for natures or EV spreads; a nature is an accident of the trainer's and species' names today. A table of six rows sets both.
+
+**Why each move**
+
+- **BLASTOISE.** SURF and ICE BEAM for steady damage. TOXIC on whatever walls them. PROTECT buys a turn of TOXIC and LEFTOVERS and shows OAK one of the player's moves.
+- **DRAGONITE.** DRAGON CLAW is special and EARTHQUAKE physical, so it is mixed. THUNDER WAVE for fast attackers. ROAR is the team's only answer to a POKéMON that has set up; that is its one job.
+- **MAGNETON.** THUNDERBOLT is its only attack. The obvious answer is a Ground type, which is immune to both Electric moves, and that is what TOXIC is for: it punishes the obvious switch. REFLECT covers the next one in.
+- **METAGROSS.** I compared SHADOW BALL, ROCK SLIDE and PSYCHIC as the third attack against 118 strong species. SHADOW BALL and ROCK SLIDE tie (nothing resists the set, super effective on 58); PSYCHIC gives 50. Your SHADOW BALL stays. AGILITY makes it the sweeper.
+- **SNORLAX.** SLEEP TALK lets it act while REST heals it. CURSE is stronger alone but GOLD's SNORLAX already has CURSE and REST, and the team has its sweeper. Five species resist both attacks (STEELIX, SCIZOR, TYRANITAR, AGGRON, REGISTEEL); BLASTOISE and MAGNETON deal with most of them.
+- **MEW.** SOFT-BOILED heals half, as RECOVER does. PSYCHIC with FLAMETHROWER, as in the brief, does little to TYRANITAR and HOUNDOOM; TYRANITAR resists both, and the player can raise a LARVITAR. As MEW always comes last, that would hand such a player the ending. PSYCHIC with THUNDERBOLT hits both normally and is super effective on 47 species instead of 32. The cost: STEELIX, CLAYDOL and CELEBI resist it.
+
+**Alternatives.** SNORLAX: Curse, Body Slam, Shadow Ball, Rest with a Chesto Berry. DRAGONITE: Ice Beam for Dragon Claw (super effective on 60 instead of 41). MEW: Calm Mind for Thunder Wave. For rematches, MEW could draw one of three legal sets at random: nobody can be sure what a MEW knows.
+
+**Items.** CHOICE BAND works in this engine but locks its holder into one move, which is the opposite of this battle. OAK's own BAG: decision 1.
+
+# 3. How OAK plays
+
+**Opening.** BLASTOISE leads. He finds out what the player has: damage if it is free, TOXIC on something bulky, PROTECT once to see a move. He gives nothing important away.
+
+**Middle.** He switches to make the player's attacks land on the wrong POKéMON, and spreads status: TOXIC on walls, THUNDER WAVE on fast attackers, never both on a target that needs the other.
+
+**Endgame.** When the player's answers to METAGROSS are gone or paralysed, AGILITY. When they are poisoned, SNORLAX outlasts them. MEW takes what is left.
+
+| The player threatens | OAK likely brings | The player can exploit it by |
+|---|---|---|
+| Electric on BLASTOISE | MAGNETON | going to a Ground type at the same moment |
+| Ground on MAGNETON or METAGROSS | DRAGONITE | using ICE BEAM instead |
+| Ice on DRAGONITE | BLASTOISE, METAGROSS | using an Electric or Ground move instead |
+| Fighting on SNORLAX | DRAGONITE, later MEW | using ROCK SLIDE instead |
+| Fire on METAGROSS | BLASTOISE | using an Electric move instead |
+
+The right-hand column is the battle. Each switch is sensible and each can be read.
+
+**Three ways OAK wins:** METAGROSS after AGILITY; TOXIC with SNORLAX outlasting the rest; MEW against a worn-down last two.
+
+# 4. The AI
+
+## What FireRed has (read in `src/battle_ai_script_commands.c`, `data/battle_ai_scripts.s`, `src/battle_ai_switch_items.c`)
+
+| Wanted | Today | Gap |
+|---|---|---|
+| Choosing moves | Each move starts at 100 points and scripts add or take a few. Good at not using useless moves | Treats each move alone; does not ask "what happens to me next turn?" |
+| Damage | Exact, by the game's own formula | Reads the player's real stats and exact HP |
+| Status, recovery, REFLECT, PROTECT | Simple rules, partly by dice | No idea *which* target deserves which status |
+| ROAR | Only when a stat is raised by three stages or more | Mostly fine |
+| Switching | Only after being hit, only to a POKéMON with a super effective move, and then one time in two or three | Never leaves because it is about to faint |
+| Who comes in next | Prefers the POKéMON whose own types are *weakest* to the opponent's, if it has a super effective move | Looks like an original FireRed mistake: the comparison is upside down |
+| Remembering moves | Four moves for the *side*, not for each POKéMON | After the player switches, it credits the new POKéMON with the old one's moves |
+| Prediction, win conditions, ace kept for last | None. (Executive Max's held-back ace exists, for replacements only) | New code |
+
+**Does it cheat?** **Measured:** in 810 of 810 decisions OAK's choice was already final when the player's menu opened. The engine asks him while the menu is still empty. But the switching code does read the player's real ability, and the damage code real stats. OAK should use neither.
+
+**Measured: 40 battles** with the brief's team and levels, stock AI. The moves were the brief's too, with SOFT-BOILED for RECOVER; WILL-O-WISP stayed for the test. The player was a script that attacks with its best move, with the MT. SILVER test team (level 95), no items.
+
+| | Stock AI |
+|---|---|
+| Switches by choice | 1 in 810 decisions |
+| POKéMON above half HP about to be knocked out in one hit (by an average roll) | 63 times; it left 0 times |
+| Most common of those | METAGROSS facing PILOSWINE (20), DRAGONITE facing GYARADOS (19), BLASTOISE facing AMPHAROS (15) |
+| MEW sent before it was the last | 5 of the 14 battles it appeared in |
+| Battles won by the player | 0 of 40 |
+
+The last line says more about levels than about OAK: the script never switches, heals or uses status, and that team is not a strong one. It does show that raw strength is not what is missing.
+
+## What to build (new code)
+
+One module for OAK, in one new C file, switched on by an unused bit of the trainer's AI flags (bits 10 to 28 do nothing today). Three hooks: choosing an action (`AI_TrySwitchOrUseItem`), choosing a move (`OpponentHandleChooseMove`), and choosing a replacement (`GetMostSuitableMonToSwitchInto`). Every other trainer keeps FireRed's AI.
+
+```
+ what he has seen  ->  what the player may do  ->  score every option  ->  choose, not perfectly
+ (memory)              (guesses with odds)         (4 moves + 5 switches)   (close options by dice)
+```
+
+1. **Memory.** For each of the player's six: whether it has been seen, the moves it has used, its ability and item *if revealed*, and whether the player tends to switch when threatened.
+2. **Guesses.** Known moves count fully. Each unknown slot is filled by a typical attack of the POKéMON's own types, with lower odds. Stats are estimated from species and level; HP from the bar, as a player sees it.
+3. **Scores, in one unit: share of a full HP bar.** Damage expected to deal, minus damage expected to take, plus the value of status, healing or a boost over the next turns. A switch pays for the hit taken on the way in. As everything is in the same unit, "attack", "poison" and "leave" can be compared.
+4. **Choice.** The best option most of the time; another only if it is within a small margin. So he varies between good moves and does not throw the battle away at random. One number sets how sharp he is.
+
+*Example.* DRAGONITE (full HP) faces a PILOSWINE that has shown ICE BEAM. Stay: deals about 0.4, then faints: 0.4 - 1.0 = **-0.6**. Switch to BLASTOISE: deals nothing, takes about 0.2: **-0.2**. He switches. If the player switched the last two times DRAGONITE was threatened, the odds of ICE BEAM drop and staying starts to look better. That is prediction without peeking. (The numbers are made up for illustration.)
+
+5. **Team rules on top.**
+   - MEW never enters while another can fight.
+   - DRAGONITE is worth more while MAGNETON or METAGROSS live and the player has shown a Ground move; METAGROSS is worth more while no answer to it is left.
+   - No switch straight back and forth: each recent switch makes the next one cost more.
+   - At most one PROTECT in a row, and no healing that only drags the battle out.
+
+**Fairness rules, each with a test:** no reading of unseen party members, unrevealed moves, abilities or items, exact HP, or the player's choice. No changed odds, stats or critical hits.
+
+## Limits
+
+- The AI looks one turn ahead, with estimates for later ones. Deeper search is not worth its complexity here.
+- It will not recognise every plan (for example PERISH SONG or BATON PASS chains) unless given a rule.
+- Speed is not a concern (**unchecked**, but about nine options against six guesses is roughly 50 damage calculations once per turn).
+
+# 5. Roadmap
+
+Each stage can be played on its own, and stopping after any of them leaves a working battle.
+
+1. **Built 2026-12-20. The battle and the scene, with FireRed's AI.** Team, natures, EVs, MEW kept for last, OAK's LAB, dialogue, reward, an `oak` playtest scenario. `src/data/trainers.h`, `src/data/trainer_parties.h`, `include/constants/opponents.h`, `src/masters_league.c`, `data/maps/PalletTown_ProfessorOaksLab/`, `src/cheats.c`, `src/new_game.c`. In the lab's script the new check must come before the RAINBOW WING's, which catches every player past the Reclamation; a player who has not yet had the WING gets it first.
+2. **The simulator.** Extend `tools/reclamation_trials.py`'s player (already done as a throwaway for the numbers above) so it can switch, heal, set up and use status, with seven teams.
+3. **Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
+4. **Switching.** The largest gain in the numbers above.
+5. **Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
+6. **Prediction, dice, team rules.**
+7. **Tuning:** first the AI's sharpness, then the levels.
+
+## Testing
+
+**Positions,** 50 tries each, checking how often he does the sensible thing: DRAGONITE against a revealed ICE BEAM; MAGNETON against a Ground type, hit and not yet hit; METAGROSS with a free turn; SNORLAX at 30% HP; a target already poisoned; a player with three CALM MINDs; OAK's last two left.
+
+**Whole battles,** 40 per team: offense, recovery, setup, status, switching, Ground-heavy, Fighting-heavy.
+
+| Question | Target (proposed) |
+|---|---|
+| Leaves when a healthy POKéMON is about to faint and a safe one is there | 60 to 85% (now 0%) |
+| MEW before last | never |
+| Status on a target that cannot get it | never, once he has seen why |
+| Teams that win at least 1 battle in 5 | at least 5 of 7 |
+| Best team's win rate | at most 3 in 5 |
+| Typical length | 25 to 45 turns |
+
+The script plays worse than a thoughtful person, so these rates are a floor. Whether OAK *feels* clever, only play-testing shows.
+
+# 6. The experience
+
+## Scene
+
+In OAK's LAB, where the player chose their first POKéMON. Nobody points to it; BLUE's "say it loud, so GRAMPS can hear it" is hint enough. Drafts:
+
+> OAK: {PLAYER}! So it was you BLUE was shouting about. I heard him all the way down here.
+> You came to this room with no POKéMON at all. I have followed every step since.
+> I studied POKéMON all my life. But I never did find out one thing.
+> At the harbour I tested you. I was being a professor. Today I would like to be a TRAINER.
+> No title. No crowd. Will you battle an old man?
+
+- **Battle starts:** "Don't hold back. I won't."
+- **MEW comes out** (new code: a message in battle): "I have never shown this one to anybody."
+- **OAK wins:** "Not quite yet, {PLAYER}." (his words at the harbour). The team is healed and he waits; a loss costs nothing, as at the harbour.
+- **The player wins:** "Splendid. Simply splendid!" (also the harbour's), then:
+
+> OAK: Fifty years of notes, and you still surprised me.
+> I used to ask what a POKéMON is. I should have asked what it becomes, beside somebody like you.
+> There is nothing left for me to teach. From one POKéMON MASTER to another: thank you.
+
+## BLUE and OAK
+
+| | BLUE | OAK |
+|---|---|---|
+| Feeling | The summit of a rivalry | A conversation with a teacher |
+| Place | Mountain top, Champion's music | The lab, at home |
+| Strength | Power: three legendaries, levels to 100 | Judgement: one legendary, and it waits |
+| Plays | Attacks; FireRed's AI | Switches, weakens, waits |
+| Beaten by | A strong team | A plan that changes |
+
+## Reward
+
+Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild table or trade in the game gives one now (**read**). It grants wishes, and that is the gift: "It wakes for seven days in a thousand years. I have nothing left to wish for." BLUE has one too; the owner settled on 2026-12-18 that legendaries are rare, not unique. Others not obtainable today: LATIAS, LATIOS, REGISTEEL. MEW stays OAK's.
+
+# Decisions (the project owner, 2026-12-20)
+
+1. **Items from the BAG are allowed on both sides.** OAK has five FULL RESTOREs and five REVIVEs. (Proposed and declined: no items.)
+2. **The "Will you switch?" offer stays** for now; the owner may change it after playing.
+3. **MEW:** THUNDERBOLT.
+4. **Reward:** JIRACHI, level 70.
+5. **Rematches:** without limit, no second reward.
+6. **Music:** the Champion's theme of the first generation, as an homage, with the Game Boy's own sound (MUS_VS_OAK; ADR 0002's exception). BLUE keeps FireRed's arrangement. **Measured** in the running game against the note file: all 1309 notes of the first 103 seconds have the right pitch, but three that a sound effect of the battle's opening covered. It is about 3 dB louder than BLUE's theme.
+
+# Stage 1 as built (2026-12-20)
+
+`src/oak_battle.c` holds what is OAK's alone; `tools/tests/check_oak_battle.py` checks every path; scenarios `oak-battle.txt` and `oak-battle-mew.txt`; playtest start `oak`.
+
+- The agent's choices: a FULL RESTORE when the POKéMON in battle is under a quarter of its HP (FireRed's rule). A REVIVE for the highest-level fainted one, when two have fainted and the one in battle is above half HP; none once MEW is out, so MEW stays last whatever happens. ROAR and WHIRLWIND cannot drag MEW out early either.
+- MEW's sets in rematches, one at random: the first battle's; CALM MIND, PSYCHIC, ICE BEAM, SOFT-BOILED; SWORDS DANCE, EARTHQUAKE, SHADOW BALL, SOFT-BOILED (Jolly, HP 252, Atk 128, Spe 128). All LUM BERRY.
+- With six POKéMON in the party, JIRACHI waits at OAK's until there is room. Beating him heals the team.
+- SHIFT style names MEW ("about to use MEW") before OAK's line about it.
+- **Measured** (`tools/oak_trials.py`, level 95 test team, an attacking script, 20 battles each): with items the player won 3, median 76 turns, OAK used 9 items a battle; without the player's items 0, median 20 turns. MEW never came early. The length is far past the 25 to 45 turns aimed at, and both BAGs cause it.
+
