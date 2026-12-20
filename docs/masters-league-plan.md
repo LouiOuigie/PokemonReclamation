@@ -362,11 +362,11 @@ Between the summit and their battles, some of the Masters League's trainers can 
 | Who | Where | Ace | Status |
 |---|---|---|---|
 | LT. SURGE | the POWER PLANT, training | ZAPDOS | the owner's, built |
-| AGATHA | CERULEAN CITY, at the mouth of CERULEAN CAVE (the agent's pick of the owner's two; CINNABAR's mansion is the other) | MEWTWO | the owner's |
+| AGATHA | CERULEAN CITY, at the mouth of CERULEAN CAVE (the agent's pick of the owner's two; CINNABAR's mansion is the other) | MEWTWO | the owner's, built |
 | SABRINA, ERIKA | the WHIRL ISLANDS and ILEX FOREST, in the Johto campaign | LUGIA, CELEBI | built |
-| LORELEI | the SEAFOAM ISLANDS, ARTICUNO's cave | ARTICUNO | the agent's, agreed |
+| LORELEI | the SEAFOAM ISLANDS, ARTICUNO's cave | ARTICUNO | the agent's, agreed, built |
 | BLAINE | the top of MT. EMBER on ONE ISLAND, MOLTRES's home | MOLTRES | the agent's, agreed, built |
-| LANCE | the DRAGON'S DEN in BLACKTHORN, at the shrine | RAYQUAZA | the agent's, agreed |
+| LANCE | the DRAGON'S DEN in BLACKTHORN, at the shrine | RAYQUAZA | the agent's, agreed, built |
 | MISTY | the open sea of ROUTE 20, near the SEAFOAM ISLANDS | KYOGRE | the agent's, agreed, built (the sand islet west of the SEAFOAM ISLANDS) |
 
 Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BRUNO (no legendary).
@@ -378,7 +378,7 @@ Not shown: GIOVANNI (his arrival at the summit is the surprise), and KOGA and BR
    - MISTY, LT. SURGE, WALLACE, WATTSON, GOLD's battle, LANCE's list. **Built 2026-12-18.** GOLD waits at the door of the GYM where the second Leader falls, whichever it is, and heals the player's team first (the agent's). MISTY gives TM13 ICE BEAM, LT. SURGE TM24 THUNDERBOLT (the agent's).
    - ERIKA, KOGA, BRENDAN's battle. **Built 2026-12-19.** ERIKA gives a second TM19 GIGA DRAIN, KOGA TM36 SLUDGE BOMB (the agent's).
    - SABRINA, BLAINE and GIOVANNI, TATE & LIZA, FLANNERY, MAY, BLAINE's scene. **Built 2026-12-19.** SABRINA gives TM29 PSYCHIC, BLAINE TM35 FLAMETHROWER, GIOVANNI a second TM26 EARTHQUAKE (the agent's). MAY heals the player's team after her battle (the agent's).
-3. The Elite Four and GOLD.
+3. The Elite Four and GOLD. **Built 2026-12-19**, with the scenes of LORELEI, AGATHA and LANCE. The agent's choices: LANCE goes to the DRAGON'S DEN once all eight Leaders are beaten; he, not OAK, leads the player from GOLD to the Hall of Fame; no credits there (they are kept for BLUE); LANCE says that BLUE has not been seen since the summit.
 4. MT. SILVER, BLUE and the ending.
 
 ## Settled for part 4

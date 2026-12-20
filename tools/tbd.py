@@ -59,7 +59,7 @@ Playing
 
 ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
-route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters ->
+route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters, masterselite ->
 roms/pokefirered-debug-NAME.gba).
 """
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
@@ -94,7 +94,7 @@ DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 
                 ('ROUTE_37', 'route37'), ('ECRUTEAK_GYM', 'ecruteakgym'), ('ROUTE_38', 'route38'),
                 ('MT_MORTAR', 'mtmortar'), ('ROUTE_40', 'route40'), ('DARK_CAVE', 'darkcave'), ('OLIVINE_GYM', 'olivinegym'),
                 ('ROUTE_42', 'route42'), ('MAHOGANY', 'mahogany'), ('MAHOGANY_GYM', 'mahoganygym'), ('RADIO_TOWER', 'radiotower'), ('WHIRL_ISLANDS', 'whirlislands'), ('TIN_TOWER', 'tintower'), ('ICE_PATH', 'icepath'), ('BLACKTHORN', 'blackthorn'), ('ROUTE_45', 'route45'), ('ROUTE_27', 'route27'), ('VICTORY_ROAD', 'victoryroad'), ('LEAGUE', 'league'),
-                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi'), ('MASTERS_LEAGUE', 'masters')]
+                ('RECLAMATION', 'reclamation'), ('MAGNET_TRAIN', 'magnettrain'), ('RAINBOW_WING', 'rainbowwing'), ('HO_OH', 'hooh'), ('CELEBI', 'celebi'), ('MASTERS_LEAGUE', 'masters'), ('MASTERS_ELITE_FOUR', 'masterselite')]
 
 
 class ToolError(Exception):
@@ -840,6 +840,8 @@ LINT_INTENDED = [
     ('CeruleanCity', r'from warp 8 no other exit', "FireRed's own map: the fenced garden behind the BADGE man's house, entered only through it"),
     ('CinnabarIsland_Gym', r'cannot be reached from any exit', "FireRed's own quiz doors, opened by a right answer or a battle; BLAINE's room is behind the last"),
     ('SaffronCity_Gym', r'from warp 20 no other exit', "FireRed's own teleport pads: SABRINA's room is entered and left by its one pad"),
+    ('PokemonLeague_(Lorelei|Bruno)sRoom', r'the row under the floor', "FireRed's own rooms: their scene walks the player in from the entry"),
+    ('SeafoamIslands_B4F', r"floor at the map's edge", "FireRed's own map"),
     ('FuchsiaCity', r'from warp 8 no other exit', "FireRed's own map: the yard behind the fishing guru's house, entered only through it"),
     ('PalletTown', r'trigger VAR_TEMP_2 at \[\(13, 2\)\]', "FireRed's own: the sign lady's trigger beside the road north, not a gate"),
     ('BlackthornCity', r'cut tree at \((18|19|20|21), -1\)', "the Dragon's Den mound against the top edge: the border's trees stand whole behind it"),

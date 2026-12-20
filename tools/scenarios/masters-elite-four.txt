@@ -1,0 +1,28 @@
+# The Masters League's door after eight Leaders, and LORELEI, from the MASTERS ELITE4 scenario.
+# The whole League, twice, is tools/tests/check_masters_elite_four.py.
+# tools/tbd.py build-playtest masterselite, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-elite-four.txt --no-save --sheet --video
+frames 300
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+walk up 4
+# the attendant's news, then her question: KANTO is the second answer
+mash B 16 60
+frames 120
+shot
+press DOWN
+press A 4 60
+mash B 4 60
+walk up 1
+frames 600
+walk up 4
+press UP
+press A 4 60
+shot
+mash A 24 70
+wait battle-menu 6000
+shot
+win 60000 move 1
+mash B 30 60
+shot
+state

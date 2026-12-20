@@ -1,0 +1,39 @@
+# LORELEI with ARTICUNO, AGATHA with MEWTWO and LANCE with RAYQUAZA, met before their battles (MASTERS ELITE4 scenario).
+# tools/tbd.py build-playtest masterselite, then:
+# tools/tbd.py emu run playtest --script tools/scenarios/masters-scenes.txt --no-save --sheet --video
+frames 300
+warp SeafoamIslands_B4F 11 3
+frames 60
+press UP
+clip
+press A 4 100
+shot
+mash A 5 90
+shot
+mash B 34 50
+warp CeruleanCity 3 14
+frames 60
+press UP
+press A 4 100
+shot
+mash A 5 90
+shot
+mash B 34 50
+warp DragonsDen_B1F 21 31
+frames 100
+press UP
+press A 4 100
+shot
+mash A 5 90
+shot
+mash B 34 50
+clip end
+# with one Leader left LANCE is in the lobby, not in the den; beaten, none of them is there
+clearflag TRAINER_LEADER_GIOVANNI_MASTERS
+warp DragonsDen_B1F 21 31
+frames 100
+shot
+setflag TRAINER_ELITE_FOUR_AGATHA_MASTERS
+warp CeruleanCity 3 14
+frames 60
+shot
