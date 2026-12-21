@@ -163,7 +163,7 @@ Each stage can be played on its own, and stopping after any of them leaves a wor
 
 1. **Built 2026-12-20. The battle and the scene, with FireRed's AI.** Team, natures, EVs, MEW kept for last, OAK's LAB, dialogue, reward, an `oak` playtest scenario. `src/data/trainers.h`, `src/data/trainer_parties.h`, `include/constants/opponents.h`, `src/masters_league.c`, `data/maps/PalletTown_ProfessorOaksLab/`, `src/cheats.c`, `src/new_game.c`. In the lab's script the new check must come before the RAINBOW WING's, which catches every player past the Reclamation; a player who has not yet had the WING gets it first.
 2. **Built 2026-12-20. The simulator.** Extend `tools/reclamation_trials.py`'s player (already done as a throwaway for the numbers above) so it can switch, heal, set up and use status, with seven teams.
-3. **Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
+3. **Built 2026-12-20. Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
 4. **Switching.** The largest gain in the numbers above.
 5. **Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
 6. **Prediction, dice, team rules.**
@@ -224,7 +224,7 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 # Decisions (the project owner, 2026-12-20)
 
 1. **Items from the BAG are allowed on both sides.** OAK has five FULL RESTOREs and two REVIVEs (five REVIVEs at first; cut the same day after the first measurements, where battles ran to a median of 76 turns). (Proposed and declined: no items.)
-2. **The "Will you switch?" offer stays** for now; the owner may change it after playing.
+2. **No "Will you switch?" offer** in this battle, whatever the OPTIONS say (the owner, later on 2026-12-20, after stage 3's measurements; it stayed at first). The offer named OAK's next POKéMON, MEW too, and let the player answer it for free.
 3. **MEW:** THUNDERBOLT.
 4. **Reward:** JIRACHI, level 70.
 5. **Rematches:** without limit, no second reward.
@@ -237,7 +237,6 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 - The agent's choices: a FULL RESTORE when the POKéMON in battle is under a quarter of its HP (FireRed's rule). A REVIVE for the highest-level fainted one, when two have fainted and the one in battle is above half HP; none once MEW is out, so MEW stays last whatever happens. ROAR and WHIRLWIND cannot drag MEW out early either.
 - MEW's sets in rematches, one at random: the first battle's; CALM MIND, PSYCHIC, ICE BEAM, SOFT-BOILED; SWORDS DANCE, EARTHQUAKE, SHADOW BALL, SOFT-BOILED (Jolly, HP 252, Atk 128, Spe 128). All LUM BERRY.
 - With six POKéMON in the party, JIRACHI waits at OAK's until there is room. Beating him heals the team.
-- SHIFT style names MEW ("about to use MEW") before OAK's line about it.
 - **Measured** (`tools/oak_trials.py`, level 95 test team, an attacking script, 20 battles each): with items the player won 3, median 76 turns, OAK used 9 items a battle; without the player's items 0, median 20 turns. MEW never came early. The length is far past the 25 to 45 turns aimed at, and both BAGs cause it.
 
 # Stage 2 as built (2026-12-20)
@@ -265,4 +264,48 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 - **Ground and Fighting teams lose nearly always**, though Ground is the team's weak point on paper: BLASTOISE leads and SURF beats most of them, and they are frail against special attacks. A person may do better; the script does not plan around BLASTOISE.
 - **Length.** Two REVIVEs instead of five took the median from 60 turns (10 battles a team) to 55. The long battles are the slow teams': 40 of 140 last 100 turns or more, and 3 reached the 300-turn stop. The player's own healing is what stretches them, not OAK's.
 - Against the targets of section 5: five of seven teams win at least 1 in 5 with both BAGs (target: at least five), but three win 19 or 20 of 20 (target: the best at most 3 in 5). Stock OAK is too easy for some teams and too hard for others.
+
+# Stage 3 as built (2026-12-20)
+
+`src/oak_ai.c` is OAK's own thinking; `tools/tests/check_oak_ai.py` tries it in set positions.
+
+- **Memory.** Each move is noted when the game says "used ...!", for that POKéMON's place in the player's party; forgotten at the start of every battle. 48 bytes.
+- **What he sees of the player's POKéMON:** species, level, HP bar to the pixel, status, raised and lowered stats. Its stats he works out from species and level (IVs 15, no EVs, the BADGES' tenth). Moves not yet seen count as an attack of power 80 of each of its own types, at 60% odds. Abilities and held items of the player's he ignores for now.
+- **Replacement.** For each of his own that can come in: what it does to the player's POKéMON minus what it takes, in hundredths of an HP bar, a knockout counting 50 more and the faster one's coming first. The best comes in. MEW waits as before. The same choice serves FireRed's rare voluntary switch until stage 4.
+- **Checked:** QUAGSIRE after EARTHQUAKE meets DRAGONITE, though it carries an ICE BEAM not yet shown; after ICE BEAM too, SNORLAX. HERACROSS after BRICK BREAK meets neither SNORLAX nor MAGNETON. The choices stay the same with the player's real stats set to 1 or 999, and whoever waits in the party.
+
+**Measured** (10 battles a team, both BAGs; "as good as any" = within .05 of the best he had, judged with everything known):
+
+| | FireRed's rule | OAK's |
+|---|---|---|
+| Replacements as good as any he had | 132 of 329 (40%) | 239 of 321 (74%) |
+| How far the chosen one fell short, on average | 0.53 of an HP bar | 0.18 |
+| Battles the player won | 41 of 70 | 42 of 70 |
+| Median turns | 51 | 54 |
+
+The replacements are much better and the results the same. Two reasons: the "Will you switch?" offer lets the player answer every replacement for free (the script takes it three to five times a battle), and he still never leaves a lost matchup. Stage 4.
+
+**Limit found.** The game's EWRAM is 99.9% full (about 300 bytes free after this stage). Later stages must stay small or find room.
+
+# Without the "Will you switch?" offer (measured 2026-12-20)
+
+OAK as of stage 3, two REVIVEs, no offer; 20 battles a team. Beside it, stage 2's numbers: FireRed's replacement rule, with the offer.
+
+| Team | Won, both BAGs: before | now | Median turns now | Won, player without BAG: before | now | Median turns now |
+|---|---|---|---|---|---|---|
+| Offense | 20 | 19 | 40 | 9 | 7 | 31 |
+| Recovery | 20 | 17 | 114 | 8 | 3 | 98 |
+| Setup | 20 | 20 | 31 | 20 | 19 | 32 |
+| Status | 4 | 0 | 88 | 0 | 0 | 42 |
+| Switching | 19 | 15 | 88 | 8 | 0 | 59 |
+| Ground | 1 | 1 | 48 | 0 | 0 | 20 |
+| Fighting | 1 | 0 | 44 | 2 | 0 | 26 |
+| All | 85 of 140 | 72 of 140 | 51 | 47 of 140 | 29 of 140 | 36 |
+
+- The player wins less often, most of all the teams that lived on the free switch: the switching team without a BAG went from 8 wins to 0. Stage 3's replacements alone had changed nothing (41 and 42 of 70), so this is the offer's doing.
+- Setup still wins nearly every time and Ground, Fighting and Status nearly never. Removing the offer did not even this out; OAK's own play must (stages 4 and 5).
+- Length is about the same: median 51 turns with both BAGs (55 before), 36 without (34). 27 of 140 battles still last 100 turns or more.
+- His replacements were as good as any he had in 462 of 617 cases (75%) and 394 of 530 (74%).
+- He still left a POKéMON that was about to faint 1 time in 325, and 5 in 169.
+- A fault in the script, found here and mended: with only a useless move left it stood still until the 300-turn stop. All ten such battles of this run were played again and stayed losses; stage 2's six stopped battles were counted as losses too.
 

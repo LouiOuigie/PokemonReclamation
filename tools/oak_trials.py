@@ -8,14 +8,15 @@ Each run boots the playtest ROM in its own emulator, puts one of the seven teams
 plays with one policy. The policy gives every option (4 moves, 5 switches, the BAG) a number in the same unit, the
 share of a full HP bar: what it does to the foe, minus what the foe does meanwhile, plus how the two then stand for
 the turn after. It takes the best. So it attacks, switches, heals, sets up and spreads status when each is worth most,
-and takes the "Will you switch?" offer when that helps.
+and takes a "Will you switch?" offer when that helps (OAK's battle has none since 2026-12-20).
 
 What it knows: OAK's moves and stats, as a player who has fought him before does, but never what he chose this turn.
 What it lacks: plans longer than two turns and guesses about OAK's switches. A thoughtful person does better.
 
 The numbers about OAK: `doomed` counts his turns with a POKeMON above half HP that the player's best attack (an average
 roll) knocks out, while one that would survive two such hits waits in his party; `left` is how many of those he
-switched out of.
+switched out of. `best sent` counts the replacements for a fainted POKeMON that stood as well against the player's as
+any he had (within .05), and `short by` is how far the others fell short on average.
 """
 import argparse, collections, json, os, statistics, struct
 from concurrent.futures import ThreadPoolExecutor
@@ -26,7 +27,7 @@ from oak_teams import SPECIES, TEAMS, legal, team
 from reclamation_trials import FULL_RESTORE, HYPER_POTION, MON_SIZE, REVIVE, Bot
 from tbd import EmuError, decode_text, defines, emu_run_line, in_battle, offsetof
 
-reclamation_trials.ROM = 'playtest'
+reclamation_trials.ROM = 'playtest'                    # --rom plays another build
 USE_ITEM, SWITCH, MEW = 1, 2, 5
 ITEM_NAMES = {19: 'FULL RESTORE', 24: 'REVIVE'}
 MAX_TURNS = 300
@@ -66,7 +67,9 @@ class OakBot(Bot):
         self.did: list[int] = []
         self.used: list[str] = []
         self.mine: collections.Counter = collections.Counter()
-        self.doomed = self.left = self.wasted = self.statused = 0
+        self.doomed = self.left = self.wasted = self.statused = self.sent = self.sent_best = 0
+        self.regret = 0.0
+        self.facing: tuple[int, int] | None = None
         self.early = False
         self.next_foe: int | None = None        # the one he is about to send, when the game says so
         self.last_switch = -9
@@ -263,6 +266,20 @@ class OakBot(Bot):
             self.log(f"turn {self.turns}: {SPECIES_NAME[me['species']]} {me['hp']}/{me['max_hp']} st {me['status']:x} {me['stages']}  v  "
                      f"{SPECIES_NAME[foe['species']]} {foe['hp']}/{foe['max_hp']} st {foe['status']:x} {foe['stages']}; OAK: {move_text}")
 
+    def replaced(self, me: dict) -> None:
+        """If OAK has just replaced a fainted POKeMON, judge the choice with everything known: how it stands against the
+        one it was chosen to face, beside the others he had."""
+        e = self.emu
+        his = self.members('gEnemyParty')
+        now, before = (e.r16(e.addr('gBattlerPartyIndexes') + 2), me['personality']), self.facing
+        self.facing = now
+        if before and now[0] != before[0] and now[1] == before[1] and not his[before[0]]['hp']:
+            could = {m['slot']: self.stand(m, me) for m in his if m['hp'] and m['slot'] != MEW}
+            if len(could) > 1 and now[0] in could:
+                self.sent += 1
+                self.sent_best += could[now[0]] >= max(could.values()) - .05
+                self.regret += max(could.values()) - could[now[0]]
+
     def bench(self) -> list[dict]:
         active = self.emu.r16('gBattlerPartyIndexes')
         return [m for m in self.members('gPlayerParty') if m['hp'] and m['slot'] != active]
@@ -273,14 +290,19 @@ class OakBot(Bot):
         self.next_foe = None
         self.turns += 1
         me, foe = self.fighter(0), self.fighter(1)
+        self.replaced(me)
         self.observe(me, foe)
         bench = self.bench()
         options = self.options(me, foe, bench)
         if self.verbose:
             self.log('   ' + ', '.join(f"{MOVE_NAME[me['moves'][w]] if k == 'move' else SPECIES_NAME[w['species']] if k == 'switch' else 'item ' + str(w)} {v:.2f}"
                                        for v, k, w in options[:5]))
-        if not options:                                       # no PP and nobody to send: STRUGGLE
-            self.press('A')
+        if not options:                                       # nothing worth doing and nobody to send
+            left = [i for i, m in enumerate(me['moves']) if m and me['pp'][i]]
+            if left:
+                return self.use_move(left[0])
+            e.raw(f'w8 {e.addr("gActionSelectionCursor")} 0')       # no PP at all: FIGHT brings STRUGGLE
+            self.press('A', 30)
             return
         _, kind, what = options[0]
         self.mine[kind if kind != 'move' else 'attack' if self.move(me['moves'][what])[0] else
@@ -352,7 +374,8 @@ class OakBot(Bot):
                 self.press('B', 10)
         out = dict(team=self.team_name, seed=self.seed, won=outcome == 1, turns=self.turns, his=sum(m['hp'] > 0 for m in e.party('gEnemyParty', 6)),
                    mine=sum(m['hp'] > 0 for m in e.party()), switched=self.did.count(SWITCH), used=len(self.used), doomed=self.doomed,
-                   left=self.left, statused=self.statused, wasted=self.wasted, early=self.early, did=dict(self.mine))
+                   left=self.left, statused=self.statused, wasted=self.wasted, early=self.early, sent=self.sent, sent_best=self.sent_best,
+                   regret=self.regret, did=dict(self.mine))
         e.close()
         return out
 
@@ -364,9 +387,11 @@ def main() -> None:
     p.add_argument('--no-items', action='store_true', help='the player never opens the BAG')
     p.add_argument('--level', type=int, default=95)
     p.add_argument('--log', type=int, metavar='SEED', help='play one battle with this seed and print every decision')
+    p.add_argument('--rom', default='playtest', help='another build to play, with its .sym beside it')
     p.add_argument('--json', metavar='FILE', help='write every battle to FILE')
     a = p.parse_args()
     teams = a.teams.split(',')
+    reclamation_trials.ROM = a.rom
     if wrong := legal():
         raise SystemExit('not legal: ' + ', '.join(wrong))
     if a.log is not None:
@@ -383,7 +408,7 @@ def main() -> None:
         runs = list(pool.map(play, [(t, s) for t in teams for s in range(1, a.runs + 1)]))
     if a.json:
         json.dump(runs, open(a.json, 'w'))
-    print(f"{'team':10} {'won':>6} {'turns':>6} {'his items':>9} {'he switches':>11} {'left/doomed':>11} {'wasted status':>13} {'MEW early':>9}  the player, per battle")
+    print(f"{'team':10} {'won':>6} {'turns':>6} {'his items':>9} {'he switches':>11} {'left/doomed':>11} {'wasted status':>13} {'MEW early':>9} {'best sent':>10} {'short by':>8}  the player, per battle")
     for t in [*teams, 'all']:
         rs = [r for r in runs if t in (r['team'], 'all') and 'error' not in r]
         if not rs:
@@ -391,9 +416,9 @@ def main() -> None:
         did: collections.Counter = collections.Counter()
         for r in rs:
             did.update(r['did'])
-        s = {k: sum(r[k] for r in rs) for k in ('won', 'switched', 'doomed', 'left', 'statused', 'wasted', 'early')}
+        s = {k: sum(r[k] for r in rs) for k in ('won', 'switched', 'doomed', 'left', 'statused', 'wasted', 'early', 'sent', 'sent_best', 'regret')}
         print(f"{t:10} {s['won']:>3}/{len(rs):<3}{statistics.median(r['turns'] for r in rs):>6.0f} {statistics.mean(r['used'] for r in rs):>9.1f} "
-              f"{s['switched'] / len(rs):>11.2f} {s['left']:>5}/{s['doomed']:<5} {s['wasted']:>6}/{s['statused']:<6} {s['early']:>9}  "
+              f"{s['switched'] / len(rs):>11.2f} {s['left']:>5}/{s['doomed']:<5} {s['wasted']:>6}/{s['statused']:<6} {s['early']:>9} {s['sent_best']:>5}/{s['sent']:<4} {s['regret'] / max(1, s['sent']):>8.2f}  "
               + ', '.join(f'{k} {v / len(rs):.1f}' for k, v in did.most_common()))
     for r in runs:
         if 'error' in r:
