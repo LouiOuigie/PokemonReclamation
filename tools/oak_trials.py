@@ -1,11 +1,12 @@
 """Play PROF. OAK's last battle many times against simulated players (docs/oak-battle-plan.md).
 
     tools/tbd.py build-playtest oak, then:
-    tools/tbd.py py tools/oak_trials.py [--teams offense,status] [--runs 40] [--no-items] [--json FILE]
+    tools/tbd.py py tools/oak_trials.py [--teams offense,status] [--runs 40] [--json FILE]
     tools/tbd.py py tools/oak_trials.py --teams setup --log 3        one battle, every decision explained
 
 Each run boots the playtest ROM in its own emulator, puts one of the seven teams of oak_teams.py in the party and
-plays with one policy. The policy gives every option (4 moves, 5 switches, the BAG) a number in the same unit, the
+plays with one policy. Neither side has items: the BAG stays shut in this battle and OAK carries none (the project
+owner, 2026-12-20). The policy gives every option (4 moves, 5 switches) a number in the same unit, the
 share of a full HP bar: what it does to the foe, minus what the foe does meanwhile, plus how the two then stand for
 the turn after. It takes the best. So it attacks, switches, heals, sets up and spreads status when each is worth most,
 and takes a "Will you switch?" offer when that helps (OAK's battle has none since 2026-12-20).
@@ -61,7 +62,7 @@ def staged(value: float, stage: int) -> float:
 class OakBot(Bot):
     off = offsetof('struct BattleStruct', ['chosenItem', 'monToSwitchIntoId'])
 
-    def __init__(self, team_name: str, seed: int, items: bool = True, log: bool = False, level: int = 95) -> None:
+    def __init__(self, team_name: str, seed: int, items: bool = False, log: bool = False, level: int = 95) -> None:
         super().__init__(seed, items, log)
         self.team_name, self.level = team_name, level
         self.did: list[int] = []
@@ -384,7 +385,6 @@ def main() -> None:
     p = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     p.add_argument('--teams', default=','.join(TEAMS))
     p.add_argument('--runs', type=int, default=40)
-    p.add_argument('--no-items', action='store_true', help='the player never opens the BAG')
     p.add_argument('--level', type=int, default=95)
     p.add_argument('--log', type=int, metavar='SEED', help='play one battle with this seed and print every decision')
     p.add_argument('--rom', default='playtest', help='another build to play, with its .sym beside it')
@@ -395,12 +395,12 @@ def main() -> None:
     if wrong := legal():
         raise SystemExit('not legal: ' + ', '.join(wrong))
     if a.log is not None:
-        print(OakBot(teams[0], a.log, not a.no_items, True, a.level).run())
+        print(OakBot(teams[0], a.log, False, True, a.level).run())
         return
 
     def play(job: tuple[str, int]) -> dict:
         try:
-            return OakBot(*job, not a.no_items, level=a.level).run()
+            return OakBot(*job, False, level=a.level).run()
         except Exception as x:                                # one stuck battle must not lose the others; it is counted below
             return dict(team=job[0], seed=job[1], error=str(x)[:200])
 
@@ -408,7 +408,7 @@ def main() -> None:
         runs = list(pool.map(play, [(t, s) for t in teams for s in range(1, a.runs + 1)]))
     if a.json:
         json.dump(runs, open(a.json, 'w'))
-    print(f"{'team':10} {'won':>6} {'turns':>6} {'his items':>9} {'he switches':>11} {'left/doomed':>11} {'wasted status':>13} {'MEW early':>9} {'best sent':>10} {'short by':>8}  the player, per battle")
+    print(f"{'team':10} {'won':>6} {'turns':>6} {'he switches':>11} {'left/doomed':>11} {'wasted status':>13} {'MEW early':>9} {'best sent':>10} {'short by':>8}  the player, per battle")
     for t in [*teams, 'all']:
         rs = [r for r in runs if t in (r['team'], 'all') and 'error' not in r]
         if not rs:
@@ -417,7 +417,7 @@ def main() -> None:
         for r in rs:
             did.update(r['did'])
         s = {k: sum(r[k] for r in rs) for k in ('won', 'switched', 'doomed', 'left', 'statused', 'wasted', 'early', 'sent', 'sent_best', 'regret')}
-        print(f"{t:10} {s['won']:>3}/{len(rs):<3}{statistics.median(r['turns'] for r in rs):>6.0f} {statistics.mean(r['used'] for r in rs):>9.1f} "
+        print(f"{t:10} {s['won']:>3}/{len(rs):<3}{statistics.median(r['turns'] for r in rs):>6.0f} "
               f"{s['switched'] / len(rs):>11.2f} {s['left']:>5}/{s['doomed']:<5} {s['wasted']:>6}/{s['statused']:<6} {s['early']:>9} {s['sent_best']:>5}/{s['sent']:<4} {s['regret'] / max(1, s['sent']):>8.2f}  "
               + ', '.join(f'{k} {v / len(rs):.1f}' for k, v in did.most_common()))
     for r in runs:

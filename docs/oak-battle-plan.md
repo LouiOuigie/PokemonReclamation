@@ -165,7 +165,7 @@ Each stage can be played on its own, and stopping after any of them leaves a wor
 2. **Built 2026-12-20. The simulator.** Extend `tools/reclamation_trials.py`'s player (already done as a throwaway for the numbers above) so it can switch, heal, set up and use status, with seven teams.
 3. **Built 2026-12-20. Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
 4. **Built 2026-12-20. Switching.** The largest gain in the numbers above.
-5. **Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
+5. **Built 2026-12-20. Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
 6. **Prediction, dice, team rules.**
 7. **Tuning:** first the AI's sharpness, then the levels.
 
@@ -223,7 +223,7 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 
 # Decisions (the project owner, 2026-12-20)
 
-1. **Items from the BAG are allowed on both sides.** OAK has five FULL RESTOREs and two REVIVEs (five REVIVEs at first; cut the same day after the first measurements, where battles ran to a median of 76 turns). (Proposed and declined: no items.)
+1. **No items from the BAG on either side** (the owner, late on 2026-12-20): the player's BAG stays shut in this battle and OAK carries none. Held items stay. Before that, the same day: allowed on both sides, OAK with five FULL RESTOREs and five, then two, REVIVEs; battles ran to a median of 76 turns.
 2. **No "Will you switch?" offer** in this battle, whatever the OPTIONS say (the owner, later on 2026-12-20, after stage 3's measurements; it stayed at first). The offer named OAK's next POKéMON, MEW too, and let the player answer it for free.
 3. **MEW:** THUNDERBOLT.
 4. **Reward:** JIRACHI, level 70.
@@ -337,4 +337,32 @@ By team, wins with both BAGs / without: offense 19 / 7, recovery 18 / 3, setup 1
 - "About to faint" in the second row is judged with everything known; he judges by the moves he has seen, so he cannot reach all of them.
 - The setup team still wins 19 of 20 and 16 of 20. Stage 5.
 - **Open for the owner:** the length with both BAGs. Stage 5 (move choice) should shorten it, since a POKéMON brought in for a reason would then use the reason. If not: fewer FULL RESTOREs for OAK, or a stricter rule for leaving.
+
+# Stage 5 as built, and no items (2026-12-20)
+
+`OakChooseMove` in `src/oak_ai.c` replaces FireRed's move choice for OAK. Each usable move gets a value in hundredths of an HP bar and the highest is used (dice are stage 6).
+
+- **Attacks:** the share of the player's POKéMON they take on average, 50 more for a knockout.
+- **TOXIC** 45 when his attacks take under a quarter, else 25; **THUNDER WAVE** 45 against what outruns him, else 20. Neither on a target with a status, of a type that cannot get it, or after two tries that did nothing (an ability he could not know, like IMMUNITY).
+- **PROTECT** 30 while the target is poisoned, never twice running. **ROAR** 25 a raised stage, if he lives through the turn and somebody can be dragged out. **REFLECT** against a physical best attack. **AGILITY** when it makes him first and he has two turns. **REST** under 45% HP and **SOFT-BOILED** under 55%, unless the player takes half his HP a turn. **CALM MIND, SWORDS DANCE** up to two stages while the hits are light. **SLEEP TALK** asleep, and nothing else then.
+- He knows an ability a species always has (LEVITATE on GENGAR), and LEVITATE, the absorbing abilities and THICK FAT then count.
+- **Checked** (`check_oak_ai.py`): no TOXIC on a poisoned target, no PROTECT twice; MAGNETON uses TOXIC, not THUNDER WAVE or THUNDERBOLT, on a Ground type; DRAGONITE ROARs after three raised stages and not before; SNORLAX RESTs at 30% and not at full, then SLEEP TALKs; TOXIC on an IMMUNITY SNORLAX twice at most.
+
+**Measured**, no items on either side, 20 battles a team. Left: stage 4's OAK with FireRed's move choice, built for this comparison only.
+
+| Team | FireRed's moves: won | median turns | OAK's moves: won | median turns |
+|---|---|---|---|---|
+| Offense | 14 | 27 | 9 | 26 |
+| Recovery | 10 | 80 | 10 | 45 |
+| Setup | 18 | 27 | 19 | 24 |
+| Status | 0 | 38 | 2 | 32 |
+| Switching | 17 | 40 | 18 | 39 |
+| Ground | 0 | 22 | 1 | 18 |
+| Fighting | 1 | 26 | 0 | 22 |
+| All | 60 of 140 | 30 | 59 of 140 | 27 |
+
+- **Length is settled by the items, not the AI:** median 27 to 30 turns either way, 6 and 3 battles of 140 past 100 turns (47 with both BAGs). Section 5's target was 25 to 45.
+- **His own move choice wins him nothing overall** against this player (59 against 60). FireRed's rule was already choosing strong attacks; his gains (no wasted turns, ROAR, REST at the right time) are small beside the matchups.
+- **The spread is the open problem:** setup 19 and switching 18 of 20, Ground, Fighting and Status 0 to 2. The script knows his whole team, as a player on a later rematch does; the losers are teams BLASTOISE's SURF and METAGROSS run through.
+- Not explained: 14 of 40 status moves against the status team counted as wasted by the script's measure, though the positions checked are right. To look at in stage 6.
 

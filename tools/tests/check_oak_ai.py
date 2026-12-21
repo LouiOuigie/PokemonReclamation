@@ -3,7 +3,7 @@
 Run: tools/tbd.py build-playtest oak, then
   tools/tbd.py py tools/tests/check_oak_ai.py
 His memory holds the moves a POKeMON has used and no others. He leaves a matchup he has seen to be lost, and not
-straight back. His replacement for a fainted POKeMON avoids the moves he
+straight back. His moves: no status on a target that has one or cannot get it, PROTECT, ROAR, REST when they help. His replacement for a fainted POKeMON avoids the moves he
 has seen, does not know the ones he has not, and stays the same when what he cannot see is changed (the player's real
 stats, the rest of the party). Whole battles: tools/oak_trials.py.
 """
@@ -11,7 +11,7 @@ import os, struct, sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import oak_teams
-from oak_trials import M, OakBot, SPECIES_NAME
+from oak_trials import M, MOVE_NAME, OakBot, SPECIES_NAME
 from tbd import decode_text, emu_run_line, in_battle
 
 BLASTOISE, DRAGONITE, MAGNETON, METAGROSS, SNORLAX, MEW = range(6)
@@ -97,6 +97,31 @@ class Position(OakBot):
         """With the player's menu open: has OAK chosen to switch this turn? (His choice is final by then.)"""
         return self.emu.r8(self.emu.addr('gChosenActionByBattler') + 1) == 2
 
+    def bring(self, slot: int) -> None:
+        """Make OAK's POKeMON in battle the one in this slot: the others (but MEW) faint, and his first is knocked out."""
+        e = self.emu
+        for other in set(range(5)) - {slot, BLASTOISE}:
+            e.raw(f'w16 {e.addr("gEnemyParty") + other * 100 + 86} 0')
+        came = self.knock_out_with('EARTHQUAKE')
+        assert came == slot, NAMES[came]
+        emu_run_line(e, 'clearflag FLAG_CHEAT_ONE_HIT_KO')
+
+    def choice(self) -> str:
+        """With the player's menu open: the move OAK has chosen for this turn, or 'switch'."""
+        e = self.emu
+        return MOVE_NAME[e.r16(e.addr('gChosenMoveByBattler') + 2)] if e.r8(e.addr('gChosenActionByBattler') + 1) == 0 else 'switch'
+
+    def after_turns(self, n: int) -> list[str]:
+        """Pass n turns (the player uses TOXIC, which changes little); what OAK chose for each turn after."""
+        out = []
+        for _ in range(n):
+            self.use('TOXIC')
+            out.append(self.choice())
+        return out
+
+    def poke(self, battler: int, offset: int, value: int, size: int = 8) -> None:
+        self.emu.raw(f'w{size} {self.emu.addr("gBattleMons") + battler * 0x58 + offset} {value}')
+
     def shown(self) -> list[list[int]]:
         raw = struct.unpack('<24H', self.emu.read('sShownMoves', 48))
         return [[m for m in raw[i * 4:i * 4 + 4] if m] for i in range(6)]
@@ -134,6 +159,51 @@ for stats in (1, 5):
     check('and does not switch straight back', not p.leaving() and p.use('ICE_BEAM') == SNORLAX and not p.leaving())
     p.emu.close()
 
+# moves. QUAGSIRE (Water and Ground) with real stats of 1, so that nothing it does matters
+p = Position('quagsire', 1)
+emu_run_line(p.emu, 'clearflag FLAG_CHEAT_ONE_HIT_KO')
+p.poke(0, 0x4C, 0x08, 32)                                    # poisoned already
+seen = p.after_turns(6)
+check('BLASTOISE: no TOXIC on a poisoned target', 'TOXIC' not in seen, seen)
+check('and no PROTECT twice running', all(a != 'PROTECT' or b != 'PROTECT' for a, b in zip(seen, seen[1:])), seen)
+p.emu.close()
+
+p = Position('quagsire', 1)
+p.bring(MAGNETON)
+check('MAGNETON against a healthy Ground type: TOXIC, not THUNDER WAVE or THUNDERBOLT', p.choice() == 'TOXIC', p.choice())
+seen = p.after_turns(3)
+check('and once it is poisoned, neither status move again', 'TOXIC' not in seen and 'THUNDER_WAVE' not in seen, seen)
+p.emu.close()
+
+p = Position('quagsire', 1)
+p.bring(DRAGONITE)
+before = p.after_turns(1)
+p.poke(0, 0x18 + 1, 6 + 3)                                   # three stages of attack
+after = p.after_turns(1)
+check('DRAGONITE: ROAR once the player has raised its attack, not before', 'ROAR' not in before and after == ['ROAR'], (before, after))
+p.emu.close()
+
+p = Position('quagsire', 1)
+p.bring(SNORLAX)
+before = p.after_turns(1)
+p.poke(1, 0x28, p.fighter(1)['max_hp'] * 3 // 10, 16)
+after = p.after_turns(1)
+check('SNORLAX: REST at 30% of its HP, not at full', 'REST' not in before and after == ['REST'], (before, after))
+asleep = p.after_turns(1)
+check('and SLEEP TALK while asleep', asleep == ['SLEEP_TALK'], asleep)
+p.emu.close()
+
+oak_teams.TEAMS['immune'] = """
+    SNORLAX    Leftovers      Body Slam, Earthquake, Curse, Rest"""
+p = Position('immune')                                       # this SNORLAX has IMMUNITY; its species may have THICK FAT
+emu_run_line(p.emu, 'clearflag FLAG_CHEAT_ONE_HIT_KO')
+seen = [p.choice()]
+for _ in range(5):
+    p.use('CURSE')
+    seen.append(p.choice())
+check('BLASTOISE: TOXIC on a SNORLAX twice at most when nothing comes of it', 1 <= seen.count('TOXIC') <= 2, seen)
+p.emu.close()
+
 p = Position('heracross')
 fighting = p.knock_out_with('BRICK_BREAK')
 check('after BRICK BREAK: not SNORLAX or MAGNETON', fighting in (DRAGONITE, METAGROSS), NAMES[fighting])
@@ -144,7 +214,7 @@ check('the same whoever waits in the party', p.knock_out_with('BRICK_BREAK') == 
 order = [fighting]
 while len(order) < 5:
     order.append(p.knock_out_with('BRICK_BREAK'))
-check('MEW is not offered while another can battle (he revives two)', MEW not in order, [NAMES[i] for i in order])
+check('MEW comes when nobody else can battle, and not before', MEW not in order[:4] and order[4] == MEW, [NAMES[i] for i in order])
 check('the game never asked "Will you switch?"', not p.asked)
 p.emu.close()
 raise SystemExit(bool(bad))
