@@ -124,7 +124,9 @@ with emu:
     run('clearflag FLAG_CHEAT_ONE_HIT_KO', 'clearflag FLAG_CHEAT_NO_DAMAGE', 'clearflag FLAG_RECEIVED_AURORA_TICKET', 'warp MtSilver_3F 9 11', 'frames 60')
     for m in range(6):                                  # one Pokemon left, with one hit point, and only CUT to use
         run(f'w16 gPlayerParty+{100 * m + 0x56} {int(m == 0)}')
-    run('press UP', 'press A 4 60', 'mash A 60 60', 'wait battle-menu 6000', 'shot', 'press A 4 60', 'press DOWN', 'press RIGHT')
+    run('press UP', 'press A 4 60', 'mash A 60 60', 'wait battle-menu 6000', 'shot')
+    check("BLUE's battle plays Red and Blue's last-battle theme, on Game Boy voices", emu.r32('gMPlayInfo_BGM') == emu.addr('mus_vs_blue_last'))
+    run('press A 4 60', 'press DOWN', 'press RIGHT')
     for _ in range(40):
         run('mash A 5 60')
         if emu.in_overworld() and at()[0] != 'MtSilver_3F':

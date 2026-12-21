@@ -814,7 +814,7 @@ PROFILES = {
 }
 
 
-# Red and Blue's last battle as the Game Boy played it, for PROF. OAK (an exception to ADR 0002): voicegroup191's
+# Red and Blue's last battle as the Game Boy played it, for BLUE on MT. SILVER (an exception to ADR 0002): voicegroup191's
 # squares and wave.  Velocity 8 * level + 4 with both volumes at 127 starts the GBA's envelope at exactly that level.
 # A swell rises from silence on the GBA, so its step time is chosen to reach full volume when the Game Boy's would.
 def _gameboy_square(first: int) -> list[Json]:
@@ -832,6 +832,15 @@ PROFILES["gameboy-finalbattle"] = {
         # the GBA's wave channel has the Game Boy's octave drop built in, hence +12
         "3": {"name": "Wave", "volume": 127, "pan": 0, "transpose": 12, "velocity": {"base": 4, "per": 8}, "program": 31},
     },
+}
+
+
+# Crystal's Champion theme (Lance's and Red's) the same way, for PROF. OAK since 2026-12-21: both squares at 75% duty
+# as in the song, its wave 4 on voice 32.
+PROFILES["gameboy-championbattle"] = {
+    **PROFILES["gameboy-finalbattle"],
+    "channels": {**PROFILES["gameboy-finalbattle"]["channels"],
+                 "3": {**PROFILES["gameboy-finalbattle"]["channels"]["3"], "program": 32}},
 }
 
 

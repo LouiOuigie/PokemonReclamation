@@ -229,6 +229,7 @@ Proposed: **JIRACHI, level 70** (as DEOXYS, HO-OH and CELEBI). No script, wild t
 4. **Reward:** JIRACHI, level 70.
 5. **Rematches:** without limit, no second reward.
 6. **Music:** the Champion's theme of the first generation, as an homage, with the Game Boy's own sound (MUS_VS_OAK; ADR 0002's exception). BLUE keeps FireRed's arrangement. **Measured** in the running game against the note file: all 1309 notes of the first 103 seconds have the right pitch, but three that a sound effect of the battle's opening covered. It is about 3 dB louder than BLUE's theme.
+   **Changed 2026-12-21 (the project owner):** OAK's battle plays RED's battle theme from Crystal (its Champion theme, `championbattle.asm`) with the Game Boy Color's sound (MUS_VS_OAK, profile `gameboy-championbattle`), and the first generation's theme above goes to BLUE's battle on MT. SILVER (MUS_VS_BLUE_LAST), still with the Game Boy's sound. **Measured** the same way: 1261 of the 1267 notes of the first 103 seconds have the right pitch; the other six fall under the sound effects of the battle's opening. Crystal's two fine detunes (`pitch_offset`) are not reproduced, and the song has no drum channel in Crystal either.
 
 # Stage 1 as built (2026-12-20)
 

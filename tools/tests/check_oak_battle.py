@@ -129,7 +129,7 @@ with emu:
     for i in range(6):
         emu.raw(f'w16 {emu.addr("gPlayerParty") + i * 100 + 86} {int(i == 0)}')
     to_battle()
-    check('the Gen 1 Champion theme plays', emu.r32('gMPlayInfo_BGM') == emu.addr('mus_vs_oak'))
+    check("Crystal's Champion theme (RED's) plays, on Game Boy voices", emu.r32('gMPlayInfo_BGM') == emu.addr('mus_vs_oak'))
     want, seen = planned(), team()
     for w, s in zip(want, seen):
         check(f'the plan\'s {s[0]}', w == s, (w, s))
