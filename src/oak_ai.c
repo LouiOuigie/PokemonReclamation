@@ -8,6 +8,7 @@
 #include "oak_ai.h"
 #include "oak_battle.h"
 #include "pokemon.h"
+#include "random.h"
 #include "constants/abilities.h"
 #include "constants/battle_move_effects.h"
 #include "constants/moves.h"
@@ -26,7 +27,16 @@
 #define KNOCKOUT_BONUS 50
 #define STATUS_TRIES 2          // after this many that did nothing, he takes it that the POKeMON cannot get it
 #define TWO_HITS 85             // two hits "knock out" from this share of what is left, in percent
-#define SWITCH_MARGIN 25        // how much better another must stand before he gives up the turn to bring it
+#define SWITCH_MARGIN 20        // how much better another must stand before he gives up the turn to bring it
+#define SWITCH_ODDS 65          // a switch that is only just worth it he makes this often, in percent; a point more for each point it is better
+#define STALL_TURNS 4           // this many turns without a new low on the player's HP bar: what he is doing is not working
+#define MOVE_MARGIN 8           // moves this close to his best are as good to him...
+#define BEST_MOVE_ODDS 70       // ...and he still takes the best this often, in percent
+#define TRUST_AT_FIRST 90       // before he knows the player: the feared attack comes this often, in percent...
+#define FLEE_AT_FIRST 30        // ...and a POKeMON he is about to knock out is called back this often
+#define FLEE_BELIEVED 50        // from these odds on he plays for the switch
+#define FREE_TURN 60            // what a boost is worth on a turn the player spends switching; a status move, two thirds of it
+#define HIT_ON_NEWCOMER 20      // what an attack does to whatever comes in, which the player chose to take it
 #define SWITCH_REST 2           // for this many turns after a switch...
 #define SWITCH_AGAIN_COST 40    // ...another one must be worth this much more
 
@@ -51,9 +61,26 @@ static EWRAM_DATA u8 sTurnsSinceSwitch = 0;
 // How often in a row he has tried to poison or paralyse each of the player's POKeMON and seen nothing come of it.
 static EWRAM_DATA u8 sStatusTries[PARTY_SIZE] = {0};
 
+// What he reads in the player, from what the player did on the turns before. Never this turn's choice: he has chosen
+// before the player's menu opens.
+static EWRAM_DATA struct
+{
+    u16 fearedMove;             // last turn: the attack he feared most (MOVE_NONE: one he only guessed at)
+    u16 playerMove;             // the move the player's POKeMON has used since
+    u8 turn;                    // the turn he last took stock in
+    u8 playerSlot;              // whom he faced then
+    u8 threatened:1;            // his POKeMON was losing
+    u8 threatening:1;           // the player's was about to fall
+    u8 tookStock:1;
+    u8 carried, dodged;         // while he was threatened: the feared attack came / the player did something else
+    u8 fled, stood;             // while the player's was about to fall: it was called back / it stayed
+    u8 stallTurns, lowestBar;   // turns since the player's HP bar was last at a new low, and that low in pixels
+} sRead = {0};
+
 void OakForgetEverything(void)
 {
     sTurnsSinceSwitch = 0xFF;
+    memset(&sRead, 0, sizeof(sRead));
     memset(sStatusTries, 0, sizeof(sStatusTries));
     memset(sShownMoves, 0, sizeof(sShownMoves));
 }
@@ -64,7 +91,10 @@ void OakSawMove(u8 battler, u16 move)
     u32 i;
     u16 *shown;
 
-    if (!IsOakLastBattle() || GetBattlerSide(battler) != B_SIDE_PLAYER || move == MOVE_STRUGGLE)
+    if (!IsOakLastBattle() || GetBattlerSide(battler) != B_SIDE_PLAYER)
+        return;
+    sRead.playerMove = move;
+    if (move == MOVE_STRUGGLE)
         return;
     shown = sShownMoves[gBattlerPartyIndexes[battler]];
     for (i = 0; i < MAX_MON_MOVES && shown[i] != move; i++)
@@ -269,24 +299,97 @@ static void SeeOwnActive(struct OakView *view, u8 battler)
         view->moves[i] = mon->pp[i] ? mon->moves[i] : MOVE_NONE;
 }
 
+// How often, in percent, something has happened in `times` of `times + others` chances; `atFirst` counts as two more.
+static u32 Odds(u32 times, u32 others, u32 atFirst)
+{
+    return (times * 100 + atFirst * 2) / (times + others + 2);
+}
+
+// Once a turn, before he chooses: what did the player do last turn, and how do the two stand now?
+// - Trust: when his POKeMON was losing, did the attack he feared come? A player who expects him to switch uses
+//   another move, or switches too; against that player he stays more.
+// - Flight: when the player's POKeMON was about to fall, was it called back?
+// - Stall: has the player's HP bar reached a new low lately?
+static void TakeStock(const struct OakView *active, const struct OakView *theirs)
+{
+    u8 turn = gBattleResults.battleTurnCounter;     // stops at 255; his reading stops with it, which no battle that long needs
+    u8 slot = gBattlerPartyIndexes[GetBattlerAtPosition(B_POSITION_PLAYER_LEFT)];
+    u8 bar = theirs->hp * HP_BAR_PIXELS / theirs->stats[STAT_HP];
+    u32 attack;
+    s32 stand;
+
+    if (sRead.tookStock && sRead.turn == turn)
+        return;
+    if (sRead.tookStock && sRead.turn + 1 == turn && GetMonData(&gPlayerParty[sRead.playerSlot], MON_DATA_HP) != 0
+     && gLastMoves[gActiveBattler] != MOVE_ROAR)    // a POKeMON he blew away did not choose to leave
+    {
+        bool32 switched = slot != sRead.playerSlot;
+
+        if (sRead.threatened && (switched || sRead.playerMove != MOVE_NONE))
+        {
+            if (!switched && (sRead.playerMove == sRead.fearedMove || (sRead.fearedMove == MOVE_NONE && gBattleMoves[sRead.playerMove].power > 1)))
+                sRead.carried++;
+            else
+                sRead.dodged++;
+        }
+        if (sRead.threatening && switched)
+            sRead.fled++;
+        else if (sRead.threatening && sRead.playerMove != MOVE_NONE)
+            sRead.stood++;
+    }
+    if (!sRead.tookStock || slot != sRead.playerSlot || bar < sRead.lowestBar)
+    {
+        sRead.lowestBar = bar;
+        sRead.stallTurns = 0;
+    }
+    else if (sRead.stallTurns < 0xFF)
+    {
+        sRead.stallTurns++;
+    }
+    stand = Stand(active, theirs);
+    attack = BestAttack(theirs, active);
+    sRead.fearedMove = attack < MAX_MON_MOVES ? theirs->moves[attack] : MOVE_NONE;
+    sRead.playerMove = MOVE_NONE;
+    sRead.threatened = stand < 0;
+    sRead.threatening = stand >= KNOCKOUT_BONUS;
+    sRead.playerSlot = slot;
+    sRead.turn = turn;
+    sRead.tookStock = TRUE;
+}
+
 // Whether to call back the POKeMON in battle, and for whom (PARTY_SIZE: stay). He leaves when it is losing and
 // another stands clearly better against the player's POKeMON even after taking, on its way in, the attack meant for
 // the one that leaves. Leaving costs the turn, and more so right after a switch, so that he does not go back and forth.
+// Against a player who has not used the attack he feared (who expected him to leave), staying looks better.
+// He also leaves, without losing, when nothing he does has brought the player's HP bar down for some turns.
+// A switch that is clearly right he always makes; one that is only just worth it, two times in three.
 u8 OakChooseSwitch(void)
 {
     u32 i, attack;
-    s32 value, bestValue;
+    s32 value, bestValue, need;
     u8 best = PARTY_SIZE;
+    bool32 stalled;
     struct OakView active, mine, theirs;
 
     if (sTurnsSinceSwitch < 0xFF)
         sTurnsSinceSwitch++;
     SeePlayerMon(&theirs, GetBattlerAtPosition(B_POSITION_PLAYER_LEFT));
     SeeOwnActive(&active, gActiveBattler);
+    TakeStock(&active, &theirs);
+    stalled = sRead.stallTurns >= STALL_TURNS;
     bestValue = Stand(&active, &theirs);
-    if (bestValue >= 0)
+    if (bestValue >= 0 && !stalled)
         return PARTY_SIZE;      // he is not losing here: no chasing a better matchup, which the player can undo by switching too
-    bestValue += SWITCH_MARGIN + (sTurnsSinceSwitch <= SWITCH_REST ? SWITCH_AGAIN_COST : 0);
+    if (bestValue < 0)
+    {
+        // staying is as bad as it looks only if the attack he fears comes; if not, he has his own for nothing
+        s32 trust = Odds(sRead.carried, sRead.dodged, TRUST_AT_FIRST);
+
+        bestValue = (bestValue * trust + (s32)Threat(&active, &theirs) * (100 - trust)) / 100 + SWITCH_MARGIN;
+    }
+    if (sTurnsSinceSwitch <= SWITCH_REST)
+        bestValue += SWITCH_AGAIN_COST;
+    need = bestValue;
     attack = BestAttack(&theirs, &active);
     for (i = 0; i < PARTY_SIZE; i++)
     {
@@ -309,8 +412,13 @@ u8 OakChooseSwitch(void)
             bestValue = value;
         }
     }
+    if (best != PARTY_SIZE && !stalled && Random() % 100 >= SWITCH_ODDS + bestValue - need)
+        best = PARTY_SIZE;
     if (best != PARTY_SIZE)
+    {
         sTurnsSinceSwitch = 0;
+        sRead.stallTurns = 0;   // the next one gets its turns too
+    }
     return best;
 }
 
@@ -418,21 +526,55 @@ static s32 SupportValue(u16 move, const struct OakView *mine, const struct OakVi
     return 0;
 }
 
+// What a move is worth on a turn the player spends calling its POKeMON back, in percent of FREE_TURN: a boost not
+// yet had, or a status move, which lands on whoever comes in.
+static u32 FreeTurnUse(u16 move)
+{
+    const s8 *stages = gBattleMons[gActiveBattler].statStages;
+
+    switch (gBattleMoves[move].effect)
+    {
+    case EFFECT_SPEED_UP_2:
+        return stages[STAT_SPEED] < DEFAULT_STAT_STAGE + 2 ? 100 : 0;
+    case EFFECT_ATTACK_UP_2:
+        return stages[STAT_ATK] < DEFAULT_STAT_STAGE + 2 ? 100 : 0;
+    case EFFECT_CALM_MIND:
+        return stages[STAT_SPATK] < DEFAULT_STAT_STAGE + 2 ? 100 : 0;
+    case EFFECT_TOXIC:
+    case EFFECT_PARALYZE:
+        return 67;
+    }
+    return 0;
+}
+
 // Which of his POKeMON's moves to use: the place of the move worth most. Attacks are worth the share of the
 // player's POKeMON they take, and a knockout more; the rest by SupportValue. Asleep, only SLEEP TALK is worth
-// anything.
+// anything. Against a player who calls back what is about to fall, the knockout counts for less and a boost or a
+// status move for more. Between moves worth about the same he varies.
 u8 OakChooseMove(void)
 {
-    u32 i;
+    u32 i, close = 0;
     s32 value, attack = 0, threat, bestValue = -1;
     u8 best = 0;
     u8 unusable = CheckMoveLimitations(gActiveBattler, 0, MOVE_LIMITATIONS_ALL);
+    u32 flight = 0;
     struct OakView mine, theirs;
-    s32 damage[MAX_MON_MOVES];
+    s32 damage[MAX_MON_MOVES], values[MAX_MON_MOVES];
 
     SeePlayerMon(&theirs, GetBattlerAtPosition(B_POSITION_PLAYER_LEFT));
     SeeOwnActive(&mine, gActiveBattler);
     threat = Threat(&theirs, &mine);
+    TakeStock(&mine, &theirs);
+    if (sRead.threatening && !(mine.status & STATUS1_SLEEP))
+    {
+        for (i = 0; i < PARTY_SIZE; i++)        // somebody to call it back for? The row of BALLs shows it.
+        {
+            if (i != sRead.playerSlot && GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) != SPECIES_NONE && GetMonData(&gPlayerParty[i], MON_DATA_HP) != 0)
+                flight = Odds(sRead.fled, sRead.stood, FLEE_AT_FIRST);
+        }
+        if (flight < FLEE_BELIEVED)
+            flight = 0;
+    }
     for (i = 0; i < MAX_MON_MOVES; i++)
     {
         damage[i] = min(AttackDamage(&mine, &theirs, i), theirs.hp) * 100 / theirs.stats[STAT_HP];
@@ -442,6 +584,7 @@ u8 OakChooseMove(void)
     {
         u16 move = gBattleMons[gActiveBattler].moves[i];
 
+        values[i] = -1;
         if (move == MOVE_NONE || (unusable & (1 << i)))
             continue;
         if (gBattleMoves[move].power > 1)
@@ -451,15 +594,33 @@ u8 OakChooseMove(void)
                 value += KNOCKOUT_BONUS;
             if (mine.status & STATUS1_SLEEP)
                 value = 0;
+            value = (value * (100 - flight) + HIT_ON_NEWCOMER * flight) / 100;
         }
         else
         {
             value = SupportValue(move, &mine, &theirs, attack, threat);
+            value = max(value, (s32)(FREE_TURN * FreeTurnUse(move) / 100 * flight / 100));
         }
+        values[i] = value;
         if (value > bestValue)
         {
             best = i;
             bestValue = value;
+        }
+    }
+    // moves about as good as the best: now and then one of those
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        close += i != best && values[i] > 0 && values[i] + MOVE_MARGIN >= bestValue;
+    if (close != 0 && Random() % 100 >= BEST_MOVE_ODDS)
+    {
+        close = Random() % close;
+        for (i = 0; i < MAX_MON_MOVES; i++)
+        {
+            if (i != best && values[i] > 0 && values[i] + MOVE_MARGIN >= bestValue && close-- == 0)
+            {
+                best = i;
+                break;
+            }
         }
     }
     i = gBattlerPartyIndexes[GetBattlerAtPosition(B_POSITION_PLAYER_LEFT)];
