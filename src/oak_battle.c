@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "battle_setup.h"
 #include "event_data.h"
+#include "oak_ai.h"
 #include "oak_battle.h"
 #include "pokemon.h"
 #include "random.h"
@@ -76,6 +77,7 @@ void TrainOakParty(struct Pokemon *party, u16 trainerId)
 
     if (trainerId != TRAINER_PKMN_PROF_OAK_LAST)
         return;
+    OakForgetEverything();
     for (i = 0; i < ARRAY_COUNT(sOakTraining); i++)
     {
         for (j = 0; j < MAX_MON_MOVES; j++)

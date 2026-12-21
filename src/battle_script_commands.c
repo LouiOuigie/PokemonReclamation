@@ -4,6 +4,7 @@
 #include "gflib.h"
 #include "item.h"
 #include "util.h"
+#include "oak_ai.h"
 #include "oak_battle.h"
 #include "random.h"
 #include "pokedex.h"
@@ -1118,6 +1119,7 @@ static void Cmd_attackstring(void)
     if (!(gHitMarker & (HITMARKER_NO_ATTACKSTRING | HITMARKER_ATTACKSTRING_PRINTED)))
     {
         PrepareStringBattle(STRINGID_USEDMOVE, gBattlerAttacker);
+        OakSawMove(gBattlerAttacker, gCurrentMove);
         gHitMarker |= HITMARKER_ATTACKSTRING_PRINTED;
     }
     gBattlescriptCurrInstr++;

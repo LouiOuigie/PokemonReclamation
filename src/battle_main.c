@@ -2309,6 +2309,8 @@ static void BattleStartClearSetData(void)
         gHitMarker |= HITMARKER_NO_ANIMATIONS;
 
     gBattleScripting.battleStyle = gSaveBlock2Ptr->optionsBattleStyle;
+    if (IsOakLastBattle())  // no "Will you switch?" against OAK (the project owner, 2026-12-20): it named his next POKeMON, MEW too
+        gBattleScripting.battleStyle = OPTIONS_BATTLE_STYLE_SET;
 
     gMultiHitCounter = 0;
     gBattleOutcome = 0;

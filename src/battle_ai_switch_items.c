@@ -2,6 +2,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
+#include "oak_ai.h"
 #include "oak_battle.h"
 #include "random.h"
 #include "theft.h"
@@ -440,10 +441,12 @@ u8 GetMostSuitableMonToSwitchInto(void)
     s32 i, j;
     u8 invalidMons;
     u16 move;
-    u8 heldBack = IsOakLastBattle() ? OakHeldBackMon() : StolenPartyHeldBackMon();
+    u8 heldBack = StolenPartyHeldBackMon();
 
     if (*(gBattleStruct->monToSwitchIntoId + gActiveBattler) != PARTY_SIZE)
         return *(gBattleStruct->monToSwitchIntoId + gActiveBattler);
+    if (IsOakLastBattle())
+        return OakChooseReplacement();
     if (gBattleTypeFlags & BATTLE_TYPE_DOUBLE)
     {
         battlerIn1 = gActiveBattler;

@@ -299,6 +299,7 @@ SECTIONS {
         src/celebi.o(.text);
         src/masters_league.o(.text);
         src/oak_battle.o(.text);
+        src/oak_ai.o(.text);
         src/pokemon_jump.o(.text);
         src/berry_crush.o(.text);
         src/wireless_communication_status_screen.o(.text);
@@ -602,6 +603,7 @@ SECTIONS {
         src/celebi.o(.rodata);
         src/masters_league.o(.rodata);
         src/oak_battle.o(.rodata);
+        src/oak_ai.o(.rodata);
         src/pokemon_jump.o(.rodata);
         src/berry_crush.o(.rodata);
         src/wireless_communication_status_screen.o(.rodata);
