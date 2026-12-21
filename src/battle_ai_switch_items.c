@@ -697,7 +697,7 @@ static bool8 ShouldUseItem(void)
                      && (best == PARTY_SIZE || GetMonData(&gEnemyParty[j], MON_DATA_LEVEL) > GetMonData(&gEnemyParty[best], MON_DATA_LEVEL)))
                         best = j;
                 }
-                if (best != PARTY_SIZE && (!IsOakLastBattle() || OakShouldRevive()))
+                if (best != PARTY_SIZE)
                 {
                     *(gBattleStruct->AI_itemFlags + gActiveBattler / 2) = best;
                     shouldUse = TRUE;

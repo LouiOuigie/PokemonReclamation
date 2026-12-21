@@ -279,7 +279,7 @@ void BattleAI_HandleItemUseBeforeAISetup(void)
             if (gTrainers[gTrainerBattleOpponent_A].items[i] != 0)
             {
                 BATTLE_HISTORY->trainerItems[BATTLE_HISTORY->itemsNo] = gTrainers[gTrainerBattleOpponent_A].items[i];
-                BATTLE_HISTORY->itemUses[BATTLE_HISTORY->itemsNo] = GetTrainerItemUses(gTrainers[gTrainerBattleOpponent_A].items[i]);
+                BATTLE_HISTORY->itemUses[BATTLE_HISTORY->itemsNo] = 1;
                 BATTLE_HISTORY->itemsNo++;
             }
         }

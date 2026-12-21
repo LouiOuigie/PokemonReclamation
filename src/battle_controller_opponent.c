@@ -8,6 +8,8 @@
 #include "random.h"
 #include "battle.h"
 #include "battle_anim.h"
+#include "oak_ai.h"
+#include "oak_battle.h"
 #include "battle_controllers.h"
 #include "battle_message.h"
 #include "battle_interface.h"
@@ -1356,7 +1358,7 @@ static void OpponentHandleChooseMove(void)
     {
 
         BattleAI_SetupAIData();
-        chosenMoveId = BattleAI_ChooseMoveOrAction();
+        chosenMoveId = IsOakLastBattle() ? OakChooseMove() : BattleAI_ChooseMoveOrAction();
 
         switch (chosenMoveId)
         {

@@ -12,8 +12,6 @@
 
 // PokemonTBD, PROF. OAK's last battle (docs/oak-battle-plan.md): what sets him apart from other trainers.
 
-#define OAK_FULL_RESTORES 5  // the project owner, 2026-12-20
-#define OAK_REVIVES 2        // five at first; two since the owner's second look the same day, so the battle ends sooner
 
 struct OakTraining
 {
@@ -104,25 +102,4 @@ u8 OakHeldBackMon(void)
             return PARTY_SIZE - 1;
     }
     return PARTY_SIZE;
-}
-
-// How many of this item a trainer has: one of each listed, but for OAK.
-u8 GetTrainerItemUses(u16 item)
-{
-    if (!IsOakLastBattle())
-        return 1;
-    return item == ITEM_REVIVE ? OAK_REVIVES : OAK_FULL_RESTORES;
-}
-
-// A REVIVE costs the turn: OAK waits until two have fallen and the one in battle is in no hurry. Never once MEW is
-// out, which is his last whatever happens.
-bool8 OakShouldRevive(void)
-{
-    u32 i, fainted = 0;
-
-    for (i = 0; i < PARTY_SIZE; i++)
-        fainted += GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0;
-    return fainted >= 2
-        && gBattlerPartyIndexes[gActiveBattler] != PARTY_SIZE - 1
-        && gBattleMons[gActiveBattler].hp > gBattleMons[gActiveBattler].maxHP / 2;
 }
