@@ -122,6 +122,16 @@ class Position(OakBot):
     def poke(self, battler: int, offset: int, value: int, size: int = 8) -> None:
         self.emu.raw(f'w{size} {self.emu.addr("gBattleMons") + battler * 0x58 + offset} {value}')
 
+    def read(self) -> dict:
+        """What he has read in the player so far (sRead in src/oak_ai.c)."""
+        raw = self.emu.read('sRead', 13)
+        return dict(zip(('carried', 'dodged', 'fled', 'stood', 'stall'), raw[7:12]))
+
+    def his_hp(self, slot: int, hp: int | None = None) -> None:
+        """Set the HP of one of OAK's POKeMON waiting in its BALL (None: all of it)."""
+        at = self.emu.addr('gEnemyParty') + slot * 100
+        self.emu.raw(f'w16 {at + 86} {self.emu.r16(at + 88) if hp is None else hp}')
+
     def shown(self) -> list[list[int]]:
         raw = struct.unpack('<24H', self.emu.read('sShownMoves', 48))
         return [[m for m in raw[i * 4:i * 4 + 4] if m] for i in range(6)]
@@ -202,6 +212,81 @@ for _ in range(5):
     p.use('CURSE')
     seen.append(p.choice())
 check('BLASTOISE: TOXIC on a SNORLAX twice at most when nothing comes of it', 1 <= seen.count('TOXIC') <= 2, seen)
+p.emu.close()
+
+# stage 6. Reading the player: DRAGONITE faces a LAPRAS that has shown ICE BEAM. SNORLAX is the only one who can come
+# in for it (the others have 1 HP).
+oak_teams.TEAMS['lapras'] = """
+    QUAGSIRE   Soft Sand      Earthquake, Ice Beam, Surf, Toxic
+    LAPRAS     Mystic Water   Surf, Thunderbolt, Ice Beam, Body Slam"""
+
+
+def dragonite_feared() -> Position:
+    p = Position('lapras')
+    check('DRAGONITE comes in', p.knock_out_with('EARTHQUAKE') == DRAGONITE)
+    emu_run_line(p.emu, 'clearflag FLAG_CHEAT_ONE_HIT_KO')
+    for weak in (MAGNETON, METAGROSS, SNORLAX):
+        p.his_hp(weak, 1)
+    p.switch_to('LAPRAS', 1)                                  # its real stats: 1, so that DRAGONITE lives through all of it
+    return p
+
+
+p = dragonite_feared()
+p.his_hp(SNORLAX)
+p.use('ICE_BEAM')
+check('he has seen ICE BEAM and does not know the player: DRAGONITE leaves for SNORLAX', p.leaving())
+p.emu.close()
+
+p = dragonite_feared()
+p.use('ICE_BEAM')
+for _ in range(3):                                            # the move of a player who expects him to leave
+    p.use('SURF')
+check('three times the ICE BEAM he feared did not come: he has counted them', p.read()['dodged'] == 3 and p.read()['carried'] <= 1, p.read())
+for _ in range(6):
+    p.use('SURF')
+p.his_hp(SNORLAX)
+p.use('SURF')
+check('after ten such turns he keeps DRAGONITE in, though SNORLAX is ready', not p.leaving(), p.read())
+p.use('ICE_BEAM')
+check('the ICE BEAM comes after all: counted too', p.read()['carried'] >= 1, p.read())
+p.emu.close()
+
+# the player calls back whatever METAGROSS is about to knock out, four times: he uses the next such turn for AGILITY
+p = Position('quagsire', 1)
+p.bring(METAGROSS)
+p.poke(0, 0x28, p.fighter(0)['max_hp'] // 10, 16)
+p.emu.raw(f'w16 {p.emu.addr("gPlayerParty") + 100 + 86} 20')
+p.use('TOXIC')
+seen = [p.choice()]
+for i in range(6):
+    p.switch_to('QUAGSIRE' if i % 2 else 'STARMIE', 1)
+    seen.append(p.choice())
+check('METAGROSS: an attack on a POKeMON about to fall, while he does not know the player', seen[0] in ('METEOR_MASH', 'EARTHQUAKE', 'SHADOW_BALL'), seen)
+check('it is called back every time: one of the next such turns he uses for AGILITY, and only one',
+      p.read()['fled'] == 6 and seen.count('AGILITY') == 1 and 'AGILITY' not in seen[:2], (p.read(), seen))
+p.emu.close()
+
+# nothing he does brings the HP bar down (the cheat that keeps the player's POKeMON whole): he tries another
+oak_teams.TEAMS['starmie'] = """
+    STARMIE    Leftovers      Surf, Thunderbolt, Ice Beam, Recover"""
+p = Position('starmie', 1)
+emu_run_line(p.emu, 'clearflag FLAG_CHEAT_ONE_HIT_KO')
+seen = [p.leaving()]
+for _ in range(7):
+    p.use('RECOVER')
+    seen.append(p.leaving())
+check('BLASTOISE getting nowhere against a STARMIE: he stays three turns, then brings another', not any(seen[:3]) and any(seen[3:]), seen)
+p.emu.close()
+
+# two attacks worth about the same: he uses both, the better one more
+p = Position('quagsire', 1)
+p.bring(DRAGONITE)
+seen = [p.choice()]
+for _ in range(19):
+    p.use('SURF')
+    seen.append(p.choice())
+check('DRAGONITE against QUAGSIRE: DRAGON CLAW mostly, EARTHQUAKE now and then, nothing else',
+      set(seen) == {'DRAGON_CLAW', 'EARTHQUAKE'} and seen.count('DRAGON_CLAW') > seen.count('EARTHQUAKE'), seen)
 p.emu.close()
 
 p = Position('heracross')

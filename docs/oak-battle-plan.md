@@ -1,4 +1,4 @@
-# PROF. OAK's last battle: design and plan (2026-12-20; stage 1 built)
+# PROF. OAK's last battle: design and plan (2026-12-20; stages 1 to 6 built)
 
 The project owner's brief (2026-12-20): an optional, secret battle after BLUE on MT. SILVER, won by thinking, against an opponent who is hard because he decides well and not because his numbers are bigger. Stage 1 of the roadmap is built; stages 2 to 7 are not. The decisions at the end are the owner's, and where an earlier section says otherwise, they win.
 
@@ -166,7 +166,7 @@ Each stage can be played on its own, and stopping after any of them leaves a wor
 3. **Built 2026-12-20. Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
 4. **Built 2026-12-20. Switching.** The largest gain in the numbers above.
 5. **Built 2026-12-20. Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
-6. **Prediction, dice, team rules.**
+6. **Built 2026-12-21. Prediction, dice, team rules.**
 7. **Tuning:** first the AI's sharpness, then the levels.
 
 ## Testing
@@ -364,5 +364,37 @@ By team, wins with both BAGs / without: offense 19 / 7, recovery 18 / 3, setup 1
 - **Length is settled by the items, not the AI:** median 27 to 30 turns either way, 6 and 3 battles of 140 past 100 turns (47 with both BAGs). Section 5's target was 25 to 45.
 - **His own move choice wins him nothing overall** against this player (59 against 60). FireRed's rule was already choosing strong attacks; his gains (no wasted turns, ROAR, REST at the right time) are small beside the matchups.
 - **The spread is the open problem:** setup 19 and switching 18 of 20, Ground, Fighting and Status 0 to 2. The script knows his whole team, as a player on a later rematch does; the losers are teams BLASTOISE's SURF and METAGROSS run through.
-- Not explained: 14 of 40 status moves against the status team counted as wasted by the script's measure, though the positions checked are right. To look at in stage 6.
+- Not explained then: 14 of 40 status moves against the status team counted as wasted by the script's measure, though the positions checked are right. Explained in stage 6 (one battle, no PP left).
 
+# Stage 6 as built (2026-12-21)
+
+All in `src/oak_ai.c`; what he remembers of the player takes 13 bytes (`sRead`). He takes stock once a turn, before he chooses, of what the player did the turn before. Nothing reads this turn's choice.
+
+- **Reading the player, 1: does the feared attack come?** Each turn his POKéMON was losing, he notes whether the attack he feared was used (`carried`) or the player did something else, a different move or a switch (`dodged`): the play of somebody who expected him to leave. Staying is then valued as *odds the attack comes* × how he stands + *the rest* × his own attack for nothing. He starts at 90% and one turn counts as much as one of two imagined ones.
+- **Reading the player, 2: is a POKéMON about to fall called back?** Counted the same way (`fled`, `stood`), starting at 30%. From 50% on, a knockout counts for less (it may land on a newcomer chosen to take it), and AGILITY, SWORDS DANCE, CALM MIND or a status move for more. That is the free AGILITY for METAGROSS of section 3.
+- **Dice.** Among moves within 8 of his best he takes the best 7 times in 10. A switch that is only just worth it he makes 65 times in 100, a point more for each point it is better: a clear one always.
+- **Team rule: no progress.** Four turns without a new low on the player's HP bar, and he brings the POKéMON that stands best, losing or not. This is the "not explained" of stage 5: in one battle BLASTOISE had run out of SURF and ICE BEAM against a STARMIE with RECOVER and used TOXIC on it, already paralysed, 14 turns running, the first move left when nothing is worth anything.
+- **Already there:** MEW last, one PROTECT in a row, no switch straight back, no healing under heavy fire.
+- **Not built:** DRAGONITE and METAGROSS "worth more" (section 4, rule 2). No position showed a difference a check could hold on to, and a rule without a check is not worth its lines. The owner's to ask for.
+- **Checked** (`check_oak_ai.py`): DRAGONITE leaves a LAPRAS that has shown ICE BEAM; he counts three turns on which it did not come; after ten he keeps DRAGONITE in with SNORLAX ready; METAGROSS attacks a POKéMON about to fall, and after it was called back a few times uses one such turn, and only one, for AGILITY; BLASTOISE getting nowhere against a STARMIE stays three turns, then brings another; DRAGONITE uses DRAGON CLAW mostly and EARTHQUAKE now and then against a QUAGSIRE. Every earlier check still passes.
+
+**Measured**, no items, the same player as stage 5, 20 battles a team:
+
+| Team | Stage 5: won | Stage 6: won | median turns |
+|---|---|---|---|
+| Offense | 9 | 12 | 29 |
+| Recovery | 10 | 13 | 82 |
+| Setup | 19 | 19 | 20 |
+| Status | 2 | 0 | 31 |
+| Switching | 18 | 13 | 44 |
+| Ground | 1 | 1 | 20 |
+| Fighting | 0 | 0 | 23 |
+| All | 59 of 140 | 58 of 140 | 29 |
+
+And against a new test player (`--reader`) that expects him to leave a matchup the way he left it before and plays against the POKéMON he brought, 10 battles a team: 31 of 70 against stage 5's OAK, 28 of 70 against stage 6's; the switching team 10 of 10, then 6.
+
+- **Overall nothing has moved** (58 against 59), and with 20 battles a team a difference of three or four is chance. The switching team's 18 to 13 and 10 to 6 point the same way and may be his reading; it is not shown.
+- **The reading player is a weak test:** it found a matchup to read 0.6 times a battle. What stage 6 is for, a person who learns his habits over several rematches, the script cannot play. Play-testing has to show it.
+- The recovery team's battles are long again (median 82 turns, 45 before): to look at in stage 7.
+- His reading changes slowly: ten turns in the check above before DRAGONITE stays. Stage 7's to tune (`TRUST_AT_FIRST`, and the weight of two).
+- The spread between the teams is as it was: setup 19 of 20; status, Ground, Fighting 0 or 1.

@@ -13,6 +13,8 @@ and takes a "Will you switch?" offer when that helps (OAK's battle has none sinc
 
 What it knows: OAK's moves and stats, as a player who has fought him before does, but never what he chose this turn.
 What it lacks: plans longer than two turns and guesses about OAK's switches. A thoughtful person does better.
+With --reader it does guess: where OAK left a matchup before, it expects him to leave again for the same POKeMON and
+plays against that one. That is the player a predictable OAK loses to.
 
 The numbers about OAK: `doomed` counts his turns with a POKeMON above half HP that the player's best attack (an average
 roll) knocks out, while one that would survive two such hits waits in his party; `left` is how many of those he
@@ -62,8 +64,11 @@ def staged(value: float, stage: int) -> float:
 class OakBot(Bot):
     off = offsetof('struct BattleStruct', ['chosenItem', 'monToSwitchIntoId'])
 
-    def __init__(self, team_name: str, seed: int, items: bool = False, log: bool = False, level: int = 95) -> None:
+    def __init__(self, team_name: str, seed: int, items: bool = False, log: bool = False, level: int = 95, reader: bool = False) -> None:
         super().__init__(seed, items, log)
+        self.reader = reader
+        self.habit: dict[tuple[int, int], int] = {}     # (his POKeMON, mine) -> the one he switched to the last time
+        self.prev: tuple[int, int, int] | None = None
         self.team_name, self.level = team_name, level
         self.did: list[int] = []
         self.used: list[str] = []
@@ -294,6 +299,14 @@ class OakBot(Bot):
         self.replaced(me)
         self.observe(me, foe)
         bench = self.bench()
+        now = (e.r16(e.addr('gBattlerPartyIndexes') + 2), e.r16('gBattlerPartyIndexes'))
+        if self.prev and self.prev[2] == SWITCH and now[0] != self.prev[0]:
+            self.habit[self.prev[:2]] = now[0]
+        self.prev = (*now, self.did[-1])
+        expected = self.members('gEnemyParty')[self.habit[now]] if self.reader and now in self.habit else None
+        if expected and expected['hp']:                       # he left this matchup before: play against the one he brought
+            self.mine['read'] += 1
+            foe = {**foe, **expected}
         options = self.options(me, foe, bench)
         if self.verbose:
             self.log('   ' + ', '.join(f"{MOVE_NAME[me['moves'][w]] if k == 'move' else SPECIES_NAME[w['species']] if k == 'switch' else 'item ' + str(w)} {v:.2f}"
@@ -389,18 +402,19 @@ def main() -> None:
     p.add_argument('--log', type=int, metavar='SEED', help='play one battle with this seed and print every decision')
     p.add_argument('--rom', default='playtest', help='another build to play, with its .sym beside it')
     p.add_argument('--json', metavar='FILE', help='write every battle to FILE')
+    p.add_argument('--reader', action='store_true', help="the player expects OAK to leave a matchup the way he left it before, and plays against the one he brought")
     a = p.parse_args()
     teams = a.teams.split(',')
     reclamation_trials.ROM = a.rom
     if wrong := legal():
         raise SystemExit('not legal: ' + ', '.join(wrong))
     if a.log is not None:
-        print(OakBot(teams[0], a.log, False, True, a.level).run())
+        print(OakBot(teams[0], a.log, False, True, a.level, a.reader).run())
         return
 
     def play(job: tuple[str, int]) -> dict:
         try:
-            return OakBot(*job, False, level=a.level).run()
+            return OakBot(*job, False, level=a.level, reader=a.reader).run()
         except Exception as x:                                # one stuck battle must not lose the others; it is counted below
             return dict(team=job[0], seed=job[1], error=str(x)[:200])
 
