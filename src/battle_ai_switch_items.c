@@ -348,6 +348,17 @@ static bool8 ShouldSwitch(void)
     }
     if (!availableToSwitch)
         return FALSE;
+    if (IsOakLastBattle())
+    {
+        // OAK decides for himself (src/oak_ai.c), once the game has made sure that his POKeMON can leave
+        u8 next = OakChooseSwitch();
+
+        if (next == PARTY_SIZE)
+            return FALSE;
+        *(gBattleStruct->AI_monToSwitchIntoId + (GetBattlerPosition(gActiveBattler) >> 1)) = next;
+        BtlController_EmitTwoReturnValues(1, B_ACTION_SWITCH, 0);
+        return TRUE;
+    }
     if (ShouldSwitchIfPerishSong()
      || ShouldSwitchIfWonderGuard()
      || FindMonThatAbsorbsOpponentsMove()

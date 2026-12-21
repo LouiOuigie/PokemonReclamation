@@ -22,6 +22,10 @@
 #define GUESS_ODDS 60           // ...counted at these odds, in percent
 #define HP_BAR_PIXELS 48
 #define KNOCKOUT_BONUS 50
+#define TWO_HITS 85             // two hits "knock out" from this share of what is left, in percent
+#define SWITCH_MARGIN 25        // how much better another must stand before he gives up the turn to bring it
+#define SWITCH_REST 2           // for this many turns after a switch...
+#define SWITCH_AGAIN_COST 40    // ...another one must be worth this much more
 
 // One side of a matchup, as far as OAK knows it.
 struct OakView
@@ -40,8 +44,11 @@ struct OakView
 // The moves each of the player's POKeMON has shown, by its place in the party.
 static EWRAM_DATA u16 sShownMoves[PARTY_SIZE][MAX_MON_MOVES] = {0};
 
+static EWRAM_DATA u8 sTurnsSinceSwitch = 0;
+
 void OakForgetEverything(void)
 {
+    sTurnsSinceSwitch = 0xFF;
     memset(sShownMoves, 0, sizeof(sShownMoves));
 }
 
@@ -152,32 +159,50 @@ static u32 Damage(const struct OakView *attacker, const struct OakView *defender
     return damage * 37 / 40 * accuracy / 100;   // the middle of the random spread
 }
 
-// The most the attacker is likely to take off the defender in one turn, in hundredths of the defender's full HP and
-// no more than it has left. Moves not yet seen count as attacks of the attacker's own types, at lower odds.
-static u32 Threat(const struct OakView *attacker, const struct OakView *defender)
+// The attacks the attacker may have: its moves, then, while some are unseen, one of each of its own types at lower
+// odds. Each one's average damage on the defender, in HP, with those odds counted in.
+#define NUM_ATTACKS (MAX_MON_MOVES + 2)
+
+static u32 AttackDamage(const struct OakView *attacker, const struct OakView *defender, u32 attack)
 {
-    u32 i, damage, best = 0;
+    u32 damage;
 
-    for (i = 0; i < MAX_MON_MOVES; i++)
+    if (attack < MAX_MON_MOVES)
     {
-        const struct BattleMove *move = &gBattleMoves[attacker->moves[i]];
+        const struct BattleMove *move = &gBattleMoves[attacker->moves[attack]];
 
-        if (attacker->moves[i] != MOVE_NONE)
-            best = max(best, Damage(attacker, defender, move->type, move->power, move->accuracy));
+        damage = attacker->moves[attack] == MOVE_NONE ? 0 : Damage(attacker, defender, move->type, move->power, move->accuracy);
     }
-    if (attacker->unseenMoves != 0)
+    else
     {
-        for (i = 0; i < 2; i++)
-        {
-            damage = Damage(attacker, defender, attacker->types[i], GUESSED_POWER, 100) * GUESS_ODDS / 100;
-            best = max(best, damage);
-        }
+        damage = attacker->unseenMoves == 0 ? 0 : Damage(attacker, defender, attacker->types[attack - MAX_MON_MOVES], GUESSED_POWER, 100) * GUESS_ODDS / 100;
     }
     if (attacker->status & STATUS1_SLEEP)
-        best /= 3;
+        damage /= 3;
     else if (attacker->status & STATUS1_PARALYSIS)
-        best = best * 3 / 4;
-    return min(best, defender->hp) * 100 / defender->stats[STAT_HP];
+        damage = damage * 3 / 4;
+    return damage;
+}
+
+static u32 BestAttack(const struct OakView *attacker, const struct OakView *defender)
+{
+    u32 i, best = 0;
+
+    for (i = 1; i < NUM_ATTACKS; i++)
+    {
+        if (AttackDamage(attacker, defender, i) > AttackDamage(attacker, defender, best))
+            best = i;
+    }
+    return best;
+}
+
+// The most the attacker is likely to take off the defender in one turn, in hundredths of the defender's full HP and
+// no more than it has left.
+static u32 Threat(const struct OakView *attacker, const struct OakView *defender)
+{
+    u32 damage = AttackDamage(attacker, defender, BestAttack(attacker, defender));
+
+    return min(damage, defender->hp) * 100 / defender->stats[STAT_HP];
 }
 
 static u32 Speed(const struct OakView *view)
@@ -198,7 +223,84 @@ static s32 Stand(const struct OakView *mine, const struct OakView *theirs)
         return dealt + KNOCKOUT_BONUS;
     if (isKnockedOut)
         return (first ? dealt : 0) - taken - KNOCKOUT_BONUS;
+    // Neither falls this turn. One that a second such hit would bring down (or nearly: the damage varies) is half
+    // lost already; if both are, the slower one is.
+    knocksOut = dealt * 2 >= theirs->hp * TWO_HITS / theirs->stats[STAT_HP];
+    isKnockedOut = taken * 2 >= mine->hp * TWO_HITS / mine->stats[STAT_HP];
+    if (isKnockedOut && !(knocksOut && first))
+        taken += KNOCKOUT_BONUS / 2;
+    if (knocksOut && !(isKnockedOut && !first))
+        dealt += KNOCKOUT_BONUS / 2;
     return dealt - taken;
+}
+
+// His POKeMON in battle, with its raised and lowered stats.
+static void SeeOwnActive(struct OakView *view, u8 battler)
+{
+    u32 i;
+    const struct BattlePokemon *mon = &gBattleMons[battler];
+
+    memset(view, 0, sizeof(*view));
+    view->species = mon->species;
+    view->level = mon->level;
+    view->types[0] = mon->type1;
+    view->types[1] = mon->type2;
+    view->ability = mon->ability;
+    view->status = mon->status1;
+    view->hp = mon->hp;
+    view->stats[STAT_HP] = mon->maxHP;
+    view->stats[STAT_ATK] = Staged(mon->attack, mon->statStages[STAT_ATK]);
+    view->stats[STAT_DEF] = Staged(mon->defense, mon->statStages[STAT_DEF]);
+    view->stats[STAT_SPEED] = Staged(mon->speed, mon->statStages[STAT_SPEED]);
+    view->stats[STAT_SPATK] = Staged(mon->spAttack, mon->statStages[STAT_SPATK]);
+    view->stats[STAT_SPDEF] = Staged(mon->spDefense, mon->statStages[STAT_SPDEF]);
+    for (i = 0; i < MAX_MON_MOVES; i++)
+        view->moves[i] = mon->pp[i] ? mon->moves[i] : MOVE_NONE;
+}
+
+// Whether to call back the POKeMON in battle, and for whom (PARTY_SIZE: stay). He leaves when it is losing and
+// another stands clearly better against the player's POKeMON even after taking, on its way in, the attack meant for
+// the one that leaves. Leaving costs the turn, and more so right after a switch, so that he does not go back and forth.
+u8 OakChooseSwitch(void)
+{
+    u32 i, attack;
+    s32 value, bestValue;
+    u8 best = PARTY_SIZE;
+    struct OakView active, mine, theirs;
+
+    if (sTurnsSinceSwitch < 0xFF)
+        sTurnsSinceSwitch++;
+    SeePlayerMon(&theirs, GetBattlerAtPosition(B_POSITION_PLAYER_LEFT));
+    SeeOwnActive(&active, gActiveBattler);
+    bestValue = Stand(&active, &theirs);
+    if (bestValue >= 0)
+        return PARTY_SIZE;      // he is not losing here: no chasing a better matchup, which the player can undo by switching too
+    bestValue += SWITCH_MARGIN + (sTurnsSinceSwitch <= SWITCH_REST ? SWITCH_AGAIN_COST : 0);
+    attack = BestAttack(&theirs, &active);
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        u32 hit;
+
+        if (GetMonData(&gEnemyParty[i], MON_DATA_SPECIES) == SPECIES_NONE
+         || GetMonData(&gEnemyParty[i], MON_DATA_HP) == 0
+         || i == gBattlerPartyIndexes[gActiveBattler]
+         || i == OakHeldBackMon())
+            continue;
+        SeeOwnMon(&mine, &gEnemyParty[i]);
+        hit = AttackDamage(&theirs, &mine, attack);
+        if (hit >= mine.hp)
+            continue;           // it would not survive coming in
+        mine.hp -= hit;
+        value = Stand(&mine, &theirs) - (s32)(hit * 100 / mine.stats[STAT_HP]);
+        if (value > bestValue)
+        {
+            best = i;
+            bestValue = value;
+        }
+    }
+    if (best != PARTY_SIZE)
+        sTurnsSinceSwitch = 0;
+    return best;
 }
 
 // Who comes in: the one that stands best against the player's POKeMON. MEW waits (OakHeldBackMon). PARTY_SIZE when
