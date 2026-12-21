@@ -26,10 +26,10 @@ CASES = [  # map, trainer's script, JOHTO badges, the player's starter where it 
     *(('DragonsDen_B1F', who, 8) for who in ('Darin', 'Cara', 'Lea', 'Pia')),
     *(('VictoryRoad_Johto', who, 8) for who in ('Vince', 'Tessa', 'Rowan', 'Oswin', 'Marcus', 'Nadia', 'Oscar')),
     ('Route28', 'Corwin', 8), ('Route28', 'Sabine', 8), ('MtSilver_Exterior', 'Torin', 8),
-    *(('MtSilver_1F', who, 8) for who in ('Bram', 'Ansel', 'Gideon')),
-    *(('MtSilver_2F', who, 8) for who in ('Odette', 'Ysolde', 'Dorian')),
+    *(('MtSilver_1F', who, 8) for who in ('Bram', 'Kaz', 'Gideon')),
+    *(('MtSilver_2F', who, 8) for who in ('Gary', 'Ysolde', 'Toru')),
     # their team follows the player's first starter (VAR_STARTER_MON)
-    *((m, who, 8, starter) for m, who in (('MtSilver_1F', 'Ansel'), ('MtSilver_2F', 'Dorian')) for starter in (1, 2)),
+    *((m, who, 8, starter) for m, who in (('MtSilver_1F', 'Kaz'), ('MtSilver_2F', 'Toru')) for starter in (1, 2)),
 ]
 
 

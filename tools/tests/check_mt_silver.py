@@ -110,13 +110,13 @@ with emu:
         meet('Silver', i, 2, place, 'walk up 1')
         run('setvar VAR_REPEL_STEP_COUNT 200', 'walk right 1' if x == 9 else 'walk left 1', 'walk up 14')
         check('SILVER lets the player by', at()[2] <= 14, at())
-    # ANSEL and DORIAN: BLUE's first and rematch teams of FireRed, as they were against this player's starter
-    for who, his, place, key in (('Ansel', 'ChampionFirst', 'MtSilver_1F 14 15', 'LEFT'), ('Dorian', 'ChampionRematch', 'MtSilver_2F 7 9', 'RIGHT')):
+    # KAZ and TORU: BLUE's first and rematch teams of FireRed, as they were against this player's starter
+    for who, his, place, key in (('Kaz', 'ChampionFirst', 'MtSilver_1F 14 15', 'LEFT'), ('Toru', 'ChampionRematch', 'MtSilver_2F 7 9', 'RIGHT')):
         for starter, rival in enumerate(('Charmander', 'Bulbasaur', 'Squirtle')):
             run('warp MtSilver_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')     # PP
             body = re.search(rf'sParty_{his}{rival}\[\] = \{{(.*?)\n\}};', read(f'{ROOT}/pokeTBD/src/data/trainer_parties.h'), re.S)[1]
             run(f'setvar VAR_STARTER_MON {starter}', f'clearflag TRAINER_COOLTRAINER_{who.upper()}', f'warp {place}', 'frames 40', f'press {key}', 'press A 4 60', 'mash A 12 60', 'wait battle-menu 6000', 'shot')
-            top = 87 if who == 'Ansel' else 90
+            top = 87 if who == 'Kaz' else 90
             check(f"{who} has BLUE's team {starter}", foes() == list(zip(re.findall(r'SPECIES_(\w+)', body), range(top - 5, top + 1))), foes())
             run('win 60000 move 3', 'mash B 20 60')
     # BLUE: a loss, then the first win
