@@ -164,7 +164,7 @@ Each stage can be played on its own, and stopping after any of them leaves a wor
 1. **Built 2026-12-20. The battle and the scene, with FireRed's AI.** Team, natures, EVs, MEW kept for last, OAK's LAB, dialogue, reward, an `oak` playtest scenario. `src/data/trainers.h`, `src/data/trainer_parties.h`, `include/constants/opponents.h`, `src/masters_league.c`, `data/maps/PalletTown_ProfessorOaksLab/`, `src/cheats.c`, `src/new_game.c`. In the lab's script the new check must come before the RAINBOW WING's, which catches every player past the Reclamation; a player who has not yet had the WING gets it first.
 2. **Built 2026-12-20. The simulator.** Extend `tools/reclamation_trials.py`'s player (already done as a throwaway for the numbers above) so it can switch, heal, set up and use status, with seven teams.
 3. **Built 2026-12-20. Memory and replacement.** OAK remembers each POKéMON's moves and sends in a sensible next one.
-4. **Switching.** The largest gain in the numbers above.
+4. **Built 2026-12-20. Switching.** The largest gain in the numbers above.
 5. **Scoring moves:** status, recovery, AGILITY, ROAR, PROTECT.
 6. **Prediction, dice, team rules.**
 7. **Tuning:** first the AI's sharpness, then the levels.
@@ -308,4 +308,33 @@ OAK as of stage 3, two REVIVEs, no offer; 20 battles a team. Beside it, stage 2'
 - His replacements were as good as any he had in 462 of 617 cases (75%) and 394 of 530 (74%).
 - He still left a POKéMON that was about to faint 1 time in 325, and 5 in 169.
 - A fault in the script, found here and mended: with only a useless move left it stood still until the 300-turn stop. All ten such battles of this run were played again and stayed losses; stage 2's six stopped battles were counted as losses too.
+
+# Stage 4 as built (2026-12-20)
+
+`OakChooseSwitch` in `src/oak_ai.c`, asked once the game has made sure his POKéMON can leave (trapping, MAGNET PULL).
+
+- He leaves when his POKéMON is **losing** the exchange (what it deals minus what it takes is below zero, by the same judgement as stage 3) and another stands better by at least 25 hundredths of an HP bar, after taking on its way in the attack meant for the one that leaves. One that would not survive coming in is not considered.
+- For two turns after a switch, another must be worth 40 more.
+- A POKéMON that a second such hit would bring down counts as half lost (25); if both are in that place, the slower one is.
+- MEW waits as before.
+- **Checked** (`check_oak_ai.py`): DRAGONITE stays in front of a STARMIE that has shown nothing, takes the ICE BEAM, leaves for SNORLAX the turn after, and SNORLAX stays; the same with STARMIE's real stats set to 1 or 5.
+
+**A first version chased.** It left whenever another stood 25 better, losing or not: 10.7 switches a battle, and with a player who switches too, the two went round (METAGROSS and SNORLAX against GYARADOS and TYRANITAR for 18 turns). Median 73 turns with both BAGs. The player can undo a chase for free by switching; a retreat he cannot. Hence "only when losing".
+
+**Measured**, 20 battles a team, no switch offer, two REVIVEs:
+
+| | Stage 3 | Stage 4 |
+|---|---|---|
+| His switches a battle, both BAGs / player without | 0.44 / 0.37 | 6.2 / 3.8 |
+| He left a POKéMON about to faint with a safe one waiting | 1 of 325 / 5 of 169 | 42 of 449 / 25 of 231 |
+| Battles the player won, both BAGs | 72 of 140 | 74 of 140 |
+| Battles the player won, player without BAG | 29 of 140 | 33 of 140 |
+| Median turns | 51 / 36 | 76 / 38 |
+
+By team, wins with both BAGs / without: offense 19 / 7, recovery 18 / 3, setup 19 / 16, status 0 / 0, switching 17 / 7, Ground 1 / 0, Fighting 0 / 0.
+
+- **He is no harder to beat**, and with both BAGs the battle is longer (median 76 turns against 51; 47 of 140 last 100 turns or more). He now plays like someone who knows when to leave, but the turn it costs him and the hit the next one takes are worth about what the saved POKéMON is, while FireRed's rule still picks his moves: the one he brings in often opens with a status move the target cannot get (49 of 836 against 19 of 798).
+- "About to faint" in the second row is judged with everything known; he judges by the moves he has seen, so he cannot reach all of them.
+- The setup team still wins 19 of 20 and 16 of 20. Stage 5.
+- **Open for the owner:** the length with both BAGs. Stage 5 (move choice) should shorten it, since a POKéMON brought in for a reason would then use the reason. If not: fewer FULL RESTOREs for OAK, or a stricter rule for leaving.
 

@@ -37,7 +37,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 ## PROF. OAK's last battle (stage 1 built 2026-12-20)
 
 - Built: after the credits (`VAR_MASTERS_LEAGUE` 6) OAK in his LAB asks the player to battle; nobody points to it, and the RAINBOW WING comes first. BLASTOISE, DRAGONITE, MAGNETON, METAGROSS, SNORLAX and MEW, 94 to 100, MEW always last; five FULL RESTOREs and two REVIVEs; no "Will you switch?" offer; Red and Blue's Champion theme with the Game Boy's sound. The first win brings JIRACHI, level 70; rematches without limit, MEW's moves varying. Design, decisions and measurements: `docs/oak-battle-plan.md`.
-- OAK's own AI, so far (`src/oak_ai.c`): he remembers the moves each of the player's POKéMON has shown and chooses his replacement for a fainted one by them. Deferred: stages 4 to 7 there (switching, move choice, prediction, tuning); for those he still plays with FireRed's trainer AI.
+- OAK's own AI, so far (`src/oak_ai.c`): he remembers the moves each of the player's POKéMON has shown chooses his replacement for a fainted one by them, and calls back a POKéMON that is losing when another stands clearly better. Deferred: stages 5 to 7 there (move choice, prediction, tuning); his moves and items are still FireRed's trainer AI's.
 
 ## The Johto League (built 2026-12-09)
 
