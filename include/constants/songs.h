@@ -378,7 +378,8 @@
 #define MUS_ROUTE26                370 // Crystal: Routes 26 and 27, FireRed instruments
 #define MUS_VS_JOHTO_CHAMPION      371 // Crystal: Champion battle (Lance, Red), FireRed instruments
 #define MUS_MAGNET_TRAIN           372 // Crystal: the Magnet Train's ride (a jingle, no loop), FireRed instruments
-#define MUS_VS_OAK                 373 // Red and Blue: the last battle, on Game Boy voices (OAK's last battle)
+#define MUS_VS_OAK                 373 // Crystal: Champion battle (Lance, Red), on Game Boy voices (OAK's last battle)
+#define MUS_VS_BLUE_LAST           374 // Red and Blue: the last battle, on Game Boy voices (BLUE on MT. SILVER)
 
 #define MUS_NONE                    0xFFFF
 

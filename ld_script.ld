@@ -1008,6 +1008,7 @@ SECTIONS {
         sound/songs/midi/mus_vs_johto_champion.o(.rodata);
         sound/songs/midi/mus_magnet_train.o(.rodata);
         sound/songs/midi/mus_vs_oak.o(.rodata);
+        sound/songs/midi/mus_vs_blue_last.o(.rodata);
     } > ROM =0
 
     lib_rodata :

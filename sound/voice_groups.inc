@@ -8073,8 +8073,10 @@ voicegroup190::
 	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0
 
 	.align 2
-@ Game Boy voices for mus_vs_oak (tools/crystal_music.py, profile gameboy-finalbattle), 75% duty:
-@ 0-7 square 1 fading by that step time (0: held), 8-14 square 1 swelling by 1-7, 16-30 the same on square 2, 31 wave.
+@ Game Boy voices for mus_vs_blue_last and mus_vs_oak (tools/crystal_music.py, profiles gameboy-finalbattle and
+@ gameboy-championbattle), 75% duty:
+@ 0-7 square 1 fading by that step time (0: held), 8-14 square 1 swelling by 1-7, 16-30 the same on square 2,
+@ 31 the wave of Red and Blue, 32 Crystal's wave 4.
 voicegroup191::
 	voice_square_1 60, 0, 0, 3, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 3, 0, 1, 0, 0
@@ -8108,3 +8110,4 @@ voicegroup191::
 	voice_square_2 60, 0, 3, 6, 0, 15, 0
 	voice_square_2 60, 0, 3, 7, 0, 15, 0
 	voice_programmable_wave 60, 0, ProgrammableWaveData_GameBoy1, 0, 0, 15, 0
+	voice_programmable_wave 60, 0, ProgrammableWaveData_Crystal4, 0, 0, 15, 0

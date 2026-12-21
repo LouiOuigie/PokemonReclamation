@@ -34,3 +34,7 @@ ProgrammableWaveData_11::
 @ the Game Boy games' wave 1
 ProgrammableWaveData_GameBoy1::
 	.incbin "sound/programmable_wave_samples/gb_01.pcm"
+
+@ Crystal's wave 4 (pokecrystal/audio/wave_samples.asm, counted from 0)
+ProgrammableWaveData_Crystal4::
+	.incbin "sound/programmable_wave_samples/gbc_04.pcm"

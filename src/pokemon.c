@@ -5877,6 +5877,9 @@ static u16 GetBattleBGM(void)
         }
         if (gTrainerBattleOpponent_A == TRAINER_PKMN_PROF_OAK_LAST)
             return MUS_VS_OAK;
+        // BLUE on MT. SILVER: the last-battle theme of Red and Blue as the Game Boy played it
+        if (gTrainerBattleOpponent_A >= TRAINER_BLUE_MT_SILVER_BULBASAUR && gTrainerBattleOpponent_A <= TRAINER_BLUE_MT_SILVER_CHARMANDER)
+            return MUS_VS_BLUE_LAST;
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:
