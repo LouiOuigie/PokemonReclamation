@@ -76,7 +76,6 @@ MtSilver_3F_EventScript_Blue::
 	delay 40
 	faceplayer
 	delay 20
-	playbgm MUS_ENCOUNTER_RIVAL, 0
 	msgbox MtSilver_3F_Text_BlueIntro
 	call_if_eq VAR_STARTER_MON, 0, MtSilver_3F_EventScript_BlueBulbasaur
 	call_if_eq VAR_STARTER_MON, 1, MtSilver_3F_EventScript_BlueSquirtle
