@@ -1,16 +1,16 @@
 
 
-MtSilver_2F_Text_OdetteIntro::
+MtSilver_2F_Text_GaryIntro::
     .string "Do you remember the day {RIVAL}'s\n"
     .string "EEVEE evolved?\p"
     .string "I rebuilt that team, all six of\n"
     .string "them, right down to JOLTEON!$"
 
-MtSilver_2F_Text_OdetteDefeat::
+MtSilver_2F_Text_GaryDefeat::
     .string "They were stronger when he had\n"
     .string "them!$"
 
-MtSilver_2F_Text_OdettePostBattle::
+MtSilver_2F_Text_GaryPostBattle::
     .string "I showed {RIVAL} this team when he\n"
     .string "came by.\p"
     .string "He laughed and said that boy was\n"
@@ -29,15 +29,15 @@ MtSilver_2F_Text_YsoldePostBattle::
     .string "They say two old friends will meet\n"
     .string "at the top.$"
 
-MtSilver_2F_Text_DorianIntro::
+MtSilver_2F_Text_ToruIntro::
     .string "HERACROSS, ALAKAZAM, TYRANITAR!\n"
     .string "{RIVAL}'s best team, in my hands!$"
 
-MtSilver_2F_Text_DorianDefeat::
+MtSilver_2F_Text_ToruDefeat::
     .string "His best team… and still not his\n"
     .string "best!$"
 
-MtSilver_2F_Text_DorianPostBattle::
+MtSilver_2F_Text_ToruPostBattle::
     .string "That was what he used to defend the\n"
     .string "INDIGO PLATEAU.\p"
     .string "I asked if I had it right. He said\n"

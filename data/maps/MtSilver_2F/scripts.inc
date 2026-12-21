@@ -88,16 +88,16 @@ MtSilver_2F_Movement_MayStepsRight::
 	walk_in_place_faster_left
 	step_end
 
-MtSilver_2F_EventScript_Odette::
-	trainerbattle_single TRAINER_COOLTRAINER_ODETTE, MtSilver_2F_Text_OdetteIntro, MtSilver_2F_Text_OdetteDefeat
+MtSilver_2F_EventScript_Gary::
+	trainerbattle_single TRAINER_COOLTRAINER_GARY, MtSilver_2F_Text_GaryIntro, MtSilver_2F_Text_GaryDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, MtSilver_2F_EventScript_OdetteRematch
-	msgbox MtSilver_2F_Text_OdettePostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, MtSilver_2F_EventScript_GaryRematch
+	msgbox MtSilver_2F_Text_GaryPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtSilver_2F_EventScript_OdetteRematch::
-	trainerbattle_rematch TRAINER_COOLTRAINER_ODETTE, MtSilver_2F_Text_OdetteIntro, MtSilver_2F_Text_OdetteDefeat
-	msgbox MtSilver_2F_Text_OdettePostBattle, MSGBOX_AUTOCLOSE
+MtSilver_2F_EventScript_GaryRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_GARY, MtSilver_2F_Text_GaryIntro, MtSilver_2F_Text_GaryDefeat
+	msgbox MtSilver_2F_Text_GaryPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 MtSilver_2F_EventScript_Ysolde::
@@ -112,14 +112,14 @@ MtSilver_2F_EventScript_YsoldeRematch::
 	msgbox MtSilver_2F_Text_YsoldePostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtSilver_2F_EventScript_Dorian::
-	trainerbattle_single TRAINER_COOLTRAINER_DORIAN, MtSilver_2F_Text_DorianIntro, MtSilver_2F_Text_DorianDefeat
+MtSilver_2F_EventScript_Toru::
+	trainerbattle_single TRAINER_COOLTRAINER_TORU, MtSilver_2F_Text_ToruIntro, MtSilver_2F_Text_ToruDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, MtSilver_2F_EventScript_DorianRematch
-	msgbox MtSilver_2F_Text_DorianPostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, MtSilver_2F_EventScript_ToruRematch
+	msgbox MtSilver_2F_Text_ToruPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtSilver_2F_EventScript_DorianRematch::
-	trainerbattle_rematch TRAINER_COOLTRAINER_DORIAN, MtSilver_2F_Text_DorianIntro, MtSilver_2F_Text_DorianDefeat
-	msgbox MtSilver_2F_Text_DorianPostBattle, MSGBOX_AUTOCLOSE
+MtSilver_2F_EventScript_ToruRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_TORU, MtSilver_2F_Text_ToruIntro, MtSilver_2F_Text_ToruDefeat
+	msgbox MtSilver_2F_Text_ToruPostBattle, MSGBOX_AUTOCLOSE
 	end

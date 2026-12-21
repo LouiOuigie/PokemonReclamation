@@ -13,16 +13,16 @@ MtSilver_1F_Text_BramPostBattle::
     .string "Keep a REPEL handy if you want to\n"
     .string "see the top.$"
 
-MtSilver_1F_Text_AnselIntro::
+MtSilver_1F_Text_KazIntro::
     .string "This is the team {RIVAL} had when\n"
     .string "he first became CHAMPION!\p"
     .string "I watched that battle a hundred\n"
     .string "times. I know every move!$"
 
-MtSilver_1F_Text_AnselDefeat::
+MtSilver_1F_Text_KazDefeat::
     .string "You knew every move, too!$"
 
-MtSilver_1F_Text_AnselPostBattle::
+MtSilver_1F_Text_KazPostBattle::
     .string "Oh! You're the one who beat him\n"
     .string "that day!\p"
     .string "I had the right team. I was just\n"

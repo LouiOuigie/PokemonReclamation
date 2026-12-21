@@ -69,18 +69,18 @@ static bool8 HasFullEvs(u16 trainerId)
     return FALSE;
 }
 
-// ANSEL and DORIAN, on MT. SILVER, carry BLUE's teams as the player met them: which depends on the starter of the
+// KAZ and TORU, on MT. SILVER, carry BLUE's teams as the player met them: which depends on the starter of the
 // first journey. Only the party is taken from the trainer returned. (One trainer each in the script, because the
 // VS SEEKER and a trainer's sight read the trainer from the script's first command.)
 u16 GetPartyTrainer(u16 trainerId)
 {
-    static const u16 sAnsel[] = {TRAINER_COOLTRAINER_ANSEL, TRAINER_COOLTRAINER_ANSEL_SQUIRTLE, TRAINER_COOLTRAINER_ANSEL_CHARMANDER};
-    static const u16 sDorian[] = {TRAINER_COOLTRAINER_DORIAN, TRAINER_COOLTRAINER_DORIAN_SQUIRTLE, TRAINER_COOLTRAINER_DORIAN_CHARMANDER};
+    static const u16 sKaz[] = {TRAINER_COOLTRAINER_KAZ, TRAINER_COOLTRAINER_KAZ_SQUIRTLE, TRAINER_COOLTRAINER_KAZ_CHARMANDER};
+    static const u16 sToru[] = {TRAINER_COOLTRAINER_TORU, TRAINER_COOLTRAINER_TORU_SQUIRTLE, TRAINER_COOLTRAINER_TORU_CHARMANDER};
 
-    if (trainerId == TRAINER_COOLTRAINER_ANSEL)
-        return sAnsel[VarGet(VAR_STARTER_MON)];
-    if (trainerId == TRAINER_COOLTRAINER_DORIAN)
-        return sDorian[VarGet(VAR_STARTER_MON)];
+    if (trainerId == TRAINER_COOLTRAINER_KAZ)
+        return sKaz[VarGet(VAR_STARTER_MON)];
+    if (trainerId == TRAINER_COOLTRAINER_TORU)
+        return sToru[VarGet(VAR_STARTER_MON)];
     return trainerId;
 }
 

@@ -18080,8 +18080,8 @@ static const struct TrainerMonItemCustomMoves sParty_GoldChampion[] = {
     },
 };
 
-// Route 28 and MT. SILVER: ANSEL, ODETTE and DORIAN carry BLUE's teams of FireRed, Yellow and FireRed's rematch
-// (ANSEL's and DORIAN's by the player's first starter, GetPartyTrainer); IV 24.
+// Route 28 and MT. SILVER: KAZ, GARY and TORU carry BLUE's teams of FireRed, Yellow and FireRed's rematch
+// (KAZ's and TORU's by the player's first starter, GetPartyTrainer); IV 24.
 static const struct TrainerMonItemCustomMoves sParty_CorwinMtSilver[] = {
     {
         .iv = 200,
@@ -18202,7 +18202,7 @@ static const struct TrainerMonItemCustomMoves sParty_BramMtSilver[] = {
         .moves = {MOVE_IRON_TAIL, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_CRUNCH},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_AnselMtSilverBulbasaur[] = {
+static const struct TrainerMonItemCustomMoves sParty_KazMtSilverBulbasaur[] = {
     {
         .iv = 200,
         .lvl = 82,
@@ -18246,7 +18246,7 @@ static const struct TrainerMonItemCustomMoves sParty_AnselMtSilverBulbasaur[] = 
         .moves = {MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW, MOVE_AERIAL_ACE, MOVE_EARTHQUAKE},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_AnselMtSilverSquirtle[] = {
+static const struct TrainerMonItemCustomMoves sParty_KazMtSilverSquirtle[] = {
     {
         .iv = 200,
         .lvl = 82,
@@ -18290,7 +18290,7 @@ static const struct TrainerMonItemCustomMoves sParty_AnselMtSilverSquirtle[] = {
         .moves = {MOVE_GIGA_DRAIN, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_EARTHQUAKE},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_AnselMtSilverCharmander[] = {
+static const struct TrainerMonItemCustomMoves sParty_KazMtSilverCharmander[] = {
     {
         .iv = 200,
         .lvl = 82,
@@ -18364,7 +18364,7 @@ static const struct TrainerMonItemCustomMoves sParty_GideonMtSilver[] = {
         .moves = {MOVE_DRAGON_CLAW, MOVE_THUNDERBOLT, MOVE_WING_ATTACK, MOVE_THUNDER_WAVE},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_OdetteMtSilver[] = {
+static const struct TrainerMonItemCustomMoves sParty_GaryMtSilver[] = {
     {
         .iv = 200,
         .lvl = 83,
@@ -18438,7 +18438,7 @@ static const struct TrainerMonItemCustomMoves sParty_YsoldeMtSilver[] = {
         .moves = {MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_DREAM_EATER, MOVE_THUNDERBOLT},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_DorianMtSilverBulbasaur[] = {
+static const struct TrainerMonItemCustomMoves sParty_ToruMtSilverBulbasaur[] = {
     {
         .iv = 200,
         .lvl = 85,
@@ -18482,7 +18482,7 @@ static const struct TrainerMonItemCustomMoves sParty_DorianMtSilverBulbasaur[] =
         .moves = {MOVE_FIRE_BLAST, MOVE_DRAGON_CLAW, MOVE_AERIAL_ACE, MOVE_EARTHQUAKE},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_DorianMtSilverSquirtle[] = {
+static const struct TrainerMonItemCustomMoves sParty_ToruMtSilverSquirtle[] = {
     {
         .iv = 200,
         .lvl = 85,
@@ -18526,7 +18526,7 @@ static const struct TrainerMonItemCustomMoves sParty_DorianMtSilverSquirtle[] = 
         .moves = {MOVE_SOLAR_BEAM, MOVE_SLUDGE_BOMB, MOVE_EARTHQUAKE, MOVE_SUNNY_DAY},
     },
 };
-static const struct TrainerMonItemCustomMoves sParty_DorianMtSilverCharmander[] = {
+static const struct TrainerMonItemCustomMoves sParty_ToruMtSilverCharmander[] = {
     {
         .iv = 200,
         .lvl = 85,

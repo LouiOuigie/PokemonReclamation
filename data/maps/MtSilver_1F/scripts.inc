@@ -94,16 +94,16 @@ MtSilver_1F_EventScript_BramRematch::
 	msgbox MtSilver_1F_Text_BramPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtSilver_1F_EventScript_Ansel::
-	trainerbattle_single TRAINER_COOLTRAINER_ANSEL, MtSilver_1F_Text_AnselIntro, MtSilver_1F_Text_AnselDefeat
+MtSilver_1F_EventScript_Kaz::
+	trainerbattle_single TRAINER_COOLTRAINER_KAZ, MtSilver_1F_Text_KazIntro, MtSilver_1F_Text_KazDefeat
 	specialvar VAR_RESULT, ShouldTryRematchBattle
-	goto_if_eq VAR_RESULT, TRUE, MtSilver_1F_EventScript_AnselRematch
-	msgbox MtSilver_1F_Text_AnselPostBattle, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_RESULT, TRUE, MtSilver_1F_EventScript_KazRematch
+	msgbox MtSilver_1F_Text_KazPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-MtSilver_1F_EventScript_AnselRematch::
-	trainerbattle_rematch TRAINER_COOLTRAINER_ANSEL, MtSilver_1F_Text_AnselIntro, MtSilver_1F_Text_AnselDefeat
-	msgbox MtSilver_1F_Text_AnselPostBattle, MSGBOX_AUTOCLOSE
+MtSilver_1F_EventScript_KazRematch::
+	trainerbattle_rematch TRAINER_COOLTRAINER_KAZ, MtSilver_1F_Text_KazIntro, MtSilver_1F_Text_KazDefeat
+	msgbox MtSilver_1F_Text_KazPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 MtSilver_1F_EventScript_Gideon::
