@@ -3345,6 +3345,7 @@ GENERATORS = {
     'route26': 'route27',
     'tohjo_falls': 'route27',
     'victory_road_gate': 'victoryroad',
+    'kanto_league_gate': 'victoryroad',
     'victory_road_johto': 'victoryroad',
     'plateau_mouth': 'victoryroad',
     'route28': 'mtsilver',

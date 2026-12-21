@@ -1,0 +1,24 @@
+# From Route 22 through KANTO's League gate, its west doorway, JOHTO's gate and out onto ROUTE 28.
+# tools/tbd.py build-playtest mtsilver, then: tools/tbd.py emu run playtest --script THIS --no-save --video
+# Every step checked: tools/tests/check_league_gates.py.
+frames 300
+setflag FLAG_CHEAT_REPEL
+warp Route22 8 7
+frames 40
+clip
+walk up 2
+frames 80
+walk up 5
+walk left 6
+walk down 1
+walk left 2
+frames 80
+walk left 1
+walk up 1
+walk left 12
+walk down 1
+walk left 2
+frames 120
+walk down 2
+shot
+clip end

@@ -87,7 +87,8 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 
 **Closed or placeholder:**
 - The Reclamation's place in the story: next.
-- The gate's east door has no destination; its officer leaves when FLAG_HIDE_KANTO_BLOCKERS and VAR_KANTO_OPEN are set, which nothing does yet.
+- (Done 2026-12-21, see the next line.) ~~The gate's east door has no destination.~~
+- **The gates joined (2026-12-21, the project owner's request).** JOHTO's gate's east doorway leads into KANTO's League gate on Route 22 (`Route22_NorthEntrance`), which got a west doorway (`tools/tbd.py gen kanto_league_gate`; the room is a column wider on the west, so FireRed's cells are one to the right). So KANTO's gate, JOHTO's gate and ROUTE 28 (MT. SILVER) are one walk. Until KANTO is open again (`VAR_KANTO_OPEN`) the map's script draws wall over KANTO's doorway, and the Kanto campaign sees FireRed's room; JOHTO's east officer leaves at the same moment, as before. The west door to ROUTE 28 still opens only once GOLD is beaten as CHAMPION. The agent's choice: door to door between the two rooms, with nothing added to Route 22 outside (Crystal has one room with four doors; ours are two rooms). Check: `tools/tests/check_league_gates.py`; clip scenario `tools/scenarios/league-gates.txt`.
 
 **Not checked in play:** the walk through the cave (the ladders, the pit, the seven trainers, the items); GOLD's battle was won with the one-hit cheat, against his FERALIGATR team only; the badge refusal; the Kanto campaign's Plateau before the Theft (the changes are all behind the Lockout flag).
 

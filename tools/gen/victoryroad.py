@@ -12,8 +12,9 @@ from tbd import GAME
 # east to Route 22 and west to Mt. Silver. Ours is FireRed's own League gate room
 # (Route22_NorthEntrance, 15x12: door north, mat south) a column wider on each side, with the east
 # doorway of FireRed's east-west gates (Saffron's) set in its east wall. An officer stands before
-# that doorway until Kanto opens (ADR 0011); it has no warp yet. The west doorway, its mirror, leads to
-# Route 28 and Mt. Silver: an officer stands there until the Masters League is won.
+# that doorway until Kanto opens (ADR 0011); it leads to Kanto's own League gate on Route 22
+# (gen_kanto_league_gate). The west doorway, its mirror, leads to Route 28 and Mt. Silver: an officer
+# stands there until the Masters League is won.
 EAST_DOOR_ROWS = (5, 6, 7)
 EAST_DOOR = ((0x2EE, 0x2D3), (0x2DA, 0x2DB), (0x2E2, 0x2E3))     # doorway cell, frame; Saffron's gate, rows 4-6
 WEST_DOOR = ((0x2D1, 0x2D0), (0x2D9, 0x2D8), (0x2E1, 0x2E0))     # rows 4-6 again, the west side
@@ -45,7 +46,8 @@ def gen_victory_road_gate(argv: Sequence[str] = ()) -> None:
              officer(2, 6, 'VictoryRoadGate_EventScript_WestOfficer', 'FACE_RIGHT', 'LOCALID_VICTORY_ROAD_GATE_WEST_OFFICER')
              | {"flag": "FLAG_TEMP_2"}],
          # the south mat (to Route 26's gate door), then the north door (Victory Road's south mouth)
-         "warp_events": [warp(x, 10, 'MAP_ROUTE26', 2) for x in (7, 8, 9)] + [warp(8, 1, 'MAP_VICTORY_ROAD_JOHTO', 0), warp(1, 6, 'MAP_ROUTE28', 0)],
+         "warp_events": [warp(x, 10, 'MAP_ROUTE26', 2) for x in (7, 8, 9)] + [warp(8, 1, 'MAP_VICTORY_ROAD_JOHTO', 0), warp(1, 6, 'MAP_ROUTE28', 0),
+                                                                              warp(15, 6, 'MAP_ROUTE22_NORTH_ENTRANCE', 4)],
          # the cells either side of the east officer: nobody slips past him
          "coord_events": [trigger(14, y, 'VAR_KANTO_OPEN', 0, 'VictoryRoadGate_EventScript_EastOfficerStops') for y in (5, 7)]
          + [trigger(2, y, 'VAR_TEMP_2', 1, 'VictoryRoadGate_EventScript_WestOfficerStops') for y in (5, 7)],
@@ -56,6 +58,33 @@ def gen_victory_road_gate(argv: Sequence[str] = ()) -> None:
         json.dump(m, fh, indent=2)
         fh.write('\n')
     add_to_group('VictoryRoadGate')
+
+
+# ---------------------------------------------------------------------------------------------
+# gen_kanto_league_gate
+
+# Kanto's League gate (Route22_NorthEntrance, FireRed's) gets the same west doorway, a column wider on that
+# side: through it lies Johto's gate (its east door), and beyond that Route 28 and Mt. Silver. So every
+# cell of FireRed's room is one to the right. The map's script draws wall over the doorway until Kanto
+# is open again (VAR_KANTO_OPEN), so the Kanto campaign sees FireRed's room.
+def gen_kanto_league_gate(argv: Sequence[str] = ()) -> None:
+    """Generate pokeTBD/data/layouts/KantoLeagueGate and move Route22_NorthEntrance's events onto it."""
+    rows = [[FILL | SOLID] + r for r in load('Route22_NorthEntrance', 15)]
+    for y, (cell, frame) in zip(EAST_DOOR_ROWS, WEST_DOOR):
+        rows[y][1] = cell | WALK
+        rows[y][0] = frame | SOLID
+    write_layout_bins('KantoLeagueGate', rows, [FILL | SOLID] * 4)
+    layouts_json_upsert([layout_entry('KantoLeagueGate', 'LAYOUT_KANTO_LEAGUE_GATE', rows, 'gTileset_Building', 'gTileset_GenericBuilding2')])
+    p = os.path.join(GAME, 'data/maps/Route22_NorthEntrance/map.json')
+    d = json.load(open(p))
+    if d['layout'] != 'LAYOUT_KANTO_LEAGUE_GATE':
+        d['layout'] = 'LAYOUT_KANTO_LEAGUE_GATE'
+        for e in d['object_events'] + d['warp_events'] + d['coord_events'] + d['bg_events']:
+            e['x'] += 1
+        d['warp_events'].append(warp(1, 6, 'MAP_VICTORY_ROAD_GATE', 5))
+        with open(p, 'w') as fh:
+            json.dump(d, fh, indent=2)
+            fh.write('\n')
 
 
 # ---------------------------------------------------------------------------------------------
