@@ -59,6 +59,7 @@ static void MoveWindowByMenuTypeAndCursorPos(u8 menuType, u8 cursorPos);
 static bool8 HandleMenuInput(u8 taskId);
 static void PrintMessageOnWindow4(const u8 *str);
 static void PrintContinueStats(void);
+static void PrintVersion(u8 windowId);
 static void PrintPlayerName(void);
 static void PrintPlayTime(void);
 static void PrintDexCount(void);
@@ -350,6 +351,7 @@ static void Task_PrintMainMenuText(u8 taskId)
     default:
         FillWindowPixelBuffer(MAIN_MENU_WINDOW_NEWGAME_ONLY, PIXEL_FILL(10));
         AddTextPrinterParameterized3(MAIN_MENU_WINDOW_NEWGAME_ONLY, FONT_NORMAL, 2, 2, sTextColor1, -1, gText_NewGame);
+        PrintVersion(MAIN_MENU_WINDOW_NEWGAME_ONLY);
         MainMenu_DrawWindow(&sWindowTemplate[MAIN_MENU_WINDOW_NEWGAME_ONLY]);
         PutWindowTilemap(MAIN_MENU_WINDOW_NEWGAME_ONLY);
         CopyWindowToVram(MAIN_MENU_WINDOW_NEWGAME_ONLY, COPYWIN_FULL);
@@ -613,6 +615,15 @@ static void PrintContinueStats(void)
     PrintDexCount();
     PrintPlayTime();
     PrintBadgeCount();
+    PrintVersion(MAIN_MENU_WINDOW_CONTINUE);
+}
+
+// In the top window's right corner, so a player can say which version they have.
+static void PrintVersion(u8 windowId)
+{
+    s32 x = sWindowTemplate[windowId].width * 8 - 2 - GetStringWidth(FONT_NORMAL, gText_ReclamationVersion, -1);
+
+    AddTextPrinterParameterized3(windowId, FONT_NORMAL, x, 2, sTextColor2, -1, gText_ReclamationVersion);
 }
 
 static void PrintPlayerName(void)

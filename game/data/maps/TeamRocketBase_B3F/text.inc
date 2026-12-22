@@ -224,3 +224,21 @@ TeamRocketBase_B3F_Text_GiovanniFarewell::
     .string "Go home, CHAMPION. KANTO has not\n"
     .string "stood still while you were away.\p"
     .string "…Neither have I.$"
+
+TeamRocketBase_B3F_Text_PCFull::
+    .string "But the BOXES are too full for\n"
+    .string "all of them.\p"
+    .string "Make room, and the others will be\n"
+    .string "there when you next open the PC.$"
+
+TeamRocketBase_B3F_Text_ResearchNote::
+    .string "It's a research note.\p"
+    .string "“All subjects respond normally to\n"
+    .string "battle commands. Their combat\l"
+    .string "results exceed expectations.\p"
+    .string "“Abnormal behavior was observed in\n"
+    .string "the presence of the original\l"
+    .string "TRAINER.\p"
+    .string "“Possible conditioning failure.\n"
+    .string "EXECUTIVE MAX has been told. He\l"
+    .string "says it is nothing.”$"

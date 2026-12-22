@@ -1,0 +1,54 @@
+name: Bug report
+description: Something went wrong while playing Pokémon Reclamation
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Short answers are fine.
+
+        **Please don't attach or link a ROM or your save file.** Reports are public. Screenshots and videos are welcome.
+
+        Reports may contain spoilers. Please keep them out of the title.
+  - type: input
+    id: patch-version
+    attributes:
+      label: Patch version
+      description: Once you have saved, it is on the menu with CONTINUE, at the top right. It is also in the name of the .bps file.
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: emulator
+    attributes:
+      label: Emulator and its version
+      description: Add your device too.
+      placeholder: mGBA 0.10.5 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where in the game were you?
+      description: The town, route or building, and your last badge or story event.
+      placeholder: Violet City, inside the Gym, no Johto badges yet
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do just before it?
+      description: List the steps, so we can try the same thing. Say whether it happens every time.
+      placeholder: |
+        1. Walked into the Gym
+        2. Talked to the first Trainer
+        3. It happens every time
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also say what you expected, if it isn't obvious. Add a screenshot if you can.
+    validations:
+      required: true

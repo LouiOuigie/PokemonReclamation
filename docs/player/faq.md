@@ -1,0 +1,122 @@
+# FAQ
+
+Hints come first. Open a **Show me** line only if you want the full answer.
+
+New here? Start with [Getting started](getting-started.md).
+
+## Getting to Johto
+
+### How do I reach Johto?
+
+Finish everything FireRed asks of a Champion. Then show Professor Oak a well-filled Pokédex.
+
+<details>
+<summary>Show me the steps</summary>
+
+1. Beat the Elite Four and become Champion.
+2. Finish the Sevii Islands quest: bring Celio the Ruby and the Sapphire.
+3. Beat the Elite Four again. They are stronger this time.
+4. Watch the credits, then choose Continue. Oak comes to meet you outside your house.
+5. If you own **80 species**, he takes you to his lab and tells you about Johto.
+6. Go to the harbour in Vermilion City. Bring your best team and be ready for a battle.
+
+</details>
+
+### Oak hasn't come, or he has nothing new to say.
+
+Did you beat the Elite Four a **second** time, after the Sevii Islands? If so, look at how many species you own.
+
+<details>
+<summary>Show me</summary>
+
+You need **80 species owned**. The count is your National Pokédex, and only *owned* counts, not *seen*. Evolving, hatching and in-game trades all add to it.
+
+Oak tells you about the 80 once, outside your house. **His lab does not repeat the number.** With fewer than 80, he only gives his usual comments on your Pokédex there. Once you own 80, talk to him in his lab. You don't need to beat the Elite Four again.
+
+</details>
+
+### Do I have to play all of Kanto first?
+
+Yes. Johto comes after FireRed's story. There is no shortcut to it.
+
+### Can I start from my old FireRed save?
+
+> **TODO (#101):** not tested yet. See [Getting started](getting-started.md#can-i-use-my-old-firered-save).
+
+## Playing in Johto
+
+### What carries over to Johto?
+
+You stay the same Trainer in the same save file. Your Pokédex, your Kanto badges and your Key Items stay with you. Johto is built around raising a **new team**, and you choose a Johto starter early on.
+
+What about your old team? That is the story. You don't need to do anything special to prepare.
+
+### Can I go back to Kanto?
+
+Not at first. Finish anything you want to do in Kanto before you sail.
+
+<details>
+<summary>Show me when</summary>
+
+Kanto opens again at the end of the main story.
+
+</details>
+
+### I'm stuck. Where should I look?
+
+- Talk to everyone in the town you're in, and in the last one you left.
+- Try the Gym if you haven't, and any tall building.
+- A new badge often lets you use a new move outside battle.
+- After an event in one town, go back to people who had a problem earlier.
+
+Still stuck? It may be a bug. [Tell us where you are](../../../../issues/new/choose).
+
+## Pokémon
+
+### How do trade evolutions work?
+
+You never need to trade with another player for them.
+
+<details>
+<summary>Show me</summary>
+
+- **Kadabra, Machoke, Graveler and Haunter** evolve at **level 42**.
+- The others need an item. **Use it from your Bag**, like an evolution stone. It is used up.
+
+| Pokémon | Item | Evolves into |
+|---|---|---|
+| Poliwhirl | King's Rock | Politoed |
+| Slowpoke | King's Rock | Slowking |
+| Onix | Metal Coat | Steelix |
+| Scyther | Metal Coat | Scizor |
+| Seadra | Dragon Scale | Kingdra |
+| Porygon | Up-Grade | Porygon2 |
+
+The Sevii Islands have at least one of each of these items to find.
+
+</details>
+
+### Can I catch all 251?
+
+Not yet. By our count of the game's data, 246 can be obtained in one save.
+
+<details>
+<summary>Show me what is missing</summary>
+
+Mew, Espeon, Umbreon, and the fossil you didn't choose at Mt. Moon with its evolution.
+
+</details>
+
+### Can Eevee become Espeon or Umbreon?
+
+No. This release has no day and night, and both need it. Vaporeon, Jolteon and Flareon work as usual.
+
+## Something else
+
+### Is it finished?
+
+The main story is complete. Some side content isn't. The [release notes](release-notes-v1.0.0.md) list what is unfinished.
+
+### I think I found a bug.
+
+Please [report it](../../../../issues/new/choose). Don't attach your ROM or your save.

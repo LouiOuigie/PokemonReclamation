@@ -109,6 +109,7 @@ SlowpokeWell_B1F_EventScript_Max::
 	end
 
 SlowpokeWell_B1F_EventScript_MaxBeaten::
+	setflag FLAG_BEAT_MAX_IN_SLOWPOKE_WELL
 	msgbox SlowpokeWell_B1F_Text_MaxRetreats
 	closemessage
 	fadescreen FADE_TO_BLACK

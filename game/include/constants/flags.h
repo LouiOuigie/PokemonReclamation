@@ -1235,8 +1235,8 @@
 #define FLAG_GOT_MASTER_BALL_FROM_ELM    0x4AB // Pokémon Reclamation: ELM's thanks, once CLAIR's badge is won
 #define FLAG_GOT_TOGEPI_EGG_FROM_ELM    0x4AC // Pokémon Reclamation: his aide brings it outside FALKNER's Gym
 #define FLAG_GOT_EXP_SHARE_IN_AZALEA    0x4AD // Pokémon Reclamation: from the aide in AZALEA's POKeMON CENTER
-#define FLAG_UNUSED_0x4AE               0x4AE // Unused Flag
-#define FLAG_UNUSED_0x4AF               0x4AF // Unused Flag
+#define FLAG_BEAT_MAX_IN_SLOWPOKE_WELL  0x4AE // Pokémon Reclamation: the battle the player is meant to lose (his trainer flag is set either way)
+#define FLAG_GOT_LUXURY_BALLS_FROM_KURT 0x4AF // Pokémon Reclamation: his gift for that win
 
 // Boss clear flags, 1200
 #define FLAG_DEFEATED_BROCK           0x4B0

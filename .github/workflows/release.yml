@@ -33,6 +33,10 @@ jobs:
         with:
           fetch-depth: 0   # BASE_COMMIT is far back in history
 
+      - name: The tag is the version the game shows
+        if: github.ref_type == 'tag'
+        run: grep --fixed-strings "gText_ReclamationVersion[] = _(\"$GITHUB_REF_NAME\");" game/src/strings.c
+
       - name: Checkout agbcc
         uses: actions/checkout@v4
         with:

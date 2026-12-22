@@ -79,6 +79,7 @@ RadioTower_5F_EventScript_Boss::
 	waitmovement 0
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
 	waitmovement 0
+	call_if_set FLAG_BEAT_MAX_IN_SLOWPOKE_WELL, RadioTower_5F_EventScript_MaxRemembersTheWell
 	msgbox RadioTower_5F_Text_MaxLeaves
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -156,3 +157,8 @@ RadioTower_5F_EventScript_BossMovement_DirectorLeaves::
 	walk_up
 	walk_up
 	step_end
+
+@ Issue 48: the player beat him in the SLOWPOKE WELL.
+RadioTower_5F_EventScript_MaxRemembersTheWell::
+	msgbox RadioTower_5F_Text_MaxRemembersTheWell
+	return

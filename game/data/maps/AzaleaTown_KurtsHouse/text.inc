@@ -114,3 +114,12 @@ AzaleaTown_KurtsHouse_Text_GranddaughterGSBall::
 AzaleaTown_KurtsHouse_Text_GranddaughterGrandpaOut::
     .string "Grandpa ran outside! I've never\n"
     .string "seen him so excited.$"
+
+AzaleaTown_KurtsHouse_Text_KurtSawTheWin::
+    .string "KURT: And I saw it all from where\n"
+    .string "I lay! You beat that MAX, with the\l"
+    .string "CHAMPION's own POKéMON against you!\p"
+    .string "In all my years I never saw a\n"
+    .string "battle like it.\p"
+    .string "These are the finest BALLS I ever\n"
+    .string "made. They're yours.$"

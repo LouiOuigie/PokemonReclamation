@@ -355,6 +355,7 @@ TeamRocketBase_B3F_EventScript_MaxBeaten::
 	closemessage
 	special TheftReturnEverything
 	copyvar VAR_TEMP_5, VAR_RESULT
+	copyvar VAR_TEMP_6, VAR_0x8004
 	setflag FLAG_HIDE_KANTO_BLOCKERS
 	setvar VAR_KANTO_OPEN, 1
 	setvar VAR_RECLAMATION_SCENE, 3
@@ -362,6 +363,7 @@ TeamRocketBase_B3F_EventScript_MaxBeaten::
 	msgbox TeamRocketBase_B3F_Text_TeamBack
 	waitfanfare
 	msgbox TeamRocketBase_B3F_Text_SentToPC
+	call_if_ne VAR_TEMP_6, 0, TeamRocketBase_B3F_EventScript_PCFull
 	call_if_eq VAR_TEMP_5, TRUE, TeamRocketBase_B3F_EventScript_ItemsSentToPC
 	msgbox TeamRocketBase_B3F_Text_MaxGivesUp
 	closemessage
@@ -425,3 +427,13 @@ TeamRocketBase_B3F_Movement_GiovanniLeaves::
 TeamRocketBase_B3F_EventScript_ItemsSentToPC::
 	msgbox TeamRocketBase_B3F_Text_ItemsSentToPC
 	return
+
+@ The PC had no room for some of the Stolen Party (issue 113, TheftReturnLatecomers).
+TeamRocketBase_B3F_EventScript_PCFull::
+	msgbox TeamRocketBase_B3F_Text_PCFull
+	return
+
+@ Issue 67: a hint, for those who look, that the Stolen Party still knows its trainer.
+TeamRocketBase_B3F_EventScript_ResearchNote::
+	msgbox TeamRocketBase_B3F_Text_ResearchNote, MSGBOX_SIGN
+	end

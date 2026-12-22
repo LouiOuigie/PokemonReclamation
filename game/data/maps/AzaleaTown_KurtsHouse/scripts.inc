@@ -58,6 +58,7 @@ AzaleaTown_KurtsHouse_EventScript_KurtAfterWell::
 	giveitem_msg AzaleaTown_KurtsHouse_Text_ReceivedNetBall, ITEM_NET_BALL
 	setflag FLAG_GOT_BALL_FROM_KURT
 AzaleaTown_KurtsHouse_EventScript_KurtChat::
+	call_if_set FLAG_BEAT_MAX_IN_SLOWPOKE_WELL, AzaleaTown_KurtsHouse_EventScript_KurtSawTheWin
 	goto_if_eq VAR_CELEBI_SCENE, 1, AzaleaTown_KurtsHouse_EventScript_KurtTakesGSBall
 	goto_if_eq VAR_CELEBI_SCENE, 2, AzaleaTown_KurtsHouse_EventScript_KurtChecking
 	goto_if_eq VAR_CELEBI_SCENE, 3, AzaleaTown_KurtsHouse_EventScript_KurtRunsOut
@@ -195,3 +196,13 @@ AzaleaTown_KurtsHouse_Movement_PlayerWatchesKurtLeave::
 	delay_16
 	walk_in_place_faster_down
 	step_end
+
+@ Issue 48: for a player who beat MAX in the SLOWPOKE WELL, where they are meant to lose. Once.
+AzaleaTown_KurtsHouse_EventScript_KurtSawTheWin::
+	goto_if_set FLAG_GOT_LUXURY_BALLS_FROM_KURT, EventScript_Return
+	checkitemspace ITEM_LUXURY_BALL, 5
+	goto_if_eq VAR_RESULT, FALSE, EventScript_Return
+	msgbox AzaleaTown_KurtsHouse_Text_KurtSawTheWin
+	giveitem ITEM_LUXURY_BALL, 5
+	setflag FLAG_GOT_LUXURY_BALLS_FROM_KURT
+	return

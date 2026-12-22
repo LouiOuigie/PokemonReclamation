@@ -1098,7 +1098,7 @@ def lint_map(rec: MapRecord, by_id: dict[str, MapRecord]) -> list[str]:
         if p not in g.mb:
             continue                         # FireRed itself places some cut trees in the next map
         # things that lie on a table or block the way on purpose may stand on solid tiles
-        if not g.free[p] and not any(k in o.get('graphics_id', '') for k in ('ITEM_BALL', 'BOULDER', 'POKEDEX')):
+        if not g.free[p] and not any(k in o.get('graphics_id', '') for k in ('ITEM_BALL', 'BOULDER', 'POKEDEX', 'CLIPBOARD')):
             problems.append(f'{what} stands on a solid tile at {p}')
         if g.mb.get((p[0], p[1] - 1)) in MB_USED_FROM_BELOW:
             problems.append(f'{what} at {p} stands in front of the {MB_USED_FROM_BELOW[g.mb[p[0], p[1] - 1]]}: '

@@ -274,33 +274,55 @@ static bool32 ReturnPocket(struct ItemSlot *pocket, u32 count)
     return toPC;
 }
 
+// Moves the Stolen Party to the first free PC slots, and returns how many did
+// not fit. Those stay in the stolen data until there is room (issue 113).
+static u32 ReturnStolenParty(void)
+{
+    struct BoxPokemon *party = gSaveBlock2Ptr->stolen.party;
+    struct BoxPokemon *boxes = &gPokemonStoragePtr->boxes[0][0];
+    u32 i, slot = 0, left = 0;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetBoxMonData(&party[i], MON_DATA_SPECIES, NULL) == SPECIES_NONE)
+            continue;
+        while (slot < TOTAL_BOXES_COUNT * IN_BOX_COUNT && GetBoxMonData(&boxes[slot], MON_DATA_SANITY_HAS_SPECIES))
+            slot++;
+        if (slot == TOTAL_BOXES_COUNT * IN_BOX_COUNT)
+        {
+            left++;
+            continue;
+        }
+        boxes[slot] = party[i];
+        BoxMonRestorePP(&boxes[slot]);
+        ZeroBoxMonData(&party[i]);
+    }
+    return left;
+}
+
+// Whenever the PC's storage is opened: anyone the full PC kept waiting.
+void TheftReturnLatecomers(void)
+{
+    if (!FlagGet(FLAG_LOCKOUT_ACTIVE))
+        ReturnStolenParty();
+}
+
 // Special, the Reclamation: the Stolen Party goes to the PC (the first free
 // slots, beside the Kanto Pokemon in the boxes that were sealed), the bag and
 // the money come back, and the sealed boxes open. VAR_RESULT: TRUE if some
-// items had to go to the item PC.
+// items had to go to the item PC. VAR_0x8004: how many POKeMON the PC had no
+// room for; they come when it is next opened with room.
 void TheftReturnEverything(void)
 {
     struct StolenGoods *stolen = &gSaveBlock2Ptr->stolen;
     struct StolenBag *bag = &gSaveBlock1Ptr->stolenBag;
-    struct BoxPokemon *boxes = &gPokemonStoragePtr->boxes[0][0];
-    u32 i, slot = 0;
+    u32 i;
     bool32 toPC;
 
     FlagClear(FLAG_LOCKOUT_ACTIVE);
     FlagClear(FLAG_SYS_PC_STORAGE_DISABLED);
 
-    for (i = 0; i < PARTY_SIZE; i++)
-    {
-        if (GetBoxMonData(&stolen->party[i], MON_DATA_SPECIES, NULL) == SPECIES_NONE)
-            continue;
-        while (GetBoxMonData(&boxes[slot], MON_DATA_SANITY_HAS_SPECIES))
-            slot++;
-        // The Theft left at least the six slots the party came from free, unless
-        // the player filled all 420 since: not worth handling.
-        AGB_ASSERT(slot < TOTAL_BOXES_COUNT * IN_BOX_COUNT);
-        boxes[slot] = stolen->party[i];
-        BoxMonRestorePP(&boxes[slot]);
-    }
+    gSpecialVar_0x8004 = ReturnStolenParty();
 
     toPC = ReturnPocket(bag->items, BAG_ITEMS_COUNT);
     toPC |= ReturnPocket(bag->pokeBalls, BAG_POKEBALLS_COUNT);
@@ -311,7 +333,9 @@ void TheftReturnEverything(void)
     AddMoney(&gSaveBlock1Ptr->money, stolen->money);
     gPokemonStoragePtr->currentBox = 0; // the PC opens on the returned team
 
-    ClearStolenGoods();
+    // All but the party, whose returned members are already cleared.
+    memset(stolen->tmHmIds, 0, sizeof(*stolen) - offsetof(struct StolenGoods, tmHmIds));
+    memset(bag, 0, sizeof(*bag));
 }
 
 // Special: puts the species name of the Stolen Party's lead in gStringVar1.

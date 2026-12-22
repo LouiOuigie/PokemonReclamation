@@ -133,3 +133,8 @@ RadioTower_5F_Text_SilverWingAbout::
     .string "The islands lie off CIANWOOD, behind\n"
     .string "the whirlpools of ROUTE 41.\p"
     .string "OK, I better go to my OFFICE.$"
+
+RadioTower_5F_Text_MaxRemembersTheWell::
+    .string "MAX: You again. I told everyone the\n"
+    .string "WELL was luck.\p"
+    .string "…I don't think they believed me.$"
