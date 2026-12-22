@@ -14,7 +14,15 @@ In FireRed the hardest opponents stop in the seventies, so a well-raised team ru
 
 The game, generators and tests share one history from [the merge](docs/adr/0012-one-repository.md) onward. Change them together in one pull request. Only the Crystal and Gold reference sources are submodules.
 
-Clone with full history so map lint can compare against the original FireRed revision. Install [uv](https://docs.astral.sh/uv/) and the platform dependencies in [game/INSTALL.md](game/INSTALL.md). Use the commands below in place of the upstream checkout and build steps.
+Clone with full history so map lint can compare against the original FireRed revision. Install [uv](https://docs.astral.sh/uv/) and the platform dependencies in [game/INSTALL.md](game/INSTALL.md).
+
+On Debian or Ubuntu, this installs everything besides uv for both the game and headless playtesting.
+
+```sh
+sudo apt install build-essential git binutils-arm-none-eabi pkg-config cmake libpng-dev zlib1g-dev
+```
+
+Use the commands below in place of the upstream checkout and build steps.
 
 ```sh
 git clone --recurse-submodules https://github.com/LouiOuigie/PokemonTBD.git PokemonReclamation
@@ -26,6 +34,23 @@ tools/reclamation.py lint
 ```
 
 The release build is `game/pokefirered.gba`. For a playtest from Oak’s Summons, run `tools/reclamation.py build-playtest summons`. Open `roms/pokefirered-debug-playtest.gba` in your emulator.
+
+### Headless playtesting on Linux and macOS
+
+You can play through a scenario from the terminal without opening an emulator window. On macOS, add CMake to the game dependencies (`brew install cmake`). Run these commands from the project root. Clone mGBA only once.
+
+```sh
+git clone --depth 1 --branch 0.10.5 https://github.com/mgba-emu/mgba mgba-src
+tools/reclamation.py emu build
+tools/reclamation.py rebuild-all summons --no-release
+tools/reclamation.py emu new demo summons --boot
+tools/reclamation.py py tools/play.py demo "text 80" "walk down 2" shot
+tools/reclamation.py emu state demo --flag FLAG_RECEIVED_JOHTO_SUMMONS
+```
+
+The play command finishes Oak’s dialogue, walks two tiles and prints the screenshot path. The last command resumes the saved session. Expect Oak’s lab at `(6,6)` with the Summons flag set.
+
+To keep playing, pass more commands to `tools/reclamation.py py tools/play.py demo`. Running `emu new` with the same name replaces the session.
 
 ### Updating an existing checkout
 

@@ -8,7 +8,7 @@
     tools/reclamation.py -h                 list every subcommand
     tools/reclamation.py <command> -h       help for one
 
-Needs uv (brew install uv). The script header pins Python 3.15 and Pillow 13.0.0; uv fetches both.
+Needs uv (see README.md). The script header pins Python 3.15 and Pillow 13.0.0; uv fetches both.
 
 Files: this one holds the commands and everything they share. Two parts load only when used:
 tools/gen/AREA.py (one file of generators per map area, deleted when the area is finished, ADR
@@ -87,7 +87,9 @@ ROMS = os.path.join(ROOT, 'roms')               # debug ROMs with their .sav and
 STATE_DIR = os.path.join(ROOT, '.reclamation')          # git-ignored: logs, emulator sessions
 MGBA_SRC = os.path.join(ROOT, 'mgba-src')
 BUILD_LOCK = '/tmp/reclamation-build.lock'        # shared with any other build in this tree
-ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
+ENV = os.environ.copy()
+if sys.platform == 'darwin':
+    ENV['PATH'] = '/opt/homebrew/bin:' + ENV.get('PATH', '')
 
 DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
                 ('ILEX_FOREST', 'ilexforest'), ('ROUTE_34', 'route34'),
@@ -1438,7 +1440,9 @@ def offsetof(type_name: str, fields: Sequence[str] = ()) -> dict[str, int]:
              f'char reclamation_sizeof[sizeof({type_name}) + 1];']
     for i, f in enumerate(fields):
         lines.append(f'char reclamation_f{i}[(int)&(({type_name} *)0)->{f} + 1];')
-    cpp = subprocess.run(['arm-none-eabi-cpp', '-iquote', 'include', '-Wno-trigraphs', '-DFIRERED', '-DREVISION=0',
+    # Match game/Makefile. Linux needs only ARM binutils, which don't include a preprocessor.
+    preprocessor = ['arm-none-eabi-cpp'] if sys.platform == 'darwin' else ['cc', '-E']
+    cpp = subprocess.run([*preprocessor, '-iquote', 'include', '-Wno-trigraphs', '-DFIRERED', '-DREVISION=0',
                           '-DENGLISH', '-DMODERN=0', '-I', 'tools/agbcc/include', '-I', 'tools/agbcc', '-nostdinc',
                           '-undef', '-std=gnu89', '-'], input='\n'.join(lines) + '\n', cwd=GAME, env=ENV,
                          capture_output=True, text=True)
@@ -1475,7 +1479,12 @@ MGBA_CMAKE = ['-DCMAKE_BUILD_TYPE=Release', '-DBUILD_QT=OFF', '-DBUILD_SDL=OFF',
               '-DUSE_LUA=OFF', '-DUSE_SQLITE3=OFF', '-DUSE_ELF=OFF', '-DUSE_LIBZIP=OFF', '-DUSE_MINIZIP=OFF',
               '-DUSE_EDITLINE=OFF', '-DUSE_DISCORD_RPC=OFF', '-DM_CORE_GB=OFF', '-DUSE_EPOXY=OFF',
               '-DUSE_DEBUGGERS=OFF', '-DUSE_GDB_STUB=OFF', '-DUSE_PNG=ON', '-DUSE_ZLIB=ON', '-DENABLE_SCRIPTING=OFF',
-              '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DPNG_PNG_INCLUDE_DIR=/opt/homebrew/include']
+              '-DCMAKE_POLICY_VERSION_MINIMUM=3.5']
+if sys.platform == 'darwin':
+    MGBA_CMAKE.append('-DPNG_PNG_INCLUDE_DIR=/opt/homebrew/include')
+    EMU_FLAGS = ['-I/opt/homebrew/include', '-L/opt/homebrew/lib', '-framework', 'CoreFoundation', '-framework', 'Foundation']
+else:
+    EMU_FLAGS = ['-lm']
 
 
 def emu_build(force: bool = False, quiet: bool = False) -> str:
@@ -1493,9 +1502,8 @@ def emu_build(force: bool = False, quiet: bool = False) -> str:
     stamp = EMU_BIN + '.sha1'
     if not force and os.path.exists(EMU_BIN) and os.path.exists(stamp) and read(stamp) == digest:
         return EMU_BIN
-    subprocess.check_call(['clang', '-O2', '-Wall', '-I', os.path.join(MGBA_SRC, 'include'), '-I', os.path.join(EMU_DIR, 'include'),
-                           '-I/opt/homebrew/include', EMU_SRC, lib, '-L/opt/homebrew/lib', '-lpng', '-lz',
-                           '-framework', 'CoreFoundation', '-framework', 'Foundation', '-o', EMU_BIN], env=ENV)
+    subprocess.check_call(['cc', '-O2', '-Wall', '-I', os.path.join(MGBA_SRC, 'include'), '-I', os.path.join(EMU_DIR, 'include'),
+                           EMU_SRC, lib, *EMU_FLAGS, '-lpng', '-lz', '-o', EMU_BIN], env=ENV)
     write(stamp, digest)
     if not quiet:
         print(f'built {os.path.relpath(EMU_BIN, ROOT)}')
