@@ -1,0 +1,8 @@
+# Session tide notes
+Question: Can the supplied party and bag beat the first League opponent (no shopping/cheats)?
+Start: Pokemon League building. Stop: win, red flag, or 30 min of play.
+## Battle attempts
+- Attempt 1: Typhlosion led (default order). I mashed A through dialogue and it auto-chose fights for a few turns (my error, not a helper decision); Typhlosion 110/179, confused, vs Xatu 33/48. Switching to Ampharos for Thunder.
+- Attempt 1 result: LOSS (1 of 3). Foe order: Xatu 54 (Full Restore'd itself, Confuse Ray, Psychic), Jynx 55, Girafarig 56 (Agility, Thunderbolt), Slowking 55 (Surf, Psychic, Thunder Wave, Leftovers). Ampharos fainted to Xatu confusion/Psychic (auto 2 ran through confusion - helper "auto" didn't stop for it); Pidgeot Wing Attack KO'd Xatu, Jynx, Girafarig (crit on Jynx); Piloswine OHKO'd by Surf, Poliwrath Psychic x2, Typhlosion Surf, Pidgeot Surf. Used NO bag items (mistake: I was fighting at low HP). Whited out, lost 7080 yen. Slowking left ~16/48.
+- Attempt 2: Pidgeot led. Wing Attack KO'd Xatu; Espeon 57 (faster, Psychic ~60-110 dmg/hit, one-shot Poliwrath from full 184 HP) took Pidgeot (117->0), Typhlosion, Ampharos, Poliwrath; Piloswine KO'd Espeon (Take Down) then died to Slowking Surf. No items used. LOSS (2 of 3). Foe team/order differed from attempt 1 (Espeon this time).
+- Attempt 3: Pidgeot led; WIN vs Will. Pidgeot KO'd Xatu (confusion, Full Restore by foe), Jynx Ice Beam KO'd Pidgeot (93 HP, no heal); Typhlosion Flame Wheel KO'd Jynx; Ampharos Thunder Punch KO'd Slowking & Girafarig (used 1 FULL_RESTORE on Ampharos); Typhlosion Flame Wheel x2 KO'd Espeon. Only Pidgeot fainted. Items used: 1 Full Restore (attempt 3). ~3 min played.

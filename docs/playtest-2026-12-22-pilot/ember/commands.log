@@ -1,0 +1,1098 @@
+### 2026-12-22T23:40:18Z took .265235806s
+$ tools/reclamation.py py tools/play.py ember look
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing UP; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##.......##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: 
+[IndigoPlateau_PokemonCenter_1F (4,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:40:20Z took .287591499s
+$ tools/reclamation.py py tools/play.py ember text\ 80 look bag
+> text 80
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing UP; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##.......##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> bag
+  ITEMS: POTION x5, SUPER_POTION x15, EXP_SHARE x1, AWAKENING x3, HYPER_POTION x10, FULL_HEAL x3, FULL_RESTORE x13, REVIVE x8
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[IndigoPlateau_PokemonCenter_1F (4,4) facing UP; free to move]
+
+### 2026-12-22T23:40:23Z took .462246267s
+$ tools/reclamation.py py tools/play.py ember goto\ 4\ 2 walk\ up\ 2 text\ 40 look
+> goto 4 2
+  at (4,2)
+> walk up 2
+  went through a warp to JohtoLeague_WillsRoom (6,14)
+> text 40
+  -> free to move
+> look
+  JohtoLeague_WillsRoom (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#####.@.#####+
+    11 +#####...#####+
+    12 +#####...#####+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) COOLTRAINER_M
+  doors/warps: 
+[JohtoLeague_WillsRoom (6,10) facing UP; free to move]
+
+### 2026-12-22T23:40:26Z took .319862595s
+$ tools/reclamation.py py tools/play.py ember goto\ 6\ 6 text\ 60 b
+> goto 6 6
+  at (6,6)
+> text 60
+  -> free to move
+> b
+  not in a battle
+[JohtoLeague_WillsRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:40:29Z took .832143960s
+$ tools/reclamation.py py tools/play.py ember press\ A text\ 60 b
+> press A
+  frame=874
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> b
+  not in a battle
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:40:32Z took .261119109s
+$ tools/reclamation.py py tools/play.py ember press\ A press\ A wait\ 120 b
+> press A
+  frame=1690
+> press A
+  frame=1706
+> wait 120
+  error: wait battle-menu|move-menu [MAX]
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:40:34Z took .739311600s
+$ tools/reclamation.py py tools/play.py ember wait\ battle-menu\ 600 b
+> wait battle-menu 600
+  error: no battle-menu within 600 frames
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:40:39Z took 2.564542439s
+$ tools/reclamation.py py tools/play.py ember mash\ A\ 120 b
+> mash A 120
+  frame 5188
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 179/179 
+    foe: XATU lv54 HP bar 24/48 
+      move 1: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 179/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: Foe XATU used CONFUSE RAY!
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:40:45Z took 3.156396016s
+$ tools/reclamation.py py tools/play.py ember auto\ 3
+> auto 3
+  Foe XATU used CONFUSE RAY!
+  TYPHLOSION became confused!
+  What will TYPHLOSION do?
+  TYPHLOSION is confused!
+  TYPHLOSION used FLAME WHEEL!
+  Foe XATU used PSYCHIC!
+  -> menu; you TYPHLOSION 101/179 , foe: XATU lv54 HP bar 9/48 
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe XATU’s FULL RESTORE restored health!
+  TYPHLOSION is confused!
+  It hurt itself in its confusion!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 80/179 , foe: XATU lv54 HP bar 48/48 
+  TYPHLOSION snapped out of confusion!
+  TYPHLOSION used FLAME WHEEL!
+  Foe XATU used PSYCHIC!
+  -> menu; you TYPHLOSION 10/179 , foe: XATU lv54 HP bar 34/48 
+  -> stopped: TYPHLOSION is at 10/179 (at or below 25%)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:40:50Z took 1.000404712s
+$ tools/reclamation.py py tools/play.py ember switch\ 3 b
+> switch 3
+  XATU♂
+  TYPHLOSION, come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe XATU used PSYCHIC!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 113/187
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 113/187 
+    foe: XATU lv54 HP bar 34/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 113/187 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:40:54Z took 1.554462685s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  Foe XATU used CONFUSE RAY!
+  AMPHAROS became confused!
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 93/187 , foe: XATU lv54 HP bar 34/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:40:57Z took 1.552205545s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  Foe XATU used PSYCHIC!
+  AMPHAROS is confused!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe XATU fainted! /
+  TYPHLOSION gained 988 EXP. Points! /
+  AMPHAROS gained 988 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:01Z took .519154169s
+$ tools/reclamation.py py tools/play.py ember fight b
+> fight
+  error: choose a move: fight N (N = 1-4)
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:03Z took .483452187s
+$ tools/reclamation.py py tools/play.py ember press\ B wait\ battle-menu\ 300 b
+> press B
+  frame=12110
+> wait battle-menu 300
+  error: no battle-menu within 300 frames
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:05Z took .256463971s
+$ tools/reclamation.py py tools/play.py ember shot b
+> shot
+  .reclamation/emu/ember/shots/ember-1797982865569.png
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 9/187 
+    foe: XATU lv54 HP bar 0/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 14 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 9/187 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:12Z took .849504737s
+$ tools/reclamation.py py tools/play.py ember press\ B mash\ A\ 30 b
+> press B
+  frame=12436
+> mash A 30
+  frame 13156
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 0/187 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 14 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: Foe JYNX used ICE BEAM!
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:16Z took .735999361s
+$ tools/reclamation.py py tools/play.py ember switch\ 5 b
+> switch 5
+  JYNX♀
+  Go! PILOSWINE!
+  PILOSWINE♀
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 195/195
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 195/195 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:19Z took 1.321884310s
+$ tools/reclamation.py py tools/play.py ember fight\ 1
+> fight 1
+  Foe JYNX used ICE BEAM!
+  PILOSWINE used TAKE DOWN!
+  A critical hit!
+  PILOSWINE is hit with recoil!
+  Foe JYNX fainted! /
+  PILOSWINE gained 1614 EXP. Points! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:21Z took .630589444s
+$ tools/reclamation.py py tools/play.py ember press\ B wait\ battle-menu\ 1500 b
+> press B
+  frame=15260
+> wait battle-menu 1500
+  battle-menu at frame 15812
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 68/195 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 68/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:24Z took 1.513222658s
+$ tools/reclamation.py py tools/play.py ember use\ FULL_RESTORE\ Piloswine b
+> use FULL_RESTORE Piloswine
+  chose party member 1: PILOSWINE lv56
+  Foe SLOWKING used SURF!
+  It’s super effective!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 23/195 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 23/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:28Z took 1.149146081s
+$ tools/reclamation.py py tools/play.py ember switch\ 2 b
+> switch 2
+  SLOWKING♂
+  PILOSWINE, that’s enough! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  Foe SLOWKING used PSYCHIC!
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 117/179
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 117/179 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 117/179 
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 23/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:31Z took 1.365434105s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  PIDGEOT used WING ATTACK!
+  A critical hit!
+  Foe SLOWKING used THUNDER WAVE!
+  PIDGEOT is paralyzed! It may be unable to move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 117/179 PAR, foe: SLOWKING lv55 HP bar 26/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:34Z took 1.205825146s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  Foe SLOWKING used SURF!
+  PIDGEOT used WING ATTACK!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you PIDGEOT 50/179 PAR, foe: SLOWKING lv55 HP bar 15/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:36Z took .783624089s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  Foe SLOWKING used SURF!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:41:40Z took .913760284s
+$ tools/reclamation.py py tools/play.py ember switch\ 4 b
+> switch 4
+  SLOWKING♂
+  Go for it, POLIWRATH!
+  POLIWRATH♀
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; out now: POLIWRATH 184/184
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 184/184 
+    foe: SLOWKING lv55 HP bar 18/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 23/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:42Z took 1.315727015s
+$ tools/reclamation.py py tools/play.py ember fight\ 4
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SLOWKING used THUNDER WAVE!
+  POLIWRATH is paralyzed! It may be unable to move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 184/184 PAR, foe: SLOWKING lv55 HP bar 9/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:45Z took 1.287621184s
+$ tools/reclamation.py py tools/play.py ember fight\ 4
+> fight 4
+  Foe SLOWKING used PSYCHIC!
+  It’s super effective!
+  POLIWRATH used STRENGTH!
+  Foe SLOWKING fainted! /
+  POLIWRATH gained 966 EXP. Points! /
+  PILOSWINE gained 966 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:47Z took .616029821s
+$ tools/reclamation.py py tools/play.py ember press\ B wait\ battle-menu\ 1500 b
+> press B
+  frame=25020
+> wait battle-menu 1500
+  battle-menu at frame 25566
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 70/184 PAR
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 70/184 PAR
+    party 5: PILOSWINE lv56 23/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:50Z took 1.230060687s
+$ tools/reclamation.py py tools/play.py ember use\ FULL_RESTORE\ Poliwrath b
+> use FULL_RESTORE Poliwrath
+  chose party member 1: POLIWRATH lv56
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 69/184 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 69/184 
+    party 5: PILOSWINE lv56 23/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:41:53Z took .922723805s
+$ tools/reclamation.py py tools/play.py ember fight\ 1
+> fight 1
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  POLIWRATH fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:41:57Z took .231227742s
+$ tools/reclamation.py py tools/play.py ember switch\ 5 fight\ 1
+> switch 5
+  5 cannot be sent out (fainted, or not in the party). The party screen shows: POLIWRATH 0/184, PILOSWINE 23/195, TYPHLOSION 10/179, PIDGEOT 0/179, AMPHAROS 0/187
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:41:59Z took .508336945s
+$ tools/reclamation.py py tools/play.py ember switch\ 2 b
+> switch 2
+  GIRAFARIG♂
+  Go! PILOSWINE!
+  PILOSWINE♀
+  -> menu; out now: PILOSWINE 23/195
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 23/195 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv59 10/179 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 0/184 FNT
+    party 5: PILOSWINE lv56 23/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:03Z took 1.736159790s
+$ tools/reclamation.py py tools/play.py ember use\ FULL_RESTORE\ Piloswine fight\ 1
+> use FULL_RESTORE Piloswine
+  chose party member 1: PILOSWINE lv56
+  Foe GIRAFARIG used CRUNCH!
+  What will PILOSWINE do?
+  -> menu
+> fight 1
+  Foe GIRAFARIG used PSYCHIC!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 56/195 , foe: GIRAFARIG lv56 HP bar 27/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:05Z took .825572070s
+$ tools/reclamation.py py tools/play.py ember fight\ 1
+> fight 1
+  Foe GIRAFARIG used PSYCHIC!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:42:08Z took .241214894s
+$ tools/reclamation.py py tools/play.py ember switch\ 1 fight\ 3
+> switch 1
+  1 cannot be sent out (fainted, or not in the party). The party screen shows: PILOSWINE 0/195, POLIWRATH 0/184, TYPHLOSION 10/179, PIDGEOT 0/179, AMPHAROS 0/187
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:42:11Z took 1.530975976s
+$ tools/reclamation.py py tools/play.py ember switch\ 3 fight\ 3
+> switch 3
+  GIRAFARIG♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 10/179
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe GIRAFARIG fainted! /
+  TYPHLOSION gained 1788 EXP. Points! /
+  ELITE FOUR WILL sent out ESPEON!
+  ESPEON♂
+  -> menu; you TYPHLOSION 10/179 , foe: ESPEON lv57 HP bar 48/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:15Z took 1.350634849s
+$ tools/reclamation.py py tools/play.py ember use\ FULL_RESTORE\ Typhlosion b
+> use FULL_RESTORE Typhlosion
+  chose party member 1: TYPHLOSION lv59
+  Foe ESPEON used PSYCHIC!
+  TYPHLOSION’s SP. DEF fell!
+  What will TYPHLOSION do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 100/179 
+    foe: ESPEON lv57 HP bar 48/48 
+      move 1: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 22 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 100/179 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: AMPHAROS lv57 0/187 FNT
+    party 4: POLIWRATH lv56 0/184 FNT
+    party 5: PILOSWINE lv56 0/195 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:19Z took 1.644482095s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  Foe ESPEON used PSYCHIC!
+  TYPHLOSION fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
+  DEBUG paid ¥7080 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:42:22Z took .905508535s
+$ tools/reclamation.py py tools/play.py ember text\ 30 shot
+> text 30
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> shot
+  .reclamation/emu/ember/shots/ember-1797982942487.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-22T23:42:29Z took 2.473475624s
+$ tools/reclamation.py py tools/play.py ember goto\ 4\ 2 walk\ up\ 2 text\ 5 goto\ 6\ 6 press\ A text\ 60 press\ A press\ A wait\ battle-menu\ 3000 b
+> goto 4 2
+  at (4,2)
+> walk up 2
+  went through a warp to JohtoLeague_WillsRoom (6,14)
+> text 5
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> goto 6 6
+  at (6,6)
+> press A
+  frame=36984
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=37800
+> press A
+  frame=37816
+> wait battle-menu 3000
+  battle-menu at frame 39086
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 179/179 
+    foe: XATU lv54 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 179/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:31Z took 1.092642539s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  -> menu; you TYPHLOSION 179/179 , foe: XATU lv54 HP bar 25/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:34Z took 1.596175228s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe XATU used CONFUSE RAY!
+  TYPHLOSION became confused!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 179/179 , foe: XATU lv54 HP bar 12/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:37Z took 1.245322999s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  TYPHLOSION is confused!
+  TYPHLOSION used FLAME WHEEL!
+  Foe XATU fainted! /
+  TYPHLOSION gained 1978 EXP. Points! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:41Z took 1.302818838s
+$ tools/reclamation.py py tools/play.py ember switch\ 3 b
+> switch 3
+  XATU♂
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 187/187
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 187/187 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: TYPHLOSION lv59 179/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:45Z took 1.792784673s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe SLOWKING is paralyzed! It may be unable to move!
+  Foe SLOWKING used THUNDER WAVE!
+  AMPHAROS is paralyzed! It may be unable to move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you AMPHAROS 187/187 PAR, foe: SLOWKING lv55 HP bar 19/48 PAR
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:48Z took 1.023504875s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  AMPHAROS gained 1932 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:51Z took 1.858325894s
+$ tools/reclamation.py py tools/play.py ember switch\ 1 fight\ 3
+> switch 1
+  SLOWKING♂
+  AMPHAROS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR WILL sent out JYNX!
+  JYNX♀
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 179/179
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe JYNX used LOVELY KISS!
+  Foe JYNX’s attack missed!
+  -> menu; you TYPHLOSION 179/179 , foe: JYNX lv55 HP bar 16/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:54Z took 1.145502417s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe JYNX fainted! /
+  TYPHLOSION gained 1614 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:42:58Z took 1.995039225s
+$ tools/reclamation.py py tools/play.py ember press\ B wait\ battle-menu\ 1500 fight\ 3
+> press B
+  frame=49190
+> wait battle-menu 1500
+  battle-menu at frame 49722
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe GIRAFARIG used AGILITY!
+  Foe GIRAFARIG’s SPEED sharply rose!
+  -> menu; you TYPHLOSION 179/179 , foe: GIRAFARIG lv56 HP bar 25/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:01Z took 1.437265590s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  Foe GIRAFARIG used PSYCHIC!
+  A critical hit!
+  TYPHLOSION used FLAME WHEEL!
+  -> menu; you TYPHLOSION 75/179 , foe: GIRAFARIG lv56 HP bar 2/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:04Z took 1.021726094s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe GIRAFARIG’s FULL RESTORE restored health!
+  TYPHLOSION used QUICK ATTACK!
+  -> menu; you TYPHLOSION 75/179 , foe: GIRAFARIG lv56 HP bar 38/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:08Z took .544639180s
+$ tools/reclamation.py py tools/play.py ember use\ FULL_RESTORE\ Typhlosion fight\ 3
+> use FULL_RESTORE Typhlosion
+  FULL_RESTORE: no party screen opened (this item may not need a target; look at a shot)
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:10Z took .241399188s
+$ tools/reclamation.py py tools/play.py ember shot
+> shot
+  .reclamation/emu/ember/shots/ember-1797982990557.png
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:15Z took .271608997s
+$ tools/reclamation.py py tools/play.py ember press\ A wait\ 60 shot
+> press A
+  frame=53224
+> wait 60
+  error: wait battle-menu|move-menu [MAX]
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:16Z took .343149755s
+$ tools/reclamation.py py tools/play.py ember pick\ 1 b
+> pick 1
+  chose party member 1: TYPHLOSION lv59
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv59 hp 75/179 
+    foe: GIRAFARIG lv56 HP bar 38/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 18 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 75/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 PAR
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:18Z took .458999047s
+$ tools/reclamation.py py tools/play.py ember wait\ battle-menu\ 600 b
+> wait battle-menu 600
+  battle-menu at frame 53592
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 75/179 
+    foe: GIRAFARIG lv56 HP bar 38/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 18 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 75/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 PAR
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:22Z took .942089765s
+$ tools/reclamation.py py tools/play.py ember use\ FULL_RESTORE\ Typhlosion b
+> use FULL_RESTORE Typhlosion
+  chose party member 1: TYPHLOSION lv59
+  Foe GIRAFARIG used PSYCHIC!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 129/179 
+    foe: GIRAFARIG lv56 HP bar 38/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 18 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 129/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 PAR
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:24Z took 1.320939308s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  Foe GIRAFARIG used PSYCHIC!
+  TYPHLOSION used FLAME WHEEL!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 81/179 , foe: GIRAFARIG lv56 HP bar 16/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:28Z took 1.265265213s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  Foe GIRAFARIG used PSYCHIC!
+  TYPHLOSION used FLAME WHEEL!
+  Foe GIRAFARIG fainted! /
+  TYPHLOSION gained 1788 EXP. Points! /
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:33Z took 1.483729096s
+$ tools/reclamation.py py tools/play.py ember press\ B wait\ battle-menu\ 1500 use\ FULL_RESTORE\ Typhlosion b
+> press B
+  frame=56880
+> wait battle-menu 1500
+  battle-menu at frame 57412
+> use FULL_RESTORE Typhlosion
+  chose party member 1: TYPHLOSION lv59
+  Foe ESPEON used PSYCHIC!
+  What will TYPHLOSION do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 104/179 
+    foe: ESPEON lv57 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 16 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 104/179 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 PAR
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:36Z took 1.205295172s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  Foe ESPEON used CALM MIND!
+  Foe ESPEON’s SP. ATK rose!
+  Foe ESPEON’s SP. DEF rose!
+  TYPHLOSION used FLAME WHEEL!
+  -> menu; you TYPHLOSION 104/179 , foe: ESPEON lv57 HP bar 37/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:39Z took .812232517s
+$ tools/reclamation.py py tools/play.py ember fight\ 3
+> fight 3
+  Foe ESPEON used PSYCHIC!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:43Z took .283454005s
+$ tools/reclamation.py py tools/play.py ember b
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv59 hp 0/179 
+    foe: ESPEON lv57 HP bar 37/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 15 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv59 0/179 FNT
+    party 2: PIDGEOT lv57 179/179 
+    party 3: AMPHAROS lv57 187/187 PAR
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:46Z took 1.378287422s
+$ tools/reclamation.py py tools/play.py ember switch\ 5 fight\ 1
+> switch 5
+  ESPEON♂
+  Go! PILOSWINE!
+  PILOSWINE♀
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 195/195
+> fight 1
+  Foe ESPEON used CALM MIND!
+  Foe ESPEON’s SP. ATK rose!
+  Foe ESPEON’s SP. DEF rose!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 179/195 , foe: ESPEON lv57 HP bar 17/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:43:48Z took .855202464s
+$ tools/reclamation.py py tools/play.py ember fight\ 1
+> fight 1
+  Foe ESPEON used PSYCHIC!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:54Z took 1.317594024s
+$ tools/reclamation.py py tools/play.py ember switch\ 2 fight\ 2
+> switch 2
+  ESPEON♂
+  Go for it, PIDGEOT!
+  PIDGEOT♂
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 179/179
+> fight 2
+  Foe ESPEON used PSYCHIC!
+  A critical hit!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:43:57Z took 1.161905747s
+$ tools/reclamation.py py tools/play.py ember switch\ 3 fight\ 2
+> switch 3
+  ESPEON♂
+  Go for it, AMPHAROS!
+  AMPHAROS♀
+  -> menu; out now: AMPHAROS 187/187
+> fight 2
+  Foe ESPEON used PSYCHIC!
+  AMPHAROS is paralyzed! It can’t move!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 9/187 PAR, foe: ESPEON lv57 HP bar 17/48 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:44:00Z took .902289252s
+$ tools/reclamation.py py tools/play.py ember fight\ 2
+> fight 2
+  Foe ESPEON used BITE!
+  AMPHAROS fainted! /
+  AMPHAROS’s STATIC paralyzed Foe ESPEON! It may be unable to move!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:44:03Z took 1.562686882s
+$ tools/reclamation.py py tools/play.py ember switch\ 4 fight\ 4
+> switch 4
+  ESPEON♂
+  Go for it, POLIWRATH!
+  POLIWRATH♀
+  -> menu; out now: POLIWRATH 184/184
+> fight 4
+  POLIWRATH used STRENGTH!
+  A critical hit!
+  Foe ESPEON fainted! /
+  POLIWRATH gained 2406 EXP. Points! /
+  Player defeated ELITE FOUR WILL! /
+  I… I can’t believe it…
+  DEBUG got ¥5700 for winning! /
+  -> battle over; a script is running (use text): I… I can’t believe it…
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:44:06Z took .644281141s
+$ tools/reclamation.py py tools/play.py ember text\ 30 shot
+> text 30
+  "I… I can’t believe it…"
+  "I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead."
+  -> free to move
+> shot
+  .reclamation/emu/ember/shots/ember-1797983046764.png
+[JohtoLeague_WillsRoom (6,6) facing UP; free to move]
+
