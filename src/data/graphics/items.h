@@ -604,6 +604,8 @@ const u32 gItemIcon_Room2Key[] = INCBIN_U32("graphics/items/icons/room2_key.4bpp
 
 const u32 gItemIcon_Room4Key[] = INCBIN_U32("graphics/items/icons/room4_key.4bpp.lz");
 
+const u32 gItemIcon_SilverWing[] = INCBIN_U32("graphics/items/icons/silver_wing.4bpp.lz"); // PokemonTBD
+const u32 gItemIconPalette_SilverWing[] = INCBIN_U32("graphics/items/icon_palettes/silver_wing.gbapal.lz");
 const u32 gItemIcon_RainbowWing[] = INCBIN_U32("graphics/items/icons/rainbow_wing.4bpp.lz"); // PokemonTBD
 const u32 gItemIconPalette_RainbowWing[] = INCBIN_U32("graphics/items/icon_palettes/rainbow_wing.gbapal.lz");
 

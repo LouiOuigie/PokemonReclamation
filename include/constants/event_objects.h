@@ -189,7 +189,9 @@
 #define OBJ_EVENT_GFX_TATE 179
 #define OBJ_EVENT_GFX_LIZA 180
 
-#define NUM_OBJ_EVENT_GFX     181
+#define OBJ_EVENT_GFX_BUTTERFREE 181 // PokemonTBD: the Route 34 gate's
+
+#define NUM_OBJ_EVENT_GFX     182
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

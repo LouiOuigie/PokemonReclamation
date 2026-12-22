@@ -1849,6 +1849,18 @@ static const struct SpriteFrameImage sPicTable_Miltank[] = {
     overworld_frame(gObjectEventPic_Miltank, 2, 2, 2),
 };
 
+static const struct SpriteFrameImage sPicTable_Butterfree[] = {
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 1),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 2),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 1),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 1),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 2),
+    overworld_frame(gObjectEventPic_Butterfree, 2, 2, 2),
+};
+
 static const struct SpriteFrameImage sPicTable_Ampharos[] = {
     overworld_frame(gObjectEventPic_Ampharos, 2, 2, 0),
     overworld_frame(gObjectEventPic_Ampharos, 2, 2, 1),

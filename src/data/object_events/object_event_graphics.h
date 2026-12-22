@@ -174,6 +174,7 @@ const u16 gObjectEventPic_Jigglypuff[] = INCBIN_U16("graphics/object_events/pics
 const u16 gObjectEventPic_Pidgey[] = INCBIN_U16("graphics/object_events/pics/pokemon/pidgey.4bpp");
 const u16 gObjectEventPic_Farfetchd[] = INCBIN_U16("graphics/object_events/pics/pokemon/farfetchd.4bpp");
 const u16 gObjectEventPic_Sudowoodo[] = INCBIN_U16("graphics/object_events/pics/pokemon/sudowoodo.4bpp"); // tools/tbd.py gen sudowoodo_sprite
+const u16 gObjectEventPic_Butterfree[] = INCBIN_U16("graphics/object_events/pics/pokemon/butterfree.4bpp"); // tools/tbd.py gen butterfree_sprite
 const u16 gObjectEventPic_Miltank[] = INCBIN_U16("graphics/object_events/pics/pokemon/miltank.4bpp"); // tools/tbd.py gen miltank_sprite
 const u16 gObjectEventPic_Ampharos[] = INCBIN_U16("graphics/object_events/pics/pokemon/ampharos.4bpp"); // tools/tbd.py gen ampharos_sprite
 const u16 gObjectEventPic_RedGyarados[] = INCBIN_U16("graphics/object_events/pics/pokemon/red_gyarados.4bpp"); // tools/tbd.py gen red_gyarados_sprite

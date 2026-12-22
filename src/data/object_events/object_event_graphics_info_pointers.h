@@ -162,6 +162,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Eusine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Morty;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jasmine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Miltank;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Butterfree;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ampharos;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RedGyarados;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dragonite;
@@ -346,6 +347,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MORTY]                    = &gObjectEventGraphicsInfo_Morty,
     [OBJ_EVENT_GFX_JASMINE]                  = &gObjectEventGraphicsInfo_Jasmine,
     [OBJ_EVENT_GFX_MILTANK]                  = &gObjectEventGraphicsInfo_Miltank,
+    [OBJ_EVENT_GFX_BUTTERFREE]               = &gObjectEventGraphicsInfo_Butterfree,
     [OBJ_EVENT_GFX_AMPHAROS]                 = &gObjectEventGraphicsInfo_Ampharos,
     [OBJ_EVENT_GFX_RED_GYARADOS]             = &gObjectEventGraphicsInfo_RedGyarados,
     [OBJ_EVENT_GFX_DRAGONITE]                = &gObjectEventGraphicsInfo_Dragonite,
