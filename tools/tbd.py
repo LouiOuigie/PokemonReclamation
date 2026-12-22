@@ -156,7 +156,10 @@ def cmd_gen(argv: list[str]) -> int:
     name = argv[0]
     if name not in GENERATORS:
         die(f'no generator {name!r}; `tbd.py gen list` shows them')
-    return generator(name)(argv[1:]) or 0
+    rc = generator(name)(argv[1:]) or 0
+    if not rc and name != 'tree_edges':
+        rc = generator('tree_edges')([]) or 0      # the generator has drawn its maps afresh: mend their edges again
+    return rc
 
 
 def _tree_hashes(top: str, skip: tuple[str, ...] = ('build', '.git')) -> dict[str, str]:
@@ -194,7 +197,8 @@ def cmd_gen_check(argv: list[str]) -> int:
             log = os.path.join(tmp, '.tbd', f'gen-all-{i}.log')
             with open(log, 'w') as fh:
                 rc = subprocess.run([sys.executable, os.path.join(tmp, 'tools', 'tbd.py'), 'gen', 'all'],
-                                    cwd=tmp, stdout=fh, stderr=subprocess.STDOUT, env=ENV).returncode
+                                    cwd=tmp, stdout=fh, stderr=subprocess.STDOUT,
+                                    env={**ENV, 'TBD_PROJECT_MAPS': ','.join(sorted(project_maps()))}).returncode
             if rc:
                 print(f'FAILED  gen all exited {rc}; last lines of the log:')
                 print(''.join(open(log).readlines()[-15:]), end='')
@@ -740,6 +744,8 @@ def tree_fits(a: int, b: int) -> bool:
 
 def project_maps() -> set[str]:
     """Names of the maps this project added or changed (not FireRed's own)."""
+    if os.environ.get('TBD_PROJECT_MAPS'):       # `gen check` runs in a copy that is not a Git checkout
+        return set(os.environ['TBD_PROJECT_MAPS'].split(','))
     base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'    # last upstream FireRed commit before PokemonTBD's first
     diff = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps', 'data/layouts'],
                           capture_output=True, text=True)
@@ -873,6 +879,13 @@ LINT_INTENDED = [
     ('Route41', r'from warp [0-3] no other exit', "each Whirl Island is fenced by rocks and a whirlpool, which HM09 calms (C code, ADR 0008); lint reads it as solid"),
     ('WhirlIslands_NE', r'from warp [12] no other exit', "Crystal's layout: the ledges hop east only, so the two ladders' side has no way back to the cave mouth"),
     ('WhirlIslands_B2F', r'from warp 1 no other exit', "Crystal's layout: a walled item room reached only by its ladder from B1F"),
+    # cut trees that `gen tree_edges` cannot mend: a whole tree needs two free rows at the edge
+    ('Route29|Route35|RuinsOfAlph_Outside', r'cut tree at \(\d+, -1\): tile 01[45] above 04[456]', "a gatehouse's roof on the top row: the border's trees stand behind it"),
+    ('Route34', r'cut tree at \(1[234], 49\)', "the path from the Ilex gate's door runs to the bottom edge"),
+    ('VioletCity', r'cut tree at \((22|23|27), -1\)', "the Sprout Tower's roof is on row 1: no room for a tree between it and the border"),
+    ('EcruteakCity', r'cut tree at \((2|3|7|34|35|36|37), -1\)', "the two towers' roofs are on row 1: no room for a tree between them and the border"),
+    ('Route38', r'cut tree at \([45], -1\)', "SCHOOLBOY CHAD stands at (4, 1), under the corner"),
+    ('Route42', r'cut tree at \((26|27), 17\)', "SUICUNE stands at (26, 16), at the bottom edge"),
 ]
 
 
@@ -3418,6 +3431,7 @@ GENERATORS = {
     'whitney_sprite': 'goldenrod',
     'unown_puzzle_art': 'ruins',
     'unown_puzzle_ui': 'ruins',
+    'tree_edges': 'treeedges',     # last: it mends what the others drew
 }
 GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
 
