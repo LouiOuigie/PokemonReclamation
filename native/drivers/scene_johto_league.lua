@@ -3,8 +3,8 @@
 -- playing: every room is entered through its door.
 --   loss:   the lobby (the attendant, GOLD, the door's trigger), WILL (shortened), DORI lost on
 --           purpose: the white-out, the nurse, who is reset; SAVE.
---   league: CONTINUE; the door again, WILL played in full (no cheat), DORI, ANDREW, KAREN and
---           SILVER (shortened), OAK, the Hall of Fame and where the player comes to.
+--   league: CONTINUE; the door again, WILL (shortened), DORI played in full (no cheat; a level-up
+--           TYPHLOSION), ANDREW, KAREN and SILVER (shortened), OAK, the Hall of Fame and where the player comes to.
 --   resume: CONTINUE from the save the Hall of Fame made itself.
 -- Checks per member: the room's entry closing behind the player, the door ahead shut until the
 -- win, the words before, at the defeat and after, the borrowed mugshot transition with the
@@ -202,7 +202,7 @@ local function build(game, L, shot)
         end
       end
       L.note(("turn %d: %s %d/%d uses %s (of %s) against %s %d/%d"):format(turns, Pokemon.name(mine.species), mine.hp, mine.maxHp,
-        tostring(Pokemon.battleMove(mine.moves[best]).name), (function() local o = {} for i, id in ipairs(mine.moves) do o[i] = tostring(Pokemon.battleMove(id).name) end return table.concat(o, "/") end)(),
+        Pokemon.moveName(mine.moves[best]), (function() local o = {} for i, id in ipairs(mine.moves) do o[i] = Pokemon.moveName(id) end return table.concat(o, "/") end)(),
         Pokemon.name(foe.species), foe.hp, foe.maxHp))
       L.useMove(best)
     end
@@ -245,7 +245,8 @@ local function build(game, L, shot)
       L.untilText(row.intro[1], "a", 600)
       shot(label .. "-intro")
     end
-    local lines = P.battle(label, row, how, rematch and row.rematch or row.party, quiet)
+    local asked = rematch and setmetatable({ trainer = row.trainer .. "_REMATCH" }, { __index = row }) or row
+    local lines = P.battle(label, asked, how, rematch and row.rematch or row.party, quiet)
     if how == "lose" then return true end
     -- after the win: the defeat line in the battle, the door, the words after
     if not quiet then
@@ -316,7 +317,7 @@ local function build(game, L, shot)
     local party = rematch and "SNEASEL 68, CROBAT 69, MAGNETON 70, GENGAR 70, ALAKAZAM 70, SWAMPERT 73"
       or "SNEASEL 59, CROBAT 60, MAGNETON 61, GENGAR 61, ALAKAZAM 61, SWAMPERT 63"
     L.check(at("FR_JOHTO_LEAGUE_CHAMPIONS_ROOM"), "in the Champion's room: " .. L.where())
-    L.lines()
+    -- no L.lines() here: SILVER's first page may be up already
     if not quiet then
       L.untilText(P.CHAMPION.intro[1], "a", 1500)
       shot(label .. "-intro")
@@ -341,8 +342,8 @@ local function build(game, L, shot)
     L.check(spot(OAK) == "6,15 up", "OAK has appeared at the door (6,15): " .. spot(OAK))
     L.untilText("I came the moment I heard", "a")
     shot(label .. "-oak-arrived")
-    L.check(Player.facing == "left" and Objects.find(OAK).cellX == 5 and Objects.find(OAK).cellY == 9,
-      ("OAK walked up beside the player (5,9), who turned to him (player %s, OAK %s, SILVER %s)"):format(tostring(Player.facing), spot(OAK), spot(SILVER)))
+    L.check(Player.facing == "left" and Objects.find(OAK).cellX == 5 and Objects.find(OAK).cellY == 8,
+      ("OAK walked up to 5,8 (FireRed's movement), and the player turned to him (player %s, OAK %s, SILVER %s)"):format(tostring(Player.facing), spot(OAK), spot(SILVER)))
     L.untilText("And you are SILVER", "a")
     shot(label .. "-oak-to-silver")
     L.check(facing(OAK) == "right" and facing(SILVER) == "left", ("OAK and SILVER face each other (OAK %s, SILVER %s)"):format(spot(OAK), spot(SILVER)))
@@ -370,6 +371,9 @@ local function build(game, L, shot)
   -- The Hall of Fame room and screen, to the Plateau's Pokemon Center.
   function P.hallOfFame(quiet)
     local label = "hall"
+    -- the lead to the Reclamation starts the first time only (VAR_RECLAMATION_SCENE 0 -> 1)
+    local lead = ctx.var("VAR_RECLAMATION_SCENE")
+    lead = lead == 0 and 1 or lead
     local before = #(L.session().hallOfFameTeams or {})
     local wantTeam = team(L.session().party)
     L.lines()
@@ -384,7 +388,7 @@ local function build(game, L, shot)
     L.through(function() return HallOfFame.isOpen() end, "a", 3000, true)
     if not quiet then
       L.saidInOrder(L.lines(), P.HALL, "OAK's words in the Hall of Fame")
-      L.check(ctx.flag("FLAG_BEAT_JOHTO_LEAGUE") and ctx.var("VAR_RECLAMATION_SCENE") == 1, "FLAG_BEAT_JOHTO_LEAGUE set and VAR_RECLAMATION_SCENE 1 before the screen")
+      L.check(ctx.flag("FLAG_BEAT_JOHTO_LEAGUE") and ctx.var("VAR_RECLAMATION_SCENE") == lead, "FLAG_BEAT_JOHTO_LEAGUE set and VAR_RECLAMATION_SCENE " .. lead .. " before the screen")
     end
     L.check(HallOfFame.isOpen(), "the Hall of Fame screen opens")
     -- the screen: each Pokemon, the trainer, the save; A where it waits
@@ -511,7 +515,7 @@ return function(game)
     L.check(P.at("FR_INDIGO_PLATEAU_POKEMON_CENTER_1F") and ctx.var("VAR_MAP_SCENE_POKEMON_LEAGUE") == 0, "continued in the Plateau's Pokemon Center: " .. L.where())
     shot("continued")
     if not P.throughLeagueDoor(true) then return L.finish() end
-    -- WILL again, with his first team, played in full
+    -- WILL again: the same first team. Then DORI played in full (no cheat).
     local row = P.ROOMS[1]
     if not P.enteredRoom("will-again", row) then return L.finish() end
     L.goTo(6, 6)
@@ -521,19 +525,19 @@ return function(game)
     L.through(function() return Battle.isActive() end, "a", 4000, true)
     local st = L.trainerOpening()
     L.check(st and P.team(st.foeParty) == row.party, "re-entering: WILL fights again, with the same first team")
-    local won = P.fullBattle("will")
-    if not L.check(won and not Battle.isActive(), "WILL's battle played in full, without a cheat, and won") then return L.finish() end
+    L.winBattle()
     L.untilText(row.post[1], "a", 3000)
     P.done()
     L.check(ctx.flag("FLAG_DEFEATED_LORELEI"), "WILL beaten again")
-    shot("will-full-won")
-    -- the four rooms have no healing: bring the party back up for the shortened battles
-    for _, mon in ipairs(L.session().party) do mon.hp = mon.maxHp; mon.status = nil for i, max in ipairs(mon.maxPp or {}) do mon.pp[i] = max end end
     L.goTo(6, 3)
     L.step("up")
     L.settle(300)
     L.check(L.session().map == "FR_JOHTO_LEAGUE_DORIS_ROOM", "through WILL's door into DORI's room")
-    for index = 2, 4 do
+    if not P.room(2, "full") then return L.finish() end
+    L.check(ctx.flag("FLAG_DEFEATED_BRUNO"), "DORI's battle played in full, without a cheat, and won")
+    -- the rooms have no healing: bring the party back up for the shortened battles
+    for _, mon in ipairs(L.session().party) do mon.hp = mon.maxHp; mon.status = nil for i, max in ipairs(mon.maxPp or {}) do mon.pp[i] = max end end
+    for index = 3, 4 do
       if not P.room(index, "win") then return L.finish() end
     end
     if not P.champion("win") then return L.finish() end

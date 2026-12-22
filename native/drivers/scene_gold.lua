@@ -1,5 +1,17 @@
 -- scene: gold-rival (Gold at Violet City, at the Olivine Lighthouse door, on Victory Road, at the Plateau)
--- phases: violet violet-continue
+-- Starts: scenario violetcity, route40 (the Lighthouse trigger armed by hand), victoryroad (put on
+-- Victory Road below the north mouth, not walked through the cave).
+--   violet    the lane scene with the two other starters (variables set by hand), then from the
+--             start: FALKNER, ELM's aide and the EGG, the scene, a loss (white-out), the scene
+--             again, a win, leaving and returning, SAVE
+--   olivine   the Lighthouse door the same way: two starters, a loss, a win, returning, SAVE
+--   victory   the two trigger tiles and three starters, a loss, a win, out of the north mouth, on
+--             foot to the Plateau's POKeMON CENTER where GOLD waits, SAVE
+--   *-continue  CONTINUE: GOLD is where the ROM hack leaves him
+-- Does not cover: the walk from Route 26 through Victory Road, the summit and Champion scenes
+-- with GOLD (the League's and the Masters' drivers), a full party at ELM's aide.
+-- Run: tools/native.py run scene_gold     pictures: tools/native.py sheet .tbd/native/scene_gold
+-- phases: violet violet-continue olivine olivine-continue victory victory-continue
 local root = os.getenv("TBD_ROOT")
 local phase = os.getenv("TBD_PHASE")
 
@@ -70,6 +82,7 @@ return function(game)
   -- Gold's battle from its opening to the field. Returns true when the player is back on the field.
   local function battle(label, wantTeam, how)
     local st, pic = L.trainerOpening()
+    L.wait(60) -- his longer name is still being typed when L.trainerOpening returns
     shot(label .. "-battle-opens")
     if not L.check(st ~= nil, label .. ": the battle opens with GOLD standing") then return end
     L.check(pic == 148, ("%s: GOLD wears picture 148 (%s)"):format(label, tostring(pic)))
@@ -82,6 +95,32 @@ return function(game)
     end
   end
 
+  local Fade = require("src.ui.game3.fade")
+  -- After a lost battle: to the field somewhere else, the screen lit again, healed.
+  local Rush = require("src.ui.game3.whiteout_rush")
+  local function whiteOut(from)
+    for _ = 1, 3000 do
+      if Rush.phase() == "wait" then break end
+      if Battle.isActive() then L.tap("a") L.wait(20) else L.wait(1) end
+    end
+    shot("scurried")
+    L.check(Rush.phase() == "wait" and tostring(Rush.text()):find("scurried", 1, true) ~= nil, "the white-out text before the POKeMON CENTER")
+    L.tap("a")
+    L.wait(120)
+    L.through(function() return quiet() and not Rush.isActive() and not at(from) and not Fade.isActive() end, "a", 9000)
+    L.settle()
+    notes(L.lines())
+    shot("whited-out")
+    local lead = L.session().party[1]
+    L.check(lead.hp == lead.maxHp, ("healed after the white-out (%d/%d)"):format(lead.hp, lead.maxHp))
+  end
+  local Map = require("src.core.game3.map")
+  local function teleport(map, x, y, facing)
+    Map.load(nil, game, map, { x = x, y = y, facing = facing })
+    L.wait(40)
+    L.settle()
+  end
+
   ------------------------------------------------------------------ Violet City
   local VIOLET_AFTER = { "GOLD: That was great!", "Somebody saw people", "in black uniforms down south, near", "AZALEA TOWN.",
     "Aren't those the guys who robbed you? I'm going to go take a look.", "Race you there, LOUIE!" }
@@ -89,9 +128,9 @@ return function(game)
     "FALKNER's birds were tough, but my team's grown a lot since the LAB.", "Come on, let me show you!" }
 
   -- Step into the exit lane at column x (14 or 15) and play the scene up to the battle.
-  local function violetScene(label, x, wantTeam, how)
+  local function violetScene(label, x, wantTeam, how, before)
     travel(x, 35)
-    L.check(gold() == nil, label .. ": GOLD is not in sight before the trigger (" .. goldAt() .. ")")
+    L.check(goldAt() == (before or "nowhere"), ("%s: GOLD before the trigger: %s (wanted %s)"):format(label, goldAt(), before or "nowhere"))
     L.lines()
     L.step("down")
     L.untilText("Wait up!")
@@ -111,7 +150,7 @@ return function(game)
     shot(label .. "-after-battle")
     L.check(goldAt() == ("%d,35 down"):format(x), label .. ": GOLD still stands above the player after the battle (" .. goldAt() .. ")")
     -- his exit: one step aside, then south down the other column of the lane
-    local far, seen = 0, nil
+    local far, seen, seen38 = 0, nil, nil
     L.through(function()
       local eo = gold()
       if eo and eo.cellY > far then far = eo.cellY; seen = eo.cellX end
@@ -125,8 +164,8 @@ return function(game)
     L.check(seen == (x == 14 and 15 or 14) and far >= 41,
       ("%s: he left down column %s to row %d (the other column of the lane)"):format(label, tostring(seen), far))
     shot(label .. "-gold-gone")
-    L.check(gold() == nil and ctx.flag("FLAG_HIDE_VIOLET_CITY_GOLD") and ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 2,
-      label .. ": GOLD is gone, his flag is set, the scene is over (VAR_MAP_SCENE_VIOLET_CITY 2)")
+    L.check(gold() == nil and ctx.flag("FLAG_HIDE_VIOLET_CITY_GOLD") and ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 3,
+      label .. ": GOLD is gone, his flag is set, the scene is over (VAR_MAP_SCENE_VIOLET_CITY 3)")
     L.check(quiet() and at("FR_VIOLET_CITY", x, 36), label .. ": the player can walk again, at " .. L.where())
   end
 
@@ -135,7 +174,8 @@ return function(game)
     ctx.setVar("VAR_JOHTO_STARTER", starter)
     -- as VioletCity_Gym_EventScript_DefeatedFalkner leaves it
     ctx.setFlag("FLAG_JOHTO_BADGE01_GET", true)
-    ctx.setVar("VAR_MAP_SCENE_VIOLET_CITY", 1)
+    -- ...and as ELM's aide leaves it once the EGG is given
+    ctx.setVar("VAR_MAP_SCENE_VIOLET_CITY", 2)
     violetScene(label, x, wantTeam, "win")
     violetWon(label, x)
   end
@@ -165,31 +205,37 @@ return function(game)
     talk()
     shot("falkner-beaten")
     L.check(ctx.flag("FLAG_JOHTO_BADGE01_GET") and ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 1 and Bag.has(L.session().bag, ctx.item("TM40"), 1),
-      "FALKNER beaten in his Gym: the ZEPHYRBADGE, TM40, and GOLD's scene armed (VAR_MAP_SCENE_VIOLET_CITY 1)")
+      "FALKNER beaten in his Gym: the ZEPHYRBADGE, TM40 (VAR_MAP_SCENE_VIOLET_CITY 1)")
     travel(4, 14)
     L.step("down")
     if at("FR_VIOLET_CITY_GYM") then L.step("down") end
+    -- ELM's aide hurries in with the EGG (not GOLD's scene, but it stands between him and FALKNER)
+    local party = #L.session().party
+    L.untilText("There you are")
+    shot("aide")
+    talk()
     L.settle()
-    L.check(at("FR_VIOLET_CITY"), "out of the Gym: " .. L.where())
+    local aide = L.lines()
+    L.saidInOrder(aide, { "LOUIE! There you are!", "PROF. ELM's aide. So you beat", "received the EGG", "We're all rooting for you" },
+      "ELM's aide gives the EGG")
+    shot("aide-gone")
+    L.check(at("FR_VIOLET_CITY") and #L.session().party == party + 1 and ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 2,
+      "out of the Gym with the EGG: GOLD's scene armed (VAR_MAP_SCENE_VIOLET_CITY 2) " .. L.where())
     local money = L.session().money
     violetScene("lose", 15, "PIDGEY 12, TOTODILE 15", "lose")
     -- A loss whites out, as any trainer battle; the scene plays again.
-    L.through(function() return quiet() and not at("FR_VIOLET_CITY") end, "a", 6000)
-    L.settle()
-    local lines = L.lines()
-    notes(lines)
-    shot("whited-out")
+    whiteOut("FR_VIOLET_CITY")
     L.check(at("FR_VIOLET_CITY_POKEMON_CENTER_1F"), "the loss whites out to VIOLET's POKeMON CENTER: " .. L.where())
-    L.check(ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 1, "the scene is still armed after the loss")
+    L.check(ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 2, "the scene is still armed after the loss")
     L.note(("money %d -> %d; party hp %d/%d; GOLD's flag hidden=%s"):format(money, L.session().money, L.session().party[1].hp,
       L.session().party[1].maxHp, tostring(ctx.flag("FLAG_HIDE_VIOLET_CITY_GOLD"))))
     travel(7, 8)
     L.step("down")
     L.settle()
     L.check(at("FR_VIOLET_CITY"), "out of the POKeMON CENTER: " .. L.where())
-    L.note("after the loss GOLD is at " .. goldAt())
+    L.check(goldAt() == "30,21 left", "after the loss GOLD stands at his map position (his flag stays cleared): " .. goldAt())
     shot("outside-after-loss")
-    violetScene("again", 14, "PIDGEY 12, TOTODILE 15", "win")
+    violetScene("again", 14, "PIDGEY 12, TOTODILE 15", "win", "30,21 left")
     violetWon("again", 14)
 
     -- 3. He does not come back: the trigger tiles, leaving the map and returning.
@@ -216,7 +262,7 @@ return function(game)
     ctx = L.tbd().ctx
     GOLD = ctx.C.event_objects.OBJ_EVENT_GFX_GOLD
     shot("continued")
-    L.check(at("FR_VIOLET_CITY", 14, 36) and ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 2 and ctx.flag("FLAG_HIDE_VIOLET_CITY_GOLD") and gold() == nil,
+    L.check(at("FR_VIOLET_CITY", 14, 36) and ctx.var("VAR_MAP_SCENE_VIOLET_CITY") == 3 and ctx.flag("FLAG_HIDE_VIOLET_CITY_GOLD") and gold() == nil,
       "continued at the lane: the scene is over and GOLD is not there (" .. L.where() .. ")")
     L.step("up")
     L.step("right")
@@ -226,28 +272,250 @@ return function(game)
     shot("lane-after-continue")
   end
 
-  if phase == "probe" then
-    -- walkable tiles of the maps on the way (a development aid)
-    L.startScenario("victoryroad")
-    local Map = require("src.core.game3.map")
-    local Collision = require("src.core.game3.collision")
-    local out = io.open(os.getenv("POKEPORT_SHOT_DIR") .. "/probe.txt", "w")
-    for _, m in ipairs({ { "FR_OLIVINE_CITY", 13, 22, 40, 36 }, { "FR_ROUTE_39", 10, 30, 20, 36 }, { "FR_VICTORY_ROAD_JOHTO", 14, 10, 22, 72 },
-      { "FR_INDIGO_PLATEAU_EXTERIOR", 11, 7, 24, 20 }, { "FR_INDIGO_PLATEAU_POKEMON_CENTER_1F", 11, 15, 25, 18 }, { "FR_VICTORY_ROAD_GATE", 8, 9, 17, 12 } }) do
-      local ok, err = pcall(Map.load, nil, game, m[1], { x = m[2], y = m[3], facing = "up" })
-      L.wait(60)
-      out:write(("== %s %s at %s\n"):format(m[1], tostring(ok and "ok" or err), L.where()))
-      for y = 0, m[5] - 1 do
-        local row = {}
-        for x = 0, m[4] - 1 do
-          local w = Collision.isWalkable(x, y)
-          row[#row + 1] = (Collision._warps and Collision._warps[y * 1024 + x]) and "W" or (Objects.at(x, y) and "o") or (w and "." or "#")
-        end
-        out:write(("%02d %s\n"):format(y, table.concat(row)))
+  ------------------------------------------------------------------ Olivine: the Lighthouse door
+  local OLIVINE_BEFORE = { "GOLD: LOUIE! Wait up!", "GOLD: Phew! I ran all the way from", "I heard JASMINE, the GYM LEADER, is",
+    "I got the FOGBADGE too, you know.", "Before you go in, let's see whose" }
+  local OLIVINE_AFTER = { "GOLD: You really are tough,", "I've got some training to do before", "Go see that sick POKéMON." }
+  local OLIVINE_TEAM = "PIDGEOTTO 30, AIPOM 30, POLIWHIRL 31, "
+  local LASTS = { [0] = "CROCONAW 33", [1] = "BAYLEEF 33", [2] = "QUILAVA 33" }
+
+  local function olivineScene(label, starter, how, before)
+    ctx.setVar("VAR_JOHTO_STARTER", starter)
+    travel(29, 29)
+    L.check(goldAt() == (before or "nowhere"), ("%s: GOLD before the trigger: %s (wanted %s)"):format(label, goldAt(), before or "nowhere"))
+    L.lines()
+    L.step("up")
+    L.untilText("Wait up!")
+    shot(label .. "-wait-up")
+    L.check(at("FR_OLIVINE_CITY", 29, 28), label .. ": the scene starts at the Lighthouse door " .. L.where())
+    L.untilText("Phew!")
+    shot(label .. "-gold-arrived")
+    L.check(goldAt():find("28,28", 1, true) ~= nil and Player.facing == "left",
+      ("%s: GOLD ran in and stands beside the player (%s, player %s)"):format(label, goldAt(), tostring(Player.facing)))
+    L.through(function() return Battle.isActive() end, "a", 3000, true)
+    L.saidInOrder(L.lines(), OLIVINE_BEFORE, label .. ": GOLD's words before the battle")
+    battle(label, OLIVINE_TEAM .. LASTS[starter], how)
+    if how == "lose" then return end
+    L.untilText("You really are tough")
+    shot(label .. "-after-battle")
+    local far = 99
+    L.through(function()
+      local eo = gold()
+      if eo and eo.cellX < far then far = eo.cellX end
+      return not L.event()
+    end, "a", 3000, true)
+    L.settle()
+    local lines = L.lines()
+    L.check(L.said(lines, "Argh! Beaten again!"), label .. ": his line on losing")
+    L.saidInOrder(lines, OLIVINE_AFTER, label .. ": GOLD's words after the battle")
+    shot(label .. "-gold-gone")
+    L.check(far <= 22 and gold() == nil and ctx.flag("FLAG_HIDE_OLIVINE_CITY_GOLD") and ctx.var("VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD") == 1,
+      ("%s: GOLD left westward (to column %d) and the scene is over"):format(label, far))
+    L.check(quiet() and at("FR_OLIVINE_CITY", 29, 28), label .. ": the player can walk again, at " .. L.where())
+  end
+  local function olivineStart()
+    if not L.startScenario("route40") then return false end
+    ctx = L.tbd().ctx
+    GOLD = ctx.C.event_objects.OBJ_EVENT_GFX_GOLD
+    -- route40 starts after the battle; arm it as route38's start has it
+    ctx.setVar("VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD", 0)
+    return true
+  end
+
+  local function olivine()
+    if not olivineStart() then return end
+    olivineScene("starter1", 1, "win")
+    L.restartScenario("route40")
+    ctx.setVar("VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD", 0)
+    olivineScene("starter2", 2, "win")
+    L.restartScenario("route40")
+    ctx.setVar("VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD", 0)
+    shot("start")
+    olivineScene("lose", 0, "lose")
+    whiteOut("FR_OLIVINE_CITY")
+    L.check(at("FR_OLIVINE_CITY_POKEMON_CENTER_1F"), "the loss whites out to OLIVINE's POKeMON CENTER: " .. L.where())
+    L.check(ctx.var("VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD") == 0, "the scene is still armed after the loss")
+    travel(7, 8)
+    L.step("down")
+    L.settle()
+    L.check(at("FR_OLIVINE_CITY"), "out of the POKeMON CENTER: " .. L.where())
+    shot("outside-after-loss")
+    L.check(goldAt() == "21,22 right", "after the loss GOLD stands at his map position (his flag stays cleared): " .. goldAt())
+    olivineScene("again", 0, "win", "21,22 right")
+    -- he does not come back: the tile again, the Lighthouse and out
+    L.step("down")
+    L.step("up")
+    L.wait(30)
+    L.check(quiet() and at("FR_OLIVINE_CITY", 29, 28) and gold() == nil, "stepping on the tile again starts nothing")
+    L.step("up")
+    if not at("FR_OLIVINE_LIGHTHOUSE_1F") then L.step("up") end
+    L.settle()
+    L.check(at("FR_OLIVINE_LIGHTHOUSE_1F"), "into the Lighthouse: " .. L.where())
+    shot("lighthouse")
+    L.step("down")
+    if not at("FR_OLIVINE_CITY") then L.step("down") end
+    L.settle()
+    travel(29, 29)
+    travel(29, 28)
+    L.wait(30)
+    shot("back-at-the-door")
+    L.check(quiet() and at("FR_OLIVINE_CITY", 29, 28) and gold() == nil, "out of the Lighthouse again: no GOLD, no scene")
+    L.saveGame()
+  end
+
+  local function olivineContinue()
+    if not L.boot("continue") then return end
+    ctx = L.tbd().ctx
+    GOLD = ctx.C.event_objects.OBJ_EVENT_GFX_GOLD
+    shot("continued")
+    L.check(at("FR_OLIVINE_CITY", 29, 28) and ctx.var("VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD") == 1
+      and ctx.flag("FLAG_HIDE_OLIVINE_CITY_GOLD") and gold() == nil, "continued at the door: GOLD is not there " .. L.where())
+    L.step("down")
+    L.step("up")
+    L.wait(30)
+    L.check(quiet() and at("FR_OLIVINE_CITY", 29, 28) and gold() == nil, "the tile starts nothing after CONTINUE")
+    shot("door-after-continue")
+  end
+
+  ------------------------------------------------------------------ Victory Road and the Plateau
+  local VICTORY_BEFORE = { "GOLD: LOUIE! Hey! Wait up!", "GOLD: I knew I'd catch you here!", "Eight BADGES each, and the LEAGUE",
+    "I've got a whole new team.", "Before the ELITE FOUR, I want to", "One last time." }
+  local VICTORY_AFTER = { "GOLD: That settles it.", "You know, when we both got our", "Go show them it wasn't luck.", "I'll be at the PLATEAU." }
+  local VICTORY_TEAM = "UMBREON 54, PIDGEOT 54, SUDOWOODO 55, HERACROSS 55, POLITOED 56, "
+  local VLASTS = { [0] = "FERALIGATR 57", [1] = "MEGANIUM 57", [2] = "TYPHLOSION 57" }
+  local ROAD = "FR_VICTORY_ROAD_JOHTO"
+
+  local function victoryScene(label, starter, x, how)
+    ctx.setVar("VAR_JOHTO_STARTER", starter)
+    teleport(ROAD, x, 10, "up")
+    L.check(at(ROAD, x, 10) and gold() == nil, label .. ": below the north mouth, no GOLD in sight " .. L.where() .. " " .. goldAt())
+    L.lines()
+    L.step("up")
+    L.untilText("Wait up!")
+    shot(label .. "-wait-up")
+    L.check(at(ROAD, x, 9), label .. ": the scene starts on the trigger tile " .. L.where())
+    L.untilText("catch you here")
+    shot(label .. "-gold-arrived")
+    L.check(goldAt() == ("%d,10 up"):format(x) and Player.facing == "down",
+      ("%s: GOLD caught up from below, face to face (%s, player %s)"):format(label, goldAt(), tostring(Player.facing)))
+    L.through(function() return Battle.isActive() end, "a", 3000, true)
+    L.saidInOrder(L.lines(), VICTORY_BEFORE, label .. ": GOLD's words before the battle")
+    battle(label, VICTORY_TEAM .. VLASTS[starter], how)
+    if how == "lose" then return end
+    L.untilText("That settles it")
+    shot(label .. "-after-battle")
+    local top = 99
+    L.through(function()
+      local eo = gold()
+      if eo and eo.cellY < top then top = eo.cellY end
+      return not L.event()
+    end, "a", 3000, true)
+    L.settle()
+    local lines = L.lines()
+    L.check(L.said(lines, "I really thought I had you."), label .. ": his line on losing")
+    L.saidInOrder(lines, VICTORY_AFTER, label .. ": GOLD's words after the battle")
+    shot(label .. "-gold-gone")
+    L.check(top <= 7 and gold() == nil and ctx.flag("FLAG_HIDE_VICTORY_ROAD_GOLD") and ctx.var("VAR_MAP_SCENE_VICTORY_ROAD_JOHTO") == 1,
+      ("%s: GOLD walked out north (to row %d) and the scene is over"):format(label, top))
+    L.check(quiet() and at(ROAD, x, 9), label .. ": the player can walk again, at " .. L.where())
+  end
+
+  local function victoryStart()
+    if not L.startScenario("victoryroad") then return false end
+    ctx = L.tbd().ctx
+    GOLD = ctx.C.event_objects.OBJ_EVENT_GFX_GOLD
+    return true
+  end
+
+  local GOOD_LUCK = { "GOLD: This is it, LOUIE.", "Everything since NEW BARK TOWN", "Good luck. I mean it!" }
+  local CENTER = "FR_INDIGO_PLATEAU_POKEMON_CENTER_1F"
+  local function goodLuck(label)
+    local eo = gold()
+    L.check(eo ~= nil and eo.cellX == 3 and eo.cellY == 3, label .. ": GOLD waits in the Plateau's POKeMON CENTER (" .. goldAt() .. ")")
+    travel(3, 4)
+    L.face("up")
+    L.lines()
+    L.tap("a")
+    L.untilText("This is it")
+    shot(label .. "-good-luck")
+    talk()
+    L.saidInOrder(L.lines(), GOOD_LUCK, label .. ": GOLD's send-off")
+  end
+
+  local function victory()
+    if not victoryStart() then return end
+    victoryScene("starter1", 1, 13, "win")
+    L.restartScenario("victoryroad")
+    victoryScene("starter2", 2, 14, "win")
+    L.restartScenario("victoryroad")
+    shot("start")
+    victoryScene("lose", 0, 14, "lose")
+    whiteOut(ROAD)
+    L.note("the loss on Victory Road whites out to " .. L.where())
+    L.check(ctx.var("VAR_MAP_SCENE_VICTORY_ROAD_JOHTO") == 0, "the scene is still armed after the loss")
+    victoryScene("again", 0, 14, "win")
+    -- the tiles again
+    L.step("down")
+    L.step("up")
+    L.wait(30)
+    L.check(quiet() and at(ROAD, 14, 9) and gold() == nil, "stepping on the tile again starts nothing")
+    travel(14, 7)
+    L.step("up")
+    L.settle()
+    L.check(at("FR_ROUTE_23"), "out of the north mouth: " .. L.where())
+    shot("route23")
+    -- on foot north to the Plateau
+    for _ = 1, 4 do
+      if at("FR_INDIGO_PLATEAU_EXTERIOR") then break end
+      for x = 2, 22 do
+        if L.goTo(x, 0, true) == "there" then break end
       end
+      L.step("up")
+      L.settle()
     end
-    out:close()
-  elseif phase == "violet" then violet()
-  elseif phase == "violet-continue" then violetContinue() end
+    if L.check(at("FR_INDIGO_PLATEAU_EXTERIOR"), "walked up to the Plateau: " .. L.where()) then
+      travel(11, 7)
+      L.step("up")
+      L.settle()
+    else
+      teleport(CENTER, 11, 15, "up")
+    end
+    L.check(at(CENTER), "into the Plateau's POKeMON CENTER: " .. L.where())
+    shot("center")
+    goodLuck("plateau")
+    -- leave and come back: still there, and not on Victory Road
+    travel(11, 15)
+    L.step("down")
+    L.step("down")
+    L.settle()
+    L.check(at("FR_INDIGO_PLATEAU_EXTERIOR") and gold() == nil, "outside: no GOLD " .. L.where() .. " " .. goldAt())
+    L.step("up")
+    L.settle()
+    goodLuck("return")
+    teleport(ROAD, 14, 10, "up")
+    L.step("up")
+    L.wait(30)
+    L.check(quiet() and gold() == nil, "back on Victory Road: no GOLD, no scene")
+    teleport(CENTER, 3, 4, "up")
+    L.saveGame()
+  end
+
+  local function victoryContinue()
+    if not L.boot("continue") then return end
+    ctx = L.tbd().ctx
+    GOLD = ctx.C.event_objects.OBJ_EVENT_GFX_GOLD
+    shot("continued")
+    L.check(at(CENTER, 3, 4), "continued in the Plateau's POKeMON CENTER: " .. L.where())
+    goodLuck("continued")
+    teleport(ROAD, 14, 10, "up")
+    L.step("up")
+    L.wait(30)
+    shot("road-after-continue")
+    L.check(quiet() and gold() == nil, "Victory Road after CONTINUE: no GOLD, no scene")
+  end
+
+  local PLAY = { violet = violet, ["violet-continue"] = violetContinue, olivine = olivine, ["olivine-continue"] = olivineContinue,
+    victory = victory, ["victory-continue"] = victoryContinue }
+  PLAY[phase]()
   L.finish()
 end

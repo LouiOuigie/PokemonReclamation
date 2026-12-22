@@ -52,6 +52,17 @@ return function(mod, ctx)
     return start(transitionId, opts, doneCb)
   end
 
+  -- battle_message.c:2112: the CHAMPION class is called by the player's rival's name only with
+  -- FireRed's rival portrait, so SILVER (and any other Champion of the hack) keeps their own.
+  local info = Trainers.info
+  function Trainers.info(trainerId, opts)
+    local out = info(trainerId, opts)
+    local rival = Trainers.get(T.TRAINER_CHAMPION_FIRST_SQUIRTLE)
+    local t = out and Trainers.get(tonumber(trainerId))
+    if t and rival and johtoLeague(trainerId) and tonumber(t.pic) ~= tonumber(rival.pic) then out.name = t.name end
+    return out
+  end
+
   LeagueLighting.CHAMPIONS_ROOMS.FR_JOHTO_LEAGUE_CHAMPIONS_ROOM = true
 
   ---------------------------------------------------------------- the Hall of Fame

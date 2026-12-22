@@ -297,6 +297,34 @@ return function(game)
     L.saidInOrder(L.lines(), MAX_INTRO, label .. ": MAX's speech, naming the Stolen Party's lead")
   end
 
+  -- L.toCommand, but a level-up that offers a move is turned down (a player with four moves is asked
+  -- "Delete a move?" and then "Stop learning?"; answering B to both asks for ever).
+  -- Everything said is kept in `heard`. False when the battle has ended.
+  local function nextCommand()
+    local lastTap, question = 0, nil
+    for f = 1, 12000 do
+      for _, line in ipairs(L.lines()) do
+        heard[#heard + 1] = line
+        if line:find("Delete a move", 1, true) then question = "b" end
+        if line:find("Stop learning", 1, true) then question = "a" end
+      end
+      if L.atCommand() then L.wait(10) return true end
+      if not Battle.isActive() and f > 600 then return false end
+      if Ui.choiceActive and Ui.choiceActive() then
+        if f - lastTap >= 16 then lastTap = f; L.tap(question or "b") end
+      elseif Ui.dialogPending and Ui.dialogPending() and f - lastTap >= 14 then
+        lastTap = f
+        L.tap("a")
+      elseif Battle.isActive() and f - lastTap >= 90 then
+        lastTap = f
+        L.tap("a")
+      else
+        L.wait(1)
+      end
+    end
+    return L.check(false, "battle reached a command menu")
+  end
+
   -- After the well is cleared, however it went.
   local function cleared(label)
     L.check(ctx.var("VAR_MAP_SCENE_AZALEA_TOWN") == 3 and ctx.flag("FLAG_HIDE_SLOWPOKE_WELL_ROCKETS") and ctx.flag("FLAG_HIDE_SLOWPOKE_WELL_KURT")
@@ -304,7 +332,8 @@ return function(game)
       and not ctx.flag("FLAG_HIDE_KURTS_HOUSE_KURT") and not ctx.flag("FLAG_HIDE_KURTS_HOUSE_SLOWPOKE"),
       label .. ": the well is cleared (VAR_MAP_SCENE_AZALEA_TOWN 3; Rockets, KURT and GOLD gone from the well; KURT and SLOWPOKE at home)")
     L.check(Flags.isTrainerDefeated(Space.store, C.trainers.TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL), label .. ": MAX counts as battled")
-    L.check(ctx.flag("FLAG_LOCKOUT_ACTIVE") and team(ctx.state().stolen.party):find("LAPRAS 70", 1, true) ~= nil,
+    local lapras = ctx.state().stolen.party[2] -- by species: the win phase renamed this one NESSIE
+    L.check(ctx.flag("FLAG_LOCKOUT_ACTIVE") and #ctx.state().stolen.party == 6 and Pokemon.name(lapras.species) == "LAPRAS" and lapras.level == 70,
       label .. ": the Lockout goes on, the Stolen Party is still stolen")
   end
   local function townWithoutRockets(label)
@@ -481,8 +510,9 @@ return function(game)
     if not st then return end
     isStolenParty(st, "win")
     local money, sawShiny = sess.money, false
+    heard = {}
     for turn = 1, 80 do
-      if not L.toCommand() then break end
+      if not nextCommand() then break end
       if turn == 1 then shot("win-max-battle-command") end
       if L.foeName() == "NESSIE" and not sawShiny then
         sawShiny = true
@@ -496,11 +526,12 @@ return function(game)
     L.check(sawShiny, "win: MAX's second Pokemon was NESSIE")
     L.untilText("Tch. Lucky.")
     shot("win-max-retreats")
-    local lines = L.lines()
-    L.check(L.said(lines, "What?! That's not possible!"), "win: MAX's line on losing")
+    keep()
+    L.check(L.said(heard, "What?! That's not possible!"), "win: MAX's line on losing")
     L.check(at(WELL, 6, 5) and people("EXECUTIVE_MAX") == "5,5", "win: back in the well, MAX still there while he speaks")
     talk()
-    L.saidInOrder(L.lines(), MAX_RETREATS, "win: MAX's retreat")
+    keep()
+    L.saidInOrder(heard, MAX_RETREATS, "win: MAX's retreat")
     shot("win-well-cleared")
     L.check(at(WELL, 6, 5) and people("EXECUTIVE_MAX") == "" and people("ROCKET_M") == "" and people("ROCKET_F") == "" and people("OLD_MAN_1") == ""
       and people("SLOWPOKE") == "4,4 4,6", "win: MAX, the grunts and KURT are gone, the SLOWPOKE stay (" .. people() .. ")")

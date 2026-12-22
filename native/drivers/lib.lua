@@ -26,6 +26,13 @@ return function(game, name)
     return ModRuntime.call("core.update", function(g, d) return step(g, d) end, self, dt)
   end
 
+  -- A crash ends the run: LOVE's own handler shows the error and waits for a key,
+  -- which nobody presses off-screen.
+  love.errorhandler = function(message)
+    print("LUA ERROR " .. debug.traceback(tostring(message), 2))
+    return function() return 1 end
+  end
+
   function L.check(ok, label)
     if not ok then L.failures = L.failures + 1 end
     print((ok and "PASS " or "FAIL ") .. label)

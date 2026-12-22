@@ -32,6 +32,7 @@ import importlib.util
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import time
@@ -156,13 +157,18 @@ def offscreen(env: dict[str, str], log: str) -> None:
         die('LOVE 11.5 not found: unpack love.app into .tbd/love/ (native/README.md)')
     if os.path.exists(log):
         os.remove(log)  # `open` appends
-    command = ['open', '-n', '-g', '-j', '-W', '-a', LOVE_APP, '--stdout', log, '--stderr', log]
+    run_id = f'TBD_RUN={os.getpid()}-{time.time_ns()}'
+    command = ['open', '-n', '-g', '-j', '-W', '-a', LOVE_APP, '--stdout', log, '--stderr', log, '--env', run_id]
     for key, value in ({'SDL_MAC_BACKGROUND_APP': '1', 'POKEPORT_BACKGROUND': '1'} | env).items():
         command += ['--env', f'{key}={value}']
     try:
-        subprocess.call(command + ['--args', ENGINE], timeout=int(os.environ.get('TBD_TIMEOUT', '1800')))
+        subprocess.call(command + ['--args', ENGINE], timeout=int(os.environ.get('TBD_TIMEOUT', '600')))
     except subprocess.TimeoutExpired:
-        die(f'timed out (the game may still be running: Activity Monitor, "love"): {os.path.relpath(log, ROOT)}')
+        # `open` is not the game: find the game this call started by the id in its environment.
+        for line in subprocess.run(['ps', '-axwwE', '-o', 'pid=,command='], capture_output=True, text=True).stdout.splitlines():
+            if run_id in line and '/MacOS/love ' in line:
+                os.kill(int(line.split()[0]), signal.SIGTERM)
+        die(f'timed out, game stopped: {os.path.relpath(log, ROOT)}')
 
 
 def stamp() -> str:
@@ -185,7 +191,10 @@ def import_rom(force: bool = False) -> IO[str]:
     # rewrites the cache under a game.
     os.makedirs(OUT, exist_ok=True)
     lock = open(os.path.join(OUT, 'import.lock'), 'w')
-    fcntl.flock(lock, fcntl.LOCK_EX)
+    fcntl.flock(lock, fcntl.LOCK_SH)
+    if not force and os.path.exists(mark) and open(mark).read() == stamp():
+        return lock
+    fcntl.flock(lock, fcntl.LOCK_EX)  # waits for running games; another import may have finished by then
     if not force and os.path.exists(mark) and open(mark).read() == stamp():
         fcntl.flock(lock, fcntl.LOCK_SH)
         return lock
