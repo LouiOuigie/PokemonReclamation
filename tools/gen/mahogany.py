@@ -19,7 +19,7 @@ def gate_ns(mp: SeaMap, x: int, y: int) -> None:
 
 
 # General's rock mound (Route 33's Union Cave entrance), 3x3, with rock where its cave door
-# would be: Mt. Mortar's middle mouth, shut until the rest of the mountain is built.
+# would be: the caller opens the door of a mouth that leads somewhere.
 MOUND = [[0x068, 0x069, 0x06A], [0x070, 0x071, 0x072], [0x078, 0x079, 0x07A]]
 
 
@@ -51,14 +51,14 @@ def write(mp: SeaMap, name: str, lid: str) -> None:
 # Ecruteak's road comes in (Route 42's y 8 is Ecruteak's y 26), its east face (7,8). Crystal's
 # route sign (4,10) is under the gate: it moves to (8,10); the Mt. Mortar sign (7,5) to (8,5).
 # The gate's roof shuts the little ledge (6,4) above it: its ULTRA BALL moves to (4,12).
-# Mt. Mortar's left and right mouths are rock mounds with a cave door; the middle one is shut until
-# the mountain's second part is built (Crystal's mountain above them is trees). The Cut tree (24,13) is an object, the way into Suicune's pocket. The
+# Mt. Mortar's three mouths are rock mounds with a cave door (the middle one since the mountain's
+# second part, 2026-12-22; Crystal's mountain above them is trees). The Cut tree (24,13) is an object, the way into Suicune's pocket. The
 # meadow below the cliffs in the south-east is reached in Crystal only from Mahogany's cliff top
 # (UP_WALL edges all round): it is trees here, as Mahogany's cliffs are.
 R42_GATE = (0, 5)
 R42_SIGNS = [(8, 10), (8, 5), (45, 9), (54, 8)]
 R42_CUT = [(24, 13)]
-R42_OPEN = [(10, 5), (46, 7)]
+R42_OPEN = [(10, 5), (28, 9), (46, 7)]
 
 
 def route42_plan() -> list[str]:

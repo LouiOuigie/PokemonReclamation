@@ -157,8 +157,9 @@ def cmd_gen(argv: list[str]) -> int:
     if name not in GENERATORS:
         die(f'no generator {name!r}; `tbd.py gen list` shows them')
     rc = generator(name)(argv[1:]) or 0
-    if not rc and name != 'tree_edges':
-        rc = generator('tree_edges')([]) or 0      # the generator has drawn its maps afresh: mend their edges again
+    if not rc and name not in ('tree_edges', 'hidden_items'):
+        rc = generator('hidden_items')([]) or 0    # the generator has drawn its maps afresh: put these back,
+        rc = rc or generator('tree_edges')([]) or 0    # and mend their edges again
     return rc
 
 
@@ -2705,6 +2706,8 @@ LEVEL_BONUS = {
     "MAP_CIANWOOD_CITY": 14,
     "MAP_MT_MORTAR_1F_OUTSIDE": 14,
     "MAP_MT_MORTAR_1F_INSIDE": 14,
+    "MAP_MT_MORTAR_B1F": 14,                    # SURF alone reaches most of it, as it does the lake on 1F
+    "MAP_MT_MORTAR_2F": 18,                     # above the waterfall: after Clair (46-50)
     "MAP_ROUTE42": 20,
     "MAP_ROUTE43": 20,
     "MAP_LAKE_OF_RAGE": 20,
@@ -2745,9 +2748,12 @@ EVOLVED_WILD = {f"MAP_TIN_TOWER_{n}F": {"RATTATA": "RATICATE", "GASTLY": "HAUNTE
 # map's other wild Pokémon (the project owner's choice, 2026-12-07). Since 2026-12-14 the whole
 # of Johto: about three levels above the strongest wild Pokémon of the map or its neighbours, so
 # the rod the player keeps from Kanto is the best one without outclassing the party.
-FISHING_CAP = {"MAP_DARK_CAVE_VIOLET_ENTRANCE": 15, "MAP_ROUTE44": 48, "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
+FISHING_CAP = {"MAP_NEW_BARK_TOWN": 7, "MAP_CHERRYGROVE_CITY": 9, "MAP_ROUTE30": 9, "MAP_ROUTE31": 11, "MAP_VIOLET_CITY": 11,   # 2026-12-22: the
+               "MAP_ROUTE32": 17, "MAP_UNION_CAVE_1F": 17, "MAP_UNION_CAVE_B1F": 19, "MAP_UNION_CAVE_B2F": 33,                # early maps, by the
+               "MAP_ILEX_FOREST": 18, "MAP_ROUTE34": 24, "MAP_ROUTE35": 25, "MAP_ECRUTEAK_CITY": 27,                         # same rule (grass + 3)
+               "MAP_DARK_CAVE_VIOLET_ENTRANCE": 15, "MAP_ROUTE44": 48, "MAP_DARK_CAVE_BLACKTHORN_ENTRANCE": 48, "MAP_BLACKTHORN_CITY": 48, "MAP_DRAGONS_DEN_B1F": 48, "MAP_ROUTE45": 48,
                "MAP_ROUTE27": 48, "MAP_ROUTE26": 48, "MAP_TOHJO_FALLS": 48,
-               "MAP_OLIVINE_CITY": 33, "MAP_MT_MORTAR_1F_OUTSIDE": 33, "MAP_ROUTE40": 37, "MAP_ROUTE41": 37, "MAP_CIANWOOD_CITY": 37,
+               "MAP_OLIVINE_CITY": 33, "MAP_MT_MORTAR_1F_OUTSIDE": 33, "MAP_MT_MORTAR_B1F": 35, "MAP_MT_MORTAR_2F": 53, "MAP_ROUTE40": 37, "MAP_ROUTE41": 37, "MAP_CIANWOOD_CITY": 37,
                "MAP_ROUTE42": 43, "MAP_ROUTE43": 43, "MAP_LAKE_OF_RAGE": 43,
                **{f"MAP_WHIRL_ISLANDS_{k}": 50 for k in ("NW", "NE", "SW", "SE", "CAVE", "B1F", "B2F", "LUGIA_CHAMBER")},
                **{f"MAP_ICE_PATH_{k}": 53 for k in ("1F", "B1F", "B2F_MAHOGANY_SIDE", "B2F_BLACKTHORN_SIDE", "B3F")}}
@@ -3433,6 +3439,7 @@ GENERATORS = {
     'whitney_sprite': 'goldenrod',
     'unown_puzzle_art': 'ruins',
     'unown_puzzle_ui': 'ruins',
+    'hidden_items': 'hiddenitems', # after the maps it adds to are drawn
     'tree_edges': 'treeedges',     # last: it mends what the others drew
 }
 GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}

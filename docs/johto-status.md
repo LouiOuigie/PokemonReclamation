@@ -24,7 +24,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 - **BILL** in Ecruteak's POKéMON CENTER knows the player from KANTO and walks out by the door, round the player if need be. Check: `tools/scenarios/ecruteak-bill.txt`.
 - **The Olivine Lighthouse's pits** drop the player as FireRed's holes do (`warphole`). **Door mats:** thirteen Johto doors (the Underground's two houses, three Marts, KURT's house, the Game Corner, six gates) put the player beside the mat; they land on it now, and `tools/tbd.py lint` checks for it. Check of both: `tools/scenarios/lighthouse-fall.txt`.
 - **The agent's choices below were reviewed and kept by the project owner on 2026-12-15** (fifteen in all: where and how often the new wild POKéMON appear, the Game Corner's LARVITAR, the store stock, TIM's and MIKE's trades, trade items used from the bag, BELDUM for the Unown-dex, the starter Eggs' badge counts, the rematch and Super Rod levels, which indoor trainers rematch, and the Dark Cave's details). Two came with additions, also kept: the 4F sells the SUN STONE, and the 5F TM06 TOXIC, TM07 HAIL and TM08 BULK UP. HYPER BEAM, GIGA DRAIN, THUNDERBOLT and BRICK BREAK stay out of the stores, to be given as rewards later (not placed yet).
-- **Added from the notes, 2026-12-14** (where, how often and which TMs were the agent's choices). Wild: HOUNDOUR 10% in the Burned Tower 1F and on Route 37 (22-24), MURKROW 10% on Routes 38 and 39 (25-27), LARVITAR 5% in Mt. Mortar 1F inside (27-28) and on Route 45 (43); `EXTRA_WILD` in `tools/tbd.py` keeps them when a table is regenerated. Goldenrod: the Game Corner's LARVITAR (level 22, 2,800 coins, as Celadon's DRATINI); the Department Store's 4F also sells the FIRE, THUNDER, WATER and LEAF STONES, its 5F also TM03, 05, 09, 16, 18, 32 and 43, which are found nowhere else in Johto (and since 2026-12-15 the SUN STONE on 4F, TM06, 07 and 08 on 5F). Still nowhere in Johto: TM15, 19, 24, 31, 49 (TM42 is in the Dark Cave since 2026-12-15). Cianwood: the photographer trades his CHINCHOU "FLASH" for a TENTACOOL; the Poke Seer gives TM29 PSYCHIC. Check: `tools/tests/check_notes_additions.py`.
+- **Added from the notes, 2026-12-14** (where, how often and which TMs were the agent's choices). Wild: HOUNDOUR 10% in the Burned Tower 1F and on Route 37 (22-24), MURKROW 10% on Routes 38 and 39 (25-27), LARVITAR 5% in Mt. Mortar 1F inside (27-28) and on Route 45 (43); `EXTRA_WILD` in `tools/tbd.py` keeps them when a table is regenerated. Goldenrod: the Game Corner's LARVITAR (level 22, 2,800 coins, as Celadon's DRATINI); the Department Store's 4F also sells the FIRE, THUNDER, WATER and LEAF STONES, its 5F also TM03, 05, 09, 16, 18, 32 and 43, which are found nowhere else in Johto (and since 2026-12-15 the SUN STONE on 4F, TM06, 07 and 08 on 5F). Still nowhere in Johto: TM15, 24, 49 (TM19 is on MT. MORTAR's 2F since 2026-12-22) (TM42 is in the Dark Cave since 2026-12-15; TM31 BRICK BREAK on the Department Store's 5F since 2026-12-22, the agent's choice of place, 3,000 as in CELADON). Cianwood: the photographer trades his CHINCHOU "FLASH" for a TENTACOOL; the Poke Seer gives TM29 PSYCHIC. Check: `tools/tests/check_notes_additions.py`.
 - **Trades give Gen 2 or 3 POKéMON** (the project owner's rule, 2026-12-14; species other than Kyle's are the agent's choices). KYLE in Violet trades the PHANPY TRUNKS for a BELLSPROUT (Crystal: the ONIX ROCKY); TIM in Olivine an ELEKID, still VOLTY, for a KRABBY (Crystal: VOLTORB); MIKE is back on Goldenrod's Department Store 5F, a MAKUHITA MUSCLE holding a SITRUS BERRY for an ABRA (Crystal: a MACHOP holding a GOLD BERRY). EMY's BAGON and the Cianwood photographer's CHINCHOU already fit.
 - **The Goldenrod friendship rater** says Gen 3's seven lines (Emerald's Verdanturf rater), from "simply detests you" at 0 to "adores you" at 255; two lines are rewrapped to fit FireRed's text box.
 - **The VS SEEKER works indoors and in caves**, but not in a Gym (any of the 17 Gym maps: "This isn't the time to use that!"). Johto's indoor and cave trainers are rematches now: Sprout Tower (not ELDER LI), Union Cave, the Goldenrod Underground tunnel, the Dance Theater, Dragon's Den and Victory Road; the Lighthouse's already were. (2026-12-16: these 38 trainers said yes to the VS SEEKER but their scripts never started the rematch, as the project owner found with NADIA; they do now. `tools/tbd.py lint` reports such a trainer; checks: `tools/tests/check_rematches.py`, all 38, and `tools/scenarios/victory-road-vs-seeker.txt`.) Not GOLD, SILVER, the Rockets, the Wise Trio, HANK or KIYO. KANTO's indoor trainers are left without rematches, as in FireRed.
@@ -94,7 +94,7 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 **Closed or placeholder:**
 - The Reclamation's place in the story: next.
 - (Done 2026-12-21, see the next line.) ~~The gate's east door has no destination.~~
-- **The gates joined (2026-12-21, the project owner's request).** JOHTO's gate's east doorway leads into KANTO's League gate on Route 22 (`Route22_NorthEntrance`), which got a west doorway (`tools/tbd.py gen kanto_league_gate`; the room is a column wider on the west, so FireRed's cells are one to the right). So KANTO's gate, JOHTO's gate and ROUTE 28 (MT. SILVER) are one walk. Until KANTO is open again (`VAR_KANTO_OPEN`) the map's script draws wall over KANTO's doorway, and the Kanto campaign sees FireRed's room; JOHTO's east officer leaves at the same moment, as before. The west door to ROUTE 28 still opens only once GOLD is beaten as CHAMPION. The agent's choice: door to door between the two rooms, with nothing added to Route 22 outside (Crystal has one room with four doors; ours are two rooms). Check: `tools/tests/check_league_gates.py`; clip scenario `tools/scenarios/league-gates.txt`.
+- **The gates joined (2026-12-21, the project owner's request).** JOHTO's gate's east doorway leads into KANTO's League gate on Route 22 (`Route22_NorthEntrance`), which got a west doorway (`tools/tbd.py gen kanto_league_gate`; the room is a column wider on the west, so FireRed's cells are one to the right). So KANTO's gate, JOHTO's gate and ROUTE 28 (MT. SILVER) are one walk. Until KANTO is open again (`VAR_KANTO_OPEN`) the map's script draws wall over KANTO's doorway, and the Kanto campaign sees FireRed's room; JOHTO's east officer leaves at the same moment, as before. The west door to ROUTE 28 still opens only once GOLD is beaten as CHAMPION. The agent's choice: door to door between the two rooms, with nothing added to Route 22 outside (Crystal has one room with four doors; ours are two rooms). Kept by the project owner on 2026-12-22. Check: `tools/tests/check_league_gates.py`; clip scenario `tools/scenarios/league-gates.txt`.
 
 **Not checked in play:** the walk through the cave (the ladders, the pit, the seven trainers, the items); GOLD's battle was won with the one-hit cheat, against his FERALIGATR team only; the badge refusal; the Kanto campaign's Plateau before the Theft (the changes are all behind the Lockout flag).
 
@@ -115,7 +115,7 @@ Designed with the project owner on 2026-12-08 (ADR 0011; GLOSSARY, Lockout).
 **Closed or placeholder:**
 - Tohjo Falls plays the Union Cave's theme, as in Crystal.
 - Crystal's fruit tree on Route 26 is left out (it is under the heal house). No phone gifts (JOSE's STAR PIECE).
-- Elm's call after Clair (the MASTER BALL) is not built.
+- (Done 2026-12-22.) ELM's MASTER BALL: Crystal has him phone once CLAIR's badge is won; here (no phone) he gives it the next time the player speaks to him in his lab, before his usual words, with Crystal's lines. With no room in the BAG he offers it again later.
 
 **Not checked in play:** eleven of the twelve trainer battles, the whirlpool on Route 27 (TM22, JOSE), the items, the VS Seeker rematches, wild encounters, the walk up Route 26 (the generator checks that the gate is reached on foot from Route 27 without hopping a ledge), the Sandstorm house's refusal for a low-friendship lead.
 
@@ -235,7 +235,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 
 **Closed or placeholder:**
 - The caves are lit. Crystal's are dark and need FLASH, and Johto has no FLASH to give yet (Crystal's comes from Sprout Tower).
-- B1F's three hidden items (RARE CANDY, ULTRA BALL, FULL RESTORE) are left out: FireRed's hidden-item flags are used up.
+- B1F's three hidden items (RARE CANDY, ULTRA BALL, FULL RESTORE) are in since 2026-12-22 (see "Hidden items" under "Still open, everywhere").
 - Crystal's ladders look the same going up or down; here each is a hole or a ladder. Two pairs join rooms on one level in Crystal (NW and SW; NW and the inner cave), so one end of each is drawn as a way down and the other as a way up.
 - The surf from Cianwood through a whirlpool to an island's door in one run: `tools/scenarios/cianwood-to-whirl-islands.txt` (checked 2026-12-22). Not checked in the emulator: fishing, and the wild tables in play.
 
@@ -268,7 +268,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 **Closed or placeholder:**
 - The warehouse's way out (17,2) leads up into the Department Store's 1F entrance (one way): Crystal's Department Store B1F is not built.
 - Route 44: the man on Mahogany's east road leaves once the tower is cleared; the road leads on to Route 44 (see Route 44 and the Ice Path).
-- Left out for now (no Pokégear, BLUE CARD or LUCKY NUMBER show): the radio quiz, the Lucky Number man, BUENA and her prize desk, DJ MARY's PINK BOW (not in Gen 3), the bargain merchant and the haircut brothers. Crystal's hidden items in the Underground are left out (no hidden-item flags left).
+- Left out for now (no Pokégear, BLUE CARD or LUCKY NUMBER show): the radio quiz, the Lucky Number man, BUENA and her prize desk, DJ MARY's PINK BOW (not in Gen 3), the bargain merchant and the haircut brothers. Crystal's hidden items in the Underground are in since 2026-12-22.
 - Burglars use FireRed's MAN overworld sprite, Super Nerds the BOY sprite; the executives use the grunt sprites, Max his own (ADR 0010), the false DIRECTOR the GENTLEMAN.
 
 ## Mahogany's souvenir shop, Team Rocket's hideout, HM09 and Pryce's Gym (built 2026-12-05)
@@ -291,7 +291,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 **Closed or placeholder:**
 - Skiers and Boarders are COOLTRAINER classes and pictures, with the BEAUTY and ROCKER overworld sprites (FireRed has no Skier or Boarder).
 - The ELECTRODE use the VOLTORB overworld sprite; MURKROW uses SPEAROW's; the executives use the grunt sprites.
-- Crystal's hidden REVIVE (B1F) and FULL HEAL (B2F) are left out: no hidden-item flags left.
+- Crystal's hidden REVIVE (B1F) and FULL HEAL (B2F) are in since 2026-12-22.
 - No rematches with the Gym trainers (as in Morty's and Chuck's Gyms).
 
 ## Route 42, Mahogany Town, Route 43 and the Lake of Rage (built 2026-12-05)
@@ -307,11 +307,11 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - Check it with `tools/scenarios/mahogany.txt`. Debug start `route42` (`roms/pokefirered-debug-route42.gba`): Jasmine beaten, HM01, at Ecruteak's east edge, team at 41-44 (TYPHLOSION cuts, POLIWRATH surfs), ¥5000.
 
 **Closed or placeholder:**
-- Mt. Mortar's middle mouth is a shut rock mound until the mountain's second part is built. The left and right mouths are open (next section).
+- Mt. Mortar's three mouths are open (the middle one since 2026-12-22; next sections).
 - Mahogany's Gym is blocked by the Fisher until the Hideout is cleared, as in Crystal (built in the next round, above).
 - The RAGECANDYBAR man has no candy ("the new batch isn't ready"): FireRed has no RAGECANDYBAR item. The fishing guru doesn't measure MAGIKARP yet.
 - Music: Mahogany uses Cherrygrove's theme, the routes and the Lake Route 36's (Crystal's Mahogany and Lake of Rage themes are not converted).
-- FireRed's hidden-item flags are used up (ours end at FLAG_HIDDEN_ITEMS_START + 199, the last before FLAG_DEFEATED_BROCK): Route 42's hidden SUPER POTION and the Lake's hidden MAX POTION are left out. More hidden items need a new flag range.
+- Route 42's and the Lake's hidden MAX POTIONs, left out when FireRed's hidden-item flags seemed used up, are in since 2026-12-22.
 - Route 42's Apricorn trees are left out (FireRed has no Apricorns).
 - Lance uses FireRed's Lance sprite, with walking frames added (see the hideout).
 - The RED SCALE does nothing (Mr. Pokémon trades it for the EXP. SHARE in Crystal; here PROF. ELM's aide gives that after FALKNER).
@@ -327,7 +327,21 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - `tools/tbd.py lint` now also reports a trainer standing on, or walking onto, the only cell to a dead end with someone or something in it: RENA first stood on the one cell to the whole hall.
 - Debug start `mtmortar` (picker: MT.MORTAR): MORTY beaten, outside the left mouth. Checks: `tools/scenarios/mt-mortar.txt`, `mt-mortar-followers.txt`, `cave-vs-seeker.txt`.
 
-**Closed or placeholder:** the middle mouth, the lake, the waterfall, 2F and B1F (no player can reach their doors and ladders on 1F). FireRed has no SUPER NERD sprite, so MARKUS uses the SCIENTIST's, as FireRed's own SUPER NERDs do. The music is Union Cave's.
+**Placeholder:** FireRed has no SUPER NERD sprite, so MARKUS uses the SCIENTIST's, as FireRed's own SUPER NERDs do. The music is Union Cave's.
+
+## Mt. Mortar, part 2: the lake, the waterfall, 2F and B1F (built 2026-12-22)
+
+The rest of Crystal's mountain, as `docs/mt-mortar-plan.md` planned it. The choices marked "the agent's" are for the project owner's review.
+- Two new maps, `MtMortar_2F` and `MtMortar_B1F`, Crystal's cell for cell (`tools/tbd.py gen mt_mortar` now draws all four), and ROUTE 42's middle mouth open (`gen route42`). Nine new warps, each paired as in Crystal: the middle mouth, the door above the waterfall to 2F, the island's ladder to B1F, and 1F inside's two ladders.
+- What needs what, as in Crystal: the middle mouth is reached by SURF along ROUTE 42; from it the island's ladder to B1F is on foot, most of B1F and the lower lake need SURF, B1F's boulder needs STRENGTH, and only the door to 2F needs WATERFALL (CLAIR's badge). So B1F opens once the player can SURF, and 2F after CLAIR.
+- Wild POKéMON: B1F at Crystal's +14 like 1F (29-32), 2F at +18 (46-50) (the agent's); fishing capped at 35 and 53.
+- Crystal's item balls: 1F inside's last three (MAX REVIVE, MAX POTION, IRON), 2F's six and B1F's five, and both hidden items. 2F's TM40 DEFENSE CURL is not a TM in Gen 3: TM19 GIGA DRAIN, found nowhere else in JOHTO, lies there (the agent's).
+- HUGH, MARKUS's lost partner, on 2F: SEADRA 53 with Crystal's moves (Crystal: 39; +14 like MARKUS, the agent's), a VS Seeker rematch, Crystal's lines (he asks after a SLOWPOKE, which MARKUS has). He is drawn as MARKUS is.
+- KIYO stays in the hall on 1F (part 1), so B1F has no one in it.
+- Checks: `tools/tests/check_mt_mortar_part2.py` (25: every new warp lands on its partner, every new item ball, HUGH's battle); `tools/scenarios/mt-mortar-part2.txt` walks in by the middle mouth, SURFs the lake, climbs the waterfall and enters 2F. The boulder was pushed with STRENGTH in the emulator. Lint: 0 problems in 257 maps.
+- No new picker scenario: the ROUTE 27 scenario has SURF, WATERFALL and STRENGTH; FLY to MAHOGANY TOWN and SURF west along ROUTE 42.
+
+**Not checked in play:** the walk through 2F and B1F on foot and by SURF (the generator checks every item and person stands on ground the player can reach), the wild tables in play, HUGH's rematch.
 
 ## Routes 40 and 41, Cianwood City and Chuck's Gym (built 2026-12-05)
 
@@ -370,7 +384,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 **Closed or placeholder:**
 - The Port is shut (a sign: no ships sailing). Route 40 west is open; Jasmine's battle is built (see Cianwood).
 - Olivine Gym uses the tower tiles.
-- Olivine's sea has Crystal's water and fishing tables (+10; `tools/tbd.py encounters` now writes fishing from Crystal's fishing groups, and town maps with no grass). The other Johto maps with water have no fishing tables yet.
+- Olivine's sea has Crystal's water and fishing tables (+10; `tools/tbd.py encounters` now writes fishing from Crystal's fishing groups, and town maps with no grass). The early maps got theirs on 2026-12-22.
 - Jaime battles all day (Crystal: night only; no clock yet).
 - The Lighthouse music: the project owner has heard it and it sounds good (2026-12-22).
 
@@ -530,7 +544,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
   - The story gates on the variable, not the item. FireRed's own CELEBI sprite is used.
   - Playtest scenario `celebi` (outside the Center). Checks: `tools/scenarios/celebi.txt` (the whole quest), `tools/tests/check_celebi.py` (the three endings).
 - (Done 2026-12-22.) The Route 34 gate's BUTTERFREE has its own walking sprite (OBJ_EVENT_GFX_BUTTERFREE, `gen butterfree_sprite`, hand-drawn in the shared blue palette). Both are checked by `tools/tests/check_stand_in_pictures.py` and shown by `tools/scenarios/silver-wing-butterfree.txt`.
-- There is no fishing yet: Crystal's pond has a fishing group, and `tools/tbd.py encounters` can now write it (not yet rerun here).
+- Fishing: Crystal's pond group, since 2026-12-22.
 - **Settled on 2026-12-02:**
   - The Headbutt man teaches Headbutt once, as a move tutor (TUTOR_MOVE_HEADBUTT = 15, learned by Crystal's TM02 list).
   - Wild levels are Crystal's +8, and Wayne's are Crystal's +7.
@@ -639,6 +653,9 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - Trainer ids go up to 1279 (raised 2026-12-06 from 1023): ids from 768 up keep their beaten flag in SaveBlock1's `extraTrainerFlags` (512 bits), and FireRed's unused secret-base trainer id moved from 0x400 to 0x500, past them. The last id used is 1021 (TRAINER_EUSINE_CIANWOOD); checked with a trainer at 1270.
 
 - (Done 2026-12-22, issue #55.) Once PROF. ELM has given the JOHTO starter, the trainer card shows two rows of badges, KANTO's over JOHTO's (Crystal's badge pictures in FireRed's greys; the word BADGES gives up its row, as on Emerald's card; `tools/tbd.py gen trainer_card`, `tools/tests/check_trainer_card.py`). Until then it is FireRed's card with one row (the project owner, 2026-12-22). The badge count on the Continue and Save screens adds both regions' (up to 16), the project owner's rule.
+- **Hidden items (2026-12-22).** The nineteen of Crystal's hidden items that had been left out of JOHTO are in (and MT. MORTAR's last two with its second part) (`tools/tbd.py gen hidden_items`, `tools/gen/hiddenitems.py`: one table; the pass runs after every generator, as `tree_edges` does). Their flags are offsets 233-253 from `FLAG_HIDDEN_ITEMS_START` (0x4D1-0x4E5, unused by FireRed); offsets 254 and 255 are the last two free. Where a map is Crystal's cell for cell the item is at Crystal's cell; on the early hand-made maps the agent placed it by eye at the matching spot (ROUTE 30, VIOLET CITY, ROUTE 32's two, AZALEA TOWN, the UNDERGROUND's three). Check: `tools/tests/check_johto_left_out.py` picks up every one.
+- **Fishing on the early maps (2026-12-22).** NEW BARK TOWN, CHERRYGROVE, VIOLET and ECRUTEAK CITY, ROUTES 30, 31, 32, 34 and 35, the UNION CAVE's three floors and ILEX FOREST have Crystal's fishing groups (`tools/tbd.py encounters`), every rod capped at the strongest wild POKéMON in the grass there plus three (`FISHING_CAP`; the towns take the route beside them): 7, 9, 11 and 27 in the towns, 9, 11, 17, 24 and 25 on the routes, 17, 19 and 33 in the cave, 18 in the forest. The same run gave the four towns and ROUTES 30-32 Crystal's SURF tables (15-26), which they lacked. The NATIONAL PARK's pond has none (Crystal's fountain cannot be fished).
+- **The trainer card's title (2026-12-22).** Once BLUE is beaten on MT. SILVER and the credits have rolled (`VAR_MASTERS_LEAGUE` 6), the card shows POKéMON MASTER in small letters under the name. The agent's choice of place and wording.
 - Johto trainers other than Gold, Silver, the Gym Leaders and Max use FireRed class portraits.
 - The Mystery Egg.
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).

@@ -1,0 +1,55 @@
+# Mt. Mortar's second part from the ROUTE 27 scenario (Clair beaten, POLIWRATH with SURF and WATERFALL):
+# in by Route 42's middle mouth, SURF across the lower lake, WATERFALL up the fall, across the upper
+# lake to the door, and into 2F.
+# Run: tools/tbd.py build-playtest route27, then
+#   tools/tbd.py emu run playtest --script tools/scenarios/mt-mortar-part2.txt --no-save --video
+# Expected (2026-12-22): MtMortar_1F_Outside (17,33) inside the mouth; (15,32) on the water;
+# (17,24) below the fall; (17,17) above it; (16,7) ashore; MtMortar_2F (17,33) inside the door.
+frames 300
+# no wild POKeMON on the way (Start, Cheats)
+setflag FLAG_CHEAT_REPEL
+warp Route42 28 10
+frames 40
+shot
+clip
+walk up 1
+frames 120
+state
+walk up 1
+walk left 1
+# SURF from the bank
+press LEFT 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+state
+walk left 2
+walk up 6
+walk right 4
+walk up 2
+state
+shot
+# WATERFALL: A while facing the fall (a step into it is washed back, and leaves the player facing south)
+press A 4 20
+frames 240
+press A 4 10
+frames 180
+press A 4 10
+frames 300
+state
+shot
+walk up 5
+walk left 4
+walk up 5
+walk right 3
+state
+walk right 1
+walk up 2
+frames 120
+state
+shot
+clip end

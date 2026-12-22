@@ -1,4 +1,4 @@
-# Mt. Mortar: plan (2026-12-14; part 1 built the same day, see `johto-status.md`)
+# Mt. Mortar: plan (2026-12-14; part 1 built the same day, part 2 on 2026-12-22, see `johto-status.md`)
 
 A side story between Morty and Chuck that also gives a full team experience (issue #69): KIYO, the KARATE KING, trains there with his followers (the project owner, 2026-12-14; a first idea had them robbed by Team Rocket).
 
@@ -27,9 +27,9 @@ The left and right mouths are joined on foot, so opening them gives a way past R
 - Trainers can be rebattled with the VS Seeker, which now works in caves.
 - A `mtmortar` playtest scenario: MORTY beaten, outside the left mouth.
 
-## Part 2: the rest, for after Clair
+## Part 2: the rest (built 2026-12-22, see `johto-status.md`)
 
-2F, B1F, the middle mouth and the waterfall as in Crystal, with HUGH and the items.
+2F, B1F, the middle mouth and the waterfall as in Crystal, with HUGH and the items. Only 2F is behind the waterfall and so after Clair; the middle mouth, the lake and B1F open with SURF, as the table above says.
 
 ## Experience (static estimate, trainer battles only)
 
