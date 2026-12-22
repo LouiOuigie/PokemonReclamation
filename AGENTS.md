@@ -38,7 +38,7 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 - 📏 When using the Bash tool, break up long commands into multiple lines for better readability.
 - 🚫🏠 Do not search the home directory or `/` broadly (for example `fd` over `~/Library` or `~` with no narrow path). Ask first. 🙋 Broad scans trigger a permission prompt for every app on the Mac.
 - note: ask me whenever you want sudo
-- 🪪 Commits are authored as the project owner: `user.name` and `user.email` are set in this Mac's global Git config (`~/.gitconfig`) and in each repo's own (this repo and `pokeTBD/`). On another machine, check with `git var GIT_AUTHOR_IDENT` before the first commit.
+- 🪪 Commits are authored as the project owner: `user.name` and `user.email` are set in this Mac's global Git config (`~/.gitconfig`) and in this repository. On another machine, check with `git var GIT_AUTHOR_IDENT` before the first commit.
 - 🌐 Search the web early for external software, APIs, CLI flags, versions, schemas, docs, and other changing facts.  Search the web whenever you suspect something is new or you suspect it might have changed since your knowledge cutoff.
 
 ## 🏗️ Coding Style
@@ -64,7 +64,7 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 
 ### Issue tracker
 
-Issues live in GitHub Issues on LouiOuigie/PokemonTBD (the top-level repo), including issues about the game in `pokeTBD/`. See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on LouiOuigie/PokemonTBD (the top-level repo), including issues about the game in `game/`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

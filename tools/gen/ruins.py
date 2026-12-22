@@ -1157,7 +1157,7 @@ def mockup(tiles: list[list[list[int]]], cursor: list[list[int]]) -> None:
 def gen_unown_puzzle_ui(argv: Sequence[str] = ()) -> None:
     """Generate the Unown puzzle screen's frame, slots, hint plate and cursor.
 
-    Writes, under pokeTBD/graphics/unown_puzzle/:
+    Writes, under game/graphics/unown_puzzle/:
     ui.png      BG tileset (8 tiles wide), 4bpp, its palette is the UI palette
     cursor.png  32x32 cursor sprite (corner brackets), same palette
 

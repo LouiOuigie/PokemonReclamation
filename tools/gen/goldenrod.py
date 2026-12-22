@@ -219,7 +219,7 @@ def goldenrod_check(mp: Map) -> None:
 
 
 def gen_goldenrod(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/GoldenrodCity (General + CeladonCity tilesets).
+    """Generate game/data/layouts/GoldenrodCity (General + CeladonCity tilesets).
 
     Crystal's Goldenrod street plan in FireRed sizes (42x40): the avenue x19-22 from the Route 35
     gate (top edge, doors (20,5) (21,5) walked onto) down to the 2-wide lane x20-21 at the bottom

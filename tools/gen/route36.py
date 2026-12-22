@@ -68,7 +68,7 @@ def route36_build() -> Map:
 
 
 def gen_route36(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route36 (General + ViridianCity tilesets, as Violet City).
+    """Generate game/data/layouts/Route36 (General + ViridianCity tilesets, as Violet City).
 
     Crystal's Route 36 read from its terrain: the National Park gate top left (Route 8's
     building, east door (20,8)), Route 35's lane up from the bottom (x18-19), the lane north to
@@ -103,7 +103,7 @@ SUDO_TRUNK = {0: 13, 85: 4, 170: 6}
 
 
 def gen_sudowoodo_sprite(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/graphics/object_events/pics/pokemon/sudowoodo.png (OBJ_EVENT_GFX_SUDOWOODO)."""
+    """Generate game/graphics/object_events/pics/pokemon/sudowoodo.png (OBJ_EVENT_GFX_SUDOWOODO)."""
     import os
     from PIL import Image
     from tbd import CRYSTAL, GAME

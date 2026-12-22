@@ -43,7 +43,7 @@ def layout_id(layout: str) -> str:
 
 
 def gen_whirl_islands(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/WhirlIslands_* (General + Cave tilesets), eight maps from
+    """Generate game/data/layouts/WhirlIslands_* (General + Cave tilesets), eight maps from
     Crystal's collision, with their map.json and scripts.inc (Crystal's warps, item balls and
     boulder), their place in map_groups.json and Route 41's four cave doors."""
     open_cells = {}

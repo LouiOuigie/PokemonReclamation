@@ -250,15 +250,15 @@ def gen_floor(layout: str) -> None:
 
 
 def gen_rocket_base_b1f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TeamRocketBase_B1F (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/TeamRocketBase_B1F (Building + SilphCo tilesets)."""
     gen_floor('TeamRocketBase_B1F')
 
 
 def gen_rocket_base_b2f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TeamRocketBase_B2F (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/TeamRocketBase_B2F (Building + SilphCo tilesets)."""
     gen_floor('TeamRocketBase_B2F')
 
 
 def gen_rocket_base_b3f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TeamRocketBase_B3F (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/TeamRocketBase_B3F (Building + SilphCo tilesets)."""
     gen_floor('TeamRocketBase_B3F')

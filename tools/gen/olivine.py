@@ -139,7 +139,7 @@ def route38_plan() -> list[str]:
 
 
 def gen_route38(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route38 (General + ViridianCity tilesets, as Route 37).
+    """Generate game/data/layouts/Route38 (General + ViridianCity tilesets, as Route 37).
 
     Crystal's Route 38 read from its terrain, its ledges turned to face the way they hop, and
     FireRed's east-west gate at the Ecruteak end.
@@ -177,7 +177,7 @@ def route39_plan() -> list[str]:
 
 
 def gen_route39(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route39 (General + ViridianCity tilesets, as Route 38)."""
+    """Generate game/data/layouts/Route39 (General + ViridianCity tilesets, as Route 38)."""
     mp = SeaMap(route39_plan(), down=(olivine_plan(), -10))
     mp.build()
     stamp_all(mp, route39_buildings())
@@ -247,7 +247,7 @@ def lighthouse_stamp() -> list[list[int]]:
 # no frames for). After them comes SMALL_ROCK, a one-cell sea rock: the middle of General's 2x2
 # rock (its four inner 8x8 tiles) over open sea, without the big rock's dark ring; then WHIRLPOOL,
 # a dark blue spiral with white foam on the top layer over open sea (whirlpool_pixels).
-lighthouse_TS = 'pokeTBD/data/tilesets/secondary/viridian_city'
+lighthouse_TS = 'game/data/tilesets/secondary/viridian_city'
 lighthouse_ORIG_TILES, lighthouse_ORIG_METATILES = 112, 95
 lighthouse_FIRST = 0x280 + lighthouse_ORIG_METATILES
 lighthouse_PAL = 2
@@ -347,8 +347,8 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
     from PIL import Image
     px = lighthouse_pixels()
     lx, ly, w, h = LIGHTHOUSE
-    gen = open('pokeTBD/data/tilesets/primary/general/metatiles.bin', 'rb').read()
-    gen_attrs = open('pokeTBD/data/tilesets/primary/general/metatile_attributes.bin', 'rb').read()
+    gen = open('game/data/tilesets/primary/general/metatiles.bin', 'rb').read()
+    gen_attrs = open('game/data/tilesets/primary/general/metatile_attributes.bin', 'rb').read()
     entries = lambda m: list(struct.unpack_from('<8H', gen, m * 16))
     mp = SeaMap(olivine_plan(), up=(route39_plan(), 10))
     mp.build()
@@ -400,7 +400,7 @@ def gen_lighthouse_tiles(argv: Sequence[str] = ()) -> None:
         attrs.append(struct.unpack_from('<I', gen_attrs, g * 4)[0] & ~0x1FF | 0x63)
     append_tileset(lighthouse_TS, lighthouse_ORIG_TILES, lighthouse_ORIG_METATILES, tiles, metas, attrs)
     pal = [tuple(map(int, l.split())) for l in
-           open('pokeTBD/data/tilesets/primary/general/palettes/02.pal').read().split('\n')[3:19]]
+           open('game/data/tilesets/primary/general/palettes/02.pal').read().split('\n')[3:19]]
     img = Image.new('RGB', (64, 224))
     img.putdata([(70, 120, 200) if c == 0 else pal[c] for row in px for c in row])
     img.resize((256, 896), Image.NEAREST).save('renders/Lighthouse.png')
@@ -416,7 +416,7 @@ def olivine_plan() -> list[str]:
 
 
 def gen_olivine(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/OlivineCity (General + ViridianCity tilesets, as Ecruteak)."""
+    """Generate game/data/layouts/OlivineCity (General + ViridianCity tilesets, as Ecruteak)."""
     from gen.cianwood import route40_plan
     mp = SeaMap(olivine_plan(), up=(route39_plan(), 10), left=(route40_plan(), 18))
     mp.build()

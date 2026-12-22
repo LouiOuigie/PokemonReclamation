@@ -161,7 +161,7 @@ def write_sections(where: dict[str, list[tuple[int, int]]]) -> None:
 
 
 def gen_townmap(argv: Sequence[str] = ()) -> None:
-    """Generate the Johto Town Map: pokeTBD/graphics/region_map/johto.bin (the picture),
+    """Generate the Johto Town Map: game/graphics/region_map/johto.bin (the picture),
     src/data/region_map/region_map_layout_johto.h (which place each grid cell is) and the Johto
     places' boxes in region_map_sections.json. From Crystal's Pokegear map and landmarks."""
     tilemap, grid, dungeon, where = build()

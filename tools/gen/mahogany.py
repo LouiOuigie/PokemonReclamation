@@ -69,7 +69,7 @@ def route42_plan() -> list[str]:
 
 
 def gen_route42(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route42 (General + ViridianCity tilesets, as Route 38)."""
+    """Generate game/data/layouts/Route42 (General + ViridianCity tilesets, as Route 38)."""
     mp = SeaMap(route42_plan())
     mp.build()
     gate_ew(mp, *R42_GATE)
@@ -120,7 +120,7 @@ def mahogany_plan() -> list[str]:
 
 
 def gen_mahogany(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/MahoganyTown (General + ViridianCity tilesets, as Olivine)."""
+    """Generate game/data/layouts/MahoganyTown (General + ViridianCity tilesets, as Olivine)."""
     mp = SeaMap(mahogany_plan(), up=(route43_plan(), 0), right=(route44_plan(), 0))
     mp.build()
     stamp_all(mp, mahogany_buildings())
@@ -159,7 +159,7 @@ def route43_plan() -> list[str]:
 
 
 def gen_route43(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route43 (General + ViridianCity tilesets)."""
+    """Generate game/data/layouts/Route43 (General + ViridianCity tilesets)."""
     mp = SeaMap(route43_plan(), up=(lake_plan(), -10), down=(mahogany_plan(), 0))
     mp.build()
     gate_ns(mp, *R43_MAHOGANY_GATE)
@@ -195,7 +195,7 @@ def lake_plan() -> list[str]:
 
 
 def gen_lake_of_rage(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/LakeOfRage (General + ViridianCity tilesets)."""
+    """Generate game/data/layouts/LakeOfRage (General + ViridianCity tilesets)."""
     mp = SeaMap(lake_plan(), down=(route43_plan(), 10))
     mp.build()
     stamp_all(mp, lake_buildings())
@@ -231,7 +231,7 @@ GYM_SIDE = {'w': (0x292, 0x29B, 0x2A3), 'e': (0x290, 0x29C, 0x2A4)}   # (rim, co
 
 
 def gen_mahogany_gym(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/MahoganyGym (General + SeafoamIslands tilesets)."""
+    """Generate game/data/layouts/MahoganyGym (General + SeafoamIslands tilesets)."""
     col = crystal_collision('MahoganyGym')[0]
     w, h = 10, 18
     tile = {'ICE': GYM_ICE | WALK, 'FLOOR': GYM_FLOOR | WALK, 'WARP_CARPET_DOWN': GYM_EXIT | WALK}
@@ -268,7 +268,7 @@ MART_STAIRS = {(7, 0): (0x287, True), (7, 1): (MART_STAIRS_ENTRY, False), (7, 2)
 
 
 def gen_mahogany_mart_tiles(argv: Sequence[str] = ()) -> None:
-    """Append the hidden stairs to pokeTBD/data/tilesets/secondary/mart (and its palette 12)."""
+    """Append the hidden stairs to game/data/tilesets/secondary/mart (and its palette 12)."""
     import os, shutil, struct
     from PIL import Image
     from gen.common import append_tileset
@@ -321,7 +321,7 @@ def route44_plan() -> list[str]:
 
 
 def gen_route44(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route44 (General + ViridianCity tilesets, as Route 42)."""
+    """Generate game/data/layouts/Route44 (General + ViridianCity tilesets, as Route 42)."""
     mp = SeaMap(route44_plan(), left=(mahogany_plan(), 0))
     mp.build()
     x, y = R44_ICE_PATH

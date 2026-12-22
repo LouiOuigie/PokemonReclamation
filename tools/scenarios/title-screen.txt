@@ -1,6 +1,6 @@
 # The title screen: POKéMON RECLAMATION over the purple band, gold bars, the flames.
 # Run on the normal ROM (the playtest ROM opens its scenario instead of the intro):
-#   tools/tbd.py emu run pokeTBD/pokefirered.gba --script tools/scenarios/title-screen.txt --no-save --video
+#   tools/tbd.py emu run game/pokefirered.gba --script tools/scenarios/title-screen.txt --no-save --video
 # tools/tests/check_title_screen.py checks the same screen pixel by pixel.
 frames 1250
 clip

@@ -126,7 +126,7 @@ def door(at: tuple[int, int]) -> tuple[int, int]:
 
 
 def gen_route27(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route27 (General + ViridianCity tilesets), its map.json, the
+    """Generate game/data/layouts/Route27 (General + ViridianCity tilesets), its map.json, the
     Sandstorm house's map.json, and New Bark Town's east edge opened onto it."""
     mp = SeaMap(route27_plan(), left=(new_bark_plan(), -R27_AT_NEW_BARK), right=(route26_plan(), -R26_AT_R27))
     mp.build()
@@ -162,7 +162,7 @@ def gen_route27(argv: Sequence[str] = ()) -> None:
 
 
 def gen_route26(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route26 (General + ViridianCity tilesets), its map.json and
+    """Generate game/data/layouts/Route26 (General + ViridianCity tilesets), its map.json and
     its two houses' map.json."""
     mp = SeaMap(route26_plan(), left=(route27_plan(), R26_AT_R27))
     mp.build()
@@ -259,7 +259,7 @@ def open_new_bark() -> None:
 # Tohjo Falls (30x20): Crystal's cave cell for cell, drawn as the Union Cave is. Surf across the
 # pool, climb the waterfall, come down the other, and out of the east mouth into Kanto.
 def gen_tohjo_falls(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TohjoFalls (General + Cave tilesets) and its map.json."""
+    """Generate game/data/layouts/TohjoFalls (General + Cave tilesets) and its map.json."""
     from gen.whirlislands import LETTERS
     rows, ground = cave_floor('TohjoFalls', 'TohjoFalls', [], [], climb=True)
     for row in rows:

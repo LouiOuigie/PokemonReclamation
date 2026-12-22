@@ -72,7 +72,7 @@ def route40_plan() -> list[str]:
 
 
 def gen_route40(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route40 (General + ViridianCity tilesets, as Olivine)."""
+    """Generate game/data/layouts/Route40 (General + ViridianCity tilesets, as Olivine)."""
     mp = SeaMap(route40_plan(), down=(route41_plan(), -30), right=(olivine_plan(), -18))
     mp.build()
     gate = [r[:] for r in house4()]
@@ -118,7 +118,7 @@ def whirl_island_mound(mp: SeaMap, cave: tuple[int, int]) -> None:
 
 
 def gen_route41(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route41 (General + ViridianCity tilesets)."""
+    """Generate game/data/layouts/Route41 (General + ViridianCity tilesets)."""
     mp = SeaMap(route41_plan(), up=(route40_plan(), 30), left=(cianwood_plan(), 0))
     mp.build()
     for row in mp.plan:
@@ -166,7 +166,7 @@ def cianwood_plan() -> list[str]:
 
 
 def gen_cianwood(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/CianwoodCity (General + ViridianCity tilesets, as Olivine)."""
+    """Generate game/data/layouts/CianwoodCity (General + ViridianCity tilesets, as Olivine)."""
     mp = SeaMap(cianwood_plan(), right=(route41_plan(), 0))
     mp.build()
     stamp_all(mp, cianwood_buildings())

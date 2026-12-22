@@ -138,7 +138,7 @@ def ecruteak_plan() -> list[str]:
 
 
 def gen_ecruteak(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/EcruteakCity (General + ViridianCity tilesets, as Route 37).
+    """Generate game/data/layouts/EcruteakCity (General + ViridianCity tilesets, as Route 37).
 
     Crystal's Ecruteak City read from its terrain, with FireRed houses, Mart, Gym, Pokemon Center
     and two Sprout Tower exteriors standing on Crystal's building footprints.

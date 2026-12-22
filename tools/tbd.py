@@ -57,7 +57,7 @@ Playing
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
-ROM names: a path, `release` (pokeTBD/pokefirered.gba), `playtest` or a debug start name
+ROM names: a path, `release` (game/pokefirered.gba), `playtest` or a debug start name
 (summons, sendoff, violetcity, azaleatown, ilexforest, route34, route37, ecruteakgym, route38, mtmortar, route40, darkcave, olivinegym,
 route42, mahogany, mahoganygym, radiotower, whirlislands, tintower, icepath, blackthorn, route45, route27, victoryroad, league, reclamation, magnettrain, rainbowwing, hooh, celebi, masters, masterselite, mtsilver, oak ->
 roms/pokefirered-debug-NAME.gba).
@@ -81,7 +81,7 @@ Json = Any
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(TOOLS)
-GAME = os.path.join(ROOT, 'pokeTBD')
+GAME = os.path.join(ROOT, 'game')
 RENDERS = os.path.join(ROOT, 'renders')         # previews (git-ignored)
 ROMS = os.path.join(ROOT, 'roms')               # debug ROMs with their .sav and .sym (git-ignored)
 STATE_DIR = os.path.join(ROOT, '.tbd')          # git-ignored: logs, emulator sessions
@@ -187,11 +187,11 @@ def cmd_gen_check(argv: list[str]) -> int:
     tmp = tempfile.mkdtemp(prefix='tbd-gen-check-')
     try:
         shutil.copytree(TOOLS, os.path.join(tmp, 'tools'), ignore=shutil.ignore_patterns('__pycache__'))
-        subprocess.check_call(['cp', '-cR', GAME, os.path.join(tmp, 'pokeTBD')])  # APFS clone: instant, no extra space
+        subprocess.check_call(['cp', '-cR', GAME, os.path.join(tmp, 'game')])  # APFS clone: instant, no extra space
         for ref in ('pokecrystal', 'pokegold'):         # read-only references
             os.symlink(os.path.join(ROOT, ref), os.path.join(tmp, ref))
         os.makedirs(os.path.join(tmp, '.tbd'))
-        game_copy = os.path.join(tmp, 'pokeTBD')     # renders/ and other previews are not compared
+        game_copy = os.path.join(tmp, 'game')     # renders/ and other previews are not compared
         runs = [_tree_hashes(game_copy)]
         for i in (1, 2):
             print(f'== gen all in the copy (run {i} of 2)', flush=True)
@@ -206,10 +206,10 @@ def cmd_gen_check(argv: list[str]) -> int:
                 keep = True
                 return 1
             runs.append(_tree_hashes(game_copy))
-        drift = ['pokeTBD/' + f for f in _diff_hashes(runs[0], runs[1])]
-        unstable = ['pokeTBD/' + f for f in _diff_hashes(runs[1], runs[2])]
+        drift = ['game/' + f for f in _diff_hashes(runs[0], runs[1])]
+        unstable = ['game/' + f for f in _diff_hashes(runs[1], runs[2])]
         for f in drift:
-            rel = f.removeprefix('pokeTBD/')
+            rel = f.removeprefix('game/')
             print(f'drift   {f}' + ('  (no longer written)' if rel not in runs[1] else '  (new)' if rel not in runs[0] else ''))
         for f in unstable:
             print(f'unstable {f}  (changed again on the second run)')
@@ -221,7 +221,7 @@ def cmd_gen_check(argv: list[str]) -> int:
         return 0
     finally:
         if keep:
-            print(f'copy kept at {tmp} (compare with: diff -r {tmp}/pokeTBD pokeTBD)')
+            print(f'copy kept at {tmp} (compare with: diff -r {tmp}/game game)')
         else:
             shutil.rmtree(tmp, ignore_errors=True)
 
@@ -320,7 +320,7 @@ RELEASE_FILES = ('pokefirered.gba', 'pokefirered.elf', 'pokefirered.map', 'pokef
 
 
 def keep_release() -> tuple[str, list[str]]:
-    """Every build writes pokeTBD/pokefirered.gba (where `release` points). Set the release
+    """Every build writes game/pokefirered.gba (where `release` points). Set the release
     files aside before debug builds; restore_release() puts them back if no release build replaced
     them, or removes a debug build's leftovers if there was no release before."""
     keep = os.path.join(STATE_DIR, 'release')
@@ -398,7 +398,7 @@ def cmd_rebuild_all(a: argparse.Namespace, *, playtest: bool = False) -> int:
         if rc == 0:
             write_syms(game('pokefirered.sym'))
             release_ok = True
-            print('ok      pokeTBD/pokefirered.gba (normal ROM)')
+            print('ok      game/pokefirered.gba (normal ROM)')
         else:
             failed += 1
             print(f'FAILED  normal ROM (log: {os.path.relpath(log, ROOT)})')
@@ -406,7 +406,7 @@ def cmd_rebuild_all(a: argparse.Namespace, *, playtest: bool = False) -> int:
                 print('        ' + line)
     if not release_ok and wanted:
         restore_release(keep, had)
-        print('kept    pokeTBD/pokefirered.gba (the normal ROM from before)' if 'pokefirered.gba' in had
+        print('kept    game/pokefirered.gba (the normal ROM from before)' if 'pokefirered.gba' in had
               else 'note    no normal ROM built (run without --no-release to build one)')
     shutil.rmtree(keep, ignore_errors=True)
     if a.fresh_saves:                       # only the ROMs rebuilt just now
@@ -748,7 +748,12 @@ def project_maps() -> set[str]:
     if os.environ.get('TBD_PROJECT_MAPS'):       # `gen check` runs in a copy that is not a Git checkout
         return set(os.environ['TBD_PROJECT_MAPS'].split(','))
     base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'    # last upstream FireRed commit before PokemonTBD's first
-    diff = subprocess.run(['git', '-C', GAME, 'diff', '--name-only', base, '--', 'data/maps', 'data/layouts'],
+    # The upstream commit has data/ at its root. Wrap its tree in game/ so Git
+    # can compare against the working copy, including edits since the last commit.
+    tree = subprocess.check_output(['git', '-C', ROOT, 'rev-parse', base + '^{tree}'], text=True).strip()
+    baseline = subprocess.check_output(['git', '-C', ROOT, 'mktree'], text=True,
+                                       input=f'040000 tree {tree}\tgame\n').strip()
+    diff = subprocess.run(['git', '-C', GAME, 'diff', '--relative', '--name-only', baseline, '--', 'data/maps', 'data/layouts'],
                           capture_output=True, text=True)
     if diff.returncode:
         die(f'Cannot compare maps with FireRed baseline {base[:9]}: {diff.stderr.strip()}\n'
@@ -2790,7 +2795,7 @@ def cmd_encounters(argv: Sequence[str] = ()) -> None:
     three games and the three times of day (there is no clock yet), every species
     gets at least one slot (when there are more species than slots the rarest
     are dropped and reported), and the table is written into
-    pokeTBD/src/data/wild_encounters.json for both builds, replacing any
+    game/src/data/wild_encounters.json for both builds, replacing any
     existing entry for the same map.
     """
     gsc_map, fr_map, label = argv[0:3]
@@ -2989,7 +2994,7 @@ def read_blocks(path: str) -> tuple[int, ...]:
 
 
 def cmd_render(argv: Sequence[str] = ()) -> None:
-    """Render a pokeTBD map layout to a PNG.
+    """Render a game map layout to a PNG.
 
     Usage: tools/tbd.py render <LAYOUT_ID | layout name | map name | MAP_ID> [-o out.png]
                            [--scale N] [--border N] [--grid] [--collision] [--ids]

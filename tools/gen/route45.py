@@ -160,7 +160,7 @@ def write_map(name: str, mapsec: str, connections: list[dict], objects: list[dic
 
 
 def gen_route45(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route45 (General + ViridianCity tilesets) and its map.json."""
+    """Generate game/data/layouts/Route45 (General + ViridianCity tilesets) and its map.json."""
     from gen.blackthorn import blackthorn_plan
     mp = SeaMap(route45_plan(), up=(blackthorn_plan(), 0), left=(route46_plan(), R46_AT_R45))
     mp.build()
@@ -183,7 +183,7 @@ def gen_route45(argv: Sequence[str] = ()) -> None:
 
 
 def gen_route46(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route46 (General + ViridianCity tilesets) and its map.json."""
+    """Generate game/data/layouts/Route46 (General + ViridianCity tilesets) and its map.json."""
     mp = SeaMap(route46_plan(), right=(route45_plan(), -R46_AT_R45))
     mp.build()
     mound(mp, *R46_CAVE)

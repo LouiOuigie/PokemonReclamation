@@ -253,7 +253,7 @@ def cave_floor(layout: str, cmap: str, downs: list[tuple[int, int]], ups: list[t
 
 
 def gen_union_cave(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/UnionCave_1F, _B1F and _B2F (General + Cave tilesets).
+    """Generate game/data/layouts/UnionCave_1F, _B1F and _B2F (General + Cave tilesets).
 
     Crystal's three floors read from its collision: the floor a player reaches, rock rims around
     it, boulders, General's pond water with shoreline, whole ladders, the cave mouths.

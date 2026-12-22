@@ -87,7 +87,7 @@ def write_map(layout: str, cmap: str, layout_id: str, ground: set[tuple[int, int
 
 
 def gen_dragons_den(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/DragonsDen_1F, _B1F (General + Cave) and DragonShrine
+    """Generate game/data/layouts/DragonsDen_1F, _B1F (General + Cave) and DragonShrine
     (Building + Pewter Gym), their map.json (warps, items, trainers, the elders) and their place in
     map_groups.json. The scripts are written by hand."""
     from gen.common import tower_tiles_METATILE as T

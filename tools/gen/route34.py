@@ -53,7 +53,7 @@ def route34_build() -> Map:
 
 
 def gen_route34(argv: Sequence[str] = ()) -> None:
-    """Generate pokefirered/data/layouts/Route34 (General + PalletTown tilesets).
+    """Generate game/data/layouts/Route34 (General + PalletTown tilesets).
 
     Crystal's Route 34 in FireRed sizes, top to bottom: the lane to Goldenrod City (x10-11, a
     guard stops you until Goldenrod is built), the Day Care house and its fenced yard, open

@@ -62,7 +62,7 @@ B1F_BOULDER = (9, 10)                   # Crystal's other one: pushed with STREN
 
 
 def gen_mt_mortar(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/MtMortar_* (General + Cave tilesets) and their map.json."""
+    """Generate game/data/layouts/MtMortar_* (General + Cave tilesets) and their map.json."""
     for layout, (cmap, downs, ups) in FLOORS.items():
         rows, ground = cave_floor(layout, cmap, downs, ups)
         print(layout, '\n   ' + ''.join(str(x % 10) for x in range(len(rows[0]))))

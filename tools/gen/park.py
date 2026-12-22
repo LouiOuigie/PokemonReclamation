@@ -67,7 +67,7 @@ def park_build() -> Map:
 
 
 def gen_national_park(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/NationalPark (General + PalletTown tilesets; the contest
+    """Generate game/data/layouts/NationalPark (General + PalletTown tilesets; the contest
     map NationalPark_BugContest uses the same layout).
 
     Crystal's park read from its terrain: the Route 36 gate on the east side (door (34,18)),

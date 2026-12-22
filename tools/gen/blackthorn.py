@@ -50,7 +50,7 @@ def blackthorn_plan() -> list[str]:
 
 
 def gen_blackthorn(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/BlackthornCity (General + ViridianCity tilesets, as Mahogany)."""
+    """Generate game/data/layouts/BlackthornCity (General + ViridianCity tilesets, as Mahogany)."""
     from gen.route45 import route45_plan
     # Route 45's mountain is rock (route45.rock_walls), not trees: Blackthorn's bottom row of trees
     # must end whole there, so the neighbour's trees are given as bushes ('F': solid, not a tree)
@@ -148,7 +148,7 @@ def gym_tiles_build() -> tuple[list, list[int], list[int]]:
 
 def gen_blackthorn_gym_tiles(argv: Sequence[str] = ()) -> None:
     """Append Clair's Gym's lava, sunk boulder, block and hole metatiles to the Pewter Gym tileset
-    (pokeTBD/data/tilesets/secondary/pewter_gym) and write its palette 7."""
+    (game/data/tilesets/secondary/pewter_gym) and write its palette 7."""
     import os
     from gen.common import append_tileset
     from tbd import game
@@ -206,7 +206,7 @@ def gym_floor(layout: str) -> list[list[int]]:
 
 
 def gen_blackthorn_gym(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/BlackthornGym_1F and _2F (Building + PewterGym tilesets)."""
+    """Generate game/data/layouts/BlackthornGym_1F and _2F (Building + PewterGym tilesets)."""
     from gen.common import tower_tiles_METATILE as T, layout_entry, layouts_json_upsert, write_layout_bins
     for layout in GYM_FLOORS:
         rows = gym_floor(layout)

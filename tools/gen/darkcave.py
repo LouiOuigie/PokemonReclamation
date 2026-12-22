@@ -36,7 +36,7 @@ HIDDEN = {VIOLET: [(26, 3, 'ELIXIR', 'FLAG_HIDDEN_ITEM_DARK_CAVE_ELIXIR')], BLAC
 
 
 def gen_dark_cave(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/DarkCave_* (General + Cave tilesets) and their map.json."""
+    """Generate game/data/layouts/DarkCave_* (General + Cave tilesets) and their map.json."""
     for layout, cmap in CRYSTAL_MAP.items():
         rows, ground = cave_floor(layout, cmap, [], [], walls=VOID[layout])
         print(layout, '\n   ' + ''.join(str(x % 10) for x in range(len(rows[0]))))

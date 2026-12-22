@@ -22,7 +22,7 @@ FILL = 0x008                                                        # beside the
 
 
 def gen_victory_road_gate(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/VictoryRoadGate (Building + GenericBuilding2) and its map.json."""
+    """Generate game/data/layouts/VictoryRoadGate (Building + GenericBuilding2) and its map.json."""
     src = load('Route22_NorthEntrance', 15)
     rows = [[FILL | SOLID] + r + [FILL | SOLID] for r in src]
     for y, (cell, frame) in zip(EAST_DOOR_ROWS, EAST_DOOR):
@@ -68,7 +68,7 @@ def gen_victory_road_gate(argv: Sequence[str] = ()) -> None:
 # cell of FireRed's room is one to the right. The map's script draws wall over the doorway until Kanto
 # is open again (VAR_KANTO_OPEN), so the Kanto campaign sees FireRed's room.
 def gen_kanto_league_gate(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/KantoLeagueGate and move Route22_NorthEntrance's events onto it."""
+    """Generate game/data/layouts/KantoLeagueGate and move Route22_NorthEntrance's events onto it."""
     rows = [[FILL | SOLID] + r for r in load('Route22_NorthEntrance', 15)]
     for y, (cell, frame) in zip(EAST_DOOR_ROWS, WEST_DOOR):
         rows[y][1] = cell | WALK
@@ -122,7 +122,7 @@ VR_DEST = {'VICTORY_ROAD_GATE': ('MAP_VICTORY_ROAD_GATE', 3), 'ROUTE_23': ('MAP_
 
 
 def gen_victory_road_johto(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/VictoryRoad_Johto (General + Cave tilesets) and its map.json."""
+    """Generate game/data/layouts/VictoryRoad_Johto (General + Cave tilesets) and its map.json."""
     from gen.route45 import item
     from gen.unioncave import ROCK_TOP, cave_floor
     from gen.whirlislands import LETTERS, crystal_warp_list

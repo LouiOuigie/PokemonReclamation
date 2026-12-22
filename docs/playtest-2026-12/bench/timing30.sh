@@ -2,7 +2,7 @@
 # 30 mixed helper commands, timed: 24 in the overworld (ckpt-r2-leg45) and 6 in a battle
 # (ckpt-r2-l43-karen-2-stopped). Pass 1: each command is its own call. Pass 2: the same commands as
 # ONE call per checkpoint. The difference is the fixed cost of a call (uv, Python, load and save state).
-# Run from anywhere, with pokeTBD/pokefirered.gba built at game commit 5a927b6 (see README.md).
+# Run from anywhere, with game/pokefirered.gba built at game commit 5a927b6 (see README.md).
 # Works on macOS and Linux (perl for the clock: macOS's date has no nanoseconds).
 cd "$(dirname "$0")/../../.." || exit 1
 BENCH=docs/playtest-2026-12/bench

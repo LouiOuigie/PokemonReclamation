@@ -44,7 +44,7 @@ def route37_plan() -> list[str]:
 
 
 def gen_route37(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route37 (General + ViridianCity tilesets, as Route 36).
+    """Generate game/data/layouts/Route37 (General + ViridianCity tilesets, as Route 36).
 
     Crystal's Route 37 read from its terrain: Route 36 below (x5-15 at the bottom), the road
     north to Ecruteak (x7-13, top), the ledges down from the top, the east pocket.

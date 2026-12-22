@@ -114,7 +114,7 @@ with emu:
     for who, his, place, key in (('Kaz', 'ChampionFirst', 'MtSilver_1F 14 15', 'LEFT'), ('Toru', 'ChampionRematch', 'MtSilver_2F 7 9', 'RIGHT')):
         for starter, rival in enumerate(('Charmander', 'Bulbasaur', 'Squirtle')):
             run('warp MtSilver_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')     # PP
-            body = re.search(rf'sParty_{his}{rival}\[\] = \{{(.*?)\n\}};', read(f'{ROOT}/pokeTBD/src/data/trainer_parties.h'), re.S)[1]
+            body = re.search(rf'sParty_{his}{rival}\[\] = \{{(.*?)\n\}};', read(f'{ROOT}/game/src/data/trainer_parties.h'), re.S)[1]
             run(f'setvar VAR_STARTER_MON {starter}', f'clearflag TRAINER_COOLTRAINER_{who.upper()}', f'warp {place}', 'frames 40', f'press {key}', 'press A 4 60', 'mash A 12 60', 'wait battle-menu 6000', 'shot')
             top = 87 if who == 'Kaz' else 90
             check(f"{who} has BLUE's team {starter}", foes() == list(zip(re.findall(r'SPECIES_(\w+)', body), range(top - 5, top + 1))), foes())

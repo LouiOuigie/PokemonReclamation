@@ -92,7 +92,7 @@ def dest_layout(crystal_const: str) -> str:
 
 
 def gen_ice_path(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/IcePath_* (General + Seafoam Islands tilesets) and their
+    """Generate game/data/layouts/IcePath_* (General + Seafoam Islands tilesets) and their
     map.json (warps, items, boulders, the rock), from Crystal's collision; and map_groups.json."""
     for layout, (cmap, downs, ups) in FLOORS.items():
         rows, ground = cave_floor(layout, cmap, downs, ups, pad=PAD)

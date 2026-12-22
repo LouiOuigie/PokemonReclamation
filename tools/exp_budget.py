@@ -10,7 +10,7 @@ the stretches are map-name prefixes chosen by hand below: read it as an order of
 Written for issue #69 (2026-12-13): it shows in seconds, without a playthrough, whether a full party
 can meet the bosses' levels on trainer battles alone."""
 import re, os, glob, json
-G='pokeTBD/'
+G='game/'
 tp=open(G+'src/data/trainer_parties.h').read()
 parties={}
 for m in re.finditer(r'sParty_(\w+)\[\] = \{(.*?)\n\};', tp, re.S):
