@@ -38,7 +38,7 @@ A living list, newest areas first. Update it in the same change that builds, rep
 
 - The game is named **POKéMON RECLAMATION** (the project owner, 2026-12-22). The title screen shows FireRed's POKéMON logo over RECLAMATION in FireRed's own grey lettering style, a purple band and gold bars in place of teal and red, and FireRed's flames, their fade recoloured to the purple.
 - Built by `tools/tbd.py gen title_screen` (`tools/gen/titlescreen.py`, sources in `tools/gen/title/`); checked by `tools/tests/check_title_screen.py`; clip scenario `tools/scenarios/title-screen.txt` (run on the normal ROM: debug ROMs skip the intro and title).
-- CHARIZARD stays as the title's POKéMON (the project owner, 2026-12-22). **First choices, open to the project owner:** the copyright line and the ROM's internal name (`POKEMON FIRE`, code `BPRE`, which emulators use to pick the save type) are FireRed's; text inside the game that says FireRed is unchanged.
+- CHARIZARD stays as the title's POKéMON, and the screen stays as built (the project owner, 2026-12-22). **Left as FireRed's:** the copyright line and the ROM's internal name (`POKEMON FIRE`, code `BPRE`, which emulators use to pick the save type) are FireRed's; text inside the game that says FireRed is unchanged.
 
 ## PROF. OAK's last battle (stages 1 to 6 built, 2026-12-21)
 
@@ -60,15 +60,15 @@ ADR 0009's League: its members, teams, levels and items are as decided there. Ch
 
 **Closed or placeholder:**
 - DORI and ANDREW have their own portraits and walking sprites (art from pokefirered-tbd pull request 9, wired in 2026-12-10; the art's files call ANDREW 'andy'). The two walking sprites share one palette in the special NPC palette slot, as MAX's does, so neither can stand on a map with MAX or another special-palette sprite. The pull request's paired portrait (dori_and_andy_front_pic.png) is not used. WILL and KAREN walk as the COOLTRAINER and the BEAUTY (their portraits are their own). Check: `tools/scenarios/johto-league-dori-andrew.txt`.
-- Every line spoken in the League is the agent's, to be adjusted after play.
-- The Reclamation follows the first Hall of Fame (see The Reclamation). HO-OH follows the Reclamation (see The RAINBOW WING and HO-OH). The VS Seeker's fifth rematch tier still waits.
+- Every line spoken in the League is the agent's; the project owner finds them fine as they are (2026-12-22).
+- The Reclamation follows the first Hall of Fame (see The Reclamation). HO-OH follows the Reclamation (see The RAINBOW WING and HO-OH). The VS Seeker's fifth step is built (2026-12-22): once the Reclamation is won, a Johto trainer's rematch team has its strongest at 65 (56 after the Johto League), nine levels up like the League's own rematch teams. It rises further with the Masters League, so Johto is a place to train for MT. SILVER (the project owner's request, 2026-12-22): 78 once KANTO's eight Leaders are beaten at full strength, 84 once Champion GOLD is (MT. SILVER's trainers are 85 to 90), 90 for a POKéMON MASTER. The levels are the agent's choices; `GetJohtoRematchLevelBoost`, checked by `tools/tests/check_rematches.py --story`.
 - Lance is away from the League hunting MAX, and meets the player in the Center afterwards (see The Reclamation).
 - Champion SILVER's battle plays Crystal's Champion theme, LANCE's and RED's, on FireRed's Champion-battle instruments (MUS_VS_JOHTO_CHAMPION; `tools/tbd.py music ... --profile firered-championbattle`: trumpet and overdrive guitar lead, distortion guitar and strings, square bass; no drums, Crystal's song has none): the project owner asked for it on 2026-12-09. His earlier battles keep the rival theme. Scenario `johto-league-champion-music.txt`. It has not been listened to.
 - The rooms' music is FireRed's (Gym, Gym, Bruno's room's, Victory Road's); the battle backgrounds are Lorelei's, Lance's, Bruno's and Agatha's.
 
 **The rematch and the attendant's question (built 2026-12-09, the project owner's decisions):**
 - Once both Leagues are open (the Lockout over and the Johto League won once), the attendant beside the League door asks "Which ELITE FOUR will you face?" (she does not call the player CHAMPION: beyond the ELITE FOUR there is a Champion still to beat; the project owner, 2026-12-09) with the choices JOHTO and KANTO, and the door (the Center's dynamic warp) leads there. She asks when spoken to and the first time the player steps up to the door on each visit; on entering the Center the door leads to KANTO's. Before the Reclamation she says her usual line and the door leads to the Johto League (ADR 0011).
-- Once the Reclamation is won (the Lockout over), the Johto League's five field rematch teams at levels 63 to 73; challenged again before that, they field the first teams (the project owner, 2026-12-09): WILL's weakest 63, Champion SILVER's ace 73 (trainers 1075-1081). **A stand-in:** they are the first run's teams nine levels higher (SILVER's ace ten), same POKéMON, moves and items; the project owner will decide the rematch teams themselves.
+- Once the Reclamation is won (the Lockout over), the Johto League's five field rematch teams at levels 63 to 73; challenged again before that, they field the first teams (the project owner, 2026-12-09): WILL's weakest 63, Champion SILVER's ace 73 (trainers 1075-1081). They are the first run's teams nine levels higher (SILVER's ace ten), same POKéMON, moves and items: first a stand-in, kept as they are by the project owner (2026-12-22).
 - A rematch win ends as the first does: OAK, the Hall of Fame, and back in the Plateau's POKéMON CENTER with no credits (told by the Johto League's own Hall of Fame map, not by the Lockout).
 - Check: `tools/scenarios/league-choice.txt` (the question, JOHTO, WILL's XATU at 63, SILVER's ace at 73, the Hall of Fame and the Center, then KANTO and Lorelei's room).
 
@@ -205,6 +205,7 @@ Placeholders: LANCE's word about {RIVAL} leads nowhere until part 4 (MT. SILVER)
 
 Checks: `tools/tests/check_masters.py`, `tools/scenarios/masters-summit.txt`, `masters-after-summit.txt`, `masters-fly.txt`, `masters-roxanne.txt`; scenario MASTERS.
 - **MT. SILVER and the end, part 4** (2026-12-20; `tools/gen/mtsilver.py`, choices in docs/masters-league-plan.md): ROUTE 28 and its house, the mountain's foot with its POKéMON CENTER, Rooms 1 to 3 and the item rooms, Crystal's maps cell for cell; wild POKéMON 60 to 70 (Gold, Silver and Crystal's species). `VAR_MAP_SCENE_MT_SILVER` counts BRENDAN, MAY, SILVER, BLUE (1 to 4). `VAR_MASTERS_LEAGUE` 5: BLUE beaten, on the way to the Hall of Fame; 6: POKéMON MASTER. Room 1 is dark (FLASH), as in Crystal; its stairs up are reached on foot, the items beyond water need SURF and WATERFALL. Check: `tools/tests/check_mt_silver.py` (the MT. SILVER scenario, `build-playtest mtsilver`); scenarios `tools/scenarios/mt-silver-*.txt`.
+- **BLUE's music (the project owner, 2026-12-21 and 2026-12-22).** The mountain's music fades out as he first speaks and nothing plays until the battle, which plays Red and Blue's last-battle theme on Game Boy voices (`MUS_VS_BLUE_LAST`): that sound is for this battle only, and his Indigo Plateau Champion battle keeps FireRed's arrangement. After the first win nothing plays either, up to the Hall of Fame (`savebgm MUS_NONE` before the battle; the next map clears it). Later battles with him return to the mountain's music.
 
 ## The RAINBOW WING and HO-OH (built 2026-12-16)
 
@@ -492,7 +493,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - The city, Pokémon Center, Whitney's Gym, Department Store (every floor and the roof), Flower Shop, Bike Shop, and the small houses (Name Rater, Happiness Rater, PP house, Bill's family).
 - The Game Corner uses FireRed's slot machines and Coin Case, with Crystal's prize counter converted. There is no card flip.
 - The Bike Shop owner only chats: the player still has the Kanto Bicycle, because key items survive the Theft.
-- **VS Seeker:** a Pokémon Center aide gives it, and every Johto trainer built so far (Routes 29–34) has Kanto-style rematch teams. Rematch tiers 2–4 unlock at Johto badges 4, 6 and 8; tier 5 waits for the Johto League. Check it with `tools/scenarios/goldenrod-vs-seeker.txt`.
+- **VS Seeker:** a Pokémon Center aide gives it, and every Johto trainer built so far (Routes 29–34) has Kanto-style rematch teams. Rematch tiers 2–4 unlock at Johto badges 4, 6 and 8; the levels rise again at the Johto League and at the Reclamation (see The Johto League). Check it with `tools/scenarios/goldenrod-vs-seeker.txt`.
 
 **Closed or placeholder:**
 - (2026-12-09: the Magnet Train station is built, see The Magnet Train.) Radio Tower, the Underground (both huts) and the Magnet Train station were locked doors with sign text. The Radio Tower uses Celadon's condo style, and no Magnet Train rails are drawn.
@@ -625,7 +626,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - The hideout is empty on the way down: no Rockets have come back with MAX.
 - GIOVANNI is FireRed's walking sprite and has no battle; what "Neither have I" leads to in KANTO is version 2's.
 - The refusal lines' wording (ADR 0006).
-- The way home follows (see The way home). HO-OH is built (see The RAINBOW WING and HO-OH). Still waiting: the VS Seeker's fifth tier, the Johto League's rematch teams (a stand-in, see The Johto League).
+- The way home follows (see The way home). HO-OH is built (see The RAINBOW WING and HO-OH). The VS Seeker's fifth step and the Johto League's rematch teams are settled (see The Johto League).
 
 **Not checked in play:** walking the hideout's three floors from the shop to the office after the League (each floor was walked when it was built; the scenario starts at the office door); LANCE's scene straight after a real Hall of Fame (the scenario sets the var and warps to the spot); the summons ROM.
 
@@ -642,3 +643,5 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - The Mystery Egg.
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
 - Day and night, planned for version 2.
+- PROF. OAK's last battle, stage 7 (tuning): after the project owner has fought him. The recovery team's battles ran long in the trials (a median of 82 turns). See docs/oak-battle-plan.md.
+- The Masters League's lines are the agent's; the project owner will say what to change while playing through it.

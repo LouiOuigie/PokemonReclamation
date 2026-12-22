@@ -138,13 +138,17 @@ with emu:
     # the first win: the ticket, the title, the credits, home
     run('warp MtSilver_3F 9 12', 'frames 60', 'walk up 1', 'press UP', 'shot', 'press A 4 60', 'frames 120', 'shot')
     fight('Blue', 0)
+    heard = set()
     for i in range(80):
         run('mash A 4 60')
+        if at()[0] == 'MtSilver_3F' and emu.in_overworld():
+            heard.add(emu.r32('gMPlayInfo_BGM'))
         if i % 6 == 0:
             run('shot')
         if at()[0] == 'PokemonLeague_HallOfFame':
             break
     check('the win leads to the HALL OF FAME', at()[0] == 'PokemonLeague_HallOfFame', at())
+    check('no music while BLUE speaks after the battle', heard == {emu.addr('mus_dummy')}, [hex(h) for h in heard])
     check('with the ticket', flagged('FLAG_RECEIVED_AURORA_TICKET'))
     for i in range(60):
         run('frames 120', 'press A 4 10')
