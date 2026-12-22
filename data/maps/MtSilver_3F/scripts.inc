@@ -77,11 +77,11 @@ MtSilver_3F_EventScript_Blue::
 	faceplayer
 	delay 20
 	msgbox MtSilver_3F_Text_BlueIntro
+	savebgm MUS_NONE  @ no music when the battle is over either; the next map clears this
 	call_if_eq VAR_STARTER_MON, 0, MtSilver_3F_EventScript_BlueBulbasaur
 	call_if_eq VAR_STARTER_MON, 1, MtSilver_3F_EventScript_BlueSquirtle
 	call_if_eq VAR_STARTER_MON, 2, MtSilver_3F_EventScript_BlueCharmander
 	setvar VAR_MAP_SCENE_MT_SILVER, 4
-	playbgm MUS_SLOW_PALLET, 0
 	msgbox MtSilver_3F_Text_BlueAfter
 	call MtSilver_3F_EventScript_BlueTicket
 	msgbox MtSilver_3F_Text_BlueGo

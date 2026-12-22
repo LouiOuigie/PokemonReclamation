@@ -19,6 +19,7 @@
 #include "random.h"
 #include "field_player_avatar.h"
 #include "vs_seeker.h"
+#include "masters_league.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
 #include "constants/maps.h"
@@ -562,6 +563,7 @@ static const struct RematchData sRematches[] = {
       MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS) },
    // PokemonTBD: Johto. Tiers unlock by Johto badges, not Kanto progress (see
    // IsRematchTierUnlocked): 1 VS Seeker, 2 badge 4, 3 badge 6, 4 badge 8.
+   // After that their levels rise twice more: at the Johto League and at the Reclamation.
    // Crystal's phone-rematch trainers get Crystal's later teams; everyone else
    // rematches with the same team. All are raised to the Johto badges the player
    // has (GetJohtoRematchLevelBoost).
@@ -1318,7 +1320,7 @@ static bool8 IsRematchTierUnlocked(const struct RematchData *rematch, u8 rematch
         case 4:
             return FlagGet(FLAG_JOHTO_BADGE08_GET);
         default:
-            return FALSE; // Tier 5 waits for the Johto League.
+            return FALSE; // no Johto trainer has a sixth team: the fifth step is in GetJohtoRematchLevelBoost
         }
     }
 
@@ -1341,8 +1343,11 @@ static bool8 IsRematchTierUnlocked(const struct RematchData *rematch, u8 rematch
 
 // How many levels a Johto trainer's rematch team is raised, so that it is stronger than the first time
 // and keeps up with the player: its strongest POKeMON comes to four levels below the last Gym Leader's,
-// by the number of Johto badges (after the Johto League, below the Elite Four's). A trainer who fields
-// the first team again gets at least two levels.
+// by the number of Johto badges (after the Johto League, below the Elite Four's). The fifth step: once
+// the Reclamation is won the Johto League fights nine levels higher, and so do these teams. They rise
+// again with the Masters League, so that Johto is a place to train for what comes next: for KANTO's
+// League once its eight Leaders are beaten, for MT. SILVER once GOLD is, and after BLUE.
+// A trainer who fields the first team again gets at least two levels.
 u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
 {
     static const u8 sTopLevelByBadges[NUM_BADGES + 1] = {0, 10, 17, 20, 25, 36, 38, 41, 49};
@@ -1353,7 +1358,18 @@ u8 GetJohtoRematchLevelBoost(u16 trainerId, u8 topLevel)
         return 0;
     for (i = 0; i < NUM_BADGES; i++)
         badges += FlagGet(FLAG_JOHTO_BADGE01_GET + i);
-    target = FlagGet(FLAG_BEAT_JOHTO_LEAGUE) ? 56 : sTopLevelByBadges[badges];
+    if (!FlagGet(FLAG_BEAT_JOHTO_LEAGUE))
+        target = sTopLevelByBadges[badges];
+    else if (FlagGet(FLAG_LOCKOUT_ACTIVE))
+        target = 56;
+    else if (VarGet(VAR_MASTERS_LEAGUE) >= 6)           // POKeMON MASTER: towards level 100
+        target = 90;
+    else if (VarGet(VAR_MASTERS_LEAGUE) >= 4)           // Champion GOLD beaten: MT. SILVER is next
+        target = 84;
+    else if (CountBeatenMastersLeaders() == NUM_BADGES) // KANTO's League is next
+        target = 78;
+    else
+        target = 65;
     boost = sRematches[idx].trainerIdxs[0] == trainerId ? 2 : 0;
     if (target - topLevel > boost)
         boost = target - topLevel;
