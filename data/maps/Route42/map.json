@@ -162,6 +162,13 @@
       "elevation": 3,
       "dest_map": "MAP_MT_MORTAR_1F_OUTSIDE",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 28,
+      "y": 9,
+      "elevation": 3,
+      "dest_map": "MAP_MT_MORTAR_1F_OUTSIDE",
+      "dest_warp_id": "6"
     }
   ],
   "coord_events": [
@@ -207,6 +214,16 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route42_EventScript_Sign2"
+    },
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 11,
+      "elevation": 0,
+      "item": "ITEM_MAX_POTION",
+      "flag": "FLAG_HIDDEN_ITEM_ROUTE42_MAX_POTION",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

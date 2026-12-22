@@ -178,6 +178,16 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route30_EventScript_BerryHouseMailbox"
+    },
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 9,
+      "elevation": 0,
+      "item": "ITEM_POTION",
+      "flag": "FLAG_HIDDEN_ITEM_ROUTE30_POTION",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }

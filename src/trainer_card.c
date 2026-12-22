@@ -1143,6 +1143,8 @@ static void BufferTextForCardBack(void)
     BufferUnionRoomStats();
 }
 
+static const u8 sText_PokemonMaster[] = _("POKéMON MASTER");
+
 static void PrintNameOnCardFront(void)
 {
     u8 buffer[2][32];
@@ -1154,6 +1156,9 @@ static void PrintNameOnCardFront(void)
     ConvertInternationalString(txtPtr, sTrainerCardDataPtr->language);
     StringAppend(buffer[0], txtPtr);
     AddTextPrinterParameterized3(1, sTrainerCardFontIds[1], sTrainerCardFrontNameXPositions[sTrainerCardDataPtr->cardType], sTrainerCardFrontNameYPositions[sTrainerCardDataPtr->cardType], sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer[0]);
+    // PokemonTBD: the title under the name, once BLUE is beaten on MT. SILVER and the credits have rolled
+    if (!sTrainerCardDataPtr->isLink && VarGet(VAR_MASTERS_LEAGUE) >= 6)
+        AddTextPrinterParameterized3(1, FONT_SMALL, 28, 43, sTrainerCardTextColors, TEXT_SKIP_DRAW, sText_PokemonMaster);
 }
 
 static void PrintIdOnCard(void)

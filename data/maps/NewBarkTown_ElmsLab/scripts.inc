@@ -501,12 +501,29 @@ EventScript_AfterWhiteOutElmHeal::
 	end
 
 NewBarkTown_ElmsLab_EventScript_ElmGymAdvice::
+	call_if_set FLAG_JOHTO_BADGE08_GET, NewBarkTown_ElmsLab_EventScript_ElmMasterBall
 	goto_if_set FLAG_BEAT_JOHTO_LEAGUE, NewBarkTown_ElmsLab_EventScript_ElmChampion
 	goto_if_set FLAG_JOHTO_BADGE08_GET, NewBarkTown_ElmsLab_EventScript_ElmGoToLeague
 	goto_if_set FLAG_JOHTO_BADGE01_GET, NewBarkTown_ElmsLab_EventScript_ElmKeepGoing
 	msgbox NewBarkTown_ElmsLab_Text_ElmGymAdviceAgain
 	release
 	end
+
+@ Crystal's MASTER BALL: there ELM phones once CLAIR's badge is won; here (no phone) he gives it the
+@ next time the player speaks to him, before his usual words. With no room he offers it again.
+NewBarkTown_ElmsLab_EventScript_ElmMasterBall::
+	goto_if_set FLAG_GOT_MASTER_BALL_FROM_ELM, EventScript_Return
+	msgbox NewBarkTown_ElmsLab_Text_ElmMasterBallThanks
+	checkitemspace ITEM_MASTER_BALL
+	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_ElmsLab_EventScript_ElmMasterBallNoRoom
+	giveitem ITEM_MASTER_BALL
+	setflag FLAG_GOT_MASTER_BALL_FROM_ELM
+	msgbox NewBarkTown_ElmsLab_Text_ElmMasterBallExplain
+	return
+
+NewBarkTown_ElmsLab_EventScript_ElmMasterBallNoRoom::
+	msgbox NewBarkTown_ElmsLab_Text_ElmMasterBallNoRoom
+	return
 
 @ From FALKNER's badge to the seventh: no more directions to VIOLET CITY.
 NewBarkTown_ElmsLab_EventScript_ElmKeepGoing::

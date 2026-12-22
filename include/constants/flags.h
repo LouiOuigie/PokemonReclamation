@@ -576,10 +576,10 @@
 #define FLAG_OAK_ASKED_FOR_LAST_BATTLE 0x229 // PokemonTBD: OAK has invited the POKeMON MASTER to battle him
 #define FLAG_BEAT_OAK_LAST_BATTLE 0x22A
 #define FLAG_GOT_JIRACHI_FROM_OAK 0x22B
-#define FLAG_0x22C               0x22C
-#define FLAG_0x22D               0x22D
-#define FLAG_0x22E               0x22E
-#define FLAG_0x22F               0x22F
+#define FLAG_ITEM_MTMORTAR_MAX_REVIVE 0x22C // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_MAX_POTION 0x22D // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_IRON 0x22E // PokemonTBD
+#define FLAG_ITEM_MTMORTAR2F_MAX_POTION 0x22F // PokemonTBD
 
 // Story flags
 #define STORY_FLAGS_START 0x230
@@ -597,11 +597,11 @@
 #define FLAG_GOT_HM05                                    0x23B
 #define FLAG_RESCUED_MR_FUJI                             0x23C
 #define FLAG_GOT_POKE_FLUTE                              0x23D
-#define FLAG_0x23E                                       0x23E
+#define FLAG_ITEM_MTMORTAR2F_RARE_CANDY 0x23E // PokemonTBD
 #define FLAG_GOT_TM28_FROM_ROCKET                        0x23F
 #define FLAG_GOT_OLD_ROD                                 0x240
 #define FLAG_GOT_BIKE_VOUCHER                            0x241
-#define FLAG_0x242                                       0x242
+#define FLAG_ITEM_MTMORTAR2F_TM19 0x242 // PokemonTBD
 #define FLAG_GOT_COIN_CASE                               0x243
 #define FLAG_GOT_GOOD_ROD                                0x244
 #define FLAG_GOT_TM29_FROM_MR_PSYCHIC                    0x245
@@ -611,7 +611,7 @@
 #define FLAG_BOUGHT_MAGIKARP                             0x249
 #define FLAG_DID_ZYNX_TRADE                              0x24A
 #define FLAG_DID_MS_NIDO_TRADE                           0x24B
-#define FLAG_0x24C                                       0x24C
+#define FLAG_ITEM_MTMORTAR2F_DRAGON_SCALE 0x24C // PokemonTBD
 #define FLAG_DID_CH_DING_TRADE                           0x24D
 #define FLAG_GOT_TM38_FROM_BLAINE                        0x24E
 #define FLAG_OAK_SKIP_22_RIVAL_CHECK                     0x24F
@@ -625,15 +625,15 @@
 #define FLAG_DID_MARC_TRADE                              0x257
 #define FLAG_BEAT_RIVAL_IN_OAKS_LAB                      0x258
 #define FLAG_GOT_TM06_FROM_KOGA                          0x259
-#define FLAG_0x25A                                       0x25A
+#define FLAG_ITEM_MTMORTAR2F_ELIXIR 0x25A // PokemonTBD
 #define FLAG_GOT_TM27                                    0x25B
-#define FLAG_0x25C                                       0x25C
-#define FLAG_0x25D                                       0x25D
+#define FLAG_ITEM_MTMORTAR2F_ESCAPE_ROPE 0x25C // PokemonTBD
+#define FLAG_ITEM_MTMORTARB1F_HYPER_POTION 0x25D // PokemonTBD
 #define FLAG_GOT_OLD_AMBER                               0x25E
-#define FLAG_0x25F                                       0x25F
-#define FLAG_0x260                                       0x260
-#define FLAG_0x261                                       0x261
-#define FLAG_0x262                                       0x262
+#define FLAG_ITEM_MTMORTARB1F_CARBOS 0x25F // PokemonTBD
+#define FLAG_ITEM_MTMORTARB1F_FULL_RESTORE 0x260 // PokemonTBD
+#define FLAG_ITEM_MTMORTARB1F_MAX_ETHER 0x261 // PokemonTBD
+#define FLAG_ITEM_MTMORTARB1F_PP_UP 0x262 // PokemonTBD
 #define FLAG_GOT_EEVEE                                   0x263
 #define FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES           0x264
 #define FLAG_CINNABAR_GYM_QUIZ_1                         0x265
@@ -1232,7 +1232,7 @@
 #define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 197) // PokemonTBD
 #define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 198) // PokemonTBD
 #define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 199) // PokemonTBD: the last slot before FLAG_DEFEATED_BROCK (0x4B0)
-#define FLAG_UNUSED_0x4AB               0x4AB // Unused Flag
+#define FLAG_GOT_MASTER_BALL_FROM_ELM    0x4AB // PokemonTBD: ELM's thanks, once CLAIR's badge is won
 #define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag
 #define FLAG_UNUSED_0x4AE               0x4AE // Unused Flag
@@ -1274,27 +1274,27 @@
 #define FLAG_HIDDEN_ITEM_MT_SILVER_DIRE_HIT (FLAG_HIDDEN_ITEMS_START + 230) // PokemonTBD (0x4CE)
 #define FLAG_HIDDEN_ITEM_MT_SILVER_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 231) // PokemonTBD (0x4CF)
 #define FLAG_HIDDEN_ITEM_MT_SILVER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 232) // PokemonTBD (0x4D0)
-#define FLAG_0x4D1               0x4D1
-#define FLAG_0x4D2               0x4D2
-#define FLAG_0x4D3               0x4D3
-#define FLAG_0x4D4               0x4D4
-#define FLAG_0x4D5               0x4D5
-#define FLAG_0x4D6               0x4D6
-#define FLAG_0x4D7               0x4D7
-#define FLAG_0x4D8               0x4D8
-#define FLAG_0x4D9               0x4D9
-#define FLAG_0x4DA               0x4DA
-#define FLAG_0x4DB               0x4DB
-#define FLAG_0x4DC               0x4DC
-#define FLAG_0x4DD               0x4DD
-#define FLAG_0x4DE               0x4DE
-#define FLAG_0x4DF               0x4DF
-#define FLAG_0x4E0               0x4E0
-#define FLAG_0x4E1               0x4E1
-#define FLAG_0x4E2               0x4E2
-#define FLAG_0x4E3               0x4E3
-#define FLAG_0x4E4               0x4E4
-#define FLAG_0x4E5               0x4E5
+#define FLAG_HIDDEN_ITEM_ROUTE30_POTION (FLAG_HIDDEN_ITEMS_START + 233) // PokemonTBD (0x4D1)
+#define FLAG_HIDDEN_ITEM_VIOLET_CITY_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 234) // PokemonTBD (0x4D2)
+#define FLAG_HIDDEN_ITEM_ROUTE32_SUPER_POTION (FLAG_HIDDEN_ITEMS_START + 235) // PokemonTBD (0x4D3)
+#define FLAG_HIDDEN_ITEM_ROUTE32_GREAT_BALL (FLAG_HIDDEN_ITEMS_START + 236) // PokemonTBD (0x4D4)
+#define FLAG_HIDDEN_ITEM_AZALEA_TOWN_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 237) // PokemonTBD (0x4D5)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_PARALYZE_HEAL (FLAG_HIDDEN_ITEMS_START + 238) // PokemonTBD (0x4D6)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SUPER_POTION (FLAG_HIDDEN_ITEMS_START + 239) // PokemonTBD (0x4D7)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_ANTIDOTE (FLAG_HIDDEN_ITEMS_START + 240) // PokemonTBD (0x4D8)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 241) // PokemonTBD (0x4D9)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_REVIVE (FLAG_HIDDEN_ITEMS_START + 242) // PokemonTBD (0x4DA)
+#define FLAG_HIDDEN_ITEM_ROUTE41_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 243) // PokemonTBD (0x4DB)
+#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 244) // PokemonTBD (0x4DC)
+#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 245) // PokemonTBD (0x4DD)
+#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 246) // PokemonTBD (0x4DE)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_1F_INSIDE_MAX_REPEL (FLAG_HIDDEN_ITEMS_START + 247) // PokemonTBD (0x4DF)
+#define FLAG_HIDDEN_ITEM_ROUTE42_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 248) // PokemonTBD (0x4E0)
+#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 249) // PokemonTBD (0x4E1)
+#define FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 250) // PokemonTBD (0x4E2)
+#define FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B2F_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 251) // PokemonTBD (0x4E3)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_2F_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 252) // PokemonTBD (0x4E4)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_B1F_MAX_REVIVE (FLAG_HIDDEN_ITEMS_START + 253) // PokemonTBD (0x4E5)
 #define FLAG_0x4E6               0x4E6
 #define FLAG_0x4E7               0x4E7
 #define FLAG_0x4E8               0x4E8

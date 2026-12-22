@@ -25,6 +25,7 @@ GoldenrodCity_DepartmentStore_5F_EventScript_Clerk_Items::
 	.2byte ITEM_TM09
 	.2byte ITEM_TM16
 	.2byte ITEM_TM18
+	.2byte ITEM_TM31 @ BRICK BREAK, 2026-12-22
 	.2byte ITEM_TM32
 	.2byte ITEM_TM43
 	.2byte ITEM_NONE

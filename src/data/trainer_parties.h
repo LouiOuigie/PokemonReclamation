@@ -16836,6 +16836,15 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdMarkus[] = {
     },
 };
 
+static const struct TrainerMonNoItemCustomMoves sParty_SuperNerdHugh[] = {
+    {
+        .iv = 100,
+        .lvl = 53,
+        .species = SPECIES_SEADRA,
+        .moves = {MOVE_SMOKESCREEN, MOVE_TWISTER, MOVE_SURF, MOVE_WATERFALL},
+    },
+};
+
 static const struct TrainerMonNoItemDefaultMoves sParty_KarateKingKiyo[] = {
     {
         .iv = 0,

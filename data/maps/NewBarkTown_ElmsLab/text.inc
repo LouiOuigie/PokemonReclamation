@@ -215,6 +215,26 @@ NewBarkTown_ElmsLab_Text_ElmKeepGoing::
     .string "Come and see me when you have all\n"
     .string "eight JOHTO BADGES.$"
 
+NewBarkTown_ElmsLab_Text_ElmMasterBallThanks::
+    .string "ELM: Hi, {PLAYER}! Thanks to you,\n"
+    .string "my research is going great!\p"
+    .string "Take this as a token of my\n"
+    .string "appreciation.$"
+
+NewBarkTown_ElmsLab_Text_ElmMasterBallExplain::
+    .string "The MASTER BALL is the best!\n"
+    .string "It's the ultimate BALL!\p"
+    .string "It'll catch any POKéMON without\n"
+    .string "fail.\p"
+    .string "It's given only to recognized\n"
+    .string "POKéMON researchers.\p"
+    .string "I think you can make much better\n"
+    .string "use of it than I can, {PLAYER}!$"
+
+NewBarkTown_ElmsLab_Text_ElmMasterBallNoRoom::
+    .string "Oh! Your BAG has no room for it.\n"
+    .string "Come back when it does.$"
+
 NewBarkTown_ElmsLab_Text_ElmGoToLeague::
     .string "ELM: All eight JOHTO BADGES?\n"
     .string "That's wonderful, {PLAYER}!\p"

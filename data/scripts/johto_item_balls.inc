@@ -423,6 +423,62 @@ MtMortarUltraBall_EventScript_Item::
 	finditem ITEM_ULTRA_BALL
 	end
 
+MtMortarMaxRevive_EventScript_Item::
+	finditem ITEM_MAX_REVIVE
+	end
+
+MtMortarMaxPotion_EventScript_Item::
+	finditem ITEM_MAX_POTION
+	end
+
+MtMortarIron_EventScript_Item::
+	finditem ITEM_IRON
+	end
+
+MtMortar2FMaxPotion_EventScript_Item::
+	finditem ITEM_MAX_POTION
+	end
+
+MtMortar2FRareCandy_EventScript_Item::
+	finditem ITEM_RARE_CANDY
+	end
+
+MtMortar2FTm19_EventScript_Item::
+	finditem ITEM_TM19
+	end
+
+MtMortar2FDragonScale_EventScript_Item::
+	finditem ITEM_DRAGON_SCALE
+	end
+
+MtMortar2FElixir_EventScript_Item::
+	finditem ITEM_ELIXIR
+	end
+
+MtMortar2FEscapeRope_EventScript_Item::
+	finditem ITEM_ESCAPE_ROPE
+	end
+
+MtMortarB1FHyperPotion_EventScript_Item::
+	finditem ITEM_HYPER_POTION
+	end
+
+MtMortarB1FCarbos_EventScript_Item::
+	finditem ITEM_CARBOS
+	end
+
+MtMortarB1FFullRestore_EventScript_Item::
+	finditem ITEM_FULL_RESTORE
+	end
+
+MtMortarB1FMaxEther_EventScript_Item::
+	finditem ITEM_MAX_ETHER
+	end
+
+MtMortarB1FPpUp_EventScript_Item::
+	finditem ITEM_PP_UP
+	end
+
 DarkCavePotion_EventScript_Item::
 	finditem ITEM_POTION
 	end

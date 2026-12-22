@@ -467,6 +467,16 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "TeamRocketBase_B1F_EventScript_Oath"
+    },
+    {
+      "type": "hidden_item",
+      "x": 3,
+      "y": 11,
+      "elevation": 0,
+      "item": "ITEM_REVIVE",
+      "flag": "FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B1F_REVIVE",
+      "quantity": 1,
+      "underfoot": false
     }
   ]
 }
