@@ -221,7 +221,7 @@ def pokemon_sprite_preview() -> None:
     from PIL import Image
     from tbd import GAME, render_path
     sheets = []
-    for name in ('miltank', 'ampharos', 'red_gyarados', 'dragonite', 'dratini'):
+    for name in ('miltank', 'ampharos', 'red_gyarados', 'dragonite', 'dratini', 'butterfree'):
         path = os.path.join(GAME, POKEMON_DIR, name + '.png')
         if os.path.exists(path):
             sheets.append(Image.open(path).convert('RGBA'))
@@ -246,6 +246,72 @@ def gen_ampharos_sprite(argv: Sequence[str] = ()) -> None:
     """Generate the AMPHAROS overworld sheet (3 frames, 16x16, npc_blue palette, like Pikachu's):
     graphics/object_events/pics/pokemon/ampharos.png (OBJ_EVENT_GFX_AMPHAROS)."""
     pokemon_sprite_write('ampharos', AMPHAROS_FRAMES, 'npc_blue')
+
+
+# BUTTERFREE (the Route 34 gate's), in npc_blue (Pikachu's): 8-A purples (body), E white and 8 (wings),
+# B red (eyes), D dark brown outline. South, north, west.
+BUTTERFREE_FRAMES = [
+    [
+        '...D........D...',
+        '....D......D....',
+        '.DD..DDDDDD..DD.',
+        'DEED.D9999D.DEED',
+        'DEEEDBB99BBDEEED',
+        'DE8EDBB99BBDE8ED',
+        'D8EEED9999DEEE8D',
+        '.D8EEEDAADEEE8D.',
+        '..DDDD9889DDDD..',
+        '.D8EED9889DEE8D.',
+        '.DEEED9999DEEED.',
+        '..DDD.D99D.DDD..',
+        '......DAAD......',
+        '.......DD.......',
+        '................',
+        '................',
+    ],
+    [
+        '...D........D...',
+        '....D......D....',
+        '.DD..DDDDDD..DD.',
+        'DEED.D9999D.DEED',
+        'DEEED999999DEEED',
+        'DE8ED999999DE8ED',
+        'D8EEED9999DEEE8D',
+        '.D8EEEDAADEEE8D.',
+        '..DDDD9889DDDD..',
+        '.D8EED9889DEE8D.',
+        '.DEEED9999DEEED.',
+        '..DDD.D99D.DDD..',
+        '......DAAD......',
+        '.......DD.......',
+        '................',
+        '................',
+    ],
+    [
+        '................',
+        '.D..D....DDDD...',
+        '..D.D...DEEEED..',
+        '..DDDDDDEEE8EED.',
+        '.D99999DEEEEEED.',
+        'DBB9999DEE8EEED.',
+        'DBB9999DEEEEED..',
+        '.D99999DDDDDD...',
+        '..DDD98DEEEED...',
+        '....D989DE8ED...',
+        '....D9999DDD....',
+        '.....DA9AD......',
+        '......DDD.......',
+        '................',
+        '................',
+        '................',
+    ],
+]
+
+
+def gen_butterfree_sprite(argv: Sequence[str] = ()) -> None:
+    """Generate the BUTTERFREE overworld sheet (3 frames, 16x16, npc_blue palette):
+    graphics/object_events/pics/pokemon/butterfree.png (OBJ_EVENT_GFX_BUTTERFREE)."""
+    pokemon_sprite_write('butterfree', BUTTERFREE_FRAMES, 'npc_blue')
 
 
 def gen_red_gyarados_sprite(argv: Sequence[str] = ()) -> None:

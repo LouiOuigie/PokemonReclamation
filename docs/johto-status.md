@@ -217,7 +217,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - 2F-9F and the roof (`tools/tbd.py gen tin_tower`, `tools/gen/tintower.py`): Crystal's floors cell for cell, with its one-way gaps (hopped over), warp panels, eleven item balls and three hidden items. 5F and 7F have one more wall row on top. The roof has four more rows at the bottom, so its edge is never on screen.
 - Wild Pokémon: RATICATE 52-56 and HAUNTER 52-54 (Crystal's RATTATA and GASTLY, evolved, at +32)*.
 - HO-OH on the roof: level 70 with the SACRED ASH*, after FireRed's own Navel Rock scene. Caught: gone for good. Run from: back on the next climb. Knocked out: gone until the next win at either LEAGUE*. It shares FireRed's flags with Navel Rock's HO-OH, so only one can exist (Navel Rock cannot be reached in this game).
-- Placeholder: the SILVER WING still has the SHARP BEAK's icon.
+- (Done 2026-12-22.) The SILVER WING has its own icon: the RAINBOW WING's feather in silver (`gen silver_wing_icon`).
 - Playtest scenarios `rainbowwing` (in front of OAK) and `hooh` (the tower's door, with the WING). Checks: `tools/scenarios/rainbow-wing.txt`, `tools/scenarios/ho-oh.txt` (the whole climb), `tools/tests/check_tin_tower.py` (every item and the roof reachable, always a way back; `--route` prints the climb), `tools/tests/check_ho_oh.py` (the three endings).
 
 ## The Whirl Islands (built 2026-12-06)
@@ -529,7 +529,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
   - Caught: KURT walks up and speaks; gone for good. Run from: back on the next visit. Knocked out: gone until a win at either LEAGUE (KURT hints at it*).
   - The story gates on the variable, not the item. FireRed's own CELEBI sprite is used.
   - Playtest scenario `celebi` (outside the Center). Checks: `tools/scenarios/celebi.txt` (the whole quest), `tools/tests/check_celebi.py` (the three endings).
-- The Route 34 gate's Butterfree uses OBJ_EVENT_GFX_CLEFAIRY. (The project owner dislikes placeholder Pokémon sprites: Farfetch'd got its own on 2026-12-02.)
+- (Done 2026-12-22.) The Route 34 gate's BUTTERFREE has its own walking sprite (OBJ_EVENT_GFX_BUTTERFREE, `gen butterfree_sprite`, hand-drawn in the shared blue palette). Both are checked by `tools/tests/check_stand_in_pictures.py` and shown by `tools/scenarios/silver-wing-butterfree.txt`.
 - There is no fishing yet: Crystal's pond has a fishing group, and `tools/tbd.py encounters` can now write it (not yet rerun here).
 - **Settled on 2026-12-02:**
   - The Headbutt man teaches Headbutt once, as a move tutor (TUTOR_MOVE_HEADBUTT = 15, learned by Crystal's TM02 list).

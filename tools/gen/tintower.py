@@ -184,16 +184,17 @@ def gen_tin_tower(argv: Sequence[str] = ()) -> None:
 
 
 # ---------------------------------------------------------------------------------------------
-# gen_rainbow_wing_icon
+# gen_rainbow_wing_icon, gen_silver_wing_icon
 
-ICON = 'graphics/items/icons/rainbow_wing.png'
-ICON_PAL = 'graphics/items/icon_palettes/rainbow_wing.pal'
 WING_COLOURS = [(180, 180, 180), (56, 40, 48), (224, 56, 48), (248, 144, 40), (248, 224, 80), (88, 192, 88),
                 (64, 144, 232), (136, 88, 208), (255, 248, 224)] + [(0, 0, 0)] * 7
+# LUGIA's feather: silver, lightest at the tip, blue-grey towards the quill
+SILVER_COLOURS = [(180, 180, 180), (48, 56, 80), (248, 250, 255), (226, 232, 246), (204, 212, 234), (180, 190, 220),
+                  (154, 166, 204), (126, 140, 186), (255, 255, 255)] + [(0, 0, 0)] * 7
 
 
-def gen_rainbow_wing_icon(argv: Sequence[str] = ()) -> None:
-    """Draw the RAINBOW WING's bag icon: one feather, its colours in bands from the tip to the quill."""
+def wing_icon(name: str, colours: list) -> None:
+    """Draw a wing's bag icon: one feather, its colours in bands from the tip to the quill."""
     from PIL import Image
     # along the shaft (t: 0 at the tip, top right; 1 at the quill, bottom left) and across it (s)
     def shape(x: float, y: float) -> tuple[float, float]:
@@ -219,9 +220,19 @@ def gen_rainbow_wing_icon(argv: Sequence[str] = ()) -> None:
                                     for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
                 out[y][x] = 1
     im = Image.new('P', (24, 24), 0)
-    im.putpalette([v for c in WING_COLOURS for v in c])
+    im.putpalette([v for c in colours for v in c])
     im.putdata([p for row in out for p in row])
-    im.save(game(ICON), bits=4)
-    with open(game(ICON_PAL), 'w', newline='\r\n') as fh:
-        fh.write('JASC-PAL\n0100\n16\n' + ''.join('%d %d %d\n' % c for c in WING_COLOURS))
-    print('wrote', ICON)
+    im.save(game(f'graphics/items/icons/{name}.png'), bits=4)
+    with open(game(f'graphics/items/icon_palettes/{name}.pal'), 'w', newline='\r\n') as fh:
+        fh.write('JASC-PAL\n0100\n16\n' + ''.join('%d %d %d\n' % c for c in colours))
+    print('wrote', f'graphics/items/icons/{name}.png')
+
+
+def gen_rainbow_wing_icon(argv: Sequence[str] = ()) -> None:
+    """The RAINBOW WING's bag icon."""
+    wing_icon('rainbow_wing', WING_COLOURS)
+
+
+def gen_silver_wing_icon(argv: Sequence[str] = ()) -> None:
+    """The SILVER WING's bag icon: the same feather in silver."""
+    wing_icon('silver_wing', SILVER_COLOURS)
