@@ -567,7 +567,7 @@ return function(game, name)
       if Battle.isActive() and trainer and trainer.visible and (trainer.ox or 0) == 0 then
         local log = Ui.log()
         if #log > 0 and tostring(log[#log]):find("would like to battle", 1, true) then
-          L.wait(70)
+          L.wait(150)
           return Battle.getState(), tonumber(trainer.picId)
         end
       end
@@ -593,7 +593,7 @@ return function(game, name)
       if turn == 1 and atFirstCommand then atFirstCommand() end
       local st = Battle.getState()
       -- the others cannot come in: the battle ends when the one in front faints
-      for _, mon in ipairs(game.session.party) do mon.hp = 0 end
+      for _, mon in ipairs(st.playerParty or game.session.party) do mon.hp = 0 end -- the battle's own party
       st.player.mon.hp = 1
       local mine = Anim.present("player")
       if mine then mine.displayHp = 1 end
