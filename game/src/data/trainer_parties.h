@@ -16836,6 +16836,97 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdMarkus[] = {
     },
 };
 
+// LEAF: the project owner's team (2026-12-22), in the spreadsheet's order; levels are the agent's
+static const struct TrainerMonItemCustomMoves sParty_LeafMtMoon[] = {
+    {
+        .iv = 255,
+        .lvl = 70,
+        .species = SPECIES_MACHAMP,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_BULK_UP, MOVE_CROSS_CHOP, MOVE_BRICK_BREAK},
+    },
+    {
+        .iv = 255,
+        .lvl = 71,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_THUNDERBOLT, MOVE_AERIAL_ACE, MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 72,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_PSYCHIC, MOVE_METEOR_MASH, MOVE_SHADOW_BALL, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 73,
+        .species = SPECIES_LAPRAS,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_BODY_SLAM, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_SURF},
+    },
+    {
+        .iv = 255,
+        .lvl = 74,
+        .species = SPECIES_GENGAR,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_CONFUSE_RAY, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 75,
+        .species = SPECIES_TYRANITAR,
+        .heldItem = ITEM_BLACK_GLASSES,
+        .moves = {MOVE_CRUNCH, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE},
+    },
+};
+
+static const struct TrainerMonItemCustomMoves sParty_LeafDarkCave[] = {
+    {
+        .iv = 255,
+        .lvl = 77,
+        .species = SPECIES_MACHAMP,
+        .heldItem = ITEM_BLACK_BELT,
+        .moves = {MOVE_ROCK_SLIDE, MOVE_BULK_UP, MOVE_CROSS_CHOP, MOVE_BRICK_BREAK},
+    },
+    {
+        .iv = 255,
+        .lvl = 78,
+        .species = SPECIES_DRAGONITE,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_THUNDERBOLT, MOVE_AERIAL_ACE, MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW},
+    },
+    {
+        .iv = 255,
+        .lvl = 79,
+        .species = SPECIES_METAGROSS,
+        .heldItem = ITEM_METAL_COAT,
+        .moves = {MOVE_PSYCHIC, MOVE_METEOR_MASH, MOVE_SHADOW_BALL, MOVE_EARTHQUAKE},
+    },
+    {
+        .iv = 255,
+        .lvl = 80,
+        .species = SPECIES_LAPRAS,
+        .heldItem = ITEM_NEVER_MELT_ICE,
+        .moves = {MOVE_BODY_SLAM, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_SURF},
+    },
+    {
+        .iv = 255,
+        .lvl = 81,
+        .species = SPECIES_GENGAR,
+        .heldItem = ITEM_LEFTOVERS,
+        .moves = {MOVE_CONFUSE_RAY, MOVE_SLUDGE_BOMB, MOVE_SHADOW_BALL, MOVE_PSYCHIC},
+    },
+    {
+        .iv = 255,
+        .lvl = 82,
+        .species = SPECIES_TYRANITAR,
+        .heldItem = ITEM_BLACK_GLASSES,
+        .moves = {MOVE_CRUNCH, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE},
+    },
+};
+
 static const struct TrainerMonNoItemCustomMoves sParty_SuperNerdHugh[] = {
     {
         .iv = 100,

@@ -32,6 +32,7 @@ ITEMS = {       # Crystal's; its TM13 SNORE is no TM in FireRed (TM13 is ICE BEA
 }
 ROCKS = {VIOLET: [(16, 14), (27, 6), (7, 14), (36, 31)], BLACKTHORN: []}     # ROCK SMASH
 PEOPLE = {VIOLET: [], BLACKTHORN: [('ROCKER', 7, 3, 'Pharmacist', 'LOOK_AROUND')]}   # Crystal's BLACKGLASSES man
+LEAF = (10, 2)              # a quiet corner by the pool, off every path through the cave
 HIDDEN = {VIOLET: [(26, 3, 'ELIXIR', 'FLAG_HIDDEN_ITEM_DARK_CAVE_ELIXIR')], BLACKTHORN: []}
 
 
@@ -51,6 +52,9 @@ def gen_dark_cave(argv: Sequence[str] = ()) -> None:
         objects += [obj('ROCK_SMASH_ROCK', x, y, 'EventScript_RockSmash', flag=f'FLAG_TEMP_{0x11 + i:X}')
                     for i, (x, y) in enumerate(ROCKS[layout])]
         objects += [obj(gfx, x, y, f'{layout}_EventScript_{name}', move) for gfx, x, y, name, move in PEOPLE[layout]]
+        if layout == VIOLET:              # LEAF's second battle (scripts.inc); hidden by the map's script until it is due
+            objects.append(obj('GREEN_NORMAL', *LEAF, f'{layout}_EventScript_Leaf', 'LOOK_AROUND', flag='FLAG_TEMP_5')
+                           | {"local_id": "LOCALID_DARK_CAVE_LEAF"})
         for o in objects:
             assert (o['x'], o['y']) in ground, ('object in rock', o['x'], o['y'], o['script'])
         hidden = [{"type": "hidden_item", "x": x, "y": y, "elevation": 3, "item": 'ITEM_' + name, "flag": flag,

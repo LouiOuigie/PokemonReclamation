@@ -4,6 +4,45 @@ MtMoon_1F_MapScripts::
 
 MtMoon_1F_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_MT_MOON_1F
+	call_if_lt VAR_MASTERS_LEAGUE, 2, MtMoon_1F_EventScript_HideLeaf
+	call_if_defeated TRAINER_LEAF_MT_MOON, MtMoon_1F_EventScript_HideLeaf
+	end
+
+MtMoon_1F_EventScript_HideLeaf::
+	setflag FLAG_TEMP_5
+	return
+
+@ Pokémon Reclamation: LEAF's first battle, where Crystal has the rival's (the project owner, 2026-12-22). She is
+@ here from the summit on, hunting MOON STONES near the ROUTE 4 mouth; the player may take the battle
+@ or leave it. Beaten, she hands one over and goes on to JOHTO's DARK CAVE.
+MtMoon_1F_EventScript_Leaf::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox MtMoon_1F_Text_LeafChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtMoon_1F_EventScript_LeafDeclined
+	msgbox MtMoon_1F_Text_LeafAccepted
+	trainerbattle_no_intro TRAINER_LEAF_MT_MOON, MtMoon_1F_Text_LeafDefeat
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox MtMoon_1F_Text_LeafAfter
+	checkitemspace ITEM_MOON_STONE
+	call_if_eq VAR_RESULT, TRUE, MtMoon_1F_EventScript_LeafGift
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox MtMoon_1F_Text_LeafGoodbye
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_MT_MOON_LEAF
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+MtMoon_1F_EventScript_LeafGift::
+	giveitem ITEM_MOON_STONE
+	return
+
+MtMoon_1F_EventScript_LeafDeclined::
+	msgbox MtMoon_1F_Text_LeafDeclined
+	release
 	end
 
 MtMoon_1F_EventScript_ZubatSign::

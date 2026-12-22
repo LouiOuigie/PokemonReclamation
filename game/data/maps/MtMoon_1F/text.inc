@@ -90,3 +90,40 @@ MtMoon_1F_Text_BrockHelpsExcavateFossils::
     .string "under MT. MOON.\p"
     .string "Sometimes, BROCK of PEWTER GYM\n"
     .string "lends me a hand.$"
+
+MtMoon_1F_Text_LeafChallenge::
+    .string "LEAF: Eek! {PLAYER}! Don't sneak\n"
+    .string "up on a girl like that.\p"
+    .string "Me? Just picking up MOON STONES.\n"
+    .string "They sell very nicely, you know.\p"
+    .string "Say… I sat in your seat all that\n"
+    .string "time and never once battled you.\p"
+    .string "Want to see how a CHAMPION fights?$"
+
+MtMoon_1F_Text_LeafDeclined::
+    .string "LEAF: Scared? Suit yourself.\p"
+    .string "I'll be here a while. The stones\n"
+    .string "aren't going anywhere.$"
+
+MtMoon_1F_Text_LeafAccepted::
+    .string "LEAF: Perfect! Loser carries the\n"
+    .string "winner's bag. Just kidding!$"
+
+MtMoon_1F_Text_LeafDefeat::
+    .string "Hey, no fair! I wasn't done\n"
+    .string "showing off!$"
+
+MtMoon_1F_Text_LeafAfter::
+    .string "LEAF: …You really are something.\n"
+    .string "No wonder they kept your name on\l"
+    .string "the door.\p"
+    .string "Here. A little something I, um,\n"
+    .string "found.$"
+
+MtMoon_1F_Text_LeafGoodbye::
+    .string "LEAF: Don't look at me like that!\n"
+    .string "Finders keepers.\p"
+    .string "I hear there's something shiny in\n"
+    .string "JOHTO's DARK CAVE, by VIOLET CITY.\p"
+    .string "If you get there before me, leave\n"
+    .string "me some. Bye-bye!$"

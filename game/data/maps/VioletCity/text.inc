@@ -88,15 +88,26 @@ VioletCity_Text_ElmsAideThereYouAre::
 VioletCity_Text_ElmsAideGive::
     .string "I'm PROF. ELM's aide. So you beat\n"
     .string "FALKNER! Congratulations!\p"
-    .string "Raising a new team from nothing is\n"
-    .string "hard work, so the PROFESSOR asked\l"
-    .string "me to bring you this.$"
+    .string "The PROFESSOR has an EGG he wants\n"
+    .string "a good TRAINER to look after, and\l"
+    .string "he asked me to bring it to you.$"
+
+VioletCity_Text_ReceivedEgg::
+    .string "{PLAYER} received the EGG\n"
+    .string "from PROF. ELM's aide!$"
 
 VioletCity_Text_ElmsAideExplain::
-    .string "Give the EXP. SHARE to a POKéMON\n"
-    .string "that has fallen behind.\p"
-    .string "It gets half of the EXP. Points\n"
-    .string "from every battle, even if it\l"
-    .string "never comes out of its BALL.\p"
+    .string "Nobody knows what will hatch from\n"
+    .string "it. Keep it in your party and walk\l"
+    .string "with it, and one day it will.\p"
+    .string "PROF. ELM would love to see the\n"
+    .string "POKéMON when it does.\p"
     .string "We're all rooting for you back at\n"
     .string "the LAB. Good luck!$"
+
+VioletCity_Text_ElmsAideNoRoom::
+    .string "Oh! Your party is full.\p"
+    .string "An EGG travels with your POKéMON.\n"
+    .string "Make room for it and speak to me.\l"
+    .string "I'll wait here.$"
+

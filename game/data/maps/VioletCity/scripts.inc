@@ -8,7 +8,9 @@ VioletCity_OnFrame::
 
 @ The player comes out of the Gym with the ZEPHYRBADGE (the only way here with the scene at 1), so
 @ stands at (21, 20). PROF. ELM's aide hurries in from out of view in the east along row 21, gives
-@ the EXP. SHARE and goes back the same way. The Theft emptied the bag a Badge ago: there is room.
+@ the EGG ELM sent (Crystal's TOGEPI; the project owner, 2026-12-22: the EXP. SHARE he used to bring
+@ is now given in AZALEA) and goes back the same way. With a full party he waits where he stands,
+@ and after the map is loaded again where he came from, until he is spoken to with room for it.
 VioletCity_EventScript_ElmsAide::
 	lockall
 	addobject LOCALID_VIOLET_CITY_ELMS_AIDE
@@ -19,15 +21,53 @@ VioletCity_EventScript_ElmsAide::
 	waitmovement 0
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox VioletCity_Text_ElmsAideGive
-	giveitem ITEM_EXP_SHARE
-	textcolor NPC_TEXT_COLOR_MALE
-	msgbox VioletCity_Text_ElmsAideExplain
+	setvar VAR_MAP_SCENE_VIOLET_CITY, 2
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, VioletCity_EventScript_ElmsAideNoRoom
+	call VioletCity_EventScript_ElmsAideGiveEgg
 	closemessage
 	applymovement LOCALID_VIOLET_CITY_ELMS_AIDE, VioletCity_Movement_ElmsAideLeave
 	waitmovement 0
 	removeobject LOCALID_VIOLET_CITY_ELMS_AIDE
-	setvar VAR_MAP_SCENE_VIOLET_CITY, 2
 	releaseall
+	end
+
+VioletCity_EventScript_ElmsAideNoRoom::
+	msgbox VioletCity_Text_ElmsAideNoRoom
+	clearflag FLAG_HIDE_VIOLET_CITY_ELMS_AIDE
+	releaseall
+	end
+
+VioletCity_EventScript_ElmsAideGiveEgg::
+	setflag FLAG_GOT_TOGEPI_EGG_FROM_ELM
+	giveegg SPECIES_TOGEPI
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message VioletCity_Text_ReceivedEgg
+	waitfanfare
+	waitmessage
+	textcolor NPC_TEXT_COLOR_MALE
+	msgbox VioletCity_Text_ElmsAideExplain
+	return
+
+@ The aide waiting with the EGG
+VioletCity_EventScript_ElmsAideWaiting::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, VioletCity_EventScript_ElmsAideStillNoRoom
+	call VioletCity_EventScript_ElmsAideGiveEgg
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_VIOLET_CITY_ELMS_AIDE
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+VioletCity_EventScript_ElmsAideStillNoRoom::
+	msgbox VioletCity_Text_ElmsAideNoRoom
+	release
 	end
 
 VioletCity_Movement_ElmsAideArrive::

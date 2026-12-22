@@ -346,7 +346,7 @@
 #define FLAG_HIDE_MAHOGANY_HOMECOMING 0x147 // Pokémon Reclamation: OAK, LANCE and DRAGONITE outside the shop after the Reclamation
 #define FLAG_HIDE_PALLET_TOWN_LANCE 0x148 // Pokémon Reclamation: shown only for the homecoming
 #define FLAG_GOT_HM02_FROM_CHUCKS_WIFE 0x149 // Pokémon Reclamation: FLAG_GOT_HM02 is KANTO's, from Route 16
-#define FLAG_HIDE_VIOLET_CITY_ELMS_AIDE 0x14A // Pokémon Reclamation: shown only while he gives the EXP. SHARE
+#define FLAG_HIDE_VIOLET_CITY_ELMS_AIDE 0x14A // Pokémon Reclamation: shown only while he brings ELM's EGG
 #define FLAG_ITEM_MTMORTAR_ETHER 0x14B // Pokémon Reclamation
 #define FLAG_ITEM_MTMORTAR_REVIVE 0x14C // Pokémon Reclamation
 #define FLAG_ITEM_MTMORTAR_ESCAPE_ROPE 0x14D // Pokémon Reclamation
@@ -1233,8 +1233,8 @@
 #define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 198) // Pokémon Reclamation
 #define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 199) // Pokémon Reclamation: the last slot before FLAG_DEFEATED_BROCK (0x4B0)
 #define FLAG_GOT_MASTER_BALL_FROM_ELM    0x4AB // Pokémon Reclamation: ELM's thanks, once CLAIR's badge is won
-#define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
-#define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag
+#define FLAG_GOT_TOGEPI_EGG_FROM_ELM    0x4AC // Pokémon Reclamation: his aide brings it outside FALKNER's Gym
+#define FLAG_GOT_EXP_SHARE_IN_AZALEA    0x4AD // Pokémon Reclamation: from the aide in AZALEA's POKeMON CENTER
 #define FLAG_UNUSED_0x4AE               0x4AE // Unused Flag
 #define FLAG_UNUSED_0x4AF               0x4AF // Unused Flag
 

@@ -1213,7 +1213,10 @@
 // The last battle, in his LAB (src/oak_battle.c).
 #define TRAINER_PKMN_PROF_OAK_LAST               1149
 #define TRAINER_SUPER_NERD_HUGH                  1150  // MT. MORTAR 2F: MARKUS's lost partner
-#define NUM_TRAINERS                             1151
+// LEAF, KANTO's Champion while the player was in JOHTO: two battles the player may take or leave
+#define TRAINER_LEAF_MT_MOON                     1151
+#define TRAINER_LEAF_DARK_CAVE                   1152
+#define NUM_TRAINERS                             1153
 #define MAX_TRAINERS_COUNT                       768  // trainers that use the original event flags
 #define EXTRA_TRAINER_FLAG_BYTES                  64   // room for 512 more trainers: ids up to 1279
 #define TRAINERS_LIMIT                           1280 // MAX_TRAINERS_COUNT + EXTRA_TRAINER_FLAG_BYTES * 8; TRAINER_SECRET_BASE sits here

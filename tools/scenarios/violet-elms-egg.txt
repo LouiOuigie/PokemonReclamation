@@ -1,0 +1,52 @@
+# FALKNER beaten, then out of his Gym: PROF. ELM's aide walks up and gives the EGG (TOGEPI), once; GOLD
+# still waits at the south exit afterwards. (Until 2026-12-22 he brought the EXP. SHARE, now AZALEA's.)
+# tools/reclamation.py rebuild-all violetcity --no-release, then:
+# tools/reclamation.py emu run violetcity --script tools/scenarios/violet-elms-egg.txt --no-save --sheet --video
+# Expect: the badge True; the aide calls from out of view, comes up, gives and explains the EGG (the
+# clip shows him hurry in and walk off); the scene 1 in the Gym and 2 after him; the EGG flag True and
+# one more in the party at 'state'; nobody comes the second time out of the Gym; GOLD's "Wait up!" in
+# the last shot; the aide's flag True (hidden) at both reads.
+boot
+setflag FLAG_CHEAT_ONE_HIT_KO
+setflag FLAG_CHEAT_NO_DAMAGE
+flag FLAG_HIDE_VIOLET_CITY_ELMS_AIDE
+warp VioletCity_Gym 5 2
+frames 30
+press UP 4 20
+press A 4 60
+win 30000
+mash B 60 60
+flag FLAG_JOHTO_BADGE01_GET
+var VAR_MAP_SCENE_VIOLET_CITY
+warp VioletCity_Gym 5 14
+frames 60
+clip
+press DOWN 8 20
+press DOWN 20 100
+frames 90
+shot
+press A 4 110
+frames 60
+shot
+mash A 5 70
+shot
+mash B 20 50
+shot
+mash B 10 60
+clip end
+state
+var VAR_MAP_SCENE_VIOLET_CITY
+flag FLAG_HIDE_VIOLET_CITY_ELMS_AIDE
+flag FLAG_GOT_TOGEPI_EGG_FROM_ELM
+warp VioletCity_Gym 5 14
+frames 60
+press DOWN 8 20
+press DOWN 20 100
+frames 200
+shot
+state
+warp VioletCity 14 35
+frames 60
+walk DOWN 1
+frames 120
+shot

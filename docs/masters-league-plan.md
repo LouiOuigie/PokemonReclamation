@@ -5,7 +5,7 @@ Version 2 (README.md) worked out with the project owner over four rounds of ques
 ## The story
 
 1. **Gold's visit.** The first time the player leaves the house after MOM's welcome (VAR_RECLAMATION_SCENE 7), GOLD is outside in PALLET TOWN. He wanted to meet the player in their hometown, but heard on the way of a nationwide announcement from the POKéMON LEAGUE. He goes ahead to the Plateau. A save already past MOM's scene gets him the next time it leaves the house.
-2. **The summit**, in front of the INDIGO PLATEAU. LANCE hosts; the eight Leaders, GOLD, BRENDAN and MAY (from the HOENN LEAGUE), SILVER (JOHTO's Champion) and BLUE attend. GIOVANNI arrives last. BLUE leaves first: he will prove he is the real POKéMON MASTER. Sixteen people at most fit in a scene, the player included.
+2. **The summit**, in front of the INDIGO PLATEAU. LANCE hosts; the eight Leaders, GOLD, BRENDAN and MAY (from the HOENN LEAGUE), SILVER (JOHTO's Champion), LEAF (KANTO's Champion while the player was away, added 2026-12-22) and BLUE attend. GIOVANNI arrives last. BLUE leaves first: he will prove he is the real POKéMON MASTER. Sixteen people at most fit in a scene, the player included: with LEAF the summit is full.
 3. **Kanto powers up** as the summit ends; the first trainer met explains. Kanto's League door closes until all eight Leaders are beaten. The Johto League stays open.
 4. **The eight Leaders.** Seven in any order, GIOVANNI (back in VIRIDIAN GYM, TEAM ROCKET still finished) last. LANCE, at the Plateau, says who is left.
 5. **Three rivals on the way:** GOLD as the second Leader falls, BRENDAN when the player first enters CELADON GYM (the owner, 2026-12-19), MAY as the player first walks up to SAFFRON GYM, the sixth (the owner, 2026-12-19).
@@ -279,6 +279,31 @@ Notes: GOLD's TYPHLOSION gets EARTHQUAKE and BRICK BREAK rather than THUNDERPUNC
 SILVER keeps the Pokémon, moves and items of his Johto League rematch, raised to 88 to 93 on Mt. Silver only. Legendaries nobody uses yet: MEW, REGISTEEL.
 
 BRENDAN and MAY use the Ruby and Sapphire art already in FireRed.
+
+## LEAF
+
+The project owner's character (2026-12-22), in place of Crystal's rival battle in MT. MOON (SILVER is JOHTO's Champion here and fights on MT. SILVER). She took the seat of KANTO's Champion while the player was away in JOHTO. Her manner is Green's from the POKéMON ADVENTURES comics: a cunning, street-smart trickster who grows into a clever, protective heroine. The team is the owner's (DRAGONITE's AERIAL ACE in WING ATTACK's place, the owner, 2026-12-22); levels, places, gifts and lines are the agent's.
+
+- **The summit:** LANCE names her after SILVER has spoken; she has kept the player's seat warm and spent a little of the prize money. After his rules: the seat belongs to nobody now, so finders keepers. She stands beside SILVER and leaves with everyone else when the screen fades.
+- **MT. MOON, 1F, by the ROUTE 4 mouth** (10,35), from the summit on: she is picking up MOON STONES to sell. She asks; NO costs nothing and she stays. Beaten, she hands over a MOON STONE she "found" and leaves for JOHTO's DARK CAVE.
+- **DARK CAVE, the VIOLET entrance, by the pool** (10,2), once she is beaten in MT. MOON: she has trained instead of collecting, no tricks. Beaten, she gives the NUGGET she came for, wants to earn the next seat, and stands up for the player. Then she is gone.
+- Both battles are optional and fought once; a loss is a normal whiteout and she waits. Nothing depends on them.
+- IV 31, EV 85 in every stat, two FULL RESTOREs, as the other rivals. Each Pokémon a level below the next, in the spreadsheet's order.
+
+| Pokémon | MT. MOON | DARK CAVE | Item | Moves |
+|---|---|---|---|---|
+| Machamp | 70 | 77 | Black Belt | Rock Slide, Bulk Up, Cross Chop, Brick Break |
+| Dragonite | 71 | 78 | Leftovers | Thunderbolt, Aerial Ace, Flamethrower, Dragon Claw |
+| Metagross | 72 | 79 | Metal Coat | Psychic, Meteor Mash, Shadow Ball, Earthquake |
+| Lapras | 73 | 80 | NeverMeltIce | Body Slam, Thunderbolt, Ice Beam, Surf |
+| Gengar | 74 | 81 | Leftovers | Confuse Ray, Sludge Bomb, Shadow Ball, Psychic |
+| Tyranitar | 75 | 82 | BlackGlasses | Crunch, Rock Slide, Earthquake, Aerial Ace |
+
+Levels: 75 sits among the three rivals met in KANTO (72, 74, 76); 82 is where the ELITE FOUR's teams begin (82 to 92), so the DARK CAVE battle is a rehearsal for the League.
+
+Open: a girl player looks like LEAF (FireRed's girl is LEAF). Not checked in play: her battles won without the one-hit cheat.
+
+Checks: `tools/tests/check_leaf.py` (18), `tools/scenarios/leaf-summit.txt`, `leaf-mt-moon.txt`.
 
 ## Hoenn's Leaders in Kanto's gyms
 

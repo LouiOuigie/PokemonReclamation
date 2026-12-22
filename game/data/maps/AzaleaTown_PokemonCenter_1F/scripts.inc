@@ -38,3 +38,26 @@ AzaleaTown_PokemonCenter_1F_EventScript_Gentleman::
 AzaleaTown_PokemonCenter_1F_EventScript_FishingGuru::
 	msgbox AzaleaTown_PokemonCenter_1F_Text_BillsPC, MSGBOX_NPC
 	end
+
+@ PROF. ELM's aide with the EXP. SHARE (from VIOLET's scene to here, the project owner, 2026-12-22:
+@ one gift at a time). He stays, with a word about it.
+AzaleaTown_PokemonCenter_1F_EventScript_ElmsAide::
+	lock
+	faceplayer
+	textcolor NPC_TEXT_COLOR_MALE
+	goto_if_set FLAG_GOT_EXP_SHARE_IN_AZALEA, AzaleaTown_PokemonCenter_1F_EventScript_ElmsAideAfter
+	msgbox AzaleaTown_PokemonCenter_1F_Text_ElmsAideGive
+	checkitemspace ITEM_EXP_SHARE
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_PokemonCenter_1F_EventScript_ElmsAideNoRoom
+	giveitem ITEM_EXP_SHARE
+	setflag FLAG_GOT_EXP_SHARE_IN_AZALEA
+	textcolor NPC_TEXT_COLOR_MALE
+AzaleaTown_PokemonCenter_1F_EventScript_ElmsAideAfter::
+	msgbox AzaleaTown_PokemonCenter_1F_Text_ElmsAideExplain
+	release
+	end
+
+AzaleaTown_PokemonCenter_1F_EventScript_ElmsAideNoRoom::
+	msgbox AzaleaTown_PokemonCenter_1F_Text_ElmsAideNoRoom
+	release
+	end

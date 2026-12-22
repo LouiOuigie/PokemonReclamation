@@ -276,6 +276,13 @@ IndigoPlateau_Exterior_EventScript_Summit::
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox IndigoPlateau_Exterior_Text_SummitBrendan
 	msgbox IndigoPlateau_Exterior_Text_SummitSilver
+	msgbox IndigoPlateau_Exterior_Text_SummitLanceLeaf
+	closemessage
+	applymovement LOCALID_SUMMIT_LEAF, IndigoPlateau_Exterior_Movement_SummitHop
+	waitmovement 0
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox IndigoPlateau_Exterior_Text_SummitLeaf
+	textcolor NPC_TEXT_COLOR_MALE
 	msgbox IndigoPlateau_Exterior_Text_SummitLanceOneMissing
 	closemessage
 	delay 30
@@ -295,6 +302,7 @@ IndigoPlateau_Exterior_EventScript_Summit::
 	applymovement LOCALID_SUMMIT_BRENDAN, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_SUMMIT_MAY, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_SUMMIT_SILVER, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_SUMMIT_LEAF, Common_Movement_WalkInPlaceFasterDown
 	applymovement LOCALID_SUMMIT_GIOVANNI, IndigoPlateau_Exterior_Movement_SummitGiovanniArrives
 	waitmovement LOCALID_SUMMIT_GIOVANNI
 	applymovement LOCALID_SUMMIT_MISTY, Common_Movement_ExclamationMark
@@ -320,6 +328,7 @@ IndigoPlateau_Exterior_EventScript_Summit::
 	applymovement LOCALID_SUMMIT_SABRINA, Common_Movement_WalkInPlaceFasterLeft
 	applymovement LOCALID_SUMMIT_BLAINE, Common_Movement_WalkInPlaceFasterLeft
 	applymovement LOCALID_SUMMIT_SILVER, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_SUMMIT_LEAF, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	msgbox IndigoPlateau_Exterior_Text_SummitLanceConfession
 	msgbox IndigoPlateau_Exterior_Text_SummitBrock
@@ -342,6 +351,9 @@ IndigoPlateau_Exterior_EventScript_Summit::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
 	msgbox IndigoPlateau_Exterior_Text_SummitLanceRules
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox IndigoPlateau_Exterior_Text_SummitLeafSeat
+	textcolor NPC_TEXT_COLOR_MALE
 	applymovement LOCALID_SUMMIT_GOLD, Common_Movement_WalkInPlaceFasterRight
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
@@ -360,6 +372,7 @@ IndigoPlateau_Exterior_EventScript_Summit::
 	removeobject LOCALID_SUMMIT_BRENDAN
 	removeobject LOCALID_SUMMIT_MAY
 	removeobject LOCALID_SUMMIT_SILVER
+	removeobject LOCALID_SUMMIT_LEAF
 	removeobject LOCALID_SUMMIT_GIOVANNI
 	special OpenMastersLeague
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
@@ -437,6 +450,24 @@ IndigoPlateau_Exterior_Text_SummitBrendan::
 IndigoPlateau_Exterior_Text_SummitSilver::
     .string "SILVER: …Hmph. I'm only here\n"
     .string "because you are, {PLAYER}.$"
+
+@ LEAF (the project owner, 2026-12-22): she took the Champion's seat while the player was in JOHTO.
+@ A cunning trickster who grows protective, after Green of the POKeMON ADVENTURES comics.
+IndigoPlateau_Exterior_Text_SummitLanceLeaf::
+    .string "LANCE: And LEAF. While you were\n"
+    .string "away in JOHTO, {PLAYER}, she took\l"
+    .string "the seat of KANTO's CHAMPION.$"
+
+IndigoPlateau_Exterior_Text_SummitLeaf::
+    .string "LEAF: So you're {PLAYER}! I've been\n"
+    .string "keeping your seat warm.\p"
+    .string "Don't worry. I only spent a little\n"
+    .string "of the prize money. Tee-hee!$"
+
+IndigoPlateau_Exterior_Text_SummitLeafSeat::
+    .string "LEAF: So my seat belongs to nobody\n"
+    .string "now? Finders keepers, then.\p"
+    .string "See you around, {PLAYER}!$"
 
 IndigoPlateau_Exterior_Text_SummitLanceOneMissing::
     .string "LANCE: One LEADER is missing. He\n"

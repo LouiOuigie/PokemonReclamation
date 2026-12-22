@@ -633,7 +633,9 @@ static void DebugSetUpJohtoStory(enum DebugJohtoStart start)
     VarSet(VAR_MAP_SCENE_CHERRYGROVE_CITY, 2);
     FlagSet(FLAG_JOHTO_BADGE01_GET);
     FlagSet(FLAG_GOT_TM_FROM_FALKNER);
-    AddBagItem(ITEM_EXP_SHARE, 1);
+    AddBagItem(ITEM_EXP_SHARE, 1);                 // both of ELM's gifts count as given: no EGG in these teams
+    FlagSet(FLAG_GOT_TOGEPI_EGG_FROM_ELM);
+    FlagSet(FLAG_GOT_EXP_SHARE_IN_AZALEA);
     VarSet(VAR_MAP_SCENE_VIOLET_CITY, 3);
     FlagSet(FLAG_HIDE_SPROUT_TOWER_SILVER);
     VarSet(VAR_MAP_SCENE_SPROUT_TOWER_3F, 1);

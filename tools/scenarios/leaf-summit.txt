@@ -1,0 +1,18 @@
+# LEAF at the summit, from the ROUTE 27 scenario with the story set forward to the homecoming.
+# Run: tools/reclamation.py build-playtest route27, then
+#   tools/reclamation.py emu run playtest --script tools/scenarios/leaf-summit.txt --no-save --video
+# Expected (2026-12-22): LANCE names her after SILVER has spoken, she hops and answers; she turns with
+# the others when GIOVANNI comes; her last word follows LANCE's rules; VAR_MASTERS_LEAGUE 2 at the end.
+frames 300
+setflag FLAG_CHEAT_REPEL
+setvar VAR_RECLAMATION_SCENE 7
+setvar VAR_MASTERS_LEAGUE 1
+warp IndigoPlateau_Exterior 11 18
+frames 60
+clip
+walk up 5
+frames 120
+mash B 420 24
+frames 300
+clip end
+var VAR_MASTERS_LEAGUE
