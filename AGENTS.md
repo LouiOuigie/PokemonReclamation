@@ -19,8 +19,6 @@
 - 🧪 Let **experiments** guide decisions: Use experiments to make decisions.  When a design depends on an important uncertainty, test it with a small experiment. Match investigation and safeguards to the likelihood and impact of failure. Stop when the evidence is sufficient.
 - 🎮‼️**Playtesting** is **key** to this project.‼️
 
-For complex plans or refactors, consult the /five-step-engineering-algorithm if you deem it useful.
-
 ## 🔧 Friction: notice and propose improvements
 
 Improve the tools you use while you work, like an engineer who fixes the slow build they hit while shipping a feature.  Skills, scripts, CLIs, hooks, and instruction files (including this one) are drafts I wrote.  They can be wrong, outdated, or stricter than they need to be.  Telling me where they hurt is part of the job, not a distraction from it.
@@ -61,6 +59,14 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 - 📝 **Record decisions in the repo.** Terms in `GLOSSARY.md`, hard-to-reverse choices in `docs/adr/`, built/placeholder/deferred lists in `docs/johto-status.md`.
 
 ## Agent skills
+
+### 🧭 Choosing a skill
+
+- **[grilling](.agents/skills/grilling/SKILL.md)** — Use when asked to stress-test an idea or when a design choice needs the project owner’s judgment. For example, should every Hoenn species be obtainable? Look up facts first. Confirm the shared decision before implementing it. Skip the interview for routine fixes.
+- **[five-step-engineering-algorithm](.agents/skills/five-step-engineering-algorithm/SKILL.md)** — Use for complex plans, refactors and slow or repetitive workflows. For example, when deciding on a large implementation plan.
+
+When both apply, settle the player experience with the owner first, then choose the simplest way to deliver it.  These skills can be used on their own and are often best used together.
+
 
 ### Issue tracker
 
