@@ -458,3 +458,159 @@ $ tools/reclamation.py emu run fern press\ RIGHT frames\ 12 --quiet --shot
 $ tools/reclamation.py emu run fern press\ RIGHT frames\ 12 --quiet --shot
 .reclamation/emu/fern/fern-13793.png
 
+### 2026-12-22T23:45:19Z took .272662405s
+$ tools/reclamation.py emu run fern press\ A frames\ 200 --quiet --shot
+.reclamation/emu/fern/fern-14009.png
+
+### 2026-12-22T23:45:23Z took .268071302s
+$ tools/reclamation.py emu run fern frames\ 200 --quiet --shot
+.reclamation/emu/fern/fern-14209.png
+
+### 2026-12-22T23:45:27Z took .471762715s
+$ tools/reclamation.py emu run fern walk\ DOWN\ 10 frames\ 10 --shot
+> walk DOWN 10
+  at (15,11), moved 4 of 10 (blocked or turned)
+> frames 10
+  frame=14515
+.reclamation/emu/fern/fern-14515.png
+
+### 2026-12-22T23:45:32Z took .625938991s
+$ tools/reclamation.py emu run fern walk\ RIGHT\ 6 walk\ DOWN\ 10 frames\ 10 --shot
+> walk RIGHT 6
+  at (21,11), moved 6 of 6
+> walk DOWN 10
+  at (21,14), moved 3 of 10 (blocked or turned)
+> frames 10
+  frame=14982
+.reclamation/emu/fern/fern-14982.png
+
+### 2026-12-22T23:45:36Z took .595151275s
+$ tools/reclamation.py emu run fern walk\ RIGHT\ 3 walk\ DOWN\ 12 frames\ 10 --shot
+> walk RIGHT 3
+  at (24,14), moved 3 of 3
+> walk DOWN 12
+  at (24,25), moved 11 of 12 (blocked or turned)
+> frames 10
+  frame=15417
+.reclamation/emu/fern/fern-15417.png
+
+### 2026-12-22T23:45:41Z took .166702537s
+$ tools/reclamation.py emu run fern press\ A frames\ 30 --quiet --shot
+.reclamation/emu/fern/fern-15463.png
+
+### 2026-12-22T23:45:45Z took .160441491s
+$ tools/reclamation.py emu run fern frames\ 40 --quiet --shot
+.reclamation/emu/fern/fern-15503.png
+
+### 2026-12-22T23:45:50Z took .452455409s
+$ tools/reclamation.py emu run fern press\ A frames\ 100 walk\ DOWN\ 6 frames\ 10 --shot
+> press A
+  frame=15519
+> frames 100
+  frame=15619
+> walk DOWN 6
+  at (24,25), moved 0 of 6 (blocked or turned)
+> frames 10
+  frame=15829
+.reclamation/emu/fern/fern-15829.png
+
+### 2026-12-22T23:45:54Z took .624766324s
+$ tools/reclamation.py emu run fern press\ A frames\ 60 walk\ DOWN\ 6 frames\ 10 --shot
+> press A
+  frame=15845
+> frames 60
+  frame=15905
+> walk DOWN 6
+  at (24,31), moved 6 of 6
+> frames 10
+  frame=16096
+.reclamation/emu/fern/fern-16096.png
+
+### 2026-12-22T23:45:58Z took .337946024s
+$ tools/reclamation.py emu run fern walk\ DOWN\ 2 frames\ 30 --shot
+> walk DOWN 2
+  at (24,32), moved 1 of 2 (blocked or turned)
+> frames 30
+  frame=16230
+.reclamation/emu/fern/fern-16230.png
+
+### 2026-12-22T23:46:01Z took .178553911s
+$ tools/reclamation.py emu run fern press\ A frames\ 40 --quiet --shot
+.reclamation/emu/fern/fern-16286.png
+
+### 2026-12-22T23:46:05Z took .172423873s
+$ tools/reclamation.py emu run fern press\ A frames\ 40 --quiet --shot
+.reclamation/emu/fern/fern-16342.png
+
+### 2026-12-22T23:46:08Z took .173127399s
+$ tools/reclamation.py emu run fern press\ A frames\ 40 --quiet --shot
+.reclamation/emu/fern/fern-16398.png
+
+### 2026-12-22T23:46:13Z took .585431706s
+$ tools/reclamation.py emu run fern press\ A frames\ 20 walk\ UP\ 4 walk\ RIGHT\ 1 press\ A frames\ 40 --shot
+> press A
+  frame=16414
+> frames 20
+  frame=16434
+> walk UP 4
+  at (24,32), moved 0 of 4 (blocked or turned)
+> walk RIGHT 1
+  at (24,32), moved 0 of 1 (blocked or turned)
+> press A
+  frame=16682
+> frames 40
+  frame=16722
+.reclamation/emu/fern/fern-16722.png
+
+### 2026-12-22T23:46:17Z took .167912440s
+$ tools/reclamation.py emu run fern press\ A frames\ 40 --quiet --shot
+.reclamation/emu/fern/fern-16778.png
+
+### 2026-12-22T23:46:22Z took .391400611s
+$ tools/reclamation.py emu run fern walk\ UP\ 1 walk\ RIGHT\ 1 walk\ UP\ 1 press\ A frames\ 40 --shot
+> walk UP 1
+  at (24,31), moved 1 of 1
+> walk RIGHT 1
+  at (24,31), moved 0 of 1 (blocked or turned)
+> walk UP 1
+  at (24,30), moved 1 of 1
+> press A
+  frame=16972
+> frames 40
+  frame=17012
+.reclamation/emu/fern/fern-17012.png
+
+### 2026-12-22T23:46:25Z took .335789822s
+$ tools/reclamation.py emu run fern walk\ RIGHT\ 1 press\ A frames\ 40 --shot
+> walk RIGHT 1
+  at (24,30), moved 0 of 1 (blocked or turned)
+> press A
+  frame=17108
+> frames 40
+  frame=17148
+.reclamation/emu/fern/fern-17148.png
+
+### 2026-12-22T23:46:28Z took .165466260s
+$ tools/reclamation.py emu run fern press\ A frames\ 50 --quiet --shot
+.reclamation/emu/fern/fern-17214.png
+
+### 2026-12-22T23:46:32Z took .209978771s
+$ tools/reclamation.py emu run fern press\ A frames\ 50 --quiet --shot
+.reclamation/emu/fern/fern-17280.png
+
+### 2026-12-22T23:46:36Z took .183988184s
+$ tools/reclamation.py emu run fern press\ A frames\ 60 --quiet --shot
+.reclamation/emu/fern/fern-17356.png
+
+### 2026-12-22T23:46:41Z took .180021914s
+$ tools/reclamation.py emu run fern press\ A frames\ 60 --quiet --shot
+.reclamation/emu/fern/fern-17432.png
+
+### 2026-12-22T23:46:44Z took .294245284s
+$ tools/reclamation.py emu run fern press\ A frames\ 250 --quiet --shot
+.reclamation/emu/fern/fern-17698.png
+
+### 2026-12-22T23:46:47Z took .203877407s
+$ tools/reclamation.py emu run fern press\ A frames\ 100 --quiet --shot
+.reclamation/emu/fern/fern-17814.png
+

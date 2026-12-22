@@ -6,7 +6,7 @@ Game and tools: main at `6d1c11ca`. Three players started together at 23:40 UTC.
 |---|---|---|---|---|---|
 | `tide` | League, supplied party and bag, no shopping | Beat Will on attempt 3 | 2 | about 4 min | 55 (72 s in the emulator) |
 | `ember` | Same save, shopping allowed | Beat Will on attempt 2 | 1 | about 4 min | 70 (74 s in the emulator) |
-| `fern` | Oak's Summons, blind | Still playing when this was written | | | |
+| `fern` | Oak's Summons, blind | Stopped by Louie on the Vermilion pier, before a new badge | 0 | about 6 min | 106 (33 s in the emulator) |
 
 **Seen in the logs and saves**
 
@@ -15,6 +15,11 @@ Game and tools: main at `6d1c11ca`. Three players started together at 23:40 UTC.
 - `ember` won with one Pokemon standing out of five, `tide` with four.
 - Both let `mash A` run past Will's introduction into the battle, so it chose the first moves. `text` stopped there with "a menu or scene opened".
 - `use FULL_RESTORE Typhlosion` failed once for `ember`: "no party screen opened" (`ember/commands.log`, line 840). Not reproduced yet.
+
+- `fern` followed Oak's clue from the lab to the Vermilion pier, by flying. Its notes say Oak will battle before boarding; it was stopped before any such battle began.
+- `fern` spent about 6 calls on button presses that seemed ignored after a wait or menu change, and about 6 finding Pallet Town's north exit (its own counts).
+
+**Why it ended:** Louie stopped `fern` at 23:46 UTC and asked to wait for the player model he wanted. No further players were started.
 
 **Help given:** none. `fern` ran the memory-reading `state` command once on Route 1, against its screen-only brief. It printed the map name, coordinates and party, so treat its choice to fly to Vermilion as not fully blind.
 

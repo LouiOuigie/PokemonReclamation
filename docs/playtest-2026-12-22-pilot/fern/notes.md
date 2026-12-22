@@ -9,3 +9,6 @@ Prior knowledge of game/story: nothing
 - Input quirk: first button press after a wait/menu change is often ignored (UP/DOWN/START); repeating works. Cost ~6 wasted calls.
 - Pallet Town north exit to Route 1 was a gap in the trees (no clue; found by exploring ~6 calls).
 - Route 1 was a ledge+grass maze with constant encounters; I ran instead. Used 'state' command once (shows party: Charizard74, Lapras70, Snorlax69, Jolteon68, Nidoking68, Dragonite66 w/ FLY). Plan: Fly to Vermilion with Dragonite.
+- Flew to Vermilion (~5 min). Clue: Oak 'meet you at the dock'. Heading south to harbor.
+- Pier: sailor says Prof Oak holds my ticket, 'just up the pier' -> Oak is the figure NE on pier (my guess).
+- Oak will battle me before boarding ('no going back for other POKeMON'). Accepting; team is strong.
