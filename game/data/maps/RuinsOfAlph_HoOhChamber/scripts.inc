@@ -3,7 +3,7 @@ RuinsOfAlph_HoOhChamber_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, RuinsOfAlph_HoOhChamber_OnFrame
 	.byte 0
 
-@ PokemonTBD: Crystal's chamber. The .bin has the wall closed and the floor whole.
+@ Pokémon Reclamation: Crystal's chamber. The .bin has the wall closed and the floor whole.
 RuinsOfAlph_HoOhChamber_OnLoad:
 	call_if_set FLAG_SAW_WALL_OPEN_IN_HO_OH_CHAMBER, RuinsOfAlph_HoOhChamber_EventScript_SetWallOpen
 	call_if_set FLAG_SOLVED_HO_OH_PUZZLE, RuinsOfAlph_HoOhChamber_EventScript_SetFloorHoles

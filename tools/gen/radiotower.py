@@ -5,7 +5,7 @@ import struct
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, append_tileset, layout_entry, layouts_json_upsert, write_layout_bins
 from gen.hideout import CRATE, COMPUTERS, LOCKERS_WALL, add, hideout_floor, obj, objs
-from tbd import GAME
+from reclamation import GAME
 
 Cell = tuple[int, int]
 

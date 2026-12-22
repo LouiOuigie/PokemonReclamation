@@ -49,7 +49,7 @@ IndigoPlateau_PokemonCenter_1F_Text_GoldGoodLuck::
     .string "door.\p"
     .string "Good luck. I mean it!$"
 
-@ PokemonTBD: LANCE's lead to the Reclamation (the agent's words, to be adjusted after play)
+@ Pokémon Reclamation: LANCE's lead to the Reclamation (the agent's words, to be adjusted after play)
 IndigoPlateau_PokemonCenter_1F_Text_LanceFoundMax::
     .string "LANCE: {PLAYER}! The CHAMPION\n"
     .string "of JOHTO!\p"
@@ -83,7 +83,7 @@ IndigoPlateau_PokemonCenter_1F_Text_LanceWaits::
     .string "find me here. Remember, you will\l"
     .string "face a CHAMPION's POKéMON.$"
 
-@ PokemonTBD: the attendant's question (the agent's words, to be adjusted after play)
+@ Pokémon Reclamation: the attendant's question (the agent's words, to be adjusted after play)
 IndigoPlateau_PokemonCenter_1F_Text_WhichEliteFour::
     .string "Welcome back, {PLAYER}.\n"
     .string "Which ELITE FOUR will you face?$"
@@ -97,7 +97,7 @@ IndigoPlateau_PokemonCenter_1F_Text_KantoAwaits::
     .string "The KANTO ELITE FOUR are waiting.\n"
     .string "Good luck!$"
 
-@ PokemonTBD, the Masters League (the agent's words, to be adjusted after play)
+@ Pokémon Reclamation, the Masters League (the agent's words, to be adjusted after play)
 IndigoPlateau_PokemonCenter_1F_Text_KantoClosed::
     .string "KANTO's ELITE FOUR are in training.\n"
     .string "They will see only a TRAINER who\l"

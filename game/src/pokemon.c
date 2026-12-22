@@ -5726,7 +5726,7 @@ u32 CanMonLearnTMHM(struct Pokemon *mon, u8 tm)
     }
     else if (tm == ITEM_HM09 - ITEM_TM01)
     {
-        // PokemonTBD: HM09 Whirlpool is a rule, not a learnset bit: every Water type (ADR 0008)
+        // Pokémon Reclamation: HM09 Whirlpool is a rule, not a learnset bit: every Water type (ADR 0008)
         return gSpeciesInfo[species].types[0] == TYPE_WATER || gSpeciesInfo[species].types[1] == TYPE_WATER;
     }
     else if (tm < 32)

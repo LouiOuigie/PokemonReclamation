@@ -5,7 +5,7 @@ from gen.cianwood import sea_plan, surf_reach
 from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, write_layout_bins
 from gen.mahogany import gate_ns, mound, no_single_ledges
 from gen.olivine import SeaMap
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_route45, gen_route46

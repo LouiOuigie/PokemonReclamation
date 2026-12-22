@@ -1,7 +1,7 @@
 GoldenrodCity_HappinessRatersHouse_MapScripts::
 	.byte 0
 
-@ PokemonTBD: Gen 3's seven ratings (Emerald's Verdanturf friendship rater; the project owner's request).
+@ Pokémon Reclamation: Gen 3's seven ratings (Emerald's Verdanturf friendship rater; the project owner's request).
 GoldenrodCity_HappinessRatersHouse_EventScript_Rater::
 	lock
 	faceplayer

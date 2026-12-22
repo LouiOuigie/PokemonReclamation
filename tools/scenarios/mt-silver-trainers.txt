@@ -1,6 +1,6 @@
 # ROUTE 28's house (TM15), a trainer who sees the player, an item ball, the signs and the Center's granny.
-# tools/tbd.py build-playtest mtsilver, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-trainers.txt --no-save --sheet
+# tools/reclamation.py build-playtest mtsilver, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/mt-silver-trainers.txt --no-save --sheet
 frames 300
 setflag FLAG_CHEAT_ONE_HIT_KO
 setflag FLAG_CHEAT_NO_DAMAGE

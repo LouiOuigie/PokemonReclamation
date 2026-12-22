@@ -3,7 +3,7 @@ from collections.abc import Sequence
 from gen.cianwood import sea_plan, surf_reach
 from gen.common import SOLID, WALK, gate_ew, layout_entry, layouts_json_upsert, load, no_cut_trees, reach, shore_lips, viridian, write_layout_bins
 from gen.olivine import SeaMap, boxes, house4, part, stamp_all
-from tbd import crystal_collision
+from reclamation import crystal_collision
 
 
 def cells(cmap: str, kind: str) -> list[tuple[int, int]]:
@@ -272,7 +272,7 @@ def gen_mahogany_mart_tiles(argv: Sequence[str] = ()) -> None:
     import os, shutil, struct
     from PIL import Image
     from gen.common import append_tileset
-    from tbd import GAME
+    from reclamation import GAME
     ts = lambda d: os.path.join(GAME, 'data/tilesets', d)
     u = lambda path, f: struct.unpack('<%d%s' % (os.path.getsize(path) // struct.calcsize(f), f), open(path, 'rb').read())
     bmeta = u(ts('primary/building/metatiles.bin'), 'H')

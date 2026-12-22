@@ -366,7 +366,7 @@ CeruleanCity_OnFrame::
 	map_script_2 VAR_TEMP_2, 1, CeruleanCity_EventScript_GoldMeetsPlayer
 	.2byte 0
 
-@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+@ Pokémon Reclamation: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
 CeruleanCity_EventScript_GoldWaits::
 	clearflag FLAG_TEMP_2
 	getplayerxy VAR_0x8004, VAR_0x8005
@@ -379,7 +379,7 @@ CeruleanCity_EventScript_GoldMeetsPlayer::
 	setvar VAR_TEMP_3, LOCALID_CERULEAN_GOLD
 	goto MastersLeague_EventScript_GoldMeetsPlayer
 
-@ PokemonTBD, the Masters League: until AGATHA is beaten, AGATHA can be met here.
+@ Pokémon Reclamation, the Masters League: until AGATHA is beaten, AGATHA can be met here.
 CeruleanCity_EventScript_HideAgatha::
 	setflag FLAG_TEMP_3
 	return

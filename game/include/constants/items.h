@@ -277,8 +277,8 @@
 #define ITEM_CONTEST_PASS 266
 #define ITEM_10B 267
 #define ITEM_SQUIRTBOTTLE 268
-#define ITEM_SECRETPOTION 269 // PokemonTBD: was Ruby and Sapphire's DEVON GOODS
-#define ITEM_RED_SCALE 270 // PokemonTBD: was Ruby and Sapphire's SOOT SACK
+#define ITEM_SECRETPOTION 269 // Pokémon Reclamation: was Ruby and Sapphire's DEVON GOODS
+#define ITEM_RED_SCALE 270 // Pokémon Reclamation: was Ruby and Sapphire's SOOT SACK
 #define ITEM_BASEMENT_KEY 271
 #define ITEM_ACRO_BIKE 272
 #define ITEM_POKEBLOCK_CASE 273
@@ -289,11 +289,11 @@
 #define ITEM_SCANNER 278
 #define ITEM_GO_GOGGLES 279
 #define ITEM_METEORITE 280
-#define ITEM_KEYCARD 281 // PokemonTBD: was RM. 1 KEY
-#define ITEM_CLEAR_BELL 282 // PokemonTBD: was RM. 2 KEY
-#define ITEM_SILVER_WING 283 // PokemonTBD: was RM. 4 KEY
-#define ITEM_RAINBOW_WING 284 // PokemonTBD: was RM. 6 KEY
-#define ITEM_GS_BALL 285 // PokemonTBD: was STORAGE KEY
+#define ITEM_KEYCARD 281 // Pokémon Reclamation: was RM. 1 KEY
+#define ITEM_CLEAR_BELL 282 // Pokémon Reclamation: was RM. 2 KEY
+#define ITEM_SILVER_WING 283 // Pokémon Reclamation: was RM. 4 KEY
+#define ITEM_RAINBOW_WING 284 // Pokémon Reclamation: was RM. 6 KEY
+#define ITEM_GS_BALL 285 // Pokémon Reclamation: was STORAGE KEY
 #define ITEM_ROOT_FOSSIL 286
 #define ITEM_CLAW_FOSSIL 287
 #define ITEM_DEVON_SCOPE 288
@@ -460,7 +460,7 @@
 #define SUPER_ROD 2
 
 // Check if the item is one that can be used on a Pokemon.
-// PokemonTBD: the held items that evolve a POKeMON by trade in other games; here they are used on it
+// Pokémon Reclamation: the held items that evolve a POKeMON by trade in other games; here they are used on it
 // like an evolution stone (gEvolutionTable's EVO_ITEM entries).
 #define IS_TRADE_EVOLUTION_ITEM(item) ((item) == ITEM_KINGS_ROCK || (item) == ITEM_METAL_COAT || (item) == ITEM_DRAGON_SCALE \
                                     || (item) == ITEM_UP_GRADE || (item) == ITEM_DEEP_SEA_TOOTH || (item) == ITEM_DEEP_SEA_SCALE)

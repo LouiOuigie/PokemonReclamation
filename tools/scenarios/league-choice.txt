@@ -1,7 +1,7 @@
 # The League door attendant's question, from the MAGNET TRAIN scenario (both Leagues open: the Lockout
 # over, the Johto League won once).
-# tools/tbd.py build-playtest magnettrain, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/league-choice.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest magnettrain, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/league-choice.txt --no-save --sheet --video
 # (the clip is the question, JOHTO, and the start of WILL's rematch)
 # Expect: stepping up to the door (4,2) she asks; JOHTO leads to JohtoLeague_WillsRoom, where WILL's
 # first POKeMON is level 63 (r8 gEnemyParty+0x54; the first run's is 54). Then, the other three marked

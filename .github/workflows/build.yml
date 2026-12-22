@@ -36,6 +36,6 @@ jobs:
           ./install.sh ../game
         working-directory: ./agbcc
 
-      - name: Build PokémonTBD
+      - name: Build Pokémon Reclamation
         working-directory: game
         run: make -j"$(nproc)" all syms

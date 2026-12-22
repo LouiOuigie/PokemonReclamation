@@ -1,7 +1,7 @@
 """The Bug-Catching Contest's endings: each prize place, a full party, and fainting in battle.
 
-Run (the Route 34 debug start): tools/tbd.py rebuild-all route34 --no-release, then
-  tools/tbd.py py tools/tests/check_bug_contest.py
+Run (the Route 34 debug start): tools/reclamation.py rebuild-all route34 --no-release, then
+  tools/reclamation.py py tools/tests/check_bug_contest.py
 Registration, the catch (a real wild battle and a PARK BALL), RETIRE and the results are played with
 the buttons. To land on a chosen place the check then rewrites two things in the contest's memory
 (src/bug_contest.c, sContest): which five contestants take part, and the caught POKeMON's max HP, which
@@ -9,7 +9,7 @@ Crystal's score formula counts four times. Four contests in a row fill the party
 goes to the PC. Catching and switching catches: tools/scenarios/bug-contest.txt.
 """
 import struct
-from tbd import ROOT, SUBSTRUCT_ORDERS, debug_rom, defines, emu_run_line, flag_address, in_battle, map_name, open_target
+from reclamation import ROOT, SUBSTRUCT_ORDERS, debug_rom, defines, emu_run_line, flag_address, in_battle, map_name, open_target
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/vars.h', 'include/constants/items.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}
@@ -148,7 +148,7 @@ with emu:
               flagged('FLAG_TEMP_B') == (place == 1))
         if place == 1:      # the first contestant present in the front row (x 3-7, y 5), spoken to from above
             x = next(3 + i for i in range(5) if not flagged(f'FLAG_TEMP_{i + 1}'))
-            run(f'walk left {8 - x}', 'press DOWN 2 10', 'press A 4 90', f'shot {ROOT}/.tbd/shots/bug-contest-winner-line.png', 'mash B 6 30')
+            run(f'walk left {8 - x}', 'press DOWN 2 10', 'press A 4 90', f'shot {ROOT}/.reclamation/shots/bug-contest-winner-line.png', 'mash B 6 30')
     # Fainting in battle: 1 HP and badly poisoned, so the first turn ends it.
     before = party()
     register()

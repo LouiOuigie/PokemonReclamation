@@ -25,7 +25,7 @@
 #define TUTOR_MOVE_EXPLOSION       12
 #define TUTOR_MOVE_ROCK_SLIDE      13
 #define TUTOR_MOVE_SUBSTITUTE      14
-#define TUTOR_MOVE_HEADBUTT        15 // PokemonTBD: Ilex Forest's Headbutt man (Crystal's TM02)
+#define TUTOR_MOVE_HEADBUTT        15 // Pokémon Reclamation: Ilex Forest's Headbutt man (Crystal's TM02)
 #define TUTOR_MOVE_COUNT           16 // regular tutor move count
 
 #define TUTOR_MOVE_FRENZY_PLANT    16
@@ -44,7 +44,7 @@
 #define FIELD_MOVE_MILK_DRINK   9
 #define FIELD_MOVE_SOFT_BOILED  10
 #define FIELD_MOVE_SWEET_SCENT  11
-#define FIELD_MOVE_WHIRLPOOL    12 // PokemonTBD: HM09 (ADR 0008)
+#define FIELD_MOVE_WHIRLPOOL    12 // Pokémon Reclamation: HM09 (ADR 0008)
 #define FIELD_MOVE_END          13
 
 #define PARTY_LAYOUT_SINGLE          0

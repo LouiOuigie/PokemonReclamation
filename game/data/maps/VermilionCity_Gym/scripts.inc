@@ -289,7 +289,7 @@ VermilionCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League: WATTSON, from HOENN, stands where TUCKER does before the summit.
+@ Pokémon Reclamation, the Masters League: WATTSON, from HOENN, stands where TUCKER does before the summit.
 VermilionCity_Gym_EventScript_PlaceMastersTrainers::
 	goto_if_ge VAR_MASTERS_LEAGUE, 2, VermilionCity_Gym_EventScript_HideTucker
 	setflag FLAG_TEMP_2

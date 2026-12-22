@@ -1,7 +1,7 @@
 # Mt. Mortar part 1: every follower sees the player, battles and is marked beaten; then the walk from
 # the boulder to KIYO over the ledges and back, with everyone in place. (The VS SEEKER: cave-vs-seeker.txt.)
-# tools/tbd.py build-playtest mtmortar, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/mt-mortar-followers.txt --no-save --sheet
+# tools/reclamation.py build-playtest mtmortar, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/mt-mortar-followers.txt --no-save --sheet
 # Expect: each TRAINER_ flag and the hidden item's True; (25,26) and then (22,42) at the two 'state' lines of the walk.
 frames 300
 setflag FLAG_CHEAT_ONE_HIT_KO

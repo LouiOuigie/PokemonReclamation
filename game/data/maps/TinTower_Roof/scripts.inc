@@ -3,7 +3,7 @@ TinTower_Roof_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, TinTower_Roof_OnResume
 	.byte 0
 
-@ PokemonTBD (the project owner, 2026-12-16): HO-OH, level 70, after the Reclamation. Only a player
+@ Pokémon Reclamation (the project owner, 2026-12-16): HO-OH, level 70, after the Reclamation. Only a player
 @ with the RAINBOW WING gets up here (TinTower_1F). It shares FireRed's flags with Navel Rock's HO-OH,
 @ so there is only ever one: FLAG_FOUGHT_HO_OH once caught, FLAG_HO_OH_FLEW_AWAY when knocked out,
 @ which a win at either LEAGUE clears (EventScript_ResetLegendaries).

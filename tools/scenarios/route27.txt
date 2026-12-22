@@ -3,8 +3,8 @@
 # where the fisherman says this is KANTO, into Tohjo Falls, up one waterfall and down the other, out
 # of the east mouth, MEGAN's battle; then the Sandstorm house, the seam onto Route 26, the heal house,
 # the note in the Siblings' house and the League gate's shut door.
-# tools/tbd.py build-playtest route27, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/route27.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest route27, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/route27.txt --no-save --sheet --video
 # Expect: the start at NewBarkTown (19,9); Route27 (0,8) after six tiles east; VAR_MAP_SCENE_ROUTE27 1
 # after the fisherman; TohjoFalls (13,15) -> (9,7) above the west fall -> (20,10) below the east one ->
 # Route27 (36,6); TRAINER_COOLTRAINER_MEGAN True; FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE True (the

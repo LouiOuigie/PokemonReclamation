@@ -6,7 +6,7 @@
 #   - 1F (11,9), beside SILVER: any visit after his battle;
 #   - 1F (10,9), the pit: any visit before his battle.
 # Any build after the fix, from a start past Ecruteak (here the playtest ROM at `victoryroad`):
-# tools/tbd.py emu run playtest --script tools/scenarios/burned-tower-revisit.txt --no-save
+# tools/reclamation.py emu run playtest --script tools/scenarios/burned-tower-revisit.txt --no-save
 # Expect: every walk below moves its full count (before the fix the first stops at (10,6) and the
 # walk down moves 0).
 frames 300

@@ -8,7 +8,7 @@ from gen.mahogany import ICE_PATH_MOUND, gate_ns, no_single_ledges
 from gen.olivine import SeaMap, house4, house4_shut
 from gen.route45 import item, obj, sign, write_map
 from gen.unioncave import ROCK_TOP, cave_floor
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_route27, gen_route26, gen_tohjo_falls

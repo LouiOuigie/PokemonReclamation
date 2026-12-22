@@ -1,7 +1,7 @@
 """Route 36 generator."""
 from collections.abc import Sequence
 from gen.common import SOLID, Map, gate_ew, no_cut_trees, layout_entry, layouts_json_upsert, load, reach
-from tbd import crystal_terrain
+from reclamation import crystal_terrain
 
 # ---------------------------------------------------------------------------------------------
 # gen_route36
@@ -106,7 +106,7 @@ def gen_sudowoodo_sprite(argv: Sequence[str] = ()) -> None:
     """Generate game/graphics/object_events/pics/pokemon/sudowoodo.png (OBJ_EVENT_GFX_SUDOWOODO)."""
     import os
     from PIL import Image
-    from tbd import CRYSTAL, GAME
+    from reclamation import CRYSTAL, GAME
     src = Image.open(os.path.join(CRYSTAL, 'gfx/sprites/sudowoodo.png')).convert('L')
     out = Image.new('P', (48, 16), 0)
     out.putpalette(Image.open(os.path.join(GAME, SUDOWOODO_PAL_FROM)).getpalette())

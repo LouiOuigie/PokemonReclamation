@@ -15,7 +15,7 @@ RuinsOfAlph_ResearchCenter_EventScript_Bookshelf::
 	msgbox RuinsOfAlph_ResearchCenter_Text_AcademicBooks, MSGBOX_SIGN
 	end
 
-@ PokemonTBD: Crystal's scientists. There is no Unown Dex here, so "Unown
+@ Pokémon Reclamation: Crystal's scientists. There is no Unown Dex here, so "Unown
 @ appeared" means any puzzle is solved and "all Unown" means all four are.
 RuinsOfAlph_ResearchCenter_EventScript_CheckPuzzles::
 	setvar VAR_RESULT, 0
@@ -69,7 +69,7 @@ RuinsOfAlph_ResearchCenter_EventScript_Scientist2All::
 	release
 	end
 
-@ PokemonTBD: the Unown-dex prize (the project owner's request). He counts the
+@ Pokémon Reclamation: the Unown-dex prize (the project owner's request). He counts the
 @ UNOWN letters caught (special CountCaughtUnown) and gives a BELDUM for all 26.
 RuinsOfAlph_ResearchCenter_EventScript_Scientist3::
 	lock

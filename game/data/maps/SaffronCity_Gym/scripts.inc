@@ -2,7 +2,7 @@ SaffronCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SaffronCity_Gym_OnTransition
 	.byte 0
 
-@ PokemonTBD, the Masters League: TATE and LIZA stand before SABRINA from the summit on.
+@ Pokémon Reclamation, the Masters League: TATE and LIZA stand before SABRINA from the summit on.
 SaffronCity_Gym_OnTransition::
 	call_if_lt VAR_MASTERS_LEAGUE, 2, SaffronCity_Gym_EventScript_HideGuests
 	end
@@ -106,7 +106,7 @@ SaffronCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League
+@ Pokémon Reclamation, the Masters League
 SaffronCity_Gym_EventScript_SabrinaMasters::
 	lock
 	faceplayer

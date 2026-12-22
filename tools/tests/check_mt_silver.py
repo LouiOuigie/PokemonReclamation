@@ -1,13 +1,13 @@
 """MT. SILVER and the end of the game, played through in the emulator.
 
-Run (the MT. SILVER scenario): tools/tbd.py build-playtest mtsilver, then
-  tools/tbd.py py tools/tests/check_mt_silver.py
+Run (the MT. SILVER scenario): tools/reclamation.py build-playtest mtsilver, then
+  tools/reclamation.py py tools/tests/check_mt_silver.py
 The west door opens, every trainer has the plan's team, BRENDAN, MAY and SILVER stop the player on every way up
 and let them by afterwards, a loss to BLUE leaves him waiting, and the first win leads through the Hall of Fame
 and the credits to PALLET TOWN, with the AURORA TICKET. Then BLUE again, and the League again, without credits.
 """
 import re, sys
-from tbd import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
+from reclamation import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/opponents.h', 'include/constants/vars.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}
@@ -158,7 +158,7 @@ with emu:
             break
     check('the credits begin outside', at()[0] == 'IndigoPlateau_Exterior', at())
     check('VAR_MASTERS_LEAGUE says POKeMON MASTER', emu.var(CONST['VAR_MASTERS_LEAGUE']) == 6)
-    run('savedata .tbd/mt-silver.sav')
+    run('savedata .reclamation/mt-silver.sav')
     for i in range(16):                                 # the game restarts after THE END; this ROM in its scenario
         run('frames 1500')
         if i % 4 == 0:

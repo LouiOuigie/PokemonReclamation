@@ -6,7 +6,7 @@ RadioTower_1F_OnTransition::
 	call RadioTower_EventScript_HidePeople
 	end
 
-@ Who is about, as temporary flags each map's people use (see .tbd/radiotower_events.py):
+@ Who is about, as temporary flags each map's people use (see .reclamation/radiotower_events.py):
 @ TEMP_1 hides the Rockets, TEMP_2 those away during the takeover, TEMP_3 those who come only
 @ after it, TEMP_4 those there only before it.
 RadioTower_EventScript_HidePeople::

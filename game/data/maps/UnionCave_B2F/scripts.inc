@@ -37,7 +37,7 @@ UnionCave_B2F_EventScript_EmmaRematch::
 	msgbox UnionCave_B2F_Text_EmmaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-@ PokemonTBD: Crystal's Friday Lapras, here a one-time encounter at the
+@ Pokémon Reclamation: Crystal's Friday Lapras, here a one-time encounter at the
 @ steeper level curve (docs/adr/0004). It stays if the player runs away.
 UnionCave_B2F_EventScript_Lapras::
 	lock

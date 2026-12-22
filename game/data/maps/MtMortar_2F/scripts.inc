@@ -1,4 +1,4 @@
-@ PokemonTBD: Mt. Mortar's upper floor, above the waterfall (part 2, docs/mt-mortar-plan.md).
+@ Pokémon Reclamation: Mt. Mortar's upper floor, above the waterfall (part 2, docs/mt-mortar-plan.md).
 MtMortar_2F_MapScripts::
 	.byte 0
 

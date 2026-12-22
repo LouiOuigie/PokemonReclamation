@@ -815,7 +815,7 @@
 // after the flags in the save file, which breaks save editors such as PKHeX.
 // So trainers from MAX_TRAINERS_COUNT up record defeat in a separate bit
 // array, SaveBlock1.extraTrainerFlags, which occupies 64 bytes the original
-// game left unused. See docs/adr/0003 in the PokemonTBD repository.
+// game left unused. See docs/adr/0003 in the Pokémon Reclamation repository.
 //
 // Trainer ids must also stay below TRAINER_SECRET_BASE (0x400), a special
 // id the battle engine tests for, so the hard limit is 1024 trainers.

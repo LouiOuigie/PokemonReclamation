@@ -5,7 +5,7 @@ TinTower_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, TinTower_1F_OnFrame
 	.byte 0
 
-@ PokemonTBD: the end of Crystal's Suicune story. The first time the player walks in (the WISE TRIO
+@ Pokémon Reclamation: the end of Crystal's Suicune story. The first time the player walks in (the WISE TRIO
 @ let them through once they carry the CLEAR BELL), RAIKOU and ENTEI look in and run off (each only
 @ while it still roams), then SUICUNE tests the player: a battle, level 50 (the project owner).
 @ Afterwards EUSINE comes in. Run from, SUICUNE stays to be battled again (as Lugia); caught or

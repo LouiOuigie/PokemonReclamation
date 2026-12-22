@@ -1,13 +1,13 @@
 """The title screen says POKéMON RECLAMATION, looked at in the emulator.
 
-Run (the normal ROM, which plays the intro and the title): tools/tbd.py build, then
-  tools/tbd.py py tools/tests/check_title_screen.py
-The name is drawn by tools/tbd.py gen title_screen. Here every pixel of its letters must be one of
+Run (the normal ROM, which plays the intro and the title): tools/reclamation.py build, then
+  tools/reclamation.py py tools/tests/check_title_screen.py
+The name is drawn by tools/reclamation.py gen title_screen. Here every pixel of its letters must be one of
 the light greys on screen, the band behind it purple, and the flames free of FireRed's teal.
 """
 import os
 from PIL import Image
-from tbd import GAME, ROOT, emu_run_line, open_target
+from reclamation import GAME, ROOT, emu_run_line, open_target
 from gen.titlescreen import ART, NAME_X, NAME_Y
 
 bad = 0
@@ -19,7 +19,7 @@ def check(what: str, ok: bool, seen: object = '') -> None:
     print('ok    ' if ok else 'FAILED', what, '' if ok else seen, flush=True)
 
 
-shot = os.path.join(ROOT, '.tbd/shots/title-screen.png')
+shot = os.path.join(ROOT, '.reclamation/shots/title-screen.png')
 emu, _ = open_target(os.path.join(GAME, 'pokefirered.gba'))
 with emu:
     for line in ('frames 2100', f'shot {shot}'):

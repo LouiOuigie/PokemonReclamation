@@ -1,6 +1,6 @@
 # The GS BALL and CELEBI, from the CELEBI scenario (outside GOLDENROD's POKéMON CENTER, the story done).
-# tools/tbd.py build-playtest celebi, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/celebi.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest celebi, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/celebi.txt --no-save --sheet --video
 # Expect VAR_CELEBI_SCENE: 1 after the Center, 2 after KURT takes the BALL, 3 after leaving Azalea
 # Town, 4 when he runs out, 5 outside his house, 6 once the BALL is in the shrine. Then CELEBI (species
 # 251, level 70) battles. The three endings: tools/tests/check_celebi.py.

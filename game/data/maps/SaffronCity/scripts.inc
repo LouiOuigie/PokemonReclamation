@@ -128,7 +128,7 @@ SaffronCity_EventScript_TrainerFanClubSign::
 	msgbox SaffronCity_Text_TrainerFanClubSign, MSGBOX_SIGN
 	end
 
-@ PokemonTBD: the Magnet Train station (tools/tbd.py gen magnet_train gives the north-west house its door)
+@ Pokémon Reclamation: the Magnet Train station (tools/reclamation.py gen magnet_train gives the north-west house its door)
 SaffronCity_EventScript_StationSign::
 	msgbox SaffronCity_Text_StationSign, MSGBOX_SIGN
 	end
@@ -137,7 +137,7 @@ SaffronCity_OnFrame::
 	map_script_2 VAR_TEMP_2, 1, SaffronCity_EventScript_GoldMeetsPlayer
 	.2byte 0
 
-@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+@ Pokémon Reclamation: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
 SaffronCity_EventScript_GoldWaits::
 	clearflag FLAG_TEMP_2
 	getplayerxy VAR_0x8004, VAR_0x8005
@@ -150,7 +150,7 @@ SaffronCity_EventScript_GoldMeetsPlayer::
 	setvar VAR_TEMP_3, LOCALID_SAFFRON_GOLD
 	goto MastersLeague_EventScript_GoldMeetsPlayer
 
-@ PokemonTBD, the Masters League: until she is beaten, MAY comes out of the GYM as the player walks up to it.
+@ Pokémon Reclamation, the Masters League: until she is beaten, MAY comes out of the GYM as the player walks up to it.
 SaffronCity_EventScript_ReadyMay::
 	goto_if_defeated TRAINER_MAY_MASTERS_BULBASAUR, EventScript_Return
 	goto_if_defeated TRAINER_MAY_MASTERS_SQUIRTLE, EventScript_Return

@@ -14,7 +14,7 @@ Route42_EventScript_End::
 	end
 
 @ A step trigger with nothing to do must still release: a bare `end` leaves the step unfinished and
-@ the trigger fires again every frame (the game freezes). tools/tbd.py lint checks for it.
+@ the trigger fires again every frame (the game freezes). tools/reclamation.py lint checks for it.
 Route42_EventScript_Release::
 	releaseall
 	end

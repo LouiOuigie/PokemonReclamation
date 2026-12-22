@@ -1,7 +1,7 @@
 """Ilex Forest generator (the forest, its trees and shrine, the Route 34 gate, and the GS BALL's icon)."""
 import os, struct
 from collections.abc import Iterable, Sequence
-from tbd import CRYSTAL, GAME, Renderer, game, Tileset, tileset_dirs
+from reclamation import CRYSTAL, GAME, Renderer, game, Tileset, tileset_dirs
 from gen.common import Map, SOLID, WALK, WATER, append_tileset, layout_entry, layouts_json_upsert, load, write_layout_bins
 
 
@@ -365,7 +365,7 @@ def write_layout(name: str, lid: str, m: list[list[int]], pri: str, sec: str, bo
 def gen_ilex_forest(argv: Sequence[str] = ()) -> None:
     """Generate Ilex Forest (General + ViridianForest tilesets) and the Route 34 gate's layout.
 
-    tools/tbd.py gen ilex_forest     layouts IlexForest and Route34IlexForestGate (+ layouts.json),
+    tools/reclamation.py gen ilex_forest     layouts IlexForest and Route34IlexForestGate (+ layouts.json),
                                    and the shrine metatile appended to the ViridianForest tileset
 
     Trees are Viridian Forest's tall trees. They need an odd number of rows to close and Crystal's

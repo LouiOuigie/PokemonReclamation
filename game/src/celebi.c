@@ -10,7 +10,7 @@
 #include "constants/region_map_sections.h"
 #include "celebi.h"
 
-// PokemonTBD: CELEBI at the Ilex Forest shrine (data/maps/IlexForest/scripts.inc).
+// Pokémon Reclamation: CELEBI at the Ilex Forest shrine (data/maps/IlexForest/scripts.inc).
 
 #define FLIGHT_TIME  260
 #define HOVER_TIME   40                     // above the ground before the script goes on

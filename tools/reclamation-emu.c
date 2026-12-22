@@ -1,4 +1,4 @@
-/* tbd-emu: a headless GBA emulator driven by a line protocol on stdin.
+/* reclamation-emu: a headless GBA emulator driven by a line protocol on stdin.
  * Built on mGBA's core library. Every command answers one line on stdout,
  * starting "ok" or "err". Lines starting with '#' and blank lines are ignored.
  *
@@ -195,13 +195,13 @@ static void command(char* line) {
 
 static void quietLog(struct mLogger* l, int category, enum mLogLevel level, const char* format, va_list args) {
 	(void) l; (void) category;
-	if (getenv("TBD_EMU_LOG") || level & mLOG_FATAL) { vfprintf(stderr, format, args); fputc('\n', stderr); }
+	if (getenv("RECLAMATION_EMU_LOG") || level & mLOG_FATAL) { vfprintf(stderr, format, args); fputc('\n', stderr); }
 }
 static struct mLogger sQuietLogger = { .log = quietLog };
 
 int main(int argc, char** argv) {
 	mLogSetDefaultLogger(&sQuietLogger);
-	if (argc < 2) { fprintf(stderr, "usage: tbd-emu ROM [SAV]\n"); return 1; }
+	if (argc < 2) { fprintf(stderr, "usage: reclamation-emu ROM [SAV]\n"); return 1; }
 	core = mCoreFind(argv[1]);
 	if (!core) { fprintf(stderr, "not a ROM: %s\n", argv[1]); return 1; }
 	core->init(core);

@@ -1,6 +1,6 @@
 # Losing the Reclamation costs nothing: MAX's line, then the player stands outside the office door
 # again with the party healed, MAX back at his desk and the Lockout still on, to walk in again.
-# tools/tbd.py emu run reclamation --script tools/scenarios/reclamation-loss.txt --no-save --sheet
+# tools/reclamation.py emu run reclamation --script tools/scenarios/reclamation-loss.txt --no-save --sheet
 # (the party is cut to one POKeMON with 1 HP by writing memory: HP is at +0x56 in each 100-byte slot)
 # Expect: after the loss TeamRocketBase_B3F (10,10), TYPHLOSION at full HP, FLAG_LOCKOUT_ACTIVE True,
 # VAR_RECLAMATION_SCENE 2; walking up 2 starts the scene again (the player ends at (8,5)).

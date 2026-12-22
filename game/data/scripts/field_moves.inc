@@ -1,7 +1,7 @@
 EventScript_CutTree::
 	goto_if_questlog EventScript_ReleaseEnd
 	lockall
-	@ PokemonTBD: Kanto or Johto badge, same rule as the party menu
+	@ Pokémon Reclamation: Kanto or Johto badge, same rule as the party menu
 	setvar VAR_0x8004, MOVE_CUT
 	specialvar VAR_RESULT, CheckBadgeForFieldMove
 	goto_if_eq VAR_RESULT, FALSE, EventScript_CantCutTree
@@ -62,7 +62,7 @@ Text_TreeCanBeCutDown::
 EventScript_RockSmash::
 	goto_if_questlog EventScript_ReleaseEnd
 	lockall
-	@ PokemonTBD: Kanto or Johto badge, same rule as the party menu
+	@ Pokémon Reclamation: Kanto or Johto badge, same rule as the party menu
 	setvar VAR_0x8004, MOVE_ROCK_SMASH
 	specialvar VAR_RESULT, CheckBadgeForFieldMove
 	goto_if_eq VAR_RESULT, FALSE, EventScript_CantSmashRock
@@ -125,7 +125,7 @@ Text_MonMaySmashRock::
 EventScript_StrengthBoulder::
 	goto_if_questlog EventScript_ReleaseEnd
 	lockall
-	@ PokemonTBD: Kanto or Johto badge, same rule as the party menu
+	@ Pokémon Reclamation: Kanto or Johto badge, same rule as the party menu
 	setvar VAR_0x8004, MOVE_STRENGTH
 	specialvar VAR_RESULT, CheckBadgeForFieldMove
 	goto_if_eq VAR_RESULT, FALSE, EventScript_CantMoveBoulder
@@ -293,7 +293,7 @@ EventScript_FailSweetScent::
 Text_LooksLikeNothingHere::
 	.string "Looks like there's nothing here…$"
 
-@ PokemonTBD: Headbutt trees (src/headbutt_tree.c). Nothing happens without a Headbutt user, as in Crystal.
+@ Pokémon Reclamation: Headbutt trees (src/headbutt_tree.c). Nothing happens without a Headbutt user, as in Crystal.
 EventScript_HeadbuttTree::
 	goto_if_questlog EventScript_ReleaseEnd
 	lockall
@@ -330,7 +330,7 @@ Text_AskHeadbuttTree::
 Text_HeadbuttTreeNothing::
 	.string "Nope. Nothing…$"
 
-@ PokemonTBD: HM09 Whirlpool (ADR 0008; src/fldeff_whirlpool.c). Facing a whirlpool while surfing,
+@ Pokémon Reclamation: HM09 Whirlpool (ADR 0008; src/fldeff_whirlpool.c). Facing a whirlpool while surfing,
 @ as Crystal's TryWhirlpoolOW: with the Glacier Badge and a party Pokemon that knows it, calm it.
 EventScript_Whirlpool::
 	goto_if_questlog EventScript_ReleaseEnd

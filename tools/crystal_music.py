@@ -1,8 +1,8 @@
-"""Crystal music (.asm) to MIDI for FireRed's instruments: `tools/tbd.py music`."""
+"""Crystal music (.asm) to MIDI for FireRed's instruments: `tools/reclamation.py music`."""
 import argparse, math, os, re, struct, sys
 from collections.abc import Sequence
 from typing import NoReturn
-from tbd import Json
+from reclamation import Json
 
 
 # ---------------------------------------------------------------------------------------------
@@ -1760,8 +1760,8 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
     """Convert a pokecrystal music .asm file to a Standard MIDI File for mid2agb.
 
     Usage:
-    tools/tbd.py music SONG.asm OUT.mid [--profile NAME] [--song Music_Label]
-    tools/tbd.py music --check OUT.mid      (parse a MIDI back, print stats)
+    tools/reclamation.py music SONG.asm OUT.mid [--profile NAME] [--song Music_Label]
+    tools/reclamation.py music --check OUT.mid      (parse a MIDI back, print stats)
 
     Only the Python standard library is used; the MIDI bytes are written by hand.
 
@@ -1808,7 +1808,7 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
                wins over a name-prefix entry ("Snare"), then "default".  With
                no match the conversion stops rather than guessing.
     """
-    ap = argparse.ArgumentParser(prog='tools/tbd.py music', description=cmd_music.__doc__.split("\n\n")[0])
+    ap = argparse.ArgumentParser(prog='tools/reclamation.py music', description=cmd_music.__doc__.split("\n\n")[0])
     ap.add_argument("input", nargs="?")
     ap.add_argument("output", nargs="?")
     ap.add_argument("--profile", default="firered", choices=sorted(PROFILES))

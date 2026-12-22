@@ -1,8 +1,8 @@
 # Victory Road's VINCE must not seal the way to the League (issue #72). The cave's upper west part,
 # with the ladder at (2,50), hangs off one cell, (8,57); VINCE once stood on it and stayed after his
 # battle. He now stands at (6,58) looking up at (6,57), which every walk to the ladder crosses.
-# tools/tbd.py build-playtest victoryroad, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/victory-road-vince.txt --no-save --sheet
+# tools/reclamation.py build-playtest victoryroad, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/victory-road-vince.txt --no-save --sheet
 # Expect: from (8,55) the walk down and west stops at (7,57) or (6,57) for VINCE's battle; after it
 # TRAINER_COOLTRAINER_VINCE is True, the player walks on to (3,57) and up to the ladder (the map's
 # upper level, x 2 y 36 or so after the warp), comes back down, and walks east past VINCE to (8,55)

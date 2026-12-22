@@ -526,7 +526,7 @@ u16 GetPartyMonSpecies(void)
     return GetMonData(&gPlayerParty[gSpecialVar_0x8004], MON_DATA_SPECIES_OR_EGG, NULL);
 }
 
-// PokemonTBD: TRUE if any party Pokémon holds item VAR_0x8004.
+// Pokémon Reclamation: TRUE if any party Pokémon holds item VAR_0x8004.
 bool8 PartyMonHoldsItem(void)
 {
     u8 i;
@@ -2140,7 +2140,7 @@ static const u8 sChampionRoomLightingTimers[] = {
      8
 };
 
-// PokemonTBD: the Johto League's Champion's room is the same room on a map of its own
+// Pokémon Reclamation: the Johto League's Champion's room is the same room on a map of its own
 static bool8 InChampionsRoom(void)
 {
     u16 map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
@@ -2572,7 +2572,7 @@ static void Task_WingFlapSound(u8 taskId)
         DestroyTask(taskId);
 }
 
-// PokemonTBD: the Poke Seer in Cianwood (Crystal's PokeSeer). The party slot is in VAR_0x8004.
+// Pokémon Reclamation: the Poke Seer in Cianwood (Crystal's PokeSeer). The party slot is in VAR_0x8004.
 // VAR_RESULT: 0 an EGG, 1 met here at this level, 2 hatched here, 3 traded (from the OT, who met
 // it here), 4 no place to tell (a fateful encounter). STR_VAR_1 the nickname, STR_VAR_2 the place,
 // STR_VAR_3 the met level (the OT's name for a trade). VAR_0x8005: how much it has grown since,
@@ -2607,7 +2607,7 @@ u16 PokeSeer_ReadMon(void)
     return metLevel == 0 ? 2 : 1;
 }
 
-// PokemonTBD: the Lake of Rage's RED GYARADOS (Crystal's BATTLETYPE_FORCESHINY). Call after
+// Pokémon Reclamation: the Lake of Rage's RED GYARADOS (Crystal's BATTLETYPE_FORCESHINY). Call after
 // setwildbattle: remakes the wild POKéMON it made (gEnemyParty[0], same species and level, no held
 // item) with a personality whose shiny value for the player's trainer ID is 0, so it is shiny.
 void MakeScriptedWildMonShiny(void)
@@ -2621,7 +2621,7 @@ void MakeScriptedWildMonShiny(void)
     CreateMon(&gEnemyParty[0], species, level, 32, TRUE, personality, OT_ID_PLAYER_ID, 0);
 }
 
-// PokemonTBD: the Goldenrod Underground's switch rooms (Crystal's GoldenrodUndergroundSwitch-
+// Pokémon Reclamation: the Goldenrod Underground's switch rooms (Crystal's GoldenrodUndergroundSwitch-
 // RoomEntrances). Switches 1-3 add 1, 2 and 3 to a position (0-6); each position opens some of the
 // eleven shutters, shuts others and leaves the rest as they were, so which shutters are open
 // depends on the order the switches were flipped (Crystal's table). The emergency switch opens a

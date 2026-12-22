@@ -1,4 +1,4 @@
-@ PokemonTBD: the Johto League (ADR 0009). The four rooms share FireRed's League state: the
+@ Pokémon Reclamation: the Johto League (ADR 0009). The four rooms share FireRed's League state: the
 @ FLAG_DEFEATED_* flags (this room's is FLAG_DEFEATED_LANCE) and VAR_MAP_SCENE_POKEMON_LEAGUE,
 @ which a whiteout or the Hall of Fame resets for either League.
 JohtoLeague_KarensRoom_MapScripts::

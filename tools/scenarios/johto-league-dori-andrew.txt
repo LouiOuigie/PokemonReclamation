@@ -1,7 +1,7 @@
 # DORI's and ANDREW's own art: their walking sprites in their rooms, their portraits in the League's
 # mugshot transition and at the start of battle (WILL is beaten first with the 1-HIT KO cheat).
-# tools/tbd.py build-playtest league, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/johto-league-dori-andrew.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest league, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/johto-league-dori-andrew.txt --no-save --sheet --video
 # Expect: in JohtoLeague_DorisRoom a woman with long brown hair, in JohtoLeague_AndrewsRoom a man in a
 # cap and tan hoodie; the same two in the mugshots and facing the player's POKeMON as the battles open.
 frames 300

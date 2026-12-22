@@ -63,7 +63,7 @@ PokemonLeague_EventScript_DoLightingEffect::
 	special DoPokemonLeagueLightingEffect
 	return
 
-@ PokemonTBD: the Johto League's own rooms (Will's, Dori's, Karen's) are three rows deeper than
+@ Pokémon Reclamation: the Johto League's own rooms (Will's, Dori's, Karen's) are three rows deeper than
 @ FireRed's, so their entry is at rows 14-15. The door is where FireRed's is.
 JohtoLeague_EventScript_EnterRoom::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkUp5

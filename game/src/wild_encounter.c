@@ -202,7 +202,7 @@ static u16 GetCurrentMapWildMonHeaderId(void)
             if (!UnlockedTanobyOrAreNotInTanoby())
                 break;
 
-            // PokemonTBD: the Ruins of Alph have no Unown until a puzzle is solved
+            // Pokémon Reclamation: the Ruins of Alph have no Unown until a puzzle is solved
             if (IsJohtoUnownTable(wildHeader) && GetJohtoUnownLetterCount(NULL) == 0)
                 break;
             return i;
@@ -230,7 +230,7 @@ static bool8 UnlockedTanobyOrAreNotInTanoby(void)
     return FALSE;
 }
 
-// PokemonTBD: Ruins of Alph Unown, as in Crystal. Each solved puzzle adds its
+// Pokémon Reclamation: Ruins of Alph Unown, as in Crystal. Each solved puzzle adds its
 // letters: Kabuto A-K, Omanyte L-R, Aerodactyl S-W, Ho-Oh X-Z.
 static const struct { u16 flag; u8 first; u8 last; } sJohtoUnownLetterSets[] = {
     { FLAG_SOLVED_KABUTO_PUZZLE,      0, 10 },
@@ -289,7 +289,7 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot)
     }
 }
 
-// PokemonTBD: the Unown-dex. Each UNOWN letter A-Z caught sets a bit in two
+// Pokémon Reclamation: the Unown-dex. Each UNOWN letter A-Z caught sets a bit in two
 // vars (the Ruins of Alph's prize asks for all 26). Called for every catch.
 void RecordCaughtUnown(u32 personality)
 {

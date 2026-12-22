@@ -426,7 +426,7 @@ static const u8 *GetInteractionScript(struct MapPosition *position, u8 metatileB
     if (script != NULL)
         return script;
 
-    // PokemonTBD: Headbutt trees
+    // Pokémon Reclamation: Headbutt trees
     if (IsHeadbuttTreeAt(position->x, position->y))
         return EventScript_HeadbuttTree;
 

@@ -6,7 +6,7 @@ WhirlIslands_B2F_OnTransition::
 	setflag FLAG_TEMP_1            @ Sabrina is seen only in her scene
 	end
 
-@ PokemonTBD (the project owner, 2026-12-06): the first time the player reaches the landing in
+@ Pokémon Reclamation (the project owner, 2026-12-06): the first time the player reaches the landing in
 @ front of Lugia's chamber, Sabrina comes out of it. Since the player beat her she has travelled to
 @ sharpen her powers and was drawn here; she talks, then teleports away. Lugia is her ace in the
 @ Kanto Gym rematches later (not built yet); the player can still catch this one.

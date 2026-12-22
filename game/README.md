@@ -1,3 +1,5 @@
+> For Pokémon Reclamation, follow the [project build instructions](../README.md#development). The checksums below describe upstream FireRed and LeafGreen.
+
 # Pokémon FireRed and LeafGreen
 
 This is a decompilation of English Pokémon FireRed and LeafGreen.

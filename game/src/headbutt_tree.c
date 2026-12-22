@@ -1,11 +1,11 @@
-// PokemonTBD: Headbutt trees, after Crystal (engine/events/treemons.asm).
+// Pokémon Reclamation: Headbutt trees, after Crystal (engine/events/treemons.asm).
 //
 // Facing a tree on a map listed in sHeadbuttMaps and pressing A runs EventScript_HeadbuttTree
 // (data/scripts/field_moves.inc), which asks to use Headbutt if a party Pokemon knows it.
 // HeadbuttTreeEncounter then rates the tree from its position and the player's Trainer ID, as
 // Crystal does: the same tree is "rare" (80% chance of a Pokemon, rare list), "good" (50%,
 // common list) or "poor" (10%, common list) for one player, and different for another.
-// Levels are Crystal's (10 everywhere) plus the map's wild level bonus (tools/tbd.py LEVEL_BONUS);
+// Levels are Crystal's (10 everywhere) plus the map's wild level bonus (tools/reclamation.py LEVEL_BONUS);
 // Azalea Town has no wild grass, so it takes the +8 of Route 33 and Ilex Forest on either side.
 
 #include "global.h"
@@ -37,7 +37,7 @@ struct HeadbuttMap
 
 #define TREE_MON_COUNT 6
 
-// Viridian Forest's tall trees as Ilex Forest draws them (tools/tbd.py gen_ilex_forest)
+// Viridian Forest's tall trees as Ilex Forest draws them (tools/reclamation.py gen_ilex_forest)
 static const u16 sForestTrees[] = {0x290, 0x292, 0x298, 0x29A, 0x2A0, 0x2A2, 0x2A3, 0x2A5, 0};
 
 // The general tileset's trees as the route and town generators draw them: tops, middles, bottoms

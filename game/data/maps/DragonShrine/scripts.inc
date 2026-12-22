@@ -3,7 +3,7 @@ DragonShrine_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, DragonShrine_OnFrame
 	.byte 0
 
-@ PokemonTBD: Crystal's test for the RISINGBADGE. Beaten, CLAIR sends the player here; the first time
+@ Pokémon Reclamation: Crystal's test for the RISINGBADGE. Beaten, CLAIR sends the player here; the first time
 @ in, the elder asks five questions (a wrong answer is asked again, and costs the DRATINI its
 @ EXTREMESPEED), then CLAIR comes in and hands over the badge. The DRATINI is given on the next visit,
 @ as in Crystal (FLAG_TEMP_1: the test was taken on this visit). Level 30: Crystal's 15 plus the

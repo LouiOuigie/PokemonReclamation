@@ -2,7 +2,7 @@ ViridianCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, ViridianCity_Gym_OnTransition
 	.byte 0
 
-@ PokemonTBD, the Masters League: GIOVANNI is back once the other seven Leaders are beaten.
+@ Pokémon Reclamation, the Masters League: GIOVANNI is back once the other seven Leaders are beaten.
 ViridianCity_Gym_OnTransition::
 	goto_if_lt VAR_MASTERS_LEAGUE, 2, ViridianCity_Gym_EventScript_End
 	setflag FLAG_HIDE_VIRIDIAN_GIOVANNI
@@ -117,7 +117,7 @@ ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League
+@ Pokémon Reclamation, the Masters League
 ViridianCity_Gym_EventScript_GiovanniMasters::
 	lock
 	faceplayer

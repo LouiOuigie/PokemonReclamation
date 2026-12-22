@@ -979,7 +979,7 @@ void InitLinkBattleVsScreen(u8 taskId)
     }
 }
 
-// PokemonTBD: BLUE, class CHAMPION, battles on MT. SILVER
+// Pokémon Reclamation: BLUE, class CHAMPION, battles on MT. SILVER
 static bool32 IsPlayerInCave(void)
 {
     return gMapHeader.mapType == MAP_TYPE_UNDERGROUND;

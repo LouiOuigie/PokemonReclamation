@@ -4,7 +4,7 @@ PokemonLeague_HallOfFame_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, PokemonLeague_HallOfFame_OnTransition
 	.byte 0
 
-@ PokemonTBD: LANCE leads the player here in the Masters League.
+@ Pokémon Reclamation: LANCE leads the player here in the Masters League.
 PokemonLeague_HallOfFame_OnTransition::
 	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_PROF_OAK
 	goto_if_lt VAR_MASTERS_LEAGUE, 2, PokemonLeague_HallOfFame_EventScript_End

@@ -34,7 +34,7 @@ GoldenrodCity_MagnetTrainStation_EventScript_Gentleman::
 	msgbox GoldenrodCity_MagnetTrainStation_Text_Gentleman, MSGBOX_NPC
 	end
 
-@ ---- PokemonTBD, the Magnet Train (the project owner, 2026-12-09: the way between KANTO and JOHTO
+@ ---- Pokémon Reclamation, the Magnet Train (the project owner, 2026-12-09: the way between KANTO and JOHTO
 @ once the credits have rolled, VAR_RECLAMATION_SCENE 6 or more). Crystal's stations: the officer
 @ stands in the fence's gate (9,9) and is spoken to from below, (9,10). YES: he steps aside to
 @ (8,7), left of the player's way (up to (9,7), right to (11,7)), the player walks to the train's door (11,6) and in, the ride plays (src/magnet_train.c), and the other

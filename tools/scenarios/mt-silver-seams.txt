@@ -1,6 +1,6 @@
 # Every edge, door and water edge of ROUTE 28 and MT. SILVER in one sheet (map-handover skill).
-# tools/tbd.py build-playtest mtsilver, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-seams.txt --no-save --sheet
+# tools/reclamation.py build-playtest mtsilver, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/mt-silver-seams.txt --no-save --sheet
 frames 300
 setflag FLAG_CHEAT_REPEL
 setflag TRAINER_COOLTRAINER_CORWIN

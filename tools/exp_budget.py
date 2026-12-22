@@ -1,6 +1,6 @@
 """exp_budget: how much trainer experience Johto offers before each Gym (a rough, static estimate).
 
-    tools/tbd.py py tools/exp_budget.py
+    tools/reclamation.py py tools/exp_budget.py
 
 For each stretch of the story it sums the experience of every trainer battle in that stretch's maps
 (base yield x level / 7 x 1.5; rematches and Executive Max left out; one of each rival trio), and

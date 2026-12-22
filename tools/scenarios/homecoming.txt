@@ -1,8 +1,8 @@
 # The way home after the Reclamation: PROF. OAK and LANCE outside MAHOGANY's shop, the flight to
 # PALLET TOWN, OAK's welcome, LANCE flying off, the credits, and (after the credits' reset)
 # MOM's welcome in the player's house.
-# tools/tbd.py build-playtest reclamation, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/homecoming.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest reclamation, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/homecoming.txt --no-save --sheet --video
 # (the clip is MAHOGANY to the start of the credits)
 # Expect: after MAX (1-HIT KO) VAR_RECLAMATION_SCENE 3; outside the shop OAK walks up, YES, then
 # PalletTown (6,8) and VAR 5; after the scene VAR 6 and the credits; after the reset the game goes on at

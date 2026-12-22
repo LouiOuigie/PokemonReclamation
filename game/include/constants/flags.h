@@ -48,10 +48,10 @@
 #define FLAG_CHEAT_NO_DAMAGE     0x021
 #define FLAG_CHEAT_MONEY         0x022
 #define FLAG_CHEAT_REPEL         0x023
-#define FLAG_HIDE_WHIRL_ISLANDS_LUGIA 0x024 // PokemonTBD: caught, or beaten and flown away
-#define FLAG_FOUGHT_SUICUNE 0x025 // PokemonTBD: the Tin Tower battle (caught, beaten or run from: it is gone)
-#define FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER 0x026 // PokemonTBD: the Wise Trio let the player through
-#define FLAG_DID_CHINCHOU_TRADE  0x027 // PokemonTBD
+#define FLAG_HIDE_WHIRL_ISLANDS_LUGIA 0x024 // Pokémon Reclamation: caught, or beaten and flown away
+#define FLAG_FOUGHT_SUICUNE 0x025 // Pokémon Reclamation: the Tin Tower battle (caught, beaten or run from: it is gone)
+#define FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER 0x026 // Pokémon Reclamation: the Wise Trio let the player through
+#define FLAG_DID_CHINCHOU_TRADE  0x027 // Pokémon Reclamation
 
 // Hide/show flags
 #define FLAG_HIDE_BULBASAUR_BALL                           0x028
@@ -133,8 +133,8 @@
 #define FLAG_HIDE_TWO_ISLAND_GAME_CORNER_BIKER             0x074
 #define FLAG_HIDE_TWO_ISLAND_GAME_CORNER_LOSTELLE          0x075
 #define FLAG_HIDE_LOSTELLE_IN_HER_HOME                     0x076
-#define FLAG_DID_MUSCLE_TRADE                              0x077 // PokemonTBD
-#define FLAG_GOT_UNOWN_PRIZE                               0x078 // PokemonTBD: the Ruins of Alph's prize for all 26 UNOWN
+#define FLAG_DID_MUSCLE_TRADE                              0x077 // Pokémon Reclamation
+#define FLAG_GOT_UNOWN_PRIZE                               0x078 // Pokémon Reclamation: the Ruins of Alph's prize for all 26 UNOWN
 #define FLAG_HIDE_THREE_ISLAND_BIKERS                      0x079
 #define FLAG_HIDE_LOSTELLE_IN_BERRY_FOREST                 0x07A
 #define FLAG_HIDE_TWO_ISLAND_WOMAN                         0x07B
@@ -192,49 +192,49 @@
 
 // Unused?
 #define FLAG_0x0AF               0x0AF
-#define FLAG_ITEM_UNION_CAVE_1F_GREAT_BALL 0x0B0 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_1F_X_ATTACK 0x0B1 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_1F_POTION 0x0B2 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_1F_AWAKENING 0x0B3 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_B1F_TM39 0x0B4 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_B1F_X_DEFEND 0x0B5 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_B2F_ELIXIR 0x0B6 // PokemonTBD
-#define FLAG_ITEM_UNION_CAVE_B2F_HYPER_POTION 0x0B7 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_ORAN_BERRY 0x0B8 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_PECHA_BERRY 0x0B9 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_HEAL_POWDER 0x0BA // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_ENERGY_POWDER 0x0BB // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_LEPPA_BERRY 0x0BC // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_MYSTIC_WATER 0x0BD // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_STARDUST 0x0BE // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_STAR_PIECE 0x0BF // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_SITRUS_BERRY 0x0C0 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_MOON_STONE 0x0C1 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_HEAL_POWDER 0x0C2 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_ENERGY_ROOT 0x0C3 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_SITRUS_BERRY 0x0C4 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_LEPPA_BERRY 0x0C5 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_REVIVAL_HERB 0x0C6 // PokemonTBD
-#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_CHARCOAL 0x0C7 // PokemonTBD
-#define FLAG_SOLVED_KABUTO_PUZZLE 0x0C8 // PokemonTBD
-#define FLAG_SOLVED_OMANYTE_PUZZLE 0x0C9 // PokemonTBD
-#define FLAG_SOLVED_AERODACTYL_PUZZLE 0x0CA // PokemonTBD
-#define FLAG_SOLVED_HO_OH_PUZZLE 0x0CB // PokemonTBD
-#define FLAG_WALL_OPENED_IN_KABUTO_CHAMBER 0x0CC // PokemonTBD
-#define FLAG_WALL_OPENED_IN_OMANYTE_CHAMBER 0x0CD // PokemonTBD
-#define FLAG_WALL_OPENED_IN_AERODACTYL_CHAMBER 0x0CE // PokemonTBD
-#define FLAG_WALL_OPENED_IN_HO_OH_CHAMBER 0x0CF // PokemonTBD
-#define FLAG_HIDE_UNION_CAVE_B2F_LAPRAS 0x0D0 // PokemonTBD
-#define FLAG_SAW_WALL_OPEN_IN_KABUTO_CHAMBER 0x0D1 // PokemonTBD: the opening was shown
-#define FLAG_SAW_WALL_OPEN_IN_OMANYTE_CHAMBER 0x0D2 // PokemonTBD: the opening was shown
-#define FLAG_SAW_WALL_OPEN_IN_AERODACTYL_CHAMBER 0x0D3 // PokemonTBD: the opening was shown
-#define FLAG_SAW_WALL_OPEN_IN_HO_OH_CHAMBER 0x0D4 // PokemonTBD: the opening was shown
-#define FLAG_ITEM_ILEX_FOREST_REVIVE 0x0D5 // PokemonTBD
-#define FLAG_ITEM_ILEX_FOREST_X_ATTACK 0x0D6 // PokemonTBD
-#define FLAG_ITEM_ILEX_FOREST_ANTIDOTE 0x0D7 // PokemonTBD
-#define FLAG_ITEM_ILEX_FOREST_ETHER 0x0D8 // PokemonTBD
-#define FLAG_ITEM_ROUTE34_NUGGET 0x0D9 // PokemonTBD
-#define FLAG_ITEM_ROUTE35_TM04   0x0DA // PokemonTBD
+#define FLAG_ITEM_UNION_CAVE_1F_GREAT_BALL 0x0B0 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_1F_X_ATTACK 0x0B1 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_1F_POTION 0x0B2 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_1F_AWAKENING 0x0B3 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_B1F_TM39 0x0B4 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_B1F_X_DEFEND 0x0B5 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_B2F_ELIXIR 0x0B6 // Pokémon Reclamation
+#define FLAG_ITEM_UNION_CAVE_B2F_HYPER_POTION 0x0B7 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_ORAN_BERRY 0x0B8 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_PECHA_BERRY 0x0B9 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_HEAL_POWDER 0x0BA // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_KABUTO_ITEM_ROOM_ENERGY_POWDER 0x0BB // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_LEPPA_BERRY 0x0BC // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_MYSTIC_WATER 0x0BD // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_STARDUST 0x0BE // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_OMANYTE_ITEM_ROOM_STAR_PIECE 0x0BF // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_SITRUS_BERRY 0x0C0 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_MOON_STONE 0x0C1 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_HEAL_POWDER 0x0C2 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM_ENERGY_ROOT 0x0C3 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_SITRUS_BERRY 0x0C4 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_LEPPA_BERRY 0x0C5 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_REVIVAL_HERB 0x0C6 // Pokémon Reclamation
+#define FLAG_ITEM_RUINS_OF_ALPH_HO_OH_ITEM_ROOM_CHARCOAL 0x0C7 // Pokémon Reclamation
+#define FLAG_SOLVED_KABUTO_PUZZLE 0x0C8 // Pokémon Reclamation
+#define FLAG_SOLVED_OMANYTE_PUZZLE 0x0C9 // Pokémon Reclamation
+#define FLAG_SOLVED_AERODACTYL_PUZZLE 0x0CA // Pokémon Reclamation
+#define FLAG_SOLVED_HO_OH_PUZZLE 0x0CB // Pokémon Reclamation
+#define FLAG_WALL_OPENED_IN_KABUTO_CHAMBER 0x0CC // Pokémon Reclamation
+#define FLAG_WALL_OPENED_IN_OMANYTE_CHAMBER 0x0CD // Pokémon Reclamation
+#define FLAG_WALL_OPENED_IN_AERODACTYL_CHAMBER 0x0CE // Pokémon Reclamation
+#define FLAG_WALL_OPENED_IN_HO_OH_CHAMBER 0x0CF // Pokémon Reclamation
+#define FLAG_HIDE_UNION_CAVE_B2F_LAPRAS 0x0D0 // Pokémon Reclamation
+#define FLAG_SAW_WALL_OPEN_IN_KABUTO_CHAMBER 0x0D1 // Pokémon Reclamation: the opening was shown
+#define FLAG_SAW_WALL_OPEN_IN_OMANYTE_CHAMBER 0x0D2 // Pokémon Reclamation: the opening was shown
+#define FLAG_SAW_WALL_OPEN_IN_AERODACTYL_CHAMBER 0x0D3 // Pokémon Reclamation: the opening was shown
+#define FLAG_SAW_WALL_OPEN_IN_HO_OH_CHAMBER 0x0D4 // Pokémon Reclamation: the opening was shown
+#define FLAG_ITEM_ILEX_FOREST_REVIVE 0x0D5 // Pokémon Reclamation
+#define FLAG_ITEM_ILEX_FOREST_X_ATTACK 0x0D6 // Pokémon Reclamation
+#define FLAG_ITEM_ILEX_FOREST_ANTIDOTE 0x0D7 // Pokémon Reclamation
+#define FLAG_ITEM_ILEX_FOREST_ETHER 0x0D8 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE34_NUGGET 0x0D9 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE35_TM04   0x0DA // Pokémon Reclamation
 #define FLAG_GOT_KENYA           0x0DB // Randy gave Kenya (Route 35 gate)
 #define FLAG_GAVE_KENYA          0x0DC // handed to the Route 31 man
 #define FLAG_GOT_TM50_FROM_ROUTE31_MAN 0x0DD
@@ -248,114 +248,114 @@
 #define FLAG_GOT_HM06_FROM_ROUTE36_MAN 0x0E5
 #define FLAG_GOT_HARD_STONE_FROM_ARTHUR 0x0E6
 #define FLAG_MET_ARTHUR           0x0E7
-#define FLAG_ITEM_NATIONAL_PARK_TM28 0x0E8 // PokemonTBD
-#define FLAG_ITEM_NATIONAL_PARK_PARLYZ_HEAL 0x0E9 // PokemonTBD
-#define FLAG_GOT_QUICK_CLAW_FROM_PARK_TEACHER 0x0EA // PokemonTBD
-#define FLAG_GOT_MAGNET_FROM_SUNNY 0x0EB // PokemonTBD
-#define FLAG_MET_SUNNY            0x0EC // PokemonTBD
-#define FLAG_MET_BILL_IN_ECRUTEAK 0x0ED // PokemonTBD
-#define FLAG_GOT_EEVEE_FROM_BILL 0x0EE // PokemonTBD
-#define FLAG_HIDE_GOLDENROD_BILL 0x0EF // PokemonTBD
-#define FLAG_GOT_ITEMFINDER_IN_ECRUTEAK 0x0F0 // PokemonTBD
-#define FLAG_GOT_HM03_FROM_DANCE_THEATER 0x0F1 // PokemonTBD
-#define FLAG_GOT_TM30_FROM_MORTY 0x0F2 // PokemonTBD
-#define FLAG_BEAT_BURNED_TOWER_RIVAL 0x0F3 // PokemonTBD
-#define FLAG_RELEASED_THE_BEASTS 0x0F4 // PokemonTBD
-#define FLAG_ITEM_BURNED_TOWER_HP_UP 0x0F5 // PokemonTBD
-#define FLAG_ITEM_BURNED_TOWER_TM20 0x0F6 // PokemonTBD
-#define FLAG_HIDE_BURNED_TOWER_B1F_EUSINE 0x0F7 // PokemonTBD
-#define FLAG_RADIO_TOWER_TAKEOVER 0x0F8 // PokemonTBD: set by the broadcast in Mahogany
-#define FLAG_CLEARED_RADIO_TOWER 0x0F9 // PokemonTBD
-#define FLAG_USED_BASEMENT_KEY 0x0FA // PokemonTBD
-#define FLAG_USED_KEYCARD 0x0FB // PokemonTBD
-#define FLAG_RESCUED_RADIO_DIRECTOR 0x0FC // PokemonTBD: he gave the KEYCARD
-#define FLAG_ITEM_GOLDENROD_UNDERGROUND_NUGGET 0x0FD // PokemonTBD
-#define FLAG_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_SMOKE_BALL 0x0FE // PokemonTBD
-#define FLAG_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_FULL_HEAL 0x0FF // PokemonTBD
-#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_MAX_ETHER 0x100 // PokemonTBD
-#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_TM35 0x101 // PokemonTBD
-#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_ULTRA_BALL 0x102 // PokemonTBD
-#define FLAG_ITEM_RADIO_TOWER_5F_ULTRA_BALL 0x103 // PokemonTBD
-#define FLAG_GOT_TM11_FROM_RADIO_TOWER 0x104 // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_NE_ULTRA_BALL 0x105 // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_SW_ULTRA_BALL 0x106 // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE 0x107 // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B1F_CARBOS 0x108 // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B1F_CALCIUM 0x109 // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B1F_NUGGET 0x10A // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B1F_ESCAPE_ROPE 0x10B // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE 0x10C // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_REVIVE 0x10D // PokemonTBD
-#define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_ELIXIR 0x10E // PokemonTBD
-#define FLAG_ITEM_ROUTE44_MAX_REVIVE 0x10F // PokemonTBD
-#define FLAG_ITEM_ROUTE44_ULTRA_BALL 0x110 // PokemonTBD
-#define FLAG_ITEM_ROUTE44_MAX_REPEL 0x111 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_1F_HM07 0x112 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_1F_PP_UP 0x113 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_1F_PROTEIN 0x114 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_B1F_IRON 0x115 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_FULL_HEAL 0x116 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_MAX_POTION 0x117 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_B2F_BLACKTHORN_SIDE_TM44 0x118 // PokemonTBD
-#define FLAG_ITEM_ICE_PATH_B3F_NEVER_MELT_ICE 0x119 // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_1 0x11A // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_2 0x11B // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_3 0x11C // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_4 0x11D // PokemonTBD
-#define FLAG_ICE_PATH_BOULDERS_READY 0x11E // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_1 0x11F // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_2 0x120 // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_3 0x121 // PokemonTBD
-#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_4 0x122 // PokemonTBD
-#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_1 0x123 // PokemonTBD
-#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_2 0x124 // PokemonTBD
-#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_3 0x125 // PokemonTBD
-#define FLAG_GOT_TM02_FROM_CLAIR 0x126 // PokemonTBD
-#define FLAG_DID_DORIS_TRADE 0x127 // PokemonTBD
-#define FLAG_MET_SANTOS 0x128 // PokemonTBD
-#define FLAG_GOT_SPELL_TAG_FROM_SANTOS 0x129 // PokemonTBD
-#define FLAG_HIDE_BLACKTHORN_CITY_GRAMPS 0x12A // PokemonTBD
-#define FLAG_HIDE_DRAGON_SHRINE_CLAIR 0x12B // PokemonTBD
-#define FLAG_GOT_DRATINI_FROM_ELDER 0x12C // PokemonTBD
-#define FLAG_ANSWERED_DRAGON_QUIZ_WRONG 0x12D // PokemonTBD
-#define FLAG_ITEM_DRAGONS_DEN_B1F_DRAGON_FANG 0x12E // PokemonTBD
-#define FLAG_ITEM_DRAGONS_DEN_B1F_CALCIUM 0x12F // PokemonTBD
-#define FLAG_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR 0x130 // PokemonTBD
-#define FLAG_ITEM_ROUTE45_NUGGET 0x131 // PokemonTBD
-#define FLAG_ITEM_ROUTE45_REVIVE 0x132 // PokemonTBD
-#define FLAG_ITEM_ROUTE45_ELIXIR 0x133 // PokemonTBD
-#define FLAG_ITEM_ROUTE45_MAX_POTION 0x134 // PokemonTBD
-#define FLAG_ITEM_ROUTE46_X_SPEED 0x135 // PokemonTBD
-#define FLAG_ITEM_ROUTE27_TM22 0x136 // PokemonTBD
-#define FLAG_ITEM_ROUTE27_RARE_CANDY 0x137 // PokemonTBD
-#define FLAG_ITEM_ROUTE26_MAX_ELIXIR 0x138 // PokemonTBD
-#define FLAG_ITEM_TOHJOFALLS_MOON_STONE 0x139 // PokemonTBD
-#define FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE 0x13A // PokemonTBD
-#define FLAG_HIDE_KANTO_BLOCKERS 0x13B // PokemonTBD: set when the Reclamation is won (ADR 0011)
-#define FLAG_ITEM_VICTORYROADJOHTO_TM26 0x13C // PokemonTBD
-#define FLAG_ITEM_VICTORYROADJOHTO_MAX_REVIVE 0x13D // PokemonTBD
-#define FLAG_ITEM_VICTORYROADJOHTO_FULL_RESTORE 0x13E // PokemonTBD
-#define FLAG_ITEM_VICTORYROADJOHTO_FULL_HEAL 0x13F // PokemonTBD
-#define FLAG_ITEM_VICTORYROADJOHTO_HP_UP 0x140 // PokemonTBD
-#define FLAG_HIDE_VICTORY_ROAD_GOLD 0x141 // PokemonTBD
-#define FLAG_HIDE_INDIGO_PLATEAU_GOLD 0x142 // PokemonTBD
-#define FLAG_HIDE_ROUTE23_CAVE_GUARD 0x143 // PokemonTBD: cleared by Route 23 while the Lockout lasts
-#define FLAG_BEAT_JOHTO_LEAGUE 0x144 // PokemonTBD: the Johto team is in the Hall of Fame
-#define FLAG_HIDE_INDIGO_PLATEAU_LANCE 0x145 // PokemonTBD: shown from the Johto League's end to the Reclamation
-#define FLAG_HIDE_RECLAMATION_GIOVANNI 0x146 // PokemonTBD: always set; the Reclamation's scene adds him
-#define FLAG_HIDE_MAHOGANY_HOMECOMING 0x147 // PokemonTBD: OAK, LANCE and DRAGONITE outside the shop after the Reclamation
-#define FLAG_HIDE_PALLET_TOWN_LANCE 0x148 // PokemonTBD: shown only for the homecoming
-#define FLAG_GOT_HM02_FROM_CHUCKS_WIFE 0x149 // PokemonTBD: FLAG_GOT_HM02 is KANTO's, from Route 16
-#define FLAG_HIDE_VIOLET_CITY_ELMS_AIDE 0x14A // PokemonTBD: shown only while he gives the EXP. SHARE
-#define FLAG_ITEM_MTMORTAR_ETHER 0x14B // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_REVIVE 0x14C // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_ESCAPE_ROPE 0x14D // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_HYPER_POTION 0x14E // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_NUGGET 0x14F // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_ULTRA_BALL 0x150 // PokemonTBD
-#define FLAG_MOVED_MT_MORTAR_BOULDER 0x151 // PokemonTBD
-#define FLAG_GOT_TYROGUE_FROM_KIYO 0x152 // PokemonTBD
-#define FLAG_GOT_TM29_FROM_POKE_SEER 0x153 // PokemonTBD
+#define FLAG_ITEM_NATIONAL_PARK_TM28 0x0E8 // Pokémon Reclamation
+#define FLAG_ITEM_NATIONAL_PARK_PARLYZ_HEAL 0x0E9 // Pokémon Reclamation
+#define FLAG_GOT_QUICK_CLAW_FROM_PARK_TEACHER 0x0EA // Pokémon Reclamation
+#define FLAG_GOT_MAGNET_FROM_SUNNY 0x0EB // Pokémon Reclamation
+#define FLAG_MET_SUNNY            0x0EC // Pokémon Reclamation
+#define FLAG_MET_BILL_IN_ECRUTEAK 0x0ED // Pokémon Reclamation
+#define FLAG_GOT_EEVEE_FROM_BILL 0x0EE // Pokémon Reclamation
+#define FLAG_HIDE_GOLDENROD_BILL 0x0EF // Pokémon Reclamation
+#define FLAG_GOT_ITEMFINDER_IN_ECRUTEAK 0x0F0 // Pokémon Reclamation
+#define FLAG_GOT_HM03_FROM_DANCE_THEATER 0x0F1 // Pokémon Reclamation
+#define FLAG_GOT_TM30_FROM_MORTY 0x0F2 // Pokémon Reclamation
+#define FLAG_BEAT_BURNED_TOWER_RIVAL 0x0F3 // Pokémon Reclamation
+#define FLAG_RELEASED_THE_BEASTS 0x0F4 // Pokémon Reclamation
+#define FLAG_ITEM_BURNED_TOWER_HP_UP 0x0F5 // Pokémon Reclamation
+#define FLAG_ITEM_BURNED_TOWER_TM20 0x0F6 // Pokémon Reclamation
+#define FLAG_HIDE_BURNED_TOWER_B1F_EUSINE 0x0F7 // Pokémon Reclamation
+#define FLAG_RADIO_TOWER_TAKEOVER 0x0F8 // Pokémon Reclamation: set by the broadcast in Mahogany
+#define FLAG_CLEARED_RADIO_TOWER 0x0F9 // Pokémon Reclamation
+#define FLAG_USED_BASEMENT_KEY 0x0FA // Pokémon Reclamation
+#define FLAG_USED_KEYCARD 0x0FB // Pokémon Reclamation
+#define FLAG_RESCUED_RADIO_DIRECTOR 0x0FC // Pokémon Reclamation: he gave the KEYCARD
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_NUGGET 0x0FD // Pokémon Reclamation
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_SMOKE_BALL 0x0FE // Pokémon Reclamation
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_FULL_HEAL 0x0FF // Pokémon Reclamation
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_MAX_ETHER 0x100 // Pokémon Reclamation
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_TM35 0x101 // Pokémon Reclamation
+#define FLAG_ITEM_GOLDENROD_UNDERGROUND_WAREHOUSE_ULTRA_BALL 0x102 // Pokémon Reclamation
+#define FLAG_ITEM_RADIO_TOWER_5F_ULTRA_BALL 0x103 // Pokémon Reclamation
+#define FLAG_GOT_TM11_FROM_RADIO_TOWER 0x104 // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_NE_ULTRA_BALL 0x105 // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_SW_ULTRA_BALL 0x106 // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE 0x107 // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_CARBOS 0x108 // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_CALCIUM 0x109 // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_NUGGET 0x10A // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_ESCAPE_ROPE 0x10B // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE 0x10C // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_REVIVE 0x10D // Pokémon Reclamation
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_MAX_ELIXIR 0x10E // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE44_MAX_REVIVE 0x10F // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE44_ULTRA_BALL 0x110 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE44_MAX_REPEL 0x111 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_1F_HM07 0x112 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_1F_PP_UP 0x113 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_1F_PROTEIN 0x114 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_B1F_IRON 0x115 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_FULL_HEAL 0x116 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_MAX_POTION 0x117 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_B2F_BLACKTHORN_SIDE_TM44 0x118 // Pokémon Reclamation
+#define FLAG_ITEM_ICE_PATH_B3F_NEVER_MELT_ICE 0x119 // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_1 0x11A // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_2 0x11B // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_3 0x11C // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B2F_BOULDER_4 0x11D // Pokémon Reclamation
+#define FLAG_ICE_PATH_BOULDERS_READY 0x11E // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_1 0x11F // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_2 0x120 // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_3 0x121 // Pokémon Reclamation
+#define FLAG_HIDE_ICE_PATH_B1F_BOULDER_4 0x122 // Pokémon Reclamation
+#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_1 0x123 // Pokémon Reclamation
+#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_2 0x124 // Pokémon Reclamation
+#define FLAG_HIDE_BLACKTHORN_GYM_BOULDER_3 0x125 // Pokémon Reclamation
+#define FLAG_GOT_TM02_FROM_CLAIR 0x126 // Pokémon Reclamation
+#define FLAG_DID_DORIS_TRADE 0x127 // Pokémon Reclamation
+#define FLAG_MET_SANTOS 0x128 // Pokémon Reclamation
+#define FLAG_GOT_SPELL_TAG_FROM_SANTOS 0x129 // Pokémon Reclamation
+#define FLAG_HIDE_BLACKTHORN_CITY_GRAMPS 0x12A // Pokémon Reclamation
+#define FLAG_HIDE_DRAGON_SHRINE_CLAIR 0x12B // Pokémon Reclamation
+#define FLAG_GOT_DRATINI_FROM_ELDER 0x12C // Pokémon Reclamation
+#define FLAG_ANSWERED_DRAGON_QUIZ_WRONG 0x12D // Pokémon Reclamation
+#define FLAG_ITEM_DRAGONS_DEN_B1F_DRAGON_FANG 0x12E // Pokémon Reclamation
+#define FLAG_ITEM_DRAGONS_DEN_B1F_CALCIUM 0x12F // Pokémon Reclamation
+#define FLAG_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR 0x130 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE45_NUGGET 0x131 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE45_REVIVE 0x132 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE45_ELIXIR 0x133 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE45_MAX_POTION 0x134 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE46_X_SPEED 0x135 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE27_TM22 0x136 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE27_RARE_CANDY 0x137 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE26_MAX_ELIXIR 0x138 // Pokémon Reclamation
+#define FLAG_ITEM_TOHJOFALLS_MOON_STONE 0x139 // Pokémon Reclamation
+#define FLAG_GOT_TM37_FROM_SANDSTORM_HOUSE 0x13A // Pokémon Reclamation
+#define FLAG_HIDE_KANTO_BLOCKERS 0x13B // Pokémon Reclamation: set when the Reclamation is won (ADR 0011)
+#define FLAG_ITEM_VICTORYROADJOHTO_TM26 0x13C // Pokémon Reclamation
+#define FLAG_ITEM_VICTORYROADJOHTO_MAX_REVIVE 0x13D // Pokémon Reclamation
+#define FLAG_ITEM_VICTORYROADJOHTO_FULL_RESTORE 0x13E // Pokémon Reclamation
+#define FLAG_ITEM_VICTORYROADJOHTO_FULL_HEAL 0x13F // Pokémon Reclamation
+#define FLAG_ITEM_VICTORYROADJOHTO_HP_UP 0x140 // Pokémon Reclamation
+#define FLAG_HIDE_VICTORY_ROAD_GOLD 0x141 // Pokémon Reclamation
+#define FLAG_HIDE_INDIGO_PLATEAU_GOLD 0x142 // Pokémon Reclamation
+#define FLAG_HIDE_ROUTE23_CAVE_GUARD 0x143 // Pokémon Reclamation: cleared by Route 23 while the Lockout lasts
+#define FLAG_BEAT_JOHTO_LEAGUE 0x144 // Pokémon Reclamation: the Johto team is in the Hall of Fame
+#define FLAG_HIDE_INDIGO_PLATEAU_LANCE 0x145 // Pokémon Reclamation: shown from the Johto League's end to the Reclamation
+#define FLAG_HIDE_RECLAMATION_GIOVANNI 0x146 // Pokémon Reclamation: always set; the Reclamation's scene adds him
+#define FLAG_HIDE_MAHOGANY_HOMECOMING 0x147 // Pokémon Reclamation: OAK, LANCE and DRAGONITE outside the shop after the Reclamation
+#define FLAG_HIDE_PALLET_TOWN_LANCE 0x148 // Pokémon Reclamation: shown only for the homecoming
+#define FLAG_GOT_HM02_FROM_CHUCKS_WIFE 0x149 // Pokémon Reclamation: FLAG_GOT_HM02 is KANTO's, from Route 16
+#define FLAG_HIDE_VIOLET_CITY_ELMS_AIDE 0x14A // Pokémon Reclamation: shown only while he gives the EXP. SHARE
+#define FLAG_ITEM_MTMORTAR_ETHER 0x14B // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_REVIVE 0x14C // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_ESCAPE_ROPE 0x14D // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_HYPER_POTION 0x14E // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_NUGGET 0x14F // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_ULTRA_BALL 0x150 // Pokémon Reclamation
+#define FLAG_MOVED_MT_MORTAR_BOULDER 0x151 // Pokémon Reclamation
+#define FLAG_GOT_TYROGUE_FROM_KIYO 0x152 // Pokémon Reclamation
+#define FLAG_GOT_TM29_FROM_POKE_SEER 0x153 // Pokémon Reclamation
 
 // Item ball hide/show
 #define FLAG_HIDE_ROUTE2_ETHER                                  0x154
@@ -532,54 +532,54 @@
 
 // Unused?
 #define FLAG_0x1FF               0x1FF
-#define FLAG_ITEM_DARKCAVE_POTION 0x200 // PokemonTBD
-#define FLAG_ITEM_DARKCAVE_FULL_HEAL 0x201 // PokemonTBD
-#define FLAG_ITEM_DARKCAVE_HYPER_POTION 0x202 // PokemonTBD
-#define FLAG_ITEM_DARKCAVE_DIRE_HIT 0x203 // PokemonTBD
-#define FLAG_ITEM_DARKCAVE_REVIVE 0x204 // PokemonTBD
-#define FLAG_ITEM_DARKCAVE_TM42 0x205 // PokemonTBD
-#define FLAG_GOT_BLACKGLASSES 0x206 // PokemonTBD
-#define FLAG_RECEIVED_RAINBOW_WING 0x207 // PokemonTBD
-#define FLAG_ITEM_TINTOWER_FULL_HEAL 0x208 // PokemonTBD
-#define FLAG_ITEM_TINTOWER_ULTRA_BALL 0x209 // PokemonTBD
-#define FLAG_ITEM_TINTOWER_PP_UP 0x20A // PokemonTBD
-#define FLAG_ITEM_TINTOWER_ESCAPE_ROPE 0x20B // PokemonTBD
-#define FLAG_ITEM_TINTOWER_RARE_CANDY 0x20C // PokemonTBD
-#define FLAG_ITEM_TINTOWER_MAX_POTION 0x20D // PokemonTBD
-#define FLAG_ITEM_TINTOWER_MAX_REVIVE 0x20E // PokemonTBD
-#define FLAG_ITEM_TINTOWER_NUGGET 0x20F // PokemonTBD
-#define FLAG_ITEM_TINTOWER_MAX_ELIXIR 0x210 // PokemonTBD
-#define FLAG_ITEM_TINTOWER_FULL_RESTORE 0x211 // PokemonTBD
-#define FLAG_ITEM_TINTOWER_HP_UP 0x212 // PokemonTBD
-#define FLAG_CAUGHT_CELEBI 0x213 // PokemonTBD
-#define FLAG_CELEBI_FLEW_AWAY 0x214 // PokemonTBD: knocked out; a win at either LEAGUE clears it
-#define FLAG_MET_ERIKA_IN_ILEX_FOREST 0x215 // PokemonTBD
-#define FLAG_GOT_TM37_FROM_BROCK 0x216 // PokemonTBD: his Masters League prize
-#define FLAG_GOT_TM13_FROM_MISTY 0x217 // PokemonTBD: her Masters League prize
-#define FLAG_GOT_TM24_FROM_SURGE 0x218 // PokemonTBD: his Masters League prize
-#define FLAG_GOT_MASTERS_TM19_FROM_ERIKA 0x219 // PokemonTBD: her Masters League prize, a second GIGA DRAIN
-#define FLAG_GOT_TM36_FROM_KOGA  0x21A // PokemonTBD: his Masters League prize
-#define FLAG_GOT_TM29_FROM_SABRINA    0x21B // PokemonTBD: her Masters League prize
-#define FLAG_GOT_TM35_FROM_BLAINE     0x21C // PokemonTBD: his Masters League prize
-#define FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI 0x21D // PokemonTBD: his Masters League prize, a second EARTHQUAKE
-#define FLAG_ITEM_MTSILVER_MAX_ELIXIR 0x21E // PokemonTBD
-#define FLAG_ITEM_MTSILVER_PROTEIN 0x21F // PokemonTBD
-#define FLAG_ITEM_MTSILVER_ESCAPE_ROPE 0x220 // PokemonTBD
-#define FLAG_ITEM_MTSILVER_ULTRA_BALL 0x221 // PokemonTBD
-#define FLAG_ITEM_MTSILVER_CALCIUM 0x222 // PokemonTBD
-#define FLAG_ITEM_MTSILVER_2F_ULTRA_BALL 0x223 // PokemonTBD
-#define FLAG_ITEM_MTSILVER_PP_UP 0x224 // PokemonTBD
-#define FLAG_ITEM_MTSILVER_MAX_REVIVE 0x225 // PokemonTBD
-#define FLAG_ITEM_MTSILVER_FULL_RESTORE 0x226 // PokemonTBD
-#define FLAG_GOT_TM15_FROM_CELEBRITY 0x227 // PokemonTBD: Route 28's house
-#define FLAG_LANCE_TOLD_OF_MT_SILVER 0x228 // PokemonTBD: where BLUE is, at the Plateau
-#define FLAG_OAK_ASKED_FOR_LAST_BATTLE 0x229 // PokemonTBD: OAK has invited the POKeMON MASTER to battle him
+#define FLAG_ITEM_DARKCAVE_POTION 0x200 // Pokémon Reclamation
+#define FLAG_ITEM_DARKCAVE_FULL_HEAL 0x201 // Pokémon Reclamation
+#define FLAG_ITEM_DARKCAVE_HYPER_POTION 0x202 // Pokémon Reclamation
+#define FLAG_ITEM_DARKCAVE_DIRE_HIT 0x203 // Pokémon Reclamation
+#define FLAG_ITEM_DARKCAVE_REVIVE 0x204 // Pokémon Reclamation
+#define FLAG_ITEM_DARKCAVE_TM42 0x205 // Pokémon Reclamation
+#define FLAG_GOT_BLACKGLASSES 0x206 // Pokémon Reclamation
+#define FLAG_RECEIVED_RAINBOW_WING 0x207 // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_FULL_HEAL 0x208 // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_ULTRA_BALL 0x209 // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_PP_UP 0x20A // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_ESCAPE_ROPE 0x20B // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_RARE_CANDY 0x20C // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_MAX_POTION 0x20D // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_MAX_REVIVE 0x20E // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_NUGGET 0x20F // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_MAX_ELIXIR 0x210 // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_FULL_RESTORE 0x211 // Pokémon Reclamation
+#define FLAG_ITEM_TINTOWER_HP_UP 0x212 // Pokémon Reclamation
+#define FLAG_CAUGHT_CELEBI 0x213 // Pokémon Reclamation
+#define FLAG_CELEBI_FLEW_AWAY 0x214 // Pokémon Reclamation: knocked out; a win at either LEAGUE clears it
+#define FLAG_MET_ERIKA_IN_ILEX_FOREST 0x215 // Pokémon Reclamation
+#define FLAG_GOT_TM37_FROM_BROCK 0x216 // Pokémon Reclamation: his Masters League prize
+#define FLAG_GOT_TM13_FROM_MISTY 0x217 // Pokémon Reclamation: her Masters League prize
+#define FLAG_GOT_TM24_FROM_SURGE 0x218 // Pokémon Reclamation: his Masters League prize
+#define FLAG_GOT_MASTERS_TM19_FROM_ERIKA 0x219 // Pokémon Reclamation: her Masters League prize, a second GIGA DRAIN
+#define FLAG_GOT_TM36_FROM_KOGA  0x21A // Pokémon Reclamation: his Masters League prize
+#define FLAG_GOT_TM29_FROM_SABRINA    0x21B // Pokémon Reclamation: her Masters League prize
+#define FLAG_GOT_TM35_FROM_BLAINE     0x21C // Pokémon Reclamation: his Masters League prize
+#define FLAG_GOT_MASTERS_TM26_FROM_GIOVANNI 0x21D // Pokémon Reclamation: his Masters League prize, a second EARTHQUAKE
+#define FLAG_ITEM_MTSILVER_MAX_ELIXIR 0x21E // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_PROTEIN 0x21F // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_ESCAPE_ROPE 0x220 // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_ULTRA_BALL 0x221 // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_CALCIUM 0x222 // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_2F_ULTRA_BALL 0x223 // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_PP_UP 0x224 // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_MAX_REVIVE 0x225 // Pokémon Reclamation
+#define FLAG_ITEM_MTSILVER_FULL_RESTORE 0x226 // Pokémon Reclamation
+#define FLAG_GOT_TM15_FROM_CELEBRITY 0x227 // Pokémon Reclamation: Route 28's house
+#define FLAG_LANCE_TOLD_OF_MT_SILVER 0x228 // Pokémon Reclamation: where BLUE is, at the Plateau
+#define FLAG_OAK_ASKED_FOR_LAST_BATTLE 0x229 // Pokémon Reclamation: OAK has invited the POKeMON MASTER to battle him
 #define FLAG_BEAT_OAK_LAST_BATTLE 0x22A
 #define FLAG_GOT_JIRACHI_FROM_OAK 0x22B
-#define FLAG_ITEM_MTMORTAR_MAX_REVIVE 0x22C // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_MAX_POTION 0x22D // PokemonTBD
-#define FLAG_ITEM_MTMORTAR_IRON 0x22E // PokemonTBD
-#define FLAG_ITEM_MTMORTAR2F_MAX_POTION 0x22F // PokemonTBD
+#define FLAG_ITEM_MTMORTAR_MAX_REVIVE 0x22C // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_MAX_POTION 0x22D // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR_IRON 0x22E // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTAR2F_MAX_POTION 0x22F // Pokémon Reclamation
 
 // Story flags
 #define STORY_FLAGS_START 0x230
@@ -597,11 +597,11 @@
 #define FLAG_GOT_HM05                                    0x23B
 #define FLAG_RESCUED_MR_FUJI                             0x23C
 #define FLAG_GOT_POKE_FLUTE                              0x23D
-#define FLAG_ITEM_MTMORTAR2F_RARE_CANDY 0x23E // PokemonTBD
+#define FLAG_ITEM_MTMORTAR2F_RARE_CANDY 0x23E // Pokémon Reclamation
 #define FLAG_GOT_TM28_FROM_ROCKET                        0x23F
 #define FLAG_GOT_OLD_ROD                                 0x240
 #define FLAG_GOT_BIKE_VOUCHER                            0x241
-#define FLAG_ITEM_MTMORTAR2F_TM19 0x242 // PokemonTBD
+#define FLAG_ITEM_MTMORTAR2F_TM19 0x242 // Pokémon Reclamation
 #define FLAG_GOT_COIN_CASE                               0x243
 #define FLAG_GOT_GOOD_ROD                                0x244
 #define FLAG_GOT_TM29_FROM_MR_PSYCHIC                    0x245
@@ -611,7 +611,7 @@
 #define FLAG_BOUGHT_MAGIKARP                             0x249
 #define FLAG_DID_ZYNX_TRADE                              0x24A
 #define FLAG_DID_MS_NIDO_TRADE                           0x24B
-#define FLAG_ITEM_MTMORTAR2F_DRAGON_SCALE 0x24C // PokemonTBD
+#define FLAG_ITEM_MTMORTAR2F_DRAGON_SCALE 0x24C // Pokémon Reclamation
 #define FLAG_DID_CH_DING_TRADE                           0x24D
 #define FLAG_GOT_TM38_FROM_BLAINE                        0x24E
 #define FLAG_OAK_SKIP_22_RIVAL_CHECK                     0x24F
@@ -625,15 +625,15 @@
 #define FLAG_DID_MARC_TRADE                              0x257
 #define FLAG_BEAT_RIVAL_IN_OAKS_LAB                      0x258
 #define FLAG_GOT_TM06_FROM_KOGA                          0x259
-#define FLAG_ITEM_MTMORTAR2F_ELIXIR 0x25A // PokemonTBD
+#define FLAG_ITEM_MTMORTAR2F_ELIXIR 0x25A // Pokémon Reclamation
 #define FLAG_GOT_TM27                                    0x25B
-#define FLAG_ITEM_MTMORTAR2F_ESCAPE_ROPE 0x25C // PokemonTBD
-#define FLAG_ITEM_MTMORTARB1F_HYPER_POTION 0x25D // PokemonTBD
+#define FLAG_ITEM_MTMORTAR2F_ESCAPE_ROPE 0x25C // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTARB1F_HYPER_POTION 0x25D // Pokémon Reclamation
 #define FLAG_GOT_OLD_AMBER                               0x25E
-#define FLAG_ITEM_MTMORTARB1F_CARBOS 0x25F // PokemonTBD
-#define FLAG_ITEM_MTMORTARB1F_FULL_RESTORE 0x260 // PokemonTBD
-#define FLAG_ITEM_MTMORTARB1F_MAX_ETHER 0x261 // PokemonTBD
-#define FLAG_ITEM_MTMORTARB1F_PP_UP 0x262 // PokemonTBD
+#define FLAG_ITEM_MTMORTARB1F_CARBOS 0x25F // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTARB1F_FULL_RESTORE 0x260 // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTARB1F_MAX_ETHER 0x261 // Pokémon Reclamation
+#define FLAG_ITEM_MTMORTARB1F_PP_UP 0x262 // Pokémon Reclamation
 #define FLAG_GOT_EEVEE                                   0x263
 #define FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES           0x264
 #define FLAG_CINNABAR_GYM_QUIZ_1                         0x265
@@ -842,110 +842,110 @@
 #define FLAG_GOT_SOFT_SAND_FROM_KATE 0x32C
 #define FLAG_GOT_TM45_FROM_WHITNEY 0x32D
 #define FLAG_GOT_TM_FROM_GOLDENROD_RECEPTIONIST 0x32E
-#define FLAG_HIDE_OLIVINE_CITY_SILVER 0x32F // PokemonTBD
-#define FLAG_HIDE_OLIVINE_CITY_GOLD 0x330 // PokemonTBD
-#define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO 0x331 // PokemonTBD
-#define FLAG_HEALED_MOOMOO 0x332 // PokemonTBD
-#define FLAG_GOT_TM44_FROM_MOOMOO_FARM 0x333 // PokemonTBD
-#define FLAG_GOT_HM04_IN_OLIVINE_CAFE 0x334 // PokemonTBD
-#define FLAG_GOT_GOOD_ROD_IN_OLIVINE 0x335 // PokemonTBD
-#define FLAG_DID_VOLTY_TRADE 0x336 // PokemonTBD
-#define FLAG_ITEM_ROUTE38_ORAN_BERRY 0x337 // PokemonTBD
-#define FLAG_ITEM_ROUTE39_ORAN_BERRY 0x338 // PokemonTBD
-#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_3F_ETHER 0x339 // PokemonTBD
-#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_RARE_CANDY 0x33A // PokemonTBD
-#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_SUPER_REPEL 0x33B // PokemonTBD
-#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_TM34 0x33C // PokemonTBD
-#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_6F_SUPER_POTION 0x33D // PokemonTBD
-#define FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS 0x33E // PokemonTBD
-#define FLAG_HIDE_CIANWOOD_CITY_SUICUNE 0x33F // PokemonTBD
-#define FLAG_HIDE_CIANWOOD_CITY_EUSINE 0x340 // PokemonTBD
-#define FLAG_GOT_SECRETPOTION 0x341 // PokemonTBD
-#define FLAG_HEALED_AMPHY 0x342 // PokemonTBD
-#define FLAG_HIDE_OLIVINE_LIGHTHOUSE_JASMINE 0x343 // PokemonTBD
-#define FLAG_HIDE_OLIVINE_GYM_JASMINE 0x344 // PokemonTBD
-#define FLAG_GOT_TM01_FROM_CHUCK 0x345 // PokemonTBD
-#define FLAG_GOT_SHUCKLE_FROM_MANIA 0x346 // PokemonTBD
-#define FLAG_GOT_SHARP_BEAK_FROM_MONICA 0x347 // PokemonTBD
-#define FLAG_MET_MONICA 0x348 // PokemonTBD
-#define FLAG_HIDE_CIANWOOD_GYM_BOULDER 0x349 // PokemonTBD
-#define FLAG_GOT_TM23_FROM_JASMINE 0x34A // PokemonTBD
-#define FLAG_HIDE_ROUTE42_SUICUNE 0x34B // PokemonTBD
-#define FLAG_CLEARED_ROCKET_HIDEOUT 0x34C // PokemonTBD
-#define FLAG_HIDE_LAKE_OF_RAGE_CIVILIANS 0x34D // PokemonTBD
-#define FLAG_HIDE_LAKE_OF_RAGE_LANCE 0x34E // PokemonTBD
-#define FLAG_HIDE_LAKE_OF_RAGE_RED_GYARADOS 0x34F // PokemonTBD
-#define FLAG_DECIDED_TO_HELP_LANCE 0x350 // PokemonTBD
-#define FLAG_REFUSED_TO_HELP_LANCE 0x351 // PokemonTBD
-#define FLAG_HIDE_ROUTE43_GATE_ROCKETS 0x352 // PokemonTBD
-#define FLAG_HIDE_MAHOGANY_TOWN_FISHER 0x353 // PokemonTBD
-#define FLAG_GOT_TM10_FROM_HIDDEN_POWER_HOUSE 0x354 // PokemonTBD
-#define FLAG_MET_WESLEY 0x355 // PokemonTBD
-#define FLAG_GOT_BLACK_BELT_FROM_WESLEY 0x356 // PokemonTBD
-#define FLAG_ITEM_ROUTE42_ULTRA_BALL 0x357 // PokemonTBD
-#define FLAG_ITEM_ROUTE42_SUPER_POTION 0x358 // PokemonTBD
-#define FLAG_ITEM_ROUTE43_MAX_ETHER 0x359 // PokemonTBD
-#define FLAG_ITEM_ROUTE43_PERSIM_BERRY 0x35A // PokemonTBD
-#define FLAG_ITEM_LAKE_OF_RAGE_ELIXIR 0x35B // PokemonTBD
-#define FLAG_ITEM_LAKE_OF_RAGE_TM17 0x35C // PokemonTBD
-#define FLAG_SAW_RED_GYARADOS 0x35D // PokemonTBD
-#define FLAG_GOT_HM09 0x35E // PokemonTBD
-#define FLAG_HIDE_MAHOGANY_MART_LANCE 0x35F // PokemonTBD
-#define FLAG_UNCOVERED_MAHOGANY_MART_STAIRS 0x360 // PokemonTBD
-#define FLAG_HIDE_MAHOGANY_MART_GRANNY 0x361 // PokemonTBD
-#define FLAG_TURNED_OFF_SECURITY_CAMERAS 0x362 // PokemonTBD
-#define FLAG_SECURITY_CAMERA_1 0x363 // PokemonTBD
-#define FLAG_SECURITY_CAMERA_2 0x364 // PokemonTBD
-#define FLAG_SECURITY_CAMERA_3 0x365 // PokemonTBD
-#define FLAG_SECURITY_CAMERA_4 0x366 // PokemonTBD
-#define FLAG_SECURITY_CAMERA_5 0x367 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_1 0x368 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_2 0x369 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_3 0x36A // PokemonTBD
-#define FLAG_EXPLODING_TRAP_4 0x36B // PokemonTBD
-#define FLAG_EXPLODING_TRAP_5 0x36C // PokemonTBD
-#define FLAG_EXPLODING_TRAP_6 0x36D // PokemonTBD
-#define FLAG_EXPLODING_TRAP_7 0x36E // PokemonTBD
-#define FLAG_EXPLODING_TRAP_8 0x36F // PokemonTBD
-#define FLAG_EXPLODING_TRAP_9 0x370 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_10 0x371 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_11 0x372 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_12 0x373 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_13 0x374 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_14 0x375 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_15 0x376 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_16 0x377 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_17 0x378 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_18 0x379 // PokemonTBD
-#define FLAG_EXPLODING_TRAP_19 0x37A // PokemonTBD
-#define FLAG_EXPLODING_TRAP_20 0x37B // PokemonTBD
-#define FLAG_EXPLODING_TRAP_21 0x37C // PokemonTBD
-#define FLAG_EXPLODING_TRAP_22 0x37D // PokemonTBD
-#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE 0x37E // PokemonTBD
-#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE 0x37F // PokemonTBD
-#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE 0x380 // PokemonTBD
-#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1 0x381 // PokemonTBD
-#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2 0x382 // PokemonTBD
-#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3 0x383 // PokemonTBD
-#define FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER 0x384 // PokemonTBD
-#define FLAG_LEARNED_HAIL_GIOVANNI 0x385 // PokemonTBD
-#define FLAG_LEARNED_SLOWPOKETAIL 0x386 // PokemonTBD
-#define FLAG_LEARNED_RATICATE_TAIL 0x387 // PokemonTBD
-#define FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE 0x388 // PokemonTBD
-#define FLAG_HIDE_TEAM_ROCKET_BASE_B3F_LANCE 0x389 // PokemonTBD
-#define FLAG_HIDE_TEAM_ROCKET_BASE_B3F_EXECUTIVE 0x38A // PokemonTBD
-#define FLAG_HIDE_TEAM_ROCKET_BASE_SILVER 0x38B // PokemonTBD
-#define FLAG_GOT_TM13_FROM_PRYCE 0x38C // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_HYPER_POTION 0x38D // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_NUGGET 0x38E // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_GUARD_SPEC 0x38F // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B2F_TM46 0x390 // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_PROTEIN 0x391 // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_X_SPECIAL 0x392 // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_FULL_HEAL 0x393 // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ICE_HEAL 0x394 // PokemonTBD
-#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ULTRA_BALL 0x395 // PokemonTBD
-#define FLAG_GOT_TM36_FROM_ROUTE43_GATE_OFFICER 0x396 // PokemonTBD
+#define FLAG_HIDE_OLIVINE_CITY_SILVER 0x32F // Pokémon Reclamation
+#define FLAG_HIDE_OLIVINE_CITY_GOLD 0x330 // Pokémon Reclamation
+#define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO 0x331 // Pokémon Reclamation
+#define FLAG_HEALED_MOOMOO 0x332 // Pokémon Reclamation
+#define FLAG_GOT_TM44_FROM_MOOMOO_FARM 0x333 // Pokémon Reclamation
+#define FLAG_GOT_HM04_IN_OLIVINE_CAFE 0x334 // Pokémon Reclamation
+#define FLAG_GOT_GOOD_ROD_IN_OLIVINE 0x335 // Pokémon Reclamation
+#define FLAG_DID_VOLTY_TRADE 0x336 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE38_ORAN_BERRY 0x337 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE39_ORAN_BERRY 0x338 // Pokémon Reclamation
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_3F_ETHER 0x339 // Pokémon Reclamation
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_RARE_CANDY 0x33A // Pokémon Reclamation
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_SUPER_REPEL 0x33B // Pokémon Reclamation
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_5F_TM34 0x33C // Pokémon Reclamation
+#define FLAG_ITEM_OLIVINE_LIGHTHOUSE_6F_SUPER_POTION 0x33D // Pokémon Reclamation
+#define FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS 0x33E // Pokémon Reclamation
+#define FLAG_HIDE_CIANWOOD_CITY_SUICUNE 0x33F // Pokémon Reclamation
+#define FLAG_HIDE_CIANWOOD_CITY_EUSINE 0x340 // Pokémon Reclamation
+#define FLAG_GOT_SECRETPOTION 0x341 // Pokémon Reclamation
+#define FLAG_HEALED_AMPHY 0x342 // Pokémon Reclamation
+#define FLAG_HIDE_OLIVINE_LIGHTHOUSE_JASMINE 0x343 // Pokémon Reclamation
+#define FLAG_HIDE_OLIVINE_GYM_JASMINE 0x344 // Pokémon Reclamation
+#define FLAG_GOT_TM01_FROM_CHUCK 0x345 // Pokémon Reclamation
+#define FLAG_GOT_SHUCKLE_FROM_MANIA 0x346 // Pokémon Reclamation
+#define FLAG_GOT_SHARP_BEAK_FROM_MONICA 0x347 // Pokémon Reclamation
+#define FLAG_MET_MONICA 0x348 // Pokémon Reclamation
+#define FLAG_HIDE_CIANWOOD_GYM_BOULDER 0x349 // Pokémon Reclamation
+#define FLAG_GOT_TM23_FROM_JASMINE 0x34A // Pokémon Reclamation
+#define FLAG_HIDE_ROUTE42_SUICUNE 0x34B // Pokémon Reclamation
+#define FLAG_CLEARED_ROCKET_HIDEOUT 0x34C // Pokémon Reclamation
+#define FLAG_HIDE_LAKE_OF_RAGE_CIVILIANS 0x34D // Pokémon Reclamation
+#define FLAG_HIDE_LAKE_OF_RAGE_LANCE 0x34E // Pokémon Reclamation
+#define FLAG_HIDE_LAKE_OF_RAGE_RED_GYARADOS 0x34F // Pokémon Reclamation
+#define FLAG_DECIDED_TO_HELP_LANCE 0x350 // Pokémon Reclamation
+#define FLAG_REFUSED_TO_HELP_LANCE 0x351 // Pokémon Reclamation
+#define FLAG_HIDE_ROUTE43_GATE_ROCKETS 0x352 // Pokémon Reclamation
+#define FLAG_HIDE_MAHOGANY_TOWN_FISHER 0x353 // Pokémon Reclamation
+#define FLAG_GOT_TM10_FROM_HIDDEN_POWER_HOUSE 0x354 // Pokémon Reclamation
+#define FLAG_MET_WESLEY 0x355 // Pokémon Reclamation
+#define FLAG_GOT_BLACK_BELT_FROM_WESLEY 0x356 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE42_ULTRA_BALL 0x357 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE42_SUPER_POTION 0x358 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE43_MAX_ETHER 0x359 // Pokémon Reclamation
+#define FLAG_ITEM_ROUTE43_PERSIM_BERRY 0x35A // Pokémon Reclamation
+#define FLAG_ITEM_LAKE_OF_RAGE_ELIXIR 0x35B // Pokémon Reclamation
+#define FLAG_ITEM_LAKE_OF_RAGE_TM17 0x35C // Pokémon Reclamation
+#define FLAG_SAW_RED_GYARADOS 0x35D // Pokémon Reclamation
+#define FLAG_GOT_HM09 0x35E // Pokémon Reclamation
+#define FLAG_HIDE_MAHOGANY_MART_LANCE 0x35F // Pokémon Reclamation
+#define FLAG_UNCOVERED_MAHOGANY_MART_STAIRS 0x360 // Pokémon Reclamation
+#define FLAG_HIDE_MAHOGANY_MART_GRANNY 0x361 // Pokémon Reclamation
+#define FLAG_TURNED_OFF_SECURITY_CAMERAS 0x362 // Pokémon Reclamation
+#define FLAG_SECURITY_CAMERA_1 0x363 // Pokémon Reclamation
+#define FLAG_SECURITY_CAMERA_2 0x364 // Pokémon Reclamation
+#define FLAG_SECURITY_CAMERA_3 0x365 // Pokémon Reclamation
+#define FLAG_SECURITY_CAMERA_4 0x366 // Pokémon Reclamation
+#define FLAG_SECURITY_CAMERA_5 0x367 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_1 0x368 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_2 0x369 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_3 0x36A // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_4 0x36B // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_5 0x36C // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_6 0x36D // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_7 0x36E // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_8 0x36F // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_9 0x370 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_10 0x371 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_11 0x372 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_12 0x373 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_13 0x374 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_14 0x375 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_15 0x376 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_16 0x377 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_17 0x378 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_18 0x379 // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_19 0x37A // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_20 0x37B // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_21 0x37C // Pokémon Reclamation
+#define FLAG_EXPLODING_TRAP_22 0x37D // Pokémon Reclamation
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE 0x37E // Pokémon Reclamation
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE 0x37F // Pokémon Reclamation
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE 0x380 // Pokémon Reclamation
+#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1 0x381 // Pokémon Reclamation
+#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2 0x382 // Pokémon Reclamation
+#define FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3 0x383 // Pokémon Reclamation
+#define FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER 0x384 // Pokémon Reclamation
+#define FLAG_LEARNED_HAIL_GIOVANNI 0x385 // Pokémon Reclamation
+#define FLAG_LEARNED_SLOWPOKETAIL 0x386 // Pokémon Reclamation
+#define FLAG_LEARNED_RATICATE_TAIL 0x387 // Pokémon Reclamation
+#define FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE 0x388 // Pokémon Reclamation
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B3F_LANCE 0x389 // Pokémon Reclamation
+#define FLAG_HIDE_TEAM_ROCKET_BASE_B3F_EXECUTIVE 0x38A // Pokémon Reclamation
+#define FLAG_HIDE_TEAM_ROCKET_BASE_SILVER 0x38B // Pokémon Reclamation
+#define FLAG_GOT_TM13_FROM_PRYCE 0x38C // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_HYPER_POTION 0x38D // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_NUGGET 0x38E // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B1F_GUARD_SPEC 0x38F // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B2F_TM46 0x390 // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_PROTEIN 0x391 // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_X_SPECIAL 0x392 // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_FULL_HEAL 0x393 // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ICE_HEAL 0x394 // Pokémon Reclamation
+#define FLAG_ITEM_TEAM_ROCKET_BASE_B3F_ULTRA_BALL 0x395 // Pokémon Reclamation
+#define FLAG_GOT_TM36_FROM_ROUTE43_GATE_OFFICER 0x396 // Pokémon Reclamation
 #define FLAG_0x397               0x397
 #define FLAG_0x398               0x398
 #define FLAG_0x399               0x399
@@ -1223,16 +1223,16 @@
 #define FLAG_HIDDEN_ITEM_SSANNE_EXTERIOR_LAVA_COOKIE                       (FLAG_HIDDEN_ITEMS_START + 190)
 
 // Unused hidden item flags
-#define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ETHER (FLAG_HIDDEN_ITEMS_START + 191) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 192) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_ROUTE39_NUGGET (FLAG_HIDDEN_ITEMS_START + 193) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_OLIVINE_LIGHTHOUSE_5F_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 194) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_ROUTE40_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 195) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_REVIVE (FLAG_HIDDEN_ITEMS_START + 196) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 197) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 198) // PokemonTBD
-#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 199) // PokemonTBD: the last slot before FLAG_DEFEATED_BROCK (0x4B0)
-#define FLAG_GOT_MASTER_BALL_FROM_ELM    0x4AB // PokemonTBD: ELM's thanks, once CLAIR's badge is won
+#define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ETHER (FLAG_HIDDEN_ITEMS_START + 191) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_BURNED_TOWER_1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 192) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_ROUTE39_NUGGET (FLAG_HIDDEN_ITEMS_START + 193) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_OLIVINE_LIGHTHOUSE_5F_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 194) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_ROUTE40_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 195) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_REVIVE (FLAG_HIDDEN_ITEMS_START + 196) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_CIANWOOD_CITY_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 197) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 198) // Pokémon Reclamation
+#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 199) // Pokémon Reclamation: the last slot before FLAG_DEFEATED_BROCK (0x4B0)
+#define FLAG_GOT_MASTER_BALL_FROM_ELM    0x4AB // Pokémon Reclamation: ELM's thanks, once CLAIR's badge is won
 #define FLAG_UNUSED_0x4AC               0x4AC // Unused Flag
 #define FLAG_UNUSED_0x4AD               0x4AD // Unused Flag
 #define FLAG_UNUSED_0x4AE               0x4AE // Unused Flag
@@ -1254,47 +1254,47 @@
 #define FLAG_DEFEATED_CHAMP           0x4BC
 
 // Unused?
-#define FLAG_HIDDEN_ITEM_ROUTE44_ELIXIR (FLAG_HIDDEN_ITEMS_START + 213) // PokemonTBD (0x4BD): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
-#define FLAG_HIDDEN_ITEM_ICE_PATH_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 214) // PokemonTBD (0x4BE): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
-#define FLAG_HIDDEN_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_CARBOS (FLAG_HIDDEN_ITEMS_START + 215) // PokemonTBD (0x4BF): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
-#define FLAG_HIDDEN_ITEM_ICE_PATH_B2F_BLACKTHORN_SIDE_ICE_HEAL (FLAG_HIDDEN_ITEMS_START + 216) // PokemonTBD (0x4C0): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
-#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 217) // PokemonTBD (0x4C1)
-#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 218) // PokemonTBD (0x4C2)
-#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR (FLAG_HIDDEN_ITEMS_START + 219) // PokemonTBD (0x4C3)
-#define FLAG_HIDDEN_ITEM_ROUTE45_PP_UP (FLAG_HIDDEN_ITEMS_START + 220) // PokemonTBD (0x4C4)
-#define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 221) // PokemonTBD (0x4C5)
-#define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 222) // PokemonTBD (0x4C6)
-#define FLAG_HIDDEN_ITEM_MT_MORTAR_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 223) // PokemonTBD (0x4C7)
-#define FLAG_HIDDEN_ITEM_DARK_CAVE_ELIXIR (FLAG_HIDDEN_ITEMS_START + 224) // PokemonTBD (0x4C8)
-#define FLAG_HIDDEN_ITEM_TIN_TOWER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 225) // PokemonTBD (0x4C9)
-#define FLAG_HIDDEN_ITEM_TIN_TOWER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 226) // PokemonTBD (0x4CA)
-#define FLAG_HIDDEN_ITEM_TIN_TOWER_CARBOS (FLAG_HIDDEN_ITEMS_START + 227) // PokemonTBD (0x4CB)
-#define FLAG_HIDDEN_ITEM_ROUTE28_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 228) // PokemonTBD (0x4CC)
-#define FLAG_HIDDEN_ITEM_MT_SILVER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 229) // PokemonTBD (0x4CD)
-#define FLAG_HIDDEN_ITEM_MT_SILVER_DIRE_HIT (FLAG_HIDDEN_ITEMS_START + 230) // PokemonTBD (0x4CE)
-#define FLAG_HIDDEN_ITEM_MT_SILVER_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 231) // PokemonTBD (0x4CF)
-#define FLAG_HIDDEN_ITEM_MT_SILVER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 232) // PokemonTBD (0x4D0)
-#define FLAG_HIDDEN_ITEM_ROUTE30_POTION (FLAG_HIDDEN_ITEMS_START + 233) // PokemonTBD (0x4D1)
-#define FLAG_HIDDEN_ITEM_VIOLET_CITY_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 234) // PokemonTBD (0x4D2)
-#define FLAG_HIDDEN_ITEM_ROUTE32_SUPER_POTION (FLAG_HIDDEN_ITEMS_START + 235) // PokemonTBD (0x4D3)
-#define FLAG_HIDDEN_ITEM_ROUTE32_GREAT_BALL (FLAG_HIDDEN_ITEMS_START + 236) // PokemonTBD (0x4D4)
-#define FLAG_HIDDEN_ITEM_AZALEA_TOWN_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 237) // PokemonTBD (0x4D5)
-#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_PARALYZE_HEAL (FLAG_HIDDEN_ITEMS_START + 238) // PokemonTBD (0x4D6)
-#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SUPER_POTION (FLAG_HIDDEN_ITEMS_START + 239) // PokemonTBD (0x4D7)
-#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_ANTIDOTE (FLAG_HIDDEN_ITEMS_START + 240) // PokemonTBD (0x4D8)
-#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 241) // PokemonTBD (0x4D9)
-#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_REVIVE (FLAG_HIDDEN_ITEMS_START + 242) // PokemonTBD (0x4DA)
-#define FLAG_HIDDEN_ITEM_ROUTE41_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 243) // PokemonTBD (0x4DB)
-#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 244) // PokemonTBD (0x4DC)
-#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 245) // PokemonTBD (0x4DD)
-#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 246) // PokemonTBD (0x4DE)
-#define FLAG_HIDDEN_ITEM_MT_MORTAR_1F_INSIDE_MAX_REPEL (FLAG_HIDDEN_ITEMS_START + 247) // PokemonTBD (0x4DF)
-#define FLAG_HIDDEN_ITEM_ROUTE42_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 248) // PokemonTBD (0x4E0)
-#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 249) // PokemonTBD (0x4E1)
-#define FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 250) // PokemonTBD (0x4E2)
-#define FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B2F_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 251) // PokemonTBD (0x4E3)
-#define FLAG_HIDDEN_ITEM_MT_MORTAR_2F_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 252) // PokemonTBD (0x4E4)
-#define FLAG_HIDDEN_ITEM_MT_MORTAR_B1F_MAX_REVIVE (FLAG_HIDDEN_ITEMS_START + 253) // PokemonTBD (0x4E5)
+#define FLAG_HIDDEN_ITEM_ROUTE44_ELIXIR (FLAG_HIDDEN_ITEMS_START + 213) // Pokémon Reclamation (0x4BD): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_ICE_PATH_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 214) // Pokémon Reclamation (0x4BE): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_ICE_PATH_B2F_MAHOGANY_SIDE_CARBOS (FLAG_HIDDEN_ITEMS_START + 215) // Pokémon Reclamation (0x4BF): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_ICE_PATH_B2F_BLACKTHORN_SIDE_ICE_HEAL (FLAG_HIDDEN_ITEMS_START + 216) // Pokémon Reclamation (0x4C0): hidden-item flags are stored as an 8-bit offset from FLAG_HIDDEN_ITEMS_START, so free flags up to 0x4E7 work
+#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 217) // Pokémon Reclamation (0x4C1)
+#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 218) // Pokémon Reclamation (0x4C2)
+#define FLAG_HIDDEN_ITEM_DRAGONS_DEN_B1F_MAX_ELIXIR (FLAG_HIDDEN_ITEMS_START + 219) // Pokémon Reclamation (0x4C3)
+#define FLAG_HIDDEN_ITEM_ROUTE45_PP_UP (FLAG_HIDDEN_ITEMS_START + 220) // Pokémon Reclamation (0x4C4)
+#define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 221) // Pokémon Reclamation (0x4C5)
+#define FLAG_HIDDEN_ITEM_VICTORY_ROAD_JOHTO_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 222) // Pokémon Reclamation (0x4C6)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 223) // Pokémon Reclamation (0x4C7)
+#define FLAG_HIDDEN_ITEM_DARK_CAVE_ELIXIR (FLAG_HIDDEN_ITEMS_START + 224) // Pokémon Reclamation (0x4C8)
+#define FLAG_HIDDEN_ITEM_TIN_TOWER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 225) // Pokémon Reclamation (0x4C9)
+#define FLAG_HIDDEN_ITEM_TIN_TOWER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 226) // Pokémon Reclamation (0x4CA)
+#define FLAG_HIDDEN_ITEM_TIN_TOWER_CARBOS (FLAG_HIDDEN_ITEMS_START + 227) // Pokémon Reclamation (0x4CB)
+#define FLAG_HIDDEN_ITEM_ROUTE28_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 228) // Pokémon Reclamation (0x4CC)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 229) // Pokémon Reclamation (0x4CD)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_DIRE_HIT (FLAG_HIDDEN_ITEMS_START + 230) // Pokémon Reclamation (0x4CE)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 231) // Pokémon Reclamation (0x4CF)
+#define FLAG_HIDDEN_ITEM_MT_SILVER_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 232) // Pokémon Reclamation (0x4D0)
+#define FLAG_HIDDEN_ITEM_ROUTE30_POTION (FLAG_HIDDEN_ITEMS_START + 233) // Pokémon Reclamation (0x4D1)
+#define FLAG_HIDDEN_ITEM_VIOLET_CITY_HYPER_POTION (FLAG_HIDDEN_ITEMS_START + 234) // Pokémon Reclamation (0x4D2)
+#define FLAG_HIDDEN_ITEM_ROUTE32_SUPER_POTION (FLAG_HIDDEN_ITEMS_START + 235) // Pokémon Reclamation (0x4D3)
+#define FLAG_HIDDEN_ITEM_ROUTE32_GREAT_BALL (FLAG_HIDDEN_ITEMS_START + 236) // Pokémon Reclamation (0x4D4)
+#define FLAG_HIDDEN_ITEM_AZALEA_TOWN_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 237) // Pokémon Reclamation (0x4D5)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_PARALYZE_HEAL (FLAG_HIDDEN_ITEMS_START + 238) // Pokémon Reclamation (0x4D6)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SUPER_POTION (FLAG_HIDDEN_ITEMS_START + 239) // Pokémon Reclamation (0x4D7)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_ANTIDOTE (FLAG_HIDDEN_ITEMS_START + 240) // Pokémon Reclamation (0x4D8)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 241) // Pokémon Reclamation (0x4D9)
+#define FLAG_HIDDEN_ITEM_GOLDENROD_UNDERGROUND_SWITCH_ROOMS_REVIVE (FLAG_HIDDEN_ITEMS_START + 242) // Pokémon Reclamation (0x4DA)
+#define FLAG_HIDDEN_ITEM_ROUTE41_MAX_ETHER (FLAG_HIDDEN_ITEMS_START + 243) // Pokémon Reclamation (0x4DB)
+#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_RARE_CANDY (FLAG_HIDDEN_ITEMS_START + 244) // Pokémon Reclamation (0x4DC)
+#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_ULTRA_BALL (FLAG_HIDDEN_ITEMS_START + 245) // Pokémon Reclamation (0x4DD)
+#define FLAG_HIDDEN_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 246) // Pokémon Reclamation (0x4DE)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_1F_INSIDE_MAX_REPEL (FLAG_HIDDEN_ITEMS_START + 247) // Pokémon Reclamation (0x4DF)
+#define FLAG_HIDDEN_ITEM_ROUTE42_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 248) // Pokémon Reclamation (0x4E0)
+#define FLAG_HIDDEN_ITEM_LAKE_OF_RAGE_MAX_POTION (FLAG_HIDDEN_ITEMS_START + 249) // Pokémon Reclamation (0x4E1)
+#define FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B1F_REVIVE (FLAG_HIDDEN_ITEMS_START + 250) // Pokémon Reclamation (0x4E2)
+#define FLAG_HIDDEN_ITEM_TEAM_ROCKET_BASE_B2F_FULL_HEAL (FLAG_HIDDEN_ITEMS_START + 251) // Pokémon Reclamation (0x4E3)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_2F_FULL_RESTORE (FLAG_HIDDEN_ITEMS_START + 252) // Pokémon Reclamation (0x4E4)
+#define FLAG_HIDDEN_ITEM_MT_MORTAR_B1F_MAX_REVIVE (FLAG_HIDDEN_ITEMS_START + 253) // Pokémon Reclamation (0x4E5)
 #define FLAG_0x4E6               0x4E6
 #define FLAG_0x4E7               0x4E7
 #define FLAG_0x4E8               0x4E8
@@ -1467,18 +1467,18 @@
 #define FLAG_WORLD_MAP_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY       (SYS_FLAGS + 0xC1)
 #define FLAG_WORLD_MAP_BIRTH_ISLAND_EXTERIOR                        (SYS_FLAGS + 0xC2)
 
-#define FLAG_WORLD_MAP_NEW_BARK_TOWN                                (SYS_FLAGS + 0xC3) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_CHERRYGROVE_CITY                             (SYS_FLAGS + 0xC4) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_VIOLET_CITY                                  (SYS_FLAGS + 0xC5) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_AZALEA_TOWN                                  (SYS_FLAGS + 0xC6) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_GOLDENROD_CITY                               (SYS_FLAGS + 0xC7) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_ECRUTEAK_CITY                                (SYS_FLAGS + 0xC8) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_OLIVINE_CITY                                 (SYS_FLAGS + 0xC9) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_CIANWOOD_CITY                                (SYS_FLAGS + 0xCA) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_MAHOGANY_TOWN                                (SYS_FLAGS + 0xCB) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_BLACKTHORN_CITY                              (SYS_FLAGS + 0xCC) // PokemonTBD: Johto FLY
-#define FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO                         (SYS_FLAGS + 0xCD) // PokemonTBD: reached from Johto during the Lockout; a FLY point on Johto's map
-#define FLAG_WORLD_MAP_MT_SILVER                                    (SYS_FLAGS + 0xCE) // PokemonTBD: the POKeMON CENTER at the foot of the mountain
+#define FLAG_WORLD_MAP_NEW_BARK_TOWN                                (SYS_FLAGS + 0xC3) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_CHERRYGROVE_CITY                             (SYS_FLAGS + 0xC4) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_VIOLET_CITY                                  (SYS_FLAGS + 0xC5) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_AZALEA_TOWN                                  (SYS_FLAGS + 0xC6) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_GOLDENROD_CITY                               (SYS_FLAGS + 0xC7) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_ECRUTEAK_CITY                                (SYS_FLAGS + 0xC8) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_OLIVINE_CITY                                 (SYS_FLAGS + 0xC9) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_CIANWOOD_CITY                                (SYS_FLAGS + 0xCA) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_MAHOGANY_TOWN                                (SYS_FLAGS + 0xCB) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_BLACKTHORN_CITY                              (SYS_FLAGS + 0xCC) // Pokémon Reclamation: Johto FLY
+#define FLAG_WORLD_MAP_INDIGO_PLATEAU_JOHTO                         (SYS_FLAGS + 0xCD) // Pokémon Reclamation: reached from Johto during the Lockout; a FLY point on Johto's map
+#define FLAG_WORLD_MAP_MT_SILVER                                    (SYS_FLAGS + 0xCE) // Pokémon Reclamation: the POKeMON CENTER at the foot of the mountain
 #define FLAG_0x8CF                                                  (SYS_FLAGS + 0xCF)
 #define FLAG_0x8D0                                                  (SYS_FLAGS + 0xD0)
 #define FLAG_0x8D1                                                  (SYS_FLAGS + 0xD1)

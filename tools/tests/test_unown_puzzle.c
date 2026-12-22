@@ -1,7 +1,7 @@
 // Host-side test of the Unown puzzle board logic in game/src/unown_puzzle.c.
 // Build and run:
 //   cc -Wall -I game/include -o /tmp/t tools/tests/test_unown_puzzle.c && /tmp/t
-// (run from the PokemonTBD folder)
+// (run from the Pokémon Reclamation folder)
 #include <stdio.h>
 #include <stdint.h>
 #include <string.h>

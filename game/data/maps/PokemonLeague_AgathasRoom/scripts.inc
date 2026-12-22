@@ -90,7 +90,7 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 	release
 	end
 
-@ PokemonTBD, the Masters League.
+@ Pokémon Reclamation, the Masters League.
 PokemonLeague_AgathasRoom_EventScript_Masters::
 	msgbox PokemonLeague_AgathasRoom_Text_MastersIntro
 	setflag FLAG_TEMP_3

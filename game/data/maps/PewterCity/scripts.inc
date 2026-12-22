@@ -849,7 +849,7 @@ PewterCity_OnFrame::
 	map_script_2 VAR_TEMP_2, 1, PewterCity_EventScript_GoldMeetsPlayer
 	.2byte 0
 
-@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+@ Pokémon Reclamation: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
 PewterCity_EventScript_GoldWaits::
 	clearflag FLAG_TEMP_2
 	getplayerxy VAR_0x8004, VAR_0x8005

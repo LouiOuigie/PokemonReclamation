@@ -1,11 +1,11 @@
 """The way between KANTO's League gate (Route 22), JOHTO's (Route 26) and ROUTE 28, walked in the emulator.
 
-Run (the MT. SILVER scenario, where KANTO is open and BLUE is on the mountain): tools/tbd.py build-playtest mtsilver, then
-  tools/tbd.py py tools/tests/check_league_gates.py
+Run (the MT. SILVER scenario, where KANTO is open and BLUE is on the mountain): tools/reclamation.py build-playtest mtsilver, then
+  tools/reclamation.py py tools/tests/check_league_gates.py
 KANTO's gate has a west doorway to JOHTO's gate, whose east doorway leads back and whose west doorway leads to
 ROUTE 28. Until KANTO is open again (VAR_KANTO_OPEN) there is wall where the doorway is, as in FireRed.
 """
-from tbd import map_name, emu_run_line, open_target
+from reclamation import map_name, emu_run_line, open_target
 
 bad = 0
 

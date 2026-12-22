@@ -1,18 +1,18 @@
 """The trainer card shows KANTO's eight badges and, once PROF. ELM has given the JOHTO starter, JOHTO's under them.
 
-Run (any playtest scenario): tools/tbd.py build-playtest mtsilver, then
-  tools/tbd.py py tools/tests/check_trainer_card.py
+Run (any playtest scenario): tools/reclamation.py build-playtest mtsilver, then
+  tools/reclamation.py py tools/tests/check_trainer_card.py
 Sets badges in memory, opens the card from the Start menu and looks in each of the sixteen boxes
 for a badge's black outline (the band behind has no black).
 """
 import os
 from PIL import Image
-from tbd import ROOT, emu_run_line, open_target
+from reclamation import ROOT, emu_run_line, open_target
 
 bad = 0
 KANTO = [f'FLAG_BADGE0{n}_GET' for n in range(1, 9)]
 JOHTO = [f'FLAG_JOHTO_BADGE0{n}_GET' for n in range(1, 9)]
-shot = os.path.join(ROOT, '.tbd/shots/trainer-card.png')
+shot = os.path.join(ROOT, '.reclamation/shots/trainer-card.png')
 
 
 def check(what: str, ok: bool, seen: object = '') -> None:

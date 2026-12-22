@@ -1,7 +1,7 @@
 """The Masters League: the level of every ordinary Kanto trainer (docs/masters-league-plan.md)."""
 import glob, json, os, re
 from collections.abc import Sequence
-from tbd import GAME, ToolError, read, write
+from reclamation import GAME, ToolError, read, write
 
 LOW, HIGH = 50, 66      # the first trainers' strongest Pokemon, and Victory Road's
 KEEP_ABOVE = 60         # a trainer whose own team is already this strong keeps it
@@ -47,7 +47,7 @@ def gen_masters_trainers(argv: Sequence[str] = ()) -> None:
     if not 250 <= len(trainers) <= 280:
         raise ToolError(f'{len(trainers)} Kanto trainers found, about 262 expected: the maps or scripts changed shape')
     write(f'{GAME}/src/data/masters_league_levels.h',
-          '// Written by tools/tbd.py gen masters_trainers: the level of the strongest POKeMON of every ordinary\n'
+          '// Written by tools/reclamation.py gen masters_trainers: the level of the strongest POKeMON of every ordinary\n'
           '// Kanto trainer once the Masters League is open, in the order the player first met them.\n'
           'static const u8 sKantoTrainerLevels[MAX_TRAINERS_COUNT] = {\n'
           + ''.join(f'    [{t}] = {level[t]},\n' for t in sorted(level, key=lambda t: (level[t], t))) + '};\n')

@@ -285,7 +285,7 @@ TeamRocketBase_B3F_EventScript_Oath::
 	msgbox TeamRocketBase_Text_Oath, MSGBOX_SIGN
 	end
 
-@ PokemonTBD, the Reclamation (ADR 0006, ADR 0009): after the Johto League, MAX is in GIOVANNI's
+@ Pokémon Reclamation, the Reclamation (ADR 0006, ADR 0009): after the Johto League, MAX is in GIOVANNI's
 @ office with the Stolen Party (TrainerUsesStolenParty; the ace last; the refusals). The player
 @ walks in as they did on the hideout's executive. A loss costs nothing: the party is healed and
 @ the player is put outside the office door to walk in again. After the win MAX still refuses to

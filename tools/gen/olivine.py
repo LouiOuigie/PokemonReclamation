@@ -2,7 +2,7 @@
 import re
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, WATER, Map, gate_ew, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, viridian
-from tbd import crystal_collision, crystal_terrain
+from reclamation import crystal_collision, crystal_terrain
 
 # ---------------------------------------------------------------------------------------------
 # terrain_plan

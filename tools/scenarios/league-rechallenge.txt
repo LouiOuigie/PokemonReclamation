@@ -1,7 +1,7 @@
 # The Johto League challenged again before the Reclamation (the Lockout still on, the League won
 # once): no question at the door, and the first teams, not the rematch's.
-# tools/tbd.py build-playtest magnettrain, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/league-rechallenge.txt --no-save --sheet
+# tools/reclamation.py build-playtest magnettrain, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/league-rechallenge.txt --no-save --sheet
 # (the MAGNET TRAIN scenario has the story done; the Lockout flag is set again by hand)
 # Expect: no question at (4,2); JohtoLeague_WillsRoom; WILL's first POKeMON level 54 (r8 gEnemyParty+0x54).
 frames 300

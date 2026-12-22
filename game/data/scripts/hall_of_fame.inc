@@ -34,7 +34,7 @@ EventScript_ResetEliteFour::
 	cleartrainerflag TRAINER_CHAMPION_REMATCH_SQUIRTLE
 	cleartrainerflag TRAINER_CHAMPION_REMATCH_BULBASAUR
 	cleartrainerflag TRAINER_CHAMPION_REMATCH_CHARMANDER
-	@ PokemonTBD: the Johto League's Champion
+	@ Pokémon Reclamation: the Johto League's Champion
 	cleartrainerflag TRAINER_CHAMPION_SILVER_SWAMPERT
 	cleartrainerflag TRAINER_CHAMPION_SILVER_SCEPTILE
 	cleartrainerflag TRAINER_CHAMPION_SILVER_BLAZIKEN

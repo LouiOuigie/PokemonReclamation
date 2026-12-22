@@ -3,7 +3,7 @@
 
 #include "global.h"
 
-enum { ROAMER_RAIKOU, ROAMER_ENTEI, NUM_ROAMERS };   // PokemonTBD: Crystal's two roaming beasts
+enum { ROAMER_RAIKOU, ROAMER_ENTEI, NUM_ROAMERS };   // Pokémon Reclamation: Crystal's two roaming beasts
 
 void ClearRoamerData(void);
 void ClearRoamerLocationData(void);

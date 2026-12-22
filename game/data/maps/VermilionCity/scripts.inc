@@ -318,7 +318,7 @@ VermilionCity_EventScript_OakSendOffLost::
 	release
 	end
 
-@ PokemonTBD: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
+@ Pokémon Reclamation: GOLD waits by the GYM (data/scripts/masters_league.inc); coming out of its door starts his scene.
 VermilionCity_EventScript_GoldWaits::
 	clearflag FLAG_TEMP_2
 	getplayerxy VAR_0x8004, VAR_0x8005

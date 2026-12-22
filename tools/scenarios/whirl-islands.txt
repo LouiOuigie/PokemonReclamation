@@ -1,6 +1,6 @@
 # The Whirl Islands: Route 41's cave doors, the ladders between the eight maps, the opening to the
 # inner cave, B2F's waterfall and Lugia's chamber.
-# tools/tbd.py emu run whirlislands --script tools/scenarios/whirl-islands.txt --no-save --sheet
+# tools/reclamation.py emu run whirlislands --script tools/scenarios/whirl-islands.txt --no-save --sheet
 # Expect: each `state` names the map the comment before it says; the last one is Route41 (12,19).
 boot
 setflag FLAG_CHEAT_REPEL

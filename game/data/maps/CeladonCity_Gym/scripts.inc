@@ -3,7 +3,7 @@ CeladonCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, CeladonCity_Gym_OnFrame
 	.byte 0
 
-@ PokemonTBD, the Masters League: BRENDAN follows the player in, every time they enter until he is beaten.
+@ Pokémon Reclamation, the Masters League: BRENDAN follows the player in, every time they enter until he is beaten.
 CeladonCity_Gym_OnTransition::
 	setflag FLAG_TEMP_2
 	goto_if_lt VAR_MASTERS_LEAGUE, 2, CeladonCity_Gym_EventScript_End
@@ -104,7 +104,7 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League
+@ Pokémon Reclamation, the Masters League
 CeladonCity_Gym_EventScript_ErikaMasters::
 	lock
 	faceplayer

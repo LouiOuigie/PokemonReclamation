@@ -1539,7 +1539,7 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
     }
 }
 
-// PokemonTBD: a Johto trainer's VS Seeker rematch team is raised by GetJohtoRematchLevelBoost levels,
+// Pokémon Reclamation: a Johto trainer's VS Seeker rematch team is raised by GetJohtoRematchLevelBoost levels,
 // evolving where the new level allows, with the moves of its new level unless the team has its own.
 static void StrengthenRematchParty(struct Pokemon *party, u16 trainerNum)
 {

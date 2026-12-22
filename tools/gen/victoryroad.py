@@ -3,7 +3,7 @@ import json, os
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, load, write_layout_bins
 from gen.route27 import add_to_group, obj, trigger, warp
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_victory_road_gate

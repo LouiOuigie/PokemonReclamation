@@ -1,6 +1,6 @@
 # The Dark Cave: its five doors, the BLACKGLASSES man and a ROCK SMASH rock.
-# tools/tbd.py build-playtest darkcave, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/dark-cave.txt --no-save --sheet
+# tools/reclamation.py build-playtest darkcave, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/dark-cave.txt --no-save --sheet
 # Expect: Route 31 (36,5) <-> the Violet entrance (3,15); its (35,33) <-> Route 46 (14,5);
 # its (17,1) -> the Blackthorn entrance (3,25); the Blackthorn entrance (23,3) <-> Route 45 (2,5);
 # FLAG_GOT_BLACKGLASSES set; the rock at (36,31) gone.

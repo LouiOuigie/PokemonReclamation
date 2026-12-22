@@ -1,5 +1,5 @@
 # Debug builds: L or R at the FIGHT/BAG/POKeMON/RUN menu flips the 1-HIT KO cheat, shown in the prompt box.
-# tools/tbd.py emu run reclamation --script tools/scenarios/battle-ohko-toggle.txt --no-save --sheet
+# tools/reclamation.py emu run reclamation --script tools/scenarios/battle-ohko-toggle.txt --no-save --sheet
 boot
 walk up 2
 frames 150

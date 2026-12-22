@@ -20,7 +20,7 @@ def gen_pryce_sprite(argv: Sequence[str] = ()) -> None:
     import os
     from PIL import Image
     from gen.goldenrod import read_pal
-    from tbd import GAME
+    from reclamation import GAME
     src = Image.open(os.path.join(GAME, PEOPLE, 'old_man_2.png'))
     out = src.copy()
     out.putpalette(read_pal('npc_pink') + [0] * (768 - 48))
@@ -49,7 +49,7 @@ def gen_electrode_sprite(argv: Sequence[str] = ()) -> None:
     from FireRed's voltorb.png (OBJ_EVENT_GFX_ELECTRODE)."""
     import os
     from PIL import Image
-    from tbd import GAME
+    from reclamation import GAME
     src = Image.open(os.path.join(GAME, POKEMON, 'voltorb.png'))
     out = src.copy()
     w, h = src.size

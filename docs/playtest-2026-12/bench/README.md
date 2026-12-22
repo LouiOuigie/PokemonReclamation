@@ -9,16 +9,16 @@ These are three save states and the start save, kept so the timing baseline can 
 | `ckpt-00-summons` | Oak's lab at the Summons, Kanto finished. Run 2 started here. | `7e6228a` (release build, the EXP. SHARE experiment). Run 1's own `ckpt-00-summons` (Pallet Town, 12-11) was on `609d52c` and is not included. |
 | `kanto-done.sav` | **Not in Git** (the repo ignores `*.sav`, so it never left the playtest container). It is not needed: a save state holds the whole machine, and `session.json` here names only the ROM. Checked on 2026-12-13: `ckpt-r2-leg45` opens and plays without it. | |
 
-A save state holds the whole machine, including return addresses into the code. So **load each state on the build it was made on**, a release ROM built with `tools/tbd.py build`. A build where only map data changed would probably work too, but that has not been checked.
+A save state holds the whole machine, including return addresses into the code. So **load each state on the build it was made on**, a release ROM built with `tools/reclamation.py build`. A build where only map data changed would probably work too, but that has not been checked.
 
 ## Opening a checkpoint as a session
 
 Run these from the project root, with `game/pokefirered.gba` built at the commit in the table. `session.json` gives the ROM as a path relative to the project root.
 
 ```bash
-mkdir -p .tbd/emu/bench
-cp docs/playtest-2026-12/bench/ckpt-r2-leg45/* .tbd/emu/bench/
-uv run --quiet --script tools/tbd.py py tools/play.py bench state look
+mkdir -p .reclamation/emu/bench
+cp docs/playtest-2026-12/bench/ckpt-r2-leg45/* .reclamation/emu/bench/
+uv run --quiet --script tools/reclamation.py py tools/play.py bench state look
 ```
 
 ## The replay

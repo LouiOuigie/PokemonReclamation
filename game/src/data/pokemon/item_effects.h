@@ -284,7 +284,7 @@ static const u8 sItemEffect_ThunderStone[6] = {
     [4] = ITEM4_EVO_STONE,
 };
 
-// PokemonTBD: KING'S ROCK, METAL COAT and the like (IS_TRADE_EVOLUTION_ITEM)
+// Pokémon Reclamation: KING'S ROCK, METAL COAT and the like (IS_TRADE_EVOLUTION_ITEM)
 static const u8 sItemEffect_TradeEvolutionItem[6] = {
     [4] = ITEM4_EVO_STONE,
 };
@@ -406,7 +406,7 @@ const u8 *const gItemEffectTable[] =
     [ITEM_LUM_BERRY - ITEM_POTION]     = sItemEffect_LumBerry,
     [ITEM_SITRUS_BERRY - ITEM_POTION]  = sItemEffect_SitrusBerry,
     [LAST_BERRY_INDEX - ITEM_POTION]   = NULL,
-    // PokemonTBD
+    // Pokémon Reclamation
     [ITEM_KINGS_ROCK - ITEM_POTION]    = sItemEffect_TradeEvolutionItem,
     [ITEM_DEEP_SEA_TOOTH - ITEM_POTION]= sItemEffect_TradeEvolutionItem,
     [ITEM_DEEP_SEA_SCALE - ITEM_POTION]= sItemEffect_TradeEvolutionItem,

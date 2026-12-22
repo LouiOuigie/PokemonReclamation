@@ -90,7 +90,7 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League
+@ Pokémon Reclamation, the Masters League
 FuchsiaCity_Gym_EventScript_KogaMasters::
 	lock
 	faceplayer

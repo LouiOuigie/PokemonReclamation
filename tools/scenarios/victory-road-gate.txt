@@ -1,8 +1,8 @@
 # The League's reception gate from the ROUTE 27 scenario: in by Route 26's gate door, the officer's
 # badge check on first entering, the east officer (the road to Viridian is closed until the
 # Reclamation, ADR 0011).
-# tools/tbd.py build-playtest route27, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/victory-road-gate.txt --no-save --sheet
+# tools/reclamation.py build-playtest route27, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/victory-road-gate.txt --no-save --sheet
 # Expect: VictoryRoadGate (8,10) on entering; VAR_MAP_SCENE_VICTORY_ROAD_GATE 1 after the officer;
 # stepping onto (14,7) beside the east officer walks the player back to (13,7); talking to him gives
 # the same line.

@@ -7,7 +7,7 @@ from gen.hideout import hideout_floor
 from gen.radiotower import MAT, MAT_BELOW, OFFICE
 from gen.route27 import add_to_group, warp
 from gen.route45 import obj
-from tbd import GAME, Tileset, crystal_collision, render, tileset_dirs
+from reclamation import GAME, Tileset, crystal_collision, render, tileset_dirs
 
 # ---------------------------------------------------------------------------------------------
 # The tileset and the station
@@ -234,7 +234,7 @@ TRAIN_Y = 64                                            # the train's top on the
 def gen_magnet_train_ride(argv: Sequence[str] = ()) -> None:
     """Generate the Magnet Train's ride scene: graphics/magnet_train (tiles, palettes, three tilemaps)."""
     from PIL import Image
-    from tbd import CRYSTAL, Renderer
+    from reclamation import CRYSTAL, Renderer
     sheet = Image.open(os.path.join(CRYSTAL, 'gfx/tilesets/train_station.png')).convert('L')
     shades = sorted(set(sheet.getdata()))
     assert len(shades) == 4, shades
@@ -324,7 +324,7 @@ def gen_magnet_train_ride(argv: Sequence[str] = ()) -> None:
     print('magnet train ride: %d tiles' % len(tiles))
 
     # a preview: the train in the middle of the GBA's screen
-    from tbd import render_path
+    from reclamation import render_path
     shown = Image.new('RGB', (240, 160))
     look = [(cols + [(0, 0, 0)] * 16)[:16] for cols in pals.values()]
     for name, dx in (('scenery', 0), ('cabin', 40), ('train', 40)):

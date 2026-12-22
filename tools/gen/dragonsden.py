@@ -4,7 +4,7 @@ from collections.abc import Sequence
 from gen.common import layout_entry, layouts_json_upsert, write_layout_bins
 from gen.unioncave import RIM, ROCK_TOP, SOLID, cave_floor
 from gen.whirlislands import LETTERS, crystal_warp_list, item_flag, item_script, map_const
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_dragons_den

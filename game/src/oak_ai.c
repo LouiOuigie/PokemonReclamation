@@ -13,7 +13,7 @@
 #include "constants/battle_move_effects.h"
 #include "constants/moves.h"
 
-// PokemonTBD, how PROF. OAK thinks in his last battle (docs/oak-battle-plan.md, section 4). Every other trainer keeps
+// Pokémon Reclamation, how PROF. OAK thinks in his last battle (docs/oak-battle-plan.md, section 4). Every other trainer keeps
 // FireRed's AI.
 //
 // What he may use is what a person across the table has: the species, level, HP bar, status and raised or lowered

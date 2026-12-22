@@ -181,7 +181,7 @@
 
 #define OBJ_EVENT_GFX_LOUIE 174
 
-// PokemonTBD, the Masters League: Hoenn's Leaders, from pokeemerald, recoloured to the shared palettes
+// Pokémon Reclamation, the Masters League: Hoenn's Leaders, from pokeemerald, recoloured to the shared palettes
 #define OBJ_EVENT_GFX_ROXANNE 175
 #define OBJ_EVENT_GFX_WALLACE 176
 #define OBJ_EVENT_GFX_WATTSON 177
@@ -189,7 +189,7 @@
 #define OBJ_EVENT_GFX_TATE 179
 #define OBJ_EVENT_GFX_LIZA 180
 
-#define OBJ_EVENT_GFX_BUTTERFREE 181 // PokemonTBD: the Route 34 gate's
+#define OBJ_EVENT_GFX_BUTTERFREE 181 // Pokémon Reclamation: the Route 34 gate's
 
 #define NUM_OBJ_EVENT_GFX     182
 

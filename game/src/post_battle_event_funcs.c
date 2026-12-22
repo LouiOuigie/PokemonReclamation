@@ -11,7 +11,7 @@
 #include "constants/items.h"
 #include "constants/maps.h"
 
-// PokemonTBD: the Johto League and the Masters League leave the player at the Plateau, not at home.
+// Pokémon Reclamation: the Johto League and the Masters League leave the player at the Plateau, not at home.
 // BLUE beaten on MT. SILVER (FLAG_TEMP_6, set in the Hall of Fame): the credits, then home.
 bool8 HallOfFameEndsAtPlateau(void)
 {
@@ -65,7 +65,7 @@ bool8 EnterHallOfFame(void)
         // The player has entered the Hall of Fame for the first time.
         // (At least, this is probably what was intended, except giving at least one Champion Ribbon does not imply first Hall of Fame entry)
         // Give the event ticket, and the flags for obtaining it, if required.
-        // PokemonTBD: not the AURORA TICKET, which is BLUE's prize on MT. SILVER; and the tickets are with the stolen bag in the Lockout
+        // Pokémon Reclamation: not the AURORA TICKET, which is BLUE's prize on MT. SILVER; and the tickets are with the stolen bag in the Lockout
         if (!CheckBagHasItem(ITEM_MYSTIC_TICKET, 1) && !FlagGet(FLAG_LOCKOUT_ACTIVE))
         {
              AddBagItem(ITEM_MYSTIC_TICKET, 1);
@@ -78,7 +78,7 @@ bool8 EnterHallOfFame(void)
     return FALSE;
 }
 
-// PokemonTBD, special: the homecoming's credits end in a reset, as FireRed's do, so the game is
+// Pokémon Reclamation, special: the homecoming's credits end in a reset, as FireRed's do, so the game is
 // saved first (the Hall of Fame does the same) with CONTINUE set to start in front of the
 // player's house in PALLET TOWN.
 void HomecomingSave(void)

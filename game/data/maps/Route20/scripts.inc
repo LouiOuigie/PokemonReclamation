@@ -33,7 +33,7 @@ Route20_EventScript_SeafoamIslandsSign::
 	msgbox Route20_Text_SeafoamIslands, MSGBOX_SIGN
 	end
 
-@ PokemonTBD, the Masters League: until she is beaten MISTY can be met on the islet, calling KYOGRE.
+@ Pokémon Reclamation, the Masters League: until she is beaten MISTY can be met on the islet, calling KYOGRE.
 Route20_EventScript_HideMisty::
 	setflag FLAG_TEMP_2
 	return

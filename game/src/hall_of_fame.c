@@ -692,7 +692,7 @@ static void Task_Hof_HandleExit(u8 taskId)
         if (sHofMonPtr != NULL)
         FREE_AND_SET_NULL(sHofMonPtr);
 
-        // PokemonTBD: the Johto League ends at the Plateau's POKeMON CENTER, without credits:
+        // Pokémon Reclamation: the Johto League ends at the Plateau's POKeMON CENTER, without credits:
         // the story goes on to the Reclamation (ADR 0009)
         // (told by the map: the Johto League's own Hall of Fame; a rematch after the Reclamation ends the same way)
         // So does the Masters League: its credits follow the battle with BLUE.

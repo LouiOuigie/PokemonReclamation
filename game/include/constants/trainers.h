@@ -166,7 +166,7 @@
 #define TRAINER_PIC_RUIN_MANIAC           145
 #define TRAINER_PIC_LADY                  146
 #define TRAINER_PIC_PAINTER               147
-// PokemonTBD: Johto portraits from HeartGold/SoulSilver (tools/tbd.py gen trainer_pics, ADR 0010)
+// Pokémon Reclamation: Johto portraits from HeartGold/SoulSilver (tools/reclamation.py gen trainer_pics, ADR 0010)
 #define TRAINER_PIC_GOLD                     148
 #define TRAINER_PIC_SILVER                   149
 #define TRAINER_PIC_EUSINE                   150
@@ -180,7 +180,7 @@
 #define TRAINER_PIC_LEADER_CLAIR             158
 #define TRAINER_PIC_ELITE_FOUR_WILL          159
 #define TRAINER_PIC_ELITE_FOUR_KAREN         160
-#define TRAINER_PIC_EXECUTIVE_MAX            161 // tools/tbd.py gen max_pic
+#define TRAINER_PIC_EXECUTIVE_MAX            161 // tools/reclamation.py gen max_pic
 #define TRAINER_PIC_ELITE_FOUR_DORI          162
 #define TRAINER_PIC_ELITE_FOUR_ANDREW        163
 #define TRAINER_PIC_LOUIE                    164
@@ -196,7 +196,7 @@
 // Special Trainer Ids.
 #define TRAINER_UNION_ROOM          0xC00
 #define TRAINER_LINK_OPPONENT       0x800
-#define TRAINER_SECRET_BASE         0x500  // PokemonTBD: was 0x400; moved past TRAINERS_LIMIT so trainer ids can reach 1279
+#define TRAINER_SECRET_BASE         0x500  // Pokémon Reclamation: was 0x400; moved past TRAINERS_LIMIT so trainer ids can reach 1279
 
 #define TRAINER_CLASS_NONE                0
 #define TRAINER_CLASS_PKMN_TRAINER_UNUSED 1

@@ -1,7 +1,7 @@
 """The evolutions that need a trade in other games, played in the emulator through the real menus.
 
-    tools/tbd.py build-playtest route37
-    tools/tbd.py py tools/tests/check_trade_evolutions.py
+    tools/reclamation.py build-playtest route37
+    tools/reclamation.py py tools/tests/check_trade_evolutions.py
 
 For each one, the party's first POKeMON is made that species in memory and the item put in the bag;
 then the item is used on it from the bag and the party read back. KADABRA, MACHOKE, GRAVELER and
@@ -9,7 +9,7 @@ HAUNTER are at level 41 and get a RARE CANDY (they evolve at 42); one at 40 must
 item must be used up, and a POKeMON it does nothing for must not take it. Exits 1 on a failure."""
 import json, os, shutil, struct, subprocess, sys
 
-import tbd
+import reclamation
 
 ROM = 'roms/pokefirered-debug-playtest.gba'
 SESSION = 'trade-evolutions'
@@ -27,7 +27,7 @@ QUANTITY = 5
 
 
 def constant(header, name):
-    for line in tbd.read(tbd.game('include', 'constants', header)).splitlines():
+    for line in reclamation.read(reclamation.game('include', 'constants', header)).splitlines():
         parts = line.split()
         if len(parts) >= 3 and parts[:2] == ['#define', name]:
             return int(parts[2], 0)
@@ -37,7 +37,7 @@ def constant(header, name):
 def growth(box):
     """(the personality/OT key, the offset of the growth data in a 80-byte BoxPokemon)"""
     pid, ot = struct.unpack('<II', box[:8])
-    return pid ^ ot, 0x20 + 12 * tbd.SUBSTRUCT_ORDERS[pid % 24].index('G')
+    return pid ^ ot, 0x20 + 12 * reclamation.SUBSTRUCT_ORDERS[pid % 24].index('G')
 
 
 def first_species(emu):
@@ -47,7 +47,7 @@ def first_species(emu):
 
 
 def bag_slot(emu):
-    key = emu.r32(emu.r32('gSaveBlock2Ptr') + tbd.SB2_ENCRYPTION_KEY) & 0xFFFF
+    key = emu.r32(emu.r32('gSaveBlock2Ptr') + reclamation.SB2_ENCRYPTION_KEY) & 0xFFFF
     return emu.r32('gBagPockets'), key
 
 
@@ -69,22 +69,22 @@ def set_up(emu, item, species, level):
 
 
 def main():
-    folder = tbd.session_dir(SESSION)
+    folder = reclamation.session_dir(SESSION)
     shutil.rmtree(folder, ignore_errors=True)
     os.makedirs(folder)
     json.dump({'rom': ROM}, open(os.path.join(folder, 'session.json'), 'w'))
     state = os.path.join(folder, 'state.ss')
     failed = 0
     for item, species, level, expected in CASES:
-        emu = tbd.Emu(ROM)
+        emu = reclamation.Emu(ROM)
         emu.raw('frames 300')
         set_up(emu, constant('items.h', 'ITEM_' + item), constant('species.h', 'SPECIES_' + species), level)
         emu.raw(f'savestate {state}')
         emu.close()
-        out = subprocess.run([sys.executable, tbd.__file__, 'py', 'tools/play.py', SESSION, f'use {item} 1',
+        out = subprocess.run([sys.executable, reclamation.__file__, 'py', 'tools/play.py', SESSION, f'use {item} 1',
                               'frames 60', 'shot'],
                              capture_output=True, text=True).stdout
-        emu, _ = tbd.open_target(SESSION)
+        emu, _ = reclamation.open_target(SESSION)
         got = first_species(emu)
         slot, qkey = bag_slot(emu)
         left = emu.r16(slot + 2) ^ qkey

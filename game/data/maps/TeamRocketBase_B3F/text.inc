@@ -124,7 +124,7 @@ TeamRocketBase_B3F_Text_BossBefore::
     .string "I won't let anyone disturb this\n"
     .string "place!$"
 
-@ PokemonTBD, the Reclamation. MAX's lines before and during the battle are the test room's; the
+@ Pokémon Reclamation, the Reclamation. MAX's lines before and during the battle are the test room's; the
 @ rest (the agent's words, to be adjusted after play) is the project owner's turn of events.
 TeamRocketBase_B3F_Text_MaxCallsGiovanni::
     .string "MAX: …This is MAHOGANY. Calling\n"

@@ -85,21 +85,21 @@
 // Used by Quest Log.
 #define VAR_QUEST_LOG_MON_COUNTS           0x4027
 #define VAR_WONDER_NEWS_STEP_COUNTER       0x4028
-#define VAR_BUG_CONTEST                    0x4029 // PokemonTBD: BUG_CONTEST_* (include/constants/bug_contest.h)
-#define VAR_MOOMOO_BERRIES                 0x402A // PokemonTBD: berries given to the sick MILTANK
+#define VAR_BUG_CONTEST                    0x4029 // Pokémon Reclamation: BUG_CONTEST_* (include/constants/bug_contest.h)
+#define VAR_MOOMOO_BERRIES                 0x402A // Pokémon Reclamation: berries given to the sick MILTANK
 #define VAR_MAP_SCENE_GOLDENROD_GYM        0x402B // 1: Whitney is crying (Bridget explains), 2: she stopped
 #define VAR_MAP_SCENE_OLIVINE_CITY         0x402C // 1: Silver has walked past
 #define VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD 0x402D // 1: Gold has battled at the Lighthouse door
 #define VAR_MAP_SCENE_CIANWOOD_CITY        0x402E // 1: Suicune has run off over the sea
 
-#define VAR_MAP_SCENE_ROUTE42             0x402F // 1: Suicune has run off (PokemonTBD)
+#define VAR_MAP_SCENE_ROUTE42             0x402F // 1: Suicune has run off (Pokémon Reclamation)
 
 #define VAR_ICE_STEP_COUNT                 0x4030
 #define VAR_STARTER_MON                    0x4031 // 0: Bulbasaur, 1: Squirtle, 2: Charmander
 #define VAR_RESET_RTC_ENABLE               0x4032
 #define VAR_ENIGMA_BERRY_AVAILABLE         0x4033
 
-#define VAR_MAP_SCENE_MAHOGANY_MART        0x4034 // 1: Lance uncovers the stairs (PokemonTBD)
+#define VAR_MAP_SCENE_MAHOGANY_MART        0x4034 // 1: Lance uncovers the stairs (Pokémon Reclamation)
 #define VAR_RESORT_GOREGEOUS_STEP_COUNTER  0x4035
 #define VAR_RESORT_GORGEOUS_REQUESTED_MON  0x4036
 #define VAR_PC_BOX_TO_SEND_MON             0x4037
@@ -110,9 +110,9 @@
 #define VAR_0x403C                         0x403C // Set to 0x0302, never read
 #define VAR_HERACROSS_SIZE_RECORD          0x403D
 #define VAR_DEOXYS_INTERACTION_NUM         0x403E
-#define VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F 0x403F // 0: Lance heals, 1: the executive, 2: the Electrodes, 3: done (PokemonTBD)
+#define VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F 0x403F // 0: Lance heals, 1: the executive, 2: the Electrodes, 3: done (Pokémon Reclamation)
 #define VAR_MAGIKARP_SIZE_RECORD           0x4040
-#define VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F 0x4041 // 0: Lance and the passwords, 1: Silver, 2: the executive, 3: done (PokemonTBD)
+#define VAR_MAP_SCENE_TEAM_ROCKET_BASE_B3F 0x4041 // 0: Lance and the passwords, 1: Silver, 2: the executive, 3: done (Pokémon Reclamation)
 #define VAR_TRAINER_CARD_MON_ICON_TINT_IDX 0x4042
 #define VAR_TRAINER_CARD_MON_ICON_1        0x4043
 #define VAR_TRAINER_CARD_MON_ICON_2        0x4044
@@ -158,20 +158,20 @@
 #define VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE 0x406A
 #define VAR_MAP_SCENE_ROUTE24                                                  0x406B
 #define VAR_MAP_SCENE_PEWTER_CITY                                              0x406C
-#define VAR_MAP_SCENE_MAHOGANY_TOWN 0x406D // PokemonTBD: 1: the Rockets' broadcast plays (Pryce's Gym sets it)
+#define VAR_MAP_SCENE_MAHOGANY_TOWN 0x406D // Pokémon Reclamation: 1: the Rockets' broadcast plays (Pryce's Gym sets it)
 #define VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE                        0x406E
 #define VAR_CABLE_CLUB_STATE                                                   0x406F
 #define VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY                                    0x4070
 #define VAR_MAP_SCENE_CINNABAR_ISLAND                                          0x4071
-#define VAR_MAP_SCENE_RADIO_TOWER_5F 0x4072 // PokemonTBD: 0: James waits, 1: the boss waits, 2: done
+#define VAR_MAP_SCENE_RADIO_TOWER_5F 0x4072 // Pokémon Reclamation: 0: James waits, 1: the boss waits, 2: done
 #define VAR_MAP_SCENE_SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB                    0x4073
 #define VAR_MAP_SCENE_SEVEN_ISLAND_HOUSE_ROOM1                                 0x4074
 #define VAR_MAP_SCENE_ONE_ISLAND_HARBOR                                        0x4075
 #define VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F                             0x4076
-#define VAR_MAP_SCENE_GOLDENROD_UNDERGROUND_SWITCH_ROOMS 0x4077 // PokemonTBD: 0: Silver waits, 1: done
+#define VAR_MAP_SCENE_GOLDENROD_UNDERGROUND_SWITCH_ROOMS 0x4077 // Pokémon Reclamation: 0: Silver waits, 1: done
 #define VAR_MAP_SCENE_TWO_ISLAND                                               0x4078
 #define VAR_MAP_SCENE_TWO_ISLAND_JOYFUL_GAME_CORNER                            0x4079
-#define VAR_UNDERGROUND_SWITCHES 0x407A // PokemonTBD: bits 0-2 switches 1-3, bit 3 the emergency switch
+#define VAR_UNDERGROUND_SWITCHES 0x407A // Pokémon Reclamation: bits 0-2 switches 1-3, bit 3 the emergency switch
 #define VAR_MAP_SCENE_THREE_ISLAND                                             0x407B
 #define VAR_MAP_SCENE_POKEMON_CENTER_TEALA                                     0x407C
 #define VAR_MAP_SCENE_CERULEAN_CITY_ROCKET                                     0x407D
@@ -184,7 +184,7 @@
 #define VAR_MAP_SCENE_FIVE_ISLAND_RESORT_GORGEOUS                              0x4084
 #define VAR_MAP_SCENE_INDIGO_PLATEAU_EXTERIOR                                  0x4085
 #define VAR_MAP_SCENE_FOUR_ISLAND                                              0x4086
-#define VAR_UNDERGROUND_DOORS 0x4087 // PokemonTBD: bits 0-10: shutters 1-11 open
+#define VAR_UNDERGROUND_DOORS 0x4087 // Pokémon Reclamation: bits 0-10: shutters 1-11 open
 #define VAR_MAP_SCENE_ROCKET_WAREHOUSE                                         0x4088
 #define VAR_MAP_SCENE_SIX_ISLAND_POKEMON_CENTER_1F                             0x4089
 #define VAR_MAP_SCENE_CINNABAR_ISLAND_2                                        0x408A
@@ -199,22 +199,22 @@
 #define VAR_MAP_SCENE_AZALEA_TOWN  0x4091 // 0: Rockets hold the well, 1: Kurt has gone to the well, 2: Max beat the player (waking in the Center), 3: well cleared, 4: Silver fought
 #define VAR_MAP_SCENE_SLOWPOKE_WELL_B1F 0x4092 // 0: Gold waits at the entrance, 1: met him
 #define VAR_ILEX_FOREST_FARFETCHD  0x4093 // where the lost Farfetch'd is: 0 or 1 at the start, 10 back with the apprentice (Crystal's wFarfetchdPosition)
-#define VAR_MAP_SCENE_WHIRL_ISLANDS_B2F 0x4094 // PokemonTBD: 1 once Sabrina has left Lugia's chamber
-#define VAR_MAP_SCENE_TIN_TOWER_1F 0x4095 // PokemonTBD: 1 once the Suicune scene has played
-#define VAR_MAP_SCENE_DRAGON_SHRINE 0x4096 // PokemonTBD: 1 once the elder's test is passed
-#define VAR_MAP_SCENE_ROUTE27 0x4097 // PokemonTBD: 1 once the fisherman has told the player this is KANTO
-#define VAR_MAP_SCENE_VICTORY_ROAD_GATE 0x4098 // PokemonTBD: 1 once the officer has seen the eight Johto badges
-#define VAR_KANTO_OPEN 0x4099 // PokemonTBD: 1 once the Reclamation is won (ADR 0011)
-#define VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 0x409A // PokemonTBD: 1 once GOLD has battled at the north mouth
-#define VAR_RECLAMATION_SCENE 0x409B // PokemonTBD: 1 the Johto League is won, 2 LANCE has said where MAX is, 3 the Reclamation is won, 4 OAK's offer of the way home heard and put off, 5 flown to PALLET TOWN, 6 the credits have rolled, 7 MOM has welcomed the player
-#define VAR_MAGNET_TRAIN_ARRIVAL 0x409C // PokemonTBD: 1 while the player rides: the station they arrive in walks them off the train
-#define VAR_UNOWN_CAUGHT_A_TO_P 0x409D // PokemonTBD: bit n set once UNOWN letter n (A=0) is caught
-#define VAR_UNOWN_CAUGHT_Q_TO_Z 0x409E // PokemonTBD: bit n set once UNOWN letter 16+n is caught
+#define VAR_MAP_SCENE_WHIRL_ISLANDS_B2F 0x4094 // Pokémon Reclamation: 1 once Sabrina has left Lugia's chamber
+#define VAR_MAP_SCENE_TIN_TOWER_1F 0x4095 // Pokémon Reclamation: 1 once the Suicune scene has played
+#define VAR_MAP_SCENE_DRAGON_SHRINE 0x4096 // Pokémon Reclamation: 1 once the elder's test is passed
+#define VAR_MAP_SCENE_ROUTE27 0x4097 // Pokémon Reclamation: 1 once the fisherman has told the player this is KANTO
+#define VAR_MAP_SCENE_VICTORY_ROAD_GATE 0x4098 // Pokémon Reclamation: 1 once the officer has seen the eight Johto badges
+#define VAR_KANTO_OPEN 0x4099 // Pokémon Reclamation: 1 once the Reclamation is won (ADR 0011)
+#define VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 0x409A // Pokémon Reclamation: 1 once GOLD has battled at the north mouth
+#define VAR_RECLAMATION_SCENE 0x409B // Pokémon Reclamation: 1 the Johto League is won, 2 LANCE has said where MAX is, 3 the Reclamation is won, 4 OAK's offer of the way home heard and put off, 5 flown to PALLET TOWN, 6 the credits have rolled, 7 MOM has welcomed the player
+#define VAR_MAGNET_TRAIN_ARRIVAL 0x409C // Pokémon Reclamation: 1 while the player rides: the station they arrive in walks them off the train
+#define VAR_UNOWN_CAUGHT_A_TO_P 0x409D // Pokémon Reclamation: bit n set once UNOWN letter n (A=0) is caught
+#define VAR_UNOWN_CAUGHT_Q_TO_Z 0x409E // Pokémon Reclamation: bit n set once UNOWN letter 16+n is caught
 #define VAR_STARTER_EGGS_GIVEN     0x409F // 0-4: Day-Care Man's starter Eggs (two Johto, then two Kanto)
-#define VAR_CELEBI_SCENE           0x40A0 // PokemonTBD: 1: has the GS BALL, 2: KURT checks it, 3: it shook, 4: KURT ran out, 5: he gave it back (the forest is restless), 6: it is in the shrine
-#define VAR_MASTERS_LEAGUE         0x40A1 // PokemonTBD: 1 GOLD has brought the news, 2 the summit is over and the League open, 3 a trainer has explained why they are stronger
-#define VAR_MASTERS_RIVAL_PLACE    0x40A2 // PokemonTBD: the city whose GYM door GOLD waits at (MASTERS_PLACE_*), 0 nobody
-#define VAR_MAP_SCENE_MT_SILVER    0x40A3 // PokemonTBD: how far up MT. SILVER the player is: 1 BRENDAN beaten, 2 MAY, 3 SILVER, 4 BLUE
+#define VAR_CELEBI_SCENE           0x40A0 // Pokémon Reclamation: 1: has the GS BALL, 2: KURT checks it, 3: it shook, 4: KURT ran out, 5: he gave it back (the forest is restless), 6: it is in the shrine
+#define VAR_MASTERS_LEAGUE         0x40A1 // Pokémon Reclamation: 1 GOLD has brought the news, 2 the summit is over and the League open, 3 a trainer has explained why they are stronger
+#define VAR_MASTERS_RIVAL_PLACE    0x40A2 // Pokémon Reclamation: the city whose GYM door GOLD waits at (MASTERS_PLACE_*), 0 nobody
+#define VAR_MAP_SCENE_MT_SILVER    0x40A3 // Pokémon Reclamation: how far up MT. SILVER the player is: 1 BRENDAN beaten, 2 MAY, 3 SILVER, 4 BLUE
 #define VAR_0x40A4                 0x40A4
 #define VAR_0x40A5                 0x40A5
 #define VAR_0x40A6                 0x40A6

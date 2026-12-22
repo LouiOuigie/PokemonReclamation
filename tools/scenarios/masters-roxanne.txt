@@ -1,7 +1,7 @@
 # ROXANNE in BROCK's gym, from the MASTERS scenario. Before the summit she is not there; after it she spots the
 # player on the way to BROCK, battles, and battles again when asked.
-# tools/tbd.py build-playtest masters, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/masters-roxanne.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/masters-roxanne.txt --no-save --sheet --video
 frames 300
 setflag FLAG_CHEAT_ONE_HIT_KO
 setflag FLAG_CHEAT_NO_DAMAGE

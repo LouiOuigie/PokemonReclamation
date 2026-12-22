@@ -114,7 +114,7 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 	waitmovement 0
 	return
 
-@ PokemonTBD, the Masters League.
+@ Pokémon Reclamation, the Masters League.
 PokemonLeague_BrunosRoom_EventScript_Masters::
 	msgbox PokemonLeague_BrunosRoom_Text_MastersIntro
 	setflag FLAG_TEMP_3

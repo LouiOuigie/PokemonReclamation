@@ -1266,7 +1266,7 @@ extern const u8 TradeCenter_EventScript_Chair1[];
 extern const u8 TradeCenter_ConfirmLeaveRoom[];
 extern const u8 TradeCenter_TerminateLink[];
 
-// PokemonTBD
+// Pokémon Reclamation
 extern const u8 EventScript_HeadbuttTree[];
 extern const u8 EventScript_Whirlpool[];
 extern const u8 EventScript_FldEffWhirlpool[];

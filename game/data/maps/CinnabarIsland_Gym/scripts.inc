@@ -3,7 +3,7 @@ CinnabarIsland_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CinnabarIsland_Gym_OnTransition
 	.byte 0
 
-@ PokemonTBD, the Masters League: FLANNERY stands before BLAINE from the summit on.
+@ Pokémon Reclamation, the Masters League: FLANNERY stands before BLAINE from the summit on.
 CinnabarIsland_Gym_OnTransition::
 	call_if_lt VAR_MASTERS_LEAGUE, 2, CinnabarIsland_Gym_EventScript_HideGuests
 	end
@@ -720,7 +720,7 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 	setmetatile  7, 10, METATILE_CinnabarGym_Floor_ShadeDiagonal, 0
 	return
 
-@ PokemonTBD, the Masters League
+@ Pokémon Reclamation, the Masters League
 CinnabarIsland_Gym_EventScript_BlaineMasters::
 	lock
 	faceplayer

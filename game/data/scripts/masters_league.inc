@@ -1,4 +1,4 @@
-@ PokemonTBD, the Masters League (docs/masters-league-plan.md): what its cities and GYMs share.
+@ Pokémon Reclamation, the Masters League (docs/masters-league-plan.md): what its cities and GYMs share.
 
 @ Called when a Leader falls for the first time, with VAR_0x8004 the city (MASTERS_PLACE_*).
 @ The second to fall brings GOLD to that GYM's door; unbeaten, he moves on to the next Leader's.

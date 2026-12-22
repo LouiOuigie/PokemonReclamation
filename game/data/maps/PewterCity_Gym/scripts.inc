@@ -2,7 +2,7 @@ PewterCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, PewterCity_Gym_OnTransition
 	.byte 0
 
-@ PokemonTBD: ROXANNE is here only for the Masters League.
+@ Pokémon Reclamation: ROXANNE is here only for the Masters League.
 PewterCity_Gym_OnTransition::
 	call_if_lt VAR_MASTERS_LEAGUE, 2, PewterCity_Gym_EventScript_HideRoxanne
 	end
@@ -92,7 +92,7 @@ PewterCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League: BROCK's real team, as often as the player likes. The first win gives
+@ Pokémon Reclamation, the Masters League: BROCK's real team, as often as the player likes. The first win gives
 @ TM37 (SANDSTORM), what his TYRANITAR opens with.
 PewterCity_Gym_EventScript_BrockMasters::
 	lock

@@ -2,7 +2,7 @@
 # the ELITE FOUR rematch's credits, OAK walks up and looks at the POKeDEX (80 owned), leads the player
 # to his lab and gives the Summons there; then Oak at Vermilion harbour, the Send-off battle (won with
 # the 1-HIT KO cheat) and the Theft, ending in Johto.
-# tools/tbd.py emu run summons --script tools/scenarios/summons.txt --no-save --sheet --video
+# tools/reclamation.py emu run summons --script tools/scenarios/summons.txt --no-save --sheet --video
 # Expect: PalletTown (6,8) and VAR_MAP_SCENE_PALLET_TOWN_OAK 4 at the start; then OAK below the player,
 # the walk to the lab, PalletTown_ProfessorOaksLab (6,4) facing OAK, FLAG_RECEIVED_JOHTO_SUMMONS True,
 # VAR_MAP_SCENE_PALLET_TOWN_OAK 3 and the lab's scene 9; at the end FLAG_LOCKOUT_ACTIVE=True, the

@@ -3,7 +3,7 @@ VictoryRoadGate_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VictoryRoadGate_OnFrame
 	.byte 0
 
-@ PokemonTBD: the west door, to MT. SILVER, opens once GOLD has been beaten as CHAMPION.
+@ Pokémon Reclamation: the west door, to MT. SILVER, opens once GOLD has been beaten as CHAMPION.
 VictoryRoadGate_OnTransition::
 	goto_if_ge VAR_MASTERS_LEAGUE, 4, VictoryRoadGate_EventScript_WestDoorOpen
 	setvar VAR_TEMP_2, 1

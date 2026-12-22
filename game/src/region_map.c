@@ -412,7 +412,7 @@ static const u32 sKanto_Tilemap[] = INCBIN_U32("graphics/region_map/kanto.bin.lz
 static const u32 sSevii123_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_123.bin.lz");
 static const u32 sSevii45_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_45.bin.lz");
 static const u32 sSevii67_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_67.bin.lz");
-static const u32 sJohto_Tilemap[] = INCBIN_U32("graphics/region_map/johto.bin.lz"); // tools/tbd.py gen townmap
+static const u32 sJohto_Tilemap[] = INCBIN_U32("graphics/region_map/johto.bin.lz"); // tools/reclamation.py gen townmap
 static const u32 sMapEdge_Tilemap[] = INCBIN_U32("graphics/region_map/map_edge.bin.lz");
 static const u32 sSwitchMap_KantoSeviiAll_Tilemap[] = INCBIN_U32("graphics/region_map/switch_map_kanto_sevii_all.bin.lz");
 static const u32 sSwitchMap_KantoSevii123_Tilemap[] = INCBIN_U32("graphics/region_map/switch_map_kanto_sevii_123.bin.lz");
@@ -884,7 +884,7 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_POKEMON_TOWER       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_CERULEAN_CAVE       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_POWER_PLANT         - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
-    // PokemonTBD: Johto's towns, landing outside the POKéMON CENTER (New Bark: ELM's LAB)
+    // Pokémon Reclamation: Johto's towns, landing outside the POKéMON CENTER (New Bark: ELM's LAB)
     [MAPSEC_NEW_BARK_TOWN       - KANTO_MAPSEC_START] = {MAP(MAP_NEW_BARK_TOWN),                  HEAL_LOCATION_NEW_BARK_TOWN},
     [MAPSEC_CHERRYGROVE_CITY    - KANTO_MAPSEC_START] = {MAP(MAP_CHERRYGROVE_CITY),               HEAL_LOCATION_CHERRYGROVE_CITY},
     [MAPSEC_VIOLET_CITY         - KANTO_MAPSEC_START] = {MAP(MAP_VIOLET_CITY),                    HEAL_LOCATION_VIOLET_CITY},
@@ -1045,7 +1045,7 @@ static void InitRegionMapType(void)
         sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
     region = REGIONMAP_KANTO;
     j = REGIONMAP_KANTO;
-    // PokemonTBD: until the Reclamation the map is always Johto's, the Indigo Plateau included (ADR 0011)
+    // Pokémon Reclamation: until the Reclamation the map is always Johto's, the Indigo Plateau included (ADR 0011)
     if ((gMapHeader.regionMapSectionId >= JOHTO_MAPSEC_START && gMapHeader.regionMapSectionId < SEVII_MAPSEC_START)
      || FlagGet(FLAG_LOCKOUT_ACTIVE))
     {
@@ -2977,7 +2977,7 @@ static u16 GetDungeonMapsecUnderCursor(void)
     return mapsec;
 }
 
-// PokemonTBD: the flag each Johto town sets on the player's first visit (overworld.c), which
+// Pokémon Reclamation: the flag each Johto town sets on the player's first visit (overworld.c), which
 // makes it a FLY destination, as Kanto's towns do with setworldmapflag.
 static const u16 sJohtoTownFlags[SEVII_MAPSEC_START - JOHTO_MAPSEC_START] = {
     [MAPSEC_NEW_BARK_TOWN - JOHTO_MAPSEC_START] = FLAG_WORLD_MAP_NEW_BARK_TOWN,
@@ -3209,7 +3209,7 @@ static void GetPlayerPositionOnRegionMap(void)
         break;
     }
 
-    // PokemonTBD: on Johto's map (shown everywhere during the Lockout) the Plateau and the road up to
+    // Pokémon Reclamation: on Johto's map (shown everywhere during the Lockout) the Plateau and the road up to
     // it are the one cell at its east edge
     if (FlagGet(FLAG_LOCKOUT_ACTIVE) && sMapCursor->selectedMapsec < JOHTO_MAPSEC_START)
         sMapCursor->selectedMapsec = MAPSEC_INDIGO_PLATEAU_JOHTO;

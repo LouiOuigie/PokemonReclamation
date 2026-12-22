@@ -122,7 +122,7 @@ PowerPlant_EventScript_FoughtElectrode2::
 	goto EventScript_RemoveStaticMon
 	end
 
-@ PokemonTBD, the Masters League: until he is beaten LT. SURGE can be met here, training with his ZAPDOS.
+@ Pokémon Reclamation, the Masters League: until he is beaten LT. SURGE can be met here, training with his ZAPDOS.
 PowerPlant_EventScript_HideLtSurge::
 	setflag FLAG_TEMP_2
 	return

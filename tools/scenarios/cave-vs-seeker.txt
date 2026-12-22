@@ -1,6 +1,6 @@
 # The VS SEEKER in a cave (Mt. Mortar): the aide in Goldenrod gives it, 108 steps charge it, GORO battles again.
-# tools/tbd.py build-playtest mtmortar, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/cave-vs-seeker.txt --no-save --sheet
+# tools/reclamation.py build-playtest mtmortar, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/cave-vs-seeker.txt --no-save --sheet
 # Expect: GORO with a "!!" over his head, his battle again, money 3720. A trainer says yes 7 times in
 # 10 at random: if he says no after another build, change the 'frames 23' line.
 frames 300

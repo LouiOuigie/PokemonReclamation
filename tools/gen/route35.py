@@ -2,7 +2,7 @@
 import os
 import struct
 from collections.abc import Sequence
-from tbd import GAME
+from reclamation import GAME
 from gen.common import SOLID, WATER, Map, layout_entry, layouts_json_upsert, load, reach
 
 # ---------------------------------------------------------------------------------------------

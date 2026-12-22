@@ -121,7 +121,7 @@ PewterCity_Gym_Text_GymStatuePlayerWon::
     .string "{RIVAL}, {PLAYER}$"
 
 
-@ PokemonTBD, the Masters League (the agent's words, to be adjusted after play)
+@ Pokémon Reclamation, the Masters League (the agent's words, to be adjusted after play)
 PewterCity_Gym_Text_BrockMastersIntro::
     .string "BROCK: There you are, {PLAYER}.\p"
     .string "GEODUDE and ONIX. That was the\n"

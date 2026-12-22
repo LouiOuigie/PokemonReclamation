@@ -3,7 +3,7 @@ and the Unown puzzle art and screen. Delete when the Ruins are finished (ADR 000
 import json, math, os, random, struct
 from collections.abc import Callable, Iterable, Sequence
 from typing import Any, TYPE_CHECKING
-from tbd import GAME, Json, game, render_path
+from reclamation import GAME, Json, game, render_path
 from gen.common import G, Map, P, R, SOLID, T, TREE_BORDER, WALK, append_tileset, gate_ew, layout_entry, layouts_json_upsert, load, plain_metatiles, seg, write_layout_bins
 if TYPE_CHECKING:
     from PIL import Image
@@ -359,10 +359,10 @@ def write_layouts() -> None:
 def gen_ruins_of_alph(argv: Sequence[str] = ()) -> None:
     """Generate the Ruins of Alph: the outside (General + SeviiIslands67 tilesets, Tanoby's
     ruin mounds on sand), and every interior on Building + TanobyRuins with our own tiles from
-    tools/tbd.py gen ruins_tiles (run that first). Crystal's plan and order of rooms, FireRed tiles.
+    tools/reclamation.py gen ruins_tiles (run that first). Crystal's plan and order of rooms, FireRed tiles.
 
-    tools/tbd.py gen ruins_of_alph            layouts (map.bin/border.bin) + layouts.json
-    tools/tbd.py gen ruins_of_alph --events   also (re)writes every Ruins map.json and map_groups.json
+    tools/reclamation.py gen ruins_of_alph            layouts (map.bin/border.bin) + layouts.json
+    tools/reclamation.py gen ruins_of_alph --events   also (re)writes every Ruins map.json and map_groups.json
 
     Interiors (x0 / x(W-1) side walls, rows 0-1 wall, row 2 wall foot, last row the exit lip):
     chamber 12x12   wall door (6,1)  panel (5,3)  sign (6,3)  statues (3,3) (8,3)

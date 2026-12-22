@@ -2,7 +2,7 @@
 # Cianwood's east shore, across Route 41, WHIRLPOOL through the south-west island's fence, ashore,
 # SURF again round the trees, and in through the cave door. (The pieces on their own:
 # tools/scenarios/whirlpool.txt and whirl-islands.txt.)
-# Run:  tools/tbd.py emu run whirlislands --script tools/scenarios/cianwood-to-whirl-islands.txt --no-save --sheet
+# Run:  tools/reclamation.py emu run whirlislands --script tools/scenarios/cianwood-to-whirl-islands.txt --no-save --sheet
 # Expect: the `state` lines read, in order: CianwoodCity (23,44); Route41 (0,44); Route41 (6,29)
 # above the whirlpool; Route41 (6,31) below it; Route41 (10,33) ashore; Route41 (20,33) on the
 # water east of the trees; Route41 (12,38) below the door; WhirlIslands_SW.

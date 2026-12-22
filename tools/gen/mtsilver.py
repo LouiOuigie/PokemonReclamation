@@ -8,7 +8,7 @@ from gen.olivine import SeaMap, house4
 from gen.route27 import add_to_group, trigger, warp, write_house
 from gen.route45 import cave_door, item, obj, rock_walls, sign
 from gen.unioncave import ROCK_TOP as CAVE_ROCK, cave_floor
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_route28, gen_mt_silver

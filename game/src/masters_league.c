@@ -12,7 +12,7 @@
 
 extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 
-// PokemonTBD, the Masters League (docs/masters-league-plan.md): from the summit on, every ordinary
+// Pokémon Reclamation, the Masters League (docs/masters-league-plan.md): from the summit on, every ordinary
 // Kanto trainer fights with the team they always had, grown up, and every Leader's POKeMON is trained.
 
 #define KANTO_TRAINER_IV     10

@@ -75,7 +75,7 @@ CeruleanCity_Gym_EventScript_GymStatuePostVictory::
 	releaseall
 	end
 
-@ PokemonTBD, the Masters League: WALLACE, from HOENN, stands where DIANA does before the summit.
+@ Pokémon Reclamation, the Masters League: WALLACE, from HOENN, stands where DIANA does before the summit.
 CeruleanCity_Gym_EventScript_PlaceMastersTrainers::
 	goto_if_ge VAR_MASTERS_LEAGUE, 2, CeruleanCity_Gym_EventScript_HideDiana
 	setflag FLAG_TEMP_2

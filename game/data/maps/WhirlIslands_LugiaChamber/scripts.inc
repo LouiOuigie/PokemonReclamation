@@ -25,7 +25,7 @@ WhirlIslands_LugiaChamber_EventScript_TryRemoveLugia::
 	removeobject LOCALID_WHIRL_ISLANDS_LUGIA
 	return
 
-@ PokemonTBD (the project owner, 2026-12-06): Lugia waits in its pool, level 50, catchable. Beaten, it flies away for good; run from, it stays (as FireRed's legendaries).
+@ Pokémon Reclamation (the project owner, 2026-12-06): Lugia waits in its pool, level 50, catchable. Beaten, it flies away for good; run from, it stays (as FireRed's legendaries).
 WhirlIslands_LugiaChamber_EventScript_Lugia::
 	lock
 	faceplayer

@@ -2,7 +2,7 @@
 import re
 from collections.abc import Sequence
 from gen.common import layout_entry, layouts_json_upsert, write_layout_bins
-from tbd import CRYSTAL, crystal_collision, read
+from reclamation import CRYSTAL, crystal_collision, read
 
 # ---------------------------------------------------------------------------------------------
 # gen_union_cave

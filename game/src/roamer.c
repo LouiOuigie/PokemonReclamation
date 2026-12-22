@@ -10,7 +10,7 @@
 #include "constants/region_map_sections.h"
 #include "constants/species.h"
 
-// PokemonTBD: Crystal's roaming beasts. Once the beasts are released in the Burned Tower, RAIKOU and
+// Pokémon Reclamation: Crystal's roaming beasts. Once the beasts are released in the Burned Tower, RAIKOU and
 // ENTEI roam Johto's routes (Crystal's RoamMaps, the routes that are built), each on its own: on a
 // route the player walks, a quarter of the wild grass encounters are that beast. They flee on the
 // first turn and keep their HP and status between meetings; caught or knocked out, a beast is gone.

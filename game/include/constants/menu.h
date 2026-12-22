@@ -71,13 +71,13 @@
 #define MULTICHOICE_TRAINER_TOWER_MODE                         64
 #define MULTICHOICE_GOLDENROD_TM_PRIZES                        65
 #define MULTICHOICE_GOLDENROD_MON_PRIZES                       66
-#define MULTICHOICE_DRAGON_QUIZ_1                           67  // PokemonTBD: the Dragon Shrine
-#define MULTICHOICE_DRAGON_QUIZ_2                           68  // PokemonTBD: the Dragon Shrine
-#define MULTICHOICE_DRAGON_QUIZ_3                           69  // PokemonTBD: the Dragon Shrine
-#define MULTICHOICE_DRAGON_QUIZ_4                           70  // PokemonTBD: the Dragon Shrine
-#define MULTICHOICE_DRAGON_QUIZ_5                           71  // PokemonTBD: the Dragon Shrine
+#define MULTICHOICE_DRAGON_QUIZ_1                           67  // Pokémon Reclamation: the Dragon Shrine
+#define MULTICHOICE_DRAGON_QUIZ_2                           68  // Pokémon Reclamation: the Dragon Shrine
+#define MULTICHOICE_DRAGON_QUIZ_3                           69  // Pokémon Reclamation: the Dragon Shrine
+#define MULTICHOICE_DRAGON_QUIZ_4                           70  // Pokémon Reclamation: the Dragon Shrine
+#define MULTICHOICE_DRAGON_QUIZ_5                           71  // Pokémon Reclamation: the Dragon Shrine
 
-#define MULTICHOICE_JOHTO_KANTO                             72  // PokemonTBD: the League door's attendant
+#define MULTICHOICE_JOHTO_KANTO                             72  // Pokémon Reclamation: the League door's attendant
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

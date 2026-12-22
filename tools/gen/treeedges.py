@@ -2,17 +2,17 @@
 import os
 import re
 import struct
-import tbd
-from tbd import GAME
+import reclamation
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_tree_edges
 #
 # A generator draws one map and cannot see what the game shows past its edge: the next map, or
 # the border block repeated for ever (forest, on most maps). Where the map's edge row does not
-# carry that forest on, the player sees trees cut in half (`tools/tbd.py lint`: "cut tree").
+# carry that forest on, the player sees trees cut in half (`tools/reclamation.py lint`: "cut tree").
 # This mends every such finding on the maps this project made, and runs after every generator
-# (tools/tbd.py cmd_gen), so a redrawn map is mended again. It changes nothing on a clean map.
+# (tools/reclamation.py cmd_gen), so a redrawn map is mended again. It changes nothing on a clean map.
 #
 # A tree is two cells tall, two wide, and overlaps the tree above it:
 #   crown, free   00E 00F            sky above
@@ -41,7 +41,7 @@ def half(tile: int) -> int:
     return tile & 1
 
 
-def mend(rec: 'tbd.MapRecord', findings: list[tuple[int, int]], plant: bool) -> list[str]:
+def mend(rec: 'reclamation.MapRecord', findings: list[tuple[int, int]], plant: bool) -> list[str]:
     """Mend the findings on one map; returns what it did, one line each."""
     taken = {(e['x'], e['y']) for k in ('object_events', 'warp_events', 'coord_events', 'bg_events')
              for e in rec.json.get(k) or []}
@@ -109,28 +109,28 @@ class Everywhere:
         return True
 
 
-def cut_pairs(problems: list[str], rec: 'tbd.MapRecord') -> set[tuple[int, int]]:
+def cut_pairs(problems: list[str], rec: 'reclamation.MapRecord') -> set[tuple[int, int]]:
     """The upper cell of every cut-tree finding among a map's lint problems, those marked intended left out."""
     return {(int(m[1]), int(m[2])) for p in problems if (m := FINDING.search(p))
-            and not any(re.fullmatch(name, rec.name) and re.search(pat, p) for name, pat, _ in tbd.LINT_INTENDED)}
+            and not any(re.fullmatch(name, rec.name) and re.search(pat, p) for name, pat, _ in reclamation.LINT_INTENDED)}
 
 
 def gen_tree_edges(argv: list[str]) -> int:
     """Whole trees where a map meets the forest past its top or bottom edge (after every generator)."""
     total = 0
     for plant in (False, True, True):                                # planting can show the next row's finding
-        tbd._MAP_TABLE.clear()
-        table = tbd.map_table()
+        reclamation._MAP_TABLE.clear()
+        table = reclamation.map_table()
         by_id = {r.id: r for r in table if r.group is not None}
-        ours = tbd.project_maps()
+        ours = reclamation.project_maps()
         for rec in table:
             if rec.group is None or rec.name not in ours:
                 continue
-            findings = cut_pairs(tbd.lint_map(rec, by_id), rec)
+            findings = cut_pairs(reclamation.lint_map(rec, by_id), rec)
             if findings:
                 # The lint judges only what a player can come near, which can stop half way across a tree:
                 # along the same row, the mend runs on to where the cut ends.
-                every = cut_pairs(tbd.cut_trees(rec, Everywhere()), rec)
+                every = cut_pairs(reclamation.cut_trees(rec, Everywhere()), rec)
                 grown = True
                 while grown:
                     more = {c for c in every - findings if (c[0] - 1, c[1]) in findings or (c[0] + 1, c[1]) in findings}

@@ -14514,7 +14514,7 @@ static const struct TrainerMonItemCustomMoves sParty_LeaderPryce[] = {
     },
 };
 
-// The Radio Tower arc (.tbd/radiotower_trainers.py).
+// The Radio Tower arc (.reclamation/radiotower_trainers.py).
 static const struct TrainerMonNoItemDefaultMoves sParty_RocketGruntm3[] = {
     {
         .iv = 0,
@@ -14831,7 +14831,7 @@ static const struct TrainerMonNoItemCustomMoves sParty_BurglarEddie[] = {
     },
 };
 
-// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// Pokémon Reclamation: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
 // tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdEric[] = {
     {
@@ -14846,7 +14846,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdEric[] = {
     },
 };
 
-// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// Pokémon Reclamation: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
 // tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdTeru[] = {
     {
@@ -14871,7 +14871,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_SuperNerdTeru[] = {
     },
 };
 
-// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// Pokémon Reclamation: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
 // tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacIssac[] = {
     {
@@ -14881,7 +14881,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacIssac[] = {
     },
 };
 
-// PokemonTBD: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
+// Pokémon Reclamation: Crystal's team at Crystal's +8, as the rest of Goldenrod: the
 // tunnel is open from the first visit (the project owner's note, 2026-12-13).
 static const struct TrainerMonNoItemDefaultMoves sParty_PokemaniacDonald[] = {
     {
@@ -15971,7 +15971,7 @@ static const struct TrainerMonItemCustomMoves sParty_GoldVictoryRoadCyndaquil[] 
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_Will[] = {
     {
         .iv = 255,
@@ -16010,7 +16010,7 @@ static const struct TrainerMonItemCustomMoves sParty_Will[] = {
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_Dori[] = {
     {
         .iv = 255,
@@ -16049,7 +16049,7 @@ static const struct TrainerMonItemCustomMoves sParty_Dori[] = {
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_Andrew[] = {
     {
         .iv = 255,
@@ -16088,7 +16088,7 @@ static const struct TrainerMonItemCustomMoves sParty_Andrew[] = {
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_Karen[] = {
     {
         .iv = 255,
@@ -16127,7 +16127,7 @@ static const struct TrainerMonItemCustomMoves sParty_Karen[] = {
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_ChampionSilverSwampert[] = {
     {
         .iv = 255,
@@ -16173,7 +16173,7 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionSilverSwampert[] = 
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_ChampionSilverSceptile[] = {
     {
         .iv = 255,
@@ -16219,7 +16219,7 @@ static const struct TrainerMonItemCustomMoves sParty_ChampionSilverSceptile[] = 
     },
 };
 
-// PokemonTBD: the Johto League (ADR 0009)
+// Pokémon Reclamation: the Johto League (ADR 0009)
 static const struct TrainerMonItemCustomMoves sParty_ChampionSilverBlaziken[] = {
     {
         .iv = 255,

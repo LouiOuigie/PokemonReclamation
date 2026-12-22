@@ -633,7 +633,7 @@ void ItemUseOutOfBattle_EscapeRope(u8 taskId)
 
 static void ItemUseOnFieldCB_EscapeRope(u8 taskId)
 {
-    // PokemonTBD: as in Crystal, an Escape Rope used in the Ruins of Alph's
+    // Pokémon Reclamation: as in Crystal, an Escape Rope used in the Ruins of Alph's
     // Kabuto chamber opens its hidden wall for the next visit.
 #ifdef MAP_RUINS_OF_ALPH_KABUTO_CHAMBER
     if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RUINS_OF_ALPH_KABUTO_CHAMBER)
@@ -716,7 +716,7 @@ static void Task_UseFameCheckerFromField(u8 taskId)
     }
 }
 
-// PokemonTBD: the VS Seeker works indoors and in caves too, but not in a
+// Pokémon Reclamation: the VS Seeker works indoors and in caves too, but not in a
 // Gym (the project owner's request).
 static const u16 sVsSeekerGymMaps[] = {
     MAP_PEWTER_CITY_GYM, MAP_CERULEAN_CITY_GYM, MAP_VERMILION_CITY_GYM, MAP_CELADON_CITY_GYM,

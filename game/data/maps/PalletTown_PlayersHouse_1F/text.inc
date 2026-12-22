@@ -37,7 +37,7 @@ PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
     .string "Oops, wrong side…$"
 
 
-@ PokemonTBD: the homecoming (the agent's words, to be adjusted after play)
+@ Pokémon Reclamation: the homecoming (the agent's words, to be adjusted after play)
 PalletTown_PlayersHouse_1F_Text_MomWelcomeHome::
     .string "MOM: {PLAYER}! You're home!\p"
     .string "PROF. OAK told me everything. The\n"

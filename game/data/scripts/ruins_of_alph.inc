@@ -1,4 +1,4 @@
-@ PokemonTBD: shared Ruins of Alph chamber pieces.
+@ Pokémon Reclamation: shared Ruins of Alph chamber pieces.
 	.set METATILE_RUINS_OF_ALPH_WALL_OPEN, 0x2E2
 	.set METATILE_RUINS_OF_ALPH_FLOOR_HOLE, 0x2E1
 

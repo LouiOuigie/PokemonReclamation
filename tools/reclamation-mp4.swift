@@ -1,9 +1,9 @@
-// tbd-mp4: turn an emulator recording (BASE.rgb frames + BASE.pcm sound, from tbd-emu's
+// reclamation-mp4: turn an emulator recording (BASE.rgb frames + BASE.pcm sound, from reclamation-emu's
 // `record`) into an MP4 with H.264 video and AAC sound, scaled up by whole pixels so the
-// pixel art stays crisp. Built and run by `tools/tbd.py emu run ... --video`; uses only
+// pixel art stays crisp. Built and run by `tools/reclamation.py emu run ... --video`; uses only
 // macOS's own AVFoundation, so nothing has to be downloaded.
 //
-//   tbd-mp4 BASE WIDTH HEIGHT EVERY SCALE OUT.mp4
+//   reclamation-mp4 BASE WIDTH HEIGHT EVERY SCALE OUT.mp4
 //
 // EVERY: one recorded frame per EVERY GBA frames. A GBA frame is 280896 cycles of a
 // 16777216 Hz clock (about 59.73 per second); the sound is 16-bit stereo at 48000 Hz.
@@ -109,7 +109,7 @@ if writer.status == .writing {
     done.wait()
 }
 if writer.status != .completed {
-    FileHandle.standardError.write("tbd-mp4: \(writer.error?.localizedDescription ?? "failed")\n".data(using: .utf8)!)
+    FileHandle.standardError.write("reclamation-mp4: \(writer.error?.localizedDescription ?? "failed")\n".data(using: .utf8)!)
     exit(1)
 }
 print("\(out) \(frames) frames, \(String(format: "%.1f", Double(samples) / Double(rate))) s")

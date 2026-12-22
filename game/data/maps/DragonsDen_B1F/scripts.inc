@@ -86,7 +86,7 @@ DragonsDen_B1F_EventScript_ShrineSign::
 	msgbox DragonsDen_B1F_Text_ShrineSign, MSGBOX_SIGN
 	end
 
-@ PokemonTBD, the Masters League: once the eight Leaders are beaten and until he is, LANCE trains here.
+@ Pokémon Reclamation, the Masters League: once the eight Leaders are beaten and until he is, LANCE trains here.
 DragonsDen_B1F_EventScript_CheckLance::
 	specialvar VAR_RESULT, CountBeatenMastersLeaders
 	goto_if_lt VAR_RESULT, 8, DragonsDen_B1F_EventScript_HideLance

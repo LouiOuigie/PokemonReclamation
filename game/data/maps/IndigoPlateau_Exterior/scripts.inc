@@ -4,7 +4,7 @@ IndigoPlateau_Exterior_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, IndigoPlateau_Exterior_OnFrame
 	.byte 0
 
-@ PokemonTBD: Route 23's script draws Johto's Victory Road door at its (15,0), but runs only once
+@ Pokémon Reclamation: Route 23's script draws Johto's Victory Road door at its (15,0), but runs only once
 @ the player is on Route 23, when that cell is already on screen as plain rock. The Plateau is 20
 @ rows tall, so the same cell is its (15,20): draw the door from here too, on the same conditions.
 IndigoPlateau_Exterior_OnLoad::
@@ -203,7 +203,7 @@ IndigoPlateau_Exterior_Movement_OakExitBuilding::
 	walk_down
 	step_end
 
-@ ---- PokemonTBD, the Masters League's summit (the project owner's, 2026-12-17; docs/masters-league-plan.md).
+@ ---- Pokémon Reclamation, the Masters League's summit (the project owner's, 2026-12-17; docs/masters-league-plan.md).
 @ FLAG_TEMP_3 hides everybody, FLAG_TEMP_4 GIOVANNI, who comes last. VAR_TEMP_4: 1 the player comes up the
 @ stairs to the triggers on row 13, 2 they left the Center and stand among the guests by the door (the screen
 @ fades and they start from the stairs), 3 they start from the stairs: they were there already, or they flew

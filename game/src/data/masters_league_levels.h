@@ -1,4 +1,4 @@
-// Written by tools/tbd.py gen masters_trainers: the level of the strongest POKeMON of every ordinary
+// Written by tools/reclamation.py gen masters_trainers: the level of the strongest POKeMON of every ordinary
 // Kanto trainer once the Masters League is open, in the order the player first met them.
 static const u8 sKantoTrainerLevels[MAX_TRAINERS_COUNT] = {
     [TRAINER_BUG_CATCHER_CHARLIE] = 50,

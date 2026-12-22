@@ -1,7 +1,7 @@
 """Five things that had been left out of Johto and were added on 2026-12-22.
 
-Run: tools/tbd.py build-playtest route27, then
-  tools/tbd.py py tools/tests/check_johto_left_out.py
+Run: tools/reclamation.py build-playtest route27, then
+  tools/reclamation.py py tools/tests/check_johto_left_out.py
 1. Nineteen of Crystal's hidden items (tools/gen/hiddenitems.py): each is picked up by facing its cell and
    pressing A, and sets its own flag.
 2. PROF. ELM's MASTER BALL: once, with CLAIR's badge; not before; nothing lost when the BAG has no room.
@@ -12,13 +12,13 @@ Run: tools/tbd.py build-playtest route27, then
 import os
 import struct
 import sys
-import tbd
-from tbd import ROOT, defines, emu_run_line, flag_address, in_battle, open_target
+import reclamation
+from reclamation import ROOT, defines, emu_run_line, flag_address, in_battle, open_target
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from gen.hiddenitems import HIDDEN, entries
 
 CONST = defines('include/constants/items.h', 'include/constants/flags.h', 'include/constants/opponents.h')
-SHOTS = os.path.join(ROOT, '.tbd', 'shots', 'left-out')
+SHOTS = os.path.join(ROOT, '.reclamation', 'shots', 'left-out')
 FISHING = ['NewBarkTown', 'CherrygroveCity', 'VioletCity', 'EcruteakCity', 'Route30', 'Route31', 'Route32',
            'UnionCave_1F', 'UnionCave_B1F', 'UnionCave_B2F', 'IlexForest', 'Route34', 'Route35']
 STEP = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}
@@ -58,8 +58,8 @@ with emu:
 
     # 1. The hidden items: stand on a free cell beside each, turn to it, press A
     for name, x, y, item, flag in entries():
-        rec = tbd.find_map(name)
-        free = tbd.Grid.of(rec).free
+        rec = reclamation.find_map(name)
+        free = reclamation.Grid.of(rec).free
         people = {(o['x'], o['y']) for o in rec.json['object_events']}
         eyes = [(o['x'], o['y'], int(o['trainer_sight_or_berry_tree_id'])) for o in rec.json['object_events']
                 if o.get('trainer_type', 'TRAINER_TYPE_NONE') not in ('TRAINER_TYPE_NONE', '0')]
@@ -117,7 +117,7 @@ with emu:
         heads[(emu.r8(at), emu.r8(at + 1))] = emu.r32(at + 16)
         at += 20
     for name in FISHING:
-        rec = tbd.find_map(name)
+        rec = reclamation.find_map(name)
         check(f'{name} has a fishing table', bool(heads.get((rec.group, rec.num))), heads.get((rec.group, rec.num)))
 print(f'{bad} failed')
 raise SystemExit(bool(bad))

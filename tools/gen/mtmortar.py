@@ -6,7 +6,7 @@ from gen.route27 import add_to_group, warp
 from gen.route45 import item, obj
 from gen.unioncave import ROCK_TOP, SOLID, cave_floor
 from gen.whirlislands import LETTERS
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_mt_mortar

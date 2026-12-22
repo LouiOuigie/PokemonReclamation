@@ -197,7 +197,7 @@ SeafoamIslands_B4F_EventScript_FastCurrentSign::
 	msgbox SeafoamIslands_B4F_Text_DangerFastCurrent, MSGBOX_SIGN
 	end
 
-@ PokemonTBD, the Masters League: until LORELEI is beaten, LORELEI can be met here.
+@ Pokémon Reclamation, the Masters League: until LORELEI is beaten, LORELEI can be met here.
 SeafoamIslands_B4F_EventScript_HideLorelei::
 	setflag FLAG_TEMP_2
 	return

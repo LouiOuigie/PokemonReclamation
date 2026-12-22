@@ -1,5 +1,5 @@
 # The SILVER WING's bag icon and the Route 34 gate's BUTTERFREE (both had stand-in pictures).
-# Run: tools/tbd.py emu run tintower --script tools/scenarios/silver-wing-butterfree.txt --no-save --sheet
+# Run: tools/reclamation.py emu run tintower --script tools/scenarios/silver-wing-butterfree.txt --no-save --sheet
 # Expect: the KEY ITEMS pocket shows a silver feather beside the SILVER WING (not a beak); in the gate
 # a white-winged BUTTERFREE faces the player from the front and from the side (not a CLEFAIRY).
 boot
@@ -13,16 +13,16 @@ press DOWN 4 20
 press DOWN 4 20
 press DOWN 4 20
 press DOWN 4 20
-shot .tbd/shots/silver-wing.png
+shot .reclamation/shots/silver-wing.png
 press B 4 80
 press B 4 40
 warp Route34IlexForestGate 7 7
 frames 60
 walk up 1
 press UP 4 20
-shot .tbd/shots/butterfree-front.png
+shot .reclamation/shots/butterfree-front.png
 warp Route34IlexForestGate 8 5
 frames 40
 press LEFT 4 20
 press A 4 60
-shot .tbd/shots/butterfree-side.png
+shot .reclamation/shots/butterfree-side.png

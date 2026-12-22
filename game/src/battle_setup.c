@@ -368,8 +368,8 @@ void StartLegendaryBattle(void)
     case SPECIES_ZAPDOS:
     case SPECIES_HO_OH:
     case SPECIES_LUGIA:
-    case SPECIES_SUICUNE:   // PokemonTBD: the Tin Tower
-    case SPECIES_CELEBI:    // PokemonTBD: the Ilex Forest shrine
+    case SPECIES_SUICUNE:   // Pokémon Reclamation: the Tin Tower
+    case SPECIES_CELEBI:    // Pokémon Reclamation: the Ilex Forest shrine
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_VS_LEGEND);
         break;
     default:
@@ -652,16 +652,16 @@ static u8 GetTrainerBattleTransition(void)
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
         if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LORELEI_2
-         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_WILL || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_WILL_REMATCH) // PokemonTBD: the Johto League, with its own portrait
+         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_WILL || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_WILL_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_LORELEI;
         if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_BRUNO_2
-         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_ANDREW || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_ANDREW_REMATCH) // PokemonTBD: the Johto League, with its own portrait
+         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_ANDREW || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_ANDREW_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_BRUNO;
         if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_AGATHA_2
-         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_DORI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_DORI_REMATCH) // PokemonTBD: the Johto League, with its own portrait
+         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_DORI || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_DORI_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_AGATHA;
         if (gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_LANCE_2
-         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_KAREN || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_KAREN_REMATCH) // PokemonTBD: the Johto League, with its own portrait
+         || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_KAREN || gTrainerBattleOpponent_A == TRAINER_ELITE_FOUR_KAREN_REMATCH) // Pokémon Reclamation: the Johto League, with its own portrait
             return B_TRANSITION_LANCE;
         return B_TRANSITION_BLUE;
     }

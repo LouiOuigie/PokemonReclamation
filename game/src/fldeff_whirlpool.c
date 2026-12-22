@@ -1,4 +1,4 @@
-// PokemonTBD: HM09 Whirlpool's field use (ADR 0008), after Crystal's TryWhirlpoolOW.
+// Pokémon Reclamation: HM09 Whirlpool's field use (ADR 0008), after Crystal's TryWhirlpoolOW.
 //
 // Surfing and facing a whirlpool (a metatile with MB_WHIRLPOOL, e.g. Route 41's), the move calms
 // it: the cell becomes open sea. Only the loaded map changes, so reloading the map brings the

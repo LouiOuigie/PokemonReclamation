@@ -182,7 +182,7 @@ enum {
     WIN_HINT,
 };
 
-// BG_BOARD tiles. Keep in step with `tools/tbd.py gen unown_puzzle_ui`.
+// BG_BOARD tiles. Keep in step with `tools/reclamation.py gen unown_puzzle_ui`.
 #define UI_TILE_BLANK   0
 #define UI_TILE_WALL    1   // 2x2 repeat
 #define UI_TILE_FRAME   5   // TL, T, TR, L, R, BL, B, BR

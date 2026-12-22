@@ -1,6 +1,6 @@
 # The VS SEEKER in Victory Road: the aide in Goldenrod gives it, 100 steps charge it, NADIA battles again.
-# tools/tbd.py build-playtest victoryroad, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/victory-road-vs-seeker.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest victoryroad, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/victory-road-vs-seeker.txt --no-save --sheet --video
 # Expect: NADIA with a "!!" over her head, then her battle again (MILTANK 56, not her after-battle
 # line), money up, and her after-battle line when talked to once more. A trainer says yes 7 times in
 # 10 at random: if she says no after another build, change the 'frames 23' line.

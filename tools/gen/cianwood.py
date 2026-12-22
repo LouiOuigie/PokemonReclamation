@@ -2,7 +2,7 @@
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, no_cut_trees, reach, shore_lips, viridian, write_layout_bins
 from gen.olivine import SeaMap, olivine_plan, boxes, house4, olivine_room, part, stamp_all, terrain_plan
-from tbd import crystal_collision
+from reclamation import crystal_collision
 
 
 # ---------------------------------------------------------------------------------------------

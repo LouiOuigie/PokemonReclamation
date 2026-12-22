@@ -1,8 +1,8 @@
 """play: commands for playing a ROM by hand (or by agent) through the headless emulator.
 
-    tools/tbd.py py tools/play.py SESSION "look" "goto 5 7" "text" ...
+    tools/reclamation.py py tools/play.py SESSION "look" "goto 5 7" "text" ...
 
-Every command of `tbd.py emu run` works here too (press, walk, mash, shot, state, frames, ...).
+Every command of `reclamation.py emu run` works here too (press, walk, mash, shot, state, frames, ...).
 Added for play, reading the game's memory instead of screenshots where that is quicker:
 
   look                 where you are: a map of the tiles around you, people, doors, signs, the last text
@@ -32,11 +32,11 @@ Added for play, reading the game's memory instead of screenshots where that is q
                        battles (default 10), at a question, or below HP% (default 35)
   bag                  the bag's contents
 
-The session's state is saved after the commands (as `tbd.py emu run SESSION`)."""
+The session's state is saved after the commands (as `reclamation.py emu run SESSION`)."""
 import collections, fcntl, json, os, re, struct, sys
 
-import tbd
-from tbd import (MAIN_CALLBACK2, MAP_OFFSET, OBJECT_EVENT_COORDS, OBJECT_EVENT_SIZE, PLAYER_AVATAR_OBJECT_ID, SB2_ENCRYPTION_KEY,
+import reclamation
+from reclamation import (MAIN_CALLBACK2, MAP_OFFSET, OBJECT_EVENT_COORDS, OBJECT_EVENT_SIZE, PLAYER_AVATAR_OBJECT_ID, SB2_ENCRYPTION_KEY,
                  decode_text, emu_run_line, game, map_name, open_target, session_dir, _names)
 
 DIRS = {'UP': (0, -1), 'DOWN': (0, 1), 'LEFT': (-1, 0), 'RIGHT': (1, 0)}
@@ -59,7 +59,7 @@ POCKETS = ['ITEMS', 'KEY ITEMS', 'POKE BALLS', 'TMs', 'BERRIES']
 def charmap():
     """byte -> character, from the game's charmap.txt (single characters only)."""
     table = {}
-    for line in tbd.read(game('charmap.txt')).splitlines():
+    for line in reclamation.read(game('charmap.txt')).splitlines():
         m = re.match(r"^'(\\?.)'\s*=\s*([0-9A-F]{2})\s*(@.*)?$", line)
         if m:
             table.setdefault(int(m.group(2), 16), m.group(1)[-1])
@@ -943,7 +943,7 @@ class Play:
         """Facing a shop clerk: buy N of an item, and leave the shop."""
         e = self.emu
         name, n = name.upper().replace(' ', '_'), int(n)
-        money = tbd.game_state(e)['money']
+        money = reclamation.game_state(e)['money']
         e.raw('press A 4 30')
         listing = {e.addr(f) | 1 for f in ('CB2_InitBuyMenu', 'CB2_BuyMenu')}
         for _ in range(20):                     # the greeting, then BUY (the menu opens on it)
@@ -982,7 +982,7 @@ class Play:
             e.raw('press A 4 30')               # YES
             e.raw('frames 120')
             e.raw('press A 4 60')               # "Here you are!"
-            spent = money - tbd.game_state(e)['money']
+            spent = money - reclamation.game_state(e)['money']
             out.append(f'bought {name}: spent {spent}, money now {money - spent}' if spent else f'nothing bought (not enough money? {money})')
         for _ in range(20):                     # out of the list, SEE YA, "Please come again"
             if e.in_overworld() and not self.scripted():
@@ -1393,7 +1393,7 @@ def main(argv):
         lock = open(os.path.join(session_dir(argv[0]), 'play.lock'), 'w')
         fcntl.flock(lock, fcntl.LOCK_EX)
     emu, session = open_target(argv[0])
-    assert session, f'{argv[0]} is not a session (make one with tbd.py emu new)'
+    assert session, f'{argv[0]} is not a session (make one with reclamation.py emu new)'
     emu.shot_dir = os.path.join(session_dir(session), 'shots')
     os.makedirs(emu.shot_dir, exist_ok=True)
     play = Play(emu, session)
@@ -1402,7 +1402,7 @@ def main(argv):
             print(f'> {line}')
             try:
                 out = play.command(line)
-            except (tbd.ToolError, AssertionError, IndexError, ValueError) as err:
+            except (reclamation.ToolError, AssertionError, IndexError, ValueError) as err:
                 out = f'error: {err}'
             if out and 'went through a warp to' in str(out) and emu.in_overworld():
                 px, py = play.me()[:2]

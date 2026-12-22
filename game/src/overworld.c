@@ -276,7 +276,7 @@ void OverworldWhiteOutGetMoneyLoss(void)
     ConvertIntToDecimalStringN(gStringVar1, losings, STR_CONV_MODE_LEFT_ALIGN, CountDigits(losings));
 }
 
-// PokemonTBD: during the Lockout the player is rebuilding in Johto with little money, so a loss is
+// Pokémon Reclamation: during the Lockout the player is rebuilding in Johto with little money, so a loss is
 // priced by the Johto badges won so far. With the eight Kanto badges it cost the highest level x 120
 // from the first Johto battle on (a level 20 team: 2400 of the 3000 the Theft leaves).
 static u8 CountBadgesForOverworldWhiteOutLossCalculation(void)
@@ -754,7 +754,7 @@ bool8 SetDiveWarpDive(u16 x, u16 y)
 
 // Map loaders
 
-// PokemonTBD: entering a Johto town (or a building in it) makes it a FLY destination.
+// Pokémon Reclamation: entering a Johto town (or a building in it) makes it a FLY destination.
 static void SetJohtoTownVisited(void)
 {
     u16 flag = GetJohtoTownFlag(gMapHeader.regionMapSectionId);
@@ -1054,7 +1054,7 @@ void Overworld_PlaySpecialMapMusic(void)
         return;
 
     if ((gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM))
-     || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_CHAMPIONS_ROOM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_CHAMPIONS_ROOM))) // PokemonTBD
+     || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_JOHTO_LEAGUE_CHAMPIONS_ROOM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_JOHTO_LEAGUE_CHAMPIONS_ROOM))) // Pokémon Reclamation
     {
         PlayerGetDestCoords(&x, &y);
         if (y - 7 < 11 && gMPlayInfo_BGM.songHeader == &mus_victory_gym_leader)

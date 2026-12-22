@@ -10,7 +10,7 @@
 #include "constants/moves.h"
 #include "constants/opponents.h"
 
-// PokemonTBD, PROF. OAK's last battle (docs/oak-battle-plan.md): what sets him apart from other trainers.
+// Pokémon Reclamation, PROF. OAK's last battle (docs/oak-battle-plan.md): what sets him apart from other trainers.
 
 
 struct OakTraining

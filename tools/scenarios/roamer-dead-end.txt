@@ -5,7 +5,7 @@
 # A playtest froze three times surfing from New Bark Town into Route 27 after walking in from Route 29
 # (a beast on Route 46, whose one neighbour is Route 29), and once around Route 38 (a beast on Route 39).
 # Any build after the fix, from a start past the Burned Tower with a SURF user (here `victoryroad`):
-# tools/tbd.py emu run playtest --script tools/scenarios/roamer-dead-end.txt --no-save
+# tools/reclamation.py emu run playtest --script tools/scenarios/roamer-dead-end.txt --no-save
 # Expect: the beasts are loosed (sRoamerMap is not 0), both are put on Route 46 (0x2C05), and the walk
 # east goes through to Route27 (0,6), with the beasts moved on to Route 29 (0x2C00). Before the fix the
 # walk ends at 'Route27 (26,8)': the map has changed but the player never arrives, and no key works.

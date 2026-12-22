@@ -153,7 +153,7 @@ static const struct
     { sDexAreas_Sevii7, ARRAY_COUNT(sDexAreas_Sevii7) }
 };
 
-// PokemonTBD: RAIKOU and ENTEI roam Johto whatever the starter (roamer.c); SUICUNE does not roam.
+// Pokémon Reclamation: RAIKOU and ENTEI roam Johto whatever the starter (roamer.c); SUICUNE does not roam.
 static const struct RoamerPair sRoamerPairs[] = {
     { SPECIES_ENTEI,   SPECIES_NONE },
     { SPECIES_RAIKOU,  SPECIES_NONE },

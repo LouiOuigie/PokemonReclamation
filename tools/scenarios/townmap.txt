@@ -1,6 +1,6 @@
 # The Town Map: Johto's in Johto, Kanto's in Kanto. Read from a Pokemon Center's wall map.
 # The wall map first says A TOWN MAP.; the next A opens it.
-# Run:  tools/tbd.py emu run route34 --script tools/scenarios/townmap.txt --no-save --sheet --video
+# Run:  tools/reclamation.py emu run route34 --script tools/scenarios/townmap.txt --no-save --sheet --video
 # Expect:
 #   - shot 1: the Johto map (from Crystal's), the player's icon on Goldenrod City, the top bar
 #     says GOLDENROD CITY and there is no switch-map button.

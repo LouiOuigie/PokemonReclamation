@@ -3,17 +3,17 @@
 # requires-python = ">=3.15"
 # dependencies = ["pillow==13.0.0"]
 # ///
-"""tbd: the PokemonTBD project tool. One program, many subcommands.
+"""reclamation: the Pokémon Reclamation project tool. One program, many subcommands.
 
-    tools/tbd.py -h                 list every subcommand
-    tools/tbd.py <command> -h       help for one
+    tools/reclamation.py -h                 list every subcommand
+    tools/reclamation.py <command> -h       help for one
 
 Needs uv (brew install uv). The script header pins Python 3.15 and Pillow 13.0.0; uv fetches both.
 
 Files: this one holds the commands and everything they share. Two parts load only when used:
 tools/gen/AREA.py (one file of generators per map area, deleted when the area is finished, ADR
 0005; gen/common.py holds what they share) and tools/crystal_music.py (the `music` converter).
-They import what they need with `from tbd import ...`.
+They import what they need with `from reclamation import ...`.
 
 Building
     build [--quiet] [make args]     build the ROM (takes the shared build lock)
@@ -48,12 +48,12 @@ Checking maps
 
 Editing
     sub FILE OLD NEW [-n COUNT]     replace text that must occur exactly COUNT times
-    py [-c CODE | FILE] [args]      run Python with `import tbd` giving this file's functions
+    py [-c CODE | FILE] [args]      run Python with `import reclamation` giving this file's functions
 
 Playing
     play ROM [--fresh-save]         open a ROM in the mGBA app (keeps its save unless --fresh-save)
     emu ...                         headless emulator: run inputs, screenshots, memory, save states
-                                    (tools/tbd.py emu -h)
+                                    (tools/reclamation.py emu -h)
     check ilex|ruins [--build]      emulator smoke tests on a fresh game (need mgba-src): Ilex Forest;
                                     the Kabuto puzzle solved by game input, its flag, the fall, Unown A-K
 
@@ -65,9 +65,9 @@ roms/pokefirered-debug-NAME.gba).
 import argparse, collections, difflib, functools, glob, hashlib, importlib, inspect, json, os, re, shutil, struct
 import subprocess, sys, tempfile, time
 
-# This file runs as __main__; registering it as `tbd` lets tools/gen/*.py, tools/crystal_music.py
-# and `tbd.py py` scripts `from tbd import ...` without loading it a second time.
-sys.modules.setdefault('tbd', sys.modules[__name__])
+# This file runs as __main__; registering it as `reclamation` lets tools/gen/*.py, tools/crystal_music.py
+# and `reclamation.py py` scripts `from reclamation import ...` without loading it a second time.
+sys.modules.setdefault('reclamation', sys.modules[__name__])
 
 from collections.abc import Callable, Iterable, Iterator, Sequence
 from typing import IO, Any, NoReturn
@@ -84,9 +84,9 @@ ROOT = os.path.dirname(TOOLS)
 GAME = os.path.join(ROOT, 'game')
 RENDERS = os.path.join(ROOT, 'renders')         # previews (git-ignored)
 ROMS = os.path.join(ROOT, 'roms')               # debug ROMs with their .sav and .sym (git-ignored)
-STATE_DIR = os.path.join(ROOT, '.tbd')          # git-ignored: logs, emulator sessions
+STATE_DIR = os.path.join(ROOT, '.reclamation')          # git-ignored: logs, emulator sessions
 MGBA_SRC = os.path.join(ROOT, 'mgba-src')
-BUILD_LOCK = '/tmp/pokemontbd-build.lock'        # shared with any other build in this tree
+BUILD_LOCK = '/tmp/reclamation-build.lock'        # shared with any other build in this tree
 ENV = dict(os.environ, PATH='/opt/homebrew/bin:' + os.environ.get('PATH', ''))
 
 DEBUG_STARTS = [('SUMMONS', 'summons'), ('SENDOFF', 'sendoff'), ('VIOLET_CITY', 'violetcity'), ('AZALEA_TOWN', 'azaleatown'),
@@ -139,7 +139,7 @@ def generator(name: str) -> Callable[[Sequence[str]], int | None]:
 
 def cmd_gen(argv: list[str]) -> int:
     if not argv or argv[0] in ('-h', '--help', 'list'):
-        print('usage: tbd.py gen NAME [args] | gen all | gen check [--keep]\n\ngenerators:')
+        print('usage: reclamation.py gen NAME [args] | gen all | gen check [--keep]\n\ngenerators:')
         for n in sorted(GENERATORS):
             doc = (generator(n).__doc__ or '').strip()
             print(f'  {n:18} {doc.splitlines()[0] if doc else ""}')
@@ -155,7 +155,7 @@ def cmd_gen(argv: list[str]) -> int:
         return 0
     name = argv[0]
     if name not in GENERATORS:
-        die(f'no generator {name!r}; `tbd.py gen list` shows them')
+        die(f'no generator {name!r}; `reclamation.py gen list` shows them')
     rc = generator(name)(argv[1:]) or 0
     if not rc and name not in ('tree_edges', 'hidden_items'):
         rc = generator('hidden_items')([]) or 0    # the generator has drawn its maps afresh: put these back,
@@ -184,22 +184,22 @@ def cmd_gen_check(argv: list[str]) -> int:
     the working tree as it is now (uncommitted edits included), so an empty result means the
     generators reproduce the current files exactly; nothing in the real tree is written."""
     keep = '--keep' in argv
-    tmp = tempfile.mkdtemp(prefix='tbd-gen-check-')
+    tmp = tempfile.mkdtemp(prefix='reclamation-gen-check-')
     try:
         shutil.copytree(TOOLS, os.path.join(tmp, 'tools'), ignore=shutil.ignore_patterns('__pycache__'))
-        subprocess.check_call(['cp', '-cR', GAME, os.path.join(tmp, 'game')])  # APFS clone: instant, no extra space
+        subprocess.check_call(['cp', '-cR' if sys.platform == 'darwin' else '-R', GAME, os.path.join(tmp, 'game')])
         for ref in ('pokecrystal', 'pokegold'):         # read-only references
             os.symlink(os.path.join(ROOT, ref), os.path.join(tmp, ref))
-        os.makedirs(os.path.join(tmp, '.tbd'))
+        os.makedirs(os.path.join(tmp, '.reclamation'))
         game_copy = os.path.join(tmp, 'game')     # renders/ and other previews are not compared
         runs = [_tree_hashes(game_copy)]
         for i in (1, 2):
             print(f'== gen all in the copy (run {i} of 2)', flush=True)
-            log = os.path.join(tmp, '.tbd', f'gen-all-{i}.log')
+            log = os.path.join(tmp, '.reclamation', f'gen-all-{i}.log')
             with open(log, 'w') as fh:
-                rc = subprocess.run([sys.executable, os.path.join(tmp, 'tools', 'tbd.py'), 'gen', 'all'],
+                rc = subprocess.run([sys.executable, os.path.join(tmp, 'tools', 'reclamation.py'), 'gen', 'all'],
                                     cwd=tmp, stdout=fh, stderr=subprocess.STDOUT,
-                                    env={**ENV, 'TBD_PROJECT_MAPS': ','.join(sorted(project_maps()))}).returncode
+                                    env={**ENV, 'RECLAMATION_PROJECT_MAPS': ','.join(sorted(project_maps()))}).returncode
             if rc:
                 print(f'FAILED  gen all exited {rc}; last lines of the log:')
                 print(''.join(open(log).readlines()[-15:]), end='')
@@ -427,7 +427,7 @@ def cmd_test(a: argparse.Namespace) -> int:
     tests = sorted(glob.glob(os.path.join(TOOLS, 'tests', '*.c')))
     failed = 0
     for src in tests:
-        exe = os.path.join(tempfile.gettempdir(), 'tbd-' + os.path.basename(src)[:-2])
+        exe = os.path.join(tempfile.gettempdir(), 'reclamation-' + os.path.basename(src)[:-2])
         r = subprocess.run(['cc', '-Wall', '-Wno-unused-function', '-I', game('include'), '-o', exe, src],
                            capture_output=True, text=True)
         if r.returncode:
@@ -745,9 +745,9 @@ def tree_fits(a: int, b: int) -> bool:
 
 def project_maps() -> set[str]:
     """Names of the maps this project added or changed (not FireRed's own)."""
-    if os.environ.get('TBD_PROJECT_MAPS'):       # `gen check` runs in a copy that is not a Git checkout
-        return set(os.environ['TBD_PROJECT_MAPS'].split(','))
-    base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'    # last upstream FireRed commit before PokemonTBD's first
+    if os.environ.get('RECLAMATION_PROJECT_MAPS'):       # `gen check` runs in a copy that is not a Git checkout
+        return set(os.environ['RECLAMATION_PROJECT_MAPS'].split(','))
+    base = 'ce6406d8c2eaf46d543c8a2606de0c3cb1951982'    # last upstream FireRed commit before Pokémon Reclamation's first
     # The upstream commit has data/ at its root. Wrap its tree in game/ so Git
     # can compare against the working copy, including edits since the last commit.
     tree = subprocess.check_output(['git', '-C', ROOT, 'rev-parse', base + '^{tree}'], text=True).strip()
@@ -757,7 +757,7 @@ def project_maps() -> set[str]:
                           capture_output=True, text=True)
     if diff.returncode:
         die(f'Cannot compare maps with FireRed baseline {base[:9]}: {diff.stderr.strip()}\n'
-            'To lint specific maps, run tools/tbd.py lint Route35 Route35_GoldenrodGate Route35_NationalParkGate')
+            'To lint specific maps, run tools/reclamation.py lint Route35 Route35_GoldenrodGate Route35_NationalParkGate')
     changed = diff.stdout.split()
     changed += subprocess.run(['git', '-C', GAME, 'ls-files', '--others', '--exclude-standard', 'data/maps', 'data/layouts'],
                               capture_output=True, text=True, check=True).stdout.split()
@@ -1214,7 +1214,7 @@ def cmd_lint(a: argparse.Namespace) -> int:
     for i, (m, pat, _) in enumerate(LINT_INTENDED):       # only judged when its map was linted
         if i not in used and any(re.fullmatch(m, n) for n in names):
             bad += 1
-            print(f'LINT_INTENDED entry ({m!r}, {pat!r}) matches no problem any more: delete it from tools/tbd.py')
+            print(f'LINT_INTENDED entry ({m!r}, {pat!r}) matches no problem any more: delete it from tools/reclamation.py')
     print(f'{bad} problem(s) in {len(recs)} map(s); {len(used)} kind(s) marked intended (--intended lists them)')
     return 1 if bad else 0
 
@@ -1417,10 +1417,10 @@ def cmd_py(argv: list[str]) -> int:
     if argv and argv[0] == '-c':
         g = {'__name__': '__main__', '__builtins__': __builtins__}
         sys.argv = ['-c'] + argv[2:]
-        exec(compile(argv[1], '<tbd py -c>', 'exec'), g)
+        exec(compile(argv[1], '<reclamation py -c>', 'exec'), g)
         return 0
     if not argv or argv[0] in ('-h', '--help'):
-        print('usage: tbd.py py -c CODE [args] | FILE [args] | - [args]   (- reads the script from standard input)')
+        print('usage: reclamation.py py -c CODE [args] | FILE [args] | - [args]   (- reads the script from standard input)')
         return 0 if argv else 2
     sys.argv = list(argv)
     g = {'__name__': '__main__', '__file__': os.path.abspath(argv[0]), '__builtins__': __builtins__}
@@ -1435,9 +1435,9 @@ def cmd_py(argv: list[str]) -> int:
 def offsetof(type_name: str, fields: Sequence[str] = ()) -> dict[str, int]:
     """{'sizeof': n, field: offset, ...} for a game type, computed by agbcc."""
     lines = ['#include "global.h"', '#include "global.fieldmap.h"', '#include "main.h"', '#include "battle.h"',
-             f'char tbd_sizeof[sizeof({type_name}) + 1];']
+             f'char reclamation_sizeof[sizeof({type_name}) + 1];']
     for i, f in enumerate(fields):
-        lines.append(f'char tbd_f{i}[(int)&(({type_name} *)0)->{f} + 1];')
+        lines.append(f'char reclamation_f{i}[(int)&(({type_name} *)0)->{f} + 1];')
     cpp = subprocess.run(['arm-none-eabi-cpp', '-iquote', 'include', '-Wno-trigraphs', '-DFIRERED', '-DREVISION=0',
                           '-DENGLISH', '-DMODERN=0', '-I', 'tools/agbcc/include', '-I', 'tools/agbcc', '-nostdinc',
                           '-undef', '-std=gnu89', '-'], input='\n'.join(lines) + '\n', cwd=GAME, env=ENV,
@@ -1449,11 +1449,11 @@ def offsetof(type_name: str, fields: Sequence[str] = ()) -> dict[str, int]:
     if cc.returncode or 'error' in cc.stderr.lower():
         die('agbcc: ' + ' '.join(l.strip() for l in cc.stderr.splitlines() if l.strip())[:400])
     sizes = {n: int(v) - 1 for n, v in re.findall(r'\.comm\s+(\w+),\s*\d+\s*@\s*(\d+)', cc.stdout)}
-    if 'tbd_sizeof' not in sizes or len(sizes) != len(fields) + 1:
+    if 'reclamation_sizeof' not in sizes or len(sizes) != len(fields) + 1:
         die('agbcc: ' + (cc.stderr.strip() or 'no answer (unknown type or field?)'))
-    out = {'sizeof': sizes['tbd_sizeof']}
+    out = {'sizeof': sizes['reclamation_sizeof']}
     for i, f in enumerate(fields):
-        out[f] = sizes[f'tbd_f{i}']
+        out[f] = sizes[f'reclamation_f{i}']
     return out
 
 
@@ -1464,11 +1464,11 @@ def cmd_offsetof(a: argparse.Namespace) -> int:
 
 
 # ---------------------------------------------------------------------------------------------
-# Headless emulator: tbd-emu, a small C program on mGBA's core library (source: tools/tbd-emu.c)
+# Headless emulator: reclamation-emu, a small C program on mGBA's core library (source: tools/reclamation-emu.c)
 
 EMU_DIR = os.path.join(MGBA_SRC, 'build')
-EMU_BIN = os.path.join(EMU_DIR, 'tbd-emu')
-EMU_SRC = os.path.join(TOOLS, 'tbd-emu.c')               # the runner's C source (tracked)
+EMU_BIN = os.path.join(EMU_DIR, 'reclamation-emu')
+EMU_SRC = os.path.join(TOOLS, 'reclamation-emu.c')               # the runner's C source (tracked)
 EMU_SESSIONS = os.path.join(STATE_DIR, 'emu')
 MGBA_CMAKE = ['-DCMAKE_BUILD_TYPE=Release', '-DBUILD_QT=OFF', '-DBUILD_SDL=OFF', '-DBUILD_STATIC=ON',
               '-DBUILD_SHARED=OFF', '-DBUILD_GL=OFF', '-DBUILD_GLES2=OFF', '-DBUILD_GLES3=OFF', '-DUSE_FFMPEG=OFF',
@@ -1482,13 +1482,13 @@ def emu_build(force: bool = False, quiet: bool = False) -> str:
     lib = os.path.join(EMU_DIR, 'libmgba.a')
     if not os.path.exists(lib):
         if not os.path.isdir(MGBA_SRC):
-            die('mGBA source is missing: it goes in PokemonTBD/mgba-src (mGBA 0.10.5 from '
-                'github.com/mgba-emu/mgba, git-ignored). Then run `tbd.py emu build`.')
+            die('mGBA source is missing: it goes in mgba-src (mGBA 0.10.5 from '
+                'github.com/mgba-emu/mgba, git-ignored). Then run `reclamation.py emu build`.')
         os.makedirs(EMU_DIR, exist_ok=True)
         print('building libmgba (one time, about a minute)...', file=sys.stderr)
         subprocess.check_call(['cmake', '..'] + MGBA_CMAKE, cwd=EMU_DIR, env=ENV, stdout=subprocess.DEVNULL)
         subprocess.check_call(['make', '-j8', 'mgba'], cwd=EMU_DIR, env=ENV, stdout=subprocess.DEVNULL)
-    with open(EMU_SRC, 'rb') as f:              # rebuild whenever tools/tbd-emu.c changes
+    with open(EMU_SRC, 'rb') as f:              # rebuild whenever tools/reclamation-emu.c changes
         digest = hashlib.sha1(f.read()).hexdigest()
     stamp = EMU_BIN + '.sha1'
     if not force and os.path.exists(EMU_BIN) and os.path.exists(stamp) and read(stamp) == digest:
@@ -1502,15 +1502,15 @@ def emu_build(force: bool = False, quiet: bool = False) -> str:
     return EMU_BIN
 
 
-MP4_SRC = os.path.join(TOOLS, 'tbd-mp4.swift')          # recording -> MP4, with macOS's AVFoundation
-MP4_BIN = os.path.join(EMU_DIR, 'tbd-mp4')
+MP4_SRC = os.path.join(TOOLS, 'reclamation-mp4.swift')          # recording -> MP4, with macOS's AVFoundation
+MP4_BIN = os.path.join(EMU_DIR, 'reclamation-mp4')
 MP4_TIMEOUT = 60                                        # seconds per encode attempt
 GBA_FRAME = 280896 / 16777216                            # seconds per GBA frame (about 1/59.73)
 CLIP_EVERY = 2                                           # keep every 2nd frame: about 30 frames a second
 
 
 def make_clip(raw: str, out: str) -> tuple[str, str]:
-    """raw.rgb + raw.pcm (from tbd-emu's `record`) -> out.mp4 (4x, with sound) and out.gif (2x, silent)."""
+    """raw.rgb + raw.pcm (from reclamation-emu's `record`) -> out.mp4 (4x, with sound) and out.gif (2x, silent)."""
     with open(MP4_SRC, 'rb') as f:
         digest = hashlib.sha1(f.read()).hexdigest()
     if not (os.path.exists(MP4_BIN + '.sha1') and read(MP4_BIN + '.sha1') == digest):
@@ -1550,7 +1550,7 @@ def rom_symbols(rom: str) -> dict[str, list[int]]:
     A name can have several: about 1300 static functions and variables share a name with another file's."""
     sym = rom[:-4] + '.sym'
     if not os.path.exists(sym):
-        die(f'no {os.path.relpath(sym, ROOT)}: build that ROM with tools/tbd.py build or rebuild-all')
+        die(f'no {os.path.relpath(sym, ROOT)}: build that ROM with tools/reclamation.py build or rebuild-all')
     table = {}
     for line in read(sym).splitlines():
         parts = line.split()
@@ -1559,7 +1559,7 @@ def rom_symbols(rom: str) -> dict[str, list[int]]:
     return table
 
 
-# Offsets inside the game's structures (from `tbd.py offsetof`; re-check if global.h changes).
+# Offsets inside the game's structures (from `reclamation.py offsetof`; re-check if global.h changes).
 SB1_POS, SB1_LOCATION, SB1_MONEY, SB1_FLAGS, SB1_VARS = 0x0, 0x4, 0x290, 0xEE0, 0x1000
 SB1_EXTRA_TRAINER_FLAGS = 0x3A94
 SB2_ENCRYPTION_KEY = 0xF20
@@ -1589,7 +1589,7 @@ def decode_text(b: bytes) -> str:
 
 
 class Emu:
-    """One running tbd-emu process. cmd() sends a protocol line and returns the reply after 'ok'."""
+    """One running reclamation-emu process. cmd() sends a protocol line and returns the reply after 'ok'."""
 
     def __init__(self, rom: str, sav: str | None = None) -> None:
         self.rom = rom_path(rom)
@@ -1787,7 +1787,7 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
   until ADDR SIZE VALUE MAX  run until the SIZE-byte value at ADDR equals VALUE (MAX frames)
   wait battle-menu|move-menu [MAX]  run until the player's FIGHT/BAG menu (or move list) takes input;
                              battle text moves on by itself, so extra A presses would start the next turn
-  shot [PATH]                screenshot (default .tbd/shots/<session>-<frame>.png)
+  shot [PATH]                screenshot (default .reclamation/shots/<session>-<frame>.png)
   read ADDR LEN | r8/r16/r32 ADDR | w8/w16/w32 ADDR VALUE   memory; ADDR may be a symbol (gPlayerParty+4)
   state                      decoded game state (map, position, party, money, badges)
   flag NAME | var NAME       one flag or var from flags.h / vars.h
@@ -1797,11 +1797,11 @@ EMU_HELP = """emulator commands (one per line in a script, or as arguments):
                                   each turn until it is over (with the 1-HIT KO cheat on)
   savestate PATH | loadstate PATH | savedata PATH | reset | frame
 Lines starting with # are comments. Saved scenarios for features live in tools/scenarios/*.txt:
-  tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save --sheet
+  tools/reclamation.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save --sheet
 (--sheet puts every screenshot of the run into one numbered picture to look at.)
   clip | clip end            with --video: start the recording here instead of at the beginning,
                              and stop it here instead of at the end
---video records the run as .tbd/clips/NAME.mp4 (4x, with sound) and NAME.gif (2x, silent), to show a
+--video records the run as .reclamation/clips/NAME.mp4 (4x, with sound) and NAME.gif (2x, silent), to show a
 scene that moves; take shots and read state too, to check what the clip shows.
 """
 
@@ -2072,7 +2072,7 @@ def cmd_emu(a: argparse.Namespace) -> int:
                 print(emu_run_line(emu, 'boot', a.name))
             emu.raw(f"savestate {os.path.join(sd, 'state.ss')}")
             print(emu_run_line(emu, 'shot', a.name))
-        print(f'session {a.name} ready: tools/tbd.py emu run {a.name} "press A" ...')
+        print(f'session {a.name} ready: tools/reclamation.py emu run {a.name} "press A" ...')
         return 0
     if a.emu_cmd == 'rm':
         shutil.rmtree(session_dir(a.name))
@@ -2139,11 +2139,11 @@ def cmd_emu(a: argparse.Namespace) -> int:
 # ---------------------------------------------------------------------------------------------
 
 def parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog='tools/tbd.py', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = argparse.ArgumentParser(prog='tools/reclamation.py', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = p.add_subparsers(dest='cmd', metavar='COMMAND')
 
     b = s.add_parser('build', help='build the ROM under the shared lock')
-    b.add_argument('-q', '--quiet', action='store_true', help='log to .tbd/build.log; print exit code, errors, undefined labels')
+    b.add_argument('-q', '--quiet', action='store_true', help='log to .reclamation/build.log; print exit code, errors, undefined labels')
     b.add_argument('make_args', nargs='*')
 
     ptest = s.add_parser('build-playtest', help='build one ROM that opens the selected scenario on launch')
@@ -2209,7 +2209,7 @@ def parser() -> argparse.ArgumentParser:
     e = s.add_parser('emu', help='headless emulator', formatter_class=argparse.RawDescriptionHelpFormatter,
                      description='Headless emulator (mGBA core). TARGET is a session name or a ROM.\n\n' + EMU_HELP)
     es = e.add_subparsers(dest='emu_cmd', required=True)
-    es.add_parser('build', help='(re)build tbd-emu')
+    es.add_parser('build', help='(re)build reclamation-emu')
     es.add_parser('commands', help='list the commands run/scripts accept')
     es.add_parser('sessions', help='list sessions')
     en = es.add_parser('new', help='start a session: its state is saved after every run')
@@ -2238,7 +2238,7 @@ def parser() -> argparse.ArgumentParser:
     for name, (fn, _) in PASSTHROUGH.items():
         s.add_parser(name, help=f'({fn.__name__}; arguments pass through)', add_help=False)
     s.add_parser('gen', help='run a generator: gen list | gen NAME [args] | gen all', add_help=False)
-    s.add_parser('py', help='run Python with `import tbd` giving this file\'s functions', add_help=False)
+    s.add_parser('py', help='run Python with `import reclamation` giving this file\'s functions', add_help=False)
     return p
 
 
@@ -2251,9 +2251,9 @@ def emu_run_args(eu: argparse.ArgumentParser) -> None:
     eu.add_argument('--save', help='save a state here at the end')
     eu.add_argument('--shot', action='store_true', help='screenshot at the end')
     eu.add_argument('--sheet', action='store_true',
-                    help="also put every screenshot of the run into one numbered picture (.tbd/shots/NAME-sheet.png)")
+                    help="also put every screenshot of the run into one numbered picture (.reclamation/shots/NAME-sheet.png)")
     eu.add_argument('--video', action='store_true',
-                    help='also record the run (from a `clip` line, if the script has one) as .tbd/clips/NAME.mp4 and .gif')
+                    help='also record the run (from a `clip` line, if the script has one) as .reclamation/clips/NAME.mp4 and .gif')
     eu.add_argument('--no-save', action='store_true', help="don't update the session's state")
     eu.add_argument('-q', '--quiet', action='store_true')
 
@@ -2273,7 +2273,7 @@ def main(argv: list[str]) -> int:
             return cmd_py(argv[1:])
         if argv[:2] == ['emu', 'run']:
             # commands and options may come in any order
-            rp = argparse.ArgumentParser(prog='tools/tbd.py emu run')
+            rp = argparse.ArgumentParser(prog='tools/reclamation.py emu run')
             emu_run_args(rp)
             a = rp.parse_intermixed_args(argv[2:])
             a.cmd, a.emu_cmd = 'emu', 'run'
@@ -2289,12 +2289,12 @@ def main(argv: list[str]) -> int:
                 'sub': cmd_sub, 'emu': cmd_emu, 'check': cmd_check}[a.cmd](a)
     except ToolError as e:
         sys.stdout.flush()                   # so the error comes after the output that led to it
-        print(f'tbd: {e}', file=sys.stderr)
+        print(f'reclamation: {e}', file=sys.stderr)
         return 1
 
 
 # ---------------------------------------------------------------------------------------------
-# Checks: repeatable emulator smoke tests (tbd.py check NAME)
+# Checks: repeatable emulator smoke tests (reclamation.py check NAME)
 
 ILEX_SOURCES = ['data/maps/IlexForest', 'data/layouts/IlexForest', 'data/maps/IlexForestAzaleaGate',
                 'data/maps/Route34IlexForestGate', 'data/maps/AzaleaTown', 'data/tilesets/secondary/viridian_forest',
@@ -2787,8 +2787,8 @@ EXTRA_WILD = {
 def cmd_encounters(argv: Sequence[str] = ()) -> None:
     """Build a Johto map's wild encounter table from Gold, Silver and Crystal.
 
-    Usage: tools/tbd.py encounters <GSC_MAP_NAME> <FR_MAP_CONSTANT> <label>
-    e.g. tools/tbd.py encounters ROUTE_29 MAP_ROUTE29 sRoute29
+    Usage: tools/reclamation.py encounters <GSC_MAP_NAME> <FR_MAP_CONSTANT> <label>
+    e.g. tools/reclamation.py encounters ROUTE_29 MAP_ROUTE29 sRoute29
 
     Grass (when the map has any), Crystal's water table and its fishing group (fishing_mons) when
     it has them. Each species' target rate is its average rate across the
@@ -2996,7 +2996,7 @@ def read_blocks(path: str) -> tuple[int, ...]:
 def cmd_render(argv: Sequence[str] = ()) -> None:
     """Render a game map layout to a PNG.
 
-    Usage: tools/tbd.py render <LAYOUT_ID | layout name | map name | MAP_ID> [-o out.png]
+    Usage: tools/reclamation.py render <LAYOUT_ID | layout name | map name | MAP_ID> [-o out.png]
                            [--scale N] [--border N] [--grid] [--collision] [--ids]
 
     Block format (map.bin, u16 LE): bits 0-9 metatile id, 10-11 collision, 12-15 elevation.
@@ -3005,7 +3005,7 @@ def cmd_render(argv: Sequence[str] = ()) -> None:
     Tiles 0-639 / metatiles 0-639 / palettes 0-6 come from the primary tileset,
     tiles 640-1023 / metatiles 640-1023 / palettes 7-12 from the secondary.
     """
-    ap = argparse.ArgumentParser(prog='tools/tbd.py render')
+    ap = argparse.ArgumentParser(prog='tools/reclamation.py render')
     ap.add_argument('layout')
     ap.add_argument('-o', '--out')
     ap.add_argument('--scale', type=int, default=2)
@@ -3161,7 +3161,7 @@ def cmd_compare(a: argparse.Namespace) -> int:
 
 def cmd_render_crystal(argv: Sequence[str] = ()) -> None:
     """Reference render of a pokecrystal map (greyscale tiles, no palettes) for side-by-side
-    comparison only: tools/tbd.py render-crystal MapName W H tileset out.png [scale]
+    comparison only: tools/reclamation.py render-crystal MapName W H tileset out.png [scale]
     """
     a = ['render-crystal'] + list(argv)
     render(a[1], int(a[2]), int(a[3]), a[4], int(a[6]) if len(a) > 6 else 2).save(a[5])
@@ -3190,7 +3190,7 @@ def metatiles_sheet(pri: str, sec: str, out: str, S: int = 2, which: str = 'seco
     return img
 
 def cmd_metatiles(argv: Sequence[str] = ()) -> None:
-    """Render a tileset's metatiles as a labelled sheet: tools/tbd.py metatiles gTileset_General gTileset_X out.png [scale]"""
+    """Render a tileset's metatiles as a labelled sheet: tools/reclamation.py metatiles gTileset_General gTileset_X out.png [scale]"""
     metatiles_sheet(argv[0], argv[1], argv[2], int(argv[3]) if len(argv) > 3 else 2)
 
 
@@ -3318,8 +3318,8 @@ def cmd_seams(argv: Sequence[str] = ()) -> None:
     for the same world positions inside the screen window around every crossing tile
     (7 blocks left/right, 5 up/down, +1 for scrolling), and writes a side-by-side PNG.
 
-    Usage: tools/tbd.py seams [-o SUFFIX] [MapA MapB ...]   (default: all Johto seams)
-       tools/tbd.py seams --edge Map DIR                 (view of an unconnected edge)
+    Usage: tools/reclamation.py seams [-o SUFFIX] [MapA MapB ...]   (default: all Johto seams)
+       tools/reclamation.py seams --edge Map DIR                 (view of an unconnected edge)
     """
     args = list(argv)
     suffix = 'view'
@@ -3450,5 +3450,5 @@ GENERATORS = {
 GEN_ALL_ARGS = {'ruins_of_alph': ['--events']}
 
 if __name__ != '__main__':
-    raise ImportError('tools/tbd.py is a program, not a module (inside `tbd.py py`, `import tbd` works)')
+    raise ImportError('tools/reclamation.py is a program, not a module (inside `reclamation.py py`, `import reclamation` works)')
 sys.exit(main(sys.argv[1:]))

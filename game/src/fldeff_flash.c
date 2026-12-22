@@ -162,7 +162,7 @@ static const u16 sCaveTransitionPalette[] = INCBIN_U16("graphics/cave_transition
 static const u32 sCaveTransitionTilemap[] = INCBIN_U32("graphics/cave_transition/tilemap.bin.lz");
 static const u32 sCaveTransitionTiles[] = INCBIN_U32("graphics/cave_transition/tiles.4bpp.lz");
 
-// PokemonTBD: as in Crystal, Flash used in the Ruins of Alph's Aerodactyl
+// Pokémon Reclamation: as in Crystal, Flash used in the Ruins of Alph's Aerodactyl
 // chamber opens its hidden wall (the chamber itself is not dark).
 static bool8 IsInAerodactylChamberWithWallClosed(void)
 {

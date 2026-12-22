@@ -233,7 +233,7 @@ Route36_EventScript_ShowSuicune::
 	clearflag FLAG_TEMP_3
 	return
 
-@ PokemonTBD: Crystal's Route 36 sighting (after Route 42's): Suicune bounds away; it goes back to
+@ Pokémon Reclamation: Crystal's Route 36 sighting (after Route 42's): Suicune bounds away; it goes back to
 @ Cianwood (VAR_MAP_SCENE_CIANWOOD_CITY 2, no Eusine this time) and the loop starts again.
 Route36_EventScript_Suicune::
 	lockall

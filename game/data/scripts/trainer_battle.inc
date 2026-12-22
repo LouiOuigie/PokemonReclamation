@@ -124,7 +124,7 @@ EventScript_EndTrainerBattle::
 	releaseall
 	end
 
-@ PokemonTBD: the first Kanto trainer met after the summit says why everybody is so strong now.
+@ Pokémon Reclamation: the first Kanto trainer met after the summit says why everybody is so strong now.
 EventScript_ExplainMastersLeague::
 	message Text_KantoHasBeenTraining
 	waitmessage

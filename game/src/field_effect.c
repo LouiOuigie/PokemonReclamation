@@ -4032,7 +4032,7 @@ void FldEff_PhotoFlash(void)
     CreateTask(Task_PhotoFlash, 90);
 }
 
-// PokemonTBD: an NPC leaves by Fly, as the player does: its POKéMON's picture (species
+// Pokémon Reclamation: an NPC leaves by Fly, as the player does: its POKéMON's picture (species
 // VAR_0x8005), the bird swooping down to the NPC (object local id VAR_0x8004, on screen near the
 // player), the NPC hopping on, and the two flying off out of sight. The NPC object is left for
 // the script to remove. Used by Lance at the Lake of Rage (special NpcFlyAway, then waitstate).

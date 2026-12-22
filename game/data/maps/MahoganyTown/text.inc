@@ -54,7 +54,7 @@ MahoganyTown_Text_RoadBlocker::
     .string "If you want to help, GOLDENROD is\n"
     .string "back west.$"
 
-@ PokemonTBD: the way home (the agent's words, to be adjusted after play)
+@ Pokémon Reclamation: the way home (the agent's words, to be adjusted after play)
 MahoganyTown_Text_OakFoundYou::
     .string "OAK: {PLAYER}! There you are!\p"
     .string "LANCE called me the moment he\n"

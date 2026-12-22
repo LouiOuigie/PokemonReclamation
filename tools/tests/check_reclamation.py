@@ -1,14 +1,14 @@
 """The Reclamation, won: everything the Theft took is back (issue #59).
 
-Run (the RECLAMATION debug start): tools/tbd.py rebuild-all reclamation --no-release, then
-  tools/tbd.py py tools/tests/check_reclamation.py
+Run (the RECLAMATION debug start): tools/reclamation.py rebuild-all reclamation --no-release, then
+  tools/reclamation.py py tools/tests/check_reclamation.py
 Plays tools/scenarios/reclamation.txt (the battle against Executive Max with the Stolen Party, to the
 end of the scene after it) and then reads the game's memory. The start's fixture (src/new_game.c): 50000
 of money, of which the Theft left 3000; PIDGEY, RATTATA and ZUBAT in box 1; 5 POTIONs, 10 ULTRA BALLs,
 3 ORAN BERRYs, TM26 and the BICYCLE in the bag. Exits 1 on a failure, as the scenario alone never does.
 """
 import struct
-from tbd import ROOT, SUBSTRUCT_ORDERS, debug_rom, defines, emu_run_line, flag_address, map_name, open_target, read
+from reclamation import ROOT, SUBSTRUCT_ORDERS, debug_rom, defines, emu_run_line, flag_address, map_name, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/vars.h', 'include/constants/items.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}

@@ -7,7 +7,7 @@ PalletTown_MapScripts::
 
 PalletTown_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_PALLET_TOWN
-	@ PokemonTBD, the homecoming: OAK and LANCE have flown in with the player
+	@ Pokémon Reclamation, the homecoming: OAK and LANCE have flown in with the player
 	setflag FLAG_HIDE_PALLET_TOWN_LANCE
 	call_if_eq VAR_RECLAMATION_SCENE, 5, PalletTown_EventScript_ShowHomecoming
 	setflag FLAG_TEMP_3
@@ -85,7 +85,7 @@ PalletTown_EventScript_OakRatingScene::
 	releaseall
 	end
 
-@ PokemonTBD, the Summons: after the credits of the ELITE FOUR rematch (the Champion's room sets
+@ Pokémon Reclamation, the Summons: after the credits of the ELITE FOUR rematch (the Champion's room sets
 @ VAR_MAP_SCENE_PALLET_TOWN_OAK to 4) OAK walks up to the player outside their house, as he does for
 @ the National Dex, and looks at the POKeDEX. With SUMMONS_OWNED_COUNT species owned he leads the
 @ player to his lab, where he tells them of JOHTO; with fewer he asks them to come to the lab once
@@ -505,7 +505,7 @@ PalletTown_EventScript_SignLadyStartShowSign::
 	release
 	end
 
-@ ---- PokemonTBD, the homecoming (the project owner's, 2026-12-09): the player lands in front of
+@ ---- Pokémon Reclamation, the homecoming (the project owner's, 2026-12-09): the player lands in front of
 @ their house (6,8) with OAK to the right and LANCE to the left. OAK welcomes them home, LANCE
 @ flies off, OAK walks to his LAB, and the credits roll: the end of the Johto story. The game is
 @ saved first, as the Hall of Fame saves before FireRed's credits, because the credits end in a
@@ -593,7 +593,7 @@ PalletTown_Text_OakRestNow::
     .string "Go in. Your mother is waiting.\p"
     .string "Welcome home, {PLAYER}.$"
 
-@ ---- PokemonTBD, the Masters League (the project owner's, 2026-12-17): once MOM has welcomed the player,
+@ ---- Pokémon Reclamation, the Masters League (the project owner's, 2026-12-17): once MOM has welcomed the player,
 @ GOLD is outside their house (6,8) the next time they come out of it, or land there. He came to see
 @ PALLET TOWN, heard of the LEAGUE's announcement on the way, and runs ahead to the Plateau. ----
 PalletTown_EventScript_TryShowGold::

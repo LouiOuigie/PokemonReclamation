@@ -2,7 +2,7 @@
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, write_layout_bins
 from gen.unioncave import crystal_warps
-from tbd import crystal_collision
+from reclamation import crystal_collision
 
 # ---------------------------------------------------------------------------------------------
 # gen_rocket_base_b1f, gen_rocket_base_b2f, gen_rocket_base_b3f

@@ -2,7 +2,7 @@
 import re
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, Map, layout_entry, layouts_json_upsert, load, no_cut_trees, reach, viridian
-from tbd import crystal_collision, crystal_terrain
+from reclamation import crystal_collision, crystal_terrain
 
 # ---------------------------------------------------------------------------------------------
 # gen_ecruteak
@@ -201,7 +201,7 @@ def tower_mat_east() -> None:
     """Write metatile TOWER_MAT_EAST: TOWER_MAT's tiles, behaviour MB_EAST_ARROW_WARP (0x62)."""
     import struct
     from gen.common import tower_tiles_METATILE as T
-    from tbd import game
+    from reclamation import game
     metas, attrs = (open(game(PEWTER_GYM + f), 'rb').read() for f in ('metatiles.bin', 'metatile_attributes.bin'))
     n = TOWER_MAT_EAST - 0x280
     assert len(attrs) // 4 >= n, 'the Pewter Gym tileset shrank: move TOWER_MAT_EAST'

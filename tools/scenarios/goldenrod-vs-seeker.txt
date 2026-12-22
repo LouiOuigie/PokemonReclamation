@@ -1,6 +1,6 @@
 # Goldenrod City: the aide by the Pokemon Center gives the VS Seeker.
-# Run:  tools/tbd.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save
-# Expect: the last line reads FLAG_GOT_VS_SEEKER=True; screenshots land in .tbd/shots/.
+# Run:  tools/reclamation.py emu run route34 --script tools/scenarios/goldenrod-vs-seeker.txt --no-save
+# Expect: the last line reads FLAG_GOT_VS_SEEKER=True; screenshots land in .reclamation/shots/.
 # The emulator is deterministic, so the same ROM gives the same text and screenshots every run.
 boot
 warp GoldenrodCity 15 31

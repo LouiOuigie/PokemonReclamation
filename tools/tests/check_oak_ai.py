@@ -1,7 +1,7 @@
 """PROF. OAK's own thinking (src/oak_ai.c), tried in set positions in the emulator.
 
-Run: tools/tbd.py build-playtest oak, then
-  tools/tbd.py py tools/tests/check_oak_ai.py
+Run: tools/reclamation.py build-playtest oak, then
+  tools/reclamation.py py tools/tests/check_oak_ai.py
 His memory holds the moves a POKeMON has used and no others. He leaves a matchup he has seen to be lost, and not
 straight back. His moves: no status on a target that has one or cannot get it, PROTECT, ROAR, REST when they help. His replacement for a fainted POKeMON avoids the moves he
 has seen, does not know the ones he has not, and stays the same when what he cannot see is changed (the player's real
@@ -12,7 +12,7 @@ import os, struct, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import oak_teams
 from oak_trials import M, MOVE_NAME, OakBot, SPECIES_NAME
-from tbd import decode_text, emu_run_line, in_battle
+from reclamation import decode_text, emu_run_line, in_battle
 
 BLASTOISE, DRAGONITE, MAGNETON, METAGROSS, SNORLAX, MEW = range(6)
 NAMES = 'BLASTOISE DRAGONITE MAGNETON METAGROSS SNORLAX MEW'.split()

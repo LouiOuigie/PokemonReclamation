@@ -166,7 +166,7 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 	walk_in_place_faster_left
 	step_end
 
-@ PokemonTBD, the Masters League.
+@ Pokémon Reclamation, the Masters League.
 PokemonLeague_LancesRoom_EventScript_Masters::
 	msgbox PokemonLeague_LancesRoom_Text_MastersIntro
 	setflag FLAG_TEMP_3

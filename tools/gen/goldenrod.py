@@ -2,7 +2,7 @@
 import os
 from collections.abc import Sequence
 from typing import TYPE_CHECKING
-from tbd import game, render_path
+from reclamation import game, render_path
 from gen.common import Map, P, SOLID, T, WALK, center, layout_entry, layouts_json_upsert, load, reach, tower_tiles_METATILE, write_layout_bins
 if TYPE_CHECKING:
     from PIL import Image
@@ -226,7 +226,7 @@ def gen_goldenrod(argv: Sequence[str] = ()) -> None:
     edge (Route 34); east-west streets on y9-10, y17-18 and y32-33. Radio Tower west, Gym north,
     Game Corner middle, Dept. Store and Pokemon Center south. Buildings are Celadon City's (or
     primary metatiles): goldenrod_BUILDINGS and goldenrod_doors() list them and their doors,
-    goldenrod_SIGNS the sign tiles. Legend: the jmap helpers in tools/tbd.py.
+    goldenrod_SIGNS the sign tiles. Legend: the jmap helpers in tools/reclamation.py.
     """
     mp = goldenrod_build()
     goldenrod_check(mp)

@@ -468,9 +468,9 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_RS_GROUDON                  0x1119
 #define OBJ_EVENT_PAL_TAG_RS_GROUDON_REFLECTION       0x111A
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
-#define OBJ_EVENT_PAL_TAG_EXECUTIVE_MAX               0x111C // PokemonTBD
-#define OBJ_EVENT_PAL_TAG_LOUIE               0x111E // PokemonTBD
-#define OBJ_EVENT_PAL_TAG_DORI_AND_ANDREW             0x111D // PokemonTBD
+#define OBJ_EVENT_PAL_TAG_EXECUTIVE_MAX               0x111C // Pokémon Reclamation
+#define OBJ_EVENT_PAL_TAG_LOUIE               0x111E // Pokémon Reclamation
+#define OBJ_EVENT_PAL_TAG_DORI_AND_ANDREW             0x111D // Pokémon Reclamation
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"

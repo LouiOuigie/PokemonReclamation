@@ -2,7 +2,7 @@ Route22_NorthEntrance_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Route22_NorthEntrance_OnLoad
 	.byte 0
 
-@ PokemonTBD: the west doorway leads to JOHTO's League gate, and through it to ROUTE 28 and MT. SILVER
+@ Pokémon Reclamation: the west doorway leads to JOHTO's League gate, and through it to ROUTE 28 and MT. SILVER
 @ (tools/gen/victoryroad.py, gen_kanto_league_gate). Until KANTO is open again there is wall there, as in FireRed.
 Route22_NorthEntrance_OnLoad::
 	goto_if_eq VAR_KANTO_OPEN, 1, Route22_NorthEntrance_EventScript_WestDoorOpen

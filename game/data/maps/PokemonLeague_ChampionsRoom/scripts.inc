@@ -5,7 +5,7 @@ PokemonLeague_ChampionsRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonLeague_ChampionsRoom_OnFrame
 	.byte 0
 
-@ PokemonTBD: in the Masters League GOLD is the Champion, and LANCE comes in OAK's place.
+@ Pokémon Reclamation: in the Masters League GOLD is the Champion, and LANCE comes in OAK's place.
 PokemonLeague_ChampionsRoom_OnTransition::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLUE
 	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_PROF_OAK
@@ -129,7 +129,7 @@ PokemonLeague_ChampionsRoom_EventScript_Rematch::
 @ Unlike FLAG_DEFEATED_CHAMP, this is never cleared. It is one of the Summons conditions.
 PokemonLeague_ChampionsRoom_EventScript_SetBeatRematch::
 	setflag FLAG_BEAT_ELITE_FOUR_REMATCH
-	@ PokemonTBD, the Summons: after the credits OAK walks up to the player in PALLET TOWN
+	@ Pokémon Reclamation, the Summons: after the credits OAK walks up to the player in PALLET TOWN
 	goto_if_set FLAG_RECEIVED_JOHTO_SUMMONS, EventScript_Return
 	setvar VAR_MAP_SCENE_PALLET_TOWN_OAK, 4
 	return
@@ -247,7 +247,7 @@ PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter::
 	walk_in_place_faster_left
 	step_end
 
-@ PokemonTBD, the Masters League: GOLD, who beat LANCE just before the player. The scene is FireRed's,
+@ Pokémon Reclamation, the Masters League: GOLD, who beat LANCE just before the player. The scene is FireRed's,
 @ its movements too, with LANCE for OAK. VAR_MASTERS_LEAGUE 4: GOLD has been beaten here.
 PokemonLeague_ChampionsRoom_EventScript_Gold::
 	call_if_lt VAR_MASTERS_LEAGUE, 4, PokemonLeague_ChampionsRoom_EventScript_GoldIntro

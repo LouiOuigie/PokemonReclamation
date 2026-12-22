@@ -505,6 +505,6 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(ELITE_FOUR_ANDREW, gTrainerPalette_EliteFourAndrew),
 };
 
-// PokemonTBD: a portrait without an entry in gTrainerFrontPicCoords is drawn off the top of the battle screen
+// Pokémon Reclamation: a portrait without an entry in gTrainerFrontPicCoords is drawn off the top of the battle screen
 STATIC_ASSERT(ARRAY_COUNT(gTrainerFrontPicCoords) == ARRAY_COUNT(gTrainerFrontPicTable), TrainerFrontPicCoordsCoverEveryPic);
 STATIC_ASSERT(ARRAY_COUNT(gTrainerFrontPicPaletteTable) == ARRAY_COUNT(gTrainerFrontPicTable), TrainerFrontPicPalettesCoverEveryPic);

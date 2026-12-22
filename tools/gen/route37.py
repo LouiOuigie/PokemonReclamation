@@ -1,7 +1,7 @@
 """Route 37 generator."""
 from collections.abc import Sequence
 from gen.common import Map, layout_entry, layouts_json_upsert, reach
-from tbd import crystal_terrain
+from reclamation import crystal_terrain
 
 # ---------------------------------------------------------------------------------------------
 # gen_route37

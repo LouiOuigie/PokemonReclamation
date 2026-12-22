@@ -1386,7 +1386,7 @@ const u16 gTilesetPalettes_PokemonLeague[][16] =
 	INCBIN_U16("data/tilesets/secondary/pokemon_league/palettes/15.gbapal"),
 };
 
-// PokemonTBD: tools/tbd.py gen johto_league
+// Pokémon Reclamation: tools/reclamation.py gen johto_league
 const u32 gTilesetTiles_JohtoLeague[] = INCBIN_U32("data/tilesets/secondary/johto_league/tiles.4bpp.lz");
 
 const u16 gTilesetPalettes_JohtoLeague[][16] =
@@ -1409,7 +1409,7 @@ const u16 gTilesetPalettes_JohtoLeague[][16] =
 	INCBIN_U16("data/tilesets/secondary/johto_league/palettes/15.gbapal"),
 };
 
-// PokemonTBD: tools/tbd.py gen magnet_train
+// Pokémon Reclamation: tools/reclamation.py gen magnet_train
 const u32 gTilesetTiles_MagnetTrain[] = INCBIN_U32("data/tilesets/secondary/magnet_train/tiles.4bpp.lz");
 
 const u16 gTilesetPalettes_MagnetTrain[][16] =

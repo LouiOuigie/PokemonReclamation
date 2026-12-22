@@ -669,7 +669,7 @@ static void PrintBadgeCount(void)
         if (FlagGet(flagId))
             nbadges++;
     }
-    for (flagId = FLAG_JOHTO_BADGE01_GET; flagId < FLAG_JOHTO_BADGE01_GET + 8; flagId++) // PokemonTBD: JOHTO's count too
+    for (flagId = FLAG_JOHTO_BADGE01_GET; flagId < FLAG_JOHTO_BADGE01_GET + 8; flagId++) // Pokémon Reclamation: JOHTO's count too
     {
         if (FlagGet(flagId))
             nbadges++;

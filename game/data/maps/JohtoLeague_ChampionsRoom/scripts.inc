@@ -1,4 +1,4 @@
-@ PokemonTBD: the Johto League's Champion is SILVER (ADR 0009), in FireRed's Champion's room.
+@ Pokémon Reclamation: the Johto League's Champion is SILVER (ADR 0009), in FireRed's Champion's room.
 @ The scene is FireRed's with its own people and words; its movements are FireRed's.
 JohtoLeague_ChampionsRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, JohtoLeague_ChampionsRoom_OnWarp

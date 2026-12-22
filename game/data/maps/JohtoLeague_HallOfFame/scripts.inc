@@ -1,4 +1,4 @@
-@ PokemonTBD: the Johto team enters FireRed's Hall of Fame. No credits follow (special
+@ Pokémon Reclamation: the Johto team enters FireRed's Hall of Fame. No credits follow (special
 @ EnterHallOfFame, while the Lockout lasts, puts the player back in the Plateau's POKeMON CENTER):
 @ the story goes on to the Reclamation.
 JohtoLeague_HallOfFame_MapScripts::

@@ -455,7 +455,7 @@ COMMON_DATA void (*gItemUseCB)(u8, TaskFunc) = NULL;
 #include "data/pokemon/tutor_learnsets.h"
 #include "data/party_menu.h"
 
-// PokemonTBD: special for the overworld Cut/Strength/Rock Smash scripts, so they use the
+// Pokémon Reclamation: special for the overworld Cut/Strength/Rock Smash scripts, so they use the
 // party menu's badge rule. In: VAR_0x8004 = move (e.g. MOVE_CUT). Out: TRUE if the badge allows it.
 bool8 CheckBadgeForFieldMove(void)
 {

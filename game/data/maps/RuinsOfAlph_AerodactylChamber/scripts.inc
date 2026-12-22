@@ -3,7 +3,7 @@ RuinsOfAlph_AerodactylChamber_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, RuinsOfAlph_AerodactylChamber_OnFrame
 	.byte 0
 
-@ PokemonTBD: Crystal's chamber. The .bin has the wall closed and the floor whole.
+@ Pokémon Reclamation: Crystal's chamber. The .bin has the wall closed and the floor whole.
 RuinsOfAlph_AerodactylChamber_OnLoad:
 	call_if_set FLAG_SAW_WALL_OPEN_IN_AERODACTYL_CHAMBER, RuinsOfAlph_AerodactylChamber_EventScript_SetWallOpen
 	call_if_set FLAG_SOLVED_AERODACTYL_PUZZLE, RuinsOfAlph_AerodactylChamber_EventScript_SetFloorHoles

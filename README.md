@@ -1,10 +1,10 @@
-# PokemonTBD
+# Pokémon Reclamation
 
-PokemonTBD is a FireRed hack in which the Kanto Champion, robbed of their team by Team Rocket, rebuilds from nothing across Crystal's Johto to defeat their own stolen champion team, then returns home to a Kanto that finally fights for real, all the way to level 100.
+Pokémon Reclamation is a FireRed hack in which the Kanto Champion, robbed of their team by Team Rocket, rebuilds from nothing across Crystal's Johto to defeat their own stolen champion team, then returns home to a Kanto that finally fights for real, all the way to level 100.
 
 ## Version 1: the comeback
 
-PokemonTBD is a FireRed hack in which the Kanto Champion, robbed of their team by Team Rocket, rebuilds from nothing across Crystal's Johto and proves themselves by defeating their own stolen champion team. It is made for players who have already beaten FireRed: Johto is played under FireRed's rules and level curve, without tutorials, and its leaders are meant to be real walls. Crystal's towns, rivals and story are the stage, and they bend to serve the comeback. Getting the old team back is a reward, not the point. The point is that the new team, built by hand from a single Johto starter, turns out to be every bit as strong.
+Pokémon Reclamation is a FireRed hack in which the Kanto Champion, robbed of their team by Team Rocket, rebuilds from nothing across Crystal's Johto and proves themselves by defeating their own stolen champion team. It is made for players who have already beaten FireRed: Johto is played under FireRed's rules and level curve, without tutorials, and its leaders are meant to be real walls. Crystal's towns, rivals and story are the stage, and they bend to serve the comeback. Getting the old team back is a reward, not the point. The point is that the new team, built by hand from a single Johto starter, turns out to be every bit as strong.
 
 ## Version 2: the challenge that never runs out
 
@@ -21,11 +21,11 @@ git clone --recurse-submodules https://github.com/LouiOuigie/PokemonTBD.git Poke
 cd PokemonReclamation
 git clone https://github.com/pret/agbcc
 (cd agbcc && ./build.sh && ./install.sh ../game)
-tools/tbd.py build
-tools/tbd.py lint
+tools/reclamation.py build
+tools/reclamation.py lint
 ```
 
-The release build is `game/pokefirered.gba`. For a playtest from Oak’s Summons, run `tools/tbd.py build-playtest summons`. Open `roms/pokefirered-debug-playtest.gba` in your emulator.
+The release build is `game/pokefirered.gba`. For a playtest from Oak’s Summons, run `tools/reclamation.py build-playtest summons`. Open `roms/pokefirered-debug-playtest.gba` in your emulator.
 
 ### Updating an existing checkout
 
@@ -38,7 +38,7 @@ git submodule deinit -- pokeTBD
 git pull --ff-only
 git submodule update --init --recursive
 (cd agbcc && ./install.sh ../game)
-tools/tbd.py build
+tools/reclamation.py build
 ```
 
-If you built agbcc elsewhere, run its installer from there with the absolute path to `game/`. Keep backups of cartridge saves. Emulator sessions and logs now live in `.tbd/`.
+If you built agbcc elsewhere, run its installer from there with the absolute path to `game/`. Keep backups of cartridge saves. Emulator sessions and logs now live in `.reclamation/`.

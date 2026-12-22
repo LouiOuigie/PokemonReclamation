@@ -59,7 +59,7 @@ MtEmber_Summit_EventScript_RanFromMoltres::
 	goto EventScript_MonFlewAway
 	end
 
-@ PokemonTBD, the Masters League: until he is beaten BLAINE can be met here, with his MOLTRES.
+@ Pokémon Reclamation, the Masters League: until he is beaten BLAINE can be met here, with his MOLTRES.
 MtEmber_Summit_EventScript_HideBlaine::
 	setflag FLAG_TEMP_2
 	return

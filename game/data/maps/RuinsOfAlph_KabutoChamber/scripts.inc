@@ -3,7 +3,7 @@ RuinsOfAlph_KabutoChamber_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, RuinsOfAlph_KabutoChamber_OnFrame
 	.byte 0
 
-@ PokemonTBD: Crystal's chamber. The .bin has the wall closed and the floor whole.
+@ Pokémon Reclamation: Crystal's chamber. The .bin has the wall closed and the floor whole.
 RuinsOfAlph_KabutoChamber_OnLoad:
 	call_if_set FLAG_SAW_WALL_OPEN_IN_KABUTO_CHAMBER, RuinsOfAlph_KabutoChamber_EventScript_SetWallOpen
 	call_if_set FLAG_SOLVED_KABUTO_PUZZLE, RuinsOfAlph_KabutoChamber_EventScript_SetFloorHoles

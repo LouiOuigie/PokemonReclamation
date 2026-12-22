@@ -68,7 +68,7 @@ MahoganyTown_EventScript_GymSign::
 	msgbox MahoganyTown_Text_GymSign, MSGBOX_SIGN
 	end
 
-@ ---- PokemonTBD, the way home (the project owner's, 2026-12-09): the Reclamation won
+@ ---- Pokémon Reclamation, the way home (the project owner's, 2026-12-09): the Reclamation won
 @ (VAR_RECLAMATION_SCENE 3), the player comes up out of the shop (the hideout's only way out, so
 @ they stand below its door at (11,8)) and PROF. OAK and LANCE are waiting. OAK offers to take the
 @ player home to PALLET TOWN on LANCE's DRAGONITE. NO: they wait here (4) and either asks again.

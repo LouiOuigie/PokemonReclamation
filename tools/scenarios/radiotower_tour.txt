@@ -1,6 +1,6 @@
 # A look at every Radio Tower floor and the Underground's side passage: one picture a spot, for the
 # sheet. Staircases, wall ends, bookshelves, desks and the card-key door are what to look at.
-# Run:  tools/tbd.py emu run radiotower --script tools/scenarios/radiotower_tour.txt --no-save --sheet
+# Run:  tools/reclamation.py emu run radiotower --script tools/scenarios/radiotower_tour.txt --no-save --sheet
 boot
 clearflag FLAG_RADIO_TOWER_TAKEOVER
 warp RadioTower_1F 4 4

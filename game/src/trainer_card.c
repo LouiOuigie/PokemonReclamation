@@ -57,7 +57,7 @@ struct TrainerCardData
     bool8 var_E;
     bool8 var_F;
     bool8 hasTrades;
-    bool8 hasBadge[NUM_BADGES * 2]; // PokemonTBD: KANTO's eight, then JOHTO's
+    bool8 hasBadge[NUM_BADGES * 2]; // Pokémon Reclamation: KANTO's eight, then JOHTO's
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 strings[TRAINER_CARD_STRING_COUNT][70];
     u8 var_395;
@@ -80,8 +80,8 @@ struct TrainerCardData
     u8 language;
 }; /* size = 0x7BD0 */
 
-// PokemonTBD: once PROF. ELM has given the JOHTO starter the card has two rows of badges, KANTO's over
-// JOHTO's (pictures: tools/tbd.py gen trainer_card); until then it is FireRed's card.
+// Pokémon Reclamation: once PROF. ELM has given the JOHTO starter the card has two rows of badges, KANTO's over
+// JOHTO's (pictures: tools/reclamation.py gen trainer_card); until then it is FireRed's card.
 // JOHTO's tiles come after the party icons' (32 on) and the stickers' (128 on) among this layer's tiles.
 #define JOHTO_BADGE_TILES 160
 
@@ -1156,7 +1156,7 @@ static void PrintNameOnCardFront(void)
     ConvertInternationalString(txtPtr, sTrainerCardDataPtr->language);
     StringAppend(buffer[0], txtPtr);
     AddTextPrinterParameterized3(1, sTrainerCardFontIds[1], sTrainerCardFrontNameXPositions[sTrainerCardDataPtr->cardType], sTrainerCardFrontNameYPositions[sTrainerCardDataPtr->cardType], sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer[0]);
-    // PokemonTBD: the title under the name, once BLUE is beaten on MT. SILVER and the credits have rolled
+    // Pokémon Reclamation: the title under the name, once BLUE is beaten on MT. SILVER and the credits have rolled
     if (!sTrainerCardDataPtr->isLink && VarGet(VAR_MASTERS_LEAGUE) >= 6)
         AddTextPrinterParameterized3(1, FONT_SMALL, 28, 43, sTrainerCardTextColors, TEXT_SKIP_DRAW, sText_PokemonMaster);
 }

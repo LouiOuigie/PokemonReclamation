@@ -12,11 +12,11 @@
 #include "constants/maps.h"
 #include "constants/songs.h"
 
-// PokemonTBD: the Magnet Train's ride between GOLDENROD and SAFFRON, Crystal's scene
+// Pokémon Reclamation: the Magnet Train's ride between GOLDENROD and SAFFRON, Crystal's scene
 // (engine/events/magnet_train.asm). The train comes in from the side it left, keeps pace with the
 // screen while trees and fences run past and the player looks out of its window, then pulls ahead.
 // SAFFRON is to the east: the train runs right on the way there, left on the way back.
-// The pictures are drawn by tools/tbd.py gen magnet_train_ride (tools/gen/magnettrain.py).
+// The pictures are drawn by tools/reclamation.py gen magnet_train_ride (tools/gen/magnettrain.py).
 
 #define TRAIN_WIDTH   160
 #define TRAIN_MIDDLE  ((DISPLAY_WIDTH - TRAIN_WIDTH) / 2)

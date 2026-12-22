@@ -6,7 +6,7 @@ IndigoPlateau_PokemonCenter_1F_MapScripts::
 
 IndigoPlateau_PokemonCenter_1F_OnTransition::
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
-	@ PokemonTBD: the League door (this map's warp 1) is a dynamic warp: Kanto's League, or
+	@ Pokémon Reclamation: the League door (this map's warp 1) is a dynamic warp: Kanto's League, or
 	@ during the Lockout the Johto League (ADR 0009), where GOLD waits beside the door once he
 	@ has battled in Victory Road
 	setdynamicwarp MAP_POKEMON_LEAGUE_LORELEIS_ROOM, 255, 6, 12
@@ -57,7 +57,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_ShowLance::
 	clearflag FLAG_HIDE_INDIGO_PLATEAU_LANCE
 	return
 
-@ PokemonTBD, the lead to the Reclamation: the player comes out of the Hall of Fame at (4,4)
+@ Pokémon Reclamation, the lead to the Reclamation: the player comes out of the Hall of Fame at (4,4)
 @ (VAR_RECLAMATION_SCENE 1) and LANCE, who missed the League hunting MAX, walks up and says where
 @ he is; his DRAGONITE carries the player to MAHOGANY TOWN if they like. He waits here, offering
 @ the flight, until the Reclamation is won.
@@ -201,7 +201,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_Nurse::
 	release
 	end
 
-@ PokemonTBD, the attendant's question (the project owner, 2026-12-09): once both Leagues are open
+@ Pokémon Reclamation, the attendant's question (the project owner, 2026-12-09): once both Leagues are open
 @ (the Lockout over, the Johto League won once) she asks which ELITE FOUR the player is here for
 @ and the door (this map's dynamic warp) leads there. She asks when spoken to, and the first time
 @ the player steps up to the door on each visit (4,2), so the door never leads somewhere unasked.

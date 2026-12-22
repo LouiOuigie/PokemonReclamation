@@ -1,8 +1,8 @@
 # Route 45 and Route 46 from the ROUTE 45 scenario (Clair beaten, eight badges, Blackthorn's south
 # edge): south out of the city, down the mountain road's ledges past the pond, west onto Route 46's
 # upper half, down its ledges and into the Route 29 gate.
-# tools/tbd.py build-playtest route45, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/route45.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest route45, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/route45.txt --no-save --sheet --video
 # Expect: the start at BlackthornCity (10,33) with Johto badges 1-8; Route45 (10,0); Route46 (19,6);
 # the end inside Route29_Route46Gate. (The walk is the shortest way down and picks nothing up:
 # FLAG_ITEM_ROUTE45_ELIXIR stays False.)

@@ -1,12 +1,12 @@
 """The Masters League's ELITE FOUR, GOLD as Champion, and what follows, played through from the lobby twice.
 
-Run (the MASTERS ELITE4 scenario): tools/tbd.py build-playtest masterselite, then
-  tools/tbd.py py tools/tests/check_masters_elite_four.py
+Run (the MASTERS ELITE4 scenario): tools/reclamation.py build-playtest masterselite, then
+  tools/reclamation.py py tools/tests/check_masters_elite_four.py
 KANTO's door stays shut until all eight Leaders are beaten. The five have the plan's teams; LANCE's RAYQUAZA is shiny.
 No credits follow: the player is back in the lobby, and the League can be played again.
 """
 import re, sys
-from tbd import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
+from reclamation import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/opponents.h', 'include/constants/vars.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}

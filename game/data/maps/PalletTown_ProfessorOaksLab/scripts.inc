@@ -53,7 +53,7 @@ PalletTown_ProfessorOaksLab_OnFrame::
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 10, PalletTown_ProfessorOaksLab_EventScript_EnterForSummons
 	.2byte 0
 
-@ PokemonTBD, the Summons: OAK has led the player here from their house (PalletTown's
+@ Pokémon Reclamation, the Summons: OAK has led the player here from their house (PalletTown's
 @ OakSummonsScene set the lab's scene to 10); he walks to his desk, the player after him, and he
 @ tells them of JOHTO. The lab's scene goes back to 9, as after the National Dex.
 PalletTown_ProfessorOaksLab_EventScript_EnterForSummons::
@@ -632,7 +632,7 @@ PalletTown_ProfessorOaksLab_EventScript_SummonsReminder::
 	goto PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	end
 
-@ PokemonTBD: OAK's last battle (docs/oak-battle-plan.md), once the player is POKeMON MASTER. Nobody points to
+@ Pokémon Reclamation: OAK's last battle (docs/oak-battle-plan.md), once the player is POKeMON MASTER. Nobody points to
 @ it. A player who has not had the RAINBOW WING gets that first; one who says no hears what OAK would have said
 @ anyway. A loss costs nothing. The first win brings JIRACHI, later ones nothing; MEW's moves then vary
 @ (TrainOakParty, src/oak_battle.c).
@@ -715,7 +715,7 @@ PalletTown_ProfessorOaksLab_EventScript_JirachiPartyFull::
 	msgbox PalletTown_ProfessorOaksLab_Text_JirachiPartyFull
 	return
 
-@ PokemonTBD (the project owner, 2026-12-16): once the player is home after the Reclamation (the
+@ Pokémon Reclamation (the project owner, 2026-12-16): once the player is home after the Reclamation (the
 @ credits have rolled), OAK gives the RAINBOW WING, which opens the Tin Tower (TinTower_1F). Nothing
 @ reads the item itself, only the flag, so a full KEY ITEMS pocket cannot shut the player out.
 @ Afterwards he says where HO-OH stands, then rates the POKeDEX as before.

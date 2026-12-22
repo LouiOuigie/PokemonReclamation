@@ -561,7 +561,7 @@ static const struct RematchData sRematches[] = {
       MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS) },
    { {TRAINER_GENTLEMAN_CLIFFORD, TRAINER_GENTLEMAN_CLIFFORD},
       MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS) },
-   // PokemonTBD: Johto. Tiers unlock by Johto badges, not Kanto progress (see
+   // Pokémon Reclamation: Johto. Tiers unlock by Johto badges, not Kanto progress (see
    // IsRematchTierUnlocked): 1 VS Seeker, 2 badge 4, 3 badge 6, 4 badge 8.
    // After that their levels rise twice more: at the Johto League and at the Reclamation.
    // Crystal's phone-rematch trainers get Crystal's later teams; everyone else
@@ -791,7 +791,7 @@ static const struct RematchData sRematches[] = {
       MAP(MAP_LAKE_OF_RAGE) },
    { {TRAINER_COOLTRAINER_LOIS, TRAINER_COOLTRAINER_LOIS},
       MAP(MAP_LAKE_OF_RAGE) },
-   // PokemonTBD: Johto's indoor and cave trainers (the VS Seeker now works
+   // Pokémon Reclamation: Johto's indoor and cave trainers (the VS Seeker now works
    // everywhere but a Gym). Not ELDER LI, GOLD or the Rockets.
    { {TRAINER_SAGE_CHOW, TRAINER_SAGE_CHOW},
       MAP(MAP_VIOLET_CITY_SPROUT_TOWER_1F) },
@@ -1295,7 +1295,7 @@ void ClearRematchStateByTrainerId(void)
     }
 }
 
-// PokemonTBD: Johto trainers (any map in gMapGroup_JohtoTowns or
+// Pokémon Reclamation: Johto trainers (any map in gMapGroup_JohtoTowns or
 // gMapGroup_JohtoRoutes) unlock their rematch tiers with Johto badges. A player
 // in Johto has already finished Kanto and so has every Kanto story flag, which
 // would open all of their tiers at once.
@@ -1459,7 +1459,7 @@ static int LookupVsSeekerOpponentInArray(const struct RematchData * array, u16 t
 
 int GetRematchTrainerId(u16 trainerId)
 {
-    int i; // PokemonTBD: the table has more than 256 rows; a u8 here gave the last 64 trainers someone else's team
+    int i; // Pokémon Reclamation: the table has more than 256 rows; a u8 here gave the last 64 trainers someone else's team
     u8 j;
     j = GetNextAvailableRematchTrainer(sRematches, trainerId, &i);
     if (!j)

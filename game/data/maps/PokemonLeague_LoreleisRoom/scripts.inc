@@ -94,7 +94,7 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	release
 	end
 
-@ PokemonTBD, the Masters League.
+@ Pokémon Reclamation, the Masters League.
 PokemonLeague_LoreleisRoom_EventScript_Masters::
 	msgbox PokemonLeague_LoreleisRoom_Text_MastersIntro
 	setflag FLAG_TEMP_3

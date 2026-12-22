@@ -5,7 +5,7 @@ from gen.common import layout_entry, layouts_json_upsert, write_layout_bins
 from gen.unioncave import (BOULDER, BOULDERS, CAVE_DOOR, DOWN_LADDER, EXIT, EXIT_MAT, FALL, FALL_FOOT, FALL_TOP,
                            FLOOR, JUMP_EAST, JUMP_SOUTH, JUMP_WEST, LADDER_TOP, ROCK_TOP, SOLID, UP_LADDER,
                            cave_floor)
-from tbd import CRYSTAL, GAME, read
+from reclamation import CRYSTAL, GAME, read
 
 # ---------------------------------------------------------------------------------------------
 # gen_whirl_islands
