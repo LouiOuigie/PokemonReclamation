@@ -3408,6 +3408,7 @@ GENERATORS = {
     'sudowoodo_sprite': 'route36',
     'national_park': 'park',
     'townmap': 'townmap',
+    'title_screen': 'titlescreen',
     'magnet_train': 'magnettrain',
     'magnet_train_ride': 'magnettrain',
     'goldenrod': 'goldenrod',
