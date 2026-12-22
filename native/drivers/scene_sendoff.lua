@@ -1,5 +1,5 @@
 -- scene: sendoff
--- Oak's Send-off at Vermilion harbour (pokeTBD/data/maps/VermilionCity/scripts.inc,
+-- Oak's Send-off at Vermilion harbour (game/data/maps/VermilionCity/scripts.inc,
 -- VermilionCity_EventScript_ProfOak; the free loss is battle_setup.c,
 -- CB2_EndTrainerBattle with RIVAL_BATTLE_HEAL_AFTER).
 -- start: scenario sendoff (the Summons given, the player on the dock facing OAK).

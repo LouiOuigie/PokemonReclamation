@@ -1,4 +1,4 @@
--- The Theft, the Lockout and the Reclamation: pokeTBD/src/theft.c and the C that
+-- The Theft, the Lockout and the Reclamation: game/src/theft.c and the C that
 -- calls it. theft_rules.lua has the rules and the layout of the saved state; this
 -- file gives the imported scripts their specials and gives Max his battle.
 --   specials            TheftTakeEverything, TheftReturnEverything, BufferStolenPartyLead

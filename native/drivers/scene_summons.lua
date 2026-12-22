@@ -1,5 +1,5 @@
 -- scene: summons
--- Oak's Summons (pokeTBD/data/maps/PalletTown/scripts.inc, OakSummonsScene, and
+-- Oak's Summons (game/data/maps/PalletTown/scripts.inc, OakSummonsScene, and
 -- PalletTown_ProfessorOaksLab/scripts.inc, EnterForSummons / TrySummons).
 -- start: scenario summons (the game continued after the rematch's credits: the
 -- player outside their house, VAR_MAP_SCENE_PALLET_TOWN_OAK = 4).

@@ -1,5 +1,5 @@
 -- scene: reclamation
--- The Reclamation (pokeTBD/data/maps/TeamRocketBase_B3F/scripts.inc, src/theft.c),
+-- The Reclamation (game/data/maps/TeamRocketBase_B3F/scripts.inc, src/theft.c),
 -- from before the Theft to after the reload.
 --   theft     progression: `scenario sendoff`; the party is changed as a player
 --             would change it (order, a nickname, held items, a move taught, one

@@ -1,5 +1,5 @@
 -- The Theft's rules on the imported game (native/mod/parts/theft.lua, a port of
--- pokeTBD/src/theft.c), without the story scenes: the specials are called by the
+-- game/src/theft.c), without the story scenes: the specials are called by the
 -- ROM hack's own special numbers, as an imported script calls them.
 --   take:      the `sendoff` start plus a berry and a TM; the lead changed; the
 --              Theft; what is left and what is held; a Johto team; save.

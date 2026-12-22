@@ -1,6 +1,6 @@
 -- scene: silver-cherrygrove
 -- Silver's ambush at Cherrygrove's east end on the way back from Mr. Pokemon
--- (pokeTBD/data/maps/CherrygroveCity/scripts.inc, CherrygroveCity_EventScript_SilverAmbush*).
+-- (game/data/maps/CherrygroveCity/scripts.inc, CherrygroveCity_EventScript_SilverAmbush*).
 -- Starts: `elmslab` advanced to the end of the errand (exports.startAfterErrand:
 -- in Mr. Pokemon's house after Elm's call); from there on foot out of his door,
 -- down Route 30 and through Cherrygrove to the lane. scene_elms_lab reaches the

@@ -1,5 +1,5 @@
 -- The Theft and the Reclamation: what is taken, how Max fields it, what comes back.
--- A port of pokeTBD/src/theft.c as pure functions over the session and the mod's
+-- A port of game/src/theft.c as pure functions over the session and the mod's
 -- saved state (`state`, a table kept inside the save file), so tests can call them
 -- without the scenes. Flags, specials and the battle are in parts/theft.lua.
 --

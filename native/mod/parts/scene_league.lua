@@ -1,4 +1,4 @@
--- The Johto League (ADR 0009): what pokeTBD does for it in C.
+-- The Johto League (ADR 0009): what game does for it in C.
 --   battle_setup.c GetTrainerBattleTransition   the Elite Four's mugshot transitions for WILL,
 --     ANDREW, DORI and KAREN (LORELEI's, BRUNO's, AGATHA's and LANCE's); SILVER, a CHAMPION, has BLUE's
 --   battle_transition.c Mugshots_CreateTrainerPics   with their own portraits

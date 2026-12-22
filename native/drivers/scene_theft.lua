@@ -1,6 +1,6 @@
 -- scene: theft
 -- The Theft in the ship's cabin and the start of the Lockout
--- (pokeTBD/data/maps/TheftShip_Cabin/scripts.inc, src/theft.c TheftTakeEverything,
+-- (game/data/maps/TheftShip_Cabin/scripts.inc, src/theft.c TheftTakeEverything,
 -- then NewBarkTown_ElmsLab's WakeUp up to the end of ELM's first speech).
 -- start: progression from the Send-off: scenario sendoff, OAK's battle won
 -- (shortened: his Pokemon at 1 HP), the script's own warp into the cabin.

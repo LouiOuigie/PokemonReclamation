@@ -5,7 +5,7 @@ return function(mod)
   local Natives = require("src.core.game3.scripting.natives")
   local Flags = require("src.core.game3.scripting.flags")
   local Space = require("src.core.game3.scripting.space")
-  local C = require("mods.pokemontbd.constants") -- written by tools/native.py from pokeTBD's headers
+  local C = require("mods.pokemontbd.constants") -- written by tools/native.py from game's headers
 
   local ctx = { C = C, exports = mod.exports }
   local game

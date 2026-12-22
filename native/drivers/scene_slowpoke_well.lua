@@ -122,7 +122,7 @@ return function(game)
     return L.saidInOrder(L.lines(), needles, label)
   end
 
-  ------------------------------------------------------------------ the words (pokeTBD/data/maps/*/text.inc)
+  ------------------------------------------------------------------ the words (game/data/maps/*/text.inc)
   local GUARD = { "What do you want, kid?", "The WELL is off-limits. We're, uh, making sure nobody falls in.", "Yeah. That's it. Now scram!" }
   local GYM_ROCKET = { "Do you know about SLOWPOKETAIL? I heard it's tasty!", "Aren't you glad I told you that?", "Now go away. The GYM's closed." }
   local KURT_LEAVES = { "KURT: Hm? Who are you?", "LOUIE, eh? You want me to make", "have to wait.",

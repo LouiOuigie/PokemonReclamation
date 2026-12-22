@@ -1,5 +1,5 @@
 -- Every scenario start (native/mod/parts/scenarios.lua) against what
--- pokeTBD/src/new_game.c sets: a new game, the start, then facts read from the
+-- game/src/new_game.c sets: a new game, the start, then facts read from the
 -- game (map and tile, party, a flag, a variable, money, a bag item, the heal
 -- map) and one screenshot after the warp. The expected values below were written
 -- from the C by hand, not from the mod's tables. One PASS/FAIL line per scenario.

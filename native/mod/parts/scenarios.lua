@@ -1,5 +1,5 @@
--- Scenario starts: the ROM hack's 25 debug starts (pokeTBD/src/new_game.c,
--- DebugSetUp*; the picker in src/cheats.c; the names of tools/tbd.py DEBUG_STARTS).
+-- Scenario starts: the ROM hack's 25 debug starts (game/src/new_game.c,
+-- DebugSetUp*; the picker in src/cheats.c; the names of tools/reclamation.py DEBUG_STARTS).
 -- They are debug-build C, so the imported release ROM does not have them. Here
 -- they are data, in the order the C runs them, and a small interpreter.
 --   exports.scenarios           ordered { name, label } (the picker's labels)

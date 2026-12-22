@@ -1,6 +1,6 @@
 # PokemonTBD on the native engine
 
-The native game is the ROM hack itself: `tools/native.py` builds `pokeTBD/`, has the engine fork
+The native game is the ROM hack itself: `tools/native.py` builds `game/`, has the engine fork
 (`gen1recomp/`, branch `pokemontbd` of LouiOuigie/gen1recomp) import that ROM through its symbol
 file, and loads the mod in `native/mod/`, which supplies what the ROM hack does in C. `recomp/`
 is the earlier experiment (a mod fed by per-map exporters on vanilla FireRed data), kept as a
@@ -16,7 +16,7 @@ record; its capture code (`recomp/clip.py`, `recomp/mix.py`, `recomp/drivers/rec
 
 - `native/mod/core.lua`: `ctx`, shared by every part: `ctx.game()`, `ctx.session()`, `ctx.state()`
   (the mod's table inside the save), `ctx.C` (the ROM hack's constants by name, generated into
-  `native/mod/constants.lua` from `pokeTBD/include/constants/*.h` and `data/specials.inc`),
+  `native/mod/constants.lua` from `game/include/constants/*.h` and `data/specials.inc`),
   `ctx.flag/setFlag/var/setVar` by the ROM hack's names, `ctx.special(name, fn)` for a script
   special the ROM hack wrote in C, `ctx.onFrame(fn)`.
 - `native/mod/parts/NAME.lua`: one area of the game's own code each, `return function(mod, ctx) end`.
@@ -44,10 +44,10 @@ Rules learned the hard way:
 
 - Never launch the game so that it takes the screen or keyboard: only `tools/native.py run`.
   `tools/native.py play` is for the project owner.
-- Touch nothing outside this worktree. ROMs, imports, saves and captures stay in `pokeTBD/`,
+- Touch nothing outside this worktree. ROMs, imports, saves and captures stay in `game/`,
   LOVE identities named `pokemontbd-native*`, and `.tbd/native/`.
-- The ROM hack (`pokeTBD/`) is the source of truth for dialogue, teams, tuning and progression:
-  port, do not redesign. Do not edit `pokeTBD/`.
+- The ROM hack (`game/`) is the source of truth for dialogue, teams, tuning and progression:
+  port, do not redesign. Do not edit `game/`.
 - Engine changes: in `gen1recomp/` on branch `pokemontbd`, small commits with a message that says
   why, ending `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`. Anything specific to an
   imported ROM hack must be inert unless `TBD_ROM_SYMBOLS` is set. Push to the remote `tbd`
@@ -56,7 +56,14 @@ Rules learned the hard way:
 - `docs/surprise-spoilers.md` holds things the project owner asked not to be told without a
   warning. Do not put its content in reports, commit messages or file names.
 
-## What exists (2026-12-14)
+## The game moved on 2026-12-22
+
+The ROM hack's source is `game/` (it was the submodule `pokeTBD/`); its tool is
+`tools/reclamation.py` (was `tools/tbd.py`). The game is called Pokemon Reclamation. Scripts, text
+and C changed since the first drivers were written (about 380 files): read the scene in `game/` as
+it is now, and expect lines, flags or trainers to differ from what an older driver checks.
+
+## What exists
 
 - `parts/theft.lua` + `theft_rules.lua`: the Theft's three script functions, Max's battle with the
   Stolen Party; exports `Theft`, `forceRefusal`, `lastRefusal`, `theftTake`, `theftReturn`.
@@ -77,7 +84,7 @@ losses, the Hall of Fame, FLY), an engine gap or bug in a script command, moveme
 show/hide, camera, sound, or something the importer reads wrongly. The job is to make the scene
 play as it does in the ROM hack, and to prove it:
 
-1. Read the scene in `pokeTBD/` (`data/maps/MAP/scripts.inc`, `text.inc`, `map.json`, the C it
+1. Read the scene in `game/` (`data/maps/MAP/scripts.inc`, `text.inc`, `map.json`, the C it
    calls) and write down what the player sees, in order: every line, movement, choice, battle,
    and what is different afterwards (flags, vars, items, party, where the player is).
 2. Write the driver `native/drivers/scene_NAME.lua`: start from the scenario named for it, walk

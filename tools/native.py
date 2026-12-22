@@ -8,7 +8,7 @@
     tools/native.py play [--new] [--scenario NAME]
                                           build the ROM, import it if it changed, launch the game
                                           (NAME: a scenario start, e.g. summons, sendoff, reclamation)
-    tools/native.py build                 the ROM and its symbol file, from pokeTBD/ in this worktree
+    tools/native.py build                 the ROM and its symbol file, from game/ in this worktree
     tools/native.py import [--force]      import the built ROM into the engine (about 25 s)
     tools/native.py run DRIVER [PHASE..]  play a driver (native/drivers/DRIVER.lua) off-screen
     tools/native.py scenes [NAME..]       the scene checklist; with names, replay those scenes
@@ -16,10 +16,10 @@
     tools/native.py film OUT.mp4 ITEM..   clips (frames folders) and 'card:TEXT' cards, with sound
     tools/native.py status                what is built, imported and pinned
 
-The game is the ROM hack itself: `build` compiles pokeTBD/ (through tools/tbd.py), `import` has
+The game is the ROM hack itself: `build` compiles game/ (through tools/reclamation.py), `import` has
 the engine fork (gen1recomp/, branch pokemontbd) read that ROM through its symbol file, and the
 mod in native/mod/ supplies what the ROM hack does in C. Nothing here touches another checkout:
-ROMs stay in pokeTBD/, imported data and saves in LOVE identities named pokemontbd-native*,
+ROMs stay in game/, imported data and saves in LOVE identities named pokemontbd-native*,
 screenshots and clips in .tbd/native/.
 
 Every launch except `play` is off-screen and never takes the keyboard.
@@ -37,7 +37,7 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAME = os.path.join(ROOT, 'pokeTBD')
+GAME = os.path.join(ROOT, 'game')
 ENGINE = os.path.join(ROOT, 'gen1recomp')
 ROM = os.path.join(GAME, 'pokefirered.gba')
 SYM = os.path.join(GAME, 'pokefirered.sym')
@@ -68,7 +68,7 @@ def engine_commit() -> str:
 # ------------------------------------------------------------------ build and import
 
 def build(quiet: bool = True) -> None:
-    """pokeTBD/pokefirered.gba and .sym, when a source file is newer than the ROM."""
+    """game/pokefirered.gba and .sym, when a source file is newer than the ROM."""
     newest = 0.0
     for folder in ('src', 'data', 'include', 'graphics', 'sound', 'asm'):
         for base, _, files in os.walk(os.path.join(GAME, folder)):
@@ -78,7 +78,7 @@ def build(quiet: bool = True) -> None:
     if os.path.exists(ROM) and os.path.exists(SYM) and os.path.getmtime(ROM) >= newest:
         return
     started = time.time()
-    code = subprocess.call([os.path.join(ROOT, 'tools', 'tbd.py'), 'build', '--quiet'])
+    code = subprocess.call([os.path.join(ROOT, 'tools', 'reclamation.py'), 'build', '--quiet'])
     if code != 0:
         die('the ROM did not build (see the lines above)')
     print(f'built the ROM in {time.time() - started:.0f} s')
@@ -86,7 +86,7 @@ def build(quiet: bool = True) -> None:
 
 def constants() -> None:
     """native/mod/constants.lua: the ROM hack's flags, variables, items, species, moves, trainers,
-    songs and specials by name, read from pokeTBD's headers, so the mod never repeats a number."""
+    songs and specials by name, read from game's headers, so the mod never repeats a number."""
     headers = {'flags': 'flags.h', 'vars': 'vars.h', 'items': 'items.h', 'species': 'species.h', 'moves': 'moves.h',
                'trainers': 'opponents.h', 'songs': 'songs.h', 'maps': 'map_groups.h', 'heal_locations': 'heal_locations.h',
                'layouts': 'layouts.h', 'event_objects': 'event_objects.h'}
@@ -122,7 +122,7 @@ def constants() -> None:
     specials = re.findall(r'^\s*def_special (\w+)', open(os.path.join(GAME, 'data/specials.inc'), encoding='utf-8').read(), re.M)
     reset = re.search(r'^EventScript_ResetAllMapFlags::\n(.*?)^\tend$', open(sources[-1], encoding='utf-8').read(), re.M | re.S)[1]
     with open(out, 'w', encoding='utf-8') as f:
-        f.write('-- Written by tools/native.py from pokeTBD/include/constants. Do not edit.\nreturn {\n')
+        f.write('-- Written by tools/native.py from game/include/constants. Do not edit.\nreturn {\n')
         for kind, table in tables.items():
             f.write(f'  {kind} = {{\n' + ''.join(f'    {name} = {value},\n' for name, value in table.items()) + '  },\n')
         f.write('  specials = {\n' + ''.join(f'    {name} = {i},\n' for i, name in enumerate(specials)) + '  },\n')

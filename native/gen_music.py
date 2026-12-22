@@ -40,7 +40,7 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAME = os.path.join(ROOT, 'pokeTBD')
+GAME = os.path.join(ROOT, 'game')
 HG = os.path.join(ROOT, 'pokeheartgold')
 OUT = os.path.join(ROOT, 'native', 'mod', 'music')
 DATA = os.path.join(ROOT, 'native', 'mod', 'data', 'music.lua')

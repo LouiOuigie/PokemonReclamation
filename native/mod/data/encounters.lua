@@ -1,4 +1,4 @@
--- Written by native/gen_encounters.py from pokeTBD/ and pokecrystal/. Do not edit.
+-- Written by native/gen_encounters.py from game/ and pokecrystal/. Do not edit.
 -- The ROM hack's map name -> terrain -> time of day -> the table (species by name).
 return {
   Route29 = {
@@ -77,6 +77,11 @@ return {
       day = { rate = 8, slots = { { "ZUBAT", 29, 29 }, { "RATICATE", 28, 29 }, { "GOLBAT", 29, 29 }, { "ZUBAT", 29, 29 }, { "GOLBAT", 29, 29 }, { "GEODUDE", 27, 28 }, { "ONIX", 30, 30 }, { "ZUBAT", 29, 29 }, { "RATTATA", 27, 27 }, { "RATICATE", 28, 29 }, { "GOLBAT", 29, 29 }, { "GEODUDE", 29, 29 } } },
       nite = { rate = 8, slots = { { "ZUBAT", 29, 29 }, { "RATICATE", 28, 29 }, { "GOLBAT", 29, 29 }, { "ZUBAT", 29, 29 }, { "GOLBAT", 29, 29 }, { "GEODUDE", 27, 28 }, { "ONIX", 30, 30 }, { "ZUBAT", 29, 29 }, { "RATTATA", 27, 27 }, { "RATICATE", 28, 29 }, { "GOLBAT", 29, 29 }, { "QUAGSIRE", 29, 29 } } },
     },
+    fishing = {
+      morn = { rate = 20, slots = { { "MAGIKARP", 17, 17 }, { "KRABBY", 17, 17 }, { "KRABBY", 27, 27 }, { "MAGIKARP", 27, 27 }, { "CORSOLA", 27, 27 }, { "KRABBY", 33, 33 }, { "KRABBY", 33, 33 }, { "CORSOLA", 33, 33 }, { "CORSOLA", 33, 33 }, { "KINGLER", 33, 33 } } },
+      day = { rate = 20, slots = { { "MAGIKARP", 17, 17 }, { "KRABBY", 17, 17 }, { "KRABBY", 27, 27 }, { "MAGIKARP", 27, 27 }, { "CORSOLA", 27, 27 }, { "KRABBY", 33, 33 }, { "KRABBY", 33, 33 }, { "CORSOLA", 33, 33 }, { "CORSOLA", 33, 33 }, { "KINGLER", 33, 33 } } },
+      nite = { rate = 20, slots = { { "MAGIKARP", 17, 17 }, { "KRABBY", 17, 17 }, { "KRABBY", 27, 27 }, { "MAGIKARP", 27, 27 }, { "STARYU", 27, 27 }, { "KRABBY", 33, 33 }, { "KRABBY", 33, 33 }, { "STARYU", 33, 33 }, { "STARYU", 33, 33 }, { "KINGLER", 33, 33 } } },
+    },
   },
   RuinsOfAlph_Outside = {
     land = {
@@ -97,6 +102,11 @@ return {
       morn = { rate = 21, slots = { { "SNUBBULL", 18, 20 }, { "RATTATA", 19, 21 }, { "PIDGEY", 18, 20 }, { "RATTATA", 19, 21 }, { "ABRA", 18, 18 }, { "SNUBBULL", 18, 18 }, { "DITTO", 18, 20 }, { "DITTO", 18, 18 }, { "PIDGEY", 20, 20 }, { "RATTATA", 19, 21 }, { "ABRA", 20, 20 }, { "JIGGLYPUFF", 20, 20 } } },
       day = { rate = 21, slots = { { "SNUBBULL", 18, 20 }, { "RATTATA", 19, 21 }, { "PIDGEY", 18, 20 }, { "RATTATA", 19, 21 }, { "ABRA", 18, 18 }, { "SNUBBULL", 18, 18 }, { "DITTO", 18, 20 }, { "DITTO", 18, 18 }, { "PIDGEY", 20, 20 }, { "RATTATA", 19, 21 }, { "ABRA", 20, 20 }, { "JIGGLYPUFF", 20, 20 } } },
       nite = { rate = 21, slots = { { "DROWZEE", 18, 20 }, { "RATTATA", 19, 21 }, { "DROWZEE", 18, 20 }, { "RATTATA", 19, 21 }, { "ABRA", 18, 18 }, { "DITTO", 18, 18 }, { "DROWZEE", 18, 20 }, { "DITTO", 18, 18 }, { "RATTATA", 20, 20 }, { "RATTATA", 19, 21 }, { "HOOTHOOT", 20, 20 }, { "JIGGLYPUFF", 20, 20 } } },
+    },
+    fishing = {
+      morn = { rate = 20, slots = { { "MAGIKARP", 18, 18 }, { "KRABBY", 18, 18 }, { "KRABBY", 24, 24 }, { "MAGIKARP", 24, 24 }, { "CORSOLA", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 24, 24 }, { "CORSOLA", 24, 24 }, { "CORSOLA", 24, 24 }, { "KINGLER", 24, 24 } } },
+      day = { rate = 20, slots = { { "MAGIKARP", 18, 18 }, { "KRABBY", 18, 18 }, { "KRABBY", 24, 24 }, { "MAGIKARP", 24, 24 }, { "CORSOLA", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 24, 24 }, { "CORSOLA", 24, 24 }, { "CORSOLA", 24, 24 }, { "KINGLER", 24, 24 } } },
+      nite = { rate = 20, slots = { { "MAGIKARP", 18, 18 }, { "KRABBY", 18, 18 }, { "KRABBY", 24, 24 }, { "MAGIKARP", 24, 24 }, { "STARYU", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 24, 24 }, { "STARYU", 24, 24 }, { "STARYU", 24, 24 }, { "KINGLER", 24, 24 } } },
     },
   },
   Route35 = {
@@ -122,44 +132,44 @@ return {
   },
   Route37 = {
     land = {
-      morn = { rate = 21, slots = { { "PIDGEY", 21, 23 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 21, 23 }, { "PIDGEY", 21, 23 }, { "LEDIAN", 21, 23 }, { "LEDYBA", 21, 23 }, { "VULPIX", 22, 24 }, { "PIDGEOTTO", 23, 23 }, { "PIDGEY", 23, 23 }, { "LEDIAN", 23, 23 }, { "PIDGEOTTO", 23, 23 } } },
-      day = { rate = 21, slots = { { "PIDGEY", 21, 23 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 21, 23 }, { "PIDGEY", 21, 23 }, { "PIDGEY", 21, 23 }, { "PIDGEY", 21, 23 }, { "VULPIX", 22, 24 }, { "PIDGEOTTO", 23, 23 }, { "PIDGEY", 23, 23 }, { "GROWLITHE", 23, 23 }, { "PIDGEOTTO", 23, 23 } } },
-      nite = { rate = 21, slots = { { "SPINARAK", 21, 23 }, { "STANTLER", 22, 24 }, { "HOOTHOOT", 22, 24 }, { "HOOTHOOT", 21, 23 }, { "NOCTOWL", 21, 23 }, { "SPINARAK", 21, 23 }, { "ARIADOS", 21, 23 }, { "VULPIX", 22, 24 }, { "STANTLER", 23, 23 }, { "NOCTOWL", 23, 23 }, { "STANTLER", 23, 23 }, { "ARIADOS", 23, 23 } } },
+      morn = { rate = 21, slots = { { "PIDGEY", 21, 23 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 21, 23 }, { "HOUNDOUR", 22, 24 }, { "LEDIAN", 21, 23 }, { "LEDYBA", 21, 23 }, { "VULPIX", 22, 24 }, { "PIDGEOTTO", 23, 23 }, { "PIDGEY", 23, 23 }, { "LEDIAN", 23, 23 }, { "PIDGEOTTO", 23, 23 } } },
+      day = { rate = 21, slots = { { "PIDGEY", 21, 23 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 22, 24 }, { "GROWLITHE", 21, 23 }, { "HOUNDOUR", 22, 24 }, { "PIDGEY", 21, 23 }, { "PIDGEY", 21, 23 }, { "VULPIX", 22, 24 }, { "PIDGEOTTO", 23, 23 }, { "PIDGEY", 23, 23 }, { "GROWLITHE", 23, 23 }, { "PIDGEOTTO", 23, 23 } } },
+      nite = { rate = 21, slots = { { "SPINARAK", 21, 23 }, { "STANTLER", 22, 24 }, { "HOOTHOOT", 22, 24 }, { "HOOTHOOT", 21, 23 }, { "HOUNDOUR", 22, 24 }, { "SPINARAK", 21, 23 }, { "ARIADOS", 21, 23 }, { "VULPIX", 22, 24 }, { "STANTLER", 23, 23 }, { "NOCTOWL", 23, 23 }, { "STANTLER", 23, 23 }, { "ARIADOS", 23, 23 } } },
     },
   },
   Route38 = {
     land = {
-      morn = { rate = 21, slots = { { "RATICATE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "RATICATE", 26, 26 }, { "RATTATA", 26, 26 }, { "FARFETCHD", 26, 26 }, { "MILTANK", 23, 23 }, { "TAUROS", 23, 23 }, { "PIDGEOTTO", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "SNUBBULL", 23, 23 } } },
-      day = { rate = 21, slots = { { "RATICATE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "RATICATE", 26, 26 }, { "RATTATA", 26, 26 }, { "FARFETCHD", 26, 26 }, { "MILTANK", 23, 23 }, { "TAUROS", 23, 23 }, { "PIDGEOTTO", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "SNUBBULL", 23, 23 } } },
-      nite = { rate = 21, slots = { { "RATICATE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "MEOWTH", 26, 26 }, { "RATICATE", 26, 26 }, { "MEOWTH", 26, 26 }, { "FARFETCHD", 26, 26 }, { "MEOWTH", 23, 23 }, { "RATICATE", 23, 23 }, { "MAGNEMITE", 26, 26 }, { "NOCTOWL", 26, 26 }, { "SNUBBULL", 23, 23 } } },
+      morn = { rate = 21, slots = { { "RATICATE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "RATICATE", 26, 26 }, { "MURKROW", 25, 26 }, { "FARFETCHD", 26, 26 }, { "MILTANK", 23, 23 }, { "TAUROS", 23, 23 }, { "PIDGEOTTO", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "SNUBBULL", 23, 23 } } },
+      day = { rate = 21, slots = { { "RATICATE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "RATICATE", 26, 26 }, { "MURKROW", 25, 26 }, { "FARFETCHD", 26, 26 }, { "MILTANK", 23, 23 }, { "TAUROS", 23, 23 }, { "PIDGEOTTO", 26, 26 }, { "PIDGEOTTO", 26, 26 }, { "SNUBBULL", 23, 23 } } },
+      nite = { rate = 21, slots = { { "RATICATE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "MEOWTH", 26, 26 }, { "RATICATE", 26, 26 }, { "MURKROW", 25, 26 }, { "FARFETCHD", 26, 26 }, { "MEOWTH", 23, 23 }, { "RATICATE", 23, 23 }, { "MAGNEMITE", 26, 26 }, { "NOCTOWL", 26, 26 }, { "SNUBBULL", 23, 23 } } },
     },
   },
   Route39 = {
     land = {
-      morn = { rate = 4, slots = { { "RATICATE", 26, 27 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 28 }, { "RATICATE", 26, 27 }, { "RATTATA", 26, 26 }, { "TAUROS", 26, 28 }, { "FARFETCHD", 26, 26 }, { "TAUROS", 25, 25 }, { "MILTANK", 25, 25 }, { "PIDGEOTTO", 26, 26 }, { "MILTANK", 26, 26 } } },
-      day = { rate = 4, slots = { { "RATICATE", 26, 27 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 28 }, { "RATICATE", 26, 27 }, { "RATTATA", 26, 26 }, { "TAUROS", 26, 28 }, { "FARFETCHD", 26, 26 }, { "TAUROS", 25, 25 }, { "MILTANK", 25, 25 }, { "PIDGEOTTO", 26, 26 }, { "MILTANK", 26, 26 } } },
-      nite = { rate = 4, slots = { { "RATICATE", 26, 27 }, { "MAGNEMITE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "MEOWTH", 26, 28 }, { "RATICATE", 26, 27 }, { "MEOWTH", 26, 26 }, { "MEOWTH", 26, 28 }, { "FARFETCHD", 26, 26 }, { "RATICATE", 25, 25 }, { "MAGNEMITE", 25, 25 }, { "NOCTOWL", 26, 26 }, { "NOCTOWL", 26, 26 } } },
+      morn = { rate = 4, slots = { { "RATICATE", 26, 27 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 28 }, { "RATICATE", 26, 27 }, { "MURKROW", 26, 27 }, { "TAUROS", 26, 28 }, { "FARFETCHD", 26, 26 }, { "TAUROS", 25, 25 }, { "MILTANK", 25, 25 }, { "PIDGEOTTO", 26, 26 }, { "MILTANK", 26, 26 } } },
+      day = { rate = 4, slots = { { "RATICATE", 26, 27 }, { "MAGNEMITE", 26, 26 }, { "RATTATA", 26, 26 }, { "PIDGEOTTO", 26, 28 }, { "RATICATE", 26, 27 }, { "MURKROW", 26, 27 }, { "TAUROS", 26, 28 }, { "FARFETCHD", 26, 26 }, { "TAUROS", 25, 25 }, { "MILTANK", 25, 25 }, { "PIDGEOTTO", 26, 26 }, { "MILTANK", 26, 26 } } },
+      nite = { rate = 4, slots = { { "RATICATE", 26, 27 }, { "MAGNEMITE", 26, 26 }, { "MAGNEMITE", 26, 26 }, { "MEOWTH", 26, 28 }, { "RATICATE", 26, 27 }, { "MURKROW", 26, 27 }, { "MEOWTH", 26, 28 }, { "FARFETCHD", 26, 26 }, { "RATICATE", 25, 25 }, { "MAGNEMITE", 25, 25 }, { "NOCTOWL", 26, 26 }, { "NOCTOWL", 26, 26 } } },
     },
   },
   OlivineCity = {
     fishing = {
-      morn = { rate = 20, slots = { { "MAGIKARP", 20, 20 }, { "KRABBY", 20, 20 }, { "KRABBY", 30, 30 }, { "MAGIKARP", 30, 30 }, { "CORSOLA", 30, 30 }, { "KRABBY", 50, 50 }, { "KRABBY", 50, 50 }, { "CORSOLA", 50, 50 }, { "CORSOLA", 50, 50 }, { "KINGLER", 50, 50 } } },
-      day = { rate = 20, slots = { { "MAGIKARP", 20, 20 }, { "KRABBY", 20, 20 }, { "KRABBY", 30, 30 }, { "MAGIKARP", 30, 30 }, { "CORSOLA", 30, 30 }, { "KRABBY", 50, 50 }, { "KRABBY", 50, 50 }, { "CORSOLA", 50, 50 }, { "CORSOLA", 50, 50 }, { "KINGLER", 50, 50 } } },
-      nite = { rate = 20, slots = { { "MAGIKARP", 20, 20 }, { "KRABBY", 20, 20 }, { "KRABBY", 30, 30 }, { "MAGIKARP", 30, 30 }, { "STARYU", 30, 30 }, { "KRABBY", 50, 50 }, { "KRABBY", 50, 50 }, { "STARYU", 50, 50 }, { "STARYU", 50, 50 }, { "KINGLER", 50, 50 } } },
+      morn = { rate = 20, slots = { { "MAGIKARP", 20, 20 }, { "KRABBY", 20, 20 }, { "KRABBY", 30, 30 }, { "MAGIKARP", 30, 30 }, { "CORSOLA", 30, 30 }, { "KRABBY", 33, 33 }, { "KRABBY", 33, 33 }, { "CORSOLA", 33, 33 }, { "CORSOLA", 33, 33 }, { "KINGLER", 33, 33 } } },
+      day = { rate = 20, slots = { { "MAGIKARP", 20, 20 }, { "KRABBY", 20, 20 }, { "KRABBY", 30, 30 }, { "MAGIKARP", 30, 30 }, { "CORSOLA", 30, 30 }, { "KRABBY", 33, 33 }, { "KRABBY", 33, 33 }, { "CORSOLA", 33, 33 }, { "CORSOLA", 33, 33 }, { "KINGLER", 33, 33 } } },
+      nite = { rate = 20, slots = { { "MAGIKARP", 20, 20 }, { "KRABBY", 20, 20 }, { "KRABBY", 30, 30 }, { "MAGIKARP", 30, 30 }, { "STARYU", 30, 30 }, { "KRABBY", 33, 33 }, { "KRABBY", 33, 33 }, { "STARYU", 33, 33 }, { "STARYU", 33, 33 }, { "KINGLER", 33, 33 } } },
     },
   },
   Route40 = {
     fishing = {
-      morn = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 54, 54 }, { "KRABBY", 54, 54 }, { "CORSOLA", 54, 54 }, { "CORSOLA", 54, 54 }, { "KINGLER", 54, 54 } } },
-      day = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 54, 54 }, { "KRABBY", 54, 54 }, { "CORSOLA", 54, 54 }, { "CORSOLA", 54, 54 }, { "KINGLER", 54, 54 } } },
-      nite = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "STARYU", 34, 34 }, { "KRABBY", 54, 54 }, { "KRABBY", 54, 54 }, { "STARYU", 54, 54 }, { "STARYU", 54, 54 }, { "KINGLER", 54, 54 } } },
+      morn = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 37, 37 }, { "KRABBY", 37, 37 }, { "CORSOLA", 37, 37 }, { "CORSOLA", 37, 37 }, { "KINGLER", 37, 37 } } },
+      day = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 37, 37 }, { "KRABBY", 37, 37 }, { "CORSOLA", 37, 37 }, { "CORSOLA", 37, 37 }, { "KINGLER", 37, 37 } } },
+      nite = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "STARYU", 34, 34 }, { "KRABBY", 37, 37 }, { "KRABBY", 37, 37 }, { "STARYU", 37, 37 }, { "STARYU", 37, 37 }, { "KINGLER", 37, 37 } } },
     },
   },
   CianwoodCity = {
     fishing = {
-      morn = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 54, 54 }, { "KRABBY", 54, 54 }, { "CORSOLA", 54, 54 }, { "CORSOLA", 54, 54 }, { "KINGLER", 54, 54 } } },
-      day = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 54, 54 }, { "KRABBY", 54, 54 }, { "CORSOLA", 54, 54 }, { "CORSOLA", 54, 54 }, { "KINGLER", 54, 54 } } },
-      nite = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "STARYU", 34, 34 }, { "KRABBY", 54, 54 }, { "KRABBY", 54, 54 }, { "STARYU", 54, 54 }, { "STARYU", 54, 54 }, { "KINGLER", 54, 54 } } },
+      morn = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 37, 37 }, { "KRABBY", 37, 37 }, { "CORSOLA", 37, 37 }, { "CORSOLA", 37, 37 }, { "KINGLER", 37, 37 } } },
+      day = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "CORSOLA", 34, 34 }, { "KRABBY", 37, 37 }, { "KRABBY", 37, 37 }, { "CORSOLA", 37, 37 }, { "CORSOLA", 37, 37 }, { "KINGLER", 37, 37 } } },
+      nite = { rate = 20, slots = { { "MAGIKARP", 24, 24 }, { "KRABBY", 24, 24 }, { "KRABBY", 34, 34 }, { "MAGIKARP", 34, 34 }, { "STARYU", 34, 34 }, { "KRABBY", 37, 37 }, { "KRABBY", 37, 37 }, { "STARYU", 37, 37 }, { "STARYU", 37, 37 }, { "KINGLER", 37, 37 } } },
     },
   },
   Route42 = {
@@ -276,9 +286,9 @@ return {
   },
   Route45 = {
     land = {
-      morn = { rate = 21, slots = { { "GRAVELER", 46, 50 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 46, 50 }, { "GRAVELER", 46, 50 }, { "GLIGAR", 47, 47 }, { "GEODUDE", 46, 46 }, { "PHANPY", 43, 43 }, { "GRAVELER", 46, 50 }, { "TEDDIURSA", 43, 43 }, { "GLIGAR", 47, 47 }, { "SKARMORY", 50, 50 }, { "DONPHAN", 48, 53 } } },
-      day = { rate = 21, slots = { { "GRAVELER", 46, 50 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 46, 50 }, { "GRAVELER", 46, 50 }, { "GLIGAR", 47, 47 }, { "GEODUDE", 46, 46 }, { "SKARMORY", 43, 43 }, { "GRAVELER", 46, 50 }, { "TEDDIURSA", 43, 43 }, { "GLIGAR", 47, 47 }, { "SKARMORY", 50, 50 }, { "DONPHAN", 48, 53 } } },
-      nite = { rate = 21, slots = { { "GRAVELER", 46, 50 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 46, 50 }, { "GRAVELER", 46, 50 }, { "GLIGAR", 47, 47 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 43, 43 }, { "GRAVELER", 46, 50 }, { "TEDDIURSA", 43, 43 }, { "GLIGAR", 47, 47 }, { "GRAVELER", 50, 50 }, { "GRAVELER", 48, 53 } } },
+      morn = { rate = 21, slots = { { "GRAVELER", 46, 50 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 46, 50 }, { "GRAVELER", 46, 50 }, { "GLIGAR", 47, 47 }, { "GEODUDE", 46, 46 }, { "PHANPY", 43, 43 }, { "LARVITAR", 43, 43 }, { "TEDDIURSA", 43, 43 }, { "GLIGAR", 47, 47 }, { "SKARMORY", 50, 50 }, { "DONPHAN", 48, 53 } } },
+      day = { rate = 21, slots = { { "GRAVELER", 46, 50 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 46, 50 }, { "GRAVELER", 46, 50 }, { "GLIGAR", 47, 47 }, { "GEODUDE", 46, 46 }, { "SKARMORY", 43, 43 }, { "LARVITAR", 43, 43 }, { "TEDDIURSA", 43, 43 }, { "GLIGAR", 47, 47 }, { "SKARMORY", 50, 50 }, { "DONPHAN", 48, 53 } } },
+      nite = { rate = 21, slots = { { "GRAVELER", 46, 50 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 46, 50 }, { "GRAVELER", 46, 50 }, { "GLIGAR", 47, 47 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 43, 43 }, { "LARVITAR", 43, 43 }, { "TEDDIURSA", 43, 43 }, { "GLIGAR", 47, 47 }, { "GRAVELER", 50, 50 }, { "GRAVELER", 48, 53 } } },
     },
   },
   Route27 = {
@@ -305,6 +315,34 @@ return {
       morn = { rate = 20, slots = { { "MAGIKARP", 27, 27 }, { "KRABBY", 27, 27 }, { "KRABBY", 37, 37 }, { "MAGIKARP", 37, 37 }, { "CORSOLA", 37, 37 }, { "KRABBY", 57, 57 }, { "KRABBY", 57, 57 }, { "CORSOLA", 57, 57 }, { "CORSOLA", 57, 57 }, { "KINGLER", 57, 57 } } },
       day = { rate = 20, slots = { { "MAGIKARP", 27, 27 }, { "KRABBY", 27, 27 }, { "KRABBY", 37, 37 }, { "MAGIKARP", 37, 37 }, { "CORSOLA", 37, 37 }, { "KRABBY", 57, 57 }, { "KRABBY", 57, 57 }, { "CORSOLA", 57, 57 }, { "CORSOLA", 57, 57 }, { "KINGLER", 57, 57 } } },
       nite = { rate = 20, slots = { { "MAGIKARP", 27, 27 }, { "KRABBY", 27, 27 }, { "KRABBY", 37, 37 }, { "MAGIKARP", 37, 37 }, { "STARYU", 37, 37 }, { "KRABBY", 57, 57 }, { "KRABBY", 57, 57 }, { "STARYU", 57, 57 }, { "STARYU", 57, 57 }, { "KINGLER", 57, 57 } } },
+    },
+  },
+  DarkCave_VioletEntrance = {
+    land = {
+      morn = { rate = 8, slots = { { "GEODUDE", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "DUNSPARCE", 6, 6 }, { "TEDDIURSA", 4, 4 } } },
+      day = { rate = 8, slots = { { "GEODUDE", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "DUNSPARCE", 6, 6 }, { "ZUBAT", 4, 4 } } },
+      nite = { rate = 8, slots = { { "GEODUDE", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "GEODUDE", 4, 6 }, { "ZUBAT", 4, 6 }, { "DUNSPARCE", 6, 6 }, { "ZUBAT", 4, 4 } } },
+    },
+  },
+  DarkCave_BlackthornEntrance = {
+    land = {
+      morn = { rate = 8, slots = { { "ZUBAT", 46, 46 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 48, 48 }, { "URSARING", 43, 48 }, { "ZUBAT", 46, 46 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 48, 48 }, { "GOLBAT", 46, 46 }, { "GRAVELER", 48, 48 }, { "URSARING", 48, 53 }, { "URSARING", 43, 48 }, { "TEDDIURSA", 43, 43 } } },
+      day = { rate = 8, slots = { { "ZUBAT", 46, 46 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 48, 48 }, { "URSARING", 43, 48 }, { "ZUBAT", 46, 46 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 48, 48 }, { "GOLBAT", 46, 46 }, { "GRAVELER", 48, 48 }, { "URSARING", 48, 53 }, { "URSARING", 43, 48 }, { "URSARING", 43, 43 } } },
+      nite = { rate = 8, slots = { { "ZUBAT", 46, 46 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 48, 48 }, { "WOBBUFFET", 43, 48 }, { "ZUBAT", 46, 46 }, { "GEODUDE", 46, 46 }, { "GRAVELER", 48, 48 }, { "GOLBAT", 46, 46 }, { "GRAVELER", 48, 48 }, { "GRAVELER", 48, 53 }, { "WOBBUFFET", 43, 48 }, { "WOBBUFFET", 43, 43 } } },
+    },
+  },
+  Route28 = {
+    land = {
+      morn = { rate = 21, slots = { { "TANGELA", 61, 61 }, { "PONYTA", 62, 62 }, { "RAPIDASH", 62, 64 }, { "TANGELA", 61, 61 }, { "URSARING", 62, 62 }, { "DONPHAN", 62, 62 }, { "DODRIO", 62, 62 }, { "TANGELA", 62, 64 }, { "DODRIO", 65, 65 }, { "DODUO", 63, 63 }, { "SNEASEL", 62, 62 }, { "ARBOK", 64, 64 } } },
+      day = { rate = 21, slots = { { "TANGELA", 61, 61 }, { "PONYTA", 62, 62 }, { "RAPIDASH", 62, 64 }, { "TANGELA", 61, 61 }, { "URSARING", 62, 62 }, { "DONPHAN", 62, 62 }, { "DODRIO", 62, 62 }, { "TANGELA", 62, 64 }, { "DODRIO", 65, 65 }, { "DODUO", 63, 63 }, { "SNEASEL", 62, 62 }, { "ARBOK", 64, 64 } } },
+      nite = { rate = 21, slots = { { "TANGELA", 61, 61 }, { "POLIWHIRL", 62, 62 }, { "GOLBAT", 62, 64 }, { "TANGELA", 61, 61 }, { "URSARING", 62, 62 }, { "DONPHAN", 62, 62 }, { "POLIWHIRL", 62, 62 }, { "GOLBAT", 62, 64 }, { "POLIWHIRL", 65, 65 }, { "GOLBAT", 63, 63 }, { "SNEASEL", 62, 62 }, { "GOLBAT", 64, 64 } } },
+    },
+  },
+  CherrygroveCity = {
+    fishing = {
+      morn = { rate = 20, slots = { { "MAGIKARP", 9, 9 }, { "KRABBY", 9, 9 }, { "KRABBY", 9, 9 }, { "MAGIKARP", 9, 9 }, { "CORSOLA", 9, 9 }, { "KRABBY", 9, 9 }, { "KRABBY", 9, 9 }, { "CORSOLA", 9, 9 }, { "CORSOLA", 9, 9 }, { "KINGLER", 9, 9 } } },
+      day = { rate = 20, slots = { { "MAGIKARP", 9, 9 }, { "KRABBY", 9, 9 }, { "KRABBY", 9, 9 }, { "MAGIKARP", 9, 9 }, { "CORSOLA", 9, 9 }, { "KRABBY", 9, 9 }, { "KRABBY", 9, 9 }, { "CORSOLA", 9, 9 }, { "CORSOLA", 9, 9 }, { "KINGLER", 9, 9 } } },
+      nite = { rate = 20, slots = { { "MAGIKARP", 9, 9 }, { "KRABBY", 9, 9 }, { "KRABBY", 9, 9 }, { "MAGIKARP", 9, 9 }, { "STARYU", 9, 9 }, { "KRABBY", 9, 9 }, { "KRABBY", 9, 9 }, { "STARYU", 9, 9 }, { "STARYU", 9, 9 }, { "KINGLER", 9, 9 } } },
     },
   },
 }

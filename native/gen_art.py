@@ -19,7 +19,7 @@ mod lays a better picture over the portrait's place (native/mod/parts/portraits.
   pixel, so a figure taller than 64 is larger than FireRed's frame instead of being shrunk.
 
 Files are named by the ROM hack's trainer picture number (TRAINER_PIC_* in
-pokeTBD/include/constants/trainers.h), which is what a trainer from the imported ROM carries.
+game/include/constants/trainers.h), which is what a trainer from the imported ROM carries.
 """
 import os
 import re
@@ -51,7 +51,7 @@ def pixel_sources() -> dict[str, str]:
 def main() -> None:
     started = time.time()
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(ROOT, 'pokeTBD/include/constants/trainers.h'), encoding='utf-8') as f:
+    with open(os.path.join(ROOT, 'game/include/constants/trainers.h'), encoding='utf-8') as f:
         pics = {name: int(value) for name, value in re.findall(r'#define TRAINER_PIC_(\w+)\s+(\d+)', f.read())}
     rows = []
     for name, source in FULL.items():

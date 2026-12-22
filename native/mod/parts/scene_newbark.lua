@@ -1,7 +1,7 @@
 -- New Bark Town at the start of the Johto campaign: Elm's lab, the starter,
 -- Gold's first battle, the errand and Silver.
 --   exports.startElmsLab()   the scenario start `elmslab`: the state the Theft's own
---                            script leaves (pokeTBD/data/maps/TheftShip_Cabin/scripts.inc)
+--                            script leaves (game/data/maps/TheftShip_Cabin/scripts.inc)
 return function(mod, ctx)
   local Map = require("src.core.game3.map")
   local Flags = require("src.core.game3.scripting.flags")

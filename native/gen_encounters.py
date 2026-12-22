@@ -7,7 +7,7 @@ The ROM hack has one table per map (FireRed has no clock) that mixes Crystal's d
 night-time species. This splits it by Crystal's three times of day (morning from 4, day from 10,
 night from 18) for every Johto map of the hack that has a Crystal counterpart:
 
-- The hack's table keeps its slots, levels and rate (pokeTBD/src/data/wild_encounters.json).
+- The hack's table keeps its slots, levels and rate (game/src/data/wild_encounters.json).
 - Grass and cave floors: a slot whose species Crystal has on that map, but not at this time of
   day, takes the species at the same place of Crystal's list for this time. A species Crystal
   never has on that map is the hack's own choice and stays at every time of day.
@@ -24,7 +24,7 @@ import re
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAME = os.path.join(ROOT, 'pokeTBD')
+GAME = os.path.join(ROOT, 'game')
 CRYSTAL = os.path.join(ROOT, 'pokecrystal')
 OUT = os.path.join(ROOT, 'native', 'mod', 'data', 'encounters.lua')
 PERIODS = ('morn', 'day', 'nite')
@@ -142,7 +142,7 @@ def main() -> None:
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, 'w', encoding='utf-8') as f:
-        f.write('-- Written by native/gen_encounters.py from pokeTBD/ and pokecrystal/. Do not edit.\n')
+        f.write('-- Written by native/gen_encounters.py from game/ and pokecrystal/. Do not edit.\n')
         f.write('-- The ROM hack\'s map name -> terrain -> time of day -> the table (species by name).\nreturn {\n')
         for name, record in out.items():
             f.write(f'  {name} = {{\n')

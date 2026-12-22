@@ -1,5 +1,5 @@
 -- scene: elms-lab
--- Elm's lab from the Theft to the Gym journey, as pokeTBD plays it
+-- Elm's lab from the Theft to the Gym journey, as game plays it
 -- (data/maps/NewBarkTown_ElmsLab, NewBarkTown, Route30_MrPokemonsHouse, CherrygroveCity).
 -- Starts: the scenario start `elmslab` (exports.startElmsLab: the state the Theft's
 -- script leaves; the lab is entered by that script's own warp target). Everything

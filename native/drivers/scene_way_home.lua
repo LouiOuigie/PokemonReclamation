@@ -1,5 +1,5 @@
 -- scene: way-home
--- The way home (pokeTBD/data/maps/MahoganyTown, PalletTown, PalletTown_PlayersHouse_1F;
+-- The way home (game/data/maps/MahoganyTown, PalletTown, PalletTown_PlayersHouse_1F;
 -- special HomecomingSave; FireRed's credits), by progression from the Reclamation's
 -- win in the same save.
 --   home   `scenario reclamation`; the Reclamation won (the battle shortened: it is

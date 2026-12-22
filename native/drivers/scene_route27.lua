@@ -36,7 +36,7 @@ return function(game)
   end
 
   ---------------------------------------------------------------- the shore cell
-  -- FireRed runs no trigger for the jump ashore (pokeTBD's comment on these scripts): the
+  -- FireRed runs no trigger for the jump ashore (game's comment on these scripts): the
   -- scene starts with the first step on land, here from 18,10 east to 19,10.
   if not surfToRoute27("0") then return L.finish() end
   L.check(ctx.var("VAR_MAP_SCENE_ROUTE27") == 0, "the fisherman has not spoken yet")
