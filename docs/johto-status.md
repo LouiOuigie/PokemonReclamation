@@ -638,7 +638,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 ## Still open, everywhere
 - Trainer ids go up to 1279 (raised 2026-12-06 from 1023): ids from 768 up keep their beaten flag in SaveBlock1's `extraTrainerFlags` (512 bits), and FireRed's unused secret-base trainer id moved from 0x400 to 0x500, past them. The last id used is 1021 (TRAINER_EUSINE_CIANWOOD); checked with a trainer at 1270.
 
-- Johto badges are not shown on the trainer card.
+- (Done 2026-12-22, issue #55.) Once PROF. ELM has given the JOHTO starter, the trainer card shows two rows of badges, KANTO's over JOHTO's (Crystal's badge pictures in FireRed's greys; the word BADGES gives up its row, as on Emerald's card; `tools/tbd.py gen trainer_card`, `tools/tests/check_trainer_card.py`). Until then it is FireRed's card with one row (the project owner, 2026-12-22). The badge count on the Continue and Save screens adds both regions' (up to 16), the project owner's rule.
 - Johto trainers other than Gold, Silver, the Gym Leaders and Max use FireRed class portraits.
 - The Mystery Egg.
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
