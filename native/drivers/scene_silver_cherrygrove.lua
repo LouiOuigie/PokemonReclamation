@@ -217,7 +217,11 @@ return function(game)
       L.check(text:find("LOUIE scurried back to PROF. ELM's LAB, protecting the exhausted and fainted POKéMON from further harm", 1, true) ~= nil,
         tag .. "the white-out text is the lab's: " .. text)
       L.tap("a")
-      lines = play("after-white-out", function() return not Rush.isActive() and quiet() end)
+      -- Elm's words come first, with the player in front of him: the lab's own
+      -- ON_FRAME waits for the healing script, as on the GBA.
+      lines = play("after-white-out", function() return L.said({ tostring(Message.currentPage() or "") }, "Let me see to your") and not Message.isTyping() end, true)
+      L.check(Player.cellX == 6 and Player.cellY == 4 and Player.facing == "up", tag .. "while Elm heals, the player stands in front of him: " .. L.where())
+      lines = join(lines, play("after-white-out", function() return not Rush.isActive() and quiet() end))
       L.check(sess().map == LAB, tag .. "the white-out leads to the lab: " .. L.where())
       L.check(sess().party[1].hp == sess().party[1].maxHp, tag .. "the party is healed")
       L.check(sess().money < money, ("%smoney is lost, as in any white-out: %d to %d"):format(tag, money, sess().money))
@@ -231,6 +235,7 @@ return function(game)
       L.note(("%sKNOWN PROBLEM after losing to Silver: the break-in scene played on the white-out's arrival; player at %s facing %s, lab scene %d, officer %s, EGG flag %s"):format(
         tag, L.where(), tostring(Player.facing), ctx.var("VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB"), at(6), tostring(ctx.flag("FLAG_GOT_MYSTERY_EGG"))))
       shot("lab-after-white-out")
+      L.note(tag .. "one step down from there moves the player: " .. tostring(L.step("down")) .. ", now at " .. L.where())
     end
   end
   L.finish()

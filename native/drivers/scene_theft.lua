@@ -312,7 +312,7 @@ return function(game)
     "I am PROF. ELM. This is NEW BARK TOWN, in the JOHTO region.",
     "PROF. OAK called ahead to say his CHAMPION was on the way.",
     "…TEAM ROCKET took the ship? And every one of your POKéMON?",
-    "I thought they had disbanded three years ago…",
+    "I thought they had recently disbanded…", -- issue 90: "three years ago" was reworded in the game
     "Rest a moment. Then come and talk to me. A TRAINER should not be",
     "without a POKéMON.",
   }, "waking in ELM's lab: the words")

@@ -35,6 +35,7 @@ import shutil
 import subprocess
 import sys
 import time
+from typing import IO
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME = os.path.join(ROOT, 'game')
@@ -172,20 +173,22 @@ def stamp() -> str:
     return f'{sha1(ROM)} {sha1(SYM)} {importer}'
 
 
-def import_rom(force: bool = False) -> None:
+def import_rom(force: bool = False) -> IO[str]:
     """The engine's import of the built ROM, redone when the ROM, its symbols or the engine changed."""
     if not os.path.exists(ROM):
         die('no ROM yet: tools/native.py build')
     vanilla_symbols()
     folder = os.path.join(LOVE_DATA, BASE)
     mark = os.path.join(folder, 'tbd-import-stamp')
-    # One import at a time: several drivers may start at once, and a game launched while the cache
-    # is being rewritten waits for ever.
+    # Several drivers may run at once on one imported cache. An import holds this lock alone; the
+    # file returned shares it, and a caller keeps it for as long as its game runs, so that no import
+    # rewrites the cache under a game.
     os.makedirs(OUT, exist_ok=True)
     lock = open(os.path.join(OUT, 'import.lock'), 'w')
     fcntl.flock(lock, fcntl.LOCK_EX)
     if not force and os.path.exists(mark) and open(mark).read() == stamp():
-        return
+        fcntl.flock(lock, fcntl.LOCK_SH)
+        return lock
     shutil.rmtree(folder, ignore_errors=True)
     os.makedirs(OUT, exist_ok=True)
     log = os.path.join(OUT, 'import.log')
@@ -198,6 +201,8 @@ def import_rom(force: bool = False) -> None:
     with open(mark, 'w') as f:
         f.write(stamp())
     print(f'imported the ROM in {time.time() - started:.0f} s')
+    fcntl.flock(lock, fcntl.LOCK_SH)
+    return lock
 
 
 def identity(name: str, fresh: bool) -> str:
@@ -241,13 +246,16 @@ def run(driver: str, phases: list[str], speed: int = 20, variant: str = '') -> b
     if not os.path.exists(script):
         die(f'no driver {script}')
     build()
-    import_rom()
+    lock = import_rom()
     generate()
     declared = re.search(r'^-- phases: (.+)$', open(script, encoding='utf-8').read(), re.M)
     every = declared[1].split() if declared else ['only']
     tag = driver + (f'-{variant}' if variant else '')
     shots = os.path.join(OUT, tag)
     os.makedirs(shots, exist_ok=True)
+    if not phases:  # a whole run: no pictures left from the last one
+        for old in glob.glob(os.path.join(shots, '*.png')):
+            os.remove(old)
     ok = True
     for phase in phases or every:
         name = identity(f'pokemontbd-native-test-{tag}', fresh=phase == every[0])
@@ -262,6 +270,7 @@ def run(driver: str, phases: list[str], speed: int = 20, variant: str = '') -> b
         passed = re.search(r'^PASS .* failures=0$', text, re.M) is not None
         print(f'== {tag} {phase}: {"ok" if passed else "FAILED"} in {time.time() - started:.0f} s  ({os.path.relpath(log, ROOT)})')
         ok = ok and passed
+    lock.close()
     return ok
 
 

@@ -224,7 +224,7 @@ return function(game)
     local lines = play("waking")
     inOrder(lines, { "came to on a cot in an unfamiliar laboratory.", "ELM: Oh! You're awake! Easy, now.", "A fisherman found you washed up",
       "I am PROF. ELM. This is NEW BARK TOWN, in the JOHTO region.", "PROF. OAK called ahead to say his CHAMPION was on the way.",
-      "TEAM ROCKET took the ship? And every one of your POKéMON?", "I thought they had disbanded three years ago",
+      "TEAM ROCKET took the ship? And every one of your POKéMON?", "I thought they had recently disbanded",
       "Rest a moment. Then come and talk to me. A TRAINER should not be", "without a POKéMON." }, tag .. "waking in the lab, Elm's welcome")
     L.check(scene() == 1, tag .. "lab scene 1 after waking: " .. scene())
     L.check(sess().healMap == LAB, tag .. "a white-out now leads to the lab (setrespawn): " .. tostring(sess().healMap))
@@ -628,6 +628,22 @@ return function(game)
     arrive(LAB, 6, 12, "into the lab again")
     L.check(not L.event() and scene() == 5, "coming back in starts no scene")
     shot("lab-again")
+    -- What Elm says later in the journey (NewBarkTown_ElmsLab_EventScript_ElmGymAdvice):
+    -- the badges and the League are set by the driver, this is not progression.
+    L.goTo(6, 4)
+    ctx.setFlag("FLAG_JOHTO_BADGE01_GET", true)
+    inOrder(talk("up", "elm-keep-going"), { "ELM: How is the GYM challenge going,", "Come and see me when you have all eight JOHTO BADGES." },
+      "after the first badge Elm no longer gives directions to VIOLET CITY")
+    ctx.setFlag("FLAG_JOHTO_BADGE08_GET", true)
+    local balls = count("MASTER_BALL")
+    inOrder(talk("up", "elm-master-ball"), { "ELM: Hi, LOUIE! Thanks to you,", "MASTER BALL", "The MASTER BALL is the best!",
+      "I think you can make much better use of it than I can, LOUIE!", "ELM: All eight JOHTO BADGES?", "VICTORY ROAD lies beyond it." },
+      "with eight badges Elm gives the MASTER BALL, then points to the League")
+    L.check(count("MASTER_BALL") == balls + 1 and flag("FLAG_GOT_MASTER_BALL_FROM_ELM"), "the MASTER BALL is in the bag: " .. count("MASTER_BALL"))
+    inOrder(talk("up", "elm-go-to-league"), { "ELM: All eight JOHTO BADGES?" }, "the MASTER BALL is given once")
+    L.check(count("MASTER_BALL") == balls + 1, "still one MASTER BALL: " .. count("MASTER_BALL"))
+    ctx.setFlag("FLAG_BEAT_JOHTO_LEAGUE", true)
+    inOrder(talk("up", "elm-champion"), { "ELM: The JOHTO LEAGUE's new CHAMPION!", "I'm so proud of you, LOUIE." }, "Elm after the Johto League")
     return L.finish()
   end
   L.finish()

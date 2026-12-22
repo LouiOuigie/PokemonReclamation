@@ -1,4 +1,4 @@
--- Scenario starts: the ROM hack's 25 debug starts (game/src/new_game.c,
+-- Scenario starts: the ROM hack's 34 debug starts (game/src/new_game.c,
 -- DebugSetUp*; the picker in src/cheats.c; the names of tools/reclamation.py DEBUG_STARTS).
 -- They are debug-build C, so the imported release ROM does not have them. Here
 -- they are data, in the order the C runs them, and a small interpreter.
@@ -21,6 +21,7 @@ return function(mod, ctx)
   local MapCatalog = require("src.import.gba.map_catalog")
   local Map = require("src.core.game3.map")
   local Natives = require("src.core.game3.scripting.natives")
+  local SummaryData = require("src.core.game3.summary_data")
   local Flags = require("src.core.game3.scripting.flags")
   local Space = require("src.core.game3.scripting.space")
   local C = ctx.C
@@ -109,6 +110,19 @@ return function(mod, ctx)
   end
   function OPS.theft() out.theftTake() end
   function OPS.reclaim() out.theftReturn() end
+  -- The Masters League starts: every party member to `level` by its experience
+  -- (gExperienceTables), stats recalculated, the party healed.
+  function OPS.levelParty(level)
+    for _, mon in ipairs(ctx.session().party) do
+      mon.level, mon.exp = level, SummaryData.expForLevel(mon.growthRate, level)
+      finish(mon)
+    end
+    Party.healAll(ctx.session().party)
+  end
+  -- for (i = FIRST; i <= LAST; i++) SetTrainerFlag(i)
+  function OPS.trainers(first, last)
+    for id = assert(C.trainers[first], first), assert(C.trainers[last], last) do Flags.setTrainerDefeated(Space.store, id, true) end
+  end
   -- A special of the ROM hack that another part of the mod ports (InitRoamer).
   local notPorted = {}
   function OPS.special(name)
@@ -187,9 +201,14 @@ return function(mod, ctx)
 
   -- As just before the Reclamation (ADR 0006): the test team stolen with a bag,
   -- money and boxed Pokemon to return, the Johto test team, eight Johto badges,
-  -- the Johto League won and LANCE's lead heard. `done`: the story finished
-  -- instead (the MAGNET TRAIN start).
-  local function reclamation(done)
+  -- the Johto League won and LANCE's lead heard. Every later start is the story
+  -- finished instead (`scenario` from "magnettrain" on, in the C's enum order),
+  -- with more on top; the C's last SetWarpDestination and heal location win.
+  local LATE = { reclamation = 0, magnettrain = 1, rainbowwing = 2, hooh = 3, celebi = 4, masters = 5,
+    masterselite = 6, mtsilver = 7, oak = 8 }
+  local DONE -- DebugFinishAzaleaTown (defined with the Johto story below)
+  local function reclamation(scenario)
+    local at = assert(LATE[scenario])
     local steps = {
       { "flag", "FLAG_RECEIVED_JOHTO_SUMMONS" },
       { "item", "ITEM_POTION", 5 }, { "item", "ITEM_ULTRA_BALL", 10 }, { "item", "ITEM_ORAN_BERRY", 3 },
@@ -219,19 +238,57 @@ return function(mod, ctx)
       { "flag", "FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE" }, { "flag", "FLAG_HIDE_TEAM_ROCKET_BASE_B3F_EXECUTIVE" },
       { "flag", "FLAG_OPENED_DOOR_TO_GIOVANNIS_OFFICE" }, { "flag", "FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER" },
     }
-    if not done then
+    if scenario == "reclamation" then
       -- Max waits in GIOVANNI's office in the hideout; the player stands below its door.
       steps[#steps + 1] = { "warp", "TeamRocketBase_B3F", 10, 10 }
       return steps
     end
+    local function add(...) for _, step in ipairs({ ... }) do steps[#steps + 1] = step end end
     -- The Reclamation won, home by DRAGONITE, the credits rolled, MOM seen:
     -- outside GOLDENROD's station.
-    for _, step in ipairs({
-      { "reclaim" },
-      { "flag", "FLAG_HIDE_KANTO_BLOCKERS" }, { "var", "VAR_KANTO_OPEN", 1 }, { "var", "VAR_RECLAMATION_SCENE", 7 },
-      { "heal", "HEAL_LOCATION_GOLDENROD_CITY" },
-      { "warp", "GoldenrodCity", 11, 16 },
-    }) do steps[#steps + 1] = step end
+    add({ "reclaim" },
+      { "flag", "FLAG_HIDE_KANTO_BLOCKERS" }, { "var", "VAR_KANTO_OPEN", 1 }, { "var", "VAR_RECLAMATION_SCENE", 7 })
+    local heal, warp = "GOLDENROD_CITY", { "warp", "GoldenrodCity", 11, 16 }
+    if scenario == "rainbowwing" then
+      add({ "var", "VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB", 9 }, { "clear", "FLAG_HIDE_OAK_IN_HIS_LAB" })
+      heal, warp = "PALLET_TOWN", { "warp", "PalletTown_ProfessorOaksLab", 6, 5 }
+    end
+    if at >= LATE.rainbowwing then
+      add({ "item", "ITEM_CLEAR_BELL", 1 }, { "item", "ITEM_ULTRA_BALL", 30 },
+        { "flag", "FLAG_KOJI_ALLOWS_PASSAGE_TO_TIN_TOWER" }, { "flag", "FLAG_FOUGHT_SUICUNE" },
+        { "var", "VAR_MAP_SCENE_TIN_TOWER_1F", 1 })
+    end
+    if at >= LATE.hooh then
+      add({ "item", "ITEM_RAINBOW_WING", 1 }, { "flag", "FLAG_RECEIVED_RAINBOW_WING" })
+      heal, warp = "ECRUTEAK_CITY", { "warp", "EcruteakCity", 36, 7 }
+    end
+    if scenario == "celebi" then
+      add(unpack(DONE))
+      add({ "flag", "FLAG_HERDED_FARFETCHD" }, { "flag", "FLAG_GOT_HM01_FROM_CHARCOAL_MASTER" },
+        { "flag", "FLAG_MET_ERIKA_IN_ILEX_FOREST" })
+      heal, warp = "GOLDENROD_CITY", { "warp", "GoldenrodCity", 15, 31 }
+    end
+    if scenario == "masters" then
+      heal, warp = "PALLET_TOWN", { "warp", "PalletTown_PlayersHouse_1F", 4, 7 }
+    end
+    if at >= LATE.masterselite then
+      -- All eight Leaders beaten, the team at level 85 (95 from MT. SILVER on), beside the attendant.
+      add({ "trainers", "TRAINER_LEADER_BROCK_MASTERS", "TRAINER_LEADER_GIOVANNI_MASTERS" },
+        { "levelParty", at >= LATE.mtsilver and 95 or 85 }, { "var", "VAR_MASTERS_LEAGUE", 3 })
+      heal, warp = "INDIGO_PLATEAU", { "warp", "IndigoPlateau_PokemonCenter_1F", 4, 6 }
+    end
+    if scenario == "mtsilver" then
+      -- GOLD beaten as CHAMPION, in the League's gate by the door to MT. SILVER
+      add({ "var", "VAR_MASTERS_LEAGUE", 4 }, { "var", "VAR_MAP_SCENE_VICTORY_ROAD_GATE", 1 })
+      warp = { "warp", "VictoryRoadGate", 3, 6 }
+    end
+    if scenario == "oak" then
+      -- POKeMON MASTER, in front of OAK
+      add({ "var", "VAR_MASTERS_LEAGUE", 6 }, { "var", "VAR_MAP_SCENE_MT_SILVER", 4 },
+        { "var", "VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB", 9 }, { "clear", "FLAG_HIDE_OAK_IN_HIS_LAB" })
+      heal, warp = "PALLET_TOWN", { "warp", "PalletTown_ProfessorOaksLab", 6, 4 }
+    end
+    add({ "heal", "HEAL_LOCATION_" .. heal }, warp)
     return steps
   end
 
@@ -263,7 +320,9 @@ return function(mod, ctx)
     { "route37", "Route37", 8, 16, "GOLDENROD_CITY" },
     { "ecruteakgym", "EcruteakCity", 7, 28, "ECRUTEAK_CITY" },
     { "route38", "Route38", 31, 8, "ECRUTEAK_CITY" },
+    { "mtmortar", "Route42", 10, 7, "ECRUTEAK_CITY" },
     { "route40", "OlivineCity", 1, 23, "OLIVINE_CITY" },
+    { "darkcave", "Route31", 36, 6, "VIOLET_CITY" },
     { "olivinegym", "OlivineCity", 10, 12, "OLIVINE_CITY" },
     { "route42", "EcruteakCity", 38, 26, "OLIVINE_CITY" },
     { "mahogany", "MahoganyTown", 11, 8, "OLIVINE_CITY" },
@@ -326,10 +385,12 @@ return function(mod, ctx)
         { "mon", "SPECIES_POLIWHIRL", 37, { { 3, "MOVE_SURF" }, { 4, "MOVE_STRENGTH" } } },
       }
     elseif from(start, "route40") then
-      -- As after Olivine: about Route 40's swimmers; POLIWHIRL surfs.
+      -- As after Olivine: about Route 40's swimmers; POLIWHIRL surfs (and smashes rocks in the DARK CAVE).
+      local poliwhirl = { { 3, "MOVE_SURF" }, { 4, "MOVE_STRENGTH" } }
+      if start == "darkcave" then poliwhirl[#poliwhirl + 1] = { 2, "MOVE_ROCK_SMASH" } end
       return {
         { "mon", "SPECIES_QUILAVA", 35 }, { "mon", "SPECIES_PIDGEOTTO", 34 }, { "mon", "SPECIES_FLAAFFY", 33 },
-        { "mon", "SPECIES_POLIWHIRL", 32, { { 3, "MOVE_SURF" }, { 4, "MOVE_STRENGTH" } } },
+        { "mon", "SPECIES_POLIWHIRL", 32, poliwhirl },
       }
     elseif from(start, "route38") then -- as after Morty
       return { { "mon", "SPECIES_QUILAVA", 33 }, { "mon", "SPECIES_PIDGEOTTO", 31 }, { "mon", "SPECIES_FLAAFFY", 30 } }
@@ -356,7 +417,9 @@ return function(mod, ctx)
       { "flag", "FLAG_HIDE_NEW_BARK_TOWN_SILVER" },
       { "var", "VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB", 5 }, { "var", "VAR_MAP_SCENE_CHERRYGROVE_CITY", 2 },
       { "flag", "FLAG_JOHTO_BADGE01_GET" }, { "flag", "FLAG_GOT_TM_FROM_FALKNER" },
-      { "var", "VAR_MAP_SCENE_VIOLET_CITY", 2 },
+      { "item", "ITEM_EXP_SHARE", 1 }, -- both of ELM's gifts count as given: no EGG in these teams
+      { "flag", "FLAG_GOT_TOGEPI_EGG_FROM_ELM" }, { "flag", "FLAG_GOT_EXP_SHARE_IN_AZALEA" },
+      { "var", "VAR_MAP_SCENE_VIOLET_CITY", 3 },
       { "flag", "FLAG_HIDE_SPROUT_TOWER_SILVER" }, { "var", "VAR_MAP_SCENE_SPROUT_TOWER_3F", 1 },
       { "flag", "FLAG_WORLD_MAP_NEW_BARK_TOWN" }, { "flag", "FLAG_WORLD_MAP_CHERRYGROVE_CITY" },
       { "flag", "FLAG_WORLD_MAP_VIOLET_CITY" }, { "flag", "FLAG_WORLD_MAP_AZALEA_TOWN" },
@@ -418,7 +481,7 @@ return function(mod, ctx)
       { "flag", "FLAG_JOHTO_BADGE05_GET" }, { "trainer", "TRAINER_LEADER_CHUCK" },
       { "flag", "FLAG_HIDE_CIANWOOD_GYM_BOULDER" },
       { "flag", "FLAG_GOT_TM01_FROM_CHUCK" }, { "item", "ITEM_TM01", 1 },
-      { "flag", "FLAG_GOT_HM02" }, { "item", "ITEM_HM02", 1 },
+      { "flag", "FLAG_GOT_HM02_FROM_CHUCKS_WIFE" }, { "item", "ITEM_HM02", 1 },
       { "item", "ITEM_HYPER_POTION", 5 }, { "item", "ITEM_FULL_HEAL", 3 },
     },
     { from = "route42",
@@ -482,6 +545,9 @@ return function(mod, ctx)
     },
   }
 
+  -- DebugFinishAzaleaTown is the story's block from ILEX FOREST.
+  for _, block in ipairs(JOHTO_STORY) do if block.from == "ilexforest" then DONE = block end end
+
   -- DebugSetUpJohtoStart.
   local function johtoStart(row)
     local start = row[1]
@@ -508,7 +574,7 @@ return function(mod, ctx)
 
   local LABELS = {
     azaleatown = "AZALEA TOWN", ilexforest = "ILEX FOREST", route34 = "ROUTE 34", route37 = "ROUTE 37",
-    ecruteakgym = "ECRUTEAK GYM", route38 = "ROUTE 38", route40 = "ROUTE 40", olivinegym = "OLIVINE GYM",
+    ecruteakgym = "ECRUTEAK GYM", route38 = "ROUTE 38", mtmortar = "MT.MORTAR", route40 = "ROUTE 40", darkcave = "DARK CAVE", olivinegym = "OLIVINE GYM",
     route42 = "ROUTE 42", mahogany = "MAHOGANY TOWN", mahoganygym = "PRYCE'S GYM", radiotower = "RADIO TOWER",
     whirlislands = "WHIRL ISLANDS", tintower = "TIN TOWER", icepath = "ICE PATH", blackthorn = "BLACKTHORN CITY",
     route45 = "ROUTE 45", route27 = "ROUTE 27", victoryroad = "VICTORY RD", league = "JOHTO LEAGUE",
@@ -522,8 +588,11 @@ return function(mod, ctx)
   define("sendoff", "SEND-OFF", function() return summons(true) end)
   define("violetcity", "VIOLET CITY", function() return VIOLET_CITY end)
   for _, row in ipairs(JOHTO) do define(row[1], LABELS[row[1]], function() return johtoStart(row) end) end
-  define("reclamation", "RECLAMATION", function() return reclamation(false) end)
-  define("magnettrain", "MAGNET TRAIN", function() return reclamation(true) end)
+  for _, row in ipairs({ { "reclamation", "RECLAMATION" }, { "magnettrain", "MAGNET TRAIN" }, { "rainbowwing", "RAINBOW WING" },
+    { "hooh", "HO-OH" }, { "celebi", "CELEBI" }, { "masters", "MASTERS" }, { "masterselite", "MASTERS ELITE4" },
+    { "mtsilver", "MT. SILVER" }, { "oak", "PROF. OAK" } }) do
+    define(row[1], row[2], function() return reclamation(row[1]) end)
+  end
   out.scenarios = scenarios
 
   -- DebugSetUpStart, on a new game that has reached the field (flags and

@@ -3,7 +3,8 @@
 -- VermilionCity_EventScript_ProfOak; the free loss is battle_setup.c,
 -- CB2_EndTrainerBattle with RIVAL_BATTLE_HEAL_AFTER).
 -- start: scenario sendoff (the Summons given, the player on the dock facing OAK).
---   play    "Are you ready?" NO; YES and the battle LOST with one Pokemon left
+--   play    the ferry sailor points to OAK (spoken to and at the gangway, with the
+--           TICKET and the departed S.S. ANNE of a real save); "Are you ready?" NO; YES and the battle LOST with one Pokemon left
 --           standing at 1 HP: no white-out, no money lost, OAK heals; SAVE.
 --   resume  CONTINUE: OAK still waits. The battle again for each Kanto starter
 --           (OAK's three teams, the Blastoise and Charizard ones lost as well),
@@ -150,6 +151,43 @@ return function(game)
       "the Send-off start: on the dock facing OAK (" .. where() .. ")")
     L.check(song() == S.MUS_VERMILLION, "Vermilion's song (" .. song() .. ")")
     shot("dock")
+
+    -- The ferry sailor, between the Summons and the voyage, points to OAK instead
+    -- of saying the ship has sailed (issue 60): spoken to, and walked into.
+    local function sailor(tag)
+      local lines = scene(tag, quiet)
+      L.saidInOrder(lines, { "The ship for JOHTO is ready to sail.", "PROF. OAK is holding your ticket.",
+        "Speak to him when you're ready." }, tag .. ": the sailor points to OAK")
+      L.check(not L.said(lines, "set sail"), tag .. ": he does not say the ship has set sail")
+      L.check(quiet() and not Battle.isActive(), tag .. ": the player is free again (" .. where() .. ")")
+      shot(tag .. "-after")
+    end
+    -- As in a real save: the player has had the S.S. TICKET and seen the S.S. ANNE
+    -- leave (the debug start, in the ROM too, sets neither).
+    ctx.setVar("VAR_MAP_SCENE_VERMILION_CITY", 3)
+    ctx.setFlag("FLAG_GOT_SS_TICKET", true)
+    L.check(L.goTo(24, 32) == "there", "walked to the sailor (" .. where() .. ")")
+    L.face("down")
+    L.tap("a")
+    sailor("sailor-talk")
+    L.check(L.goTo(23, 32) == "there", "beside the gangway (" .. where() .. ")")
+    game.input.state.down = true
+    for _ = 1, 40 do if L.event() then break end L.wait(1) end
+    game.input.state.down = false
+    sailor("sailor-gangway")
+    game.input.state.down = true -- what the script leaves possible: on down the gangway
+    for _ = 1, 90 do if sess().map ~= VERMILION or L.event() then break end L.wait(1) end
+    game.input.state.down = false
+    L.wait(120)
+    L.note("after the sailor, walking on down leads to " .. where())
+    shot("sailor-walk-on")
+    if sess().map ~= VERMILION then
+      L.restartScenario("sendoff")
+      L.wait(60)
+    end
+    L.goTo(24, 30)
+    L.face("right")
+    L.check(Player.cellX == 24 and Player.cellY == 30, "back before OAK (" .. where() .. ")")
 
     -- NO.
     local lines = challenge("no", "b")

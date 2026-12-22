@@ -3,7 +3,7 @@
 -- game (map and tile, party, a flag, a variable, money, a bag item, the heal
 -- map) and one screenshot after the warp. The expected values below were written
 -- from the C by hand, not from the mod's tables. One PASS/FAIL line per scenario.
---   all:    the 25 starts, the picker (START > SCENARIOS), then a `scenario.txt`
+--   all:    the 34 starts, the picker (START > SCENARIOS), then a `scenario.txt`
 --           is left in the save folder
 --   launch: the game starts by itself in that scenario, as DEBUG
 -- Run: tools/native.py run scenarios      Look: tools/native.py sheet .tbd/native/scenarios
@@ -42,6 +42,9 @@ return function(game)
   local function five(bonus)
     return ("TYPHLOSION %d, PIDGEOT %d, AMPHAROS %d, POLIWRATH %d, PILOSWINE %d"):format(49 + bonus, 47 + bonus, 47 + bonus, 46 + bonus, 46 + bonus)
   end
+  local function johtoAt(level)
+    return (JOHTO_TEST:gsub("%d+", tostring(level)))
+  end
   local function pc(city) return "FR_" .. city .. "_POKEMON_CENTER_1F" end
   -- name, label, map, x, y, party, flag set, { var, value }, money, { item, count }, heal map, lockout, extra
   local EXPECT = {
@@ -52,7 +55,7 @@ return function(game)
     { "violetcity", "VIOLET CITY", "FR_VIOLET_CITY", 31, 31, "CYNDAQUIL 12, PIDGEY 9", "FLAG_HIDE_GOLD_AT_HOME",
       { "VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB", 5 }, 3000, { "POKE_BALL", 10 }, pc("VIOLET_CITY"), true },
     { "azaleatown", "AZALEA TOWN", "FR_AZALEA_TOWN", 18, 19, "QUILAVA 18, PIDGEOTTO 18, MAREEP 16", "FLAG_JOHTO_BADGE01_GET",
-      { "VAR_MAP_SCENE_VIOLET_CITY", 2 }, 3000, { "SUPER_POTION", 5 }, pc("AZALEA_TOWN"), true, not_flag = "FLAG_JOHTO_BADGE02_GET" },
+      { "VAR_MAP_SCENE_VIOLET_CITY", 3 }, 3000, { "SUPER_POTION", 5 }, pc("AZALEA_TOWN"), true, not_flag = "FLAG_JOHTO_BADGE02_GET" },
     { "ilexforest", "ILEX FOREST", "FR_AZALEA_TOWN", 6, 12, "QUILAVA 22, PIDGEOTTO 21, FLAAFFY 20", "FLAG_JOHTO_BADGE02_GET",
       { "VAR_MAP_SCENE_AZALEA_TOWN", 4 }, 3000, { "SUPER_POTION", 5 }, pc("AZALEA_TOWN"), true,
       trainer = "TRAINER_EXECUTIVE_MAX_SLOWPOKE_WELL", not_flag = "FLAG_JOHTO_BADGE03_GET" },
@@ -67,9 +70,14 @@ return function(game)
       trainer = "TRAINER_SILVER_BURNED_TOWER_CHIKORITA", not_flag = "FLAG_JOHTO_BADGE04_GET" },
     { "route38", "ROUTE 38", "FR_ROUTE_38", 31, 8, "QUILAVA 33, PIDGEOTTO 31, FLAAFFY 30", "FLAG_JOHTO_BADGE04_GET",
       { "VAR_MAP_SCENE_CHERRYGROVE_CITY", 2 }, 3000, { "TM30", 1 }, pc("ECRUTEAK_CITY"), true, not_flag = "FLAG_GOT_HM03_FROM_DANCE_THEATER" },
+    { "mtmortar", "MT.MORTAR", "FR_ROUTE_42", 10, 7, "QUILAVA 33, PIDGEOTTO 31, FLAAFFY 30", "FLAG_JOHTO_BADGE04_GET",
+      { "VAR_MAP_SCENE_CHERRYGROVE_CITY", 2 }, 3000, { "TM30", 1 }, pc("ECRUTEAK_CITY"), true, not_flag = "FLAG_GOT_HM03_FROM_DANCE_THEATER" },
     { "route40", "ROUTE 40", "FR_OLIVINE_CITY", 1, 23, "QUILAVA 35, PIDGEOTTO 34, FLAAFFY 33, POLIWHIRL 32", "FLAG_JASMINE_EXPLAINED_AMPHYS_SICKNESS",
       { "VAR_MAP_SCENE_OLIVINE_LIGHTHOUSE_GOLD", 1 }, 3000, { "SUPER_POTION", 15 }, pc("OLIVINE_CITY"), true,
       not_flag = "FLAG_JOHTO_BADGE05_GET", moves = { 4, "SURF,STRENGTH", 3 } },
+    { "darkcave", "DARK CAVE", "FR_ROUTE_31", 36, 6, "QUILAVA 35, PIDGEOTTO 34, FLAAFFY 33, POLIWHIRL 32", "FLAG_GOT_HM03_FROM_DANCE_THEATER",
+      { "VAR_MAP_SCENE_OLIVINE_CITY", 1 }, 3000, { "HM03", 1 }, pc("VIOLET_CITY"), true,
+      not_flag = "FLAG_JOHTO_BADGE05_GET", moves = { 4, "ROCK_SMASH,SURF,STRENGTH", 2 } },
     { "olivinegym", "OLIVINE GYM", "FR_OLIVINE_CITY", 10, 12, "TYPHLOSION 40, PIDGEOT 38, AMPHAROS 38, POLIWHIRL 37", "FLAG_JOHTO_BADGE05_GET",
       { "VAR_MAP_SCENE_CIANWOOD_CITY", 1 }, 3000, { "HM02", 1 }, pc("OLIVINE_CITY"), true,
       trainer = "TRAINER_LEADER_CHUCK", not_flag = "FLAG_JOHTO_BADGE06_GET", moves = { 2, "FLY", 4 } },
@@ -109,6 +117,26 @@ return function(game)
       moves = { 3, "WATERFALL,ICE_BEAM,SURF,WHIRLPOOL", 1 } },
     { "magnettrain", "MAGNET TRAIN", "FR_GOLDENROD_CITY", 11, 16, JOHTO_TEST, "FLAG_HIDE_KANTO_BLOCKERS",
       { "VAR_KANTO_OPEN", 1 }, 50000, { "ORAN_BERRY", 3 }, pc("GOLDENROD_CITY"), false, shiny = 3, boxed = 9 },
+    { "rainbowwing", "RAINBOW WING", "FR_OAKS_LAB", 6, 5, JOHTO_TEST, "FLAG_FOUGHT_SUICUNE",
+      { "VAR_MAP_SCENE_TIN_TOWER_1F", 1 }, 50000, { "CLEAR_BELL", 1 }, "FR_PLAYERS_HOUSE_1F", false, shiny = 3, boxed = 9,
+      not_flag = "FLAG_RECEIVED_RAINBOW_WING", not_item = "RAINBOW_WING" },
+    { "hooh", "HO-OH", "FR_ECRUTEAK_CITY", 36, 7, JOHTO_TEST, "FLAG_RECEIVED_RAINBOW_WING",
+      { "VAR_KANTO_OPEN", 1 }, 50000, { "RAINBOW_WING", 1 }, pc("ECRUTEAK_CITY"), false, shiny = 3, boxed = 9,
+      not_flag = "FLAG_MET_ERIKA_IN_ILEX_FOREST" },
+    { "celebi", "CELEBI", "FR_GOLDENROD_CITY", 15, 31, JOHTO_TEST, "FLAG_MET_ERIKA_IN_ILEX_FOREST",
+      { "VAR_MAP_SCENE_AZALEA_TOWN", 4 }, 50000, { "ULTRA_BALL", 40 }, pc("GOLDENROD_CITY"), false, shiny = 3, boxed = 9,
+      trainer = "TRAINER_LEADER_BUGSY" },
+    { "masters", "MASTERS", "FR_PLAYERS_HOUSE_1F", 4, 7, JOHTO_TEST, "FLAG_RECEIVED_RAINBOW_WING",
+      { "VAR_MASTERS_LEAGUE", 0 }, 50000, { "ULTRA_BALL", 40 }, "FR_PLAYERS_HOUSE_1F", false, shiny = 3, boxed = 9 },
+    { "masterselite", "MASTERS ELITE4", "FR_INDIGO_PLATEAU_POKEMON_CENTER_1F", 4, 6, johtoAt(85), "FLAG_RECEIVED_RAINBOW_WING",
+      { "VAR_MASTERS_LEAGUE", 3 }, 50000, { "CLEAR_BELL", 1 }, "FR_INDIGO_PLATEAU_POKEMON_CENTER_1F", false, shiny = 3, boxed = 9,
+      trainer = "TRAINER_LEADER_GIOVANNI_MASTERS" },
+    { "mtsilver", "MT. SILVER", "FR_VICTORY_ROAD_GATE", 3, 6, johtoAt(95), "FLAG_RECEIVED_RAINBOW_WING",
+      { "VAR_MASTERS_LEAGUE", 4 }, 50000, { "CLEAR_BELL", 1 }, "FR_INDIGO_PLATEAU_POKEMON_CENTER_1F", false, shiny = 3, boxed = 9,
+      trainer = "TRAINER_LEADER_BROCK_MASTERS" },
+    { "oak", "PROF. OAK", "FR_OAKS_LAB", 6, 4, johtoAt(95), "FLAG_RECEIVED_RAINBOW_WING",
+      { "VAR_MASTERS_LEAGUE", 6 }, 50000, { "CLEAR_BELL", 1 }, "FR_PLAYERS_HOUSE_1F", false, shiny = 3, boxed = 9,
+      trainer = "TRAINER_LEADER_MISTY_MASTERS" },
   }
 
   local function newGame()
@@ -147,7 +175,7 @@ return function(game)
     end
     for _, mon in ipairs(sess.party) do
       fact(mon.ivs.hp == 31 and mon.ivs.spe == 31 and mon.hp == mon.maxHp and mon.otId == sess.trainerId and #mon.moves >= 3
-        and mon.evs.atk == ((party == KANTO or party == JOHTO_TEST) and 85 or 0), "IVs, EVs or moves of " .. mon.name)
+        and mon.evs.atk == ((party == KANTO or party:find("SUDOWOODO")) and 85 or 0), "IVs, EVs or moves of " .. mon.name)
     end
     if row.not_flag then fact(not ctx.flag(row.not_flag), row.not_flag .. " set too early") end
     if row.not_item then fact(not Bag.has(sess.bag, C.items["ITEM_" .. row.not_item], 1), row.not_item .. " given too early") end
