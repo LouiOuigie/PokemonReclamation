@@ -19,6 +19,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   switch N             send out party member N (from the action menu, or when the party screen asks)
   ball [KIND]          throw a ball at a wild POKeMON: POKE_BALL, or GREAT, ULTRA_BALL, ...
   use ITEM [WHO]       use a bag item, in battle or the field, on party member WHO (name or place)
+  buy ITEM [N]         buy N of an item while facing a shop clerk
   teach TM WHO [MOVE]  teach a TM/HM from the TM CASE to WHO, forgetting MOVE if it knows four
   hold ITEM WHO        give WHO an item to hold (taken first from whoever holds it)
   take WHO             take back the item WHO holds
@@ -943,6 +944,8 @@ class Play:
         """Facing a shop clerk: buy N of an item, and leave the shop."""
         e = self.emu
         name, n = name.upper().replace(' ', '_'), int(n)
+        if not 1 <= n <= 99:
+            return 'error: buy between 1 and 99 items'
         money = reclamation.game_state(e)['money']
         e.raw('press A 4 30')
         listing = {e.addr(f) | 1 for f in ('CB2_InitBuyMenu', 'CB2_BuyMenu')}
@@ -953,7 +956,7 @@ class Play:
                     break
             e.raw('press A 4 30')
         else:
-            return 'no shop list opened: stand facing the clerk (`goto` him) and try again'
+            return 'error: no shop list opened: stand facing the clerk (`goto` him) and try again'
         e.raw('frames 30')
         shop = e.addr('sShopData')
         ptr = e.r32(shop + 4)
@@ -963,33 +966,57 @@ class Play:
             if it == 0 or it == 0xFFFF:
                 break
             stock.append(str(self.items.get(it, it)))
-        out = []
-        if name not in stock:
-            out.append(f'{name} is not sold here. This shop sells: ' + ', '.join(stock))
-        else:
+        try:
+            if name not in stock:
+                return f'error: {name} is not sold here. This shop sells: ' + ', '.join(stock)
             k = stock.index(name)
             for _ in range(40):
                 cur = e.r16(shop + 0xC) + e.r16(shop + 0xE)
                 if cur == k:
                     break
                 e.raw('press DOWN 4 12' if cur < k else 'press UP 4 12')
+            else:
+                return f'error: shop cursor did not reach {name}, purchase cancelled'
+            before = self.bag_count(name)
             e.raw('press A 4 30')
             e.raw('frames 200')                 # "... How many would you like?" prints slowly, then the quantity box
+            # Check the values shop.c will use for the confirmation. UP wraps at the affordable limit.
+            handler = e.addr('Task_BuyHowManyDialogueHandleInput') | 1
+            tasks = e.read(e.addr('gTasks'), 16 * 40)  # include/task.h
+            for i in range(0, len(tasks), 40):
+                func, active = struct.unpack_from('<IB', tasks, i)
+                if active and func == handler:
+                    break
+            else:
+                return 'error: no quantity prompt (not enough money?), purchase cancelled'
+            task = e.addr('gTasks') + i
+            item = e.r16(task + 18)  # tItemId = data[5]
+            if item != self.items_id(name):
+                return f'error: expected {name}, shop selected {self.items.get(item, item)}, purchase cancelled'
+            limit = e.r16(shop + 0x14)
+            if n > limit:
+                return f'error: can only afford {limit} {name}, purchase cancelled'
             for _ in range(n - 1):
                 e.raw('press UP 4 10')
+            count = e.r16(task + 10)  # tItemCount = data[1]
+            if count != n:
+                return f'error: expected {name} x{n}, shop selected x{count}, purchase cancelled'
             e.raw('press A 4 30')               # "..., and you want N. That will be ... OK?"
             e.raw('frames 200')
             e.raw('press A 4 30')               # YES
             e.raw('frames 120')
             e.raw('press A 4 60')               # "Here you are!"
             spent = money - reclamation.game_state(e)['money']
-            out.append(f'bought {name}: spent {spent}, money now {money - spent}' if spent else f'nothing bought (not enough money? {money})')
-        for _ in range(20):                     # out of the list, SEE YA, "Please come again"
-            if e.in_overworld() and not self.scripted():
-                break
-            e.raw('press B 4 30')
-            e.raw('frames 20')
-        return '\n'.join(out)
+            after = self.bag_count(name)
+            if after - before != n:
+                return f'error: expected {n} more {name}, bag went from {before} to {after}, spent {spent}'
+            return f'bought {name} x{n}: spent {spent}, money now {money - spent}'
+        finally:
+            for _ in range(20):                     # out of the list, SEE YA, "Please come again"
+                if e.in_overworld() and not self.scripted():
+                    break
+                e.raw('press B 4 30')
+                e.raw('frames 20')
 
     def learn(self, choice):
         """At "Delete a move to make room for X?" in battle: `no` keeps the old moves, or MOVE is forgotten for X."""
@@ -1311,15 +1338,22 @@ class Play:
                 break
         return '\n'.join(out) or 'no battles'
 
-    def bag(self):
+    def bag_pockets(self):
         e = self.emu
         key = e.r32(e.r32('gSaveBlock2Ptr') + SB2_ENCRYPTION_KEY) & 0xFFFF
-        out = []
         for i, name in enumerate(POCKETS):
             ptr, cap = struct.unpack('<IB', e.read(e.addr('gBagPockets') + i * 8, 5))
             raw = e.read(ptr, cap * 4)
             slots = [struct.unpack('<HH', raw[j * 4:j * 4 + 4]) for j in range(cap)]
-            items = [f"{self.items.get(item, item)} x{q ^ key}" for item, q in slots if item]
+            yield name, [(self.items.get(item, item), q ^ key) for item, q in slots if item]
+
+    def bag_count(self, name):
+        return sum(q for _, slots in self.bag_pockets() for item, q in slots if item == name)
+
+    def bag(self):
+        out = []
+        for name, slots in self.bag_pockets():
+            items = [f"{item} x{q}" for item, q in slots]
             out.append(f'{name}: ' + (', '.join(items) or '-'))
         return '\n'.join(out)
 
