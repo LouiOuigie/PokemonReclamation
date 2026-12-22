@@ -208,6 +208,11 @@ TeamRocketBase_B3F_Text_SentToPC::
     .string "The sealed BOXES are open again,\l"
     .string "and the BAG and money are back.$"
 
+TeamRocketBase_B3F_Text_ItemsSentToPC::
+    .string "The BAG had no room for some of the\n"
+    .string "items. They are in the PC's\l"
+    .string "ITEM STORAGE.$"
+
 TeamRocketBase_B3F_Text_MaxGivesUp::
     .string "MAX: …They never stopped being\n"
     .string "yours, did they?$"

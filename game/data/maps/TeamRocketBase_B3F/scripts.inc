@@ -354,6 +354,7 @@ TeamRocketBase_B3F_EventScript_MaxBeaten::
 	msgbox TeamRocketBase_B3F_Text_MaxObeys
 	closemessage
 	special TheftReturnEverything
+	copyvar VAR_TEMP_5, VAR_RESULT
 	setflag FLAG_HIDE_KANTO_BLOCKERS
 	setvar VAR_KANTO_OPEN, 1
 	setvar VAR_RECLAMATION_SCENE, 3
@@ -361,6 +362,7 @@ TeamRocketBase_B3F_EventScript_MaxBeaten::
 	msgbox TeamRocketBase_B3F_Text_TeamBack
 	waitfanfare
 	msgbox TeamRocketBase_B3F_Text_SentToPC
+	call_if_eq VAR_TEMP_5, TRUE, TeamRocketBase_B3F_EventScript_ItemsSentToPC
 	msgbox TeamRocketBase_B3F_Text_MaxGivesUp
 	closemessage
 	applymovement LOCALID_ROCKET_BASE_B3F_MAX, TeamRocketBase_B3F_Movement_MaxLeaves
@@ -418,3 +420,8 @@ TeamRocketBase_B3F_Movement_GiovanniLeaves::
 	walk_down
 	walk_down
 	step_end
+
+@ The bag had no room for some of what came back (issue 112).
+TeamRocketBase_B3F_EventScript_ItemsSentToPC::
+	msgbox TeamRocketBase_B3F_Text_ItemsSentToPC
+	return

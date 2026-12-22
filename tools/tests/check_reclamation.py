@@ -49,11 +49,34 @@ def bag() -> dict[int, int]:
     return held
 
 
-emu, _ = open_target(debug_rom('reclamation'))
-with emu:
-    for line in read(f'{ROOT}/tools/scenarios/reclamation.txt').splitlines():
+def pc_items() -> dict[int, int]:
+    """Item id -> how many, in the player's item PC (30 slots at SaveBlock1 + 0x298, quantities plain)."""
+    return {item: count for item, count in struct.iter_unpack('<HH', emu.read(emu.r32('gSaveBlock1Ptr') + 0x298, 4 * 30)) if item}
+
+
+def fill_items_pocket() -> None:
+    """One each of 42 other kinds in the Items pocket (SaveBlock1 + 0x310), so that no POTION fits."""
+    key = emu.r32(emu.r32('gSaveBlock2Ptr') + 0xF20) & 0xFFFF
+    base = emu.r32('gSaveBlock1Ptr') + 0x310
+    for slot, item in enumerate([*range(14, 52), *range(63, 67)]):
+        emu_run_line(emu, f'w16 {base + 4 * slot:#x} {item}', 'reclamation')
+        emu_run_line(emu, f'w16 {base + 4 * slot + 2:#x} {1 ^ key}', 'reclamation')
+
+
+def play(full_pocket: bool) -> None:
+    """The scenario to its end; with FULL_POCKET the Items pocket is filled once the game has started."""
+    for n, line in enumerate(read(f'{ROOT}/tools/scenarios/reclamation.txt').splitlines()):
         if line.strip() not in ('clip', 'clip end'):
             emu_run_line(emu, line, 'reclamation')
+        if full_pocket and line.split()[:1] in (['boot'], ['frames']) and not play.filled:
+            fill_items_pocket()
+            play.filled = True
+
+
+emu, _ = open_target(debug_rom('reclamation'))
+with emu:
+    play.filled = True
+    play(False)
     group, num = emu.player()[:2]
     state = {k: flagged(k) for k in ('FLAG_LOCKOUT_ACTIVE', 'FLAG_HIDE_RECLAMATION_MAX')}
     check('the battle is won and control is back, in the hideout', emu.in_overworld() and map_name(group, num) == 'TeamRocketBase_B3F', map_name(group, num))
@@ -71,4 +94,19 @@ with emu:
     want = {'ITEM_POTION': 5, 'ITEM_ULTRA_BALL': 10, 'ITEM_ORAN_BERRY': 3, 'ITEM_TM26': 1, 'ITEM_BICYCLE': 1}
     seen = {k: held.get(CONST[k], 0) for k in want}
     check('the bag has what was taken back, and one BICYCLE', seen == want, seen)
+    check('nothing went to the item PC (a new game keeps one POTION there) and the scene says nothing of it',
+          pc_items() == {CONST['ITEM_POTION']: 1} and emu.var(CONST['VAR_TEMP_5']) == 0, (pc_items(), emu.var(CONST['VAR_TEMP_5'])))
+
+# Issue 112: with the Items pocket full, what does not fit goes to the item PC instead of being lost.
+emu, _ = open_target(debug_rom('reclamation'))
+with emu:
+    play.filled = False
+    play(True)
+    held, stored = bag(), pc_items()
+    check('full Items pocket: the scene still ends with control back', emu.in_overworld() and not emu.r8('sLockFieldControls'))
+    check('full Items pocket: the 5 POTIONs join the one in the item PC, none in the bag',
+          stored == {CONST['ITEM_POTION']: 6} and CONST['ITEM_POTION'] not in held, (stored, held.get(CONST['ITEM_POTION'])))
+    check('full Items pocket: the scene tells the player (VAR_TEMP_5)', emu.var(CONST['VAR_TEMP_5']) == 1, emu.var(CONST['VAR_TEMP_5']))
+    seen = {k: held.get(CONST[k], 0) for k in ('ITEM_ULTRA_BALL', 'ITEM_ORAN_BERRY', 'ITEM_TM26')}
+    check('full Items pocket: the other pockets came back to the bag', seen == {'ITEM_ULTRA_BALL': 10, 'ITEM_ORAN_BERRY': 3, 'ITEM_TM26': 1}, seen)
 raise SystemExit(bool(bad))

@@ -248,26 +248,43 @@ u8 StolenMonRefusesMax(void)
     return STOLEN_MON_REFUSES;
 }
 
-static void ReturnPocket(struct ItemSlot *pocket, u32 count)
+// Back to the bag; what the bag has no room for goes to the player's item PC
+// (issue 112: a full Items pocket used to lose it). Returns TRUE if it went
+// to the PC.
+static bool32 ReturnItem(u16 itemId, u16 quantity)
+{
+    bool32 stored;
+
+    if (itemId == ITEM_NONE || AddBagItem(itemId, quantity))
+        return FALSE;
+    stored = AddPCItem(itemId, quantity);
+    // The PC's 30 slots would have to be full as well as the bag's 42: more
+    // kinds of ordinary item than a player carries through two regions.
+    AGB_ASSERT(stored);
+    return TRUE;
+}
+
+static bool32 ReturnPocket(struct ItemSlot *pocket, u32 count)
 {
     u32 i;
+    bool32 toPC = FALSE;
 
     for (i = 0; i < count; i++)
-    {
-        if (pocket[i].itemId != ITEM_NONE)
-            AddBagItem(pocket[i].itemId, pocket[i].quantity);
-    }
+        toPC |= ReturnItem(pocket[i].itemId, pocket[i].quantity);
+    return toPC;
 }
 
 // Special, the Reclamation: the Stolen Party goes to the PC (the first free
 // slots, beside the Kanto Pokemon in the boxes that were sealed), the bag and
-// the money come back, and the sealed boxes open.
+// the money come back, and the sealed boxes open. VAR_RESULT: TRUE if some
+// items had to go to the item PC.
 void TheftReturnEverything(void)
 {
     struct StolenGoods *stolen = &gSaveBlock2Ptr->stolen;
     struct StolenBag *bag = &gSaveBlock1Ptr->stolenBag;
     struct BoxPokemon *boxes = &gPokemonStoragePtr->boxes[0][0];
     u32 i, slot = 0;
+    bool32 toPC;
 
     FlagClear(FLAG_LOCKOUT_ACTIVE);
     FlagClear(FLAG_SYS_PC_STORAGE_DISABLED);
@@ -285,14 +302,12 @@ void TheftReturnEverything(void)
         BoxMonRestorePP(&boxes[slot]);
     }
 
-    ReturnPocket(bag->items, BAG_ITEMS_COUNT);
-    ReturnPocket(bag->pokeBalls, BAG_POKEBALLS_COUNT);
-    ReturnPocket(bag->berries, BAG_BERRIES_COUNT);
+    toPC = ReturnPocket(bag->items, BAG_ITEMS_COUNT);
+    toPC |= ReturnPocket(bag->pokeBalls, BAG_POKEBALLS_COUNT);
+    toPC |= ReturnPocket(bag->berries, BAG_BERRIES_COUNT);
     for (i = 0; i < BAG_TMHM_COUNT; i++)
-    {
-        if (stolen->tmHmIds[i] != ITEM_NONE)
-            AddBagItem(stolen->tmHmIds[i], stolen->tmHmQuantities[i]);
-    }
+        toPC |= ReturnItem(stolen->tmHmIds[i], stolen->tmHmQuantities[i]);
+    gSpecialVar_Result = toPC;
     AddMoney(&gSaveBlock1Ptr->money, stolen->money);
     gPokemonStoragePtr->currentBox = 0; // the PC opens on the returned team
 
