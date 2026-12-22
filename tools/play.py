@@ -12,10 +12,10 @@ Added for play, reading the game's memory instead of screenshots where that is q
                        them; stops at a battle, a script or a door
   text [MAX]           press A through a conversation until you can move again, printing each message;
                        stops at a question (answer it: press A = YES / first choice, press B = NO)
-  b                    the battle: both sides, your moves with PP and effectiveness, your party
+  b                    the battle: both sides, your moves with PP and descriptions, your party
   fight N              choose FIGHT and move N (1-4), then run to your next choice; prints the battle text
-  auto [N|best] [HP%]  repeat `fight` (move N, or the strongest move) until the battle ends, something
-                       asks a question, or your POKeMON is below HP% (default 25)
+  auto N [HP%]         repeat move N (1-4) against this foe until a decision, immunity, faint,
+                       no PP, low HP (default 25%) or battle end. Play doubles by hand.
   switch N             send out party member N (from the action menu, or when the party screen asks)
   ball [KIND]          throw a ball at a wild POKeMON: POKE_BALL, or GREAT, ULTRA_BALL, ...
   use ITEM [WHO]       use a bag item, in battle or the field, on party member WHO (name or place)
@@ -29,8 +29,8 @@ Added for play, reading the game's memory instead of screenshots where that is q
   slide DIR            one step; on ice (=) ride the slide to its end and say where you stopped
   save                 save the game (Start -> SAVE -> YES), waiting until it is written
   run                  choose RUN
-  grind X1 Y1 X2 Y2 [N] [HP%]   pace between two tiles; `auto best` every wild battle; stops after N
-                       battles (default 10), at a question, or below HP% (default 35)
+  grind X1 Y1 X2 Y2 move MOVE [N] [HP%]   pace between two tiles using move MOVE in wild battles;
+                       stop after N battles (default 10) or when auto stops (default 35% HP)
   bag                  the bag's contents
 
 The session's state is saved after the commands (as `reclamation.py emu run SESSION`)."""
@@ -49,7 +49,6 @@ STARTMENU_POKEMON, STARTMENU_BAG, STARTMENU_SAVE = 1, 2, 4
 ICE = {0x23, 0x26, 0x27}
 MB_WATERFALL = 0x13
 MB_ICE = 0x23                             # the sliding kind
-TWO_TURN = {'DIG', 'FLY', 'DIVE', 'BOUNCE', 'SOLAR_BEAM', 'SKY_ATTACK', 'SKULL_BASH', 'RAZOR_WIND', 'HYPER_BEAM', 'BLAST_BURN', 'HYDRO_CANNON', 'FRENZY_PLANT'}
 WATER = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 TYPES = ['NORMAL', 'FIGHT', 'FLYING', 'POISON', 'GROUND', 'ROCK', 'BUG', 'GHOST', 'STEEL', '???', 'FIRE', 'WATER', 'GRASS',
          'ELECTR', 'PSYCHC', 'ICE', 'DRAGON', 'DARK']
@@ -518,39 +517,12 @@ class Play:
         status, = struct.unpack('<I', b[0x4C:0x50])
         st = next((n for mask, n in STATUS if status & mask), '')
         return {'species': self.species.get(species, str(species)), 'level': b[0x2A], 'hp': hp, 'max': maxhp, 'status': st,
-                'types': (b[0x21], b[0x22]), 'moves': moves, 'pp': b[0x24:0x28],
-                'stats': struct.unpack('<5H', b[2:12])}      # attack, defense, speed, sp. attack, sp. defense
+                'moves': moves, 'pp': b[0x24:0x28]}
 
-    def effectiveness(self, move_type, types):
-        table = self.emu.read('gTypeEffectiveness', 400)
-        mult = 1.0
-        for t in set(types):
-            for i in range(0, len(table), 3):
-                a, d, m = table[i:i + 3]
-                if a == 0xFF:
-                    break
-                if a == move_type and d == t:
-                    mult *= m / 10
-        return mult
-
-    def move_info(self, me, foe):
-        out = []
-        disabled = self.emu.r16(self.emu.addr('gDisableStructs') + 4)      # the player's move under DISABLE
-        for slot, m in enumerate(me['moves']):
-            if not m:
-                continue
-            effect, power, mtype, acc = self.emu.read(self.emu.addr('gBattleMoves') + m * 12, 4)
-            if effect == 126:                     # MAGNITUDE: power 10-150 at random, 71 on average
-                power = 71
-            eff = self.effectiveness(mtype, foe['types'])
-            atk, dfn = (0, 1) if mtype < 9 else (3, 4)          # Gen 3: the type decides physical (below FIRE) or special
-            ratio = me['stats'][atk] / max(1, foe['stats'][dfn])
-            score = power * eff * ratio * (1.5 if mtype in me['types'] else 1) * (acc or 100) / 100 if power > 1 else 0
-            out.append({'slot': slot + 1, 'name': self.moves.get(m, str(m)), 'pp': me['pp'][slot], 'power': power,
-                        'type': TYPES[mtype], 'eff': eff, 'score': score if me['pp'][slot] and m != disabled and self.moves.get(m) not in ('FUTURE_SIGHT', 'DOOM_DESIRE') else -1})
-            if self.moves.get(m) in TWO_TURN and out[-1]['score'] > 0:
-                out[-1]['score'] /= 2            # a turn spent charging or underground: the foe hits first
-        return out
+    def opponent(self, foe):
+        # The opponent's health bar is 48 pixels wide.
+        bar = max(1, 48 * foe['hp'] // foe['max']) if foe['hp'] else 0
+        return f"foe: {foe['species']} lv{foe['level']} HP bar {bar}/48 {foe['status']}"
 
     def b(self):
         if not self.battle():
@@ -558,16 +530,24 @@ class Play:
         flags = self.emu.r32('gBattleTypeFlags')
         me, foe = self.battler(0), self.battler(1)
         out = [('TRAINER battle' if flags & 8 else 'WILD battle') + (' (double)' if flags & 1 else '') + '; ' + self.mode()]
-        for who, m in (('you', me), ('foe', foe)):
-            out.append(f"  {who}: {m['species']} lv{m['level']} hp {m['hp']}/{m['max']} {m['status']} "
-                       f"[{'/'.join(sorted({TYPES[t] for t in m['types']}))}]")
-        for mv in self.move_info(me, foe):
-            out.append(f"    move {mv['slot']}: {mv['name']:14} pp {mv['pp']:2}  power {mv['power']:3} {mv['type']:7} x{mv['eff']:g}")
-        out.append('  party: ' + ', '.join(f"{self.species.get(m['species'], m['species'])} lv{m['level']} {m['hp']}/{m['max_hp']}" for m in self.emu.party()))
+        out.append(f"  you: {me['species']} lv{me['level']} hp {me['hp']}/{me['max']} {me['status']}")
+        out.append('  ' + self.opponent(foe))
+        e = self.emu
+        for slot, move in enumerate(me['moves']):
+            if not move:
+                continue
+            _, power, kind, accuracy = e.read(e.addr('gBattleMoves') + move * 12, 4)
+            description = decode(e.read(e.r32(e.addr('gMoveDescriptionPointers') + (move - 1) * 4), 160))
+            out.append(f"    move {slot + 1}: {self.moves[move]} {TYPES[kind]} pp {me['pp'][slot]} "
+                       f"power {power if power > 1 else '-'} accuracy {accuracy or '-'}  {description}")
+        for i, m in enumerate(e.party()):
+            status = e.r32(e.addr('gPlayerParty') + i * reclamation.MON_SIZE + 80)
+            st = next((n for mask, n in STATUS if status & mask), '') if m['hp'] else 'FNT'
+            out.append(f"  party {i + 1}: {self.species[m['species']]} lv{m['level']} {m['hp']}/{m['max_hp']} {st}")
         out.append('  last text: ' + self.battle_text()[:200])
         return '\n'.join(out)
 
-    def bwait(self, limit=6000):
+    def bwait(self, limit=6000, decline=None):
         """Run the battle until the player must choose. Returns (why, [battle text])."""
         e = self.emu
         log, last, lastf, still, start = [], None, None, e.frame(), e.frame()
@@ -588,9 +568,8 @@ class Play:
                 last = t
                 if 'make room' in t or 'Delete' in t:
                     return 'a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it', log
-                if ('Use next' in t or 'switch POK' in t or 'change POK' in t) and t != getattr(self, 'asked', None):
-                    self.asked = t              # asked again, the B presses below answer NO
-                    return 'a question (use the next POKeMON / switch?): `switch NAME` for YES, or carry on (fight, auto) for NO', log
+                if ('Use next' in t or 'switch POK' in t or 'change POK' in t) and t != decline:
+                    return 'a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO', log
             if f != lastf:
                 lastf, still = f, e.frame()
             if f in self.text_wait or e.frame() - still > 90:
@@ -620,7 +599,7 @@ class Play:
         e = self.emu
         why, log = self.bwait()
         if why.startswith('a question (use the next'):   # fighting on means NO
-            why, more = self.bwait()
+            why, more = self.bwait(decline=self.battle_text())
             log += more
         if why != 'menu':
             return '\n'.join(log + ['-> ' + why])
@@ -639,61 +618,59 @@ class Play:
                 break
         why, log = self.bwait()
         me, foe = self.battler(0), self.battler(1)
-        tail = f"-> {why}" + (f"; you {me['species']} {me['hp']}/{me['max']} {me['status']}, foe {foe['species']} lv{foe['level']} {foe['hp']}/{foe['max']} {foe['status']}" if why == 'menu' else '')
+        tail = f"-> {why}" + (f"; you {me['species']} {me['hp']}/{me['max']} {me['status']}, {self.opponent(foe)}" if why == 'menu' else '')
         return '\n'.join(log + [tail])
 
-    def best(self):
-        info = self.move_info(self.battler(0), self.battler(1))
-        return max(info, key=lambda m: m['score'])
+    @staticmethod
+    def move_failed(turn):
+        # Either side can move first. Only count messages following our attack.
+        ours = False
+        for line in turn.splitlines():
+            if ' used ' in line:
+                ours = not line.startswith(('Wild ', 'Foe '))
+            elif ours and re.search(r"doesn.t affect|had no effect!|moves miss with|raised its FIRE power|ineffective|But it failed!|restored HP using", line):
+                return True
+        return False
 
-    def auto(self, which='best', floor=25):
+    def auto(self, slot, floor=25):
         out = []
-        useless = set()
         e = self.emu
         for _ in range(60):                     # the battle may still be fading in
             if self.battle():
                 break
             e.raw('frames 10')
-        if self.battle() and e.r32('gBattleTypeFlags') & 1:
-            # a double battle: A picks FIGHT, each POKeMON's first move and the first target, and turns the text
-            for _ in range(600):
-                if not self.battle():
-                    break
-                e.raw('press A 4 20')
-                e.raw('frames 10')
-            why, log = self.after_battle([])
-            return 'a double battle, played with each POKeMON\'s FIRST move (put the move you want first, or play it by hand)\n-> ' + why
+        if not self.battle():
+            return 'not in a battle'
+        if e.r32('gBattleTypeFlags') & 1:
+            return '-> stopped: choose moves and targets by hand in doubles'
+        why, log = self.bwait()
+        if why != 'menu':
+            return '\n'.join(log + ['-> ' + why])
+        out.extend(log)
+        pair = e.r32('gBattlerPartyIndexes')    # both party slots, even for two foes of the same species
         for _ in range(60):
-            why, log = self.bwait()
-            if why.startswith('a question (use the next'):   # fighting on means NO
-                out += log
-                why, log = self.bwait()
-            out += log
-            if why != 'menu':
-                out.append('-> ' + why)
-                break
             me = self.battler(0)
-            if me['hp'] * 100 < floor * me['max']:
-                out.append(f"-> stopped: {me['species']} is at {me['hp']}/{me['max']} (below {floor}%); your choice (b shows the battle)")
+            if not me['hp']:
+                out.append('-> stopped: your POKeMON fainted')
                 break
-            if which == 'best':                 # skip moves this foe has shown it shrugs off (Flash Fire, immunities)
-                info = [m for m in self.move_info(self.battler(0), self.battler(1)) if m['slot'] not in useless]
-                mv = max(info, key=lambda m: m['score']) if info else {'slot': 1, 'score': 0, 'name': ''}
-            else:
-                mv = {'slot': int(which), 'score': 1, 'name': ''}
-            if mv['score'] <= 0:
-                out.append('-> stopped: no damaging move with PP left; your choice (b shows the battle)')
+            if me['hp'] * 100 <= floor * me['max']:
+                out.append(f"-> stopped: {me['species']} is at {me['hp']}/{me['max']} (at or below {floor}%)")
                 break
-            foe = self.battler(1)['species']
-            r = self.fight(mv['slot'])
+            if not me['moves'][slot - 1] or not me['pp'][slot - 1]:
+                out.append(f'-> stopped: no move with PP in slot {slot}')
+                break
+            r = self.fight(slot)
             out.append(r)
-            if re.search(r"doesn.t affect|had no effect|FIRE-type moves|ineffective|It failed|absorbed|restored HP using", r) and self.battle() and self.battler(1)['species'] == foe:
-                useless.add(mv['slot'])
             if '-> menu' not in r:
                 break
-            if self.battler(1)['species'] != foe:   # a new foe: the best move may have changed
-                out.append(f"-> stopped: the foe sent out {self.battler(1)['species']}; your choice (b shows the battle)")
+            if e.r32('gBattlerPartyIndexes') != pair:
+                out.append('-> stopped: a different POKeMON is out')
                 break
+            if self.move_failed(r):
+                out.append('-> stopped: observed immunity or failed move')
+                break
+        else:
+            out.append('-> stopped: 60 turns')
         return '\n'.join(out)
 
     def switch(self, n):
@@ -708,7 +685,6 @@ class Play:
         if self.battle() and self.battle_screen():           # at the action menu: open POKeMON first
             t = self.battle_text()
             if 'Use next' in t or 'change POK' in t:         # a question already reported: YES, a free switch
-                self.asked = t
                 why, log = 'use the next', []
             else:
                 why, log = self.bwait()
@@ -1311,16 +1287,19 @@ class Play:
         why, log = self.bwait()
         return '\n'.join(log + ['-> ' + why])
 
-    def grind(self, a, b, count=10, floor=35):
+    def grind(self, a, b, slot, count=10, floor=35):
         out, fights = [], 0
         if self.emu.party()[0]['hp'] == 0:
             return 'the first POKeMON in the party has fainted: heal it or put a healthy one first (Start -> POKeMON -> SWITCH)'
         for lap in range(400):
             r = self.goto(*(a if lap % 2 == 0 else b))
             if 'battle' in r:
-                self.bwait()                        # to the first choice: the foe is in memory by then
+                why, log = self.bwait()
+                if why != 'menu' or self.emu.r32('gBattleTypeFlags') & 8:
+                    out.extend(log + ['-> ' + (why if why != 'menu' else 'trainer battle')])
+                    break
                 foe = self.battler(1)
-                res = self.auto('best', floor)
+                res = self.auto(slot, floor)
                 last = res.splitlines()[-1]
                 fights += 1
                 me = self.emu.party()[0]
@@ -1376,9 +1355,13 @@ class Play:
         if c == 'b':
             return self.b()
         if c == 'fight':
+            if len(a) != 1 or a[0] not in ('1', '2', '3', '4'):
+                raise ValueError('choose a move: fight N (N = 1-4)')
             return self.fight(int(a[0]))
         if c == 'auto':
-            return self.auto(a[0] if a else 'best', int(a[1]) if len(a) > 1 else 25)
+            if not 1 <= len(a) <= 2 or a[0] not in ('1', '2', '3', '4'):
+                raise ValueError('choose a move: auto N [HP%] (N = 1-4)')
+            return self.auto(int(a[0]), int(a[1]) if len(a) > 1 else 25)
         if c == 'switch':
             return self.switch(a[0])
         if c == 'ball':
@@ -1408,7 +1391,9 @@ class Play:
         if c == 'run':
             return self.run()
         if c == 'grind':
-            return self.grind((int(a[0]), int(a[1])), (int(a[2]), int(a[3])), int(a[4]) if len(a) > 4 else 10, int(a[5]) if len(a) > 5 else 35)
+            if not 6 <= len(a) <= 8 or a[4].lower() != 'move' or a[5] not in ('1', '2', '3', '4'):
+                raise ValueError('choose a move: grind X1 Y1 X2 Y2 move MOVE [N] [HP%] (MOVE = 1-4)')
+            return self.grind((int(a[0]), int(a[1])), (int(a[2]), int(a[3])), *map(int, a[5:]))
         if c == 'bag':
             return self.bag()
         if c == 'cells':          # debug: collision, elevation, behaviour of a row of cells
