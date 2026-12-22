@@ -10,7 +10,7 @@ using std::string;
 using std::vector;
 
 #include <algorithm>
-using std::sort; using std::find;
+using std::stable_sort; using std::find;
 
 #include <map>
 using std::map;
@@ -20,9 +20,6 @@ using std::ofstream; using std::ifstream;
 
 #include <sstream>
 using std::ostringstream;
-
-#include <limits>
-using std::numeric_limits;
 
 #include "json11.h"
 using json11::Json;
@@ -462,17 +459,11 @@ string generate_connections_text(Json groups_data, string include_path) {
     for (auto map_name : groups_data[json_to_string(group)].array_items())
         map_names.push_back(map_name);
 
-    vector<Json> connections_include_order = groups_data["connections_include_order"].array_items();
-
-    if (connections_include_order.size() > 0)
-        sort(map_names.begin(), map_names.end(), [connections_include_order](const Json &a, const Json &b) {
-            auto iter_a = find(connections_include_order.begin(), connections_include_order.end(), a);
-            if (iter_a == connections_include_order.end())
-                iter_a = connections_include_order.begin() + numeric_limits<int>::max();
-            auto iter_b = find(connections_include_order.begin(), connections_include_order.end(), b);
-            if (iter_b == connections_include_order.end())
-                iter_b = connections_include_order.begin() + numeric_limits<int>::max();
-            return iter_a < iter_b;
+    // Unlisted maps compare equal at order.end(). Keep them in map group order.
+    const auto &order = groups_data["connections_include_order"].array_items();
+    if (!order.empty())
+        stable_sort(map_names.begin(), map_names.end(), [&order](const Json &a, const Json &b) {
+            return find(order.begin(), order.end(), a) < find(order.begin(), order.end(), b);
         });
 
     ostringstream text;
