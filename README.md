@@ -37,6 +37,8 @@ The release build is `game/pokefirered.gba`. For a playtest from Oak’s Summons
 
 ### Headless playtesting on Linux and macOS
 
+See [Running a playtest](docs/playtesting/README.md) for player briefs, full Kanto and short starts, and how to hand off a save.
+
 You can play through a scenario from the terminal without opening an emulator window. On macOS, add CMake to the game dependencies (`brew install cmake`). Run these commands from the project root. Clone mGBA only once.
 
 ```sh
