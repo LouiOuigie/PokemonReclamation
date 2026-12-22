@@ -1,0 +1,72 @@
+# From Cianwood's POKeMON CENTER to a Whirl Island's door in one run, as a player goes: SURF off
+# Cianwood's east shore, across Route 41, WHIRLPOOL through the south-west island's fence, ashore,
+# SURF again round the trees, and in through the cave door. (The pieces on their own:
+# tools/scenarios/whirlpool.txt and whirl-islands.txt.)
+# Run:  tools/tbd.py emu run whirlislands --script tools/scenarios/cianwood-to-whirl-islands.txt --no-save --sheet
+# Expect: the `state` lines read, in order: CianwoodCity (23,44); Route41 (0,44); Route41 (6,29)
+# above the whirlpool; Route41 (6,31) below it; Route41 (10,33) ashore; Route41 (20,33) on the
+# water east of the trees; Route41 (12,38) below the door; WhirlIslands_SW.
+boot
+setflag FLAG_CHEAT_REPEL
+state
+# East along the street to the shore (27,44), SURF, and off the map's edge onto Route 41.
+walk right 4
+press RIGHT 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+shot
+walk right 3
+frames 30
+state
+# North round the fence's corner, east, and south to the whirlpool in the fence (6,30).
+walk up 17
+walk right 6
+walk down 2
+state
+shot
+# A at the whirlpool: "Want to use WHIRLPOOL?" YES; it calms, and the way is open.
+press A 4 10
+frames 120
+press A 4 10
+frames 120
+press A 4 10
+frames 160
+press A 4 10
+frames 150
+shot
+walk down 2
+state
+# Inside the fence: south, east to the beach, ashore.
+walk down 1
+walk right 4
+walk down 1
+frames 20
+state
+shot
+# East along the grass to the shore; trees close the way south, so SURF round them.
+walk right 9
+press RIGHT 2 10
+press A 4 40
+press A 4 40
+frames 60
+press A 4 120
+press A 4 120
+frames 60
+press A 4 150
+frames 20
+state
+walk down 5
+walk left 8
+frames 20
+state
+shot
+# The cave door (12,37).
+walk up 1
+frames 120
+state
+shot

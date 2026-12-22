@@ -237,7 +237,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - The caves are lit. Crystal's are dark and need FLASH, and Johto has no FLASH to give yet (Crystal's comes from Sprout Tower).
 - B1F's three hidden items (RARE CANDY, ULTRA BALL, FULL RESTORE) are left out: FireRed's hidden-item flags are used up.
 - Crystal's ladders look the same going up or down; here each is a hole or a ladder. Two pairs join rooms on one level in Crystal (NW and SW; NW and the inner cave), so one end of each is drawn as a way down and the other as a way up.
-- Not checked in the emulator: the surf from Cianwood through a whirlpool to an island's door in one run (each piece is checked on its own), fishing, and the wild tables in play.
+- The surf from Cianwood through a whirlpool to an island's door in one run: `tools/scenarios/cianwood-to-whirl-islands.txt` (checked 2026-12-22). Not checked in the emulator: fishing, and the wild tables in play.
 
 ## FLY in Johto (built 2026-12-06)
 
@@ -438,7 +438,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 **Closed or placeholder:**
 - No day-of-week schedule (no clock yet); Crystal runs it Tue/Thu/Sat.
 - The PARK BALL is not an item: the BALL count lives only in the battle menu and START.
-- Not seen yet in a test: winning a prize place (the 1st-place branch and the contestants' "won" lines), losing the contest by fainting in battle (fainting from poison was checked), a full party when the catch is given (it goes to the PC).
+- (Checked 2026-12-22.) `tools/tests/check_bug_contest.py` plays the contest to each ending: first, second and third place and no place (SUN STONE, EVERSTONE, SITRUS BERRY, ORAN BERRY), a contestant's line to the winner, a full party (the catch goes to the PC) and fainting in battle (results in the gate, the POKéMON healed).
 
 ## Johto Town Map (built 2026-12-04)
 

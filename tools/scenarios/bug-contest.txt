@@ -9,7 +9,8 @@
 #   - shot 3: a second battle; after the catch "You already caught a X ... Switch it for Y?" YES.
 #   - shot 4: START > RETIRE > YES: the results in the Route 36 gate, five contestants watching.
 #   - At the end: VAR_BUG_CONTEST=0, the party back (QUILAVA, PIDGEOTTO, FLAAFFY) plus the
-#     second catch, a prize or an ORAN BERRY.
+#     second catch, a prize or an ORAN BERRY. Every ending (each place, a full party, fainting):
+#     tools/tests/check_bug_contest.py.
 #   - The normal park: in through the Route 36 gate's west door (shot 5), out through the
 #     Route 35 gate; the teacher's QUICK CLAW; Jack's battle (shot 6: his ODDISH at level 20).
 boot
@@ -26,6 +27,7 @@ press START 4 40
 shot
 press B 4 20
 state
+w32 gRngValue 0x7
 walk up 3
 walk left 3
 walk down 2
@@ -60,11 +62,12 @@ w32 gBattleMons+0xA4 3
 press RIGHT 2 10
 press A 4 10
 frames 600
-mash A 16 40
+mash B 16 40
 frames 60
 state
 r8 gNumSafariBalls
 mash B 3 30
+w32 gRngValue 0x7
 walk down 2
 walk up 2
 walk down 2
@@ -98,18 +101,22 @@ press RIGHT 2 10
 press A 4 10
 frames 600
 shot
-mash A 16 40
+# "You already caught ... Switch it for Y?" YES, then "Caught Y!"
+mash A 6 60
+mash B 8 40
 frames 60
-# START > RETIRE (4th) > YES.
+# START > RETIRE (4th; the menu opens where it was left, so its line is put back first) > YES once
+# the question is printed in full.
+w8 sStartMenuCursorPos 0
 press START 4 30
 press DOWN 2 8
 press DOWN 2 8
 press DOWN 2 8
-press A 4 40
+press A 4 150
 press A 4 60
 frames 200
 shot
-mash A 60 40
+mash B 70 40
 frames 100
 clip end
 state
