@@ -1,0 +1,14 @@
+VioletCity_NicknameSpeechHouse_MapScripts::
+	.byte 0
+
+VioletCity_NicknameSpeechHouse_EventScript_Teacher::
+	msgbox VioletCity_NicknameSpeechHouse_Text_NamesOfFavoriteThings, MSGBOX_NPC
+	end
+
+VioletCity_NicknameSpeechHouse_EventScript_Lass::
+	msgbox VioletCity_NicknameSpeechHouse_Text_ICallMyPidgeyStrawberry, MSGBOX_NPC
+	end
+
+VioletCity_NicknameSpeechHouse_EventScript_Bird::
+	msgbox VioletCity_NicknameSpeechHouse_Text_Pijji, MSGBOX_NPC
+	end

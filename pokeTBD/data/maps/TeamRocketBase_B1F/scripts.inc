@@ -1,0 +1,641 @@
+TeamRocketBase_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, TeamRocketBase_B1F_OnTransition
+	.byte 0
+
+@ The camera grunt (FLAG_TEMP_1) appears only when a camera calls him.
+TeamRocketBase_B1F_OnTransition::
+	setflag FLAG_TEMP_1
+	end
+
+TeamRocketBase_B1F_EventScript_GruntM16::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_16, TeamRocketBase_B1F_Text_GruntM16Seen, TeamRocketBase_B1F_Text_GruntM16Beaten
+	msgbox TeamRocketBase_B1F_Text_GruntM16After, MSGBOX_AUTOCLOSE
+	end
+
+TeamRocketBase_B1F_EventScript_Jed::
+	trainerbattle_single TRAINER_SCIENTIST_JED, TeamRocketBase_B1F_Text_JedSeen, TeamRocketBase_B1F_Text_JedBeaten
+	msgbox TeamRocketBase_B1F_Text_JedAfter, MSGBOX_AUTOCLOSE
+	end
+
+@ ---- The cameras: the clicking, then a grunt runs up and battles; then a second one. ----
+TeamRocketBase_B1F_EventScript_CameraSounds::
+	playse SE_M_LICK
+	delay 10
+	playse SE_M_LICK
+	delay 10
+	playse SE_M_LICK
+	delay 10
+	playse SE_M_LICK
+	waitse
+	return
+
+TeamRocketBase_B1F_EventScript_GruntRuns::
+	playse SE_PIN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	playbgm MUS_ENCOUNTER_ROCKET, 0
+	return
+
+TeamRocketBase_B1F_EventScript_Grunt1::
+	msgbox TeamRocketBase_B1F_Text_CameraGrunt1Seen
+	closemessage
+	trainerbattle_no_intro TRAINER_ROCKET_GRUNTM_20, TeamRocketBase_B1F_Text_CameraGrunt1Beaten
+	return
+
+TeamRocketBase_B1F_EventScript_Grunt2::
+	msgbox TeamRocketBase_B1F_Text_CameraGrunt2Seen
+	closemessage
+	trainerbattle_no_intro TRAINER_ROCKET_GRUNTM_21, TeamRocketBase_B1F_Text_CameraGrunt2Beaten
+	return
+
+TeamRocketBase_B1F_EventScript_Camera0::
+	goto_if_set FLAG_SECURITY_CAMERA_1, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 19, 2
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 19, 2
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_1
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera1::
+	goto_if_set FLAG_SECURITY_CAMERA_1, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 19, 3
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 19, 3
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_1
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera2::
+	goto_if_set FLAG_SECURITY_CAMERA_2, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 4, 7
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraB
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraBBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 12, 5
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraC
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraCBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_2
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera3::
+	goto_if_set FLAG_SECURITY_CAMERA_2, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 4, 8
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraD
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraDBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 12, 5
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraE
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraEBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_2
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera4::
+	goto_if_set FLAG_SECURITY_CAMERA_3, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 19, 6
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 25, 11
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraF
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraFBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_3
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera5::
+	goto_if_set FLAG_SECURITY_CAMERA_3, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 19, 7
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 25, 12
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraG
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraGBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_3
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera6::
+	goto_if_set FLAG_SECURITY_CAMERA_4, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 17, 16
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 25, 11
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraH
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraHBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_4
+	fadedefaultbgm
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_Camera7::
+	goto_if_set FLAG_SECURITY_CAMERA_5, TeamRocketBase_B1F_EventScript_End
+	lockall
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 3, 16
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraA
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt1
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraABack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	call TeamRocketBase_B1F_EventScript_CameraSounds
+	call TeamRocketBase_B1F_EventScript_GruntRuns
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	setobjectxyperm LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, 14, 16
+	addobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraI
+	waitmovement 0
+	call TeamRocketBase_B1F_EventScript_Grunt2
+	applymovement LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT, TeamRocketBase_B1F_Movement_CameraIBack
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B1F_CAMERA_GRUNT
+	setflag FLAG_SECURITY_CAMERA_5
+	fadedefaultbgm
+	releaseall
+	end
+
+@ A spent camera or trap: a step trigger that does nothing must still release the player
+@ (it stops the player mid-step; releaseall clears that).
+TeamRocketBase_B1F_EventScript_End::
+	releaseall
+	end
+
+TeamRocketBase_B1F_Movement_CameraA::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraB::
+	walk_fast_up
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	face_right
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraC::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraD::
+	jump_up
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	face_right
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraE::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraF::
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraG::
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraH::
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraI::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraABack::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraBBack::
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_left
+	walk_fast_down
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraCBack::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraDBack::
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_left
+	jump_down
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraEBack::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraFBack::
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraGBack::
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraHBack::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+TeamRocketBase_B1F_Movement_CameraIBack::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B1F_EventScript_Trap1::
+	goto_if_set FLAG_EXPLODING_TRAP_1, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_1
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap2::
+	goto_if_set FLAG_EXPLODING_TRAP_2, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_2
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap3::
+	goto_if_set FLAG_EXPLODING_TRAP_3, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_3
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap4::
+	goto_if_set FLAG_EXPLODING_TRAP_4, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_4
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap5::
+	goto_if_set FLAG_EXPLODING_TRAP_5, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_5
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap6::
+	goto_if_set FLAG_EXPLODING_TRAP_6, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_6
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap7::
+	goto_if_set FLAG_EXPLODING_TRAP_7, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_7
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap8::
+	goto_if_set FLAG_EXPLODING_TRAP_8, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_8
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap9::
+	goto_if_set FLAG_EXPLODING_TRAP_9, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_9
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap10::
+	goto_if_set FLAG_EXPLODING_TRAP_10, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_10
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap11::
+	goto_if_set FLAG_EXPLODING_TRAP_11, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_11
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap12::
+	goto_if_set FLAG_EXPLODING_TRAP_12, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_12
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap13::
+	goto_if_set FLAG_EXPLODING_TRAP_13, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_13
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap14::
+	goto_if_set FLAG_EXPLODING_TRAP_14, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_14
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap15::
+	goto_if_set FLAG_EXPLODING_TRAP_15, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_15
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap16::
+	goto_if_set FLAG_EXPLODING_TRAP_16, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_16
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap17::
+	goto_if_set FLAG_EXPLODING_TRAP_17, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_17
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap18::
+	goto_if_set FLAG_EXPLODING_TRAP_18, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_18
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap19::
+	goto_if_set FLAG_EXPLODING_TRAP_19, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_19
+	goto TeamRocketBase_B1F_EventScript_TrapGeodude
+
+TeamRocketBase_B1F_EventScript_Trap20::
+	goto_if_set FLAG_EXPLODING_TRAP_20, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_20
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+TeamRocketBase_B1F_EventScript_Trap21::
+	goto_if_set FLAG_EXPLODING_TRAP_21, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_21
+	goto TeamRocketBase_B1F_EventScript_TrapKoffing
+
+TeamRocketBase_B1F_EventScript_Trap22::
+	goto_if_set FLAG_EXPLODING_TRAP_22, TeamRocketBase_B1F_EventScript_End
+	setflag FLAG_EXPLODING_TRAP_22
+	goto TeamRocketBase_B1F_EventScript_TrapVoltorb
+
+@ ---- A trap: a flash, a cry, a wild battle (once per trap: its flag is set first). ----
+TeamRocketBase_B1F_EventScript_TrapVoltorb::
+	lockall
+	fadescreen FADE_TO_WHITE
+	playmoncry SPECIES_VOLTORB, CRY_MODE_ENCOUNTER
+	waitmoncry
+	fadescreen FADE_FROM_WHITE
+	setwildbattle SPECIES_VOLTORB, 38
+	dowildbattle
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_TrapGeodude::
+	lockall
+	fadescreen FADE_TO_WHITE
+	playmoncry SPECIES_GEODUDE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	fadescreen FADE_FROM_WHITE
+	setwildbattle SPECIES_GEODUDE, 36
+	dowildbattle
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_TrapKoffing::
+	lockall
+	fadescreen FADE_TO_WHITE
+	playmoncry SPECIES_KOFFING, CRY_MODE_ENCOUNTER
+	waitmoncry
+	fadescreen FADE_FROM_WHITE
+	setwildbattle SPECIES_KOFFING, 36
+	dowildbattle
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_SecretSwitch::
+	lockall
+	goto_if_set FLAG_TURNED_OFF_SECURITY_CAMERAS, TeamRocketBase_B1F_EventScript_SecretSwitchOff
+	msgbox TeamRocketBase_B1F_Text_SecretSwitch
+	playse SE_SWITCH
+	waitse
+	setflag FLAG_TURNED_OFF_SECURITY_CAMERAS
+	call TeamRocketBase_EventScript_CamerasOff
+	releaseall
+	end
+
+TeamRocketBase_B1F_EventScript_SecretSwitchOff::
+	msgbox TeamRocketBase_B1F_Text_SwitchOff
+	releaseall
+	end
+
+TeamRocketBase_EventScript_CamerasOff::
+	setflag FLAG_SECURITY_CAMERA_1
+	setflag FLAG_SECURITY_CAMERA_2
+	setflag FLAG_SECURITY_CAMERA_3
+	setflag FLAG_SECURITY_CAMERA_4
+	setflag FLAG_SECURITY_CAMERA_5
+	return
+
+TeamRocketBase_B1F_EventScript_Camera::
+	msgbox TeamRocketBase_B1F_Text_Camera, MSGBOX_SIGN
+	end
+
+TeamRocketBase_B1F_EventScript_Oath::
+	msgbox TeamRocketBase_Text_Oath, MSGBOX_SIGN
+	end

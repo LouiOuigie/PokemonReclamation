@@ -1,0 +1,50 @@
+{
+  "id": "MAP_WHIRL_ISLANDS_NW",
+  "name": "WhirlIslands_NW",
+  "layout": "LAYOUT_WHIRL_ISLANDS_NW",
+  "music": "MUS_UNION_CAVE",
+  "region_map_section": "MAPSEC_WHIRL_ISLANDS",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": true,
+  "allow_running": false,
+  "show_map_name": true,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 7,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE41",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_B1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 3,
+      "y": 15,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_SW",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 7,
+      "y": 15,
+      "elevation": 3,
+      "dest_map": "MAP_WHIRL_ISLANDS_CAVE",
+      "dest_warp_id": "1"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

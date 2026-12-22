@@ -1,0 +1,6 @@
+CherrygroveCity_GuideGentsHouse_MapScripts::
+	.byte 0
+
+CherrygroveCity_GuideGentsHouse_EventScript_OldWoman::
+	msgbox CherrygroveCity_GuideGentsHouse_Text_HusbandWasHotshot, MSGBOX_NPC
+	end

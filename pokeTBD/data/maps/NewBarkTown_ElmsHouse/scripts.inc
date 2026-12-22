@@ -1,0 +1,18 @@
+NewBarkTown_ElmsHouse_MapScripts::
+	.byte 0
+
+NewBarkTown_ElmsHouse_EventScript_ElmsWife::
+	msgbox NewBarkTown_ElmsHouse_Text_HusbandAlwaysBusy, MSGBOX_NPC
+	end
+
+NewBarkTown_ElmsHouse_EventScript_ElmsSon::
+	msgbox NewBarkTown_ElmsHouse_Text_GoingToHelpMyDad, MSGBOX_NPC
+	end
+
+NewBarkTown_ElmsHouse_EventScript_ResearchPapers::
+	msgbox NewBarkTown_ElmsHouse_Text_ResearchPapers, MSGBOX_SIGN
+	end
+
+NewBarkTown_ElmsHouse_EventScript_Bookshelf::
+	msgbox NewBarkTown_ElmsHouse_Text_DifficultBooks, MSGBOX_SIGN
+	end

@@ -1,0 +1,23 @@
+MtSilver_Exterior_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MtSilver_Exterior_OnTransition
+	.byte 0
+
+MtSilver_Exterior_OnTransition::
+	setworldmapflag FLAG_WORLD_MAP_MT_SILVER
+	end
+
+MtSilver_Exterior_EventScript_Sign::
+	msgbox MtSilver_Exterior_Text_Sign, MSGBOX_SIGN
+	end
+
+MtSilver_Exterior_EventScript_Torin::
+	trainerbattle_single TRAINER_BLACK_BELT_TORIN, MtSilver_Exterior_Text_TorinIntro, MtSilver_Exterior_Text_TorinDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, MtSilver_Exterior_EventScript_TorinRematch
+	msgbox MtSilver_Exterior_Text_TorinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtSilver_Exterior_EventScript_TorinRematch::
+	trainerbattle_rematch TRAINER_BLACK_BELT_TORIN, MtSilver_Exterior_Text_TorinIntro, MtSilver_Exterior_Text_TorinDefeat
+	msgbox MtSilver_Exterior_Text_TorinPostBattle, MSGBOX_AUTOCLOSE
+	end

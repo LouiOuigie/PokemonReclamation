@@ -1,0 +1,76 @@
+GoldenrodCity_BillsFamilysHouse_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_BillsFamilysHouse_OnTransition
+	.byte 0
+
+@ BILL is home once the player has met him in ECRUTEAK's POKéMON CENTER.
+GoldenrodCity_BillsFamilysHouse_OnTransition::
+	setflag FLAG_HIDE_GOLDENROD_BILL
+	call_if_set FLAG_MET_BILL_IN_ECRUTEAK, GoldenrodCity_BillsFamilysHouse_EventScript_ShowBill
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_ShowBill::
+	clearflag FLAG_HIDE_GOLDENROD_BILL
+	return
+
+@ Crystal's EEVEE gift, level 20 there, 25 here (docs/adr/0004).
+GoldenrodCity_BillsFamilysHouse_EventScript_Bill::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_EEVEE_FROM_BILL, GoldenrodCity_BillsFamilysHouse_EventScript_BillDone
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_BillTakeThisEevee, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_BillsFamilysHouse_EventScript_BillRefused
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_BillImCountingOnYou
+	setvar VAR_TEMP_1, SPECIES_EEVEE
+	givemon SPECIES_EEVEE, 25
+	goto_if_eq VAR_RESULT, 2, GoldenrodCity_BillsFamilysHouse_EventScript_BillPartyFull
+	setflag FLAG_GOT_EEVEE_FROM_BILL
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	playfanfare MUS_LEVEL_UP
+	message GoldenrodCity_BillsFamilysHouse_Text_ReceivedEevee
+	waitmessage
+	waitfanfare
+	goto_if_eq VAR_RESULT, 1, GoldenrodCity_BillsFamilysHouse_EventScript_EeveeToPC
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_BillsFamilysHouse_EventScript_EeveeMayEvolve
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+GoldenrodCity_BillsFamilysHouse_EventScript_EeveeMayEvolve::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_BillEeveeMayEvolve
+	release
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_EeveeToPC::
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_BillsFamilysHouse_EventScript_SentToPC
+	call EventScript_NameReceivedBoxMon
+GoldenrodCity_BillsFamilysHouse_EventScript_SentToPC::
+	call EventScript_TransferredToPC
+	goto GoldenrodCity_BillsFamilysHouse_EventScript_EeveeMayEvolve
+
+GoldenrodCity_BillsFamilysHouse_EventScript_BillPartyFull::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_BillPartyFull
+	release
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_BillRefused::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_BillNoEevee
+	release
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_BillDone::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_BillPopWontWork
+	release
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_Mom::
+	goto_if_set FLAG_MET_BILL_IN_ECRUTEAK, GoldenrodCity_BillsFamilysHouse_EventScript_MomAfter
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_Mom, MSGBOX_NPC
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_MomAfter::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_MomAfterEcruteak, MSGBOX_NPC
+	end
+
+GoldenrodCity_BillsFamilysHouse_EventScript_Sister::
+	msgbox GoldenrodCity_BillsFamilysHouse_Text_Sister, MSGBOX_NPC
+	end

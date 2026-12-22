@@ -1,0 +1,6 @@
+GoldenrodCity_UndergroundSouthEntrance_MapScripts::
+	.byte 0
+
+GoldenrodCity_UndergroundSouthEntrance_EventScript_Person::
+	msgbox GoldenrodCity_UndergroundSouthEntrance_Text_Person, MSGBOX_NPC
+	end

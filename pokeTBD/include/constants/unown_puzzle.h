@@ -1,0 +1,11 @@
+#ifndef GUARD_CONSTANTS_UNOWN_PUZZLE_H
+#define GUARD_CONSTANTS_UNOWN_PUZZLE_H
+
+// Picture ids for `special UnownPuzzle` (passed in VAR_0x8004).
+#define UNOWN_PUZZLE_KABUTO     0
+#define UNOWN_PUZZLE_OMANYTE    1
+#define UNOWN_PUZZLE_AERODACTYL 2
+#define UNOWN_PUZZLE_HO_OH      3
+#define NUM_UNOWN_PUZZLES       4
+
+#endif // GUARD_CONSTANTS_UNOWN_PUZZLE_H

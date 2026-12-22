@@ -1,0 +1,39 @@
+RuinsOfAlph_Outside_MapScripts::
+	.byte 0
+
+RuinsOfAlph_Outside_EventScript_Nathan::
+	trainerbattle_single TRAINER_PSYCHIC_NATHAN, RuinsOfAlph_Outside_Text_NathanIntro, RuinsOfAlph_Outside_Text_NathanDefeat
+	msgbox RuinsOfAlph_Outside_Text_NathanPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+RuinsOfAlph_Outside_EventScript_Fisher::
+	lock
+	faceplayer
+	msgbox RuinsOfAlph_Outside_Text_OddPresence
+	msgbox RuinsOfAlph_Outside_Text_HugeSecret
+	release
+	end
+
+RuinsOfAlph_Outside_EventScript_Youngster1::
+	msgbox RuinsOfAlph_Outside_Text_SecretCodes, MSGBOX_NPC
+	end
+
+RuinsOfAlph_Outside_EventScript_Youngster2::
+	lock
+	faceplayer
+	msgbox RuinsOfAlph_Outside_Text_Decoding
+	turnobject LOCALID_RUINS_OUTSIDE_YOUNGSTER2, DIR_NORTH
+	release
+	end
+
+RuinsOfAlph_Outside_EventScript_MysteryChamberSign::
+	msgbox RuinsOfAlph_Outside_Text_MysteryChamberSign, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_Outside_EventScript_RuinsSign::
+	msgbox RuinsOfAlph_Outside_Text_RuinsSign, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_Outside_EventScript_ResearchCenterSign::
+	msgbox RuinsOfAlph_Outside_Text_ResearchCenterSign, MSGBOX_SIGN
+	end

@@ -1,0 +1,89 @@
+VioletCity_Gym_Text_GymGuyAdvice::
+    .string "Hey! I'm no TRAINER but I can give\n"
+    .string "some advice!\p"
+    .string "Believe me! If you believe, a\n"
+    .string "championship dream can come true.\p"
+    .string "You believe? Then listen.\p"
+    .string "The GRASS type is weak against the\n"
+    .string "FLYING type. Keep this in mind.$"
+
+VioletCity_Gym_Text_GymStatue::
+    .string "VIOLET CITY POKéMON GYM\n"
+    .string "LEADER: FALKNER$"
+
+VioletCity_Gym_Text_RodIntro::
+    .string "The keyword is guts!\p"
+    .string "Those here are training night and\n"
+    .string "day to become bird POKéMON masters.\p"
+    .string "Come on!$"
+
+VioletCity_Gym_Text_RodDefeat::
+    .string "Gaaah!$"
+
+VioletCity_Gym_Text_RodPostBattle::
+    .string "FALKNER's skills are for real!\p"
+    .string "Don't get cocky just because you\n"
+    .string "beat me!$"
+
+VioletCity_Gym_Text_AbeIntro::
+    .string "Let me see if you are good enough\n"
+    .string "to face FALKNER!$"
+
+VioletCity_Gym_Text_AbeDefeat::
+    .string "This can't be true!$"
+
+VioletCity_Gym_Text_AbePostBattle::
+    .string "This is pathetic, losing to some\n"
+    .string "rookie TRAINER…$"
+
+VioletCity_Gym_Text_FalknerIntro::
+    .string "I'm FALKNER, the VIOLET POKéMON\n"
+    .string "GYM LEADER!\p"
+    .string "People say you can clip FLYING-\n"
+    .string "type POKéMON's wings with a jolt\l"
+    .string "of electricity…\p"
+    .string "I won't allow such insults to\n"
+    .string "bird POKéMON!\p"
+    .string "I'll show you the real power of\n"
+    .string "the magnificent bird POKéMON!$"
+
+VioletCity_Gym_Text_FalknerDefeat::
+    .string "…Darn! My dad's cherished bird\n"
+    .string "POKéMON…\p"
+    .string "All right. Take this.$"
+
+VioletCity_Gym_Text_ReceivedZephyrBadge::
+    .string "{PLAYER} received the ZEPHYRBADGE\n"
+    .string "from FALKNER!$"
+
+VioletCity_Gym_Text_FalknerExplainBadge::
+    .string "It's the official POKéMON LEAGUE\n"
+    .string "ZEPHYRBADGE.\p"
+    .string "It lets your POKéMON use FLASH\n"
+    .string "out of battle.$"
+
+VioletCity_Gym_Text_FalknerTakeThis::
+    .string "Here, take this too.$"
+
+VioletCity_Gym_Text_ReceivedTM40FromFalkner::
+    .string "{PLAYER} received TM40\n"
+    .string "from FALKNER.$"
+
+VioletCity_Gym_Text_FalknerExplainTM::
+    .string "TM40 contains AERIAL ACE.\p"
+    .string "It is a FLYING-type move that\n"
+    .string "never misses.\p"
+    .string "There are POKéMON GYMS in cities\n"
+    .string "and towns ahead. You should test\l"
+    .string "your skills at them.\p"
+    .string "I'm going to train harder to become\n"
+    .string "the greatest bird master!$"
+
+VioletCity_Gym_Text_FalknerNoRoom::
+    .string "Your BAG is full. Make room, then\n"
+    .string "come and see me.$"
+
+VioletCity_Gym_Text_FalknerPostBattle::
+    .string "There are POKéMON GYMS in cities\n"
+    .string "and towns ahead. You should test\l"
+    .string "your skills at them.$"

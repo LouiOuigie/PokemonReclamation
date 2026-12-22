@@ -1,0 +1,13 @@
+JohtoLeague_HallOfFame_Text_OakCongratulations::
+    .string "OAK: Er-hem!\n"
+    .string "Congratulations, {PLAYER}!\p"
+    .string "You know this floor.\n"
+    .string "The POKéMON HALL OF FAME.\p"
+    .string "Your first team is recorded here.\n"
+    .string "Whoever holds those POKéMON now\l"
+    .string "cannot take that away.\p"
+    .string "Today your new team joins them.\p"
+    .string "{PLAYER}! You have worked hard to\n"
+    .string "become the CHAMPION a second time!\p"
+    .string "Your POKéMON will be recorded in\n"
+    .string "the HALL OF FAME!$"

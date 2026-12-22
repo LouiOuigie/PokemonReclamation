@@ -1,0 +1,57 @@
+GoldenrodCity_HappinessRatersHouse_MapScripts::
+	.byte 0
+
+@ PokemonTBD: Gen 3's seven ratings (Emerald's Verdanturf friendship rater; the project owner's request).
+GoldenrodCity_HappinessRatersHouse_EventScript_Rater::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_LetMeSee
+	specialvar VAR_RESULT, GetLeadMonFriendship
+	switch VAR_RESULT
+	case 6, GoldenrodCity_HappinessRatersHouse_EventScript_AdoresYou
+	case 5, GoldenrodCity_HappinessRatersHouse_EventScript_VeryHappy
+	case 4, GoldenrodCity_HappinessRatersHouse_EventScript_LikesYouQuiteALot
+	case 3, GoldenrodCity_HappinessRatersHouse_EventScript_GettingUsedToYou
+	case 2, GoldenrodCity_HappinessRatersHouse_EventScript_NotUsedToYou
+	case 1, GoldenrodCity_HappinessRatersHouse_EventScript_VeryWary
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_DetestsYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_AdoresYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_AdoresYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_VeryHappy::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_VeryHappy
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_LikesYouQuiteALot::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_LikesYouQuiteALot
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_GettingUsedToYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_GettingUsedToYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_NotUsedToYou::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_NotUsedToYou
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_VeryWary::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_VeryWary
+	release
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_PokefanM::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_PokefanM, MSGBOX_NPC
+	end
+
+GoldenrodCity_HappinessRatersHouse_EventScript_Twin::
+	msgbox GoldenrodCity_HappinessRatersHouse_Text_Twin, MSGBOX_NPC
+	end

@@ -1,0 +1,27 @@
+BlackthornCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BlackthornCity_PokemonCenter_1F_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
+	.byte 0
+
+BlackthornCity_PokemonCenter_1F_OnTransition::
+	setrespawn HEAL_LOCATION_BLACKTHORN_CITY
+	end
+
+BlackthornCity_PokemonCenter_1F_EventScript_Nurse::
+	lock
+	faceplayer
+	call EventScript_PkmnCenterNurse
+	release
+	end
+
+BlackthornCity_PokemonCenter_1F_EventScript_Gentleman::
+	msgbox BlackthornCity_PokemonCenter_1F_Text_Gentleman, MSGBOX_NPC
+	end
+
+BlackthornCity_PokemonCenter_1F_EventScript_Twin::
+	msgbox BlackthornCity_PokemonCenter_1F_Text_Twin, MSGBOX_NPC
+	end
+
+BlackthornCity_PokemonCenter_1F_EventScript_CooltrainerM::
+	msgbox BlackthornCity_PokemonCenter_1F_Text_CooltrainerM, MSGBOX_NPC
+	end

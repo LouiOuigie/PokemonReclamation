@@ -1,0 +1,182 @@
+{
+  "id": "MAP_RUINS_OF_ALPH_OUTSIDE",
+  "name": "RuinsOfAlph_Outside",
+  "layout": "LAYOUT_RUINS_OF_ALPH_OUTSIDE",
+  "music": "MUS_UNION_CAVE",
+  "region_map_section": "MAPSEC_RUINS_OF_ALPH",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": 6,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "RuinsOfAlph_Outside_EventScript_Nathan",
+      "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_FISHER",
+      "x": 13,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RuinsOfAlph_Outside_EventScript_Fisher",
+      "flag": "0"
+    },
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": 16,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RuinsOfAlph_Outside_EventScript_Youngster1",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_RUINS_OUTSIDE_YOUNGSTER2",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": 15,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RuinsOfAlph_Outside_EventScript_Youngster2",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 4,
+      "y": 17,
+      "elevation": 3,
+      "dest_map": "MAP_RUINS_OF_ALPH_HO_OH_CHAMBER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 16,
+      "y": 7,
+      "elevation": 3,
+      "dest_map": "MAP_RUINS_OF_ALPH_KABUTO_CHAMBER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 4,
+      "y": 29,
+      "elevation": 3,
+      "dest_map": "MAP_RUINS_OF_ALPH_OMANYTE_CHAMBER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 32,
+      "elevation": 3,
+      "dest_map": "MAP_RUINS_OF_ALPH_AERODACTYL_CHAMBER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 12,
+      "y": 13,
+      "elevation": 3,
+      "dest_map": "MAP_RUINS_OF_ALPH_INNER_CHAMBER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 18,
+      "y": 11,
+      "elevation": 3,
+      "dest_map": "MAP_RUINS_OF_ALPH_RESEARCH_CENTER",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 8,
+      "y": 19,
+      "elevation": 3,
+      "dest_map": "MAP_UNION_CAVE_B1F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 8,
+      "y": 27,
+      "elevation": 3,
+      "dest_map": "MAP_UNION_CAVE_B1F",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 14,
+      "y": 20,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE32_RUINS_OF_ALPH_GATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 8,
+      "y": 5,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE36_RUINS_OF_ALPH_GATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 9,
+      "y": 5,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE36_RUINS_OF_ALPH_GATE",
+      "dest_warp_id": "2"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 8,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_Outside_EventScript_MysteryChamberSign"
+    },
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 16,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_Outside_EventScript_RuinsSign"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 12,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_Outside_EventScript_ResearchCenterSign"
+    }
+  ]
+}

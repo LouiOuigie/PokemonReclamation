@@ -1,0 +1,36 @@
+CianwoodCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CianwoodCity_PokemonCenter_1F_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
+	.byte 0
+
+CianwoodCity_PokemonCenter_1F_OnTransition::
+	setrespawn HEAL_LOCATION_CIANWOOD_CITY
+	end
+
+CianwoodCity_PokemonCenter_1F_EventScript_Nurse::
+	lock
+	faceplayer
+	call EventScript_PkmnCenterNurse
+	release
+	end
+
+CianwoodCity_PokemonCenter_1F_EventScript_Lass::
+	msgbox CianwoodCity_PokemonCenter_1F_Text_Lass, MSGBOX_NPC
+	end
+
+CianwoodCity_PokemonCenter_1F_EventScript_SuperNerd::
+	msgbox CianwoodCity_PokemonCenter_1F_Text_SuperNerd, MSGBOX_NPC
+	end
+
+CianwoodCity_PokemonCenter_1F_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_JOHTO_BADGE05_GET, CianwoodCity_PokemonCenter_1F_EventScript_GymGuideWon
+	msgbox CianwoodCity_PokemonCenter_1F_Text_GymGuide
+	release
+	end
+
+CianwoodCity_PokemonCenter_1F_EventScript_GymGuideWon::
+	msgbox CianwoodCity_PokemonCenter_1F_Text_GymGuideWin
+	release
+	end

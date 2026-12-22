@@ -1,0 +1,48 @@
+OlivineLighthouse_5F_MapScripts::
+	.byte 0
+
+OlivineLighthouse_5F_EventScript_Fall16_7::
+	lockall
+	delay 20
+	applymovement LOCALID_PLAYER, Movement_SetInvisible
+	waitmovement 0
+	playse SE_FALL
+	delay 60
+	warphole MAP_OLIVINE_LIGHTHOUSE_4F
+	waitstate
+	end
+
+OlivineLighthouse_5F_EventScript_Fall17_7::
+	lockall
+	delay 20
+	applymovement LOCALID_PLAYER, Movement_SetInvisible
+	waitmovement 0
+	playse SE_FALL
+	delay 60
+	warphole MAP_OLIVINE_LIGHTHOUSE_4F
+	waitstate
+	end
+
+OlivineLighthouse_5F_EventScript_Ernest::
+	trainerbattle_single TRAINER_SAILOR_ERNEST, OlivineLighthouse_5F_Text_ErnestIntro, OlivineLighthouse_5F_Text_ErnestDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_5F_EventScript_ErnestRematch
+	msgbox OlivineLighthouse_5F_Text_ErnestPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_5F_EventScript_ErnestRematch::
+	trainerbattle_rematch TRAINER_SAILOR_ERNEST, OlivineLighthouse_5F_Text_ErnestIntro, OlivineLighthouse_5F_Text_ErnestDefeat
+	msgbox OlivineLighthouse_5F_Text_ErnestPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_5F_EventScript_Denis::
+	trainerbattle_single TRAINER_BIRD_KEEPER_DENIS, OlivineLighthouse_5F_Text_DenisIntro, OlivineLighthouse_5F_Text_DenisDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, OlivineLighthouse_5F_EventScript_DenisRematch
+	msgbox OlivineLighthouse_5F_Text_DenisPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+OlivineLighthouse_5F_EventScript_DenisRematch::
+	trainerbattle_rematch TRAINER_BIRD_KEEPER_DENIS, OlivineLighthouse_5F_Text_DenisIntro, OlivineLighthouse_5F_Text_DenisDefeat
+	msgbox OlivineLighthouse_5F_Text_DenisPostBattle, MSGBOX_AUTOCLOSE
+	end

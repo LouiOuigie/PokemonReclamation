@@ -1,0 +1,107 @@
+@ PokemonTBD: the Johto League's Champion is SILVER (ADR 0009), in FireRed's Champion's room.
+@ The scene is FireRed's with its own people and words; its movements are FireRed's.
+JohtoLeague_ChampionsRoom_MapScripts::
+	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, JohtoLeague_ChampionsRoom_OnWarp
+	map_script MAP_SCRIPT_ON_RESUME, JohtoLeague_ChampionsRoom_OnResume
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, JohtoLeague_ChampionsRoom_OnFrame
+	.byte 0
+
+JohtoLeague_ChampionsRoom_OnResume::
+	setvar VAR_0x8004, 4
+	call PokemonLeague_EventScript_DoLightingEffect
+	call JohtoLeague_ChampionsRoom_EventScript_CheckStopTrigger
+	end
+
+JohtoLeague_ChampionsRoom_EventScript_CheckStopTrigger::
+	goto_if_defeated TRAINER_CHAMPION_SILVER_SWAMPERT, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
+	goto_if_defeated TRAINER_CHAMPION_SILVER_SCEPTILE, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
+	goto_if_defeated TRAINER_CHAMPION_SILVER_BLAZIKEN, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
+	goto_if_defeated TRAINER_CHAMPION_SILVER_SWAMPERT_REMATCH, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
+	goto_if_defeated TRAINER_CHAMPION_SILVER_SCEPTILE_REMATCH, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
+	goto_if_defeated TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
+	return
+
+JohtoLeague_ChampionsRoom_OnWarp::
+	map_script_2 VAR_TEMP_1, 0, PokemonLeague_ChampionsRoom_EventScript_TurnPlayerNorth
+	.2byte 0
+
+JohtoLeague_ChampionsRoom_OnFrame::
+	map_script_2 VAR_TEMP_1, 0, JohtoLeague_ChampionsRoom_EventScript_EnterRoom
+	.2byte 0
+
+JohtoLeague_ChampionsRoom_EventScript_EnterRoom::
+	lockall
+	textcolor NPC_TEXT_COLOR_MALE
+	setflag FLAG_TEMP_2
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerEnter
+	waitmovement 0
+	delay 20
+	msgbox JohtoLeague_ChampionsRoom_Text_Intro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	savebgm MUS_VICTORY_GYM_LEADER
+	@ his ace is the HOENN starter that beats the player's JOHTO starter
+	call_if_eq VAR_JOHTO_STARTER, 0, JohtoLeague_ChampionsRoom_EventScript_BattleSwampert
+	call_if_eq VAR_JOHTO_STARTER, 1, JohtoLeague_ChampionsRoom_EventScript_BattleSceptile
+	call_if_eq VAR_JOHTO_STARTER, 2, JohtoLeague_ChampionsRoom_EventScript_BattleBlaziken
+	setflag FLAG_TEMP_4
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_CHAMP
+	msgbox JohtoLeague_ChampionsRoom_Text_PostBattle
+	playbgm MUS_SLOW_PALLET, 0
+	addobject LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK
+	msgbox JohtoLeague_ChampionsRoom_Text_OakPlayer
+	closemessage
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerWatchOakEnter
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_SILVER, PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakEnter
+	waitmovement 0
+	delay 25
+	msgbox JohtoLeague_ChampionsRoom_Text_OakCongratulations
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_SILVER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox JohtoLeague_ChampionsRoom_Text_OakToSilver
+	msgbox JohtoLeague_ChampionsRoom_Text_SilverReply
+	closemessage
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	delay 20
+	msgbox JohtoLeague_ChampionsRoom_Text_OakComeWithMe
+	closemessage
+	delay 13
+	applymovement LOCALID_JOHTO_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakExit
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerExit
+	waitmovement 0
+	setvar VAR_TEMP_1, 1
+	warp MAP_JOHTO_LEAGUE_HALL_OF_FAME, 5, 12
+	waitstate
+	releaseall
+	end
+
+JohtoLeague_ChampionsRoom_EventScript_BattleSwampert::
+	goto_if_unset FLAG_LOCKOUT_ACTIVE, JohtoLeague_ChampionsRoom_EventScript_RematchSwampert
+	trainerbattle_no_intro TRAINER_CHAMPION_SILVER_SWAMPERT, JohtoLeague_ChampionsRoom_Text_Defeat
+	return
+
+JohtoLeague_ChampionsRoom_EventScript_RematchSwampert::
+	trainerbattle_no_intro TRAINER_CHAMPION_SILVER_SWAMPERT_REMATCH, JohtoLeague_ChampionsRoom_Text_Defeat
+	return
+
+JohtoLeague_ChampionsRoom_EventScript_BattleSceptile::
+	goto_if_unset FLAG_LOCKOUT_ACTIVE, JohtoLeague_ChampionsRoom_EventScript_RematchSceptile
+	trainerbattle_no_intro TRAINER_CHAMPION_SILVER_SCEPTILE, JohtoLeague_ChampionsRoom_Text_Defeat
+	return
+
+JohtoLeague_ChampionsRoom_EventScript_RematchSceptile::
+	trainerbattle_no_intro TRAINER_CHAMPION_SILVER_SCEPTILE_REMATCH, JohtoLeague_ChampionsRoom_Text_Defeat
+	return
+
+JohtoLeague_ChampionsRoom_EventScript_BattleBlaziken::
+	goto_if_unset FLAG_LOCKOUT_ACTIVE, JohtoLeague_ChampionsRoom_EventScript_RematchBlaziken
+	trainerbattle_no_intro TRAINER_CHAMPION_SILVER_BLAZIKEN, JohtoLeague_ChampionsRoom_Text_Defeat
+	return
+
+JohtoLeague_ChampionsRoom_EventScript_RematchBlaziken::
+	trainerbattle_no_intro TRAINER_CHAMPION_SILVER_BLAZIKEN_REMATCH, JohtoLeague_ChampionsRoom_Text_Defeat
+	return

@@ -1,0 +1,10 @@
+CherrygroveCity_GymSpeechHouse_MapScripts::
+	.byte 0
+
+CherrygroveCity_GymSpeechHouse_EventScript_Man::
+	msgbox CherrygroveCity_GymSpeechHouse_Text_VisitTheGyms, MSGBOX_NPC
+	end
+
+CherrygroveCity_GymSpeechHouse_EventScript_BugCatcher::
+	msgbox CherrygroveCity_GymSpeechHouse_Text_GoingToBeGymLeader, MSGBOX_NPC
+	end

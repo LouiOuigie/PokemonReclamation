@@ -1,0 +1,10 @@
+EcruteakCity_LugiaSpeechHouse_MapScripts::
+	.byte 0
+
+EcruteakCity_LugiaSpeechHouse_EventScript_Gramps::
+	msgbox EcruteakCity_LugiaSpeechHouse_Text_Gramps, MSGBOX_NPC
+	end
+
+EcruteakCity_LugiaSpeechHouse_EventScript_Youngster::
+	msgbox EcruteakCity_LugiaSpeechHouse_Text_Youngster, MSGBOX_NPC
+	end

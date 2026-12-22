@@ -1,0 +1,6 @@
+RuinsOfAlph_OmanyteItemRoom_MapScripts::
+	.byte 0
+
+RuinsOfAlph_OmanyteItemRoom_EventScript_AncientReplica::
+	msgbox RuinsOfAlph_OmanyteItemRoom_Text_AncientReplica, MSGBOX_SIGN
+	end

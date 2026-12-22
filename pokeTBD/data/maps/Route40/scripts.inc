@@ -1,0 +1,131 @@
+Route40_MapScripts::
+	.byte 0
+
+Route40_EventScript_Simon::
+	trainerbattle_single TRAINER_SWIMMER_MALE_SIMON, Route40_Text_SimonIntro, Route40_Text_SimonDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_SimonRematch
+	msgbox Route40_Text_SimonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_SimonRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_SIMON, Route40_Text_SimonIntro, Route40_Text_SimonDefeat
+	msgbox Route40_Text_SimonPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Randall::
+	trainerbattle_single TRAINER_SWIMMER_MALE_RANDALL, Route40_Text_RandallIntro, Route40_Text_RandallDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_RandallRematch
+	msgbox Route40_Text_RandallPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_RandallRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_MALE_RANDALL, Route40_Text_RandallIntro, Route40_Text_RandallDefeat
+	msgbox Route40_Text_RandallPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Elaine::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_ELAINE, Route40_Text_ElaineIntro, Route40_Text_ElaineDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_ElaineRematch
+	msgbox Route40_Text_ElainePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_ElaineRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_ELAINE, Route40_Text_ElaineIntro, Route40_Text_ElaineDefeat
+	msgbox Route40_Text_ElainePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Paula::
+	trainerbattle_single TRAINER_SWIMMER_FEMALE_PAULA, Route40_Text_PaulaIntro, Route40_Text_PaulaDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_PaulaRematch
+	msgbox Route40_Text_PaulaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_PaulaRematch::
+	trainerbattle_rematch TRAINER_SWIMMER_FEMALE_PAULA, Route40_Text_PaulaIntro, Route40_Text_PaulaDefeat
+	msgbox Route40_Text_PaulaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Lass1::
+	trainerbattle_single TRAINER_LASS_ELLEN, Route40_Text_Lass1Intro, Route40_Text_Lass1Defeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_Lass1Rematch
+	msgbox Route40_Text_Lass1PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Lass1Rematch::
+	trainerbattle_rematch TRAINER_LASS_ELLEN, Route40_Text_Lass1Intro, Route40_Text_Lass1Defeat
+	msgbox Route40_Text_Lass1PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Lass2::
+	trainerbattle_single TRAINER_LASS_NAOMI, Route40_Text_Lass2Intro, Route40_Text_Lass2Defeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_Lass2Rematch
+	msgbox Route40_Text_Lass2PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Lass2Rematch::
+	trainerbattle_rematch TRAINER_LASS_NAOMI, Route40_Text_Lass2Intro, Route40_Text_Lass2Defeat
+	msgbox Route40_Text_Lass2PostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_PokefanM::
+	trainerbattle_single TRAINER_POKEFAN_HAROLD, Route40_Text_PokefanMIntro, Route40_Text_PokefanMDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_PokefanMRematch
+	msgbox Route40_Text_PokefanMPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_PokefanMRematch::
+	trainerbattle_rematch TRAINER_POKEFAN_HAROLD, Route40_Text_PokefanMIntro, Route40_Text_PokefanMDefeat
+	msgbox Route40_Text_PokefanMPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Youngster::
+	trainerbattle_single TRAINER_YOUNGSTER_OWEN, Route40_Text_YoungsterIntro, Route40_Text_YoungsterDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_YoungsterRematch
+	msgbox Route40_Text_YoungsterPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_YoungsterRematch::
+	trainerbattle_rematch TRAINER_YOUNGSTER_OWEN, Route40_Text_YoungsterIntro, Route40_Text_YoungsterDefeat
+	msgbox Route40_Text_YoungsterPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_Sign::
+	msgbox Route40_Text_Sign, MSGBOX_SIGN
+	end
+
+Route40_EventScript_GateSign::
+	msgbox Route40_Text_GateSign, MSGBOX_SIGN
+	end
+
+Route40_EventScript_Monica::
+	trainerbattle_single TRAINER_BEAUTY_MONICA, Route40_Text_MonicaIntro, Route40_Text_MonicaDefeat
+	goto_if_unset FLAG_GOT_SHARP_BEAK_FROM_MONICA, Route40_EventScript_MonicaGift
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, Route40_EventScript_MonicaRematch
+	msgbox Route40_Text_MonicaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_MonicaRematch::
+	trainerbattle_rematch TRAINER_BEAUTY_MONICA, Route40_Text_MonicaIntro, Route40_Text_MonicaDefeat
+	msgbox Route40_Text_MonicaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route40_EventScript_MonicaGift::
+	lock
+	faceplayer
+	msgbox Route40_Text_MonicaGivesGift
+	checkitemspace ITEM_SHARP_BEAK
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	giveitem ITEM_SHARP_BEAK
+	setflag FLAG_GOT_SHARP_BEAK_FROM_MONICA
+	msgbox Route40_Text_MonicaGaveGift
+	release
+	end

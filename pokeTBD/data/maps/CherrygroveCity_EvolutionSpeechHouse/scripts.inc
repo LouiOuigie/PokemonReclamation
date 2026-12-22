@@ -1,0 +1,10 @@
+CherrygroveCity_EvolutionSpeechHouse_MapScripts::
+	.byte 0
+
+CherrygroveCity_EvolutionSpeechHouse_EventScript_Youngster::
+	msgbox CherrygroveCity_EvolutionSpeechHouse_Text_MonsChangeForm, MSGBOX_NPC
+	end
+
+CherrygroveCity_EvolutionSpeechHouse_EventScript_Lass::
+	msgbox CherrygroveCity_EvolutionSpeechHouse_Text_ShockedIfOneDidThat, MSGBOX_NPC
+	end

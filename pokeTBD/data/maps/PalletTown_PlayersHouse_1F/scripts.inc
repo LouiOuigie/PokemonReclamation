@@ -1,0 +1,85 @@
+PalletTown_PlayersHouse_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, PalletTown_PlayersHouse_1F_OnFrame
+	.byte 0
+
+@ PokemonTBD, the homecoming: the first time in after the credits (VAR_RECLAMATION_SCENE 6), MOM
+@ welcomes the player home and rests the team.
+PalletTown_PlayersHouse_1F_OnFrame::
+	map_script_2 VAR_RECLAMATION_SCENE, 6, PalletTown_PlayersHouse_1F_EventScript_MomWelcomeHome
+	.2byte 0
+
+PalletTown_PlayersHouse_1F_EventScript_MomWelcomeHome::
+	lockall
+	textcolor NPC_TEXT_COLOR_FEMALE
+	playse SE_PIN
+	applymovement LOCALID_MOM, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_MOM, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox PalletTown_PlayersHouse_1F_Text_MomWelcomeHome
+	closemessage
+	call EventScript_OutOfCenterPartyHeal
+	msgbox PalletTown_PlayersHouse_1F_Text_MomRoomAsYouLeftIt
+	call_if_unset FLAG_RECEIVED_RAINBOW_WING, PalletTown_PlayersHouse_1F_EventScript_MomOakAskedForYou
+	closemessage
+	applymovement LOCALID_MOM, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	setvar VAR_RECLAMATION_SCENE, 7
+	releaseall
+	end
+
+PalletTown_PlayersHouse_1F_EventScript_MomOakAskedForYou::
+	msgbox PalletTown_PlayersHouse_1F_Text_MomOakAskedForYou
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_Mom::
+	lock
+	faceplayer
+	goto_if_set FLAG_BEAT_RIVAL_IN_OAKS_LAB, PalletTown_PlayersHouse_1F_EventScript_MomHeal
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PalletTown_PlayersHouse_1F_EventScript_MomOakLookingForYouMale
+	call_if_eq VAR_RESULT, FEMALE, PalletTown_PlayersHouse_1F_EventScript_MomOakLookingForYouFemale
+	closemessage
+	applymovement LOCALID_MOM, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	release
+	end
+
+PalletTown_PlayersHouse_1F_EventScript_MomOakLookingForYouMale::
+	msgbox PalletTown_PlayersHouse_1F_Text_AllBoysLeaveOakLookingForYou
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_MomOakLookingForYouFemale::
+	msgbox PalletTown_PlayersHouse_1F_Text_AllGirlsLeaveOakLookingForYou
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_MomHeal::
+	msgbox PalletTown_PlayersHouse_1F_Text_YouShouldTakeQuickRest
+	closemessage
+	call EventScript_OutOfCenterPartyHeal
+	msgbox PalletTown_PlayersHouse_1F_Text_LookingGreatTakeCare
+	release
+	end
+
+@ Displays special text if interacted with from side or back (which are normally inaccessible)
+PalletTown_PlayersHouse_1F_EventScript_TV::
+	lockall
+	goto_if_eq VAR_FACING, DIR_NORTH, PalletTown_PlayersHouse_1F_EventScript_TVScreen
+	msgbox PalletTown_PlayersHouse_1F_Text_OopsWrongSide
+	releaseall
+	end
+
+PalletTown_PlayersHouse_1F_EventScript_TVScreen::
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PalletTown_PlayersHouse_1F_EventScript_TVScreenMale
+	call_if_eq VAR_RESULT, FEMALE, PalletTown_PlayersHouse_1F_EventScript_TVScreenFemale
+	releaseall
+	end
+
+PalletTown_PlayersHouse_1F_EventScript_TVScreenMale::
+	msgbox PalletTown_PlayersHouse_1F_Text_MovieOnTVFourBoysOnRailroad
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_TVScreenFemale::
+	msgbox PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad
+	return

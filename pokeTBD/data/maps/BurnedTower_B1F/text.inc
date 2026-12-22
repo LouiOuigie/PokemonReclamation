@@ -1,0 +1,17 @@
+BurnedTower_B1F_Text_Eusine::
+    .string "EUSINE: I dug a hole here, too…\p"
+    .string "I was shocked!\p"
+    .string "SUICUNE raced by like a blur,\n"
+    .string "right in front of my eyes!\p"
+    .string "For ten years I chased SUICUNE,\n"
+    .string "and I finally got to see it.\p"
+    .string "I'm all choked up!\p"
+    .string "{PLAYER}, I owe this all to you!\p"
+    .string "Thank you!\p"
+    .string "I heard that the legendary POKéMON\n"
+    .string "of ECRUTEAK test chosen humans by\l"
+    .string "allowing them to get close.\p"
+    .string "I'm going to track SUICUNE.\p"
+    .string "{PLAYER}, let's meet again!\p"
+    .string "Farewell!$"
+

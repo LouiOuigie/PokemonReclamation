@@ -1,0 +1,87 @@
+CianwoodCity_PokeSeersHouse_MapScripts::
+	.byte 0
+
+CianwoodCity_PokeSeersHouse_EventScript_Seer::
+	lock
+	faceplayer
+	msgbox CianwoodCity_PokeSeersHouse_Text_SeeAll
+	call_if_unset FLAG_GOT_TM29_FROM_POKE_SEER, CianwoodCity_PokeSeersHouse_EventScript_SeerGiveTM29
+	msgbox CianwoodCity_PokeSeersHouse_Text_WhichOne
+	special ChoosePartyMon
+	waitstate
+	goto_if_ge VAR_0x8004, PARTY_SIZE, CianwoodCity_PokeSeersHouse_EventScript_SeerNothing
+	specialvar VAR_RESULT, PokeSeer_ReadMon
+	switch VAR_RESULT
+	case 0, CianwoodCity_PokeSeersHouse_EventScript_SeerEgg
+	case 1, CianwoodCity_PokeSeersHouse_EventScript_SeerMet
+	case 2, CianwoodCity_PokeSeersHouse_EventScript_SeerHatched
+	case 3, CianwoodCity_PokeSeersHouse_EventScript_SeerTrade
+	msgbox CianwoodCity_PokeSeersHouse_Text_NoLocation
+	goto CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice
+
+@ TM29 PSYCHIC (the project owner's choice; in Crystal she gives nothing). With no room she offers it
+@ again the next time.
+CianwoodCity_PokeSeersHouse_EventScript_SeerGiveTM29::
+	msgbox CianwoodCity_PokeSeersHouse_Text_ForesawYou
+	checkitemspace ITEM_TM29
+	goto_if_eq VAR_RESULT, FALSE, CianwoodCity_PokeSeersHouse_EventScript_SeerNoRoom
+	giveitem ITEM_TM29
+	setflag FLAG_GOT_TM29_FROM_POKE_SEER
+	msgbox CianwoodCity_PokeSeersHouse_Text_ExplainTM29
+	return
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerNoRoom::
+	msgbox CianwoodCity_PokeSeersHouse_Text_NoRoom
+	return
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerMet::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Met
+	goto CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerHatched::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Hatched
+	goto CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerTrade::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Trade
+	goto CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice::
+	switch VAR_0x8005
+	case 0, CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice0
+	case 1, CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice1
+	case 2, CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice2
+	case 3, CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice3
+	msgbox CianwoodCity_PokeSeersHouse_Text_Advice4
+	release
+	end
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice0::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Advice0
+	release
+	end
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice1::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Advice1
+	release
+	end
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice2::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Advice2
+	release
+	end
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerAdvice3::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Advice3
+	release
+	end
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerEgg::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Egg
+	release
+	end
+
+CianwoodCity_PokeSeersHouse_EventScript_SeerNothing::
+	msgbox CianwoodCity_PokeSeersHouse_Text_Nothing
+	release
+	end

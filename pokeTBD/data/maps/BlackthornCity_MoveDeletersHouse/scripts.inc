@@ -1,0 +1,5 @@
+BlackthornCity_MoveDeletersHouse_MapScripts::
+	.byte 0
+
+BlackthornCity_MoveDeletersHouse_EventScript_MoveDeleter::
+	goto FuchsiaCity_House3_EventScript_MoveDeleter

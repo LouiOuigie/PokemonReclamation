@@ -1,0 +1,430 @@
+TeamRocketBase_B2F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, TeamRocketBase_B2F_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, TeamRocketBase_B2F_OnLoad
+	.byte 0
+
+@ Lance stands here only before he heals the team; the executive, her grunt and DRAGONITE only
+@ appear in the scene.
+TeamRocketBase_B2F_OnTransition::
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	call_if_eq VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 0, TeamRocketBase_B2F_EventScript_ShowLance
+	call_if_ge VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 2, TeamRocketBase_B2F_EventScript_HideGrunts
+	end
+
+@ The floor's grunts (FLAG_TEMP_3, not FLAG_CLEARED_ROCKET_HIDEOUT: removeobject sets an object's
+@ flag, and the hideout is cleared only once the ELECTRODE are down) leave with the executive.
+TeamRocketBase_B2F_EventScript_HideGrunts::
+	setflag FLAG_TEMP_3
+	return
+
+TeamRocketBase_B2F_EventScript_ShowLance::
+	clearflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	return
+
+TeamRocketBase_B2F_OnLoad::
+	call_if_set FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER, TeamRocketBase_B2F_EventScript_OpenDoor
+	end
+
+TeamRocketBase_B2F_EventScript_OpenDoor::
+	setmetatile 14, 12, 0x281, FALSE
+	setmetatile 15, 12, 0x281, FALSE
+	setmetatile 14, 13, 0x281, FALSE
+	setmetatile 15, 13, 0x281, FALSE
+	return
+
+TeamRocketBase_B2F_EventScript_GruntM17::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_17, TeamRocketBase_B2F_Text_GruntM17Seen, TeamRocketBase_B2F_Text_GruntM17Beaten
+	msgbox TeamRocketBase_B2F_Text_GruntM17After, MSGBOX_AUTOCLOSE
+	end
+
+TeamRocketBase_B2F_EventScript_GruntM18::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_18, TeamRocketBase_B2F_Text_GruntM18Seen, TeamRocketBase_B2F_Text_GruntM18Beaten
+	msgbox TeamRocketBase_B2F_Text_GruntM18After, MSGBOX_AUTOCLOSE
+	end
+
+TeamRocketBase_B2F_EventScript_GruntM19::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_19, TeamRocketBase_B2F_Text_GruntM19Seen, TeamRocketBase_B2F_Text_GruntM19Beaten
+	msgbox TeamRocketBase_B2F_Text_GruntM19After, MSGBOX_AUTOCLOSE
+	end
+
+TeamRocketBase_B2F_EventScript_LanceHealsBelow::
+	lockall
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	goto TeamRocketBase_B2F_EventScript_LanceHeals
+
+TeamRocketBase_B2F_EventScript_LanceHealsLeft::
+	lockall
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+TeamRocketBase_B2F_EventScript_LanceHeals::
+	msgbox TeamRocketBase_B2F_Text_LanceHeals1
+	closemessage
+	fadescreen FADE_TO_WHITE
+	playfanfare MUS_HEAL
+	special HealPlayerParty
+	waitfanfare
+	fadescreen FADE_FROM_WHITE
+	msgbox TeamRocketBase_B2F_Text_LanceHeals2
+	closemessage
+	setvar VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 1
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, TeamRocketBase_B2F_EventScript_LanceHeals_Movement_Leaves
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B2F_LANCE
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	releaseall
+	end
+
+TeamRocketBase_B2F_EventScript_LanceHeals_Movement_Leaves::
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_LockedDoor::
+	goto_if_set FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER, TeamRocketBase_B2F_EventScript_End
+	lockall
+	goto_if_set FLAG_LEARNED_HAIL_GIOVANNI, TeamRocketBase_B2F_EventScript_LockedDoorPassword
+	msgbox TeamRocketBase_B2F_Text_DoorNoPassword
+	releaseall
+	end
+
+TeamRocketBase_B2F_EventScript_LockedDoorPassword::
+	msgbox TeamRocketBase_B2F_Text_DoorKnowPassword
+	playse SE_UNLOCK
+	setmetatile 14, 12, 0x281, FALSE
+	setmetatile 15, 12, 0x281, FALSE
+	setmetatile 14, 13, 0x281, FALSE
+	setmetatile 15, 13, 0x281, FALSE
+	special DrawWholeMapView
+	setflag FLAG_OPENED_DOOR_TO_ROCKET_HIDEOUT_TRANSMITTER
+	waitse
+	releaseall
+	end
+
+TeamRocketBase_B2F_EventScript_End::
+	end
+
+TeamRocketBase_B2F_EventScript_BossRight::
+	lockall
+	applymovement OBJ_EVENT_ID_PLAYER, TeamRocketBase_B2F_EventScript_Boss_Movement_PlayerLeft
+	waitmovement 0
+TeamRocketBase_B2F_EventScript_Boss::
+	lockall
+	msgbox TeamRocketBase_B2F_Text_HoldIt
+	closemessage
+	playbgm MUS_ENCOUNTER_ROCKET, 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	clearflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE
+	addobject LOCALID_ROCKET_BASE_B2F_EXECUTIVE
+	addobject LOCALID_ROCKET_BASE_B2F_EXECUTIVE_GRUNT
+	applymovement LOCALID_ROCKET_BASE_B2F_EXECUTIVE, TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveComes
+	applymovement LOCALID_ROCKET_BASE_B2F_EXECUTIVE_GRUNT, TeamRocketBase_B2F_EventScript_Boss_Movement_GruntComes
+	waitmovement 0
+	msgbox TeamRocketBase_B2F_Text_Thrash
+	closemessage
+	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
+	waitmoncry
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	clearflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE
+	addobject LOCALID_ROCKET_BASE_B2F_DRAGONITE
+	applymovement LOCALID_ROCKET_BASE_B2F_DRAGONITE, TeamRocketBase_B2F_EventScript_Boss_Movement_DragoniteComes
+	waitmovement 0
+	playse SE_M_MEGA_KICK
+	applymovement LOCALID_ROCKET_BASE_B2F_EXECUTIVE, TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveHit
+	waitmovement 0
+	setobjectxyperm LOCALID_ROCKET_BASE_B2F_LANCE, 9, 11
+	clearflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	addobject LOCALID_ROCKET_BASE_B2F_LANCE
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, TeamRocketBase_B2F_EventScript_Boss_Movement_LanceComes
+	waitmovement 0
+	msgbox TeamRocketBase_B2F_Text_ShareFun
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	applymovement LOCALID_ROCKET_BASE_B2F_EXECUTIVE, TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveFacesPlayer
+	waitmovement 0
+	msgbox TeamRocketBase_B2F_Text_DontMeddle
+	closemessage
+	trainerbattle_no_intro TRAINER_ROCKET_EXECUTIVE_HIDEOUT_F, TeamRocketBase_B2F_Text_BossWin
+	removeobject LOCALID_ROCKET_BASE_B2F_DRAGONITE
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_DRAGONITE
+	msgbox TeamRocketBase_B2F_Text_Retreat
+	closemessage
+	applymovement LOCALID_ROCKET_BASE_B2F_EXECUTIVE, TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveRuns
+	applymovement LOCALID_ROCKET_BASE_B2F_EXECUTIVE_GRUNT, TeamRocketBase_B2F_EventScript_Boss_Movement_GruntRuns
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B2F_EXECUTIVE
+	removeobject LOCALID_ROCKET_BASE_B2F_EXECUTIVE_GRUNT
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_EXECUTIVE
+	removeobject LOCALID_ROCKET_BASE_B2F_GRUNTM17
+	removeobject LOCALID_ROCKET_BASE_B2F_GRUNTM18
+	removeobject LOCALID_ROCKET_BASE_B2F_GRUNTM19
+	fadescreen FADE_FROM_BLACK
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, TeamRocketBase_B2F_EventScript_Boss_Movement_LanceToPlayer
+	waitmovement 0
+	msgbox TeamRocketBase_B2F_Text_LancePostBattle
+	msgbox TeamRocketBase_B2F_Text_LancePowerOff
+	msgbox TeamRocketBase_B2F_Text_LanceElectrodeFaint
+	closemessage
+	setvar VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 2
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	fadescreen FADE_TO_BLACK
+	warpsilent MAP_TEAM_ROCKET_BASE_B2F, 11, 11
+	waitstate
+	releaseall
+	end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveComes::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_PlayerLeft::
+	walk_left
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_GruntComes::
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveRuns::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_GruntRuns::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_DragoniteComes::
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveHit::
+	lock_facing_direction
+	jump_2_right
+	unlock_facing_direction
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_LanceComes::
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_ExecutiveFacesPlayer::
+	walk_slow_left
+	face_left
+	step_end
+
+TeamRocketBase_B2F_EventScript_Boss_Movement_LanceToPlayer::
+	walk_right
+	face_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_LancesSide::
+	lockall
+	msgbox TeamRocketBase_B2F_Text_LancesSide
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, TeamRocketBase_B2F_EventScript_LancesSide_Movement
+	waitmovement 0
+	releaseall
+	end
+
+TeamRocketBase_B2F_EventScript_LancesSide_Movement::
+	walk_left
+	step_end
+
+TeamRocketBase_B2F_EventScript_Electrode1::
+	lock
+	playmoncry SPECIES_ELECTRODE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setwildbattle SPECIES_ELECTRODE, 38
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	dowildbattle
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, TeamRocketBase_B2F_EventScript_Release
+	removeobject LOCALID_ROCKET_BASE_B2F_ELECTRODE1
+	removeobject LOCALID_ROCKET_BASE_B2F_ELECTRODE4
+	setflag FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1, TeamRocketBase_B2F_EventScript_Release
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2, TeamRocketBase_B2F_EventScript_Release
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3, TeamRocketBase_B2F_EventScript_Release
+	applymovement OBJ_EVENT_ID_PLAYER, TeamRocketBase_B2F_Movement_PlayerLeavesElectrodes1
+	waitmovement 0
+	goto TeamRocketBase_B2F_EventScript_Done
+
+TeamRocketBase_B2F_EventScript_Electrode2::
+	lock
+	playmoncry SPECIES_ELECTRODE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setwildbattle SPECIES_ELECTRODE, 38
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	dowildbattle
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, TeamRocketBase_B2F_EventScript_Release
+	removeobject LOCALID_ROCKET_BASE_B2F_ELECTRODE2
+	removeobject LOCALID_ROCKET_BASE_B2F_ELECTRODE5
+	setflag FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1, TeamRocketBase_B2F_EventScript_Release
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2, TeamRocketBase_B2F_EventScript_Release
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3, TeamRocketBase_B2F_EventScript_Release
+	applymovement OBJ_EVENT_ID_PLAYER, TeamRocketBase_B2F_Movement_PlayerLeavesElectrodes2
+	waitmovement 0
+	goto TeamRocketBase_B2F_EventScript_Done
+
+TeamRocketBase_B2F_EventScript_Electrode3::
+	lock
+	playmoncry SPECIES_ELECTRODE, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setwildbattle SPECIES_ELECTRODE, 38
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	dowildbattle
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, TeamRocketBase_B2F_EventScript_Release
+	removeobject LOCALID_ROCKET_BASE_B2F_ELECTRODE3
+	removeobject LOCALID_ROCKET_BASE_B2F_ELECTRODE6
+	setflag FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_1, TeamRocketBase_B2F_EventScript_Release
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_2, TeamRocketBase_B2F_EventScript_Release
+	goto_if_unset FLAG_TEAM_ROCKET_BASE_B2F_ELECTRODE_3, TeamRocketBase_B2F_EventScript_Release
+	applymovement OBJ_EVENT_ID_PLAYER, TeamRocketBase_B2F_Movement_PlayerLeavesElectrodes3
+	waitmovement 0
+	goto TeamRocketBase_B2F_EventScript_Done
+
+TeamRocketBase_B2F_EventScript_Release::
+	release
+	end
+
+@ ---- The transmitter is off: Lance gives HM09 WHIRLPOOL; the hideout is cleared (the Lake's
+@ people come back, the toll gate's Rockets leave, the Gym opens, the shop's staff go). ----
+TeamRocketBase_B2F_EventScript_Done::
+	setobjectxyperm LOCALID_ROCKET_BASE_B2F_LANCE, 18, 6
+	clearflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	addobject LOCALID_ROCKET_BASE_B2F_LANCE
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, TeamRocketBase_B2F_Movement_LanceComesBack
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	msgbox TeamRocketBase_B2F_Text_LanceElectrodeDone
+	giveitem ITEM_HM09
+	setflag FLAG_GOT_HM09
+	msgbox TeamRocketBase_B2F_Text_LanceWhirlpool
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	msgbox TeamRocketBase_B2F_Text_LanceMonMaster
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterDown
+	applymovement LOCALID_ROCKET_BASE_B2F_LANCE, TeamRocketBase_B2F_Movement_LanceLeaves
+	waitmovement 0
+	removeobject LOCALID_ROCKET_BASE_B2F_LANCE
+	setflag FLAG_HIDE_TEAM_ROCKET_BASE_B2F_LANCE
+	setvar VAR_MAP_SCENE_TEAM_ROCKET_BASE_B2F, 3
+	setflag FLAG_CLEARED_ROCKET_HIDEOUT
+	setflag FLAG_HIDE_ROUTE43_GATE_ROCKETS
+	setflag FLAG_HIDE_MAHOGANY_TOWN_FISHER
+	setflag FLAG_TURNED_OFF_SECURITY_CAMERAS
+	call TeamRocketBase_EventScript_CamerasOff
+	release
+	end
+
+TeamRocketBase_B2F_Movement_LanceComesBack::
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+TeamRocketBase_B2F_Movement_LanceLeaves::
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+TeamRocketBase_B2F_Movement_PlayerLeavesElectrodes1::
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+TeamRocketBase_B2F_Movement_PlayerLeavesElectrodes2::
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+TeamRocketBase_B2F_Movement_PlayerLeavesElectrodes3::
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+TeamRocketBase_B2F_EventScript_Transmitter::
+	goto_if_set FLAG_CLEARED_ROCKET_HIDEOUT, TeamRocketBase_B2F_EventScript_TransmitterOff
+	msgbox TeamRocketBase_B2F_Text_Transmitter, MSGBOX_SIGN
+	end
+
+TeamRocketBase_B2F_EventScript_TransmitterOff::
+	msgbox TeamRocketBase_B2F_Text_TransmitterOff, MSGBOX_SIGN
+	end

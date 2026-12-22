@@ -1,0 +1,30 @@
+VioletCity_EarlsAcademy_MapScripts::
+	.byte 0
+
+VioletCity_EarlsAcademy_EventScript_Youngster1::
+	msgbox VioletCity_EarlsAcademy_Text_TakingNotes, MSGBOX_NPC
+	end
+
+VioletCity_EarlsAcademy_EventScript_GameboyKid1::
+	msgbox VioletCity_EarlsAcademy_Text_TradedMyBestMon, MSGBOX_NPC
+	end
+
+VioletCity_EarlsAcademy_EventScript_GameboyKid2::
+	msgbox VioletCity_EarlsAcademy_Text_MonIsHoldingSomething, MSGBOX_NPC
+	end
+
+VioletCity_EarlsAcademy_EventScript_Youngster2::
+	msgbox VioletCity_EarlsAcademy_Text_BerryWillHeal, MSGBOX_NPC
+	end
+
+VioletCity_EarlsAcademy_EventScript_Notebook::
+	msgbox VioletCity_EarlsAcademy_Text_Notebook, MSGBOX_SIGN
+	end
+
+VioletCity_EarlsAcademy_EventScript_Blackboard::
+	msgbox VioletCity_EarlsAcademy_Text_Blackboard, MSGBOX_SIGN
+	end
+
+VioletCity_EarlsAcademy_EventScript_Bookshelf::
+	msgbox VioletCity_EarlsAcademy_Text_Bookshelf, MSGBOX_SIGN
+	end
