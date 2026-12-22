@@ -13,8 +13,10 @@
 #   - Max's POKEMON come in party order with CHARIZARD (BLAZE, the highest level) last:
 #     LAPRAS, SNORLAX, JOLTEON, NIDOKING, DRAGONITE, CHARIZARD (species 131, 143, 135, 34, 149, 6).
 #   - after the win: MAX refuses, GIOVANNI walks in and orders him (reclamation-giovanni.txt has that
-#     scene as a clip), both leave (FLAG_HIDE_RECLAMATION_MAX), the fanfare, money 50000,
-#     FLAG_LOCKOUT_ACTIVE clear, the Johto team still in the party.
+#     scene as a clip), both leave (FLAG_HIDE_RECLAMATION_MAX), the fanfare, money 52048
+#     (the 3000 left, the 47000 stolen and MAX's prize of 2048), FLAG_LOCKOUT_ACTIVE clear, the Johto
+#     team still in the party.
+#   - tools/tests/check_reclamation.py plays this file and fails if any of that is not so.
 #   - the PC (Mahogany's Pokemon Center) shows box 1 with the Kanto boxed POKEMON and the test team.
 boot
 setflag FLAG_CHEAT_ONE_HIT_KO
