@@ -57,7 +57,7 @@ struct TrainerCardData
     bool8 var_E;
     bool8 var_F;
     bool8 hasTrades;
-    bool8 hasBadge[NUM_BADGES];
+    bool8 hasBadge[NUM_BADGES * 2]; // PokemonTBD: KANTO's eight, then JOHTO's
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 strings[TRAINER_CARD_STRING_COUNT][70];
     u8 var_395;
@@ -70,6 +70,7 @@ struct TrainerCardData
     u16 backTilemap[600];
     u16 bgTilemap[600];
     u8 badgeTiles[0x80 * NUM_BADGES];
+    u8 johtoBadgeTiles[0x80 * NUM_BADGES];
     u16 stickerTiles[0x100];
     u16 cardTiles[0x1180];
     u16 cardTilemapBuffer[0x1000];
@@ -78,6 +79,16 @@ struct TrainerCardData
     bool8 timeColonNeedDraw;
     u8 language;
 }; /* size = 0x7BD0 */
+
+// PokemonTBD: once PROF. ELM has given the JOHTO starter the card has two rows of badges, KANTO's over
+// JOHTO's (pictures: tools/tbd.py gen trainer_card); until then it is FireRed's card.
+// JOHTO's tiles come after the party icons' (32 on) and the stickers' (128 on) among this layer's tiles.
+#define JOHTO_BADGE_TILES 160
+
+static bool8 HasJohtoBadgeRow(void)
+{
+    return VarGet(VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB) >= 2;
+}
 
 // RAM
 EWRAM_DATA struct TrainerCard gTrainerCards[4] = {0};
@@ -180,6 +191,7 @@ static const u16 sTrainerCardStickerPal3[]            = INCBIN_U16("graphics/tra
 static const u16 sTrainerCardStickerPal4[]            = INCBIN_U16("graphics/trainer_card/stickers4.gbapal");
 static const u32 sHoennTrainerCardBadges_Gfx[]        = INCBIN_U32("graphics/trainer_card/rse/badges.4bpp.lz");
 static const u32 sKantoTrainerCardBadges_Gfx[]        = INCBIN_U32("graphics/trainer_card/badges.4bpp.lz");
+static const u32 sJohtoTrainerCardBadges_Gfx[]        = INCBIN_U32("graphics/trainer_card/johto_badges.4bpp.lz");
 
 static const struct BgTemplate sTrainerCardBgTemplates[4] = 
 {
@@ -668,6 +680,12 @@ static bool8 LoadCardGfx(void)
                 LZ77UnCompWram(sHoennTrainerCardFront_Tilemap, sTrainerCardDataPtr->frontTilemap);
             else
                 LZ77UnCompWram(sKantoTrainerCardFront_Tilemap, sTrainerCardDataPtr->frontTilemap);
+            if (HasJohtoBadgeRow())
+            {
+                // the band of badge boxes (rows 16 and 17 of 30 cells) again on rows 14 and 15,
+                // over the word BADGES and a row of plain card
+                memcpy(&sTrainerCardDataPtr->frontTilemap[14 * 30], &sTrainerCardDataPtr->frontTilemap[16 * 30], 2 * 30 * sizeof(u16));
+            }
         }
         else
         {
@@ -680,6 +698,7 @@ static bool8 LoadCardGfx(void)
     case 3:
         // ? Doesnt check for RSE, sHoennTrainerCardBadges_Gfx goes unused
         LZ77UnCompWram(sKantoTrainerCardBadges_Gfx, sTrainerCardDataPtr->badgeTiles);
+        LZ77UnCompWram(sJohtoTrainerCardBadges_Gfx, sTrainerCardDataPtr->johtoBadgeTiles);
         break;
     case 4:
         if (sTrainerCardDataPtr->cardType == CARD_TYPE_RSE)
@@ -938,6 +957,11 @@ static void SetDataFromTrainerCard(void)
     {
         if (FlagGet(badgeFlag))
             sTrainerCardDataPtr->hasBadge[i]++;
+    }
+    for (i = 0; i < NUM_BADGES; i++)
+    {
+        if (FlagGet(FLAG_JOHTO_BADGE01_GET + i))
+            sTrainerCardDataPtr->hasBadge[NUM_BADGES + i]++;
     }
 }
 
@@ -1473,6 +1497,7 @@ static bool8 SetTrainerCardBgsAndPals(void)
     {
     case 0:
         LoadBgTiles(3, sTrainerCardDataPtr->badgeTiles, NELEMS(sTrainerCardDataPtr->badgeTiles), 0);
+        LoadBgTiles(3, sTrainerCardDataPtr->johtoBadgeTiles, NELEMS(sTrainerCardDataPtr->johtoBadgeTiles), JOHTO_BADGE_TILES);
         break;
     case 1:
         LoadBgTiles(0, sTrainerCardDataPtr->cardTiles, 0x1800, 0);
@@ -1553,7 +1578,7 @@ static void DrawCardFrontOrBack(const u16 *ptr)
 
 static void DrawStarsAndBadgesOnCard(void)
 {
-    s16 i, x;
+    s16 i, x, y;
     u16 tileNum = 192;
     u8 palNum = 3;
 
@@ -1561,14 +1586,21 @@ static void DrawStarsAndBadgesOnCard(void)
     if (!sTrainerCardDataPtr->isLink)
     {
         x = 4;
-        for (i = 0; i < NUM_BADGES; i++, tileNum += 2, x += 3)
+        y = HasJohtoBadgeRow() ? 14 : 16;
+        for (i = 0; i < NUM_BADGES * (HasJohtoBadgeRow() ? 2 : 1); i++, tileNum += 2, x += 3)
         {
+            if (i == NUM_BADGES)
+            {
+                tileNum = 192 + JOHTO_BADGE_TILES;
+                x = 4;
+                y = 16;
+            }
             if (sTrainerCardDataPtr->hasBadge[i])
             {
-                FillBgTilemapBufferRect(3, tileNum, x, 16, 1, 1, palNum);
-                FillBgTilemapBufferRect(3, tileNum + 1, x + 1, 16, 1, 1, palNum);
-                FillBgTilemapBufferRect(3, tileNum + 16, x, 17, 1, 1, palNum);
-                FillBgTilemapBufferRect(3, tileNum + 17, x + 1, 17, 1, 1, palNum);
+                FillBgTilemapBufferRect(3, tileNum, x, y, 1, 1, palNum);
+                FillBgTilemapBufferRect(3, tileNum + 1, x + 1, y, 1, 1, palNum);
+                FillBgTilemapBufferRect(3, tileNum + 16, x, y + 1, 1, 1, palNum);
+                FillBgTilemapBufferRect(3, tileNum + 17, x + 1, y + 1, 1, 1, palNum);
             }
         }
     }

@@ -669,8 +669,13 @@ static void PrintBadgeCount(void)
         if (FlagGet(flagId))
             nbadges++;
     }
+    for (flagId = FLAG_JOHTO_BADGE01_GET; flagId < FLAG_JOHTO_BADGE01_GET + 8; flagId++) // PokemonTBD: JOHTO's count too
+    {
+        if (FlagGet(flagId))
+            nbadges++;
+    }
     AddTextPrinterParameterized3(MAIN_MENU_WINDOW_CONTINUE, FONT_NORMAL, 2, 66, sTextColor2, -1, gText_Badges);
-    ptr = ConvertIntToDecimalStringN(strbuf, nbadges, STR_CONV_MODE_LEADING_ZEROS, 1);
+    ptr = ConvertIntToDecimalStringN(strbuf, nbadges, STR_CONV_MODE_LEFT_ALIGN, 2);
     StringAppend(ptr, gTextJPDummy_Ko);
     AddTextPrinterParameterized3(MAIN_MENU_WINDOW_CONTINUE, FONT_NORMAL, 62, 66, sTextColor2, -1, strbuf);
 }

@@ -47,7 +47,12 @@ void SaveStatToString(u8 gameStatId, u8 *dest0, u8 color)
             if (FlagGet(flagId))
                 nBadges++;
         }
-        *dest++ = nBadges + CHAR_0;
+        for (flagId = FLAG_JOHTO_BADGE01_GET; flagId < FLAG_JOHTO_BADGE01_GET + 8; flagId++) // PokemonTBD: JOHTO's count too
+        {
+            if (FlagGet(flagId))
+                nBadges++;
+        }
+        dest = ConvertIntToDecimalStringN(dest, nBadges, STR_CONV_MODE_LEFT_ALIGN, 2);
         *dest++ = 10; // 'こ'
         *dest++ = EOS;
         break;
