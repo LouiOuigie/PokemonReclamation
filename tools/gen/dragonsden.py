@@ -48,6 +48,9 @@ def objects(layout: str) -> list[dict]:
                 obj('OBJ_EVENT_GFX_COOLTRAINER_F', 8, 8, 'DragonsDen_B1F_EventScript_Cara', trainer=True, sight=3),
                 obj('OBJ_EVENT_GFX_LITTLE_GIRL', 4, 17, 'DragonsDen_B1F_EventScript_Lea', move='MOVEMENT_TYPE_FACE_RIGHT', trainer=True, sight=1),
                 obj('OBJ_EVENT_GFX_LITTLE_GIRL', 4, 18, 'DragonsDen_B1F_EventScript_Pia', move='MOVEMENT_TYPE_FACE_RIGHT', trainer=True, sight=1)]
+        # the Masters League: LANCE trains here once he is no longer Champion (the map's script shows him)
+        out.append(obj('OBJ_EVENT_GFX_LANCE', 21, 30, 'DragonsDen_B1F_EventScript_Lance', 'FLAG_TEMP_3',
+                       local='LOCALID_DRAGONS_DEN_LANCE', wander=1))
     if layout == SHRINE:                    # the elders; Clair comes in during the test
         out += [obj('OBJ_EVENT_GFX_OLD_MAN_1', 5, 1, 'DragonShrine_EventScript_Elder1', local='LOCALID_DRAGON_SHRINE_ELDER'),
                 obj('OBJ_EVENT_GFX_OLD_MAN_1', 2, 4, 'DragonShrine_EventScript_Elder2', move='MOVEMENT_TYPE_FACE_RIGHT'),

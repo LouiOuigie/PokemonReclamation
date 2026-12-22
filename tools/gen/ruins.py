@@ -441,8 +441,8 @@ def maps() -> dict[str, dict[str, Json]]:
     o['warp_events'].append(warp(*CAVES[0], 'UnionCave_B1F', 2))
     o['warp_events'].append(warp(*CAVES[1], 'UnionCave_B1F', 3))
     o['warp_events'].append(warp(ruins_of_alph_GATE[0], ruins_of_alph_GATE[1] + 3, 'Route32_RuinsOfAlphGate', 1))
-    for i in (2, 3):                                     # warps 9, 10
-        o['warp_events'].append(warp(NORTH_GATE[0] + i, NORTH_GATE[1] + 5, 'Route36_RuinsOfAlphGate', i))
+    for i in (2, 3):                                     # warps 9, 10; both arrive on the gate's one mat (its warp 2)
+        o['warp_events'].append(warp(NORTH_GATE[0] + i, NORTH_GATE[1] + 5, 'Route36_RuinsOfAlphGate', 2))
     o['object_events'] = [
         obj('OBJ_EVENT_GFX_YOUNGSTER', 6, 20, 'RuinsOfAlph_Outside_EventScript_Nathan', trainer=3),
         obj('OBJ_EVENT_GFX_FISHER', 13, 17, 'RuinsOfAlph_Outside_EventScript_Fisher', 'MOVEMENT_TYPE_LOOK_AROUND'),

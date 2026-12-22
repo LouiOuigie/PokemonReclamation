@@ -54,6 +54,12 @@ def buildings() -> dict[str, tuple[list[list[int]], tuple[int, int], tuple[int, 
     center = [[0x17B | 0x3000, 0x17C | 0x3000, 0x17D | 0x3000, 0x17E | 0x3000, 0x17F | 0x3000]] + \
         part(viridian(), 24, 23, 5, 4)              # door (2, 4)
     tower = part(violet(), 22, 0, 7, 7)             # door (3, 5), bottom row walkable
+    # Violet's forest reaches into the stamp's corner once its edge trees are mended (gen tree_edges):
+    # bushes there, as before the mend, so this map does not depend on the state of Violet's
+    for row in tower:
+        for x, t in enumerate(row):
+            if 0x00E <= t & 0x3FF <= 0x027 and (t & 0x3FF) not in (0x010, 0x011):
+                row[x] = 0x005 | 0x400
     # Violet's bottom corners are tree trunks whose trees stand outside the stamp: grass instead
     for x in (0, 6):
         assert tower[6][x] & 0x3FF == 0x2DB
@@ -222,7 +228,7 @@ def tower_room(layout: str) -> list[list[int]]:
     walk = reach_ - cliffs
     stage = {(x, y) for x in range(12) for y in (1, 2, 3)} if layout == 'EcruteakCity_DanceTheater' else set()
     solid_extra = set(GYM_STATUES if layout == 'EcruteakCity_Gym' else THEATER_PANELS if stage else [])
-    walk -= solid_extra
+    walk = (walk | stage) - solid_extra      # the stage is raised: no warp reaches it under Crystal's rules, but it is floor
     # Tin Tower 1F: the walled middle is a dais the beasts stand on; Crystal's stairs up (10,2) appear
     # only with the RAINBOW WING (the map's script), so they are floor
     dais = ({(x, y) for x in range(7, 13) for y in range(5, 10) if coll[x, y] == 'FLOOR'}
