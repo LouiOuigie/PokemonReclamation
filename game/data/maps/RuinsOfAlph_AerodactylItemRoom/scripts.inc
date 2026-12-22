@@ -1,0 +1,6 @@
+RuinsOfAlph_AerodactylItemRoom_MapScripts::
+	.byte 0
+
+RuinsOfAlph_AerodactylItemRoom_EventScript_AncientReplica::
+	msgbox RuinsOfAlph_AerodactylItemRoom_Text_AncientReplica, MSGBOX_SIGN
+	end

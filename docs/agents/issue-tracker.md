@@ -4,13 +4,9 @@ Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all o
 
 ## This repo
 
-Issues live in **LouiOuigie/PokemonTBD**, the top-level project repo, including issues about the
-game code in the `pokeTBD/` submodule (repo LouiOuigie/pokefirered-tbd).
-
-- Always pass `--repo LouiOuigie/PokemonTBD` to `gh issue ...`. Inside `pokeTBD/`, `gh` would
-  otherwise pick the game repo, or even upstream pret, whose remote is still called `origin` there.
-- A game commit can't close a project issue. Commit the fix in the game repo, then commit the
-  submodule pointer in the project with `Closes #N`, one commit per issue.
+Use `--repo LouiOuigie/PokemonTBD` for all game and tooling issues. The source under
+`game/` belongs to this repository. Commit related changes together and use
+`Closes #N` in the pull request.
 
 ## Conventions
 

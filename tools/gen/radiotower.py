@@ -5,7 +5,7 @@ import struct
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, append_tileset, layout_entry, layouts_json_upsert, write_layout_bins
 from gen.hideout import CRATE, COMPUTERS, LOCKERS_WALL, add, hideout_floor, obj, objs
-from tbd import GAME
+from reclamation import GAME
 
 Cell = tuple[int, int]
 
@@ -57,7 +57,7 @@ def _u(path: str, f: str) -> tuple[int, ...]:
 
 
 def gen_radio_tower_tiles(argv: Sequence[str] = ()) -> None:
-    """Append mirrored staircases and the reception counter to pokeTBD/data/tilesets/secondary/condominiums."""
+    """Append mirrored staircases and the reception counter to game/data/tilesets/secondary/condominiums."""
     ts = os.path.join(GAME, 'data/tilesets', CONDO)
     meta, attr = _u(os.path.join(ts, 'metatiles.bin'), 'H'), _u(os.path.join(ts, 'metatile_attributes.bin'), 'I')
     metas, attrs = [], []
@@ -307,27 +307,27 @@ def gen_tower(n: int) -> None:
 
 
 def gen_radio_tower_1f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/RadioTower_1F (Building + Condominiums tilesets)."""
+    """Generate game/data/layouts/RadioTower_1F (Building + Condominiums tilesets)."""
     gen_tower(1)
 
 
 def gen_radio_tower_2f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/RadioTower_2F (Building + Condominiums tilesets)."""
+    """Generate game/data/layouts/RadioTower_2F (Building + Condominiums tilesets)."""
     gen_tower(2)
 
 
 def gen_radio_tower_3f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/RadioTower_3F (Building + Condominiums tilesets)."""
+    """Generate game/data/layouts/RadioTower_3F (Building + Condominiums tilesets)."""
     gen_tower(3)
 
 
 def gen_radio_tower_4f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/RadioTower_4F (Building + Condominiums tilesets)."""
+    """Generate game/data/layouts/RadioTower_4F (Building + Condominiums tilesets)."""
     gen_tower(4)
 
 
 def gen_radio_tower_5f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/RadioTower_5F (Building + Condominiums tilesets)."""
+    """Generate game/data/layouts/RadioTower_5F (Building + Condominiums tilesets)."""
     gen_tower(5)
 
 
@@ -373,12 +373,12 @@ def gen_rooms(name: str, lid: str, rows: list[list[int]], plan: list[str]) -> No
 
 
 def gen_goldenrod_switch_rooms(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/GoldenrodUnderground_SwitchRooms (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/GoldenrodUnderground_SwitchRooms (Building + SilphCo tilesets)."""
     gen_rooms('GoldenrodUnderground_SwitchRooms', 'LAYOUT_GOLDENROD_UNDERGROUND_SWITCH_ROOMS', *switch_rooms())
 
 
 def gen_goldenrod_warehouse(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/GoldenrodUnderground_Warehouse (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/GoldenrodUnderground_Warehouse (Building + SilphCo tilesets)."""
     gen_rooms('GoldenrodUnderground_Warehouse', 'LAYOUT_GOLDENROD_UNDERGROUND_WAREHOUSE', *warehouse())
 
 
@@ -450,7 +450,7 @@ def tunnel() -> list[list[int]]:
 
 
 def gen_goldenrod_underground(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/GoldenrodUnderground (Building + UndergroundPath tilesets)."""
+    """Generate game/data/layouts/GoldenrodUnderground (Building + UndergroundPath tilesets)."""
     gen_underground_door()
     rows = tunnel()
     for row in rows:

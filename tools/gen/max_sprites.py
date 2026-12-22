@@ -2,7 +2,7 @@
 from pathlib import Path
 
 from PIL import Image, ImageOps
-from tbd import GAME, TOOLS
+from reclamation import GAME, TOOLS
 
 ART = Path(TOOLS) / 'gen/max'
 GFX = Path(GAME) / 'graphics'

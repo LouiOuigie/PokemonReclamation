@@ -1,10 +1,10 @@
 """Every person and POKeMON sprite has its text colour (src/dynamic_placeholder_text_util.c, sTextColorTable).
 
 Sprites past the table's end spoke in grey: every one added after WHITNEY, found with WALLACE (2026-12-18).
-Run: tools/tbd.py py tools/tests/check_text_colors.py
+Run: tools/reclamation.py py tools/tests/check_text_colors.py
 """
 import re, sys
-from tbd import GAME, defines, read
+from reclamation import GAME, defines, read
 
 ids = {v: k for k, v in defines('include/constants/event_objects.h').items() if k.startswith('OBJ_EVENT_GFX_')}
 src = read(f'{GAME}/src/dynamic_placeholder_text_util.c')

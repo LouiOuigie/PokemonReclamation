@@ -1,10 +1,10 @@
 """Two pictures that were stand-ins: the SILVER WING's bag icon and the Route 34 gate's BUTTERFREE.
 
-Run (any debug start; it is built for the Tin Tower's): tools/tbd.py rebuild-all tintower --no-release, then
-  tools/tbd.py py tools/tests/check_stand_in_pictures.py
+Run (any debug start; it is built for the Tin Tower's): tools/reclamation.py rebuild-all tintower --no-release, then
+  tools/reclamation.py py tools/tests/check_stand_in_pictures.py
 Reads the game's item icon table and the gate's people in memory. How they look: tools/scenarios/silver-wing-butterfree.txt.
 """
-from tbd import debug_rom, defines, emu_run_line, open_target
+from reclamation import debug_rom, defines, emu_run_line, open_target
 
 CONST = defines('include/constants/items.h', 'include/constants/event_objects.h')
 bad = 0

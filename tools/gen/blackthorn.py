@@ -50,7 +50,7 @@ def blackthorn_plan() -> list[str]:
 
 
 def gen_blackthorn(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/BlackthornCity (General + ViridianCity tilesets, as Mahogany)."""
+    """Generate game/data/layouts/BlackthornCity (General + ViridianCity tilesets, as Mahogany)."""
     from gen.route45 import route45_plan
     # Route 45's mountain is rock (route45.rock_walls), not trees: Blackthorn's bottom row of trees
     # must end whole there, so the neighbour's trees are given as bushes ('F': solid, not a tree)
@@ -123,7 +123,7 @@ def gym_pixels() -> list[list[list[int]]]:
 
 def gym_tiles_build() -> tuple[list, list[int], list[int]]:
     import struct
-    from tbd import game
+    from reclamation import game
     from gen.common import tower_tiles_METATILE as T
     metas_bin = open(game('data/tilesets/secondary/pewter_gym/metatiles.bin'), 'rb').read()
     attrs_bin = open(game('data/tilesets/secondary/pewter_gym/metatile_attributes.bin'), 'rb').read()
@@ -148,10 +148,10 @@ def gym_tiles_build() -> tuple[list, list[int], list[int]]:
 
 def gen_blackthorn_gym_tiles(argv: Sequence[str] = ()) -> None:
     """Append Clair's Gym's lava, sunk boulder, block and hole metatiles to the Pewter Gym tileset
-    (pokeTBD/data/tilesets/secondary/pewter_gym) and write its palette 7."""
+    (game/data/tilesets/secondary/pewter_gym) and write its palette 7."""
     import os
     from gen.common import append_tileset
-    from tbd import game
+    from reclamation import game
     ts = game('data/tilesets/secondary/pewter_gym')
     tiles, metas, attrs = gym_tiles_build()
     append_tileset(ts, gym_tiles_ORIG_TILES, gym_tiles_ORIG_METATILES, tiles, metas, attrs)
@@ -175,7 +175,7 @@ GYM_FILLS = [[(8, 2), (8, 3)], [(2, 4), (2, 5), (3, 5)], [(8, 6), (8, 7)]]
 
 def gym_floor(layout: str) -> list[list[int]]:
     from gen.common import tower_tiles_METATILE as T
-    from tbd import crystal_collision
+    from reclamation import crystal_collision
     col = crystal_collision(GYM_FLOORS[layout])[0]
     first = layout.endswith('1F')
     rows = []
@@ -206,7 +206,7 @@ def gym_floor(layout: str) -> list[list[int]]:
 
 
 def gen_blackthorn_gym(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/BlackthornGym_1F and _2F (Building + PewterGym tilesets)."""
+    """Generate game/data/layouts/BlackthornGym_1F and _2F (Building + PewterGym tilesets)."""
     from gen.common import tower_tiles_METATILE as T, layout_entry, layouts_json_upsert, write_layout_bins
     for layout in GYM_FLOORS:
         rows = gym_floor(layout)
@@ -236,7 +236,7 @@ def gen_clair_sprite(argv: Sequence[str] = ()) -> None:
     import os
     from PIL import Image
     from gen.goldenrod import read_pal
-    from tbd import GAME
+    from reclamation import GAME
     people = os.path.join(GAME, 'graphics/object_events/pics/people')
     src = Image.open(os.path.join(people, 'lorelei.png'))
     out = src.copy()

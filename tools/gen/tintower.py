@@ -5,7 +5,7 @@ from gen.common import (SOLID, WALK, layout_entry, layouts_json_upsert, write_la
                         tower_tiles_METATILE as T)
 from gen.route27 import add_to_group, warp
 from gen.route45 import item, obj
-from tbd import CRYSTAL, GAME, crystal_collision, game, read
+from reclamation import CRYSTAL, GAME, crystal_collision, game, read
 
 # ---------------------------------------------------------------------------------------------
 # gen_tin_tower_tiles

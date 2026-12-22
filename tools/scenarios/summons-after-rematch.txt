@@ -1,7 +1,7 @@
-# The Summons' real trigger, on the `summons` debug start (tools/tbd.py rebuild-all summons --no-release):
+# The Summons' real trigger, on the `summons` debug start (tools/reclamation.py rebuild-all summons --no-release):
 # the ELITE FOUR rematch's Champion beaten -> Hall of Fame -> credits -> CONTINUE -> OAK walks up
 # outside the player's house.
-# tools/tbd.py emu run summons --script tools/scenarios/summons-after-rematch.txt --no-save --sheet
+# tools/reclamation.py emu run summons --script tools/scenarios/summons-after-rematch.txt --no-save --sheet
 # The debug start opens with that walk-up already due, so it is played through first and the Summons
 # then taken back (clearflag), to see the Champion's room set it up again.
 # Expect: VAR_MAP_SCENE_PALLET_TOWN_OAK 3 after the first Summons, 4 once the Champion is beaten;

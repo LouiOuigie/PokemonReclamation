@@ -1,5 +1,5 @@
 # Debug-start cheats: the START menu's CHEATS entry and all four cheats.
-# Run:  tools/tbd.py emu run route34 --script tools/scenarios/cheats.txt --no-save
+# Run:  tools/reclamation.py emu run route34 --script tools/scenarios/cheats.txt --no-save
 # Expect:
 #   - shots 1-3: START menu with CHEATS above EXIT; cheats menu all OFF; then all ON.
 #   - the four FLAG_CHEAT_... flags read True; `state` shows money 999999.

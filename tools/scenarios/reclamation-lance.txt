@@ -1,8 +1,8 @@
 # LANCE's lead to the Reclamation: the player comes out of the Hall of Fame into the Plateau's
 # POKeMON CENTER (VAR_RECLAMATION_SCENE 1, set by the Johto Hall of Fame), LANCE walks up, says MAX
 # is in GIOVANNI's office under MAHOGANY's shop, and his DRAGONITE carries the player there.
-# tools/tbd.py build-playtest reclamation, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/reclamation-lance.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest reclamation, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/reclamation-lance.txt --no-save --sheet --video
 # Expect: LANCE at (4,7) walks to (4,5); after YES the player is in MahoganyTown (11,8), below the
 # shop's door, VAR_RECLAMATION_SCENE 2; the shop's stairs are open (MahoganyTown_Mart, then
 # TeamRocketBase_B1F by the stairs at (7,1)).

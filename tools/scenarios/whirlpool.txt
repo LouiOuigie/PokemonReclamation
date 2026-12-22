@@ -1,6 +1,6 @@
 # HM09 WHIRLPOOL (ADR 0008): taught from the TM case to a Water type only, then used on Route 41's
 # whirlpool south of the south-east island, from the A-press prompt and from the party menu.
-# Run:  tools/tbd.py emu run route40 --script tools/scenarios/whirlpool.txt --no-save --sheet
+# Run:  tools/reclamation.py emu run route40 --script tools/scenarios/whirlpool.txt --no-save --sheet
 # Expect:
 #   - the debug start's bag has HM03 and HM04; HM04's slot is rewritten to HM09 (item 347).
 #     The address is gSaveBlock1Ptr (0x2025594 on this boot) + bagPocket_TMHM (0x464) + slot 2;

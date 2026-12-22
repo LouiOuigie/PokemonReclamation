@@ -1,7 +1,7 @@
 """Mt. Mortar's second part (2026-12-22): 2F, B1F, the middle mouth, the items, HUGH.
 
-Run: tools/tbd.py build-playtest route27, then
-  tools/tbd.py py tools/tests/check_mt_mortar_part2.py
+Run: tools/reclamation.py build-playtest route27, then
+  tools/reclamation.py py tools/tests/check_mt_mortar_part2.py
 1. Every new warp leads to its partner: stepping onto it lands on the partner's cell.
 2. The fourteen new item balls: each is picked up and sets its own flag.
 3. HUGH on 2F battles as trainer TRAINER_SUPER_NERD_HUGH and is marked beaten.
@@ -11,8 +11,8 @@ items: tools/tests/check_johto_left_out.py.
 import os
 import struct
 import sys
-import tbd
-from tbd import ROOT, defines, emu_run_line, flag_address, in_battle, map_name, open_target
+import reclamation
+from reclamation import ROOT, defines, emu_run_line, flag_address, in_battle, map_name, open_target
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from gen.mtmortar import DOWN, IN, ITEM_PREFIX, ITEMS, MAP_ID, OUT, UP, WARPS
 
@@ -52,8 +52,8 @@ def flagged(name: str) -> bool:
 
 def beside(name: str, x: int, y: int) -> list[tuple[str, tuple[int, int]]]:
     """Free cells next to (x, y) with the direction to face it, out of every trainer's sight."""
-    rec = tbd.find_map(name)
-    free = tbd.Grid.of(rec).free
+    rec = reclamation.find_map(name)
+    free = reclamation.Grid.of(rec).free
     people = {(o['x'], o['y']) for o in rec.json['object_events']}
     eyes = [(o['x'], o['y'], int(o['trainer_sight_or_berry_tree_id'])) for o in rec.json['object_events']
             if o.get('trainer_type', 'TRAINER_TYPE_NONE') != 'TRAINER_TYPE_NONE']
@@ -73,13 +73,13 @@ with emu:
     # 1. The warps, from the land beside each
     for name, warps in NEW.items():
         for x, y, dest, wid in warps:
-            spots = [s for s in beside(name, x, y) if tbd.firered_terrain(tbd.find_map(name)).get(s[1]) == 'walk']
+            spots = [s for s in beside(name, x, y) if reclamation.firered_terrain(reclamation.find_map(name)).get(s[1]) == 'walk']
             assert spots, (name, x, y)
             facing, (sx, sy) = spots[0]
             run(f'warp {name} {sx} {sy}', 'frames 40', f'walk {facing.lower()} 1', 'frames 120')
             if where()[0] == name:                          # a cave mouth: a second step goes through it
                 run(f'walk {facing.lower()} 1', 'frames 120')
-            want = (NAME[dest],) + tuple((tbd.find_map(NAME[dest]).json['warp_events'][wid][k]) for k in ('x', 'y'))
+            want = (NAME[dest],) + tuple((reclamation.find_map(NAME[dest]).json['warp_events'][wid][k]) for k in ('x', 'y'))
             got = where()
             check(f'{name} ({x},{y}) leads to {want[0]} ({want[1]},{want[2]})',
                   got[0] == want[0] and abs(got[1] - want[1]) + abs(got[2] - want[2]) <= 1, got)
@@ -100,7 +100,7 @@ with emu:
             check(f'{item} in {name} at ({x},{y})', flagged(flag) and bag('ITEM_' + item) == had + 1, (flagged(flag), had, bag('ITEM_' + item)))
 
     # 3. HUGH: spoken to from the cell below him
-    hugh = next(o for o in tbd.find_map(UP).json['object_events'] if o['script'].endswith('_Hugh'))
+    hugh = next(o for o in reclamation.find_map(UP).json['object_events'] if o['script'].endswith('_Hugh'))
     run('setflag FLAG_CHEAT_ONE_HIT_KO', f"warp {UP} {hugh['x']} {hugh['y'] + 1}", 'frames 20', 'press UP 2 20', 'press A 4 60')
     for _ in range(60):
         if in_battle(emu):

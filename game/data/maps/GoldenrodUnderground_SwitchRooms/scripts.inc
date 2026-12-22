@@ -1,0 +1,187 @@
+GoldenrodUnderground_SwitchRooms_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodUnderground_SwitchRooms_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, GoldenrodUnderground_SwitchRooms_OnLoad
+	.byte 0
+
+GoldenrodUnderground_SwitchRooms_OnTransition::
+	call RadioTower_EventScript_HidePeople
+	setflag FLAG_TEMP_5
+	end
+
+GoldenrodUnderground_SwitchRooms_OnLoad::
+	special UndergroundDrawDoors
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_GruntM13::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_13, GoldenrodUnderground_SwitchRooms_Text_GruntM13Seen, GoldenrodUnderground_SwitchRooms_Text_GruntM13Beaten
+	msgbox GoldenrodUnderground_SwitchRooms_Text_GruntM13After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_GruntM11::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_11, GoldenrodUnderground_SwitchRooms_Text_GruntM11Seen, GoldenrodUnderground_SwitchRooms_Text_GruntM11Beaten
+	msgbox GoldenrodUnderground_SwitchRooms_Text_GruntM11After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_GruntM25::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_25, GoldenrodUnderground_SwitchRooms_Text_GruntM25Seen, GoldenrodUnderground_SwitchRooms_Text_GruntM25Beaten
+	msgbox GoldenrodUnderground_SwitchRooms_Text_GruntM25After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_GruntF3::
+	trainerbattle_single TRAINER_ROCKET_GRUNTF_3, GoldenrodUnderground_SwitchRooms_Text_GruntF3Seen, GoldenrodUnderground_SwitchRooms_Text_GruntF3Beaten
+	msgbox GoldenrodUnderground_SwitchRooms_Text_GruntF3After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_Duncan::
+	trainerbattle_single TRAINER_BURGLAR_DUNCAN, GoldenrodUnderground_SwitchRooms_Text_DuncanSeen, GoldenrodUnderground_SwitchRooms_Text_DuncanBeaten
+	msgbox GoldenrodUnderground_SwitchRooms_Text_DuncanAfter, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_Eddie::
+	trainerbattle_single TRAINER_BURGLAR_EDDIE, GoldenrodUnderground_SwitchRooms_Text_EddieSeen, GoldenrodUnderground_SwitchRooms_Text_EddieBeaten
+	msgbox GoldenrodUnderground_SwitchRooms_Text_EddieAfter, MSGBOX_AUTOCLOSE
+	end
+
+@ ---- Silver (Crystal's UndergroundRivalScene): he comes down the stairs behind the player.
+@ A loss whites out, as every battle with Silver (the project owner, 2026-12-06). ----
+GoldenrodUnderground_SwitchRooms_EventScript_Silver1::
+	lockall
+	setvar VAR_0x8008, 1
+	goto GoldenrodUnderground_SwitchRooms_EventScript_Silver
+GoldenrodUnderground_SwitchRooms_EventScript_Silver2::
+	lockall
+	setvar VAR_0x8008, 2
+GoldenrodUnderground_SwitchRooms_EventScript_Silver::
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	playse SE_EXIT
+	clearflag FLAG_TEMP_5
+	addobject LOCALID_UNDERGROUND_SILVER
+	waitse
+	call_if_eq VAR_0x8008, 1, GoldenrodUnderground_SwitchRooms_EventScript_SilverApproach1
+	call_if_eq VAR_0x8008, 2, GoldenrodUnderground_SwitchRooms_EventScript_SilverApproach2
+	playbgm MUS_ENCOUNTER_JOHTO_RIVAL, 0
+	msgbox GoldenrodUnderground_SwitchRooms_Text_SilverBefore
+	closemessage
+	call_if_eq VAR_JOHTO_STARTER, 0, GoldenrodUnderground_SwitchRooms_EventScript_SilverBattleChikorita
+	call_if_eq VAR_JOHTO_STARTER, 1, GoldenrodUnderground_SwitchRooms_EventScript_SilverBattleCyndaquil
+	call_if_eq VAR_JOHTO_STARTER, 2, GoldenrodUnderground_SwitchRooms_EventScript_SilverBattleTotodile
+	msgbox GoldenrodUnderground_SwitchRooms_Text_SilverAfter
+	closemessage
+	call_if_eq VAR_0x8008, 1, GoldenrodUnderground_SwitchRooms_EventScript_SilverLeave1
+	call_if_eq VAR_0x8008, 2, GoldenrodUnderground_SwitchRooms_EventScript_SilverLeave2
+	playse SE_EXIT
+	removeobject LOCALID_UNDERGROUND_SILVER
+	setflag FLAG_TEMP_5
+	setvar VAR_MAP_SCENE_GOLDENROD_UNDERGROUND_SWITCH_ROOMS, 1
+	fadedefaultbgm
+	releaseall
+	end
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverApproach1::
+	applymovement LOCALID_UNDERGROUND_SILVER, GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Approach1
+	waitmovement 0
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverApproach2::
+	applymovement LOCALID_UNDERGROUND_SILVER, GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Approach2
+	waitmovement 0
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverLeave1::
+	applymovement LOCALID_UNDERGROUND_SILVER, GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Leave1
+	waitmovement 0
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverLeave2::
+	applymovement LOCALID_UNDERGROUND_SILVER, GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Leave2
+	waitmovement 0
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverBattleChikorita::
+	trainerbattle_no_intro TRAINER_SILVER_UNDERGROUND_CHIKORITA, GoldenrodUnderground_SwitchRooms_Text_SilverWin
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverBattleCyndaquil::
+	trainerbattle_no_intro TRAINER_SILVER_UNDERGROUND_CYNDAQUIL, GoldenrodUnderground_SwitchRooms_Text_SilverWin
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverBattleTotodile::
+	trainerbattle_no_intro TRAINER_SILVER_UNDERGROUND_TOTODILE, GoldenrodUnderground_SwitchRooms_Text_SilverWin
+	return
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Approach1::
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Approach2::
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Leave1::
+	walk_right
+	walk_right
+	walk_right
+	walk_up
+	step_end
+
+GoldenrodUnderground_SwitchRooms_EventScript_SilverMovement_Leave2::
+	walk_right
+	walk_right
+	walk_right
+	walk_up
+	walk_up
+	step_end
+
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchSwitch1::
+	lockall
+	setvar VAR_0x8004, 0
+	msgbox GoldenrodUnderground_SwitchRooms_Text_Switch1
+	goto GoldenrodUnderground_SwitchRooms_EventScript_Switch
+
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchSwitch2::
+	lockall
+	setvar VAR_0x8004, 1
+	msgbox GoldenrodUnderground_SwitchRooms_Text_Switch2
+	goto GoldenrodUnderground_SwitchRooms_EventScript_Switch
+
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchSwitch3::
+	lockall
+	setvar VAR_0x8004, 2
+	msgbox GoldenrodUnderground_SwitchRooms_Text_Switch3
+	goto GoldenrodUnderground_SwitchRooms_EventScript_Switch
+
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchEmergency::
+	lockall
+	setvar VAR_0x8004, 3
+	msgbox GoldenrodUnderground_SwitchRooms_Text_Emergency
+	goto GoldenrodUnderground_SwitchRooms_EventScript_Switch
+
+@ A switch: VAR_0x8004 is which (0-2; 3 the emergency switch).
+GoldenrodUnderground_SwitchRooms_EventScript_Switch::
+	special UndergroundSwitchIsOn
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodUnderground_SwitchRooms_EventScript_SwitchOn
+	msgbox GoldenrodUnderground_SwitchRooms_Text_OffTurnOn, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodUnderground_SwitchRooms_EventScript_SwitchEnd
+	goto GoldenrodUnderground_SwitchRooms_EventScript_SwitchFlip
+
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchOn::
+	msgbox GoldenrodUnderground_SwitchRooms_Text_OnTurnOff, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodUnderground_SwitchRooms_EventScript_SwitchEnd
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchFlip::
+	playse SE_DOOR
+	special UndergroundFlipSwitch
+	special DrawWholeMapView
+	waitse
+GoldenrodUnderground_SwitchRooms_EventScript_SwitchEnd::
+	releaseall
+	end

@@ -1,7 +1,7 @@
 # MISTY's and LT. SURGE's part of the Masters League, from the MASTERS scenario: WALLACE and WATTSON, MISTY on ROUTE 20,
 # LT. SURGE in the POWER PLANT, GOLD at the other two GYMs, and LANCE's list.
-# tools/tbd.py build-playtest masters, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/masters-water-electric.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/masters-water-electric.txt --no-save --sheet --video
 frames 300
 setflag FLAG_CHEAT_ONE_HIT_KO
 setflag FLAG_CHEAT_NO_DAMAGE

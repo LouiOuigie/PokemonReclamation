@@ -1,0 +1,80 @@
+AzaleaTown_CharcoalKiln_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AzaleaTown_CharcoalKiln_OnTransition
+	.byte 0
+
+@ Crystal: once Slowpoke Well is cleared the apprentice is off in Ilex Forest
+@ looking for the Farfetch'd; when the player herds it back the boss goes there
+@ too. After the boss gives HM01 all three are home.
+AzaleaTown_CharcoalKiln_OnTransition::
+	clearflag FLAG_HIDE_CHARCOAL_KILN_BOSS
+	clearflag FLAG_HIDE_CHARCOAL_KILN_APPRENTICE
+	setflag FLAG_HIDE_CHARCOAL_KILN_FARFETCHD
+	goto_if_set FLAG_GOT_HM01_FROM_CHARCOAL_MASTER, AzaleaTown_CharcoalKiln_OnTransition_AllHome
+	call_if_ge VAR_MAP_SCENE_AZALEA_TOWN, 3, AzaleaTown_CharcoalKiln_EventScript_HideApprentice
+	call_if_set FLAG_HERDED_FARFETCHD, AzaleaTown_CharcoalKiln_EventScript_HideBoss
+	end
+
+AzaleaTown_CharcoalKiln_OnTransition_AllHome:
+	clearflag FLAG_HIDE_CHARCOAL_KILN_FARFETCHD
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_HideApprentice::
+	setflag FLAG_HIDE_CHARCOAL_KILN_APPRENTICE
+	return
+
+AzaleaTown_CharcoalKiln_EventScript_HideBoss::
+	setflag FLAG_HIDE_CHARCOAL_KILN_BOSS
+	return
+
+AzaleaTown_CharcoalKiln_EventScript_Boss::
+	goto_if_set FLAG_GOT_HM01_FROM_CHARCOAL_MASTER, AzaleaTown_CharcoalKiln_EventScript_BossGotCut
+	goto_if_ge VAR_MAP_SCENE_AZALEA_TOWN, 3, AzaleaTown_CharcoalKiln_EventScript_BossSlowpokeBack
+	msgbox AzaleaTown_CharcoalKiln_Text_SlowpokeDisappeared, MSGBOX_NPC
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_BossSlowpokeBack::
+	msgbox AzaleaTown_CharcoalKiln_Text_ApprenticeHasntComeBack, MSGBOX_NPC
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_BossGotCut::
+	msgbox AzaleaTown_CharcoalKiln_Text_ThatTakesGuts, MSGBOX_NPC
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_Apprentice::
+	lock
+	faceplayer
+	goto_if_set FLAG_GOT_CHARCOAL_IN_KILN, AzaleaTown_CharcoalKiln_EventScript_ApprenticeCoolest
+	goto_if_set FLAG_GOT_HM01_FROM_CHARCOAL_MASTER, AzaleaTown_CharcoalKiln_EventScript_ApprenticeCharcoal
+	msgbox AzaleaTown_CharcoalKiln_Text_WhereHaveSlowpokeGone
+	release
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_ApprenticeCharcoal::
+	msgbox AzaleaTown_CharcoalKiln_Text_ForgotToThankYou
+	checkitemspace ITEM_CHARCOAL
+	goto_if_eq VAR_RESULT, FALSE, AzaleaTown_CharcoalKiln_EventScript_ApprenticeNoRoom
+	giveitem_msg AzaleaTown_CharcoalKiln_Text_ReceivedCharcoal, ITEM_CHARCOAL
+	setflag FLAG_GOT_CHARCOAL_IN_KILN
+	msgbox AzaleaTown_CharcoalKiln_Text_ExplainCharcoal
+	release
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_ApprenticeNoRoom::
+	msgbox AzaleaTown_CharcoalKiln_Text_ApprenticeNoRoom
+	release
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_ApprenticeCoolest::
+	msgbox AzaleaTown_CharcoalKiln_Text_YoureTheCoolest
+	release
+	end
+
+AzaleaTown_CharcoalKiln_EventScript_Farfetchd::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_FARFETCHD, CRY_MODE_NORMAL
+	msgbox AzaleaTown_CharcoalKiln_Text_Kwaa
+	waitmoncry
+	release
+	end

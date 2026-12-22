@@ -1,12 +1,12 @@
 """HO-OH's three endings on the Tin Tower's roof: caught, run from, knocked out; and who stands there after.
 
-Run (the HO-OH scenario): tools/tbd.py build-playtest hooh, then
-  tools/tbd.py py tools/tests/check_ho_oh.py
+Run (the HO-OH scenario): tools/reclamation.py build-playtest hooh, then
+  tools/reclamation.py py tools/tests/check_ho_oh.py
 Caught: never back (FLAG_FOUGHT_HO_OH), holding the SACRED ASH. Run from: back on the next climb. Knocked
 out: gone (FLAG_HO_OH_FLEW_AWAY) until that flag is cleared, which a LEAGUE win does (rainbow-wing.txt).
 """
 import sys
-from tbd import defines, emu_run_line, open_target
+from reclamation import defines, emu_run_line, open_target
 
 BALLS = 0x430       # SaveBlock1's bagPocket_PokeBalls
 CONST = defines('include/constants/flags.h', 'include/constants/items.h', 'include/constants/species.h')

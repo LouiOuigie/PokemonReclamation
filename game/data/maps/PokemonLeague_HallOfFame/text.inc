@@ -1,0 +1,53 @@
+PokemonLeague_HallOfFame_Text_OakCongratulations::
+    .string "OAK: Er-hem!\n"
+    .string "Congratulations, {PLAYER}!\p"
+    .string "This floor is the POKéMON HALL OF\n"
+    .string "FAME.\p"
+    .string "POKéMON LEAGUE CHAMPIONS are\n"
+    .string "honored for their exploits here.\p"
+    .string "Their POKéMON are also recorded in\n"
+    .string "the HALL OF FAME.\p"
+    .string "{PLAYER}!\p"
+    .string "You have worked hard to become\n"
+    .string "the new LEAGUE CHAMPION.\p"
+    .string "Congratulations, {PLAYER}, you and\n"
+    .string "your POKéMON are HALL OF FAMERS!$"
+
+PokemonLeague_HallOfFame_Text_LanceCongratulations::
+    .string "LANCE: You know this floor well. But\n"
+    .string "today it is different.\p"
+    .string "For the first time, a CHAMPION of\n"
+    .string "the MASTERS LEAGUE stands here.\p"
+    .string "One thing troubles me. {RIVAL} has\n"
+    .string "not been seen since the summit.\p"
+    .string "He said he would prove that he is\n"
+    .string "the real POKéMON MASTER. And he\l"
+    .string "has never been one to give up.\p"
+    .string "When I learn where he is, you will\n"
+    .string "be the first to know.\p"
+    .string "But that is for another day. Today,\n"
+    .string "your POKéMON will be recorded in\l"
+    .string "the HALL OF FAME!$"
+
+PokemonLeague_HallOfFame_Text_LanceAgain::
+    .string "LANCE: Back again, {PLAYER}! The\n"
+    .string "MASTERS LEAGUE is never dull with\l"
+    .string "you around.\p"
+    .string "Let us record your POKéMON in the\n"
+    .string "HALL OF FAME once more!$"
+
+PokemonLeague_HallOfFame_Text_LanceNamesMaster::
+    .string "LANCE: So it is settled. {RIVAL}\n"
+    .string "sent word ahead of you.\p"
+    .string "He said only this: “It's {PLAYER}.\n"
+    .string "It was always {PLAYER}.”\p"
+    .string "Eight BADGES of KANTO and eight of\n"
+    .string "JOHTO. Two LEAGUES. The MASTERS\l"
+    .string "LEAGUE. And MT. SILVER.\p"
+    .string "There is no higher peak. By the\n"
+    .string "authority of the POKéMON LEAGUE, I\l"
+    .string "name you…$"
+
+PokemonLeague_HallOfFame_Text_PlayerIsMaster::
+    .string "{PLAYER} became the\n"
+    .string "POKéMON MASTER!$"

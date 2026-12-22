@@ -18,7 +18,7 @@ Everything between two Gyms rises with them, so the player is not forced to grin
 ## Consequences
 
 - Crystal's levels can no longer be copied in as they are. Each new area needs its trainer levels chosen against this table.
-- Wild levels are Crystal's plus a per-map bonus kept in `LEVEL_BONUS` in the johto_encounters section of `tools/tbd.py` (run as `tools/tbd.py encounters`), so regenerating a table keeps the bonus. A new map needs an entry there.
+- Wild levels are Crystal's plus a per-map bonus kept in `LEVEL_BONUS` in the johto_encounters section of `tools/reclamation.py` (run as `tools/reclamation.py encounters`), so regenerating a table keeps the bonus. A new map needs an entry there.
 - Up to Falkner the bonus is small at first (Route 29 unchanged, Route 30 +1, Route 31 and Sprout Tower +2) and trainers rise by 1 to 5 levels, most near the Gym.
 - Chuck (40) and Jasmine (42) sit above the plain Kanto match: the project owner's choice on 2026-12-05, since the fifth Gym comes after the Lighthouse and the sea routes, where a team that battles every trainer reaches about 38.
 - Mt. Mortar's first part (after Morty, before Chuck): trainers 29-30 in front and 32-35 in the hall, KIYO 36-38, wild Pokémon at Crystal's +14 (27-30): the agent's choice on 2026-12-14, for the project owner to review.

@@ -5,7 +5,7 @@ legal() checks every move against the game's own tables, before every run.
 """
 import re
 
-from tbd import GAME, defines, read
+from reclamation import GAME, defines, read
 
 TEAMS = {
     'offense': """

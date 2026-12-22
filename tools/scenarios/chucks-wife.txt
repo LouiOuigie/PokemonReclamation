@@ -1,7 +1,7 @@
 # CHUCK's wife in Cianwood gives HM02 FLY to a player who was given it in KANTO too. She once went by
 # KANTO's flag (FLAG_GOT_HM02, Route 16), so after a real KANTO she said only what she says afterwards.
-# tools/tbd.py build-playtest route40 (CHUCK not beaten), then:
-# tools/tbd.py emu run playtest --script tools/scenarios/chucks-wife.txt --no-save --sheet
+# tools/reclamation.py build-playtest route40 (CHUCK not beaten), then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/chucks-wife.txt --no-save --sheet
 # Expect: first talk "But you can't use FLY without this city's GYM BADGE" and the flag False; with the
 # badge, she gives HM02 and the flag is True; the third talk is about her chubby husband.
 frames 300

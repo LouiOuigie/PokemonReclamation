@@ -1,0 +1,6 @@
+RuinsOfAlph_KabutoItemRoom_MapScripts::
+	.byte 0
+
+RuinsOfAlph_KabutoItemRoom_EventScript_AncientReplica::
+	msgbox RuinsOfAlph_KabutoItemRoom_Text_AncientReplica, MSGBOX_SIGN
+	end

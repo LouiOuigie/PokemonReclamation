@@ -4,7 +4,7 @@ from collections.abc import Sequence
 from gen.common import layout_entry, layouts_json_upsert, write_layout_bins
 from gen.unioncave import ICE, ROCK_TOP, SOLID, cave_floor
 from gen.whirlislands import LETTERS, crystal_warp_list, item_flag, item_script, map_const
-from tbd import GAME
+from reclamation import GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_ice_path
@@ -92,7 +92,7 @@ def dest_layout(crystal_const: str) -> str:
 
 
 def gen_ice_path(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/IcePath_* (General + Seafoam Islands tilesets) and their
+    """Generate game/data/layouts/IcePath_* (General + Seafoam Islands tilesets) and their
     map.json (warps, items, boulders, the rock), from Crystal's collision; and map_groups.json."""
     for layout, (cmap, downs, ups) in FLOORS.items():
         rows, ground = cave_floor(layout, cmap, downs, ups, pad=PAD)

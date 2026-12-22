@@ -1,6 +1,6 @@
 # Domain Docs
 
-This repo is single-context: one `GLOSSARY.md` and one `docs/adr/` at the root, covering both the project tools and the game in `pokeTBD/`.
+This repo is single-context: one `GLOSSARY.md` and one `docs/adr/` at the root, covering both the project tools and the game in `game/`.
 
 ## Before exploring, read these
 

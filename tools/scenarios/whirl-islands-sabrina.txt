@@ -1,5 +1,5 @@
 # Sabrina leaves Lugia's chamber (Whirl Islands B2F), then Lugia waits in its pool (level 50).
-# tools/tbd.py emu run whirlislands --script tools/scenarios/whirl-islands-sabrina.txt --no-save --video --sheet
+# tools/reclamation.py emu run whirlislands --script tools/scenarios/whirl-islands-sabrina.txt --no-save --video --sheet
 # Expect: stepping onto the landing, Sabrina walks out of the opening, talks, vanishes in a fade
 # (VAR_MAP_SCENE_WHIRL_ISLANDS_B2F=1); inside, LUGIA in the pool; talking to it starts a battle
 # with LUGIA at level 50 (the last line reads its level: 32 hex).

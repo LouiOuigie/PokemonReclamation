@@ -1,8 +1,8 @@
 # The Reclamation's story in GIOVANNI's office (TeamRocketBase_B3F), for a clip: the player walks in
 # on MAX calling for GIOVANNI, wins with the 1-HIT KO cheat, MAX refuses to give the team back,
 # GIOVANNI walks in and orders him to, MAX leaves, GIOVANNI speaks to the player and leaves.
-# tools/tbd.py build-playtest reclamation, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/reclamation-giovanni.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest reclamation, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/reclamation-giovanni.txt --no-save --sheet --video
 # (the battle itself, with the refusals, is tools/scenarios/reclamation.txt)
 # Expect: start TeamRocketBase_B3F (10,10); after the scene the player at (8,5), MAX and GIOVANNI
 # gone, FLAG_LOCKOUT_ACTIVE False, VAR_RECLAMATION_SCENE 3, VAR_KANTO_OPEN 1, money 50000 + 3000 + the prize.

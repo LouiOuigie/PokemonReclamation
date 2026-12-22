@@ -1,7 +1,7 @@
 """National Park generator."""
 from collections.abc import Sequence
 from gen.common import Map, SOLID, gate_ew, no_cut_trees, layout_entry, layouts_json_upsert, load, reach
-from tbd import crystal_terrain
+from reclamation import crystal_terrain
 
 # ---------------------------------------------------------------------------------------------
 # gen_national_park
@@ -67,7 +67,7 @@ def park_build() -> Map:
 
 
 def gen_national_park(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/NationalPark (General + PalletTown tilesets; the contest
+    """Generate game/data/layouts/NationalPark (General + PalletTown tilesets; the contest
     map NationalPark_BugContest uses the same layout).
 
     Crystal's park read from its terrain: the Route 36 gate on the east side (door (34,18)),

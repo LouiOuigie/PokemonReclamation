@@ -1,0 +1,60 @@
+OlivineCity_Gym_MapScripts::
+	.byte 0
+
+OlivineCity_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_JOHTO_BADGE06_GET, OlivineCity_Gym_EventScript_GymGuideWon
+	goto_if_set FLAG_HIDE_OLIVINE_GYM_JASMINE, OlivineCity_Gym_EventScript_GymGuideAway
+	msgbox OlivineCity_Gym_Text_GymGuide
+	release
+	end
+
+OlivineCity_Gym_EventScript_GymGuideAway::
+	msgbox OlivineCity_Gym_Text_GymGuideAway
+	release
+	end
+
+OlivineCity_Gym_EventScript_GymGuideWon::
+	msgbox OlivineCity_Gym_Text_GymGuideWon
+	release
+	end
+
+OlivineCity_Gym_EventScript_Statue::
+	goto_if_set FLAG_JOHTO_BADGE06_GET, OlivineCity_Gym_EventScript_StatueWon
+	msgbox OlivineCity_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+OlivineCity_Gym_EventScript_StatueWon::
+	msgbox OlivineCity_Gym_Text_StatueWon, MSGBOX_SIGN
+	end
+
+OlivineCity_Gym_EventScript_Jasmine::
+	trainerbattle_single TRAINER_LEADER_JASMINE, OlivineCity_Gym_Text_Intro, OlivineCity_Gym_Text_Defeat, OlivineCity_Gym_EventScript_JasmineDefeated, NO_MUSIC
+	goto_if_unset FLAG_GOT_TM23_FROM_JASMINE, OlivineCity_Gym_EventScript_JasmineGiveTM
+	msgbox OlivineCity_Gym_Text_GoodLuck
+	release
+	end
+
+OlivineCity_Gym_EventScript_JasmineDefeated::
+	setflag FLAG_JOHTO_BADGE06_GET
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	message OlivineCity_Gym_Text_GetBadge
+	waitmessage
+	playfanfare MUS_OBTAIN_BADGE
+	waitfanfare
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox OlivineCity_Gym_Text_BadgeSpeech
+OlivineCity_Gym_EventScript_JasmineGiveTM::
+	checkitemspace ITEM_TM23
+	goto_if_eq VAR_RESULT, FALSE, OlivineCity_Gym_EventScript_JasmineNoRoom
+	giveitem_msg OlivineCity_Gym_Text_ReceivedTM, ITEM_TM23
+	setflag FLAG_GOT_TM23_FROM_JASMINE
+	msgbox OlivineCity_Gym_Text_IronTailSpeech
+	release
+	end
+
+OlivineCity_Gym_EventScript_JasmineNoRoom::
+	msgbox OlivineCity_Gym_Text_NoRoom
+	release
+	end

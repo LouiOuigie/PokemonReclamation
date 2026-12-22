@@ -1,7 +1,7 @@
 # The Masters League after the summit, from the MASTERS scenario: the summit reached on foot from Route 23,
 # LANCE and the attendant in the Center, a trainer who spots the player and explains, a double battle.
-# tools/tbd.py build-playtest masters, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/masters-after-summit.txt --no-save --sheet
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/masters-after-summit.txt --no-save --sheet
 # Expect VAR_MASTERS_LEAGUE 2 after the summit and 3 after the explanation; the door leads to Will's room.
 frames 300
 setflag FLAG_CHEAT_REPEL

@@ -1,7 +1,7 @@
 # Johto's Victory Road mouth, seen and entered from the Indigo Plateau after arriving there by FLY
 # or from its POKeMON CENTER (not out of the cave), from the VICTORY RD scenario; and TESSA's team.
-# tools/tbd.py build-playtest victoryroad, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/plateau-mouth.txt --no-save --sheet
+# tools/reclamation.py build-playtest victoryroad, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/plateau-mouth.txt --no-save --sheet
 # Expect: the cave door drawn in the rock face right of the Plateau's steps in every picture of it
 # (the door is Route 23's cell (15,0), the Plateau's (15,20)); VictoryRoad_Johto at the end of the
 # walk; TESSA sends out FLAREON.

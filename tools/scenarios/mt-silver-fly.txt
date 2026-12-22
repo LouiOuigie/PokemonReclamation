@@ -1,6 +1,6 @@
 # FLY from MT. SILVER's foot to NEW BARK TOWN and back, on JOHTO's map.
-# tools/tbd.py build-playtest mtsilver, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-fly.txt --no-save --sheet
+# tools/reclamation.py build-playtest mtsilver, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/mt-silver-fly.txt --no-save --sheet
 frames 300
 setflag FLAG_CHEAT_REPEL
 warp MtSilver_Exterior 23 21

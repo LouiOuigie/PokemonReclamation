@@ -205,7 +205,7 @@ def pokemon_sprite_write(name: str, rows: list[list[str]], pal_name: str) -> lis
     """Write graphics/object_events/pics/pokemon/NAME.png from three 16x16 frames of hex rows."""
     import os
     from gen.goldenrod import read_pal, sprite_sheet
-    from tbd import GAME
+    from reclamation import GAME
     frames = [[[0 if c == '.' else int(c, 16) for c in row] for row in fr] for fr in rows]
     assert len(frames) == 3 and all(len(fr) == 16 and all(len(r) == 16 for r in fr) for fr in frames), name
     out = os.path.join(GAME, POKEMON_DIR, name + '.png')
@@ -219,7 +219,7 @@ def pokemon_sprite_preview() -> None:
     """renders/johto_pokemon_sprites.png: each sheet's three frames on grass green, at 4x and at 1x."""
     import os
     from PIL import Image
-    from tbd import GAME, render_path
+    from reclamation import GAME, render_path
     sheets = []
     for name in ('miltank', 'ampharos', 'red_gyarados', 'dragonite', 'dratini', 'butterfree'):
         path = os.path.join(GAME, POKEMON_DIR, name + '.png')
@@ -416,7 +416,7 @@ def gen_lance_sprite(argv: Sequence[str] = ()) -> None:
     import os
     from PIL import Image
     from gen.goldenrod import sprite_sheet
-    from tbd import GAME
+    from reclamation import GAME
     path = os.path.join(GAME, 'graphics/object_events/pics/people/lance.png')
     im = Image.open(path)
     pal = im.getpalette()[:48]

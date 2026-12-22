@@ -1,10 +1,10 @@
 """Every person sprite the game uses has its conversion rule (spritesheet_rules.mk, -mwidth 2 -mheight 4).
 
 Without one, a sheet of several 16x32 frames is cut into tiles row by row and each frame shows pieces of the
-others (ROXANNE's head was cut off, 2026-12-18). Run: tools/tbd.py py tools/tests/check_sprite_rules.py
+others (ROXANNE's head was cut off, 2026-12-18). Run: tools/reclamation.py py tools/tests/check_sprite_rules.py
 """
 import re, struct, sys
-from tbd import GAME, read
+from reclamation import GAME, read
 
 used = set(re.findall(r'"graphics/object_events/pics/(people/\w+)\.4bpp"', read(f'{GAME}/src/data/object_events/object_event_graphics.h')))
 ruled = set(re.findall(r'\$\(OBJEVENTGFXDIR\)/(people/\w+)\.4bpp', read(f'{GAME}/spritesheet_rules.mk')))

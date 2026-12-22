@@ -1,8 +1,8 @@
 """Play PROF. OAK's last battle many times against simulated players (docs/oak-battle-plan.md).
 
-    tools/tbd.py build-playtest oak, then:
-    tools/tbd.py py tools/oak_trials.py [--teams offense,status] [--runs 40] [--json FILE]
-    tools/tbd.py py tools/oak_trials.py --teams setup --log 3        one battle, every decision explained
+    tools/reclamation.py build-playtest oak, then:
+    tools/reclamation.py py tools/oak_trials.py [--teams offense,status] [--runs 40] [--json FILE]
+    tools/reclamation.py py tools/oak_trials.py --teams setup --log 3        one battle, every decision explained
 
 Each run boots the playtest ROM in its own emulator, puts one of the seven teams of oak_teams.py in the party and
 plays with one policy. Neither side has items: the BAG stays shut in this battle and OAK carries none (the project
@@ -28,7 +28,7 @@ from itertools import permutations
 import reclamation_trials
 from oak_teams import SPECIES, TEAMS, legal, team
 from reclamation_trials import FULL_RESTORE, HYPER_POTION, MON_SIZE, REVIVE, Bot
-from tbd import EmuError, decode_text, defines, emu_run_line, in_battle, offsetof
+from reclamation import EmuError, decode_text, defines, emu_run_line, in_battle, offsetof
 
 reclamation_trials.ROM = 'playtest'                    # --rom plays another build
 USE_ITEM, SWITCH, MEW = 1, 2, 5

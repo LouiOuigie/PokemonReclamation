@@ -1,8 +1,8 @@
 # Mt. Mortar's second part from the ROUTE 27 scenario (Clair beaten, POLIWRATH with SURF and WATERFALL):
 # in by Route 42's middle mouth, SURF across the lower lake, WATERFALL up the fall, across the upper
 # lake to the door, and into 2F.
-# Run: tools/tbd.py build-playtest route27, then
-#   tools/tbd.py emu run playtest --script tools/scenarios/mt-mortar-part2.txt --no-save --video
+# Run: tools/reclamation.py build-playtest route27, then
+#   tools/reclamation.py emu run playtest --script tools/scenarios/mt-mortar-part2.txt --no-save --video
 # Expected (2026-12-22): MtMortar_1F_Outside (17,33) inside the mouth; (15,32) on the water;
 # (17,24) below the fall; (17,17) above it; (16,7) ashore; MtMortar_2F (17,33) inside the door.
 frames 300

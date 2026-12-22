@@ -2,7 +2,7 @@
 from collections.abc import Sequence
 from gen.common import SOLID, WALK, layout_entry, layouts_json_upsert, write_layout_bins
 from gen.unioncave import crystal_warps
-from tbd import crystal_collision
+from reclamation import crystal_collision
 
 # ---------------------------------------------------------------------------------------------
 # gen_rocket_base_b1f, gen_rocket_base_b2f, gen_rocket_base_b3f
@@ -250,15 +250,15 @@ def gen_floor(layout: str) -> None:
 
 
 def gen_rocket_base_b1f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TeamRocketBase_B1F (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/TeamRocketBase_B1F (Building + SilphCo tilesets)."""
     gen_floor('TeamRocketBase_B1F')
 
 
 def gen_rocket_base_b2f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TeamRocketBase_B2F (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/TeamRocketBase_B2F (Building + SilphCo tilesets)."""
     gen_floor('TeamRocketBase_B2F')
 
 
 def gen_rocket_base_b3f(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/TeamRocketBase_B3F (Building + SilphCo tilesets)."""
+    """Generate game/data/layouts/TeamRocketBase_B3F (Building + SilphCo tilesets)."""
     gen_floor('TeamRocketBase_B3F')

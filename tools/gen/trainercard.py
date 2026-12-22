@@ -2,7 +2,7 @@
 import os
 from collections import deque
 from PIL import Image
-from tbd import CRYSTAL, GAME
+from reclamation import CRYSTAL, GAME
 
 # ---------------------------------------------------------------------------------------------
 # gen_trainer_card

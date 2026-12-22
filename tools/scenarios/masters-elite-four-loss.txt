@@ -1,6 +1,6 @@
 # Losing to BRUNO in the Masters League (MASTERS ELITE4 scenario): back in the Plateau's lobby, and LORELEI must be beaten again.
-# tools/tbd.py build-playtest masterselite, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/masters-elite-four-loss.txt --no-save --sheet
+# tools/reclamation.py build-playtest masterselite, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/masters-elite-four-loss.txt --no-save --sheet
 frames 300
 setflag FLAG_DEFEATED_LORELEI
 setvar VAR_MAP_SCENE_POKEMON_LEAGUE 1

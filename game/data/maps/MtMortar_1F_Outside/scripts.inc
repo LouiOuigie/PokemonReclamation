@@ -1,0 +1,38 @@
+MtMortar_1F_Outside_MapScripts::
+	.byte 0
+
+MtMortar_1F_Outside_EventScript_Goro::
+	trainerbattle_single TRAINER_BLACK_BELT_GORO, MtMortar_1F_Outside_Text_GoroIntro, MtMortar_1F_Outside_Text_GoroDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, MtMortar_1F_Outside_EventScript_GoroRematch
+	msgbox MtMortar_1F_Outside_Text_GoroPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtMortar_1F_Outside_EventScript_GoroRematch::
+	trainerbattle_rematch TRAINER_BLACK_BELT_GORO, MtMortar_1F_Outside_Text_GoroIntro, MtMortar_1F_Outside_Text_GoroDefeat
+	msgbox MtMortar_1F_Outside_Text_GoroPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtMortar_1F_Outside_EventScript_Daiki::
+	trainerbattle_single TRAINER_BLACK_BELT_DAIKI, MtMortar_1F_Outside_Text_DaikiIntro, MtMortar_1F_Outside_Text_DaikiDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, MtMortar_1F_Outside_EventScript_DaikiRematch
+	msgbox MtMortar_1F_Outside_Text_DaikiPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtMortar_1F_Outside_EventScript_DaikiRematch::
+	trainerbattle_rematch TRAINER_BLACK_BELT_DAIKI, MtMortar_1F_Outside_Text_DaikiIntro, MtMortar_1F_Outside_Text_DaikiDefeat
+	msgbox MtMortar_1F_Outside_Text_DaikiPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtMortar_1F_Outside_EventScript_Mika::
+	trainerbattle_single TRAINER_CRUSH_GIRL_MIKA, MtMortar_1F_Outside_Text_MikaIntro, MtMortar_1F_Outside_Text_MikaDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, MtMortar_1F_Outside_EventScript_MikaRematch
+	msgbox MtMortar_1F_Outside_Text_MikaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtMortar_1F_Outside_EventScript_MikaRematch::
+	trainerbattle_rematch TRAINER_CRUSH_GIRL_MIKA, MtMortar_1F_Outside_Text_MikaIntro, MtMortar_1F_Outside_Text_MikaDefeat
+	msgbox MtMortar_1F_Outside_Text_MikaPostBattle, MSGBOX_AUTOCLOSE
+	end

@@ -1,13 +1,13 @@
 """The Masters League: who fights with what before and after the summit, and BROCK's rematch.
 
-Run (the MASTERS scenario): tools/tbd.py build-playtest masters, then
-  tools/tbd.py py tools/tests/check_masters.py
+Run (the MASTERS scenario): tools/reclamation.py build-playtest masters, then
+  tools/reclamation.py py tools/tests/check_masters.py
 Before the summit a Kanto trainer has his old team. After it: beaten trainers want another battle, the first
 one explains, every team is grown up at the table's level; the Sevii Islands' and Team Rocket's do not change.
 ROXANNE stands before BROCK (who waits for her to be beaten). BROCK has the project owner's team with IV 17 and EV 85, gives TM37 once, and battles again when asked.
 """
 import re, sys
-from tbd import GAME, defines, emu_run_line, flag_address, open_target, read
+from reclamation import GAME, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/items.h', 'include/constants/species.h',
                 'include/constants/moves.h', 'include/constants/opponents.h', 'include/constants/vars.h')

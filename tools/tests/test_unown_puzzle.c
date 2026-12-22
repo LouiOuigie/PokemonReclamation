@@ -1,7 +1,7 @@
-// Host-side test of the Unown puzzle board logic in pokeTBD/src/unown_puzzle.c.
+// Host-side test of the Unown puzzle board logic in game/src/unown_puzzle.c.
 // Build and run:
-//   cc -Wall -I pokeTBD/include -o /tmp/t tools/tests/test_unown_puzzle.c && /tmp/t
-// (run from the PokemonTBD folder)
+//   cc -Wall -I game/include -o /tmp/t tools/tests/test_unown_puzzle.c && /tmp/t
+// (run from the Pokémon Reclamation folder)
 #include <stdio.h>
 #include <stdint.h>
 #include <string.h>
@@ -13,7 +13,7 @@ typedef uint8_t bool8;
 #define TRUE 1
 #define FALSE 0
 #define UNOWN_PUZZLE_LOGIC_ONLY
-#include "../../pokeTBD/src/unown_puzzle.c"
+#include "../../game/src/unown_puzzle.c"
 
 static int sFailures;
 #define CHECK(cond) do { if (!(cond)) { printf("FAIL line %d: %s\n", __LINE__, #cond); sFailures++; } } while (0)

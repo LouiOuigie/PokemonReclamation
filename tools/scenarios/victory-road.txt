@@ -1,7 +1,7 @@
 # The League's gate, Victory Road, GOLD and the Indigo Plateau from the VICTORY RD scenario (as
 # ROUTE 27, the team at 54-57, at the top of Route 26).
-# tools/tbd.py build-playtest victoryroad, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/victory-road.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest victoryroad, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/victory-road.txt --no-save --sheet --video
 # Expect: VictoryRoadGate (8,10); VictoryRoad_Johto (10,68) through the gate's north door; GOLD's
 # battle at the north mouth (VAR_MAP_SCENE_VICTORY_ROAD_JOHTO 1); Route23 (15,1) out of Johto's own
 # mouth, right of the Plateau's steps, which leads back in; a guard stands in front of Kanto's cave door (18,28)

@@ -1,6 +1,6 @@
 # Suicune's sightings loop until the Tin Tower (Crystal's): Cianwood -> Route 42 -> Route 36 ->
 # Cianwood again (no Eusine) -> ... From the `tintower` debug start, with the loop put at Route 36.
-# tools/tbd.py emu run tintower --script tools/scenarios/suicune-sightings.txt --no-save --sheet
+# tools/reclamation.py emu run tintower --script tools/scenarios/suicune-sightings.txt --no-save --sheet
 # Expect: after Route 36's sighting VAR_MAP_SCENE_ROUTE42=0, VAR_MAP_SCENE_CIANWOOD_CITY=2; after
 # Cianwood's VAR_MAP_SCENE_CIANWOOD_CITY=1 (Suicune then waits on Route 42).
 boot

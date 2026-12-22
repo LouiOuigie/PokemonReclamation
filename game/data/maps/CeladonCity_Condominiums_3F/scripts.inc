@@ -1,0 +1,77 @@
+CeladonCity_Condominiums_3F_MapScripts::
+	.byte 0
+
+CeladonCity_Condominiums_3F_EventScript_Max::
+	goto_if_ge VAR_RECLAMATION_SCENE, 3, CeladonCity_Condominiums_3F_EventScript_MaxAfterReclamation
+	goto_if_set FLAG_LOCKOUT_ACTIVE, CeladonCity_Condominiums_3F_EventScript_MaxCheater
+	msgbox CeladonCity_Condominiums_3F_Text_MaxSilent, MSGBOX_NPC
+	end
+
+CeladonCity_Condominiums_3F_EventScript_MaxCheater::
+	msgbox CeladonCity_Condominiums_3F_Text_MaxCheater, MSGBOX_NPC
+	end
+
+CeladonCity_Condominiums_3F_EventScript_MaxAfterReclamation::
+	msgbox CeladonCity_Condominiums_3F_Text_Max, MSGBOX_NPC
+	end
+
+CeladonCity_Condominiums_3F_EventScript_Dori::
+	msgbox CeladonCity_Condominiums_3F_Text_Dori, MSGBOX_NPC
+	end
+
+CeladonCity_Condominiums_3F_EventScript_Andrew::
+	msgbox CeladonCity_Condominiums_3F_Text_Andrew, MSGBOX_NPC
+	end
+
+CeladonCity_Condominiums_3F_EventScript_Louie::
+	lock
+	faceplayer
+	msgbox CeladonCity_Condominiums_3F_Text_LouieIntro
+	goto_if_set FLAG_LOCKOUT_ACTIVE, CeladonCity_Condominiums_3F_EventScript_CheckPokedex
+	goto_if_eq VAR_RECLAMATION_SCENE, 0, CeladonCity_Condominiums_3F_EventScript_LouieHint
+	goto_if_lt VAR_RECLAMATION_SCENE, 3, CeladonCity_Condominiums_3F_EventScript_CheckPokedex
+	goto_if_defeated TRAINER_SCIENTIST_LOUIE, CeladonCity_Condominiums_3F_EventScript_LouieBeaten
+	msgbox CeladonCity_Condominiums_3F_Text_LouieChallenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_Condominiums_3F_EventScript_CheckPokedex
+	trainerbattle_no_intro TRAINER_SCIENTIST_LOUIE, CeladonCity_Condominiums_3F_Text_LouieDefeat
+CeladonCity_Condominiums_3F_EventScript_LouieBeaten::
+	msgbox CeladonCity_Condominiums_3F_Text_LouieBeaten
+CeladonCity_Condominiums_3F_EventScript_CheckPokedex::
+	specialvar VAR_RESULT, HasAllKantoMons
+	goto_if_eq VAR_RESULT, TRUE, CeladonCity_Condominiums_3F_EventScript_ShowDiploma
+	msgbox CeladonCity_Condominiums_3F_Text_ShowMeFinishedPokedex
+	release
+	end
+
+CeladonCity_Condominiums_3F_EventScript_LouieHint::
+	msgbox CeladonCity_Condominiums_3F_Text_LouieHint
+	specialvar VAR_RESULT, HasAllKantoMons
+	goto_if_eq VAR_RESULT, TRUE, CeladonCity_Condominiums_3F_EventScript_ShowDiploma
+	release
+	end
+
+CeladonCity_Condominiums_3F_EventScript_ShowDiploma::
+	message CeladonCity_Condominiums_3F_Text_CompletedPokedexCongratulations
+	waitmessage
+	delay 60
+	goto_if_questlog EventScript_ReleaseEnd
+	special ShowDiploma
+	waitstate
+	release
+	end
+
+CeladonCity_Condominiums_3F_EventScript_DevelopmentRoomSign::
+	msgbox CeladonCity_Condominiums_3F_Text_CoplanFreaksDeveloperRoom, MSGBOX_SIGN
+	end
+
+CeladonCity_Condominiums_3F_EventScript_Computer1::
+	msgbox CeladonCity_Condominiums_3F_Text_ItsTheGameProgram, MSGBOX_SIGN
+	end
+
+CeladonCity_Condominiums_3F_EventScript_Computer2::
+	msgbox CeladonCity_Condominiums_3F_Text_SomeonesPlayingGame, MSGBOX_SIGN
+	end
+
+CeladonCity_Condominiums_3F_EventScript_Computer3::
+	msgbox CeladonCity_Condominiums_3F_Text_ItsScriptBetterNotLookAtEnding, MSGBOX_SIGN
+	end

@@ -1,13 +1,13 @@
 """CHUCK's Gym: the boulders can spoil the puzzle but never shut the player in (issue #83).
 
-Run (no ROM needed; it reads the map): tools/tbd.py py tools/tests/check_chucks_gym.py
+Run (no ROM needed; it reads the map): tools/reclamation.py py tools/tests/check_chucks_gym.py
 Tries every push of every boulder from every arrangement that can come about, with the trainers where
 they stand and where they stop after walking up to the player. The player must always be able to get
 back to the door, and from the start CHUCK must be reachable. A push moves a boulder one cell onto a
 free cell (src/field_player_avatar.c TryPushBoulder).
 """
 import collections, json
-from tbd import Grid, find_map, game
+from reclamation import Grid, find_map, game
 
 GYM = find_map('CianwoodCity_Gym')
 FREE = {cell for cell, free in Grid.of(GYM).free.items() if free}

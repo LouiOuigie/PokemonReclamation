@@ -1,0 +1,11 @@
+LakeOfRage_MagikarpHouse_Text_FishingGuru::
+    .string "LAKE OF RAGE is actually a crater\n"
+    .string "made by rampaging GYARADOS.\p"
+    .string "The crater filled up with rainwater\n"
+    .string "and the LAKE was formed.\p"
+    .string "That's the story passed on from my\n"
+    .string "Grandpa's greatgreat-grandpa.\p"
+    .string "It used to be that you could catch\n"
+    .string "lively MAGIKARP there, but…\p"
+    .string "I don't understand what's\n"
+    .string "happening.$"

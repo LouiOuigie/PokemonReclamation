@@ -2,7 +2,7 @@
 import os
 import struct
 from PIL import Image
-from tbd import GAME, ROOT
+from reclamation import GAME, ROOT
 
 # ---------------------------------------------------------------------------------------------
 # gen_title_screen

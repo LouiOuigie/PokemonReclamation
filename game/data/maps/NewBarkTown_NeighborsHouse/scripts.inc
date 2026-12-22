@@ -1,0 +1,14 @@
+NewBarkTown_NeighborsHouse_MapScripts::
+	.byte 0
+
+NewBarkTown_NeighborsHouse_EventScript_Daughter::
+	msgbox NewBarkTown_NeighborsHouse_Text_WishICouldBeResearcher, MSGBOX_NPC
+	end
+
+NewBarkTown_NeighborsHouse_EventScript_Neighbor::
+	msgbox NewBarkTown_NeighborsHouse_Text_DaughterLovesMons, MSGBOX_NPC
+	end
+
+NewBarkTown_NeighborsHouse_EventScript_TV::
+	msgbox NewBarkTown_NeighborsHouse_Text_PokemonChannel, MSGBOX_SIGN
+	end

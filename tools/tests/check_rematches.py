@@ -1,7 +1,7 @@
 """Every Johto trainer with a VS Seeker rematch fields their own team in it, stronger than before.
 
-    tools/tbd.py build-playtest route40
-    tools/tbd.py py tools/tests/check_rematches.py [ROM] [--story]
+    tools/reclamation.py build-playtest route40
+    tools/reclamation.py py tools/tests/check_rematches.py [ROM] [--story]
 
 Talks to every indoor and cave trainer of JOHTO, to the two Sailors of Routes 38 and 39 and to one trainer on either side of the table's 256th
 row (the row number once did not fit its variable, and the last 64 trainers gave a KANTO trainer's
@@ -9,7 +9,7 @@ battle), with the VS Seeker's answer and the first battle's flag set in memory. 
 is against and their team, and compares with trainer_parties.h. Exits 1 on a failure."""
 import json, re, sys
 
-import tbd
+import reclamation
 
 STORY_ONLY = '--story' in sys.argv                # only the cases after the Johto League (a minute, not ten)
 ARGS = [a for a in sys.argv[1:] if a != '--story']
@@ -40,25 +40,25 @@ CASES = [  # map, trainer's script, JOHTO badges (9 to 13: see STORY_TOP), the p
 
 
 def constants(header, prefix):
-    return {m[1]: int(m[2]) for m in re.finditer(rf'#define ({prefix}\w+)\s+(\d+)', tbd.read(tbd.game('include', 'constants', header)))}
+    return {m[1]: int(m[2]) for m in re.finditer(rf'#define ({prefix}\w+)\s+(\d+)', reclamation.read(reclamation.game('include', 'constants', header)))}
 
 
 def main():
     trainers, species = constants('opponents.h', 'TRAINER_'), constants('species.h', 'SPECIES_')
     trainer_name = {v: k for k, v in trainers.items()}
     species_name = {v: k[8:] for k, v in species.items()}
-    parties, entries = tbd.read(tbd.game('src/data/trainer_parties.h')), tbd.read(tbd.game('src/data/trainers.h'))
+    parties, entries = reclamation.read(reclamation.game('src/data/trainer_parties.h')), reclamation.read(reclamation.game('src/data/trainers.h'))
     failed = 0
     for map_name, who, badges, *starter in (c for c in CASES if c[2] >= 9 or not STORY_ONLY):
-        people = json.loads(tbd.read(tbd.game('data/maps', map_name, 'map.json')))['object_events']
+        people = json.loads(reclamation.read(reclamation.game('data/maps', map_name, 'map.json')))['object_events']
         local_id, person = [(i, o) for i, o in enumerate(people, 1) if (o.get('script') or '').endswith('_' + who)][0]
-        scripts = tbd.read(tbd.game('data/maps', map_name, 'scripts.inc'))
+        scripts = reclamation.read(reclamation.game('data/maps', map_name, 'scripts.inc'))
         trainer = re.search(rf'_EventScript_{who}::\s+trainerbattle\w* (TRAINER_\w+)', scripts)[1]
         party = re.search(rf'\[{trainer}{"_" + ("", "SQUIRTLE", "CHARMANDER")[starter[0]] if starter else ""}\] = .*?\((sParty_\w+)\)', entries, re.S)[1]
         first = [(int(l), s) for l, s in re.findall(r'\.lvl = (\d+),\s*\.species = SPECIES_(\w+)',
                                                    re.search(rf'{party}\[\] = \{{(.*?)\n\}};', parties, re.S)[1])]
-        emu = tbd.Emu(ROM if ROM.endswith('.gba') else tbd.debug_rom('playtest'))
-        run = lambda line: tbd.emu_run_line(emu, line)
+        emu = reclamation.Emu(ROM if ROM.endswith('.gba') else reclamation.debug_rom('playtest'))
+        run = lambda line: reclamation.emu_run_line(emu, line)
         run('frames 300')
         run(f'setvar VAR_STARTER_MON {starter[0] if starter else 0}')
         for b in range(1, 9):
@@ -70,7 +70,7 @@ def main():
             run(f"{'setflag' if badges >= 11 else 'clearflag'} TRAINER_LEADER_{leader}_MASTERS")
         for line in ('setflag FLAG_CHEAT_REPEL', 'setflag FLAG_GOT_VS_SEEKER', f'setflag {trainer}'):
             run(line)
-        grid = tbd.Grid.of(tbd.find_map(map_name))
+        grid = reclamation.Grid.of(reclamation.find_map(map_name))
         taken = {(o['x'], o['y']) for o in people}
         for key, (dx, dy) in DIRS.items():
             at = person['x'] + dx, person['y'] + dy

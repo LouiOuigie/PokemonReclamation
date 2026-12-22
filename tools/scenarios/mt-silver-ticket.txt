@@ -1,6 +1,6 @@
 # BLUE hands over the AURORA TICKET to a player who has none, the sailor in VERMILION takes it, and DEOXYS is level 70.
-# tools/tbd.py build-playtest mtsilver, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/mt-silver-ticket.txt --no-save --sheet
+# tools/reclamation.py build-playtest mtsilver, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/mt-silver-ticket.txt --no-save --sheet
 frames 300
 setvar VAR_MAP_SCENE_MT_SILVER 4
 warp MtSilver_3F 9 11

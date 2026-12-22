@@ -1,0 +1,10 @@
+MahoganyTown_RedGyaradosSpeechHouse_MapScripts::
+	.byte 0
+
+MahoganyTown_RedGyaradosSpeechHouse_EventScript_BlackBelt::
+	msgbox MahoganyTown_RedGyaradosSpeechHouse_Text_BlackBelt, MSGBOX_NPC
+	end
+
+MahoganyTown_RedGyaradosSpeechHouse_EventScript_Teacher::
+	msgbox MahoganyTown_RedGyaradosSpeechHouse_Text_Teacher, MSGBOX_NPC
+	end

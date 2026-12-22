@@ -7,7 +7,7 @@ to maps that other generators draw, so it runs after each of them (`cmd_gen`), l
 import json
 import os
 import re
-from tbd import GAME
+from reclamation import GAME
 
 # map: (x, y, item) in our cells. Where a map is Crystal's cell for cell these are Crystal's own cells
 # (Route 30's two columns to the right); the others were placed by eye at the matching spot:
@@ -48,7 +48,7 @@ def gen_hidden_items(argv: list[str]) -> int:
     text = open(flags).read()
     for i, (_, _, _, _, flag) in enumerate(entries()):
         n = 0x3E8 + FIRST_OFFSET + i
-        new = f'#define {flag} (FLAG_HIDDEN_ITEMS_START + {FIRST_OFFSET + i}) // PokemonTBD ({n:#X})\n'.replace('0X', '0x')
+        new = f'#define {flag} (FLAG_HIDDEN_ITEMS_START + {FIRST_OFFSET + i}) // Pokémon Reclamation ({n:#X})\n'.replace('0X', '0x')
         old = f'#define FLAG_{n:#X}               {n:#X}\n'.replace('0X', '0x')
         if new not in text:
             assert text.count(old) == 1, old          # the slot is FireRed's unused flag, not yet renamed

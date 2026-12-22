@@ -1,0 +1,27 @@
+MahoganyTown_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_PokemonCenter_1F_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
+	.byte 0
+
+MahoganyTown_PokemonCenter_1F_OnTransition::
+	setrespawn HEAL_LOCATION_MAHOGANY_TOWN
+	end
+
+MahoganyTown_PokemonCenter_1F_EventScript_Nurse::
+	lock
+	faceplayer
+	call EventScript_PkmnCenterNurse
+	release
+	end
+
+MahoganyTown_PokemonCenter_1F_EventScript_PokefanM::
+	msgbox MahoganyTown_PokemonCenter_1F_Text_PokefanM, MSGBOX_NPC
+	end
+
+MahoganyTown_PokemonCenter_1F_EventScript_Youngster::
+	msgbox MahoganyTown_PokemonCenter_1F_Text_Youngster, MSGBOX_NPC
+	end
+
+MahoganyTown_PokemonCenter_1F_EventScript_CooltrainerF::
+	msgbox MahoganyTown_PokemonCenter_1F_Text_CooltrainerF, MSGBOX_NPC
+	end

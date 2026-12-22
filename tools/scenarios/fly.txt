@@ -1,7 +1,7 @@
 # FLY in Johto: every Johto town the player has entered is a FLY destination, landing outside its
 # POKéMON CENTER (New Bark: outside ELM's LAB), as Kanto's towns are. Entering a town (or any map
 # in it) sets its FLAG_WORLD_MAP_* flag; the radiotower debug start has visited all nine.
-# Run:  tools/tbd.py emu run radiotower --script tools/scenarios/fly.txt --no-save --sheet --video
+# Run:  tools/reclamation.py emu run radiotower --script tools/scenarios/fly.txt --no-save --sheet --video
 # Expect:
 #   1. START > POKéMON > PIDGEOT > FLY: the Johto map with a wing on each of the nine towns.
 #   2. Mahogany chosen: PIDGEOT flies there; the player stands at (15,14), below the CENTER's door.

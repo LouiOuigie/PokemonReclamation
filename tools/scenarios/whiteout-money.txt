@@ -2,8 +2,8 @@
 # highest party level x 4 x a factor set by the badge count (2, 4, 6, 9, 12, 16, 20, 25, 30 for 0-8
 # badges), up to all the player has. With the eight KANTO badges that was level x 120 from the first
 # battle in JOHTO; while FLAG_LOCKOUT_ACTIVE is set the JOHTO badges are counted instead.
-# tools/tbd.py build-playtest violetcity (CYNDAQUIL 12 leads, money 3000, no JOHTO badge), then:
-# tools/tbd.py emu run playtest --script tools/scenarios/whiteout-money.txt --no-save
+# tools/reclamation.py build-playtest violetcity (CYNDAQUIL 12 leads, money 3000, no JOHTO badge), then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/whiteout-money.txt --no-save
 # The party is poisoned at 1 HP and walks until it faints.
 # Expect: money 2904 at the end (12 x 4 x 2 = 96 lost), in Violet City's POKeMON CENTER.
 # Checked by hand on 2026-12-13 too: with `setflag FLAG_JOHTO_BADGE01_GET` first, 192 is lost;

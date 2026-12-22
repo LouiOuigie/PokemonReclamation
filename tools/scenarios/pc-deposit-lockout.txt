@@ -2,8 +2,8 @@
 # The box chooser once opened on BOX1, which is sealed and hidden while the Lockout lasts, so the
 # POKeMON vanished until the Reclamation. It now opens on the current box, which is never sealed.
 # The `reclamation` start has one sealed box (three boxed Kanto POKeMON went through the Theft).
-# tools/tbd.py build-playtest reclamation, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/pc-deposit-lockout.txt --no-save --sheet
+# tools/reclamation.py build-playtest reclamation, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/pc-deposit-lockout.txt --no-save --sheet
 # Expect: FLAG_LOCKOUT_ACTIVE True; the party one smaller after the deposit (its first POKeMON gone);
 # the shot in WITHDRAW mode shows that POKeMON in BOX2; after the withdrawal the party is whole
 # again, the POKeMON last.

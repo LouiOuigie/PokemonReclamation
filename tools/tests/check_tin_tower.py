@@ -1,12 +1,12 @@
 """The Tin Tower can be climbed: search the whole tower at once, gaps, ladders and warp panels together.
 
-Run: tools/tbd.py py tools/tests/check_tin_tower.py [--route]
+Run: tools/reclamation.py py tools/tests/check_tin_tower.py [--route]
 From the 1F door the roof is reached, every item is reached, and from every cell the player can come to
 there is a way back to the door (the gaps are one-way, so a pocket could trap them). --route also prints
 the shortest climb, floor by floor, as scenario `walk` lines.
 """
 import sys
-from tbd import MB_WARPS, STEPS, Grid, find_map
+from reclamation import MB_WARPS, STEPS, Grid, find_map
 
 NAMES = ['TinTower_1F'] + [f'TinTower_{n}F' for n in range(2, 10)] + ['TinTower_Roof']
 RECS = {find_map(n).id: find_map(n) for n in NAMES}

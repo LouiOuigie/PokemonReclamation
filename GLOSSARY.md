@@ -1,4 +1,4 @@
-# PokemonTBD
+# Pokémon Reclamation
 
 A Pokémon FireRed ROM hack that extends the post-game with a second campaign in Johto, based on the content of Pokémon Crystal.
 
@@ -58,8 +58,8 @@ The Elite Four and Champion at the Indigo Plateau that end the Johto campaign: W
 _Avoid_: Indigo League, Johto Elite Four (for the whole League)
 
 **Pokémon Reclamation**:
-The game's name, shown on its title screen (the project owner, 2026-12-22). PokemonTBD stays the name of the project and its folders.
-_Avoid_: PokemonTBD, FireRed (for the game a player sees)
+The game and project name (#18, #26). The game source lives in `game/`. Run the project tools with `tools/reclamation.py`.
+_Avoid_: FireRed for the name of the hack. FireRed still identifies the original game and the ROM header.
 
 **Reclamation**:
 The battle against Executive Max after the player wins the Johto League, in Giovanni's office in the Rocket hideout under Mahogany, in which Max uses the Stolen Party at its real levels. Max refuses to return it even beaten; Giovanni orders him to, and that ends the Lockout (see ADR 0006 and ADR 0009).

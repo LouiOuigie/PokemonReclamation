@@ -53,13 +53,13 @@ def route34_build() -> Map:
 
 
 def gen_route34(argv: Sequence[str] = ()) -> None:
-    """Generate pokefirered/data/layouts/Route34 (General + PalletTown tilesets).
+    """Generate game/data/layouts/Route34 (General + PalletTown tilesets).
 
     Crystal's Route 34 in FireRed sizes, top to bottom: the lane to Goldenrod City (x10-11, a
     guard stops you until Goldenrod is built), the Day Care house and its fenced yard, open
     grass with the trainers, the Ilex Forest gate at the bottom (Route 5's gate, entry tiles
     (14,42) (15,42)), and down the west side the water that leads to the Cooltrainers' beach
-    (x2-7, y43-47), reachable only by Surf. Legend: the jmap helpers in tools/tbd.py.
+    (x2-7, y43-47), reachable only by Surf. Legend: the jmap helpers in tools/reclamation.py.
     """
     mp = route34_build()
     seen, allw = reach(mp.m, (14, 41))

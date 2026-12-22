@@ -1,6 +1,6 @@
 """Play the Reclamation battle against Executive Max many times and count the wins (ADR 0006, #29).
 
-    tools/tbd.py py tools/reclamation_trials.py [--runs 20] [--no-items] [--log SEED]
+    tools/reclamation.py py tools/reclamation_trials.py [--runs 20] [--no-items] [--log SEED]
 
 Each run boots the `reclamation` debug start in its own headless emulator, seeds the game's random
 numbers differently, and plays the fight with a fixed policy standing in for a careful player:
@@ -15,12 +15,12 @@ It never switches by choice and never uses status moves, so a good player does s
 import argparse, os, struct, sys
 from concurrent.futures import ThreadPoolExecutor
 
-from tbd import Emu, EmuError, MAIN_CALLBACK2, STATE_DIR, decode_text, defines, emu_run_line, in_battle, rom_path
+from reclamation import Emu, EmuError, MAIN_CALLBACK2, STATE_DIR, decode_text, defines, emu_run_line, in_battle, rom_path
 
 ROM = 'reclamation'
 MON_SIZE = 0x58                        # struct BattlePokemon
 FULL_RESTORE, HYPER_POTION, REVIVE = 19, 21, 24
-SB1_BAG_ITEMS = 0x310                  # SaveBlock1.bagPocket_Items (tbd.py offsetof "struct SaveBlock1" bagPocket_Items)
+SB1_BAG_ITEMS = 0x310                  # SaveBlock1.bagPocket_Items (reclamation.py offsetof "struct SaveBlock1" bagPocket_Items)
 ABSORBS = {10: 13, 11: 11, 18: 10, 26: 4}   # VOLT ABSORB, WATER ABSORB, FLASH FIRE, LEVITATE -> the type
 HALF_POWER = ('MOVE_HYPER_BEAM', 'MOVE_FLY', 'MOVE_DIG', 'MOVE_SOLAR_BEAM', 'MOVE_SKY_ATTACK')  # two turns each
 

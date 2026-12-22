@@ -2,7 +2,7 @@
 import os
 import struct
 from collections.abc import Sequence
-from tbd import GAME
+from reclamation import GAME
 from gen.common import SOLID, WATER, Map, layout_entry, layouts_json_upsert, load, reach
 
 # ---------------------------------------------------------------------------------------------
@@ -134,7 +134,7 @@ def route35_build() -> Map:
 
 
 def gen_route35(argv: Sequence[str] = ()) -> None:
-    """Generate pokeTBD/data/layouts/Route35 (General + PalletTown tilesets).
+    """Generate game/data/layouts/Route35 (General + PalletTown tilesets).
 
     Crystal's Route 35 with a tree margin each side: the Goldenrod gate at the bottom, the
     fenced lanes and the pond in the middle, the long strip of tall grass up the east side, the

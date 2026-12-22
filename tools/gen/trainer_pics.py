@@ -51,7 +51,7 @@ def gen_trainer_pics(argv: Sequence[str] = ()) -> None:
     Johto portrait from tools/gen/hgss/."""
     import os
     from PIL import Image
-    from tbd import GAME, TOOLS
+    from reclamation import GAME, TOOLS
     for name, source in trainer_pics_SOURCES.items():
         src = Image.open(os.path.join(TOOLS, 'gen', HGSS, source + '.png'))
         assert src.mode == 'P' and src.info.get('transparency') == 0, source  # as stored by hand

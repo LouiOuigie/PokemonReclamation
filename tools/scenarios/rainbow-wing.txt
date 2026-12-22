@@ -1,7 +1,7 @@
 # PROF. OAK gives the RAINBOW WING after the Reclamation, from the RAINBOW WING scenario (home, the credits
 # rolled; in front of OAK in his LAB).
-# tools/tbd.py build-playtest rainbowwing, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/rainbow-wing.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest rainbowwing, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/rainbow-wing.txt --no-save --sheet --video
 # Expect: before, Tin Tower 1F has no ladder at (10,2). OAK's speech, FLAG_RECEIVED_RAINBOW_WING True.
 # Asked again: his reminder, then the POKeDEX rating; with FLAG_HO_OH_FLEW_AWAY, the LEAGUE hint. The ladder
 # is there, and the sage (14,6) says the way is open. MOM (VAR_RECLAMATION_SCENE 6) sends the player to OAK.

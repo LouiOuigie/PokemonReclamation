@@ -1,7 +1,7 @@
 # The Tin Tower's climb and HO-OH, from the HO-OH scenario (the RAINBOW WING given, at the tower's door).
-# tools/tbd.py build-playtest hooh, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/ho-oh.txt --no-save --sheet --video
-# The climb is the shortest (tools/tbd.py py tools/tests/check_tin_tower.py --route).
+# tools/reclamation.py build-playtest hooh, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/ho-oh.txt --no-save --sheet --video
+# The climb is the shortest (tools/reclamation.py py tools/tests/check_tin_tower.py --route).
 # Expect: TinTower_1F with the ladder at (10,2); each floor at the cell its comment says; on the roof
 # HO-OH flies down at (8,9) and battles at level 70 (gEnemyParty). Won: it flies away,
 # FLAG_HO_OH_FLEW_AWAY True, FLAG_FOUGHT_HO_OH False, and the roof is empty when climbed again.

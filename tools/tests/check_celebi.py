@@ -1,12 +1,12 @@
 """CELEBI's three endings at the Ilex Forest shrine: caught, run from, knocked out; and whether it is back after.
 
-Run (the CELEBI scenario): tools/tbd.py build-playtest celebi, then
-  tools/tbd.py py tools/tests/check_celebi.py
+Run (the CELEBI scenario): tools/reclamation.py build-playtest celebi, then
+  tools/reclamation.py py tools/tests/check_celebi.py
 Caught: KURT comes, and it is never back (FLAG_CAUGHT_CELEBI). Run from: not back while the player stays, back
 on the next visit. Knocked out: gone (FLAG_CELEBI_FLEW_AWAY) until that flag is cleared, as a LEAGUE win does.
 """
 import sys
-from tbd import defines, emu_run_line, open_target
+from reclamation import defines, emu_run_line, open_target
 
 BALLS = 0x430       # SaveBlock1's bagPocket_PokeBalls
 CONST = defines('include/constants/flags.h', 'include/constants/items.h', 'include/constants/species.h',

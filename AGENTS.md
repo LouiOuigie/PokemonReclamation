@@ -38,7 +38,7 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 - 📏 When using the Bash tool, break up long commands into multiple lines for better readability.
 - 🚫🏠 Do not search the home directory or `/` broadly (for example `fd` over `~/Library` or `~` with no narrow path). Ask first. 🙋 Broad scans trigger a permission prompt for every app on the Mac.
 - note: ask me whenever you want sudo
-- 🪪 Commits are authored as the project owner: `user.name` and `user.email` are set in this Mac's global Git config (`~/.gitconfig`) and in each repo's own (this repo and `pokeTBD/`). On another machine, check with `git var GIT_AUTHOR_IDENT` before the first commit.
+- 🪪 Commits are authored as the project owner: `user.name` and `user.email` are set in this Mac's global Git config (`~/.gitconfig`) and in this repository. On another machine, check with `git var GIT_AUTHOR_IDENT` before the first commit.
 - 🌐 Search the web early for external software, APIs, CLI flags, versions, schemas, docs, and other changing facts.  Search the web whenever you suspect something is new or you suspect it might have changed since your knowledge cutoff.
 
 ## 🏗️ Coding Style
@@ -49,22 +49,22 @@ Improve the tools you use while you work, like an engineer who fixes the slow bu
 - 🌱 Grow the system in layers.  Start from the smallest version that works and add features incrementally.
 - 😌 Don't be paranoid.
 
-## 🎮 PokemonTBD workflow
+## 🎮 Pokémon Reclamation workflow
 
-- 🖼️ **Show before you hand over.** After a visual change (map, tiles, sprites, NPC placement), look at it yourself before the user plays: `tools/tbd.py compare MAP` (terrain against Crystal's, differences marked), `tools/tbd.py render MAP`, or emulator screenshots of the changed spots (`emu run ... --sheet` puts them in one picture). Send the picture with the ROM. Visual bugs found by the user took up to three play-test rounds each.
-- 🔍 **Lint maps before play-testing.** `tools/tbd.py lint` checks every map this project changed: doors without warps, no way out, people on solid tiles, triggers you can walk around.
-- 📱 **The user plays on their iPhone, from the playtest ROM.** Build it with `tools/tbd.py build-playtest NAME` (it opens scenario NAME on launch; every other scenario is under Start → Cheats → Scenarios) and attach `roms/pokefirered-debug-playtest.gba` with SendUserFile to every reply that changes what a ROM plays; say which scenario it opens. A new area gets its own scenario in the picker (`src/new_game.c`, `src/cheats.c`, `build-playtest`'s choices). They play it in a native GBA emulator.
-- ⚡ **Build one ROM per patch.** Build the playtest ROM at the scenario the change is played from (`tools/tbd.py build-playtest blackthorn`); for a start not in the picker, rebuild only that debug start (`tools/tbd.py rebuild-all route34 --no-release`). Don't run the full `tools/tbd.py rebuild-all` (every checkpoint, about 10 minutes) unless asked: every checkpoint is the same game with a different starting point, so one build proves the code compiles for all of them. Before committing, also rebuild `summons` (`rebuild-all NAME summons --no-release`): it is the whole-journey ROM the user plays from the Summons through every built part of Johto, and must stay current.
+- 🖼️ **Show before you hand over.** After a visual change (map, tiles, sprites, NPC placement), look at it yourself before the user plays: `tools/reclamation.py compare MAP` (terrain against Crystal's, differences marked), `tools/reclamation.py render MAP`, or emulator screenshots of the changed spots (`emu run ... --sheet` puts them in one picture). Send the picture with the ROM. Visual bugs found by the user took up to three play-test rounds each.
+- 🔍 **Lint maps before play-testing.** `tools/reclamation.py lint` checks every map this project changed: doors without warps, no way out, people on solid tiles, triggers you can walk around.
+- 📱 **The user plays on their iPhone, from the playtest ROM.** Build it with `tools/reclamation.py build-playtest NAME` (it opens scenario NAME on launch; every other scenario is under Start → Cheats → Scenarios) and attach `roms/pokefirered-debug-playtest.gba` with SendUserFile to every reply that changes what a ROM plays; say which scenario it opens. A new area gets its own scenario in the picker (`src/new_game.c`, `src/cheats.c`, `build-playtest`'s choices). They play it in a native GBA emulator.
+- ⚡ **Build one ROM per patch.** Build the playtest ROM at the scenario the change is played from (`tools/reclamation.py build-playtest blackthorn`); for a start not in the picker, rebuild only that debug start (`tools/reclamation.py rebuild-all route34 --no-release`). Don't run the full `tools/reclamation.py rebuild-all` (every checkpoint, about 10 minutes) unless asked: every checkpoint is the same game with a different starting point, so one build proves the code compiles for all of them. Before committing, also rebuild `summons` (`rebuild-all NAME summons --no-release`): it is the whole-journey ROM the user plays from the Summons through every built part of Johto, and must stay current.
 - 🧭 **Before handing over a map or sprite change, follow the `map-handover` skill** (`.claude/skills/map-handover/SKILL.md`): lint at zero, seams looked at in the emulator, a check added for every visual bug.
-- 🎬 **Check features with saved scenarios.** `tools/scenarios/*.txt`, run with `tools/tbd.py emu run ROM --script FILE --no-save`. Add one when a feature is done.
-- 🎥 **Lead with a clip for gameplay changes.** The user reviews by reading replies, so for anything a player sees move (battles, cutscenes, NPCs, menus), run its scenario with `--video` (mark the scene with `clip` / `clip end` lines) and send `.tbd/clips/NAME.mp4` with SendUserFile at the top of the reply. MP4 and GIF both play inline on desktop and iPhone; the MP4 has sound. Say in one sentence what to watch for, then briefly what you checked yourself (screenshots, `state`/memory reads; don't trust the clip alone). When the user needs to try the controls or make a choice, also name the ROM in `roms/` to play. Clips stay in `.tbd/` (out of Git).
+- 🎬 **Check features with saved scenarios.** `tools/scenarios/*.txt`, run with `tools/reclamation.py emu run ROM --script FILE --no-save`. Add one when a feature is done.
+- 🎥 **Lead with a clip for gameplay changes.** The user reviews by reading replies, so for anything a player sees move (battles, cutscenes, NPCs, menus), run its scenario with `--video` (mark the scene with `clip` / `clip end` lines) and send `.reclamation/clips/NAME.mp4` with SendUserFile at the top of the reply. MP4 and GIF both play inline on desktop and iPhone; the MP4 has sound. Say in one sentence what to watch for, then briefly what you checked yourself (screenshots, `state`/memory reads; don't trust the clip alone). When the user needs to try the controls or make a choice, also name the ROM in `roms/` to play. Clips stay in `.reclamation/` (out of Git).
 - 📝 **Record decisions in the repo.** Terms in `GLOSSARY.md`, hard-to-reverse choices in `docs/adr/`, built/placeholder/deferred lists in `docs/johto-status.md`.
 
 ## Agent skills
 
 ### Issue tracker
 
-Issues live in GitHub Issues on LouiOuigie/PokemonTBD (the top-level repo), including issues about the game in `pokeTBD/`. See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues on LouiOuigie/PokemonTBD (the top-level repo), including issues about the game in `game/`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

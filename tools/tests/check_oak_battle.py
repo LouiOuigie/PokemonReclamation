@@ -1,14 +1,14 @@
 """PROF. OAK's last battle, played through in the emulator.
 
-Run (the PROF. OAK scenario): tools/tbd.py build-playtest oak, then
-  tools/tbd.py py tools/tests/check_oak_battle.py
+Run (the PROF. OAK scenario): tools/reclamation.py build-playtest oak, then
+  tools/reclamation.py py tools/tests/check_oak_battle.py
 The RAINBOW WING comes first; NO leaves OAK waiting; his team has docs/oak-battle-plan.md's levels, items, moves,
 natures and EVs; a loss heals the player and costs nothing; MEW comes out last, ROAR or not; the win brings JIRACHI,
 which waits for a free place in the party; rematches give nothing more and MEW's moves vary.
 Whole battles against a simulated player: tools/oak_trials.py.
 """
 import re, struct
-from tbd import ROOT, defines, emu_run_line, flag_address, in_battle, open_target, read
+from reclamation import ROOT, defines, emu_run_line, flag_address, in_battle, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/opponents.h', 'include/constants/vars.h',
                 'include/constants/moves.h', 'include/constants/items.h')

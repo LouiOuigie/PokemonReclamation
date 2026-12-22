@@ -2,7 +2,7 @@
 the Map drawing helper, reachability, and appending tiles to a FireRed tileset."""
 import json, os, shutil, struct
 from collections.abc import Iterable, Sequence
-from tbd import GAME
+from reclamation import GAME
 
 
 # ---------------------------------------------------------------------------------------------

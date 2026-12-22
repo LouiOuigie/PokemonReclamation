@@ -1,6 +1,6 @@
 # Suicune's first sighting at Cianwood, then Eusine's battle (Crystal's; DROWZEE 37, HAUNTER 37,
 # ELECTRODE 39). Run from the `tintower` debug start with Cianwood's scene put back to the start.
-# tools/tbd.py emu run tintower --script tools/scenarios/eusine-cianwood.txt --no-save --sheet --video
+# tools/reclamation.py emu run tintower --script tools/scenarios/eusine-cianwood.txt --no-save --sheet --video
 # Expect: Suicune bounds away, Eusine walks up and talks, a battle with EUSINE, his last words, he
 # leaves; VAR_MAP_SCENE_CIANWOOD_CITY=1 and TRAINER_EUSINE_CIANWOOD beaten.
 boot

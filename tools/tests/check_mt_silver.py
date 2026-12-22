@@ -1,13 +1,13 @@
 """MT. SILVER and the end of the game, played through in the emulator.
 
-Run (the MT. SILVER scenario): tools/tbd.py build-playtest mtsilver, then
-  tools/tbd.py py tools/tests/check_mt_silver.py
+Run (the MT. SILVER scenario): tools/reclamation.py build-playtest mtsilver, then
+  tools/reclamation.py py tools/tests/check_mt_silver.py
 The west door opens, every trainer has the plan's team, BRENDAN, MAY and SILVER stop the player on every way up
 and let them by afterwards, a loss to BLUE leaves him waiting, and the first win leads through the Hall of Fame
 and the credits to PALLET TOWN, with the AURORA TICKET. Then BLUE again, and the League again, without credits.
 """
 import re, sys
-from tbd import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
+from reclamation import ROOT, map_name, defines, emu_run_line, flag_address, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/opponents.h', 'include/constants/vars.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}
@@ -114,7 +114,7 @@ with emu:
     for who, his, place, key in (('Kaz', 'ChampionFirst', 'MtSilver_1F 14 15', 'LEFT'), ('Toru', 'ChampionRematch', 'MtSilver_2F 7 9', 'RIGHT')):
         for starter, rival in enumerate(('Charmander', 'Bulbasaur', 'Squirtle')):
             run('warp MtSilver_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')     # PP
-            body = re.search(rf'sParty_{his}{rival}\[\] = \{{(.*?)\n\}};', read(f'{ROOT}/pokeTBD/src/data/trainer_parties.h'), re.S)[1]
+            body = re.search(rf'sParty_{his}{rival}\[\] = \{{(.*?)\n\}};', read(f'{ROOT}/game/src/data/trainer_parties.h'), re.S)[1]
             run(f'setvar VAR_STARTER_MON {starter}', f'clearflag TRAINER_COOLTRAINER_{who.upper()}', f'warp {place}', 'frames 40', f'press {key}', 'press A 4 60', 'mash A 12 60', 'wait battle-menu 6000', 'shot')
             top = 87 if who == 'Kaz' else 90
             check(f"{who} has BLUE's team {starter}", foes() == list(zip(re.findall(r'SPECIES_(\w+)', body), range(top - 5, top + 1))), foes())
@@ -158,7 +158,7 @@ with emu:
             break
     check('the credits begin outside', at()[0] == 'IndigoPlateau_Exterior', at())
     check('VAR_MASTERS_LEAGUE says POKeMON MASTER', emu.var(CONST['VAR_MASTERS_LEAGUE']) == 6)
-    run('savedata .tbd/mt-silver.sav')
+    run('savedata .reclamation/mt-silver.sav')
     for i in range(16):                                 # the game restarts after THE END; this ROM in its scenario
         run('frames 1500')
         if i % 4 == 0:

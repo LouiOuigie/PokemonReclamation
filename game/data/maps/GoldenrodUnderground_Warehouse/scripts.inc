@@ -1,0 +1,42 @@
+GoldenrodUnderground_Warehouse_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodUnderground_Warehouse_OnTransition
+	.byte 0
+
+@ The DIRECTOR is here from the takeover until he has given the KEYCARD.
+GoldenrodUnderground_Warehouse_OnTransition::
+	call RadioTower_EventScript_HidePeople
+	call_if_set FLAG_TEMP_1, GoldenrodUnderground_Warehouse_EventScript_HideDirector
+	call_if_set FLAG_RESCUED_RADIO_DIRECTOR, GoldenrodUnderground_Warehouse_EventScript_HideDirector
+	end
+
+GoldenrodUnderground_Warehouse_EventScript_HideDirector::
+	setflag FLAG_TEMP_5
+	return
+
+GoldenrodUnderground_Warehouse_EventScript_GruntM24::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_24, GoldenrodUnderground_Warehouse_Text_GruntM24Seen, GoldenrodUnderground_Warehouse_Text_GruntM24Beaten
+	msgbox GoldenrodUnderground_Warehouse_Text_GruntM24After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_Warehouse_EventScript_GruntM14::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_14, GoldenrodUnderground_Warehouse_Text_GruntM14Seen, GoldenrodUnderground_Warehouse_Text_GruntM14Beaten
+	msgbox GoldenrodUnderground_Warehouse_Text_GruntM14After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_Warehouse_EventScript_GruntM15::
+	trainerbattle_single TRAINER_ROCKET_GRUNTM_15, GoldenrodUnderground_Warehouse_Text_GruntM15Seen, GoldenrodUnderground_Warehouse_Text_GruntM15Beaten
+	msgbox GoldenrodUnderground_Warehouse_Text_GruntM15After, MSGBOX_AUTOCLOSE
+	end
+
+GoldenrodUnderground_Warehouse_EventScript_Director::
+	lock
+	faceplayer
+	goto_if_set FLAG_RESCUED_RADIO_DIRECTOR, GoldenrodUnderground_Warehouse_EventScript_DirectorAfter
+	msgbox GoldenrodUnderground_Warehouse_Text_DirectorIntro
+	giveitem ITEM_KEYCARD
+	setflag FLAG_RESCUED_RADIO_DIRECTOR
+	msgbox GoldenrodUnderground_Warehouse_Text_DirectorKeycard
+GoldenrodUnderground_Warehouse_EventScript_DirectorAfter::
+	msgbox GoldenrodUnderground_Warehouse_Text_DirectorAfter
+	release
+	end

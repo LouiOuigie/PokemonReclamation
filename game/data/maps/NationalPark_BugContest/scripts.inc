@@ -1,0 +1,48 @@
+NationalPark_BugContest_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, NationalPark_BugContest_OnTransition
+	.byte 0
+
+NationalPark_BugContest_OnTransition::
+	setvar VAR_0x8004, BUG_CONTEST_RUNNING
+	special BugContest_HideContestants
+	end
+
+NationalPark_BugContest_EventScript_Contestant1::
+	msgbox NationalPark_BugContest_Text_Contestant1, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant2::
+	msgbox NationalPark_BugContest_Text_Contestant2, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant3::
+	msgbox NationalPark_BugContest_Text_Contestant3, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant4::
+	msgbox NationalPark_BugContest_Text_Contestant4, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant5::
+	msgbox NationalPark_BugContest_Text_Contestant5, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant6::
+	msgbox NationalPark_BugContest_Text_Contestant6, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant7::
+	msgbox NationalPark_BugContest_Text_Contestant7, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant8::
+	msgbox NationalPark_BugContest_Text_Contestant8, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant9::
+	msgbox NationalPark_BugContest_Text_Contestant9, MSGBOX_NPC
+	end
+
+NationalPark_BugContest_EventScript_Contestant10::
+	msgbox NationalPark_BugContest_Text_Contestant10, MSGBOX_NPC
+	end

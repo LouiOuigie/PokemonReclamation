@@ -1,6 +1,6 @@
 # ERIKA at the Ilex Forest shrine, before the Reclamation. From the CELEBI scenario with the story set back:
-# tools/tbd.py build-playtest celebi, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/erika-shrine.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest celebi, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/erika-shrine.txt --no-save --sheet --video
 # Expect: she prays, turns, speaks, walks off west; the flag is set; she is gone on the next visit.
 # Second time (flag cleared again) the player speaks to her from (9,25) and she walks around them.
 frames 300

@@ -4,7 +4,7 @@ from collections.abc import Callable, Sequence
 from gen.common import SOLID, append_tileset, layout_entry, layouts_json_upsert, load, write_layout_bins
 from gen.route27 import add_to_group, warp
 from gen.route45 import obj
-from tbd import GAME, Renderer, Tileset, tileset_dirs
+from reclamation import GAME, Renderer, Tileset, tileset_dirs
 
 # ---------------------------------------------------------------------------------------------
 # The tileset

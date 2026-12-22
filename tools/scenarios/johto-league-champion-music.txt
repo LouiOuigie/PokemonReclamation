@@ -1,7 +1,7 @@
 # Champion SILVER's battle music, for a clip: Crystal's Champion theme (LANCE's and RED's) on
 # FireRed's instruments (MUS_VS_JOHTO_CHAMPION), from his challenge through the song's first loop.
-# tools/tbd.py build-playtest league, then:
-# tools/tbd.py emu run playtest --script tools/scenarios/johto-league-champion-music.txt --no-save --sheet --video
+# tools/reclamation.py build-playtest league, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/johto-league-champion-music.txt --no-save --sheet --video
 # Expect: after the challenge, gMPlayInfo_BGM's first word (the playing song's header) is the address
 # of mus_vs_johto_champion in roms/pokefirered-debug-playtest.sym (0x087a43f4 on 2026-12-22, with the drums).
 frames 300

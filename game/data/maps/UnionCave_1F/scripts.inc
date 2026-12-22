@@ -1,0 +1,62 @@
+UnionCave_1F_MapScripts::
+	.byte 0
+
+UnionCave_1F_EventScript_Russell::
+	trainerbattle_single TRAINER_HIKER_RUSSELL, UnionCave_1F_Text_RussellIntro, UnionCave_1F_Text_RussellDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, UnionCave_1F_EventScript_RussellRematch
+	msgbox UnionCave_1F_Text_RussellPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_RussellRematch::
+	trainerbattle_rematch TRAINER_HIKER_RUSSELL, UnionCave_1F_Text_RussellIntro, UnionCave_1F_Text_RussellDefeat
+	msgbox UnionCave_1F_Text_RussellPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Daniel::
+	trainerbattle_single TRAINER_HIKER_DANIEL, UnionCave_1F_Text_DanielIntro, UnionCave_1F_Text_DanielDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, UnionCave_1F_EventScript_DanielRematch
+	msgbox UnionCave_1F_Text_DanielPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_DanielRematch::
+	trainerbattle_rematch TRAINER_HIKER_DANIEL, UnionCave_1F_Text_DanielIntro, UnionCave_1F_Text_DanielDefeat
+	msgbox UnionCave_1F_Text_DanielPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Larry::
+	trainerbattle_single TRAINER_POKEMANIAC_LARRY, UnionCave_1F_Text_LarryIntro, UnionCave_1F_Text_LarryDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, UnionCave_1F_EventScript_LarryRematch
+	msgbox UnionCave_1F_Text_LarryPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_LarryRematch::
+	trainerbattle_rematch TRAINER_POKEMANIAC_LARRY, UnionCave_1F_Text_LarryIntro, UnionCave_1F_Text_LarryDefeat
+	msgbox UnionCave_1F_Text_LarryPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Bill::
+	trainerbattle_single TRAINER_FIREBREATHER_BILL, UnionCave_1F_Text_BillIntro, UnionCave_1F_Text_BillDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, UnionCave_1F_EventScript_BillRematch
+	msgbox UnionCave_1F_Text_BillPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_BillRematch::
+	trainerbattle_rematch TRAINER_FIREBREATHER_BILL, UnionCave_1F_Text_BillIntro, UnionCave_1F_Text_BillDefeat
+	msgbox UnionCave_1F_Text_BillPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_Ray::
+	trainerbattle_single TRAINER_FIREBREATHER_RAY, UnionCave_1F_Text_RayIntro, UnionCave_1F_Text_RayDefeat
+	specialvar VAR_RESULT, ShouldTryRematchBattle
+	goto_if_eq VAR_RESULT, TRUE, UnionCave_1F_EventScript_RayRematch
+	msgbox UnionCave_1F_Text_RayPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+UnionCave_1F_EventScript_RayRematch::
+	trainerbattle_rematch TRAINER_FIREBREATHER_RAY, UnionCave_1F_Text_RayIntro, UnionCave_1F_Text_RayDefeat
+	msgbox UnionCave_1F_Text_RayPostBattle, MSGBOX_AUTOCLOSE
+	end
