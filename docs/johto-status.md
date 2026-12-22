@@ -63,7 +63,7 @@ ADR 0009's League: its members, teams, levels and items are as decided there. Ch
 - Every line spoken in the League is the agent's; the project owner finds them fine as they are (2026-12-22).
 - The Reclamation follows the first Hall of Fame (see The Reclamation). HO-OH follows the Reclamation (see The RAINBOW WING and HO-OH). The VS Seeker's fifth step is built (2026-12-22): once the Reclamation is won, a Johto trainer's rematch team has its strongest at 65 (56 after the Johto League), nine levels up like the League's own rematch teams. It rises further with the Masters League, so Johto is a place to train for MT. SILVER (the project owner's request, 2026-12-22): 78 once KANTO's eight Leaders are beaten at full strength, 84 once Champion GOLD is (MT. SILVER's trainers are 85 to 90), 90 for a POKéMON MASTER. The levels are the agent's choices; `GetJohtoRematchLevelBoost`, checked by `tools/tests/check_rematches.py --story`.
 - Lance is away from the League hunting MAX, and meets the player in the Center afterwards (see The Reclamation).
-- Champion SILVER's battle plays Crystal's Champion theme, LANCE's and RED's, on FireRed's Champion-battle instruments (MUS_VS_JOHTO_CHAMPION; `tools/tbd.py music ... --profile firered-championbattle`: trumpet and overdrive guitar lead, distortion guitar and strings, square bass; no drums, Crystal's song has none): the project owner asked for it on 2026-12-09. His earlier battles keep the rival theme. Scenario `johto-league-champion-music.txt`. It has not been listened to.
+- Champion SILVER's battle plays Crystal's Champion theme, LANCE's and RED's, on FireRed's Champion-battle instruments (MUS_VS_JOHTO_CHAMPION; `tools/tbd.py music ... --profile firered-championbattle`: trumpet and overdrive guitar lead, distortion guitar and strings, square bass; Crystal's song has no drums): the project owner asked for it on 2026-12-09. His earlier battles keep the rival theme. Scenario `johto-league-champion-music.txt`. The project owner heard it on 2026-12-22 and asked for drums in the style of FireRed's Champion battle: a drum part written for this project (`CHAMPION_DRUMS` in `tools/crystal_music.py`: that song's kit, noise hats and crashes; a syncopated kick under a snare on beats 2 and 4, a crash at each section, rolls and tom runs at the ends of phrases). Measured in a recording of the battle: the share of the sound below 120 Hz went from 0.6% to 20% (the kick), nothing clips. OAK's battle, the same tune with the Game Boy's sound, has no drums. The project owner heard the drums and approved them (2026-12-22).
 - The rooms' music is FireRed's (Gym, Gym, Bruno's room's, Victory Road's); the battle backgrounds are Lorelei's, Lance's, Bruno's and Agatha's.
 
 **The rematch and the attendant's question (built 2026-12-09, the project owner's decisions):**
@@ -372,7 +372,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - Olivine Gym uses the tower tiles.
 - Olivine's sea has Crystal's water and fishing tables (+10; `tools/tbd.py encounters` now writes fishing from Crystal's fishing groups, and town maps with no grass). The other Johto maps with water have no fishing tables yet.
 - Jaime battles all day (Crystal: night only; no clock yet).
-- The Lighthouse music has not been listened to.
+- The Lighthouse music: the project owner has heard it and it sounds good (2026-12-22).
 
 ## Ecruteak City, the Burned Tower and Morty's Gym (built 2026-12-05)
 
@@ -392,7 +392,7 @@ The project owner's idea: after the Reclamation PROF. OAK gives the RAINBOW WING
 - The beasts' scene is short (they cry and vanish); RAIKOU and ENTEI then roam (see The Tin Tower and Suicune).
 - Crystal's five houses without a door have none here either (a wall where the door would be).
 - Morty's overworld sprite is his own (`tools/tbd.py gen morty_sprite`, a repaint of Silver's: blond hair, purple headband and scarf, dark clothes); the Kimono Girls are LADY.
-- The music has not been listened to.
+- The music (Ecruteak City, the Dance Theater, the Burned Tower's, which the Tin Tower shares): the project owner has heard all three and they sound good (2026-12-22).
 
 ## Union Cave (rebuilt 2026-12-05)
 

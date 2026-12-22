@@ -3,7 +3,7 @@
 # tools/tbd.py build-playtest league, then:
 # tools/tbd.py emu run playtest --script tools/scenarios/johto-league-champion-music.txt --no-save --sheet --video
 # Expect: after the challenge, gMPlayInfo_BGM's first word (the playing song's header) is the address
-# of mus_vs_johto_champion in roms/pokefirered-debug-playtest.sym (0x0877b368 on 2026-12-09).
+# of mus_vs_johto_champion in roms/pokefirered-debug-playtest.sym (0x087a43f4 on 2026-12-22, with the drums).
 frames 300
 warp JohtoLeague_ChampionsRoom 0
 # the room's own scene walks the player up to him

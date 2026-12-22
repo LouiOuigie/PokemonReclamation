@@ -67,6 +67,80 @@ FIRERED_RIVAL_KIT_TRACK = {
     },
 }
 
+# A drum part written for this project, for a Crystal song that has none (profile key "drums_added").
+# Three tracks, as FireRed's own battle themes have: the sampled kit (program 0: kick 36, rim 37,
+# snare 38, toms 41-50), hats on the 7-bit noise voice (127) and crashes on the 15-bit one (126).
+# One string per lane per bar, sixteen steps to the bar ('.' rest):
+#   K kick, S snare, R rim, H hat, C crash   x = full, o = soft
+#   T toms                                   1 (high) to 5 (low)
+# Champion SILVER's theme (the project owner asked for drums in the style of FireRed's Champion
+# battle, 2026-12-22): that song's syncopated kick under a snare on beats 2 and 4, eighth-note hats,
+# a crash at each new section, snare rolls and tom runs at the ends of phrases. Bar numbers are the
+# song's (0-17 the introduction, 18-51 the loop).
+def _bars(*groups: tuple[Sequence[int], dict[str, str]]) -> dict[int, dict[str, str]]:
+    out: dict[int, dict[str, str]] = {}
+    for bars, lanes in groups:
+        for b in bars:
+            assert b not in out and all(len(v) == 16 for v in lanes.values()), (b, lanes)
+            out[b] = lanes
+    return out
+
+
+_HAT = "x.o.x.o.x.o.x.o."
+CHAMPION_DRUMS = {
+    "kit": {"name": "Drum kit", "program": 0, "volume": 100, "gate": 12,
+            "K": {"key": 36, "x": 120, "o": 92}, "S": {"key": 38, "x": 120, "o": 64}, "R": {"key": 37, "x": 120},
+            "T": {"keys": {"1": 50, "2": 47, "3": 45, "4": 43, "5": 41}, "velocity": 120}},
+    "hat": {"name": "Noise hats", "program": 127, "volume": 60, "gate": 6, "H": {"key": 84, "x": 100, "o": 48}},
+    "crash": {"name": "Noise crash", "program": 126, "volume": 68, "gate": 36, "C": {"key": 91, "x": 112, "o": 64}},
+    "bars": _bars(
+        # the introduction's stabs: the kick lands with each, hats between, a snare on the odd bars' pickup
+        ([0], {"K": "x.......x.......", "C": "x...............", "H": "....o.o.....o.o."}),
+        ([1], {"K": "x.......x...x...", "S": "............x...", "H": "....o.o.....o.o."}),
+        ([2, 4, 6], {"K": "x.x.....x.x.....", "H": "....o.o.....o.o."}),
+        ([3, 5], {"K": "x.x.....x.x.x...", "S": "............x...", "H": "....o.o.....o.o."}),
+        ([7], {"K": "x.x.....x.x.....", "S": "............ooxx", "H": "....o.o........."}),
+        # the riff, all three parts together: the beat comes in
+        ([8, 12], {"K": "x.x.....x.x.....", "S": "....x.......x...", "H": _HAT, "C": "x..............."}),
+        ([9, 10, 11, 13, 14], {"K": "x.x.....x.x.....", "S": "....x.......x...", "H": _HAT}),
+        ([15], {"K": "x.x.....x.x.....", "S": "....x.......xxxx", "H": "x.o.x.o.x.o....."}),
+        # two held chords, then the run up into the loop
+        ([16], {"K": "x.......x.......", "C": "x...............", "H": "....o.o.....o.o."}),
+        ([17], {"K": "x.......x.......", "T": "....5...4...3...", "S": "..............xx", "H": "....o.o.....o..."}),
+        # the loop. The theme
+        ([18, 22], {"K": "x..x....x.x.....", "S": "....x.......x...", "H": _HAT, "C": "x..............."}),
+        ([19, 23], {"K": "x..x....x.x...x.", "S": "....x.......x...", "H": _HAT}),
+        ([20, 24], {"K": "x..x....x.x.....", "S": "....x.......x...", "H": _HAT}),
+        ([21], {"K": "x..x....x.x.....", "S": "....x.......x.xx", "H": _HAT}),
+        ([25], {"K": "x..x....x.......", "S": "....x...........", "T": "........1.2.3.4.", "H": "x.o.x.o........."}),
+        # its syncopated hits: the kick plays them
+        ([26, 28], {"K": "x.x...x...x...x.", "S": "....x.......x...", "H": _HAT, "C": "x..............."}),
+        ([27], {"K": "..x...x.x.......", "S": "....x.......x...", "H": _HAT}),
+        ([29], {"K": "..x...x.x.......", "S": "....x.......xxxx", "H": "x.o.x.o.x.o....."}),
+        # held chords: the kit steps back
+        ([30], {"K": "x.......x.......", "C": "x...............", "H": "o.o.o.o.o.o.o.o."}),
+        ([31], {"K": "x.......x.......", "S": "..........ooxxxx", "H": "o.o.o.o.o......."}),
+        # a long note over the bass: rim clicks, as under FireRed's Champion theme's quiet passage
+        ([32], {"K": "x..x...x....x...", "R": "......x.......x.", "H": _HAT, "C": "x..............."}),
+        ([33, 34], {"K": "x..x...x....x...", "R": "......x.......x.", "H": _HAT}),
+        ([35], {"K": "x..x...x....x...", "R": "......x.........", "S": "........o.o.x.xx", "H": "x.o.x.o........."}),
+        # four chords to the bar: four kicks to the bar
+        ([36], {"K": "x...x...x...x...", "S": "....x.......x...", "H": "x.x.x.x.x.x.x.x.", "C": "x..............."}),
+        ([37, 38], {"K": "x...x...x...x...", "S": "....x.......x...", "H": "x.x.x.x.x.x.x.x."}),
+        ([39], {"K": "x...x...x...x...", "S": "....x.......x.xx", "H": "x.x.x.x.x.x....."}),
+        # the lead holds; the bass breaks off in the second and fourth bars
+        ([40], {"K": "x..x....x.x.....", "S": "....x.......x...", "H": _HAT, "C": "x..............."}),
+        ([41], {"K": "x..x....x...x...", "S": "....x.......x...", "H": _HAT}),
+        ([42], {"K": "x..x....x.x.....", "S": "....x.......x...", "H": _HAT}),
+        ([43], {"K": "x..x....x.......", "S": "....x...x...xxxx", "H": "x.o.x.o.x.o....."}),
+        # the riff again
+        ([44, 48], {"K": "x.x.....x.x.....", "S": "....x.......x...", "H": _HAT, "C": "x..............."}),
+        ([45, 46, 49, 50], {"K": "x.x.....x.x.....", "S": "....x.......x...", "H": _HAT}),
+        ([47], {"K": "x.x.....x.x.....", "S": "....x.......x.xx", "H": _HAT}),
+        ([51], {"K": "x.x.....x.......", "S": "....x.......xxxx", "T": "......1.2.3.4...", "H": "x.o.x.o........."}),
+    ),
+}
+
 PROFILES = {
     # FireRed style: voicegroup173 (Pewter City's), sampled instruments.
     #   73 flute, 24 nylon guitar, 25 nylon guitar (soft attack),
@@ -526,9 +600,10 @@ PROFILES = {
     # voicegroup158 (mus_vs_champion's), with that song's own lead voices:
     # trumpet for the short stabs and overdrive guitar for the held lead,
     # low distortion guitar / strings harmony, PSG square bass.  Three channels
-    # in Crystal, no noise channel, so no percussion track.
+    # in Crystal and no noise channel: the percussion is this project's own (CHAMPION_DRUMS).
     "firered-championbattle": {
         "midi_cfg": "-E -R50 -G158 -V090",
+        "drums_added": CHAMPION_DRUMS,
         "pan_width": 32,
         "vibrato": "explicit",
         "vibrato_explicit": {"lfos": 44, "mod": 6, "min_ticks": 48, "programs": [29]},
@@ -1526,6 +1601,11 @@ def convert(asm_path: str, out_path: str, profile: Json, song: str | None = None
             "own_loop_len": None if r.loop_start is None else r.loop_end - r.loop_start,
         }
 
+    added = profile.get("drums_added")
+    if added:
+        tracks += added_drum_tracks(added, len(runs), end, loop_start)
+        report["drums_added"] = len(added["bars"])
+
     with open(out_path, "wb") as f:
         f.write(b"MThd" + struct.pack(">IHHH", 6, 1, len(tracks), PPQN))
         for t in tracks:
@@ -1549,6 +1629,34 @@ def convert(asm_path: str, out_path: str, profile: Json, song: str | None = None
         if "midi_cfg" in profile:
             print("  suggested midi.cfg options: %s" % profile["midi_cfg"])
     return report
+
+
+def added_drum_tracks(part: Json, first_chan: int, end: int, loop_start: int | None) -> list[bytes]:
+    """The tracks of a drum part this project wrote (see CHAMPION_DRUMS): one per voice."""
+    bar, step = PPQN * 4, PPQN // 4
+    bars = part["bars"]
+    if sorted(bars) != list(range(end // bar)) or end % bar or (loop_start or 0) % bar:
+        raise ConvertError("the added drum part has bars %d-%d; the song has %d whole bars to its end (tick %d)"
+                           % (min(bars), max(bars), end // bar, end))
+    out = []
+    for i, voice in enumerate(v for k, v in part.items() if k != "bars"):
+        tb = TrackBuilder(first_chan + i, voice["name"])
+        for tick in sorted({0, loop_start or 0}):            # again at the loop point: the player keeps its state
+            tb.program(tick, voice["program"], True)
+            tb.cc(tick, 7, voice["volume"], True)
+            tb.cc(tick, 10, 64, True)
+        for b in sorted(bars):
+            for lane, pattern in bars[b].items():
+                cfg = voice.get(lane)
+                if cfg is None:
+                    continue
+                for n, c in enumerate(pattern):
+                    if c == ".":
+                        continue
+                    key, vel = (cfg["keys"][c], cfg["velocity"]) if "keys" in cfg else (cfg["key"], cfg[c])
+                    tb.note(b * bar + n * step, voice["gate"], key, vel)
+        out.append(track_chunk(tb.ev))
+    return out
 
 
 # --------------------------------------------------------------------------
