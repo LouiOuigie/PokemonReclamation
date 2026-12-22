@@ -7,12 +7,14 @@
 #     then gives the SHARP BEAK (FLAG_GOT_SHARP_BEAK_FROM_MONICA).
 #   - SURF from the beach (15,13); one step down into Simon's sight (14,15): a battle.
 #   - Route 40's south edge leads onto Route 41 (x+30), Randall on the way.
-#   - Cianwood: stepping on (11,16) Suicune bounds past and away, Eusine walks up, talks, leaves
-#     (VAR_MAP_SCENE_CIANWOOD_CITY 1, both hidden after).
+#   - Cianwood: stepping on (11,16) Suicune bounds past and away, Eusine walks up, talks, battles
+#     (DROWZEE, HAUNTER, ELECTRODE) and leaves (VAR_MAP_SCENE_CIANWOOD_CITY 1, both hidden after).
+#     The scene on its own, with a clip: tools/scenarios/eusine-cianwood.txt.
 #   - the pharmacist gives the SECRETPOTION (FLAG_GOT_SECRETPOTION).
-#   - Mania gives SHUCKLE (party of 5); the Seer reads the first POKEMON.
+#   - Mania gives SHUCKLE (party of 5); the Seer gives TM29 (FLAG_GOT_TM29_FROM_POKE_SEER) and reads
+#     the first POKEMON.
 #   - Chuck throws his boulder aside, battles, gives the STORMBADGE and TM01
-#     (FLAG_JOHTO_BADGE05_GET, FLAG_GOT_TM01_FROM_CHUCK); his wife gives HM02 (FLAG_GOT_HM02).
+#     (FLAG_JOHTO_BADGE05_GET, FLAG_GOT_TM01_FROM_CHUCK); his wife gives HM02 (FLAG_GOT_HM02_FROM_CHUCKS_WIFE).
 #   - Jasmine on the Lighthouse's 6F takes the SECRETPOTION: AMPHY healed (FLAG_HEALED_AMPHY),
 #     Jasmine gone from 6F and back in her Gym (FLAG_HIDE_OLIVINE_GYM_JASMINE clear).
 #   - Jasmine battles (five POKEMON), gives the MINERALBADGE and TM23 IRON TAIL
@@ -101,7 +103,7 @@ walk down 2
 frames 60
 state
 shot
-# Cianwood: Suicune and Eusine, from (11,17) one step up onto (11,16).
+# Cianwood: Suicune and Eusine, from (11,17) one step up onto (11,16); Eusine battles.
 warp CianwoodCity 11 17
 frames 30
 shot
@@ -110,8 +112,10 @@ frames 100
 shot
 frames 150
 shot
-mash B 60 30
+win move 4
+mash B 40 30
 frames 200
+state
 shot
 var VAR_MAP_SCENE_CIANWOOD_CITY
 flag FLAG_HIDE_CIANWOOD_CITY_SUICUNE
@@ -138,19 +142,23 @@ mash B 20 30
 frames 60
 flag FLAG_GOT_SHUCKLE_FROM_MANIA
 state
-# The Seer (2,3), from below: A through the text picks the first POKEMON (QUILAVA, met at 35).
+# The Seer (2,3), from below: first she gives TM29 PSYCHIC, then A through the text picks the first
+# POKEMON (QUILAVA: "met here: PALLET TOWN, its level was 35", then her advice).
 warp CianwoodCity_PokeSeersHouse 2 4
 frames 30
 press UP 2 10
 press A 4 40
-mash A 6 40
-press A 4 90
-press A 4 90
-mash A 4 60
+mash A 16 70
+frames 90
+mash A 3 90
 shot
-mash A 3 60
+mash A 4 90
 shot
-mash B 10 30
+mash A 5 90
+shot
+mash B 12 40
+frames 60
+flag FLAG_GOT_TM29_FROM_POKE_SEER
 # Chuck (4,1), from below. Fixed random seed: HITMONTOP's DETECT can block a move, and four
 # turns must be enough.
 warp CianwoodCity_Gym 4 2
@@ -199,14 +207,17 @@ frames 100
 flag FLAG_JOHTO_BADGE05_GET
 flag FLAG_GOT_TM01_FROM_CHUCK
 shot
-# Chuck's wife (10,46), stepped next to: HM02.
+# Chuck's wife (10,46), stepped next to: HM02. She wanders left and right: the random seed, fixed
+# before arriving, keeps her in place until she is spoken to.
+w32 gRngValue 0x7
 warp CianwoodCity 10 47
 frames 30
 press UP 2 10
 press A 4 30
 mash B 50 30
 frames 60
-flag FLAG_GOT_HM02
+shot
+flag FLAG_GOT_HM02_FROM_CHUCKS_WIFE
 # Back to Jasmine (8,8) on the Lighthouse's 6F, from below: YES, AMPHY healed.
 warp OlivineLighthouse_6F 8 9
 frames 30
