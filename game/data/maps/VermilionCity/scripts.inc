@@ -52,6 +52,7 @@ VermilionCity_EventScript_OldMan1SSAnneLeft::
 VermilionCity_EventScript_FerrySailor::
 	lock
 	faceplayer
+	call VermilionCity_EventScript_OakHasYourTicket
 	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresent
 	msgbox VermilionCity_Text_WelcomeToTheSSAnne
 	release
@@ -75,6 +76,7 @@ VermilionCity_EventScript_CheckSeagallopPresent::
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass
+	goto_if_set FLAG_TEMP_1, EventScript_ReleaseEnd
 	msgbox VermilionCity_Text_TheShipSetSail
 	release
 	end
@@ -195,6 +197,7 @@ VermilionCity_EventScript_CheckTicket::
 	applymovement LOCALID_VERMILION_FERRY_SAILOR, Common_Movement_WalkInPlaceFasterLeft
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
+	call VermilionCity_EventScript_OakHasYourTicket
 	goto_if_eq VAR_MAP_SCENE_VERMILION_CITY, 3, VermilionCity_EventScript_CheckSeagallopPresentTrigger
 	msgbox VermilionCity_Text_DoYouHaveATicket
 	goto_if_unset FLAG_GOT_SS_TICKET, VermilionCity_EventScript_DontHaveSSTicket
@@ -213,6 +216,7 @@ VermilionCity_EventScript_CheckSeagallopPresentTrigger::
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass
+	goto_if_set FLAG_TEMP_1, EventScript_ReleaseEnd
 	msgbox VermilionCity_Text_TheShipSetSail
 	closemessage
 	goto VermilionCity_EventScript_WalkUpPier
@@ -330,3 +334,14 @@ VermilionCity_EventScript_GoldWaits::
 VermilionCity_EventScript_GoldMeetsPlayer::
 	setvar VAR_TEMP_3, LOCALID_VERMILION_GOLD
 	goto MastersLeague_EventScript_GoldMeetsPlayer
+
+@ Pokemon Reclamation (issue 60): between the Summons and the voyage, PROF. OAK stands by the pier with the
+@ player's ticket; the sailor says so instead of "The ship set sail." FLAG_TEMP_1 marks that he said it.
+VermilionCity_EventScript_OakHasYourTicket::
+	clearflag FLAG_TEMP_1
+	goto_if_unset FLAG_RECEIVED_JOHTO_SUMMONS, EventScript_Return
+	goto_if_set FLAG_HIDE_VERMILION_CITY_PROF_OAK, EventScript_Return
+	setflag FLAG_TEMP_1
+	msgbox VermilionCity_Text_OakHasYourTicket
+	closemessage
+	return

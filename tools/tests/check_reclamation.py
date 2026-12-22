@@ -8,7 +8,7 @@ of money, of which the Theft left 3000; PIDGEY, RATTATA and ZUBAT in box 1; 5 PO
 3 ORAN BERRYs, TM26 and the BICYCLE in the bag. Exits 1 on a failure, as the scenario alone never does.
 """
 import struct
-from reclamation import ROOT, SUBSTRUCT_ORDERS, debug_rom, defines, emu_run_line, flag_address, map_name, open_target, read
+from reclamation import decode_text, ROOT, SUBSTRUCT_ORDERS, debug_rom, defines, emu_run_line, flag_address, map_name, open_target, read
 
 CONST = defines('include/constants/flags.h', 'include/constants/species.h', 'include/constants/vars.h', 'include/constants/items.h')
 NAME = {v: k[8:] for k, v in CONST.items() if k.startswith('SPECIES_')}
@@ -68,6 +68,7 @@ def play(full_pocket: bool) -> None:
     for n, line in enumerate(read(f'{ROOT}/tools/scenarios/reclamation.txt').splitlines()):
         if line.strip() not in ('clip', 'clip end'):
             emu_run_line(emu, line, 'reclamation')
+            play.shown.add(' '.join(decode_text(emu.read(emu.addr('gDisplayedStringBattle'), 300)).split()))
         if full_pocket and line.split()[:1] in (['boot'], ['frames']) and not play.filled:
             fill_items_pocket()
             play.filled = True
@@ -75,8 +76,13 @@ def play(full_pocket: bool) -> None:
 
 emu, _ = open_target(debug_rom('reclamation'))
 with emu:
-    play.filled = True
+    play.filled, play.shown = True, set()
     play(False)
+    refusals = sorted(t for t in play.shown if 'order' in t or 'remembers' in t or "won't attack" in t or 'looked over' in t)
+    # Sampled between the scenario's lines, so not every line is caught; BLAZE's own name in battle text is
+    # checked at the SLOWPOKE WELL (check_max_names.py).
+    check('refusal lines were seen, and no battle text calls the nicknamed ace CHARIZARD',
+          refusals and not any('CHARIZARD' in t for t in play.shown), refusals)
     group, num = emu.player()[:2]
     state = {k: flagged(k) for k in ('FLAG_LOCKOUT_ACTIVE', 'FLAG_HIDE_RECLAMATION_MAX')}
     check('the battle is won and control is back, in the hideout', emu.in_overworld() and map_name(group, num) == 'TeamRocketBase_B3F', map_name(group, num))

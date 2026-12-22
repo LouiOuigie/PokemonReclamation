@@ -168,3 +168,9 @@ VermilionCity_Text_OakBoardTheShip::
     .string "There. Fighting fit, all of them.\p"
     .string "Give my regards to PROF. ELM.\n"
     .string "Now, off you go!$"
+
+VermilionCity_Text_OakHasYourTicket::
+    .string "The ship for JOHTO is ready to sail.\p"
+    .string "PROF. OAK is holding your ticket.\n"
+    .string "He's waiting just up the pier.\l"
+    .string "Speak to him when you're ready.$"
