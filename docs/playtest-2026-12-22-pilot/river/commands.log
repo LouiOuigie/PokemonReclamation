@@ -125355,3 +125355,104 @@ $ switch ALAKAZAM | auto 2 | text 90 | state
     ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
 [SixIsland_PatternBush (30,20) facing UP; free to move]
 
+### 2026-12-23T19:29:36Z took 2.94s
+$ lead ALAKAZAM | travel 37 24 | press UP | press A | text 90 | state
+> lead ALAKAZAM
+  party now: ALAKAZAM, BLASTOISE, NIDOQUEEN, FEAROW, SNORLAX, ZAPDOS
+> travel 37 24
+  ran from SANDSLASH lv48: -> battle over
+  at (37,24)
+> press UP
+  frame=1393731
+> press A
+  frame=1393747
+> text 90
+  "EXIT"
+  "Yeah, yeah, yeah! Look at all the BUG POKéMON!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1394087  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 37 y 24  money 42122
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 50  hp 99/132      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (37,24) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:29:40Z took 2.64s
+$ wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | auto 2 | text 90 | state
+> wait battle-menu 1500
+  battle-menu at frame 1395019
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Foe VENONAT fainted! /
+  ALAKAZAM gained 771 EXP. Points! /
+  BUG CATCHER VANCE is about to use VENOMOTH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  BUG CATCHER VANCE is about to use VENOMOTH. / Will RIVER change POKéMON?
+  BUG CATCHER VANCE is about to use VENOMOTH. / Will RIVER change POKéMON?
+  BUG CATCHER VANCE sent out VENOMOTH!
+  VENOMOTH♂
+  -> stopped: no move with PP in slot 2
+> auto 2
+  -> stopped: no move with PP in slot 2
+> auto 2
+  -> stopped: no move with PP in slot 2
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1396427  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 37 y 24  money 42122
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 50  hp 99/132      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (37,24) facing UP; battle]
+
+### 2026-12-23T19:29:44Z took 2.87s
+$ auto 1 | auto 1 | auto 1 | text 90 | state
+> auto 1
+  ALAKAZAM used PSYBEAM!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  ALAKAZAM gained 1419 EXP. Points! /
+  Player defeated BUG CATCHER VANCE! /
+  I got beat while I was still busy celebrating!
+  RIVER got ¥576 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> auto 1
+  not in a battle
+> text 90
+  -> free to move
+> state
+  frame 1399023  overworld
+  map SixIsland_PatternBush (1.121)  x 37 y 24  money 42698
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 50  hp 99/132      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (37,24) facing UP; free to move]
+
+### 2026-12-23T19:29:45Z took 0.42s
+$ travel 19 25 | press UP | press A | text 90 | state | look
+> travel 19 25
+  no way found from (37, 24) to (19,25): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_PatternBush (37,24) facing UP; free to move]
+
