@@ -63,12 +63,23 @@ def fill_items_pocket() -> None:
         emu_run_line(emu, f'w16 {base + 4 * slot + 2:#x} {1 ^ key}', 'reclamation')
 
 
+def watch_battle_text() -> None:
+    """Notes the battle text after every few frames that run, so that no line passes between two lines of the scenario."""
+    raw = emu.raw
+
+    def watched(command: str) -> str:
+        out = raw(command)
+        if command.startswith(('frames ', 'press ')):
+            play.shown.add(' '.join(decode_text(emu.read(emu.addr('gDisplayedStringBattle'), 300)).split()))
+        return out
+    emu.raw = watched
+
+
 def play(full_pocket: bool) -> None:
     """The scenario to its end; with FULL_POCKET the Items pocket is filled once the game has started."""
     for n, line in enumerate(read(f'{ROOT}/tools/scenarios/reclamation.txt').splitlines()):
         if line.strip() not in ('clip', 'clip end'):
             emu_run_line(emu, line, 'reclamation')
-            play.shown.add(' '.join(decode_text(emu.read(emu.addr('gDisplayedStringBattle'), 300)).split()))
         if full_pocket and line.split()[:1] in (['boot'], ['frames']) and not play.filled:
             fill_items_pocket()
             play.filled = True
@@ -77,10 +88,10 @@ def play(full_pocket: bool) -> None:
 emu, _ = open_target(debug_rom('reclamation'))
 with emu:
     play.filled, play.shown = True, set()
+    watch_battle_text()
     play(False)
     refusals = sorted(t for t in play.shown if 'order' in t or 'remembers' in t or "won't attack" in t or 'looked over' in t)
-    # Sampled between the scenario's lines, so not every line is caught; BLAZE's own name in battle text is
-    # checked at the SLOWPOKE WELL (check_max_names.py).
+    # BLAZE's own name in battle text is checked at the SLOWPOKE WELL (check_max_names.py).
     check('refusal lines were seen, and no battle text calls the nicknamed ace CHARIZARD',
           refusals and not any('CHARIZARD' in t for t in play.shown), refusals)
     group, num = emu.player()[:2]
