@@ -36553,3 +36553,1843 @@ $ bag
   BERRIES: -
 [CianwoodCity_PokemonCenter_1F (7,4) facing UP; free to move]
 
+### 2026-12-23T03:41:10Z took 0.32s
+$ look | state | bag | shot
+> look
+  CianwoodCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +.......@.....N.+
+     5 +..N............+
+     6 +#.........N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (2, 5) LASS
+    (13, 4) YOUNGSTER
+    (10, 6) GYM_GUY
+  doors/warps: (7,8)->CIANWOOD_CITY
+> state
+  frame 1790228  overworld
+  map CianwoodCity_PokemonCenter_1F (43.72)  x 7 y 4  money 29480
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 85/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 35  hp 151/151     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 26  hp 80/80     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+> bag
+  ITEMS: SUPER_POTION x8, AWAKENING x4, REVIVE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x7, GREAT_BALL x8
+  TMs: HM01 x1, HM03 x1, HM04 x1, TM30 x1, TM45 x1, TM47 x1, TM01 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/wren/shots/wren-1797997270774.png
+[CianwoodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:41:13Z took 0.50s
+$ goto 7 8 | walk down 1 | map
+> goto 7 8
+  went through (walking DOWN): now in CianwoodCity (23,43)
+> walk down 1
+  at (23,44), moved 1 of 1
+> map
+  CianwoodCity (23,44) facing DOWN; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +################~~~~~~~~~~#### 
+     1 +################~~~~~~~~~~#~~~+
+     2 +################~~~~~~~~~~#~~~+
+     3 +################~~~~~~~~~~#~~~+
+     4 +################~~~~~~~~~~#~~~+
+     5 +################~~~~~~~~~~#~~~+
+     6 +################~~~~~~~~~~#~~~+
+     7 +################~~~~~~~~~~#~~~+
+     8 +################~~~~~~~~~~#~~~+
+     9 +################..~~~~#####~~~+
+    10 +##################~~~~#~~~~~~~+
+    11 +##################~~~~#~~~~~~~+
+    12 +##################~~~~#~~~~~~~+
+    13 +##################~~~~#~~~~~~~+
+    14 +####....##N.######~~~~#~~~~~~~+
+    15 +###########.###########~~~~~~~+
+    16 +########N.....~~~~~#~~~~~~~~~~+
+    17 +#####D##.N....~~~~~#~~~~~~~~~~+
+    18 +####..........~~~~~#~~~~~~~~~~+
+    19 +####N.........~~~~~#~~~~~~~~~~+
+    20 +######......~~~~~~##~~~~~~~~~~+
+    21 +######......~~~~~~#~~~~~~~~~~~+
+    22 +######....~~~~~~~~#~~~~~~~~~~~+
+    23 +######....~~~~~~~~#~~~~~~~~~~~+
+    24 +####....S.~~~~~~~~#~~~~~~~~~~~+
+    25 +####N.....~~~~~~###~~~~~~~~~~~+
+    26 +####........~~~~#~~~~~~~~~~~~~+
+    27 +####......N.~~~~#~~~~~~~~~~~~~+
+    28 +####............#~~~~~~~~~~~~~+
+    29 +####.N..####....#~~~~~~~~~~~~~+
+    30 +######..####........~~~~~~~~~~+
+    31 +######..#D##........~~~~~~~~~~+
+    32 +######..S...............~~~~~~+
+    33 +######...........N......~~~~~~+
+    34 +##########..........S.....~~~~+
+    35 +##########....####........~~~~+
+    36 +##########....####........~~~~+
+    37 +##########....#D##...N....~~~~+
+    38 +##########..................~~+
+    39 +#####...........####........~~+
+    40 +############....####.#####..~~+
+    41 +############....#D##.#####..~~+
+    42 +############..N......#####..~~+
+    43 +#####..#D#.#.........##D##..~~+
+    44 +######.................@....~~+
+    45 +######.S......####............+
+    46 +########..N...####..##########+
+    47 +########......#D##.S##########+
+    48 +############........##########+
+    49 +############........##########+
+    50 +############################## 
+    51 +##############################+
+    52 +##############################+
+    53 +##############################+
+    54 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (21, 37) YOUNGSTER
+    (17, 33) FAT_MAN
+    (14, 42) LASS
+    (8, 16) ROCK_SMASH_ROCK
+    (9, 17) ROCK_SMASH_ROCK
+    (4, 25) ROCK_SMASH_ROCK
+    (5, 29) ROCK_SMASH_ROCK
+    (10, 27) ROCK_SMASH_ROCK
+    (4, 19) ROCK_SMASH_ROCK
+    (10, 46) WOMAN_2
+    (10, 14) SUICUNE
+  doors/warps: (17,41)->CIANWOOD_CITY_MANIAS_HOUSE; (8,43)->CIANWOOD_CITY_GYM; (23,43)->CIANWOOD_CITY_POKEMON_CENTER_1F; (15,47)->CIANWOOD_CITY_PHARMACY; (9,31)->CIANWOOD_CITY_PHOTO_STUDIO; (15,37)->CIANWOOD_CITY_LUGIA_SPEECH_HOUSE; (5,17)->CIANWOOD_CITY_POKE_SEERS_HOUSE
+  signs/hidden: (20,34) (7,45) (19,47) (8,32) (8,24) (4,19) (5,29)
+  connections: right->ROUTE41
+[CianwoodCity (23,44) facing DOWN; free to move]
+
+### 2026-12-23T03:41:15Z took 0.47s
+$ goto 15 47 | map
+> goto 15 47
+  went through the door: now in CianwoodCity_Pharmacy (4,7)
+> map
+  CianwoodCity_Pharmacy (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +..N........+
+     4 +.....##....+
+     5 +.....##....+
+     6 +...........+
+     7 +#...@.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_MAN_1
+  doors/warps: (4,7)->CIANWOOD_CITY
+[CianwoodCity_Pharmacy (4,7) facing UP; free to move]
+
+### 2026-12-23T03:41:16Z took 0.54s
+$ goto 2 4 | walk up 1 | press A | text 40 | look
+> goto 2 4
+  at (2,4)
+> walk up 1
+  at (2,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1790873
+> text 40
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> look
+  CianwoodCity_Pharmacy (2,4) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +..N........+
+     4 +..@..##....+
+     5 +.....##....+
+     6 +...........+
+     7 +#...D.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_MAN_1
+  doors/warps: (4,7)->CIANWOOD_CITY
+  text: ¥1500
+[CianwoodCity_Pharmacy (2,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:41:18Z took 0.42s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797997278625.png
+[CianwoodCity_Pharmacy (2,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:41:23Z took 2.23s
+$ buy HYPER_POTION 6 | buy REVIVE 4 | bag | look
+> buy HYPER_POTION 6
+  bought HYPER_POTION x6: spent 7200, money now 22280
+> buy REVIVE 4
+  bought REVIVE x4: spent 6000, money now 16280
+> bag
+  ITEMS: SUPER_POTION x8, AWAKENING x4, REVIVE x5, HYPER_POTION x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x7, GREAT_BALL x8
+  TMs: HM01 x1, HM03 x1, HM04 x1, TM30 x1, TM45 x1, TM47 x1, TM01 x1
+  BERRIES: -
+> look
+  CianwoodCity_Pharmacy (2,4) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +..N........+
+     4 +..@..##....+
+     5 +.....##....+
+     6 +...........+
+     7 +#...D.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_MAN_1
+  doors/warps: (4,7)->CIANWOOD_CITY
+[CianwoodCity_Pharmacy (2,4) facing UP; free to move]
+
+### 2026-12-23T03:41:26Z took 1.36s
+$ goto 4 7 | walk down 1 | goto 30 45 | map
+> goto 4 7
+  went through (walking DOWN): now in CianwoodCity (15,47)
+> walk down 1
+  at (15,48), moved 1 of 1
+> goto 30 45
+  went through a door or map edge: now in Route41 (0,45)
+> map
+  Route41 (0,45) facing RIGHT SURFING; free to move
+        0         1         2         3         4         5
+        012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++ +++++++++++++++++ +
+     0  ################################~~~~~~~~~~~~~~~~~#+
+     1 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     2 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     3 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     4 +~~~~~~~~~~~~~~~~~N~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     5 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     6 +~~~~~######~~~~~~~~~~~~~##~~~~~~N~~~~~~~~~~~~~~~~#+
+     7 +~~~~~#~~~~#~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~#+
+     8 +~~~###~~~~#~~~~####~~~~~~~~~~~~~~~~~~~~#####~~N~~#+
+     9 +~~~#~~..~~######~~#~~~~~~~~~~~~~~~~~~~~#~~~#~~~~~#+
+    10 +~###~~##..~~~~~~~~####~#~~~~~~~#########~~~#~~~~~#+
+    11 +~#~~~~##..~~~~~~~~~~~#~#~~~~~~~#~~~~~~~~~~~###~~~#+
+    12 +~#~~............~~~~~###~~~#######~~....~~~~~#~~~#+
+    13 +~#~~..............~~~#~#~~##~~~~##~~....~~~~~#~~~#+
+    14 +~#~~....##########~~~~~#~~#~~~............~~~#~~~#+
+    15 +~#~~....##########..####~~#~~~............~~~###~#+
+    16 +~#~~##..########..###~~~~~#~~~..########....~~~#~#+
+    17 +~#####..####D###..###~~~~~#~~~..########....~~~#~#+
+    18 +~~~#~~~~..........~~#~~~~~#~....########..~~~###~#+
+    19 +~~~#~~~~..........~~##~N###~....####D###..~~~#~~~#+
+    20 +~~~#~~~~~~....##~~~~~#~~#~~~~~~~........##~~~#~~~#+
+    21 +~~~#####~~....##~~~~~#~~#~~~~~~~........##~~~#~~~#+
+    22 +~~~~~~~#~~~~~~~~~~~~##~~#~##~~~~~~~~..##~~~###~~~#+
+    23 +~~~~~~~#####~~~~#####~~~#~##~~~~~~~~..##~~~#~~~~~#+
+    24 +~~##~~~~~~~#~~~~#~~~~~~~#~~~~###~~~~##~~~###~~~~~#+
+    25 +~~##~~~~~~~######~~~~~~~#~~~~#~#######~~##~#~~~~~#+
+    26 +~~~~~~~~~~~~~~~~~~~~N~~~###~~#~~~~~#~~~~#~~~~~~~~#+
+    27 +~~~~~~~~~~~~~~~~~~~~~~~~~~####~~~~~######~~~~~~~~#+
+    28 +~~~~~#~~~########~~~~~~~~~~~~~~~~~~~~~~~~~##N~~~~#+
+    29 +~~~~~#~~~#~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~~#+
+    30 +~~~~~#######~~~~######~~~~~~~~~~N~~~~~~~~~~~~~~~~#+
+    31 +~~~~##~#~~##~~~~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+    32 +~~~~#~~~~~..........~#~~~~##~~~~~~~######~~~~~~~~#+
+    33 +~~~~##~~~~..........~###~~##~~~~~~##~~~~#~~~~~~~~#+
+    34 +~~~~~#~~..########..~~~#~~~N~~~~####~~~~###~~~~~~#+
+    35 +~~~~~#~~.S########..~~~#~~#######~~~~~~~~~####~~~#+
+    36 +~~~~~#~~############~###~~#~~~~~##~~~~~~~~~~~#~~~#+
+    37 +~~~~~#..####D#######~#~~~~#~~~~~##~~~~..~~~~~#~~~#+
+    38 +~~~~~###..........~~~#~~~~#~~~~~......##~~~~~#~~~#+
+    39 +~~~~~###..........~~~#~~###~~~~~......##~~~~~#~~~#+
+    40 +~~~~~#~~....~~~~~~~~~#~~#~~~~~..............~#~~~#+
+    41 +~~~~##~~....~~~~######~~#~~~~~..............~###~#+
+    42 +~~~~#~~~..~~##~~#~~~~~~~#~~~......########..~~~#~#+
+    43 +~~~~#~~~..~~#####~~~~~~~#~~~......########..~~##~#+
+    44 +~~~~#~~~~~~~~~#~~~~~~~~~##~~~~~~##########..~~#~~#+
+    45 +@~~~##~~~~#####~~~~~~~~~~###~~~~####D#####..~~#~~#+
+    46  ~~~~~#~~~~#~~~~~~~~N~~##~~~#~~##~~........~~~~#~~#+
+    47  ~~~~~######~~~~~~~~~~~##~~~#~~##~~........~~###~~#+
+    48  ~~~~~~~~~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~###~~~~#+
+    49  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~###########~~###~~~~#+
+    50  ###~~~~~~N~~##~~~~~~~~~~~~~~~~~~~~~~~~~#~~~~#~~###+
+    51  ~~####~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~~~######~~#~~+
+    52  ~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~+
+    53  ~~~~~##########################################~~~+
+    54 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 6) SWIMMER_M_WATER TRAINER sight 3
+    (46, 8) SWIMMER_M_WATER TRAINER sight 3
+    (20, 26) SWIMMER_M_WATER TRAINER sight 3
+    (32, 30) SWIMMER_M_WATER TRAINER sight 3
+    (19, 46) SWIMMER_M_WATER TRAINER sight 3
+    (17, 4) SWIMMER_F_WATER TRAINER sight 3
+    (23, 19) SWIMMER_F_WATER TRAINER sight 3
+    (27, 34) SWIMMER_F_WATER TRAINER sight 3
+    (44, 28) SWIMMER_F_WATER TRAINER sight 4
+    (9, 50) SWIMMER_F_WATER TRAINER sight 2
+  doors/warps: (12,17)->WHIRL_ISLANDS_NW; (36,19)->WHIRL_ISLANDS_NE; (12,37)->WHIRL_ISLANDS_SW; (36,45)->WHIRL_ISLANDS_SE
+  signs/hidden: (9,35)
+  connections: up->ROUTE40; left->CIANWOOD_CITY
+[Route41 (0,45) facing RIGHT; free to move]
+
+### 2026-12-23T03:41:29Z took 0.38s
+$ lead MUSCLE | travel 10 0 | look
+> lead MUSCLE
+  no MUSCLE in the party: QUILAVA, TOGEPI, WEEPINBELL, SUDOWOODO, HARIYAMA, HYPNO
+  (that failed: the rest of this call is skipped)
+[Route41 (0,45) facing RIGHT; free to move]
+
+### 2026-12-23T03:41:32Z took 1.58s
+$ lead HARIYAMA | travel 10 0 | look
+> lead HARIYAMA
+  party now: HARIYAMA, TOGEPI, WEEPINBELL, SUDOWOODO, QUILAVA, HYPNO
+> travel 10 0
+  ran from TENTACOOL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  Route41 (0,35) facing UP SURFING; battle
+        0         1    
+        012345678901234
+    26 +~~~~~~~~~~~~~~~
+    27 +~~~~~~~~~~~~~~~
+    28 +~~~~~#~~~######
+    29 +~~~~~#~~~#~~~~~
+    30 +~~~~~#######~~~
+    31 +~~~~##~#~~##~~~
+    32 +~~~~#~~~~~.....
+    33 +~~~~##~~~~.....
+    34 +~~~~~#~~..#####
+    35 +@~~~~#~~.S#####
+    36 +~~~~~#~~#######
+    37 +~~~~~#..####D##
+    38 +~~~~~###.......
+    39 +~~~~~###.......
+    40 +~~~~~#~~....~~~
+    41 +~~~~##~~....~~~
+    42 +~~~~#~~~..~~##~
+    43 +~~~~#~~~..~~###
+    44 +~~~~#~~~~~~~~~#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 6) SWIMMER_M_WATER TRAINER sight 3
+    (46, 8) SWIMMER_M_WATER TRAINER sight 3
+    (20, 26) SWIMMER_M_WATER TRAINER sight 3
+    (32, 30) SWIMMER_M_WATER TRAINER sight 3
+    (19, 46) SWIMMER_M_WATER TRAINER sight 3
+    (17, 4) SWIMMER_F_WATER TRAINER sight 3
+    (23, 19) SWIMMER_F_WATER TRAINER sight 3
+    (27, 34) SWIMMER_F_WATER TRAINER sight 3
+    (44, 28) SWIMMER_F_WATER TRAINER sight 4
+    (9, 50) SWIMMER_F_WATER TRAINER sight 2
+  doors/warps: (12,17)->WHIRL_ISLANDS_NW; (36,19)->WHIRL_ISLANDS_NE; (12,37)->WHIRL_ISLANDS_SW; (36,45)->WHIRL_ISLANDS_SE
+  signs/hidden: (9,35)
+  connections: up->ROUTE40; left->CIANWOOD_CITY
+  text: EXIT
+[Route41 (0,35) facing UP; battle]
+
+### 2026-12-23T03:41:33Z took 0.28s
+$ b
+> b
+  WILD battle; battle
+    you: HARIYAMA lv35 hp 148/151 
+    foe: TENTACOOL lv34 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv35 148/151 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv33 85/85 
+    party 6: HYPNO lv26 80/80 
+    last text: What will MUSCLE do?
+[Route41 (0,35) facing UP; battle]
+
+### 2026-12-23T03:41:37Z took 2.40s
+$ auto 4 | travel 10 0
+> auto 4
+  Wild TENTACOOL used CONSTRICT!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 145/151 , foe: TENTACOOL lv34 HP bar 23/48 
+  Wild TENTACOOL used CONSTRICT!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  Wild TENTACOOL fainted! /
+  MUSCLE gained a boosted 382 EXP. Points! /
+  HYPNO gained 255 EXP. Points! /
+  -> battle over
+> travel 10 0
+  ran from TENTACOOL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+[Route41 (0,12) facing UP; battle]
+
+### 2026-12-23T03:41:40Z took 2.08s
+$ auto 4 | travel 10 0 | look
+> auto 4
+  Wild TENTACOOL used BUBBLEBEAM!
+  MUSCLE used VITAL THROW!
+  A critical hit!
+  It’s not very effective…
+  Wild TENTACOOL fainted! /
+  MUSCLE gained a boosted 382 EXP. Points! /
+  HYPNO gained 255 EXP. Points! /
+  -> battle over
+> travel 10 0
+  ran from TENTACOOL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  Route41 (5,1) facing RIGHT SURFING; battle
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0  ####################
+     1 +~~~~~@~~~~~~~~~~~~~~
+     2 +~~~~~~~~~~~~~~~~~~~~
+     3 +~~~~~~~~~~~~~~~~~~~~
+     4 +~~~~~~~~~~~~~~~~~N~~
+     5 +~~~~~~~~~~~~~~~~~~~~
+     6 +~~~~~######~~~~~~~~~
+     7 +~~~~~#~~~~#~~~~~~~~~
+     8 +~~~###~~~~#~~~~####~
+     9 +~~~#~~..~~######~~#~
+    10 +~###~~##..~~~~~~~~##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 6) SWIMMER_M_WATER TRAINER sight 3
+    (46, 8) SWIMMER_M_WATER TRAINER sight 3
+    (20, 26) SWIMMER_M_WATER TRAINER sight 3
+    (32, 30) SWIMMER_M_WATER TRAINER sight 3
+    (19, 46) SWIMMER_M_WATER TRAINER sight 3
+    (17, 4) SWIMMER_F_WATER TRAINER sight 3
+    (23, 19) SWIMMER_F_WATER TRAINER sight 3
+    (27, 34) SWIMMER_F_WATER TRAINER sight 3
+    (44, 28) SWIMMER_F_WATER TRAINER sight 4
+    (9, 50) SWIMMER_F_WATER TRAINER sight 2
+  doors/warps: (12,17)->WHIRL_ISLANDS_NW; (36,19)->WHIRL_ISLANDS_NE; (12,37)->WHIRL_ISLANDS_SW; (36,45)->WHIRL_ISLANDS_SE
+  signs/hidden: (9,35)
+  connections: up->ROUTE40; left->CIANWOOD_CITY
+  text: EXIT
+[Route41 (5,1) facing RIGHT; battle]
+
+### 2026-12-23T03:41:44Z took 2.45s
+$ auto 4 | travel 10 0 | look
+> auto 4
+  Wild TENTACOOL used WRAP!
+  A critical hit!
+  MUSCLE was WRAPPED by Wild TENTACOOL!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  MUSCLE is hurt by WRAP!
+  -> menu; you HARIYAMA 75/151 , foe: TENTACOOL lv34 HP bar 24/48 
+  Wild TENTACOOL used ACID!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  MUSCLE is hurt by WRAP!
+  -> menu; you HARIYAMA 54/151 , foe: TENTACOOL lv34 HP bar 1/48 
+  Wild TENTACOOL used ACID!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  Wild TENTACOOL fainted! /
+  MUSCLE gained a boosted 382 EXP. Points! /
+  HYPNO gained 255 EXP. Points! /
+  -> battle over
+> travel 10 0
+  at (10,1), facing UP toward (10,0) (press A to talk or read)
+> look
+  Route41 (10,1) facing UP SURFING; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0  #########################
+     1 +~~~~~~~~~~@~~~~~~~~~~~~~~
+     2 +~~~~~~~~~~~~~~~~~~~~~~~~~
+     3 +~~~~~~~~~~~~~~~~~~~~~~~~~
+     4 +~~~~~~~~~~~~~~~~~N~~~~~~~
+     5 +~~~~~~~~~~~~~~~~~~~~~~~~~
+     6 +~~~~~######~~~~~~~~~~~~~#
+     7 +~~~~~#~~~~#~~~~~~~~~~~~~#
+     8 +~~~###~~~~#~~~~####~~~~~~
+     9 +~~~#~~..~~######~~#~~~~~~
+    10 +~###~~##..~~~~~~~~####~#~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 6) SWIMMER_M_WATER TRAINER sight 3
+    (46, 8) SWIMMER_M_WATER TRAINER sight 3
+    (20, 26) SWIMMER_M_WATER TRAINER sight 3
+    (32, 30) SWIMMER_M_WATER TRAINER sight 3
+    (19, 46) SWIMMER_M_WATER TRAINER sight 3
+    (17, 4) SWIMMER_F_WATER TRAINER sight 3
+    (23, 19) SWIMMER_F_WATER TRAINER sight 3
+    (27, 34) SWIMMER_F_WATER TRAINER sight 3
+    (44, 28) SWIMMER_F_WATER TRAINER sight 4
+    (9, 50) SWIMMER_F_WATER TRAINER sight 2
+  doors/warps: (12,17)->WHIRL_ISLANDS_NW; (36,19)->WHIRL_ISLANDS_NE; (12,37)->WHIRL_ISLANDS_SW; (36,45)->WHIRL_ISLANDS_SE
+  signs/hidden: (9,35)
+  connections: up->ROUTE40; left->CIANWOOD_CITY
+[Route41 (10,1) facing UP; free to move]
+
+### 2026-12-23T03:41:47Z took 1.15s
+$ travel 40 0 | map
+> travel 40 0
+  ran from TENTACOOL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> map
+  Route41 (21,1) facing RIGHT SURFING; battle
+        0         1         2         3         4         5
+        012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++ +++++++++++++++++ +
+     0  ################################~~~~~~~~~~~~~~~~~#+
+     1 +~~~~~~~~~~~~~~~~~~~~~@~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     2 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     3 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     4 +~~~~~~~~~~~~~~~~~N~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     5 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+     6 +~~~~~######~~~~~~~~~~~~~##~~~~~~N~~~~~~~~~~~~~~~~#+
+     7 +~~~~~#~~~~#~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~#+
+     8 +~~~###~~~~#~~~~####~~~~~~~~~~~~~~~~~~~~#####~~N~~#+
+     9 +~~~#~~..~~######~~#~~~~~~~~~~~~~~~~~~~~#~~~#~~~~~#+
+    10 +~###~~##..~~~~~~~~####~#~~~~~~~#########~~~#~~~~~#+
+    11 +~#~~~~##..~~~~~~~~~~~#~#~~~~~~~#~~~~~~~~~~~###~~~#+
+    12 +~#~~............~~~~~###~~~#######~~....~~~~~#~~~#+
+    13 +~#~~..............~~~#~#~~##~~~~##~~....~~~~~#~~~#+
+    14 +~#~~....##########~~~~~#~~#~~~............~~~#~~~#+
+    15 +~#~~....##########..####~~#~~~............~~~###~#+
+    16 +~#~~##..########..###~~~~~#~~~..########....~~~#~#+
+    17 +~#####..####D###..###~~~~~#~~~..########....~~~#~#+
+    18 +~~~#~~~~..........~~#~~~~~#~....########..~~~###~#+
+    19 +~~~#~~~~..........~~##~N###~....####D###..~~~#~~~#+
+    20 +~~~#~~~~~~....##~~~~~#~~#~~~~~~~........##~~~#~~~#+
+    21 +~~~#####~~....##~~~~~#~~#~~~~~~~........##~~~#~~~#+
+    22 +~~~~~~~#~~~~~~~~~~~~##~~#~##~~~~~~~~..##~~~###~~~#+
+    23 +~~~~~~~#####~~~~#####~~~#~##~~~~~~~~..##~~~#~~~~~#+
+    24 +~~##~~~~~~~#~~~~#~~~~~~~#~~~~###~~~~##~~~###~~~~~#+
+    25 +~~##~~~~~~~######~~~~~~~#~~~~#~#######~~##~#~~~~~#+
+    26 +~~~~~~~~~~~~~~~~~~~~N~~~###~~#~~~~~#~~~~#~~~~~~~~#+
+    27 +~~~~~~~~~~~~~~~~~~~~~~~~~~####~~~~~######~~~~~~~~#+
+    28 +~~~~~#~~~########~~~~~~~~~~~~~~~~~~~~~~~~~##N~~~~#+
+    29 +~~~~~#~~~#~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~~#+
+    30 +~~~~~#######~~~~######~~~~~~~~~~N~~~~~~~~~~~~~~~~#+
+    31 +~~~~##~#~~##~~~~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~#+
+    32 +~~~~#~~~~~..........~#~~~~##~~~~~~~######~~~~~~~~#+
+    33 +~~~~##~~~~..........~###~~##~~~~~~##~~~~#~~~~~~~~#+
+    34 +~~~~~#~~..########..~~~#~~~N~~~~####~~~~###~~~~~~#+
+    35 +~~~~~#~~.S########..~~~#~~#######~~~~~~~~~####~~~#+
+    36 +~~~~~#~~############~###~~#~~~~~##~~~~~~~~~~~#~~~#+
+    37 +~~~~~#..####D#######~#~~~~#~~~~~##~~~~..~~~~~#~~~#+
+    38 +~~~~~###..........~~~#~~~~#~~~~~......##~~~~~#~~~#+
+    39 +~~~~~###..........~~~#~~###~~~~~......##~~~~~#~~~#+
+    40 +~~~~~#~~....~~~~~~~~~#~~#~~~~~..............~#~~~#+
+    41 +~~~~##~~....~~~~######~~#~~~~~..............~###~#+
+    42 +~~~~#~~~..~~##~~#~~~~~~~#~~~......########..~~~#~#+
+    43 +~~~~#~~~..~~#####~~~~~~~#~~~......########..~~##~#+
+    44 +~~~~#~~~~~~~~~#~~~~~~~~~##~~~~~~##########..~~#~~#+
+    45 +~~~~##~~~~#####~~~~~~~~~~###~~~~####D#####..~~#~~#+
+    46  ~~~~~#~~~~#~~~~~~~~N~~##~~~#~~##~~........~~~~#~~#+
+    47  ~~~~~######~~~~~~~~~~~##~~~#~~##~~........~~###~~#+
+    48  ~~~~~~~~~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~###~~~~#+
+    49  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~###########~~###~~~~#+
+    50  ###~~~~~~N~~##~~~~~~~~~~~~~~~~~~~~~~~~~#~~~~#~~###+
+    51  ~~####~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~~~######~~#~~+
+    52  ~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~+
+    53  ~~~~~##########################################~~~+
+    54 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 6) SWIMMER_M_WATER TRAINER sight 3
+    (46, 8) SWIMMER_M_WATER TRAINER sight 3
+    (20, 26) SWIMMER_M_WATER TRAINER sight 3
+    (32, 30) SWIMMER_M_WATER TRAINER sight 3
+    (19, 46) SWIMMER_M_WATER TRAINER sight 3
+    (17, 4) SWIMMER_F_WATER TRAINER sight 3
+    (23, 19) SWIMMER_F_WATER TRAINER sight 3
+    (27, 34) SWIMMER_F_WATER TRAINER sight 3
+    (44, 28) SWIMMER_F_WATER TRAINER sight 4
+    (9, 50) SWIMMER_F_WATER TRAINER sight 2
+  doors/warps: (12,17)->WHIRL_ISLANDS_NW; (36,19)->WHIRL_ISLANDS_NE; (12,37)->WHIRL_ISLANDS_SW; (36,45)->WHIRL_ISLANDS_SE
+  signs/hidden: (9,35)
+  connections: up->ROUTE40; left->CIANWOOD_CITY
+  text: EXIT
+[Route41 (21,1) facing RIGHT; battle]
+
+### 2026-12-23T03:41:48Z took 0.30s
+$ auto 4 | travel 40 0 | look
+> auto 4
+  -> stopped: HARIYAMA is at 31/151 (at or below 25%)
+> travel 40 0
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route41 (21,1) facing RIGHT; battle]
+
+### 2026-12-23T03:41:50Z took 0.28s
+$ b
+> b
+  WILD battle; battle
+    you: HARIYAMA lv35 hp 31/151 
+    foe: TENTACOOL lv34 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 4 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv35 31/151 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv33 85/85 
+    party 6: HYPNO lv26 80/80 
+    last text: What will MUSCLE do?
+[Route41 (21,1) facing RIGHT; battle]
+
+### 2026-12-23T03:41:53Z took 1.17s
+$ switch HYPNO | b
+> switch HYPNO
+  TENTACOOL♀
+  MUSCLE, that’s enough! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  Wild TENTACOOL used ACID!
+  HYPNO’s DEFENSE fell!
+  -> menu; out now: HYPNO 66/80
+> b
+  WILD battle; battle
+    you: HYPNO lv26 hp 66/80 
+    foe: TENTACOOL lv34 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HARIYAMA lv35 31/151 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv33 85/85 
+    party 6: HYPNO lv26 66/80 
+    last text: What will HYPNO do?
+[Route41 (21,1) facing RIGHT; battle]
+
+### 2026-12-23T03:41:56Z took 2.14s
+$ run | use HYPER_POTION HARIYAMA | travel 40 0 | look
+> run
+  Got away safely! /
+  -> battle over
+> use HYPER_POTION HARIYAMA
+  chose party member 1: HARIYAMA lv35
+  -> now HARIYAMA 151/151
+> travel 40 0
+  ran from MANTINE lv34: -> battle over
+  at (40,0)
+> look
+  Route41 (40,0) facing RIGHT SURFING; free to move
+           3         4         5
+       6789012345678901234567890
+    -1 +++++ +++++++++++++++++ +
+     0 ######~~~~~~~~@~~~~~~~~#+
+     1 ~~~~~~~~~~~~~~~~~~~~~~~#+
+     2 ~~~~~~~~~~~~~~~~~~~~~~~#+
+     3 ~~~~~~~~~~~~~~~~~~~~~~~#+
+     4 ~~~~~~~~~~~~~~~~~~~~~~~#+
+     5 ~~~~~~~~~~~~~~~~~~~~~~~#+
+     6 ~~~~~~N~~~~~~~~~~~~~~~~#+
+     7 ~~~~~~~~~~~~~~~~~~~~~~~#+
+     8 ~~~~~~~~~~~~~#####~~N~~#+
+     9 ~~~~~~~~~~~~~#~~~#~~~~~#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 6) SWIMMER_M_WATER TRAINER sight 3
+    (46, 8) SWIMMER_M_WATER TRAINER sight 3
+    (20, 26) SWIMMER_M_WATER TRAINER sight 3
+    (32, 30) SWIMMER_M_WATER TRAINER sight 3
+    (19, 46) SWIMMER_M_WATER TRAINER sight 3
+    (17, 4) SWIMMER_F_WATER TRAINER sight 3
+    (23, 19) SWIMMER_F_WATER TRAINER sight 3
+    (27, 34) SWIMMER_F_WATER TRAINER sight 3
+    (44, 28) SWIMMER_F_WATER TRAINER sight 4
+    (9, 50) SWIMMER_F_WATER TRAINER sight 2
+  doors/warps: (12,17)->WHIRL_ISLANDS_NW; (36,19)->WHIRL_ISLANDS_NE; (12,37)->WHIRL_ISLANDS_SW; (36,45)->WHIRL_ISLANDS_SE
+  signs/hidden: (9,35)
+  connections: up->ROUTE40; left->CIANWOOD_CITY
+[Route41 (40,0) facing RIGHT; free to move]
+
+### 2026-12-23T03:41:58Z took 0.32s
+$ walk up 1 | travel 10 0 | map
+> walk up 1
+  went through a warp to Route40 (10,35)
+> travel 10 0
+  no way found from (10, 35) to (10,0): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route40 (10,35) facing UP; free to move]
+
+### 2026-12-23T03:41:59Z took 0.28s
+$ map
+> map
+  Route40 (10,35) facing UP SURFING; free to move
+        0         1         2
+        012345678901234567890
+    -1 +++++++++++++++++++++ 
+     0 +#################### 
+     1 +#################### 
+     2 +########....######## 
+     3 +#################### 
+     4 +############.N......+
+     5 +#########S##........+
+     6 +######.N............+
+     7 +######..............+
+     8 +######.N..........~~+
+     9 +######N.........N.~~+
+    10 +~~####..N.....S...~~+
+    11 +~~####.N..........~~+
+    12 +~~~#~~~~~~......~~~~+
+    13 +~~~#~~~~~~.N....~~~~+
+    14 +~~~#~~~~~~~~~~~~~~~# 
+    15 +~~~#~~~~~~~~~~~~~~~#+
+    16 +~~~#~~~~~~~~~~~~~~~# 
+    17 +~~~#~~~~~~~~~~~~~~~# 
+    18 +~~##~~~~~~~~~~~~~~~#+
+    19 +~~#N~~~~~~~~~~~~~~~#+
+    20 +~~#~~~~~~~~~~~~~~~~#+
+    21 +~~#~~~~~~~~~~~~~~~~#+
+    22 +~~#~~~~~~~~~~~~~~~~#+
+    23 +~~#~~~~~~~~~~~~~~~~#+
+    24 +~~#~~~~~~~~~~~~~~~~#+
+    25 +~~#~~~~~~~N~~~~~~~~#+
+    26 +~~#~~~~~~~~~~~~~~~~#+
+    27 +###~~~~~~~~~~~~~~~~#+
+    28 +#~~~~~~~~~~~~~~~~~~#+
+    29 +#~~~~~~~~~~~~~~~~~~#+
+    30 +#~~~~~~~~~~~~~~~~~N#+
+    31 +#~~~~~~~~~~~~~~~~~~#+
+    32 +#~~~~~~~~~~~~~~~~~~#+
+    33 +#~~~~~~~~~~~~~~~~~~#+
+    34 +##~~~~~~~~~~~~~~~~~#+
+    35 +~#~~~~~~~~@~~~~~~~~#+
+    36    +++++++++++++++++ +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 42) SWIMMER_M_WATER TRAINER sight 4
+    (18, 30) SWIMMER_M_WATER TRAINER sight 5
+    (3, 19) SWIMMER_F_WATER TRAINER sight 4
+    (10, 25) SWIMMER_F_WATER TRAINER sight 3
+    (7, 11) ROCK_SMASH_ROCK
+    (6, 9) ROCK_SMASH_ROCK
+    (7, 8) ROCK_SMASH_ROCK
+    (11, 13) LASS TRAINER sight 3
+    (13, 4) LASS TRAINER sight 3
+    (7, 6) FAT_MAN TRAINER sight 3
+    (16, 9) YOUNGSTER TRAINER sight 3
+    (8, 10) BEAUTY TRAINER sight 2
+  signs/hidden: (7,8) (14,10) (9,5)
+  connections: right->OLIVINE_CITY; down->ROUTE41
+[Route40 (10,35) facing UP; free to move]
+
+### 2026-12-23T03:42:01Z took 0.60s
+$ travel 20 5 | walk right 1 | map
+> travel 20 5
+  stopped at (10, 28): a script or conversation started (use text): No inner tube for me. / I’m hanging on to a sea POKéMON!
+> walk right 1
+  at (10,28), moved 0 of 1 (blocked or turned)
+> map
+  Route40 (10,28) facing UP SURFING; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +++++++++++++++++++++ 
+     0 +#################### 
+     1 +#################### 
+     2 +########....######## 
+     3 +#################### 
+     4 +############.N......+
+     5 +#########S##........+
+     6 +######.N............+
+     7 +######..............+
+     8 +######.N..........~~+
+     9 +######N.........N.~~+
+    10 +~~####..N.....S...~~+
+    11 +~~####.N..........~~+
+    12 +~~~#~~~~~~......~~~~+
+    13 +~~~#~~~~~~.N....~~~~+
+    14 +~~~#~~~~~~~~~~~~~~~# 
+    15 +~~~#~~~~~~~~~~N~~~~#+
+    16 +~~~#~~~~~~~~~~~~~~~# 
+    17 +~~~#~~~~~~~~~~~~~~~# 
+    18 +~~##~~~~~~~~~~~~~~~#+
+    19 +~~#N~~~~~~~~~~~~~~~#+
+    20 +~~#~~~~~~~~~~~~~~~~#+
+    21 +~~#~~~~~~~~~~~~~~~~#+
+    22 +~~#~~~~~~~~~~~~~~~~#+
+    23 +~~#~~~~~~~~~~~~~~~~#+
+    24 +~~#~~~~~~~~~~~~~~~~#+
+    25 +~~#~~~~~~~~~~~~~~~~#+
+    26 +~~#~~~~~~~~~~~~~~~~#+
+    27 +###~~~~~~~N~~~~~~~~#+
+    28 +#~~~~~~~~~@~~~~~~~~#+
+    29 +#~~~~~~~~~~~~~~~~~~#+
+    30 +#~~~~~~~~~~~~~~~~~N#+
+    31 +#~~~~~~~~~~~~~~~~~~#+
+    32 +#~~~~~~~~~~~~~~~~~~#+
+    33 +#~~~~~~~~~~~~~~~~~~#+
+    34 +##~~~~~~~~~~~~~~~~~#+
+    35 +~#~~~~~~~~~~~~~~~~~#+
+    36    +++++++++++++++++ +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) SWIMMER_M_WATER TRAINER sight 4
+    (18, 30) SWIMMER_M_WATER TRAINER sight 5
+    (3, 19) SWIMMER_F_WATER TRAINER sight 4
+    (10, 27) SWIMMER_F_WATER TRAINER sight 3
+    (7, 11) ROCK_SMASH_ROCK
+    (6, 9) ROCK_SMASH_ROCK
+    (7, 8) ROCK_SMASH_ROCK
+    (11, 13) LASS TRAINER sight 3
+    (13, 4) LASS TRAINER sight 3
+    (7, 6) FAT_MAN TRAINER sight 3
+    (16, 9) YOUNGSTER TRAINER sight 3
+    (8, 10) BEAUTY TRAINER sight 2
+  signs/hidden: (7,8) (14,10) (9,5)
+  connections: right->OLIVINE_CITY; down->ROUTE41
+  text: No inner tube for me. / I’m hanging on to a sea POKéMON!
+[Route40 (10,28) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:42:04Z took 1.07s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "No inner tube for me. / I’m hanging on to a sea POKéMON!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1808628
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 151/151 
+    foe: STARYU lv33 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 4 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv35 151/151 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv33 85/85 
+    party 6: HYPNO lv26 66/80 
+    last text: What will MUSCLE do?
+[Route40 (10,28) facing UP; battle]
+
+### 2026-12-23T03:42:07Z took 1.70s
+$ auto 4
+> auto 4
+  Foe STARYU used CAMOUFLAGE!
+  But it failed!
+  MUSCLE used VITAL THROW!
+  Foe STARYU fainted! /
+  MUSCLE gained a boosted 559 EXP. Points! /
+  MUSCLE♂
+  MUSCLE grew to LV. 36! /
+  HYPNO gained 373 EXP. Points! /
+  HYPNO grew to LV. 27! /
+  SWIMMER♀ PAULA is about to use SHELLDER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route40 (10,28) facing UP; battle]
+
+### 2026-12-23T03:42:11Z took 2.78s
+$ auto 4 | text 40 | look
+> auto 4
+  SWIMMER♀ PAULA is about to use SHELLDER. / Will DEBUG change POKéMON?
+  SWIMMER♀ PAULA is about to use SHELLDER. / Will DEBUG change POKéMON?
+  SWIMMER♀ PAULA sent out SHELLDER!
+  SHELLDER♀
+  Foe SHELLDER used SUPERSONIC!
+  Foe SHELLDER’s attack missed!
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 155/155 , foe: SHELLDER lv33 HP bar 13/48 
+  Foe SHELLDER used PROTECT!
+  Foe SHELLDER protected itself!
+  MUSCLE used VITAL THROW!
+  Foe SHELLDER protected itself!
+  -> menu; you HARIYAMA 155/155 , foe: SHELLDER lv33 HP bar 13/48 
+  Foe SHELLDER used AURORA BEAM!
+  MUSCLE used VITAL THROW!
+  Foe SHELLDER fainted! /
+  MUSCLE gained a boosted 513 EXP. Points! /
+  HYPNO gained 342 EXP. Points! /
+  Player defeated SWIMMER♀ PAULA! /
+  Ooh, I’m feeling dizzy!
+  DEBUG got ¥132 for winning! /
+  -> battle over
+> text 40
+  -> free to move
+> look
+  Route40 (10,28) facing UP SURFING; free to move
+        0         1         2
+        012345678901234567890
+    19 +~~#N~~~~~~~~~~~~~~~#+
+    20 +~~#~~~~~~~~~~~~~~~~#+
+    21 +~~#~~~~~~~~~~~~~~~~#+
+    22 +~~#~~~~~~~~~~~~~~~~#+
+    23 +~~#~~~~~~~~~~~~~~~~#+
+    24 +~~#~~~~~~~~~~~~~~~~#+
+    25 +~~#~~~~~~~~~~~~~~~~#+
+    26 +~~#~~~~~~~~~~~~~~~~#+
+    27 +###~~~~~~~N~~~~~~~~#+
+    28 +#~~~~~~~~~@~~~~~~~~#+
+    29 +#~~~~~~~~~~~~~~~~~~#+
+    30 +#~~~~~~~~~~~~~~~~~N#+
+    31 +#~~~~~~~~~~~~~~~~~~#+
+    32 +#~~~~~~~~~~~~~~~~~~#+
+    33 +#~~~~~~~~~~~~~~~~~~#+
+    34 +##~~~~~~~~~~~~~~~~~#+
+    35 +~#~~~~~~~~~~~~~~~~~#+
+    36    +++++++++++++++++ +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) SWIMMER_M_WATER TRAINER sight 4
+    (18, 30) SWIMMER_M_WATER TRAINER sight 5
+    (3, 19) SWIMMER_F_WATER TRAINER sight 4
+    (10, 27) SWIMMER_F_WATER TRAINER sight 3
+    (7, 11) ROCK_SMASH_ROCK
+    (6, 9) ROCK_SMASH_ROCK
+    (7, 8) ROCK_SMASH_ROCK
+    (11, 13) LASS TRAINER sight 3
+    (13, 4) LASS TRAINER sight 3
+    (7, 6) FAT_MAN TRAINER sight 3
+    (16, 9) YOUNGSTER TRAINER sight 3
+    (8, 10) BEAUTY TRAINER sight 2
+  signs/hidden: (7,8) (14,10) (9,5)
+  connections: right->OLIVINE_CITY; down->ROUTE41
+[Route40 (10,28) facing UP; free to move]
+
+### 2026-12-23T03:42:13Z took 1.28s
+$ travel 20 5 | walk right 1 | look
+> travel 20 5
+  ran from TENTACRUEL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> look
+  Route40 (11,16) facing UP SURFING; battle
+        0         1         2
+        012345678901234567890
+     7 +######..............+
+     8 +######.N..........~~+
+     9 +######N.........N.~~+
+    10 +~~####..N.....S...~~+
+    11 +~~####.N..........~~+
+    12 +~~~#~~~~~~......~~~~+
+    13 +~~~#~~~~~~.N....~~~~+
+    14 +~~~#~~~~~~~~~~~~~~~# 
+    15 +~~~#~~~~~~~~~~N~~~~#+
+    16 +~~~#~~~~~~~@~~~~~~~# 
+    17 +~~~#~~~~~~~~~~~~~~~# 
+    18 +~~##~~~~~~~~~~~~~~~#+
+    19 +~~#N~~~~~~~~~~~~~~~#+
+    20 +~~#~~~~~~~~~~~~~~~~#+
+    21 +~~#~~~~~~~~~~~~~~~~#+
+    22 +~~#~~~~~~~~~~~~~~~~#+
+    23 +~~#~~~~~~~~~~~~~~~~#+
+    24 +~~#~~~~~~~~~~~~~~~~#+
+    25 +~~#~~~~~~~~~~~~~~~~#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) SWIMMER_M_WATER TRAINER sight 4
+    (18, 30) SWIMMER_M_WATER TRAINER sight 5
+    (3, 19) SWIMMER_F_WATER TRAINER sight 4
+    (10, 27) SWIMMER_F_WATER TRAINER sight 3
+    (7, 11) ROCK_SMASH_ROCK
+    (6, 9) ROCK_SMASH_ROCK
+    (7, 8) ROCK_SMASH_ROCK
+    (11, 13) LASS TRAINER sight 3
+    (13, 4) LASS TRAINER sight 3
+    (7, 6) FAT_MAN TRAINER sight 3
+    (16, 9) YOUNGSTER TRAINER sight 3
+    (8, 10) BEAUTY TRAINER sight 2
+  signs/hidden: (7,8) (14,10) (9,5)
+  connections: right->OLIVINE_CITY; down->ROUTE41
+  text: Ooh, I’m feeling dizzy!
+[Route40 (11,16) facing UP; battle]
+
+### 2026-12-23T03:42:15Z took 0.82s
+$ wait battle-menu 1500 | run | travel 20 5 | walk right 1 | look
+> wait battle-menu 1500
+  battle-menu at frame 1813551
+> run
+  Got away safely! /
+  -> battle over
+> travel 20 5
+  stopped at (13, 5): a script or conversation started (use text): The sea air makes my POKéMON so lively! Let’s battle!
+> walk right 1
+  at (13,5), moved 0 of 1 (blocked or turned)
+> look
+  Route40 (13,5) facing RIGHT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +++++++++++++++++++++ 
+     0 +#################### 
+     1 +#################### 
+     2 +########....######## 
+     3 +#################### 
+     4 +############.N......+
+     5 +#########S##.@......+
+     6 +######.N............+
+     7 +######..............+
+     8 +######.N..........~~+
+     9 +######N.........N.~~+
+    10 +~~####..N.....S...~~+
+    11 +~~####.N..........~~+
+    12 +~~~#~~~~~~......~~~~+
+    13 +~~~#~~~~~~.N....~~~~+
+    14 +~~~#~~~~~~~~~~~~~~~# 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) SWIMMER_M_WATER TRAINER sight 4
+    (18, 30) SWIMMER_M_WATER TRAINER sight 5
+    (3, 19) SWIMMER_F_WATER TRAINER sight 4
+    (10, 27) SWIMMER_F_WATER TRAINER sight 3
+    (7, 11) ROCK_SMASH_ROCK
+    (6, 9) ROCK_SMASH_ROCK
+    (7, 8) ROCK_SMASH_ROCK
+    (11, 13) LASS TRAINER sight 3
+    (13, 4) LASS TRAINER sight 3
+    (7, 6) FAT_MAN TRAINER sight 3
+    (16, 9) YOUNGSTER TRAINER sight 3
+    (8, 10) BEAUTY TRAINER sight 2
+  signs/hidden: (7,8) (14,10) (9,5)
+  connections: right->OLIVINE_CITY; down->ROUTE41
+  text: The sea air makes my POKéMON so lively! Let’s battle!
+[Route40 (13,5) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:42:18Z took 0.90s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "The sea air makes my POKéMON so lively! Let’s battle!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1814899
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv36 hp 142/155 
+    foe: STARYU lv33 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 0 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv36 142/155 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv33 85/85 
+    party 6: HYPNO lv27 69/83 
+    last text: What will MUSCLE do?
+[Route40 (13,5) facing RIGHT; battle]
+
+### 2026-12-23T03:42:22Z took 2.11s
+$ switch WEEPINBELL | auto 1
+> switch WEEPINBELL
+  STARYU
+  MUSCLE, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe STARYU used WATER GUN!
+  It’s not very effective…
+  -> menu; out now: WEEPINBELL 54/66
+> auto 1
+  Foe STARYU used RECOVER!
+  Foe STARYU’s HP is full!
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  -> menu; you WEEPINBELL 54/66 , foe: STARYU lv33 HP bar 25/48 
+  Foe STARYU used RAPID SPIN!
+  A critical hit!
+  WEEPINBELL used VINE WHIP!
+  A critical hit!
+  It’s super effective!
+  Foe STARYU fainted! /
+  MUSCLE gained a boosted 279 EXP. Points! /
+  WEEPINBELL gained 186 EXP. Points! /
+  HYPNO gained 373 EXP. Points! /
+  LASS NAOMI is about to use SEEL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route40 (13,5) facing RIGHT; battle]
+
+### 2026-12-23T03:42:27Z took 3.03s
+$ auto 1
+> auto 1
+  LASS NAOMI is about to use SEEL. / Will DEBUG change POKéMON?
+  LASS NAOMI is about to use SEEL. / Will DEBUG change POKéMON?
+  LASS NAOMI sent out SEEL!
+  SEEL♀
+  Foe SEEL used HEADBUTT!
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 22/66 , foe: SEEL lv34 HP bar 36/48 
+  Foe SEEL used REST!
+  Foe SEEL went to sleep!
+  Foe SEEL regained health!
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 22/66 , foe: SEEL lv34 HP bar 34/48 SLP
+  Foe SEEL is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 22/66 , foe: SEEL lv34 HP bar 22/48 SLP
+  Foe SEEL is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 22/66 , foe: SEEL lv34 HP bar 9/48 SLP
+  Foe SEEL woke up!
+  Foe SEEL used ICY WIND!
+  It’s super effective!
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[Route40 (13,5) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:42:29Z took 0.98s
+$ switch QUILAVA | auto 2
+> switch QUILAVA
+  SEEL♀
+  Go for it, QUILAVA!
+  QUILAVA♂
+  What will QUILAVA do?
+  -> menu; out now: QUILAVA 85/85
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Foe SEEL fainted! /
+  QUILAVA gained 363 EXP. Points! /
+  HYPNO gained 363 EXP. Points! /
+  LASS NAOMI is about to use CORSOLA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route40 (13,5) facing RIGHT; battle]
+
+### 2026-12-23T03:42:34Z took 3.47s
+$ switch SUDOWOODO | auto 3
+> switch SUDOWOODO
+  SEEL♀
+  QUILAVA, good! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  LASS NAOMI sent out CORSOLA!
+  CORSOLA♀
+  -> menu; out now: SUDOWOODO 85/85
+> auto 3
+  Foe CORSOLA used BUBBLEBEAM!
+  It’s super effective!
+  SUDOWOODO used LOW KICK!
+  It’s super effective!
+  -> menu; you SUDOWOODO 26/85 , foe: CORSOLA lv34 HP bar 39/48 
+  Foe CORSOLA used ANCIENTPOWER!
+  Foe CORSOLA’s attack missed!
+  SUDOWOODO used LOW KICK!
+  It’s super effective!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 26/85 , foe: CORSOLA lv34 HP bar 32/48 
+  Foe CORSOLA used RECOVER!
+  Foe CORSOLA regained health!
+  SUDOWOODO used LOW KICK!
+  It’s super effective!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 26/85 , foe: CORSOLA lv34 HP bar 40/48 
+  Foe CORSOLA used SPIKE CANNON!
+  It’s not very effective…
+  Hit 2 time(s)!
+  SUDOWOODO used LOW KICK!
+  It’s super effective!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 22/85 , foe: CORSOLA lv34 HP bar 32/48 
+  Foe CORSOLA used ANCIENTPOWER!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[Route40 (13,5) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:42:39Z took 2.52s
+$ switch HARIYAMA | auto 3
+> switch HARIYAMA
+  CORSOLA♀
+  Do it! MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 142/155
+> auto 3
+  MUSCLE used SURF!
+  Foe CORSOLA used ANCIENTPOWER!
+  It’s not very effective…
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 130/155 , foe: CORSOLA lv34 HP bar 18/48 
+  MUSCLE used SURF!
+  Foe CORSOLA used ANCIENTPOWER!
+  A critical hit!
+  It’s not very effective…
+  -> menu; you HARIYAMA 100/155 , foe: CORSOLA lv34 HP bar 4/48 
+  MUSCLE used SURF!
+  Foe CORSOLA fainted! /
+  MUSCLE gained a boosted 616 EXP. Points! /
+  HYPNO gained 411 EXP. Points! /
+  Player defeated LASS NAOMI! /
+  A loss to bring home as a souvenir...
+  DEBUG got ¥544 for winning! /
+  -> battle over
+[Route40 (13,5) facing RIGHT; free to move]
+
+### 2026-12-23T03:42:41Z took 0.42s
+$ travel 20 5 | walk right 1 | map
+> travel 20 5
+  went through a door or map edge: now in OlivineCity (0,23)
+> walk right 1
+  at (1,23), moved 1 of 1
+> map
+  OlivineCity (1,23) facing RIGHT; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 +++++++++++        ++++        +++++++++++
+     0 +##################....##################+
+     1 +##################....##################+
+     2 +##################....##################+
+     3 +##################....##################+
+     4 +##################....##################+
+     5 +##################....##################+
+     6 +##################....##################+
+     7 +#######......#####....##################+
+     8 +##################....##........########+
+     9 +##################....##################+
+    10 +######.#######........#.################+
+    11 +######.S.#D#.#...S....#.#D###D##########+
+    12 +######................#.........########+
+    13 +######......####....N.#.........########+
+    14 +########..########......~~~~####~~######+
+    15 +######......#D##..####..~~~~####~~######+
+    16 +######............####..~~~~####~~####~~+
+    17 +######............##D#..~~~~####~~####~~+
+    18  ######....######........~~~~####~~####~~+
+    19  ################........~~~~####~~####~~+
+    20  ################........~~~~####~~##~~~~+
+    21  #######D#####D##.N......~~~~####~~##~~~~+
+    22 +............................####~~~#~~~~+
+    23 +.@.#........................####~~~#~~~~+
+    24 +..........##~~~~##..S.~~~~..####~~~#~~~~+
+    25 +..........##~~~~##....~~~~..####~~~#####+
+    26 +~~~~~~~~~~~~~~~~~~....~~~~..####~~~~~~~#+
+    27 +~~~~~~~~~~~~~~~~~~#..#~~~~N.#D##~~~~~~~#+
+    28 +~~~~~~~~~~~~~~~~~~####~~~~....S.~~~~~~~#+
+    29 +~~~~~~~~~~~~~~~~~~####~~~~......~~~~~~.#+
+    30 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~###+
+    31 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~#~~+
+    32  ##################~~~~################~~+
+    33  ~~~~~~~~~~~~~~~~##~~~~##~~~~~~~~~~~~~~..+
+    34  ########################################+
+    35  ########################################+
+    36  +++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+[OlivineCity (1,23) facing RIGHT; free to move]
+
+### 2026-12-23T03:42:42Z took 0.55s
+$ goto 13 21 | look
+> goto 13 21
+  went through the door: now in OlivineCity_PokemonCenter_1F (7,8)
+> look
+  OlivineCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N..........N.+
+     5 +...............+
+     6 +#.........N##..+
+     7 +...........##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 6) OLD_MAN_1
+    (2, 4) FISHER
+    (13, 4) WOMAN_3
+  doors/warps: (7,8)->OLIVINE_CITY
+  text: A loss to bring home as a souvenir...
+[OlivineCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:42:44Z took 0.55s
+$ text 30 | goto 7 4 | press A | text 40 | state
+> text 30
+  "A loss to bring home as a souvenir..."
+  -> free to move
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1828421
+> text 40
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> state
+  frame 1828553  overworld
+  map OlivineCity_PokemonCenter_1F (43.58)  x 7 y 4  money 16956
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    HARIYAMA     lv 36  hp 100/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 0/66        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 0/85      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    QUILAVA      lv 33  hp 85/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HYPNO        lv 27  hp 69/83     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:42:46Z took 0.80s
+$ press A | text 40 | state
+> press A
+  frame=1828569
+> text 40
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 1829169  overworld
+  map OlivineCity_PokemonCenter_1F (43.58)  x 7 y 4  money 16956
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    HARIYAMA     lv 36  hp 155/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    QUILAVA      lv 33  hp 85/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HYPNO        lv 27  hp 83/83     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:42:50Z took 2.21s
+$ lead QUILAVA | goto 7 8 | goto 29 27 | map
+> lead QUILAVA
+  party now: QUILAVA, TOGEPI, WEEPINBELL, SUDOWOODO, HARIYAMA, HYPNO
+> goto 7 8
+  went through (walking DOWN): now in OlivineCity (13,21)
+> goto 29 27
+  stopped at (29, 28): a script or conversation started (use text): GOLD: DEBUG! Wait up!
+> map
+  OlivineCity (29,28) facing RIGHT; script or conversation running (use text)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 +++++++++++        ++++        +++++++++++
+     0 +##################....##################+
+     1 +##################....##################+
+     2 +##################....##################+
+     3 +##################....##################+
+     4 +##################....##################+
+     5 +##################....##################+
+     6 +##################....##################+
+     7 +#######......#####....##################+
+     8 +##################....##........########+
+     9 +##################....##################+
+    10 +######.#######........#.################+
+    11 +######.S.#D#.#...S....#.#D###D##########+
+    12 +######................#.........########+
+    13 +######......####....N.#.........########+
+    14 +########..########......~~~~####~~######+
+    15 +######......#D##..####..~~~~####~~######+
+    16 +######............####..~~~~####~~####~~+
+    17 +######............##D#..~~~~####~~####~~+
+    18  ######....######........~~~~####~~####~~+
+    19  ################........~~~~####~~####~~+
+    20  ################........~~~~####~~##~~~~+
+    21  #######D#####D##.N......~~~~####~~##~~~~+
+    22 +.....................N......####~~~#~~~~+
+    23 +...#........................####~~~#~~~~+
+    24 +..........##~~~~##..S.~~~~..####~~~#~~~~+
+    25 +..........##~~~~##....~~~~..####~~~#####+
+    26 +~~~~~~~~~~~~~~~~~~....~~~~..####~~~~~~~#+
+    27 +~~~~~~~~~~~~~~~~~~#..#~~~~N.#D##~~~~~~~#+
+    28 +~~~~~~~~~~~~~~~~~~####~~~~...@S.~~~~~~~#+
+    29 +~~~~~~~~~~~~~~~~~~####~~~~......~~~~~~.#+
+    30 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~###+
+    31 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~#~~+
+    32  ##################~~~~################~~+
+    33  ~~~~~~~~~~~~~~~~##~~~~##~~~~~~~~~~~~~~..+
+    34  ########################################+
+    35  ########################################+
+    36  +++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+    (21, 22) GOLD
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+  text: GOLD: DEBUG! Wait up!
+[OlivineCity (29,28) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:42:52Z took 0.77s
+$ text 60
+> text 60
+  "GOLD: DEBUG! Wait up!"
+  "GOLD: Phew! I ran all the way from ECRUTEAK. / I heard JASMINE, the GYM LEADER, is up in this LIGHTHOUSE looking after a sick POKéMON. / I got the FOGBADGE too, you know. My team’s way stronger since VIOLET CITY. / Before you go in, let’s see whose team is better!"
+  -> a menu or scene opened (look at a shot)
+[OlivineCity (29,28) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:42:53Z took 0.82s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1832556
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv33 hp 85/85 
+    foe: PIDGEOTTO lv30 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv33 85/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv36 155/155 
+    party 6: HYPNO lv27 83/83 
+    last text: What will QUILAVA do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:42:56Z took 0.92s
+$ auto 4
+> auto 4
+  QUILAVA used FLAME WHEEL!
+  Foe PIDGEOTTO used WHIRLWIND!
+  SUDOWOODO♀
+  SUDOWOODO was dragged out! /
+  -> menu; you SUDOWOODO 85/85 , foe: PIDGEOTTO lv30 HP bar 17/48 
+  -> stopped: a different POKeMON is out
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:42:58Z took 1.21s
+$ fight 4 | b
+> fight 4
+  Foe PIDGEOTTO used WING ATTACK!
+  It’s not very effective…
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  Foe PIDGEOTTO fainted! /
+  QUILAVA gained 181 EXP. Points! /
+  SUDOWOODO gained 181 EXP. Points! /
+  HYPNO gained 363 EXP. Points! /
+  PKMN TRAINER GOLD is about to use POLIWHIRL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 79/85 
+    foe: PIDGEOTTO lv30 HP bar 0/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv33 85/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 155/155 
+    party 6: HYPNO lv27 83/83 
+    last text: PKMN TRAINER GOLD is about to use POLIWHIRL. / Will DEBUG change POKéMON?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:43:01Z took 0.85s
+$ switch WEEPINBELL | b
+> switch WEEPINBELL
+  PIDGEOTTO♂
+  SUDOWOODO, good! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  PKMN TRAINER GOLD sent out POLIWHIRL!
+  POLIWHIRL♂
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 66/66
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv23 hp 66/66 
+    foe: POLIWHIRL lv31 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv33 85/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 155/155 
+    party 6: HYPNO lv27 83/83 
+    last text: What will WEEPINBELL do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:43:05Z took 2.64s
+$ fight 3 | auto 1
+> fight 3
+  Foe POLIWHIRL used HYPNOSIS!
+  Foe POLIWHIRL’s attack missed!
+  WEEPINBELL used SLEEP POWDER!
+  Foe POLIWHIRL fell asleep!
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWHIRL lv31 HP bar 48/48 SLP
+> auto 1
+  Foe POLIWHIRL is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWHIRL lv31 HP bar 29/48 SLP
+  Foe POLIWHIRL is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWHIRL lv31 HP bar 10/48 SLP
+  Foe POLIWHIRL is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe POLIWHIRL fainted! /
+  WEEPINBELL gained 435 EXP. Points! /
+  WEEPINBELL♀
+  WEEPINBELL grew to LV. 24! /
+  WEEPINBELL is trying to learn ACID. /
+  But, WEEPINBELL can’t learn more than four moves. /
+  Delete a move to make room for ACID?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:43:07Z took 1.13s
+$ learn GROWTH
+> learn GROWTH
+  POLIWHIRL♂
+  1, 2, and… … … Poof! /
+  WEEPINBELL forgot GROWTH. /
+  And… /
+  WEEPINBELL learned ACID! /
+  HYPNO gained 435 EXP. Points! /
+  HYPNO grew to LV. 28! /
+  PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:43:11Z took 2.67s
+$ switch HARIYAMA | auto 4
+> switch HARIYAMA
+  POLIWHIRL♂
+  WEEPINBELL, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  PKMN TRAINER GOLD sent out AIPOM!
+  AIPOM♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 155/155
+> auto 4
+  Foe AIPOM used ASTONISH!
+  MUSCLE flinched!
+  -> menu; you HARIYAMA 148/155 , foe: AIPOM lv30 HP bar 48/48 
+  Foe AIPOM used BATON PASS!
+  PKMN TRAINER GOLD sent out CROCONAW!
+  CROCONAW♂
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 148/155 , foe: CROCONAW lv33 HP bar 13/48 
+  Foe CROCONAW used WATER GUN!
+  MUSCLE used VITAL THROW!
+  Foe CROCONAW fainted! /
+  MUSCLE gained a boosted 757 EXP. Points! /
+  HYPNO gained 505 EXP. Points! /
+  PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:43:15Z took 2.41s
+$ auto 4 | text 60 | look | state
+> auto 4
+  PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+  PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+  PKMN TRAINER GOLD sent out AIPOM!
+  AIPOM♂
+  Foe AIPOM used TICKLE!
+  MUSCLE’s ATTACK fell!
+  MUSCLE’s DEFENSE fell!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe AIPOM fainted! /
+  MUSCLE gained a boosted 451 EXP. Points! /
+  HYPNO gained 301 EXP. Points! /
+  Player defeated PKMN TRAINER GOLD! /
+  Argh! Beaten again!
+  DEBUG got ¥1980 for winning! /
+  -> battle over; a script is running (use text): GOLD: You really are tough, DEBUG. / I’ve got some training to do before I take on JASMINE. / Go see that sick POKéMON. Next time, I’m winning for sur
+> text 60
+  "GOLD: You really are tough, DEBUG. / I’ve got some training to do before I take on JASMINE. / Go see that sick POKéMON. Next time, I’m winning for sure!"
+  -> free to move
+> look
+  OlivineCity (29,28) facing LEFT; free to move
+            2         3         4
+       56789012345678901234567890
+    19 #........~~~~####~~####~~+
+    20 #........~~~~####~~##~~~~+
+    21 #.N......~~~~####~~##~~~~+
+    22 .............####~~~#~~~~+
+    23 .............####~~~#~~~~+
+    24 ~##..S.~~~~..####~~~#~~~~+
+    25 ~##....~~~~..####~~~#####+
+    26 ~~~....~~~~..####~~~~~~~#+
+    27 ~~~#..#~~~~N.#D##~~~~~~~#+
+    28 ~~~####~~~~...@S.~~~~~~~#+
+    29 ~~~####~~~~......~~~~~~.#+
+    30 ~~~####~~~~~~~~~~~~~~~###+
+    31 ~~~####~~~~~~~~~~~~~~~#~~+
+    32 ###~~~~################~~+
+    33 ~##~~~~##~~~~~~~~~~~~~~..+
+    34 #########################+
+    35 #########################+
+    36 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+> state
+  frame 1843952  overworld
+  map OlivineCity (43.57)  x 29 y 28  money 18936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 85/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 24  hp 68/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 79/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 36  hp 127/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 28  hp 86/86     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineCity (29,28) facing LEFT; free to move]
+
+### 2026-12-23T03:43:16Z took 0.42s
+$ goto 29 27 | map
+> goto 29 27
+  went through a door or stairs: now in OlivineLighthouse_1F (29,27)
+> map
+  OlivineLighthouse_1F (29,27) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 +++++++++++        ++++        +++++++++++
+     0 +##################....##################+
+     1 +##################....##################+
+     2 +##################....##################+
+     3 +##################....##################+
+     4 +##################....##################+
+     5 +##################....##################+
+     6 +##################....##################+
+     7 +#######......#####....##################+
+     8 +##################....##........########+
+     9 +##################....##################+
+    10 +######.#######........#.################+
+    11 +######...###.#...#....#.################+
+    12 +######................#.........########+
+    13 +######......####....N.#.........########+
+    14 +########..########..........####..######+
+    15 +######......####..####......####..######+
+    16 +######............####......####..####..+
+    17 +######............##PP......####..####..+
+    18  ######....######............####..####..+
+    19  ################............####..####..+
+    20  ################............####..##....+
+    21  #############P##............####..##....+
+    22 +............................><v#...#....+
+    23 +...#........................####...#....+
+    24 +..........##....##..#.......####...#....+
+    25 +..........##....##..........####...#####+
+    26 +............................####.......#+
+    27 +..................#..#....N.#@##.......#+
+    28 +..................####........#........#+
+    29 +..................####.................#+
+    30 +..................####...............###+
+    31 +..................####...............#..+
+    32  ##################....################..+
+    33  ................##....##................+
+    34  ########################################+
+    35  ########################################+
+    36  +++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) WOMAN_2
+  doors/warps: 
+[OlivineLighthouse_1F (29,27) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:43:18Z took 0.41s
+$ frames 90 | look | shot
+> frames 90
+  frame=1844131
+> look
+  OlivineLighthouse_1F (10,17) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     8 +##..##########....##+
+     9 +##..##########..N.##+
+    10 +##..##########....##+
+    11 +##.D##########....##+
+    12 +############......##+
+    13 +############......##+
+    14 +##########......####+
+    15 +##########......####+
+    16 +##########..########+
+    17 +##########@D.#######+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 2) SAILOR
+    (16, 9) WOMAN_2
+  doors/warps: (10,17)->OLIVINE_CITY; (11,17)->OLIVINE_CITY; (3,11)->OLIVINE_LIGHTHOUSE_2F
+> shot
+  .reclamation/emu/wren/shots/wren-1797997398745.png
+[OlivineLighthouse_1F (10,17) facing UP; free to move]
+
+### 2026-12-23T03:43:21Z took 0.82s
+$ goto 3 11 | look
+> goto 3 11
+  went through a door or stairs: now in OlivineLighthouse_2F (3,11)
+> look
+  OlivineLighthouse_2F (3,11) facing DOWN; free to move
+        0         1       
+        012345678901234567
+     2 +####............##
+     3 +####.D...N......##
+     4 +############......
+     5 +############......
+     6 +##############....
+     7 +##############....
+     8 +##############...N
+     9 +##############....
+    10 +##..##########....
+    11 +##.@##########....
+    12 +##....######......
+    13 +##....######......
+    14 +####............##
+    15 +####............##
+    16 +##################
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 3) SAILOR TRAINER sight 3
+    (17, 8) GENTLEMAN TRAINER sight 3
+  doors/warps: (3,11)->OLIVINE_LIGHTHOUSE_1F; (5,3)->OLIVINE_LIGHTHOUSE_3F
+[OlivineLighthouse_2F (3,11) facing DOWN; free to move]
+
+### 2026-12-23T03:43:23Z took 0.68s
+$ goto 5 3 | look
+> goto 5 3
+  stopped at (14, 8): a script or conversation started (use text): Hm? This is no place for playing.
+> look
+  OlivineLighthouse_2F (14,8) facing UP; script or conversation running (use text)
+       0         1         2
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ########.###.#######+
+     2 ####............####+
+     3 ####.D...N......####+
+     4 ############......##+
+     5 ############......##+
+     6 ##############....##+
+     7 ##############....##+
+     8 ##############@N..##+
+     9 ##############....##+
+    10 ##..##########....##+
+    11 ##.D##########....##+
+    12 ##....######......##+
+    13 ##....######......##+
+    14 ####............####+
+    15 ####............####+
+    16 ####################+
+    17 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 3) SAILOR TRAINER sight 3
+    (15, 8) GENTLEMAN TRAINER sight 3
+  doors/warps: (3,11)->OLIVINE_LIGHTHOUSE_1F; (5,3)->OLIVINE_LIGHTHOUSE_3F
+  text: Hm? This is no place for playing.
+[OlivineLighthouse_2F (14,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:43:25Z took 1.03s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "Hm? This is no place for playing."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1845568
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv33 hp 85/85 
+    foe: NOCTOWL lv30 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv33 85/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv24 68/68 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 127/155 
+    party 6: HYPNO lv28 86/86 
+    last text: What will QUILAVA do?
+[OlivineLighthouse_2F (14,8) facing UP; battle]
+
+### 2026-12-23T03:43:29Z took 2.89s
+$ auto 4
+> auto 4
+  QUILAVA used FLAME WHEEL!
+  Foe NOCTOWL used FORESIGHT!
+  Foe NOCTOWL identified QUILAVA!
+  -> menu; you QUILAVA 85/85 , foe: NOCTOWL lv30 HP bar 33/48 
+  QUILAVA used FLAME WHEEL!
+  Foe NOCTOWL used PECK!
+  A critical hit!
+  -> menu; you QUILAVA 67/85 , foe: NOCTOWL lv30 HP bar 21/48 
+  QUILAVA used FLAME WHEEL!
+  Foe NOCTOWL used PECK!
+  -> menu; you QUILAVA 58/85 , foe: NOCTOWL lv30 HP bar 7/48 
+  QUILAVA used FLAME WHEEL!
+  Foe NOCTOWL fainted! /
+  QUILAVA gained 520 EXP. Points! /
+  HYPNO gained 520 EXP. Points! /
+  Player defeated GENTLEMAN ALFRED! /
+  Ah! I can see that you’re serious.
+  DEBUG got ¥2160 for winning! /
+  -> battle over
+[OlivineLighthouse_2F (14,8) facing UP; free to move]
+

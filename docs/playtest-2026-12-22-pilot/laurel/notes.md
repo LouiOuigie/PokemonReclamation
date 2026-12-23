@@ -53,3 +53,18 @@
 - Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW.
 - Money 4276. Super Potion x12, Potion, X Attack, Awakening, Poke Ball x9, Net Ball, HM01, HM05, TM45.
 - Next: no NPC has named the next goal yet. Ask around Goldenrod (Radio Tower, Bill's family house), then Route 35 north; MEMORY of Johto games says Ecruteak is the next gym. Catch something on Route 34/35 (Drowzee/Abra from memory) and level Zubat.
+
+## Part 4
+- Clues: Bill's family (Goldenrod) "BILL was called to the POKéMON CENTER in ECRUTEAK"; flower shop lady "wiggly tree on ROUTE 36" -> went north.
+- Route 35 / National Park trainers for XP. CAUGHT NIDORAN♂ lv20 (boxed). Zubat trained by lead-then-switch.
+- Route 36: Floria said she'd borrow her sis's water bottle -> back to Goldenrod flower shop (talk Floria, then sis) -> SQUIRTBOTTLE. CAUGHT SUDOWOODO lv28 (boxed).
+- Ecruteak: Bill said drop by his Goldenrod house, "I'll have something for you" (NOT collected yet). Gym said MORTY absent -> found Morty in Burned Tower; beat SILVER (Haunter, Magnemite, Croconaw, Zubat). Raikou/Entei/Suicune ran off. Leave B1F by talking to EUSINE, then ladder at (7,15).
+- Butterfree 15 learned SLEEP POWDER (forgot Tackle). Zubat 16 learned BITE.
+- Gym invisible floor: a hole only fires on your NEXT input (walk says "moved"). Safe route: (4,14) up 1, right 2, up 4, left 3, up 2, right 3, up 2, left 1, up 3 -> Morty at (5,1).
+- MORTY (Haunter25, Misdreavus26 w/ Hyper Potion, Stantler27, Gengar29 w/ Sitrus): won first try, all 3 Revives used. Pidgeotto (Normal = immune to Shadow Ball) finished Gengar; Geodude tanked Stantler. TM30 Shadow Ball. SURF usable outside battle once someone knows it (not obtained).
+
+## Where things stand (end of Part 4, clock 49, saved in Ecruteak Center, healed)
+- Party: PIDGEOTTO26 (ace, finished Morty), BAYLEEF26 (starter), GEODUDE24 (tank), ZUBAT16 (in training, has Bite), BUTTERFREE15 (powders/Confusion), EGG (`state` says TOGEPI; still unhatched when last seen on the party screen).
+- Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN♂, SUDOWOODO.
+- Money 10056. Super Potion x9, Potion, X Attack, Awakening, Revive x0, Poke Ball x6, TM30, TM45, HM01, HM05, SquirtBottle, VS Seeker.
+- Next: visit Bill's house in Goldenrod (gift). Then follow clues: Gym Guy-type NPC in Ecruteak Center spoke of a GYARADOS swarm at the LAKE OF RAGE; ROUTE38 (west) or ROUTE42 (east) out of Ecruteak. MEMORY of Johto games: west leads to Olivine (next gym). Buy Poke Balls; bring Zubat and Butterfree up.

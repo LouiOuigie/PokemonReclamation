@@ -90,3 +90,13 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH SCOPE.
 85m: Beat guards + GIOVANNI (Wartortle Water Pulse; now Lv35), got SILPH SCOPE. Dug out, healed Celadon. Next: ghosts -> Pokemon Tower in Lavender (FireRed memory links them) for a POKE FLUTE, then Snorlax -> south to Fuchsia (badge 5).
 87-89m: Tower: beat Gary 2F, ghost Marowak 6F, Rockets 7F; Wartortle -> BLASTOISE Lv36. Mr. Fuji gave POKE FLUTE ("try it on sleeping obstacles"). Next: Route 16 Snorlax west of Celadon -> Cycling Road -> Fuchsia (route choice from FireRed memory).
+90-92m: Woke Route 16 Snorlax with flute and CAUGHT it (Lv30, Headbutt/Yawn/Rest/Snore); swapped Pidgey out at Celadon PC. Cycling Road -> Fuchsia.
+95m: LOSS #1 to KOGA (Muk Acid Armor/Minimize + Hyper Potions; then Weezing Lv43). Gym trainers all beaten except two; path to Koga: goto 13 8, 2 2, 1 8, 1 12, 7 12, face down.
+96m: Rematch WON vs Koga: SOULBADGE (5th) + TM06 Toxic; Surf usable outside battle. Method: Kadabra on Koffings; Snorlax Yawn on Muk/Weezing then Kadabra; Blastoise finished. STOPPED: assignment done.
+
+### Handover (end of Part 6)
+- Saved inside Fuchsia City Pokemon Center. Badges: Boulder, Cascade, Thunder, Rainbow, Soul. Money 21114.
+- Party: Blastoise Lv38 (Dig, Water Pulse, Bite, Withdraw; anchor; Surf user once found), Kadabra Lv34 (Psybeam, Confusion, Recover, Flash; hardest hitter, frail), Snorlax Lv31 (Headbutt, Yawn, Rest, Snore; caught this part, bulky sleeper), Fearow Lv26 (Peck, Growl, Pursuit, Fury Attack; used vs ghosts), Diglett Lv21 (Fury Swipes, Cut, Magnitude, Dig; Cut user), Rattata Lv4 (filler, swap it out). Box: Caterpie, Weedle, Pidgey.
+- Bag: Super Potion x13, Revive x5, Full Heal x4, Awakening x3, Moon Stone, Poke Ball x1; TM06/09/19/34/39, HM01, HM05; Poke Flute, Silph Scope, Lift Key, Old Rod, Bicycle.
+- Next (no clue heard yet; FireRed memory): Safari Zone in Fuchsia (HM03 Surf, Gold Teeth for the Warden -> HM04 Strength); then Saffron (guards want a drink from Celadon Dept Store roof; Silph Co, Sabrina) is the likely 6th badge.
+- Tool notes: route-finder `goto` cannot handle spin tiles and, inside the B2F maze, walked me back out; it also repeatedly claimed "a person stands in the only way" in Fuchsia Gym when a waypoint route existed. `use` in a fight works. 

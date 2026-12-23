@@ -99,6 +99,9 @@ One save on `6d1c11ca`, from a new game. Blind until Mt. Moon; from there with t
 | 3, route-finder | Cascade Badge, Misty first try | Wartortle 22, Spearow 9 | 4 | 0 | `river/end-3/` |
 | 4 | Thunder Badge from Lt. Surge, second try | Wartortle 29, Kadabra 19, Diglett 19, Spearow 10 | 16 | 2 (Gary on the S.S. Anne; Surge), each won on the next try | `river/end-4/` |
 | 5 | Rainbow Badge from Erika, first try | Wartortle 33, Kadabra 25, Fearow 21, Diglett 20, Rattata 4, Pidgey 3 | 17 | 0 | `river/end-5/` |
+| 6 | Rocket Hideout, Pokemon Tower, Snorlax caught; Soul Badge from Koga, second try | Blastoise 38, Kadabra 34, Snorlax 31, Fearow 26, Diglett 21, Rattata 4 | 20 | 1 (Koga) | `river/end-6/` |
+
+Paused after stage 6 to keep the long journey near its 10% share. Its notes give a route through the hideout's B2F arrow maze, which it called the dull part and solved mostly by trial and error; the route-finder cannot plan over arrow tiles.
 
 The three Mt. Moon map layouts are identical to stock FireRed.
 
@@ -127,6 +130,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `poplar` | `icepath`, blind, same words plus one line of route advice | Out of ideas on Ice Path 1F after 21 min, 0 losses. Followed the advice across the big sheet by about 14 min, then stuck on a second patch of ice. `poplar/end/` |
 | `sedge` | `blackthorn` on `23c45f4f`, route-finder, must build its own six around status moves and defence, at most one of the five supplied -> eighth badge, then the League | Running |
 | `osier` | `icepath` on `23c45f4f`, blind, given the new Ice Path entry from `docs/player/faq.md` | Running |
+| `yarrow` | `radiotower` on `23c45f4f`, blind, the same words as `cedar` | Running |
 | `cedar` | `radiotower`, blind -> settle the trouble in Goldenrod | Found the false Director, the Basement Key and the warehouse, beat Silver; out of ideas at the shutter switches after 24 min, 0 losses. `cedar/end/` |
 | `briar` | Branch of `wren` in Goldenrod Gym before any battle there (rebuilt by replaying its inputs, `briar/start/`), route-finder, not told of `wren`'s losses -> beat the leader | Plain Badge in 12 min, second try. Traded an Abra for Makuhita (21), hatched the Egg; Quilava 25, Weepinbell 22, Drowzee 19, Togepi 15. One other loss, to Juggler Irwin on Route 35. `briar/end/` |
 | `aspen` | Summons, collector | Stopped after 2 min: the play tool chose Cyndaquil for it (`tool-faults/text-first-question/`). Replaced by `laurel` |

@@ -35663,3 +35663,633 @@ $ auto 1 | text 90 | b
     last text: LEADER KOGA is about to use WEEZING. / Will RIVER change POKéMON?
 [FuchsiaCity_Gym (7,12) facing DOWN; battle]
 
+### 2026-12-23T03:41:10Z took 1.61s
+$ fight 3 | text 90 | b
+> fight 3
+  KADABRA used RECOVER!
+  KADABRA regained health!
+  Foe WEEZING used SLUDGE!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: KADABRA lv33 hp 0/79 
+    foe: WEEZING lv43 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 13 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 0/79 FNT
+    party 2: DIGLETT lv21 0/36 FNT
+    party 3: FEAROW lv26 0/70 FNT
+    party 4: SNORLAX lv30 0/139 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: BLASTOISE lv37 0/113 FNT
+    last text: 
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:41:14Z took 2.71s
+$ switch RATTATA | text 90 | fight 1 | text 90 | state
+> switch RATTATA
+  WEEZING♂
+  Go! RATTATA!
+  RATTATA♂
+  -> menu; out now: RATTATA 16/16
+> text 90
+  -> a battle started (b shows it)
+> fight 1
+  Foe WEEZING used TACKLE!
+  A critical hit!
+  RATTATA fainted! /
+  RIVER is out of usable POKéMON! / Player lost against LEADER KOGA!
+  RIVER paid ¥1776 as the prize money… / … … … … / RIVER whited out!
+  -> battle over; a script is running (use text): RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 90
+  "RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 1882754  overworld
+  map FuchsiaCity_PokemonCenter_1F (11.5)  x 7 y 4  money 33714
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    KADABRA      lv 33  hp 79/79       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 37  hp 113/113     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[FuchsiaCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:41:25Z took 2.51s
+$ save | goto 7 8 | walk DOWN 1 | goto 11 15 | goto 4 3 | press LEFT | press A | text 30 | shot
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in FuchsiaCity (25,31)
+> walk DOWN 1
+  at (25,32), moved 1 of 1
+> goto 11 15
+  went through the door: now in FuchsiaCity_Mart (4,7)
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1884965
+> press A
+  frame=1884981
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/river/shots/river-1797997285908.png
+[FuchsiaCity_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:41:32Z took 3.96s
+$ buy SUPER_POTION 10 | buy REVIVE 5 | buy FULL_HEAL 4 | press B | frames 60 | press B | text 30 | bag
+> buy SUPER_POTION 10
+  bought SUPER_POTION x10: spent 7000, money now 26714
+> buy REVIVE 5
+  bought REVIVE x5: spent 7500, money now 19214
+> buy FULL_HEAL 4
+  bought FULL_HEAL x4: spent 2400, money now 16814
+> press B
+  frame=1889883
+> frames 60
+  frame=1889943
+> press B
+  frame=1889959
+> text 30
+  -> free to move
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x13, REVIVE x5, MOON_STONE x1, FULL_HEAL x4
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+[FuchsiaCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T03:41:36Z took 2.51s
+$ goto 4 7 | walk DOWN 1 | goto 9 32 | goto 13 8 | goto 2 2 | goto 1 8 | goto 1 12 | goto 7 12 | look
+> goto 4 7
+  went through (walking DOWN): now in FuchsiaCity (11,15)
+> walk DOWN 1
+  at (11,16), moved 1 of 1
+> goto 9 32
+  went through the door: now in FuchsiaCity_Gym (7,21)
+> goto 13 8
+  at (13,8)
+> goto 2 2
+  at (2,2)
+> goto 1 8
+  at (1,8)
+> goto 1 12
+  at (1,12)
+> goto 7 12
+  at (7,12)
+> look
+  FuchsiaCity_Gym (7,12) facing RIGHT; free to move
+        0         1     
+        0123456789012345
+     3 +...####....#...+
+     4 +.......##..#.N.+
+     5 +###....#...#...+
+     6 +....N..#...#...+
+     7 +.......#...#...+
+     8 +.......#..#....+
+     9 +#.N####...#....+
+    10 +#.........#....+
+    11 +...########N...+
+    12 +.......@..#....+
+    13 +...#...N...#...+
+    14 +####.......#...+
+    15 +...#.......#...+
+    16 +..N#########N..+
+    17 +...............+
+    18 +...............+
+    19 +....S.....SN...+
+    20 +...............+
+    21 +.......D.......+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 16) ROCKER TRAINER sight 4
+    (2, 9) ROCKER TRAINER sight 1
+    (11, 11) ROCKER TRAINER sight 3
+    (13, 4) MAN TRAINER sight 2
+    (4, 6) MAN TRAINER sight 2
+    (2, 16) ROCKER TRAINER sight 4
+    (7, 13) KOGA
+    (11, 19) GYM_GUY
+  doors/warps: (7,21)->FUCHSIA_CITY
+  signs/hidden: (4,19) (10,19)
+[FuchsiaCity_Gym (7,12) facing RIGHT; free to move]
+
+### 2026-12-23T03:41:45Z took 3.62s
+$ save | press DOWN | press A | text 90 | press A | frames 300 | text 30 | wait battle-menu 1500 | fight 1 | text 90 | b
+> save
+  saved
+> press DOWN
+  frame=1893189
+> press A
+  frame=1893205
+> text 90
+  "KOGA: Fwahahaha! / A mere child like you dares to challenge me? / The very idea makes me shiver with mirth! / Very well, I shall show you true terror as a ninja master. / Poison brings steady doom. Sleep renders foes helpless. / Despair to the creeping horror of POISON-type POKéMON!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=1894021
+> frames 300
+  frame=1894321
+> text 30
+  "KOGA: Fwahahaha! / A mere child like you dares to challenge me? / The very idea makes me shiver with mirth! / Very well, I shall show you true terror as a ninja master. / Poison brings steady doom. Sleep renders foes helpless. / Despair to the creeping horror of POISON-type POKéMON!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1895529
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe KOFFING fainted! /
+  KADABRA gained 903 EXP. Points! /
+  LEADER KOGA is about to use MUK. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv33 hp 79/79 
+    foe: KOFFING lv37 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 19 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 79/79 
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: LEADER KOGA is about to use MUK. / Will RIVER change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:41:48Z took 1.83s
+$ switch SNORLAX | text 90 | fight 2 | text 90 | b
+> switch SNORLAX
+  KOFFING♂
+  KADABRA, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  LEADER KOGA sent out MUK!
+  MUK♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 139/139
+> text 90
+  -> a battle started (b shows it)
+> fight 2
+  Foe MUK used MINIMIZE!
+  Foe MUK’s evasiveness rose!
+  SNORLAX used YAWN!
+  SNORLAX made Foe MUK drowsy!
+  -> menu; you SNORLAX 139/139 , foe: MUK lv39 HP bar 48/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 139/139 
+    foe: MUK lv39 HP bar 48/48 
+      move 1: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv33 79/79 
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:41:51Z took 1.11s
+$ fight 1 | text 90 | b
+> fight 1
+  Foe MUK used MINIMIZE!
+  Foe MUK’s evasiveness rose!
+  SNORLAX used HEADBUTT!
+  Foe MUK fell asleep!
+  -> menu; you SNORLAX 139/139 , foe: MUK lv39 HP bar 33/48 SLP
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 139/139 
+    foe: MUK lv39 HP bar 33/48 SLP
+      move 1: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv33 79/79 
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:41:54Z took 2.28s
+$ switch KADABRA | text 90 | fight 1 | text 90 | b
+> switch KADABRA
+  MUK♂
+  SNORLAX, OK! Come back!
+  Do it! KADABRA!
+  KADABRA♀
+  Foe MUK is fast asleep.
+  What will KADABRA do?
+  -> menu; out now: KADABRA 79/79
+> text 90
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MUK woke up!
+  Foe MUK used TOXIC!
+  KADABRA is badly poisoned!
+  KADABRA’s SYNCHRONIZE had no effect on Foe MUK!
+  KADABRA is hurt by poison!
+  What will KADABRA do?
+  -> menu; you KADABRA 75/79 TOX, foe: MUK lv39 HP bar 12/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv33 hp 75/79 TOX
+    foe: MUK lv39 HP bar 12/48 
+      move 1: PSYBEAM PSYCHC pp 18 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 75/79 TOX
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: What will KADABRA do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:41:57Z took 1.11s
+$ fight 1 | text 90 | b
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MUK fainted! /
+  KADABRA gained 655 EXP. Points! /
+  SNORLAX gained 655 EXP. Points! /
+  LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv33 hp 75/79 TOX
+    foe: MUK lv39 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 17 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 75/79 TOX
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:42:01Z took 1.86s
+$ auto 1 | text 90 | b
+> auto 1
+  LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+  LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+  LEADER KOGA sent out KOFFING!
+  KOFFING♂
+  KADABRA is hurt by poison!
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe KOFFING fainted! /
+  KADABRA gained 903 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 34! /
+  LEADER KOGA is about to use WEEZING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv34 hp 70/82 TOX
+    foe: KOFFING lv37 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 16 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv34 70/82 TOX
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: LEADER KOGA is about to use WEEZING. / Will RIVER change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:42:04Z took 1.64s
+$ switch SNORLAX | text 90 | fight 2 | text 90 | b
+> switch SNORLAX
+  KOFFING♂
+  KADABRA, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  LEADER KOGA sent out WEEZING!
+  WEEZING♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 139/139
+> text 90
+  -> a battle started (b shows it)
+> fight 2
+  Foe WEEZING used SLUDGE!
+  SNORLAX used YAWN!
+  SNORLAX made Foe WEEZING drowsy!
+  -> menu; you SNORLAX 73/139 , foe: WEEZING lv43 HP bar 48/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 73/139 
+    foe: WEEZING lv43 HP bar 48/48 
+      move 1: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 8 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv34 70/82 TOX
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 73/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:42:07Z took 1.11s
+$ fight 1 | text 90 | b
+> fight 1
+  Foe WEEZING used SMOKESCREEN!
+  SNORLAX’s accuracy fell!
+  SNORLAX used HEADBUTT!
+  SNORLAX’s attack missed!
+  Foe WEEZING fell asleep!
+  -> menu; you SNORLAX 73/139 , foe: WEEZING lv43 HP bar 48/48 SLP
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 73/139 
+    foe: WEEZING lv43 HP bar 48/48 SLP
+      move 1: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 8 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv34 70/82 TOX
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 73/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:42:10Z took 2.34s
+$ switch KADABRA | text 90 | fight 1 | text 90 | b
+> switch KADABRA
+  WEEZING♂
+  SNORLAX, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  LEADER KOGA used FULL HEAL!
+  Foe WEEZING’s FULL HEAL woke it from its sleep!
+  KADABRA is hurt by poison!
+  -> menu; out now: KADABRA 65/82
+> text 90
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe WEEZING used SLUDGE!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: KADABRA lv34 hp 0/82 
+    foe: WEEZING lv43 HP bar 12/48 
+      move 1: PSYBEAM PSYCHC pp 15 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv34 0/82 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 73/139 
+    last text: 
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:42:15Z took 3.22s
+$ switch BLASTOISE | text 90 | fight 2 | text 90 | b
+> switch BLASTOISE
+  WEEZING♂
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 113/113
+> text 90
+  -> a battle started (b shows it)
+> fight 2
+  BLASTOISE used WATER PULSE!
+  A critical hit!
+  Foe WEEZING fainted! /
+  BLASTOISE gained 796 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 38! /
+  SNORLAX gained 796 EXP. Points! /
+  SNORLAX grew to LV. 31! /
+  Player defeated LEADER KOGA! /
+  Humph! You have proven your worth! / Here! Take the SOULBADGE!
+  RIVER got ¥4300 for winning! /
+  -> battle over; a script is running (use text): Now that you have the SOULBADGE, the DEFENSE of your POKéMON rises. / It also lets you SURF outside of battle. / Ah! Take this, too!
+> text 90
+  "Now that you have the SOULBADGE, the DEFENSE of your POKéMON rises. / It also lets you SURF outside of battle. / Ah! Take this, too!"
+  "RIVER received TM06 from KOGA."
+  "RIVER put the TM06 in the TM CASE."
+  "Sealed within that TM06 lies TOXIC! / It is a secret technique dating back some four hundred years."
+  -> free to move
+> b
+  not in a battle
+[FuchsiaCity_Gym (7,12) facing DOWN; free to move]
+
+### 2026-12-23T03:42:19Z took 1.18s
+$ goto 7 21 | text 20 | goto 25 31 | goto 7 4 | press UP | press A | text 60 | press A | frames 600 | text 60 | save | state | bag | shot
+> goto 7 21
+  blocked at (0, 13): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> text 20
+  -> free to move
+> goto 25 31
+  no way found from (0, 13) to (25,31): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FuchsiaCity_Gym (0,13) facing LEFT; free to move]
+
+### 2026-12-23T03:42:21Z took 1.22s
+$ goto 1 12 | goto 1 8 | goto 2 2 | goto 13 8 | goto 7 21 | look
+> goto 1 12
+  at (1,12)
+> goto 1 8
+  at (1,8)
+> goto 2 2
+  at (2,2)
+> goto 13 8
+  at (13,8)
+> goto 7 21
+  went through (walking DOWN): now in FuchsiaCity (9,32)
+> look
+  FuchsiaCity (9,32) facing DOWN; script or conversation running (use text)
+        0         1         2   
+        012345678901234567890123
+    23  ##......................
+    24  ##......................
+    25  ##......................
+    26  ##..####################
+    27  ##..####################
+    28  ##..####################
+    29  ##..####################
+    30 +##..<.##################
+    31 +##..<.########D####D####
+    32 +##..<S..#@#.............
+    33 +##..<...................
+    34 +##..<...................
+    35 +##..#vvvv...#######...vv
+    36 +##..........#######.....
+    37 +##..........#######.....
+    38 +###################.....
+    39 +###################.....
+    40 +++++++++++++       +++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (37, 17) FAT_MAN
+    (36, 15) SLOWPOKE
+    (33, 8) VOLTORB
+    (33, 11) YOUNGSTER
+    (39, 8) CHANSEY
+    (14, 15) LITTLE_BOY
+    (12, 20) LAPRAS
+    (36, 20) OLD_MAN_1
+    (8, 8) VAR_0
+    (16, 9) KANGASKHAN
+    (30, 10) CUT_TREE
+    (21, 13) CUT_TREE
+    (32, 16) CUT_TREE
+    (24, 22) CUT_TREE
+    (15, 11) BUG_CATCHER
+  doors/warps: (24,5)->FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE; (33,31)->FUCHSIA_CITY_WARDENS_HOUSE; (11,15)->FUCHSIA_CITY_MART; (28,16)->FUCHSIA_CITY_SAFARI_ZONE_OFFICE; (9,32)->FUCHSIA_CITY_GYM; (14,31)->FUCHSIA_CITY_HOUSE1; (25,31)->FUCHSIA_CITY_POKEMON_CENTER_1F; (38,31)->FUCHSIA_CITY_HOUSE2; (39,28)->FUCHSIA_CITY_HOUSE2; (19,31)->FUCHSIA_CITY_HOUSE3
+  signs/hidden: (31,18) (26,18) (5,32) (31,31) (35,10) (38,16) (41,10) (17,10) (11,10) (17,18) (22,7) (33,26)
+  connections: down->ROUTE19; left->ROUTE18; right->ROUTE15
+  text: Sealed within that TM06 lies TOXIC! / It is a secret technique dating back some four hundred years.
+[FuchsiaCity (9,32) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:42:25Z took 2.88s
+$ text 20 | goto 25 31 | goto 7 4 | press UP | press A | text 60 | press A | frames 600 | text 60 | save | state | bag | shot
+> text 20
+  "Sealed within that TM06 lies TOXIC! / It is a secret technique dating back some four hundred years."
+  -> free to move
+> goto 25 31
+  went through the door: now in FuchsiaCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1916051
+> press A
+  frame=1916067
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1916455
+> frames 600
+  frame=1917055
+> text 60
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1918479  overworld
+  map FuchsiaCity_PokemonCenter_1F (11.5)  x 7 y 4  money 21114
+  badges: Kanto [1, 2, 3, 4, 5]  Johto none
+  party (6):
+    KADABRA      lv 34  hp 82/82       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 38  hp 116/116     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 31  hp 143/143     HEADBUTT, YAWN, REST, SNORE
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x13, REVIVE x5, MOON_STONE x1, FULL_HEAL x4
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1, TM06 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/river/shots/river-1797997345806.png
+[FuchsiaCity_PokemonCenter_1F (7,4) facing UP; free to move]
+

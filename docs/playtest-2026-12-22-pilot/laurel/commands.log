@@ -29110,3 +29110,1326 @@ $ walk down 1 | walk left 1 | walk right 2 | walk up 4 | walk left 3
   at (4,14), moved 0 of 3 (blocked or turned)
 [EcruteakCity_Gym (4,14) facing LEFT; free to move]
 
+### 2026-12-23T03:41:10Z took 0.93s
+$ walk up 1 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | walk left 1 | walk up 1 | frames 60 | look
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> walk left 1
+  at (5,5), moved 1 of 1
+> walk up 1
+  at (5,4), moved 1 of 1
+> frames 60
+  frame=1025124
+> look
+  EcruteakCity_Gym (5,4) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##...@..##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,4) facing UP; free to move]
+
+### 2026-12-23T03:41:11Z took 0.35s
+$ walk up 1 | frames 60 | look
+> walk up 1
+  at (5,3), moved 1 of 1
+> frames 60
+  frame=1025225
+> look
+  EcruteakCity_Gym (5,3) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#....@...#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,3) facing UP; free to move]
+
+### 2026-12-23T03:41:13Z took 0.54s
+$ walk up 1 | frames 60 | look
+> walk up 1
+  at (5,2), moved 1 of 1
+> frames 60
+  frame=1025326
+> look
+  EcruteakCity_Gym (5,2) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#....@...#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,2) facing UP; free to move]
+
+### 2026-12-23T03:41:16Z took 1.48s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=1025342
+> text 60
+  "Good of you to have come. / Here in ECRUTEAK, POKéMON have been revered. / It’s said that a rainbow-colored POKéMON will come down to appear before a truly powerful trainer. / I believed that tale, so I have secretly trained here all my life. / As a result, I can now see what others cannot. / Just a bit more… / With a little more, I could see a future in which I meet the POKéMON of rainbow colors. / You’re going to help me reach that level!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1026768
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 67/67 
+    foe: HAUNTER lv25 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 67/67 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:21Z took 3.73s
+$ auto 1 | b
+> auto 1
+  Foe HAUNTER used HYPNOSIS!
+  PIDGEOTTO fell asleep!
+  PIDGEOTTO is fast asleep.
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 67/67 SLP, foe: HAUNTER lv25 HP bar 48/48 
+  Foe HAUNTER used CONFUSE RAY!
+  PIDGEOTTO became confused!
+  PIDGEOTTO is fast asleep.
+  -> menu; you PIDGEOTTO 67/67 SLP, foe: HAUNTER lv25 HP bar 48/48 
+  Foe HAUNTER used CONFUSE RAY!
+  PIDGEOTTO is already confused!
+  PIDGEOTTO woke up!
+  PIDGEOTTO is confused!
+  PIDGEOTTO used AERIAL ACE!
+  -> menu; you PIDGEOTTO 67/67 , foe: HAUNTER lv25 HP bar 23/48 
+  Foe HAUNTER used HYPNOSIS!
+  PIDGEOTTO fell asleep!
+  PIDGEOTTO is fast asleep.
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 67/67 SLP, foe: HAUNTER lv25 HP bar 23/48 
+  Foe HAUNTER used CONFUSE RAY!
+  PIDGEOTTO is already confused!
+  PIDGEOTTO is fast asleep.
+  -> menu; you PIDGEOTTO 67/67 SLP, foe: HAUNTER lv25 HP bar 23/48 
+  Foe HAUNTER used CONFUSE RAY!
+  PIDGEOTTO is already confused!
+  PIDGEOTTO woke up!
+  PIDGEOTTO snapped out of confusion!
+  PIDGEOTTO used AERIAL ACE!
+  Foe HAUNTER fainted! /
+  PIDGEOTTO gained 675 EXP. Points! /
+  LEADER MORTY is about to use MISDREAVUS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 67/67 
+    foe: HAUNTER lv25 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 67/67 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER MORTY is about to use MISDREAVUS. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:23Z took 0.88s
+$ switch BAYLEEF | b
+> switch BAYLEEF
+  HAUNTER♂
+  PIDGEOTTO, good! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  LEADER MORTY sent out MISDREAVUS!
+  MISDREAVUS♂
+  -> menu; out now: BAYLEEF 75/75
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 75/75 
+    foe: MISDREAVUS lv26 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 67/67 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:29Z took 5.26s
+$ auto 3 | b
+> auto 3
+  Foe MISDREAVUS used CONFUSE RAY!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  BAYLEEF used RAZOR LEAF!
+  -> menu; you BAYLEEF 75/75 , foe: MISDREAVUS lv26 HP bar 36/48 
+  Foe MISDREAVUS used ASTONISH!
+  BAYLEEF flinched!
+  -> menu; you BAYLEEF 67/75 , foe: MISDREAVUS lv26 HP bar 36/48 
+  Foe MISDREAVUS used ASTONISH!
+  BAYLEEF flinched!
+  -> menu; you BAYLEEF 59/75 , foe: MISDREAVUS lv26 HP bar 36/48 
+  Foe MISDREAVUS used MEAN LOOK!
+  BAYLEEF can’t escape now!
+  BAYLEEF snapped out of confusion!
+  BAYLEEF used RAZOR LEAF!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 59/75 , foe: MISDREAVUS lv26 HP bar 25/48 
+  Foe MISDREAVUS used PSYWAVE!
+  BAYLEEF used RAZOR LEAF!
+  -> menu; you BAYLEEF 46/75 , foe: MISDREAVUS lv26 HP bar 14/48 
+  Foe MISDREAVUS used CONFUSE RAY!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  BAYLEEF used RAZOR LEAF!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 46/75 , foe: MISDREAVUS lv26 HP bar 2/48 
+  LEADER MORTY used HYPER POTION!
+  Foe MISDREAVUS’s HYPER POTION restored health!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  -> menu; you BAYLEEF 39/75 , foe: MISDREAVUS lv26 HP bar 48/48 
+  Foe MISDREAVUS used ASTONISH!
+  BAYLEEF flinched!
+  -> menu; you BAYLEEF 31/75 , foe: MISDREAVUS lv26 HP bar 48/48 
+  Foe MISDREAVUS used PSYWAVE!
+  BAYLEEF fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BAYLEEF lv26 hp 0/75 
+    foe: MISDREAVUS lv26 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 21 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: BAYLEEF lv26 0/75 FNT
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: PIDGEOTTO lv25 67/67 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:41:32Z took 1.16s
+$ switch 4 | fight 3 | b
+> switch 4
+  MISDREAVUS♂
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  What will PIDGEOTTO do?
+  -> menu; out now: PIDGEOTTO 67/67
+> fight 3
+  PIDGEOTTO used STEEL WING!
+  Foe MISDREAVUS used PSYWAVE!
+  -> menu; you PIDGEOTTO 47/67 , foe: MISDREAVUS lv26 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 47/67 
+    foe: MISDREAVUS lv26 HP bar 37/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 47/67 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:36Z took 2.30s
+$ auto 3 | b
+> auto 3
+  PIDGEOTTO used STEEL WING!
+  Foe MISDREAVUS used PSYWAVE!
+  Foe MISDREAVUS’s attack missed!
+  -> menu; you PIDGEOTTO 47/67 , foe: MISDREAVUS lv26 HP bar 24/48 
+  PIDGEOTTO used STEEL WING!
+  PIDGEOTTO’s attack missed!
+  Foe MISDREAVUS used PSYWAVE!
+  Foe MISDREAVUS’s attack missed!
+  -> menu; you PIDGEOTTO 47/67 , foe: MISDREAVUS lv26 HP bar 24/48 
+  PIDGEOTTO used STEEL WING!
+  Foe MISDREAVUS used PSYWAVE!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 24/67 , foe: MISDREAVUS lv26 HP bar 12/48 
+  PIDGEOTTO used STEEL WING!
+  Foe MISDREAVUS used PSYWAVE!
+  PIDGEOTTO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOTTO lv25 hp 0/67 
+    foe: MISDREAVUS lv26 HP bar 1/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:41:39Z took 1.30s
+$ switch 2 | fight 4 | b
+> switch 2
+  MISDREAVUS♂
+  Your foe’s weak! Get ’em, GEODUDE!
+  GEODUDE♂
+  -> menu; out now: GEODUDE 53/53
+> fight 4
+  Foe MISDREAVUS used CONFUSE RAY!
+  GEODUDE became confused!
+  GEODUDE is confused!
+  It hurt itself in its confusion!
+  -> menu; you GEODUDE 46/53 , foe: MISDREAVUS lv26 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv23 hp 46/53 
+    foe: MISDREAVUS lv26 HP bar 1/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv23 46/53 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:41Z took 1.35s
+$ fight 4 | b
+> fight 4
+  Foe MISDREAVUS used ASTONISH!
+  GEODUDE is confused!
+  GEODUDE used ROCK THROW!
+  Foe MISDREAVUS fainted! /
+  GEODUDE gained 819 EXP. Points! /
+  GEODUDE♂
+  GEODUDE grew to LV. 24! /
+  LEADER MORTY is about to use STANTLER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 40/55 
+    foe: MISDREAVUS lv26 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 40/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER MORTY is about to use STANTLER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:45Z took 1.37s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used HYPNOSIS!
+  Foe STANTLER’s attack missed!
+  GEODUDE is confused!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 8!
+  -> menu; you GEODUDE 40/55 , foe: STANTLER lv27 HP bar 32/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 40/55 
+    foe: STANTLER lv27 HP bar 32/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 40/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:47Z took 0.86s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used HYPNOSIS!
+  Foe STANTLER’s attack missed!
+  GEODUDE snapped out of confusion!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 6!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 40/55 , foe: STANTLER lv27 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 40/55 
+    foe: STANTLER lv27 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 28 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 40/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:49Z took 0.84s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used HYPNOSIS!
+  GEODUDE fell asleep!
+  GEODUDE is fast asleep.
+  -> menu; you GEODUDE 40/55 SLP, foe: STANTLER lv27 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 40/55 SLP
+    foe: STANTLER lv27 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 28 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 40/55 SLP
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 0/75 FNT
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:51Z took 0.85s
+$ use REVIVE BAYLEEF | b
+> use REVIVE BAYLEEF
+  chose party member 4: BAYLEEF lv26
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  What will GEODUDE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 30/55 SLP
+    foe: STANTLER lv27 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 28 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 30/55 SLP
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:53Z took 0.72s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  GEODUDE is fast asleep.
+  What will GEODUDE do?
+  -> menu; you GEODUDE 19/55 SLP, foe: STANTLER lv27 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 19/55 SLP
+    foe: STANTLER lv27 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 28 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 19/55 SLP
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:56Z took 1.19s
+$ use SUPER_POTION GEODUDE | fight 3 | b
+> use SUPER_POTION GEODUDE
+  chose party member 1: GEODUDE lv24
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  -> menu
+> fight 3
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  GEODUDE is fast asleep.
+  What will GEODUDE do?
+  -> menu; you GEODUDE 33/55 SLP, foe: STANTLER lv27 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 33/55 SLP
+    foe: STANTLER lv27 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 28 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 33/55 SLP
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:41:58Z took 1.35s
+$ fight 3 | fight 3 | b
+> fight 3
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  GEODUDE is fast asleep.
+  What will GEODUDE do?
+  -> menu; you GEODUDE 23/55 SLP, foe: STANTLER lv27 HP bar 24/48 
+> fight 3
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  GEODUDE woke up!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 7!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 12/55 , foe: STANTLER lv27 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 12/55 
+    foe: STANTLER lv27 HP bar 11/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 27 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 12/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:00Z took 0.84s
+$ fight 4 | b
+> fight 4
+  Foe STANTLER used HYPNOSIS!
+  GEODUDE fell asleep!
+  GEODUDE is fast asleep.
+  What will GEODUDE do?
+  -> menu; you GEODUDE 12/55 SLP, foe: STANTLER lv27 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 12/55 SLP
+    foe: STANTLER lv27 HP bar 11/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 27 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 12/55 SLP
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:03Z took 1.70s
+$ use SUPER_POTION GEODUDE | fight 4 | fight 4 | b
+> use SUPER_POTION GEODUDE
+  chose party member 1: GEODUDE lv24
+  Foe STANTLER used SAND-ATTACK!
+  GEODUDE’s accuracy fell!
+  What will GEODUDE do?
+  -> menu
+> fight 4
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  GEODUDE is fast asleep.
+  What will GEODUDE do?
+  -> menu; you GEODUDE 45/55 SLP, foe: STANTLER lv27 HP bar 11/48 
+> fight 4
+  Foe STANTLER used STOMP!
+  It’s not very effective…
+  GEODUDE woke up!
+  GEODUDE used ROCK THROW!
+  -> menu; you GEODUDE 34/55 , foe: STANTLER lv27 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 34/55 
+    foe: STANTLER lv27 HP bar 2/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 27 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 34/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:05Z took 0.74s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used HYPNOSIS!
+  Foe STANTLER’s attack missed!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 4!
+  -> menu; you GEODUDE 34/55 , foe: STANTLER lv27 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 34/55 
+    foe: STANTLER lv27 HP bar 1/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 26 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 34/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:07Z took 0.73s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used HYPNOSIS!
+  Foe STANTLER’s attack missed!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 6!
+  GEODUDE’s attack missed!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 34/55 , foe: STANTLER lv27 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 34/55 
+    foe: STANTLER lv27 HP bar 1/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 25 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 34/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:09Z took 0.99s
+$ fight 3 | b
+> fight 3
+  Foe STANTLER used HYPNOSIS!
+  Foe STANTLER’s attack missed!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 5!
+  Foe STANTLER fainted! /
+  GEODUDE gained 954 EXP. Points! /
+  LEADER MORTY is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 34/55 
+    foe: STANTLER lv27 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 24 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 34/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER MORTY is about to use GENGAR. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:14Z took 1.18s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used MEAN LOOK!
+  GEODUDE can’t escape now!
+  GEODUDE used ROCK THROW!
+  -> menu; you GEODUDE 34/55 , foe: GENGAR lv29 HP bar 40/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 34/55 
+    foe: GENGAR lv29 HP bar 40/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 24 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 12 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 34/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:17Z took 0.95s
+$ use REVIVE PIDGEOTTO | b
+> use REVIVE PIDGEOTTO
+  chose party member 2: PIDGEOTTO lv25
+  Foe GENGAR used HYPNOSIS!
+  GEODUDE fell asleep!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 34/55 SLP
+    foe: GENGAR lv29 HP bar 40/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 24 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 12 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv25 33/67 
+    party 2: GEODUDE lv24 34/55 SLP
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:20Z took 1.25s
+$ use SUPER_POTION PIDGEOTTO | b
+> use SUPER_POTION PIDGEOTTO
+  chose party member 2: PIDGEOTTO lv25
+  Foe GENGAR used DREAM EATER!
+  GEODUDE’s dream was eaten!
+  GEODUDE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GEODUDE lv24 hp 0/55 
+    foe: GENGAR lv29 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 24 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 12 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GEODUDE lv24 0/55 FNT
+    party 2: PIDGEOTTO lv25 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:42:22Z took 1.08s
+$ switch 2 | fight 1 | b
+> switch 2
+  GENGAR♂
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  What will PIDGEOTTO do?
+  -> menu; out now: PIDGEOTTO 67/67
+> fight 1
+  Foe GENGAR used HYPNOSIS!
+  PIDGEOTTO fell asleep!
+  PIDGEOTTO is fast asleep.
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 67/67 SLP, foe: GENGAR lv29 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 67/67 SLP
+    foe: GENGAR lv29 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 67/67 SLP
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:26Z took 2.25s
+$ fight 1 | fight 1 | fight 1 | b
+> fight 1
+  Foe GENGAR used MEAN LOOK!
+  PIDGEOTTO can’t escape now!
+  PIDGEOTTO is fast asleep.
+  -> menu; you PIDGEOTTO 67/67 SLP, foe: GENGAR lv29 HP bar 48/48 
+> fight 1
+  Foe GENGAR used DREAM EATER!
+  PIDGEOTTO’s dream was eaten!
+  PIDGEOTTO woke up!
+  PIDGEOTTO used AERIAL ACE!
+  A critical hit!
+  Foe GENGAR’s SITRUS BERRY restored health!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 16/67 , foe: GENGAR lv29 HP bar 41/48 
+> fight 1
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  PIDGEOTTO used AERIAL ACE!
+  A critical hit!
+  -> menu; you PIDGEOTTO 16/67 , foe: GENGAR lv29 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 16/67 
+    foe: GENGAR lv29 HP bar 17/48 
+      move 1: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 16/67 
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:29Z took 0.60s
+$ fight 1 | b
+> fight 1
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  PIDGEOTTO used AERIAL ACE!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 16/67 , foe: GENGAR lv29 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 16/67 
+    foe: GENGAR lv29 HP bar 5/48 
+      move 1: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 16/67 
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:31Z took 0.86s
+$ fight 1 | b
+> fight 1
+  Foe GENGAR used HYPNOSIS!
+  PIDGEOTTO fell asleep!
+  PIDGEOTTO is fast asleep.
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 16/67 SLP, foe: GENGAR lv29 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv25 hp 16/67 SLP
+    foe: GENGAR lv29 HP bar 5/48 
+      move 1: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 16/67 SLP
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:34Z took 1.75s
+$ use SUPER_POTION PIDGEOTTO | fight 1 | b
+> use SUPER_POTION PIDGEOTTO
+  chose party member 1: PIDGEOTTO lv25
+  Foe GENGAR used DREAM EATER!
+  PIDGEOTTO’s dream was eaten!
+  -> menu
+> fight 1
+  Foe GENGAR used DREAM EATER!
+  PIDGEOTTO’s dream was eaten!
+  PIDGEOTTO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOTTO lv25 hp 0/67 
+    foe: GENGAR lv29 HP bar 25/48 
+      move 1: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:42:38Z took 1.03s
+$ switch 5 | fight 1 | b
+> switch 5
+  GENGAR♂
+  Do it! BUTTERFREE!
+  BUTTERFREE♀
+  -> menu; out now: BUTTERFREE 45/45
+> fight 1
+  Foe GENGAR used SHADOW BALL!
+  BUTTERFREE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BUTTERFREE lv15 hp 0/45 
+    foe: GENGAR lv29 HP bar 25/48 
+      move 1: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: BUTTERFREE lv15 0/45 FNT
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 37/75 
+    party 5: PIDGEOTTO lv25 0/67 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:42:45Z took 1.10s
+$ switch 4 | use SUPER_POTION BAYLEEF | b
+> switch 4
+  GENGAR♂
+  Do it! BAYLEEF!
+  BAYLEEF♂
+  -> menu; out now: BAYLEEF 37/75
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv26
+  Foe GENGAR used MEAN LOOK!
+  BAYLEEF can’t escape now!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 75/75 
+    foe: GENGAR lv29 HP bar 25/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 21 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:47Z took 0.83s
+$ fight 3 | b
+> fight 3
+  Foe GENGAR used HYPNOSIS!
+  BAYLEEF fell asleep!
+  BAYLEEF is fast asleep.
+  -> menu; you BAYLEEF 75/75 SLP, foe: GENGAR lv29 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 75/75 SLP
+    foe: GENGAR lv29 HP bar 25/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 21 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 SLP
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:50Z took 1.65s
+$ fight 3 | fight 3 | b
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  BAYLEEF is fast asleep.
+  -> menu; you BAYLEEF 52/75 SLP, foe: GENGAR lv29 HP bar 25/48 
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  BAYLEEF’s SP. DEF fell!
+  BAYLEEF woke up!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you BAYLEEF 31/75 , foe: GENGAR lv29 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 31/75 
+    foe: GENGAR lv29 HP bar 20/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 20 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 0/67 FNT
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 31/75 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:53Z took 0.83s
+$ use REVIVE PIDGEOTTO | b
+> use REVIVE PIDGEOTTO
+  chose party member 5: PIDGEOTTO lv25
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  What will BAYLEEF do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 31/75 
+    foe: GENGAR lv29 HP bar 20/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 20 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 33/67 
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 31/75 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:55Z took 0.91s
+$ fight 3 | b
+> fight 3
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  BAYLEEF used RAZOR LEAF!
+  A critical hit!
+  It’s not very effective…
+  -> menu; you BAYLEEF 31/75 , foe: GENGAR lv29 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 31/75 
+    foe: GENGAR lv29 HP bar 9/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 19 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 33/67 
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 31/75 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:42:57Z took 1.04s
+$ fight 3 | b
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  BAYLEEF’s SP. DEF fell!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you BAYLEEF 10/75 , foe: GENGAR lv29 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 10/75 
+    foe: GENGAR lv29 HP bar 2/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 18 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv25 33/67 
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 10/75 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:43:00Z took 0.73s
+$ fight 3 | b
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  BAYLEEF fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BAYLEEF lv26 hp 0/75 
+    foe: GENGAR lv29 HP bar 2/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 18 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: BAYLEEF lv26 0/75 FNT
+    party 2: GEODUDE lv24 0/55 FNT
+    party 3: ZUBAT lv16 42/42 
+    party 4: BUTTERFREE lv15 0/45 FNT
+    party 5: PIDGEOTTO lv25 33/67 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:43:03Z took 1.79s
+$ switch 5 | fight 1 | b
+> switch 5
+  GENGAR♂
+  Your foe’s weak! Get ’em, PIDGEOTTO!
+  PIDGEOTTO♂
+  -> menu; out now: PIDGEOTTO 33/67
+> fight 1
+  Foe GENGAR used MEAN LOOK!
+  PIDGEOTTO can’t escape now!
+  PIDGEOTTO used AERIAL ACE!
+  Foe GENGAR fainted! /
+  PIDGEOTTO gained 1180 EXP. Points! /
+  PIDGEOTTO♂
+  PIDGEOTTO grew to LV. 26! /
+  Player defeated LEADER MORTY! /
+  I’m not good enough yet… / All right. This BADGE is yours.
+  DEBUG got ¥2900 for winning! /
+  -> battle over; a script is running (use text): DEBUG received the FOGBADGE from MORTY!
+> b
+  not in a battle
+[EcruteakCity_Gym (5,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:43:06Z took 1.03s
+$ text 60 | state | bag | shot
+> text 60
+  "DEBUG received the FOGBADGE from MORTY!"
+  "By having FOGBADGE, POKéMON up to L50 will obey you. / Also, POKéMON that know SURF will be able to use that move anytime. / I want you to have this too."
+  "DEBUG received TM30 from MORTY!"
+  "DEBUG put the TM30 in the TM CASE."
+  "It’s SHADOW BALL. It causes damage and may lower SP. DEF. / Use it if it appeals to you."
+  -> free to move
+> state
+  frame 1073050  overworld
+  map EcruteakCity_Gym (43.52)  x 5 y 2  money 10056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 36/70       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 0/55        TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 0/75        CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 0/45        SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x9
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: HM01 x1, HM05 x1, TM45 x1, TM30 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997386123.png
+[EcruteakCity_Gym (5,2) facing UP; free to move]
+
+### 2026-12-23T03:43:09Z took 1.08s
+$ walk down 3 | walk right 1 | walk down 2 | walk left 3 | walk down 2 | walk right 3 | walk down 4 | walk left 2 | walk down 1 | travel 4 17 | text 60 | look
+> walk down 3
+  at (5,5), moved 3 of 3
+> walk right 1
+  at (6,5), moved 1 of 1
+> walk down 2
+  at (6,7), moved 2 of 2
+> walk left 3
+  at (3,7), moved 3 of 3
+> walk down 2
+  at (3,9), moved 2 of 2
+> walk right 3
+  at (6,9), moved 3 of 3
+> walk down 4
+  at (6,13), moved 4 of 4
+> walk left 2
+  at (4,13), moved 2 of 2
+> walk down 1
+  at (4,14), moved 1 of 1
+> travel 4 17
+  went through (walking DOWN): now in EcruteakCity (7,27)
+> text 60
+  "It’s SHADOW BALL. It causes damage and may lower SP. DEF. / Use it if it appeals to you."
+  -> free to move
+> look
+  EcruteakCity (7,28) facing DOWN; free to move
+        0         1         2 
+        0123456789012345678901
+    19 +....####..............
+    20  ##..####..............
+    21  ##..#D##.......S....NS
+    22  ##........N...........
+    23  ##....................
+    24  ##..######...........#
+    25  ##..######..####.....#
+    26  ##..######..####.....#
+    27  ##....#D#...#D##.....#
+    28 +##.....@S.............
+    29 +##...................N
+    30 +#################..###
+    31 +#################..###
+    32 +#################..###
+    33 +#################..###
+    34 +#################..###
+    35 +#################..###
+    36 +++++++++++       +++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (10, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (7,28) facing DOWN; free to move]
+
+### 2026-12-23T03:43:12Z took 2.03s
+$ travel 23 27 | goto 7 4 | press UP | press A | text 60 | save | state | shot
+> travel 23 27
+  went through the door: now in EcruteakCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1074331
+> press A
+  frame=1074347
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1075795  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 10056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 70/70       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 55/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 75/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997392838.png
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
