@@ -31,3 +31,10 @@ Prior knowledge of this game's story: only what the brief and Part 1 notes say (
 - [54 min] LOSS 2 vs Gold (used 3 potions; Totodile 16). Reflect + Razor Leaf. Plan: stop retrying; catch/train on Route 31 (Bellsprout/Zubat/Weedle resist grass). Fun: close fight, potion timing mattered.
 - [56 min] Route 31 (east gate from Violet). Caught CATERPIE Lv7 (Butterfree resists Chikorita's leaves; learns Confusion at 10). Plan: train it via switch-out, then retry Gold. Surprise: a BICYCLE is in Key Items.
 - [58-60 min] Retry with Pidgey Sand Attack worked at blinding Chikorita, but Poison Powder + no Potions/money + Hoppip having no damaging move -> LOSS 3 vs Gold. STOP (three losses to same opponent). Next try: Antidote/Potions ready, evolve Totodile (Lv18) or raise Caterpie->Butterfree (Confusion), then Sand Attack again.
+
+## Part 3
+Prior knowledge: only the brief and Parts 1-2 notes (ex-Champion of Kanto, Team Rocket took the team, Totodile from Elm, beat Falkner, GOLD has beaten this team 3x leaving Violet). Nothing else.
+- [61] Start: Violet PC, no money. Plan: up to 15 min prep (train on Route 31, earn money from trainers), then Gold.
+- [63] Route 31: finding the gatehouse door from Violet took ~1 min (door hidden on building's side). Beat Bug Catcher Wade; he said you can catch mons even with 6. Switch-training (lead weak mon, swap to Totodile) is quick.
+- [66] Caught LEDYBA (new, Bug/Flying, resists Chikorita) with last ball. Totodile 17, Pidgey 6. Fun moment.
+- [66-72] POSSIBLE BUG (Violet PC): after catching LEDYBA it went to BOX2. In Withdraw AND Move mode the cursor sits on it but the data panel stays blank and A does nothing (same on Sentret next to it). Box-title scrolling also very confusing. Lost ~5 min; couldn't withdraw LEDYBA. Screens sage-699136.png.

@@ -132,3 +132,12 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 265m: Start outside Olivine Lighthouse (game fixed, put back before the hang). Stop at ~315m. Next (FAQ, Part 10): Lighthouse, Cianwood medicine, CHUCK. Save first.
 - 266-268m: GOLD fight now starts fine; BEAT Gold first try (Pidgeotto30, Poliwhirl31, Quilava33, Aipom30). Graveler Rock Throw + Bayleef Razor Leaf. Whirlwind kept dragging switches out; Smokescreen made it tense. Fun. Graveler: Rollout replaced Selfdestruct. Healed after.
 - 270-277m: Lighthouse climb: ladders up/down, I re-took the same ladder several times (mild HESITATION). Trainers Lv25-31. A trainer said JASMINE is the Gym Leader. Pidgeotto fainted to a Sailor's Poliwhirl (Hypnosis again).
+- 277-281m: HESITATION, big: finding the ladder chain to 5F (several ladders looked identical, dropped me back to 3F again and again).
+- 281m: LOSS (1st this part): lighthouse sailor's Machop L28 on 5F wiped a tired team (I had 12 Super Potions, didn't heal between fights: my mistake). Next: go back up, lead Pidgeotto, heal as I go.
+- 282m: Opened CHEATS menu by accident (menu cursor remembered SAVE); backed out with B, nothing toggled. Saved.
+- 284m: Beat the sailor with Pidgeotto. 6F: JASMINE asks me to get medicine from the PHARMACY in CIANWOOD for the sick Pokemon (goal giver: Jasmine). Climb back down is next: DULL.
+- 285-289m: HESITATION, BIG: could not find the way DOWN from 6F/5F. 3F/4F/5F stairs and holes loop into one another. FAQ says nothing about it.
+- 289m: STOPPED as stuck, Lighthouse 3F (compartment below the sailor who has no battle left). Party: Pidgeotto34 (72/91), Bayleef25, Poliwag9, Graveler31, Togepi6. 1 loss. No save since 282m (outside the lighthouse): did NOT save here on purpose. Next idea: on 5F/6F look for a gap to drop through toward the 5F west stairs (top left of where you arrive from 4F).
+
+## Part 12
+- 289m: Start inside Lighthouse. Goal: next badge (Jasmine's medicine errand; FAQ: Cianwood, CHUCK). Friend's hint: stairs below -> 4F, upper right down, upper left down, lower left. Stop at 339m.

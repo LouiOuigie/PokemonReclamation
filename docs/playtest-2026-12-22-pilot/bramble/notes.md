@@ -84,3 +84,5 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven 
 ## Part 7
 Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: CLAIR in BLACKTHORN, then DRAGON'S DEN. Hack may differ.)
 - Start (188): ICE PATH B1F among the boulders. Goal: friend's note (go up the ladder and back to reset, then push in order), then BLACKTHORN badge.
+- 188-197: B1F. Friend's note does not say WHICH ladder to go up (I used the north-east one first - that is the exit, and it resets boulders anyway), does not say to use STRENGTH, or how to get behind boulder 1. Rocks and floor look alike; I mapped tiles by bumping. Fell through holes twice (found MAX POTION). Wild GOLBAT/SWINUB every few steps, no REPEL.
+- 199: found the ladder I had come down: SOUTH-WEST one (1F items above). That is the "ladder" in the note.

@@ -228,6 +228,22 @@
 - Next: (1) earn money: unfought Cooltrainer (14,15) just below GOLD, Hiker (4,11), Route 26 fisher (10,92). (2) Buy Hyper Potions (Mahogany Mart, clerk: stand (4,3) facing left) and Revives (Ecruteak Mart, same spot). (3) Fight GOLD: keep GYARADOS and SUICUNE healthy; bring a Grass/Electric hitter for POLITOED (Water Absorb: never use water on it). Order seen: Umbreon54 first; then Sudowoodo55 (Surf), Pidgeot54 (Ampharos), Heracross55 (Suicune Gust), Politoed56 (Ampharos/Meganium), in varying order. Umbreon: Toxic, Confuse Ray, Moonlight, Faint Attack; it runs dry if stalled (then revive/heal freely). Ampharos 3-4 Thunder Shocks beat Politoed. (4) Then stock heavily for the ELITE FOUR at Indigo.
 - Route back: fly New Bark, surf east, Tohjo Falls (Waterfall at (8,12) facing up), Route 27, Route 26, gate, Victory Road (~1 min of clock). Heal house Route 26 (15,57): face the woman before pressing A.
 
+## Part 14 (filed here; newest)
+- 258-267 prep: swapped Suicune<->Pidgeot (Fly) at Indigo PC, 23 Brandon rematches (money 10600 -> 47400; about 1870 XP per win, split between fighters; very cheap in clock time), bought 8 Revive (10 total) + 11 Full Restore. Saved.
+- RUN 1: money before 2400.
+- 267-275: WON THE LEAGUE on the first run, no losses. Money after 32100.
+  - WILL: Ampharos Thunder one-shot Xatu and Slowking; Gyarados DD+Strength on Jynx. DORI and ANDREW: Gyarados DD x2 + Strength swept both (Suicune finished Granbull when Strength PP ran out).
+  - KAREN: Umbreon was the long fight (Thunder + Suicune Surf); then Surf beat Houndoom, Gengar (Destiny Bond took Suicune) and one-shot Tyranitar; Murkrow last.
+  - CHAMPION is SILVER: Sneasel59, Magneton61, Gengar61, Crobat60, Alakazam61, Blaziken63 (Full Restores). Surf did most; Ampharos Thunder took Gengar/Crobat; switching Piloswine in blanked Gengar's Thunderbolt.
+  - Items left: 4 Revives, no potions.
+- Surprise: after the Hall of Fame LANCE, in the Indigo Center at (4,5), says MAX is in the hideout under MAHOGANY's shop with our old team and offers a Dragonite ride. I answered NO (B); he says to heal and find him there. Saved.
+
+### END OF PART 14 (clock 275, saved in INDIGO PLATEAU Center) <- CURRENT
+- Game stands: LEAGUE WON (Hall of Fame). Next story step: MAX in Mahogany, a battle against our own old CHAMPION team.
+- Party: GYARADOS68 (sweeper), SUICUNE64, AMPHAROS59, URSARING55, MEGANIUM54 (starter), PILOSWINE51. All six fought in the League, so kept. Pidgeot38 is in BOX2 (only Fly user).
+- Money 32100. Revive x4, no potions.
+- Next: buy Full Restores/Revives (Indigo clerk (2,7) face left), then talk to LANCE at (4,5) and say yes. Expect high-level POKéMON: the notes say the old team had CHARIZARD "BLAZE" lv74, so level up and bring Water/Electric/Rock answers (memory of FireRed). Swap Pidgeot in only if you need Fly.
+
 (Supervisor: the game was saved where it stood and moved to a newer build. Parts are numbered by the headings here; the next one is Part 13.)
 
 ## Part 13

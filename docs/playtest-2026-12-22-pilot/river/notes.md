@@ -242,3 +242,22 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 - Party: Zapdos 67, Blastoise 60, Nidoqueen 25, Fearow 28, Ninetales 30 (unchanged; one free slot). Money 16314. NO balls left. Dex 60 owned.
 - Elite Four rematch not attempted: it follows the Sevii quest.
 - Next: a supervisor needs to look at the Scientist blocking (24,25). If he is moved: stand at (24,25) facing up and CUT. Meanwhile the 20 species for Johto can be worked on (buy balls first).
+
+## Part 19
+281m: flew to Six Island, healed, bought 7 Ultra Balls (Mart there sells them), ferry to Four Island (sailor: OTHER for islands 4-7; FLY only shows the island group you are in).
+282-285m: Icefall Cave. Thin ice: step on a tile twice to fall (1F (8,14), then (8,3), then (16,9) from the (12,3) side). Got HM07 WATERFALL at 1F (12,16) via B1F ladder (15,16). Taught Blastoise over Skull Bash. Climbed falls, LORELEI battle won -> Rockets are at FIVE ISLAND warehouse. ICEFALL CAVE done 285m, 60 species -> 61 (Psyduck), 286m 62 (Seel, boxed).
+287m: Scientist gone (hint right). CUT from party menu at (24,25). Dotted Hole holes: top, left, right, bottom (FireRed memory). 288m Sapphire found, then stolen by a scientist who gave password "Yes, nah, CHANSEY". DOTTED HOLE done 288m, 62 species.
+289m: Five Island Meadow, beat 3 Rocket grunts, warehouse opened at (12,21) with both passwords.
+289-295m: STUCK in the Rocket Warehouse spin-arrow floor. `goto/travel` ignore arrows. Stopped and saved outside at 295m, 62 species.
+
+### Warehouse findings (for the next player)
+- Entrance (24,25). Go: walk down to row 22, then LEFT repeatedly: stops (21,22),(20,22),(15,22),(10,21),(4,21),(3,21),(2,17),(2,7),(1,6). (1,6) is the north-west room; beat the grunt at (6,6) there (done); item (4,5) UP-GRADE taken.
+- Past that grunt: (1,6) right 4, up 1, right 1, up 2, right 3, down 3 gives (9,6); (10,6) then down leads onto arrows (to (8,12)/(6,18)), not to the north-east.
+- Spin tiles are not marked on `map` (some show as floor, some as solid). Read `shot`s.
+- Never reached: Gideon/scientist (27,4), trainers (15,11),(25,11),(17,15),(27,16). Items (8,25),(17,3),(1,16) left.
+
+### Handover (end of Part 19)
+- Saved outside the warehouse, Five Island Meadow (12,22), 295m. Zapdos is healthy; no losses.
+- Party: Zapdos 68, Blastoise 60 (Waterfall, Water Pulse, Bite, Surf), Nidoqueen 25 (Strength/Cut/Rock Smash), Fearow 28 (Fly), Ninetales 30, Psyduck 5 (new, no use; swap for Snorlax 45 / Alakazam 46 from the PC before the League).
+- Money 15338. Bag: 4 Ultra Balls, 2 Full Restore, 1 Revive, UP-GRADE, Thunder Stone.
+- Next: get through the warehouse (map the arrows screen by screen), bring the Sapphire to Celio, then buy Revives/Full Restores and do the Elite Four. 18 species still needed for Johto (evolve box mons).
