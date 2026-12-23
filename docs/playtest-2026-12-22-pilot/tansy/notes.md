@@ -36,3 +36,4 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 59 min: Olivine Cafe sailor gave HM04 Strength (not what I need). Next: look for a fishing rod / shore west of town.
 - 60-62 min: Route 40 west of town. LOSS vs Youngster Owen (Lv33-35 Raticate, Sandslash, Graveler, Hitmonlee) - much tougher than a "youngster" looks. Healed. Next: fishing rod in Olivine houses, or catch something on Routes 38/39.
 - 63 min: GOOD ROD from old fisherman in the green house north of the Mart ("on the sea, there are bound to be fish"). Exciting find. Next: fish a Surf learner.
+- 64 min: first cast hooked Lv30 Krabby, caught with one ball, taught SURF over Harden. Next: sail west from Route 40 (clue: Cianwood "across the sea", Route 40 is the shore west of Olivine).

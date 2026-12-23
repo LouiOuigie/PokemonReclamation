@@ -26,3 +26,5 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, six JOHTO badges; GYAR
 - 39 min: beat SCIENTIST ROSS (research note) and a GRUNT, who gave the boss-room password (SLOWP...). -> back to the locked door.
 - 42-46 min: door still "closed" with one password; guessed there is a second (LANCE said "passwords"). Lost a lot of time navigating walls/warps to find SCIENTIST MITCH and the second GRUNT, who gave it. Door refusal didn't say "need two passwords" - wanted that hint.
 - 47-50 min: (second A on the door entered both passwords) beat the executive in GIOVANNI's office; MURKROW: "HAIL GIOVANNI". -> the other locked door downstairs (guess: generator).
+- 52-54 min: password opened it; tag battle with LANCE vs TEAM ROCKET EXECUTIVE won.
+- 54 min: LANCE: the machine causing it is stopped from transmitting. Trouble settled. STOPPED here (inside the base, generator room). Not saved by me.
