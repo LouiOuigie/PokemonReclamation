@@ -55,3 +55,5 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 ## Part 5
 Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in Johto, 8 badges; in Victory Road before the League. GOLD beat the previous player once (Umbreon 54, Sudowoodo 55, Pidgeot 54, 5+ mons).
 - 81 min: following supervisor's route from the lower floor.
+- 82 min: route worked. Before GOLD: found Ice Beam in TM Case (team moves were weak), taught Piloswine over Fury Attack. First Full Heal on paralyzed Typhlosion said "no effect" (odd), second worked.
+- 90 min: BEAT GOLD first try (Umbreon, Feraligatr 57, Sudowoodo, Pidgeot, Heracross, Politoed 56). Flame Wheel burn broke Umbreon's stall. Only Ampharos fainted. Next: exit, heal at Indigo Plateau, shop.

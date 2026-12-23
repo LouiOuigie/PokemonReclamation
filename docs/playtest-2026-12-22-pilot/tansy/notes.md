@@ -37,3 +37,8 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 60-62 min: Route 40 west of town. LOSS vs Youngster Owen (Lv33-35 Raticate, Sandslash, Graveler, Hitmonlee) - much tougher than a "youngster" looks. Healed. Next: fishing rod in Olivine houses, or catch something on Routes 38/39.
 - 63 min: GOOD ROD from old fisherman in the green house north of the Mart ("on the sea, there are bound to be fish"). Exciting find. Next: fish a Surf learner.
 - 64 min: first cast hooked Lv30 Krabby, caught with one ball, taught SURF over Harden. Next: sail west from Route 40 (clue: Cianwood "across the sea", Route 40 is the shore west of Olivine).
+- 66 min: reached Cianwood by Route 40/41 (~2 min; rock walls make a mild maze, fled 3-4 wild Tentacool/cruel). Put Flaaffy first. Next: find pharmacy.
+- 67 min: first house I entered was the pharmacy -> SECRETPOTION (easy; no sign needed, lucky). Gym before delivery since delivery ends the session.
+- 68 min: Cianwood Gym (fighting). Black Belt Yoshi Hitmonlee Lv39 - steep; won with Typhlosion, Flaaffy fainted. Will heal before going on.
+- 69-70 min: second Black Belt (Hitmonchan Lv39): three fainted, Typhlosion won (L38). Healed. Boulders in front of the leader -> cafe sailor's "move boulders aside" = HM04 Strength. Satisfying click. Teach Typhlosion.
+- 71 min: beat third trainer; Strength prompt appears at boulders. Heal before the leader (walk back is dull, Gym is far from door to Center).
