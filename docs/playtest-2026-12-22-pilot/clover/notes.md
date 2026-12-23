@@ -51,3 +51,7 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - 77-81 min: Victory Road lower floor: couldn't find the way up. Ladder visible top left of a middle section (screen clover-726458.png), separated from me by rock columns/ledge.
 - STOPPED at 81 min: out of reliable ideas. No save, no reset, game left on the lower floor. Next: from the entrance, explore the west side / find the gap into the ladder's corridor, or ask supervisor for the lower-floor route.
 - Mistake: blind A presses used my Elixir from the bag (cursor was left on BAG). Check the screen before confirming.
+
+## Part 5
+Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in Johto, 8 badges; in Victory Road before the League. GOLD beat the previous player once (Umbreon 54, Sudowoodo 55, Pidgeot 54, 5+ mons).
+- 81 min: following supervisor's route from the lower floor.

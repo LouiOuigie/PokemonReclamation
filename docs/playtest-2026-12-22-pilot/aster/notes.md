@@ -29,3 +29,6 @@ Prior story knowledge: only the brief and Part 1 notes above. (The setup resembl
 - ~26 min: Burglar's Koffing poisoned Quilava (L20). No antidote. Pushing south.
 - ~29 min: through cave to Route 33; a person in the grass battled at once, Quilava was still poisoned (17 HP) -> whiteout (loss 1 to them). Back at Route 32 Center. Wished for a Center/Antidote at cave exit. Going through again, running from wilds.
 - ~33 min: AZALEA TOWN. Healed. Elm's aide gave EXP. SHARE (gave to Mareep). Girl: KURT makes BALLS. Next: find the people in black.
+- ~35 min: man by gym talked of SLOWPOKETAILs; KURT: TEAM ROCKET at the WELL. GOLD at the well: boss has a CHARIZARD.
+- ~39 min: 3 grunts beaten. MAX led with BLAZE (my CHARIZARD L74). All 3 of mine fainted, he pulled out anyway (story loss). Woke at Center.
+- ~41 min: KURT: ROCKET gone, SLOWPOKE safe, NET BALL. Gym guide: BUGSY uses bugs, weak to fire. NEXT GOAL (my inference): Azalea Gym. STOPPED here inside the gym. Did not save.
