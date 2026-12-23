@@ -225,7 +225,8 @@ def _index(px: list[list[tuple[int, int, int] | None]], pal: Sequence[tuple[int,
 def crown_metatiles(bases: list[tuple[int, int]]) -> tuple[list[list[list[int]]], list[list[int]]]:
     """For each (base metatile, half): bottom layer = the base flattened into one opaque layer,
     top layer = the Viridian Forest crown's own pixels (what 0x288/0x28A draw over plain ground
-    0x008). Layer NORMAL, so the crown is drawn over the player walking behind the tree."""
+    0x008). Layer COVERED, as FireRed's own crowns: people are drawn over it. Over people, it hid
+    the Farfetch'd at two of its spots (issue 77)."""
     r = _renderer()
     tiles, metas = [], []
 
@@ -268,7 +269,7 @@ def write_tileset_extras(crowns: list[tuple[int, int]]) -> None:
     attrs = [1 << 29]                                            # shrine: behaviour 0, layer COVERED
     for (base, half), mt in zip(crowns, cmetas):
         metas += mt
-        attrs.append(struct.unpack_from('<I', attrs_g, 4 * base)[0] & ~(3 << 29))   # base's behaviour, layer NORMAL
+        attrs.append(struct.unpack_from('<I', attrs_g, 4 * base)[0] & ~(3 << 29) | 1 << 29)   # base's behaviour, layer COVERED
     append_tileset(FOREST_TS, ilex_forest_ORIG_TILES, ilex_forest_ORIG_METATILES, shrine + ctiles, metas, attrs)
     print('viridian_forest tileset: %d tiles, %d metatiles (shrine %s, %d crowns)' % (
         ntiles, ilex_forest_ORIG_METATILES + 1 + len(crowns), hex(SHRINE), len(crowns)))
@@ -371,7 +372,7 @@ def gen_ilex_forest(argv: Sequence[str] = ()) -> None:
     Trees are Viridian Forest's tall trees. They need an odd number of rows to close and Crystal's
     runs are even, so each run's crown (0x288/0x28A) is drawn on the tile above it, over whatever
     is there (ground, tall grass, a bush, a ledge): new metatiles whose bottom layer is that tile
-    flattened and whose top layer is the crown, layer NORMAL, so you walk behind it. Behaviour and
+    flattened and whose top layer is the crown, layer COVERED, so people show in front. Behaviour and
     collision stay the base tile's. Small trees ('o') are all round bushes, as Crystal draws them.
 
     The plan keeps Crystal's tile coordinates 1:1 (15x27 blocks = 30x54 tiles). The layout adds a
