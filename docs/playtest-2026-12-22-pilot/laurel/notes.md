@@ -84,6 +84,21 @@
 - Next: LAKE OF RAGE / Mahogany (Route 42 east of Ecruteak; Ecruteak Center NPC spoke of a Gyarados swarm) for the next badge. No NPC in Cianwood asked yet; an HM02 FLY giver may be outside the gym (MEMORY of Johto games). SUICUNE stands at Cianwood (10,14). Bill's Goldenrod gift still not collected. Surf back east from Cianwood to reach Olivine.
 
 ## Part 7
+- 70: Chuck's wife (Cianwood, outside gym) -> HM02 FLY; taught PIDGEOTTO (forgot Quick Attack). Flew to Ecruteak (start menu > POKéMON > Fly).
+- 72: Route 42 east (surf) -> Mahogany. Townsfolk: Rockets at LAKE OF RAGE; a man blocks the gym door ("head north and check out LAKE OF RAGE"). 
+- 73: CAUGHT FLAAFFY lv35 on Route 43 (team had no Electric); boxed TOGEPI for it.
+- 75: Lake of Rage (enter from Route 43 x≈9, not x=0). Surf from (20,27). CAUGHT RED GYARADOS lv42 (boxed, BOX2) with Thunder Wave + Body Slam + 1 Great Ball; got RED SCALE.
+- 75: LANCE (lake shore) asks for help; flew back to Mahogany, Rocket base stairs behind Mahogany Mart counter (7,1).
+- 76: FLAAFFY -> AMPHAROS (forgot Growl for Light Screen).
+- 76-81: Cleared Rocket base (passwords from B3F grunts; boss door reached via B2F top corridor; Murkrow: HAIL GIOVANNI). Lance heals on B2F. Signal stopped; HM09 WHIRLPOOL. GRAVELER and MEGANIUM fainted near the end (no full loss).
+- 82-83: Mahogany Gym (ice; `goto 6 4` solves it). Beat PRYCE first try (lv42-45: Dewgong, Piloswine, Cloyster, Sneasel, Delibird) -> GLACIERBADGE + TM13 ICE BEAM. Gyarados ended on 1 HP. STOPPED (assignment met).
+
+## Where things stand (end of Part 7, clock 83, saved in Mahogany Center, healed)
+- Party: AMPHAROS38 (new, Electric; Thundershock is weak, wants a better move), GYARADOS37 (Surf; carry), MEGANIUM38 (starter; finished Sneasel), PIDGEOTTO32 (Fly; should evolve at 36), GRAVELER31 (Strength), ZUBAT18 (lagging; lead then switch).
+- Why: Flaaffy replaced TOGEPI (boxed) to fill the Electric gap.
+- Boxed: RED GYARADOS42, TOGEPI, BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
+- Money 58724. Hyper Potion x3, Super Potion x1, Ether, X Attack, Awakening, Great Ball x12, Poke Ball x3, TM13, TM01, TM23, TM30, TM45, HM09 (Whirlpool, not taught), Red Scale.
+- Next: radio broadcast says TEAM ROCKET took over GOLDENROD RADIO TOWER -> fly to Goldenrod (and Bill's uncollected gift there). Ice Beam TM13 could go on Gyarados. Then Blackthorn via Route 44 (MEMORY of Johto games). Lance says Rocket has the old champion team somewhere.
 
 ## Part 5
 - Ecruteak Dance Theater: man offered a gift for beating all 5 KIMONO GIRLS (Eeveelutions lv25) -> HM03 SURF. Geodude -> GRAVELER (25).
