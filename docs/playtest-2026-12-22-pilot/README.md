@@ -231,6 +231,10 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Masters League, blind: `heath` took a break from Misty, met Gold in Vermilion and lost to them twice** (fourth part, 12 min, clock 97 -> 109; 6:23 on the game's clock in all; `126e74a45`). With an earlier loss that makes three in a row, the second very close: only Politoed 71 left, low on health.
+  - "The best thing I found": Gold's cap past a fence made it curious; the tree that can be CUT was the way in.
+  - Talking to Gold starts the battle without a question, also after a loss. That is how the script is written. The player would have liked a "Ready?" and to know what winning leads to. No fault.
+  - Brock and Roxanne offered rematches only. Money still 0, so no Revives: a player who has lost everything has little to rebuild with. `heath/end-4/`. **Goes on to Blaine.**
 - **Goldenrod to Ecruteak, blind: `dill` opened the road and lost three times in a row to Morty** (third part, clock 50 -> 102; 4:51 on the game's clock since Route 34; `7f6b459b1`). Quilava 28, Flaaffy 26, Pidgeotto 24, Drowzee 21 against Morty's 25-29. Best try: three of four down, Gengar damaged.
   - It went back three times without buying an item or training: "much of the difficulty was my own preparation".
   - Every step had a pointer: the flower shop's owner for the tree, Floria for the water, a sign for the Burned Tower. Floria's second talk looked like a dead end until it spoke to her sister. Nobody it met said where Morty was.

@@ -42,3 +42,13 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - Standing: 3/8 (Brock, Blaine, Surge). Would try next: Erika/Koga/Sabrina first for money and levels, buy 10 Full Restores, teach nothing new, come back to Misty.
 
 (Supervisor: after the last loss you woke up in the POKeMON CENTER at INDIGO PLATEAU, healed, with no money. The game was saved and moved to a newer build of the game.)
+
+## Part 4
+- Start (min 97), budget to 127. Assignment: visit beaten leaders, see who has something new. Plan: Fly to Pewter, then Vermilion, then Cinnabar.
+- min 99: Pewter: Brock ("A rock can wait") and Roxanne only offer rematches; townsfolk stock lines. Next: Vermilion (Gold had been there).
+- min 101: Vermilion: Gym side is fenced; "tree can be CUT" clue, game then asked to CUT. GOLD waiting by Gym: healed me and forced a battle ("You know these from VICTORY ROAD, but you don't know what they can do now!"). Following this.
+- min 104: LOSS to GOLD (down to their Heracross70). Woke at Indigo, flew back; Gold still waiting; tree grown back, re-cut.
+- min 109: LOSS to GOLD again, down to their Politoed71 at low HP. That is my 3rd loss to Gold counting min 77. STOPPED (assignment rule). Screen left on "DEBUG is out of usable POKeMON!", not advanced; not saved by me.
+- Gold team seen: Umbreon67 (Leftovers), Pidgeot68, Sudowoodo69, Heracross70, Politoed71 (Feraligatr72 last time at min 77). Would try next: buy/earn Revives, open Low Kick on Umbreon, Noctowl Aerial Ace on Heracross, keep Ampharos healthy for Politoed/Pidgeot.
+
+(Supervisor: after the loss to GOLD you woke up in the POKeMON CENTER at INDIGO PLATEAU, healed, with no money.)
