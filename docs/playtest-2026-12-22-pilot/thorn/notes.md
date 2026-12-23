@@ -20,3 +20,8 @@ Known: briefing + Part 1 log. Supervisor hint: no Surf needed; in the inner cave
 - Found dark doorway NE by the water (12 min). Now in inner cave; hint says look east along the bottom.
 - Walked east along bottom (many wilds, all fled). Beat Pokemaniac Miller (Nidoking, Nidoqueen) by the ladder; Pidgeotto left at 1 HP, poisoned. Quilava 34.
 - Oddity: switch prompt reads "Will DEBUG change POKeMON?" (player name appears to be DEBUG).
+- Took the ladder next to Miller up. Crush Girl Mika ("I listen to the water... Then I hit things!"), won; Pidgeotto fainted (poison, no antidote). Flaaffy 31. 16 min.
+- Upper ledge past Mika looked like a dead end; went back down. Flaaffy evolved to Ampharos.
+- Hesitation: rock maze in inner cave; DOWN often blocked on floor that looks open. Found south exit near the east ledge (19 min) -> comes out east of the waterfall. New ground.
+- South-east exit of that area -> back on Route 42 (20 min), "Waterfall Cave" sign. Beat Pokemaniac Shane (Nidorina, Nidorino); Quilava 35, poisoned. No antidote.
+- Choice: could try east toward Mahogany now, but Kiyo not found yet. Will heal with potion and go back in.

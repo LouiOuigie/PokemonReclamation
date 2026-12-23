@@ -11,3 +11,5 @@ Prior knowledge of this game's story: only what the assignment said (former KANT
 - [17 min] SOLVED: talking from the right side sent it home; it is now with apprentice + boss near the start.
 - [18 min] Got HM01 CUT from the boss; only QUILAVA able; replaced LEER. EMBER down to 1/25 PP - heal when possible. Next: cut the small tree near where the apprentice was, go north.
 - [18 min] Cut tree; ERIKA at a shrine (nice surprise: forest protector, Team Rocket sympathy). Think Goldenrod is beyond the forest, north/west. Exploring from shrine.
+- [26 min] Out of Ilex Forest through north gatehouse (found by going round the pond). New route, sign ahead. Quilava Lv24; EMBER empty (used last PP on Paras).
+- [28 min] In the big city (department store + game corner; I take it to be GOLDENROD). STOP. Party: Quilava 24 (51/69), Pidgeotto 21 (63/63), Flaaffy 20 (55/64). No losses.
