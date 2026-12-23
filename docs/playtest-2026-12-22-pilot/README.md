@@ -230,6 +230,12 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **`clover`, fifth part, blind: beat Gold, then lost three times in a row to Will** (clock 81 -> 103; 4:51 on the game's clock since Route 45). Typhlosion 58, Ampharos 55, Poliwrath 52, Pidgeot 51, Piloswine 50 against 54-57. Twice only Espeon was left; the second loss was "bad play on my part" (Jynx's sleep, not cured).
+  - It felt "only barely" ready: "most of my attacks were weak" (Flame Wheel, Take Down, Strength). It wanted more TMs, or somebody at the Plateau who teaches moves.
+  - "After a loss the walk back to Will is short, which worked well."
+  - **The same story as `tide`, `wren` and `laurel`:** three home-made teams at 41-57 that each lost three in a row to Will on their first visit. Louie has seen this and decided to keep the levels.
+  - Checked: "Full Heal won't have any effect" was the cursor on healthy Piloswine. No fault. `clover/end-5/`.
+  - **Next, a planned experiment:** a fresh player prepares this team its own way for up to 40 min, with the route-finder's controls (so assisted from here), then challenges the League again, eight losses at most.
 - **The Bug-Catching Contest and the Game Corner, blind: `myrtle` had a good day off** (22 min; 1:16 on the game's clock; `9d16f6282`; no losses). It came third with 457 points, six behind second, and "wanted another go". It kept a Pinsir, "worth far more to me than the berry", and bought an Abra with coins.
   - It wanted both Pokemon's levels or a rough score when asked "Switch it for PINSIR?", and a shorter speech on a second entry.
   - The three counters at the Game Corner look alike.
@@ -245,7 +251,6 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **So the starter is not needed.** `linden` won with Typhlosion, Sudowoodo and Noctowl, `cypress` without Typhlosion; only `sorbus`, without Typhlosion and Ampharos, lost, on one try with mistakes of its own. `teasel` now gets the same four, with up to three tries: a planned experiment.
   - It understood the story: Max revived Team Rocket to win Giovanni back, and Giovanni "is settling a debt". "DRAGONITE's hesitation was a lovely touch."
   - The warp pads give no hint of where they lead; it cost a minute or two. Lapras gave no Exp. the second time it fainted, after Max's Revive: FireRed's own rule gives Exp. once per foe (`givenExpMons`). `cypress/end/`.
-- **From `clover`'s fifth part, still running: it beat Gold on the second meeting** (first try of this player), after teaching Piloswine Ice Beam from the TM Case; a burn from Flame Wheel broke Umbreon's stalling.
 - **The Lake of Rage and the Mahogany base, blind: `bramble` settled the trouble without a loss** (clock 10 -> 54; 2:35 on the game's clock since Olivine; its own build). Gyarados 43, Typhlosion 42, Ampharos 41, Pidgeot 38, Poliwhirl 38.
   - **The red Gyarados was the best part,** caught with a plain Ball, Typhlosion fainted and Ampharos on 1 HP: "Keep the red GYARADOS and LANCE sequence as it is." The tag battle beside Lance was won narrowly.
   - Dull: the trap floor's Voltorb and Geodude ("cut them, or make them happen less often") and warp panels that look alike. About 25 of its 44 min went by in the base before Giovanni's office.
