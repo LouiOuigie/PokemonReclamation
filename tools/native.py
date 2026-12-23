@@ -316,7 +316,10 @@ def capture():
 def film(out: str, items: list[str]) -> None:
     clip, mix = capture()
     for item in items:
-        if not item.startswith('card:') and os.path.exists(os.path.join(item, 'audio.log')):
+        item = item.partition('@')[0]  # FOLDER@120-600: part of a recording
+        log, track = os.path.join(item, 'audio.log'), os.path.join(item, 'audio.pcm')
+        if not item.startswith('card:') and os.path.exists(log) and not (
+                os.path.exists(track) and os.path.getmtime(track) > os.path.getmtime(log)):
             mix.mix(item)  # the clip's soundtrack, from what the engine played
     clip.film(out, items)
 

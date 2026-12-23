@@ -91,7 +91,8 @@ def film(out: str, items: list[str]) -> None:
     """Clips and title cards one after another, encoded once into one MP4 with one continuous
     picture track and one sound track. (Joining finished MP4s with AVFoundation leaves the sound
     as an edit list of pieces, which `afinfo` and some players read only the first of.)
-    Each item is a frames folder (with its audio.pcm from recomp/mix.py) or 'card:LINE|LINE 2'."""
+    Each item is a frames folder (with its audio.pcm from recomp/mix.py), part of one
+    ('FOLDER@120-600', by picture number, 30 a second) or 'card:LINE|LINE 2'."""
     def card(text: str) -> Image.Image:
         picture = Image.new('RGB', WINDOW, 'black')
         draw = ImageDraw.Draw(picture)
@@ -116,12 +117,20 @@ def film(out: str, items: list[str]) -> None:
                     yield picture
                 sound.extend(silence(75))
                 continue
+            item, _, part = item.partition('@')
             files = sorted(glob.glob(os.path.join(item, '*.png')))
             assert files, f'no frames in {item}'
+            first, last = (int(n) for n in part.split('-')) if part else (1, len(files))
+            total, files = len(files), files[first - 1:last]
             for f in files:
                 yield Image.open(f).convert('RGB').resize(WINDOW, Image.BOX)
             track = os.path.join(item, 'audio.pcm')
-            sound.extend(open(track, 'rb').read() if os.path.exists(track) else silence(len(files)))
+            if os.path.exists(track):  # the same part of the sound as of the pictures
+                heard = open(track, 'rb').read()
+                at = lambda picture: 4 * round(len(heard) / 4 * picture / total)
+                sound.extend(heard[at(first - 1):at(first - 1 + len(files))])
+            else:
+                sound.extend(silence(len(files)))
 
     raw = out + '.raw'
     count = 0
