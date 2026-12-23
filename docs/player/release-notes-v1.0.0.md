@@ -28,8 +28,8 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 
 ## Known limitations
 
-- **No day and night.** Espeon and Umbreon can't be obtained.
-- **Pokédex:** by our count, 249 of the first 251 can be obtained in one save: all but Espeon and Umbreon.
+- **Day and night** only decide whether Eevee becomes Espeon or Umbreon.
+- **Pokédex:** by our count, all of the first 251 can be obtained in one save. We haven't yet done it in one play-through.
 - **Post-game:** its battles and dialogue haven't been tuned from a full play-through by a person.
 - **Portraits:** most Johto Trainers use FireRed's portraits. This is on purpose.
 - **PKHeX** may call Pokémon caught in Johto illegal, because it doesn't know where they were met.

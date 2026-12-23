@@ -265,14 +265,7 @@ The Sevii Islands have at least one of each of these items to find.
 
 ### Can I catch all 251?
 
-Not yet. By our count of the game's data, 249 can be obtained in one save.
-
-<details>
-<summary>Show me what is missing</summary>
-
-Espeon and Umbreon.
-
-</details>
+Yes, by our count of the game's data, in one save. We haven't yet done it in one play-through.
 
 ### Can I get Mew?
 
@@ -302,7 +295,11 @@ Then it is gone for good, so SAVE before each battle. If you run, it stays where
 
 ### Can Eevee become Espeon or Umbreon?
 
-No. This release has no day and night, and both need it. Vaporeon, Jolteon and Flareon work as usual.
+Yes. When it levels up with high friendship, it becomes Espeon by day (4:00 to 20:00) and Umbreon by night (20:00 to 4:00). Vaporeon, Jolteon and Flareon work as usual.
+
+### How does the clock work?
+
+It runs while you play, and a full day takes two hours. It stops when you turn the game off. To see or change the time, open OPTION in the Start menu and press Left or Right on TIME.
 
 ## Something else
 

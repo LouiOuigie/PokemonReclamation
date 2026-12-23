@@ -26,8 +26,8 @@ You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, n
 
 ## What isn't finished
 
-- **Day and night:** not in the game, so there is no Espeon or Umbreon.
-- **Pokédex:** by our count, 249 of the first 251 Pokémon can be obtained in one save.
+- **Day and night:** the game has a clock, which decides whether Eevee becomes Espeon or Umbreon. Nothing else changes with it yet.
+- **Pokédex:** by our count, all of the first 251 Pokémon can be obtained in one save. We haven't yet done it in one play-through.
 
 ## Why we're making it
 

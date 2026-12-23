@@ -67,7 +67,7 @@ def snapshot() -> dict[str, object]:
         'boxes': emu.read(emu.r32('gPokemonStoragePtr') + 4, 80 * 420 + 14 * 9),
         'bag': pockets(), 'item PC': emu.read(sb1 + 0x298, 4 * 30),
         'money': emu.r32(sb1 + 0x290) ^ key, 'coins': emu.r16(sb1 + 0x294) ^ key & 0xFFFF,
-        'POKeDEX': emu.read(sb2 + 0x28, 104), 'stolen goods': emu.read(sb2 + 0xB20, 662), 'stolen bag': emu.read(sb1 + 0x348C, 392),
+        'POKeDEX': emu.read(sb2 + 0x28, 104), 'stolen goods': emu.read(sb2 + 0xB20, 662), 'clock shift': emu.read(sb2 + 0x98, 8), 'stolen bag': emu.read(sb1 + 0x348C, 392),
         'trainer flags past 768': emu.read(sb1 + 0x3A94, 64), 'place': emu.player()}
     flags, values = emu.read(sb1 + 0xEE0, 0x120), struct.unpack('<256H', emu.read(sb1 + 0x1000, 512))
     snap['flags'] = {i for i in range(0x20, 0x900) if flags[i // 8] >> i % 8 & 1}      # the first 32 are temporary
@@ -92,6 +92,7 @@ def differences(a: dict[str, object], b: dict[str, object]) -> list[str]:
 def save_and_reload(what: str) -> None:
     """START, SAVE; then a new emulator with nothing but the cartridge save, and CONTINUE."""
     global emu
+    emu.raw(f'w8 {emu.r32("gSaveBlock2Ptr") + 0x9A:#x} 13')      # OPTION's TIME, moved by 13 hours
     counter = emu.r32('gSaveCounter')
     run('press START 4 40')
     for _ in range(12):
