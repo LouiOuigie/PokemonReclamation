@@ -100,13 +100,16 @@ with emu:
                 run('press DOWN', 'press RIGHT', 'press A 4 200', 'mash B 4 60')
         elif ending == 'lost to':
             run('clearflag FLAG_CHEAT_ONE_HIT_KO', 'clearflag FLAG_CHEAT_NO_DAMAGE')
+            menus = {x & ~1 for x in emu.addrs('HandleInputChooseAction')}
             for i in range(1, 6):                   # only the first POKéMON can fight, with 1 HP and no strength
                 run(f'w16 gPlayerParty+{100 * i + 86} 0')
             for _ in range(20):
                 if emu.in_overworld():
                     break
                 mine = emu.addr('gBattleMons')
-                run(f'w16 {mine + 2:#x} 1', f'w16 {mine + 6:#x} 1', f'w16 {mine + 8:#x} 1', f'w16 {mine + 40:#x} 1', 'press A 4 60', 'press A 4 300', 'mash B 10 60')
+                if emu.r32('gBattlerControllerFuncs') & ~1 in menus:     # not in mid-turn: HP written back while it faints stops the battle
+                    run(f'w16 {mine + 2:#x} 1', f'w16 {mine + 6:#x} 1', f'w16 {mine + 8:#x} 1', f'w16 {mine + 40:#x} 1')
+                run('press A 4 60', 'press A 4 300', 'mash B 10 60')
         else:
             run(f'w16 {emu.r32("gSaveBlock1Ptr") + BALLS:#x} {CONST["ITEM_MASTER_BALL"]}',
                 'press RIGHT', 'press A 4 120', 'press RIGHT 4 60', 'press RIGHT 4 60', 'press A 4 40', 'press A 4 60', 'mash B 40 60')
