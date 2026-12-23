@@ -11,3 +11,12 @@ Prior knowledge of this game's story: nothing beyond the briefing. (General know
 - First chamber: water/waterfall beyond rocks, A gave no prompt. Kiyo not found; guess = needs Surf/Waterfall.
 - 12 wild encounters (fought 1, ran from the rest).
 - Route 42 east: water blocks the road. A at water: nothing. TM case has no HM. Stopping: cannot reach Mahogany from here as far as I can tell.
+
+## Part 2
+Known: briefing + Part 1 log. Supervisor hint: no Surf needed; in the inner cave, after first passage up, look east along the bottom.
+- Start (10 min): at water on Route 42. Going back to the cave mouth up-left.
+- Pidgeotto was fainted, so I walked west through the gate to Ecruteak and healed (11 min).
+- Back in Mt. Mortar. Stuck a few tries at the entrance rocks (path looks like it goes up, but is blocked; way is one step right then up).
+- Found dark doorway NE by the water (12 min). Now in inner cave; hint says look east along the bottom.
+- Walked east along bottom (many wilds, all fled). Beat Pokemaniac Miller (Nidoking, Nidoqueen) by the ladder; Pidgeotto left at 1 HP, poisoned. Quilava 34.
+- Oddity: switch prompt reads "Will DEBUG change POKeMON?" (player name appears to be DEBUG).

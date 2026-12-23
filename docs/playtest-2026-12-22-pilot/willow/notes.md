@@ -23,3 +23,7 @@ Story known: I was KANTO Champion, lost my team to TEAM ROCKET, restarted in JOH
 - Brown boulder is "breakable": ROCK SMASH worked by facing it and pressing A. Going into the lower right corridor.
 - Smashed two more breakable rocks; the way winds east and north between raised mounds. Fun part: each rock opens something. Met GEODUDE Lv5 again.
 - East maze: corners and loose rocks make it easy to bump and not move. Several ZUBAT/GEODUDE Lv4-6 (running each time, getting tedious; wanted a REPEL). Saw another item ball east. ~8 wild total so far.
+- Southeast maze with ledges: an item ball sits behind a ledge and two rocks; no way found from the left. ~17 wild by now, the constant encounters are wearing.
+- Found DIRE HIT, smashed another rock, found FULL HEAL (that was the "walled" ball, reached from below). Saw an exit mat at the south: going to see where it leads.
+- It leads out to ROUTE 46! (13 min). Going back in for item balls I saw but did not collect (east maze, and the second section).
+- South ledges are one-way, so I could not climb back up to the east maze from the Route 46 side. STOP at 14 min: main route found, a few items left. Game left in the south section, not saved by me.
