@@ -9,7 +9,7 @@
 
 ## Where everything is
 - Evidence: branch `playtest/2026-12-22-pilot`, folder `docs/playtest-2026-12-22-pilot/`. `README.md` has every finding, newest first.
-- **Cartridge saves: `saves/NAME.sav`.** Only 14 hold a game: bramble, briar, clover, dill, heath, hyssop, larch, laurel, otter, river, sedge, summit, tansy, tide, wren. The other files are blank because those players never saved, so their record is the state file below. A save can be older than where the player stopped.
+- **Cartridge saves: `saves/NAME.sav`.** Only 14 hold a game: bramble, briar, clover, dill, heath, hyssop, larch, laurel, otter, river, sage, sedge, summit, tansy, tide, wren. The other files are blank because those players never saved, so their record is the state file below. A save can be older than where the player stopped.
 - Exact stopping places: `NAME/end-N/state.ss`, highest N. A state loads only on the ROM it was made on; `session.json` or the README names the commit.
 - Newest build used: main `7993e4c3c`.
 
@@ -29,7 +29,8 @@
 | `hyssop` | Five badges; Jasmine beat it 6 times; no money | Train, or try Mahogany |
 | `tansy` | Seven badges, lost in the Ice Path's first floor | Paused |
 | `bramble` | Eight badges, in Johto's Victory Road, team 39-54, saved at its entrance | A full run; not first |
-| `sage`, `nettle` | **Still running when this was written** | See below |
+| `sage` | Two badges, lost among the holes in Goldenrod's Gym; saved at Goldenrod's Center | A full run; not first |
+| `nettle` | **Still running when this was written** | See below |
 
 ## Suggested next two players (post-game)
 1. `laurel` (route-finder): beat Giovanni and take on the Masters Elite Four.
@@ -47,6 +48,7 @@ No crash, freeze or lost progress is open.
 - Jasmine is a sharp step up; nothing near Olivine points to an answer for Skarmory.
 - After the Radio Tower the Director sends the player to the Tin Tower, the FAQ's badge table says Blackthorn, and no character was heard to name Blackthorn (two players).
 - Ice Path first floor: the FAQ's "follow the floor back to the left" hides two dips; players want a landmark.
+- Goldenrod's Gym: holes are hard to tell from floor, even with the FAQ.
 - Ilex Forest's north exit and the Farfetch'd chase are hard to follow; Olivine's café with the Strength sailor has no sign.
 - Meeting MAX at the Slowpoke Well: losing six Pokémon one by one drags.
 - Radio Tower: side staircases work from one row only; shutter switches give no feedback; no heal between the two Executives on 5F.

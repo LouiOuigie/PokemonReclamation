@@ -82,3 +82,8 @@ Prior knowledge of this game's story: only the brief and Parts 1-4 notes (ex-Cha
 ## Part 6
 Prior knowledge of this game's story: only the brief and Parts 1-5 notes (ex-Champion of Kanto, Team Rocket took the team, exec MAX uses my Charizard, Totodile from Elm, beat Falkner/Gold/Bugsy/Silver, Kurt helped, got CUT, Ilex exit not found). General Johto memory: Goldenrod leader is probably Whitney.
 - [138] Start in Ilex Forest east of the pond. Opened both player pages right away (previous player was stuck). Goal: NW gate -> Goldenrod.
+- [141] Found Ilex Forest NW exit (from east of pond: up through tall grass, left along top, past Bug Catcher Wayne, down to pond, left to gate). Saved on Route 34. Goal giver: FAQ (no in-game clue seen for the route).
+- [142-146] Route 34: beat 3 trainers switch-training Togepi/Pidgey (Togepi 5->10, Croconaw 27). Togepi's Metronome finishing a Hoppip was the fun moment. Poison was a nuisance.
+- [147] Goldenrod City, healed and SAVED in the Pokemon Center (this is the last save). Gym found at 148 from the GYM sign.
+- [148-159] STOP (stuck): Whitney's gym floor. Black holes and thin brick strips look like floor; I kept bumping invisible edges and looping. FAQ 'Show me the way' followed; top row and right side OK, but never worked out 'left to the middle, then up and left'. Beat 3 gym trainers. Pink-haired NPC (probably Whitney) visible but not reached. Not saved in the gym; session left running. Screen sage-581529.png.
+- Next idea: from the right side, test LEFT on every row one tile at a time; screen view with pink girl 7 left / 3 up of player is close.
