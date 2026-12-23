@@ -23,6 +23,9 @@
 - Blackthorn Mart stocks Revive/Hyper/Max Potion/Full Heal; bought for the rematch.
 - 29 min: at INDIGO PLATEAU Center, Poliwrath returned to Box 1, Tangela back. Taught Ampharos Iron Tail over Cotton Spore.
 
+- 30 min: Lost to WILL once (JYNX 55: Lovely Kiss + Ice Beam). XATU54 -> Thunder Punch. Wobbuffet Mirror Coat one-shots Ice Beam users.
+- 30-33 min: trained on the remaining Victory Road trainers (all beaten now); free heal at Plateau Center. Bought 4 Full Restores. Plateau shop sells Full Restore/Max Potion/Revive/Full Heal.
+
 ## Where part 1 left the game
 - Saved inside DRAGON SHRINE with all 8 Johto badges. $25808. 14 min on the tool clock. No losses.
 - Party: Ampharos 51 (kept; paralysis, Light Screen), Golbat 46 (confuse, trap), Tangela 46 (stun, drain), Wobbuffet 45 (counter/trap, holds Exp Share), Lickitung 48 (Disable, Ice Beam, Surf, Strength), Gligar 47 (Screech, defence).

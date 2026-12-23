@@ -101,7 +101,7 @@ One save on `6d1c11ca`, from a new game. Blind until Mt. Moon; from there with t
 | 5 | Rainbow Badge from Erika, first try | Wartortle 33, Kadabra 25, Fearow 21, Diglett 20, Rattata 4, Pidgey 3 | 17 | 0 | `river/end-5/` |
 | 6 | Rocket Hideout, Pokemon Tower, Snorlax caught; Soul Badge from Koga, second try | Blastoise 38, Kadabra 34, Snorlax 31, Fearow 26, Diglett 21, Rattata 4 | 20 | 1 (Koga) | `river/end-6/` |
 
-Paused after stage 6 to keep the long journey near its 10% share. Its notes give a route through the hideout's B2F arrow maze, which it called the dull part and solved mostly by trial and error; the route-finder cannot plan over arrow tiles.
+Paused after stage 6 from 03:43 to 04:15 UTC to keep the long journey near its 10% share; stage 7 is running. Its notes give a route through the hideout's B2F arrow maze, which it called the dull part and solved mostly by trial and error; the route-finder cannot plan over arrow tiles.
 
 The three Mt. Moon map layouts are identical to stock FireRed.
 
@@ -136,6 +136,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `osier` | `icepath` on `23c45f4f`, blind, given the new Ice Path entry from `docs/player/faq.md` | Out of ideas on Ice Path 1F after 17 min, 0 losses. Reached the big sheet at about 13 min and left it on the east side, then could not find the gap. `osier/end/` |
 | `linden` | `reclamation` on `23c45f4f`, blind, only Typhlosion 64, Sudowoodo 58 and Noctowl 57: the half of the party `maple` left out. Told from the start that items may be used and to read each message -> the ending | First try, 6 min: all three fainted to Max's first Pokemon, Lapras 70, with 9 Hyper Potions and 5 Revives unused; it skipped some messages. Put back to the start as `maple` was, at most two more tries. `linden/loss-1/` |
 | `linden`, second try | Same three, at most two more tries | Lost again to Lapras alone in 9 min, with 10 Hyper Potions, 4 Full Restores and 5 Revives used; Max healed Lapras once from the red. `linden/loss-2/`. For its last try the rule is lifted and all six may fight, to tell a bad trio from a weak player |
+| `linden`, last try | Same start and player, all six allowed | Beat Max in 13 min with 2 Revives and no potions, only Piloswine down; saw the whole ending. `linden/end-3/` |
 | `yarrow` | `radiotower` on `23c45f4f`, blind, the same words as `cedar` | Rescued the real Director and got the Keycard in 26 min, 0 losses; stopped with too little of its 30 min left to climb the tower again. Not told of `cedar`'s trouble. `yarrow/end/` |
 | `cedar` | `radiotower`, blind -> settle the trouble in Goldenrod | Found the false Director, the Basement Key and the warehouse, beat Silver; out of ideas at the shutter switches after 24 min, 0 losses. `cedar/end/` |
 | `briar` | Branch of `wren` in Goldenrod Gym before any battle there (rebuilt by replaying its inputs, `briar/start/`), route-finder, not told of `wren`'s losses -> beat the leader | Plain Badge in 12 min, second try. Traded an Abra for Makuhita (21), hatched the Egg; Quilava 25, Weepinbell 22, Drowzee 19, Togepi 15. One other loss, to Juggler Irwin on Route 35. `briar/end/` |
@@ -158,6 +159,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - **From Olivine to the seventh badge the game's own clues were enough** for `wren`: people in Olivine, Mahogany and at the lake, then Lance, then the passwords from Rockets. It says the route itself came from what people said.
 - **The Lighthouse's floor holes** confused both players, and the route-finder walks into them. Both got through.
 - **Morty's Gym:** `wren` and `laurel` both crossed the invisible floor by falling through it, and both looked for Morty in the Burned Tower from memory of the Johto games, not from a clue. `laurel` read that he was "absent"; in the town's text several people talk about the tower, one missing a daughter there, but none names Morty with it. A person new to Johto should try this; two players both got there quickly, so no change is asked for.
+- **The Reclamation with a full party landed.** `linden` called it "far better" than its two three-Pokemon tries. Blaze's recall was "the high point": "BLAZE remembers who it fights for!", then Max: "Useless! Get back here, BLAZE!". It said "They held back. For you." made the win "feel earned by them as well as by me".
+  - It saw Dragonite, Snorlax, Lapras and Blaze hesitate. Blaze also attacked, with Earthquake: the first time in three winning battles.
+  - It retold the ending correctly, Giovanni's debt included. Its six: Blaze, Lapras, Snorlax, Jolteon, Dragonite, Typhlosion; it regretted leaving Nidoking. All three winners would keep Blaze and mix the two teams.
+  - Wanted: the "LAPRAS is back" line to stay longer, to know whether a recalled Blaze returns, and a party cursor that differs from a fainted box.
+  - So the trio was the problem, not the battle. Two of the three were weak to the first Pokemon's Surf. This was its third try, so it also knew Lapras by then.
 - **`linden` noticed the hesitation without being told:** "LAPRAS looked over at DEBUG..." and no attack, several times in its second battle. It called this the best moment and wanted to know whether something it does causes it.
 - Typhlosion and Sudowoodo are both weak to Lapras's Surf, so this trio is a poor match for Max's first Pokemon. `maple`'s trio (Ampharos, Gyarados, Piloswine) won on its third try.
 - `tide` met the League with a team of levels 47-57 against Will's 54-57.

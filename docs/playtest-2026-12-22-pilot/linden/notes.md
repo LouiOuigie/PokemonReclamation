@@ -29,3 +29,19 @@ Only Lapras appeared. It was level 70, used Surf, Ice Beam and Confuse Ray. At o
 - Surf came again (my count was wrong or it has more PP). Typhlosion fainted. LOSS 2. Stopped.
 - Left: 1 Full Restore, no Hyper Potions, no Revives.
 - Slip: during the healing loop I advanced several messages without opening the screenshots.
+
+## Attempt 3 (all six allowed) - WON (written up at the end)
+Old Pokemon doing something I didn't expect:
+- BLAZE: "BLAZE remembers who it fights for!"; MAX: "Useless! Get back here, BLAZE!" and pulled it (seen twice with the recall; the line showed a third time while it was asleep). Also used Earthquake.
+- DRAGONITE: "hesitated" and would not attack (once). Later used Outrage.
+- SNORLAX: "hesitated" when in the red. Used Shadow Ball.
+- NIDOKING: Thunderbolt and Megahorn. JOLTEON: Double Kick.
+- LAPRAS: nothing new this time; MAX brought it back after it fainted.
+Unexplained: Piloswine used Take Down after DOWN, A from what looked like the command menu (linden-19834.png).
+
+### What happened, in my own words
+MAX radioed GIOVANNI from MAHOGANY and set my own stolen team on me. I beat all six (LAPRAS twice). He said they had held back for me, but that they stayed in his balls. GIOVANNI walked in, said MAX could not make a Champion's Pokemon fight for him, that he had lost to me in his own gym and promised ROCKET was finished, and ordered everything returned. The Pokemon went to the PC, the sealed boxes, bag and money came back. GIOVANNI said it was a debt, not kindness, and that KANTO had not stood still, "neither have I". Then I could walk freely.
+
+### Six I would take from here
+BLAZE, LAPRAS, SNORLAX, JOLTEON, DRAGONITE, TYPHLOSION.
+The first five were mine and held back for me, and were higher level than my JOHTO team when MAX used them. TYPHLOSION carried me through JOHTO and these fights. NIDOKING is the hard one to leave out.

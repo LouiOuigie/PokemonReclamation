@@ -49,3 +49,4 @@ Next would do (only if supervisor allows another try): train to ~56+ across team
 - 59 min: LOSS #1 to KAREN (dark): Umbreon57, Murkrow58, Houndoom60, Gengar57 (Thunderbolt, Hypnosis, Destiny Bond). No heals left was the cause. Buy Revive/Hyper first.
 - 66-67 min (run 2): beat WILL, DORI; LOSS #1 to ANDREW (no heals left after Dori).
 - 68-76 min: grind with Surf+Waterfall: Poliwrath79, Golbat63, Ampharos62, Ursaring61, Piloswine60. Run 3 started.
+- 76-79 min (run 3): beat WILL, DORI, ANDREW. LOSS #2 in a row to KAREN (items exhausted; Umbreon Moonlight/Toxic). One more = stop.
