@@ -21,3 +21,13 @@ Known about this story: only the assignment text and the Part 1 log above (beast
 - 28-30 min: LOSS 1 vs Morty's Gengar L29 (Hypnosis + Dream Eater; all three slept). Morty talk: rainbow Pokemon appears before a truly powerful trainer. Plan: buy sleep cure / potions, retry.
 - 31-33 min: no Mart found quickly; retried; BEAT Morty (Quilava 33, 27 HP left). FOGBADGE, TM30. Now: find next clue (talk to Morty, townsfolk).
 - 35 min: Morty gave no direction. Rumour (red-cap townsperson + Part 1): Olivine Lighthouse beacon Pokemon ill -> go to Olivine. Hesitated ~1 min finding the west exit (narrow path by theater). Now on Route 38.
+- 36-40 min: Route 38 trainers (Beauty Valerie, a Slowpoke trainer, Pokefan Derek, Sailor Eugene). No losses; hedges/ledges slow. Heading west/south to Olivine.
+- 41 min: reached Olivine City (sign). Next: heal, lighthouse (sick beacon Pokemon rumour).
+- 43-45 min: Rival Silver outside gym: Jasmine at lighthouse. Gold battle at lighthouse door (won; Flaaffy fainted). Gold says go see the sick Pokemon. Surprise: Gold ran from Ecruteak. Next: climb lighthouse.
+- 45-49 min: climbing lighthouse (ladders; spent a while looking for ways up). Quilava evolved (Typhlosion expected) at ~36. Trainer: "How the heck do you go up?" Next badge is not reachable within the time box (50 min of play = clock 71) unless fast; keep climbing.
+- 55 min: found Jasmine + Amphy. New goal (from Jasmine): medicine from the CIANWOOD pharmacy, across the sea.
+- 56 min: STOPPED before a grind. TM case shows Typhlosion 37, Pidgeotto 26, Flaaffy 27 all NOT ABLE for Surf. Next: get a Surf learner (check PC box / Mart balls / catch water Pokemon), then sail west. Standing beside Jasmine upstairs in the lighthouse, menus closed, not saved by me. Pidgeotto and Flaaffy fainted. Losses: 1 (Morty, first try).
+
+## Part 3
+Known about this story: only the assignment text and Parts 1-2 (lost team to Rocket, four badges per assignment, HM03 from Kimono Girls, Jasmine needs CIANWOOD medicine for Amphy, rival Silver, Gold in Olivine, Eusine/beasts).
+- 56 min: taking over. Plan: check party; find a Surf learner (PC box / Mart balls / wild water Pokemon); get the item ball up here.

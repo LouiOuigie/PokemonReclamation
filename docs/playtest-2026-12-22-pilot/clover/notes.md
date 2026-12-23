@@ -39,3 +39,12 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - 53-54 min: surprise: the "N"-shaped thing south of the start is a ladder hole DOWN (walked onto it, came back up).
 - 55 min: thought the thin fence might be a boulder + floor switch barrier (my general Pokemon knowledge, not anything seen here). Poliwrath knows Strength; "Can't use that here" where I stood. Pressed A at a lone rock: nothing.
 - STOPPED at 56 min: out of reliable ideas. No save or reset. Party hurt (Ampharos fainted). Next: ask whether the fence should be open; else look for a boulder, or explore the lower floor. (Bulbasaur/Ivysaur/Venusaur 51), won with Typhlosion. Wild: 2 Goldeen, both ran.
+
+## Part 4
+Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in Johto, 8 badges; in Victory Road before the League.
+- 56-59 min: supervisor's route worked leg by leg (wild battles interrupted; ran from all). Healed with Super Potions before last leg (no Revive in bag, Ampharos stays fainted).
+- 59 min: GOLD stops me just before the exit ("Hey! Wait up!").
+- 59-64 min: GOLD's first POKeMON, Umbreon 54 (Leftovers, Moonlight, Faint Attack), is a long stall; my mons get poisoned. Lost Piloswine, Pidgeot so far. No strong anti-Dark move on team.
+- 66 min: LOSS #1 to GOLD (Umbreon 54, Sudowoodo 55, Pidgeot 54 seen; at least 5 mons). Whited out to a Pokemon Center, healed. Lesson: need more healing items, Revives, status cures; lead against Umbreon with a hard hitter and keep Poliwrath healthy for Sudowoodo.
+- 66-70 min: in Blackthorn after whiteout; bought 20 Hyper Potion, 8 Revive, Full Heals, 8 Max Repel. Indigo Plateau not flyable (not visited), so: Fly New Bark, surf east, Route 27, Tohjo Falls, Route 26, Victory Road again.
+- Mistake: blind A presses used my Elixir from the bag (cursor was left on BAG). Check the screen before confirming.

@@ -219,6 +219,12 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - Exciting: Surf as the Dance Theater's gift, Silver in the maze, the floor giving way and the beasts, then the sage's legend, which "landed better because I'd already seen them". Dull: Flareon's Sand-Attack; about 3 min lost in the tower's maze.
   - Townspeople gave it every goal but one: it met Silver by chance. It could not find the east tower and wanted someone to say where it is or why it is closed.
   - Small: the Kimono Girls battle as "LADY", in a sun hat. `tansy/end/`.
+- **Morty to the lighthouse, blind: `tansy` won the Fog Badge on the second try and reached Jasmine** (clock 21 -> 56; 3:07 on the game's clock since Route 37; `e86f04621`). Typhlosion 37, Pidgeotto 26, Flaaffy 27. It stopped at Jasmine's errand because nobody in its team can learn Surf; a fresh player goes on without a hint.
+  - The rematch was the best part. It lost first to Gengar's Hypnosis and Dream Eater. Mapping the Gym's invisible floor was "fun at first but tedious after repeated falls".
+  - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
+  - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
+  - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **From `clover`'s fourth part, still running:** Gold, waiting just before the exit of Johto's Victory Road, beat it once and sent it back to Blackthorn, the last Center it had used: a long way to come again. A woman on Route 26 heals the party, but her house is not a place you wake up in after a loss. Idea for after the release: make it one.
 - **Violet City, blind: `aster` beat Falkner on the first try** and set out for Azalea Town (14 min; 0:40 on the game's clock; `5b58ebea9`). Cyndaquil 12 became Quilava 16; Pidgey stayed at 9. A close fight: Quilava came down to 3 HP and all five Potions went.
   - The Gym guide says only that Grass is weak against Flying, so it saw no reason to catch anything. Naming a type that does well would help a newcomer.
   - After the badge nobody named a place, but a sign and then Gold did: "Azalea Town, to the south", where people in black were seen.

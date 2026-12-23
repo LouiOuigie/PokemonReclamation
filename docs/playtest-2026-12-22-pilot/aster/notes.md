@@ -18,3 +18,14 @@ Prior knowledge of this game's story: nothing beyond the assignment brief.
 - South sign: "Route 32 ahead, Union Cave - Azalea Town". Guess: south.
 - Rival Gold stopped me there; beat him, Quilava L16. He said black uniforms were seen near Azalea Town -> NEXT GOAL.
 - ~14 min: set out, now on Route 32. Stopped here. Did not save.
+
+## Part 2
+Prior story knowledge: only the brief and Part 1 notes above. (The setup resembles Pokemon Gold/Crystal, where AZALEA has TEAM ROCKET at Slowpoke Well; I'll go by on-screen clues.)
+- Taking over at ~14 min, north end of Route 32. Plan: go south (sign said Union Cave - Azalea).
+- ~16 min: hesitated at the tree rows (gaps hard to see; a standing person blocked the way). Man gave MIRACLE SEED.
+- Route 32: Picnicker, fisher with many Magikarp (dull, ~1.5 min of Tackle), bridge. Center by cave = relief (~19 min). Healed.
+- Caught MAREEP L12 (~21 min): electric cover for water.
+- Union Cave: maze of ledges, several dead ends; couldn't tell walkable from ledge. Followed trainers as breadcrumbs.
+- ~26 min: Burglar's Koffing poisoned Quilava (L20). No antidote. Pushing south.
+- ~29 min: through cave to Route 33; a person in the grass battled at once, Quilava was still poisoned (17 HP) -> whiteout (loss 1 to them). Back at Route 32 Center. Wished for a Center/Antidote at cave exit. Going through again, running from wilds.
+- ~33 min: AZALEA TOWN. Healed. Elm's aide gave EXP. SHARE (gave to Mareep). Girl: KURT makes BALLS. Next: find the people in black.

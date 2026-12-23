@@ -21,3 +21,6 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, six JOHTO badges; GYAR
 - 21 min: caught the red GYARADOS (Lv42), got RED SCALE. Very exciting; Typhlosion fainted, Ampharos at 1 HP. Next: ask around the shore for who is behind it.
 - 22 min: LANCE (on the shore after the catch) asked for help: a mysterious radio broadcast from MAHOGANY forces MAGIKARP to evolve. Goal -> MAHOGANY. Very clear.
 - 23 min: flew to MAHOGANY; LANCE met me inside the shop (strange signal from here). Stairs behind the shelves took a few tries (walls); found the ROCKET base.
+- 23-35 min: trap floor (Voltorb/Geodude ambushes), warp panels looped me to entrance/shop several times; most confusing and dullest part. The LEFT panel finally led on; LANCE there.
+- 35 min: locked door; a GRUNT says only the boss knows the password -> look for the boss.
+- 39 min: beat SCIENTIST ROSS (research note) and a GRUNT, who gave the boss-room password (SLOWP...). -> back to the locked door.
