@@ -45,3 +45,5 @@ Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, t
 - 94 min: 4th trainer beaten on the last stretch; from there LEFT1 then up to Morty.
 - 96 min: LOSS 1 to Morty (entered hurt-ish, no heal after 4th trainer: only Quilava/Drowzee/Pidgeotto). Haunter25, Stantler27 (Stomp, Astonish, sleep), Misdreavus26. Retry: Flaaffy leads, Quilava for Stantler.
 - 99 min: LOSS 2 (Haunter down; Stantler nearly down, sleep + Hyper Potions). One more try within budget.
+- 102 min: LOSS 3 to Morty (reached the 4th, GENGAR Lv29). STOPPED per the three-loss rule, on the "paid P1008" text (dill-611713.png). No save, no reset.
+- Next try: buy healing and status items first, level the team (Drowzee 21, Pidgeotto 24), save Drowzee/Quilava for Gengar.

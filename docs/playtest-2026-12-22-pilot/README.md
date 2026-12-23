@@ -230,6 +230,12 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Goldenrod to Ecruteak, blind: `dill` opened the road and lost three times in a row to Morty** (third part, clock 50 -> 102; 4:51 on the game's clock since Route 34; `7f6b459b1`). Quilava 28, Flaaffy 26, Pidgeotto 24, Drowzee 21 against Morty's 25-29. Best try: three of four down, Gengar damaged.
+  - It went back three times without buying an item or training: "much of the difficulty was my own preparation".
+  - Every step had a pointer: the flower shop's owner for the tree, Floria for the water, a sign for the Burned Tower. Floria's second talk looked like a dead end until it spoke to her sister. Nobody it met said where Morty was.
+  - Good: the tree that was a Sudowoodo, Silver, Morty. Dull: the mazes (the National Park's exit, the Burned Tower's posts, the Gym's invisible floor, about 4 min each at most).
+  - Paused. `dill/end-3/`.
+- **The sixth wave ended at 14:50 UTC.** Fourteen players, no crash, freeze or lost progress. Active player time over all waves is now about 2,600 min: focused 65%, Summons onward 26%, New Game 9%. Report: see LouiOuigie/PokemonTBD#77.
 - **`clover`, seventh part, assisted: Champion of Johto and the Reclamation won, both on the first try** (clock 155 -> 182; 16:19 on the game's clock since Blackthorn; its own build of `39412083d`). Poliwrath 76, Typhlosion 72, Ampharos 66, Piloswine 66; Pidgeot 57 and Ursaring 56 hardly fought.
   - **Which team this is:** the five that the Blackthorn start supplies, from 50-53, plus an Ursaring caught in Victory Road. Trained and taught in play, not caught in play. The one team built up naturally from the Summons to the credits is still `wren`'s.
   - It trained once more (Poliwrath 68 -> 75, Typhlosion 63 -> 68, Ampharos 60 -> 66, Piloswine 62 -> 66), bought 3 Full Restores and 4 Revives, and then lost no battle to the League or to Max.
