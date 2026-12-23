@@ -7353,3 +7353,773 @@ $ switch TYPHLOSION | auto 1 | b
     last text: ELITE FOUR AGATHA is about to use ARBOK. / Will DEBUG change POKéMON?
 [PokemonLeague_AgathasRoom (6,6) facing UP; battle]
 
+### 2026-12-23T09:40:48Z took 2.97s
+$ press B | text 30 | fight 2 | b
+> press B
+  frame=557052
+> text 30
+  -> a battle started (b shows it)
+> fight 2
+  TYPHLOSION used EARTHQUAKE!
+  It’s super effective!
+  Foe ARBOK used EARTHQUAKE!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv87 hp 0/277 
+    foe: ARBOK lv88 HP bar 27/48 
+      move 1: FLAMETHROWER FIRE pp 3 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv87 0/277 FNT
+    party 2: AMPHAROS lv87 149/298 
+    party 3: GYARADOS lv86 73/304 
+    party 4: NOCTOWL lv85 309/309 
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:40:54Z took 2.49s
+$ switch 4 | fight 1 | b
+> switch 4
+  ARBOK♀
+  Do it! NOCTOWL!
+  NOCTOWL♂
+  -> menu; out now: NOCTOWL 309/309
+> fight 1
+  Foe ARBOK used SLUDGE BOMB!
+  NOCTOWL was poisoned!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  NOCTOWL is hurt by poison!
+  -> menu; you NOCTOWL 145/309 PSN, foe: ARBOK lv88 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv85 hp 145/309 PSN
+    foe: ARBOK lv88 HP bar 4/48 
+      move 1: PSYCHIC PSYCHC pp 5 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: GYARADOS lv86 73/304 
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 145/309 PSN
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will NOCTOWL do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:40:57Z took 1.95s
+$ fight 1 | b
+> fight 1
+  ELITE FOUR AGATHA used FULL RESTORE!
+  Foe ARBOK’s FULL RESTORE restored health!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  NOCTOWL is hurt by poison!
+  -> menu; you NOCTOWL 107/309 PSN, foe: ARBOK lv88 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv85 hp 107/309 PSN
+    foe: ARBOK lv88 HP bar 21/48 
+      move 1: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: GYARADOS lv86 73/304 
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 107/309 PSN
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will NOCTOWL do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:00Z took 1.30s
+$ fight 1 | b
+> fight 1
+  Foe ARBOK used ROCK SLIDE!
+  It’s super effective!
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NOCTOWL lv85 hp 0/309 
+    foe: ARBOK lv88 HP bar 21/48 
+      move 1: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv85 0/309 FNT
+    party 2: AMPHAROS lv87 149/298 
+    party 3: GYARADOS lv86 73/304 
+    party 4: TYPHLOSION lv87 0/277 FNT
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:41:07Z took 2.14s
+$ switch 3 | fight 3 | b
+> switch 3
+  ARBOK♀
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe ARBOK’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 73/304
+> fight 3
+  GYARADOS used SURF!
+  Foe ARBOK used GLARE!
+  GYARADOS is paralyzed! It may be unable to move!
+  -> menu; you GYARADOS 73/304 PAR, foe: ARBOK lv88 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv86 hp 73/304 PAR
+    foe: ARBOK lv88 HP bar 6/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv86 73/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will GYARADOS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:10Z took 1.61s
+$ fight 3 | b
+> fight 3
+  Foe ARBOK used ROCK SLIDE!
+  It’s super effective!
+  GYARADOS used SURF!
+  Foe ARBOK fainted! /
+  GYARADOS gained 2772 EXP. Points! /
+  ELITE FOUR AGATHA is about to use BANETTE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv86 hp 8/304 PAR
+    foe: ARBOK lv88 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 258/258 
+    last text: ELITE FOUR AGATHA is about to use BANETTE. / Will DEBUG change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:15Z took 2.42s
+$ switch SNORLAX | fight 3 | b
+> switch SNORLAX
+  ARBOK♀
+  GYARADOS, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  ELITE FOUR AGATHA sent out BANETTE!
+  BANETTE♀
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 335/335
+> fight 3
+  Foe BANETTE used WILL-O-WISP!
+  SNORLAX was burned!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  SNORLAX is hurt by its burn!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 294/335 BRN, foe: BANETTE lv86 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 294/335 BRN
+    foe: BANETTE lv86 HP bar 37/48 
+      move 1: BODY_SLAM NORMAL pp 13 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 294/335 BRN
+    party 6: SUDOWOODO lv85 258/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:22Z took 2.43s
+$ switch SUDOWOODO | fight 1 | b
+> switch SUDOWOODO
+  BANETTE♀
+  SNORLAX, come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♂
+  Foe BANETTE used SHOCK WAVE!
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 208/258
+> fight 1
+  Foe BANETTE used SHADOW BALL!
+  SUDOWOODO used ROCK SLIDE!
+  -> menu; you SUDOWOODO 118/258 , foe: BANETTE lv86 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv85 hp 118/258 
+    foe: BANETTE lv86 HP bar 16/48 
+      move 1: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 19 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 294/335 BRN
+    party 6: SUDOWOODO lv85 118/258 
+    last text: What will SUDOWOODO do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:25Z took 1.78s
+$ fight 1 | b
+> fight 1
+  Foe BANETTE used SHADOW BALL!
+  SUDOWOODO used ROCK SLIDE!
+  Foe BANETTE fainted! /
+  SNORLAX gained 1648 EXP. Points! /
+  SUDOWOODO gained 1648 EXP. Points! /
+  ELITE FOUR AGATHA is about to use CROBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv85 hp 29/258 
+    foe: BANETTE lv86 HP bar 0/48 
+      move 1: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 19 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 294/335 BRN
+    party 6: SUDOWOODO lv85 29/258 
+    last text: ELITE FOUR AGATHA is about to use CROBAT. / Will DEBUG change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:29Z took 2.55s
+$ switch AMPHAROS | fight 1 | b
+> switch AMPHAROS
+  BANETTE♀
+  SUDOWOODO, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR AGATHA sent out CROBAT!
+  CROBAT♀
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 149/298
+> fight 1
+  Foe CROBAT used SLUDGE BOMB!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 39/298 , foe: CROBAT lv87 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv87 hp 39/298 
+    foe: CROBAT lv87 HP bar 1/48 
+      move 1: THUNDERBOLT ELECTR pp 2 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 39/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 294/335 BRN
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:35Z took 1.72s
+$ press B | text 30 | use FULL_RESTORE AMPHAROS | b
+> press B
+  frame=574100
+> text 30
+  -> a battle started (b shows it)
+> use FULL_RESTORE AMPHAROS
+  chose party member 1: AMPHAROS lv87
+  Foe CROBAT used SLUDGE BOMB!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv87 hp 197/298 
+    foe: CROBAT lv87 HP bar 1/48 
+      move 1: THUNDERBOLT ELECTR pp 2 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 197/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 294/335 BRN
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:38Z took 1.44s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used SLUDGE BOMB!
+  A critical hit!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv87 hp 0/298 
+    foe: CROBAT lv87 HP bar 1/48 
+      move 1: THUNDERBOLT ELECTR pp 2 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: AMPHAROS lv87 0/298 FNT
+    party 2: SUDOWOODO lv85 29/258 
+    party 3: NOCTOWL lv85 0/309 FNT
+    party 4: TYPHLOSION lv87 0/277 FNT
+    party 5: GYARADOS lv86 8/304 PAR
+    party 6: SNORLAX lv69 294/335 BRN
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:41:44Z took 2.63s
+$ switch 6 | use REVIVE AMPHAROS | b
+> switch 6
+  CROBAT♀
+  Your foe’s weak! Get ’em, SNORLAX!
+  SNORLAX♂
+  SNORLAX is hurt by its burn!
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 253/335
+> use REVIVE AMPHAROS
+  chose party member 6: AMPHAROS lv87
+  Foe CROBAT used CONFUSE RAY!
+  SNORLAX became confused!
+  SNORLAX is hurt by its burn!
+  What will SNORLAX do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 212/335 BRN
+    foe: CROBAT lv87 HP bar 1/48 
+      move 1: BODY_SLAM NORMAL pp 13 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 212/335 BRN
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:49Z took 2.69s
+$ use FULL_RESTORE SNORLAX | fight 1 | b
+> use FULL_RESTORE SNORLAX
+  chose party member 1: SNORLAX lv69
+  Foe CROBAT used SLUDGE BOMB!
+  -> menu
+> fight 1
+  Foe CROBAT used CONFUSE RAY!
+  SNORLAX became confused!
+  SNORLAX is confused!
+  It hurt itself in its confusion!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 173/335 , foe: CROBAT lv87 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 173/335 
+    foe: CROBAT lv87 HP bar 1/48 
+      move 1: BODY_SLAM NORMAL pp 13 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 173/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:54Z took 1.95s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used SLUDGE BOMB!
+  SNORLAX snapped out of confusion!
+  SNORLAX used BODY SLAM!
+  Foe CROBAT fainted! /
+  AMPHAROS gained 1900 EXP. Points! /
+  SNORLAX gained 1900 EXP. Points! /
+  ELITE FOUR AGATHA is about to use MEWTWO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 19/335 
+    foe: CROBAT lv87 HP bar 0/48 
+      move 1: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 19/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: ELITE FOUR AGATHA is about to use MEWTWO. / Will DEBUG change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:41:59Z took 2.33s
+$ switch AMPHAROS | fight 4 | b
+> switch AMPHAROS
+  CROBAT♀
+  SNORLAX, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR AGATHA sent out MEWTWO!
+  MEWTWO
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 149/298
+> fight 4
+  Foe MEWTWO used CALM MIND!
+  Foe MEWTWO’s SP. ATK rose!
+  Foe MEWTWO’s SP. DEF rose!
+  AMPHAROS used THUNDER WAVE!
+  Foe MEWTWO is paralyzed! It may be unable to move!
+  -> menu; you AMPHAROS 149/298 , foe: MEWTWO lv90 HP bar 48/48 PAR
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv87 hp 149/298 
+    foe: MEWTWO lv90 HP bar 48/48 PAR
+      move 1: THUNDERBOLT ELECTR pp 2 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 149/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 19/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:42:03Z took 1.19s
+$ fight 3 | b
+> fight 3
+  AMPHAROS used LIGHT SCREEN!
+  Ally’s LIGHT SCREEN raised SP. DEF!
+  Foe MEWTWO used PSYCHIC!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 41/298 , foe: MEWTWO lv90 HP bar 48/48 PAR
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv87 hp 41/298 
+    foe: MEWTWO lv90 HP bar 48/48 PAR
+      move 1: THUNDERBOLT ELECTR pp 2 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 41/298 
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 19/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will AMPHAROS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:42:06Z took 1.74s
+$ use FULL_RESTORE SNORLAX | b
+> use FULL_RESTORE SNORLAX
+  chose party member 6: SNORLAX lv69
+  Foe MEWTWO used SHADOW BALL!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv87 hp 0/298 
+    foe: MEWTWO lv90 HP bar 48/48 PAR
+      move 1: THUNDERBOLT ELECTR pp 2 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: AMPHAROS lv87 0/298 FNT
+    party 2: SUDOWOODO lv85 29/258 
+    party 3: NOCTOWL lv85 0/309 FNT
+    party 4: TYPHLOSION lv87 0/277 FNT
+    party 5: GYARADOS lv86 8/304 PAR
+    party 6: SNORLAX lv69 335/335 
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:42:11Z took 2.00s
+$ switch 6 | fight 3 | b
+> switch 6
+  MEWTWO
+  Go! SNORLAX!
+  SNORLAX♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 335/335
+> fight 3
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe MEWTWO used CALM MIND!
+  Foe MEWTWO’s SP. ATK rose!
+  Foe MEWTWO’s SP. DEF rose!
+  -> menu; you SNORLAX 335/335 , foe: MEWTWO lv90 HP bar 34/48 PAR
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 335/335 
+    foe: MEWTWO lv90 HP bar 34/48 PAR
+      move 1: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 12 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 0/298 FNT
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:42:15Z took 1.47s
+$ fight 3 | b
+> fight 3
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe MEWTWO used CALM MIND!
+  Foe MEWTWO’s SP. ATK rose!
+  Foe MEWTWO’s SP. DEF rose!
+  -> menu; you SNORLAX 335/335 , foe: MEWTWO lv90 HP bar 22/48 PAR
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 335/335 
+    foe: MEWTWO lv90 HP bar 22/48 PAR
+      move 1: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 10 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 0/298 FNT
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 335/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:42:18Z took 1.63s
+$ fight 3 | b
+> fight 3
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe MEWTWO’s SP. DEF fell!
+  Foe MEWTWO used PSYCHIC!
+  Ally’s LIGHT SCREEN wore off!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 159/335 , foe: MEWTWO lv90 HP bar 10/48 PAR
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 159/335 
+    foe: MEWTWO lv90 HP bar 10/48 PAR
+      move 1: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 8 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 0/298 FNT
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 159/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:42:22Z took 1.46s
+$ fight 3 | b
+> fight 3
+  ELITE FOUR AGATHA used FULL RESTORE!
+  Foe MEWTWO’s FULL RESTORE restored health!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 159/335 , foe: MEWTWO lv90 HP bar 36/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv69 hp 159/335 
+    foe: MEWTWO lv90 HP bar 36/48 
+      move 1: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 6 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: GYARADOS lv86 8/304 PAR
+    party 2: AMPHAROS lv87 0/298 FNT
+    party 3: TYPHLOSION lv87 0/277 FNT
+    party 4: NOCTOWL lv85 0/309 FNT
+    party 5: SNORLAX lv69 159/335 
+    party 6: SUDOWOODO lv85 29/258 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:42:28Z took 2.02s
+$ fight 2 | b
+> fight 2
+  Foe MEWTWO used BRICK BREAK!
+  It’s super effective!
+  SNORLAX used HYPER BEAM!
+  Foe MEWTWO used PSYCHIC!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv69 hp 0/335 
+    foe: MEWTWO lv90 HP bar 18/48 
+      move 1: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 3 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 6 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv69 0/335 FNT
+    party 2: SUDOWOODO lv85 29/258 
+    party 3: NOCTOWL lv85 0/309 FNT
+    party 4: TYPHLOSION lv87 0/277 FNT
+    party 5: GYARADOS lv86 8/304 PAR
+    party 6: AMPHAROS lv87 0/298 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:42:36Z took 1.48s
+$ switch 2 | fight 1 | b
+> switch 2
+  MEWTWO
+  Go for it, SUDOWOODO!
+  SUDOWOODO♂
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 29/258
+> fight 1
+  Foe MEWTWO used BRICK BREAK!
+  It’s super effective!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv85 hp 0/258 
+    foe: MEWTWO lv90 HP bar 18/48 
+      move 1: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 19 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: SUDOWOODO lv85 0/258 FNT
+    party 2: SNORLAX lv69 0/335 FNT
+    party 3: NOCTOWL lv85 0/309 FNT
+    party 4: TYPHLOSION lv87 0/277 FNT
+    party 5: GYARADOS lv86 8/304 PAR
+    party 6: AMPHAROS lv87 0/298 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:42:45Z took 2.44s
+$ switch 5 | use REVIVE SNORLAX | b
+> switch 5
+  MEWTWO
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe MEWTWO’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 8/304
+> use REVIVE SNORLAX
+  chose party member 2: SNORLAX lv69
+  Foe MEWTWO used PSYCHIC!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv86 hp 0/304 
+    foe: MEWTWO lv90 HP bar 18/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv86 0/304 FNT
+    party 2: SNORLAX lv69 167/335 
+    party 3: NOCTOWL lv85 0/309 FNT
+    party 4: TYPHLOSION lv87 0/277 FNT
+    party 5: SUDOWOODO lv85 0/258 FNT
+    party 6: AMPHAROS lv87 0/298 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:42:50Z took 2.70s
+$ switch 2 | fight 2 | b
+> switch 2
+  MEWTWO
+  Go for it, SNORLAX!
+  SNORLAX♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 167/335
+> fight 2
+  Foe MEWTWO used PSYCHIC!
+  SNORLAX fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR AGATHA!
+  DEBUG paid ¥10440 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:42:55Z took 1.55s
+$ text 60 | text 60 | state | bag | shot
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> text 60
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> free to move
+> state
+  frame 600804  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 6960
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 86  hp 304/304     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    AMPHAROS     lv 87  hp 298/298     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    TYPHLOSION   lv 87  hp 277/277     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    NOCTOWL      lv 85  hp 309/309     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    SUDOWOODO    lv 85  hp 258/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+> bag
+  ITEMS: REVIVE x1, FULL_HEAL x4
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+> shot
+  .reclamation/emu/otter/shots/otter-1798018975046.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+

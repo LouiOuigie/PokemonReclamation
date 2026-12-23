@@ -11,3 +11,7 @@ Prior knowledge of this game's story: nothing specific. Only the briefing (won K
 - 4F/5F: several one-way drops led to small dead ends (one with ESCAPE ROPE). Looped the same circuit many times.
 - 5F top row: hopping down one ledge led to a "new" 4F area, which came back to the 4F room where I arrived from 3F.
 - ~17 min: stopped, out of ideas. No roof reached.
+
+## Part 2
+Known about this story: the briefing (won KANTO and JOHTO, team back from ROCKET, RAINBOW WING from OAK, upper floors of TIN TOWER), the sage's line "Mind the gaps in the floor. Leap only from the side with the golden edge", and the Part 1 notes. Nothing else specific to this game.
+- 17 min: took over on 5F (standing near the top). Sage's line -> yellow strips are the side you jump FROM, so plan jumps by which side the gold is on.
