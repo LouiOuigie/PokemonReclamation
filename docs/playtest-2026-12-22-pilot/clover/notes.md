@@ -26,4 +26,7 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - Route 26: Cooltrainer Gaven, a bug/water/electric-weak team Trainer, Cooltrainer Beth (Rapidash). Ledges and tree columns made me double back a few times. Gate guards check badges; Victory Road entered ~26 min. Healed Poliwrath there.
 - Victory Road (~27-29 min): encounters very frequent, no Repel. Beat Cooltrainer Tessa (Flareon/Jolteon/Vaporeon 54-55), memorable. Ledges make routing confusing; next guess is to work around toward other Trainer.
 - Cooltrainer Vince (Machamp, Rhydon) knocked out Pidgeot and Poliwrath; Typhlosion finished. Hardest fight so far. Healing from bag next.
+- Upper Victory Road (~35-38 min): "steel, sea and fire" Trainer (Skarmory, Lanturn, Houndoom) very hard; lost Ampharos (Lanturn Volt Absorb surprise), Poliwrath, Pidgeot. Used 1 Full Restore + Hyper Potions. Won with Typhlosion. No full loss.
+- Hesitated a long while (~39-42 min) on Victory Road upper floor: ladders visible top right but ledges/rock columns unclear on screen; kept ending up in the same pocket by the hole. Wanted: clearer difference between ledge, wall and walkable floor.
+- STOPPED at 46 min: out of reliable ideas on Victory Road upper floor. Ladders seen top right, never reached. Game left running, not saved/reset by me. Next to try: go north from the left side of the hole, or back down and explore the lower floor east.
 - East exit: Cooltrainer Megan (Bulbasaur/Ivysaur/Venusaur 51), won with Typhlosion. Wild: 2 Goldeen, both ran.
