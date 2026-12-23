@@ -327,3 +327,4761 @@ $ press UP | press A | frames 30 | shot
   .reclamation/emu/laurel/shots/laurel-1797994188466.png
 [VermilionCity (25,31) facing UP; free to move]
 
+### 2026-12-23T02:49:52Z took 0.48s
+$ goto 24 30 | press RIGHT | press A | frames 30 | shot
+> goto 24 30
+  at (24,30)
+> press RIGHT
+  frame=5663
+> press A
+  frame=5679
+> frames 30
+  frame=5709
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994191999.png
+[VermilionCity (24,30) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:49:54Z took 0.88s
+$ text 80 | look | shot
+> text 80
+  "OAK: Ah, DEBUG! The ship to JOHTO sails within the hour. / Before you board, I want to see the team you are taking with you. / Once we battle, there is no going back for other POKéMON. / Are you ready?"
+  "OAK: It has been a long time since I battled in earnest. / Show me what a CHAMPION can do!"
+  -> a menu or scene opened (look at a shot)
+> look
+  VermilionCity (24,30) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+       1         2         3        
+       01234567890123456789012345678
+    21 .....................~~~.....
+    22 .#######.........####~~~.....
+    23 .#######..~~~~...####~~~.....
+    24 S########N~~~~...#D##~~~.....
+    25 ...#D#....~~~~.......~~~~...~
+    26 ..........~~~~~~~~~~~~~~~...~
+    27 ..........~~~~~~~~~~~~~~~...~
+    28 ..........~~................~
+    29 ~~~~~~~~~~~~................~
+    30 ~~~~~~~~~~~~..@N...N........~
+    31 ~~~~~~~~~~~~...~~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~~...~~~~~~~~~~~~~~
+    33 ~~~~~~~~~~##..N####~~~~~~~~~~
+    34 ~~~~~~######DDD########~~~~##
+    35 ~~~~######~~###~~~~####~~~~##
+    36 ~~~~##~~~~~~###~~~~~~~~##~~~~
+    37 ####~~~~~~~~.#.~~~~~~~~######
+    38 ####~~~~~~~~.#.~~~~~~~~~~####
+    39 ~~~~~~~~~~~~.#.~~~~~~~~~~~~~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (29, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 30) PROF_OAK
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+  text: OAK: It has been a long time since I battled in earnest. / Show me what a CHAMPION can do!
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994194078.png
+[VermilionCity (24,30) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:49:57Z took 1.18s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 7085
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv74 hp 237/237 
+    foe: TAUROS lv70 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: CHARIZARD lv74 237/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: What will BLAZE do?
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:00Z took 1.25s
+$ fight 1
+> fight 1
+  BLAZE used FLAMETHROWER!
+  Foe TAUROS used SWAGGER!
+  BLAZE’s ATTACK sharply rose!
+  BLAZE became confused!
+  What will BLAZE do?
+  -> menu; you CHARIZARD 237/237 , foe: TAUROS lv70 HP bar 10/48 
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:02Z took 1.42s
+$ fight 1
+> fight 1
+  PKMN PROF. OAK used FULL RESTORE!
+  Foe TAUROS’s FULL RESTORE restored health!
+  BLAZE is confused!
+  BLAZE used FLAMETHROWER!
+  What will BLAZE do?
+  -> menu; you CHARIZARD 237/237 , foe: TAUROS lv70 HP bar 10/48 
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:04Z took 1.13s
+$ auto 1
+> auto 1
+  BLAZE snapped out of confusion!
+  BLAZE used FLAMETHROWER!
+  Foe TAUROS fainted! /
+  BLAZE gained 3165 EXP. Points! /
+  PKMN PROF. OAK is about to use GYARADOS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:08Z took 2.06s
+$ switch JOLTEON | b | auto 1
+> switch JOLTEON
+  TAUROS♂
+  BLAZE, good! Come back!
+  Go! JOLTEON!
+  JOLTEON♂
+  PKMN PROF. OAK sent out GYARADOS!
+  GYARADOS♂
+  Foe GYARADOS’s INTIMIDATE cuts JOLTEON’s ATTACK!
+  -> menu; out now: JOLTEON 201/201
+> b
+  TRAINER battle; battle
+    you: JOLTEON lv68 hp 201/201 
+    foe: GYARADOS lv73 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: PIN_MISSILE BUG pp 20 power 14 accuracy 85  Sharp pins are shot at the foe and hit two to five times at once.
+      move 3: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: CHARIZARD lv74 237/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: What will JOLTEON do?
+> auto 1
+  JOLTEON used THUNDERBOLT!
+  It’s super effective!
+  Foe GYARADOS fainted! /
+  JOLTEON gained 3346 EXP. Points! /
+  PKMN PROF. OAK is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:13Z took 4.32s
+$ switch CHARIZARD | auto 1
+> switch CHARIZARD
+  GYARADOS♂
+  JOLTEON, good! Come back!
+  Go! BLAZE!
+  BLAZE♂
+  PKMN PROF. OAK sent out VENUSAUR!
+  VENUSAUR♂
+  -> menu; out now: CHARIZARD 237/237
+> auto 1
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe VENUSAUR used SLEEP POWDER!
+  BLAZE fell asleep!
+  Foe VENUSAUR’s SITRUS BERRY restored health!
+  -> menu; you CHARIZARD 237/237 SLP, foe: VENUSAUR lv75 HP bar 12/48 
+  BLAZE is fast asleep.
+  Foe VENUSAUR used SLUDGE BOMB!
+  -> menu; you CHARIZARD 163/237 SLP, foe: VENUSAUR lv75 HP bar 12/48 
+  BLAZE woke up!
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  BLAZE gained 3342 EXP. Points! /
+  PKMN PROF. OAK is about to use DRAGONITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:16Z took 2.15s
+$ switch LAPRAS | auto 2
+> switch LAPRAS
+  VENUSAUR♂
+  BLAZE, good! Come back!
+  Go! LAPRAS!
+  LAPRAS♂
+  PKMN PROF. OAK sent out DRAGONITE!
+  DRAGONITE♂
+  -> menu; out now: LAPRAS 298/298
+> auto 2
+  Foe DRAGONITE used DRAGON DANCE!
+  Foe DRAGONITE’s ATTACK rose!
+  Foe DRAGONITE’s SPEED rose!
+  LAPRAS used ICE BEAM!
+  It’s super effective!
+  Foe DRAGONITE fainted! /
+  LAPRAS gained 3456 EXP. Points! /
+  PKMN PROF. OAK is about to use EXEGGUTOR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:20Z took 1.90s
+$ switch CHARIZARD | auto 1
+> switch CHARIZARD
+  DRAGONITE♂
+  LAPRAS, good! Come back!
+  Go! BLAZE!
+  BLAZE♂
+  PKMN PROF. OAK sent out EXEGGUTOR!
+  EXEGGUTOR♂
+  What will BLAZE do?
+  -> menu; out now: CHARIZARD 163/237
+> auto 1
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe EXEGGUTOR fainted! /
+  BLAZE gained 3225 EXP. Points! /
+  PKMN PROF. OAK is about to use ARCANINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[VermilionCity (24,30) facing RIGHT; battle]
+
+### 2026-12-23T02:50:26Z took 4.58s
+$ switch LAPRAS | b | auto 1
+> switch LAPRAS
+  EXEGGUTOR♂
+  BLAZE, good! Come back!
+  Go! LAPRAS!
+  LAPRAS♂
+  PKMN PROF. OAK sent out ARCANINE!
+  ARCANINE♂
+  Foe ARCANINE’s INTIMIDATE cuts LAPRAS’s ATTACK!
+  -> menu; out now: LAPRAS 298/298
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv70 hp 298/298 
+    foe: ARCANINE lv72 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: CHARIZARD lv74 163/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: What will LAPRAS do?
+> auto 1
+  Foe ARCANINE used FLAMETHROWER!
+  LAPRAS used SURF!
+  It’s super effective!
+  -> menu; you LAPRAS 231/298 , foe: ARCANINE lv72 HP bar 9/48 
+  PKMN PROF. OAK used FULL RESTORE!
+  Foe ARCANINE’s FULL RESTORE restored health!
+  LAPRAS used SURF!
+  It’s super effective!
+  -> menu; you LAPRAS 231/298 , foe: ARCANINE lv72 HP bar 8/48 
+  Foe ARCANINE used FLAMETHROWER!
+  LAPRAS used SURF!
+  It’s super effective!
+  Foe ARCANINE fainted! /
+  LAPRAS gained 3285 EXP. Points! /
+  Player defeated PKMN PROF. OAK! /
+  Splendid! Simply splendid!
+  DEBUG got ¥7500 for winning! /
+  -> battle over; a script is running (use text): OAK: You have grown far beyond anything I could teach you. / Let me see to your POKéMON… / There. Fighting fit, all of them. / Give my regards to PROF
+[VermilionCity (24,30) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:50:30Z took 2.83s
+$ text 80 | shot
+> text 80
+  "OAK: You have grown far beyond anything I could teach you. / Let me see to your POKéMON… / There. Fighting fit, all of them. / Give my regards to PROF. ELM. Now, off you go!"
+  "The ship left VERMILION HARBOR and sailed west through the night. / DEBUG was resting in the cabin when the engines went quiet…"
+  "So this is the CHAMPION of KANTO. / I am MAX, an EXECUTIVE of TEAM ROCKET. / This ship is ours now. And so, I think, is everything you carry. / Don’t reach for those POKé BALLS. There are far more of us aboard than there are of you. / We already have your Trainer ID. Your PC BOXES are locked. Every POKéMON you ever caught is ours. / Take it. All of it."
+  "The GRUNTS took DEBUG’s POKéMON, items and money!"
+  "MAX: A CHAMPION with no POKéMON is just a kid on a boat. / Put this one over the side. We are close enough to shore."
+  "………… …………………… / DEBUG came to on a cot in an unfamiliar laboratory."
+  "ELM: Oh! You’re awake! Easy, now. / A fisherman found you washed up on the shore east of town. / I am PROF. ELM. This is NEW BARK TOWN, in the JOHTO region. / PROF. OAK called ahead to say his CHAMPION was on the way. / …TEAM ROCKET took the ship? And every one of your POKéMON? / I thought they had recently disbanded… / Rest a moment. Then come and talk to me. A TRAINER should not be without a POKéMON."
+  -> free to move
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994230036.png
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:50:31Z took 0.38s
+$ look | state | bag
+> look
+  NewBarkTown_ElmsLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.NNN..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (8, 4) ITEM_BALL
+    (9, 4) ITEM_BALL
+    (10, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+> state
+  frame 26235  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 3000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (0):
+> bag
+  ITEMS: -
+  KEY ITEMS: BICYCLE x1
+  POKE BALLS: -
+  TMs: -
+  BERRIES: -
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:50:33Z took 0.57s
+$ press A | text 80 | look | shot
+> press A
+  frame=26251
+> text 80
+  "ELM: Those three POKéMON on the table were raised here in the lab. / I meant them for new TRAINERS, but you need one more than anyone. / Go on. Choose one."
+  -> free to move
+> look
+  NewBarkTown_ElmsLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.NNN..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (8, 4) ITEM_BALL
+    (9, 4) ITEM_BALL
+    (10, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994233361.png
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:50:35Z took 0.53s
+$ goto 8 5 | press UP | press A | frames 90 | shot
+> goto 8 5
+  at (8,5)
+> press UP
+  frame=26566
+> press A
+  frame=26582
+> frames 90
+  frame=26672
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994235454.png
+[NewBarkTown_ElmsLab (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:50:39Z took 0.87s
+$ press B | frames 40 | text 30 | goto 10 5 | press UP | press A | frames 90 | shot
+> press B
+  frame=26690
+> frames 40
+  frame=26730
+> text 30
+  -> free to move
+> goto 10 5
+  at (10,5)
+> press UP
+  frame=26787
+> press A
+  frame=26803
+> frames 90
+  frame=26893
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994238990.png
+[NewBarkTown_ElmsLab (10,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:50:42Z took 0.84s
+$ press A | frames 60 | text 80 | shot
+> press A
+  frame=26911
+> frames 60
+  frame=26971
+> text 80
+  "DEBUG received the CHIKORITA from PROF. ELM!"
+  "Do you want to give a nickname to this CHIKORITA?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994242123.png
+[NewBarkTown_ElmsLab (10,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:50:43Z took 0.68s
+$ press B | frames 40 | text 80 | look | state | bag
+> press B
+  frame=27149
+> frames 40
+  frame=27189
+> text 80
+  "Do you want to give a nickname to this CHIKORITA?"
+  -> a menu or scene opened (look at a shot)
+> look
+  NewBarkTown_ElmsLab (10,5) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###.....NN#..+
+     5 +.##.......@..+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (8, 4) ITEM_BALL
+    (9, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+  text: Do you want to give a nickname to this CHIKORITA?
+> state
+  frame 27289  not in the overworld (menu, battle or script screen)
+  map NewBarkTown_ElmsLab (43.1)  x 10 y 5  money 3000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (1):
+    CHIKORITA    lv  5  hp 20/20       TACKLE, GROWL
+> bag
+  ITEMS: -
+  KEY ITEMS: BICYCLE x1
+  POKE BALLS: -
+  TMs: -
+  BERRIES: -
+[NewBarkTown_ElmsLab (10,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:50:45Z took 0.44s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994245316.png
+[NewBarkTown_ElmsLab (10,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:50:50Z took 2.46s
+$ press START | frames 20 | press A | frames 90 | text 80 | look
+> press START
+  frame=27307
+> frames 20
+  frame=27327
+> press A
+  frame=27343
+> frames 90
+  frame=27433
+> text 80
+  "Do you want to give a nickname to this CHIKORITA?"
+  "ELM: A CHAMPION starting over at Level 5. I am sorry it came to this. / Take these as well. It is not much, but it is what the lab can spare."
+  "Obtained the POKé BALLS!"
+  "DEBUG put the POKé BALLS in the POKé BALLS POCKET."
+  "Obtained the POTION!"
+  "DEBUG put the POTION in the ITEMS POCKET."
+  "GOLD: PROF. ELM! I’m here! Today’s the day, right? My first POKéMON! / …Whoa. You’re the one they found on the beach! / ELM says you’re the CHAMPION of KANTO. For real? / And you’re starting over with one of these? Then so am I!"
+  "GOLD: I’ll take this one!"
+  "GOLD received the CYNDAQUIL from PROF. ELM!"
+  "GOLD: Hey, DEBUG! We both just got our POKéMON. / When am I ever going to get to battle a CHAMPION on even terms again? Let’s go!"
+  -> a menu or scene opened (look at a shot)
+> look
+  NewBarkTown_ElmsLab (10,5) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###.....#N#..+
+     5 +.##.....N.@..+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (9, 4) ITEM_BALL
+    (8, 5) GOLD
+  doors/warps: (6,12)->NEW_BARK_TOWN
+  text: GOLD: Hey, DEBUG! We both just got our POKéMON. / When am I ever going to get to battle a CHAMPION on even terms again? Let’s go!
+[NewBarkTown_ElmsLab (10,5) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:50:53Z took 1.28s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 29719
+> b
+  TRAINER battle; battle
+    you: CHIKORITA lv5 hp 20/20 
+    foe: CYNDAQUIL lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv5 20/20 
+    last text: What will CHIKORITA do?
+[NewBarkTown_ElmsLab (10,5) facing LEFT; battle]
+
+### 2026-12-23T02:50:56Z took 2.62s
+$ auto 1
+> auto 1
+  Foe CYNDAQUIL used TACKLE!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 17/20 , foe: CYNDAQUIL lv5 HP bar 37/48 
+  Foe CYNDAQUIL used TACKLE!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 14/20 , foe: CYNDAQUIL lv5 HP bar 27/48 
+  Foe CYNDAQUIL used TACKLE!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 11/20 , foe: CYNDAQUIL lv5 HP bar 17/48 
+  Foe CYNDAQUIL used LEER!
+  CHIKORITA’s DEFENSE fell!
+  CHIKORITA used TACKLE!
+  A critical hit!
+  Foe CYNDAQUIL fainted! /
+  CHIKORITA gained 69 EXP. Points! /
+  CHIKORITA♂
+  CHIKORITA grew to LV. 6! /
+  Player defeated PKMN TRAINER GOLD! /
+  Aw, man! So that’s a CHAMPION…
+  DEBUG got ¥300 for winning! /
+  -> battle over; a script is running (use text): GOLD: That was the best! My heart is still pounding! / I’m going to get stronger, and next time it’ll be even better. / I’ve got to show Mom, and then
+[NewBarkTown_ElmsLab (10,5) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T02:50:59Z took 1.58s
+$ text 80 | look | bag | state
+> text 80
+  "GOLD: That was the best! My heart is still pounding! / I’m going to get stronger, and next time it’ll be even better. / I’ve got to show Mom, and then I’m off! See you out there, DEBUG!"
+  "ELM: Ha ha! That boy has been counting the days. / DEBUG, may I ask a favor while you find your feet? / An acquaintance of mine, a man called MR. POKéMON, says he has made a discovery. He always does. / I can’t leave the lab, and you could use the practice. / His house is on ROUTE 30, north of CHERRYGROVE CITY. Head west on ROUTE 29 to get there. / And if you hear anything of TEAM ROCKET on the road, tell me. / If your POKéMON are hurt, come back here and I will see to them."
+  -> free to move
+> look
+  NewBarkTown_ElmsLab (10,5) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###.....#N#..+
+     5 +.##.......@..+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (9, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+> bag
+  ITEMS: POTION x1
+  KEY ITEMS: BICYCLE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: -
+  BERRIES: -
+> state
+  frame 33335  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 10 y 5  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (1):
+    CHIKORITA    lv  6  hp 14/23       TACKLE, GROWL
+[NewBarkTown_ElmsLab (10,5) facing LEFT; free to move]
+
+### 2026-12-23T02:51:01Z took 0.90s
+$ goto 6 4 | press UP | press A | text 80 | goto 6 12 | walk down 1 | look
+> goto 6 4
+  at (6,4)
+> press UP
+  frame=33432
+> press A
+  frame=33448
+> text 80
+  "ELM: MR. POKéMON’s house is on ROUTE 30, north of CHERRYGROVE CITY. Take ROUTE 29 west. / If your POKéMON are hurt, come back here and I will see to them."
+  -> free to move
+> goto 6 12
+  went through (walking DOWN): now in NewBarkTown (6,7)
+> walk down 1
+  at (6,8), moved 1 of 1
+> look
+  NewBarkTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1  +++++++++++++++++++++
+     0  #####################
+     1  #####################
+     2  ##..................#
+     3  ##..................#
+     4  ##.#######...#####..#
+     5  ##.#######...#####..#
+     6  ##N#######...#####..#
+     7  ##.###D###..S#D###..#
+     8 +......@.............~
+     9 +........N........N..~
+    10  ##..S.....S.........~
+    11  ##..................~
+    12  ##...#####...#####..~
+    13  ##...#####...#####..~
+    14  ##...#####...#####..~
+    15  ##..S#D###..S#D###..~
+    16  ##...................
+    17  ##...................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) WOMAN_1
+    (17, 9) FISHER
+    (2, 6) SILVER
+  doors/warps: (6,7)->NEW_BARK_TOWN_ELMS_LAB; (14,7)->NEW_BARK_TOWN_GOLDS_HOUSE_1F; (6,15)->NEW_BARK_TOWN_NEIGHBORS_HOUSE; (14,15)->NEW_BARK_TOWN_ELMS_HOUSE
+  signs/hidden: (10,10) (4,10) (12,7) (12,15) (4,15)
+  connections: left->ROUTE29; right->ROUTE27
+[NewBarkTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T02:51:05Z took 1.11s
+$ goto 2 7 | press UP | press A | text 60 | goto 8 8 | press DOWN | press A | text 60 | goto 17 8 | press DOWN | press A | text 60
+> goto 2 7
+  at (2,7)
+> press UP
+  frame=34061
+> press A
+  frame=34077
+> text 60
+  "… … … / So this is the famous ELM POKéMON LAB…"
+  "…What are you staring at?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> goto 8 8
+  at (8,8)
+> press DOWN
+  frame=34320
+> press A
+  frame=34336
+> text 60
+  "It’s dangerous to go out without a POKéMON! / Wild POKéMON jump out of the grass on the way to the next town."
+  -> free to move
+> goto 17 8
+  at (16,8), facing RIGHT toward (17,8) (press A to talk or read)
+> press DOWN
+  frame=34653
+> press A
+  frame=34669
+> text 60
+  -> free to move
+[NewBarkTown (16,8) facing DOWN; free to move]
+
+### 2026-12-23T02:51:06Z took 0.47s
+$ press B | text 30 | press RIGHT | press A | text 60 | shot
+> press B
+  frame=34685
+> text 30
+  -> free to move
+> press RIGHT
+  frame=34701
+> press A
+  frame=34717
+> text 60
+  -> free to move
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994266715.png
+[NewBarkTown (16,8) facing RIGHT; free to move]
+
+### 2026-12-23T02:51:09Z took 0.70s
+$ goto 0 8 | walk left 1 | look
+> goto 0 8
+  at (0,8)
+> walk left 1
+  went through a warp to Route29 (59,12)
+> look
+  Route29 (59,12) facing LEFT; free to move
+            5         6
+       5678901234567890
+     3 ###############+
+     4 ############### 
+     5 ############### 
+     6 ,..############ 
+     7 ,..############ 
+     8 ############### 
+     9 ############### 
+    10 ###......###### 
+    11 ###...S..###### 
+    12 ..............@+
+    13 ...............+
+    14 ,,,......###### 
+    15 ,,,......###### 
+    16 ,,,,,N,,,###### 
+    17 ,,,,,,,,,###### 
+    18 ,,,############ 
+    19 ,,,############ 
+    20 ############### 
+    21 ############### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (50, 16) COOLTRAINER_M
+    (27, 20) YOUNGSTER
+    (62, 10) WOMAN_1
+    (23, 9) FISHER
+    (13, 8) COOLTRAINER_M
+  doors/warps: (26,5)->ROUTE29_ROUTE46_GATE; (27,5)->ROUTE29_ROUTE46_GATE
+  signs/hidden: (51,11) (3,9) (12,6)
+  connections: left->CHERRYGROVE_CITY; right->NEW_BARK_TOWN
+[Route29 (59,12) facing LEFT; free to move]
+
+### 2026-12-23T02:51:12Z took 1.00s
+$ goto 52 15 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | b
+> goto 52 15
+  at (52,15)
+> walk left 3
+  at (49,15), moved 3 of 3
+> walk right 3
+  at (52,15), moved 3 of 3
+> walk left 3
+  at (49,15), moved 3 of 3
+> walk right 3
+  at (52,15), moved 3 of 3
+> b
+  not in a battle
+[Route29 (52,15) facing RIGHT; free to move]
+
+### 2026-12-23T02:51:14Z took 0.99s
+$ walk left 3 | walk down 1 | walk right 3 | walk down 1 | walk left 3 | walk up 1 | walk right 3 | b
+> walk left 3
+  at (49,15), moved 3 of 3
+> walk down 1
+  at (49,16), moved 1 of 1
+> walk right 3
+  at (49,16), moved 0 of 3 (blocked or turned)
+> walk down 1
+  at (49,17), moved 1 of 1
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv6 hp 14/23 
+    foe: PIDGEY lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 31 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv6 14/23 
+    last text: PIDGEY♂
+[Route29 (47,17) facing LEFT; battle]
+
+### 2026-12-23T02:51:19Z took 3.55s
+$ fight 1 | ball POKE_BALL
+> fight 1
+  Wild PIDGEY used TACKLE!
+  CHIKORITA used TACKLE!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 11/23 , foe: PIDGEY lv4 HP bar 33/48 
+> ball POKE_BALL
+  PIDGEY♂
+  DEBUG used POKé BALL!
+  Gotcha! PIDGEY was caught! /
+  Give a nickname to the captured PIDGEY?
+  -> battle over; CAUGHT (now in the party)
+[Route29 (47,17) facing LEFT; free to move]
+
+### 2026-12-23T02:51:21Z took 0.93s
+$ walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk down 1 | walk right 3 | b | state
+> walk right 3
+  at (50,17), moved 3 of 3
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv6 hp 11/23 
+    foe: PIDGEY lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv6 11/23 
+    party 2: PIDGEY lv4 12/17 
+    last text: PIDGEY♂
+> state
+  frame 37914  not in the overworld (menu, battle or script screen)
+  map Route29 (44.0)  x 48 y 17  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 11/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 12/17       TACKLE
+[Route29 (48,17) facing LEFT; battle]
+
+### 2026-12-23T02:51:24Z took 2.01s
+$ auto 1 | state
+> auto 1
+  PIDGEY♂
+  Wild PIDGEY appeared! /
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Wild PIDGEY used TACKLE!
+  CHIKORITA used TACKLE!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 7/23 , foe: PIDGEY lv4 HP bar 33/48 
+  Wild PIDGEY used TACKLE!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 4/23 , foe: PIDGEY lv4 HP bar 19/48 
+  -> stopped: CHIKORITA is at 4/23 (at or below 25%)
+> state
+  frame 38926  not in the overworld (menu, battle or script screen)
+  map Route29 (44.0)  x 48 y 17  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 12/17       TACKLE
+[Route29 (48,17) facing LEFT; battle]
+
+### 2026-12-23T02:51:27Z took 1.45s
+$ switch PIDGEY | auto 1 | state
+> switch PIDGEY
+  PIDGEY♂
+  CHIKORITA, OK! Come back!
+  Do it! PIDGEY!
+  PIDGEY♂
+  Wild PIDGEY used TACKLE!
+  -> menu; out now: PIDGEY 7/17
+> auto 1
+  PIDGEY used TACKLE!
+  Wild PIDGEY used TACKLE!
+  -> menu; you PIDGEY 2/17 , foe: PIDGEY lv4 HP bar 5/48 
+  -> stopped: PIDGEY is at 2/17 (at or below 25%)
+> state
+  frame 39872  not in the overworld (menu, battle or script screen)
+  map Route29 (44.0)  x 48 y 17  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+[Route29 (48,17) facing LEFT; battle]
+
+### 2026-12-23T02:51:29Z took 0.93s
+$ fight 1 | state
+> fight 1
+  PIDGEY used TACKLE!
+  Wild PIDGEY fainted! /
+  CHIKORITA gained 15 EXP. Points! /
+  PIDGEY gained 15 EXP. Points! /
+  -> battle over
+> state
+  frame 40422  overworld
+  map Route29 (44.0)  x 48 y 17  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+[Route29 (48,17) facing LEFT; free to move]
+
+### 2026-12-23T02:51:33Z took 0.97s
+$ travel 59 12 | walk right 1 | travel 6 7 | state
+> travel 59 12
+  at (59,12)
+> walk right 1
+  went through a warp to NewBarkTown (0,8)
+> travel 6 7
+  went through the door: now in NewBarkTown_ElmsLab (6,12)
+> state
+  frame 40800  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 12  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+[NewBarkTown_ElmsLab (6,12) facing UP; free to move]
+
+### 2026-12-23T02:51:36Z took 1.38s
+$ goto 6 4 | press UP | press A | text 80 | goto 6 12 | walk down 1 | travel 0 8 | walk left 1 | travel 0 8 | look | state
+> goto 6 4
+  at (6,4)
+> press UP
+  frame=40945
+> press A
+  frame=40961
+> text 80
+  "ELM: MR. POKéMON’s house is on ROUTE 30, north of CHERRYGROVE CITY. Take ROUTE 29 west. / If your POKéMON are hurt, come back here and I will see to them."
+  -> free to move
+> goto 6 12
+  went through (walking DOWN): now in NewBarkTown (6,7)
+> walk down 1
+  at (6,8), moved 1 of 1
+> travel 0 8
+  at (0,8)
+> walk left 1
+  went through a warp to Route29 (59,12)
+> travel 0 8
+  no way found from (59, 12) to (0,8): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route29 (59,12) facing LEFT; free to move]
+
+### 2026-12-23T02:51:38Z took 0.37s
+$ map | state
+> map
+  Route29 (59,12) facing LEFT; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0  ############################################################+
+     1  ############################################################+
+     2  ############################################################+
+     3  ############################################################+
+     4  ############################################################ 
+     5  ##########################DD################################ 
+     6  ##########..S..>....####......########,,,,,,,,..############ 
+     7  ##########.....>....####......########,,,,,,,,..############ 
+     8  ##....####...N.>,,,,..........####,,..,,,,,,################ 
+     9  ##.S..####.vvvv#,,,,...N......####,,..,,,,,,################ 
+    10 +........<.,,,,,,,,####..........,,,,,,##..######......###### 
+    11 +........<.,,,,,,,,####..........,,,,,,##..######...S..###### 
+    12  ####....<.....##########....##..####,,##,,.>...............@+
+    13  ####....#vv.vv##########vvvv##vv####,,##,,.>................+
+    14  ####,,..............##......<...........,,.>,,,,......###### 
+    15  ####,,..............##......<...........,,.>,,,,......###### 
+    16  ####,,,,,,##......####......<.....####.....>,,,,,,N,,,###### 
+    17  ####,,,,,,##..vvvv####......#vv.vv####vvvvv#,,,,,,,,,,###### 
+    18  ####,,,,######....................####,,,,,,,,,,############ 
+    19  ####,,,,######....................####,,,,,,,,,,############ 
+    20  ########################...N............,,,,################ 
+    21  ########################................,,,,################ 
+    22 +############################################################ 
+    23 +############################################################ 
+    24 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (50, 16) COOLTRAINER_M
+    (27, 20) YOUNGSTER
+    (62, 10) WOMAN_1
+    (23, 9) FISHER
+    (13, 8) COOLTRAINER_M
+  doors/warps: (26,5)->ROUTE29_ROUTE46_GATE; (27,5)->ROUTE29_ROUTE46_GATE
+  signs/hidden: (51,11) (3,9) (12,6)
+  connections: left->CHERRYGROVE_CITY; right->NEW_BARK_TOWN
+> state
+  frame 41607  overworld
+  map Route29 (44.0)  x 59 y 12  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+[Route29 (59,12) facing LEFT; free to move]
+
+### 2026-12-23T02:51:43Z took 1.09s
+$ walk right 1 | travel 6 7 | travel 6 4 | press UP | press A | frames 60 | shot | text 80 | frames 200 | state | look
+> walk right 1
+  went through a warp to NewBarkTown (0,8)
+> travel 6 7
+  went through the door: now in NewBarkTown_ElmsLab (6,12)
+> travel 6 4
+  at (6,4)
+> press UP
+  frame=41992
+> press A
+  frame=42008
+> frames 60
+  frame=42068
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994302937.png
+> text 80
+  "ELM: MR. POKéMON’s house is on ROUTE 30, north of CHERRYGROVE CITY. Take ROUTE 29 west. / If your POKéMON are hurt, come back here and I will see to them."
+  -> free to move
+> frames 200
+  frame=42430
+> state
+  frame 42430  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+> look
+  NewBarkTown_ElmsLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.#N#..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (9, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:51:48Z took 0.92s
+$ goto 6 12 | walk down 1 | travel 14 8 | press UP | walk up 1 | look
+> goto 6 12
+  went through (walking DOWN): now in NewBarkTown (6,7)
+> walk down 1
+  at (6,8), moved 1 of 1
+> travel 14 8
+  at (14,8)
+> press UP
+  frame=42827
+> walk up 1
+  at (14,7), moved 1 of 1
+> look
+  NewBarkTown (14,7) facing UP; script or conversation running (use text)
+       0         1         2      
+       012345678901234567890123456
+    -1 +++++++++++++++++++++++++++
+     0 ##########################+
+     1 ##########################+
+     2 ##..................###### 
+     3 ##..................###### 
+     4 ##.#######...#####..###### 
+     5 ##.#######...#####..###### 
+     6 ##N#######...#####..###### 
+     7 ##.###D###..S#@###..###### 
+     8 ....................~~~~~~+
+     9 ........N........N..~~~~~~+
+    10 ##..S.....S.........~~~~~~+
+    11 ##..................~~~~..+
+    12 ##...#####...#####..~~~~## 
+    13 ##...#####...#####..~~~~## 
+    14 ##...#####...#####..~~~~## 
+    15 ##..S#D###..S#D###..~~~~## 
+    16 ##......................## 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) WOMAN_1
+    (17, 9) FISHER
+    (2, 6) SILVER
+  doors/warps: (6,7)->NEW_BARK_TOWN_ELMS_LAB; (14,7)->NEW_BARK_TOWN_GOLDS_HOUSE_1F; (6,15)->NEW_BARK_TOWN_NEIGHBORS_HOUSE; (14,15)->NEW_BARK_TOWN_ELMS_HOUSE
+  signs/hidden: (10,10) (4,10) (12,7) (12,15) (4,15)
+  connections: left->ROUTE29; right->ROUTE27
+  text: ELM: MR. POKéMON’s house is on ROUTE 30, north of CHERRYGROVE CITY. Take ROUTE 29 west. / If your POKéMON are hurt, come back here and I will see to them.
+[NewBarkTown (14,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:51:50Z took 0.61s
+$ walk up 1 | frames 100 | text 80 | look
+> walk up 1
+  went through a warp to NewBarkTown_GoldsHouse_1F (4,8)
+  (you stand on a door mat: `goto 4 8` goes through it, walking DOWN)
+> frames 100
+  frame=43053
+> text 80
+  -> free to move
+> look
+  NewBarkTown_GoldsHouse_1F (4,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->NEW_BARK_TOWN; (10,2)->NEW_BARK_TOWN_GOLDS_HOUSE_2F
+  signs/hidden: (6,1)
+[NewBarkTown_GoldsHouse_1F (4,8) facing UP; free to move]
+
+### 2026-12-23T02:51:52Z took 1.03s
+$ goto 8 5 | press UP | press A | text 80 | state
+> goto 8 5
+  at (8,5)
+> press UP
+  frame=43182
+> press A
+  frame=43198
+> text 80
+  "Oh, hello! A visitor? / My son GOLD set off on his POKéMON journey not long ago. / The house feels so quiet now… / I just hope he’s eating properly out there. / Please, feel free to look around."
+  -> free to move
+> state
+  frame 43518  overworld
+  map NewBarkTown_GoldsHouse_1F (43.3)  x 8 y 5  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+[NewBarkTown_GoldsHouse_1F (8,5) facing UP; free to move]
+
+### 2026-12-23T02:51:58Z took 4.37s
+$ goto 4 8 | walk down 1 | travel 0 8 | walk left 1 | travel 0 10 | state
+> goto 4 8
+  went through (walking DOWN): now in NewBarkTown (14,7)
+> walk down 1
+  at (14,8), moved 1 of 1
+> travel 0 8
+  at (0,8)
+> walk left 1
+  went through a warp to Route29 (59,12)
+> travel 0 10
+  ran from SENTRET lv3: -> battle over
+  ran from PIDGEY lv4: -> battle over
+  ran from HOOTHOOT lv3: -> battle over
+  at (1,10)
+> state
+  frame 46644  overworld
+  map Route29 (44.0)  x 1 y 10  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+[Route29 (1,10) facing LEFT; free to move]
+
+### 2026-12-23T02:52:00Z took 0.57s
+$ walk left 2 | look
+> walk left 2
+  went through a warp to CherrygroveCity (41,14)
+> look
+  CherrygroveCity (41,14) facing LEFT; free to move
+          3         4  
+       7890123456789012
+     5 ####.......#### 
+     6 ####.......#### 
+     7 ####.......#### 
+     8 #D##.......#### 
+     9 ...........#### 
+    10 ....N......#### 
+    11 ...........#### 
+    12 ..#####....#### 
+    13 ..#####....#### 
+    14 ..#####.......@+
+    15 .S#D###........+
+    16 ...........#### 
+    17 ...........#### 
+    18 ...........#### 
+    19 ...........#### 
+    20 ~~~~~~~~~~~#### 
+    21 ~~~~~~~~~~~#### 
+    22 ~~~~~~~~~~~#### 
+    23 ~~~~~~~~~~~#### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 10) OLD_MAN_1
+    (23, 10) WOMAN_1
+    (16, 10) YOUNGSTER
+    (9, 13) FISHER
+  doors/warps: (22,8)->CHERRYGROVE_CITY_MART; (28,8)->CHERRYGROVE_CITY_POKEMON_CENTER_1F; (14,15)->CHERRYGROVE_CITY_GYM_SPEECH_HOUSE; (22,15)->CHERRYGROVE_CITY_GUIDE_GENTS_HOUSE; (30,15)->CHERRYGROVE_CITY_EVOLUTION_SPEECH_HOUSE
+  signs/hidden: (14,7) (20,15) (12,15) (28,15)
+  connections: up->ROUTE30; right->ROUTE29
+[CherrygroveCity (41,14) facing LEFT; free to move]
+
+### 2026-12-23T02:52:02Z took 0.99s
+$ goto 28 8 | walk up 1 | look
+> goto 28 8
+  went through the door: now in CherrygroveCity_PokemonCenter_1F (7,8)
+> walk up 1
+  at (7,7), moved 1 of 1
+> look
+  CherrygroveCity_PokemonCenter_1F (7,7) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#..........##..+
+     7 +....N..@...##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) FISHER
+  doors/warps: (7,8)->CHERRYGROVE_CITY
+[CherrygroveCity_PokemonCenter_1F (7,7) facing UP; free to move]
+
+### 2026-12-23T02:52:05Z took 1.96s
+$ goto 7 4 | press UP | press A | text 80 | state | goto 4 6 | press DOWN | press A | text 60 | goto 12 6 | press UP | press A | text 60
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=47119
+> press A
+  frame=47135
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 47775  overworld
+  map CherrygroveCity_PokemonCenter_1F (43.8)  x 7 y 4  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 23/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+> goto 4 6
+  at (4,6)
+> press DOWN
+  frame=47880
+> press A
+  frame=47896
+> text 60
+  "It’s great. I can store any number of POKéMON, and it’s all free."
+  -> free to move
+> goto 12 6
+  at (13,6), facing LEFT toward (12,6) (press A to talk or read)
+> press UP
+  frame=48265
+> press A
+  frame=48281
+> text 60
+  -> free to move
+[CherrygroveCity_PokemonCenter_1F (13,6) facing UP; free to move]
+
+### 2026-12-23T02:52:10Z took 1.81s
+$ save | goto 7 8 | walk down 1 | goto 22 8 | look
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in CherrygroveCity (28,8)
+> walk down 1
+  at (28,9), moved 1 of 1
+> goto 22 8
+  went through the door: now in CherrygroveCity_Mart (4,7)
+> look
+  CherrygroveCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N...#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) YOUNGSTER
+    (9, 5) COOLTRAINER_M
+  doors/warps: (4,7)->CHERRYGROVE_CITY
+[CherrygroveCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T02:52:14Z took 2.74s
+$ goto 4 3 | press LEFT | buy POKE_BALL 5 | buy POTION 3 | state | bag
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=49485
+> buy POKE_BALL 5
+  bought POKE_BALL x5: spent 1000, money now 2300
+> buy POTION 3
+  bought POTION x3: spent 900, money now 1400
+> state
+  frame 51745  overworld
+  map CherrygroveCity_Mart (43.9)  x 4 y 3  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 23/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+> bag
+  ITEMS: POTION x4
+  KEY ITEMS: BICYCLE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: -
+  BERRIES: -
+[CherrygroveCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T02:52:17Z took 1.28s
+$ goto 4 7 | walk down 1 | goto 23 11 | press UP | press A | text 60 | goto 17 0 | look
+> goto 4 7
+  went through (walking DOWN): now in CherrygroveCity (22,8)
+> walk down 1
+  at (22,9), moved 1 of 1
+> goto 23 11
+  at (23,11)
+> press UP
+  frame=52031
+> press A
+  frame=52047
+> text 60
+  "When you’re with POKéMON, going anywhere is fun."
+  -> free to move
+> goto 17 0
+  at (17,0)
+> look
+  CherrygroveCity (17,0) facing UP; free to move
+              1         2         3 
+       34567890123456789012345678901
+    -1 +++++        ++              
+     0 #############.@##############
+     1 #############..##############
+     2 #######......................
+     3 #######......................
+     4 #######......................
+     5 #######................#####.
+     6 #######..........####..#####.
+     7 #######....S.....####..#####.
+     8 ~~~~~............##D#..##D##.
+     9 ~~~~~........................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 10) OLD_MAN_1
+    (23, 10) WOMAN_1
+    (16, 10) YOUNGSTER
+    (9, 13) FISHER
+  doors/warps: (22,8)->CHERRYGROVE_CITY_MART; (28,8)->CHERRYGROVE_CITY_POKEMON_CENTER_1F; (14,15)->CHERRYGROVE_CITY_GYM_SPEECH_HOUSE; (22,15)->CHERRYGROVE_CITY_GUIDE_GENTS_HOUSE; (30,15)->CHERRYGROVE_CITY_EVOLUTION_SPEECH_HOUSE
+  signs/hidden: (14,7) (20,15) (12,15) (28,15)
+  connections: up->ROUTE30; right->ROUTE29
+[CherrygroveCity (17,0) facing UP; free to move]
+
+### 2026-12-23T02:52:18Z took 0.49s
+$ walk up 1 | map
+> walk up 1
+  went through a warp to Route30 (9,55)
+> map
+  Route30 (9,55) facing UP; free to move
+        0         1         2      
+        012345678901234567890123456
+    -1        ++++            +++++
+     0 +######....################+
+     1 +######....################+
+     2 +######....####..........##+
+     3 +######vv..####..........##+
+     4 +####......##.....#####..##+
+     5 +####......##S....#####..##+
+     6 +##,,......##.....#####..##+
+     7 +##,N......##....S#D###..##+
+     8 +##,,......##............##+
+     9 +##,,......##....S.......##+
+    10 +##,,....######......######+
+    11 +##,,vvvv######......######+
+    12 +##,,....######..,,,,######+
+    13 +##,,N...######..,,,,######+
+    14 +##..,,....####,,##,,,,####+
+    15 +##..,,....####,,##,,,,####+
+    16 +####,,....##....####,,####+
+    17 +####,,vvvv##....####,,####+
+    18 +####,,....##,,####,,,,####+
+    19 +####,,....##,,####,,,,####+
+    20 +####......##,,##....######+
+    21 +####.S....##,,##....######+
+    22 +####....####..,,,,########+
+    23 +####...N####..,,,,########+
+    24 +####....######,,..########+
+    25 +####vvv.######,,..########+
+    26 +####....,,######..########+
+    27 +####....,,######..########+
+    28 +####N...,,,,##....########+
+    29 +####....,,,,##.S..########+
+    30 +####.....N..........######+
+    31 +####................######+
+    32 +####............,,,,######+
+    33 +####............,,,,######+
+    34 +####..####..,,,,,,########+
+    35 +####..####..,,,,,,########+
+    36 +####..########,,,,########+
+    37 +####vv########,,,,########+
+    38 +####..........,,..~~~~####+
+    39 +####..........,,..~~~~####+
+    40 +####...#####..,,..~~~~####+
+    41 +####...#####..,,..~~~~####+
+    42 +####...#####...S..~~~~####+
+    43 +####..S#D###......~~~~####+
+    44 +####..................####+
+    45 +####............S.....####+
+    46 +########........##########+
+    47 +########........##########+
+    48 +########......,,##########+
+    49 +########vvvvvv,,##########+
+    50 +########..,,,,,,##########+
+    51 +########..,,,,,,##########+
+    52 +########..################+
+    53 +########..################+
+    54 +########..################+
+    55 +########.@################+
+    56          ++                 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 7) BUG_CATCHER TRAINER sight 3
+    (9, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+[Route30 (9,55) facing UP; free to move]
+
+### 2026-12-23T02:52:21Z took 0.63s
+$ goto 14 45 | b
+> goto 14 45
+  at (14,45)
+> b
+  not in a battle
+[Route30 (14,45) facing UP; free to move]
+
+### 2026-12-23T02:52:22Z took 0.45s
+$ goto 14 38 | b
+> goto 14 38
+  at (14,38)
+> b
+  not in a battle
+[Route30 (14,38) facing UP; free to move]
+
+### 2026-12-23T02:52:24Z took 0.67s
+$ walk right 3 | walk up 1 | walk left 3 | walk down 1 | walk right 3 | walk up 1 | walk left 3 | walk down 1 | b
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv6 hp 23/23 
+    foe: SPINARAK lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv6 23/23 
+    party 2: PIDGEY lv4 17/17 
+    last text: SPINARAK♂
+[Route30 (14,38) facing RIGHT; battle]
+
+### 2026-12-23T02:52:28Z took 3.01s
+$ fight 1 | ball POKE_BALL | state
+> fight 1
+  CHIKORITA used TACKLE!
+  A critical hit!
+  Wild SPINARAK used POISON STING!
+  It’s super effective!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 16/23 , foe: SPINARAK lv4 HP bar 11/48 
+> ball POKE_BALL
+  SPINARAK♂
+  DEBUG used POKé BALL!
+  Gotcha! SPINARAK was caught! /
+  SPINARAK’s data was added to the POKéDEX. /
+  Give a nickname to the captured SPINARAK?
+  -> battle over; CAUGHT (now in the party)
+> state
+  frame 54963  overworld
+  map Route30 (44.1)  x 14 y 38  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (3):
+    CHIKORITA    lv  6  hp 16/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+[Route30 (14,38) facing RIGHT; free to move]
+
+### 2026-12-23T02:52:31Z took 0.98s
+$ goto 9 30 | press LEFT | press A | text 60 | goto 5 28 | b | state
+> goto 9 30
+  at (10,30), facing LEFT toward (9,30) (press A to talk or read)
+> press LEFT
+  frame=55092
+> press A
+  frame=55108
+> text 60
+  -> free to move
+> goto 5 28
+  stopped at (8, 28): a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv6 hp 16/23 
+    foe: CATERPIE lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv6 16/23 
+    party 2: PIDGEY lv4 17/17 
+    party 3: SPINARAK lv4 4/17 
+    last text: CATERPIE♀
+> state
+  frame 55273  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 8 y 28  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (3):
+    CHIKORITA    lv  6  hp 16/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+[Route30 (8,28) facing LEFT; battle]
+
+### 2026-12-23T02:52:36Z took 3.33s
+$ fight 1 | ball POKE_BALL | state
+> fight 1
+  Wild CATERPIE used TACKLE!
+  CHIKORITA used TACKLE!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 14/23 , foe: CATERPIE lv4 HP bar 32/48 
+> ball POKE_BALL
+  CATERPIE♀
+  DEBUG used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild CATERPIE used STRING SHOT!
+  CHIKORITA’s SPEED fell!
+  -> menu
+> state
+  frame 56927  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 8 y 28  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (3):
+    CHIKORITA    lv  6  hp 14/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+[Route30 (8,28) facing LEFT; battle]
+
+### 2026-12-23T02:52:39Z took 1.64s
+$ ball POKE_BALL | state
+> ball POKE_BALL
+  CATERPIE♀
+  DEBUG used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild CATERPIE used STRING SHOT!
+  CHIKORITA’s SPEED fell!
+  -> menu
+> state
+  frame 57913  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 8 y 28  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (3):
+    CHIKORITA    lv  6  hp 14/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+[Route30 (8,28) facing LEFT; battle]
+
+### 2026-12-23T02:52:42Z took 2.48s
+$ fight 1 | ball POKE_BALL | state
+> fight 1
+  Wild CATERPIE used STRING SHOT!
+  CHIKORITA’s SPEED fell!
+  CHIKORITA used TACKLE!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 14/23 , foe: CATERPIE lv4 HP bar 16/48 
+> ball POKE_BALL
+  CATERPIE♀
+  DEBUG used POKé BALL!
+  Aargh! Almost had it!
+  Wild CATERPIE used TACKLE!
+  -> menu
+> state
+  frame 59351  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 8 y 28  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (3):
+    CHIKORITA    lv  6  hp 12/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+[Route30 (8,28) facing LEFT; battle]
+
+### 2026-12-23T02:52:45Z took 1.46s
+$ ball POKE_BALL | state
+> ball POKE_BALL
+  CATERPIE♀
+  DEBUG used POKé BALL!
+  Gotcha! CATERPIE was caught! /
+  Give a nickname to the captured CATERPIE?
+  -> battle over; CAUGHT (now in the party)
+> state
+  frame 60485  overworld
+  map Route30 (44.1)  x 8 y 28  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  6  hp 12/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 6/18        TACKLE, STRING_SHOT
+[Route30 (8,28) facing LEFT; free to move]
+
+### 2026-12-23T02:52:48Z took 0.91s
+$ travel 9 55 | walk down 1 | state | look
+> travel 9 55
+  at (9,53)
+> walk down 1
+  at (9,54), moved 1 of 1
+> state
+  frame 60839  overworld
+  map Route30 (44.1)  x 9 y 54  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  6  hp 12/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 4/17        POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 6/18        TACKLE, STRING_SHOT
+> look
+  Route30 (9,54) facing DOWN; free to move
+        0         1         2   
+        012345678901234567890123
+    45 +####............S.....##
+    46 +########........########
+    47 +########........########
+    48 +########......,,########
+    49 +########vvvvvv,,########
+    50 +########..,,,,,,########
+    51 +########..,,,,,,########
+    52 +########..##############
+    53 +########..##############
+    54 +########.@##############
+    55 +########..##############
+    56          ++              
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 7) BUG_CATCHER TRAINER sight 3
+    (9, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+[Route30 (9,54) facing DOWN; free to move]
+
+### 2026-12-23T02:52:51Z took 2.15s
+$ walk down 1 | walk down 1 | travel 28 8 | goto 7 4 | press UP | press A | text 80 | state
+> walk down 1
+  at (9,55), moved 1 of 1
+> walk down 1
+  went through a warp to CherrygroveCity (17,0)
+> travel 28 8
+  went through the door: now in CherrygroveCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=61339
+> press A
+  frame=61355
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 62035  overworld
+  map CherrygroveCity_PokemonCenter_1F (43.8)  x 7 y 4  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  6  hp 23/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+[CherrygroveCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T02:52:55Z took 1.39s
+$ goto 7 8 | walk down 1 | goto 17 0 | walk up 1 | goto 18 8 | b | state
+> goto 7 8
+  went through (walking DOWN): now in CherrygroveCity (28,8)
+> walk down 1
+  at (28,9), moved 1 of 1
+> goto 17 0
+  at (17,0)
+> walk up 1
+  went through a warp to Route30 (9,55)
+> goto 18 8
+  stopped at (14, 48): a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv6 hp 23/23 
+    foe: METAPOD lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv6 23/23 
+    party 2: PIDGEY lv4 17/17 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv4 18/18 
+    last text: METAPOD♂
+> state
+  frame 62720  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 14 y 48  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  6  hp 23/23       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+[Route30 (14,48) facing UP; battle]
+
+### 2026-12-23T02:53:05Z took 8.65s
+$ switch CATERPIE | switch CHIKORITA | auto 1 | goto 18 8 | b
+> switch CATERPIE
+  METAPOD♂
+  CHIKORITA, that’s enough! Come back!
+  Go! CATERPIE!
+  CATERPIE♀
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  What will CATERPIE do?
+  -> menu; out now: CATERPIE 18/18
+> switch CHIKORITA
+  METAPOD♂
+  CATERPIE, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  What will CHIKORITA do?
+  -> menu; out now: CHIKORITA 23/23
+> auto 1
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 43/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 38/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 33/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 28/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE won’t go higher!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 24/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE won’t go higher!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 19/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE won’t go higher!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 14/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE won’t go higher!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 9/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE won’t go higher!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 23/23 , foe: METAPOD lv5 HP bar 4/48 
+  CHIKORITA used TACKLE!
+  Wild METAPOD fainted! /
+  CHIKORITA gained 25 EXP. Points! /
+  CHIKORITA♂
+  CHIKORITA grew to LV. 7! /
+  CATERPIE gained 25 EXP. Points! /
+  -> battle over
+> goto 18 8
+  stopped at (18, 18): a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv7 hp 25/25 
+    foe: PIDGEY lv3 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 25 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv7 25/25 
+    party 2: PIDGEY lv4 17/17 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv4 18/18 
+    last text: PIDGEY♀
+[Route30 (18,18) facing UP; battle]
+
+### 2026-12-23T02:53:07Z took 1.08s
+$ run | goto 18 8 | b | state | look
+> run
+  Got away safely! /
+  -> battle over
+> goto 18 8
+  stopped at (20, 14): a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: CHIKORITA lv7 hp 25/25 
+    foe: SPINARAK lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 25 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+    party 1: CHIKORITA lv7 25/25 
+    party 2: PIDGEY lv4 17/17 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv4 18/18 
+    last text: SPINARAK♂
+> state
+  frame 70720  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 20 y 14  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  7  hp 25/25       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+> look
+  Route30 (20,14) facing UP; battle
+           1         2      
+       678901234567890123456
+     5 ....##S....#####..##+
+     6 ....##.....#####..##+
+     7 ....##....S#D###..##+
+     8 ....##............##+
+     9 ....##....S.......##+
+    10 ..######......######+
+    11 vv######......######+
+    12 ..######..,,,,######+
+    13 ..######..,,,,######+
+    14 ....####,,##,,@,####+
+    15 ....####,,##,,,,####+
+    16 ....##....####,,####+
+    17 vvvv##....####,,####+
+    18 ....##,,####,,,,####+
+    19 ....##,,####,,,,####+
+    20 ....##,,##....######+
+    21 ....##,,##....######+
+    22 ..####..,,,,########+
+    23 .N####..,,,,########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 7) BUG_CATCHER TRAINER sight 3
+    (9, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+  text: Do what with this PKMN?
+[Route30 (20,14) facing UP; battle]
+
+### 2026-12-23T02:53:10Z took 1.02s
+$ run | goto 18 8 | b | state
+> run
+  Got away safely! /
+  -> battle over
+> goto 18 8
+  at (18,8)
+> b
+  not in a battle
+> state
+  frame 71321  overworld
+  map Route30 (44.1)  x 18 y 8  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  7  hp 25/25       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+[Route30 (18,8) facing LEFT; free to move]
+
+### 2026-12-23T02:53:12Z took 1.75s
+$ walk up 1 | frames 100 | text 80 | shot
+> walk up 1
+  at (18,7), moved 1 of 1
+> frames 100
+  frame=71483
+> text 80
+  "Do what with this PKMN?"
+  "Hello, hello! You must be the one PROF. ELM said he would send. / I am MR. POKéMON. I love rare and curious things. / This is what I want PROF. ELM to examine."
+  "DEBUG received the MYSTERY EGG from MR. POKéMON!"
+  "A couple who run a POKéMON DAY CARE gave me that EGG. / I was intrigued, so I sent word to PROF. ELM. For POKéMON evolution, he is the authority. / You have come a long way. Let your POKéMON rest a moment."
+  "There! Good as new. / I am counting on you to get that EGG to PROF. ELM safely."
+  "Ring, ring… / MR. POKéMON’s phone is ringing. He holds it out. “It’s for you.”"
+  "ELM: H-hello? DEBUG? It’s a disaster! / Uh, um, it’s just terrible! What should I do? It… Oh, no… / Please get back here now!"
+  "Click! The line went dead."
+  -> free to move
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994392866.png
+[Route30_MrPokemonsHouse (4,5) facing UP; free to move]
+
+### 2026-12-23T02:53:15Z took 0.56s
+$ goto 4 8 | walk down 1 | look | state
+> goto 4 8
+  went through (walking DOWN): now in Route30 (18,7)
+> walk down 1
+  at (18,8), moved 1 of 1
+> look
+  Route30 (18,8) facing DOWN; free to move
+             1         2      
+       45678901234567890123456
+    -1   ++++            +++++
+     0 ##....################+
+     1 ##....################+
+     2 ##....####..........##+
+     3 ##vv..####..........##+
+     4 ......##.....#####..##+
+     5 ......##S....#####..##+
+     6 ......##.....#####..##+
+     7 ......##....S#D###..##+
+     8 ......##......@.....##+
+     9 ......##....S.......##+
+    10 ....######......######+
+    11 vvvv######......######+
+    12 ....######..,,,,######+
+    13 N...######..,,,,######+
+    14 ,,....####,,##,,,,####+
+    15 ,,....####,,##,,,,####+
+    16 ,,....##....####,,####+
+    17 ,,vvvv##....####,,####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 7) BUG_CATCHER TRAINER sight 3
+    (9, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+> state
+  frame 73225  overworld
+  map Route30 (44.1)  x 18 y 8  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CHIKORITA    lv  7  hp 25/25       TACKLE, GROWL
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+[Route30 (18,8) facing DOWN; free to move]
+
+### 2026-12-23T02:53:20Z took 3.19s
+$ lead PIDGEY | travel 3 10 | state
+> lead PIDGEY
+  party now: PIDGEY, CHIKORITA, SPINARAK, CATERPIE
+> travel 3 10
+  ran from LEDYBA lv4: -> battle over
+  ran from SPINARAK lv4: -> battle over
+  stopped at (7, 24): a script or conversation started (use text): You’re a POKéMON TRAINER, right? / Then you have to battle!
+> state
+  frame 75688  overworld
+  map Route30 (44.1)  x 7 y 24  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    CHIKORITA    lv  7  hp 25/25       TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+[Route30 (7,24) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:53:22Z took 1.14s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "You’re a POKéMON TRAINER, right? / Then you have to battle!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 76444
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv4 hp 17/17 
+    foe: PIDGEY lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+    party 1: PIDGEY lv4 17/17 
+    party 2: CHIKORITA lv7 25/25 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv4 18/18 
+    last text: What will PIDGEY do?
+[Route30 (7,24) facing UP; battle]
+
+### 2026-12-23T02:53:26Z took 2.35s
+$ switch CHIKORITA | auto 1 | state
+> switch CHIKORITA
+  PIDGEY♂
+  PIDGEY, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Foe PIDGEY used TACKLE!
+  -> menu; out now: CHIKORITA 22/25
+> auto 1
+  CHIKORITA used TACKLE!
+  Foe PIDGEY used TACKLE!
+  -> menu; you CHIKORITA 19/25 , foe: PIDGEY lv4 HP bar 31/48 
+  Foe PIDGEY used TACKLE!
+  CHIKORITA used TACKLE!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 16/25 , foe: PIDGEY lv4 HP bar 16/48 
+  CHIKORITA used TACKLE!
+  Foe PIDGEY fainted! /
+  PIDGEY gained 22 EXP. Points! /
+  CHIKORITA gained 22 EXP. Points! /
+  YOUNGSTER MIKEY is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 78274  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 7 y 24  money 1400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    CHIKORITA    lv  7  hp 16/25       TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  4  hp 18/18       TACKLE, STRING_SHOT
+[Route30 (7,24) facing UP; battle]
+
+### 2026-12-23T02:53:31Z took 3.62s
+$ switch CATERPIE | switch CHIKORITA | auto 1 | state
+> switch CATERPIE
+  PIDGEY♂
+  CHIKORITA, good! Come back!
+  Go! CATERPIE!
+  CATERPIE♀
+  YOUNGSTER MIKEY sent out RATTATA!
+  RATTATA♂
+  What will CATERPIE do?
+  -> menu; out now: CATERPIE 18/18
+> switch CHIKORITA
+  RATTATA♂
+  CATERPIE, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Foe RATTATA used TACKLE!
+  -> menu; out now: CHIKORITA 13/25
+> auto 1
+  Foe RATTATA used TACKLE!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 10/25 , foe: RATTATA lv6 HP bar 35/48 
+  Foe RATTATA used TACKLE!
+  Foe RATTATA’s attack missed!
+  CHIKORITA used TACKLE!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 10/25 , foe: RATTATA lv6 HP bar 22/48 
+  Foe RATTATA used TACKLE!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 7/25 , foe: RATTATA lv6 HP bar 10/48 
+  Foe RATTATA used TAIL WHIP!
+  CHIKORITA’s DEFENSE fell!
+  CHIKORITA used TACKLE!
+  Foe RATTATA fainted! /
+  CHIKORITA gained 36 EXP. Points! /
+  CATERPIE gained 36 EXP. Points! /
+  CATERPIE grew to LV. 5! /
+  Player defeated YOUNGSTER MIKEY! /
+  That’s strange. I won before.
+  DEBUG got ¥96 for winning! /
+  -> battle over
+> state
+  frame 82016  overworld
+  map Route30 (44.1)  x 7 y 24  money 1496
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  4  hp 17/17       TACKLE
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 20/20       TACKLE, STRING_SHOT
+[Route30 (7,24) facing UP; free to move]
+
+### 2026-12-23T02:53:34Z took 1.69s
+$ travel 3 10 | text 60 | wait battle-menu 1500 | b
+> travel 3 10
+  stopped at (3, 10): a script or conversation started (use text): That’s strange. I won before.
+> text 60
+  "Instead of a bug POKéMON, I found a TRAINER!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 83064
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv4 hp 17/17 
+    foe: CATERPIE lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+    party 1: PIDGEY lv4 17/17 
+    party 2: CHIKORITA lv7 7/25 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv5 20/20 
+    last text: What will PIDGEY do?
+[Route30 (3,10) facing UP; battle]
+
+### 2026-12-23T02:53:39Z took 3.65s
+$ auto 1 | state
+> auto 1
+  PIDGEY used TACKLE!
+  Foe CATERPIE used TACKLE!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 14/17 , foe: CATERPIE lv5 HP bar 35/48 
+  PIDGEY used TACKLE!
+  Foe CATERPIE used TACKLE!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 11/17 , foe: CATERPIE lv5 HP bar 22/48 
+  PIDGEY used TACKLE!
+  Foe CATERPIE used TACKLE!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 8/17 , foe: CATERPIE lv5 HP bar 10/48 
+  PIDGEY used TACKLE!
+  PIDGEY’s attack missed!
+  Foe CATERPIE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  -> menu; you PIDGEY 8/17 , foe: CATERPIE lv5 HP bar 10/48 
+  Foe CATERPIE used TACKLE!
+  PIDGEY used TACKLE!
+  Foe CATERPIE fainted! /
+  PIDGEY gained 55 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 5! /
+  PIDGEY learned SAND-ATTACK! /
+  PIDGEY♂
+  PIDGEY grew to LV. 6! /
+  BUG CATCHER DON is about to use CATERPIE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 86416  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 3 y 10  money 1496
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 20/20       TACKLE, STRING_SHOT
+[Route30 (3,10) facing UP; battle]
+
+### 2026-12-23T02:53:45Z took 4.30s
+$ switch CATERPIE | auto 1 | state
+> switch CATERPIE
+  CATERPIE♂
+  PIDGEY, good! Come back!
+  Go! CATERPIE!
+  CATERPIECome back!
+  CATERPIE♀
+  BUG CATCHER DON sent out CATERPIE!
+  CATERPIE♂
+  -> menu; out now: CATERPIE 20/20
+> auto 1
+  CATERPIE used TACKLE!
+  Foe CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  -> menu; you CATERPIE 20/20 , foe: CATERPIE lv5 HP bar 40/48 
+  Foe CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 20/20 , foe: CATERPIE lv5 HP bar 30/48 
+  Foe CATERPIE used TACKLE!
+  Foe CATERPIE’s attack missed!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 20/20 , foe: CATERPIE lv5 HP bar 22/48 
+  Foe CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 20/20 , foe: CATERPIE lv5 HP bar 15/48 
+  Foe CATERPIE used TACKLE!
+  CATERPIE used TACKLE!
+  What will CATERPIE do?
+  -> menu; you CATERPIE 17/20 , foe: CATERPIE lv5 HP bar 7/48 
+  Foe CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  CATERPIE used TACKLE!
+  Foe CATERPIE fainted! /
+  CATERPIE gained 55 EXP. Points! /
+  Player defeated BUG CATCHER DON! /
+  Argh! You’re too strong!
+  DEBUG got ¥60 for winning! /
+  -> battle over
+> state
+  frame 90902  overworld
+  map Route30 (44.1)  x 3 y 10  money 1556
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 17/20       TACKLE, STRING_SHOT
+[Route30 (3,10) facing UP; free to move]
+
+### 2026-12-23T02:53:48Z took 1.55s
+$ travel 9 55 | walk down 1 | state | look
+> travel 9 55
+  ran from CATERPIE lv5: -> battle over
+  stopped at (5, 28): a script or conversation started (use text): I just lost, so I’m trying to find more POKéMON. / Wait! You look weak! Come on, let’s battle!
+> walk down 1
+  at (5,28), moved 0 of 1 (blocked or turned)
+> state
+  frame 92012  overworld
+  map Route30 (44.1)  x 5 y 28  money 1556
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 17/20       TACKLE, STRING_SHOT
+> look
+  Route30 (5,28) facing DOWN; script or conversation running (use text)
+        0         1         
+        01234567890123456789
+    19 +####,,....##,,####,,
+    20 +####......##,,##....
+    21 +####.S....##,,##....
+    22 +####....####..,,,,##
+    23 +####...N####..,,,,##
+    24 +####....######,,..##
+    25 +####vvv.######,,..##
+    26 +####....,,######..##
+    27 +####....,,######..##
+    28 +####N@..,,,,##....##
+    29 +####....,,,,##.S..##
+    30 +####....N...........
+    31 +####................
+    32 +####............,,,,
+    33 +####............,,,,
+    34 +####..####..,,,,,,##
+    35 +####..####..,,,,,,##
+    36 +####..########,,,,##
+    37 +####vv########,,,,##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 9) BUG_CATCHER TRAINER sight 3
+    (8, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+  text: I just lost, so I’m trying to find more POKéMON. / Wait! You look weak! Come on, let’s battle!
+[Route30 (5,28) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:53:51Z took 1.07s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I just lost, so I’m trying to find more POKéMON. / Wait! You look weak! Come on, let’s battle!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 92798
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv6 hp 8/20 
+    foe: RATTATA lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+    party 1: PIDGEY lv6 8/20 
+    party 2: CHIKORITA lv7 7/25 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv5 17/20 
+    last text: What will PIDGEY do?
+[Route30 (5,28) facing DOWN; battle]
+
+### 2026-12-23T02:53:55Z took 2.70s
+$ switch SPINARAK | auto 1 | state
+> switch SPINARAK
+  RATTATA♂
+  PIDGEY, that’s enough! Come back!
+  Go! SPINARAK!
+  SPINARAK♂
+  Foe RATTATA used TACKLE!
+  -> menu; out now: SPINARAK 9/17
+> auto 1
+  Foe RATTATA used TAIL WHIP!
+  SPINARAK’s DEFENSE fell!
+  SPINARAK used POISON STING!
+  A critical hit!
+  -> menu; you SPINARAK 9/17 , foe: RATTATA lv5 HP bar 26/48 
+  Foe RATTATA used TACKLE!
+  SPINARAK fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 94544  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 5 y 28  money 1556
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    SPINARAK     lv  4  hp 0/17        POISON_STING, STRING_SHOT
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CATERPIE     lv  5  hp 17/20       TACKLE, STRING_SHOT
+[Route30 (5,28) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:53:58Z took 1.79s
+$ switch CATERPIE | auto 1 | state
+> switch CATERPIE
+  RATTATA♂
+  Do it! CATERPIE!
+  CATERPIE♀
+  -> menu; out now: CATERPIE 17/20
+> auto 1
+  Foe RATTATA used TAIL WHIP!
+  CATERPIE’s DEFENSE fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 17/20 , foe: RATTATA lv5 HP bar 18/48 
+  Foe RATTATA used TAIL WHIP!
+  CATERPIE’s DEFENSE fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 17/20 , foe: RATTATA lv5 HP bar 10/48 
+  Foe RATTATA used TACKLE!
+  CATERPIE used TACKLE!
+  What will CATERPIE do?
+  -> menu; you CATERPIE 5/20 , foe: RATTATA lv5 HP bar 2/48 
+  -> stopped: CATERPIE is at 5/20 (at or below 25%)
+> state
+  frame 96190  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 5 y 28  money 1556
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 0/17        POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 5/20        TACKLE, STRING_SHOT
+[Route30 (5,28) facing DOWN; battle]
+
+### 2026-12-23T02:54:02Z took 2.03s
+$ use POTION CATERPIE | auto 1 | state
+> use POTION CATERPIE
+  chose party member 1: CATERPIE lv5
+  Foe RATTATA used TACKLE!
+  -> menu
+> auto 1
+  Foe RATTATA used TAIL WHIP!
+  CATERPIE’s DEFENSE fell!
+  CATERPIE used TACKLE!
+  Foe RATTATA fainted! /
+  PIDGEY gained 30 EXP. Points! /
+  CATERPIE gained 30 EXP. Points! /
+  Player defeated YOUNGSTER JOEY! /
+  Ack! I lost again! Doggone it!
+  DEBUG got ¥80 for winning! /
+  -> battle over
+> state
+  frame 97926  overworld
+  map Route30 (44.1)  x 5 y 28  money 1636
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 0/17        POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 9/20        TACKLE, STRING_SHOT
+[Route30 (5,28) facing DOWN; free to move]
+
+### 2026-12-23T02:54:04Z took 0.87s
+$ travel 9 55 | walk down 1 | state | look
+> travel 9 55
+  at (9,53)
+> walk down 1
+  at (9,54), moved 1 of 1
+> state
+  frame 98248  overworld
+  map Route30 (44.1)  x 9 y 54  money 1636
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 0/17        POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 9/20        TACKLE, STRING_SHOT
+> look
+  Route30 (9,54) facing DOWN; free to move
+        0         1         2   
+        012345678901234567890123
+    45 +####............S.....##
+    46 +########........########
+    47 +########........########
+    48 +########......,,########
+    49 +########vvvvvv,,########
+    50 +########..,,,,,,########
+    51 +########..,,,,,,########
+    52 +########..##############
+    53 +########..##############
+    54 +########.@##############
+    55 +########..##############
+    56          ++              
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 9) BUG_CATCHER TRAINER sight 3
+    (9, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+[Route30 (9,54) facing DOWN; free to move]
+
+### 2026-12-23T02:54:06Z took 0.67s
+$ walk down 2 | travel 28 8 | state | look
+> walk down 2
+  went through a warp to CherrygroveCity (17,0)
+> travel 28 8
+  went through the door: now in CherrygroveCity_PokemonCenter_1F (7,8)
+> state
+  frame 98608  overworld
+  map CherrygroveCity_PokemonCenter_1F (43.8)  x 7 y 8  money 1636
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 8/20        TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 7/25        TACKLE, GROWL
+    SPINARAK     lv  4  hp 0/17        POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 9/20        TACKLE, STRING_SHOT
+> look
+  CherrygroveCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#..........##..+
+     7 +....N......##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) FISHER
+  doors/warps: (7,8)->CHERRYGROVE_CITY
+  text: Ack! I lost again! Doggone it!
+[CherrygroveCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:54:10Z took 2.41s
+$ walk up 1 | goto 7 4 | press UP | press A | text 80 | save | goto 7 8 | walk down 1 | travel 41 14 | state | look
+> walk up 1
+  at (7,7), moved 1 of 1
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=98739
+> press A
+  frame=98755
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in CherrygroveCity (28,8)
+> walk down 1
+  at (28,9), moved 1 of 1
+> travel 41 14
+  stopped at (38, 14): a script or conversation started (use text): … … … / You got a POKéMON at the LAB. / What a waste. A wimp like you. / … … … / Don’t you get what I’m saying? / Well, I too have a good POKéMON. I’ll show you what I mean!
+> state
+  frame 100715  overworld
+  map CherrygroveCity (43.7)  x 38 y 14  money 1636
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  6  hp 20/20       TACKLE, SAND_ATTACK
+    CHIKORITA    lv  7  hp 25/25       TACKLE, GROWL
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 20/20       TACKLE, STRING_SHOT
+> look
+  CherrygroveCity (38,14) facing RIGHT; script or conversation running (use text)
+             3         4  
+       4567890123456789012
+     5 ..#####.......#### 
+     6 ..#####.......#### 
+     7 ..#####.......#### 
+     8 ..##D##.......#### 
+     9 ..............#### 
+    10 .......N......#### 
+    11 ..............#### 
+    12 ##...#####....#### 
+    13 ##...#####....#### 
+    14 ##...#####....@N..+
+    15 ##..S#D###........+
+    16 ..............#### 
+    17 ..............#### 
+    18 ..............#### 
+    19 ..............#### 
+    20 ~~~~~~~~~~~~~~#### 
+    21 ~~~~~~~~~~~~~~#### 
+    22 ~~~~~~~~~~~~~~#### 
+    23 ~~~~~~~~~~~~~~#### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 10) OLD_MAN_1
+    (23, 10) WOMAN_1
+    (16, 10) YOUNGSTER
+    (9, 13) FISHER
+    (39, 14) SILVER
+  doors/warps: (22,8)->CHERRYGROVE_CITY_MART; (28,8)->CHERRYGROVE_CITY_POKEMON_CENTER_1F; (14,15)->CHERRYGROVE_CITY_GYM_SPEECH_HOUSE; (22,15)->CHERRYGROVE_CITY_GUIDE_GENTS_HOUSE; (30,15)->CHERRYGROVE_CITY_EVOLUTION_SPEECH_HOUSE
+  signs/hidden: (14,7) (20,15) (12,15) (28,15)
+  connections: up->ROUTE30; right->ROUTE29
+  text: … … … / You got a POKéMON at the LAB. / What a waste. A wimp like you. / … … … / Don’t you get what I’m saying? / Well, I too have a good POKéMON. I’ll show you what I mean!
+[CherrygroveCity (38,14) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:54:12Z took 1.38s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "… … … / You got a POKéMON at the LAB. / What a waste. A wimp like you. / … … … / Don’t you get what I’m saying? / Well, I too have a good POKéMON. I’ll show you what I mean!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 101681
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv6 hp 20/20 
+    foe: TOTODILE lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+    party 1: PIDGEY lv6 20/20 
+    party 2: CHIKORITA lv7 25/25 
+    party 3: SPINARAK lv4 17/17 
+    party 4: CATERPIE lv5 20/20 
+    last text: What will PIDGEY do?
+[CherrygroveCity (38,14) facing RIGHT; battle]
+
+### 2026-12-23T02:54:17Z took 3.80s
+$ switch CHIKORITA | auto 1 | state
+> switch CHIKORITA
+  TOTODILE♂
+  PIDGEY, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Foe TOTODILE used LEER!
+  CHIKORITA’s DEFENSE fell!
+  What will CHIKORITA do?
+  -> menu; out now: CHIKORITA 25/25
+> auto 1
+  Foe TOTODILE used LEER!
+  CHIKORITA’s DEFENSE fell!
+  CHIKORITA used TACKLE!
+  A critical hit!
+  -> menu; you CHIKORITA 25/25 , foe: TOTODILE lv5 HP bar 28/48 
+  CHIKORITA used TACKLE!
+  Foe TOTODILE used SCRATCH!
+  A critical hit!
+  What will CHIKORITA do?
+  -> menu; you CHIKORITA 16/25 , foe: TOTODILE lv5 HP bar 19/48 
+  Foe TOTODILE used LEER!
+  CHIKORITA’s DEFENSE fell!
+  CHIKORITA used TACKLE!
+  -> menu; you CHIKORITA 16/25 , foe: TOTODILE lv5 HP bar 9/48 
+  CHIKORITA used TACKLE!
+  Foe TOTODILE fainted! /
+  PIDGEY gained 34 EXP. Points! /
+  PIDGEY grew to LV. 7! /
+  CHIKORITA gained 34 EXP. Points! /
+  CHIKORITA♂
+  CHIKORITA grew to LV. 8! /
+  CHIKORITA learned RAZOR LEAF! /
+  Player defeated PKMN TRAINER ???! /
+  Humph. Are you happy you won?
+  DEBUG got ¥300 for winning! /
+  -> battle over; a script is running (use text): … … … / You want to know who I am? / I’m going to be the world’s greatest POKéMON TRAINER.
+> state
+  frame 105587  overworld
+  map CherrygroveCity (43.7)  x 38 y 14  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  7  hp 22/22       TACKLE, SAND_ATTACK
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 20/20       TACKLE, STRING_SHOT
+[CherrygroveCity (38,14) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:54:19Z took 0.78s
+$ text 80 | travel 41 14 | walk right 2 | travel 0 8 | state | look
+> text 80
+  "… … … / You want to know who I am? / I’m going to be the world’s greatest POKéMON TRAINER."
+  "Something fell from his pocket. It’s a TRAINER CARD. / The name on it reads SILVER."
+  "Give that back! That’s mine! / …You saw my name, didn’t you."
+  -> free to move
+> travel 41 14
+  at (41,14)
+> walk right 2
+  went through a warp to Route29 (0,10)
+> travel 0 8
+  no way found from (0, 10) to (0,8): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route29 (0,10) facing RIGHT; free to move]
+
+### 2026-12-23T02:54:22Z took 1.54s
+$ travel 60 12 | walk right 2 | travel 6 7 | look
+> travel 60 12
+  at (59,12)
+> walk right 2
+  went through a warp to NewBarkTown (0,8)
+> travel 6 7
+  went through the door: now in NewBarkTown_ElmsLab (6,11)
+> look
+  NewBarkTown_ElmsLab (6,11) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+     2 +.............+
+     3 +#.....N......+
+     4 +###..N..###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +......@......+
+    12 +#.....D.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (5, 4) POLICEMAN
+  doors/warps: (6,12)->NEW_BARK_TOWN
+  text: Give that back! That’s mine! / …You saw my name, didn’t you.
+[NewBarkTown_ElmsLab (6,11) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:54:24Z took 1.02s
+$ walk up 1 | text 100 | look | state
+> walk up 1
+  at (6,8), moved 3 of 1
+> text 100
+  "Give that back! That’s mine! / …You saw my name, didn’t you."
+  "ELM: DEBUG! It’s terrible! / While my back was turned, someone broke the window and took the last of the POKéMON from the table!"
+  "OFFICER: I was told a POKéMON was stolen here, and I’ve just begun my search for clues. / Rule number one: the criminal always returns to the scene. / Oh my. So you’re the one!"
+  "ELM: No, no! DEBUG was away on an errand for me. / If anything, DEBUG knows better than any of us what it is to have POKéMON stolen."
+  "OFFICER: I see. My apologies. / A red-haired boy was seen running west. You came from that way. / You battled him? Did you happen to get his name?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> look
+  NewBarkTown_ElmsLab (6,4) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###..N@.###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (5, 4) POLICEMAN
+  doors/warps: (6,12)->NEW_BARK_TOWN
+  text: OFFICER: I see. My apologies. / A red-haired boy was seen running west. You came from that way. / You battled him? Did you happen to get his name?
+> state
+  frame 107832  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  7  hp 22/22       TACKLE, SAND_ATTACK
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 20/20       TACKLE, STRING_SHOT
+[NewBarkTown_ElmsLab (6,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:54:26Z took 0.72s
+$ press A | frames 60 | text 100 | shot
+> press A
+  frame=107848
+> frames 60
+  frame=107908
+> text 100
+  "OFFICER: I see. My apologies. / A red-haired boy was seen running west. You came from that way. / You battled him? Did you happen to get his name?"
+  "DEBUG told the OFFICER the name on the boy’s TRAINER CARD: SILVER."
+  "OFFICER: SILVER. Got it. / Thank you for your help with the investigation!"
+  "ELM: What a day. First you wash ashore, and now this. / But tell me. What was MR. POKéMON’s great discovery?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994466772.png
+[NewBarkTown_ElmsLab (6,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:54:29Z took 1.20s
+$ press A | frames 60 | text 100 | look | state
+> press A
+  frame=108366
+> frames 60
+  frame=108426
+> text 100
+  "ELM: What a day. First you wash ashore, and now this. / But tell me. What was MR. POKéMON’s great discovery?"
+  "DEBUG handed the MYSTERY EGG to PROF. ELM."
+  "ELM: An EGG! I will need time to study this properly. / DEBUG, a thief here, and TEAM ROCKET at sea. JOHTO is not as quiet as I believed. / If you mean to find the people who took your POKéMON, you will need to be strong again first. / Take the POKéMON GYM challenge. The GYM LEADERS hear everything that happens in their towns. / The nearest GYM is in VIOLET CITY, north of ROUTE 30 and ROUTE 31."
+  -> free to move
+> look
+  NewBarkTown_ElmsLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+  doors/warps: (6,12)->NEW_BARK_TOWN
+> state
+  frame 109266  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  7  hp 22/22       TACKLE, SAND_ATTACK
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    CATERPIE     lv  5  hp 20/20       TACKLE, STRING_SHOT
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:54:37Z took 5.32s
+$ goto 6 12 | walk down 1 | travel 0 8 | walk left 1 | travel 0 10 | walk left 2 | travel 28 8 | look
+> goto 6 12
+  went through (walking DOWN): now in NewBarkTown (6,7)
+> walk down 1
+  at (6,8), moved 1 of 1
+> travel 0 8
+  at (0,8)
+> walk left 1
+  went through a warp to Route29 (59,12)
+> travel 0 10
+  ran from SENTRET lv2: -> battle over
+  ran from SENTRET lv2: -> battle over
+  ran from HOOTHOOT lv3: -> battle over
+  ran from RATTATA lv3: -> battle over
+  at (1,10)
+> walk left 2
+  went through a warp to CherrygroveCity (41,14)
+> travel 28 8
+  went through the door: now in CherrygroveCity_PokemonCenter_1F (7,8)
+> look
+  CherrygroveCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#..........##..+
+     7 +....N......##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) FISHER
+  doors/warps: (7,8)->CHERRYGROVE_CITY
+  text: ELM: An EGG! I will need time to study this properly. / DEBUG, a thief here, and TEAM ROCKET at sea. JOHTO is not as quiet as I believed. / If you mean to find the people who took your POKéMON, you will need to be strong again first. / Take the POKéMON GYM challenge. The GYM LEADERS hear everything that happens in their towns. / The nearest GYM is in VIOLET CITY, north of ROUTE 30 and ROUTE 31.
+[CherrygroveCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:54:42Z took 1.67s
+$ walk up 1 | goto 7 8 | walk down 1 | goto 17 0 | walk up 1 | lead CATERPIE | goto 14 38 | look
+> walk up 1
+  at (7,7), moved 1 of 1
+> goto 7 8
+  went through (walking DOWN): now in CherrygroveCity (28,8)
+> walk down 1
+  at (28,9), moved 1 of 1
+> goto 17 0
+  at (17,0)
+> walk up 1
+  went through a warp to Route30 (9,55)
+> lead CATERPIE
+  party now: CATERPIE, CHIKORITA, SPINARAK, PIDGEY
+> goto 14 38
+  stopped at (14, 39): a battle started (b shows it)
+> look
+  Route30 (14,39) facing UP; battle
+       0         1         2      
+       012345678901234567890123456
+    30 ####.....N..........######+
+    31 ####................######+
+    32 ####............,,,,######+
+    33 ####............,,,,######+
+    34 ####..####..,,,,,,########+
+    35 ####..####..,,,,,,########+
+    36 ####..########,,,,########+
+    37 ####vv########,,,,########+
+    38 ####..........,,..~~~~####+
+    39 ####..........@,..~~~~####+
+    40 ####...#####..,,..~~~~####+
+    41 ####...#####..,,..~~~~####+
+    42 ####...#####...S..~~~~####+
+    43 ####..S#D###......~~~~####+
+    44 ####..................####+
+    45 ####............S.....####+
+    46 ########........##########+
+    47 ########........##########+
+    48 ########......,,##########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 28) YOUNGSTER TRAINER sight 3
+    (7, 23) YOUNGSTER TRAINER sight 1
+    (3, 7) BUG_CATCHER TRAINER sight 3
+    (9, 30) YOUNGSTER
+    (4, 13) COOLTRAINER_F
+  doors/warps: (18,7)->ROUTE30_MR_POKEMONS_HOUSE; (8,43)->ROUTE30_BERRY_HOUSE
+  signs/hidden: (16,45) (15,29) (16,7) (5,21) (12,5) (15,42) (6,43) (16,9)
+  connections: up->ROUTE31; down->CHERRYGROVE_CITY
+  text: EXIT
+[Route30 (14,39) facing UP; battle]
+
+### 2026-12-23T02:54:43Z took 0.43s
+$ b
+> b
+  WILD battle; battle
+    you: CATERPIE lv5 hp 20/20 
+    foe: PIDGEY lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+    party 1: CATERPIE lv5 20/20 
+    party 2: CHIKORITA lv8 18/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv7 22/22 
+    last text: PIDGEY♂
+[Route30 (14,39) facing UP; battle]
+
+### 2026-12-23T02:54:48Z took 3.77s
+$ switch PIDGEY | auto 1 | goto 9 20 | b | state
+> switch PIDGEY
+  PIDGEY♂
+  CATERPIE, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Wild PIDGEY used SAND-ATTACK!
+  PIDGEY’s KEEN EYE prevents accuracy loss!
+  -> menu; out now: PIDGEY 22/22
+> auto 1
+  PIDGEY used TACKLE!
+  Wild PIDGEY used TACKLE!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 19/22 , foe: PIDGEY lv5 HP bar 33/48 
+  PIDGEY used TACKLE!
+  Wild PIDGEY used SAND-ATTACK!
+  PIDGEY’s KEEN EYE prevents accuracy loss!
+  -> menu; you PIDGEY 19/22 , foe: PIDGEY lv5 HP bar 19/48 
+  PIDGEY used TACKLE!
+  Wild PIDGEY used TACKLE!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 16/22 , foe: PIDGEY lv5 HP bar 4/48 
+  PIDGEY used TACKLE!
+  Wild PIDGEY fainted! /
+  CATERPIE gained 19 EXP. Points! /
+  CATERPIE grew to LV. 6! /
+  PIDGEY gained 19 EXP. Points! /
+  -> battle over
+> goto 9 20
+  stopped at (14, 36): a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: CATERPIE lv6 hp 22/22 
+    foe: METAPOD lv6 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+    party 1: CATERPIE lv6 22/22 
+    party 2: CHIKORITA lv8 18/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv7 16/22 
+    last text: METAPOD♀
+> state
+  frame 117907  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 14 y 36  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  6  hp 22/22       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  7  hp 16/22       TACKLE, SAND_ATTACK
+[Route30 (14,36) facing UP; battle]
+
+### 2026-12-23T02:54:55Z took 5.13s
+$ switch PIDGEY | auto 1 | goto 9 20 | b | state
+> switch PIDGEY
+  METAPOD♀
+  CATERPIE, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; out now: PIDGEY 16/22
+> auto 1
+  PIDGEY used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you PIDGEY 16/22 , foe: METAPOD lv6 HP bar 41/48 
+  PIDGEY used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you PIDGEY 16/22 , foe: METAPOD lv6 HP bar 32/48 
+  PIDGEY used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you PIDGEY 16/22 , foe: METAPOD lv6 HP bar 26/48 
+  PIDGEY used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you PIDGEY 16/22 , foe: METAPOD lv6 HP bar 19/48 
+  PIDGEY used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu; you PIDGEY 16/22 , foe: METAPOD lv6 HP bar 13/48 
+  PIDGEY used TACKLE!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE won’t go higher!
+  -> menu; you PIDGEY 16/22 , foe: METAPOD lv6 HP bar 6/48 
+  PIDGEY used TACKLE!
+  Wild METAPOD fainted! /
+  CATERPIE gained 30 EXP. Points! /
+  PIDGEY gained 30 EXP. Points! /
+  -> battle over
+> goto 9 20
+  stopped at (8, 26): a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: CATERPIE lv6 hp 22/22 
+    foe: CATERPIE lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+    party 1: CATERPIE lv6 22/22 
+    party 2: CHIKORITA lv8 18/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv7 16/22 
+    last text: CATERPIE♂
+> state
+  frame 122796  not in the overworld (menu, battle or script screen)
+  map Route30 (44.1)  x 8 y 26  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  6  hp 22/22       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  7  hp 16/22       TACKLE, SAND_ATTACK
+[Route30 (8,26) facing LEFT; battle]
+
+### 2026-12-23T02:55:01Z took 4.16s
+$ auto 1 | goto 9 2 | b | state
+> auto 1
+  CATERPIE♂
+  Wild CATERPIE appeared! /
+  Go! CATERPIE!
+  CATERPIE♀
+  CATERPIE used TACKLE!
+  Wild CATERPIE used TACKLE!
+  What will CATERPIE do?
+  -> menu; you CATERPIE 19/22 , foe: CATERPIE lv5 HP bar 38/48 
+  CATERPIE used TACKLE!
+  Wild CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  -> menu; you CATERPIE 19/22 , foe: CATERPIE lv5 HP bar 28/48 
+  Wild CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 19/22 , foe: CATERPIE lv5 HP bar 19/48 
+  Wild CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 19/22 , foe: CATERPIE lv5 HP bar 9/48 
+  Wild CATERPIE used TACKLE!
+  CATERPIE used TACKLE!
+  Wild CATERPIE fainted! /
+  CATERPIE gained 37 EXP. Points! /
+  -> battle over
+> goto 9 2
+  at (9,2)
+> b
+  not in a battle
+> state
+  frame 126336  overworld
+  map Route30 (44.1)  x 9 y 2  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  6  hp 16/22       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  7  hp 16/22       TACKLE, SAND_ATTACK
+[Route30 (9,2) facing RIGHT; free to move]
+
+### 2026-12-23T02:55:02Z took 0.45s
+$ walk up 4 | look | map
+> walk up 4
+  went through a warp to Route31 (29,17)
+> look
+  Route31 (29,17) facing UP; free to move
+            2         3         4  
+       5678901234567890123456789012
+     8 >...................N....##+
+     9 #........................##+
+    10 ,##......##########,,....##+
+    11 ,##vvv.vv##########,,....##+
+    12 ,..,,....##....####,,,,####+
+    13 ,..,,...N##....####,,,,####+
+    14 .,,......##....,,,,,,######+
+    15 .,,......##....,,,,,,######+
+    16 ###########....############+
+    17 ###########...@############+
+    18 +++++      ++++             
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 7) FISHER
+    (11, 5) YOUNGSTER
+    (23, 13) BUG_CATCHER TRAINER sight 4
+    (35, 8) COOLTRAINER_M
+  doors/warps: (7,7)->ROUTE31_VIOLET_GATE; (36,5)->DARK_CAVE_VIOLET_ENTRANCE
+  signs/hidden: (9,5) (33,5) (36,5) (18,7)
+  connections: down->ROUTE30
+> map
+  Route31 (29,17) facing UP; free to move
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++++++++++++++++++++++++++++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##################~~~~~~##########......##+
+     3 +##################~~~~~~###############.##+
+     4 +########..........~~~~~~~~~~##....#####.##+
+     5 +.######..S.N......~~~~~~~~~~##...S##D##.##+
+     6 +.######........>......~~~~~~##..........##+
+     7 +.######D.......>..SN..~~~~~~##..........##+
+     8 +.######........>...................N....##+
+     9 +########vvv.vvv#........................##+
+    10 +########,,,,,,,,##......##########,,....##+
+    11 +########,,,,,,,,##vvv.vv##########,,....##+
+    12 +##########,,,,,,..,,....##....####,,,,####+
+    13 +##########,,,,,,..,,...N##....####,,,,####+
+    14 +############,,..,,......##....,,,,,,######+
+    15 +############,,..,,......##....,,,,,,######+
+    16 +##########################....############+
+    17 +##########################...@############+
+    18 +++++++++++++++++++++      ++++             
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 7) FISHER
+    (11, 5) YOUNGSTER
+    (23, 13) BUG_CATCHER TRAINER sight 4
+    (35, 8) COOLTRAINER_M
+  doors/warps: (7,7)->ROUTE31_VIOLET_GATE; (36,5)->DARK_CAVE_VIOLET_ENTRANCE
+  signs/hidden: (9,5) (33,5) (36,5) (18,7)
+  connections: down->ROUTE30
+[Route31 (29,17) facing UP; free to move]
+
+### 2026-12-23T02:55:05Z took 0.30s
+$ goto 23 17 | goto 17 13 | state | look
+> goto 23 17
+  no way found from (29, 17) to (23,17): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route31 (29,17) facing UP; free to move]
+
+### 2026-12-23T02:55:07Z took 0.67s
+$ goto 22 12 | b | state | look
+> goto 22 12
+  at (23,12)
+> b
+  not in a battle
+> state
+  frame 126649  overworld
+  map Route31 (44.6)  x 23 y 12  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  6  hp 16/22       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  7  hp 16/22       TACKLE, SAND_ATTACK
+> look
+  Route31 (23,12) facing DOWN; free to move
+        1         2         3       
+       90123456789012345678901234567
+     3 #########~~~~~~##############
+     4 .........~~~~~~~~~~##....####
+     5 S.N......~~~~~~~~~~##...S##D#
+     6 ......>......~~~~~~##........
+     7 ......>..SN..~~~~~~##........
+     8 ......>...................N..
+     9 vv.vvv#......................
+    10 ,,,,,,,##......##########,,..
+    11 ,,,,,,,##vvv.vv##########,,..
+    12 #,,,,,,..,,...@##....####,,,,
+    13 #,,,,,,..,,...N##....####,,,,
+    14 ###,,..,,......##....,,,,,,##
+    15 ###,,..,,......##....,,,,,,##
+    16 #################....########
+    17 #################....########
+    18 +++++++++++      ++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 7) FISHER
+    (11, 5) YOUNGSTER
+    (23, 13) BUG_CATCHER TRAINER sight 4
+    (35, 8) COOLTRAINER_M
+  doors/warps: (7,7)->ROUTE31_VIOLET_GATE; (36,5)->DARK_CAVE_VIOLET_ENTRANCE
+  signs/hidden: (9,5) (33,5) (36,5) (18,7)
+  connections: down->ROUTE30
+[Route31 (23,12) facing DOWN; free to move]
+
+### 2026-12-23T02:55:09Z took 1.09s
+$ press DOWN | press A | text 60 | wait battle-menu 1500 | b
+> press DOWN
+  frame=126665
+> press A
+  frame=126681
+> text 60
+  "I caught a bunch of POKéMON. Let me battle with you!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 127477
+> b
+  TRAINER battle; battle
+    you: CATERPIE lv6 hp 16/22 
+    foe: CATERPIE lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+    party 1: CATERPIE lv6 16/22 
+    party 2: CHIKORITA lv8 18/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv7 16/22 
+    last text: What will CATERPIE do?
+[Route31 (23,12) facing DOWN; battle]
+
+### 2026-12-23T02:55:13Z took 2.80s
+$ auto 1 | state
+> auto 1
+  CATERPIE used TACKLE!
+  Foe CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  -> menu; you CATERPIE 16/22 , foe: CATERPIE lv5 HP bar 37/48 
+  Foe CATERPIE used TACKLE!
+  CATERPIE used TACKLE!
+  A critical hit!
+  What will CATERPIE do?
+  -> menu; you CATERPIE 13/22 , foe: CATERPIE lv5 HP bar 15/48 
+  Foe CATERPIE used STRING SHOT!
+  CATERPIE’s SPEED fell!
+  CATERPIE used TACKLE!
+  -> menu; you CATERPIE 13/22 , foe: CATERPIE lv5 HP bar 5/48 
+  Foe CATERPIE used TACKLE!
+  CATERPIE used TACKLE!
+  Foe CATERPIE fainted! /
+  CATERPIE gained 55 EXP. Points! /
+  CATERPIE♀
+  CATERPIE grew to LV. 7! /
+  BUG CATCHER WADE is about to use CATERPIE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 130251  not in the overworld (menu, battle or script screen)
+  map Route31 (44.6)  x 23 y 12  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  7  hp 12/24       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  7  hp 16/22       TACKLE, SAND_ATTACK
+[Route31 (23,12) facing DOWN; battle]
+
+### 2026-12-23T02:55:17Z took 2.96s
+$ switch PIDGEY | auto 1 | state
+> switch PIDGEY
+  CATERPIE♂
+  CATERPIE, good! Come back!
+  Go! PIDGEY!
+  PIDGEYod! Come back!
+  PIDGEY♂
+  BUG CATCHER WADE sent out CATERPIE!
+  CATERPIE♂
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 16/22
+> auto 1
+  PIDGEY used TACKLE!
+  Foe CATERPIE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 16/22 , foe: CATERPIE lv5 HP bar 27/48 
+  PIDGEY used TACKLE!
+  Foe CATERPIE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 16/22 , foe: CATERPIE lv5 HP bar 7/48 
+  Foe CATERPIE used TACKLE!
+  PIDGEY used TACKLE!
+  Foe CATERPIE fainted! /
+  PIDGEY gained 55 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 8! /
+  BUG CATCHER WADE is about to use WEEDLE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 133283  not in the overworld (menu, battle or script screen)
+  map Route31 (44.6)  x 23 y 12  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  7  hp 12/24       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  8  hp 16/24       TACKLE, SAND_ATTACK
+[Route31 (23,12) facing DOWN; battle]
+
+### 2026-12-23T02:55:22Z took 3.25s
+$ auto 1 | state
+> auto 1
+  BUG CATCHER WADE is about to use WEEDLE. / Will DEBUG change POKéMON?
+  BUG CATCHER WADE is about to use WEEDLE. / Will DEBUG change POKéMON?
+  BUG CATCHER WADE sent out WEEDLE!
+  WEEDLE♂
+  Foe WEEDLE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  PIDGEY used TACKLE!
+  -> menu; you PIDGEY 16/24 , foe: WEEDLE lv6 HP bar 26/48 
+  Foe WEEDLE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  PIDGEY used TACKLE!
+  -> menu; you PIDGEY 16/24 , foe: WEEDLE lv6 HP bar 7/48 
+  Foe WEEDLE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  PIDGEY used TACKLE!
+  A critical hit!
+  Foe WEEDLE fainted! /
+  PIDGEY gained 66 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 9! /
+  PIDGEY learned GUST! /
+  BUG CATCHER WADE is about to use CATERPIE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 136501  not in the overworld (menu, battle or script screen)
+  map Route31 (44.6)  x 23 y 12  money 1936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  7  hp 12/24       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  9  hp 18/26       TACKLE, SAND_ATTACK, GUST
+[Route31 (23,12) facing DOWN; battle]
+
+### 2026-12-23T02:55:25Z took 1.66s
+$ b | auto 3 | state
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv9 hp 18/26 
+    foe: WEEDLE lv6 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 18 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: CATERPIE lv7 12/24 
+    party 2: CHIKORITA lv8 18/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv9 18/26 
+    last text: BUG CATCHER WADE is about to use CATERPIE. / Will DEBUG change POKéMON?
+> auto 3
+  BUG CATCHER WADE is about to use CATERPIE. / Will DEBUG change POKéMON?
+  BUG CATCHER WADE is about to use CATERPIE. / Will DEBUG change POKéMON?
+  BUG CATCHER WADE sent out CATERPIE!
+  CATERPIE♂
+  Foe CATERPIE used STRING SHOT!
+  PIDGEY’s SPEED fell!
+  PIDGEY used GUST!
+  It’s super effective!
+  Foe CATERPIE fainted! /
+  PIDGEY gained 55 EXP. Points! /
+  Player defeated BUG CATCHER WADE! /
+  Awwwww…
+  DEBUG got ¥60 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 138171  not in the overworld (menu, battle or script screen)
+  map Route31 (44.6)  x 23 y 12  money 1996
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  7  hp 12/24       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  9  hp 18/26       TACKLE, SAND_ATTACK, GUST
+[Route31 (23,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:55:27Z took 0.45s
+$ frames 120 | shot
+> frames 120
+  frame=138291
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994527292.png
+[Route31 (23,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:55:31Z took 1.55s
+$ frames 900 | text 40 | state
+> frames 900
+  frame=139193
+> text 40
+  -> a battle started (b shows it)
+> state
+  frame 139193  not in the overworld (menu, battle or script screen)
+  map Route31 (44.6)  x 23 y 12  money 1996
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    CATERPIE     lv  7  hp 12/24       TACKLE, STRING_SHOT
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  9  hp 18/26       TACKLE, SAND_ATTACK, GUST
+[Route31 (23,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:55:33Z took 0.72s
+$ press A | frames 300 | press A | frames 300 | shot
+> press A
+  frame=139209
+> frames 300
+  frame=139509
+> press A
+  frame=139525
+> frames 300
+  frame=139825
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994533065.png
+[Route31 (23,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:55:36Z took 0.79s
+$ press A | frames 400 | text 40 | state
+> press A
+  frame=139843
+> frames 400
+  frame=140243
+> text 40
+  -> a battle started (b shows it)
+> state
+  frame 140243  not in the overworld (menu, battle or script screen)
+  map Route31 (44.6)  x 23 y 12  money 1996
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    METAPOD      lv  7  hp 12/24       TACKLE, STRING_SHOT, HARDEN
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  9  hp 18/26       TACKLE, SAND_ATTACK, GUST
+[Route31 (23,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:55:37Z took 0.54s
+$ press B | frames 200 | shot | look
+> press B
+  frame=140259
+> frames 200
+  frame=140459
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994537862.png
+> look
+  Route31 (23,12) facing DOWN; free to move
+        1         2         3       
+       90123456789012345678901234567
+     3 #########~~~~~~##############
+     4 .........~~~~~~~~~~##....####
+     5 S.N......~~~~~~~~~~##...S##D#
+     6 ......>......~~~~~~##........
+     7 ......>..SN..~~~~~~##........
+     8 ......>...................N..
+     9 vv.vvv#......................
+    10 ,,,,,,,##......##########,,..
+    11 ,,,,,,,##vvv.vv##########,,..
+    12 #,,,,,,..,,...@##....####,,,,
+    13 #,,,,,,..,,...N##....####,,,,
+    14 ###,,..,,......##....,,,,,,##
+    15 ###,,..,,......##....,,,,,,##
+    16 #################....########
+    17 #################....########
+    18 +++++++++++      ++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 7) FISHER
+    (11, 5) YOUNGSTER
+    (23, 13) BUG_CATCHER TRAINER sight 4
+    (35, 8) COOLTRAINER_M
+  doors/warps: (7,7)->ROUTE31_VIOLET_GATE; (36,5)->DARK_CAVE_VIOLET_ENTRANCE
+  signs/hidden: (9,5) (33,5) (36,5) (18,7)
+  connections: down->ROUTE30
+[Route31 (23,12) facing DOWN; free to move]
+
+### 2026-12-23T02:55:41Z took 1.05s
+$ lead PIDGEY | goto 8 13 | b | state
+> lead PIDGEY
+  party now: PIDGEY, CHIKORITA, SPINARAK, METAPOD
+> goto 8 13
+  no way found from (23, 12) to (8,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route31 (23,12) facing DOWN; free to move]
+
+### 2026-12-23T02:55:43Z took 0.61s
+$ goto 8 8 | b | state
+> goto 8 8
+  at (8,8)
+> b
+  not in a battle
+> state
+  frame 141244  overworld
+  map Route31 (44.6)  x 8 y 8  money 1996
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  9  hp 18/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 18/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 12/24       TACKLE, STRING_SHOT, HARDEN
+[Route31 (8,8) facing LEFT; free to move]
+
+### 2026-12-23T02:55:45Z took 0.56s
+$ walk left 1 | walk up 1 | walk left 3 | look
+> walk left 1
+  at (7,8), moved 1 of 1
+> walk up 1
+  at (7,7), moved 1 of 1
+> walk left 3
+  went through a warp to Route31_VioletGate (11,5)
+  (you stand on a door mat: `goto 11 5` goes through it, walking RIGHT)
+> look
+  Route31_VioletGate (11,5) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +##....N....##+
+     3 +#.#########.#+
+     4 +#...........#+
+     5 +#D......N..@#+
+     6 +#...........#+
+     7 +#.#########.#+
+     8 +##.........##+
+     9 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) POLICEMAN
+    (8, 5) COOLTRAINER_F
+  doors/warps: (1,5)->VIOLET_CITY; (11,5)->ROUTE31
+[Route31_VioletGate (11,5) facing LEFT; free to move]
+
+### 2026-12-23T02:55:47Z took 0.80s
+$ goto 1 5 | walk left 1 | frames 60 | look
+> goto 1 5
+  went through (walking LEFT): now in VioletCity (36,29)
+> walk left 1
+  at (35,29), moved 1 of 1
+> frames 60
+  frame=141835
+> look
+  VioletCity (35,29) facing LEFT; free to move
+                3         4    
+       123456789012345678901234
+    20 ...S...............####+
+    21 ...................####+
+    22 ...................####+
+    23 ...................####+
+    24 ...................####+
+    25 ...................####+
+    26 ...............########+
+    27 ......N.#####...######.+
+    28 ###.....#####...######.+
+    29 ###.....#####.@D######.+
+    30 ###.....##D##...######.+
+    31 ...............########+
+    32 ...............########+
+    33 ...............########+
+    34 ...............########+
+    35 ...............########+
+    36 #######################+
+    37 #######################+
+    38 #######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 20) BALDING_MAN
+    (27, 27) LASS
+    (24, 12) BOY
+    (12, 23) OLD_MAN_1
+    (6, 26) YOUNGSTER
+  doors/warps: (13,19)->VIOLET_CITY_MART; (21,19)->VIOLET_CITY_GYM; (29,19)->VIOLET_CITY_EARLS_ACADEMY; (5,19)->VIOLET_CITY_NICKNAME_SPEECH_HOUSE; (31,30)->VIOLET_CITY_POKEMON_CENTER_1F; (20,30)->VIOLET_CITY_KYLES_HOUSE; (25,5)->VIOLET_CITY_SPROUT_TOWER_1F; (36,29)->ROUTE31_VIOLET_GATE
+  signs/hidden: (24,20) (17,19) (28,8) (33,19) (13,35) (39,18)
+  connections: down->ROUTE32; left->ROUTE36
+[VioletCity (35,29) facing LEFT; free to move]
+
+### 2026-12-23T02:55:48Z took 0.62s
+$ goto 31 30 | look
+> goto 31 30
+  went through the door: now in VioletCity_PokemonCenter_1F (7,8)
+> look
+  VioletCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +..N.#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#..........##..+
+     7 +....N......##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) YOUNGSTER
+    (2, 3) BOY
+  doors/warps: (7,8)->VIOLET_CITY
+  text: EXIT
+[VioletCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:55:52Z took 2.57s
+$ walk up 1 | goto 7 4 | press UP | press A | text 80 | save | goto 2 4 | press UP | press A | text 60 | goto 4 6 | press DOWN | press A | text 60
+> walk up 1
+  at (7,7), moved 1 of 1
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=142165
+> press A
+  frame=142181
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 2 4
+  at (2,4)
+> press UP
+  frame=143696
+> press A
+  frame=143712
+> text 60
+  "A guy named BILL made the POKéMON PC storage system."
+  -> free to move
+> goto 4 6
+  at (4,6)
+> press DOWN
+  frame=143921
+> press A
+  frame=143937
+> text 60
+  "POKéMON are smart. They won’t obey a TRAINER they don’t respect. / Without the right GYM BADGES, they will just do as they please."
+  -> free to move
+[VioletCity_PokemonCenter_1F (4,6) facing DOWN; free to move]
+
+### 2026-12-23T02:55:56Z took 1.47s
+$ goto 7 8 | walk down 1 | goto 13 19 | walk up 1 | look
+> goto 7 8
+  went through (walking DOWN): now in VioletCity (31,30)
+> walk down 1
+  at (31,31), moved 1 of 1
+> goto 13 19
+  went through the door: now in VioletCity_Mart (4,7)
+> walk up 1
+  at (4,6), moved 1 of 1
+> look
+  VioletCity_Mart (4,6) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N...#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##.@..##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (9, 5) OLD_WOMAN
+    (6, 2) COOLTRAINER_M
+  doors/warps: (4,7)->VIOLET_CITY
+[VioletCity_Mart (4,6) facing UP; free to move]
+
+### 2026-12-23T02:56:00Z took 2.47s
+$ goto 4 3 | press LEFT | buy POKE_BALL 4 | goto 4 7 | walk down 1 | goto 36 29 | walk right 1 | goto 10 5 | walk right 1 | state | look
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=144881
+> buy POKE_BALL 4
+  bought POKE_BALL x4: spent 800, money now 1196
+> goto 4 7
+  went through (walking DOWN): now in VioletCity (13,19)
+> walk down 1
+  at (13,20), moved 1 of 1
+> goto 36 29
+  went through (walking RIGHT): now in Route31_VioletGate (1,5)
+> walk right 1
+  at (2,5), moved 1 of 1
+> goto 10 5
+  at (10,5)
+> walk right 1
+  at (11,5), moved 1 of 1
+> state
+  frame 146840  overworld
+  map Route31_VioletGate (44.7)  x 11 y 5  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  9  hp 26/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 24/24       TACKLE, STRING_SHOT, HARDEN
+> look
+  Route31_VioletGate (11,5) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +##....N....##+
+     3 +#.#########.#+
+     4 +#...........#+
+     5 +#D......N..@#+
+     6 +#...........#+
+     7 +#.#########.#+
+     8 +##.........##+
+     9 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) POLICEMAN
+    (8, 5) COOLTRAINER_F
+  doors/warps: (1,5)->VIOLET_CITY; (11,5)->ROUTE31
+[Route31_VioletGate (11,5) facing RIGHT; free to move]
+
+### 2026-12-23T02:56:03Z took 1.06s
+$ walk right 1 | goto 36 5 | state | look
+> walk right 1
+  went through a warp to Route31 (7,7)
+  (you stand on a door mat: `goto 7 7` goes through it, walking LEFT)
+> goto 36 5
+  went through a door or stairs: now in DarkCave_VioletEntrance (36,5)
+> state
+  frame 147324  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 36 y 5  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  9  hp 26/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 24/24       TACKLE, STRING_SHOT, HARDEN
+> look
+  DarkCave_VioletEntrance (36,5) facing UP; a menu or scene, not the overworld (look at a shot)
+               3         4  
+       234567890123456789012
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ####################+
+     2 ~~##########......##+
+     3 ~~##S############.##+
+     4 ~~~~~~##....#####.##+
+     5 ~~~~~~##...###@##.##+
+     6 ~~~~~~##..........##+
+     7 ~~~~~~##..........##+
+     8 ..................##+
+     9 .............N....##+
+    10 ..##########,,....##+
+    11 vv##########,,....##+
+    12 ..##....####,,,,####+
+    13 .N##....####,,,,####+
+    14 ..##....,,,,,,######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 7) ITEM_BALL
+    (11, 5) ITEM_BALL
+    (23, 13) ITEM_BALL
+    (35, 9) ITEM_BALL
+    (6, 26) ROCK_SMASH_ROCK
+  doors/warps: 
+  signs/hidden: (26,3)
+[DarkCave_VioletEntrance (36,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:56:04Z took 0.47s
+$ frames 200 | look | shot
+> frames 200
+  frame=147524
+> look
+  DarkCave_VioletEntrance (3,15) facing UP; free to move
+        0         1       
+        012345678901234567
+     6 +##..#...<..#~~~~~~
+     7 +##..#...<..#~~~~~~
+     8 +##.##.N.<...~~~~~~
+     9 +##.####.<...~~~~~~
+    10 +##....<.<...~~~~##
+    11 +##vv#.<.<...~~~~##
+    12 +##..#.<.~~~~~~~~##
+    13 +##....<.~~~~~~~~##
+    14 +##..###N........N.
+    15 +##.@###...###...#.
+    16 +##################
+    17 +##################
+    18 +##################
+    19 +##################
+    20 +##################
+    21 +##################
+    22 +##################
+    23 +##################
+    24 +##################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) ITEM_BALL
+    (36, 22) ITEM_BALL
+    (35, 9) ITEM_BALL
+    (30, 28) ITEM_BALL
+    (16, 14) ROCK_SMASH_ROCK
+    (27, 6) ROCK_SMASH_ROCK
+    (7, 14) ROCK_SMASH_ROCK
+    (36, 31) ROCK_SMASH_ROCK
+  doors/warps: (3,15)->ROUTE31; (17,1)->DARK_CAVE_BLACKTHORN_ENTRANCE; (35,33)->ROUTE46
+  signs/hidden: (26,3)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994564775.png
+[DarkCave_VioletEntrance (3,15) facing UP; free to move]
+
+### 2026-12-23T02:56:07Z took 0.82s
+$ walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | b
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: PIDGEY lv9 hp 18/26 
+    foe: CATERPIE lv5 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 18 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 34 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: PIDGEY lv9 26/26 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: METAPOD lv7 24/24 
+    last text: ZUBAT♂
+[DarkCave_VioletEntrance (3,15) facing UP; battle]
+
+### 2026-12-23T02:56:08Z took 0.39s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994568746.png
+[DarkCave_VioletEntrance (3,15) facing UP; battle]
+
+### 2026-12-23T02:56:11Z took 0.82s
+$ wait battle-menu 1500 | b | shot
+> wait battle-menu 1500
+  battle-menu at frame 148364
+> b
+  WILD battle; battle
+    you: PIDGEY lv9 hp 26/26 
+    foe: ZUBAT lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: PIDGEY lv9 26/26 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: METAPOD lv7 24/24 
+    last text: What will PIDGEY do?
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994571883.png
+[DarkCave_VioletEntrance (3,15) facing UP; battle]
+
+### 2026-12-23T02:56:16Z took 2.52s
+$ switch METAPOD | switch PIDGEY | run | state
+> switch METAPOD
+  ZUBAT♂
+  PIDGEY, that’s enough! Come back!
+  Go! METAPOD!
+  METAPOD♀
+  Wild ZUBAT used LEECH LIFE!
+  METAPOD had its energy drained!
+  -> menu; out now: METAPOD 22/24
+> switch PIDGEY
+  ZUBAT♂
+  METAPOD, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Wild ZUBAT used LEECH LIFE!
+  It’s not very effective…
+  PIDGEY had its energy drained!
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 25/26
+> run
+  Got away safely! /
+  -> battle over
+> state
+  frame 150546  overworld
+  map DarkCave_VioletEntrance (44.96)  x 3 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    PIDGEY       lv  9  hp 25/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+[DarkCave_VioletEntrance (3,15) facing UP; free to move]
+
+### 2026-12-23T02:56:18Z took 1.19s
+$ walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | wait battle-menu 600 | b
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> wait battle-menu 600
+  error: no battle-menu within 600 frames
+  (that failed: the rest of this call is skipped)
+[DarkCave_VioletEntrance (3,15) facing RIGHT; free to move]
+
+### 2026-12-23T02:56:20Z took 0.62s
+$ walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+[DarkCave_VioletEntrance (2,15) facing RIGHT; battle]
+
+### 2026-12-23T02:56:22Z took 0.60s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 152132
+> b
+  WILD battle; battle
+    you: PIDGEY lv9 hp 25/26 
+    foe: ZUBAT lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: PIDGEY lv9 25/26 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: METAPOD lv7 22/24 
+    last text: What will PIDGEY do?
+[DarkCave_VioletEntrance (2,15) facing RIGHT; battle]
+
+### 2026-12-23T02:56:25Z took 2.04s
+$ fight 1 | ball POKE_BALL | state
+> fight 1
+  PIDGEY used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  It’s not very effective…
+  PIDGEY had its energy drained!
+  -> menu; you PIDGEY 24/26 , foe: ZUBAT lv5 HP bar 26/48 
+> ball POKE_BALL
+  ZUBAT♂
+  DEBUG used POKé BALL!
+  Gotcha! ZUBAT was caught! /
+  Give a nickname to the captured ZUBAT?
+  -> battle over; CAUGHT (now in the party)
+> state
+  frame 154124  overworld
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    PIDGEY       lv  9  hp 24/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+[DarkCave_VioletEntrance (2,15) facing RIGHT; free to move]
+
+### 2026-12-23T02:56:29Z took 2.25s
+$ walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | wait battle-menu 1500 | b
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 0 of 1 (blocked or turned)
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[DarkCave_VioletEntrance (3,15) facing RIGHT; free to move]
+
+### 2026-12-23T02:56:31Z took 0.71s
+$ walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1 | walk up 1 | walk left 1 | walk down 1 | walk right 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk right 1
+  at (3,15), moved 1 of 1
+> walk up 1
+  at (3,14), moved 1 of 1
+> walk left 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T02:56:33Z took 0.68s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 157011
+> b
+  WILD battle; battle
+    you: PIDGEY lv9 hp 24/26 
+    foe: GEODUDE lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: PIDGEY lv9 24/26 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: METAPOD lv7 22/24 
+    party 5: ZUBAT lv5 11/20 
+    last text: What will PIDGEY do?
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T02:56:36Z took 1.09s
+$ fight 1 | ball POKE_BALL | state
+> fight 1
+  PIDGEY used TACKLE!
+  It’s not very effective…
+  Wild GEODUDE used DEFENSE CURL!
+  Wild GEODUDE’s DEFENSE rose!
+  -> menu; you PIDGEY 24/26 , foe: GEODUDE lv5 HP bar 42/48 
+> ball POKE_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 157805  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    PIDGEY       lv  9  hp 24/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:56:38Z took 0.65s
+$ frames 300 | shot | state
+> frames 300
+  frame=158105
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994597921.png
+> state
+  frame 158107  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    PIDGEY       lv  9  hp 24/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:56:41Z took 1.38s
+$ press A | frames 900 | shot | state
+> press A
+  frame=158123
+> frames 900
+  frame=159023
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994601818.png
+> state
+  frame 159025  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    PIDGEY       lv  9  hp 21/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T02:56:43Z took 0.44s
+$ b
+> b
+  WILD battle; battle
+    you: PIDGEY lv9 hp 21/26 
+    foe: GEODUDE lv5 HP bar 42/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: PIDGEY lv9 21/26 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: METAPOD lv7 22/24 
+    party 5: ZUBAT lv5 11/20 
+    last text: What will PIDGEY do?
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T02:56:46Z took 0.75s
+$ ball POKE_BALL | state | bag
+> ball POKE_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 159219  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    PIDGEY       lv  9  hp 21/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+> bag
+  ITEMS: POTION x3
+  KEY ITEMS: BICYCLE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: -
+  BERRIES: -
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:56:48Z took 0.48s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994608285.png
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:56:52Z took 1.46s
+$ press A | frames 900 | shot | state
+> press A
+  frame=159237
+> frames 900
+  frame=160137
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994612372.png
+> state
+  frame 160139  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    PIDGEY       lv  9  hp 21/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T02:56:54Z took 0.35s
+$ b
+> b
+  WILD battle; battle
+    you: PIDGEY lv9 hp 21/26 
+    foe: GEODUDE lv5 HP bar 42/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+    party 1: PIDGEY lv9 21/26 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: METAPOD lv7 22/24 
+    party 5: ZUBAT lv5 11/20 
+    last text: Gotcha! GEODUDE was caught! /
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T02:56:56Z took 1.23s
+$ press B | frames 200 | press B | frames 200 | press B | frames 200 | press B | frames 200 | state | shot
+> press B
+  frame=160155
+> frames 200
+  frame=160355
+> press B
+  frame=160371
+> frames 200
+  frame=160571
+> press B
+  frame=160587
+> frames 200
+  frame=160787
+> press B
+  frame=160803
+> frames 200
+  frame=161003
+> state
+  frame 161003  overworld
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    PIDGEY       lv  9  hp 21/26       TACKLE, SAND_ATTACK, GUST
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    METAPOD      lv  7  hp 22/24       TACKLE, STRING_SHOT, HARDEN
+    ZUBAT        lv  5  hp 11/20       LEECH_LIFE
+    GEODUDE      lv  5  hp 17/19       TACKLE, DEFENSE_CURL
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994616666.png
+[DarkCave_VioletEntrance (2,15) facing DOWN; free to move]
+
+### 2026-12-23T02:57:00Z took 0.51s
+$ goto 3 15 | look
+> goto 3 15
+  went through (walking DOWN): now in Route31 (36,6)
+> look
+  Route31 (36,6) facing DOWN; script or conversation running (use text)
+               3         4  
+       234567890123456789012
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ####################+
+     2 ~~##########......##+
+     3 ~~###############.##+
+     4 ~~~~~~##....#####.##+
+     5 ~~~~~~##...S##D##.##+
+     6 ~~~~~~##......@...##+
+     7 ~~~~~~##..........##+
+     8 .............N....##+
+     9 ..................##+
+    10 ..##########,,....##+
+    11 vv##########,,....##+
+    12 ..##....####,,,,####+
+    13 .N##....####,,,,####+
+    14 ..##....,,,,,,######+
+    15 ..##....,,,,,,######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 7) FISHER
+    (11, 5) YOUNGSTER
+    (23, 13) BUG_CATCHER TRAINER sight 4
+    (35, 8) COOLTRAINER_M
+  doors/warps: (7,7)->ROUTE31_VIOLET_GATE; (36,5)->DARK_CAVE_VIOLET_ENTRANCE
+  signs/hidden: (9,5) (33,5) (36,5) (18,7)
+  connections: down->ROUTE30
+  text: POKé BALL is selected.
+[Route31 (36,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:57:03Z took 1.08s
+$ walk down 1 | goto 7 7 | look
+> walk down 1
+  at (36,7), moved 1 of 1
+> goto 7 7
+  went through (walking LEFT): now in Route31_VioletGate (11,5)
+> look
+  Route31_VioletGate (11,5) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +##....N....##+
+     3 +#.#########.#+
+     4 +#...........#+
+     5 +#D......N..@#+
+     6 +#...........#+
+     7 +#.#########.#+
+     8 +##.........##+
+     9 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) POLICEMAN
+    (8, 5) COOLTRAINER_F
+  doors/warps: (1,5)->VIOLET_CITY; (11,5)->ROUTE31
+[Route31_VioletGate (11,5) facing LEFT; free to move]
+
+### 2026-12-23T02:57:08Z took 3.50s
+$ goto 1 5 | walk left 1 | goto 31 30 | walk up 1 | goto 7 4 | press UP | press A | text 80 | save | goto 7 8 | walk down 1 | goto 25 5 | look
+> goto 1 5
+  went through (walking LEFT): now in VioletCity (36,29)
+> walk left 1
+  at (35,29), moved 1 of 1
+> goto 31 30
+  went through the door: now in VioletCity_PokemonCenter_1F (7,8)
+> walk up 1
+  at (7,7), moved 1 of 1
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=162286
+> press A
+  frame=162302
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in VioletCity (31,30)
+> walk down 1
+  at (31,31), moved 1 of 1
+> goto 25 5
+  went through the door: now in VioletCity_SproutTower_1F (10,15)
+> look
+  VioletCity_SproutTower_1F (10,15) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     6 +##D.#....##....#..##+
+     7 +##..#....##....#..##+
+     8 +#####.N..##....#####+
+     9 +##..#..........#..##+
+    10 +##..#..........#..##+
+    11 +##..#..........#..##+
+    12 +##..#......N...#..##+
+    13 +##..####....####..##+
+    14 +##.....#....#.....##+
+    15 +##.....S.D@.S.....##+
+    16 +####################+
+    17 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 5) OLD_MAN_1 TRAINER sight 3
+    (7, 4) OLD_MAN_1
+    (6, 8) OLD_MAN_1
+    (11, 12) OLD_WOMAN
+  doors/warps: (9,15)->VIOLET_CITY; (10,15)->VIOLET_CITY; (6,4)->VIOLET_CITY_SPROUT_TOWER_2F; (2,6)->VIOLET_CITY_SPROUT_TOWER_2F; (17,3)->VIOLET_CITY_SPROUT_TOWER_2F
+  signs/hidden: (7,15) (12,15)
+[VioletCity_SproutTower_1F (10,15) facing UP; free to move]
+
+### 2026-12-23T02:57:11Z took 1.31s
+$ lead METAPOD | goto 6 4 | look
+> lead METAPOD
+  party now: METAPOD, CHIKORITA, SPINARAK, PIDGEY, ZUBAT, GEODUDE
+> goto 6 4
+  went through a door or stairs: now in VioletCity_SproutTower_2F (6,4)
+> look
+  VioletCity_SproutTower_2F (6,4) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +##..#..........#..##+
+     2 +##..#.........##..##+
+     3 +##..#.......N....D##+
+     4 +##..#.@.####......##+
+     5 +##..#...####......##+
+     6 +##D.#.##.##.##....##+
+     7 +##..#.##.##.##....##+
+     8 +##..####.##.########+
+     9 +##..#.##....##.#..##+
+    10 +##..#...####...#..##+
+    11 +##..#...####...#..##+
+    12 +##..#..........#..##+
+    13 +##..############..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 3) OLD_MAN_1 TRAINER sight 3
+    (9, 14) OLD_MAN_1 TRAINER sight 3
+  doors/warps: (6,4)->VIOLET_CITY_SPROUT_TOWER_1F; (2,6)->VIOLET_CITY_SPROUT_TOWER_1F; (17,3)->VIOLET_CITY_SPROUT_TOWER_1F; (10,14)->VIOLET_CITY_SPROUT_TOWER_3F
+  signs/hidden: (12,15)
+[VioletCity_SproutTower_2F (6,4) facing UP; free to move]
+
+### 2026-12-23T02:57:14Z took 0.94s
+$ goto 12 4 | b | look
+> goto 12 4
+  stopped at (12, 2): a script or conversation started (use text): However hard we battle, the TOWER will stand strong.
+> b
+  not in a battle
+> look
+  VioletCity_SproutTower_2F (12,2) facing RIGHT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +##..#..........#..##+
+     2 +##..#.......@.##..##+
+     3 +##..#.......N....D##+
+     4 +##..#.D.####......##+
+     5 +##..#...####......##+
+     6 +##D.#.##.##.##....##+
+     7 +##..#.##.##.##....##+
+     8 +##..####.##.########+
+     9 +##..#.##....##.#..##+
+    10 +##..#...####...#..##+
+    11 +##..#...####...#..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 3) OLD_MAN_1 TRAINER sight 3
+    (9, 14) OLD_MAN_1 TRAINER sight 3
+  doors/warps: (6,4)->VIOLET_CITY_SPROUT_TOWER_1F; (2,6)->VIOLET_CITY_SPROUT_TOWER_1F; (17,3)->VIOLET_CITY_SPROUT_TOWER_1F; (10,14)->VIOLET_CITY_SPROUT_TOWER_3F
+  signs/hidden: (12,15)
+  text: However hard we battle, the TOWER will stand strong.
+[VioletCity_SproutTower_2F (12,2) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:57:17Z took 1.71s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "However hard we battle, the TOWER will stand strong."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 166402
+> b
+  TRAINER battle; battle
+    you: METAPOD lv7 hp 24/24 
+    foe: BELLSPROUT lv6 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: HARDEN NORMAL pp 30 power - accuracy -  The user stiffens all the muscles in its body to raise its DEFENSE stat.
+    party 1: METAPOD lv7 24/24 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv9 26/26 
+    party 5: ZUBAT lv5 20/20 
+    party 6: GEODUDE lv5 19/19 
+    last text: What will METAPOD do?
+[VioletCity_SproutTower_2F (12,2) facing RIGHT; battle]
+
+### 2026-12-23T02:57:20Z took 1.99s
+$ switch PIDGEY | auto 3 | state
+> switch PIDGEY
+  BELLSPROUT♂
+  METAPOD, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Foe BELLSPROUT used GROWTH!
+  Foe BELLSPROUT’s SP. ATK rose!
+  -> menu; out now: PIDGEY 26/26
+> auto 3
+  PIDGEY used GUST!
+  A critical hit!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  METAPOD gained 54 EXP. Points! /
+  PIDGEY gained 54 EXP. Points! /
+  EXPERT NICO is about to use BELLSPROUT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 168034  not in the overworld (menu, battle or script screen)
+  map VioletCity_SproutTower_2F (43.20)  x 12 y 2  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    METAPOD      lv  7  hp 24/24       TACKLE, STRING_SHOT, HARDEN
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv  9  hp 26/26       TACKLE, SAND_ATTACK, GUST
+    ZUBAT        lv  5  hp 20/20       LEECH_LIFE
+    GEODUDE      lv  5  hp 19/19       TACKLE, DEFENSE_CURL
+[VioletCity_SproutTower_2F (12,2) facing RIGHT; battle]
+
+### 2026-12-23T02:57:24Z took 2.58s
+$ switch ZUBAT | switch PIDGEY | auto 3 | state
+> switch ZUBAT
+  BELLSPROUT♂
+  PIDGEY, good! Come back!
+  Go! ZUBAT!
+  ZUBAT♂
+  EXPERT NICO sent out BELLSPROUT!
+  BELLSPROUT♂
+  -> menu; out now: ZUBAT 20/20
+> switch PIDGEY
+  BELLSPROUT♂
+  ZUBAT, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Foe BELLSPROUT used VINE WHIP!
+  It’s not very effective…
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 24/26
+> auto 3
+  PIDGEY used GUST!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  PIDGEY gained 54 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 10! /
+  ZUBAT gained 54 EXP. Points! /
+  EXPERT NICO is about to use BELLSPROUT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 170626  not in the overworld (menu, battle or script screen)
+  map VioletCity_SproutTower_2F (43.20)  x 12 y 2  money 1196
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    METAPOD      lv  7  hp 24/24       TACKLE, STRING_SHOT, HARDEN
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv 10  hp 26/28       TACKLE, SAND_ATTACK, GUST
+    ZUBAT        lv  5  hp 20/20       LEECH_LIFE
+    GEODUDE      lv  5  hp 19/19       TACKLE, DEFENSE_CURL
+[VioletCity_SproutTower_2F (12,2) facing RIGHT; battle]
+
+### 2026-12-23T02:57:28Z took 2.48s
+$ switch METAPOD | switch PIDGEY | auto 3 | state
+> switch METAPOD
+  BELLSPROUT♂
+  PIDGEY, good! Come back!
+  Go! METAPOD!
+  METAPOD♀
+  EXPERT NICO sent out BELLSPROUT!
+  BELLSPROUT♂
+  -> menu; out now: METAPOD 24/24
+> switch PIDGEY
+  BELLSPROUT♂
+  METAPOD, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Foe BELLSPROUT used GROWTH!
+  Foe BELLSPROUT’s SP. ATK rose!
+  -> menu; out now: PIDGEY 26/28
+> auto 3
+  PIDGEY used GUST!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  METAPOD gained 63 EXP. Points! /
+  PIDGEY gained 63 EXP. Points! /
+  Player defeated EXPERT NICO! /
+  I fought hard but I’m too weak.
+  DEBUG got ¥280 for winning! /
+  -> battle over
+> state
+  frame 173104  overworld
+  map VioletCity_SproutTower_2F (43.20)  x 12 y 2  money 1476
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    METAPOD      lv  7  hp 24/24       TACKLE, STRING_SHOT, HARDEN
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv 10  hp 26/28       TACKLE, SAND_ATTACK, GUST
+    ZUBAT        lv  5  hp 20/20       LEECH_LIFE
+    GEODUDE      lv  5  hp 19/19       TACKLE, DEFENSE_CURL
+[VioletCity_SproutTower_2F (12,2) facing RIGHT; free to move]
+
+### 2026-12-23T02:57:30Z took 0.50s
+$ goto 9 13 | b | look
+> goto 9 13
+  no way found from (12, 2) to (9,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VioletCity_SproutTower_2F (12,2) facing RIGHT; free to move]
+
+### 2026-12-23T02:57:32Z took 0.55s
+$ goto 17 3 | look
+> goto 17 3
+  went through a door or stairs: now in VioletCity_SproutTower_1F (17,3)
+> look
+  VioletCity_SproutTower_1F (17,3) facing RIGHT; free to move
+              1         2
+       345678901234567890
+    -1 ++++++++++++++++++
+     0 #################+
+     1 ...............##+
+     2 .############..##+
+     3 .#..........#.@##+
+     4 .#.DN.......#..##+
+     5 N#..........#..##+
+     6 .#....##....#..##+
+     7 .#....##....#..##+
+     8 ##.N..##....#####+
+     9 .#..........#..##+
+    10 .#..........#..##+
+    11 .#..........#..##+
+    12 .#......N...#..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 5) OLD_MAN_1 TRAINER sight 3
+    (7, 4) OLD_MAN_1
+    (6, 8) OLD_MAN_1
+    (11, 12) OLD_WOMAN
+  doors/warps: (9,15)->VIOLET_CITY; (10,15)->VIOLET_CITY; (6,4)->VIOLET_CITY_SPROUT_TOWER_2F; (2,6)->VIOLET_CITY_SPROUT_TOWER_2F; (17,3)->VIOLET_CITY_SPROUT_TOWER_2F
+  signs/hidden: (7,15) (12,15)
+[VioletCity_SproutTower_1F (17,3) facing RIGHT; free to move]
+
+### 2026-12-23T02:57:34Z took 0.30s
+$ goto 3 8 | b | look
+> goto 3 8
+  no way found from (17, 3) to (3,8): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VioletCity_SproutTower_1F (17,3) facing RIGHT; free to move]
+
+### 2026-12-23T02:57:35Z took 0.40s
+$ map
+> map
+  VioletCity_SproutTower_1F (17,3) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +##................##+
+     2 +##..############..##+
+     3 +##..#..........#.@##+
+     4 +##..#.DN.......#..##+
+     5 +##.N#..........#..##+
+     6 +##D.#....##....#..##+
+     7 +##..#....##....#..##+
+     8 +#####.N..##....#####+
+     9 +##..#..........#..##+
+    10 +##..#..........#..##+
+    11 +##..#..........#..##+
+    12 +##..#......N...#..##+
+    13 +##..####....####..##+
+    14 +##.....#....#.....##+
+    15 +##.....S.DD.S.....##+
+    16 +####################+
+    17 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 5) OLD_MAN_1 TRAINER sight 3
+    (7, 4) OLD_MAN_1
+    (6, 8) OLD_MAN_1
+    (11, 12) OLD_WOMAN
+  doors/warps: (9,15)->VIOLET_CITY; (10,15)->VIOLET_CITY; (6,4)->VIOLET_CITY_SPROUT_TOWER_2F; (2,6)->VIOLET_CITY_SPROUT_TOWER_2F; (17,3)->VIOLET_CITY_SPROUT_TOWER_2F
+  signs/hidden: (7,15) (12,15)
+[VioletCity_SproutTower_1F (17,3) facing RIGHT; free to move]
+
+### 2026-12-23T02:57:39Z took 0.92s
+$ goto 2 6 | look
+> goto 2 6
+  stopped at (3, 2): a script or conversation started (use text): We stand guard in this tower. / Here, we express our gratitude to honor all POKéMON.
+> look
+  VioletCity_SproutTower_1F (3,2) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +##................
+     2 +##.@############..
+     3 +##.N#..........#.D
+     4 +##..#.DN.......#..
+     5 +##..#..........#..
+     6 +##D.#....##....#..
+     7 +##..#....##....#..
+     8 +#####....##....###
+     9 +##..#.N........#..
+    10 +##..#..........#..
+    11 +##..#..........#..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 3) OLD_MAN_1 TRAINER sight 3
+    (7, 4) OLD_MAN_1
+    (6, 9) OLD_MAN_1
+    (11, 12) OLD_WOMAN
+  doors/warps: (9,15)->VIOLET_CITY; (10,15)->VIOLET_CITY; (6,4)->VIOLET_CITY_SPROUT_TOWER_2F; (2,6)->VIOLET_CITY_SPROUT_TOWER_2F; (17,3)->VIOLET_CITY_SPROUT_TOWER_2F
+  signs/hidden: (7,15) (12,15)
+  text: We stand guard in this tower. / Here, we express our gratitude to honor all POKéMON.
+[VioletCity_SproutTower_1F (3,2) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:57:42Z took 1.83s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "We stand guard in this tower. / Here, we express our gratitude to honor all POKéMON."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 174553
+> b
+  TRAINER battle; battle
+    you: METAPOD lv7 hp 24/24 
+    foe: BELLSPROUT lv6 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: HARDEN NORMAL pp 30 power - accuracy -  The user stiffens all the muscles in its body to raise its DEFENSE stat.
+    party 1: METAPOD lv7 24/24 
+    party 2: CHIKORITA lv8 27/27 
+    party 3: SPINARAK lv4 17/17 
+    party 4: PIDGEY lv10 26/28 
+    party 5: ZUBAT lv5 20/20 
+    party 6: GEODUDE lv5 19/19 
+    last text: What will METAPOD do?
+[VioletCity_SproutTower_1F (3,2) facing DOWN; battle]
+
+### 2026-12-23T02:57:45Z took 1.96s
+$ switch PIDGEY | auto 3 | state
+> switch PIDGEY
+  BELLSPROUT♂
+  METAPOD, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Foe BELLSPROUT used GROWTH!
+  Foe BELLSPROUT’s SP. ATK rose!
+  -> menu; out now: PIDGEY 26/28
+> auto 3
+  PIDGEY used GUST!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  METAPOD gained 54 EXP. Points! /
+  METAPOD grew to LV. 8! /
+  PIDGEY gained 54 EXP. Points! /
+  EXPERT CHOW is about to use BELLSPROUT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 176433  not in the overworld (menu, battle or script screen)
+  map VioletCity_SproutTower_1F (43.19)  x 3 y 2  money 1476
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    METAPOD      lv  8  hp 27/27       TACKLE, STRING_SHOT, HARDEN
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  4  hp 17/17       POISON_STING, STRING_SHOT
+    PIDGEY       lv 10  hp 26/28       TACKLE, SAND_ATTACK, GUST
+    ZUBAT        lv  5  hp 20/20       LEECH_LIFE
+    GEODUDE      lv  5  hp 19/19       TACKLE, DEFENSE_CURL
+[VioletCity_SproutTower_1F (3,2) facing DOWN; battle]
+
+### 2026-12-23T02:57:49Z took 2.88s
+$ switch SPINARAK | switch PIDGEY | auto 3 | state
+> switch SPINARAK
+  BELLSPROUT♂
+  PIDGEY, good! Come back!
+  Go! SPINARAK!
+  SPINARAKCome back!
+  SPINARAK♂
+  EXPERT CHOW sent out BELLSPROUT!
+  BELLSPROUT♂
+  -> menu; out now: SPINARAK 17/17
+> switch PIDGEY
+  BELLSPROUT♂
+  SPINARAK, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Foe BELLSPROUT used VINE WHIP!
+  It’s not very effective…
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 24/28
+> auto 3
+  PIDGEY used GUST!
+  A critical hit!
+  It’s super effective!
+  Foe BELLSPROUT fainted! /
+  SPINARAK gained 54 EXP. Points! /
+  SPINARAK grew to LV. 5! /
+  PIDGEY gained 54 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 11! /
+  EXPERT CHOW is about to use BELLSPROUT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 179361  not in the overworld (menu, battle or script screen)
+  map VioletCity_SproutTower_1F (43.19)  x 3 y 2  money 1476
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    METAPOD      lv  8  hp 27/27       TACKLE, STRING_SHOT, HARDEN
+    CHIKORITA    lv  8  hp 27/27       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 11  hp 26/30       TACKLE, SAND_ATTACK, GUST
+    ZUBAT        lv  5  hp 20/20       LEECH_LIFE
+    GEODUDE      lv  5  hp 19/19       TACKLE, DEFENSE_CURL
+[VioletCity_SproutTower_1F (3,2) facing DOWN; battle]
+

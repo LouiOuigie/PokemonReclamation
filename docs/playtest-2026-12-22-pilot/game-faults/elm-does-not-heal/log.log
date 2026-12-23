@@ -1,0 +1,26 @@
+build a12f8a3dd
+$ play.py SESSION state "press A" "text 80" "frames 200" state shot
+> state
+  frame 41992  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+> press A
+  frame=42008
+> text 80
+  "ELM: MR. POKéMON’s house is on ROUTE 30, north of CHERRYGROVE CITY. Take ROUTE 29 west. / If your POKéMON are hurt, come back here and I will see to them."
+  -> free to move
+> frames 200
+  frame=42448
+> state
+  frame 42448  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (2):
+    CHIKORITA    lv  6  hp 4/23        TACKLE, GROWL
+    PIDGEY       lv  4  hp 2/17        TACKLE
+> shot
+  .reclamation/emu/fault-elm/shots/fault-elm-1797994673569.png
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]

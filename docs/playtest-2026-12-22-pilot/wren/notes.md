@@ -74,3 +74,9 @@ Prior knowledge of this game's story: nothing
 - [68m] Got TM47 (Bugsy) and EXP. SHARE (Elm's aide in Azalea PC). Beat rival SILVER at Azalea west exit (Ember). Healed, saved, bought 6 balls + 6 Potions.
 - "TOGEPI lv5" in `state` is really the EGG (shot shows EGG). `hold EXP_SHARE TOGEPI` reports "holds NONE"; gave it to Bellsprout via bag menu. Next: Ilex Forest (west), catch teammates.
 - [71m] Ilex: herded FARFETCH'D (youngster's clue) back -> HM01 CUT; Bellsprout knows it; cut tree at (10,27). Met ERIKA at shrine. Now Route 34, heading north to Goldenrod.
+- [71-72m] Caught DROWZEE L19 (Route 34; psychic, for the team). Bellsprout learned SLEEP POWDER over Wrap. Beat 3 Route 34 trainers. In Goldenrod, healed + saved. Next: Gym.
+- [74m] LOSS 1 vs WHITNEY: her lead Clefairy (L22, Metronome) KO'd Quilava; then Teddiursa (L23, Scratch crit, Leer, Super Potions) beat Bellsprout+Drowzee. Miltank never came out. Plan: more XP from Route 34 trainers, buy better healing, retry.
+- [77m] Trained on Route 34/35; Bellsprout -> WEEPINBELL L21, Quilava L25.
+- [78m] LOSS 2 vs WHITNEY (Miltank L24: Stomp ~35-48 dmg, Attract; Sleep Powder works but Vine Whip only ~7/48). Do NOT risk a 3rd without a real change (Disable Stomp, or a Fighting type).
+- Harness: in battle `use POTION DROWZEE` says "no party screen opened" (did it by presses).
+- Harness bug: `auto 1` with Vine Whip Disabled loops 60 turns re-selecting it (use `fight N` with another move).

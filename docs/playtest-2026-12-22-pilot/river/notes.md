@@ -71,3 +71,5 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 59m: Start in Vermilion Center. Plan: ask people here for the next clue.
 60m: Fan Club chairman gave BIKE VOUCHER (Cerulean bike shop). House at (9,6): OLD ROD. Scientist (Oak's aide) by the Center: another aide has a package on ROUTE 2 -> went via Diglett's Cave.
 62-64m: Aide in Route 2 east building wants 10 species for HM05 (had 6). Caught Rattata, Pidgey (Route 2 north grass), Caterpie, Weedle (Viridian Forest; boxed). Got HM05 Flash.
+65-68m: Sold Nugget + Star Piece (+9900), got BICYCLE in Cerulean, taught Flash to Kadabra. Route 9 (from Cerulean: through house (30,11), back yard, east). Spearow trained 13->16; fainted to Venonat's poison (field poison). Healed + saved at Route 10 Center. Next: Rock Tunnel.
+69-72m: Rock Tunnel done (Flash via START>POKEMON>Kadabra; ladders: 1F 45,2 -> B1F 33,3 -> 1F 4,2... 20,13 -> B1F 2,3 -> 1F exit 18,37). Kadabra learned Psybeam over Teleport. Healed + saved in Lavender. Next: Route 8 west -> Celadon.
