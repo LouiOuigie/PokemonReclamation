@@ -137285,3 +137285,74 @@ $ press A | frames 60 | press A | frames 200 | press B | frames 100 | press A | 
     CHARIZARD    lv 74  hp 237/237     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, AERIAL_ACE  "BLAZE"
 [IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
 
+### 2026-12-23T19:28:39Z took 2.21s
+$ teach HM02 CHARIZARD AERIAL_ACE | state
+> teach HM02 CHARIZARD AERIAL_ACE
+  chose party member 6: CHARIZARD lv74
+  -> CHARIZARD now knows FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)
+> state
+  frame 123925  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    LAPRAS       lv 70  hp 298/298     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    CHARIZARD    lv 74  hp 237/237     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T19:28:42Z took 1.18s
+$ save | look | state
+> save
+  saved
+> look
+  IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move
+              1         2     
+       34567890123456789012345
+     1 #D####################+
+     2 ...#..################+
+     3 ..N...################+
+     4 .....#################+
+     5 ......################+
+     6 .....#################+
+     7 .N....################+
+     8 .....#################+
+     9 .......#######P#######+
+    10 .......###N.##@.......+
+    11 .......#######........+
+    12 ......................+
+    13 ...............##.##..+
+    14 ....N..........##.##..+
+    15 ......................+
+    16 ........D.............+
+    17 ######################+
+    18 +++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (4, 7) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 124621  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    LAPRAS       lv 70  hp 298/298     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    CHARIZARD    lv 74  hp 237/237     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T19:28:44Z took 0.37s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054124504.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+

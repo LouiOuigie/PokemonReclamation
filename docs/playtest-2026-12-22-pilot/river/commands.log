@@ -124956,3 +124956,402 @@ $ auto 2 | auto 2 | auto 2 | text 90 | state
     ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
 [SixIsland_PatternBush (51,8) facing LEFT; free to move]
 
+### 2026-12-23T19:28:38Z took 0.60s
+$ travel 39 9 | travel 39 8 | state
+> travel 39 9
+  at (39,9)
+> travel 39 8
+  at (39,8)
+> state
+  frame 1359014  overworld
+  map SixIsland_PatternBush (1.121)  x 39 y 8  money 38250
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (39,8) facing UP; free to move]
+
+### 2026-12-23T19:28:43Z took 4.16s
+$ press UP | press A | text 60 | wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | auto 2 | b
+> press UP
+  frame=1359030
+> press A
+  frame=1359046
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1359598
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Wild SPINARAK fainted! /
+  ALAKAZAM gained 108 EXP. Points! /
+  -> battle over
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> b
+  not in a battle
+[SixIsland_PatternBush (39,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:28:46Z took 1.69s
+$ text 90 | wait battle-menu 1500 | b
+> text 90
+  "I love BUG POKéMON. That’s why I’m here all the time. / Am I the only girl like that?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1363740
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv49 hp 130/130 
+    foe: SNUBBULL lv49 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 5 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv49 130/130 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[SixIsland_PatternBush (39,7) facing UP; battle]
+
+### 2026-12-23T19:28:50Z took 3.01s
+$ auto 1 | auto 1 | auto 1 | text 90 | state
+> auto 1
+  ALAKAZAM used PSYBEAM!
+  Foe SNUBBULL fainted! /
+  ALAKAZAM gained 661 EXP. Points! /
+  Player defeated LASS JOANA! /
+  I lost, but I’m still laughing. Am I the only girl like that?
+  RIVER got ¥784 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> auto 1
+  not in a battle
+> text 90
+  -> free to move
+> state
+  frame 1366204  overworld
+  map SixIsland_PatternBush (1.121)  x 39 y 7  money 39034
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (39,7) facing UP; free to move]
+
+### 2026-12-23T19:28:55Z took 3.20s
+$ travel 33 6 | text 90 | wait battle-menu 1500 | b
+> travel 33 6
+  ran from LEDYBA lv9: -> battle over
+  at (33,6)
+> text 90
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SixIsland_PatternBush (33,6) facing LEFT; free to move]
+
+### 2026-12-23T19:28:58Z took 1.96s
+$ press A | text 90 | wait battle-menu 1500 | b
+> press A
+  frame=1368580
+> text 90
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SixIsland_PatternBush (33,6) facing LEFT; free to move]
+
+### 2026-12-23T19:29:00Z took 0.84s
+$ look | travel 32 7 | press UP | press A | text 90 | state
+> look
+  SixIsland_PatternBush (33,6) facing LEFT; free to move
+        2         3         4       
+       90123456789012345678901234567
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+     5 .........,,,,N.....,,,,,,,,,,
+     6 ,,,,,,,,,,,,,,@,,,,,,,.......
+     7 .................,,,,N,,,,,,,
+     8 ,,,,,,,,,,,,,,,,,,,,,,,,,,.,,
+     9 ,,,,,.,,.,,.............,,.,,
+    10 ...,,.,,.,,.,,,,,,,,,,,,,,.,,
+    11 ,.,,,.,,....,,..,,.....,,,.,,
+    12 ,.,,,.,,.,,.,,,,,,,,,,,,,,.,,
+    13 ...,,,,,.,,.,,,,,,,,,,,,,,.,,
+    14 ,,.......,,.............,,,,,
+    15 ,,.,,,,,.,,,,,,,,,,,,,,,,,,,,
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 15) WOMAN_2 TRAINER sight 3
+    (10, 5) WOMAN_2 TRAINER sight 2
+    (51, 7) BUG_CATCHER TRAINER sight 2
+    (12, 13) BUG_CATCHER TRAINER sight 2
+    (37, 23) BUG_CATCHER TRAINER sight 1
+    (32, 5) YOUNGSTER TRAINER sight 2
+    (52, 20) YOUNGSTER TRAINER sight 4
+    (8, 21) LASS TRAINER sight 5
+    (40, 7) LASS TRAINER sight 3
+    (3, 9) CAMPER TRAINER sight 3
+    (19, 24) PICNICKER TRAINER sight 1
+    (30, 19) HIKER TRAINER sight 3
+  doors/warps: (54,26)->SIX_ISLAND_GREEN_PATH; (55,26)->SIX_ISLAND_GREEN_PATH; (56,26)->SIX_ISLAND_GREEN_PATH; (3,26)->SIX_ISLAND_GREEN_PATH; (4,26)->SIX_ISLAND_GREEN_PATH; (5,26)->SIX_ISLAND_GREEN_PATH
+> travel 32 7
+  stopped at (32, 7): a script or conversation started (use text): I lost, but I’m still laughing. Am I the only girl like that?
+> press UP
+  frame=1370291
+> press A
+  frame=1370307
+> text 90
+  "Look, look! There are funny patterns on the ground."
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1370487  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 32 y 7  money 39034
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (32,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:29:07Z took 5.89s
+$ wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | auto 2 | text 90 | state
+> wait battle-menu 1500
+  battle-menu at frame 1371419
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Foe WEEPINBELL fainted! /
+  ALAKAZAM gained 1519 EXP. Points! /
+  ALAKAZAM♀
+  ALAKAZAM grew to LV. 50! /
+  YOUNGSTER NASH is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  YOUNGSTER NASH is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  YOUNGSTER NASH is about to use WEEPINBELL. / Will RIVER change POKéMON?
+  YOUNGSTER NASH sent out WEEPINBELL!
+  WEEPINBELL♂
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Foe WEEPINBELL fainted! /
+  ALAKAZAM gained 1519 EXP. Points! /
+  YOUNGSTER NASH is about to use VICTREEBEL. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  YOUNGSTER NASH is about to use VICTREEBEL. / Will RIVER change POKéMON?
+  YOUNGSTER NASH is about to use VICTREEBEL. / Will RIVER change POKéMON?
+  YOUNGSTER NASH sent out VICTREEBEL!
+  VICTREEBEL♂
+  What will ALAKAZAM do?
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  ALAKAZAM gained 2005 EXP. Points! /
+  Player defeated YOUNGSTER NASH! /
+  Super awesome!
+  RIVER got ¥784 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> text 90
+  -> free to move
+> state
+  frame 1376607  overworld
+  map SixIsland_PatternBush (1.121)  x 32 y 7  money 39818
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 50  hp 132/132     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (32,7) facing LEFT; free to move]
+
+### 2026-12-23T19:29:11Z took 2.09s
+$ lead SNORLAX | travel 30 21 | text 90 | state
+> lead SNORLAX
+  party now: SNORLAX, BLASTOISE, NIDOQUEEN, FEAROW, ALAKAZAM, ZAPDOS
+> travel 30 21
+  ran from LEDYBA lv9: -> battle over
+  at (30,21)
+> text 90
+  -> free to move
+> state
+  frame 1378147  overworld
+  map SixIsland_PatternBush (1.121)  x 30 y 21  money 39818
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 50  hp 132/132     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (30,21) facing LEFT; free to move]
+
+### 2026-12-23T19:29:15Z took 2.53s
+$ travel 30 20 | press UP | press A | text 90 | wait battle-menu 1500 | b
+> travel 30 20
+  ran from LEDYBA lv9: -> battle over
+  at (30,20)
+> press UP
+  frame=1378924
+> press A
+  frame=1378940
+> text 90
+  "Have you noticed something odd about these parts?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1380122
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 209/209 
+    foe: SANDSLASH lv48 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv46 209/209 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv50 132/132 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will SNORLAX do?
+[SixIsland_PatternBush (30,20) facing UP; battle]
+
+### 2026-12-23T19:29:25Z took 9.07s
+$ auto 2 | auto 2 | auto 2 | text 90 | state
+> auto 2
+  Foe SANDSLASH used SWIFT!
+  SNORLAX used BODY SLAM!
+  -> menu; you SNORLAX 180/209 , foe: SANDSLASH lv48 HP bar 28/48 
+  Foe SANDSLASH used SWIFT!
+  SNORLAX used BODY SLAM!
+  A critical hit!
+  Foe SANDSLASH fainted! /
+  SNORLAX gained 1675 EXP. Points! /
+  RUIN MANIAC LAYTON is about to use ONIX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  RUIN MANIAC LAYTON is about to use ONIX. / Will RIVER change POKéMON?
+  RUIN MANIAC LAYTON is about to use ONIX. / Will RIVER change POKéMON?
+  RUIN MANIAC LAYTON sent out ONIX!
+  ONIX♂
+  What will SNORLAX do?
+  Foe ONIX used DRAGONBREATH!
+  SNORLAX used BODY SLAM!
+  It’s not very effective…
+  Foe ONIX is paralyzed! It may be unable to move!
+  -> menu; you SNORLAX 143/209 , foe: ONIX lv48 HP bar 37/48 PAR
+  SNORLAX used BODY SLAM!
+  It’s not very effective…
+  Foe ONIX is paralyzed! It can’t move!
+  -> menu; you SNORLAX 143/209 , foe: ONIX lv48 HP bar 26/48 PAR
+  SNORLAX used BODY SLAM!
+  It’s not very effective…
+  Foe ONIX used SANDSTORM!
+  A sandstorm brewed!
+  The sandstorm rages.
+  SNORLAX is buffeted by the sandstorm!
+  -> menu; you SNORLAX 130/209 , foe: ONIX lv48 HP bar 17/48 PAR
+  SNORLAX used BODY SLAM!
+  It’s not very effective…
+  Foe ONIX used DRAGONBREATH!
+  The sandstorm rages.
+  SNORLAX is buffeted by the sandstorm!
+  -> menu; you SNORLAX 110/209 , foe: ONIX lv48 HP bar 7/48 PAR
+  SNORLAX used BODY SLAM!
+  It’s not very effective…
+  Foe ONIX fainted! /
+  SNORLAX gained 1110 EXP. Points! /
+  RUIN MANIAC LAYTON is about to use SANDSLASH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  RUIN MANIAC LAYTON is about to use SANDSLASH. / Will RIVER change POKéMON?
+  RUIN MANIAC LAYTON is about to use SANDSLASH. / Will RIVER change POKéMON?
+  RUIN MANIAC LAYTON sent out SANDSLASH!
+  SANDSLASH♂
+  The sandstorm rages.
+  SNORLAX is buffeted by the sandstorm!
+  Foe SANDSLASH used SLASH!
+  SNORLAX used BODY SLAM!
+  The sandstorm rages.
+  SNORLAX is buffeted by the sandstorm!
+  -> menu; you SNORLAX 46/209 , foe: SANDSLASH lv48 HP bar 26/48 
+  -> stopped: SNORLAX is at 46/209 (at or below 25%)
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1389478  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 30 y 20  money 39818
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 50  hp 132/132     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (30,20) facing UP; battle]
+
+### 2026-12-23T19:29:30Z took 3.37s
+$ switch ALAKAZAM | auto 2 | text 90 | state
+> switch ALAKAZAM
+  SANDSLASH♂
+  SNORLAX, OK! Come back!
+  Do it! ALAKAZAM!
+  ALAKAZAM♀
+  Foe SANDSLASH used FURY SWIPES!
+  Hit 3 time(s)!
+  The sandstorm subsided.
+  -> menu; out now: ALAKAZAM 99/132
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  Foe SANDSLASH fainted! /
+  SNORLAX gained 837 EXP. Points! /
+  ALAKAZAM gained 837 EXP. Points! /
+  Player defeated RUIN MANIAC LAYTON! /
+  Have you taken a good look around your feet?
+  RIVER got ¥2304 for winning! /
+  -> battle over
+> text 90
+  -> free to move
+> state
+  frame 1392142  overworld
+  map SixIsland_PatternBush (1.121)  x 30 y 20  money 42122
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 50  hp 99/132      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (30,20) facing UP; free to move]
+

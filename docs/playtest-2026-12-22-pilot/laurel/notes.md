@@ -246,6 +246,21 @@
 
 (Supervisor: the game was saved where it stood and moved to a newer build. Parts are numbered by the headings here; the next one is Part 13.)
 
+## Part 15 (newest; see end for state)
+- 275: bought 6 Full Restore, 7 Revive, 1 Max Potion at Indigo. LANCE (Indigo Center (4,7)) flew me to Mahogany; MAX in the boss room B3F (8,3). Route: B2F (27,14) -> B3F, (27,2) -> B2F top corridor -> (3,2) -> B3F.
+- 277: LOSS 1 to MAX (old team; scripted-style: healed on the spot, no money lost). Lapras L70 first (Surf, Thunderbolt, Ice Beam, Confuse Ray).
+- 278-280: WON rematch: Ampharos Light Screen + Thunder (Lapras, Blaze), Suicune Surf/Aurora Beam (Nidoking, Dragonite), Meganium Body Slam (Jolteon), Gyarados Dragon Dance (Snorlax). Old Pokemon sometimes "hesitated"/"remembers who it fights for" and skipped turns. MAX uses Revive and Full Restores.
+- 280: GIOVANNI made MAX give everything back (old team in BOX1, items, money). OAK came; flew home to Pallet; credits; CONTINUE from title (shows a "Previously on your quest" recap, B skips).
+- 281: Mom fed us; OAK gave RAINBOW WING (HO-OH, Tin Tower upper floors; MAGNET TRAIN in Saffron goes to JOHTO). GOLD: an announcement at Indigo Plateau.
+- 284: MASTERS LEAGUE opened: 8 Kanto leaders at full strength (7 in any order, GIOVANNI last), then ELITE FOUR; BLUE waits atop MT. SILVER. LEAF is Kanto champion now. Story lets you go here.
+- Team change: kept AMPHAROS, MEGANIUM, GYARADOS (JOHTO); took back BLAZE (Charizard), LAPRAS, SNORLAX. BLAZE learned FLY (forgot Aerial Ace). Suicune, Ursaring, Piloswine, Pidgeot boxed (BOX1/BOX2; Pidgeot was in BOX2).
+
+### END OF PART 15 (clock 285, saved in INDIGO PLATEAU Center) <- CURRENT
+- Game stands: main story done, MASTERS LEAGUE open (nothing done in it yet). Free to go anywhere.
+- Party: BLAZE Charizard74, LAPRAS70, SNORLAX69, GYARADOS68, AMPHAROS60, MEGANIUM54. Why: three from the old team that came home, three JOHTO ones raised from nothing (starter, sweeper, the one who beat MAX).
+- Money 57648. Revive x9, Full Restore x3, Potion x5, Ultra Ball x10, Rainbow Wing, Clear Bell, Silver Wing.
+- Next: fly (BLAZE) to Vermilion/Saffron -> MAGNET TRAIN -> Ecruteak TIN TOWER for HO-OH (save first; buy more balls); then Masters League (start with any of the 7 leaders; BROCK/MISTY for level practice). Also uncaught: Raikou (roaming), Lugia (Whirl Islands, Silver Wing).
+
 ## Part 13
 - 230: sold spare TMs (not TM30) to Indigo clerk for 6000. Taught GYARADOS STRENGTH over Ice Beam (physical, Dragon Dance boosts it).
 - 232: CAUGHT URSARING lv50 in Victory Road (physical, for Will's Psychics); boxed PIDGEOT (BOX2). Surprise: TM30 Shadow Ball is NOT compatible with Ursaring (I relied on memory). Also HP UP item ball in VR (8,39) sold 4900.
