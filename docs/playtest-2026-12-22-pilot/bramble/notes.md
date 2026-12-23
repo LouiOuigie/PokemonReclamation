@@ -11,3 +11,13 @@ Prior knowledge of this game's story: nothing beyond the briefing (I know the ge
 - Chose FLY to ECRUTEAK (my guess from knowing the original series, not from a clue).
 - ECRUTEAK POKeMON CENTER: a person near the boxes on the right side says LAKE OF RAGE / GYARADOS swarm / conspiracy. This set the goal.
 - Flew/walked to ROUTE 42 gate and through it, heading east to MAHOGANY. Stopped.
+
+## Part 2
+Known story: ex-KANTO Champion, lost team to TEAM ROCKET, six JOHTO badges; GYARADOS swarm at LAKE OF RAGE, a man suspects a conspiracy. (I also know the original GSC plot generally: MAHOGANY / red GYARADOS / Rocket hideout; hack may differ.)
+- Start (10 min): ROUTE 42 outside the gate. Heading east to MAHOGANY (clue: predecessor's journal + Ecruteak man).
+- 13 min: ROUTE 42 easy to follow (straight east, 2 SURF stretches). Beat SHANE and HIKER BENJAMIN. Reached MAHOGANY TOWN.
+- 14 min: MAHOGANY CENTER: a local saw "men in black" at LAKE OF RAGE, TEAM ROCKET. Clear confirmation -> go north.
+- ROUTE 43: maze-ish trees, some hesitation about which column goes through; many wild encounters (ran). Beat TIFFANY, BRENT, BEN. 18 min: LAKE OF RAGE.
+- 21 min: caught the red GYARADOS (Lv42), got RED SCALE. Very exciting; Typhlosion fainted, Ampharos at 1 HP. Next: ask around the shore for who is behind it.
+- 22 min: LANCE (on the shore after the catch) asked for help: a mysterious radio broadcast from MAHOGANY forces MAGIKARP to evolve. Goal -> MAHOGANY. Very clear.
+- 23 min: flew to MAHOGANY; LANCE met me inside the shop (strange signal from here). Stairs behind the shelves took a few tries (walls); found the ROCKET base.

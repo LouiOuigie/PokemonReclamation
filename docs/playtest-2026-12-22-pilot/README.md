@@ -219,6 +219,10 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - Exciting: Surf as the Dance Theater's gift, Silver in the maze, the floor giving way and the beasts, then the sage's legend, which "landed better because I'd already seen them". Dull: Flareon's Sand-Attack; about 3 min lost in the tower's maze.
   - Townspeople gave it every goal but one: it met Silver by chance. It could not find the east tower and wanted someone to say where it is or why it is closed.
   - Small: the Kimono Girls battle as "LADY", in a sun hat. `tansy/end/`.
+- **Violet City, blind: `aster` beat Falkner on the first try** and set out for Azalea Town (14 min; 0:40 on the game's clock; `5b58ebea9`). Cyndaquil 12 became Quilava 16; Pidgey stayed at 9. A close fight: Quilava came down to 3 HP and all five Potions went.
+  - The Gym guide says only that Grass is weak against Flying, so it saw no reason to catch anything. Naming a type that does well would help a newcomer.
+  - After the badge nobody named a place, but a sign and then Gold did: "Azalea Town, to the south", where people in black were seen.
+  - It gave up on Sprout Tower: the ladders kept leading into walled-off pockets. `aster/end/`.
 - **The Radio Tower, settled: `fennel`'s next player won the rematch and cleared the tower** (clock 52 -> 63; 3:13 on the game's clock since Pryce's Gym). Typhlosion 54, Ampharos 46, Pidgeot 44, Poliwrath 43, no shopping, two fainted: "a good difficulty".
   - It understood what comes next: the Clear Bell and the Tin Tower first, the Silver Wing and the Whirl Islands as "a second, optional lead".
   - It had lost its way again on the climb: about 4 of 11 min. "A floor number on screen would help." The Radio Tower's maps already have their floor numbers (1 to 5), but `show_map_name` is off, so the game never shows them. Suggested with the other floor numbers.
@@ -239,7 +243,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - It paused in the battle, at the rule's limit: a real player would have sent out the other two. One try, so not proof that these four cannot win.
   - **Pattern so far:** the two supplied teams without Ampharos (`linden`'s three, twice, and these four) all fell to Lapras; the supplied teams with Ampharos beat Max. `wren` won without an Electric type, at about 70. For #82. `sorbus/end/`.
 - **`clover`, third part: still stuck in Johto's Victory Road, because the supervisor's hint was poor** (clock 46 -> 56; 2:19 on the game's clock). "Go down about five tiles, then all the way east" left out the step up through a gap in the rocks at (6,39) to (6,37). Following it leads to the ledge that stopped the player. This run says nothing about the cave's difficulty.
-  - **The way is open:** the supervisor walked it from `clover`'s own save (`clover/route-check/walk.png`): (6,39), up to (6,37), (11,37), (11,41), (14,41), (14,43), (19,43), (19,38), (14,38), and up the ladder at (14,32) to the last floor. The last stretch to the exit is checked on the map only.
+  - **The way is open:** the supervisor walked it from `clover`'s own save (`clover/route-check/walk.png`): (6,39), up to (6,37), (11,37), (11,41), (14,41), (14,43), (19,43), (19,38), (14,38), and up the ladder at (14,32) to the last floor. The last stretch, from (14,18) to the approach to the exit at (14,10), was walked later too.
   - 18 more wild battles in 10 min, all run from: "testing one tile at a time was slow". `clover/end-3/`.
 - **New Bark Town to the League, blind: `clover`'s next player reached Johto's Victory Road and got stuck on its upper floor** (clock 7 -> 46; 2:08 on the game's clock from Blackthorn; `39412083d`; no team losses).
   - Good: Elm names the whole way to the League; the healer's house on Route 26; Trainers "a real challenge" (Tessa, Vince, the "steel, sea and fire" team).

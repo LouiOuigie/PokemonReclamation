@@ -9,3 +9,11 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - Plan: lead Sudowoodo (Low Kick) into Tyranitar, Gyarados Surf into Golem, Piloswine/Sudowoodo into Cradily.
 - MY MISTAKE (min 12): blind menu inputs after closing party opened CHEATS and toggled NO DAMAGE ON; toggled it back OFF at once (no battle in between, nothing else changed). Menu now: check screen before choosing.
 - min 18: BEAT BROCK on 2nd try (Tyranitar, Golem, Cradily, Omastar, Aerodactyl, Regirock). Got 7000 and TM37 Sandstorm. Declined rematch. 1 of 8 done. STOPPED here (assignment: one big battle). Not saved by me. Party: only Gyarados standing (needs healing).
+
+## Part 2
+- Start (min 19): in Pewter Gym facing Brock. Plan: leave, heal, check party, pick next leader.
+- Hesitated: Pewter fences blocked walking to the Center; used Noctowl Fly instead. Healed. Chose ERIKA next (Celadon): Typhlosion, Piloswine, Noctowl beat grass. Flew there (min 20).
+- min 22: could not find the way to Celadon Gym's front (saw a GYM sign south of a row of buildings, no path found). Switched to BLAINE (Cinnabar): Gyarados, Sudowoodo, Piloswine beat fire.
+- Cinnabar quiz: Yes/No menu opens by itself, extra A answered "Yes" twice (2 trainer fights, Rapidash63, easy with Gyarados). Surprise: the trainer payout line reads "DEBUG got P1512" (player name shows as DEBUG).
+- min 29: surprise leader FLANNERY (Hoenn) before Blaine, "Blaine and my grandfather both say I try too hard to sound tough." Beat her (Flareon64, Camerupt68, Magcargo67, Ninetales65, Rapidash66, Torkoal69). Down: Gyarados, Piloswine, Sudowoodo. Expect Blaine next, maybe with NO heal (Brock did that).
+- min 31: Blaine did not start at once this time; healed from the bag (3 Revives, 4 Hyper Potions). Left: 1 Revive, 4 Full Restore, 6 Hyper Potion.
