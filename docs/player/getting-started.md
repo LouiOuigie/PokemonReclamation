@@ -86,7 +86,7 @@ Open the **new** file in an emulator, not your original FireRed.
 
 The title screen should say **POKéMON RECLAMATION**. If it says FireRed, you opened the original file.
 
-You're ready. **New Game** starts in Pallet Town, as in FireRed. The [FAQ](faq.md) explains how to reach Johto.
+You're ready. **New Game** starts in Pallet Town, as in FireRed. The [FAQ](faq.md) explains how to reach Johto. Catch new species as you go: you need 60 from Kanto, and later 80 in all.
 
 Once you have saved, the menu with **CONTINUE** shows your version at the top right, such as `v1.0.0`.
 

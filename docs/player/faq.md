@@ -10,15 +10,19 @@ New here? Start with [Getting started](getting-started.md).
 
 Finish everything FireRed asks of a Champion. Then show Professor Oak a well-filled Pokédex.
 
+**Catch new species as you go.** You need 60 Kanto species for the Sevii Islands quest, and 80 species in all for Johto.
+
 <details>
 <summary>Show me the steps</summary>
 
 1. Beat the Elite Four and become Champion.
-2. Finish the Sevii Islands quest: bring Celio the Ruby and the Sapphire.
-3. Beat the Elite Four again. They are stronger this time.
-4. Watch the credits, then choose Continue. Oak comes to meet you outside your house.
-5. If you own **80 species**, he takes you to his lab and tells you about Johto.
-6. Go to the harbour in Vermilion City. Bring your best team and be ready for a battle.
+2. Visit One Island with Bill, if you haven't yet. He asks you after you beat Blaine. If you said no, he waits in Cinnabar Island's Pokémon Center.
+3. Own **60 Kanto species** (numbers 1 to 151), then talk to Oak in his lab. He gives you the National Pokédex.
+4. Finish the Sevii Islands quest: bring Celio the Ruby and the Sapphire. He asks for them only once you have the National Pokédex.
+5. Beat the Elite Four again. They are stronger this time.
+6. Watch the credits, then choose Continue. Oak comes to meet you outside your house.
+7. If you own **80 species**, he takes you to his lab and tells you about Johto.
+8. Go to the harbour in Vermilion City. Bring your best team and be ready for a battle.
 
 </details>
 
@@ -32,6 +36,17 @@ Did you beat the Elite Four a **second** time, after the Sevii Islands? If so, l
 You need **80 species owned**. The count is your National Pokédex, and only *owned* counts, not *seen*. Evolving, hatching and in-game trades all add to it.
 
 Oak tells you about the 80 once, outside your house. **His lab does not repeat the number.** With fewer than 80, he only gives his usual comments on your Pokédex there. Once you own 80, talk to him in his lab. You don't need to beat the Elite Four again.
+
+</details>
+
+### Celio won't stop working on his machine.
+
+You need the National Pokédex. Celio has nothing new to ask of you until you have it.
+
+<details>
+<summary>Show me</summary>
+
+Own **60 Kanto species** (numbers 1 to 151), then talk to Oak in his lab. You must be Champion and have visited One Island. Oak asks you to fill your Pokédex some more, but **he doesn't tell you the number**.
 
 </details>
 
