@@ -266,3 +266,4 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 295-298m: Supervisor's arrow route worked (give slides time with `frames 300-500`; a "walk left 2" press can slide far). Two admins (the first opens a shortcut: from the entrance walk to (27,22), up, then left to (24,16)). Beat Scientist Gideon.
 298m: SAPPHIRE obtained. Species 62.
 299m: SAPPHIRE given to CELIO (One Island). Species 62. Next: E4 prep (bring Alakazam + Snorlax back from PC, buy Revives/Full Restores).
+300-311m: Took back Alakazam + Snorlax (boxed Psyduck, Ninetales). Trained on unfought Sevii trainers (Seven Island canyon, Six Island Water Path + Pattern Bush): ¥20k -> ¥43k, Alakazam 46->51. Ferry to Vermilion -> Fly to Indigo Plateau. Bought 8 Full Restore + 12 Revive (have 10 + 13). Species 62. Starting E4.

@@ -45,3 +45,4 @@ Prior knowledge: only the brief and Parts 1-2 notes (ex-Champion of Kanto, Team 
 - [82] PIDGEY 9 learned GUST; free switch from Croconaw when Chikorita came out. 
 - [83] WON vs GOLD! Gust did the big chunk, Croconaw (never hit) finished. Most satisfying fight so far.
 - [83] GOLD: "people in black uniforms down south, near AZALEA TOWN... the guys who robbed you". Goal giver: Gold. Next: Route 32 -> Union Cave -> Azalea. Heal first, buy antidotes/potions with Y900.
+- [86] Route 32: guard gave MIRACLE SEED for Zephyrbadge. Beat fisherman + youngster. Poison drained Croconaw; used antidote+potion. Center at south end of Route 32 (very welcome). Healed. Next: Union Cave south -> Azalea.

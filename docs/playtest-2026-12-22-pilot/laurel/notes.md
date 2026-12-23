@@ -261,6 +261,9 @@
 - Money 57648. Revive x9, Full Restore x3, Potion x5, Ultra Ball x10, Rainbow Wing, Clear Bell, Silver Wing.
 - Next: fly (BLAZE) to Vermilion/Saffron -> MAGNET TRAIN -> Ecruteak TIN TOWER for HO-OH (save first; buy more balls); then Masters League (start with any of the 7 leaders; BROCK/MISTY for level practice). Also uncaught: Raikou (roaming), Lugia (Whirl Islands, Silver Wing).
 
+## Part 16 (newest; see end for state)
+- 286: Direction: HO-OH first (OAK's Rainbow Wing, collector's pull), then Masters League leaders.
+
 ## Part 13
 - 230: sold spare TMs (not TM30) to Indigo clerk for 6000. Taught GYARADOS STRENGTH over Ice Beam (physical, Dragon Dance boosts it).
 - 232: CAUGHT URSARING lv50 in Victory Road (physical, for Will's Psychics); boxed PIDGEOT (BOX2). Surprise: TM30 Shadow Ball is NOT compatible with Ursaring (I relied on memory). Also HP UP item ball in VR (8,39) sold 4900.

@@ -141,3 +141,11 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 
 ## Part 12
 - 289m: Start inside Lighthouse. Goal: next badge (Jasmine's medicine errand; FAQ: Cianwood, CHUCK). Friend's hint: stairs below -> 4F, upper right down, upper left down, lower left. Stop at 339m.
+- 289-291m: Friend's first step worked (stairs below -> 4F), but the 4F compartment I arrived in had only two ladders (back to 3F, up to 5F), walls to the right. Couldn't find "upper right down" from there. Walking up 2 there drops through a hole to 3F.
+- 291-296m: Ladders only loop 3F/4F/5F/6F. Talked to a person on 5F (gym leader lecture); Jasmine on 6F. Only new way found: dark gap on 6F (upper right) drops to a west part of 5F.
+- 297m: Beat Bird Keeper Denis (Spearow, Fearow, Spearow), Pidgeotto down to 18 HP -> Graveler.
+- 298m: West ladders lead to more 4F/5F sections; beat a trainer with two Krabby (Bayleef Razor Leaf). Fell through a 4F hole back to 3F.
+- ROUTE from 3F start to Denis: down2 (ladder), down2, down8 (to 6F); up1 right6 up5 left3 up3 right4 up3 (fall); left5 right2 down6 down4 left6 up12 left8.
+- 299-302m: HESITATION, very big: a 4F pocket with two ladders ("upper right") is visible but I never found the way in. No Escape Rope in bag.
+- 302m: STOPPED as stuck (out of ideas), 13 min used. West 5F, near an item ball. Pidgeotto34 (hurt, ~18 HP), Bayleef25+, Graveler32, Poliwag9, Togepi6. 10 Super Potions. No losses. Did not save, no reset.
+- Next idea: check the small ladder nook at the far left of the fall spot on west 5F (seen, never stepped on); otherwise ask the friend which ladders lead into the 4F pocket.

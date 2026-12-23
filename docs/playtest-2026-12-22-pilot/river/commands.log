@@ -125456,3 +125456,738 @@ $ travel 19 25 | press UP | press A | text 90 | state | look
   (that failed: the rest of this call is skipped)
 [SixIsland_PatternBush (37,24) facing UP; free to move]
 
+### 2026-12-23T19:29:48Z took 1.66s
+$ travel 19 23 | press DOWN | press A | text 90 | state
+> travel 19 23
+  ran from HERACROSS lv15: -> battle over
+  at (19,23)
+> press DOWN
+  frame=1400002
+> press A
+  frame=1400018
+> text 90
+  -> free to move
+> state
+  frame 1400018  overworld
+  map SixIsland_PatternBush (1.121)  x 19 y 23  money 42698
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 50  hp 99/132      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (19,23) facing DOWN; free to move]
+
+### 2026-12-23T19:29:52Z took 3.05s
+$ travel 8 23 | text 90 | state
+> travel 8 23
+  ran from HERACROSS lv15: -> battle over
+  ran from HERACROSS lv15: -> battle over
+  stopped at (8, 23): a script or conversation started (use text): I got beat while I was still busy celebrating!
+> text 90
+  "Take a deep breath. Isn’t the air delicious?"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1402091  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 8 y 23  money 42698
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 50  hp 99/132      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (8,23) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:30:01Z took 7.00s
+$ wait battle-menu 1500 | auto 2 | auto 1 | auto 1 | auto 1 | text 90 | state
+> wait battle-menu 1500
+  battle-menu at frame 1403003
+> auto 2
+  -> stopped: no move with PP in slot 2
+> auto 1
+  ALAKAZAM used PSYBEAM!
+  Foe HOPPIP fainted! /
+  ALAKAZAM gained 729 EXP. Points! /
+  ALAKAZAM♀
+  ALAKAZAM grew to LV. 51! /
+  LASS DALIA is about to use HOPPIP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  LASS DALIA is about to use HOPPIP. / Will RIVER change POKéMON?
+  LASS DALIA is about to use HOPPIP. / Will RIVER change POKéMON?
+  LASS DALIA sent out HOPPIP!
+  HOPPIP♀
+  What will ALAKAZAM do?
+  ALAKAZAM used PSYBEAM!
+  Foe HOPPIP fainted! /
+  ALAKAZAM gained 744 EXP. Points! /
+  LASS DALIA is about to use SKIPLOOM. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  LASS DALIA is about to use SKIPLOOM. / Will RIVER change POKéMON?
+  LASS DALIA is about to use SKIPLOOM. / Will RIVER change POKéMON?
+  LASS DALIA sent out SKIPLOOM!
+  SKIPLOOM♀
+  ALAKAZAM used PSYBEAM!
+  Foe SKIPLOOM used COTTON SPORE!
+  ALAKAZAM’s SPEED harshly fell!
+  -> menu; you ALAKAZAM 101/134 , foe: SKIPLOOM lv47 HP bar 4/48 
+  Foe SKIPLOOM used LEECH SEED!
+  ALAKAZAM was seeded!
+  ALAKAZAM used PSYBEAM!
+  Foe SKIPLOOM fainted! /
+  ALAKAZAM gained 1369 EXP. Points! /
+  LASS DALIA is about to use SKIPLOOM. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1408197  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 8 y 23  money 42698
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 51  hp 101/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (8,23) facing LEFT; battle]
+
+### 2026-12-23T19:30:07Z took 5.23s
+$ auto 1 | auto 1 | auto 1 | text 90 | state
+> auto 1
+  LASS DALIA is about to use SKIPLOOM. / Will RIVER change POKéMON?
+  LASS DALIA is about to use SKIPLOOM. / Will RIVER change POKéMON?
+  LASS DALIA sent out SKIPLOOM!
+  SKIPLOOM♀
+  ALAKAZAM’s health is sapped by LEECH SEED!
+  What will ALAKAZAM do?
+  Foe SKIPLOOM used SLEEP POWDER!
+  ALAKAZAM fell asleep!
+  ALAKAZAM is fast asleep.
+  ALAKAZAM’s health is sapped by LEECH SEED!
+  -> menu; you ALAKAZAM 69/134 SLP, foe: SKIPLOOM lv48 HP bar 48/48 
+  Foe SKIPLOOM used MEGA DRAIN!
+  ALAKAZAM had its energy drained!
+  ALAKAZAM is fast asleep.
+  ALAKAZAM’s health is sapped by LEECH SEED!
+  -> menu; you ALAKAZAM 42/134 SLP, foe: SKIPLOOM lv48 HP bar 48/48 
+  Foe SKIPLOOM used COTTON SPORE!
+  ALAKAZAM’s SPEED harshly fell!
+  ALAKAZAM woke up!
+  ALAKAZAM used PSYBEAM!
+  ALAKAZAM’s health is sapped by LEECH SEED!
+  -> menu; you ALAKAZAM 26/134 , foe: SKIPLOOM lv48 HP bar 11/48 
+  -> stopped: ALAKAZAM is at 26/134 (at or below 25%)
+> auto 1
+  -> stopped: ALAKAZAM is at 26/134 (at or below 25%)
+> auto 1
+  -> stopped: ALAKAZAM is at 26/134 (at or below 25%)
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1413141  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 8 y 23  money 42698
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 51  hp 26/134      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (8,23) facing LEFT; battle]
+
+### 2026-12-23T19:30:11Z took 2.83s
+$ switch ZAPDOS | auto 4 | text 90 | state
+> switch ZAPDOS
+  SKIPLOOM♀
+  ALAKAZAM, good! Come back!
+  Go for it, ZAPDOS!
+  ZAPDOS
+  Foe SKIPLOOM used COTTON SPORE!
+  ZAPDOS’s SPEED harshly fell!
+  -> menu; out now: ZAPDOS 210/210
+> auto 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe SKIPLOOM fainted! /
+  ALAKAZAM gained 699 EXP. Points! /
+  ZAPDOS gained 699 EXP. Points! /
+  Player defeated LASS DALIA! /
+  If you’d like, I can teach you how to breathe properly.
+  RIVER got ¥768 for winning! /
+  -> battle over
+> text 90
+  -> free to move
+> state
+  frame 1415681  overworld
+  map SixIsland_PatternBush (1.121)  x 8 y 23  money 43466
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 51  hp 26/134      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (8,23) facing LEFT; free to move]
+
+### 2026-12-23T19:30:28Z took 1.44s
+$ lead ZAPDOS | goto 55 26 | frames 100 | state
+> lead ZAPDOS
+  party now: ZAPDOS, BLASTOISE, NIDOQUEEN, FEAROW, SNORLAX, ALAKAZAM
+> goto 55 26
+  stopped at (16, 23): a battle started (b shows it)
+> frames 100
+  frame=1416666
+> state
+  frame 1416666  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 16 y 23  money 43466
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 26/134      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SixIsland_PatternBush (16,23) facing RIGHT; battle]
+
+### 2026-12-23T19:30:30Z took 0.37s
+$ b
+> b
+  WILD battle; battle
+    you: ZAPDOS lv69 hp 210/210 
+    foe: CATERPIE lv6 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 19 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 210/210 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 46/209 
+    party 6: ALAKAZAM lv51 26/134 
+    last text: CATERPIE♂
+[SixIsland_PatternBush (16,23) facing RIGHT; battle]
+
+### 2026-12-23T19:30:37Z took 6.49s
+$ run | travel 30 24 | travel 55 25 | walk down 2 | frames 100 | state
+> run
+  Got away safely! /
+  -> battle over
+> travel 30 24
+  ran from WEEDLE lv6: -> battle over
+  at (30,24)
+> travel 55 25
+  ran from KAKUNA lv9: -> battle over
+  ran from SPINARAK lv9: -> battle over
+  ran from METAPOD lv9: -> battle over
+  at (55,25)
+> walk down 2
+  went through a warp to SixIsland_GreenPath (63,10)
+  (you stand on a door mat: `goto 63 10` goes through it, walking UP)
+> frames 100
+  frame=1420692
+> state
+  frame 1420692  overworld
+  map SixIsland_GreenPath (3.59)  x 63 y 10  money 43466
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 46/209      STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 26/134      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[SixIsland_GreenPath (63,10) facing DOWN; free to move]
+
+### 2026-12-23T19:30:43Z took 3.80s
+$ travel 72 9 | walk right 2 | travel 0 53 | walk left 2 | travel 11 23 | frames 100 | look
+> travel 72 9
+  went through a door or map edge: now in SixIsland_WaterPath (0,9)
+> walk right 2
+  at (2,9), moved 2 of 2
+> travel 0 53
+  at (0,53)
+> walk left 2
+  went through a warp to SixIsland (23,13)
+> travel 11 23
+  went through (walking DOWN): now in SixIsland_Harbor (8,3)
+> frames 100
+  frame=1422425
+> look
+  SixIsland_Harbor (8,3) facing DOWN; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +........@........+
+     4 +#######...#######+
+     5 +#######...#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->SIX_ISLAND
+[SixIsland_Harbor (8,3) facing DOWN; free to move]
+
+### 2026-12-23T19:30:45Z took 0.73s
+$ walk down 2 | press A | text 90 | shot
+> walk down 2
+  at (8,5), moved 2 of 2
+> press A
+  frame=1422498
+> text 90
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798054245634.png
+[SixIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:30:50Z took 2.02s
+$ press A | frames 600 | text 90 | frames 900 | look
+> press A
+  frame=1422688
+> frames 600
+  frame=1423288
+> text 90
+  "All right! All aboard SEAGALLOP HI-SPEED 7!"
+  -> a menu or scene opened (look at a shot)
+> frames 900
+  frame=1424328
+> look
+  VermilionCity (23,32) facing DOWN; free to move
+        1         2         3       
+       90123456789012345678901234567
+    23 ..#######..~~~~...####~~~....
+    24 #S########N~~~~...#D##~~~....
+    25 ....#D#....~~~~.......~~~~...
+    26 ...........~~~~~~~~~~~~~~~...
+    27 ...........~~~~~~~~~~~~~~~...
+    28 ...........~~................
+    29 ~~~~~~~~~~~~~................
+    30 ~~~~~~~~~~~~~............N...
+    31 ~~~~~~~~~~~~~...~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~~~.@.~~~~~~~~~~~~~
+    33 ~~~~~~~~~~~##..N####~~~~~~~~~
+    34 ~~~~~~~######DDD########~~~~#
+    35 ~~~~~######~~###~~~~####~~~~#
+    36 #~~~~##~~~~~~###~~~~~~~~##~~~
+    37 #####~~~~~~~~.#.~~~~~~~~#####
+    38 ~####~~~~~~~~.#.~~~~~~~~~~###
+    39 ~~~~~~~~~~~~~.#.~~~~~~~~~~~~~
+    40 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (34, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (23,32) facing DOWN; free to move]
+
+### 2026-12-23T19:30:53Z took 1.18s
+$ walk up 4 | press START | frames 30 | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | shot
+> walk up 4
+  at (23,28), moved 4 of 4
+> press START
+  frame=1424441
+> frames 30
+  frame=1424471
+> press A
+  frame=1424487
+> frames 150
+  frame=1424637
+> press DOWN
+  frame=1424653
+> press DOWN
+  frame=1424669
+> press DOWN
+  frame=1424685
+> press A
+  frame=1424701
+> frames 60
+  frame=1424761
+> press DOWN
+  frame=1424777
+> press A
+  frame=1424793
+> frames 200
+  frame=1424993
+> shot
+  .reclamation/emu/river/shots/river-1798054253837.png
+[VermilionCity (23,28) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:30:58Z took 0.71s
+$ press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press UP | press UP | press UP | press UP | press UP | press UP | press UP | press UP | frames 30 | shot
+> press LEFT
+  frame=1425011
+> press LEFT
+  frame=1425027
+> press LEFT
+  frame=1425043
+> press LEFT
+  frame=1425059
+> press LEFT
+  frame=1425075
+> press LEFT
+  frame=1425091
+> press LEFT
+  frame=1425107
+> press LEFT
+  frame=1425123
+> press LEFT
+  frame=1425139
+> press LEFT
+  frame=1425155
+> press LEFT
+  frame=1425171
+> press LEFT
+  frame=1425187
+> press UP
+  frame=1425203
+> press UP
+  frame=1425219
+> press UP
+  frame=1425235
+> press UP
+  frame=1425251
+> press UP
+  frame=1425267
+> press UP
+  frame=1425283
+> press UP
+  frame=1425299
+> press UP
+  frame=1425315
+> frames 30
+  frame=1425345
+> shot
+  .reclamation/emu/river/shots/river-1798054258515.png
+[VermilionCity (23,28) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:31:01Z took 0.40s
+$ press DOWN | frames 20 | shot | press DOWN | frames 20 | shot
+> press DOWN
+  frame=1425363
+> frames 20
+  frame=1425383
+> shot
+  .reclamation/emu/river/shots/river-1798054261857.png
+> press DOWN
+  frame=1425401
+> frames 20
+  frame=1425421
+> shot
+  .reclamation/emu/river/shots/river-1798054261894.png
+[VermilionCity (23,28) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:31:05Z took 0.92s
+$ press A | frames 600 | look
+> press A
+  frame=1425439
+> frames 600
+  frame=1426039
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+
+### 2026-12-23T19:31:07Z took 0.49s
+$ walk up 1 | frames 120 | map
+> walk up 1
+  at (11,6), moved 1 of 1
+> frames 120
+  frame=1426221
+> map
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+    -1 +++++++++++++++++++++++++++
+     0 +#########################+
+     1 +####D####################+
+     2 +..#...#..################+
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P####NN#+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##N.+
+    14 +#D.....N..........##.##..+
+    15 +................N........+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (23, 13) BLACK_BELT
+    (22, 9) 0
+    (16, 15) COOLTRAINER_M
+    (23, 9) 0
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (11,16) facing UP; free to move]
+
+### 2026-12-23T19:31:12Z took 2.61s
+$ goto 13 11 | walk up 1 | press A | text 90 | press A | text 90 | save | state
+> goto 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1426430
+> text 90
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1426818
+> text 90
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1428794  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 43466
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T19:31:15Z took 0.96s
+$ goto 1 7 | press LEFT | press A | text 90 | shot
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press LEFT
+  frame=1429075
+> press A
+  frame=1429091
+> text 90
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/river/shots/river-1798054275362.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:31:19Z took 2.49s
+$ buy FULL_RESTORE 8 | state | shot
+> buy FULL_RESTORE 8
+  bought FULL_RESTORE x8: spent 24000, money now 19466
+> state
+  frame 1431127  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 19466
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> shot
+  .reclamation/emu/river/shots/river-1798054279067.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T19:31:22Z took 2.37s
+$ press A | text 90 | buy REVIVE 12 | state | bag
+> press A
+  frame=1431145
+> text 90
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy REVIVE 12
+  bought REVIVE x12: spent 18000, money now 1466
+> state
+  frame 1433267  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 1466
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> bag
+  ITEMS: AWAKENING x2, REVIVE x13, FULL_RESTORE x10, MAX_ETHER x1, THUNDER_STONE x1, UP_GRADE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x5
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T19:31:26Z took 1.49s
+$ save | goto 4 2 | walk up 1 | text 90 | look
+> save
+  saved
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> text 90
+  "RIVER saved the game."
+  -> free to move
+> look
+  PokemonLeague_LoreleisRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) LORELEI
+  doors/warps: 
+[PokemonLeague_LoreleisRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T19:31:30Z took 2.53s
+$ walk up 1 | press A | text 90 | wait battle-menu 1500 | b
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=1434670
+> text 90
+  "Welcome to the POKéMON LEAGUE. / I, LORELEI of the ELITE FOUR, have returned! / You know how it goes. No one can best me when it comes to icy POKéMON. / Freezing moves are powerful. / Your POKéMON will be at my mercy when they are frozen solid. / Hahaha! Are you ready?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1436938
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 210/210 
+    foe: DEWGONG lv64 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 210/210 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:31:34Z took 2.10s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG used ICE BEAM!
+  It’s super effective!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 94/210 , foe: DEWGONG lv64 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 94/210 
+    foe: DEWGONG lv64 HP bar 9/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 19 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 94/210 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T19:31:37Z took 1.68s
+$ fight 3 | b
+> fight 3
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe DEWGONG’s FULL RESTORE restored health!
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 94/210 , foe: DEWGONG lv64 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 94/210 
+    foe: DEWGONG lv64 HP bar 10/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 18 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 94/210 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ALAKAZAM lv51 134/134 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
