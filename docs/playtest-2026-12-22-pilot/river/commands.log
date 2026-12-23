@@ -135881,3 +135881,507 @@ $ fight 4 | b
     last text: What will ZAPDOS do?
 [PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
 
+### 2026-12-23T19:55:19Z took 1.33s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe ALAKAZAM fainted! /
+  ZAPDOS gained 2908 EXP. Points! /
+  CHAMPION GARY is about to use TYRANITAR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 57/235 
+    foe: ALAKAZAM lv73 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 7 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 57/235 
+    party 2: BLASTOISE lv65 99/198 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: CHAMPION GARY is about to use TYRANITAR. / Will RIVER change POKéMON?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:55:29Z took 4.32s
+$ fight 1 | b
+> fight 1
+  ZAPDOS used THUNDER WAVE!
+  Foe TYRANITAR is paralyzed! It may be unable to move!
+  Foe TYRANITAR used THUNDERBOLT!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv77 hp 0/235 
+    foe: TYRANITAR lv72 HP bar 48/48 PAR
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 7 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 0/235 FNT
+    party 2: BLASTOISE lv65 99/198 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: 
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:55:35Z took 4.10s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  TYRANITAR♂
+  Go! BLASTOISE!
+  BLASTOISE♂
+  The sandstorm rages.
+  BLASTOISE is buffeted by the sandstorm!
+  -> menu; out now: BLASTOISE 87/198
+> fight 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe TYRANITAR used THUNDERBOLT!
+  It’s super effective!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv65 hp 0/198 
+    foe: TYRANITAR lv72 HP bar 17/48 PAR
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv65 0/198 FNT
+    party 2: ZAPDOS lv77 0/235 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: 
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:55:43Z took 2.93s
+$ switch FEAROW | use REVIVE BLASTOISE | b
+> switch FEAROW
+  TYRANITAR♂
+  Go for it, FEAROW!
+  FEAROW♀
+  The sandstorm rages.
+  FEAROW is buffeted by the sandstorm!
+  -> menu; out now: FEAROW 72/76
+> use REVIVE BLASTOISE
+  chose party member 4: BLASTOISE lv65
+  Foe TYRANITAR used AERIAL ACE!
+  FEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: FEAROW lv28 hp 0/76 
+    foe: TYRANITAR lv72 HP bar 17/48 PAR
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 0/76 FNT
+    party 2: ZAPDOS lv77 0/235 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: BLASTOISE lv65 99/198 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: 
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:55:47Z took 3.20s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  TYRANITAR♂
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  The sandstorm rages.
+  BLASTOISE is buffeted by the sandstorm!
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 87/198
+> fight 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe TYRANITAR fainted! /
+  BLASTOISE gained 3363 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 66! /
+  CHAMPION GARY is about to use VENUSAUR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv66 hp 90/201 
+    foe: TYRANITAR lv72 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv77 0/235 FNT
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: CHAMPION GARY is about to use VENUSAUR. / Will RIVER change POKéMON?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:55:58Z took 3.53s
+$ switch ALAKAZAM | fight 2 | b
+> switch ALAKAZAM
+  TYRANITAR♂
+  BLASTOISE, good! Come back!
+  Go! ALAKAZAM!
+  ALAKAZAM♀
+  CHAMPION GARY sent out VENUSAUR!
+  VENUSAUR♂
+  The sandstorm rages.
+  Foe VENUSAUR is buffeted by the sandstorm!
+  ALAKAZAM is buffeted by the sandstorm!
+  -> menu; out now: ALAKAZAM 59/134
+> fight 2
+  Foe VENUSAUR used SLUDGE BOMB!
+  ALAKAZAM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ALAKAZAM lv51 hp 0/134 
+    foe: VENUSAUR lv75 HP bar 45/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv51 0/134 FNT
+    party 2: ZAPDOS lv77 0/235 FNT
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: BLASTOISE lv66 90/201 
+    last text: 
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:56:06Z took 4.00s
+$ switch NIDOQUEEN | use REVIVE ZAPDOS | b
+> switch NIDOQUEEN
+  VENUSAUR♂
+  Go! NIDOQUEEN!
+  NIDOQUEEN♀
+  The sandstorm rages.
+  Foe VENUSAUR is buffeted by the sandstorm!
+  -> menu; out now: NIDOQUEEN 88/88
+> use REVIVE ZAPDOS
+  chose party member 2: ZAPDOS lv77
+  Foe VENUSAUR used EARTHQUAKE!
+  It’s super effective!
+  NIDOQUEEN fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NIDOQUEEN lv26 hp 0/88 
+    foe: VENUSAUR lv75 HP bar 42/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: NIDOQUEEN lv26 0/88 FNT
+    party 2: ZAPDOS lv77 117/235 
+    party 3: ALAKAZAM lv51 0/134 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: BLASTOISE lv66 90/201 
+    last text: 
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:56:12Z took 4.39s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  VENUSAUR♂
+  Go! ZAPDOS!
+  ZAPDOS
+  The sandstorm rages.
+  ZAPDOS is buffeted by the sandstorm!
+  Foe VENUSAUR is buffeted by the sandstorm!
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 103/235
+> fight 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe VENUSAUR used SUNNY DAY!
+  The sunlight got bright!
+  The sunlight is strong.
+  Foe VENUSAUR’s SITRUS BERRY restored health!
+  -> menu; you ZAPDOS 103/235 , foe: VENUSAUR lv75 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 103/235 
+    foe: VENUSAUR lv75 HP bar 8/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 6 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 103/235 
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:56:15Z took 2.33s
+$ fight 4 | b
+> fight 4
+  CHAMPION GARY used FULL RESTORE!
+  Foe VENUSAUR’s FULL RESTORE restored health!
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  The sunlight is strong.
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 103/235 , foe: VENUSAUR lv75 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 103/235 
+    foe: VENUSAUR lv75 HP bar 8/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 5 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 103/235 
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:56:19Z took 2.53s
+$ fight 4 | b
+> fight 4
+  CHAMPION GARY used FULL RESTORE!
+  Foe VENUSAUR’s FULL RESTORE restored health!
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  The sunlight is strong.
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 103/235 , foe: VENUSAUR lv75 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 103/235 
+    foe: VENUSAUR lv75 HP bar 7/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 4 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 103/235 
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:56:23Z took 2.35s
+$ fight 4 | b
+> fight 4
+  CHAMPION GARY used FULL RESTORE!
+  Foe VENUSAUR’s FULL RESTORE restored health!
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  The sunlight is strong.
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 103/235 , foe: VENUSAUR lv75 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 103/235 
+    foe: VENUSAUR lv75 HP bar 8/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 3 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 103/235 
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:56:26Z took 1.57s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  ZAPDOS gained 3342 EXP. Points! /
+  CHAMPION GARY is about to use GYARADOS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 103/235 
+    foe: VENUSAUR lv75 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 2 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 103/235 
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: CHAMPION GARY is about to use GYARADOS. / Will RIVER change POKéMON?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:56:31Z took 3.05s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe GYARADOS fainted! /
+  ZAPDOS gained 3346 EXP. Points! /
+  CHAMPION GARY is about to use ARCANINE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 103/235 
+    foe: GYARADOS lv73 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 5 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 2 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 103/235 
+    party 2: BLASTOISE lv66 90/201 
+    party 3: NIDOQUEEN lv26 0/88 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 0/134 FNT
+    last text: CHAMPION GARY is about to use ARCANINE. / Will RIVER change POKéMON?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:56:42Z took 3.10s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe ARCANINE used OVERHEAT!
+  Foe ARCANINE’s SP. ATK harshly fell!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv77 hp 0/235 
+    foe: ARCANINE lv73 HP bar 38/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 5 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 1 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 0/235 FNT
+    party 2: NIDOQUEEN lv26 0/88 FNT
+    party 3: ALAKAZAM lv51 0/134 FNT
+    party 4: FEAROW lv28 0/76 FNT
+    party 5: SNORLAX lv46 104/209 
+    party 6: BLASTOISE lv66 90/201 
+    last text: 
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:56:50Z took 3.82s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  ARCANINE♂
+  Go! BLASTOISE!
+  BLASTOISE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 90/201
+> fight 4
+  Foe ARCANINE used EXTREMESPEED!
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe ARCANINE fainted! /
+  BLASTOISE gained 3331 EXP. Points! /
+  Player defeated CHAMPION GARY! /
+  NO! That can’t be! You beat me at my best! / After all that work to become the LEAGUE CHAMP? / My reign is over already? It’s not fair!
+  RIVER got ¥7500 for winning! /
+  -> battle over; a script is running (use text): Why? Why did I lose? / I never made any mistakes raising my POKéMON… / Darn it! You’re the new POKéMON LEAGUE CHAMPION! / Although I don’t like to adm
+> b
+  not in a battle
+[PokemonLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:56:57Z took 4.20s
+$ text 120 | frames 300 | text 120 | shot
+> text 120
+  "Why? Why did I lose? / I never made any mistakes raising my POKéMON… / Darn it! You’re the new POKéMON LEAGUE CHAMPION! / Although I don’t like to admit it…"
+  "OAK: RIVER!"
+  "OAK: So, you’ve won! Sincerely, congratulations! / You’re the new POKéMON LEAGUE CHAMPION! / You’ve grown up so much since you first left with SQUIRTLE to work on the POKéDEX. / RIVER, you have come of age!"
+  "OAK: GARY… I’m disappointed in you. / I came when I heard you’d beaten the ELITE FOUR. / But, when I got here, you had already lost! / GARY, do you understand why you lost? / You have forgotten to treat your POKéMON with love and trust. / Without them, you will never become a CHAMP again!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> frames 300
+  frame=2079895
+> text 120
+  "OAK: GARY… I’m disappointed in you. / I came when I heard you’d beaten the ELITE FOUR. / But, when I got here, you had already lost! / GARY, do you understand why you lost? / You have forgotten to treat your POKéMON with love and trust. / Without them, you will never become a CHAMP again!"
+  "OAK: RIVER. / You understand that your victory was not just your own doing. / The bond you share with your POKéMON is marvelous. / RIVER! Come with me!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/river/shots/river-1798055817338.png
+[PokemonLeague_HallOfFame (5,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:57:01Z took 2.81s
+$ press A | frames 600 | text 120 | press A | frames 900 | shot
+> press A
+  frame=2080753
+> frames 600
+  frame=2081353
+> text 120
+  "OAK: Er-hem! Congratulations, RIVER! / This floor is the POKéMON HALL OF FAME. / POKéMON LEAGUE CHAMPIONS are honored for their exploits here. / Their POKéMON are also recorded in the HALL OF FAME. / RIVER! / You have worked hard to become the new LEAGUE CHAMPION. / Congratulations, RIVER, you and your POKéMON are HALL OF FAMERS!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=2082169
+> frames 900
+  frame=2083069
+> shot
+  .reclamation/emu/river/shots/river-1798055821609.png
+[PokemonLeague_HallOfFame (5,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:57:07Z took 3.22s
+$ press A | frames 600 | press A | frames 900 | press A | frames 900 | shot
+> press A
+  frame=2083087
+> frames 600
+  frame=2083687
+> press A
+  frame=2083703
+> frames 900
+  frame=2084603
+> press A
+  frame=2084619
+> frames 900
+  frame=2085519
+> shot
+  .reclamation/emu/river/shots/river-1798055827688.png
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:57:12Z took 1.34s
+$ frames 600 | shot | state
+> frames 600
+  frame=2086121
+> shot
+  .reclamation/emu/river/shots/river-1798055832174.png
+> state
+  frame 2086123  not in the overworld (menu, battle or script screen)
+  map PokemonLeague_HallOfFame (1.80)  x 5 y 4  money 35356
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 77  hp 235/235     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 66  hp 201/201     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 134/134     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+

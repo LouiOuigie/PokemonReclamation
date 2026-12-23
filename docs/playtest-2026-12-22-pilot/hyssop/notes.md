@@ -158,3 +158,6 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 311m: PHARMACY (sign) -> SECRETPOTION for Jasmine. Gym here (FAQ: CHUCK) is nearest badge; Pidgeotto should suit a Fighting gym (my own type knowledge). Saved at Cianwood 311m.
 - 313m: Cianwood Gym: beat trainers (Pidgeotto), but boulders need STRENGTH; no HM04 in TM case. No clue where to get it. Switch plan: take SECRETPOTION to Jasmine (she asked) -> Mineral Badge in Olivine.
 - 321m: Back in OLIVINE, healed (sea return: many Tentacool/Tentacruel, several swimmers; dull + tense). Next: climb Lighthouse to JASMINE with the medicine.
+- 321-327m: HESITATION, very big: Lighthouse climb. Reached 4F and 5F repeatedly via ladders/holes, never found 6F (Jasmine). Ladder pairs, pockets and floors look the same; floor banner only flashes on arrival. Wanted: a shortcut/lift once you have the medicine, or distinct landmarks per floor.
+- 327m: STOPPED as stuck, inside the Lighthouse (4F, room with the girl trainer and two ladders in a walled pocket). Pidgeotto35, Bayleef28, Graveler35, Poliwag9, Togepi6, all healthy. SECRETPOTION in Key Items. No losses (blackouts) this part. Last save: outside Olivine Center, 321m. Did not save inside, no reset.
+- Next idea: map 5F-6F ladder by ladder with the floor banner after each; or get STRENGTH (source unknown) and go back to CHUCK.

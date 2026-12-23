@@ -151337,3 +151337,1804 @@ $ walk left 5 | walk down 2 | walk right 5 | press DOWN | press A | text 80 | lo
   text: KOGA: Fwahahaha! So you have found your way through the walls again. / A ninja learns more from one defeat than from a hundred victories. / I have had a long time to study mine. Every poison you shook off, I have brewed again, and stronger. / Despair, DEBUG, as you wither in my shadow!
 [FuchsiaCity_Gym (7,12) facing DOWN; a menu or scene, not the overworld (look at a shot)]
 
+### 2026-12-23T19:55:17Z took 1.07s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 631499
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv80 hp 204/256 
+    foe: MUK lv69 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 11 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 14 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 0 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: CHARIZARD lv80 204/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv73 310/310 
+    party 6: AMPHAROS lv61 188/188 
+    last text: What will BLAZE do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:23Z took 4.87s
+$ auto 1 | b
+> auto 1
+  BLAZE used FLAMETHROWER!
+  A critical hit!
+  Foe MUK used MINIMIZE!
+  Foe MUK’s evasiveness rose!
+  -> menu; you CHARIZARD 204/256 , foe: MUK lv69 HP bar 3/48 
+  LEADER KOGA used FULL RESTORE!
+  Foe MUK’s FULL RESTORE restored health!
+  BLAZE used FLAMETHROWER!
+  BLAZE’s attack missed!
+  What will BLAZE do?
+  -> menu; you CHARIZARD 204/256 , foe: MUK lv69 HP bar 48/48 
+  BLAZE used FLAMETHROWER!
+  Foe MUK used MINIMIZE!
+  Foe MUK’s evasiveness rose!
+  What will BLAZE do?
+  -> menu; you CHARIZARD 204/256 , foe: MUK lv69 HP bar 26/48 
+  BLAZE used FLAMETHROWER!
+  Foe MUK was burned!
+  Foe MUK used SLUDGE BOMB!
+  Foe MUK is hurt by its burn!
+  Foe MUK fainted! /
+  BLAZE gained 2320 EXP. Points! /
+  LEADER KOGA is about to use NIDOKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv80 hp 169/256 
+    foe: MUK lv69 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 7 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 14 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 0 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv73 310/310 
+    party 6: AMPHAROS lv61 188/188 
+    last text: LEADER KOGA is about to use NIDOKING. / Will DEBUG change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:28Z took 3.57s
+$ switch LAPRAS | auto 1 | b
+> switch LAPRAS
+  MUK♂
+  BLAZE, good! Come back!
+  Go! LAPRAS!
+  LAPRAS♂
+  LEADER KOGA sent out NIDOKING!
+  NIDOKING♂
+  -> menu; out now: LAPRAS 310/310
+> auto 1
+  Foe NIDOKING used EARTHQUAKE!
+  LAPRAS used SURF!
+  It’s super effective!
+  What will LAPRAS do?
+  -> menu; you LAPRAS 213/310 , foe: NIDOKING lv71 HP bar 4/48 
+  Foe NIDOKING used EARTHQUAKE!
+  LAPRAS used SURF!
+  It’s super effective!
+  Foe NIDOKING fainted! /
+  LAPRAS gained 2965 EXP. Points! /
+  LEADER KOGA is about to use TENTACRUEL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv73 hp 118/310 
+    foe: NIDOKING lv71 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv73 118/310 
+    party 6: AMPHAROS lv61 188/188 
+    last text: LEADER KOGA is about to use TENTACRUEL. / Will DEBUG change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:33Z took 3.18s
+$ switch AMPHAROS | auto 4 | b
+> switch AMPHAROS
+  NIDOKING♂
+  LAPRAS, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  LEADER KOGA sent out TENTACRUEL!
+  TENTACRUEL♂
+  -> menu; out now: AMPHAROS 188/188
+> auto 4
+  Foe TENTACRUEL used SUPERSONIC!
+  Foe TENTACRUEL’s attack missed!
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  -> menu; you AMPHAROS 188/188 , foe: TENTACRUEL lv70 HP bar 13/48 
+  Foe TENTACRUEL used SUPERSONIC!
+  Foe TENTACRUEL’s attack missed!
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe TENTACRUEL fainted! /
+  AMPHAROS gained 3075 EXP. Points! /
+  LEADER KOGA is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv61 hp 188/188 
+    foe: TENTACRUEL lv70 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv73 118/310 
+    party 6: AMPHAROS lv61 188/188 
+    last text: LEADER KOGA is about to use VENOMOTH. / Will DEBUG change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:36Z took 2.14s
+$ switch CHARIZARD | auto 1 | b
+> switch CHARIZARD
+  TENTACRUEL♂
+  AMPHAROS, good! Come back!
+  Go! BLAZE!
+  BLAZE♂
+  LEADER KOGA sent out VENOMOTH!
+  VENOMOTH♂
+  -> menu; out now: CHARIZARD 169/256
+> auto 1
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  BLAZE gained 2128 EXP. Points! /
+  LEADER KOGA is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv80 hp 169/256 
+    foe: VENOMOTH lv72 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 6 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 14 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 0 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv73 118/310 
+    party 6: AMPHAROS lv61 188/188 
+    last text: LEADER KOGA is about to use GENGAR. / Will DEBUG change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:43Z took 4.99s
+$ switch SNORLAX | auto 3 | b
+> switch SNORLAX
+  VENOMOTH♂
+  BLAZE, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  LEADER KOGA sent out GENGAR!
+  GENGAR♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 340/340
+> auto 3
+  Foe GENGAR used CONFUSE RAY!
+  SNORLAX became confused!
+  SNORLAX is confused!
+  It hurt itself in its confusion!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 305/340 , foe: GENGAR lv73 HP bar 48/48 
+  Foe GENGAR used SLUDGE BOMB!
+  SNORLAX is confused!
+  It hurt itself in its confusion!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 187/340 , foe: GENGAR lv73 HP bar 48/48 
+  Foe GENGAR used CURSE!
+  Foe GENGAR cut its own HP and laid a CURSE on SNORLAX!
+  SNORLAX is confused!
+  SNORLAX used SHADOW BALL!
+  It’s super effective!
+  Foe GENGAR fainted! /
+  SNORLAX gained 2971 EXP. Points! /
+  LEADER KOGA is about to use CROBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv70 hp 187/340 
+    foe: GENGAR lv73 HP bar 0/48 
+      move 1: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 187/340 
+    party 5: LAPRAS lv73 118/310 
+    party 6: AMPHAROS lv61 188/188 
+    last text: LEADER KOGA is about to use CROBAT. / Will DEBUG change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:51Z took 6.43s
+$ switch AMPHAROS | auto 4 | b
+> switch AMPHAROS
+  GENGAR♂
+  SNORLAX, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  LEADER KOGA sent out CROBAT!
+  CROBAT♂
+  -> menu; out now: AMPHAROS 188/188
+> auto 4
+  Foe CROBAT used CONFUSE RAY!
+  AMPHAROS became confused!
+  AMPHAROS is confused!
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  -> menu; you AMPHAROS 188/188 , foe: CROBAT lv74 HP bar 48/48 
+  Foe CROBAT used POISON FANG!
+  AMPHAROS’s STATIC paralyzed Foe CROBAT! It may be unable to move!
+  AMPHAROS snapped out of confusion!
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 127/188 , foe: CROBAT lv74 HP bar 48/48 PAR
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe CROBAT is paralyzed! It can’t move!
+  -> menu; you AMPHAROS 127/188 , foe: CROBAT lv74 HP bar 10/48 PAR
+  LEADER KOGA used FULL RESTORE!
+  Foe CROBAT’s FULL RESTORE restored health!
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  -> menu; you AMPHAROS 127/188 , foe: CROBAT lv74 HP bar 48/48 
+  Foe CROBAT used POISON FANG!
+  AMPHAROS’s STATIC paralyzed Foe CROBAT! It may be unable to move!
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  -> menu; you AMPHAROS 63/188 , foe: CROBAT lv74 HP bar 48/48 PAR
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  Foe CROBAT used POISON FANG!
+  -> menu; you AMPHAROS 3/188 , foe: CROBAT lv74 HP bar 48/48 PAR
+  -> stopped: AMPHAROS is at 3/188 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv61 hp 3/188 
+    foe: CROBAT lv74 HP bar 48/48 PAR
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 2 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 187/340 
+    party 5: LAPRAS lv73 118/310 
+    party 6: AMPHAROS lv61 3/188 
+    last text: What will AMPHAROS do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:54Z took 1.27s
+$ switch LAPRAS | auto 3 | b
+> switch LAPRAS
+  CROBAT♂
+  AMPHAROS, that’s enough! Come back!
+  Go! LAPRAS!
+  LAPRAS♂
+  Foe CROBAT used AIR CUTTER!
+  -> menu; out now: LAPRAS 75/310
+> auto 3
+  -> stopped: LAPRAS is at 75/310 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv73 hp 75/310 
+    foe: CROBAT lv74 HP bar 48/48 PAR
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 187/340 
+    party 5: LAPRAS lv73 75/310 
+    party 6: AMPHAROS lv61 3/188 
+    last text: What will LAPRAS do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:55:58Z took 2.41s
+$ fight 3 | fight 3 | b
+> fight 3
+  LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  Foe CROBAT is paralyzed! It can’t move!
+  -> menu; you LAPRAS 75/310 , foe: CROBAT lv74 HP bar 23/48 PAR
+> fight 3
+  LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  Foe CROBAT used AIR CUTTER!
+  -> menu; you LAPRAS 33/310 , foe: CROBAT lv74 HP bar 1/48 PAR
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv73 hp 33/310 
+    foe: CROBAT lv74 HP bar 1/48 PAR
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 13 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: CHARIZARD lv80 169/256 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 187/340 
+    party 5: LAPRAS lv73 33/310 
+    party 6: AMPHAROS lv61 3/188 
+    last text: What will LAPRAS do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T19:56:01Z took 2.05s
+$ fight 1 | b
+> fight 1
+  LAPRAS used SURF!
+  Foe CROBAT fainted! /
+  LAPRAS gained 1617 EXP. Points! /
+  LAPRAS♂
+  LAPRAS grew to LV. 74! /
+  AMPHAROS gained 1617 EXP. Points! /
+  Player defeated LEADER KOGA! /
+  Humph! You have no weakness left for me to poison!
+  DEBUG got ¥7400 for winning! /
+  -> battle over; a script is running (use text): KOGA: Fwahaha! Well fought. There is no shame in losing to one who does not falter. / Here, take this!
+> b
+  not in a battle
+[FuchsiaCity_Gym (7,12) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:56:06Z took 1.41s
+$ text 100 | walk up 2 | walk left 5 | walk up 2 | look
+> text 100
+  "KOGA: Fwahaha! Well fought. There is no shame in losing to one who does not falter. / Here, take this!"
+  "DEBUG received TM36 from KOGA."
+  "DEBUG put the TM36 in the TM CASE."
+  "KOGA: TM36 is SLUDGE BOMB. It strikes hard, and the poison may linger after it."
+  -> free to move
+> walk up 2
+  at (7,12), moved 0 of 2 (blocked or turned)
+> walk left 5
+  at (2,12), moved 5 of 5
+> walk up 2
+  at (2,10), moved 2 of 2
+> look
+  FuchsiaCity_Gym (2,10) facing UP; free to move
+        0         1     
+        0123456789012345
+     1 +###############+
+     2 +...............+
+     3 +...####....#...+
+     4 +.......##..#.N.+
+     5 +###....#...#...+
+     6 +....N..#...#...+
+     7 +.......#...#...+
+     8 +.......#..#....+
+     9 +#.N####...#....+
+    10 +#.@.......#....+
+    11 +...########..N.+
+    12 +..........#....+
+    13 +...#...N...#...+
+    14 +####.......#...+
+    15 +...#.......#...+
+    16 +..N#########...+
+    17 +............N..+
+    18 +...............+
+    19 +....S.....SN...+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 17) ROCKER TRAINER sight 4
+    (2, 9) ROCKER TRAINER sight 1
+    (13, 11) ROCKER TRAINER sight 3
+    (13, 4) MAN TRAINER sight 2
+    (4, 6) MAN TRAINER sight 2
+    (2, 16) ROCKER TRAINER sight 4
+    (7, 13) KOGA
+    (11, 19) GYM_GUY
+  doors/warps: (7,21)->FUCHSIA_CITY
+  signs/hidden: (4,19) (10,19)
+[FuchsiaCity_Gym (2,10) facing UP; free to move]
+
+### 2026-12-23T19:56:11Z took 2.15s
+$ walk right 7 | walk up 8 | walk right 5 | walk down 16 | walk left 7 | walk down 4 | frames 120 | look
+> walk right 7
+  at (9,10), moved 7 of 7
+> walk up 8
+  at (9,2), moved 8 of 8
+> walk right 5
+  at (14,2), moved 5 of 5
+> walk down 16
+  at (14,18), moved 16 of 16
+> walk left 7
+  at (7,18), moved 7 of 7
+> walk down 4
+  went through a warp to FuchsiaCity (9,33)
+> frames 120
+  frame=657590
+> look
+  FuchsiaCity (9,33) facing DOWN; free to move
+        0         1         2   
+        012345678901234567890123
+    24  ##......................
+    25  ##......................
+    26  ##..####################
+    27  ##..####################
+    28  ##..####################
+    29  ##..####################
+    30 +##..<.##################
+    31 +##..<.########D####D####
+    32 +##..<S..#D#.............
+    33 +##..<....@..............
+    34 +##..<...................
+    35 +##..#vvvv...#######...vv
+    36 +##..........#######.....
+    37 +##..........#######.....
+    38 +###################.....
+    39 +###################.....
+    40 +++++++++++++       +++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (37, 17) FAT_MAN
+    (36, 15) SLOWPOKE
+    (33, 8) VOLTORB
+    (33, 11) YOUNGSTER
+    (39, 8) CHANSEY
+    (14, 15) LITTLE_BOY
+    (12, 20) LAPRAS
+    (36, 20) OLD_MAN_1
+    (8, 8) VAR_0
+    (16, 9) KANGASKHAN
+    (30, 10) CUT_TREE
+    (21, 13) CUT_TREE
+    (32, 16) CUT_TREE
+    (24, 22) CUT_TREE
+    (15, 11) BUG_CATCHER
+  doors/warps: (24,5)->FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE; (33,31)->FUCHSIA_CITY_WARDENS_HOUSE; (11,15)->FUCHSIA_CITY_MART; (28,16)->FUCHSIA_CITY_SAFARI_ZONE_OFFICE; (9,32)->FUCHSIA_CITY_GYM; (14,31)->FUCHSIA_CITY_HOUSE1; (25,31)->FUCHSIA_CITY_POKEMON_CENTER_1F; (38,31)->FUCHSIA_CITY_HOUSE2; (39,28)->FUCHSIA_CITY_HOUSE2; (19,31)->FUCHSIA_CITY_HOUSE3
+  signs/hidden: (31,18) (26,18) (5,32) (31,31) (35,10) (38,16) (41,10) (17,10) (11,10) (17,18) (22,7) (33,26)
+  connections: down->ROUTE19; left->ROUTE18; right->ROUTE15
+[FuchsiaCity (9,33) facing DOWN; free to move]
+
+### 2026-12-23T19:56:15Z took 3.04s
+$ travel 25 32 | walk up 1 | frames 100 | goto 7 4 | press UP | press A | text 60 | press A | text 80 | save | goto 7 7 | walk down 1 | walk down 1 | frames 100 | press START | frames 30 | shot
+> travel 25 32
+  at (25,32)
+> walk up 1
+  at (25,31), moved 1 of 1
+> frames 100
+  frame=657905
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=657986
+> press A
+  frame=658002
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=658150
+> text 80
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 7
+  at (7,7)
+> walk down 1
+  at (7,8), moved 1 of 1
+> walk down 1
+  went through a warp to FuchsiaCity (25,31)
+> frames 100
+  frame=659766
+> press START
+  frame=659782
+> frames 30
+  frame=659812
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798055775967.png
+[FuchsiaCity (25,32) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:56:20Z took 0.95s
+$ press UP | frames 8 | press UP | frames 8 | press UP | frames 8 | press A | frames 90 | press A | frames 30 | press DOWN | press A | frames 150 | press RIGHT | frames 6 | press RIGHT | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 30 | shot
+> press UP
+  frame=659830
+> frames 8
+  frame=659838
+> press UP
+  frame=659854
+> frames 8
+  frame=659862
+> press UP
+  frame=659878
+> frames 8
+  frame=659886
+> press A
+  frame=659902
+> frames 90
+  frame=659992
+> press A
+  frame=660008
+> frames 30
+  frame=660038
+> press DOWN
+  frame=660054
+> press A
+  frame=660070
+> frames 150
+  frame=660220
+> press RIGHT
+  frame=660236
+> frames 6
+  frame=660242
+> press RIGHT
+  frame=660258
+> frames 6
+  frame=660264
+> press UP
+  frame=660280
+> frames 6
+  frame=660286
+> press UP
+  frame=660302
+> frames 6
+  frame=660308
+> press UP
+  frame=660324
+> frames 6
+  frame=660330
+> press UP
+  frame=660346
+> frames 6
+  frame=660352
+> press UP
+  frame=660368
+> frames 6
+  frame=660374
+> press UP
+  frame=660390
+> frames 30
+  frame=660420
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798055780727.png
+[FuchsiaCity (25,32) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:56:24Z took 0.96s
+$ press A | frames 500 | look
+> press A
+  frame=660438
+> frames 500
+  frame=660938
+> look
+  SaffronCity (24,39) facing DOWN; free to move
+       1         2         3        
+       01234567890123456789012345678
+    30 ...##...S##############D#####
+    31 #####....##########S........#
+    32 #####......................N.
+    33 #####........................
+    34 #####........................
+    35 #####...#########....########
+    36 #####...#####################
+    37 #####...#####################
+    38 #####...######D##############
+    39 #####.........@......N.......
+    40 #####........................
+    41 #####........................
+    42 #####....############........
+    43 #####################........
+    44 ####.....############........
+    45 #######################....##
+    46 #######################.DD.##
+    47 #############################
+    48 #############################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (37, 32) YOUNGSTER
+    (21, 23) WORKER_M
+    (39, 16) MAN
+    (44, 22) BOY
+    (45, 22) PIDGEOT
+    (31, 39) LASS
+  doors/warps: (33,30)->SILPH_CO_1F; (22,14)->SAFFRON_CITY_COPYCATS_HOUSE_1F; (40,12)->SAFFRON_CITY_DOJO; (46,12)->SAFFRON_CITY_GYM; (27,21)->SAFFRON_CITY_HOUSE; (40,21)->SAFFRON_CITY_MART; (24,38)->SAFFRON_CITY_POKEMON_CENTER_1F; (43,38)->SAFFRON_CITY_MR_PSYCHICS_HOUSE; (8,27)->ROUTE7_EAST_ENTRANCE; (34,5)->ROUTE5_SOUTH_ENTRANCE; (58,27)->ROUTE8_WEST_ENTRANCE; (34,46)->ROUTE6_NORTH_ENTRANCE; (35,46)->ROUTE6_NORTH_ENTRANCE; (35,5)->ROUTE5_SOUTH_ENTRANCE; (47,21)->SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB; (18,14)->SAFFRON_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (29,14) (42,14) (13,25) (18,30) (29,31) (54,25) (50,14) (40,38) (49,22) (16,14)
+  connections: up->ROUTE5; down->ROUTE6; left->ROUTE7; right->ROUTE8
+[SaffronCity (24,39) facing DOWN; free to move]
+
+### 2026-12-23T19:56:29Z took 2.70s
+$ lead SNORLAX | travel 46 13 | walk up 1 | frames 100 | map
+> lead SNORLAX
+  party now: SNORLAX, MEGANIUM, GYARADOS, CHARIZARD, LAPRAS, AMPHAROS
+> travel 46 13
+  stopped at (47, 15): a script or conversation started (use text): MAY: Phew! We did it! That’s six!
+> walk up 1
+  at (47,15), moved 0 of 1 (blocked or turned)
+> frames 100
+  frame=662366
+> map
+  SaffronCity (47,15) facing LEFT; script or conversation running (use text)
+        0         1         2         3         4         5         6      
+        0123456789012345678901234567890123456789012345678901234567890123456
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +#########################.......######.....#######################+
+     1 +##################################################################+
+     2 +########################........######......######################+
+     3 +##################################################################+
+     4 +##################################################################+
+     5 +##################################DD##############################+
+     6 +#################################....#############################+
+     7 +#################################....#############################+
+     8 +#################################....#############################+
+     9 +#################################....#############################+
+    10 +###############......................#############################+
+    11 +###############..############........#############################+
+    12 +###############..############..........#D#...#D#......############+
+    13 +###############..############.................N.......############+
+    14 +###############.S#D###D######S####...#####S##...##S###############+
+    15 +###############................................@.....#############+
+    16 +###############........................N.............#############+
+    17 +###############..............#########...............#############+
+    18 +###############...####....############........####...#############+
+    19 +,,,,,##########...################################...#############+
+    20 +,,,,,##########...################################...#############+
+    21 +,,,,,##########...#########D############D######D##...#############+
+    22 +,,,..##########.............###########.....NN...S...#############+
+    23 +,,,..#....#####......N......###########..............#........####+
+    24 +.....##########.............###########..............#############+
+    25 +..######.....S..............###########...............S....######.+
+    26 +..######...........#############################...........######.+
+    27 +..######D..........#############################..........D######.+
+    28 +..######...........#############################...........######.+
+    29 +vvvv###########....#############################.....#############+
+    30 +.....#.#.....##...S##############D##############.....#........####+
+    31 +.....##########....##########S........##########.....#############+
+    32 +.....##########......................N...............#############+
+    33 +.....##########......................................#############+
+    34 +......#########......................................#############+
+    35 +###############...#########....########..#########...#############+
+    36 +###############...################################...#############+
+    37 +###############...#####################..#########...#############+
+    38 +###############...######D##############.S##D######...#############+
+    39 +###############.................N....................#############+
+    40 +###############......................................#############+
+    41 +###############......................................#############+
+    42 +###############....############........############..#############+
+    43 +###############################........###########################+
+    44 +##############.....############........############...############+
+    45 +#################################....#############################+
+    46 +#################################.DD.#############################+
+    47 +##################################################################+
+    48 +##################################################################+
+    49 +##################################################################+
+    50 +##################################################################+
+    51 +##################################################################+
+    52 +##################################..##############################+
+    53 +#################################....#############################+
+    54 +########################........#....#......######################+
+    55 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (37, 32) YOUNGSTER
+    (21, 23) WORKER_M
+    (39, 16) MAN
+    (44, 22) BOY
+    (45, 22) PIDGEOT
+    (32, 39) LASS
+    (46, 13) RS_MAY
+  doors/warps: (33,30)->SILPH_CO_1F; (22,14)->SAFFRON_CITY_COPYCATS_HOUSE_1F; (40,12)->SAFFRON_CITY_DOJO; (46,12)->SAFFRON_CITY_GYM; (27,21)->SAFFRON_CITY_HOUSE; (40,21)->SAFFRON_CITY_MART; (24,38)->SAFFRON_CITY_POKEMON_CENTER_1F; (43,38)->SAFFRON_CITY_MR_PSYCHICS_HOUSE; (8,27)->ROUTE7_EAST_ENTRANCE; (34,5)->ROUTE5_SOUTH_ENTRANCE; (58,27)->ROUTE8_WEST_ENTRANCE; (34,46)->ROUTE6_NORTH_ENTRANCE; (35,46)->ROUTE6_NORTH_ENTRANCE; (35,5)->ROUTE5_SOUTH_ENTRANCE; (47,21)->SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB; (18,14)->SAFFRON_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (29,14) (42,14) (13,25) (18,30) (29,31) (54,25) (50,14) (40,38) (49,22) (16,14)
+  connections: up->ROUTE5; down->ROUTE6; left->ROUTE7; right->ROUTE8
+  text: MAY: Phew! We did it! That’s six!
+[SaffronCity (47,15) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T19:56:31Z took 1.01s
+$ text 100 | state
+> text 100
+  "MAY: Phew! We did it! That’s six!"
+  "MAY: Oh, DEBUG! Perfect timing! / I just beat SABRINA! That’s my sixth victory in KANTO! / She said she knew I’d win, but that she had to try anyway. Isn’t that the coolest thing? / I should be worn out. But I’m ready for another round, and look who walks up! / What do you say? You and me, right here!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 662946  not in the overworld (menu, battle or script screen)
+  map SaffronCity (3.10)  x 47 y 15  money 117024
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 80  hp 256/256     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 61  hp 188/188     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity (47,15) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:56:33Z took 1.01s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 663622
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv70 hp 340/340 
+    foe: BRELOOM lv71 HP bar 48/48 
+      move 1: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv70 340/340 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: CHARIZARD lv80 256/256 
+    party 5: LAPRAS lv74 314/314 
+    party 6: AMPHAROS lv61 188/188 
+    last text: What will SNORLAX do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:56:40Z took 4.56s
+$ switch CHARIZARD | auto 1 | b
+> switch CHARIZARD
+  BRELOOM♀
+  SNORLAX, that’s enough! Come back!
+  Go! BLAZE!
+  BLAZE♂
+  Foe BRELOOM used SPORE!
+  BLAZE fell asleep!
+  -> menu; out now: CHARIZARD 256/256
+> auto 1
+  BLAZE is fast asleep.
+  Foe BRELOOM used SKY UPPERCUT!
+  It’s not very effective…
+  -> menu; you CHARIZARD 207/256 SLP, foe: BRELOOM lv71 HP bar 48/48 
+  BLAZE is fast asleep.
+  Foe BRELOOM used LEECH SEED!
+  BLAZE was seeded!
+  BLAZE’s health is sapped by LEECH SEED!
+  -> menu; you CHARIZARD 175/256 SLP, foe: BRELOOM lv71 HP bar 48/48 
+  BLAZE woke up!
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe BRELOOM fainted! /
+  SNORLAX gained 1254 EXP. Points! /
+  BLAZE gained 1254 EXP. Points! /
+  PKMN TRAINER MAY is about to use MAGNETON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv80 hp 175/256 
+    foe: BRELOOM lv71 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: SNORLAX lv70 340/340 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: CHARIZARD lv80 175/256 
+    party 5: LAPRAS lv74 314/314 
+    party 6: AMPHAROS lv61 188/188 
+    last text: PKMN TRAINER MAY is about to use MAGNETON. / Will DEBUG change POKéMON?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:56:43Z took 2.16s
+$ auto 3 | b
+> auto 3
+  PKMN TRAINER MAY is about to use MAGNETON. / Will DEBUG change POKéMON?
+  PKMN TRAINER MAY is about to use MAGNETON. / Will DEBUG change POKéMON?
+  PKMN TRAINER MAY sent out MAGNETON!
+  MAGNETON
+  BLAZE’s health is sapped by LEECH SEED!
+  What will BLAZE do?
+  BLAZE used EARTHQUAKE!
+  It’s super effective!
+  Foe MAGNETON fainted! /
+  BLAZE gained 2484 EXP. Points! /
+  PKMN TRAINER MAY is about to use MILOTIC. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv80 hp 143/256 
+    foe: MAGNETON lv72 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: SNORLAX lv70 340/340 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 314/314 
+    party 6: AMPHAROS lv61 188/188 
+    last text: PKMN TRAINER MAY is about to use MILOTIC. / Will DEBUG change POKéMON?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:56:49Z took 3.80s
+$ switch AMPHAROS | auto 4 | b
+> switch AMPHAROS
+  MAGNETON
+  BLAZE, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  PKMN TRAINER MAY sent out MILOTIC!
+  MILOTIC♀
+  -> menu; out now: AMPHAROS 188/188
+> auto 4
+  Foe MILOTIC used SURF!
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 73/188 , foe: MILOTIC lv73 HP bar 24/48 
+  PKMN TRAINER MAY withdrew MILOTIC!
+  PKMN TRAINER MAY sent out SWAMPERT!
+  SWAMPERT♂
+  AMPHAROS used THUNDER!
+  It doesn’t affect Foe SWAMPERT…
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 73/188 , foe: SWAMPERT lv75 HP bar 48/48 
+  -> stopped: observed immunity or failed move
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv61 hp 73/188 
+    foe: SWAMPERT lv75 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: SNORLAX lv70 340/340 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 314/314 
+    party 6: AMPHAROS lv61 73/188 
+    last text: What will AMPHAROS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:56:53Z took 2.58s
+$ switch MEGANIUM | auto 3 | b
+> switch MEGANIUM
+  SWAMPERT♂
+  AMPHAROS, that’s enough! Come back!
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe SWAMPERT used EARTHQUAKE!
+  It’s not very effective…
+  -> menu; out now: MEGANIUM 105/168
+> auto 3
+  Foe SWAMPERT used ICE BEAM!
+  It’s super effective!
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv54 hp 0/168 
+    foe: SWAMPERT lv75 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv54 0/168 FNT
+    party 2: AMPHAROS lv61 73/188 
+    party 3: GYARADOS lv69 234/234 
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv74 314/314 
+    party 6: CHARIZARD lv80 143/256 
+    last text: 
+[SaffronCity (47,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:56:58Z took 3.39s
+$ switch 3 | fight 3 | fight 3 | b
+> switch 3
+  SWAMPERT♂
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe SWAMPERT’s ATTACK!
+  -> menu; out now: GYARADOS 234/234
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you GYARADOS 157/234 , foe: SWAMPERT lv75 HP bar 48/48 
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you GYARADOS 77/234 , foe: SWAMPERT lv75 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv69 hp 77/234 
+    foe: SWAMPERT lv75 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: SNORLAX lv70 340/340 
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 77/234 
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 314/314 
+    party 6: AMPHAROS lv61 73/188 
+    last text: What will GYARADOS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:01Z took 1.84s
+$ fight 2 | b
+> fight 2
+  GYARADOS used STRENGTH!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv69 hp 0/234 
+    foe: SWAMPERT lv75 HP bar 32/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv69 0/234 FNT
+    party 2: AMPHAROS lv61 73/188 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: SNORLAX lv70 340/340 
+    party 5: LAPRAS lv74 314/314 
+    party 6: CHARIZARD lv80 143/256 
+    last text: 
+[SaffronCity (47,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:57:08Z took 5.19s
+$ switch 4 | auto 1 | b
+> switch 4
+  SWAMPERT♂
+  Do it! SNORLAX!
+  SNORLAX♂
+  -> menu; out now: SNORLAX 340/340
+> auto 1
+  Foe SWAMPERT used EARTHQUAKE!
+  SNORLAX used BODY SLAM!
+  -> menu; you SNORLAX 261/340 , foe: SWAMPERT lv75 HP bar 19/48 
+  Foe SWAMPERT used EARTHQUAKE!
+  SNORLAX used BODY SLAM!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 171/340 , foe: SWAMPERT lv75 HP bar 6/48 
+  PKMN TRAINER MAY used FULL RESTORE!
+  Foe SWAMPERT’s FULL RESTORE restored health!
+  SNORLAX used BODY SLAM!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 171/340 , foe: SWAMPERT lv75 HP bar 35/48 
+  Foe SWAMPERT used EARTHQUAKE!
+  SNORLAX used BODY SLAM!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 85/340 , foe: SWAMPERT lv75 HP bar 20/48 
+  -> stopped: SNORLAX is at 85/340 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv70 hp 85/340 
+    foe: SWAMPERT lv75 HP bar 20/48 
+      move 1: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv70 85/340 
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 314/314 
+    party 6: AMPHAROS lv61 73/188 
+    last text: What will SNORLAX do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:11Z took 1.44s
+$ fight 2 | b
+> fight 2
+  Foe SWAMPERT used EARTHQUAKE!
+  A critical hit!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv70 hp 0/340 
+    foe: SWAMPERT lv75 HP bar 20/48 
+      move 1: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 2: HYPER_BEAM NORMAL pp 5 power 150 accuracy 90  A severely damaging attack that makes the user rest on the next turn.
+      move 3: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 4: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: AMPHAROS lv61 73/188 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: GYARADOS lv69 0/234 FNT
+    party 5: LAPRAS lv74 314/314 
+    party 6: CHARIZARD lv80 143/256 
+    last text: 
+[SaffronCity (47,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:57:15Z took 2.27s
+$ switch 5 | fight 2 | b
+> switch 5
+  SWAMPERT♂
+  Do it! LAPRAS!
+  LAPRAS♂
+  What will LAPRAS do?
+  -> menu; out now: LAPRAS 314/314
+> fight 2
+  LAPRAS used ICE BEAM!
+  Foe SWAMPERT used ROCK SLIDE!
+  A critical hit!
+  It’s super effective!
+  -> menu; you LAPRAS 96/314 , foe: SWAMPERT lv75 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 96/314 
+    foe: SWAMPERT lv75 HP bar 5/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 96/314 
+    party 6: AMPHAROS lv61 73/188 
+    last text: What will LAPRAS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:18Z took 1.81s
+$ fight 1 | b
+> fight 1
+  LAPRAS used SURF!
+  Foe SWAMPERT fainted! /
+  LAPRAS gained 1687 EXP. Points! /
+  AMPHAROS gained 1687 EXP. Points! /
+  AMPHAROS grew to LV. 62! /
+  PKMN TRAINER MAY is about to use SALAMENCE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 96/314 
+    foe: SWAMPERT lv75 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 96/314 
+    party 6: AMPHAROS lv62 76/191 
+    last text: PKMN TRAINER MAY is about to use SALAMENCE. / Will DEBUG change POKéMON?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:21Z took 0.41s
+$ use HYPER_POTION LAPRAS | b
+> use HYPER_POTION LAPRAS
+  PKMN TRAINER MAY is about to use SALAMENCE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 96/314 
+    foe: SWAMPERT lv75 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 96/314 
+    party 6: AMPHAROS lv62 76/191 
+    last text: PKMN TRAINER MAY is about to use SALAMENCE. / Will DEBUG change POKéMON?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:26Z took 3.19s
+$ fight 2 | b
+> fight 2
+  Foe SALAMENCE used EARTHQUAKE!
+  LAPRAS used ICE BEAM!
+  A critical hit!
+  It’s super effective!
+  Foe SALAMENCE fainted! /
+  LAPRAS gained 3456 EXP. Points! /
+  PKMN TRAINER MAY is about to use MILOTIC. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 13/314 
+    foe: SALAMENCE lv74 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 143/256 
+    party 5: LAPRAS lv74 13/314 
+    party 6: AMPHAROS lv62 76/191 
+    last text: PKMN TRAINER MAY is about to use MILOTIC. / Will DEBUG change POKéMON?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:31Z took 2.64s
+$ switch AMPHAROS | fight 4 | b
+> switch AMPHAROS
+  SALAMENCE♀
+  LAPRAS, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  PKMN TRAINER MAY sent out MILOTIC!
+  MILOTIC♀
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  -> menu; out now: AMPHAROS 76/191
+> fight 4
+  Foe MILOTIC used SURF!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv62 hp 0/191 
+    foe: MILOTIC lv73 HP bar 27/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv62 0/191 FNT
+    party 2: LAPRAS lv74 13/314 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: GYARADOS lv69 0/234 FNT
+    party 5: SNORLAX lv70 0/340 FNT
+    party 6: CHARIZARD lv80 143/256 
+    last text: 
+[SaffronCity (47,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:57:35Z took 2.52s
+$ switch 6 | auto 2 | b
+> switch 6
+  MILOTIC♀
+  Do it! BLAZE!
+  BLAZE♂
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  What will BLAZE do?
+  -> menu; out now: CHARIZARD 143/256
+> auto 2
+  BLAZE used DRAGON CLAW!
+  Foe MILOTIC used SURF!
+  It’s super effective!
+  BLAZE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: CHARIZARD lv80 hp 0/256 
+    foe: MILOTIC lv73 HP bar 20/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 14 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: CHARIZARD lv80 0/256 FNT
+    party 2: LAPRAS lv74 13/314 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: GYARADOS lv69 0/234 FNT
+    party 5: SNORLAX lv70 0/340 FNT
+    party 6: AMPHAROS lv62 0/191 FNT
+    last text: 
+[SaffronCity (47,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:57:41Z took 2.54s
+$ switch 2 | fight 3 | b
+> switch 2
+  MILOTIC♀
+  Do it! LAPRAS!
+  LAPRAS♂
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  -> menu; out now: LAPRAS 13/314
+> fight 3
+  Foe MILOTIC used SURF!
+  LAPRAS restored HP using its WATER ABSORB!
+  LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  -> menu; you LAPRAS 91/314 , foe: MILOTIC lv73 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 91/314 
+    foe: MILOTIC lv73 HP bar 8/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 14 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 0/256 FNT
+    party 5: LAPRAS lv74 91/314 
+    party 6: AMPHAROS lv62 0/191 FNT
+    last text: What will LAPRAS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:44Z took 2.41s
+$ fight 3 | b
+> fight 3
+  PKMN TRAINER MAY used FULL RESTORE!
+  Foe MILOTIC’s FULL RESTORE restored health!
+  LAPRAS used THUNDERBOLT!
+  A critical hit!
+  It’s super effective!
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  -> menu; you LAPRAS 91/314 , foe: MILOTIC lv73 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 91/314 
+    foe: MILOTIC lv73 HP bar 16/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 13 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 0/256 FNT
+    party 5: LAPRAS lv74 91/314 
+    party 6: AMPHAROS lv62 0/191 FNT
+    last text: What will LAPRAS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:48Z took 2.03s
+$ fight 3 | b
+> fight 3
+  Foe MILOTIC used ICE BEAM!
+  It’s not very effective…
+  LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  What will LAPRAS do?
+  -> menu; you LAPRAS 79/314 , foe: MILOTIC lv73 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 79/314 
+    foe: MILOTIC lv73 HP bar 4/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 12 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 0/256 FNT
+    party 5: LAPRAS lv74 79/314 
+    party 6: AMPHAROS lv62 0/191 FNT
+    last text: What will LAPRAS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:52Z took 2.15s
+$ fight 3 | b
+> fight 3
+  Foe MILOTIC used ICE BEAM!
+  A critical hit!
+  It’s not very effective…
+  LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  Foe MILOTIC fainted! /
+  LAPRAS gained 3331 EXP. Points! /
+  PKMN TRAINER MAY sent out METAGROSS!
+  METAGROSS
+  -> menu; you LAPRAS 54/314 , foe: METAGROSS lv76 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv74 hp 54/314 
+    foe: METAGROSS lv76 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 11 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: SNORLAX lv70 0/340 FNT
+    party 2: MEGANIUM lv54 0/168 FNT
+    party 3: GYARADOS lv69 0/234 FNT
+    party 4: CHARIZARD lv80 0/256 FNT
+    party 5: LAPRAS lv74 54/314 
+    party 6: AMPHAROS lv62 0/191 FNT
+    last text: What will LAPRAS do?
+[SaffronCity (47,15) facing UP; battle]
+
+### 2026-12-23T19:57:56Z took 1.74s
+$ use REVIVE CHARIZARD | b
+> use REVIVE CHARIZARD
+  chose party member 2: CHARIZARD lv80
+  Foe METAGROSS used PSYCHIC!
+  LAPRAS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LAPRAS lv74 hp 0/314 
+    foe: METAGROSS lv76 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 11 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: LAPRAS lv74 0/314 FNT
+    party 2: CHARIZARD lv80 128/256 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: GYARADOS lv69 0/234 FNT
+    party 5: SNORLAX lv70 0/340 FNT
+    party 6: AMPHAROS lv62 0/191 FNT
+    last text: 
+[SaffronCity (47,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:58:01Z took 3.33s
+$ switch 2 | auto 1 | b
+> switch 2
+  METAGROSS
+  Go! BLAZE!
+  BLAZES
+  BLAZE♂
+  -> menu; out now: CHARIZARD 128/256
+> auto 1
+  BLAZE used FLAMETHROWER!
+  A critical hit!
+  It’s super effective!
+  Foe METAGROSS fainted! /
+  BLAZE gained 3420 EXP. Points! /
+  BLAZE♂
+  BLAZE grew to LV. 81! /
+  Player defeated PKMN TRAINER MAY! /
+  Aww! I really thought I had another win in me!
+  DEBUG got ¥4560 for winning! /
+  -> battle over; a script is running (use text): MAY: That was amazing! Now I see why BRENDAN keeps talking about you! / Let me patch up your team. You’ll need it for SABRINA!
+> b
+  not in a battle
+[SaffronCity (47,15) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:58:04Z took 1.53s
+$ text 100 | state | travel 46 13 | walk up 1 | frames 100 | look
+> text 100
+  "MAY: That was amazing! Now I see why BRENDAN keeps talking about you! / Let me patch up your team. You’ll need it for SABRINA!"
+  "MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!"
+  -> free to move
+> state
+  frame 699697  overworld
+  map SaffronCity (3.10)  x 47 y 15  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+> travel 46 13
+  at (46,13)
+> walk up 1
+  at (46,12), moved 1 of 1
+> frames 100
+  frame=699892
+> look
+  SaffronCity_Gym (14,23) facing UP; free to move
+       0         1         2        
+       01234567890123456789012345678
+    14 .........#.........#.........
+    15 D.......D#........D#D.......D
+    16 #############################
+    17 #############################
+    18 ....N....#.........#....N....
+    19 .........#.........#.........
+    20 D.......D#..S..NS.D#D.......D
+    21 .........#.........#.........
+    22 .........#.........#.........
+    23 D.......D#....@....#D.......D
+    24 #############################
+    25 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 18) COOLTRAINER_M TRAINER sight 3
+    (24, 2) COOLTRAINER_M TRAINER sight 3
+    (4, 2) COOLTRAINER_M TRAINER sight 3
+    (14, 2) CHANNELER TRAINER sight 3
+    (4, 10) CHANNELER TRAINER sight 3
+    (4, 18) CHANNELER TRAINER sight 3
+    (14, 11) SABRINA
+    (24, 10) COOLTRAINER_M TRAINER sight 3
+    (15, 20) GYM_GUY
+    (13, 12) TATE TRAINER sight 3
+    (15, 12) LIZA TRAINER sight 3
+  doors/warps: (14,23)->SAFFRON_CITY; (18,20)->SAFFRON_CITY_GYM; (0,4)->SAFFRON_CITY_GYM; (0,7)->SAFFRON_CITY_GYM; (0,12)->SAFFRON_CITY_GYM; (0,15)->SAFFRON_CITY_GYM; (0,20)->SAFFRON_CITY_GYM; (0,23)->SAFFRON_CITY_GYM; (8,4)->SAFFRON_CITY_GYM; (8,7)->SAFFRON_CITY_GYM; (8,12)->SAFFRON_CITY_GYM; (8,15)->SAFFRON_CITY_GYM; (8,20)->SAFFRON_CITY_GYM; (8,23)->SAFFRON_CITY_GYM; (12,4)->SAFFRON_CITY_GYM; (12,7)->SAFFRON_CITY_GYM; (16,4)->SAFFRON_CITY_GYM; (16,7)->SAFFRON_CITY_GYM; (18,15)->SAFFRON_CITY_GYM; (20,4)->SAFFRON_CITY_GYM; (20,7)->SAFFRON_CITY_GYM; (20,12)->SAFFRON_CITY_GYM; (20,15)->SAFFRON_CITY_GYM; (20,20)->SAFFRON_CITY_GYM; (20,23)->SAFFRON_CITY_GYM; (28,4)->SAFFRON_CITY_GYM; (28,7)->SAFFRON_CITY_GYM; (28,12)->SAFFRON_CITY_GYM; (28,15)->SAFFRON_CITY_GYM; (28,20)->SAFFRON_CITY_GYM; (28,23)->SAFFRON_CITY_GYM
+  signs/hidden: (12,20) (16,20)
+[SaffronCity_Gym (14,23) facing UP; free to move]
+
+### 2026-12-23T19:58:09Z took 1.07s
+$ goto 18 20 | frames 80 | look
+> goto 18 20
+  stopped at (28, 23): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=700245
+> look
+  SaffronCity_Gym (28,23) facing RIGHT; free to move
+             2         
+       4567890123456789
+    14 .....#.........+
+    15 ....D#D.......D+
+    16 ###############+
+    17 ###############+
+    18 .....#....N....+
+    19 .....#.........+
+    20 .NS.D#D.......D+
+    21 .....#.........+
+    22 .....#.........+
+    23 D....#D.......@+
+    24 ###############+
+    25 ++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 18) COOLTRAINER_M TRAINER sight 3
+    (24, 2) COOLTRAINER_M TRAINER sight 3
+    (4, 2) COOLTRAINER_M TRAINER sight 3
+    (14, 2) CHANNELER TRAINER sight 3
+    (4, 10) CHANNELER TRAINER sight 3
+    (4, 18) CHANNELER TRAINER sight 3
+    (14, 11) SABRINA
+    (24, 10) COOLTRAINER_M TRAINER sight 3
+    (15, 20) GYM_GUY
+    (13, 12) TATE TRAINER sight 3
+    (15, 12) LIZA TRAINER sight 3
+  doors/warps: (14,23)->SAFFRON_CITY; (18,20)->SAFFRON_CITY_GYM; (0,4)->SAFFRON_CITY_GYM; (0,7)->SAFFRON_CITY_GYM; (0,12)->SAFFRON_CITY_GYM; (0,15)->SAFFRON_CITY_GYM; (0,20)->SAFFRON_CITY_GYM; (0,23)->SAFFRON_CITY_GYM; (8,4)->SAFFRON_CITY_GYM; (8,7)->SAFFRON_CITY_GYM; (8,12)->SAFFRON_CITY_GYM; (8,15)->SAFFRON_CITY_GYM; (8,20)->SAFFRON_CITY_GYM; (8,23)->SAFFRON_CITY_GYM; (12,4)->SAFFRON_CITY_GYM; (12,7)->SAFFRON_CITY_GYM; (16,4)->SAFFRON_CITY_GYM; (16,7)->SAFFRON_CITY_GYM; (18,15)->SAFFRON_CITY_GYM; (20,4)->SAFFRON_CITY_GYM; (20,7)->SAFFRON_CITY_GYM; (20,12)->SAFFRON_CITY_GYM; (20,15)->SAFFRON_CITY_GYM; (20,20)->SAFFRON_CITY_GYM; (20,23)->SAFFRON_CITY_GYM; (28,4)->SAFFRON_CITY_GYM; (28,7)->SAFFRON_CITY_GYM; (28,12)->SAFFRON_CITY_GYM; (28,15)->SAFFRON_CITY_GYM; (28,20)->SAFFRON_CITY_GYM; (28,23)->SAFFRON_CITY_GYM
+  signs/hidden: (12,20) (16,20)
+[SaffronCity_Gym (28,23) facing RIGHT; free to move]
+
+### 2026-12-23T19:58:13Z took 0.83s
+$ goto 28 20 | frames 80 | look
+> goto 28 20
+  stopped at (28, 12): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=700542
+> look
+  SaffronCity_Gym (28,12) facing UP; free to move
+             2         
+       4567890123456789
+     3 .....#.........+
+     4 ..D..#D.......D+
+     5 .....#.........+
+     6 .....#.........+
+     7 ..D..#D.......D+
+     8 ###############+
+     9 ###############+
+    10 .....#....N....+
+    11 N....#.........+
+    12 .N...#D.......@+
+    13 .....#.........+
+    14 .....#.........+
+    15 ....D#D.......D+
+    16 ###############+
+    17 ###############+
+    18 .....#....N....+
+    19 .....#.........+
+    20 .NS.D#D.......D+
+    21 .....#.........+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 18) COOLTRAINER_M TRAINER sight 3
+    (24, 2) COOLTRAINER_M TRAINER sight 3
+    (4, 2) COOLTRAINER_M TRAINER sight 3
+    (14, 2) CHANNELER TRAINER sight 3
+    (4, 10) CHANNELER TRAINER sight 3
+    (4, 18) CHANNELER TRAINER sight 3
+    (14, 11) SABRINA
+    (24, 10) COOLTRAINER_M TRAINER sight 3
+    (15, 20) GYM_GUY
+    (13, 12) TATE TRAINER sight 3
+    (15, 12) LIZA TRAINER sight 3
+  doors/warps: (14,23)->SAFFRON_CITY; (18,20)->SAFFRON_CITY_GYM; (0,4)->SAFFRON_CITY_GYM; (0,7)->SAFFRON_CITY_GYM; (0,12)->SAFFRON_CITY_GYM; (0,15)->SAFFRON_CITY_GYM; (0,20)->SAFFRON_CITY_GYM; (0,23)->SAFFRON_CITY_GYM; (8,4)->SAFFRON_CITY_GYM; (8,7)->SAFFRON_CITY_GYM; (8,12)->SAFFRON_CITY_GYM; (8,15)->SAFFRON_CITY_GYM; (8,20)->SAFFRON_CITY_GYM; (8,23)->SAFFRON_CITY_GYM; (12,4)->SAFFRON_CITY_GYM; (12,7)->SAFFRON_CITY_GYM; (16,4)->SAFFRON_CITY_GYM; (16,7)->SAFFRON_CITY_GYM; (18,15)->SAFFRON_CITY_GYM; (20,4)->SAFFRON_CITY_GYM; (20,7)->SAFFRON_CITY_GYM; (20,12)->SAFFRON_CITY_GYM; (20,15)->SAFFRON_CITY_GYM; (20,20)->SAFFRON_CITY_GYM; (20,23)->SAFFRON_CITY_GYM; (28,4)->SAFFRON_CITY_GYM; (28,7)->SAFFRON_CITY_GYM; (28,12)->SAFFRON_CITY_GYM; (28,15)->SAFFRON_CITY_GYM; (28,20)->SAFFRON_CITY_GYM; (28,23)->SAFFRON_CITY_GYM
+  signs/hidden: (12,20) (16,20)
+[SaffronCity_Gym (28,12) facing UP; free to move]
+
+### 2026-12-23T19:58:16Z took 0.92s
+$ goto 28 15 | frames 80 | state
+> goto 28 15
+  stopped at (0, 12): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=700839
+> state
+  frame 700839  overworld
+  map SaffronCity_Gym (14.3)  x 0 y 12  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity_Gym (0,12) facing DOWN; free to move]
+
+### 2026-12-23T19:58:19Z took 0.74s
+$ goto 0 15 | frames 80 | look
+> goto 0 15
+  stopped at (8, 7): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=701128
+> look
+  SaffronCity_Gym (8,7) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#######################
+     2 +....N....#....N....#...
+     3 +.........#.........#...
+     4 +D.......D#..D...D..#D..
+     5 +.........#.........#...
+     6 +.........#.........#...
+     7 +D.......@#..D...D..#D..
+     8 +#######################
+     9 +#######################
+    10 +....N....#.........#...
+    11 +.........#....N....#...
+    12 +D.......D#...N.N...#D..
+    13 +.........#.........#...
+    14 +.........#.........#...
+    15 +D.......D#........D#D..
+    16 +#######################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 18) COOLTRAINER_M TRAINER sight 3
+    (24, 2) COOLTRAINER_M TRAINER sight 3
+    (4, 2) COOLTRAINER_M TRAINER sight 3
+    (14, 2) CHANNELER TRAINER sight 3
+    (4, 10) CHANNELER TRAINER sight 3
+    (4, 18) CHANNELER TRAINER sight 3
+    (14, 11) SABRINA
+    (24, 10) COOLTRAINER_M TRAINER sight 3
+    (15, 20) GYM_GUY
+    (13, 12) TATE TRAINER sight 3
+    (15, 12) LIZA TRAINER sight 3
+  doors/warps: (14,23)->SAFFRON_CITY; (18,20)->SAFFRON_CITY_GYM; (0,4)->SAFFRON_CITY_GYM; (0,7)->SAFFRON_CITY_GYM; (0,12)->SAFFRON_CITY_GYM; (0,15)->SAFFRON_CITY_GYM; (0,20)->SAFFRON_CITY_GYM; (0,23)->SAFFRON_CITY_GYM; (8,4)->SAFFRON_CITY_GYM; (8,7)->SAFFRON_CITY_GYM; (8,12)->SAFFRON_CITY_GYM; (8,15)->SAFFRON_CITY_GYM; (8,20)->SAFFRON_CITY_GYM; (8,23)->SAFFRON_CITY_GYM; (12,4)->SAFFRON_CITY_GYM; (12,7)->SAFFRON_CITY_GYM; (16,4)->SAFFRON_CITY_GYM; (16,7)->SAFFRON_CITY_GYM; (18,15)->SAFFRON_CITY_GYM; (20,4)->SAFFRON_CITY_GYM; (20,7)->SAFFRON_CITY_GYM; (20,12)->SAFFRON_CITY_GYM; (20,15)->SAFFRON_CITY_GYM; (20,20)->SAFFRON_CITY_GYM; (20,23)->SAFFRON_CITY_GYM; (28,4)->SAFFRON_CITY_GYM; (28,7)->SAFFRON_CITY_GYM; (28,12)->SAFFRON_CITY_GYM; (28,15)->SAFFRON_CITY_GYM; (28,20)->SAFFRON_CITY_GYM; (28,23)->SAFFRON_CITY_GYM
+  signs/hidden: (12,20) (16,20)
+[SaffronCity_Gym (8,7) facing DOWN; free to move]
+
+### 2026-12-23T19:58:21Z took 0.79s
+$ goto 8 4 | frames 80 | state
+> goto 8 4
+  stopped at (16, 4): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=701425
+> state
+  frame 701425  overworld
+  map SaffronCity_Gym (14.3)  x 16 y 4  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity_Gym (16,4) facing UP; free to move]
+
+### 2026-12-23T19:58:23Z took 0.67s
+$ goto 16 7 | frames 80 | state
+> goto 16 7
+  stopped at (0, 23): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=701722
+> state
+  frame 701722  overworld
+  map SaffronCity_Gym (14.3)  x 0 y 23  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity_Gym (0,23) facing DOWN; free to move]
+
+### 2026-12-23T19:58:25Z took 0.71s
+$ goto 0 20 | frames 80 | state
+> goto 0 20
+  stopped at (28, 7): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=702019
+> state
+  frame 702019  overworld
+  map SaffronCity_Gym (14.3)  x 28 y 7  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity_Gym (28,7) facing UP; free to move]
+
+### 2026-12-23T19:58:29Z took 0.97s
+$ goto 20 7 | frames 80 | state
+> goto 20 7
+  stopped at (0, 4): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=702396
+> state
+  frame 702396  overworld
+  map SaffronCity_Gym (14.3)  x 0 y 4  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity_Gym (0,4) facing LEFT; free to move]
+
+### 2026-12-23T19:58:31Z took 0.73s
+$ goto 0 7 | frames 80 | state
+> goto 0 7
+  stopped at (18, 15): a script or conversation started (use text): MAY: Two more GYMS to go! I won’t let BRENDAN get there first! / See you, DEBUG!
+> frames 80
+  frame=702693
+> state
+  frame 702693  overworld
+  map SaffronCity_Gym (14.3)  x 18 y 15  money 121584
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 69  hp 234/234     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    CHARIZARD    lv 81  hp 259/259     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, FLY (HM02)  "BLAZE"
+    LAPRAS       lv 74  hp 314/314     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    AMPHAROS     lv 62  hp 191/191     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[SaffronCity_Gym (18,15) facing DOWN; free to move]
+
+### 2026-12-23T19:58:35Z took 1.98s
+$ lead LAPRAS | goto 14 12 | press UP | press A | text 80 | look
+> lead LAPRAS
+  party now: LAPRAS, MEGANIUM, GYARADOS, CHARIZARD, SNORLAX, AMPHAROS
+> goto 14 12
+  stopped at (15, 13): a script or conversation started (use text): TATE: We’re the LEADERS of MOSSDEEP’s GYM… / LIZA: …all the way from HOENN! / TATE: SABRINA heard us coming… / LIZA: …before we even left home! / TATE: Now let’s see if you can battle… / LIZA: …the tw
+> press UP
+  frame=703644
+> press A
+  frame=703660
+> text 80
+  "TATE: We’re the LEADERS of MOSSDEEP’s GYM… / LIZA: …all the way from HOENN! / TATE: SABRINA heard us coming… / LIZA: …before we even left home! / TATE: Now let’s see if you can battle… / LIZA: …the two of us at once!"
+  -> a menu or scene opened (look at a shot)
+> look
+  SaffronCity_Gym (15,13) facing LEFT; a menu or scene, not the overworld (look at a shot)
+                1         2         
+       12345678901234567890123456789
+     4 .......D#..D...D..#D.......D+
+     5 ........#.........#.........+
+     6 ........#.........#.........+
+     7 .......D#..D...D..#D.......D+
+     8 ############################+
+     9 ############################+
+    10 ...N....#.........#....N....+
+    11 ........#....N....#.........+
+    12 .......D#...N.N...#D.......D+
+    13 ........#.....@...#.........+
+    14 ........#.........#.........+
+    15 .......D#........D#D.......D+
+    16 ############################+
+    17 ############################+
+    18 ...N....#.........#....N....+
+    19 ........#.........#.........+
+    20 .......D#..S..NS.D#D.......D+
+    21 ........#.........#.........+
+    22 ........#.........#.........+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 18) COOLTRAINER_M TRAINER sight 3
+    (24, 2) COOLTRAINER_M TRAINER sight 3
+    (4, 2) COOLTRAINER_M TRAINER sight 3
+    (14, 2) CHANNELER TRAINER sight 3
+    (4, 10) CHANNELER TRAINER sight 3
+    (4, 18) CHANNELER TRAINER sight 3
+    (14, 11) SABRINA
+    (24, 10) COOLTRAINER_M TRAINER sight 3
+    (15, 20) GYM_GUY
+    (13, 12) TATE TRAINER sight 3
+    (15, 12) LIZA TRAINER sight 3
+  doors/warps: (14,23)->SAFFRON_CITY; (18,20)->SAFFRON_CITY_GYM; (0,4)->SAFFRON_CITY_GYM; (0,7)->SAFFRON_CITY_GYM; (0,12)->SAFFRON_CITY_GYM; (0,15)->SAFFRON_CITY_GYM; (0,20)->SAFFRON_CITY_GYM; (0,23)->SAFFRON_CITY_GYM; (8,4)->SAFFRON_CITY_GYM; (8,7)->SAFFRON_CITY_GYM; (8,12)->SAFFRON_CITY_GYM; (8,15)->SAFFRON_CITY_GYM; (8,20)->SAFFRON_CITY_GYM; (8,23)->SAFFRON_CITY_GYM; (12,4)->SAFFRON_CITY_GYM; (12,7)->SAFFRON_CITY_GYM; (16,4)->SAFFRON_CITY_GYM; (16,7)->SAFFRON_CITY_GYM; (18,15)->SAFFRON_CITY_GYM; (20,4)->SAFFRON_CITY_GYM; (20,7)->SAFFRON_CITY_GYM; (20,12)->SAFFRON_CITY_GYM; (20,15)->SAFFRON_CITY_GYM; (20,20)->SAFFRON_CITY_GYM; (20,23)->SAFFRON_CITY_GYM; (28,4)->SAFFRON_CITY_GYM; (28,7)->SAFFRON_CITY_GYM; (28,12)->SAFFRON_CITY_GYM; (28,15)->SAFFRON_CITY_GYM; (28,20)->SAFFRON_CITY_GYM; (28,23)->SAFFRON_CITY_GYM
+  signs/hidden: (12,20) (16,20)
+  text: TATE: We’re the LEADERS of MOSSDEEP’s GYM… / LIZA: …all the way from HOENN! / TATE: SABRINA heard us coming… / LIZA: …before we even left home! / TATE: Now let’s see if you can battle… / LIZA: …the two of us at once!
+[SaffronCity_Gym (15,13) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:58:38Z took 1.34s
+$ wait battle-menu 1500 | b | shot
+> wait battle-menu 1500
+  battle-menu at frame 704784
+> b
+  TRAINER battle (double); battle
+    you: LAPRAS lv74 hp 314/314 
+    foe: HYPNO lv63 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: LAPRAS lv74 314/314 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: CHARIZARD lv81 259/259 
+    party 5: SNORLAX lv70 340/340 
+    party 6: AMPHAROS lv62 191/191 
+    last text: What will LAPRAS do?
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798055918505.png
+[SaffronCity_Gym (15,13) facing LEFT; battle]
+
+### 2026-12-23T19:58:42Z took 0.63s
+$ fight 1 | b | shot
+> fight 1
+  What will MEGANIUM do?
+  -> menu; you LAPRAS 314/314 , foe: HYPNO lv63 HP bar 48/48 
+> b
+  TRAINER battle (double); battle
+    you: LAPRAS lv74 hp 314/314 
+    foe: HYPNO lv63 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: LAPRAS lv74 314/314 
+    party 2: MEGANIUM lv54 168/168 
+    party 3: GYARADOS lv69 234/234 
+    party 4: CHARIZARD lv81 259/259 
+    party 5: SNORLAX lv70 340/340 
+    party 6: AMPHAROS lv62 191/191 
+    last text: What will LAPRAS do?
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798055922359.png
+[SaffronCity_Gym (15,13) facing LEFT; battle]
+
+### 2026-12-23T19:58:47Z took 0.35s
+$ press A | frames 30 | shot
+> press A
+  frame=704998
+> frames 30
+  frame=705028
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798055926982.png
+[SaffronCity_Gym (15,13) facing LEFT; battle]
+
+### 2026-12-23T19:58:51Z took 1.57s
+$ press A | frames 40 | press A | frames 40 | press DOWN | frames 10 | press A | frames 30 | press A | frames 900 | shot
+> press A
+  frame=705046
+> frames 40
+  frame=705086
+> press A
+  frame=705102
+> frames 40
+  frame=705142
+> press DOWN
+  frame=705158
+> frames 10
+  frame=705168
+> press A
+  frame=705184
+> frames 30
+  frame=705214
+> press A
+  frame=705230
+> frames 900
+  frame=706130
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798055931960.png
+[SaffronCity_Gym (15,13) facing LEFT; battle]
+

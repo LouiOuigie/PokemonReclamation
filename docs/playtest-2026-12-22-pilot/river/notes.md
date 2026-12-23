@@ -271,3 +271,11 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 313-320m: Trained on Sevault Canyon trainers (lv 47-52, great money/EXP; way down from the entrance: go to (16,11), then walk toward (7,15)) -> Zapdos 71, Blastoise 62. Bought 3 more Full Restore (10 + 10 Revive). 320m: second League attempt. Species 62.
 325m: beat LORELEI, BRUNO, AGATHA; LOSS #1 to LANCE (at Aerodactyl, his 4th). Money 13552, 1 Full Restore, 2 Revive. Snorlax good on Jynx; Zapdos on most; Thunder Wave on Dragonite. Species 62. Training/earning again.
 325-331m: VS SEEKER rematches in Sevault Canyon (rangers at (3,35)/(3,36), ~100 steps to recharge, ~¥4000 per cycle): Zapdos 75, Blastoise 65, bought 9 Full Restore + 5 Revive (7 total). 331m: third League attempt.
+336m: WON THE LEAGUE (rematch): Lorelei, Bruno, Agatha, Lance, Champion Gary. Species 62. 337m: STOPPED at the Hall of Fame (assignment done).
+
+### Handover (end of Part 20)
+- State: Hall of Fame ceremony on screen ("Welcome to the HALL OF FAME!"); credits come next. I did not press through them and did not check the save afterwards. Last manual save: Indigo Plateau Center just before this League run (331m). If the win is lost on reload, redo the League from that save (Full Restores and Revives are still in it).
+- Party: Zapdos 77 (carried every run), Blastoise 66 (Steelix, Piloswine, Tyranitar, Arcanine), Snorlax 46 (Jynx), Alakazam 51, Nidoqueen 26 (Cut/Strength/Rock Smash), Fearow 28 (Fly). Box: Psyduck, Ninetales and the rest.
+- Money 35356. Bag: 1 Revive, no Full Restore, 5 Ultra Balls, Thunder Stone, Up-Grade. Species 62 (80 needed for Johto).
+- League losses this part: 1 to Lorelei, 1 to Lance.
+- Next (from the FAQ): watch the credits, choose Continue, Oak comes outside the house. He wants 80 species: 18 to go (evolve box mons, Thunder Stone on a Pikachu, wild Heracross in Pattern Bush, Ponyta on Kindle Road). Buy Poke Balls first.
