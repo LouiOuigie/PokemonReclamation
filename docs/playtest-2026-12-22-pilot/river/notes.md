@@ -30,3 +30,6 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 33m: Wartortle Lv19 (Bite replaced Bubble). Wandered 1F a while, then ladder down; beat a Team Rocket man. Hesitated: no signposting to the ladder.
 36-38m: The lower floor I reached looked like a dead end (Rocket man, one item). Back on 1F I saw a second ladder to the west but rocks/columns blocked every approach I tried (east, south, west corridor).
 39m: Out of ideas -> saved in Mt. Moon and paused. Wartortle Lv19, Spearow Lv6. No losses.
+
+## Part 3 (map and route-finder allowed)
+39m: `map` shows 3 ladders on 1F: (5,6), (19,14), (31,16). Clue for going on: Route 4 man (tunnel leads to CERULEAN). Try (5,6) NW, partly from FireRed memory.

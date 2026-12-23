@@ -2294,3 +2294,1165 @@ $ press B | frames 200 | press DOWN | press A | frames 200
 $ press B | frames 100 | press B | frames 100
 .reclamation/emu/river/river-547382.png
 
+### 2026-12-23T01:46:49Z took 0.53s
+$ look | state | bag | map
+> look
+  MtMoon_1F (3,22) facing UP; free to move
+        0         1       
+        012345678901234567
+    13 +##...........###..
+    14 +##...........###..
+    15 +##...........###..
+    16 +##...........###..
+    17 +##...........N....
+    18 +##................
+    19 +###########.......
+    20 +###########.......
+    21 +###########.......
+    22 +##.@..############
+    23 +##.....###########
+    24 +##......##########
+    25 +##......###.......
+    26 +##.....N###.......
+    27 +##......###.......
+    28 +##................
+    29 +##................
+    30 +##................
+    31 +##............##..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 26) LASS TRAINER sight 2
+    (36, 30) BUG_CATCHER TRAINER sight 2
+    (30, 35) SCIENTIST TRAINER sight 4
+    (33, 4) LASS TRAINER sight 2
+    (7, 26) BUG_CATCHER TRAINER sight 4
+    (13, 17) YOUNGSTER TRAINER sight 4
+    (7, 10) HIKER TRAINER sight 1
+    (26, 32) ITEM_BALL
+    (42, 35) ITEM_BALL
+    (44, 21) ITEM_BALL
+    (3, 2) ITEM_BALL
+    (42, 7) BALDING_MAN
+  doors/warps: (5,6)->MT_MOON_B1F; (19,14)->MT_MOON_B1F; (31,16)->MT_MOON_B1F; (18,37)->ROUTE4
+  signs/hidden: (19,26)
+> state
+  frame 547382  overworld
+  map MtMoon_1F (1.1)  x 3 y 22  money 3872
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 19  hp 38/54       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  6  hp 20/20       PECK, GROWL
+> bag
+  ITEMS: POTION x3, ANTIDOTE x3, PARALYZE_HEAL x1, STAR_PIECE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: TM39 x1, TM09 x1
+  BERRIES: -
+> map
+  MtMoon_1F (3,22) facing UP; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +################################################+
+     1 +################################################+
+     2 +##.N.......#########..........................##+
+     3 +##..........#######...........................##+
+     4 +##...........#####...............N............##+
+     5 +##...........#####............................##+
+     6 +##...D.......####.............................##+
+     7 +##...........####........................#N...##+
+     8 +##...........###........................####..##+
+     9 +##...........###.........................##...##+
+    10 +##.....N.....###....###############...........##+
+    11 +##...........###....###############...........##+
+    12 +##...........###....###############...........##+
+    13 +##...........###....#####.....####............##+
+    14 +##...........###...D####...............###....##+
+    15 +##...........###....####...............###....##+
+    16 +##...........###....###........D.......###....##+
+    17 +##...........N......###....###.........###....##+
+    18 +##..................###....###.........###....##+
+    19 +###########.........###....###.........###....##+
+    20 +###########.........###....###.........###....##+
+    21 +###########.........###....###.........###..N.##+
+    22 +##.@..#################....###.........###....##+
+    23 +##.....################....###.........###....##+
+    24 +##......###############....###.........###....##+
+    25 +##......###................###.........###....##+
+    26 +##.....N###........SN......###.........###....##+
+    27 +##......###................###.........###....##+
+    28 +##.........................###.........###....##+
+    29 +##..................##########...###...###....##+
+    30 +##..................##########...###N..###....##+
+    31 +##............##....##########...###...###....##+
+    32 +##...........####...#####.N......###..........##+
+    33 +##...........####...######.......###..........##+
+    34 +##...........####...######.......###..........##+
+    35 +##...........####...#####.....N...........N...##+
+    36 +##...........####...####......................##+
+    37 +##...........####.D.####......................##+
+    38 +################################################+
+    39 +################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 26) LASS TRAINER sight 2
+    (36, 30) BUG_CATCHER TRAINER sight 2
+    (30, 35) SCIENTIST TRAINER sight 4
+    (33, 4) LASS TRAINER sight 2
+    (7, 26) BUG_CATCHER TRAINER sight 4
+    (13, 17) YOUNGSTER TRAINER sight 4
+    (7, 10) HIKER TRAINER sight 1
+    (26, 32) ITEM_BALL
+    (42, 35) ITEM_BALL
+    (44, 21) ITEM_BALL
+    (3, 2) ITEM_BALL
+    (42, 7) BALDING_MAN
+  doors/warps: (5,6)->MT_MOON_B1F; (19,14)->MT_MOON_B1F; (31,16)->MT_MOON_B1F; (18,37)->ROUTE4
+  signs/hidden: (19,26)
+[MtMoon_1F (3,22) facing UP; free to move]
+
+### 2026-12-23T01:46:59Z took 5.08s
+$ travel 5 6 | look | map
+> travel 5 6
+  ran from ZUBAT lv10: -> battle over
+  ran from ZUBAT lv9: -> battle over
+  ran from ZUBAT lv7: -> battle over
+  stopped at (28, 9): a script or conversation started (use text): Wow! It’s way bigger in here than I thought!
+> look
+  MtMoon_1F (28,9) facing LEFT; script or conversation running (use text)
+             2         3         4  
+       45678901234567890123456789012
+     0 #############################
+     1 #############################
+     2 ######.......................
+     3 #####........................
+     4 ####.........................
+     5 ####.........................
+     6 ###..........................
+     7 ###........................#N
+     8 ##............N...........###
+     9 ##............@............##
+    10 ##....###############........
+    11 ##....###############........
+    12 ##....###############........
+    13 ##....#####.....####.........
+    14 ##...D####...............###.
+    15 ##....####...............###.
+    16 ##....###........D.......###.
+    17 ......###....###.........###.
+    18 ......###....###.........###.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 26) LASS TRAINER sight 2
+    (36, 30) BUG_CATCHER TRAINER sight 2
+    (30, 35) SCIENTIST TRAINER sight 4
+    (28, 8) LASS TRAINER sight 2
+    (7, 26) BUG_CATCHER TRAINER sight 4
+    (13, 17) YOUNGSTER TRAINER sight 4
+    (7, 10) HIKER TRAINER sight 1
+    (26, 32) ITEM_BALL
+    (42, 35) ITEM_BALL
+    (44, 21) ITEM_BALL
+    (3, 2) ITEM_BALL
+    (42, 7) BALDING_MAN
+  doors/warps: (5,6)->MT_MOON_B1F; (19,14)->MT_MOON_B1F; (31,16)->MT_MOON_B1F; (18,37)->ROUTE4
+  signs/hidden: (19,26)
+  text: Wow! It’s way bigger in here than I thought!
+> map
+  MtMoon_1F (28,9) facing LEFT; script or conversation running (use text)
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +################################################+
+     1 +################################################+
+     2 +##.N.......#########..........................##+
+     3 +##..........#######...........................##+
+     4 +##...........#####............................##+
+     5 +##...........#####............................##+
+     6 +##...D.......####.............................##+
+     7 +##...........####........................#N...##+
+     8 +##...........###............N...........####..##+
+     9 +##...........###............@............##...##+
+    10 +##.....N.....###....###############...........##+
+    11 +##...........###....###############...........##+
+    12 +##...........###....###############...........##+
+    13 +##...........###....#####.....####............##+
+    14 +##...........###...D####...............###....##+
+    15 +##...........###....####...............###....##+
+    16 +##...........###....###........D.......###....##+
+    17 +##...........N......###....###.........###....##+
+    18 +##..................###....###.........###....##+
+    19 +###########.........###....###.........###....##+
+    20 +###########.........###....###.........###....##+
+    21 +###########.........###....###.........###..N.##+
+    22 +##....#################....###.........###....##+
+    23 +##.....################....###.........###....##+
+    24 +##......###############....###.........###....##+
+    25 +##......###................###.........###....##+
+    26 +##.....N###........SN......###.........###....##+
+    27 +##......###................###.........###....##+
+    28 +##.........................###.........###....##+
+    29 +##..................##########...###...###....##+
+    30 +##..................##########...###N..###....##+
+    31 +##............##....##########...###...###....##+
+    32 +##...........####...#####.N......###..........##+
+    33 +##...........####...######.......###..........##+
+    34 +##...........####...######.......###..........##+
+    35 +##...........####...#####.....N...........N...##+
+    36 +##...........####...####......................##+
+    37 +##...........####.D.####......................##+
+    38 +################################################+
+    39 +################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 26) LASS TRAINER sight 2
+    (36, 30) BUG_CATCHER TRAINER sight 2
+    (30, 35) SCIENTIST TRAINER sight 4
+    (28, 8) LASS TRAINER sight 2
+    (7, 26) BUG_CATCHER TRAINER sight 4
+    (13, 17) YOUNGSTER TRAINER sight 4
+    (7, 10) HIKER TRAINER sight 1
+    (26, 32) ITEM_BALL
+    (42, 35) ITEM_BALL
+    (44, 21) ITEM_BALL
+    (3, 2) ITEM_BALL
+    (42, 7) BALDING_MAN
+  doors/warps: (5,6)->MT_MOON_B1F; (19,14)->MT_MOON_B1F; (31,16)->MT_MOON_B1F; (18,37)->ROUTE4
+  signs/hidden: (19,26)
+  text: Wow! It’s way bigger in here than I thought!
+[MtMoon_1F (28,9) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T01:47:03Z took 1.98s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Wow! It’s way bigger in here than I thought!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 551366
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv19 hp 38/54 
+    foe: ODDISH lv11 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 14 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv19 38/54 
+    party 2: SPEAROW lv6 20/20 
+    last text: What will WARTORTLE do?
+[MtMoon_1F (28,9) facing LEFT; battle]
+
+### 2026-12-23T01:47:06Z took 1.33s
+$ auto 3 | look
+> auto 3
+  WARTORTLE used BITE!
+  A critical hit!
+  Foe ODDISH fainted! /
+  WARTORTLE gained 183 EXP. Points! /
+  LASS MIRIAM is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> look
+  MtMoon_1F (28,9) facing LEFT; battle
+             2         3         4  
+       45678901234567890123456789012
+     0 #############################
+     1 #############################
+     2 ######.......................
+     3 #####........................
+     4 ####.........................
+     5 ####.........................
+     6 ###..........................
+     7 ###........................#N
+     8 ##............N...........###
+     9 ##............@............##
+    10 ##....###############........
+    11 ##....###############........
+    12 ##....###############........
+    13 ##....#####.....####.........
+    14 ##...D####...............###.
+    15 ##....####...............###.
+    16 ##....###........D.......###.
+    17 ......###....###.........###.
+    18 ......###....###.........###.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 26) LASS TRAINER sight 2
+    (36, 30) BUG_CATCHER TRAINER sight 2
+    (30, 35) SCIENTIST TRAINER sight 4
+    (28, 8) LASS TRAINER sight 2
+    (7, 26) BUG_CATCHER TRAINER sight 4
+    (13, 17) YOUNGSTER TRAINER sight 4
+    (7, 10) HIKER TRAINER sight 1
+    (26, 32) ITEM_BALL
+    (42, 35) ITEM_BALL
+    (44, 21) ITEM_BALL
+    (3, 2) ITEM_BALL
+    (42, 7) BALDING_MAN
+  doors/warps: (5,6)->MT_MOON_B1F; (19,14)->MT_MOON_B1F; (31,16)->MT_MOON_B1F; (18,37)->ROUTE4
+  signs/hidden: (19,26)
+  text: Wow! It’s way bigger in here than I thought!
+[MtMoon_1F (28,9) facing LEFT; battle]
+
+### 2026-12-23T01:47:12Z took 3.28s
+$ switch SPEAROW | switch WARTORTLE | b
+> switch SPEAROW
+  ODDISH♀
+  WARTORTLE, good! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  LASS MIRIAM sent out BELLSPROUT!
+  BELLSPROUT♀
+  What will SPEAROW do?
+  -> menu; out now: SPEAROW 20/20
+> switch WARTORTLE
+  BELLSPROUT♀
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe BELLSPROUT used GROWTH!
+  Foe BELLSPROUT’s SP. ATK rose!
+  -> menu; out now: WARTORTLE 38/54
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv19 hp 38/54 
+    foe: BELLSPROUT lv11 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 14 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv19 38/54 
+    party 2: SPEAROW lv6 20/20 
+    last text: What will WARTORTLE do?
+[MtMoon_1F (28,9) facing LEFT; battle]
+
+### 2026-12-23T01:47:15Z took 1.87s
+$ auto 3 | state
+> auto 3
+  WARTORTLE used BITE!
+  Foe BELLSPROUT fainted! /
+  WARTORTLE gained 99 EXP. Points! /
+  SPEAROW gained 99 EXP. Points! /
+  Player defeated LASS MIRIAM! /
+  Oh! I lost it!
+  RIVER got ¥176 for winning! /
+  -> battle over
+> state
+  frame 555164  overworld
+  map MtMoon_1F (1.1)  x 28 y 9  money 4048
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 19  hp 38/54       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  6  hp 20/20       PECK, GROWL
+[MtMoon_1F (28,9) facing LEFT; free to move]
+
+### 2026-12-23T01:47:19Z took 2.44s
+$ travel 5 6 | look
+> travel 5 6
+  ran from GEODUDE lv8: -> battle over
+  went through a door or stairs: now in MtMoon_B1F (3,3)
+> look
+  MtMoon_B1F (3,3) facing LEFT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +##################
+     2 +##################
+     3 +##.@...##########.
+     4 +##.....#########..
+     5 +##.....#########.D
+     6 +##.....###########
+     7 +##.....###########
+     8 +##.....###########
+     9 +##....############
+    10 +##.....###########
+    11 +##...#.###########
+    12 +##....S###########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->MT_MOON_1F; (25,4)->MT_MOON_1F; (43,21)->MT_MOON_1F; (22,18)->MT_MOON_B2F; (17,5)->MT_MOON_B2F; (26,36)->MT_MOON_B2F; (39,4)->MT_MOON_B2F; (45,4)->ROUTE4
+  signs/hidden: (46,2) (26,2) (39,34) (24,35) (6,12) (25,34)
+[MtMoon_B1F (3,3) facing LEFT; free to move]
+
+### 2026-12-23T01:47:21Z took 0.45s
+$ map
+> map
+  MtMoon_B1F (3,3) facing LEFT; free to move
+        0         1         2         3         4         
+        01234567890123456789012345678901234567890123456789
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +#################################################+
+     1 +#################################################+
+     2 +##################........S##############.....S##+
+     3 +##.@...##########........#############.......####+
+     4 +##.....#########.........D.##########..D.....D.##+
+     5 +##.....#########.D.........#########...........##+
+     6 +##.....##########################################+
+     7 +##.....##########################################+
+     8 +##.....##########################################+
+     9 +##....###########################################+
+    10 +##.....##########################################+
+    11 +##...#.##########################################+
+    12 +##....S##########################################+
+    13 +##.....##########################################+
+    14 +##.....##########################################+
+    15 +##.....##########################################+
+    16 +##......................#########################+
+    17 +##......................#########################+
+    18 +##....................D.#########################+
+    19 +#################################################+
+    20 +#################################################+
+    21 +#########################################..D.####+
+    22 +#########################################....####+
+    23 +#########################################....####+
+    24 +#########################################....####+
+    25 +#########################################....####+
+    26 +#########################################....####+
+    27 +#########################################....####+
+    28 +#########################################....####+
+    29 +#########################################....####+
+    30 +#########################################....####+
+    31 +##########################################...####+
+    32 +##########################################...####+
+    33 +##########################################...####+
+    34 +#########################S...........##S#....####+
+    35 +########################S....................####+
+    36 +########################..D..................####+
+    37 +#################################################+
+    38 +#################################################+
+    39 +#################################################+
+    40 +++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->MT_MOON_1F; (25,4)->MT_MOON_1F; (43,21)->MT_MOON_1F; (22,18)->MT_MOON_B2F; (17,5)->MT_MOON_B2F; (26,36)->MT_MOON_B2F; (39,4)->MT_MOON_B2F; (45,4)->ROUTE4
+  signs/hidden: (46,2) (26,2) (39,34) (24,35) (6,12) (25,34)
+[MtMoon_B1F (3,3) facing LEFT; free to move]
+
+### 2026-12-23T01:47:27Z took 4.07s
+$ travel 22 18 | map
+> travel 22 18
+  ran from PARAS lv8: -> battle over
+  ran from PARAS lv9: -> battle over
+  ran from PARAS lv7: -> battle over
+  went through a door or stairs: now in MtMoon_B2F (25,21)
+> map
+  MtMoon_B2F (25,21) facing RIGHT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +################################################+
+     1 +################################################+
+     2 +################################################+
+     3 +###.................############################+
+     4 +###.................############################+
+     5 +###.................###....######..N.###########+
+     6 +###.................###.N..#....#....#....######+
+     7 +###..########NN########....#....##..##....######+
+     8 +##......#...........###....#..............######+
+     9 +##...#..#...........###....#..............######+
+    10 +##...D#.#...........###....#..##..........######+
+    11 +##.N....#....N......###....#..#D.......S..######+
+    12 +##.....######..###..###....#.......N......######+
+    13 +#########........#..###....#..............######+
+    14 +#vvvvvv#.........#..###............##..........#+
+    15 +########.........######............##..........#+
+    16 +########............S##............##..........#+
+    17 +############...########............##..........#+
+    18 +#######vvvv#...#vvvvvv#......##..#####..##.....#+
+    19 +############...########......#...........#.....#+
+    20 +############N..########..#...#...........#.....#+
+    21 +########.............##..@.#.#.......N...#.....#+
+    22 +########.............##...#..#...........#.....#+
+    23 +########.....##############################....#+
+    24 +########.....#vvvvvvvvvvvvvvvvvvvvvvvvvvvv#....#+
+    25 +########.....##############################....#+
+    26 +########.....###############....###########....#+
+    27 +########.....##...N........#....#..##..........#+
+    28 +########.....###...........##..##..##..........#+
+    29 +########.....##....................##.....######+
+    30 +########.....##..#.................##.....######+
+    31 +########.....##.#D.................##.....######+
+    32 +########.....####..................##.....######+
+    33 +########.....########################.....######+
+    34 +########.....#vvvvvvvvvvvvvvvvvvvvvv#.....######+
+    35 +########.....########################.....######+
+    36 +########.....########################.....######+
+    37 +########..................................######+
+    38 +########..................................######+
+    39 +################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 7) FOSSIL
+    (14, 7) FOSSIL
+    (13, 11) SCIENTIST
+    (37, 21) ROCKET_M TRAINER sight 3
+    (12, 20) ROCKET_M TRAINER sight 2
+    (35, 12) ROCKET_M TRAINER sight 4
+    (18, 27) ROCKET_M TRAINER sight 4
+    (35, 5) ITEM_BALL
+    (24, 6) ITEM_BALL
+    (3, 11) ITEM_BALL
+  doors/warps: (25,21)->MT_MOON_B1F; (31,11)->MT_MOON_B1F; (17,31)->MT_MOON_B1F; (5,10)->MT_MOON_B1F
+  signs/hidden: (20,16) (39,11)
+[MtMoon_B2F (25,21) facing RIGHT; free to move]
+
+### 2026-12-23T01:47:30Z took 0.43s
+$ travel 5 10 | look
+> travel 5 10
+  no way found from (25, 21) to (5,10): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[MtMoon_B2F (25,21) facing RIGHT; free to move]
+
+### 2026-12-23T01:47:33Z took 1.08s
+$ travel 13 20 | look
+> travel 13 20
+  stopped at (37, 19): a script or conversation started (use text): Little kids shouldn’t be messing around with grown-ups! / It could be bad news!
+> look
+  MtMoon_B2F (37,19) facing RIGHT; script or conversation running (use text)
+              3         4        
+       34567890123456789012345678
+    10 ....#..##..........######+
+    11 ....#..#D.......S..######+
+    12 ....#.......N......######+
+    13 ....#..............######+
+    14 ............##..........#+
+    15 ............##..........#+
+    16 ............##..........#+
+    17 ............##..........#+
+    18 ......##..#####..##.....#+
+    19 ......#.......@...#.....#+
+    20 ..#...#.......N...#.....#+
+    21 ..D.#.#...........#.....#+
+    22 ...#..#...........#.....#+
+    23 ####################....#+
+    24 vvvvvvvvvvvvvvvvvvv#....#+
+    25 ####################....#+
+    26 #####....###########....#+
+    27 ....#....#..##..........#+
+    28 ....##..##..##..........#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 7) FOSSIL
+    (14, 7) FOSSIL
+    (13, 11) SCIENTIST
+    (37, 20) ROCKET_M TRAINER sight 3
+    (12, 20) ROCKET_M TRAINER sight 2
+    (35, 12) ROCKET_M TRAINER sight 4
+    (18, 27) ROCKET_M TRAINER sight 4
+    (35, 5) ITEM_BALL
+    (24, 6) ITEM_BALL
+    (3, 11) ITEM_BALL
+  doors/warps: (25,21)->MT_MOON_B1F; (31,11)->MT_MOON_B1F; (17,31)->MT_MOON_B1F; (5,10)->MT_MOON_B1F
+  signs/hidden: (20,16) (39,11)
+  text: Little kids shouldn’t be messing around with grown-ups! / It could be bad news!
+[MtMoon_B2F (37,19) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T01:47:37Z took 2.11s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Little kids shouldn’t be messing around with grown-ups! / It could be bad news!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 560434
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv19 hp 38/54 
+    foe: RATTATA lv13 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 14 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 23 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv19 38/54 
+    party 2: SPEAROW lv6 20/20 
+    last text: What will WARTORTLE do?
+[MtMoon_B2F (37,19) facing RIGHT; battle]
+
+### 2026-12-23T01:47:44Z took 5.34s
+$ switch SPEAROW | switch WARTORTLE | auto 3 | state
+> switch SPEAROW
+  RATTATA♂
+  WARTORTLE, that’s enough! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  Foe RATTATA used TAIL WHIP!
+  SPEAROW’s DEFENSE fell!
+  -> menu; out now: SPEAROW 20/20
+> switch WARTORTLE
+  RATTATA♂
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe RATTATA used TAIL WHIP!
+  WARTORTLE’s DEFENSE fell!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 38/54
+> auto 3
+  WARTORTLE used BITE!
+  Foe RATTATA fainted! /
+  WARTORTLE gained 78 EXP. Points! /
+  SPEAROW gained 78 EXP. Points! /
+  SPEAROW grew to LV. 7! /
+  SPEAROW learned LEER! /
+  TEAM ROCKET GRUNT is about to use SANDSHREW. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 563542  not in the overworld (menu, battle or script screen)
+  map MtMoon_B2F (1.3)  x 37 y 19  money 4048
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 19  hp 38/54       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  7  hp 22/22       PECK, GROWL, LEER
+[MtMoon_B2F (37,19) facing RIGHT; battle]
+
+### 2026-12-23T01:47:46Z took 0.50s
+$ auto 2 | state
+> auto 2
+  TEAM ROCKET GRUNT is about to use SANDSHREW. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 563542  not in the overworld (menu, battle or script screen)
+  map MtMoon_B2F (1.3)  x 37 y 19  money 4048
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 19  hp 38/54       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  7  hp 22/22       PECK, GROWL, LEER
+[MtMoon_B2F (37,19) facing RIGHT; battle]
+
+### 2026-12-23T01:47:48Z took 0.74s
+$ press B | frames 200 | auto 2 | state
+> press B
+  frame=563558
+> frames 200
+  frame=563758
+> auto 2
+  TEAM ROCKET GRUNT is about to use SANDSHREW. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 563758  not in the overworld (menu, battle or script screen)
+  map MtMoon_B2F (1.3)  x 37 y 19  money 4048
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 19  hp 38/54       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  7  hp 22/22       PECK, GROWL, LEER
+[MtMoon_B2F (37,19) facing RIGHT; battle]
+
+### 2026-12-23T01:47:50Z took 0.48s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797990470096.png
+[MtMoon_B2F (37,19) facing RIGHT; battle]
+
+### 2026-12-23T01:47:54Z took 1.19s
+$ press A | frames 120 | press B | frames 400 | b | shot
+> press A
+  frame=563776
+> frames 120
+  frame=563896
+> press B
+  frame=563912
+> frames 400
+  frame=564312
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv19 hp 38/54 
+    foe: SANDSHREW lv13 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 14 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv19 38/54 
+    party 2: SPEAROW lv7 22/22 
+    last text: What will WARTORTLE do?
+> shot
+  .reclamation/emu/river/shots/river-1797990474424.png
+[MtMoon_B2F (37,19) facing RIGHT; battle]
+
+### 2026-12-23T01:47:58Z took 2.33s
+$ fight 2 | b | state
+> fight 2
+  WARTORTLE used WATER GUN!
+  It’s super effective!
+  Foe SANDSHREW fainted! /
+  WARTORTLE gained 258 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  I’m steamed!
+  RIVER got ¥416 for winning! /
+  -> battle over
+> b
+  not in a battle
+> state
+  frame 565530  overworld
+  map MtMoon_B2F (1.3)  x 37 y 19  money 4464
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 19  hp 38/54       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  7  hp 22/22       PECK, GROWL, LEER
+[MtMoon_B2F (37,19) facing RIGHT; free to move]
+
+### 2026-12-23T01:48:02Z took 3.16s
+$ travel 13 20 | look
+> travel 13 20
+  ran from GEODUDE lv9: -> battle over
+  stopped at (12, 22): a script or conversation started (use text): We, TEAM ROCKET, shall find the fossils! / Reviving POKéMON from them will earn us huge riches!
+> look
+  MtMoon_B2F (12,22) facing UP; script or conversation running (use text)
+        0         1         2      
+        012345678901234567890123456
+    13 +#########........#..###....
+    14 +#vvvvvv#.........#..###....
+    15 +########.........######....
+    16 +########............S##....
+    17 +############...########....
+    18 +#######vvvv#...#vvvvvv#....
+    19 +############...########....
+    20 +############...########..#.
+    21 +########....N........##..D.
+    22 +########....@........##...#
+    23 +########.....##############
+    24 +########.....#vvvvvvvvvvvvv
+    25 +########.....##############
+    26 +########.....##############
+    27 +########.....##...N........
+    28 +########.....###...........
+    29 +########.....##............
+    30 +########.....##..#.........
+    31 +########.....##.#D.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 7) FOSSIL
+    (14, 7) FOSSIL
+    (13, 11) SCIENTIST
+    (37, 20) ROCKET_M TRAINER sight 3
+    (12, 21) ROCKET_M TRAINER sight 2
+    (35, 12) ROCKET_M TRAINER sight 4
+    (18, 27) ROCKET_M TRAINER sight 4
+    (35, 5) ITEM_BALL
+    (24, 6) ITEM_BALL
+    (3, 11) ITEM_BALL
+  doors/warps: (25,21)->MT_MOON_B1F; (31,11)->MT_MOON_B1F; (17,31)->MT_MOON_B1F; (5,10)->MT_MOON_B1F
+  signs/hidden: (20,16) (39,11)
+  text: We, TEAM ROCKET, shall find the fossils! / Reviving POKéMON from them will earn us huge riches!
+[MtMoon_B2F (12,22) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T01:48:05Z took 2.32s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "We, TEAM ROCKET, shall find the fossils! / Reviving POKéMON from them will earn us huge riches!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 568317
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv19 hp 38/54 
+    foe: RATTATA lv13 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 13 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv19 38/54 
+    party 2: SPEAROW lv7 22/22 
+    last text: What will WARTORTLE do?
+[MtMoon_B2F (12,22) facing UP; battle]
+
+### 2026-12-23T01:48:13Z took 6.07s
+$ switch SPEAROW | switch WARTORTLE | auto 3 | b
+> switch SPEAROW
+  RATTATA♂
+  WARTORTLE, that’s enough! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  Foe RATTATA used QUICK ATTACK!
+  A critical hit!
+  SPEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: SPEAROW 0/22
+> switch WARTORTLE
+  RATTATA♂
+  Go! WARTORTLE!
+  WARTORTLE♂
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 38/54
+> auto 3
+  WARTORTLE used BITE!
+  Foe RATTATA fainted! /
+  WARTORTLE gained 157 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 20! /
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  -> menu; you WARTORTLE 41/57 , foe: ZUBAT lv13 HP bar 48/48 
+  WARTORTLE used BITE!
+  A critical hit!
+  Foe ZUBAT fainted! /
+  WARTORTLE gained 150 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Urgh! Now I’m mad!
+  RIVER got ¥416 for winning! /
+  -> battle over
+> b
+  not in a battle
+[MtMoon_B2F (12,22) facing UP; free to move]
+
+### 2026-12-23T01:48:15Z took 0.69s
+$ travel 13 12 | look
+> travel 13 12
+  at (13,12)
+> look
+  MtMoon_B2F (13,12) facing UP; free to move
+        0         1         2       
+        0123456789012345678901234567
+     3 +###.................########
+     4 +###.................########
+     5 +###.................###....#
+     6 +###.................###.N..#
+     7 +###..########NN########....#
+     8 +##......#...........###....#
+     9 +##...#..#...........###....#
+    10 +##...D#.#...........###....#
+    11 +##.N....#....N......###....#
+    12 +##.....######@.###..###....#
+    13 +#########........#..###....#
+    14 +#vvvvvv#.........#..###.....
+    15 +########.........######.....
+    16 +########............S##.....
+    17 +############...########.....
+    18 +#######vvvv#...#vvvvvv#.....
+    19 +############...########.....
+    20 +############...########..#..
+    21 +########....N........##..D.#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 7) FOSSIL
+    (14, 7) FOSSIL
+    (13, 11) SCIENTIST
+    (37, 20) ROCKET_M TRAINER sight 3
+    (12, 21) ROCKET_M TRAINER sight 2
+    (35, 12) ROCKET_M TRAINER sight 4
+    (18, 27) ROCKET_M TRAINER sight 4
+    (35, 5) ITEM_BALL
+    (24, 6) ITEM_BALL
+    (3, 11) ITEM_BALL
+  doors/warps: (25,21)->MT_MOON_B1F; (31,11)->MT_MOON_B1F; (17,31)->MT_MOON_B1F; (5,10)->MT_MOON_B1F
+  signs/hidden: (20,16) (39,11)
+[MtMoon_B2F (13,12) facing UP; free to move]
+
+### 2026-12-23T01:48:19Z took 2.43s
+$ press UP | press A | text 60 | wait battle-menu 1500 | b
+> press UP
+  frame=572299
+> press A
+  frame=572315
+> text 60
+  "Hey, stop! / I found these fossils! They’re both mine!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 573527
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv20 hp 41/57 
+    foe: GRIMER lv12 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 13 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv20 41/57 
+    party 2: SPEAROW lv7 0/22 FNT
+    last text: What will WARTORTLE do?
+[MtMoon_B2F (13,12) facing UP; battle]
+
+### 2026-12-23T01:48:29Z took 7.67s
+$ auto 2 | b
+> auto 2
+  WARTORTLE used WATER GUN!
+  Foe GRIMER used POISON GAS!
+  WARTORTLE was poisoned!
+  WARTORTLE is hurt by poison!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 34/57 PSN, foe: GRIMER lv12 HP bar 17/48 
+  WARTORTLE used WATER GUN!
+  Foe GRIMER fainted! /
+  WARTORTLE gained 231 EXP. Points! /
+  SUPER NERD MIGUEL sent out VOLTORB!
+  VOLTORB
+  WARTORTLE is hurt by poison!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 27/57 PSN, foe: VOLTORB lv12 HP bar 48/48 
+  WARTORTLE used WATER GUN!
+  Foe VOLTORB used TACKLE!
+  WARTORTLE is hurt by poison!
+  -> menu; you WARTORTLE 18/57 PSN, foe: VOLTORB lv12 HP bar 6/48 
+  Foe VOLTORB used TACKLE!
+  WARTORTLE used WATER GUN!
+  Foe VOLTORB fainted! /
+  WARTORTLE gained 264 EXP. Points! /
+  SUPER NERD MIGUEL sent out KOFFING!
+  KOFFING♂
+  WARTORTLE is hurt by poison!
+  -> menu; you WARTORTLE 9/57 PSN, foe: KOFFING lv12 HP bar 48/48 
+  -> stopped: WARTORTLE is at 9/57 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv20 hp 9/57 PSN
+    foe: KOFFING lv12 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 9 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv20 9/57 PSN
+    party 2: SPEAROW lv7 0/22 FNT
+    last text: What will WARTORTLE do?
+[MtMoon_B2F (13,12) facing UP; battle]
+
+### 2026-12-23T01:48:34Z took 1.86s
+$ use POTION WARTORTLE | b
+> use POTION WARTORTLE
+  chose party member 1: WARTORTLE lv20
+  Foe KOFFING used TACKLE!
+  WARTORTLE is hurt by poison!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv20 hp 19/57 PSN
+    foe: KOFFING lv12 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 9 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv20 19/57 PSN
+    party 2: SPEAROW lv7 0/22 FNT
+    last text: What will WARTORTLE do?
+[MtMoon_B2F (13,12) facing UP; battle]
+
+### 2026-12-23T01:48:41Z took 2.53s
+$ use POTION WARTORTLE | use ANTIDOTE WARTORTLE | b
+> use POTION WARTORTLE
+  chose party member 1: WARTORTLE lv20
+  Foe KOFFING used TACKLE!
+  WARTORTLE is hurt by poison!
+  -> menu
+> use ANTIDOTE WARTORTLE
+  chose party member 1: WARTORTLE lv20
+  -> ANTIDOTE would have no effect: nothing used
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv20 hp 29/57 
+    foe: KOFFING lv12 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_GUN WATER pp 9 power 40 accuracy 100  The foe is struck with a lot of water expelled forcibly from the mouth.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv20 29/57 
+    party 2: SPEAROW lv7 0/22 FNT
+    last text: KOFFING♂
+[MtMoon_B2F (13,12) facing UP; battle]
+
+### 2026-12-23T01:48:47Z took 4.27s
+$ auto 2 | state | bag
+> auto 2
+  KOFFING♂
+  Foe KOFFING used TACKLE!
+  WARTORTLE used WATER GUN!
+  Foe KOFFING used POISON GAS!
+  WARTORTLE was poisoned!
+  WARTORTLE is hurt by poison!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 18/57 PSN, foe: KOFFING lv12 HP bar 1/48 
+  WARTORTLE used WATER GUN!
+  Foe KOFFING fainted! /
+  WARTORTLE gained 292 EXP. Points! /
+  Player defeated SUPER NERD MIGUEL! /
+  Okay! I’ll share!
+  RIVER got ¥288 for winning! /
+  -> battle over; a script is running (use text): We’ll each take a fossil! No being greedy!
+> state
+  frame 583021  overworld
+  map MtMoon_B2F (1.3)  x 13 y 12  money 5168
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 20  hp 18/57       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  7  hp 0/22        PECK, GROWL, LEER
+> bag
+  ITEMS: POTION x1, ANTIDOTE x2, PARALYZE_HEAL x1, STAR_PIECE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: TM39 x1, TM09 x1
+  BERRIES: -
+[MtMoon_B2F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T01:48:49Z took 0.70s
+$ text 60 | look
+> text 60
+  "We’ll each take a fossil! No being greedy!"
+  -> free to move
+> look
+  MtMoon_B2F (13,12) facing UP; free to move
+        0         1         2       
+        0123456789012345678901234567
+     3 +###.................########
+     4 +###.................########
+     5 +###.................###....#
+     6 +###.................###.N..#
+     7 +###..########NN########....#
+     8 +##......#...........###....#
+     9 +##...#..#...........###....#
+    10 +##...D#.#...........###....#
+    11 +##.N....#....N......###....#
+    12 +##.....######@.###..###....#
+    13 +#########........#..###....#
+    14 +#vvvvvv#.........#..###.....
+    15 +########.........######.....
+    16 +########............S##.....
+    17 +############...########.....
+    18 +#######vvvv#...#vvvvvv#.....
+    19 +############...########.....
+    20 +############...########..#..
+    21 +########....N........##..D.#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 7) FOSSIL
+    (14, 7) FOSSIL
+    (13, 11) SCIENTIST
+    (37, 20) ROCKET_M TRAINER sight 3
+    (12, 21) ROCKET_M TRAINER sight 2
+    (35, 12) ROCKET_M TRAINER sight 4
+    (18, 27) ROCKET_M TRAINER sight 4
+    (35, 5) ITEM_BALL
+    (24, 6) ITEM_BALL
+    (3, 11) ITEM_BALL
+  doors/warps: (25,21)->MT_MOON_B1F; (31,11)->MT_MOON_B1F; (17,31)->MT_MOON_B1F; (5,10)->MT_MOON_B1F
+  signs/hidden: (20,16) (39,11)
+[MtMoon_B2F (13,12) facing UP; free to move]
+
+### 2026-12-23T01:48:53Z took 1.59s
+$ travel 13 8 | press UP | press A | text 60 | look
+> travel 13 8
+  at (13,8)
+> press UP
+  frame=583305
+> press A
+  frame=583321
+> text 60
+  "Do you want the DOME FOSSIL?"
+  "Obtained the DOME FOSSIL!"
+  "RIVER put the DOME FOSSIL in the KEY ITEMS POCKET."
+  "All right. Then this fossil is mine!"
+  -> free to move
+> look
+  MtMoon_B2F (13,8) facing UP; free to move
+        0         1         2       
+        0123456789012345678901234567
+    -1 +++++++++++++++++++++++++++++
+     0 +############################
+     1 +############################
+     2 +############################
+     3 +###.................########
+     4 +###.................########
+     5 +###.................###....#
+     6 +###.................###.N..#
+     7 +###..########..########....#
+     8 +##......#....@N.....###....#
+     9 +##...#..#...........###....#
+    10 +##...D#.#...........###....#
+    11 +##.N....#...........###....#
+    12 +##.....######..###..###....#
+    13 +#########........#..###....#
+    14 +#vvvvvv#.........#..###.....
+    15 +########.........######.....
+    16 +########............S##.....
+    17 +############...########.....
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 8) SCIENTIST
+    (37, 20) ROCKET_M TRAINER sight 3
+    (12, 21) ROCKET_M TRAINER sight 2
+    (35, 12) ROCKET_M TRAINER sight 4
+    (18, 27) ROCKET_M TRAINER sight 4
+    (35, 5) ITEM_BALL
+    (24, 6) ITEM_BALL
+    (3, 11) ITEM_BALL
+  doors/warps: (25,21)->MT_MOON_B1F; (31,11)->MT_MOON_B1F; (17,31)->MT_MOON_B1F; (5,10)->MT_MOON_B1F
+  signs/hidden: (20,16) (39,11)
+[MtMoon_B2F (13,8) facing UP; free to move]
+
+### 2026-12-23T01:48:58Z took 3.07s
+$ use ANTIDOTE WARTORTLE | use POTION WARTORTLE | state
+> use ANTIDOTE WARTORTLE
+  chose party member 1: WARTORTLE lv20
+  -> now WARTORTLE 17/57
+> use POTION WARTORTLE
+  chose party member 1: WARTORTLE lv20
+  -> now WARTORTLE 37/57
+> state
+  frame 586349  overworld
+  map MtMoon_B2F (1.3)  x 13 y 8  money 5168
+  badges: Kanto [1]  Johto none
+  party (2):
+    WARTORTLE    lv 20  hp 37/57       TACKLE, WATER_GUN, BITE, WITHDRAW
+    SPEAROW      lv  7  hp 0/22        PECK, GROWL, LEER
+[MtMoon_B2F (13,8) facing UP; free to move]
+
+### 2026-12-23T01:49:03Z took 3.58s
+$ travel 3 11 | press A | text 60 | travel 5 10 | map
+> travel 3 11
+  ran from GEODUDE lv10: -> battle over
+  ran from CLEFAIRY lv10: -> battle over
+  at (4,11), facing LEFT toward (3,11) (press A to talk or read)
+> press A
+  frame=588035
+> text 60
+  "RIVER found one ANTIDOTE!"
+  "RIVER put the ANTIDOTE in the ITEMS POCKET."
+  -> free to move
+> travel 5 10
+  went through a door or stairs: now in MtMoon_B1F (39,4)
+> map
+  MtMoon_B1F (39,4) facing RIGHT; free to move
+        0         1         2         3         4         
+        01234567890123456789012345678901234567890123456789
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +#################################################+
+     1 +#################################################+
+     2 +##################........S##############.....S##+
+     3 +##.D...##########........#############.......####+
+     4 +##.....#########.........D.##########..@.....D.##+
+     5 +##.....#########.D.........#########...........##+
+     6 +##.....##########################################+
+     7 +##.....##########################################+
+     8 +##.....##########################################+
+     9 +##....###########################################+
+    10 +##.....##########################################+
+    11 +##...#.##########################################+
+    12 +##....S##########################################+
+    13 +##.....##########################################+
+    14 +##.....##########################################+
+    15 +##.....##########################################+
+    16 +##......................#########################+
+    17 +##......................#########################+
+    18 +##....................D.#########################+
+    19 +#################################################+
+    20 +#################################################+
+    21 +#########################################..D.####+
+    22 +#########################################....####+
+    23 +#########################################....####+
+    24 +#########################################....####+
+    25 +#########################################....####+
+    26 +#########################################....####+
+    27 +#########################################....####+
+    28 +#########################################....####+
+    29 +#########################################....####+
+    30 +#########################################....####+
+    31 +##########################################...####+
+    32 +##########################################...####+
+    33 +##########################################...####+
+    34 +#########################S...........##S#....####+
+    35 +########################S....................####+
+    36 +########################..D..................####+
+    37 +#################################################+
+    38 +#################################################+
+    39 +#################################################+
+    40 +++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->MT_MOON_1F; (25,4)->MT_MOON_1F; (43,21)->MT_MOON_1F; (22,18)->MT_MOON_B2F; (17,5)->MT_MOON_B2F; (26,36)->MT_MOON_B2F; (39,4)->MT_MOON_B2F; (45,4)->ROUTE4
+  signs/hidden: (46,2) (26,2) (39,34) (24,35) (6,12) (25,34)
+[MtMoon_B1F (39,4) facing RIGHT; free to move]
+
