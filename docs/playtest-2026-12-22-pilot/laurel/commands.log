@@ -111024,3 +111024,2417 @@ $ use MAX_POTION AMPHAROS | b
     last text: What will AMPHAROS do?
 [JohtoLeague_WillsRoom (6,6) facing UP; battle]
 
+### 2026-12-23T09:09:18Z took 1.13s
+$ fight 1 | b
+> fight 1
+  Foe ESPEON used PSYCHIC!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv57 hp 0/175 
+    foe: ESPEON lv57 HP bar 31/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 6 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 0/175 FNT
+    party 2: MEGANIUM lv51 0/159 FNT
+    party 3: PILOSWINE lv49 0/166 FNT
+    party 4: SUICUNE lv60 84/193 SLP
+    party 5: PIDGEOT lv37 110/110 
+    party 6: GYARADOS lv59 0/201 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:09:30Z took 1.82s
+$ switch 4 | fight 1 | b
+> switch 4
+  ESPEON♂
+  Do it! SUICUNE!
+  SUICUNE
+  -> menu; out now: SUICUNE 84/193
+> fight 1
+  Foe ESPEON used PSYCHIC!
+  SUICUNE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUICUNE lv60 hp 0/193 
+    foe: ESPEON lv57 HP bar 31/48 
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 34 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv60 0/193 FNT
+    party 2: MEGANIUM lv51 0/159 FNT
+    party 3: PILOSWINE lv49 0/166 FNT
+    party 4: AMPHAROS lv57 0/175 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: GYARADOS lv59 0/201 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:09:35Z took 3.61s
+$ switch 5 | auto 1 | text 30 | state
+> switch 5
+  ESPEON♂
+  Do it! PIDGEOT!
+  PIDGEOT♂
+  -> menu; out now: PIDGEOT 110/110
+> auto 1
+  Foe ESPEON used PSYCHIC!
+  PIDGEOT fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
+  DEBUG paid ¥200 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 30
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 4621121  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T09:09:44Z took 0.64s
+$ bag | goto 11 16 | walk DOWN 1 | press START | frames 30 | shot
+> bag
+  ITEMS: X_ATTACK x1, AWAKENING x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x5
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk DOWN 1
+  at (11,7), moved 1 of 1
+> press START
+  frame=4621423
+> frames 30
+  frame=4621453
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016984323.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:09:46Z took 0.33s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016986174.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:09:50Z took 0.99s
+$ press UP | press UP | press UP | frames 10 | press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | press DOWN | press A | frames 90 | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press UP | frames 20 | shot
+> press UP
+  frame=4621473
+> press UP
+  frame=4621489
+> press UP
+  frame=4621505
+> frames 10
+  frame=4621515
+> press A
+  frame=4621531
+> frames 60
+  frame=4621591
+> press UP
+  frame=4621607
+> frames 10
+  frame=4621617
+> press UP
+  frame=4621633
+> frames 10
+  frame=4621643
+> press UP
+  frame=4621659
+> frames 10
+  frame=4621669
+> press A
+  frame=4621685
+> frames 30
+  frame=4621715
+> press DOWN
+  frame=4621731
+> press A
+  frame=4621747
+> frames 90
+  frame=4621837
+> press LEFT
+  frame=4621853
+> press LEFT
+  frame=4621869
+> press LEFT
+  frame=4621885
+> press LEFT
+  frame=4621901
+> press LEFT
+  frame=4621917
+> press LEFT
+  frame=4621933
+> press LEFT
+  frame=4621949
+> press LEFT
+  frame=4621965
+> press LEFT
+  frame=4621981
+> press LEFT
+  frame=4621997
+> press LEFT
+  frame=4622013
+> press LEFT
+  frame=4622029
+> press LEFT
+  frame=4622045
+> press UP
+  frame=4622061
+> frames 20
+  frame=4622081
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016990832.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:09:53Z took 1.20s
+$ press A | frames 250 | press B | frames 200 | goto 20 39 | walk DOWN 3 | lead AMPHAROS | state
+> press A
+  frame=4622099
+> frames 250
+  frame=4622349
+> press B
+  frame=4622365
+> frames 200
+  frame=4622565
+> goto 20 39
+  at (20,39)
+> walk DOWN 3
+  went through a warp to Route34 (10,0)
+> lead AMPHAROS
+  AMPHAROS is already first
+> state
+  frame 4622719  overworld
+  map Route34 (44.34)  x 10 y 0  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[Route34 (10,0) facing DOWN; free to move]
+
+### 2026-12-23T09:10:01Z took 3.00s
+$ travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | switch SUICUNE | fight 1 | fight 1 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | switch SUICUNE | fight 1 | fight 1 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | switch SUICUNE | fight 1 | fight 1 | text 30 | state
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4623770
+> text 20
+  -> free to move
+> travel 19 30
+  ran from ESPEON lv57: -> battle over
+  at (19,30)
+> press UP
+  frame=4624491
+> frames 20
+  frame=4624511
+> press A
+  frame=4624527
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4624947
+> switch SUICUNE
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:10:04Z took 0.56s
+$ press B | frames 60 | press B | frames 60 | look
+> press B
+  frame=4625155
+> frames 60
+  frame=4625215
+> press B
+  frame=4625231
+> frames 60
+  frame=4625291
+> look
+  Route34 (19,30) facing UP; free to move
+            1         2    
+       56789012345678901234
+    21 ~~~~~....#......###+
+    22 ~~~~~....#......###+
+    23 ~~~~~....##########+
+    24 ~~~~~....,,,,,,..##+
+    25 ~~~~~....,,,,,,..##+
+    26 ~~~~~....,,,,,,..##+
+    27 ~~~~~N...,,,,,,..##+
+    28 ~~~..............##+
+    29 ~~~...........N..##+
+    30 ~~~,,,,....,,,@..##+
+    31 ~~~,,,,....,,,,..##+
+    32 ~~~,,,,....,,,,..##+
+    33 ~~~,,,,....,,,,..##+
+    34 ~~~..............##+
+    35 ~~~N.......N.....##+
+    36 ~~~..............##+
+    37 ~~~..............##+
+    38 ~~~.S............##+
+    39 ~~~.....S........##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:10:17Z took 10.73s
+$ travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | b
+> travel 10 1
+  ran from RATTATA lv21: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACRUEL lv28: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4632623
+> text 20
+  -> free to move
+> travel 19 30
+  ran from RATTATA lv19: -> battle over
+  at (19,30)
+> press UP
+  frame=4633346
+> frames 20
+  frame=4633366
+> press A
+  frame=4633382
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4633802
+> b
+  not in a battle
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:10:27Z took 8.27s
+$ travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | shot
+> travel 10 1
+  ran from RATTATA lv20: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv28: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4639794
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798017027250.png
+[Route34 (19,32) facing RIGHT; free to move]
+
+### 2026-12-23T09:10:35Z took 4.16s
+$ travel 10 0 | walk UP 2 | walk DOWN 3 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | b
+> travel 10 0
+  ran from ABRA lv18: -> battle over
+  at (10,0)
+> walk UP 2
+  went through a warp to GoldenrodCity (20,39)
+> walk DOWN 3
+  went through a warp to Route34 (10,0)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4641892
+> text 20
+  "The battery isn’t charged enough. / No. of steps required to fully charge the battery: 16"
+  -> free to move
+> travel 19 30
+  ran from ABRA lv18: -> battle over
+  at (19,30)
+> press UP
+  frame=4642733
+> frames 20
+  frame=4642753
+> press A
+  frame=4642769
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4643189
+> b
+  not in a battle
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:10:48Z took 10.81s
+$ travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | b
+> travel 10 1
+  ran from DROWZEE lv18: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from PIDGEY lv20: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4649180
+> text 20
+  -> free to move
+> travel 19 30
+  ran from DROWZEE lv19: -> battle over
+  at (19,30)
+> press UP
+  frame=4649903
+> frames 20
+  frame=4649923
+> press A
+  frame=4649939
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4650419
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 175/175 
+    foe: GRANBULL lv49 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 175/175 
+    party 2: SUICUNE lv60 193/193 
+    party 3: GYARADOS lv59 201/201 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 159/159 
+    last text: POKéFAN BRANDON would like to battle! /
+[Route34 (19,30) facing UP; battle]
+
+### 2026-12-23T09:10:55Z took 4.60s
+$ switch GYARADOS | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | b
+> switch GYARADOS
+  GRANBULL♀
+  AMPHAROS, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used ROAR!
+  SUICUNE
+  SUICUNE was dragged out! /
+  -> menu; out now: SUICUNE 193/193
+> fight 4
+  SUICUNE used AURORA BEAM!
+  Foe GRANBULL used ROAR!
+  PIDGEOT♂
+  PIDGEOT was dragged out! /
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 110/110 , foe: GRANBULL lv49 HP bar 26/48 
+> fight 4
+  PIDGEOT flew up high!
+  Foe GRANBULL used ROAR!
+  But it failed!
+  PIDGEOT used FLY!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  -> menu; you PIDGEOT 42/110 , foe: GRANBULL lv49 HP bar 9/48 
+> text 30
+  -> a battle started (b shows it)
+> travel 10 1
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route34 (19,30) facing UP; battle]
+
+### 2026-12-23T09:10:59Z took 2.16s
+$ fight 1 | fight 1 | text 30 | state
+> fight 1
+  PIDGEOT used AERIAL ACE!
+  Foe GRANBULL used TAKE DOWN!
+  A critical hit!
+  Foe GRANBULL is hit with recoil!
+  Foe GRANBULL fainted! /
+  PIDGEOT fainted! /
+  AMPHAROS gained 622 EXP. Points! /
+  SUICUNE gained 622 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> fight 1
+  -> battle over
+> text 30
+  -> free to move
+> state
+  frame 4655977  overworld
+  map Route34 (44.34)  x 19 y 30  money 1600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 0/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:11:45Z took 40.35s
+$ lead SUICUNE | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 1 | fight 1 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 1 | fight 1 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 1 | fight 1 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 1 | fight 1 | text 30 | state
+> lead SUICUNE
+  party now: SUICUNE, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT, MEGANIUM
+> travel 10 1
+  ran from RATTATA lv19: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv23: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4661900
+> text 20
+  -> free to move
+> travel 19 30
+  ran from DROWZEE lv20: -> battle over
+  at (19,30)
+> press UP
+  frame=4662623
+> frames 20
+  frame=4662643
+> press A
+  frame=4662659
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4663139
+> fight 1
+  SUICUNE used SURF!
+  Foe GRANBULL fainted! /
+  SUICUNE gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> fight 1
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from DROWZEE lv18: -> battle over
+  at (10,1)
+> travel 6 46
+  at (6,46)
+> travel 10 1
+  ran from TENTACRUEL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4670846
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4670895
+> frames 20
+  frame=4670915
+> press A
+  frame=4670931
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4671411
+> fight 1
+  SUICUNE used SURF!
+  Foe GRANBULL fainted! /
+  SUICUNE gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> fight 1
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv28: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACRUEL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4679773
+> text 20
+  -> free to move
+> travel 19 30
+  ran from RATTATA lv21: -> battle over
+  at (19,30)
+> press UP
+  frame=4680497
+> frames 20
+  frame=4680517
+> press A
+  frame=4680533
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4680953
+> fight 1
+  -> battle over
+> fight 1
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from DROWZEE lv20: -> battle over
+  at (10,1)
+> travel 6 46
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  ran from TENTACOOL lv28: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4687683
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4687732
+> frames 20
+  frame=4687752
+> press A
+  frame=4687768
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4688188
+> fight 1
+  -> battle over
+> fight 1
+  -> battle over
+> text 30
+  -> free to move
+> state
+  frame 4688248  overworld
+  map Route34 (44.34)  x 19 y 30  money 4800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 0/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:12:44Z took 54.20s
+$ lead GYARADOS | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | state
+> lead GYARADOS
+  party now: GYARADOS, AMPHAROS, SUICUNE, PILOSWINE, PIDGEOT, MEGANIUM
+> travel 10 1
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACRUEL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  ran from TENTACRUEL lv28: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4696761
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4696810
+> frames 20
+  frame=4696830
+> press A
+  frame=4696846
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4697326
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL used ROAR!
+  SUICUNE
+  SUICUNE was dragged out! /
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 193/193 , foe: GRANBULL lv49 HP bar 16/48 
+> fight 4
+  SUICUNE used AURORA BEAM!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 934 EXP. Points! /
+  SUICUNE gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  at (10,1)
+> travel 6 46
+  ran from DROWZEE lv19: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACRUEL lv28: -> battle over
+  ran from TENTACRUEL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4707324
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4707373
+> frames 20
+  frame=4707393
+> press A
+  frame=4707409
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4707889
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL used LICK!
+  A critical hit!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you GYARADOS 182/201 , foe: GRANBULL lv49 HP bar 15/48 
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from RATTATA lv21: -> battle over
+  at (10,1)
+> travel 6 46
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4717677
+> text 20
+  -> free to move
+> travel 19 30
+  ran from SNUBBULL lv18: -> battle over
+  at (19,30)
+> press UP
+  frame=4718890
+> frames 20
+  frame=4718910
+> press A
+  frame=4718926
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4719346
+> fight 4
+  -> battle over
+> fight 4
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv28: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv23: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4726355
+> text 20
+  -> free to move
+> travel 19 30
+  ran from PIDGEY lv20: -> battle over
+  at (19,30)
+> press UP
+  frame=4727324
+> frames 20
+  frame=4727344
+> press A
+  frame=4727360
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4727840
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL used RAGE!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 174/201 , foe: GRANBULL lv49 HP bar 15/48 
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> state
+  frame 4730590  overworld
+  map Route34 (44.34)  x 19 y 30  money 9600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 59  hp 174/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 0/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:13:57Z took 68.71s
+$ travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | travel 10 1 | travel 6 46 | travel 10 1 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | fight 4 | fight 4 | text 30 | state
+> travel 10 1
+  ran from ABRA lv18: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from DROWZEE lv18: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4737548
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4737597
+> frames 20
+  frame=4737617
+> press A
+  frame=4737633
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4738113
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL used ROAR!
+  But it failed!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you GYARADOS 174/201 , foe: GRANBULL lv49 HP bar 19/48 
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from DROWZEE lv20: -> battle over
+  at (10,1)
+> travel 6 46
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  ran from RATTATA lv19: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4747822
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4747871
+> frames 20
+  frame=4747891
+> press A
+  frame=4747907
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4748387
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL used LICK!
+  GYARADOS is paralyzed! It may be unable to move!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 168/201 PAR, foe: GRANBULL lv49 HP bar 14/48 
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  at (10,1)
+> travel 6 46
+  ran from DROWZEE lv18: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4756462
+> text 20
+  "The other TRAINERS don’t appear to be ready for battle. / Let’s wait till later."
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4756591
+> frames 20
+  frame=4756611
+> press A
+  frame=4756627
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4757047
+> fight 4
+  -> battle over
+> fight 4
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from DROWZEE lv19: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv23: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  ran from DROWZEE lv19: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4765888
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4765937
+> frames 20
+  frame=4765957
+> press A
+  frame=4765973
+> text 40
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> frames 300
+  frame=4766393
+> fight 4
+  -> battle over
+> fight 4
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from DITTO lv18: -> battle over
+  at (10,1)
+> travel 6 46
+  ran from RATTATA lv21: -> battle over
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  ran from DROWZEE lv18: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4773455
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4773504
+> frames 20
+  frame=4773524
+> press A
+  frame=4773540
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4774020
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL used ROAR!
+  SUICUNE
+  SUICUNE was dragged out! /
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 193/193 , foe: GRANBULL lv49 HP bar 17/48 
+> fight 4
+  SUICUNE used AURORA BEAM!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 934 EXP. Points! /
+  SUICUNE gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> travel 10 1
+  ran from DROWZEE lv20: -> battle over
+  at (10,1)
+> travel 6 46
+  at (6,46)
+> travel 10 1
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,1)
+> travel 19 32
+  ran from ABRA lv18: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4784023
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4784072
+> frames 20
+  frame=4784092
+> press A
+  frame=4784108
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4784588
+> fight 4
+  Foe GRANBULL used RAGE!
+  GYARADOS used SURF!
+  Foe GRANBULL’s RAGE is building!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 158/201 PAR, foe: GRANBULL lv49 HP bar 14/48 
+> fight 4
+  GYARADOS used SURF!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> state
+  frame 4787438  overworld
+  map Route34 (44.34)  x 19 y 30  money 16000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 59  hp 158/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 0/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:14:02Z took 2.65s
+$ travel 10 0 | walk UP 2 | press START | frames 30 | shot
+> travel 10 0
+  ran from SNUBBULL lv18: -> battle over
+  at (10,0)
+> walk UP 2
+  went through a warp to GoldenrodCity (20,39)
+> press START
+  frame=4789002
+> frames 30
+  frame=4789032
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798017242348.png
+[GoldenrodCity (20,39) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:14:07Z took 1.54s
+$ press UP | press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | press DOWN | press A | frames 90 | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press DOWN | frames 20 | press A | frames 250 | press B | frames 200 | look
+> press UP
+  frame=4789050
+> press A
+  frame=4789066
+> frames 60
+  frame=4789126
+> press UP
+  frame=4789142
+> frames 10
+  frame=4789152
+> press UP
+  frame=4789168
+> frames 10
+  frame=4789178
+> press UP
+  frame=4789194
+> frames 10
+  frame=4789204
+> press A
+  frame=4789220
+> frames 30
+  frame=4789250
+> press DOWN
+  frame=4789266
+> press A
+  frame=4789282
+> frames 90
+  frame=4789372
+> press RIGHT
+  frame=4789388
+> press RIGHT
+  frame=4789404
+> press RIGHT
+  frame=4789420
+> press RIGHT
+  frame=4789436
+> press RIGHT
+  frame=4789452
+> press RIGHT
+  frame=4789468
+> press RIGHT
+  frame=4789484
+> press RIGHT
+  frame=4789500
+> press RIGHT
+  frame=4789516
+> press RIGHT
+  frame=4789532
+> press RIGHT
+  frame=4789548
+> press RIGHT
+  frame=4789564
+> press RIGHT
+  frame=4789580
+> press DOWN
+  frame=4789596
+> frames 20
+  frame=4789616
+> press A
+  frame=4789632
+> frames 250
+  frame=4789882
+> press B
+  frame=4789898
+> frames 200
+  frame=4790098
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+
+### 2026-12-23T09:14:13Z took 3.38s
+$ goto 11 6 | goto 13 12 | press UP | press A | text 30 | goto 2 7 | press LEFT | frames 20 | buy MAX_POTION 6 | press B | frames 90 | press B | frames 90 | state | bag
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=4790395
+> press A
+  frame=4790411
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 2 7
+  at (2,7)
+> press LEFT
+  frame=4791452
+> frames 20
+  frame=4791472
+> buy MAX_POTION 6
+  bought MAX_POTION x6: spent 15000, money now 1000
+> press B
+  frame=4792740
+> frames 90
+  frame=4792830
+> press B
+  frame=4792846
+> frames 90
+  frame=4792936
+> state
+  frame 4792936  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+> bag
+  ITEMS: X_ATTACK x1, AWAKENING x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x5, MAX_POTION x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T09:14:42Z took 26.53s
+$ goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15 0 | walk UP 2 | frames 200 | lead GYARADOS | grind 13 11 16 12 move 4 15 | state
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk DOWN 1
+  at (11,7), moved 1 of 1
+> travel 11 19
+  at (11,19)
+> walk DOWN 2
+  went through a warp to Route23 (11,0)
+> frames 100
+  frame=4793670
+> travel 15 0
+  at (15,0)
+> walk UP 2
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 200
+  frame=4794044
+> lead GYARADOS
+  GYARADOS is already first
+> grind 13 11 16 12 move 4 15
+  1. ONIX lv53: -> battle over  (lead lv60 205/205)
+  2. GOLBAT lv50: -> battle over  (lead lv60 188/205)
+  3. GOLBAT lv51: -> battle over  (lead lv60 188/205)
+  4. ONIX lv50: -> battle over  (lead lv60 188/205)
+  5. GOLBAT lv50: -> battle over  (lead lv60 188/205)
+  6. GRAVELER lv49: -> battle over  (lead lv60 188/205)
+  7. RHYHORN lv51: -> battle over  (lead lv60 188/205)
+  8. GOLBAT lv49: -> battle over  (lead lv60 174/205)
+  9. ONIX lv53: -> battle over  (lead lv60 174/205)
+  10. DONPHAN lv50: -> battle over  (lead lv60 174/205)
+  11. GRAVELER lv51: -> battle over  (lead lv60 174/205)
+  12. GOLBAT lv51: -> stopped: no move with PP in slot 4  (lead lv60 174/205)
+  -> stopped: no move with PP in slot 4
+> state
+  frame 4815248  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 12  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 60  hp 174/205     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 60  hp 193/193     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[VictoryRoad_Johto (14,12) facing RIGHT; battle]
+
+### 2026-12-23T09:14:52Z took 8.27s
+$ auto 2 | lead SUICUNE | grind 13 11 16 12 move 1 15 | state
+> auto 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT used POISON FANG!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 157/205 , foe: GOLBAT lv51 HP bar 5/48 
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1245 EXP. Points! /
+  -> battle over
+> lead SUICUNE
+  party now: SUICUNE, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT, MEGANIUM
+> grind 13 11 16 12 move 1 15
+  1. GRAVELER lv54: -> battle over  (lead lv60 193/193)
+  2. GRAVELER lv49: -> battle over  (lead lv60 193/193)
+  3. GOLBAT lv51: -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it  (lead lv61 196/196)
+  SUICUNE used SURF!
+  Wild GOLBAT used CONFUSE RAY!
+  SUICUNE became confused!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 193/193 , foe: GOLBAT lv51 HP bar 8/48 
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Wild GOLBAT fainted! /
+  SUICUNE gained 1245 EXP. Points! /
+  SUICUNE
+  SUICUNE grew to LV. 61! /
+  SUICUNE is trying to learn MIRROR COAT. /
+  But, SUICUNE can’t learn more than four moves. /
+  Delete a move to make room for MIRROR COAT?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 4822823  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 12  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 61  hp 196/196     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 60  hp 157/205     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[VictoryRoad_Johto (13,12) facing DOWN; battle]
+
+### 2026-12-23T09:15:13Z took 19.59s
+$ learn no | text 20 | grind 13 11 16 12 move 1 15 | state
+> learn no
+  SUICUNE did not learn MIRROR COAT. /
+  -> battle over
+> text 20
+  -> free to move
+> grind 13 11 16 12 move 1 15
+  1. GRAVELER lv49: -> battle over  (lead lv61 196/196)
+  2. SANDSLASH lv52: -> battle over  (lead lv61 196/196)
+  3. ONIX lv53: -> battle over  (lead lv61 196/196)
+  4. ONIX lv49: -> battle over  (lead lv61 196/196)
+  5. RHYHORN lv51: -> battle over  (lead lv61 196/196)
+  6. GRAVELER lv52: -> battle over  (lead lv61 196/196)
+  7. GOLBAT lv51: -> battle over  (lead lv61 124/196)
+  8. GRAVELER lv51: -> battle over  (lead lv61 123/196)
+  9. GRAVELER lv50: -> battle over  (lead lv61 121/196)
+  10. RHYHORN lv51: -> battle over  (lead lv61 119/196)
+  11. GRAVELER lv54: -> stopped: no move with PP in slot 1  (lead lv61 115/196)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 4840812  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 12  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 61  hp 115/196     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 60  hp 157/205     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[VictoryRoad_Johto (15,12) facing RIGHT; battle]
+
+### 2026-12-23T09:15:18Z took 1.83s
+$ switch GYARADOS | fight 4 | travel 14 6 | frames 100 | travel 11 0 | walk UP 2 | frames 100 | goto 11 6 | goto 13 12 | press UP | press A | text 30 | goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15 0 | walk UP 2 | frames 200 | lead GYARADOS | grind 13 11 16 12 move 4 15 | state
+> switch GYARADOS
+  GRAVELER♂
+  SUICUNE, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Wild GRAVELER’s ATTACK!
+  Wild GRAVELER used ROCK BLAST!
+  It’s super effective!
+  Hit 2 time(s)!
+  -> menu; out now: GYARADOS 111/205
+> fight 4
+  There’s no PP left for this move! /
+  TYPE/WATER
+  -> menu; you GYARADOS 111/205 , foe: GRAVELER lv54 HP bar 48/48 
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (15,12) facing RIGHT; battle]
+
+### 2026-12-23T09:15:51Z took 30.39s
+$ press B | frames 40 | fight 1 | travel 14 6 | frames 100 | travel 11 0 | walk UP 2 | frames 100 | goto 11 6 | goto 13 12 | press UP | press A | text 30 | goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15 0 | walk UP 2 | frames 200 | lead GYARADOS | grind 13 11 16 12 move 4 15 | state
+> press B
+  frame=4842374
+> frames 40
+  frame=4842414
+> fight 1
+  GYARADOS used WATERFALL!
+  It’s super effective!
+  Wild GRAVELER fainted! /
+  SUICUNE gained 516 EXP. Points! /
+  GYARADOS gained 516 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 100
+  frame=4843493
+> travel 11 0
+  at (11,0)
+> walk UP 2
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 100
+  frame=4843707
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=4844102
+> press A
+  frame=4844118
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk DOWN 1
+  at (11,7), moved 1 of 1
+> travel 11 19
+  at (11,19)
+> walk DOWN 2
+  went through a warp to Route23 (11,0)
+> frames 100
+  frame=4845419
+> travel 15 0
+  at (15,0)
+> walk UP 2
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 200
+  frame=4845793
+> lead GYARADOS
+  party now: GYARADOS, AMPHAROS, SUICUNE, PILOSWINE, PIDGEOT, MEGANIUM
+> grind 13 11 16 12 move 4 15
+  1. GRAVELER lv56: -> battle over  (lead lv61 208/208)
+  2. GOLBAT lv51: -> battle over  (lead lv61 208/208)
+  3. GRAVELER lv51: -> battle over  (lead lv61 208/208)
+  4. GRAVELER lv51: -> battle over  (lead lv61 208/208)
+  5. GOLBAT lv50: -> battle over  (lead lv61 208/208)
+  6. ONIX lv51: -> battle over  (lead lv61 208/208)
+  7. GRAVELER lv49: -> battle over  (lead lv61 208/208)
+  8. ONIX lv53: -> battle over  (lead lv61 208/208)
+  9. RHYHORN lv50: -> battle over  (lead lv61 208/208)
+  10. DONPHAN lv50: -> battle over  (lead lv61 208/208)
+  11. GOLBAT lv50: -> battle over  (lead lv61 208/208)
+  12. URSARING lv50: -> stopped: no move with PP in slot 4  (lead lv61 208/208)
+  GYARADOS used SURF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 208/208 , foe: URSARING lv50 HP bar 48/48 SLP
+  -> stopped: no move with PP in slot 4
+> state
+  frame 4868403  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 61  hp 208/208     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 61  hp 196/196     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[VictoryRoad_Johto (16,12) facing UP; battle]
+
+### 2026-12-23T09:16:22Z took 29.07s
+$ auto 1 | travel 14 6 | frames 100 | travel 11 0 | walk UP 2 | frames 100 | goto 11 6 | goto 13 12 | press UP | press A | text 30 | goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15 0 | walk UP 2 | frames 200 | lead SUICUNE | grind 13 11 16 12 move 1 15 | state
+> auto 1
+  GYARADOS used WATERFALL!
+  Wild URSARING is fast asleep.
+  -> menu; you GYARADOS 208/208 , foe: URSARING lv50 HP bar 25/48 SLP
+  GYARADOS used WATERFALL!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 184/208 , foe: URSARING lv50 HP bar 4/48 SLP
+  GYARADOS used WATERFALL!
+  Wild URSARING fainted! /
+  GYARADOS gained 1350 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 100
+  frame=4870618
+> travel 11 0
+  at (11,0)
+> walk UP 2
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 100
+  frame=4870832
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=4871228
+> press A
+  frame=4871244
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk DOWN 1
+  at (11,7), moved 1 of 1
+> travel 11 19
+  at (11,19)
+> walk DOWN 2
+  went through a warp to Route23 (11,0)
+> frames 100
+  frame=4872545
+> travel 15 0
+  at (15,0)
+> walk UP 2
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 200
+  frame=4872919
+> lead SUICUNE
+  party now: SUICUNE, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT, MEGANIUM
+> grind 13 11 16 12 move 1 15
+  1. GRAVELER lv49: -> battle over  (lead lv61 196/196)
+  2. GOLBAT lv50: -> battle over  (lead lv61 180/196)
+  3. RHYHORN lv52: -> battle over  (lead lv61 180/196)
+  4. URSARING lv50: -> battle over  (lead lv62 183/199)
+  5. ONIX lv52: -> battle over  (lead lv62 183/199)
+  6. GOLBAT lv49: -> battle over  (lead lv62 166/199)
+  7. RHYHORN lv51: -> battle over  (lead lv62 166/199)
+  8. URSARING lv50: -> battle over  (lead lv62 128/199)
+  9. ONIX lv49: -> battle over  (lead lv62 128/199)
+  10. URSARING lv50: -> battle over  (lead lv62 85/199)
+  11. GOLBAT lv51: -> battle over  (lead lv62 85/199)
+  12. GOLBAT lv50: -> stopped: no move with PP in slot 1  (lead lv62 85/199)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 4892692  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 62  hp 85/199      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 61  hp 208/208     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[VictoryRoad_Johto (16,12) facing UP; battle]
+
+### 2026-12-23T09:16:30Z took 5.52s
+$ auto 4 | travel 14 6 | frames 100 | travel 11 0 | walk UP 2 | frames 100 | goto 11 6 | goto 13 12 | press UP | press A | text 30 | lead AMPHAROS | save | state
+> auto 4
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Wild GOLBAT used AIR CUTTER!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 67/199 , foe: GOLBAT lv50 HP bar 14/48 
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  SUICUNE gained 1221 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 100
+  frame=4894483
+> travel 11 0
+  at (11,0)
+> walk UP 2
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 100
+  frame=4894697
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=4895092
+> press A
+  frame=4895108
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead AMPHAROS
+  party now: AMPHAROS, SUICUNE, GYARADOS, PILOSWINE, PIDGEOT, MEGANIUM
+> save
+  saved
+> state
+  frame 4897172  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 62  hp 199/199     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 61  hp 208/208     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T09:16:38Z took 5.02s
+$ goto 4 2 | walk UP 1 | frames 150 | goto 6 6 | press UP | press A | text 30 | frames 300 | fight 1 | fight 4 | b
+> goto 4 2
+  at (4,2)
+> walk UP 1
+  at (4,1), moved 1 of 1
+> frames 150
+  frame=4897676
+> goto 6 6
+  at (6,6)
+> press UP
+  frame=4897757
+> press A
+  frame=4897773
+> text 30
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4898493
+> fight 1
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  AMPHAROS used LIGHT SCREEN!
+  Ally’s LIGHT SCREEN raised SP. DEF!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 175/175 , foe: XATU lv54 HP bar 48/48 
+> fight 4
+  Foe XATU used PSYCHIC!
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe XATU fainted! /
+  AMPHAROS gained 1978 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 130/175 
+    foe: XATU lv54 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 130/175 
+    party 2: SUICUNE lv62 199/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 159/159 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:16:42Z took 1.70s
+$ fight 4 | b
+> fight 4
+  Foe JYNX used LOVELY KISS!
+  Foe JYNX’s attack missed!
+  AMPHAROS used THUNDER!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 130/175 , foe: JYNX lv55 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 130/175 
+    foe: JYNX lv55 HP bar 18/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 130/175 
+    party 2: SUICUNE lv62 199/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 159/159 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:16:44Z took 1.08s
+$ fight 2 | b
+> fight 2
+  Foe JYNX used LOVELY KISS!
+  AMPHAROS fell asleep!
+  AMPHAROS is fast asleep.
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 130/175 SLP, foe: JYNX lv55 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 130/175 SLP
+    foe: JYNX lv55 HP bar 18/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 199/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 159/159 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:16:48Z took 2.79s
+$ switch SUICUNE | fight 1 | b
+> switch SUICUNE
+  JYNX♀
+  AMPHAROS, OK! Come back!
+  Go for it, SUICUNE!
+  SUICUNE
+  Foe JYNX used ICE BEAM!
+  It’s not very effective…
+  Ally’s LIGHT SCREEN wore off!
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 187/199
+> fight 1
+  SUICUNE used SURF!
+  Foe JYNX fainted! /
+  AMPHAROS gained 807 EXP. Points! /
+  SUICUNE gained 807 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv62 hp 187/199 
+    foe: JYNX lv55 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 187/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 159/159 
+    last text: ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:16:53Z took 2.17s
+$ switch MEGANIUM | fight 4 | b
+> switch MEGANIUM
+  JYNX♀
+  SUICUNE, good! Come back!
+  Go! MEGANIUM!
+  MEGANIUM♂
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  -> menu; out now: MEGANIUM 159/159
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  MEGANIUM used LIGHT SCREEN!
+  Ally’s LIGHT SCREEN raised SP. DEF!
+  -> menu; you MEGANIUM 105/159 , foe: GIRAFARIG lv56 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 105/159 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 187/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 105/159 
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:16:57Z took 3.09s
+$ fight 2 | fight 2 | b
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 76/159 , foe: GIRAFARIG lv56 HP bar 32/48 
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  MEGANIUM used BODY SLAM!
+  Foe GIRAFARIG is paralyzed! It may be unable to move!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 48/159 , foe: GIRAFARIG lv56 HP bar 17/48 PAR
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 48/159 
+    foe: GIRAFARIG lv56 HP bar 17/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 13 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 187/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 48/159 
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:00Z took 1.14s
+$ fight 2 | b
+> fight 2
+  MEGANIUM used BODY SLAM!
+  Foe GIRAFARIG used AGILITY!
+  Foe GIRAFARIG’s SPEED sharply rose!
+  -> menu; you MEGANIUM 48/159 , foe: GIRAFARIG lv56 HP bar 3/48 PAR
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 48/159 
+    foe: GIRAFARIG lv56 HP bar 3/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 187/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 48/159 
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:02Z took 1.15s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe GIRAFARIG’s FULL RESTORE restored health!
+  MEGANIUM used BODY SLAM!
+  Ally’s LIGHT SCREEN wore off!
+  -> menu; you MEGANIUM 48/159 , foe: GIRAFARIG lv56 HP bar 32/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 48/159 
+    foe: GIRAFARIG lv56 HP bar 32/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 187/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 48/159 
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:06Z took 2.14s
+$ use MAX_POTION MEGANIUM | fight 2 | b
+> use MAX_POTION MEGANIUM
+  chose party member 1: MEGANIUM lv51
+  Foe GIRAFARIG used PSYCHIC!
+  What will MEGANIUM do?
+  -> menu
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 42/159 , foe: GIRAFARIG lv56 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 42/159 
+    foe: GIRAFARIG lv56 HP bar 17/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 187/199 
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 42/159 
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:11Z took 2.05s
+$ switch SUICUNE | fight 1 | b
+> switch SUICUNE
+  GIRAFARIG♂
+  MEGANIUM, OK! Come back!
+  Go for it, SUICUNE!
+  SUICUNE
+  Foe GIRAFARIG used PSYCHIC!
+  -> menu; out now: SUICUNE 147/199
+> fight 1
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  SUICUNE is paralyzed! It may be unable to move!
+  SUICUNE is paralyzed! It can’t move!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 82/199 PAR, foe: GIRAFARIG lv56 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv62 hp 82/199 PAR
+    foe: GIRAFARIG lv56 HP bar 17/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 82/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 42/159 
+    last text: What will SUICUNE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:15Z took 2.30s
+$ switch PILOSWINE | fight 2 | b
+> switch PILOSWINE
+  GIRAFARIG♂
+  SUICUNE, that’s enough! Come back!
+  Go for it, PILOSWINE!
+  PILOSWINE♂
+  Foe GIRAFARIG used THUNDERBOLT!
+  It doesn’t affect PILOSWINE…
+  -> menu; out now: PILOSWINE 166/166
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  -> menu; you PILOSWINE 43/166 , foe: GIRAFARIG lv56 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv49 hp 43/166 
+    foe: GIRAFARIG lv56 HP bar 1/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 82/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 43/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 42/159 
+    last text: What will PILOSWINE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:20Z took 1.24s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PILOSWINE lv49 hp 0/166 
+    foe: GIRAFARIG lv56 HP bar 1/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: PILOSWINE lv49 0/166 FNT
+    party 2: AMPHAROS lv57 130/175 SLP
+    party 3: GYARADOS lv61 208/208 
+    party 4: SUICUNE lv62 82/199 PAR
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 42/159 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:17:23Z took 1.48s
+$ switch 6 | fight 1 | b
+> switch 6
+  GIRAFARIG♂
+  Your foe’s weak! Get ’em, MEGANIUM!
+  MEGANIUM♂
+  What will MEGANIUM do?
+  -> menu; out now: MEGANIUM 42/159
+> fight 1
+  Foe GIRAFARIG used PSYCHIC!
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv51 hp 0/159 
+    foe: GIRAFARIG lv56 HP bar 1/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv51 0/159 FNT
+    party 2: AMPHAROS lv57 130/175 SLP
+    party 3: GYARADOS lv61 208/208 
+    party 4: SUICUNE lv62 82/199 PAR
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:17:28Z took 2.31s
+$ switch 4 | fight 1 | b
+> switch 4
+  GIRAFARIG♂
+  Your foe’s weak! Get ’em, SUICUNE!
+  SUICUNE
+  -> menu; out now: SUICUNE 82/199
+> fight 1
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  SUICUNE used SURF!
+  Foe GIRAFARIG fainted! /
+  SUICUNE gained 1788 EXP. Points! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv62 hp 15/199 PAR
+    foe: GIRAFARIG lv56 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv57 130/175 SLP
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 0/159 FNT
+    last text: ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:33Z took 2.27s
+$ switch AMPHAROS | use AWAKENING AMPHAROS | b
+> switch AMPHAROS
+  GIRAFARIG♂
+  SUICUNE, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  -> menu; out now: AMPHAROS 130/175
+> use AWAKENING AMPHAROS
+  chose party member 1: AMPHAROS lv57
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 130/175 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 130/175 
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 0/159 FNT
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:36Z took 1.93s
+$ fight 4 | b
+> fight 4
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe SLOWKING used THUNDER WAVE!
+  AMPHAROS is paralyzed! It may be unable to move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 130/175 PAR, foe: SLOWKING lv55 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 130/175 PAR
+    foe: SLOWKING lv55 HP bar 21/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 7 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 130/175 PAR
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 0/159 FNT
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:39Z took 1.24s
+$ fight 4 | b
+> fight 4
+  Foe SLOWKING used SURF!
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 32/175 PAR, foe: SLOWKING lv55 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 32/175 PAR
+    foe: SLOWKING lv55 HP bar 24/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 6 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 32/175 PAR
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 0/159 FNT
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:43Z took 2.41s
+$ use MAX_POTION AMPHAROS | fight 4 | b
+> use MAX_POTION AMPHAROS
+  chose party member 1: AMPHAROS lv57
+  Foe SLOWKING used SURF!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu
+> fight 4
+  Foe SLOWKING used PSYCHIC!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv57 hp 0/175 
+    foe: SLOWKING lv55 HP bar 27/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 6 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 0/175 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 208/208 
+    party 4: MEGANIUM lv51 0/159 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:17:49Z took 3.78s
+$ switch 3 | use REVIVE AMPHAROS | use MAX_POTION AMPHAROS | b
+> switch 3
+  SLOWKING♂
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe SLOWKING’s ATTACK!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; out now: GYARADOS 208/208
+> use REVIVE AMPHAROS
+  chose party member 3: AMPHAROS lv57
+  Foe SLOWKING used THUNDER WAVE!
+  GYARADOS is paralyzed! It may be unable to move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu
+> use MAX_POTION AMPHAROS
+  chose party member 3: AMPHAROS lv57
+  Foe SLOWKING used PSYCHIC!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv61 hp 137/208 PAR
+    foe: SLOWKING lv55 HP bar 35/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv57 175/175 
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 137/208 PAR
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 0/159 FNT
+    last text: What will GYARADOS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:17:54Z took 2.53s
+$ switch AMPHAROS | fight 4 | b
+> switch AMPHAROS
+  SLOWKING♂
+  GYARADOS, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe SLOWKING used PSYCHIC!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 81/175
+> fight 4
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  Foe SLOWKING used SURF!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv57 hp 0/175 
+    foe: SLOWKING lv55 HP bar 38/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 5 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 0/175 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 137/208 PAR
+    party 4: MEGANIUM lv51 0/159 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:18:04Z took 4.19s
+$ switch 3 | use REVIVE MEGANIUM | use MAX_POTION MEGANIUM | b
+> switch 3
+  SLOWKING♂
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe SLOWKING’s ATTACK!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 137/208
+> use REVIVE MEGANIUM
+  chose party member 4: MEGANIUM lv51
+  Foe SLOWKING used PSYCHIC!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu
+> use MAX_POTION MEGANIUM
+  chose party member 4: MEGANIUM lv51
+  Foe SLOWKING used PSYCHIC!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv61 hp 0/208 
+    foe: SLOWKING lv55 HP bar 44/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv61 0/208 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: AMPHAROS lv57 0/175 FNT
+    party 4: MEGANIUM lv51 159/159 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:18:07Z took 2.33s
+$ switch 4 | fight 4 | b
+> switch 4
+  SLOWKING♂
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will MEGANIUM do?
+  -> menu; out now: MEGANIUM 159/159
+> fight 4
+  MEGANIUM used LIGHT SCREEN!
+  Ally’s LIGHT SCREEN raised SP. DEF!
+  Foe SLOWKING used THUNDER WAVE!
+  MEGANIUM is paralyzed! It may be unable to move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 159/159 PAR, foe: SLOWKING lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 159/159 PAR
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 28 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 0/175 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 0/208 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 159/159 PAR
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:18:12Z took 2.58s
+$ fight 2 | fight 2 | b
+> fight 2
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  MEGANIUM used BODY SLAM!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 159/159 PAR, foe: SLOWKING lv55 HP bar 40/48 
+> fight 2
+  Foe SLOWKING used PSYCHIC!
+  MEGANIUM is paralyzed! It can’t move!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 103/159 PAR, foe: SLOWKING lv55 HP bar 43/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 103/159 PAR
+    foe: SLOWKING lv55 HP bar 43/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 28 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 0/175 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 0/208 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 103/159 PAR
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+

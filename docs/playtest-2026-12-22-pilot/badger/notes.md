@@ -10,3 +10,12 @@ Prior knowledge of this game's story: nothing about this particular hack/version
 - B2F west: corridor only (locked door, 2 grunts, east warp tile behind a railing). Couldn't find a way east/north. Grunt: "Where's the boss? Go look for yourself."
 - Went back to B1F, tried south/east sections (dead ends), scientist ("traps to confound intruders"). Found no other way down.
 - STOP at 14 min: out of ideas. Game not crashed; not saved, not reset.
+
+## Part 2
+Known of the story: from the brief: ex-KANTO champion, lost team to Rocket, 6 JOHTO badges, met Lance at Lake of Rage, signal from Mahogany hideout. From general GSC/HGSS knowledge: password door, boss, Electrode generators (may differ here).
+- 15 min: started on B1F by two diamonds; took a while to learn which diamond goes where (lower-right -> B1F by shop stairs, left -> B2F). 
+- 17 min: hint route worked. Grunt fight, then LANCE: two passwords needed for boss's quarters, "let's go get the passwords". No clue WHERE; I'll explore north/scientist area.
+- 18 min: research note: stolen/conditioned mons react to their ORIGINAL TRAINER; EXECUTIVE MAX dismisses it. Exciting - my lost team? Scientist ROSS fight.
+- 20 min: grunt at table (bet "beat me and I'll tell") -> password 1: RATICATE TAIL. Re-talk replays his whole speech before the password. Next: find second password.
+- 22 min: password 2: SLOWPOKETAIL (grunt behind counter near research note). Both obtained. Next: the locked door (boss quarters, per Lance).
+- Hint from supervisor: on B2F, from arrival diamond go corridor all the way east, past locked door; gap in wall below, go down, round end of wall along bottom to other diamond.

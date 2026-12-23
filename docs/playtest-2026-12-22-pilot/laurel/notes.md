@@ -196,6 +196,8 @@
 - INDIGO PLATEAU Center (Route 23 north of VR): nurse (13,12) face up; clerk (2,7) face left sells Full Restore, Max Potion, Revive. League door at (4,1).
 - 203-209: more levels near VR top (13-16,11-12) and Brandon rematches (Y1600 each; VS Seeker after healing in Goldenrod) for money.
 - 211: LOSS 1 to ELITE FOUR WILL (Xatu54, Girafarig56, Slowking55 +2 unseen; Full Restores; Calm Mind). Clue learned: GEN 3 split here — Water/Grass/Electric/Ice moves are SPECIAL, so Dragon Dance does NOT boost Waterfall. Plan: level Ampharos on Route 26 water.
+- 212-216: Ampharos 51->57 on Route 26 water (Tentacool; `grind 11 96 13 98 move 2 29`), learned THUNDER (forgot Cotton Spore) - huge vs Xatu/Slowking. Surprise: a wild RAIKOU lv50 appeared on Route 34 (ran; not caught).
+- 219: LOSS 2 to WILL (reached his 5th, ESPEON57, at ~65% HP; team: Xatu54, Jynx55, Girafarig56 (Thunderbolt on Gyarados), Slowking55, Espeon57; his Full Restores). Fix: LIGHT SCREEN early, more Max Potions.
 
 ## Part 11
 - 154: ELM (New Bark lab) gave MASTER BALL and the route: surf east, Route 27 -> Tohjo Falls -> Route 26 -> gate -> Victory Road -> Indigo Plateau.

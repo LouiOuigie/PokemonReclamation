@@ -260,3 +260,5 @@ Prior knowledge of this game's story: nothing
 - Harness: under Golbat's Mean Look, `switch` leaves the party screen open (press A, frames 90, press B). After `buy`, `text` presses back into the BUY list; use press B with long waits. `use REVIVE X` works in and out of battle.
 
 ## Part 17 (from 280 min; train up to 35 min, then LEAGUE; stop at 350, LEAGUE win, 3 losses to one foe, or red flag)
+- [282m] Caught URSARING L50 (Victory Road wild; Hypnosis + Great Ball) to replace WEEPINBELL (now in the box). Strong Normal attacker (Slash, Thrash, Rest, Snore).
+- [283-291m] Trained: Victory Road wilds 49-57, Surf from Gyarados/Muscle, Exp. Share on Ursaring. 11 min on the clock. Back at: Gyarados 61, Typhlosion 58, Muscle 58, Hypno 58, Ursaring 56, Lugia 56. Fun: the catch yes; the grind repetitive (Golbat confusion the only tension). Bought 2 REVIVE (420 left), saved.
