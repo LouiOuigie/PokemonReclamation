@@ -841,9 +841,12 @@ class Play:
             if why != 'menu':
                 return '\n'.join(log + ['-> ' + why])
             before = e.r8('gPlayerPartyCount')
-            e.raw(f'w8 {e.addr("gActionSelectionCursor")} 1')
-            e.raw('frames 2')
-            e.raw('press A 4 30')
+            for _ in range(3):                  # an A pressed while the menu is still drawing is lost
+                e.raw(f'w8 {e.addr("gActionSelectionCursor")} 1')
+                e.raw('frames 2')
+                e.raw('press A 4 30')
+                if not self.battle_screen() or self.wait_cb2('CB2_BagMenuRun', 60):
+                    break
         else:
             if pocket == 2:
                 return 'balls are thrown in wild battles'
@@ -873,7 +876,7 @@ class Play:
             return '\n'.join(log + [f"-> {why}" + ('; CAUGHT (now in the party)' if caught else '')])
         if not self.wait_cb2('CB2_UpdatePartyMenu', 200):
             return f'{name}: no party screen opened (this item may not need a target; look at a shot)'
-        look = lambda: [(m['hp'], m.get('status', 0), m['pp']) for m in e.party()]
+        look = lambda: [(m['hp'], m['status'], m['pp']) for m in e.party()]
         before_hp = look()
         r = self.pick(target or 1)
         if name in ('ETHER', 'MAX_ETHER'):      # a list of the four moves opens: pick one

@@ -1571,7 +1571,7 @@ def rom_symbols(rom: str) -> dict[str, list[int]]:
 SB1_POS, SB1_LOCATION, SB1_MONEY, SB1_FLAGS, SB1_VARS = 0x0, 0x4, 0x290, 0xEE0, 0x1000
 SB1_EXTRA_TRAINER_FLAGS = 0x3A94
 SB2_ENCRYPTION_KEY = 0xF20
-MON_SIZE, MON_LEVEL, MON_HP = 100, 84, 86
+MON_SIZE, MON_STATUS, MON_LEVEL, MON_HP = 100, 80, 84, 86
 OBJECT_EVENT_SIZE, OBJECT_EVENT_COORDS, PLAYER_AVATAR_OBJECT_ID, MAIN_CALLBACK2 = 36, 16, 5, 4
 MAP_OFFSET = 7
 MAIN_STATE = 0x438  # gMain.state (include/main.h)
@@ -1708,7 +1708,8 @@ class Emu:
             moves = struct.unpack('<HHHH', at[:8])
             level, hp, maxhp = b[MON_LEVEL], *struct.unpack('<HH', b[MON_HP:MON_HP + 4])
             mons.append({'personality': pid, 'nickname': decode_text(b[8:18]), 'species': species, 'level': level,
-                         'hp': hp, 'max_hp': maxhp, 'item': item, 'moves': [m for m in moves if m],
+                         'hp': hp, 'max_hp': maxhp, 'status': struct.unpack('<I', b[MON_STATUS:MON_STATUS + 4])[0],
+                         'item': item, 'moves': [m for m in moves if m],
                          'pp': list(at[8:8 + sum(1 for m in moves if m)])})
         return mons
 
