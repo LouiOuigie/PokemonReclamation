@@ -40,11 +40,12 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 
 Back up your save before you patch or update. Use the game's own SAVE, not emulator save states.
 
+<!-- The first three rows come from tools/tests/check_release.py and check_saves.py, run on the normal game of 8f0fb8437 in our own emulator tool. Run both again if the release build changes. -->
 | Save | Result |
 |---|---|
-| New game in v1.0.0 | **TODO (#103): not yet recorded** |
-| FireRed (USA) 1.0 save, before the Elite Four rematch | Works. Choose CONTINUE. **TODO: confirm on the release build** |
-| FireRed (USA) 1.0 save, after the Elite Four rematch | Works, but beat the rematch once more so that Oak comes to you. **TODO: confirm on the release build** |
+| New game in v1.0.0 | Works |
+| FireRed (USA) 1.0 save, before the Elite Four rematch | Works. Choose CONTINUE. |
+| FireRed (USA) 1.0 save, after the Elite Four rematch | Works, but beat the rematch once more so that Oak comes to you. |
 | LeafGreen, FireRed 1.1 or another language | Not tested |
 
 | Emulator | Version | Result |
