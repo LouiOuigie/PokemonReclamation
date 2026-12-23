@@ -40,3 +40,5 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 95: LOSS #2 in a row vs Misty, Kyogre at about 1/4. Only ₽1860, no Full Restores. Retry: keep Ampharos full for Kyogre.
 - min 97: LOSS #3 in a row vs Misty (rushed; Gyarados used Waterfall into Poliwrath by cursor mistake; never got past Poliwrath). STOPPED (assignment rule). Screen left on "DEBUG is out of usable POKeMON!", not advanced; I did not save.
 - Standing: 3/8 (Brock, Blaine, Surge). Would try next: Erika/Koga/Sabrina first for money and levels, buy 10 Full Restores, teach nothing new, come back to Misty.
+
+(Supervisor: after the last loss you woke up in the POKeMON CENTER at INDIGO PLATEAU, healed, with no money. The game was saved and moved to a newer build of the game.)

@@ -22,3 +22,5 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 44m: Beat Bird Keeper Rod on retry (potions; Sand-Attack made Chikorita miss a lot: tense + a bit tedious). Healing before Falkner.
 - 46m: LOSS vs FALKNER (#1 vs him): Pidgey L12, out of potions. Reflect helped (~11 dmg/turn < potion 20). Plan: buy potions, retry with Reflect up first. No grind (only 13 min left).
 - 49m: LOSS 2 vs FALKNER (3rd gym-building loss overall: 1 to Bird Keeper, 2 to Falkner). His Pidgey L12 alone beat Chikorita L13 + Poliwag L6 + Pidgey L3; never saw his 2nd mon. STOPPED before a long grind. Session intact, standing in Violet Pokemon Center, party healed. Did not save deliberately.
+
+(Supervisor: the game was saved and moved to a newer build of the game. You stand in the POKeMON CENTER of VIOLET CITY, healed.)
