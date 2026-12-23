@@ -130344,3 +130344,126 @@ $ switch URSARING | fight 4 | b
     last text: 
 [JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T09:56:58Z took 1.87s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  SWAMPERT♂
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 70/205
+> fight 1
+  TYPHLOSION used EARTHQUAKE!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv71 hp 0/205 
+    foe: SWAMPERT lv63 HP bar 29/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 2 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: TYPHLOSION lv71 0/205 FNT
+    party 2: HARIYAMA lv70 0/294 FNT
+    party 3: LUGIA lv58 98/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:57:05Z took 2.81s
+$ switch LUGIA | use REVIVE HARIYAMA | b
+> switch LUGIA
+  SWAMPERT♂
+  Do it! LUGIA!
+  LUGIA
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; out now: LUGIA 98/196
+> use REVIVE HARIYAMA
+  chose party member 2: HARIYAMA lv70
+  Foe SWAMPERT used ICE BEAM!
+  It’s super effective!
+  LUGIA was frozen solid!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: LUGIA lv58 hp 34/196 FRZ
+    foe: SWAMPERT lv63 HP bar 35/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv70 147/294 
+    party 2: TYPHLOSION lv71 0/205 FNT
+    party 3: LUGIA lv58 34/196 FRZ
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:57:08Z took 1.19s
+$ fight 2 | b
+> fight 2
+  LUGIA is frozen solid!
+  Foe SWAMPERT used SURF!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv58 hp 0/196 
+    foe: SWAMPERT lv63 HP bar 35/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv58 0/196 FNT
+    party 2: HARIYAMA lv70 147/294 
+    party 3: TYPHLOSION lv71 0/205 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:57:16Z took 3.44s
+$ switch HARIYAMA | fight 1 | fight 4 | b
+> switch HARIYAMA
+  SWAMPERT♂
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; out now: HARIYAMA 147/294
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe SWAMPERT flinched!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; you HARIYAMA 147/294 , foe: SWAMPERT lv63 HP bar 31/48 
+> fight 4
+  Foe SWAMPERT used EARTHQUAKE!
+  MUSCLE used VITAL THROW!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 47/294 , foe: SWAMPERT lv63 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 47/294 
+    foe: SWAMPERT lv63 HP bar 10/48 
+      move 1: FAKE_OUT NORMAL pp 5 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 2 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 0/205 FNT
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will MUSCLE do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
