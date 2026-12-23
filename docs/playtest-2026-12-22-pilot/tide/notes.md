@@ -60,3 +60,20 @@ Party: Poliwrath86 (the carry: Surf/Ice Beam/Strength/Waterfall), Golbat66 (Dori
 BOX1: Typhlosion53, Piloswine50, Pidgeot51 (untouched), plus Tangela47 (deposited for Ursaring).
 Money 31180. Bag: Revive x4, Full Heal x2, Awakening x1, Poke Ball x7.
 Next: watch credits/after-game; nothing required. If continuing: see what OAK/Silver unlock.
+
+## Part 4
+- 97 min: took over at the Hall of Fame scene. OAK: "Your first team is recorded here. Whoever holds those POKeMON now cannot take that away." Watching what follows. Budget ends at 156.
+- 97 min: LANCE: MAX is in GIOVANNI's old office in the hideout under Mahogany's shop with my old team; "only you can bring them home". Dragonite carried me there. Saved. Bought 10 Hyper Potions (money 19180).
+- SIX for MAX: Poliwrath86 (carry, broad moves), Ampharos64 (electric, vs flying/water), Ursaring64 (physical), Golbat66 (grass/fighting), Piloswine62 (Blizzard vs dragon/flying), Gligar59 (Screech setup, ground immune to electric). Reason: beat the League; MAX's team unknown (it may include my old mons), so keep coverage.
+- 98 min: hideout. Grunts + wild traps in B1F-B3F. Research note on B3F: subjects act abnormally "in the presence of the original TRAINER". MAX's office door shut until I flipped the switch on B1F (press UP from (19,12): "The switch is turned off").
+- 99-101 min: BEAT MAX first try (my old team: Lapras70, Jolteon68, Nidoking68, Dragonite66, Snorlax69, Charizard74 "BLAZE"; he used Revive + Full Restores). Lost Ursaring, Poliwrath, Ampharos in the fight. Surprise: Snorlax and BLAZE held back ("BLAZE remembers who it fights for!"). Surf ran out of PP (all 15 spent on hideout grunts and I did not heal before MAX).
+- 101 min: GIOVANNI came, ordered MAX to return everything. Team in PC, sealed boxes open, bag + money back (74660). GIOVANNI: "Go home, CHAMPION. KANTO has not stood still while you were away. ...Neither have I." Next: heal, check PC, save.
+- 102 min: outside the shop OAK + LANCE flew me to PALLET TOWN. MOM welcomed me home, then credits and title screen (CONTINUE kept everything, team healed).
+- 103 min: GOLD in Pallet: an announcement for the whole nation at INDIGO PLATEAU, everyone is waiting for the CHAMPION. MOM: OAK has something for me at his LAB.
+
+## Where the game stands (end of Part 4) - ASSIGNMENT COMPLETE
+Saved in PalletTown (6,8), free to walk. 16 badges. Money 74660.
+Party (healed): Poliwrath87 (carry), Piloswine62 (Ice/ground, immune to electric), Ampharos64 (electric), Ursaring64 (physical), Gligar60 (Exp.Share; electric-immune, Screech), Golbat66 (fast finisher). Same six as at the League, chosen for coverage.
+Bag: Hyper x11, Revive x3, Full Heal x3, Awakening x1, Guard Spec x1, Poke Ball x7.
+Old team (Lapras, Jolteon, Nidoking, Dragonite, Snorlax, Charizard "BLAZE") was reported sent to the PC; boxes NOT opened/checked. BOX1 also has Typhlosion53, Piloswine50, Pidgeot51, Tangela47.
+Next would do: check PC at a Pokemon Center (Viridian), visit OAK's LAB, then go to Indigo Plateau for the announcement. Refill PP at a Center before big fights.

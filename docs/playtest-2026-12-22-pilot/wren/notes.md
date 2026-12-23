@@ -171,6 +171,8 @@ Prior knowledge of this game's story: nothing
 - Plan: exec's Golbat/Nidoking/Muk are weak to Psychic, Mightyena/Houndoom to Fighting/Water. So lead HYPNO, keep MUSCLE/GYARADOS for the Darks. Shop + short training first.
 - [157-158m] ~1 min shopping (Dept 2F: 6 Revives, 8 Super Potions; no Hyper). No training.
 - [158-161m] BEAT the 5F executive (try 1 of 3). Got CLEAR BELL + SILVER WING. CLUES (director): Rocket up to something at TIN TOWER (Ecruteak); Lugia-like sleeper in WHIRL ISLANDS (Route 41). Fun: yes, tense. Sudowoodo sacrifice -> Fake Out trick finished Nidoking.
+- [161-165m] Ecruteak TIN TOWER (entrance (18,11) -> passages (5,3),(17,3) -> (36,6)): beat WISE TRIO (3 fights), then wild SUICUNE L50. 24 Great Balls, it never stayed in; ran. Eusine's thanks = story done. Bought 16 more Great Balls but Suicune (9,9) could not be re-engaged (tile in front is solid). Saved in tower. Money 10200. Fun: yes.
+- [166m] No one has named the 8th Gym yet; going Mahogany -> Route 44 east (my memory of G/S: Blackthorn).
 
 ## Part 12 (from 142 min; stop at 192, next badge, 3 losses to one foe, or red flag)
 - [142-143m] Mahogany -> Goldenrod on foot (radio clue). TM13 Ice Beam on Gyarados over Dragon Rage; Exp. Share to Weepinbell.

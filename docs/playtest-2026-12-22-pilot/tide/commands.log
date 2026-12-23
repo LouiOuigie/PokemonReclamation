@@ -35165,3 +35165,3155 @@ $ bag | shot
   .reclamation/emu/tide/shots/tide-1798000042452.png
 [JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
 
+### 2026-12-23T04:30:03Z took 0.28s
+$ look | shot
+> look
+  JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +####===####+
+     1 +####===####+
+     2 +===========+
+     3 +===========+
+     4 +=====@N====+
+     5 +===========+
+     6 +===========+
+     7 +===========+
+     8 +===========+
+     9 +===========+
+    10 +===========+
+    11 +===========+
+    12 +####===####+
+    13 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 4) PROF_OAK
+  doors/warps: 
+  text: OAK: Er-hem! Congratulations, DEBUG! / You know this floor. The POKéMON HALL OF FAME. / Your first team is recorded here. Whoever holds those POKéMON now cannot take that away. / Today your new team joins them. / DEBUG! You have worked hard to become the CHAMPION a second time! / Your POKéMON will be recorded in the HALL OF FAME!
+> shot
+  .reclamation/emu/tide/shots/tide-1798000203264.png
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:30:09Z took 1.83s
+$ press A | frames 600 | shot | press A | frames 600 | text 60 | look | shot
+> press A
+  frame=3545273
+> frames 600
+  frame=3545873
+> shot
+  .reclamation/emu/tide/shots/tide-1798000207930.png
+> press A
+  frame=3545891
+> frames 600
+  frame=3546491
+> text 60
+  "LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home.
+> shot
+  .reclamation/emu/tide/shots/tide-1798000208999.png
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:30:12Z took 0.68s
+$ frames 120 | text 60 | look
+> frames 120
+  frame=3547413
+> text 60
+  "LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:30:16Z took 0.80s
+$ press A | frames 300 | text 60 | look | state
+> press A
+  frame=3547869
+> frames 300
+  frame=3548169
+> text 60
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  "LANCE: Then hold on tight!"
+  -> free to move
+> look
+  MahoganyTown (11,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##..................+
+    10  ##.#######...####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+> state
+  frame 3548489  overworld
+  map MahoganyTown (43.79)  x 11 y 8  money 31180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 86  hp 278/278     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 209/209     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 192/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 59  hp 151/151   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[MahoganyTown (11,8) facing DOWN; free to move]
+
+### 2026-12-23T04:30:19Z took 1.26s
+$ save | goto 11 7 | text 30 | look
+> save
+  saved
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> text 30
+  -> free to move
+> look
+  MahoganyTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######D###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+[MahoganyTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T04:30:21Z took 0.45s
+$ goto 2 4 | press UP | press A | frames 90 | shot
+> goto 2 4
+  at (4,4), facing LEFT toward (2,4) (press A to talk or read)
+> press UP
+  frame=3549786
+> press A
+  frame=3549802
+> frames 90
+  frame=3549892
+> shot
+  .reclamation/emu/tide/shots/tide-1798000221344.png
+[MahoganyTown_Mart (4,4) facing UP; free to move]
+
+### 2026-12-23T04:30:22Z took 0.31s
+$ goto 2 3 | text 30 | look | shot
+> goto 2 3
+  at (4,3), facing LEFT toward (2,3) (press A to talk or read)
+> text 30
+  -> free to move
+> look
+  MahoganyTown_Mart (4,3) facing LEFT; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######D###+
+     2 +##.#....###+
+     3 +..N#@......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+> shot
+  .reclamation/emu/tide/shots/tide-1798000222874.png
+[MahoganyTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T04:30:24Z took 0.35s
+$ press A | frames 90 | shot
+> press A
+  frame=3549945
+> frames 90
+  frame=3550035
+> shot
+  .reclamation/emu/tide/shots/tide-1798000224419.png
+[MahoganyTown_Mart (4,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T04:30:27Z took 0.35s
+$ press A | frames 90 | shot
+> press A
+  frame=3550053
+> frames 90
+  frame=3550143
+> shot
+  .reclamation/emu/tide/shots/tide-1798000227413.png
+[MahoganyTown_Mart (4,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T04:30:30Z took 0.36s
+$ press A | frames 90 | shot
+> press A
+  frame=3550161
+> frames 90
+  frame=3550251
+> shot
+  .reclamation/emu/tide/shots/tide-1798000230217.png
+[MahoganyTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:30:35Z took 1.87s
+$ press B | frames 60 | press B | frames 60 | text 30 | buy HYPER_POTION 10 | bag
+> press B
+  frame=3550269
+> frames 60
+  frame=3550329
+> press B
+  frame=3550345
+> frames 60
+  frame=3550405
+> text 30
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> buy HYPER_POTION 10
+  bought HYPER_POTION x10: spent 12000, money now 19180
+> bag
+  ITEMS: AWAKENING x1, FULL_HEAL x2, REVIVE x4, HYPER_POTION x10
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1
+  BERRIES: ORAN_BERRY x1
+[MahoganyTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T04:30:39Z took 0.54s
+$ goto 7 1 | text 40 | look
+> goto 7 1
+  went through (walking RIGHT): now in TeamRocketBase_B1F (27,2)
+> text 40
+  -> free to move
+> look
+  TeamRocketBase_B1F (27,2) facing DOWN; free to move
+              2         3
+       345678901234567890
+    -1 ++++++++++++++++++
+     0 #################+
+     1 ...........S....#+
+     2 ..............@.#+
+     3 ................#+
+     4 #################+
+     5 ...........S....#+
+     6 #.............N.#+
+     7 #...............#+
+     8 ######.######.###+
+     9 ..........#.....#+
+    10 ###########..##.#+
+    11 .....#SSS.#..##.#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (27,2) facing DOWN; free to move]
+
+### 2026-12-23T04:30:41Z took 0.49s
+$ map | goto 27 6
+> map
+  TeamRocketBase_B1F (27,2) facing DOWN; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....S.................S....#+
+     2 +#..........................@.#+
+     3 +#............................#+
+     4 +#.....###.####################+
+     5 +###...#.................S....#+
+     6 +#.....#.######.............N.#+
+     7 +#.....#.######...............#+
+     8 +#.....#############.######.###+
+     9 +#.....#................#.....#+
+    10 +#.....#..###############..##.#+
+    11 +#..S..#...........#SSS.#..##.#+
+    12 +#.....#......##......N.#.....#+
+    13 +#.....#......##........#.....#+
+    14 +#..D..####################...#+
+    15 +#....D..S.....N.......S......#+
+    16 +#............................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+> goto 27 6
+  stopped at (24, 3): a script or conversation started (use text): Hey! Intruder alert!
+[TeamRocketBase_B1F (24,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T04:30:43Z took 1.26s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Hey! Intruder alert!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3553887
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 278/278 
+    foe: DROWZEE lv32 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 278/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 209/209 
+    party 4: URSARING lv64 192/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B1F (24,3) facing LEFT; battle]
+
+### 2026-12-23T04:30:46Z took 1.25s
+$ auto 2 | text 60 | goto 27 6 | look
+> auto 2
+  POLIWRATH used SURF!
+  Foe DROWZEE fainted! /
+  POLIWRATH gained 349 EXP. Points! /
+  GLIGAR gained 349 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> goto 27 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B1F (24,3) facing LEFT; battle]
+
+### 2026-12-23T04:30:49Z took 2.09s
+$ auto 2 | text 60 | b
+> auto 2
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 196 EXP. Points! /
+  GLIGAR gained 196 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Dang… I failed…
+  DEBUG got ¥1088 for winning! /
+  -> battle over; a script is running (use text): Dang… I failed…
+> text 60
+  "Dang… I failed…"
+  "It’s my turn! There’s no escape!"
+  -> a menu or scene opened (look at a shot)
+> b
+  not in a battle
+[TeamRocketBase_B1F (24,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:30:52Z took 2.00s
+$ wait battle-menu 1500 | auto 2 | text 60 | look
+> wait battle-menu 1500
+  battle-menu at frame 3557631
+> auto 2
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 178 EXP. Points! /
+  GLIGAR gained 178 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> look
+  TeamRocketBase_B1F (24,3) facing LEFT; battle
+       1         2         3
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ..............S....#+
+     2 .................D.#+
+     3 .............N@....#+
+     4 ####################+
+     5 ..............S....#+
+     6 ####.............N.#+
+     7 ####...............#+
+     8 #########.######.###+
+     9 .............#.....#+
+    10 ##############..##.#+
+    11 ........#SSS.#..##.#+
+    12 ...##......N.#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, 3) ROCKET_M
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: It’s my turn! There’s no escape!
+[TeamRocketBase_B1F (24,3) facing LEFT; battle]
+
+### 2026-12-23T04:30:57Z took 3.25s
+$ auto 2 | text 60 | auto 2 | text 60 | look
+> auto 2
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out GRIMER!
+  GRIMER♂
+  POLIWRATH used SURF!
+  Foe GRIMER fainted! /
+  POLIWRATH gained 307 EXP. Points! /
+  GLIGAR gained 307 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 2
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  POLIWRATH used SURF!
+  Foe RATTATA fainted! /
+  POLIWRATH gained 201 EXP. Points! /
+  GLIGAR gained 201 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+  DEBUG got ¥1056 for winning! /
+  -> battle over; a script is running (use text): Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+> text 60
+  "Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch."
+  -> free to move
+> look
+  TeamRocketBase_B1F (24,3) facing LEFT; free to move
+       1         2         3
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ..............S....#+
+     2 .................D.#+
+     3 ..............@....#+
+     4 ####################+
+     5 ..............S....#+
+     6 ####.............N.#+
+     7 ####...............#+
+     8 #########.######.###+
+     9 .............#.....#+
+    10 ##############..##.#+
+    11 ........#SSS.#..##.#+
+    12 ...##......N.#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (24,3) facing LEFT; free to move]
+
+### 2026-12-23T04:31:01Z took 0.93s
+$ goto 27 6 | text 30 | goto 3 14 | text 30 | look
+> goto 27 6
+  stopped at (24, 6): a script or conversation started (use text): Hey! Intruder alert!
+> text 30
+  "Hey! Intruder alert!"
+  -> a menu or scene opened (look at a shot)
+> goto 3 14
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B1F (24,6) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:31:09Z took 6.92s
+$ wait battle-menu 1500 | auto 2 | text 30 | auto 2 | text 30 | auto 2 | text 30 | auto 2 | text 60 | look
+> wait battle-menu 1500
+  battle-menu at frame 3563214
+> auto 2
+  POLIWRATH used SURF!
+  Foe DROWZEE fainted! /
+  POLIWRATH gained 349 EXP. Points! /
+  GLIGAR gained 349 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> auto 2
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 196 EXP. Points! /
+  GLIGAR gained 196 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Dang… I failed…
+  DEBUG got ¥1088 for winning! /
+  -> battle over; a script is running (use text): Dang… I failed…
+> text 30
+  "Dang… I failed…"
+  "It’s my turn! There’s no escape!"
+  -> a menu or scene opened (look at a shot)
+> auto 2
+  ZUBAT♂
+  TEAM ROCKET GRUNT would like to battle! /
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  Go! POLIWRATH!
+  POLIWRATH♀
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 178 EXP. Points! /
+  GLIGAR gained 178 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> auto 2
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out GRIMER!
+  GRIMER♂
+  POLIWRATH used SURF!
+  Foe GRIMER fainted! /
+  POLIWRATH gained 307 EXP. Points! /
+  GLIGAR gained 307 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> look
+  TeamRocketBase_B1F (24,6) facing RIGHT; battle
+       1         2         3
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ..............S....#+
+     2 .................D.#+
+     3 ...................#+
+     4 ####################+
+     5 ..............S....#+
+     6 ####..........@N.N.#+
+     7 ####...............#+
+     8 #########.######.###+
+     9 .............#.....#+
+    10 ##############..##.#+
+    11 ........#SSS.#..##.#+
+    12 ...##......N.#.....#+
+    13 ...##........#.....#+
+    14 ################...#+
+    15 ....N.......S......#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (25, 6) ROCKET_M
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: It’s my turn! There’s no escape!
+[TeamRocketBase_B1F (24,6) facing RIGHT; battle]
+
+### 2026-12-23T04:31:13Z took 2.57s
+$ auto 2 | text 30 | auto 2 | text 60 | goto 27 6 | text 30 | state
+> auto 2
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  POLIWRATH used SURF!
+  Foe RATTATA fainted! /
+  POLIWRATH gained 201 EXP. Points! /
+  GLIGAR gained 201 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+  DEBUG got ¥1056 for winning! /
+  -> battle over; a script is running (use text): Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+> text 30
+  "Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch."
+  -> free to move
+> auto 2
+  not in a battle
+> text 60
+  -> free to move
+> goto 27 6
+  at (26,6), facing RIGHT toward (27,6) (press A to talk or read)
+> text 30
+  -> free to move
+> state
+  frame 3571747  overworld
+  map TeamRocketBase_B1F (43.83)  x 26 y 6  money 23468
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 86  hp 278/278     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 209/209     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 192/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 59  hp 151/151   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[TeamRocketBase_B1F (26,6) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:16Z took 1.26s
+$ press A | text 30 | goto 21 12 | press A | text 30 | bag | map
+> press A
+  frame=3571763
+> text 30
+  "DEBUG found one HYPER POTION!"
+  "DEBUG put the HYPER POTION in the ITEMS POCKET."
+  -> free to move
+> goto 21 12
+  at (20,12), facing RIGHT toward (21,12) (press A to talk or read)
+> press A
+  frame=3572405
+> text 30
+  "DEBUG found one GUARD SPEC.!"
+  "DEBUG put the GUARD SPEC. in the ITEMS POCKET."
+  -> free to move
+> bag
+  ITEMS: AWAKENING x1, FULL_HEAL x2, REVIVE x4, HYPER_POTION x11, GUARD_SPEC x1
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1
+  BERRIES: ORAN_BERRY x1
+> map
+  TeamRocketBase_B1F (20,12) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....S.................S....#+
+     2 +#..........................D.#+
+     3 +#............................#+
+     4 +#.....###.####################+
+     5 +###...#.................S....#+
+     6 +#.....#.######...............#+
+     7 +#.....#.######...............#+
+     8 +#.....#############.######.###+
+     9 +#.....#................#.....#+
+    10 +#.....#..###############..##.#+
+    11 +#..S..#...........#SSS.#..##.#+
+    12 +#.....#......##.....@..#.....#+
+    13 +#.....#......##........#.....#+
+    14 +#..D..####################...#+
+    15 +#....D..S.....N.......S......#+
+    16 +#............................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (20,12) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:18Z took 1.09s
+$ goto 3 14 | text 30 | look
+> goto 3 14
+  stopped at (6, 3): a script or conversation started (use text): Hey! Intruder alert!
+> text 30
+  "Hey! Intruder alert!"
+  -> a menu or scene opened (look at a shot)
+> look
+  TeamRocketBase_B1F (6,3) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +#####################
+     1 +#.....S..............
+     2 +#....................
+     3 +#.....@..............
+     4 +#....N###.###########
+     5 +###...#..............
+     6 +#.....#.######.......
+     7 +#.....#.######.......
+     8 +#.....#############.#
+     9 +#.....#..............
+    10 +#.....#..############
+    11 +#..S..#...........#SS
+    12 +#.....#......##......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) ROCKET_M
+    (14, 15) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: Hey! Intruder alert!
+[TeamRocketBase_B1F (6,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:31:26Z took 6.73s
+$ wait battle-menu 1500 | auto 2 | text 30 | auto 2 | text 30 | auto 2 | text 30 | auto 2 | text 60 | look
+> wait battle-menu 1500
+  battle-menu at frame 3574329
+> auto 2
+  POLIWRATH used SURF!
+  Foe DROWZEE fainted! /
+  POLIWRATH gained 349 EXP. Points! /
+  GLIGAR gained 349 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> auto 2
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 196 EXP. Points! /
+  GLIGAR gained 196 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Dang… I failed…
+  DEBUG got ¥1088 for winning! /
+  -> battle over; a script is running (use text): Dang… I failed…
+> text 30
+  "Dang… I failed…"
+  "It’s my turn! There’s no escape!"
+  -> a menu or scene opened (look at a shot)
+> auto 2
+  ZUBAT♂
+  TEAM ROCKET GRUNT would like to battle! /
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  Go! POLIWRATH!
+  POLIWRATH♀
+  POLIWRATH used SURF!
+  Foe ZUBAT fainted! /
+  POLIWRATH gained 178 EXP. Points! /
+  GLIGAR gained 178 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> auto 2
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use GRIMER. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out GRIMER!
+  GRIMER♂
+  POLIWRATH used SURF!
+  Foe GRIMER fainted! /
+  POLIWRATH gained 307 EXP. Points! /
+  GLIGAR gained 307 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> look
+  TeamRocketBase_B1F (6,3) facing RIGHT; battle
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +#####################
+     1 +#.....S..............
+     2 +#....................
+     3 +#.....@N.............
+     4 +#.....###.###########
+     5 +###...#..............
+     6 +#.....#.######.......
+     7 +#.....#.######.......
+     8 +#.....#############.#
+     9 +#.....#..............
+    10 +#.....#..############
+    11 +#..S..#...........#SS
+    12 +#.....#......##......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 3) ROCKET_M
+    (14, 15) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: It’s my turn! There’s no escape!
+[TeamRocketBase_B1F (6,3) facing RIGHT; battle]
+
+### 2026-12-23T04:31:30Z took 2.88s
+$ auto 2 | text 30 | auto 2 | text 60 | goto 3 14 | text 30 | look
+> auto 2
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  What will POLIWRATH do?
+  Foe RATTATA used QUICK ATTACK!
+  POLIWRATH used SURF!
+  Foe RATTATA fainted! /
+  POLIWRATH gained 201 EXP. Points! /
+  GLIGAR gained 201 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+  DEBUG got ¥1056 for winning! /
+  -> battle over; a script is running (use text): Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+> text 30
+  "Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch."
+  -> free to move
+> auto 2
+  not in a battle
+> text 60
+  -> free to move
+> goto 3 14
+  stopped at (5, 8): a battle started (b shows it)
+> text 30
+  -> a battle started (b shows it)
+> look
+  TeamRocketBase_B1F (5,8) facing DOWN; battle
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +####################
+     1 +#.....S.............
+     2 +#...................
+     3 +#...................
+     4 +#.....###.##########
+     5 +###...#.............
+     6 +#.....#.######......
+     7 +#.....#.######......
+     8 +#....@#############.
+     9 +#.....#.............
+    10 +#.....#..###########
+    11 +#..S..#...........#S
+    12 +#.....#......##.....
+    13 +#.....#......##.....
+    14 +#..D..##############
+    15 +#....D..S.....N.....
+    16 +#...................
+    17 +####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+[TeamRocketBase_B1F (5,8) facing DOWN; battle]
+
+### 2026-12-23T04:31:32Z took 0.65s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 3583754
+> b
+  WILD battle; battle
+    you: POLIWRATH lv86 hp 275/278 
+    foe: KOFFING lv36 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 209/209 
+    party 4: URSARING lv64 192/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B1F (5,8) facing DOWN; battle]
+
+### 2026-12-23T04:31:34Z took 0.67s
+$ run | text 30 | goto 3 14 | text 30 | look
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> goto 3 14
+  stopped at (5, 10): a battle started (b shows it)
+> text 30
+  -> a battle started (b shows it)
+> look
+  TeamRocketBase_B1F (5,10) facing DOWN; battle
+        0         1         
+        01234567890123456789
+     1 +#.....S.............
+     2 +#...................
+     3 +#...................
+     4 +#.....###.##########
+     5 +###...#.............
+     6 +#.....#.######......
+     7 +#.....#.######......
+     8 +#.....#############.
+     9 +#.....#.............
+    10 +#....@#..###########
+    11 +#..S..#...........#S
+    12 +#.....#......##.....
+    13 +#.....#......##.....
+    14 +#..D..##############
+    15 +#....D..S.....N.....
+    16 +#...................
+    17 +####################
+    18 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch.
+[TeamRocketBase_B1F (5,10) facing DOWN; battle]
+
+### 2026-12-23T04:31:37Z took 2.49s
+$ wait battle-menu 1500 | run | text 30 | travel 3 14 | text 30 | look
+> wait battle-menu 1500
+  battle-menu at frame 3584627
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> travel 3 14
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  went through a door or stairs: now in TeamRocketBase_B2F (3,14)
+> text 30
+  "Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch."
+  -> free to move
+> look
+  TeamRocketBase_B2F (3,14) facing LEFT; free to move
+        0         1       
+        012345678901234567
+     5 +#.....#.....S####S
+     6 +#..D..####..S####S
+     7 +#.....#.....S####S
+     8 +#.########..S####S
+     9 +#.....#.....SSSSSS
+    10 +#..N..####........
+    11 +#.....#...........
+    12 +##############SS##
+    13 +#.................
+    14 +#..@..............
+    15 +#.....###########.
+    16 +#.....#...........
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T04:31:39Z took 0.27s
+$ map
+> map
+  TeamRocketBase_B2F (3,14) facing LEFT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#............................#+
+     2 +#..D..##################...D.#+
+     3 +#.....#................#.....#+
+     4 +##########..SSSSSS..####.....#+
+     5 +#.....#.....S####S.....#.....#+
+     6 +#..D..####..S####S..########.#+
+     7 +#.....#.....S####S.....###S#.#+
+     8 +#.########..S####S..######...#+
+     9 +#.....#.....SSSSSS.....#.....#+
+    10 +#..N..####..........##########+
+    11 +#.....#................#.....#+
+    12 +##############SS########.....#+
+    13 +#......................#.....#+
+    14 +#..@...................#...D.#+
+    15 +#.....###########....###.....#+
+    16 +#.....#......................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T04:31:41Z took 0.28s
+$ travel 3 6 | text 30 | look
+> travel 3 6
+  no way found from (3, 14) to (3,6): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T04:31:43Z took 0.30s
+$ travel 3 10 | press A | text 30 | travel 27 14 | text 30 | look
+> travel 3 10
+  no way found from (3, 14) to (3,10): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T04:31:45Z took 0.73s
+$ travel 27 14 | text 30 | look | map
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B3F (27,14)
+> text 30
+  "Surveillance cams are in the POKéMON statues. / We’ll keep appearing until you trip a secret switch."
+  -> free to move
+> look
+  TeamRocketBase_B3F (27,14) facing RIGHT; free to move
+              2         3
+       345678901234567890
+     5 ..#..#........#.#+
+     6 #.#..#.######.#.#+
+     7 #.#..#........#.#+
+     8 ..#..#........#.#+
+     9 ###..#........#N#+
+    10 .N#..#.#N####.#.#+
+    11 ###..#........#.#+
+    12 .....#........#.#+
+    13 .....###..#####.#+
+    14 ..#...........@.#+
+    15 ..#.............#+
+    16 ..#.............#+
+    17 #################+
+    18 ++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+> map
+  TeamRocketBase_B3F (27,14) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..D..#.##.....#.N.........D.#+
+     3 +#.....#.N..###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#........#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#........#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#......###...#...........@.#+
+    15 +#.#............#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:48Z took 0.35s
+$ travel 8 4 | text 30 | look
+> travel 8 4
+  no way found from (27, 14) to (8,4): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:51Z took 1.05s
+$ travel 21 11 | press UP | press A | text 40 | look
+> travel 21 11
+  at (21,11)
+> press UP
+  frame=3587292
+> press A
+  frame=3587308
+> text 40
+  "It’s a research note. / “All subjects respond normally to battle commands. Their combat results exceed expectations. / “Abnormal behavior was observed in the presence of the original TRAINER. / “Possible conditioning failure. EXECUTIVE MAX has been told. He says it is nothing.”"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  TeamRocketBase_B3F (21,11) facing UP; script or conversation running (use text)
+          1         2         3
+       789012345678901234567890
+     2 .##.....#.N.........D.#+
+     3 .N..###.#.............#+
+     4 ....###.#..##########.#+
+     5 ........#..#........#.#+
+     6 .#....#.#..#.######.#.#+
+     7 .#....#.#..#........#.#+
+     8 ........#..#........#.#+
+     9 ###SS####..#........#N#+
+    10 .......N#..#.#N####.#.#+
+    11 #########..#..@.....#.#+
+    12 #..........#........#.#+
+    13 S.###......###..#####.#+
+    14 ..###...#...........D.#+
+    15 ........#.............#+
+    16 ........#.............#+
+    17 #######################+
+    18 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+  text: It’s a research note. / “All subjects respond normally to battle commands. Their combat results exceed expectations. / “Abnormal behavior was observed in the presence of the original TRAINER. / “Possible conditioning failure. EXECUTIVE MAX has been told. He says it is nothing.”
+[TeamRocketBase_B3F (21,11) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:31:53Z took 0.55s
+$ press A | frames 60 | text 20 | travel 3 2 | travel 27 2 | text 30 | look | map
+> press A
+  frame=3588124
+> frames 60
+  frame=3588184
+> text 20
+  "It’s a research note. / “All subjects respond normally to battle commands. Their combat results exceed expectations. / “Abnormal behavior was observed in the presence of the original TRAINER. / “Possible conditioning failure. EXECUTIVE MAX has been told. He says it is nothing.”"
+  -> free to move
+> travel 3 2
+  no way found from (21, 11) to (3,2): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (21,11) facing UP; free to move]
+
+### 2026-12-23T04:31:55Z took 0.76s
+$ travel 27 2 | text 30 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B2F (27,2)
+> text 30
+  "It’s a research note. / “All subjects respond normally to battle commands. Their combat results exceed expectations. / “Abnormal behavior was observed in the presence of the original TRAINER. / “Possible conditioning failure. EXECUTIVE MAX has been told. He says it is nothing.”"
+  -> free to move
+> look
+  TeamRocketBase_B2F (27,2) facing RIGHT; free to move
+              2         3
+       345678901234567890
+    -1 ++++++++++++++++++
+     0 #################+
+     1 ................#+
+     2 ###########...@.#+
+     3 ..........#.....#+
+     4 SSSSS..####.....#+
+     5 ####S.....#.....#+
+     6 ####S..########.#+
+     7 ####S.....###S#.#+
+     8 ####S..######...#+
+     9 SSSSS.....#.....#+
+    10 .......##########+
+    11 ..........#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (27,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:56Z took 0.28s
+$ map | travel 27 14 | travel 3 14 | travel 3 6
+> map
+  TeamRocketBase_B2F (27,2) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#............................#+
+     2 +#..D..##################...@.#+
+     3 +#.....#................#.....#+
+     4 +##########..SSSSSS..####.....#+
+     5 +#.....#.....S####S.....#.....#+
+     6 +#..D..####..S####S..########.#+
+     7 +#.....#.....S####S.....###S#.#+
+     8 +#.########..S####S..######...#+
+     9 +#.....#.....SSSSSS.....#.....#+
+    10 +#..N..####..........##########+
+    11 +#.....#................#.....#+
+    12 +##############SS########.....#+
+    13 +#......................#.....#+
+    14 +#..D...................#...D.#+
+    15 +#.....###########....###.....#+
+    16 +#.....#......................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+> travel 27 14
+  no way found from (27, 2) to (27,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (27,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:59Z took 0.69s
+$ travel 3 2 | text 30 | look | map
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B3F (3,2)
+> text 30
+  "It’s a research note. / “All subjects respond normally to battle commands. Their combat results exceed expectations. / “Abnormal behavior was observed in the presence of the original TRAINER. / “Possible conditioning failure. EXECUTIVE MAX has been told. He says it is nothing.”"
+  -> free to move
+> look
+  TeamRocketBase_B3F (3,2) facing LEFT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +#.....#.##SSSS.#..
+     2 +#..@..#.##.....#.N
+     3 +#.....#.N..###.#..
+     4 +#.....#....###.#..
+     5 +#.....#........#..
+     6 +#..D..#.#....#.#..
+     7 +#.....#.#....#.#..
+     8 +#.....#........#..
+     9 +#.....####SS####..
+    10 +#.............N#..
+    11 +################..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+> map
+  TeamRocketBase_B3F (3,2) facing LEFT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..@..#.##.....#.N.........D.#+
+     3 +#.....#.N..###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#........#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#........#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#......###...#...........D.#+
+    15 +#.#............#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T04:32:02Z took 0.55s
+$ travel 10 10 | press UP | press A | frames 60 | text 40 | look
+> travel 10 10
+  at (10,10)
+> press UP
+  frame=3589372
+> press A
+  frame=3589388
+> frames 60
+  frame=3589448
+> text 40
+  -> free to move
+> look
+  TeamRocketBase_B3F (10,10) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+     1 +#.....#.##SSSS.#.........
+     2 +#..D..#.##.....#.N.......
+     3 +#.....#.N..###.#.........
+     4 +#.....#....###.#..#######
+     5 +#.....#........#..#......
+     6 +#..D..#.#....#.#..#.#####
+     7 +#.....#.#....#.#..#......
+     8 +#.....#........#..#......
+     9 +#.....####SS####..#......
+    10 +#.........@...N#..#.#N###
+    11 +################..#......
+    12 +#N#N####..........#......
+    13 +#.#.SSSS.###......###..##
+    14 +#.#......###...#.........
+    15 +#.#............#.........
+    16 +#..............#.........
+    17 +#########################
+    18 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (10,10) facing UP; free to move]
+
+### 2026-12-23T04:32:07Z took 0.52s
+$ travel 3 2 | travel 26 8 | press UP | press A | frames 60 | shot
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B2F (3,2)
+> travel 26 8
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:32:08Z took 0.37s
+$ text 30 | look
+> text 30
+  "It’s a research note. / “All subjects respond normally to battle commands. Their combat results exceed expectations. / “Abnormal behavior was observed in the presence of the original TRAINER. / “Possible conditioning failure. EXECUTIVE MAX has been told. He says it is nothing.”"
+  -> free to move
+> look
+  TeamRocketBase_B2F (3,2) facing LEFT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +#.................
+     2 +#..@..############
+     3 +#.....#...........
+     4 +##########..SSSSSS
+     5 +#.....#.....S####S
+     6 +#..D..####..S####S
+     7 +#.....#.....S####S
+     8 +#.########..S####S
+     9 +#.....#.....SSSSSS
+    10 +#..N..####........
+    11 +#.....#...........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T04:32:11Z took 0.82s
+$ frames 60 | travel 26 8 | press UP | press A | frames 90 | shot
+> frames 60
+  frame=3589805
+> travel 26 8
+  at (26,8)
+> press UP
+  frame=3590118
+> press A
+  frame=3590134
+> frames 90
+  frame=3590224
+> shot
+  .reclamation/emu/tide/shots/tide-1798000331157.png
+[TeamRocketBase_B2F (26,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:32:14Z took 0.42s
+$ text 30 | travel 3 14 | frames 60 | travel 19 12 | press UP | press A | frames 90 | shot
+> text 30
+  "DEBUG found one FULL HEAL!"
+  "DEBUG put the FULL HEAL in the ITEMS POCKET."
+  -> free to move
+> travel 3 14
+  no way found from (26, 8) to (3,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (26,8) facing UP; free to move]
+
+### 2026-12-23T04:32:20Z took 1.45s
+$ travel 27 2 | frames 60 | travel 27 14 | frames 60 | travel 3 14 | frames 60 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B3F (27,2)
+> frames 60
+  frame=3590635
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B2F (27,14)
+> frames 60
+  frame=3591062
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B1F (3,14)
+> frames 60
+  frame=3591457
+> look
+  TeamRocketBase_B1F (3,14) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+     5 +###...#...........
+     6 +#.....#.######....
+     7 +#.....#.######....
+     8 +#.....############
+     9 +#.....#...........
+    10 +#.....#..#########
+    11 +#..S..#...........
+    12 +#.....#......##...
+    13 +#.....#......##...
+    14 +#..@..############
+    15 +#....D..S.....N...
+    16 +#.................
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: DEBUG put the FULL HEAL in the ITEMS POCKET.
+[TeamRocketBase_B1F (3,14) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:32:25Z took 4.63s
+$ text 30 | travel 19 12 | press UP | press A | frames 90 | shot
+> text 30
+  "DEBUG put the FULL HEAL in the ITEMS POCKET."
+  -> free to move
+> travel 19 12
+  ran from VOLTORB lv38: -> battle over
+  ran from VOLTORB lv38: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  at (19,12)
+> press UP
+  frame=3596281
+> press A
+  frame=3596297
+> frames 90
+  frame=3596387
+> shot
+  .reclamation/emu/tide/shots/tide-1798000345884.png
+[TeamRocketBase_B1F (19,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:32:29Z took 0.37s
+$ press A | frames 90 | shot
+> press A
+  frame=3596405
+> frames 90
+  frame=3596495
+> shot
+  .reclamation/emu/tide/shots/tide-1798000349109.png
+[TeamRocketBase_B1F (19,12) facing UP; free to move]
+
+### 2026-12-23T04:32:29Z took 0.40s
+$ text 30 | goto 20 12 | press UP | press A | frames 90 | shot
+> text 30
+  -> free to move
+> goto 20 12
+  at (20,12)
+> press UP
+  frame=3596538
+> press A
+  frame=3596554
+> frames 90
+  frame=3596644
+> shot
+  .reclamation/emu/tide/shots/tide-1798000349560.png
+[TeamRocketBase_B1F (20,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:32:33Z took 1.13s
+$ text 30 | goto 21 12 | press UP | press A | frames 90 | text 30
+> text 30
+  "TEAM ROCKET OATH / Steal POKéMON for profit! / Exploit POKéMON for profit! / All POKéMON exist for the glory of TEAM ROCKET!"
+  -> free to move
+> goto 21 12
+  at (21,12)
+> press UP
+  frame=3597167
+> press A
+  frame=3597183
+> frames 90
+  frame=3597273
+> text 30
+  "TEAM ROCKET OATH / Steal POKéMON for profit! / Exploit POKéMON for profit! / All POKéMON exist for the glory of TEAM ROCKET!"
+  -> free to move
+[TeamRocketBase_B1F (21,12) facing UP; free to move]
+
+### 2026-12-23T04:32:37Z took 1.48s
+$ travel 3 14 | frames 60 | text 20 | travel 27 14 | frames 60 | travel 10 10 | press UP | press A | frames 90 | shot
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B2F (-7,-7)
+> frames 60
+  frame=3598375
+> text 20
+  "TEAM ROCKET OATH / Steal POKéMON for profit! / Exploit POKéMON for profit! / All POKéMON exist for the glory of TEAM ROCKET!"
+  -> free to move
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B3F (27,14)
+> frames 60
+  frame=3598777
+> travel 10 10
+  no way found from (27, 14) to (10,10): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T04:32:40Z took 1.51s
+$ travel 27 2 | frames 60 | travel 3 2 | frames 60 | travel 10 10 | press UP | press A | frames 90 | shot
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B2F (27,2)
+> frames 60
+  frame=3599204
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B3F (3,2)
+> frames 60
+  frame=3599583
+> travel 10 10
+  at (10,10)
+> press UP
+  frame=3599770
+> press A
+  frame=3599786
+> frames 90
+  frame=3599876
+> shot
+  .reclamation/emu/tide/shots/tide-1798000360657.png
+[TeamRocketBase_B3F (10,10) facing UP; free to move]
+
+### 2026-12-23T04:32:43Z took 0.37s
+$ walk UP 3 | look
+> walk UP 3
+  at (10,5), moved 5 of 3
+> look
+  TeamRocketBase_B3F (10,5) facing UP; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +#########################
+     1 +#.....#.##SSSS.#.........
+     2 +#..D..#.##.....#.N.......
+     3 +#.....#.N..###.#.........
+     4 +#.....#....###.#..#######
+     5 +#.....#...@....#..#......
+     6 +#..D..#.#....#.#..#.#####
+     7 +#.....#.#....#.#..#......
+     8 +#.....#........#..#......
+     9 +#.....####SS####..#......
+    10 +#.............N#..#.#N###
+    11 +################..#......
+    12 +#N#N####..........#......
+    13 +#.#.SSSS.###......###..##
+    14 +#.#......###...#.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+  text: TEAM ROCKET OATH / Steal POKéMON for profit! / Exploit POKéMON for profit! / All POKéMON exist for the glory of TEAM ROCKET!
+[TeamRocketBase_B3F (10,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:32:45Z took 0.45s
+$ press A | frames 90 | shot
+> press A
+  frame=3599969
+> frames 90
+  frame=3600059
+> shot
+  .reclamation/emu/tide/shots/tide-1798000365669.png
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:32:49Z took 1.19s
+$ text 60
+> text 60
+  "MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…"
+  "MAX: So you came all this way. / Look at them, CHAMPION. Your old team. They answer to me now. / Let’s see you beat the POKéMON that made you!"
+  -> a menu or scene opened (look at a shot)
+[TeamRocketBase_B3F (8,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:32:52Z took 1.22s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 3602033
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 275/278 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 209/209 
+    party 4: URSARING lv64 192/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:32:56Z took 1.69s
+$ switch AMPHAROS | b
+> switch AMPHAROS
+  LAPRAS♂
+  POLIWRATH, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe LAPRAS used THUNDERBOLT!
+  It’s not very effective…
+  AMPHAROS is paralyzed! It may be unable to move!
+  -> menu; out now: AMPHAROS 181/209
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv64 hp 181/209 PAR
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 181/209 PAR
+    party 4: URSARING lv64 192/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:32:58Z took 1.68s
+$ fight 2 | b
+> fight 2
+  Foe LAPRAS used SURF!
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 98/209 PAR, foe: LAPRAS lv70 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv64 hp 98/209 PAR
+    foe: LAPRAS lv70 HP bar 14/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 192/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:01Z took 1.06s
+$ fight 3 | text 30 | b
+> fight 3
+  TEAM ROCKET MAX withdrew LAPRAS!
+  TEAM ROCKET MAX sent out JOLTEON!
+  JOLTEON♂
+  AMPHAROS is paralyzed! It can’t move!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 98/209 PAR, foe: JOLTEON lv68 HP bar 48/48 
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv64 hp 98/209 PAR
+    foe: JOLTEON lv68 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 192/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:04Z took 1.82s
+$ switch URSARING | b
+> switch URSARING
+  JOLTEON♂
+  AMPHAROS, that’s enough! Come back!
+  Go! URSARING!
+  URSARING♂
+  Foe JOLTEON used THUNDERBOLT!
+  A critical hit!
+  URSARING fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: URSARING 0/192
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: URSARING lv64 hp 0/192 
+    foe: JOLTEON lv68 HP bar 48/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 20 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: URSARING lv64 0/192 FNT
+    party 2: PILOSWINE lv62 213/213 
+    party 3: POLIWRATH lv86 275/278 
+    party 4: AMPHAROS lv64 98/209 PAR
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:33:07Z took 0.64s
+$ switch PILOSWINE | b
+> switch PILOSWINE
+  JOLTEON♂
+  Go! PILOSWINE!
+  PILOSWINE♀
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 213/213
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv62 hp 213/213 
+    foe: JOLTEON lv68 HP bar 48/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:10Z took 1.37s
+$ fight 2 | b
+> fight 2
+  Foe JOLTEON used DOUBLE KICK!
+  It’s super effective!
+  Hit 2 time(s)!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 143/213 , foe: JOLTEON lv68 HP bar 31/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv62 hp 143/213 
+    foe: JOLTEON lv68 HP bar 31/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 143/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:12Z took 1.25s
+$ fight 2 | text 30 | b
+> fight 2
+  Foe JOLTEON used DOUBLE KICK!
+  It’s super effective!
+  Hit 2 time(s)!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE’s attack missed!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 91/213 , foe: JOLTEON lv68 HP bar 31/48 
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv62 hp 91/213 
+    foe: JOLTEON lv68 HP bar 31/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 18 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:17Z took 1.03s
+$ switch GLIGAR | b
+> switch GLIGAR
+  JOLTEON♂
+  PILOSWINE, OK! Come back!
+  Do it! GLIGAR!
+  GLIGAR♂
+  JOLTEON looked over at DEBUG…
+  -> menu; out now: GLIGAR 151/151
+> b
+  TRAINER battle; battle
+    you: GLIGAR lv59 hp 151/151 
+    foe: JOLTEON lv68 HP bar 31/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will GLIGAR do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:19Z took 0.94s
+$ fight 3 | text 30 | b
+> fight 3
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used SLASH!
+  -> menu; you GLIGAR 129/151 , foe: JOLTEON lv68 HP bar 24/48 
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GLIGAR lv59 hp 129/151 
+    foe: JOLTEON lv68 HP bar 24/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 19 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 129/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will GLIGAR do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:25Z took 4.70s
+$ auto 3 | text 40 | b
+> auto 3
+  JOLTEON looked over at DEBUG…
+  GLIGAR used SLASH!
+  What will GLIGAR do?
+  -> menu; you GLIGAR 129/151 , foe: JOLTEON lv68 HP bar 17/48 
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used SLASH!
+  -> menu; you GLIGAR 109/151 , foe: JOLTEON lv68 HP bar 10/48 
+  TEAM ROCKET MAX used FULL RESTORE!
+  Foe JOLTEON’s FULL RESTORE restored health!
+  GLIGAR used SLASH!
+  What will GLIGAR do?
+  -> menu; you GLIGAR 109/151 , foe: JOLTEON lv68 HP bar 40/48 
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used SLASH!
+  A critical hit!
+  What will GLIGAR do?
+  -> menu; you GLIGAR 88/151 , foe: JOLTEON lv68 HP bar 25/48 
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used SLASH!
+  -> menu; you GLIGAR 69/151 , foe: JOLTEON lv68 HP bar 18/48 
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used SLASH!
+  What will GLIGAR do?
+  -> menu; you GLIGAR 47/151 , foe: JOLTEON lv68 HP bar 10/48 
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used SLASH!
+  -> menu; you GLIGAR 27/151 , foe: JOLTEON lv68 HP bar 3/48 
+  -> stopped: GLIGAR is at 27/151 (at or below 25%)
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GLIGAR lv59 hp 27/151 
+    foe: JOLTEON lv68 HP bar 3/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 12 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 27/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will GLIGAR do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:29Z took 1.53s
+$ fight 1 | text 30 | b
+> fight 1
+  Foe JOLTEON used QUICK ATTACK!
+  GLIGAR used QUICK ATTACK!
+  Foe JOLTEON fainted! /
+  PILOSWINE gained 477 EXP. Points! /
+  AMPHAROS gained 477 EXP. Points! /
+  GLIGAR gained 1911 EXP. Points! /
+  TEAM ROCKET MAX is about to use NIDOKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GLIGAR lv59 hp 4/151 
+    foe: JOLTEON lv68 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 12 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 4/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: TEAM ROCKET MAX is about to use NIDOKING. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:31Z took 1.05s
+$ switch POLIWRATH | text 30 | b
+> switch POLIWRATH
+  JOLTEON♂
+  GLIGAR, good! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  TEAM ROCKET MAX sent out NIDOKING!
+  NIDOKING♂
+  What will POLIWRATH do?
+  -> menu; out now: POLIWRATH 275/278
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 275/278 
+    foe: NIDOKING lv68 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 4/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:34Z took 1.45s
+$ fight 4 | text 30 | b
+> fight 4
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  Foe NIDOKING fainted! /
+  POLIWRATH gained 1420 EXP. Points! /
+  GLIGAR gained 1420 EXP. Points! /
+  TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 275/278 
+    foe: NIDOKING lv68 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 275/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 4/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:38Z took 1.59s
+$ fight 3 | text 30 | b
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 190/278 , foe: LAPRAS lv70 HP bar 1/48 
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 190/278 
+    foe: LAPRAS lv70 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 190/278 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv59 4/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:41Z took 1.87s
+$ fight 3 | text 30 | b
+> fight 3
+  POLIWRATH used STRENGTH!
+  A critical hit!
+  Foe LAPRAS fainted! /
+  POLIWRATH gained 1642 EXP. Points! /
+  POLIWRATH♀
+  POLIWRATH grew to LV. 87! /
+  GLIGAR gained 1642 EXP. Points! /
+  GLIGAR grew to LV. 60! /
+  TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 193/281 
+    foe: LAPRAS lv70 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 193/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:44Z took 1.81s
+$ fight 1 | text 30 | b
+> fight 1
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  Foe DRAGONITE fainted! /
+  POLIWRATH gained 1540 EXP. Points! /
+  GLIGAR gained 1540 EXP. Points! /
+  TEAM ROCKET MAX is about to use SNORLAX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 193/281 
+    foe: DRAGONITE lv66 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 193/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: TEAM ROCKET MAX is about to use SNORLAX. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:48Z took 1.32s
+$ fight 3 | text 30 | b
+> fight 3
+  TEAM ROCKET MAX used REVIVE!
+  LAPRAS is back on its feet!
+  POLIWRATH used STRENGTH!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 193/281 , foe: SNORLAX lv69 HP bar 36/48 
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 193/281 
+    foe: SNORLAX lv69 HP bar 36/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 12 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 193/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:33:56Z took 6.26s
+$ auto 3 | text 40 | b
+> auto 3
+  POLIWRATH used STRENGTH!
+  Foe SNORLAX used BODY SLAM!
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 23/48 
+  POLIWRATH used STRENGTH!
+  Foe SNORLAX used REST!
+  Foe SNORLAX went to sleep!
+  Foe SNORLAX regained health!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 48/48 SLP
+  POLIWRATH used STRENGTH!
+  A critical hit!
+  Foe SNORLAX is fast asleep.
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 22/48 SLP
+  POLIWRATH used STRENGTH!
+  Foe SNORLAX is fast asleep.
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 9/48 SLP
+  TEAM ROCKET MAX used FULL RESTORE!
+  Foe SNORLAX’s FULL RESTORE restored health!
+  POLIWRATH used STRENGTH!
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 34/48 
+  POLIWRATH used STRENGTH!
+  SNORLAX hesitated. It won’t attack DEBUG!
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 21/48 
+  POLIWRATH used STRENGTH!
+  SNORLAX hesitated. It won’t attack DEBUG!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 142/281 , foe: SNORLAX lv69 HP bar 9/48 
+  POLIWRATH used STRENGTH!
+  Foe SNORLAX fainted! /
+  POLIWRATH gained 1138 EXP. Points! /
+  GLIGAR gained 1138 EXP. Points! /
+  TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 142/281 
+    foe: SNORLAX lv69 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 4 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 142/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:00Z took 1.70s
+$ auto 3 | text 40 | b
+> auto 3
+  TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+  TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+  TEAM ROCKET MAX sent out LAPRAS!
+  LAPRAS♂
+  POLIWRATH used STRENGTH!
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  -> menu; you POLIWRATH 57/281 , foe: LAPRAS lv70 HP bar 12/48 
+  -> stopped: POLIWRATH is at 57/281 (at or below 25%)
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 57/281 
+    foe: LAPRAS lv70 HP bar 12/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 3 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 57/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:03Z took 1.63s
+$ fight 3 | text 40 | b
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  POLIWRATH fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: POLIWRATH lv87 hp 0/281 
+    foe: LAPRAS lv70 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 0/281 FNT
+    party 2: URSARING lv64 0/192 FNT
+    party 3: GLIGAR lv60 7/154 
+    party 4: AMPHAROS lv64 98/209 PAR
+    party 5: PILOSWINE lv62 91/213 
+    party 6: GOLBAT lv66 193/193 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:34:05Z took 0.74s
+$ switch GOLBAT | text 40 | b
+> switch GOLBAT
+  LAPRAS♂
+  Your foe’s weak! Get ’em, GOLBAT!
+  GOLBAT♀
+  What will GOLBAT do?
+  -> menu; out now: GOLBAT 193/193
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv66 hp 193/193 
+    foe: LAPRAS lv70 HP bar 1/48 
+      move 1: AIR_CUTTER FLYING pp 25 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: POISON_FANG POISON pp 15 power 50 accuracy 100  The foe is bitten with toxic fangs. It may also badly poison the foe.
+      move 4: HAZE ICE pp 30 power - accuracy -  Eliminates all stat changes among all POKéMON engaged in battle.
+    party 1: POLIWRATH lv87 0/281 FNT
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will GOLBAT do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:07Z took 0.86s
+$ fight 1 | text 40 | b
+> fight 1
+  GOLBAT used AIR CUTTER!
+  Foe LAPRAS fainted! /
+  TEAM ROCKET MAX is about to use BLAZE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv66 hp 193/193 
+    foe: LAPRAS lv70 HP bar 0/48 
+      move 1: AIR_CUTTER FLYING pp 24 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: POISON_FANG POISON pp 15 power 50 accuracy 100  The foe is bitten with toxic fangs. It may also badly poison the foe.
+      move 4: HAZE ICE pp 30 power - accuracy -  Eliminates all stat changes among all POKéMON engaged in battle.
+    party 1: POLIWRATH lv87 0/281 FNT
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: TEAM ROCKET MAX is about to use BLAZE. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:10Z took 0.98s
+$ switch AMPHAROS | text 40 | b | shot
+> switch AMPHAROS
+  LAPRAS♂
+  GOLBAT, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  TEAM ROCKET MAX sent out BLAZE!
+  BLAZE♂
+  -> menu; out now: AMPHAROS 98/209
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv64 hp 98/209 PAR
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: POLIWRATH lv87 0/281 FNT
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 98/209 PAR
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will AMPHAROS do?
+> shot
+  .reclamation/emu/tide/shots/tide-1798000450859.png
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:13Z took 1.04s
+$ fight 2 | text 40 | b
+> fight 2
+  Foe BLAZE used FLAMETHROWER!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv64 hp 0/209 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv64 0/209 FNT
+    party 2: URSARING lv64 0/192 FNT
+    party 3: GLIGAR lv60 7/154 
+    party 4: GOLBAT lv66 193/193 
+    party 5: PILOSWINE lv62 91/213 
+    party 6: POLIWRATH lv87 0/281 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:34:17Z took 1.34s
+$ switch GOLBAT | text 40 | use REVIVE POLIWRATH | b | shot
+> switch GOLBAT
+  BLAZE♂
+  Go! GOLBAT!
+  GOLBAT♀
+  -> menu; out now: GOLBAT 193/193
+> text 40
+  -> a battle started (b shows it)
+> use REVIVE POLIWRATH
+  chose party member 6: POLIWRATH lv87
+  BLAZE remembers who it fights for!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv66 hp 193/193 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: AIR_CUTTER FLYING pp 24 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: POISON_FANG POISON pp 15 power 50 accuracy 100  The foe is bitten with toxic fangs. It may also badly poison the foe.
+      move 4: HAZE ICE pp 30 power - accuracy -  Eliminates all stat changes among all POKéMON engaged in battle.
+    party 1: POLIWRATH lv87 140/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 0/209 FNT
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will GOLBAT do?
+> shot
+  .reclamation/emu/tide/shots/tide-1798000457849.png
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:20Z took 0.50s
+$ switch POLIWRATH | text 40 | b
+> switch POLIWRATH
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:22Z took 0.27s
+$ shot
+> shot
+  .reclamation/emu/tide/shots/tide-1798000462190.png
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:26Z took 0.98s
+$ switch POLIWRATH | text 40 | b | shot
+> switch POLIWRATH
+  BLAZE♂
+  GOLBAT, that’s enough! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  BLAZE remembers who it fights for!
+  What will POLIWRATH do?
+  -> menu; out now: POLIWRATH 140/281
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 140/281 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 140/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 0/209 FNT
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+> shot
+  .reclamation/emu/tide/shots/tide-1798000466220.png
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:28Z took 1.02s
+$ fight 4 | text 40 | b
+> fight 4
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  BLAZE remembers who it fights for!
+  -> menu; you POLIWRATH 140/281 , foe: CHARIZARD lv74 HP bar 16/48 
+> text 40
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv87 hp 140/281 
+    foe: CHARIZARD lv74 HP bar 16/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv87 140/281 
+    party 2: PILOSWINE lv62 91/213 
+    party 3: AMPHAROS lv64 0/209 FNT
+    party 4: URSARING lv64 0/192 FNT
+    party 5: GLIGAR lv60 7/154 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:34:33Z took 2.91s
+$ fight 4 | text 40 | b | shot
+> fight 4
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  Foe BLAZE fainted! /
+  POLIWRATH gained 828 EXP. Points! /
+  GLIGAR gained 1656 EXP. Points! /
+  GOLBAT gained 828 EXP. Points! /
+  Player defeated TEAM ROCKET MAX! /
+  No… They held back. For you.
+  DEBUG got ¥2048 for winning! /
+  -> battle over; a script is running (use text): MAX: So they held back. So you won. It changes nothing. / They are in my POKé BALLS, CHAMPION. TEAM ROCKET keeps what it takes. / Now get out of the B
+> text 40
+  "MAX: So they held back. So you won. It changes nothing. / They are in my POKé BALLS, CHAMPION. TEAM ROCKET keeps what it takes. / Now get out of the BOSS’s office!"
+  "???: It is my office, MAX. / I will say who leaves it."
+  "MAX: B-BOSS! GIOVANNI, sir! / You heard us! The RADIO TOWER, the broadcast: it was all to bring you back!"
+  "GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions."
+  -> still talking after 40 presses; `text` again
+> b
+  not in a battle
+> shot
+  .reclamation/emu/tide/shots/tide-1798000473126.png
+[TeamRocketBase_B3F (8,5) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:34:35Z took 0.81s
+$ text 60
+> text 60
+  "GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+[TeamRocketBase_B3F (8,5) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:34:38Z took 1.59s
+$ press A | frames 200 | text 60
+> press A
+  frame=3645343
+> frames 200
+  frame=3645543
+> text 60
+  "GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions."
+  "MAX: But BOSS! With this team we could rule all of…"
+  "GIOVANNI: They refused you because they were never yours. / Strength that is stolen obeys no one. / Return them. The POKéMON, the items, the money. Everything. / That is an order."
+  "MAX: … / …Yes, sir."
+  "DEBUG’s POKéMON came home!"
+  "They were sent to the PC. The sealed BOXES are open again, and the BAG and money are back."
+  "MAX: …They never stopped being yours, did they?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:34:40Z took 0.27s
+$ shot
+> shot
+  .reclamation/emu/tide/shots/tide-1798000480675.png
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:34:43Z took 0.41s
+$ frames 200 | shot
+> frames 200
+  frame=3647425
+> shot
+  .reclamation/emu/tide/shots/tide-1798000483735.png
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:34:47Z took 0.46s
+$ press A | frames 200 | shot
+> press A
+  frame=3647443
+> frames 200
+  frame=3647643
+> shot
+  .reclamation/emu/tide/shots/tide-1798000487338.png
+[TeamRocketBase_B3F (8,5) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:34:50Z took 0.93s
+$ frames 200 | text 60 | look | state | bag
+> frames 200
+  frame=3647845
+> text 60
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> look
+  TeamRocketBase_B3F (8,5) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#.##.....#.N.....
+     3 +#.....#....###.#.......
+     4 +#.....#....###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#....
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#......###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+> state
+  frame 3648525  overworld
+  map TeamRocketBase_B3F (43.85)  x 8 y 5  money 74660
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 87  hp 140/281     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 91/213      ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 0/209       THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 0/192       REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 60  hp 7/154     @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+> bag
+  ITEMS: AWAKENING x1, FULL_HEAL x3, REVIVE x3, HYPER_POTION x11, GUARD_SPEC x1
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1
+  BERRIES: ORAN_BERRY x1
+[TeamRocketBase_B3F (8,5) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:57Z took 0.63s
+$ travel 3 2 | frames 60 | travel 3 14 | frames 60 | text 20 | look
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B2F (-7,-7)
+> frames 60
+  frame=3648830
+> travel 3 14
+  no way found from (3, 2) to (3,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T04:35:00Z took 2.17s
+$ travel 27 2 | frames 60 | travel 27 14 | frames 60 | travel 3 14 | frames 60 | text 20 | travel 27 2 | text 30 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B3F (27,2)
+> frames 60
+  frame=3649209
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B2F (27,14)
+> frames 60
+  frame=3649637
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B1F (3,14)
+> frames 60
+  frame=3650032
+> text 20
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> travel 27 2
+  went through a door or stairs: now in MahoganyTown_Mart (27,2)
+> text 30
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> look
+  MahoganyTown_Mart (7,1) facing RIGHT; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######@###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+[MahoganyTown_Mart (7,1) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:03Z took 1.22s
+$ travel 4 7 | frames 90 | text 60 | look
+> travel 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> frames 90
+  frame=3650861
+> text 60
+  "OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  MahoganyTown (11,8) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##.........N........+
+    10  ##.#######N.N####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+    (11, 9) PROF_OAK
+    (10, 10) LANCE
+    (12, 10) DRAGONITE
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+  text: OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step.
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:35:05Z took 0.99s
+$ press A | frames 200 | text 60
+> press A
+  frame=3651677
+> frames 200
+  frame=3651877
+> text 60
+  "OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step."
+  "LANCE: TEAM ROCKET is finished in JOHTO. That is your doing, CHAMPION."
+  "OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:35:08Z took 1.13s
+$ press A | frames 600 | text 60 | look | state
+> press A
+  frame=3652613
+> frames 600
+  frame=3653213
+> text 60
+  "OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?"
+  "LANCE: Then hold on tight!"
+  -> free to move
+> look
+  PalletTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##...N@N.............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+    (7, 8) PROF_OAK
+    (5, 8) LANCE
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> state
+  frame 3653693  overworld
+  map PalletTown (3.0)  x 6 y 8  money 74660
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 87  hp 140/281     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 91/213      ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 0/209       THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 0/192       REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 60  hp 7/154     @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T04:35:12Z took 1.70s
+$ goto 6 7 | frames 60 | text 40 | look
+> goto 6 7
+  stopped at (6, 8): a script or conversation started (use text): OAK: PALLET TOWN. Nothing here has changed, has it? / …Except you. / You left a CHAMPION with nothing left to prove. You come back one who did it all again, from nothing.
+> frames 60
+  frame=3653929
+> text 40
+  "OAK: PALLET TOWN. Nothing here has changed, has it? / …Except you. / You left a CHAMPION with nothing left to prove. You come back one who did it all again, from nothing."
+  "LANCE: I must get back to the LEAGUE. It has grown restless without its CHAMPION. / Until we meet there, DEBUG."
+  "OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG."
+  -> still talking after 40 presses; `text` again
+> look
+  PalletTown (6,8) facing RIGHT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@N.............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+    (7, 8) PROF_OAK
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG.
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:35:14Z took 1.04s
+$ press A | frames 200 | text 40 | goto 6 7 | frames 90 | text 40 | look
+> press A
+  frame=3655545
+> frames 200
+  frame=3655745
+> text 40
+  "OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> goto 6 7
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[PalletTown (6,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:35:16Z took 0.42s
+$ press A | frames 200 | shot
+> press A
+  frame=3656663
+> frames 200
+  frame=3656863
+> shot
+  .reclamation/emu/tide/shots/tide-1798000516306.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:21Z took 2.78s
+$ frames 3600 | shot
+> frames 3600
+  frame=3660465
+> shot
+  .reclamation/emu/tide/shots/tide-1798000521802.png
+[CeruleanCity (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:34Z took 8.71s
+$ frames 12000 | shot
+> frames 12000
+  frame=3672467
+> shot
+  .reclamation/emu/tide/shots/tide-1798000534518.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:40Z took 2.92s
+$ frames 3000 | shot | look
+> frames 3000
+  frame=3675469
+> shot
+  .reclamation/emu/tide/shots/tide-1798000540533.png
+> look
+  PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)
+       
+       
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: 
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: 
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:45Z took 0.87s
+$ frames 600 | press START | frames 300 | shot
+> frames 600
+  frame=3676071
+> press START
+  frame=3676087
+> frames 300
+  frame=3676387
+> shot
+  .reclamation/emu/tide/shots/tide-1798000545671.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:49Z took 0.56s
+$ press START | frames 400 | shot
+> press START
+  frame=3676405
+> frames 400
+  frame=3676805
+> shot
+  .reclamation/emu/tide/shots/tide-1798000548990.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:52Z took 0.65s
+$ press A | frames 600 | shot
+> press A
+  frame=3676823
+> frames 600
+  frame=3677423
+> shot
+  .reclamation/emu/tide/shots/tide-1798000552609.png
+[TeamRocketBase_B1F (6,3) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:56Z took 0.78s
+$ press B | frames 600 | look | state | shot
+> press B
+  frame=3677441
+> frames 600
+  frame=3678041
+> look
+  PalletTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (11, 19) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> state
+  frame 3678041  overworld
+  map PalletTown (3.0)  x 6 y 8  money 74660
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 87  hp 281/281     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 209/209     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 192/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 60  hp 154/154   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+> shot
+  .reclamation/emu/tide/shots/tide-1798000556796.png
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T04:35:59Z took 1.05s
+$ goto 6 7 | frames 90 | text 40 | look
+> goto 6 7
+  went through the door: now in PalletTown_PlayersHouse_1F (4,8)
+> frames 90
+  frame=3678273
+> text 40
+  "MOM: DEBUG! You’re home! / PROF. OAK told me everything. The ship, TEAM ROCKET, all of it. / And you went and became CHAMPION of JOHTO anyway. Of course you did. / Now sit down. Nobody leaves this house until they’ve eaten."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->PALLET_TOWN; (10,2)->PALLET_TOWN_PLAYERS_HOUSE_2F
+  signs/hidden: (6,1)
+  text: MOM: DEBUG! You’re home! / PROF. OAK told me everything. The ship, TEAM ROCKET, all of it. / And you went and became CHAMPION of JOHTO anyway. Of course you did. / Now sit down. Nobody leaves this house until they’ve eaten.
+[PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:36:02Z took 0.98s
+$ press A | frames 200 | text 40 | look
+> press A
+  frame=3679089
+> frames 200
+  frame=3679289
+> text 40
+  "MOM: There. That’s better. / Your room is just as you left it. Welcome home, dear."
+  "MOM: Oh, and PROF. OAK has something for you. He wouldn’t say what! / Go and see him at his LAB once you’ve rested."
+  -> free to move
+> look
+  PalletTown_PlayersHouse_1F (4,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->PALLET_TOWN; (10,2)->PALLET_TOWN_PLAYERS_HOUSE_2F
+  signs/hidden: (6,1)
+[PalletTown_PlayersHouse_1F (4,8) facing UP; free to move]
+
+### 2026-12-23T04:36:04Z took 0.66s
+$ goto 10 2 | frames 90 | look
+> goto 10 2
+  went through (walking RIGHT): now in PalletTown_PlayersHouse_2F (10,2)
+> frames 90
+  frame=3680336
+> look
+  PalletTown_PlayersHouse_2F (10,2) facing RIGHT; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +#S#########S+
+     2 +#.......##@.+
+     3 +#.......##..+
+     4 +#.....#.....+
+     5 +#.....S.....+
+     6 +#.#.........+
+     7 +#...........+
+     8 +#...........+
+     9 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (10,2)->PALLET_TOWN_PLAYERS_HOUSE_1F
+  signs/hidden: (6,5) (1,1) (11,1)
+[PalletTown_PlayersHouse_2F (10,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:36:08Z took 0.84s
+$ goto 10 2 | frames 90 | goto 4 8 | frames 90 | travel 12 0 | walk UP 1 | look
+> goto 10 2
+  went through (walking LEFT): now in PalletTown_PlayersHouse_1F (10,2)
+> frames 90
+  frame=3680536
+> goto 4 8
+  went through (walking DOWN): now in PalletTown (6,7)
+> frames 90
+  frame=3680901
+> travel 12 0
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:36:10Z took 0.90s
+$ text 40 | shot
+> text 40
+  "GOLD: DEBUG! I found you! / So this is PALLET TOWN. I wanted to see where you come from. / It’s just like NEW BARK TOWN. Quiet, and you can smell the sea. / I was going to make you show me around. But on the way here, nobody talked of anything but the LEAGUE! / It’s on every radio. They have an announcement for the whole nation, up at the INDIGO PLATEAU! / And they’re all waiting for a certain CHAMPION, DEBUG. / I’m going! I’ll see you there!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/tide/shots/tide-1798000570970.png
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:36:13Z took 0.99s
+$ press A | frames 300 | text 40 | look | shot
+> press A
+  frame=3681821
+> frames 300
+  frame=3682121
+> text 40
+  "GOLD: DEBUG! I found you! / So this is PALLET TOWN. I wanted to see where you come from. / It’s just like NEW BARK TOWN. Quiet, and you can smell the sea. / I was going to make you show me around. But on the way here, nobody talked of anything but the LEAGUE! / It’s on every radio. They have an announcement for the whole nation, up at the INDIGO PLATEAU! / And they’re all waiting for a certain CHAMPION, DEBUG. / I’m going! I’ll see you there!"
+  -> free to move
+> look
+  PalletTown (6,8) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> shot
+  .reclamation/emu/tide/shots/tide-1798000573432.png
+[PalletTown (6,8) facing RIGHT; free to move]
+
+### 2026-12-23T04:36:18Z took 1.12s
+$ save | state | bag | shot
+> save
+  saved
+> state
+  frame 3683793  overworld
+  map PalletTown (3.0)  x 6 y 8  money 74660
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 87  hp 281/281     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 209/209     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 192/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 60  hp 154/154   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+> bag
+  ITEMS: AWAKENING x1, FULL_HEAL x3, REVIVE x3, HYPER_POTION x11, GUARD_SPEC x1
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1
+  BERRIES: ORAN_BERRY x1
+> shot
+  .reclamation/emu/tide/shots/tide-1798000578075.png
+[PalletTown (6,8) facing RIGHT; free to move]
+

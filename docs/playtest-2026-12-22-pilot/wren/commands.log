@@ -61160,3 +61160,4075 @@ $ travel 31 0 | walk up 2 | map
   connections: down->ROUTE36; up->ECRUTEAK_CITY
 [Route37 (9,17) facing UP; free to move]
 
+### 2026-12-23T04:29:35Z took 0.64s
+$ travel 10 0 | walk up 2 | map
+> travel 10 0
+  at (10,0)
+> walk up 2
+  at (10,0), moved 0 of 2 (blocked or turned)
+> map
+  Route37 (10,0) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######...@...######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N...##......##+
+     7 +####vv..vv##.....N##+
+     8 +####......####....##+
+     9 +####......####....##+
+    10 +####..##..####..,,##+
+    11 +####..##..####..,,##+
+    12 +####..NN..####,,,,##+
+    13 +####......####,,,,##+
+    14 +#####....#####,,,,##+
+    15 +#####....#####,,,,##+
+    16 +#####.........,,####+
+    17 +#####.........,,####+
+    18       ++++++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (17, 7) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+[Route37 (10,0) facing UP; free to move]
+
+### 2026-12-23T04:29:37Z took 0.42s
+$ walk up 1 | press UP | frames 90 | look | map
+> walk up 1
+  at (10,0), moved 0 of 1 (blocked or turned)
+> press UP
+  frame=2637080
+> frames 90
+  frame=2637170
+> look
+  Route37 (10,0) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######...@...######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N...##......##+
+     7 +####vv..vv##......##+
+     8 +####......####.N..##+
+     9 +####......####....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (15, 8) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+> map
+  Route37 (10,0) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######...@...######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N...##......##+
+     7 +####vv..vv##......##+
+     8 +####......####.N..##+
+     9 +####......####....##+
+    10 +####..##..####..,,##+
+    11 +####..##..####..,,##+
+    12 +####..NN..####,,,,##+
+    13 +####......####,,,,##+
+    14 +#####....#####,,,,##+
+    15 +#####....#####,,,,##+
+    16 +#####.........,,####+
+    17 +#####.........,,####+
+    18       ++++++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (15, 8) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+[Route37 (10,0) facing UP; free to move]
+
+### 2026-12-23T04:29:41Z took 0.35s
+$ goto 8 0 | walk up 2 | look
+> goto 8 0
+  at (8,0)
+> walk up 2
+  went through a warp to EcruteakCity (18,35)
+> look
+  EcruteakCity (18,35) facing UP; free to move
+             1         2         3  
+       45678901234567890123456789012
+    26 ######..####.....#####..####.
+    27 ..#D#...#D##.....##D##..####.
+    28 ....S........................
+    29 .................N...........
+    30 #############..##############
+    31 #############..##############
+    32 #############..##############
+    33 #############..##############
+    34 #############..##############
+    35 #############.@##############
+    36 ++++++       +++++++      +++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (16, 42) LASS
+    (25, 43) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (18,35) facing UP; free to move]
+
+### 2026-12-23T04:29:43Z took 0.65s
+$ goto 18 11 | map
+> goto 18 11
+  went through the door: now in EcruteakCity_TinTowerEntrance (4,17)
+> map
+  EcruteakCity_TinTowerEntrance (4,17) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####..#########....#+
+     2 +####..#########....#+
+     3 +####.D#########..D.#+
+     4 +####..##########..##+
+     5 +####..##########..##+
+     6 +####N.##########..##+
+     7 +#........#######..##+
+     8 +#........#######..##+
+     9 +##....N.########..##+
+    10 +#........#######..##+
+    11 +##.N....########..##+
+    12 +#........#######..##+
+    13 +#........######....#+
+    14 +####..#########....#+
+    15 +####..#########..D.#+
+    16 +####..#########....#+
+    17 +####@D##############+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) OLD_MAN_1
+    (6, 9) OLD_MAN_1
+    (3, 11) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY; (5,3)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,15)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM
+[EcruteakCity_TinTowerEntrance (4,17) facing UP; free to move]
+
+### 2026-12-23T04:29:45Z took 1.01s
+$ goto 4 7 | press UP | press A | text 100 | look
+> goto 4 7
+  at (4,7)
+> press UP
+  frame=2637847
+> press A
+  frame=2637863
+> text 100
+  "A momentous event has occurred. / I beg your pardon, but I must ask you to leave. / ……………… Ah! / The sound of that CLEAR BELL! / It… It’s sublime! / I’ve never heard so beautiful a sound before! / That bell’s chime is indicative of the bearer’s soul. / You… / You may be able to make it through TIN TOWER. / Please, do go on."
+  -> free to move
+> look
+  EcruteakCity_TinTowerEntrance (4,7) facing UP; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####..#########....
+     2 +####..#########....
+     3 +####.D#########..D.
+     4 +####..##########..#
+     5 +####..##########..#
+     6 +####N.##########..#
+     7 +#...@....#######..#
+     8 +#....N...#######..#
+     9 +##......########..#
+    10 +#........#######..#
+    11 +##..N...########..#
+    12 +#........#######..#
+    13 +#........######....
+    14 +####..#########....
+    15 +####..#########..D.
+    16 +####..#########....
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) OLD_MAN_1
+    (5, 8) OLD_MAN_1
+    (4, 11) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY; (5,3)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,15)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM
+[EcruteakCity_TinTowerEntrance (4,7) facing UP; free to move]
+
+### 2026-12-23T04:29:47Z took 0.65s
+$ goto 5 3 | goto 17 15 | map
+> goto 5 3
+  stopped at (17, 15): a script or conversation started (use text): A momentous event has occurred. / I beg your pardon, but I must ask you to leave. / ……………… Ah! / The sound of that CLEAR BELL! / It… It’s sublime! / I’ve never heard so beautiful a sound before! / Tha
+> goto 17 15
+  at (18, 15): stepped off the warp at (17,15) without going through
+> map
+  EcruteakCity_TinTowerEntrance (18,15) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####..#########....#+
+     2 +####..#########....#+
+     3 +####.D#########..D.#+
+     4 +####..##########..##+
+     5 +####..##########..##+
+     6 +####N.##########..##+
+     7 +#........#######..##+
+     8 +#........#######..##+
+     9 +##....N.########..##+
+    10 +#........#######..##+
+    11 +##.N....########..##+
+    12 +#........#######..##+
+    13 +#........######....#+
+    14 +####..#########....#+
+    15 +####..#########..D@#+
+    16 +####..#########....#+
+    17 +####DD##############+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) OLD_MAN_1
+    (6, 9) OLD_MAN_1
+    (3, 11) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY; (5,3)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,15)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM
+[EcruteakCity_TinTowerEntrance (18,15) facing RIGHT; free to move]
+
+### 2026-12-23T04:29:50Z took 0.58s
+$ goto 17 3 | map
+> goto 17 3
+  went through a door or stairs: now in EcruteakCity_WiseTriosRoom (1,4)
+> map
+  EcruteakCity_WiseTriosRoom (1,4) facing UP; free to move
+        0        
+        012345678
+    -1 ++++++++++
+     0 +########+
+     1 +........+
+     2 +####N...+
+     3 +...#....+
+     4 +.@....ND+
+     5 +...#...D+
+     6 +####N...+
+     7 +........+
+     8 ++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 2) OLD_MAN_1 TRAINER sight 2
+    (4, 6) OLD_MAN_1 TRAINER sight 2
+    (6, 4) OLD_MAN_1 TRAINER sight 2
+  doors/warps: (7,4)->ECRUTEAK_CITY; (7,5)->ECRUTEAK_CITY; (1,4)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE
+[EcruteakCity_WiseTriosRoom (1,4) facing UP; free to move]
+
+### 2026-12-23T04:29:52Z took 0.49s
+$ goto 7 4 | look
+> goto 7 4
+  stopped at (4, 4): a script or conversation started (use text): Legend has it that upon the emergence of a trainer who has the ability to touch the souls of POKéMON, a POKéMON will come forth to put that trainer to test at the TIN TOWER. / The legend has come true
+> look
+  EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; script or conversation running (use text)
+        0        
+        012345678
+    -1 ++++++++++
+     0 +########+
+     1 +........+
+     2 +####....+
+     3 +...#N...+
+     4 +.D..@.ND+
+     5 +...#...D+
+     6 +####N...+
+     7 +........+
+     8 ++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 3) OLD_MAN_1 TRAINER sight 2
+    (4, 6) OLD_MAN_1 TRAINER sight 2
+    (6, 4) OLD_MAN_1 TRAINER sight 2
+  doors/warps: (7,4)->ECRUTEAK_CITY; (7,5)->ECRUTEAK_CITY; (1,4)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE
+  text: Legend has it that upon the emergence of a trainer who has the ability to touch the souls of POKéMON, a POKéMON will come forth to put that trainer to test at the TIN TOWER. / The legend has come true! / The legendary POKéMON SUICUNE has arrived! / We, the WISE TRIO, shall test your worthiness to go inside!
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:29:55Z took 1.26s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=2639456
+> text 60
+  "Legend has it that upon the emergence of a trainer who has the ability to touch the souls of POKéMON, a POKéMON will come forth to put that trainer to test at the TIN TOWER. / The legend has come true! / The legendary POKéMON SUICUNE has arrived! / We, the WISE TRIO, shall test your worthiness to go inside!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 2640692
+> b
+  TRAINER battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: NOCTOWL lv48 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv36 98/98 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:29:59Z took 1.80s
+$ switch GYARADOS | fight 1 | b
+> switch GYARADOS
+  NOCTOWL♂
+  HYPNO, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe NOCTOWL’s ATTACK!
+  Foe NOCTOWL used REFLECT!
+  Foe’s REFLECT raised DEFENSE!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 149/149
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL used TAKE DOWN!
+  A critical hit!
+  Foe NOCTOWL is hit with recoil!
+  -> menu; you GYARADOS 89/149 , foe: NOCTOWL lv48 HP bar 29/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 89/149 
+    foe: NOCTOWL lv48 HP bar 29/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv36 98/98 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 89/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:02Z took 1.44s
+$ fight 1 | fight 1 | b
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL used TAKE DOWN!
+  Foe NOCTOWL’s attack missed!
+  -> menu; you GYARADOS 89/149 , foe: NOCTOWL lv48 HP bar 15/48 
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL fainted! /
+  HYPNO gained 415 EXP. Points! /
+  WEEPINBELL gained 832 EXP. Points! /
+  GYARADOS gained 415 EXP. Points! /
+  EXPERT GAKU is about to use FLAREON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 89/149 
+    foe: NOCTOWL lv48 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv36 98/98 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 89/149 
+    last text: EXPERT GAKU is about to use FLAREON. / Will DEBUG change POKéMON?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:04Z took 1.18s
+$ fight 2 | b
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe FLAREON used LEER!
+  GYARADOS’s DEFENSE fell!
+  Foe’s REFLECT wore off!
+  -> menu; you GYARADOS 89/149 , foe: FLAREON lv48 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 89/149 
+    foe: FLAREON lv48 HP bar 26/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv36 98/98 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 89/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:07Z took 1.00s
+$ fight 2 | b
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe FLAREON used LEER!
+  GYARADOS’s DEFENSE fell!
+  -> menu; you GYARADOS 89/149 , foe: FLAREON lv48 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 89/149 
+    foe: FLAREON lv48 HP bar 4/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv36 98/98 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 89/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:09Z took 0.71s
+$ fight 3 | b
+> fight 3
+  GYARADOS used TWISTER!
+  Foe FLAREON used BITE!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 66/149 , foe: FLAREON lv48 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 66/149 
+    foe: FLAREON lv48 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv36 98/98 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 66/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:11Z took 1.26s
+$ fight 2 | b
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe FLAREON fainted! /
+  WEEPINBELL gained 1017 EXP. Points! /
+  WEEPINBELL grew to LV. 37! /
+  GYARADOS gained 1017 EXP. Points! /
+  Player defeated EXPERT GAKU! /
+  Stronger than we thought? Perhaps…
+  DEBUG got ¥1920 for winning! /
+  -> battle over; a script is running (use text): Stronger than we thought? Perhaps…
+> b
+  not in a battle
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:30:14Z took 0.48s
+$ text 60 | use SUPER_POTION GYARADOS | use SUPER_POTION GYARADOS | state | look
+> text 60
+  "Stronger than we thought? Perhaps…"
+  "Can you be trusted with the truth? / I must ascertain your worthiness."
+  -> a menu or scene opened (look at a shot)
+> use SUPER_POTION GYARADOS
+  cannot open the bag now: a menu or scene, not the overworld (look at a shot)
+  (that failed: the rest of this call is skipped)
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:30:16Z took 0.86s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 2649020
+> b
+  TRAINER battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: NOCTOWL lv48 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 66/149 
+    last text: What will HYPNO do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:20Z took 1.75s
+$ switch GYARADOS | use SUPER_POTION GYARADOS | b
+> switch GYARADOS
+  NOCTOWL♂
+  HYPNO, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe NOCTOWL’s ATTACK!
+  Foe NOCTOWL used REFLECT!
+  Foe’s REFLECT raised DEFENSE!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 66/149
+> use SUPER_POTION GYARADOS
+  chose party member 1: GYARADOS lv44
+  Foe NOCTOWL used TAKE DOWN!
+  Foe NOCTOWL is hit with recoil!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 95/149 
+    foe: NOCTOWL lv48 HP bar 46/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 95/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:22Z took 1.33s
+$ fight 1 | fight 1 | b
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL used HYPNOSIS!
+  Foe NOCTOWL’s attack missed!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 95/149 , foe: NOCTOWL lv48 HP bar 34/48 
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL used HYPNOSIS!
+  Foe NOCTOWL’s attack missed!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 95/149 , foe: NOCTOWL lv48 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 95/149 
+    foe: NOCTOWL lv48 HP bar 21/48 
+      move 1: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 95/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:25Z took 1.48s
+$ fight 1 | fight 1 | b
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL used HYPNOSIS!
+  GYARADOS fell asleep!
+  Foe’s REFLECT wore off!
+  -> menu; you GYARADOS 95/149 SLP, foe: NOCTOWL lv48 HP bar 8/48 
+> fight 1
+  GYARADOS is fast asleep.
+  Foe NOCTOWL used REFLECT!
+  Foe’s REFLECT raised DEFENSE!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 95/149 SLP, foe: NOCTOWL lv48 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 95/149 SLP
+    foe: NOCTOWL lv48 HP bar 8/48 
+      move 1: ICE_BEAM ICE pp 4 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 95/149 SLP
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:28Z took 1.24s
+$ fight 1 | fight 1 | b
+> fight 1
+  GYARADOS is fast asleep.
+  Foe NOCTOWL used TAKE DOWN!
+  Foe NOCTOWL is hit with recoil!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 71/149 SLP, foe: NOCTOWL lv48 HP bar 6/48 
+> fight 1
+  GYARADOS is fast asleep.
+  Foe NOCTOWL used TAKE DOWN!
+  Foe NOCTOWL is hit with recoil!
+  -> menu; you GYARADOS 48/149 SLP, foe: NOCTOWL lv48 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 48/149 SLP
+    foe: NOCTOWL lv48 HP bar 5/48 
+      move 1: ICE_BEAM ICE pp 4 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 48/149 SLP
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:30Z took 1.06s
+$ fight 1 | b
+> fight 1
+  GYARADOS woke up!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL fainted! /
+  HYPNO gained 415 EXP. Points! /
+  WEEPINBELL gained 832 EXP. Points! /
+  GYARADOS gained 415 EXP. Points! /
+  EXPERT MASA is about to use JOLTEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 48/149 
+    foe: NOCTOWL lv48 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 3 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 48/149 
+    last text: EXPERT MASA is about to use JOLTEON. / Will DEBUG change POKéMON?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:34Z took 2.27s
+$ switch HARIYAMA | fight 1 | fight 4 | b
+> switch HARIYAMA
+  NOCTOWL♂
+  GYARADOS, good! Come back!
+  Go! MUSCLE!
+  MUSCLEod! Come back!
+  MUSCLE♂
+  EXPERT MASA sent out JOLTEON!
+  JOLTEON♂
+  -> menu; out now: HARIYAMA 188/188
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe JOLTEON flinched!
+  Foe’s REFLECT wore off!
+  -> menu; you HARIYAMA 188/188 , foe: JOLTEON lv48 HP bar 42/48 
+> fight 4
+  Foe JOLTEON used THUNDER WAVE!
+  MUSCLE is paralyzed! It may be unable to move!
+  MUSCLE used VITAL THROW!
+  Foe JOLTEON fainted! /
+  WEEPINBELL gained 1012 EXP. Points! /
+  MUSCLE gained a boosted 1518 EXP. Points! /
+  Player defeated EXPERT MASA! /
+  …I will tell you the truth…
+  DEBUG got ¥1920 for winning! /
+  -> battle over; a script is running (use text): …I will tell you the truth…
+> b
+  not in a battle
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:30:36Z took 1.04s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "…I will tell you the truth…"
+  "Let me see your power!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 2658964
+> b
+  TRAINER battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: NOCTOWL lv48 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 PAR
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 48/149 
+    last text: What will HYPNO do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:41Z took 1.49s
+$ switch SUDOWOODO | fight 4 | b
+> switch SUDOWOODO
+  NOCTOWL♂
+  HYPNO, that’s enough! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  Foe NOCTOWL used REFLECT!
+  Foe’s REFLECT raised DEFENSE!
+  -> menu; out now: SUDOWOODO 90/90
+> fight 4
+  Foe NOCTOWL used HYPNOSIS!
+  SUDOWOODO fell asleep!
+  SUDOWOODO is fast asleep.
+  -> menu; you SUDOWOODO 90/90 SLP, foe: NOCTOWL lv48 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv30 hp 90/90 SLP
+    foe: NOCTOWL lv48 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 PAR
+    party 5: SUDOWOODO lv30 90/90 SLP
+    party 6: GYARADOS lv44 48/149 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:45Z took 1.78s
+$ use AWAKENING SUDOWOODO | fight 4 | b
+> use AWAKENING SUDOWOODO
+  chose party member 1: SUDOWOODO lv30
+  Foe NOCTOWL used CONFUSION!
+  What will SUDOWOODO do?
+  -> menu
+> fight 4
+  Foe NOCTOWL used CONFUSION!
+  SUDOWOODO became confused!
+  SUDOWOODO is confused!
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you SUDOWOODO 22/90 , foe: NOCTOWL lv48 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv30 hp 22/90 
+    foe: NOCTOWL lv48 HP bar 35/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 48/149 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:49Z took 1.84s
+$ switch GYARADOS | fight 1 | b
+> switch GYARADOS
+  NOCTOWL♂
+  SUDOWOODO, come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe NOCTOWL’s ATTACK!
+  Foe NOCTOWL used CONFUSION!
+  Foe’s REFLECT wore off!
+  -> menu; out now: GYARADOS 32/149
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL used REFLECT!
+  Foe’s REFLECT raised DEFENSE!
+  -> menu; you GYARADOS 32/149 , foe: NOCTOWL lv48 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 32/149 
+    foe: NOCTOWL lv48 HP bar 21/48 
+      move 1: ICE_BEAM ICE pp 2 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:51Z took 1.03s
+$ fight 1 | b
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe NOCTOWL was frozen solid!
+  Foe NOCTOWL is frozen solid!
+  -> menu; you GYARADOS 32/149 , foe: NOCTOWL lv48 HP bar 6/48 FRZ
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 32/149 
+    foe: NOCTOWL lv48 HP bar 6/48 FRZ
+      move 1: ICE_BEAM ICE pp 1 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will GYARADOS do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:53Z took 0.89s
+$ fight 2 | b
+> fight 2
+  GYARADOS used SURF!
+  Foe NOCTOWL fainted! /
+  HYPNO gained 277 EXP. Points! /
+  WEEPINBELL gained 832 EXP. Points! /
+  SUDOWOODO gained 277 EXP. Points! /
+  GYARADOS gained 277 EXP. Points! /
+  EXPERT KOJI is about to use VAPOREON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv44 hp 32/149 
+    foe: NOCTOWL lv48 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 1 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 19 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: EXPERT KOJI is about to use VAPOREON. / Will DEBUG change POKéMON?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:30:57Z took 1.83s
+$ switch HARIYAMA | fight 1 | fight 4 | b
+> switch HARIYAMA
+  NOCTOWL♂
+  GYARADOS, good! Come back!
+  Go! MUSCLE!
+  MUSCLEod! Come back!
+  MUSCLE♂
+  EXPERT KOJI sent out VAPOREON!
+  VAPOREON♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 188/188
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe VAPOREON flinched!
+  -> menu; you HARIYAMA 188/188 PAR, foe: VAPOREON lv48 HP bar 42/48 
+> fight 4
+  Foe VAPOREON used AURORA BEAM!
+  MUSCLE used VITAL THROW!
+  Foe’s REFLECT wore off!
+  -> menu; you HARIYAMA 143/188 PAR, foe: VAPOREON lv48 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv44 hp 143/188 PAR
+    foe: VAPOREON lv48 HP bar 28/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 143/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will MUSCLE do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:31:00Z took 1.40s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe VAPOREON used AURORA BEAM!
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 98/188 PAR, foe: VAPOREON lv48 HP bar 1/48 
+> fight 4
+  Foe VAPOREON used ACID ARMOR!
+  Foe VAPOREON’s DEFENSE sharply rose!
+  MUSCLE is paralyzed! It can’t move!
+  -> menu; you HARIYAMA 98/188 PAR, foe: VAPOREON lv48 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv44 hp 98/188 PAR
+    foe: VAPOREON lv48 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 98/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will MUSCLE do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:31:02Z took 0.82s
+$ fight 4 | b
+> fight 4
+  Foe VAPOREON used ACID ARMOR!
+  Foe VAPOREON’s DEFENSE sharply rose!
+  MUSCLE is paralyzed! It can’t move!
+  -> menu; you HARIYAMA 98/188 PAR, foe: VAPOREON lv48 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv44 hp 98/188 PAR
+    foe: VAPOREON lv48 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 98/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will MUSCLE do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:31:04Z took 0.84s
+$ fight 4 | b
+> fight 4
+  Foe VAPOREON used ACID ARMOR!
+  Foe VAPOREON’s DEFENSE sharply rose!
+  MUSCLE is paralyzed! It can’t move!
+  -> menu; you HARIYAMA 98/188 PAR, foe: VAPOREON lv48 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv44 hp 98/188 PAR
+    foe: VAPOREON lv48 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 98/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will MUSCLE do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:31:06Z took 0.76s
+$ fight 2 | b
+> fight 2
+  Foe VAPOREON used AURORA BEAM!
+  MUSCLE is paralyzed! It can’t move!
+  -> menu; you HARIYAMA 50/188 PAR, foe: VAPOREON lv48 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv44 hp 50/188 PAR
+    foe: VAPOREON lv48 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 50/188 PAR
+    party 5: SUDOWOODO lv30 22/90 
+    party 6: GYARADOS lv44 32/149 
+    last text: What will MUSCLE do?
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle]
+
+### 2026-12-23T04:31:09Z took 1.39s
+$ switch WEEPINBELL | fight 1 | b
+> switch WEEPINBELL
+  VAPOREON♂
+  MUSCLE, good! Come back!
+  Your foe’s weak! Get ’em, WEEPINBELL!
+  WEEPINBELL♀
+  Foe VAPOREON used AURORA BEAM!
+  It’s super effective!
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: WEEPINBELL 0/101
+> fight 1
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv37 hp 0/101 
+    foe: VAPOREON lv48 HP bar 1/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv37 0/101 FNT
+    party 2: HARIYAMA lv44 50/188 PAR
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: GYARADOS lv44 32/149 
+    party 5: HYPNO lv40 120/120 
+    party 6: SUDOWOODO lv30 22/90 
+    last text: 
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:31:13Z took 1.23s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  VAPOREON♂
+  Your foe’s weak! Get ’em, TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 113/113
+> fight 1
+  TYPHLOSION used QUICK ATTACK!
+  Foe VAPOREON fainted! /
+  TYPHLOSION gained 1008 EXP. Points! /
+  MUSCLE gained a boosted 1512 EXP. Points! /
+  Player defeated EXPERT KOJI! /
+  Too strong! Why?
+  DEBUG got ¥1920 for winning! /
+  -> battle over; a script is running (use text): You… Are you the trainer who is awaited by the legendary POKéMON?
+> b
+  not in a battle
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:31:15Z took 0.81s
+$ text 100 | state | look
+> text 100
+  "You… Are you the trainer who is awaited by the legendary POKéMON?"
+  "I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who possess the power and soul of truth. / Please, do go on and enter the TIN TOWER ahead. / SUICUNE will put you to the test."
+  -> free to move
+> state
+  frame 2673426  overworld
+  map EcruteakCity_WiseTriosRoom (43.54)  x 4 y 4  money 31800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    HYPNO        lv 40  hp 120/120     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    WEEPINBELL   lv 37  hp 0/101     @EXP_SHARE  VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    TYPHLOSION   lv 38  hp 113/113     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 44  hp 50/188      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 30  hp 22/90     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 44  hp 32/149      ICE_BEAM, SURF (HM03), TWISTER, HYDRO_PUMP
+> look
+  EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; free to move
+        0        
+        012345678
+    -1 ++++++++++
+     0 +########+
+     1 +........+
+     2 +####....+
+     3 +...#NN..+
+     4 +.D..@..D+
+     5 +...#N..D+
+     6 +####....+
+     7 +........+
+     8 ++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 3) OLD_MAN_1 TRAINER sight 2
+    (4, 5) OLD_MAN_1 TRAINER sight 2
+    (5, 3) OLD_MAN_1 TRAINER sight 2
+  doors/warps: (7,4)->ECRUTEAK_CITY; (7,5)->ECRUTEAK_CITY; (1,4)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE
+[EcruteakCity_WiseTriosRoom (4,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:18Z took 0.40s
+$ goto 7 4 | goto 23 27 | goto 7 4 | press UP | press A | text 100 | press A | text 100 | state
+> goto 7 4
+  went through (walking RIGHT): now in EcruteakCity (20,2)
+> goto 23 27
+  no way found from (20, 2) to (23,27): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[EcruteakCity (20,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:20Z took 0.28s
+$ map
+> map
+  EcruteakCity (20,2) facing RIGHT; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +################....####################+
+     1 +########################################+
+     2 +####################@.........##########+
+     3 +####################D.........##########+
+     4 +############################.....#######+
+     5 +#####D######################.....#######+
+     6 +##.......#######################.###D###+
+     7 +##.N....########################........+
+     8 +######..####....#....#############..#.##+
+     9 +##.N....##########################.....#+
+    10  ##S......#..########################..S#+
+    11  ##..vvvvv#..######D#################...#+
+    12  ##....................~~~~~~############+
+    13  ##....................~~~~~~############+
+    14  ##........N............S~~~~############+
+    15  ##..####....####..N.....~~~~############+
+    16 +##..####....####..................######+
+    17 +##..####....####..................######+
+    18 +..................................###### 
+    19 +....####..............####..####..###### 
+    20  ##..####..............####..####..###### 
+    21  ##..#D##.......S....NS#D##..##D#..###### 
+    22  ##.......N........................###### 
+    23  ##................................###### 
+    24  ##..######...........#####........######+
+    25  ##..######..####.....#####..####..######+
+    26  ##..######..####.....#####..####........+
+    27  ##....#D#...#D##.....##D##..####........+
+    28 +##......S.........................###### 
+    29 +##...................N............###### 
+    30 +#################..##################### 
+    31 +#################..##################### 
+    32 +#################..##################### 
+    33 +#################..##################### 
+    34 +#################..##################### 
+    35 +#################..##################### 
+    36 +++++++++++       +++++++      +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (20,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:31:23Z took 0.54s
+$ goto 20 3 | goto 1 4 | map
+> goto 20 3
+  went through (walking LEFT): now in EcruteakCity_WiseTriosRoom (7,5)
+> goto 1 4
+  went through a door or stairs: now in EcruteakCity_TinTowerEntrance (17,3)
+> map
+  EcruteakCity_TinTowerEntrance (17,3) facing LEFT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####..#########....#+
+     2 +####..#########....#+
+     3 +####.D#########..@.#+
+     4 +####..##########..##+
+     5 +####..##########..##+
+     6 +####N.##########..##+
+     7 +#........#######..##+
+     8 +#........#######..##+
+     9 +##....N.########..##+
+    10 +#........#######..##+
+    11 +##.N....########..##+
+    12 +#........#######..##+
+    13 +#........######....#+
+    14 +####..#########....#+
+    15 +####..#########..D.#+
+    16 +####..#########....#+
+    17 +####DD##############+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) OLD_MAN_1
+    (6, 9) OLD_MAN_1
+    (3, 11) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY; (5,3)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,15)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM
+[EcruteakCity_TinTowerEntrance (17,3) facing LEFT; free to move]
+
+### 2026-12-23T04:31:25Z took 0.98s
+$ goto 17 15 | goto 5 3 | look
+> goto 17 15
+  stopped at (5, 3): a script or conversation started (use text): I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who possess the power and soul of truth. / Please, do g
+> goto 5 3
+  at (4, 3): stepped off the warp at (5,3) without going through
+> look
+  EcruteakCity_TinTowerEntrance (4,3) facing LEFT; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####..#########....
+     2 +####..#########....
+     3 +####@D#########..D.
+     4 +####..##########..#
+     5 +####..##########..#
+     6 +####N.##########..#
+     7 +#........#######..#
+     8 +#........#######..#
+     9 +##......########..#
+    10 +#..N...N.#######..#
+    11 +##......########..#
+    12 +#........#######..#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) OLD_MAN_1
+    (7, 10) OLD_MAN_1
+    (3, 10) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY; (5,3)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,15)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (17,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM
+[EcruteakCity_TinTowerEntrance (4,3) facing LEFT; free to move]
+
+### 2026-12-23T04:31:28Z took 1.86s
+$ goto 4 17 | goto 23 27 | goto 7 4 | press UP | press A | text 100 | press A | text 100 | state
+> goto 4 17
+  went through (walking DOWN): now in EcruteakCity (18,11)
+> goto 23 27
+  went through the door: now in EcruteakCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=2675419
+> press A
+  frame=2675435
+> text 100
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=2675583
+> text 100
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 2676183  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 31800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    HYPNO        lv 40  hp 120/120     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    WEEPINBELL   lv 37  hp 101/101   @EXP_SHARE  VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    TYPHLOSION   lv 38  hp 113/113     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 44  hp 188/188     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 30  hp 90/90     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 44  hp 149/149     ICE_BEAM, SURF (HM03), TWISTER, HYDRO_PUMP
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T04:31:31Z took 0.76s
+$ goto 7 8 | goto 30 21 | look
+> goto 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> goto 30 21
+  went through the door: now in EcruteakCity_Mart (4,7)
+> look
+  EcruteakCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N...#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) POKE_MANIAC
+    (9, 5) OLD_WOMAN
+  doors/warps: (4,7)->ECRUTEAK_CITY
+[EcruteakCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T04:31:33Z took 0.55s
+$ goto 4 3 | press LEFT | press A | frames 90 | press A | frames 90 | shot
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=2676774
+> press A
+  frame=2676790
+> frames 90
+  frame=2676880
+> press A
+  frame=2676896
+> frames 90
+  frame=2676986
+> shot
+  .reclamation/emu/wren/shots/wren-1798000293476.png
+[EcruteakCity_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:31:38Z took 1.87s
+$ press B | frames 60 | text 60 | press B | frames 40 | text 60 | goto 4 3 | press LEFT | buy GREAT_BALL 20 | state
+> press B
+  frame=2677004
+> frames 60
+  frame=2677064
+> text 60
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> press B
+  frame=2677220
+> frames 40
+  frame=2677260
+> text 60
+  "¥200"
+  "Is there anything else I can do?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=2677612
+> buy GREAT_BALL 20
+  bought GREAT_BALL x20: spent 12000, money now 19800
+> state
+  frame 2678974  overworld
+  map EcruteakCity_Mart (43.48)  x 4 y 3  money 19800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    HYPNO        lv 40  hp 120/120     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    WEEPINBELL   lv 37  hp 101/101   @EXP_SHARE  VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    TYPHLOSION   lv 38  hp 113/113     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 44  hp 188/188     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 30  hp 90/90     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 44  hp 149/149     ICE_BEAM, SURF (HM03), TWISTER, HYDRO_PUMP
+[EcruteakCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T04:31:43Z took 2.46s
+$ goto 4 7 | goto 18 11 | goto 5 3 | goto 17 3 | goto 7 4 | goto 36 6 | save | look
+> goto 4 7
+  went through (walking DOWN): now in EcruteakCity (30,21)
+> goto 18 11
+  went through the door: now in EcruteakCity_TinTowerEntrance (4,17)
+> goto 5 3
+  stopped at (17, 15): a script or conversation started (use text): MUSCLE used SURF!
+> goto 17 3
+  went through a door or stairs: now in EcruteakCity_WiseTriosRoom (1,4)
+> goto 7 4
+  went through (walking RIGHT): now in EcruteakCity (20,2)
+> goto 36 6
+  went through the door: now in TinTower_1F (9,14)
+> save
+  save from the overworld only: script or conversation running (use text)
+> look
+  TinTower_1F (9,14) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     5 +###...########...###+
+     6 +####..########..####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###...#N#N##N#...###+
+    10 +####..########..####+
+    11 +####............####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########.@..########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (7, 9) RAIKOU
+    (12, 9) ENTEI
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+  text: MUSCLE used SURF!
+[TinTower_1F (9,14) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:31:46Z took 0.86s
+$ text 100 | shot | look
+> text 100
+  "MUSCLE used SURF!"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1798000306368.png
+> look
+  TinTower_1F (9,12) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########..####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###...########...###+
+    10 +####..###N####..####+
+    11 +####............####+
+    12 +####.....@......####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) SUICUNE
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+  text: MUSCLE used SURF!
+[TinTower_1F (9,12) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:31:49Z took 0.49s
+$ frames 200 | shot | look
+> frames 200
+  frame=2682044
+> shot
+  .reclamation/emu/wren/shots/wren-1798000309322.png
+> look
+  TinTower_1F (9,12) facing UP; battle
+        0         1         2
+        012345678901234567890
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########..####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###...########...###+
+    10 +####..###N####..####+
+    11 +####............####+
+    12 +####.....@......####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) SUICUNE
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+  text: MUSCLE used SURF!
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:31:51Z took 0.46s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 2682258
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: SUICUNE lv50 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:31:56Z took 1.12s
+$ fight 1 | b
+> fight 1
+  Wild SUICUNE used RAIN DANCE!
+  It started to rain!
+  HYPNO used HYPNOSIS!
+  Wild SUICUNE fell asleep!
+  Rain continues to fall.
+  -> menu; you HYPNO 120/120 , foe: SUICUNE lv50 HP bar 48/48 SLP
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: SUICUNE lv50 HP bar 48/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 18 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:31:58Z took 0.79s
+$ fight 4 | b
+> fight 4
+  Wild SUICUNE is fast asleep.
+  HYPNO used HEADBUTT!
+  Rain continues to fall.
+  -> menu; you HYPNO 120/120 , foe: SUICUNE lv50 HP bar 42/48 SLP
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: SUICUNE lv50 HP bar 42/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 18 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:01Z took 0.93s
+$ fight 3 | b
+> fight 3
+  Wild SUICUNE woke up!
+  Wild SUICUNE used RAIN DANCE!
+  But it failed!
+  HYPNO used PSYCHIC!
+  Rain continues to fall.
+  What will HYPNO do?
+  -> menu; you HYPNO 120/120 , foe: SUICUNE lv50 HP bar 35/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: SUICUNE lv50 HP bar 35/48 
+      move 1: HYPNOSIS PSYCHC pp 18 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:04Z took 1.10s
+$ fight 1 | b
+> fight 1
+  Wild SUICUNE used AURORA BEAM!
+  HYPNO’s ATTACK fell!
+  HYPNO used HYPNOSIS!
+  HYPNO’s attack missed!
+  Rain continues to fall.
+  -> menu; you HYPNO 100/120 , foe: SUICUNE lv50 HP bar 35/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 100/120 
+    foe: SUICUNE lv50 HP bar 35/48 
+      move 1: HYPNOSIS PSYCHC pp 16 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 100/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:06Z took 0.72s
+$ fight 3 | b
+> fight 3
+  Wild SUICUNE used RAIN DANCE!
+  But it failed!
+  HYPNO used PSYCHIC!
+  The rain stopped.
+  What will HYPNO do?
+  -> menu; you HYPNO 100/120 , foe: SUICUNE lv50 HP bar 28/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 100/120 
+    foe: SUICUNE lv50 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 16 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 6 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 100/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:09Z took 1.46s
+$ fight 3 | fight 1 | b
+> fight 3
+  Wild SUICUNE used RAIN DANCE!
+  It started to rain!
+  HYPNO used PSYCHIC!
+  Rain continues to fall.
+  What will HYPNO do?
+  -> menu; you HYPNO 100/120 , foe: SUICUNE lv50 HP bar 20/48 
+> fight 1
+  Wild SUICUNE used RAIN DANCE!
+  But it failed!
+  HYPNO used HYPNOSIS!
+  HYPNO’s attack missed!
+  Rain continues to fall.
+  -> menu; you HYPNO 100/120 , foe: SUICUNE lv50 HP bar 20/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 100/120 
+    foe: SUICUNE lv50 HP bar 20/48 
+      move 1: HYPNOSIS PSYCHC pp 14 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 100/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:12Z took 1.21s
+$ fight 1 | b
+> fight 1
+  Wild SUICUNE used AURORA BEAM!
+  A critical hit!
+  HYPNO used HYPNOSIS!
+  Wild SUICUNE fell asleep!
+  Rain continues to fall.
+  -> menu; you HYPNO 55/120 , foe: SUICUNE lv50 HP bar 20/48 SLP
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 55/120 
+    foe: SUICUNE lv50 HP bar 20/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 12 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 55/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:14Z took 0.78s
+$ fight 4 | b
+> fight 4
+  Wild SUICUNE is fast asleep.
+  HYPNO used HEADBUTT!
+  Rain continues to fall.
+  -> menu; you HYPNO 55/120 , foe: SUICUNE lv50 HP bar 16/48 SLP
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 55/120 
+    foe: SUICUNE lv50 HP bar 16/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 12 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 55/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:17Z took 1.10s
+$ ball GREAT_BALL | b
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild SUICUNE is fast asleep.
+  The rain stopped.
+  What will HYPNO do?
+  -> menu
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 55/120 
+    foe: SUICUNE lv50 HP bar 16/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 12 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 55/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:19Z took 0.46s
+$ ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | b
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv40 hp 55/120 
+    foe: SUICUNE lv50 HP bar 16/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 12 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 55/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:32:20Z took 0.29s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1798000340725.png
+[TinTower_1F (9,12) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:32:24Z took 0.37s
+$ press A | frames 90 | shot
+> press A
+  frame=2690666
+> frames 90
+  frame=2690756
+> shot
+  .reclamation/emu/wren/shots/wren-1798000344251.png
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:26Z took 0.79s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 2691342
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 55/120 
+    foe: SUICUNE lv50 HP bar 16/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 12 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 55/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:30Z took 1.12s
+$ ball GREAT_BALL | b
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE woke up!
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 34/120 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: HYPNOSIS PSYCHC pp 12 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 34/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:32Z took 0.79s
+$ fight 1 | b
+> fight 1
+  Wild SUICUNE used AURORA BEAM!
+  HYPNO used HYPNOSIS!
+  HYPNO’s attack missed!
+  -> menu; you HYPNO 13/120 , foe: SUICUNE lv50 HP bar 16/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 13/120 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: HYPNOSIS PSYCHC pp 10 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 13/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:36Z took 1.28s
+$ ball GREAT_BALL | b
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used BUBBLEBEAM!
+  HYPNO fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 0/120 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: HYPNOSIS PSYCHC pp 10 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: Use next POKéMON?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:40Z took 1.23s
+$ switch WEEPINBELL | fight 3 | b
+> switch WEEPINBELL
+  SUICUNE
+  Go for it, WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 101/101
+> fight 3
+  Wild SUICUNE used AURORA BEAM!
+  It’s super effective!
+  WEEPINBELL used SLEEP POWDER!
+  WEEPINBELL’s attack missed!
+  -> menu; you WEEPINBELL 17/101 , foe: SUICUNE lv50 HP bar 16/48 
+> b
+  WILD battle; battle
+    you: WEEPINBELL lv37 hp 17/101 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 17/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will WEEPINBELL do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:42Z took 0.77s
+$ fight 3 | b
+> fight 3
+  Wild SUICUNE used GUST!
+  It’s super effective!
+  WEEPINBELL fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: WEEPINBELL lv37 hp 0/101 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: Use next POKéMON?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:46Z took 1.75s
+$ switch GYARADOS | ball GREAT_BALL | b
+> switch GYARADOS
+  SUICUNE
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild SUICUNE’s ATTACK!
+  -> menu; out now: GYARADOS 149/149
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> b
+  WILD battle; battle
+    you: GYARADOS lv44 hp 129/149 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 129/149 
+    last text: What will GYARADOS do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:52Z took 3.76s
+$ ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | b
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild SUICUNE used BUBBLEBEAM!
+  A critical hit!
+  It’s not very effective…
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used GUST!
+  What will GYARADOS do?
+  -> menu
+> b
+  WILD battle; battle
+    you: GYARADOS lv44 hp 44/149 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 44/149 
+    last text: What will GYARADOS do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:32:58Z took 2.32s
+$ ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | b
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used BUBBLEBEAM!
+  A critical hit!
+  It’s not very effective…
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used BUBBLEBEAM!
+  It’s not very effective…
+  GYARADOS fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> ball GREAT_BALL
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> ball GREAT_BALL
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: GYARADOS lv44 hp 0/149 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: Use next POKéMON?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:00Z took 0.81s
+$ switch HARIYAMA | ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | b
+> switch HARIYAMA
+  SUICUNE
+  Go for it, MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 188/188
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv44 hp 188/188 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: What will MUSCLE do?
+[TinTower_1F (9,12) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:33:03Z took 1.00s
+$ press A | frames 90 | wait battle-menu 1500 | b
+> press A
+  frame=2703948
+> frames 90
+  frame=2704038
+> wait battle-menu 1500
+  battle-menu at frame 2704702
+> b
+  WILD battle; battle
+    you: HARIYAMA lv44 hp 157/188 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 157/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: What will MUSCLE do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:03Z took 0.28s
+$ bag
+> bag
+  ITEMS: AWAKENING x3, ETHER x1, SUPER_POTION x15, ANTIDOTE x3, REVIVE x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7, GREAT_BALL x9
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1, TM47 x1
+  BERRIES: -
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:09Z took 2.25s
+$ use REVIVE HYPNO | switch HYPNO | fight 1 | b
+> use REVIVE HYPNO
+  chose party member 2: HYPNO lv40
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> switch HYPNO
+  SUICUNE
+  MUSCLE, that’s enough! Come back!
+  Go for it, HYPNO!
+  HYPNO♂
+  Wild SUICUNE used AURORA BEAM!
+  -> menu; out now: HYPNO 40/120
+> fight 1
+  Wild SUICUNE used GUST!
+  HYPNO used HYPNOSIS!
+  HYPNO’s attack missed!
+  What will HYPNO do?
+  -> menu; you HYPNO 27/120 , foe: SUICUNE lv50 HP bar 16/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 27/120 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: HYPNOSIS PSYCHC pp 8 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 27/120 
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 121/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: What will HYPNO do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:11Z took 0.95s
+$ fight 1 | b
+> fight 1
+  Wild SUICUNE used BUBBLEBEAM!
+  HYPNO fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 0/120 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: HYPNOSIS PSYCHC pp 8 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 4 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 121/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: Use next POKéMON?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:15Z took 1.63s
+$ switch HARIYAMA | ball GREAT_BALL | b
+> switch HARIYAMA
+  SUICUNE
+  Go for it, MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 121/188
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> b
+  WILD battle; battle
+    you: HARIYAMA lv44 hp 86/188 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 86/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: What will MUSCLE do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:19Z took 2.82s
+$ ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | b | bag
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used GUST!
+  It’s super effective!
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild SUICUNE used GUST!
+  It’s super effective!
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used GUST!
+  It’s super effective!
+  MUSCLE fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> ball GREAT_BALL
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: HARIYAMA lv44 hp 0/188 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 0/188 FNT
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: Use next POKéMON?
+> bag
+  ITEMS: AWAKENING x3, ETHER x1, SUPER_POTION x15, ANTIDOTE x3, REVIVE x5
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7, GREAT_BALL x5
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1, TM47 x1
+  BERRIES: -
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:24Z took 1.49s
+$ switch TYPHLOSION | use REVIVE GYARADOS | b
+> switch TYPHLOSION
+  SUICUNE
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 113/113
+> use REVIVE GYARADOS
+  chose party member 4: GYARADOS lv44
+  Wild SUICUNE used AURORA BEAM!
+  It’s not very effective…
+  -> menu
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv38 hp 98/113 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 98/113 
+    party 4: HARIYAMA lv44 0/188 FNT
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 74/149 
+    last text: What will TYPHLOSION do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:30Z took 3.94s
+$ switch GYARADOS | ball GREAT_BALL | ball GREAT_BALL | ball GREAT_BALL | b
+> switch GYARADOS
+  SUICUNE
+  TYPHLOSION, that’s enough! Come back!
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild SUICUNE’s ATTACK!
+  Wild SUICUNE used AURORA BEAM!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 52/149
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild SUICUNE used BUBBLEBEAM!
+  It’s not very effective…
+  GYARADOS’s SPEED fell!
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild SUICUNE used AURORA BEAM!
+  -> menu
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used GUST!
+  -> menu
+> b
+  WILD battle; battle
+    you: GYARADOS lv44 hp 7/149 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 98/113 
+    party 4: HARIYAMA lv44 0/188 FNT
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 7/149 
+    last text: What will GYARADOS do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:33Z took 1.39s
+$ ball GREAT_BALL | ball GREAT_BALL | b
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Aargh! Almost had it!
+  Wild SUICUNE used BUBBLEBEAM!
+  It’s not very effective…
+  GYARADOS fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> ball GREAT_BALL
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: GYARADOS lv44 hp 0/149 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 98/113 
+    party 4: HARIYAMA lv44 0/188 FNT
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: Use next POKéMON?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:37Z took 1.62s
+$ switch TYPHLOSION | ball GREAT_BALL | b
+> switch TYPHLOSION
+  SUICUNE
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 98/113
+> ball GREAT_BALL
+  SUICUNE
+  DEBUG used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SUICUNE used BUBBLEBEAM!
+  It’s super effective!
+  What will TYPHLOSION do?
+  -> menu
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv38 hp 11/113 
+    foe: SUICUNE lv50 HP bar 16/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv40 0/120 FNT
+    party 2: WEEPINBELL lv37 0/101 FNT
+    party 3: TYPHLOSION lv38 11/113 
+    party 4: HARIYAMA lv44 0/188 FNT
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 0/149 FNT
+    last text: What will TYPHLOSION do?
+[TinTower_1F (9,12) facing UP; battle]
+
+### 2026-12-23T04:33:40Z took 0.49s
+$ run | b | state
+> run
+  Got away safely! /
+  -> battle over; a script is running (use text): GREAT BALL is selected.
+> b
+  not in a battle
+> state
+  frame 2720570  overworld
+  map TinTower_1F (43.97)  x 9 y 12  money 19800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    HYPNO        lv 40  hp 0/120       HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    WEEPINBELL   lv 37  hp 0/101     @EXP_SHARE  VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    TYPHLOSION   lv 38  hp 11/113      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 44  hp 0/188       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 30  hp 90/90     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 44  hp 0/149       ICE_BEAM, SURF (HM03), TWISTER, HYDRO_PUMP
+[TinTower_1F (9,12) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:33:42Z took 0.77s
+$ text 100 | shot | look
+> text 100
+  "GREAT BALL is selected."
+  "EUSINE: That was incredible! / I never dreamed I’d see a battle with SUICUNE up close… / I’ve chased SUICUNE for ten years, and it chose to test you, DEBUG. / I think I understand now. SUICUNE wasn’t running away from me. / It was waiting for a trainer worth its trust. / I’ll keep searching for the other legends. Thank you, DEBUG!"
+  -> free to move
+> shot
+  .reclamation/emu/wren/shots/wren-1798000422366.png
+> look
+  TinTower_1F (9,12) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########..####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###...########...###+
+    10 +####..###N####..####+
+    11 +####............####+
+    12 +####.....@......####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) SUICUNE
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+[TinTower_1F (9,12) facing RIGHT; free to move]
+
+### 2026-12-23T04:33:52Z took 2.88s
+$ goto 9 15 | goto 20 2 | goto 1 4 | goto 17 15 | goto 4 17 | goto 23 27 | goto 7 4 | press UP | press A | text 100 | press A | text 100 | state
+> goto 9 15
+  went through (walking DOWN): now in EcruteakCity (36,6)
+> goto 20 2
+  went through (walking LEFT): now in EcruteakCity_WiseTriosRoom (7,4)
+> goto 1 4
+  went through a door or stairs: now in EcruteakCity_TinTowerEntrance (17,3)
+> goto 17 15
+  stopped at (5, 3): a script or conversation started (use text): EUSINE: That was incredible! / I never dreamed I’d see a battle with SUICUNE up close… / I’ve chased SUICUNE for ten years, and it chose to test you, DEBUG. / I think I understand now. SUICUNE wasn’t 
+> goto 4 17
+  went through (walking DOWN): now in EcruteakCity (18,11)
+> goto 23 27
+  went through the door: now in EcruteakCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=2723074
+> press A
+  frame=2723090
+> text 100
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=2723238
+> text 100
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 2723838  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 19800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    HYPNO        lv 40  hp 120/120     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    WEEPINBELL   lv 37  hp 101/101   @EXP_SHARE  VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    TYPHLOSION   lv 38  hp 113/113     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 44  hp 188/188     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 30  hp 90/90     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 44  hp 149/149     ICE_BEAM, SURF (HM03), TWISTER, HYDRO_PUMP
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T04:33:58Z took 4.45s
+$ goto 7 8 | goto 30 21 | goto 4 3 | press LEFT | buy GREAT_BALL 16 | goto 4 7 | goto 18 11 | goto 5 3 | goto 17 3 | goto 7 4 | goto 36 6 | goto 9 11 | press UP | save | look
+> goto 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> goto 30 21
+  went through the door: now in EcruteakCity_Mart (4,7)
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=2724430
+> buy GREAT_BALL 16
+  bought GREAT_BALL x16: spent 9600, money now 10200
+> goto 4 7
+  went through (walking DOWN): now in EcruteakCity (30,21)
+> goto 18 11
+  went through the door: now in EcruteakCity_TinTowerEntrance (4,17)
+> goto 5 3
+  stopped at (17, 15): a script or conversation started (use text): MUSCLE used SURF!
+> goto 17 3
+  went through a door or stairs: now in EcruteakCity_WiseTriosRoom (1,4)
+> goto 7 4
+  went through (walking RIGHT): now in EcruteakCity (20,2)
+> goto 36 6
+  went through the door: now in TinTower_1F (9,15)
+> goto 9 11
+  at (9,11)
+> press UP
+  frame=2727960
+> save
+  saved
+> look
+  TinTower_1F (9,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     2 +###.......D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.....@.N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+[TinTower_1F (9,11) facing UP; free to move]
+
+### 2026-12-23T04:34:01Z took 0.34s
+$ goto 9 10 | press UP | press A | text 100 | look
+> goto 9 10
+  at (9,11), facing UP toward (9,10) (press A to talk or read)
+> press UP
+  frame=2728650
+> press A
+  frame=2728666
+> text 100
+  -> free to move
+> look
+  TinTower_1F (9,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     2 +###.......D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.....@.N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+[TinTower_1F (9,11) facing UP; free to move]
+
+### 2026-12-23T04:34:03Z took 0.39s
+$ walk up 1 | press A | text 100 | look | shot
+> walk up 1
+  at (9,11), moved 0 of 1 (blocked or turned)
+> press A
+  frame=2728762
+> text 100
+  -> free to move
+> look
+  TinTower_1F (9,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     2 +###.......D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.....@.N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+> shot
+  .reclamation/emu/wren/shots/wren-1798000443743.png
+[TinTower_1F (9,11) facing UP; free to move]
+
+### 2026-12-23T04:34:06Z took 0.45s
+$ goto 11 11 | press A | text 100 | shot
+> goto 11 11
+  at (10,11), facing RIGHT toward (11,11) (press A to talk or read)
+> press A
+  frame=2728805
+> text 100
+  "The two towers of ECRUTEAK were built so that POKéMON and people might live together."
+  -> free to move
+> shot
+  .reclamation/emu/wren/shots/wren-1798000446428.png
+[TinTower_1F (10,11) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:08Z took 0.68s
+$ goto 10 2 | look | map
+> goto 10 2
+  at (8, 2): stepped off the warp at (10,2) without going through
+> look
+  TinTower_1F (8,2) facing LEFT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +###....#....#....###+
+     2 +###.....@.D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.......N....####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+> map
+  TinTower_1F (8,2) facing LEFT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +###....#....#....###+
+     2 +###.....@.D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N###N####...###+
+    10 +####..########..####+
+    11 +####.......N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+[TinTower_1F (8,2) facing LEFT; free to move]
+
+### 2026-12-23T04:34:17Z took 1.72s
+$ goto 9 15 | goto 20 2 | goto 1 4 | goto 17 15 | goto 4 17 | look | map
+> goto 9 15
+  went through (walking DOWN): now in EcruteakCity (36,6)
+> goto 20 2
+  went through (walking LEFT): now in EcruteakCity_WiseTriosRoom (7,4)
+> goto 1 4
+  went through a door or stairs: now in EcruteakCity_TinTowerEntrance (17,3)
+> goto 17 15
+  stopped at (5, 3): a script or conversation started (use text): The two towers of ECRUTEAK were built so that POKéMON and people might live together.
+> goto 4 17
+  went through (walking DOWN): now in EcruteakCity (18,11)
+> look
+  EcruteakCity (18,11) facing DOWN; script or conversation running (use text)
+             1         2         3  
+       45678901234567890123456789012
+     2 ################D.........###
+     3 ################D.........###
+     4 ########################.....
+     5 #D######################.....
+     6 .....#######################.
+     7 ....########################.
+     8 ##..####....#....############
+     9 ....#########################
+    10 .....#..#####################
+    11 vvvvv#..######@##############
+    12 ..................~~~~~~#####
+    13 ..................~~~~~~#####
+    14 ......N............S~~~~#####
+    15 ####....####..N.....~~~~#####
+    16 ####....####.................
+    17 ####....####.................
+    18 .............................
+    19 ####..............####..####.
+    20 ####..............####..####.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+  text: The two towers of ECRUTEAK were built so that POKéMON and people might live together.
+> map
+  EcruteakCity (18,11) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +################....####################+
+     1 +########################################+
+     2 +####################D.........##########+
+     3 +####################D.........##########+
+     4 +############################.....#######+
+     5 +#####D######################.....#######+
+     6 +##.......#######################.###D###+
+     7 +##.N....########################........+
+     8 +######..####....#....#############..#.##+
+     9 +##.N....##########################.....#+
+    10  ##S......#..########################..S#+
+    11  ##..vvvvv#..######@#################...#+
+    12  ##....................~~~~~~############+
+    13  ##....................~~~~~~############+
+    14  ##........N............S~~~~############+
+    15  ##..####....####..N.....~~~~############+
+    16 +##..####....####..................######+
+    17 +##..####....####..................######+
+    18 +..................................###### 
+    19 +....####..............####..####..###### 
+    20  ##..####..............####..####..###### 
+    21  ##..#D##.......S....NS#D##..##D#..###### 
+    22  ##.......N........................###### 
+    23  ##................................###### 
+    24  ##..######...........#####........######+
+    25  ##..######..####.....#####..####..######+
+    26  ##..######..####.....#####..####........+
+    27  ##....#D#...#D##.....##D##..####........+
+    28 +##......S.........................###### 
+    29 +##...................N............###### 
+    30 +#################..##################### 
+    31 +#################..##################### 
+    32 +#################..##################### 
+    33 +#################..##################### 
+    34 +#################..##################### 
+    35 +#################..##################### 
+    36 +++++++++++       +++++++      +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+  text: The two towers of ECRUTEAK were built so that POKéMON and people might live together.
+[EcruteakCity (18,11) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:34:19Z took 0.43s
+$ text 100 | goto 18 18 | goto 40 18 | look
+> text 100
+  "The two towers of ECRUTEAK were built so that POKéMON and people might live together."
+  -> free to move
+> goto 18 18
+  at (18,18)
+> goto 40 18
+  no way found from (18, 18) to (40,18): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[EcruteakCity (18,18) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:22Z took 0.27s
+$ goto 39 7 | walk right 2 | look | map
+> goto 39 7
+  no way found from (18, 18) to (39,7): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[EcruteakCity (18,18) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:26Z took 0.62s
+$ goto 39 26 | walk right 2 | look | map
+> goto 39 26
+  at (39,26)
+> walk right 2
+  went through a warp to Route42 (0,8)
+  (you stand on a door mat: `goto 0 8` goes through it, walking RIGHT)
+> look
+  Route42 (0,8) facing RIGHT; free to move
+        0         1    
+        012345678901234
+    -1  +++++++++++++++
+     0  ###############
+     1  ###############
+     2  ###############
+     3  ###############
+     4  ######..######~
+     5  ########S#D###~
+     6  .######.......~
+     7  .######.......~
+     8 +@######D......~
+     9 +.######.......~
+    10  ########S.##~~~
+    11  ##........##..~
+    12  ####N...######~
+    13  ####....######~
+    14  ##############~
+    15  ##############.
+    16  ###############
+    17  ###############
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+> map
+  Route42 (0,8) facing RIGHT; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0  ############################################################ 
+     1  ############################################################ 
+     2  ############################################################ 
+     3  ############################################################ 
+     4  ######..######~~~~##################################........+
+     5  ########S#D###~~~~##################################........+
+     6  .######.......~~~~~~############~~~~~~~~##########..........+
+     7  .######.......~~~~~~############~~~~~~~~######D###..........+
+     8 +@######D......~~~~~~############.N~~~~~~~~.....N......S.#### 
+     9 +.######.......~~~~~~########D###..~~~~~~~~...S.....N....#### 
+    10  ########S.##~~~~##~~..............~~##~~N.............###### 
+    11  ##........##..~~S#~~..............~~##................###### 
+    12  ####N...######~~~~~~~~.......#####~~~~########,,,,,,,,###### 
+    13  ####....######~~~~~~..##N#########....########,,,,,,,,###### 
+    14  ##############~~~~~~####....################################ 
+    15  ##############......#####......############################# 
+    16  ##########################..################################ 
+    17  ##########################..################################ 
+    18 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (0,8) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:29Z took 0.53s
+$ goto 0 8 | goto 7 8 | travel 61 6 | walk right 2 | look
+> goto 0 8
+  went through (walking RIGHT): now in Route42_EcruteakGate (1,5)
+> goto 7 8
+  at (7,6), facing DOWN toward (7,8) (press A to talk or read)
+> travel 61 6
+  no way found from (7, 6) to (61,6): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route42_EcruteakGate (7,6) facing DOWN; free to move]
+
+### 2026-12-23T04:34:31Z took 0.27s
+$ look
+> look
+  Route42_EcruteakGate (7,6) facing DOWN; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +##....N....##+
+     3 +#.#########.#+
+     4 +#...........#+
+     5 +#D.........D#+
+     6 +#......@....#+
+     7 +#.#########.#+
+     8 +##.........##+
+     9 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) POLICEMAN
+  doors/warps: (11,5)->ROUTE42; (1,5)->ROUTE42
+[Route42_EcruteakGate (7,6) facing DOWN; free to move]
+
+### 2026-12-23T04:34:35Z took 2.48s
+$ goto 11 5 | look | travel 61 6 | walk right 2 | look
+> goto 11 5
+  went through (walking RIGHT): now in Route42 (7,8)
+> look
+  Route42 (7,8) facing RIGHT; free to move
+        0         1         2 
+        0123456789012345678901
+    -1  ++++++++++++++++++++++
+     0  ######################
+     1  ######################
+     2  ######################
+     3  ######################
+     4  ######..######~~~~####
+     5  ########S#D###~~~~####
+     6  .######.......~~~~~~##
+     7  .######.......~~~~~~##
+     8 +D######@......~~~~~~##
+     9 +.######.......~~~~~~##
+    10  ########S.##~~~~##~~..
+    11  ##........##..~~S#~~..
+    12  ####N...######~~~~~~~~
+    13  ####....######~~~~~~..
+    14  ##############~~~~~~##
+    15  ##############......##
+    16  ######################
+    17  ######################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+> travel 61 6
+  ran from GOLDEEN lv40: -> battle over
+  went through a door or map edge: now in MahoganyTown (0,6)
+> walk right 2
+  at (2,6), moved 2 of 2
+> look
+  MahoganyTown (2,6) facing RIGHT; free to move
+        0         1      
+        01234567890123456
+    -1 ++++++++ ++++     
+     0  #########..######
+     1  #########..######
+     2  ########......###
+     3  ########.......##
+     4 +....#..........#.
+     5 +.S..#vv.vv####..#
+     6 +..@.......####..#
+     7 +.........S#D##vv#
+     8  ##...N......N....
+     9  ##...............
+    10  ##.#######...####
+    11  ###########.#####
+    12  ##.#######...####
+    13  ##...#D#.S...##D#
+    14  ##...............
+    15  ##...............
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (5, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+[MahoganyTown (2,6) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:37Z took 0.75s
+$ goto 5 8 | press A | text 100 | goto 19 8 | press A | text 100
+> goto 5 8
+  at (4,8), facing RIGHT toward (5,8) (press A to talk or read)
+> press A
+  frame=2733895
+> text 100
+  -> free to move
+> goto 19 8
+  at (18,8), facing RIGHT toward (19,8) (press A to talk or read)
+> press A
+  frame=2734056
+> text 100
+  "Hiya, kid! I see you’re new in MAHOGANY TOWN. / Since you’re new, you should try a yummy RAGECANDYBAR! / ...Oh, but the new batch isn’t ready yet. Come back later, kid!"
+  -> free to move
+[MahoganyTown (18,8) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:39Z took 0.27s
+$ travel 40 8 | look | map
+> travel 40 8
+  no way found from (18, 8) to (40,8): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[MahoganyTown (18,8) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:41Z took 0.28s
+$ map
+> map
+  MahoganyTown (18,8) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++ ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N.....N.....@N+
+     9  ##..................+
+    10  ##.#######...####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+[MahoganyTown (18,8) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:44Z took 0.37s
+$ goto 19 9 | walk right 3 | look
+> goto 19 9
+  at (19,9)
+> walk right 3
+  went through a warp to Route44 (0,9)
+> look
+  Route44 (0,9) facing RIGHT; free to move
+        0         1    
+        012345678901234
+     0  ###############
+     1  ###############
+     2  ##############.
+     3  ##############.
+     4 +########.......
+     5  ########.#.....
+     6  ########....###
+     7  ########....###
+     8 N............###
+     9 +@.........N...N
+    10  ####..S........
+    11  ####...........
+    12  ####~~~~~~.....
+    13  ####..~~~~.....
+    14  ######~~~~~~~~.
+    15  ######.........
+    16  ###############
+    17  ###############
+    18 ++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (-1, 8) YOUNGSTER TRAINER sight 2
+    (10, 9) YOUNGSTER TRAINER sight 3
+    (35, 3) FISHER TRAINER sight 1
+    (-8, 8) FISHER TRAINER sight 1
+    (31, 14) COOLTRAINER_F TRAINER sight 5
+    (43, 2) POKE_MANIAC TRAINER sight 3
+    (41, 15) COOLTRAINER_M TRAINER sight 5
+    (30, 8) ITEM_BALL
+    (45, 4) ITEM_BALL
+    (14, 9) ITEM_BALL
+  doors/warps: (56,7)->ICE_PATH_1F
+  signs/hidden: (53,7) (6,10) (32,9)
+  connections: left->MAHOGANY_TOWN
+[Route44 (0,9) facing RIGHT; free to move]
+
+### 2026-12-23T04:34:48Z took 1.79s
+$ travel 56 7 | b
+> travel 56 7
+  stopped at (51, 7): a script or conversation started (use text): Do you know about the legendary bird POKéMON?
+> b
+  not in a battle
+[Route44 (51,7) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:34:50Z took 0.35s
+$ text 100 | travel 56 7 | look
+> text 100
+  "Do you know about the legendary bird POKéMON?"
+  -> a menu or scene opened (look at a shot)
+> travel 56 7
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route44 (51,7) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:34:52Z took 0.85s
+$ wait battle-menu 1500 | b | shot
+> wait battle-menu 1500
+  battle-menu at frame 2736659
+> b
+  TRAINER battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: PIDGEOTTO lv48 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+> shot
+  .reclamation/emu/wren/shots/wren-1798000492885.png
+[Route44 (51,7) facing RIGHT; battle]
+
+### 2026-12-23T04:34:56Z took 1.47s
+$ fight 3 | fight 3 | b
+> fight 3
+  Foe PIDGEOTTO used FEATHERDANCE!
+  HYPNO’s ATTACK harshly fell!
+  HYPNO used PSYCHIC!
+  -> menu; you HYPNO 120/120 , foe: PIDGEOTTO lv48 HP bar 28/48 
+> fight 3
+  Foe PIDGEOTTO used AGILITY!
+  Foe PIDGEOTTO’s SPEED sharply rose!
+  HYPNO used PSYCHIC!
+  -> menu; you HYPNO 120/120 , foe: PIDGEOTTO lv48 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv40 hp 120/120 
+    foe: PIDGEOTTO lv48 HP bar 5/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 120/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[Route44 (51,7) facing RIGHT; battle]
+
+### 2026-12-23T04:34:58Z took 0.91s
+$ fight 4 | b
+> fight 4
+  Foe PIDGEOTTO used WING ATTACK!
+  HYPNO used HEADBUTT!
+  Foe PIDGEOTTO fainted! /
+  HYPNO gained 580 EXP. Points! /
+  WEEPINBELL gained 580 EXP. Points! /
+  BIRD KEEPER VANCE is about to use PIDGEOTTO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HYPNO lv40 hp 88/120 
+    foe: PIDGEOTTO lv48 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 88/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: BIRD KEEPER VANCE is about to use PIDGEOTTO. / Will DEBUG change POKéMON?
+[Route44 (51,7) facing RIGHT; battle]
+
+### 2026-12-23T04:35:01Z took 1.87s
+$ fight 3 | fight 3 | b
+> fight 3
+  HYPNO used PSYCHIC!
+  Foe PIDGEOTTO used WHIRLWIND!
+  WEEPINBELL♀
+  WEEPINBELL was dragged out! /
+  -> menu; you WEEPINBELL 101/101 , foe: PIDGEOTTO lv48 HP bar 26/48 
+> fight 3
+  Foe PIDGEOTTO used FEATHERDANCE!
+  WEEPINBELL’s ATTACK harshly fell!
+  WEEPINBELL used SLEEP POWDER!
+  Foe PIDGEOTTO fell asleep!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 101/101 , foe: PIDGEOTTO lv48 HP bar 26/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv37 hp 101/101 
+    foe: PIDGEOTTO lv48 HP bar 26/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv40 88/120 
+    party 2: WEEPINBELL lv37 101/101 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will WEEPINBELL do?
+[Route44 (51,7) facing RIGHT; battle]
+
+### 2026-12-23T04:35:05Z took 2.43s
+$ switch HYPNO | fight 3 | fight 3 | b
+> switch HYPNO
+  PIDGEOTTO♂
+  WEEPINBELL, that’s enough! Come back!
+  Do it! HYPNO!
+  HYPNO♂
+  Foe PIDGEOTTO is fast asleep.
+  What will HYPNO do?
+  -> menu; out now: HYPNO 88/120
+> fight 3
+  HYPNO used PSYCHIC!
+  Foe PIDGEOTTO is fast asleep.
+  What will HYPNO do?
+  -> menu; you HYPNO 88/120 , foe: PIDGEOTTO lv48 HP bar 5/48 SLP
+> fight 3
+  Foe PIDGEOTTO is fast asleep.
+  HYPNO used PSYCHIC!
+  Foe PIDGEOTTO fainted! /
+  HYPNO gained 289 EXP. Points! /
+  WEEPINBELL gained 870 EXP. Points! /
+  WEEPINBELL grew to LV. 38! /
+  Player defeated BIRD KEEPER VANCE! /
+  Whew! You’re hot stuff.
+  DEBUG got ¥1152 for winning! /
+  -> battle over
+> b
+  not in a battle
+[Route44 (51,7) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:07Z took 0.44s
+$ travel 56 7 | b | look
+> travel 56 7
+  went through a door or stairs: now in IcePath_1F (56,7)
+> b
+  not in a battle
+> look
+  IcePath_1F (56,7) facing UP; a menu or scene, not the overworld (look at a shot)
+               5         6
+       2345678901234567890
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 ##################+
+     2 ..################+
+     3 ..################+
+     4 ....##......######+
+     5 ....##......######+
+     6 ~~..<....N..######+
+     7 ....<......###@###+
+     8 ##..<...#.......##+
+     9 ##..<...#vvvvvvv##+
+    10 ##..<...........##+
+    11 ....<...........##+
+    12 ....#.......######+
+    13 ....#vv.vvvv######+
+    14 ............######+
+    15 ............######+
+    16 ##################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (51, 6) ITEM_BALL
+    (10, 9) ITEM_BALL
+    (35, 3) ITEM_BALL
+  doors/warps: (38,6)->ICE_PATH_B1F
+[IcePath_1F (56,7) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:09Z took 0.41s
+$ frames 200 | shot | look
+> frames 200
+  frame=2743806
+> shot
+  .reclamation/emu/wren/shots/wren-1798000509344.png
+> look
+  IcePath_1F (5,20) facing UP; free to move
+        0         1         
+        01234567890123456789
+    11 +###==#===========###
+    12 +###====#========####
+    13 +###======#=======###
+    14 +###==============##.
+    15 +################....
+    16 +##########....######
+    17 +######.........==###
+    18 +####...........==###
+    19 +#####..########==###
+    20 +#####@.########==###
+    21 +###############=====
+    22 +###############=====
+    23 +###################=
+    24 +###################=
+    25 +####################
+    26 +####################
+    27 +####################
+    28 +####################
+    29 +####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (5,20) facing UP; free to move]
+
+### 2026-12-23T04:35:11Z took 0.27s
+$ map
+> map
+  IcePath_1F (5,20) facing UP; free to move
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++++++++++++++++++++++++++++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##########################################+
+     3 +###=====#========###................######+
+     4 +###==============###................#.####+
+     5 +###==============#..................#..###+
+     6 +###==========#===#....############.##.D###+
+     7 +####============##....#====#===##......###+
+     8 +###==============###.##========.N#....####+
+     9 +###==============......#=======###########+
+    10 +###=========#====......==#====####..N.####+
+    11 +###==#===========#################....####+
+    12 +###====#========##########......####.#####+
+    13 +###======#=======####..###......###....###+
+    14 +###==============##.....####.#..##....D###+
+    15 +################.....#.......#..#......###+
+    16 +##########....##########..#..#..#......###+
+    17 +######.........==########...##..#==<...###+
+    18 +####...........==#############..#==#vvv###+
+    19 +#####..########==#######........#======###+
+    20 +#####@.########==#######......###======###+
+    21 +###############======###......###======###+
+    22 +###############======#####.######=#====###+
+    23 +###################==......######.#...####+
+    24 +###################==......######N#....###+
+    25 +#######################...###########..###+
+    26 +#####################################..###+
+    27 +#####################################..###+
+    28 +#####################################D.###+
+    29 +##########################################+
+    30 +##########################################+
+    31 +##########################################+
+    32 +##########################################+
+    33 +##########################################+
+    34 +##########################################+
+    35 +##########################################+
+    36 +##########################################+
+    37 +##########################################+
+    38 ++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (5,20) facing UP; free to move]
+
+### 2026-12-23T04:35:17Z took 3.41s
+$ travel 38 6 | look
+> travel 38 6
+  ran from SWINUB lv46: -> battle over
+  ran from JYNX lv45: -> battle over
+  ran from GOLBAT lv48: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  IcePath_1F (21,5) facing RIGHT; battle
+          1         2         3     
+       78901234567890123456789012345
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 #############################
+     3 =#========###................
+     4 ==========###................
+     5 ==========#...@..............
+     6 ======#===#....############.#
+     7 =========##....#====#===##...
+     8 ==========###.##========.N#..
+     9 ==========......#=======#####
+    10 =====#====......==#====####..
+    11 ==========#################..
+    12 #========##########......####
+    13 ==#=======####..###......###.
+    14 ==========##.....####.#..##..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+  text: Whew! You’re hot stuff.
+[IcePath_1F (21,5) facing RIGHT; battle]
+
+### 2026-12-23T04:35:18Z took 0.28s
+$ b
+> b
+  WILD battle; battle
+    you: HYPNO lv40 hp 52/120 
+    foe: GOLBAT lv48 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 5 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv40 52/120 
+    party 2: WEEPINBELL lv38 104/104 
+    party 3: TYPHLOSION lv38 113/113 
+    party 4: HARIYAMA lv44 188/188 
+    party 5: SUDOWOODO lv30 90/90 
+    party 6: GYARADOS lv44 149/149 
+    last text: What will HYPNO do?
+[IcePath_1F (21,5) facing RIGHT; battle]
+
+### 2026-12-23T04:35:21Z took 1.78s
+$ fight 3 | fight 3 | b
+> fight 3
+  Wild GOLBAT used MEAN LOOK!
+  HYPNO can’t escape now!
+  HYPNO used PSYCHIC!
+  It’s super effective!
+  What will HYPNO do?
+  -> menu; you HYPNO 52/120 , foe: GOLBAT lv48 HP bar 22/48 
+> fight 3
+  Wild GOLBAT used AIR CUTTER!
+  HYPNO used PSYCHIC!
+  A critical hit!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  HYPNO gained 586 EXP. Points! /
+  WEEPINBELL gained 586 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[IcePath_1F (21,5) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:24Z took 1.58s
+$ lead HARIYAMA | travel 38 6 | look
+> lead HARIYAMA
+  party now: HARIYAMA, WEEPINBELL, TYPHLOSION, HYPNO, SUDOWOODO, GYARADOS
+> travel 38 6
+  ran from SWINUB lv46: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  IcePath_1F (37,7) facing RIGHT; battle
+              3         4  
+       34567890123456789012
+    -1 ++++++++++++++++++++
+     0 ###################+
+     1 ###################+
+     2 ###################+
+     3 .............######+
+     4 .............#.####+
+     5 .............#..###+
+     6 ###########.##.D###+
+     7 ====#===##....@.###+
+     8 ========.N#....####+
+     9 #=======###########+
+    10 ==#====####..N.####+
+    11 ###########....####+
+    12 ###......####.#####+
+    13 ###......###....###+
+    14 .####.#..##....D###+
+    15 ......#..#......###+
+    16 #..#..#..#......###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+  text: EXIT
+[IcePath_1F (37,7) facing RIGHT; battle]
+
+### 2026-12-23T04:35:26Z took 0.43s
+$ run | b
+> run
+  Got away safely! /
+  -> battle over
+> b
+  not in a battle
+[IcePath_1F (37,7) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:28Z took 0.36s
+$ travel 38 6 | look | map
+> travel 38 6
+  went through a door or stairs: now in IcePath_B1F (4,16)
+> look
+  IcePath_B1F (4,16) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+     7 +##..#...###..####..
+     8 +##..#D.#####N.##..N
+     9 +#..###..N..#..##..#
+    10 +#..###...N.##.###..
+    11 +#..#..####.##.####.
+    12 +#..#........#..#...
+    13 +#..#..D#.#..#..#...
+    14 +#..##.......#D....#
+    15 +##..###.#...##.....
+    16 +##..@#.......#####.
+    17 +###..#####.........
+    18 +###################
+    19 +###################
+    20 +###################
+    21 +###################
+    22 +###################
+    23 +####....###########
+    24 +####....###########
+    25 +####..#.##.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+    (18, 8) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+> map
+  IcePath_B1F (4,16) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##..N.##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###...N.##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..@#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+    22 +######################+
+    23 +####....##############+
+    24 +####....##############+
+    25 +####..#.##..........##+
+    26 +####..D.##..........##+
+    27 +####....##..........##+
+    28 +######.###..D.####.###+
+    29 +#####...##....#=#==#=#+
+    30 +#####....######======#+
+    31 +######.......=====S==#+
+    32 +##############=======#+
+    33 +#############=#======#+
+    34 +##########...====#===#+
+    35 +########===###########+
+    36 +######N===############+
+    37 +######################+
+    38 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+    (18, 8) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (4,16) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:31Z took 0.27s
+$ travel 13 14 | look | map
+> travel 13 14
+  no way found from (4, 16) to (13,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (4,16) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:33Z took 0.61s
+$ travel 5 8 | look
+> travel 5 8
+  went through a door or stairs: now in IcePath_B2F_MahoganySide (5,7)
+> look
+  IcePath_B2F_MahoganySide (5,7) facing DOWN; a menu or scene, not the overworld (look at a shot)
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +####################
+     1 +##.==============.##
+     2 +#..==============.D.
+     3 +#N.==============...
+     4 +#..==============...
+     5 +#===================
+     6 +#===================
+     7 +#====@==============
+     8 +#===================
+     9 +#========..=========
+    10 +#========N.=========
+    11 +#========..=========
+    12 +#========.D=========
+    13 +#===================
+    14 +#===================
+    15 +#..================.
+    16 +##.================.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+[IcePath_B2F_MahoganySide (5,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:35:35Z took 0.42s
+$ frames 200 | look | map
+> frames 200
+  frame=2751670
+> look
+  IcePath_B2F_MahoganySide (5,7) facing DOWN; free to move
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +####################
+     1 +##.==============.##
+     2 +#..==============.D.
+     3 +#N.==============...
+     4 +#..==============...
+     5 +#===================
+     6 +#===================
+     7 +#====@==============
+     8 +#===================
+     9 +#========..=========
+    10 +#========N.=========
+    11 +#========..=========
+    12 +#========.D=========
+    13 +#===================
+    14 +#===================
+    15 +#..================.
+    16 +##.================.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+> map
+  IcePath_B2F_MahoganySide (5,7) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +##.==============.####+
+     2 +#..==============.D..#+
+     3 +#N.==============...##+
+     4 +#..==============....#+
+     5 +#====================#+
+     6 +#====================#+
+     7 +#====@===============#+
+     8 +#====================#+
+     9 +#========..==========#+
+    10 +#========N.==========#+
+    11 +#========..==========#+
+    12 +#========.D==========#+
+    13 +#====================#+
+    14 +#====================#+
+    15 +#..================..#+
+    16 +##.================..#+
+    17 +#....============...##+
+    18 +#S##.============..###+
+    19 +######################+
+    20 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+[IcePath_B2F_MahoganySide (5,7) facing DOWN; free to move]
+
+### 2026-12-23T04:35:37Z took 0.26s
+$ travel 10 12 | frames 200 | look | map
+> travel 10 12
+  no way found from (5, 7) to (10,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B2F_MahoganySide (5,7) facing DOWN; free to move]
+
+### 2026-12-23T04:35:40Z took 0.58s
+$ travel 18 2 | frames 100 | look
+> travel 18 2
+  went through a door or stairs: now in IcePath_B1F (18,4)
+> frames 100
+  frame=2752041
+> look
+  IcePath_B1F (18,4) facing RIGHT; free to move
+             1         2  
+       4567890123456789012
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 #######..#########+
+     2 .##............###+
+     3 .....##.D...#...##+
+     4 ...###....#.#.@.##+
+     5 ##..##..#..###..##+
+     6 #...##.....#######+
+     7 #...###..####...##+
+     8 #D.#####N.##..N.##+
+     9 ##..N..#..##..#.##+
+    10 ##...N.##.###...##+
+    11 ..####.##.####..##+
+    12 ........#..#....##+
+    13 ..D#.#..#..#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+    (18, 8) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (18,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:42Z took 0.53s
+$ travel 12 3 | frames 100 | look | map
+> travel 12 3
+  went through a door or stairs: now in IcePath_B2F_MahoganySide (12,5)
+> frames 100
+  frame=2752340
+> look
+  IcePath_B2F_MahoganySide (12,5) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +##.==============.####+
+     2 +#..==============.D..#+
+     3 +#N.==============...##+
+     4 +#..==============....#+
+     5 +#===========@========#+
+     6 +#====================#+
+     7 +#====================#+
+     8 +#====================#+
+     9 +#========..==========#+
+    10 +#========N.==========#+
+    11 +#========..==========#+
+    12 +#========.D==========#+
+    13 +#====================#+
+    14 +#====================#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+> map
+  IcePath_B2F_MahoganySide (12,5) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +##.==============.####+
+     2 +#..==============.D..#+
+     3 +#N.==============...##+
+     4 +#..==============....#+
+     5 +#===========@========#+
+     6 +#====================#+
+     7 +#====================#+
+     8 +#====================#+
+     9 +#========..==========#+
+    10 +#========N.==========#+
+    11 +#========..==========#+
+    12 +#========.D==========#+
+    13 +#====================#+
+    14 +#====================#+
+    15 +#..================..#+
+    16 +##.================..#+
+    17 +#....============...##+
+    18 +#S##.============..###+
+    19 +######################+
+    20 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+[IcePath_B2F_MahoganySide (12,5) facing DOWN; free to move]
+
+### 2026-12-23T04:35:44Z took 0.28s
+$ travel 10 12 | frames 100 | look
+> travel 10 12
+  no way found from (12, 5) to (10,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B2F_MahoganySide (12,5) facing DOWN; free to move]
+
+### 2026-12-23T04:35:49Z took 0.54s
+$ travel 18 2 | frames 100 | travel 6 13 | frames 100 | look
+> travel 18 2
+  went through a door or stairs: now in IcePath_B1F (18,4)
+> frames 100
+  frame=2752639
+> travel 6 13
+  no way found from (18, 4) to (6,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (18,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:51Z took 0.28s
+$ travel 13 14 | frames 100 | look
+> travel 13 14
+  no way found from (18, 4) to (13,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (18,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:53Z took 0.29s
+$ map | shot
+> map
+  IcePath_B1F (18,4) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.@.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##..N.##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###...N.##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+    22 +######################+
+    23 +####....##############+
+    24 +####....##############+
+    25 +####..#.##..........##+
+    26 +####..D.##..........##+
+    27 +####....##..........##+
+    28 +######.###..D.####.###+
+    29 +#####...##....#=#==#=#+
+    30 +#####....######======#+
+    31 +######.......=====S==#+
+    32 +##############=======#+
+    33 +#############=#======#+
+    34 +##########...====#===#+
+    35 +########===###########+
+    36 +######N===############+
+    37 +######################+
+    38 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+    (18, 8) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+> shot
+  .reclamation/emu/wren/shots/wren-1798000553144.png
+[IcePath_B1F (18,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:35:57Z took 0.49s
+$ travel 18 4 | frames 100 | travel 10 12 | frames 100 | look
+> travel 18 4
+  at (19, 4): stepped off the warp at (18,4) without going through
+> frames 100
+  frame=2752951
+> travel 10 12
+  no way found from (19, 4) to (10,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (19,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:36:00Z took 0.42s
+$ walk left 1 | frames 150 | look
+> walk left 1
+  at (18,4), moved 1 of 1
+> frames 150
+  frame=2753150
+> look
+  IcePath_B2F_MahoganySide (18,2) facing LEFT; free to move
+             1         2  
+       4567890123456789012
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 =============.####+
+     2 =============.@..#+
+     3 =============...##+
+     4 =============....#+
+     5 =================#+
+     6 =================#+
+     7 =================#+
+     8 =================#+
+     9 =====..==========#+
+    10 =====N.==========#+
+    11 =====..==========#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+[IcePath_B2F_MahoganySide (18,2) facing LEFT; free to move]
+
+### 2026-12-23T04:36:01Z took 0.30s
+$ travel 10 12 | frames 150 | look | map
+> travel 10 12
+  no way found from (18, 2) to (10,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B2F_MahoganySide (18,2) facing LEFT; free to move]
+
+### 2026-12-23T04:36:27Z took 0.29s
+$ travel 12 9 | press UP | press A | text 60
+> travel 12 9
+  no way found from (18, 2) to (12,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B2F_MahoganySide (18,2) facing LEFT; free to move]
+
+### 2026-12-23T04:36:29Z took 0.65s
+$ walk down 1 | walk up 1 | frames 150 | walk left 1 | walk right 1 | frames 150 | look
+> walk down 1
+  at (18,3), moved 1 of 1
+> walk up 1
+  at (18,2), moved 1 of 1
+> frames 150
+  frame=2753398
+> walk left 1
+  at (17,4), moved 1 of 1
+> walk right 1
+  at (18,4), moved 1 of 1
+> frames 150
+  frame=2753646
+> look
+  IcePath_B2F_MahoganySide (18,2) facing RIGHT; free to move
+             1         2  
+       4567890123456789012
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 =============.####+
+     2 =============.@..#+
+     3 =============...##+
+     4 =============....#+
+     5 =================#+
+     6 =================#+
+     7 =================#+
+     8 =================#+
+     9 =====..==========#+
+    10 =====N.==========#+
+    11 =====..==========#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) ITEM_BALL
+    (1, 3) ITEM_BALL
+  doors/warps: (18,2)->ICE_PATH_B1F; (10,12)->ICE_PATH_B3F
+  signs/hidden: (1,18)
+[IcePath_B2F_MahoganySide (18,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:36:33Z took 0.46s
+$ walk down 1 | walk up 1 | frames 150 | travel 12 9 | press UP | press A | text 60
+> walk down 1
+  at (18,3), moved 1 of 1
+> walk up 1
+  at (18,2), moved 1 of 1
+> frames 150
+  frame=2753894
+> travel 12 9
+  no way found from (18, 4) to (12,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (18,4) facing UP; free to move]
+
+### 2026-12-23T04:36:57Z took 1.22s
+$ travel 4 16 | look
+> travel 4 16
+  ran from SWINUB lv46: -> battle over
+  went through a door or stairs: now in IcePath_1F (38,6)
+> look
+  IcePath_1F (38,6) facing RIGHT; free to move
+             3         4  
+       4567890123456789012
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 ##################+
+     2 ##################+
+     3 ............######+
+     4 ............#.####+
+     5 ............#..###+
+     6 ##########.##.@###+
+     7 ===#===##......###+
+     8 =======.N#....####+
+     9 =======###########+
+    10 =#====####..N.####+
+    11 ##########....####+
+    12 ##......####.#####+
+    13 ##......###....###+
+    14 ####.#..##....D###+
+    15 .....#..#......###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (38,6) facing RIGHT; free to move]
+
