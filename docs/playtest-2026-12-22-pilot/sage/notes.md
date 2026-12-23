@@ -75,3 +75,6 @@ Prior knowledge of this game's story: only the brief and Parts 1-4 notes (ex-Cha
 - [123] HESITATED: after 3 "Kwaa!" talks the bird vanished each time; forest rows look identical and ground/bush blocking is hard to read. Opening FAQ.
 - [123-130] Farfetch'd chase: without the FAQ it felt random; with its side list (below, below, above, left, above, right, below, above, right) it worked. Long walking between hops in look-alike trees was the dullest part.
 - [131] Got HM01 CUT from the charcoal boss. Next: teach CUT (Paras in box / a party mon), cut shrine tree, exit NW to Route 34 -> Goldenrod. Time budget to 165.
+- [132] Met ERIKA (Celadon leader) at the shrine - nice surprise. TOGEPI hatched near the pond [136] - best moment.
+- [132-138] STOP (stuck): could not find Ilex Forest's NW exit. FAQ directions (shrine left, up to pond, right of pond into tall grass, right across until path turns up, top, left) - I could not find where "the path turns up". Rocks/bush area above the two rock ledges is a dead end. Saved in the forest near the trainer east of the pond [138]. Party: Croconaw 26 (Cut), Metapod 8, Togepi 5, Pidgey 9, Hoppip 7, Zubat 14; Box2: Ledyba, Paras.
+- Next idea: from the pond's right side, map one tile at a time east and test UP at every column; bring Repels.

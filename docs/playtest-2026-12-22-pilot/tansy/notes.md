@@ -126,3 +126,8 @@ Known about this story: only the assignment text and Parts 1-7 above (seven badg
 - 263-270 min: walked back to Ecruteak (tower stairs, no floor map; Route 36 hedges hide the Route 37 turn - dull). Healed. Next: find the Tin Tower.
 - 270-273 min: searched Ecruteak for the Tin Tower entrance: the north-west building is the Burned Tower again, the sage there only tells the fire story, the north-east pond is a dead end. FAQ explains the climb, not where the door is.
 - 273 min: STOPPED (out of ideas; next badge not reachable in the 16 min left). Saved in Ecruteak by the pond. Party Ampharos 35 (lead), Pidgeotto 27, Typhlosion 58, Kingler 31, Gyarados 43. Losses this part: warehouse grunt 1, Radio Tower leader MAX 1. Next: ask around Ecruteak with the CLEAR BELL, try the Gym area and the east side.
+
+## Part 9
+Known about this story: only the assignment text and Parts 1-8 above (seven badges, Radio Tower freed, CLEAR BELL + silvery item from DIRECTOR, something at TIN TOWER in Ecruteak; MAX said someone is looking after my old team).
+- 274 min: taking over (limit 50 more, ~324). Goal (from DIRECTOR): Tin Tower in Ecruteak; then the next badge.
+- 274-277 min: hesitation. Could not find a Tin Tower door (north building is the Burned Tower again). OPENED faq.md. Its badge table says after Radio Tower: east of Mahogany, Route 44, Ice Path, Blackthorn. No in-game character has told me this; the only in-game goal was Tin Tower. Going to Blackthorn.
