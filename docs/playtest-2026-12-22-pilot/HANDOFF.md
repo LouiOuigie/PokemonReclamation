@@ -9,7 +9,7 @@
 
 ## Where everything is
 - Evidence: branch `playtest/2026-12-22-pilot`, folder `docs/playtest-2026-12-22-pilot/`. `README.md` has every finding, newest first.
-- **Cartridge saves: `saves/NAME.sav`.** Each holds the player's last in-game save, which can be older than where it stopped (a player who never saved has an empty or starting save).
+- **Cartridge saves: `saves/NAME.sav`.** Only 14 hold a game: briar, clover, dill, heath, hyssop, larch, laurel, otter, river, sedge, summit, tansy, tide, wren. The other files are blank because those players never saved, so their record is the state file below. A save can be older than where the player stopped.
 - Exact stopping places: `NAME/end-N/state.ss`, highest N. A state loads only on the ROM it was made on; `session.json` or the README names the commit.
 - Newest build used: main `7993e4c3c`.
 
