@@ -223,3 +223,19 @@ Prior knowledge of this game's story: nothing
 - Party: LUGIA 51 (caught with Master Ball; Safeguard/Gust/Recover/Hydro Pump), MUSCLE/Hariyama 49, TYPHLOSION 49 (holds Exp. Share), GYARADOS 46 (Ice Beam/Surf/Waterfall/Whirlpool), HYPNO 42 (Shadow Ball), WEEPINBELL 41 (Sleep Powder, Cut). SUDOWOODO 30 and TOGEPI in BOX2.
 - Bag: a few Super Potions, 1 Awakening, 7 Poke Balls, 16 Great Balls, Moon Stone (sell Great Balls for about 4800, my estimate).
 - Would do next: do not walk in yet. Train the whole team to 58-60 (Victory Road wilds are 49-57; Route 26 heal house is free), buy Revives/Full Restores at Indigo (clerk (0,7)). Change Sleep/Weepinbell for something that resists Psychic or hits with Dark/Ghost. Against Will: Hypno Shadow Ball on Xatu/Jynx/Slowking, Muscle on Girafarig.
+
+## Part 15 (from 214 min; prep up to 25 min; 3 more losses to WILL; stop by 274)
+- [214-215m] Money: sold 16 Great + 7 Poke Balls at Indigo (+5500). Moon Stone cannot be sold.
+- [215-218m] Unbeaten Victory Road trainers pay and give big XP: HIKER OSCAR, BLACK BELT ROWAN, COOLTRAINER TESSA (Eeveelutions). Money 10816. NPC clue: "The ELITE FOUR don't let you rest between battles. Stock up first."
+- [219-222m] Wild grinding in Victory Road (lower part (7..10,57), heal at Route 26 house) is very cheap on the clock. Golbat (Confuse Ray, Air Cutter) is the dangerous one.
+- [223m] Bought 5 REVIVE + 1 FULL RESTORE. Prep so far 9 min.
+- [226m] LOSS 1 vs WILL (very close: Espeon at 10/48 before his Full Restore). Full lineup: Xatu 54, Girafarig 56, Slowking 55, Jynx 55, ESPEON 57 (Bite, Psychic, Calm Mind).
+- [226-233m] Found MAX REVIVE (13,49) and HP UP (8,39) in Victory Road item balls. Items at (4,29), (19,30) not reached. TM47 Steel Wing -> LUGIA over Gust; Muscle forgot Knock Off for Seismic Toss. Upper spot (14..18,17) + Indigo PC is a short grind loop.
+- [231m] LOSS 2 vs WILL (Girafarig; Muscle's Vital Throw moves last).
+- [233-235m] LOSS 3 vs WILL -> STOPPED per rule. Good opening: Hypno Shadow Ball once on Xatu, then switch to MUSCLE the next turn (Will withdraws Xatu for Girafarig, so Muscle comes in free). Lost because Hypno died on Jynx and nothing else hurts Slowking. KEEP HYPNO FOR SLOWKING/ESPEON.
+
+### Handoff (end of Part 15)
+- State: Indigo Plateau Pokemon Center (13,12), healed, SAVED after the third loss. Money 0. 16 badges. Door (4,1) -> Will (6,5). Clock 235.
+- Party: LUGIA 52 (Safeguard/Steel Wing/Recover/Hydro Pump), MUSCLE/Hariyama 51 (Fake Out/Seismic Toss/Surf/Vital Throw), HYPNO 50 (holds Exp. Share; Shadow Ball), TYPHLOSION 50 (Flame Wheel/Aerial Ace), GYARADOS 48 (Ice Beam/Surf/Waterfall/Whirlpool), WEEPINBELL 41 (Sleep Powder). Same six, no catches. SUDOWOODO 30, TOGEPI in BOX2.
+- Bag: 1 Super Potion, 1 Ether, 1 Awakening, 2 Antidotes, Moon Stone. No Revives, no balls.
+- Would do next: no money and no known unbeaten trainers, so levels are the lever: grind to 55+ first (especially Hypno). Then in the fight: Safeguard vs Slowking with Lugia, Hypno Shadow Ball x3; Typhlosion Flame Wheel on Jynx (not Hypno); Lugia Steel Wing works on Girafarig.

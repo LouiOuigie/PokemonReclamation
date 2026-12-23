@@ -95836,3 +95836,3453 @@ $ shot
   .reclamation/emu/wren/shots/wren-1798004285756.png
 [VictoryRoad_Johto (8,56) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T05:38:12Z took 4.28s
+$ press B | frames 120 | fight 2 | travel 13 50 | look
+> press B
+  frame=3961409
+> frames 120
+  frame=3961529
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Wild ONIX fainted! /
+  GYARADOS gained 385 EXP. Points! /
+  HYPNO gained 385 EXP. Points! /
+  -> battle over
+> travel 13 50
+  ran from SANDSLASH lv52: -> battle over
+  ran from GRAVELER lv53: -> battle over
+  ran from GRAVELER lv53: -> battle over
+  at (13,50)
+> look
+  VictoryRoad_Johto (13,50) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    41 +###....<.#........#..#+
+    42 +#####..<.#####.####..#+
+    43 +########.............#+
+    44 +###########........###+
+    45 +######################+
+    46 +######################+
+    47 +######################+
+    48 +######################+
+    49 +#.#..########N##N.####+
+    50 +#.D..########@###..###+
+    51 +##.....####........###+
+    52 +##......#####..#....##+
+    53 +##...##############..#+
+    54 +##...#......N.....#..#+
+    55 +###..#............#..#+
+    56 +###..###.###..##.##..#+
+    57 +###........#..##.....#+
+    58 +###...N....#..##....##+
+    59 +###.########..########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (13,50) facing UP; free to move]
+
+### 2026-12-23T05:38:14Z took 0.79s
+$ press A | text 40 | walk up 1 | press A | text 40 | walk right 3 | walk up 1 | press A | text 40 | bag
+> press A
+  frame=3965550
+> text 40
+  "DEBUG found one MAX REVIVE!"
+  "DEBUG put the MAX REVIVE in the ITEMS POCKET."
+  -> free to move
+> walk up 1
+  at (13,49), moved 1 of 1
+> press A
+  frame=3965807
+> text 40
+  -> free to move
+> walk right 3
+  at (13,49), moved 0 of 3 (blocked or turned)
+> walk up 1
+  at (13,49), moved 0 of 1 (blocked or turned)
+> press A
+  frame=3966031
+> text 40
+  -> free to move
+> bag
+  ITEMS: AWAKENING x1, ETHER x1, SUPER_POTION x1, ANTIDOTE x2, MOON_STONE x1, MAX_REVIVE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1, TM47 x1
+  BERRIES: -
+[VictoryRoad_Johto (13,49) facing UP; free to move]
+
+### 2026-12-23T05:38:16Z took 0.44s
+$ travel 16 50 | walk up 1 | press A | text 40 | bag
+> travel 16 50
+  at (16,51), facing UP toward (16,50) (press A to talk or read)
+> walk up 1
+  at (16,51), moved 0 of 1 (blocked or turned)
+> press A
+  frame=3966200
+> text 40
+  -> free to move
+> bag
+  ITEMS: AWAKENING x1, ETHER x1, SUPER_POTION x1, ANTIDOTE x2, MOON_STONE x1, MAX_REVIVE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1, TM47 x1
+  BERRIES: -
+[VictoryRoad_Johto (16,51) facing UP; free to move]
+
+### 2026-12-23T05:38:22Z took 2.19s
+$ travel 2 50 | travel 8 40 | walk up 1 | press A | text 40 | bag | look
+> travel 2 50
+  ran from ONIX lv52: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 8 40
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (19,55) facing DOWN; battle]
+
+### 2026-12-23T05:38:30Z took 6.66s
+$ fight 2 | travel 2 50 | travel 8 40 | walk up 1 | press A | text 40 | bag | look
+> fight 2
+  Wild ONIX used SLAM!
+  GYARADOS used SURF!
+  It’s super effective!
+  Wild ONIX fainted! /
+  GYARADOS gained 401 EXP. Points! /
+  HYPNO gained 401 EXP. Points! /
+  -> battle over
+> travel 2 50
+  ran from GRAVELER lv53: -> battle over
+  ran from ONIX lv50: -> battle over
+  stopped at (2, 36): a script or conversation started (use text): DEBUG put the MAX REVIVE in the ITEMS POCKET.
+> travel 8 40
+  ran from ONIX lv51: -> battle over
+  ran from GOLBAT lv50: -> battle over
+  at (8,40)
+> walk up 1
+  at (8,40), moved 0 of 1 (blocked or turned)
+> press A
+  frame=3973538
+> text 40
+  "DEBUG found one HP UP!"
+  "DEBUG put the HP UP in the ITEMS POCKET."
+  -> free to move
+> bag
+  ITEMS: AWAKENING x1, ETHER x1, SUPER_POTION x1, ANTIDOTE x2, MOON_STONE x1, MAX_REVIVE x1, HP_UP x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1, TM47 x1
+  BERRIES: -
+> look
+  VictoryRoad_Johto (8,40) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    31 +###....#####..#####..#+
+    32 +###vv#######..D###...#+
+    33 +###..########..##.#..#+
+    34 +#....########..##.D..#+
+    35 +#..##########...#....#+
+    36 +#.D#........#...#vvvv#+
+    37 +#..#........#..N.....#+
+    38 +#..###.###..##.......#+
+    39 +#......<.#...######..#+
+    40 +##..#..<@#..N.....#..#+
+    41 +###....<.#........#..#+
+    42 +#####..<.#####.####..#+
+    43 +########.............#+
+    44 +###########........###+
+    45 +######################+
+    46 +######################+
+    47 +######################+
+    48 +######################+
+    49 +#.#..########.##N.####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (8,40) facing UP; free to move]
+
+### 2026-12-23T05:38:32Z took 0.35s
+$ travel 4 30 | walk up 1 | press A | text 40 | travel 19 31 | walk up 1 | press A | text 40 | bag | look
+> travel 4 30
+  no way found from (8, 40) to (4,30): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (8,40) facing UP; free to move]
+
+### 2026-12-23T05:38:35Z took 1.66s
+$ travel 14 32 | travel 4 30 | walk up 1 | press A | text 40 | bag | look
+> travel 14 32
+  ran from GOLBAT lv51: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 4 30
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (9,43) facing RIGHT; battle]
+
+### 2026-12-23T05:38:39Z took 2.54s
+$ fight 1 | fight 1 | state
+> fight 1
+  Wild GOLBAT used MEAN LOOK!
+  GYARADOS can’t escape now!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 95/163 TOX, foe: GOLBAT lv51 HP bar 28/48 
+> fight 1
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS became confused!
+  GYARADOS is confused!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 65/163 TOX, foe: GOLBAT lv51 HP bar 8/48 
+> state
+  frame 3977665  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 9 y 43  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 65/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 47  hp 141/141   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (9,43) facing RIGHT; battle]
+
+### 2026-12-23T05:38:44Z took 3.62s
+$ fight 1 | travel 14 32 | travel 4 30 | walk up 1 | press A | text 40 | bag | look
+> fight 1
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS is already confused!
+  GYARADOS is confused!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 622 EXP. Points! /
+  HYPNO gained 622 EXP. Points! /
+  -> battle over
+> travel 14 32
+  ran from DONPHAN lv50: -> battle over
+  ran from ONIX lv49: -> battle over
+  stopped at (14, 18): a script or conversation started (use text): DEBUG put the HP UP in the ITEMS POCKET.
+> travel 4 30
+  no way found from (14, 18) to (4,30): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T05:38:45Z took 0.38s
+$ map
+> map
+  VictoryRoad_Johto (14,18) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +######################+
+     2 +######################+
+     3 +######################+
+     4 +######################+
+     5 +######################+
+     6 +##############D#######+
+     7 +############....######+
+     8 +#############..#######+
+     9 +#######..####..#######+
+    10 +######....##....######+
+    11 +#...N..##...........##+
+    12 +#D....####...........#+
+    13 +#...###############..#+
+    14 +##########........#..#+
+    15 +##......##....N...#..#+
+    16 +##......##..#####.#..#+
+    17 +##......##..#........#+
+    18 +####.#..##..#.@..#####+
+    19 +##...#......#####..###+
+    20 +##...##########...D###+
+    21 +###.......>.......####+
+    22 +####......>.....######+
+    23 +######################+
+    24 +######################+
+    25 +######################+
+    26 +######################+
+    27 +##...#################+
+    28 +#D......##############+
+    29 +#...N.....>.N.########+
+    30 +#...S.....>....####N##+
+    31 +###....#####..#####..#+
+    32 +###vv#######..D###...#+
+    33 +###..########..##.#..#+
+    34 +#....########..##.D..#+
+    35 +#..##########...#....#+
+    36 +#.D#........#...#vvvv#+
+    37 +#..#........#..N.....#+
+    38 +#..###.###..##.......#+
+    39 +#......<.#...######..#+
+    40 +##..#..<.#..N.....#..#+
+    41 +###....<.#........#..#+
+    42 +#####..<.#####.####..#+
+    43 +########.............#+
+    44 +###########........###+
+    45 +######################+
+    46 +######################+
+    47 +######################+
+    48 +######################+
+    49 +#.#..########.##N.####+
+    50 +#.D..########.###..###+
+    51 +##.....####........###+
+    52 +##......#####..#....##+
+    53 +##...##############..#+
+    54 +##...#......N.....#..#+
+    55 +###..#............#..#+
+    56 +###..###.###..##.##..#+
+    57 +###........#..##.....#+
+    58 +###...N....#..##....##+
+    59 +###.########..########+
+    60 +###..#..####..########+
+    61 +###..#........########+
+    62 +###vv#........########+
+    63 +###..#........########+
+    64 +###..###.#############+
+    65 +##....#..##.....######+
+    66 +##..S....#......######+
+    67 +###............#######+
+    68 +#######...D##.########+
+    69 +######################+
+    70 +######################+
+    71 +######################+
+    72 +######################+
+    73 +######################+
+    74 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T05:38:50Z took 1.23s
+$ use HP_UP HYPNO | state
+> use HP_UP HYPNO
+  chose party member 6: HYPNO lv47
+  -> now HYPNO 142/142
+> state
+  frame 3982209  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 18  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 62/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 47  hp 142/142   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T05:38:52Z took 0.28s
+$ travel 14 32 | travel 2 36 | look
+> travel 14 32
+  no way found from (14, 18) to (14,32): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T05:38:54Z took 0.46s
+$ walk down 1 | walk up 1 | look | travel 2 36 | look
+> walk down 1
+  at (14,18), moved 0 of 1 (blocked or turned)
+> walk up 1
+  at (14,17), moved 1 of 1
+> look
+  VictoryRoad_Johto (14,17) facing UP; free to move
+       0         1         2  
+       01234567890123456789012
+     8 #############..#######+
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#.@......#+
+    18 ####.#..##..#.D..#####+
+    19 ##...#......#####..###+
+    20 ##...##########...D###+
+    21 ###.......>.......####+
+    22 ####......>.....######+
+    23 ######################+
+    24 ######################+
+    25 ######################+
+    26 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+> travel 2 36
+  no way found from (14, 17) to (2,36): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (14,17) facing UP; free to move]
+
+### 2026-12-23T05:39:09Z took 12.59s
+$ lead HARIYAMA | grind 14 17 18 17 move 3 10 60 | state
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, WEEPINBELL, LUGIA, GYARADOS, HYPNO
+> grind 14 17 18 17 move 3 10 60
+  1. GRAVELER lv53: -> battle over  (lead lv50 213/213)
+  2. GRAVELER lv54: -> battle over  (lead lv50 213/213)
+  3. DONPHAN lv50: -> battle over  (lead lv50 187/213)
+  4. GRAVELER lv49: -> battle over  (lead lv50 187/213)
+  5. GOLBAT lv51: -> stopped: HARIYAMA is at 81/213 (at or below 60%)  (lead lv50 81/213)
+  Wild GOLBAT used MEAN LOOK!
+  MUSCLE can’t escape now!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 187/213 , foe: GOLBAT lv51 HP bar 38/48 
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 187/213 , foe: GOLBAT lv51 HP bar 29/48 
+  Wild GOLBAT used POISON FANG!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 152/213 , foe: GOLBAT lv51 HP bar 20/48 
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MUSCLE used SURF!
+  A critical hit!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 81/213 , foe: GOLBAT lv51 HP bar 2/48 
+  -> stopped: HARIYAMA is at 81/213 (at or below 60%)
+> state
+  frame 3993798  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 81/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 52/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (18,17) facing LEFT; battle]
+
+### 2026-12-23T05:39:13Z took 2.52s
+$ fight 3 | travel 14 6 | walk up 1 | frames 60 | look
+> fight 3
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE used SURF!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 933 EXP. Points! /
+  HYPNO gained 622 EXP. Points! /
+  -> battle over
+> travel 14 6
+  ran from ONIX lv52: -> menu
+  -> could not run; the battle is yours (b shows it)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=3996080
+> look
+  VictoryRoad_Johto (17,11) facing LEFT; battle
+              1         2  
+       34567890123456789012
+     2 ###################+
+     3 ###################+
+     4 ###################+
+     5 ###################+
+     6 ###########D#######+
+     7 #########....######+
+     8 ##########..#######+
+     9 ####..####..#######+
+    10 ###....##....######+
+    11 .N..##........@..##+
+    12 ...####...........#+
+    13 .###############..#+
+    14 #######........#..#+
+    15 .....##....N...#..#+
+    16 .....##..#####.#..#+
+    17 .....##..#........#+
+    18 #.#..##..#.D..#####+
+    19 ..#......#####..###+
+    20 ..##########...D###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+  text: ?È 48 ♂
+[VictoryRoad_Johto (17,11) facing LEFT; battle]
+
+### 2026-12-23T05:39:17Z took 2.12s
+$ run | travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | state
+> run
+  Got away safely! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=3996524
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=3997129
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3997277
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 3997877  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T05:39:27Z took 6.02s
+$ goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | lead HARIYAMA | grind 14 17 18 17 move 3 10 60 | state
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> goto 11 15
+  at (11,15)
+> goto 13 20
+  went through a door or map edge: now in Route23 (11,0)
+> goto 15 0
+  at (15,0)
+> walk up 1
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 60
+  frame=3998563
+> travel 15 17
+  ran from ONIX lv51: -> menu
+  -> could not run; the battle is yours (b shows it)
+> lead HARIYAMA
+  HARIYAMA is already first
+> grind 14 17 18 17 move 3 10 60
+  1. ONIX lv51: -> battle over  (lead lv50 171/213)
+  2. GOLBAT lv50: -> stopped: HARIYAMA is at 94/213 (at or below 60%)  (lead lv50 94/213)
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE became confused!
+  MUSCLE is confused!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 171/213 , foe: GOLBAT lv50 HP bar 37/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE is already confused!
+  MUSCLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you HARIYAMA 141/213 , foe: GOLBAT lv50 HP bar 37/48 
+  Wild GOLBAT used POISON FANG!
+  MUSCLE is badly poisoned!
+  MUSCLE snapped out of confusion!
+  MUSCLE used SURF!
+  MUSCLE is hurt by poison!
+  -> menu; you HARIYAMA 94/213 TOX, foe: GOLBAT lv50 HP bar 27/48 
+  -> stopped: HARIYAMA is at 94/213 (at or below 60%)
+> state
+  frame 4003534  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 94/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (18,17) facing LEFT; battle]
+
+### 2026-12-23T05:39:31Z took 3.10s
+$ switch GYARADOS | fight 1 | fight 1 | b
+> switch GYARADOS
+  GOLBAT♀
+  MUSCLE, OK! Come back!
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild GOLBAT’s ATTACK!
+  Wild GOLBAT used AIR CUTTER!
+  -> menu; out now: GYARADOS 146/163
+> fight 1
+  Wild GOLBAT used AIR CUTTER!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  -> menu; you GYARADOS 130/163 , foe: GOLBAT lv50 HP bar 7/48 
+> fight 1
+  Wild GOLBAT used AIR CUTTER!
+  A critical hit!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 457 EXP. Points! /
+  GYARADOS gained 305 EXP. Points! /
+  HYPNO gained 610 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[VictoryRoad_Johto (18,17) facing LEFT; free to move]
+
+### 2026-12-23T05:39:35Z took 1.79s
+$ lead GYARADOS | grind 14 17 18 17 move 2 10 55 | state
+> lead GYARADOS
+  party now: GYARADOS, TYPHLOSION, WEEPINBELL, LUGIA, HARIYAMA, HYPNO
+> grind 14 17 18 17 move 2 10 55
+  1. GOLBAT lv49: -> stopped: GYARADOS is at 73/163 (at or below 55%)  (lead lv48 73/163)
+  -> stopped: GYARADOS is at 73/163 (at or below 55%)
+> state
+  frame 4008016  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 17 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 73/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 93/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (17,17) facing RIGHT; battle]
+
+### 2026-12-23T05:39:38Z took 1.72s
+$ switch HYPNO | fight 3 | b | state
+> switch HYPNO
+  GOLBAT♂
+  GYARADOS, that’s enough! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  Wild GOLBAT used POISON FANG!
+  -> menu; out now: HYPNO 125/145
+> fight 3
+  Wild GOLBAT used POISON FANG!
+  HYPNO used PSYCHIC!
+  It’s super effective!
+  What will HYPNO do?
+  -> menu; you HYPNO 106/145 , foe: GOLBAT lv49 HP bar 11/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv48 hp 106/145 
+    foe: GOLBAT lv49 HP bar 11/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv48 73/163 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: HARIYAMA lv50 93/213 TOX
+    party 6: HYPNO lv48 106/145 
+    last text: What will HYPNO do?
+> state
+  frame 4009534  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 17 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 73/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 93/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 48  hp 106/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (17,17) facing RIGHT; battle]
+
+### 2026-12-23T05:39:53Z took 13.38s
+$ fight 3 | travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | lead HARIYAMA | grind 14 17 18 17 move 3 10 55 | state
+> fight 3
+  Wild GOLBAT used POISON FANG!
+  HYPNO used PSYCHIC!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 299 EXP. Points! /
+  HYPNO gained 897 EXP. Points! /
+  -> battle over
+> travel 14 6
+  ran from GRAVELER lv57: -> battle over
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=4011828
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4012434
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4012582
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> goto 11 15
+  at (11,15)
+> goto 13 20
+  went through a door or map edge: now in Route23 (11,0)
+> goto 15 0
+  at (15,0)
+> walk up 1
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 60
+  frame=4013868
+> travel 15 17
+  ran from GOLBAT lv49: -> menu
+  -> could not run; the battle is yours (b shows it)
+> lead HARIYAMA
+  lead works from the overworld only: battle
+> grind 14 17 18 17 move 3 10 55
+  1. GOLBAT lv49: -> battle over  (lead lv48 125/163)
+  2. SANDSLASH lv52: -> battle over  (lead lv48 105/163)
+  3. GOLBAT lv50: -> stopped: GYARADOS is at 83/163 (at or below 55%)  (lead lv48 83/163)
+  Wild GOLBAT used MEAN LOOK!
+  GYARADOS can’t escape now!
+  GYARADOS used WATERFALL!
+  -> menu; you GYARADOS 105/163 , foe: GOLBAT lv50 HP bar 36/48 
+  Wild GOLBAT used AIR CUTTER!
+  GYARADOS used WATERFALL!
+  -> menu; you GYARADOS 83/163 , foe: GOLBAT lv50 HP bar 23/48 
+  -> stopped: GYARADOS is at 83/163 (at or below 55%)
+> state
+  frame 4023359  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 83/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (14,17) facing LEFT; battle]
+
+### 2026-12-23T05:39:55Z took 0.64s
+$ switch HARIYAMA | fight 3 | fight 3 | state
+> switch HARIYAMA
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: GYARADOS 83/163
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 4023747  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 83/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (14,17) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:39:58Z took 2.01s
+$ press A | frames 90 | press B | frames 90 | press B | frames 90 | fight 1 | fight 1 | state
+> press A
+  frame=4023763
+> frames 90
+  frame=4023853
+> press B
+  frame=4023869
+> frames 90
+  frame=4023959
+> press B
+  frame=4023975
+> frames 90
+  frame=4024065
+> fight 1
+  Wild GOLBAT used POISON FANG!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  -> menu; you GYARADOS 64/163 , foe: GOLBAT lv50 HP bar 4/48 
+> fight 1
+  Wild GOLBAT used AIR CUTTER!
+  Wild GOLBAT’s attack missed!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 610 EXP. Points! /
+  HYPNO gained 610 EXP. Points! /
+  -> battle over
+> state
+  frame 4025739  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 48  hp 64/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 48  hp 145/145   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (14,17) facing LEFT; free to move]
+
+### 2026-12-23T05:40:06Z took 5.47s
+$ lead HARIYAMA | grind 14 17 18 17 move 3 10 55 | state
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, WEEPINBELL, LUGIA, GYARADOS, HYPNO
+> grind 14 17 18 17 move 3 10 55
+  1. GOLBAT lv51: -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it  (lead lv50 53/213)
+  Wild GOLBAT used MEAN LOOK!
+  MUSCLE can’t escape now!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 213/213 , foe: GOLBAT lv51 HP bar 38/48 
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE used SURF!
+  A critical hit!
+  -> menu; you HARIYAMA 213/213 , foe: GOLBAT lv51 HP bar 19/48 
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 213/213 , foe: GOLBAT lv51 HP bar 8/48 
+  Wild GOLBAT used AIR CUTTER!
+  A critical hit!
+  It’s super effective!
+  MUSCLE used SURF!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 933 EXP. Points! /
+  HYPNO gained 622 EXP. Points! /
+  HYPNO grew to LV. 49! /
+  HYPNO is trying to learn SWAGGER. /
+  But, HYPNO can’t learn more than four moves. /
+  Delete a move to make room for SWAGGER?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 4030224  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 53/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 64/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (16,17) facing RIGHT; battle]
+
+### 2026-12-23T05:40:07Z took 0.64s
+$ learn no | text 40 | state
+> learn no
+  HYPNO did not learn SWAGGER. /
+  -> battle over
+> text 40
+  -> free to move
+> state
+  frame 4030586  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 53/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 64/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (16,17) facing RIGHT; free to move]
+
+### 2026-12-23T05:40:11Z took 1.22s
+$ travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | state
+> travel 14 6
+  ran from ONIX lv52: -> menu
+  -> could not run; the battle is yours (b shows it)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=4031492
+> travel 13 0
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (19,11) facing UP; battle]
+
+### 2026-12-23T05:40:11Z took 0.34s
+$ grind 14 17 18 17 move 3 10 55 | state
+> grind 14 17 18 17 move 3 10 55
+  1. ONIX lv52: -> stopped: HARIYAMA is at 26/213 (at or below 55%)  (lead lv50 26/213)
+  -> stopped: HARIYAMA is at 26/213 (at or below 55%)
+> state
+  frame 4031492  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 26/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 64/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (19,11) facing UP; battle]
+
+### 2026-12-23T05:40:13Z took 1.23s
+$ fight 3 | state
+> fight 3
+  Wild ONIX used IRON TAIL!
+  Wild ONIX’s attack missed!
+  MUSCLE used SURF!
+  It’s super effective!
+  Wild ONIX fainted! /
+  MUSCLE gained a boosted 601 EXP. Points! /
+  HYPNO gained 401 EXP. Points! /
+  -> battle over
+> state
+  frame 4032480  overworld
+  map VictoryRoad_Johto (44.85)  x 19 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 26/213      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 64/163      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (19,11) facing UP; free to move]
+
+### 2026-12-23T05:40:17Z took 2.11s
+$ travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | state
+> travel 14 6
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=4032748
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4033354
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4033502
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 4034102  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T05:40:20Z took 0.95s
+$ goto 2 7 | press LEFT | press A | frames 200 | shot
+> goto 2 7
+  at (2,7)
+> press LEFT
+  frame=4034383
+> press A
+  frame=4034399
+> frames 200
+  frame=4034599
+> shot
+  .reclamation/emu/wren/shots/wren-1798004420624.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T05:40:23Z took 0.56s
+$ press DOWN | frames 20 | press A | frames 200 | shot
+> press DOWN
+  frame=4034617
+> frames 20
+  frame=4034637
+> press A
+  frame=4034653
+> frames 200
+  frame=4034853
+> shot
+  .reclamation/emu/wren/shots/wren-1798004423568.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T05:40:27Z took 0.99s
+$ press UP | frames 20 | press A | frames 90 | press A | frames 180 | press A | frames 180 | press A | frames 90 | shot | state
+> press UP
+  frame=4034871
+> frames 20
+  frame=4034891
+> press A
+  frame=4034907
+> frames 90
+  frame=4034997
+> press A
+  frame=4035013
+> frames 180
+  frame=4035193
+> press A
+  frame=4035209
+> frames 180
+  frame=4035389
+> press A
+  frame=4035405
+> frames 90
+  frame=4035495
+> shot
+  .reclamation/emu/wren/shots/wren-1798004427735.png
+> state
+  frame 4035497  not in the overworld (menu, battle or script screen)
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T05:40:31Z took 0.46s
+$ press A | frames 120 | shot
+> press A
+  frame=4035513
+> frames 120
+  frame=4035633
+> shot
+  .reclamation/emu/wren/shots/wren-1798004431924.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T05:40:35Z took 0.93s
+$ press A | frames 60 | press B | frames 200 | press B | frames 150 | text 30 | state
+> press A
+  frame=4035651
+> frames 60
+  frame=4035711
+> press B
+  frame=4035727
+> frames 200
+  frame=4035927
+> press B
+  frame=4035943
+> frames 150
+  frame=4036093
+> text 30
+  "Please come again!"
+  -> free to move
+> state
+  frame 4036133  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, GUST, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T05:40:49Z took 2.35s
+$ teach TM47 LUGIA GUST | state
+> teach TM47 LUGIA GUST
+  chose party member 4: LUGIA lv52
+  -> LUGIA now knows SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+> state
+  frame 4038465  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T05:40:53Z took 2.35s
+$ goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | state
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> goto 11 15
+  at (11,15)
+> goto 13 20
+  went through a door or map edge: now in Route23 (11,0)
+> goto 15 0
+  at (15,0)
+> walk up 1
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 60
+  frame=4039343
+> travel 15 17
+  ran from GRAVELER lv51: -> battle over
+  at (15,17)
+> state
+  frame 4040183  overworld
+  map VictoryRoad_Johto (44.85)  x 15 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 213/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,17) facing LEFT; free to move]
+
+### 2026-12-23T05:40:55Z took 2.15s
+$ grind 14 17 18 17 move 3 10 55 | state
+> grind 14 17 18 17 move 3 10 55
+  1. GOLBAT lv51: -> stopped: HARIYAMA is at 103/213 (at or below 55%)  (lead lv50 103/213)
+  Wild GOLBAT used POISON FANG!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 178/213 , foe: GOLBAT lv51 HP bar 38/48 
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 103/213 , foe: GOLBAT lv51 HP bar 29/48 
+  -> stopped: HARIYAMA is at 103/213 (at or below 55%)
+> state
+  frame 4041943  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 103/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,17) facing RIGHT; battle]
+
+### 2026-12-23T05:41:00Z took 3.73s
+$ switch GYARADOS | fight 1 | fight 1 | fight 1 | b
+> switch GYARADOS
+  GOLBAT♀
+  MUSCLE, OK! Come back!
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild GOLBAT’s ATTACK!
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS became confused!
+  -> menu; out now: GYARADOS 163/163
+> fight 1
+  Wild GOLBAT used AIR CUTTER!
+  GYARADOS is confused!
+  It hurt itself in its confusion!
+  -> menu; you GYARADOS 127/163 , foe: GOLBAT lv51 HP bar 29/48 
+> fight 1
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS is already confused!
+  GYARADOS is confused!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  -> menu; you GYARADOS 127/163 , foe: GOLBAT lv51 HP bar 12/48 
+> fight 1
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS is already confused!
+  GYARADOS snapped out of confusion!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 466 EXP. Points! /
+  GYARADOS gained 311 EXP. Points! /
+  HYPNO gained 622 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[VictoryRoad_Johto (15,17) facing RIGHT; free to move]
+
+### 2026-12-23T05:41:05Z took 1.46s
+$ travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | lead HYPNO | save | state
+> travel 14 6
+  ran from GOLBAT lv49: -> menu
+  -> could not run; the battle is yours (b shows it)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=4046959
+> travel 13 0
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T05:41:07Z took 0.44s
+$ run | travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | lead HYPNO | save | state
+> run
+  Can’t escape! /
+  -> menu
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T05:41:08Z took 0.34s
+$ b
+> b
+  WILD battle; battle
+    you: HARIYAMA lv50 hp 103/213 
+    foe: GOLBAT lv49 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv50 103/213 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 127/163 
+    party 6: HYPNO lv49 148/148 
+    last text: What will MUSCLE do?
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T05:41:10Z took 0.62s
+$ switch HYPNO | fight 3 | fight 3 | b
+> switch HYPNO
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: HARIYAMA 103/213
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv50 hp 103/213 
+    foe: GOLBAT lv49 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv50 103/213 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 127/163 
+    party 6: HYPNO lv49 148/148 
+    last text: What will MUSCLE do?
+[VictoryRoad_Johto (15,11) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:41:13Z took 1.54s
+$ press A | frames 90 | press B | frames 90 | press B | frames 90 | fight 3 | fight 3 | state
+> press A
+  frame=4047429
+> frames 90
+  frame=4047519
+> press B
+  frame=4047535
+> frames 90
+  frame=4047625
+> press B
+  frame=4047641
+> frames 90
+  frame=4047731
+> fight 3
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 103/213 , foe: GOLBAT lv49 HP bar 38/48 
+> fight 3
+  Wild GOLBAT used AIR CUTTER!
+  Wild GOLBAT’s attack missed!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 103/213 , foe: GOLBAT lv49 HP bar 29/48 
+> state
+  frame 4048699  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 50  hp 103/213     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 127/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T05:41:18Z took 3.49s
+$ fight 3 | fight 3 | fight 3 | state
+> fight 3
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE became confused!
+  MUSCLE is confused!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 103/213 , foe: GOLBAT lv49 HP bar 19/48 
+> fight 3
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE is already confused!
+  MUSCLE is confused!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 103/213 , foe: GOLBAT lv49 HP bar 11/48 
+> fight 3
+  Wild GOLBAT used POISON FANG!
+  MUSCLE snapped out of confusion!
+  MUSCLE used SURF!
+  A critical hit!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 897 EXP. Points! /
+  MUSCLE♂
+  MUSCLE grew to LV. 51! /
+  MUSCLE is trying to learn SEISMIC TOSS. /
+  But, MUSCLE can’t learn more than four moves. /
+  Delete a move to make room for SEISMIC TOSS?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 4051829  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 75/217      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 127/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T05:41:20Z took 1.02s
+$ learn KNOCK_OFF | text 40 | state
+> learn KNOCK_OFF
+  GOLBAT♂
+  1, 2, and… … … Poof! /
+  MUSCLE forgot KNOCK OFF. /
+  And… /
+  MUSCLE learned SEISMIC TOSS! /
+  HYPNO gained 598 EXP. Points! /
+  -> battle over
+> text 40
+  -> free to move
+> state
+  frame 4052639  overworld
+  map VictoryRoad_Johto (44.85)  x 15 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 75/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 127/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,11) facing LEFT; free to move]
+
+### 2026-12-23T05:41:23Z took 1.35s
+$ travel 14 6 | walk up 1 | frames 60 | look
+> travel 14 6
+  ran from RHYHORN lv52: -> battle over
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=4053559
+> look
+  Route23 (15,1) facing DOWN; free to move
+                1         2    
+       123456789012345678901234
+    -1          +++           +
+     0 #########...##D########+
+     1 ######..#...#.@########+
+     2 ######.#........#######+
+     3 ######.##..#.#..#######+
+     4 #####.#.#..#.#.########+
+     5 ######...#..#..########+
+     6 ######...#..#...#######+
+     7 #####..#.#.#.....######+
+     8 #####..#S#.#...#.######+
+     9 ######..#.#.#..#.######+
+    10 ######..#.#.#..#.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+    (18, 29) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE; (15,0)->VICTORY_ROAD_JOHTO
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (15,1) facing DOWN; free to move]
+
+### 2026-12-23T05:41:29Z took 4.00s
+$ travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | lead HYPNO | hold EXP_SHARE TYPHLOSION | save | state
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4054165
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4054313
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead HYPNO
+  party now: HYPNO, TYPHLOSION, WEEPINBELL, LUGIA, GYARADOS, HARIYAMA
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from HYPNO into the bag
+  chose party member 2: TYPHLOSION lv50
+  -> TYPHLOSION holds EXP_SHARE
+> save
+  saved
+> state
+  frame 4057695  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 49  hp 148/148     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147   @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T05:41:33Z took 2.41s
+$ goto 4 1 | text 20 | goto 6 6 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 4 1
+  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
+> text 20
+  "DEBUG saved the game."
+  -> free to move
+> goto 6 6
+  at (6,6)
+> walk up 1
+  at (6,6), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4058380
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 4059610
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 148/148 
+    foe: XATU lv54 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:41:35Z took 1.50s
+$ fight 2 | b
+> fight 2
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe XATU’s SP. DEF fell!
+  -> menu; you HYPNO 148/148 , foe: XATU lv54 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 148/148 
+    foe: XATU lv54 HP bar 22/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:41:37Z took 0.85s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR WILL withdrew XATU!
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  HYPNO used SHADOW BALL!
+  It doesn’t affect Foe GIRAFARIG…
+  -> menu; you HYPNO 148/148 , foe: GIRAFARIG lv56 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 148/148 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:41:40Z took 0.62s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: HYPNO 148/148
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv49 hp 148/148 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:41:42Z took 0.37s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1798004501974.png
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:41:45Z took 1.11s
+$ switch 2 | b
+> switch 2
+  GIRAFARIG♂
+  HYPNO, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe GIRAFARIG used CRUNCH!
+  -> menu; out now: TYPHLOSION 109/147
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv50 hp 109/147 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 109/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:41:48Z took 1.48s
+$ fight 4 | b
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  TYPHLOSION used FLAME WHEEL!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 44/147 , foe: GIRAFARIG lv56 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv50 hp 44/147 
+    foe: GIRAFARIG lv56 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:41:54Z took 1.36s
+$ fight 1 | b
+> fight 1
+  ELITE FOUR WILL withdrew GIRAFARIG!
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  TYPHLOSION used QUICK ATTACK!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 44/147 , foe: SLOWKING lv55 HP bar 45/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv50 hp 44/147 
+    foe: SLOWKING lv55 HP bar 45/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 176/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:41:57Z took 2.06s
+$ switch LUGIA | fight 1 | b
+> switch LUGIA
+  SLOWKING♂
+  TYPHLOSION, come back!
+  Go! LUGIA!
+  LUGIA
+  Foe SLOWKING used SURF!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; out now: LUGIA 125/176
+> fight 1
+  LUGIA used SAFEGUARD!
+  Ally’s party is covered by a veil!
+  Foe SLOWKING used THUNDER WAVE!
+  LUGIA’s party is protected by SAFEGUARD!
+  What will LUGIA do?
+  -> menu; you LUGIA 125/176 , foe: SLOWKING lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 125/176 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:02Z took 2.52s
+$ switch HYPNO | fight 2 | b
+> switch HYPNO
+  SLOWKING♂
+  LUGIA, that’s enough! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  Foe SLOWKING used THUNDER WAVE!
+  HYPNO’s party is protected by SAFEGUARD!
+  -> menu; out now: HYPNO 148/148
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING’s SP. DEF fell!
+  Foe SLOWKING used THUNDER WAVE!
+  HYPNO’s party is protected by SAFEGUARD!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you HYPNO 148/148 , foe: SLOWKING lv55 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 148/148 
+    foe: SLOWKING lv55 HP bar 30/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 12 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:04Z took 1.50s
+$ fight 2 | b
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING used THUNDER WAVE!
+  HYPNO’s party is protected by SAFEGUARD!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will HYPNO do?
+  -> menu; you HYPNO 148/148 , foe: SLOWKING lv55 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 148/148 
+    foe: SLOWKING lv55 HP bar 12/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 11 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:06Z took 1.08s
+$ fight 2 | b
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  HYPNO gained 321 EXP. Points! /
+  TYPHLOSION gained 1287 EXP. Points! /
+  LUGIA gained 321 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 148/148 
+    foe: SLOWKING lv55 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 10 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 148/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:10Z took 2.46s
+$ fight 2 | fight 2 | b
+> fight 2
+  Foe JYNX used ICE BEAM!
+  A critical hit!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  What will HYPNO do?
+  -> menu; you HYPNO 7/148 , foe: JYNX lv55 HP bar 11/48 
+> fight 2
+  ELITE FOUR WILL withdrew JYNX!
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  HYPNO used SHADOW BALL!
+  It doesn’t affect Foe GIRAFARIG…
+  -> menu; you HYPNO 7/148 , foe: GIRAFARIG lv56 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv49 hp 7/148 
+    foe: GIRAFARIG lv56 HP bar 25/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 8 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 7/148 
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:16Z took 0.99s
+$ fight 3 | b
+> fight 3
+  Foe GIRAFARIG used THUNDERBOLT!
+  A critical hit!
+  HYPNO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv49 hp 0/148 
+    foe: GIRAFARIG lv56 HP bar 25/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 8 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv49 0/148 FNT
+    party 2: LUGIA lv52 125/176 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv50 44/147 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 217/217 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:42:20Z took 2.46s
+$ switch 6 | fight 1 | fight 3 | b
+> switch 6
+  GIRAFARIG♂
+  Do it! MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 217/217
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe GIRAFARIG’s INNER FOCUS prevents flinching!
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  -> menu; you HARIYAMA 50/217 , foe: GIRAFARIG lv56 HP bar 16/48 
+> fight 3
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv51 hp 0/217 
+    foe: GIRAFARIG lv56 HP bar 16/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv51 0/217 FNT
+    party 2: LUGIA lv52 125/176 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv50 44/147 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv49 0/148 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:42:24Z took 1.44s
+$ switch 2 | fight 2 | b
+> switch 2
+  GIRAFARIG♂
+  Go for it, LUGIA!
+  LUGIA
+  What will LUGIA do?
+  -> menu; out now: LUGIA 125/176
+> fight 2
+  LUGIA used STEEL WING!
+  Foe GIRAFARIG used AGILITY!
+  Foe GIRAFARIG’s SPEED sharply rose!
+  What will LUGIA do?
+  -> menu; you LUGIA 125/176 , foe: GIRAFARIG lv56 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 125/176 
+    foe: GIRAFARIG lv56 HP bar 4/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv49 0/148 FNT
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 0/217 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:26Z took 1.09s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe GIRAFARIG’s FULL RESTORE restored health!
+  LUGIA used STEEL WING!
+  -> menu; you LUGIA 125/176 , foe: GIRAFARIG lv56 HP bar 34/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 125/176 
+    foe: GIRAFARIG lv56 HP bar 34/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 23 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv49 0/148 FNT
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 125/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 0/217 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:30Z took 1.18s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA used STEEL WING!
+  What will LUGIA do?
+  -> menu; you LUGIA 64/176 , foe: GIRAFARIG lv56 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 64/176 
+    foe: GIRAFARIG lv56 HP bar 22/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv49 0/148 FNT
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 64/176 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 0/217 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:34Z took 1.40s
+$ fight 3 | b
+> fight 3
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA is paralyzed! It may be unable to move!
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  -> menu; you LUGIA 90/176 PAR, foe: GIRAFARIG lv56 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 90/176 PAR
+    foe: GIRAFARIG lv56 HP bar 22/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv49 0/148 FNT
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 90/176 PAR
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 0/217 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:37Z took 1.19s
+$ fight 4 | b
+> fight 4
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA used HYDRO PUMP!
+  LUGIA’s attack missed!
+  What will LUGIA do?
+  -> menu; you LUGIA 32/176 PAR, foe: GIRAFARIG lv56 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 32/176 PAR
+    foe: GIRAFARIG lv56 HP bar 22/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv49 0/148 FNT
+    party 2: TYPHLOSION lv50 44/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 32/176 PAR
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 0/217 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:42:41Z took 0.95s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used CRUNCH!
+  It’s super effective!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv52 hp 0/176 
+    foe: GIRAFARIG lv56 HP bar 22/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv52 0/176 FNT
+    party 2: HARIYAMA lv51 0/217 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv50 44/147 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv49 0/148 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:42:49Z took 1.58s
+$ switch 4 | fight 1 | b
+> switch 4
+  GIRAFARIG♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 44/147
+> fight 1
+  TYPHLOSION used QUICK ATTACK!
+  Foe GIRAFARIG used THUNDERBOLT!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv50 hp 0/147 
+    foe: GIRAFARIG lv56 HP bar 14/48 
+      move 1: QUICK_ATTACK NORMAL pp 28 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv50 0/147 FNT
+    party 2: HARIYAMA lv51 0/217 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 0/176 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv49 0/148 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:42:53Z took 2.21s
+$ switch 5 | fight 2 | b
+> switch 5
+  GIRAFARIG♂
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe GIRAFARIG’s ATTACK!
+  -> menu; out now: GYARADOS 163/163
+> fight 2
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv48 hp 0/163 
+    foe: GIRAFARIG lv56 HP bar 14/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv48 0/163 FNT
+    party 2: HARIYAMA lv51 0/217 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv52 0/176 FNT
+    party 5: TYPHLOSION lv50 0/147 FNT
+    party 6: HYPNO lv49 0/148 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:42:59Z took 2.00s
+$ switch 3 | use MAX_REVIVE HARIYAMA | b
+> switch 3
+  GIRAFARIG♂
+  Go for it, WEEPINBELL!
+  WEEPINBELL♀
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 111/111
+> use MAX_REVIVE HARIYAMA
+  chose party member 2: HARIYAMA lv51
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv41 hp 0/111 
+    foe: GIRAFARIG lv56 HP bar 14/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv41 0/111 FNT
+    party 2: HARIYAMA lv51 217/217 
+    party 3: GYARADOS lv48 0/163 FNT
+    party 4: LUGIA lv52 0/176 FNT
+    party 5: TYPHLOSION lv50 0/147 FNT
+    party 6: HYPNO lv49 0/148 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:43:03Z took 2.67s
+$ switch 2 | fight 1 | fight 4 | b
+> switch 2
+  GIRAFARIG♂
+  Go for it, MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 217/217
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe GIRAFARIG’s INNER FOCUS prevents flinching!
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  -> menu; you HARIYAMA 33/217 , foe: GIRAFARIG lv56 HP bar 5/48 
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
+  DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T05:43:29Z took 4.00s
+$ text 100 | hold EXP_SHARE HYPNO | lead HARIYAMA | goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | state
+> text 100
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> hold EXP_SHARE HYPNO
+  took EXP_SHARE from TYPHLOSION into the bag
+  chose party member 1: HYPNO lv49
+  -> HYPNO holds EXP_SHARE
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, WEEPINBELL, LUGIA, GYARADOS, HYPNO
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> goto 11 15
+  at (11,15)
+> goto 13 20
+  went through a door or map edge: now in Route23 (11,0)
+> goto 15 0
+  at (15,0)
+> walk up 1
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 60
+  frame=4090811
+> travel 15 17
+  ran from ONIX lv49: -> menu
+  -> could not run; the battle is yours (b shows it)
+> state
+  frame 4091770  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 17 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 188/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (17,17) facing LEFT; battle]
+
+### 2026-12-23T05:43:40Z took 8.77s
+$ fight 3 | grind 14 17 18 17 move 3 10 55 | state
+> fight 3
+  MUSCLE used SURF!
+  It’s super effective!
+  Wild ONIX fainted! /
+  MUSCLE gained a boosted 567 EXP. Points! /
+  HYPNO gained 378 EXP. Points! /
+  -> battle over
+> grind 14 17 18 17 move 3 10 55
+  1. ONIX lv49: -> battle over  (lead lv51 176/217)
+  2. ONIX lv52: -> battle over  (lead lv51 176/217)
+  3. ONIX lv51: -> battle over  (lead lv51 176/217)
+  4. GOLBAT lv50: -> stopped: HARIYAMA is at 84/217 (at or below 55%)  (lead lv51 84/217)
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE became confused!
+  MUSCLE is confused!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 176/217 , foe: GOLBAT lv50 HP bar 38/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE is already confused!
+  MUSCLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you HARIYAMA 147/217 , foe: GOLBAT lv50 HP bar 38/48 
+  Wild GOLBAT used POISON FANG!
+  MUSCLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you HARIYAMA 84/217 , foe: GOLBAT lv50 HP bar 38/48 
+  -> stopped: HARIYAMA is at 84/217 (at or below 55%)
+> state
+  frame 4100384  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 84/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,17) facing RIGHT; battle]
+
+### 2026-12-23T05:43:45Z took 3.45s
+$ switch TYPHLOSION | fight 4 | fight 4 | fight 4 | state
+> switch TYPHLOSION
+  GOLBAT♀
+  MUSCLE, come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Wild GOLBAT used CONFUSE RAY!
+  TYPHLOSION became confused!
+  -> menu; out now: TYPHLOSION 147/147
+> fight 4
+  TYPHLOSION is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used CONFUSE RAY!
+  TYPHLOSION is already confused!
+  -> menu; you TYPHLOSION 130/147 , foe: GOLBAT lv50 HP bar 38/48 
+> fight 4
+  TYPHLOSION is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used POISON FANG!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 85/147 , foe: GOLBAT lv50 HP bar 38/48 
+> fight 4
+  TYPHLOSION is confused!
+  TYPHLOSION used FLAME WHEEL!
+  Wild GOLBAT used POISON FANG!
+  TYPHLOSION is badly poisoned!
+  TYPHLOSION is hurt by poison!
+  -> menu; you TYPHLOSION 52/147 TOX, foe: GOLBAT lv50 HP bar 18/48 
+> state
+  frame 4103852  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 84/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 52/147      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,17) facing RIGHT; battle]
+
+### 2026-12-23T05:43:50Z took 3.66s
+$ switch LUGIA | fight 2 | fight 2 | travel 14 6 | walk up 1 | frames 60 | state
+> switch LUGIA
+  GOLBAT♀
+  TYPHLOSION, OK! Come back!
+  Go for it, LUGIA!
+  LUGIA
+  Wild GOLBAT used POISON FANG!
+  What will LUGIA do?
+  -> menu; out now: LUGIA 157/176
+> fight 2
+  LUGIA used STEEL WING!
+  Wild GOLBAT used POISON FANG!
+  -> menu; you LUGIA 139/176 , foe: GOLBAT lv50 HP bar 3/48 
+> fight 2
+  LUGIA used STEEL WING!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 304 EXP. Points! /
+  TYPHLOSION gained 203 EXP. Points! /
+  LUGIA gained 203 EXP. Points! /
+  HYPNO gained 610 EXP. Points! /
+  -> battle over
+> travel 14 6
+  ran from GRAVELER lv52: -> battle over
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=4107067
+> state
+  frame 4107067  overworld
+  map Route23 (3.42)  x 15 y 1  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 84/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 49/147      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 139/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[Route23 (15,1) facing DOWN; free to move]
+
+### 2026-12-23T05:44:04Z took 12.68s
+$ travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | grind 14 17 18 17 move 3 12 55 | state
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4107672
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4107820
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> goto 11 15
+  at (11,15)
+> goto 13 20
+  went through a door or map edge: now in Route23 (11,0)
+> goto 15 0
+  at (15,0)
+> walk up 1
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 60
+  frame=4109106
+> travel 15 17
+  ran from GRAVELER lv53: -> battle over
+  at (15,17)
+> grind 14 17 18 17 move 3 12 55
+  1. RHYDON lv52: -> battle over  (lead lv51 217/217)
+  2. GOLBAT lv51: -> stopped: HARIYAMA is at 67/217 (at or below 55%)  (lead lv51 67/217)
+  Wild GOLBAT used MEAN LOOK!
+  MUSCLE can’t escape now!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 217/217 , foe: GOLBAT lv51 HP bar 39/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE became confused!
+  MUSCLE is confused!
+  It hurt itself in its confusion!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 186/217 , foe: GOLBAT lv51 HP bar 39/48 
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE snapped out of confusion!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 186/217 , foe: GOLBAT lv51 HP bar 31/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE became confused!
+  MUSCLE is confused!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 186/217 , foe: GOLBAT lv51 HP bar 23/48 
+  Wild GOLBAT used POISON FANG!
+  MUSCLE snapped out of confusion!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 153/217 , foe: GOLBAT lv51 HP bar 15/48 
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 67/217 , foe: GOLBAT lv51 HP bar 6/48 
+  -> stopped: HARIYAMA is at 67/217 (at or below 55%)
+> state
+  frame 4117804  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 67/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,17) facing LEFT; battle]
+
+### 2026-12-23T05:44:07Z took 1.44s
+$ fight 3 | state
+> fight 3
+  Wild GOLBAT used POISON FANG!
+  MUSCLE is badly poisoned!
+  MUSCLE used SURF!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 933 EXP. Points! /
+  HYPNO gained 622 EXP. Points! /
+  -> battle over
+> state
+  frame 4118880  overworld
+  map VictoryRoad_Johto (44.85)  x 15 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 31/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 49  hp 148/148   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (15,17) facing LEFT; free to move]
+
+### 2026-12-23T05:44:24Z took 14.03s
+$ lead LUGIA | grind 14 17 18 17 move 2 12 50 | state
+> lead LUGIA
+  party now: LUGIA, TYPHLOSION, WEEPINBELL, HARIYAMA, GYARADOS, HYPNO
+> grind 14 17 18 17 move 2 12 50
+  1. ONIX lv50: -> battle over  (lead lv52 153/176)
+  2. ONIX lv49: -> battle over  (lead lv52 153/176)
+  3. GOLBAT lv50: -> battle over  (lead lv52 132/176)
+  4. SANDSLASH lv52: -> battle over  (lead lv52 97/176)
+  5. GOLBAT lv50: -> stopped: LUGIA is at 77/176 (at or below 50%)  (lead lv52 77/176)
+  LUGIA used STEEL WING!
+  Wild GOLBAT used AIR CUTTER!
+  -> menu; you LUGIA 77/176 , foe: GOLBAT lv50 HP bar 31/48 
+  -> stopped: LUGIA is at 77/176 (at or below 50%)
+> state
+  frame 4133254  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 52  hp 77/176      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 22/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (18,17) facing LEFT; battle]
+
+### 2026-12-23T05:44:28Z took 2.13s
+$ fight 2 | fight 2 | travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | grind 14 17 18 17 move 2 12 50 | state
+> fight 2
+  LUGIA used STEEL WING!
+  Wild GOLBAT used POISON FANG!
+  LUGIA is badly poisoned!
+  LUGIA is hurt by poison!
+  What will LUGIA do?
+  -> menu; you LUGIA 49/176 TOX, foe: GOLBAT lv50 HP bar 15/48 
+> fight 2
+  LUGIA used STEEL WING!
+  LUGIA’s DEFENSE rose!
+  Wild GOLBAT used MEAN LOOK!
+  LUGIA can’t escape now!
+  LUGIA is hurt by poison!
+  -> menu; you LUGIA 27/176 TOX, foe: GOLBAT lv50 HP bar 1/48 
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (18,17) facing LEFT; battle]
+
+### 2026-12-23T05:44:37Z took 6.84s
+$ fight 2 | travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | goto 11 16 | goto 11 15 | goto 13 20 | goto 15 0 | walk up 1 | frames 60 | travel 15 17 | grind 14 17 18 17 move 2 12 50 | state
+> fight 2
+  LUGIA used STEEL WING!
+  Wild GOLBAT fainted! /
+  LUGIA gained 610 EXP. Points! /
+  HYPNO gained 610 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=4136288
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4136893
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4137041
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> goto 11 15
+  at (11,15)
+> goto 13 20
+  went through a door or map edge: now in Route23 (11,0)
+> goto 15 0
+  at (15,0)
+> walk up 1
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 60
+  frame=4138327
+> travel 15 17
+  ran from ONIX lv52: -> battle over
+  at (15,17)
+> grind 14 17 18 17 move 2 12 50
+  1. GRAVELER lv50: -> battle over  (lead lv52 0/176)
+  -> stopped: the lead is below 50% HP
+> state
+  frame 4142053  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 17  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 52  hp 0/176       SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+[VictoryRoad_Johto (16,17) facing LEFT; free to move]
+
+### 2026-12-23T05:44:44Z took 3.27s
+$ travel 14 6 | walk up 1 | frames 60 | travel 13 0 | goto 12 -1 | goto 11 6 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | lead HYPNO | save | state
+> travel 14 6
+  at (14,6)
+> walk up 1
+  went through a warp to Route23 (15,1)
+> frames 60
+  frame=4142394
+> travel 13 0
+  at (12,0), facing RIGHT toward (13,0) (press A to talk or read)
+> goto 12 -1
+  went through a door or map edge: now in IndigoPlateau_Exterior (12,19)
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4142999
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4143147
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead HYPNO
+  party now: HYPNO, TYPHLOSION, WEEPINBELL, HARIYAMA, GYARADOS, LUGIA
+> save
+  saved
+> state
+  frame 4145189  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T05:44:49Z took 3.52s
+$ goto 4 1 | text 20 | goto 6 6 | walk up 1 | press A | text 60 | wait battle-menu 1500 | fight 2 | b
+> goto 4 1
+  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
+> text 20
+  "DEBUG saved the game."
+  -> free to move
+> goto 6 6
+  at (6,6)
+> walk up 1
+  at (6,6), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4145874
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 4147104
+> fight 2
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  What will HYPNO do?
+  -> menu; you HYPNO 151/151 , foe: XATU lv54 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv50 hp 151/151 
+    foe: XATU lv54 HP bar 16/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 217/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 176/176 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:44:53Z took 1.26s
+$ switch HARIYAMA | b
+> switch HARIYAMA
+  XATU♂
+  HYPNO, OK! Come back!
+  Go for it, MUSCLE!
+  MUSCLE♂
+  ELITE FOUR WILL withdrew XATU!
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  -> menu; out now: HARIYAMA 217/217
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv51 hp 217/217 
+    foe: GIRAFARIG lv56 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 217/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 176/176 
+    last text: What will MUSCLE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:44:57Z took 2.03s
+$ fight 4 | b
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE’s SP. DEF fell!
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 43/217 , foe: GIRAFARIG lv56 HP bar 23/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv51 hp 43/217 
+    foe: GIRAFARIG lv56 HP bar 23/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 176/176 
+    last text: What will MUSCLE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:04Z took 1.69s
+$ switch LUGIA | b
+> switch LUGIA
+  GIRAFARIG♂
+  MUSCLE, OK! Come back!
+  Do it! LUGIA!
+  LUGIA
+  Foe GIRAFARIG used PSYCHIC!
+  It’s not very effective…
+  -> menu; out now: LUGIA 158/176
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 158/176 
+    foe: GIRAFARIG lv56 HP bar 23/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 158/176 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:07Z took 1.85s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  LUGIA’s DEFENSE rose!
+  Foe GIRAFARIG used AGILITY!
+  Foe GIRAFARIG’s SPEED sharply rose!
+  -> menu; you LUGIA 158/176 , foe: GIRAFARIG lv56 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 158/176 
+    foe: GIRAFARIG lv56 HP bar 10/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 158/176 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:09Z took 1.43s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe GIRAFARIG’s FULL RESTORE restored health!
+  LUGIA used STEEL WING!
+  A critical hit!
+  What will LUGIA do?
+  -> menu; you LUGIA 158/176 , foe: GIRAFARIG lv56 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 158/176 
+    foe: GIRAFARIG lv56 HP bar 21/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 23 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 158/176 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:12Z took 1.52s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA used STEEL WING!
+  -> menu; you LUGIA 100/176 , foe: GIRAFARIG lv56 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 100/176 
+    foe: GIRAFARIG lv56 HP bar 8/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 100/176 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:16Z took 1.99s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA used STEEL WING!
+  Foe GIRAFARIG fainted! /
+  HYPNO gained 894 EXP. Points! /
+  MUSCLE gained a boosted 670 EXP. Points! /
+  LUGIA gained 447 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 42/176 
+    foe: GIRAFARIG lv56 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 21 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:20Z took 1.42s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  GIRAFARIG♂
+  LUGIA, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR WILL sent out JYNX!
+  JYNX♀
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 147/147
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv50 hp 147/147 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:22Z took 1.21s
+$ fight 4 | b
+> fight 4
+  Foe JYNX used LOVELY KISS!
+  TYPHLOSION fell asleep!
+  TYPHLOSION is fast asleep.
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 147/147 SLP, foe: JYNX lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv50 hp 147/147 SLP
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HYPNO lv50 151/151 
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:27Z took 2.86s
+$ switch HYPNO | fight 2 | b
+> switch HYPNO
+  JYNX♀
+  TYPHLOSION, that’s enough! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  Foe JYNX used PSYCHIC!
+  It’s not very effective…
+  -> menu; out now: HYPNO 123/151
+> fight 2
+  Foe JYNX used ICE BEAM!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe JYNX’s SP. DEF fell!
+  What will HYPNO do?
+  -> menu; you HYPNO 58/151 , foe: JYNX lv55 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv50 hp 58/151 
+    foe: JYNX lv55 HP bar 4/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv50 58/151 
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:29Z took 1.22s
+$ fight 2 | b
+> fight 2
+  Foe JYNX used ICE BEAM!
+  HYPNO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv50 hp 0/151 
+    foe: JYNX lv55 HP bar 4/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: LUGIA lv52 42/176 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv50 147/147 SLP
+    party 5: GYARADOS lv48 163/163 
+    party 6: HARIYAMA lv51 43/217 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:45:32Z took 1.48s
+$ switch 6 | fight 1 | b
+> switch 6
+  JYNX♀
+  Your foe’s weak! Get ’em, MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 43/217
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe JYNX fainted! /
+  TYPHLOSION gained 807 EXP. Points! /
+  MUSCLE gained a boosted 1210 EXP. Points! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv51 hp 43/217 
+    foe: JYNX lv55 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:43Z took 1.20s
+$ switch WEEPINBELL | b
+> switch WEEPINBELL
+  JYNX♀
+  MUSCLE, good! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 111/111
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv41 hp 111/111 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: What will WEEPINBELL do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:45Z took 1.15s
+$ fight 3 | b
+> fight 3
+  WEEPINBELL used SLEEP POWDER!
+  Foe SLOWKING fell asleep!
+  Foe SLOWKING is fast asleep.
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 111/111 , foe: SLOWKING lv55 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv41 hp 111/111 
+    foe: SLOWKING lv55 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: What will WEEPINBELL do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:48Z took 1.24s
+$ fight 1 | b
+> fight 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe SLOWKING is fast asleep.
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 111/111 , foe: SLOWKING lv55 HP bar 44/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv41 hp 111/111 
+    foe: SLOWKING lv55 HP bar 44/48 SLP
+      move 1: VINE_WHIP GRASS pp 9 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 43/217 
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 42/176 
+    last text: What will WEEPINBELL do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:45:53Z took 1.62s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  SLOWKING♂
+  WEEPINBELL, come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe SLOWKING woke up!
+  Foe SLOWKING used PSYCHIC!
+  It’s super effective!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: HARIYAMA 0/217
+> fight 1
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv51 hp 0/217 
+    foe: SLOWKING lv55 HP bar 44/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv51 0/217 FNT
+    party 2: LUGIA lv52 42/176 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv50 147/147 SLP
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv50 0/151 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:45:59Z took 2.54s
+$ switch 2 | fight 3 | b
+> switch 2
+  SLOWKING♂
+  Go! LUGIA!
+  LUGIA
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will LUGIA do?
+  -> menu; out now: LUGIA 42/176
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe SLOWKING used SURF!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you LUGIA 81/176 , foe: SLOWKING lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 81/176 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 21 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 0/217 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 81/176 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:46:02Z took 1.24s
+$ fight 3 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe SLOWKING used THUNDER WAVE!
+  LUGIA is paralyzed! It may be unable to move!
+  -> menu; you LUGIA 169/176 PAR, foe: SLOWKING lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 169/176 PAR
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 21 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 0/217 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 169/176 PAR
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:46:10Z took 1.79s
+$ switch WEEPINBELL | b
+> switch WEEPINBELL
+  SLOWKING♂
+  LUGIA, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 111/111
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv41 hp 111/111 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 9 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 0/217 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 169/176 PAR
+    last text: What will WEEPINBELL do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:46:12Z took 1.32s
+$ fight 3 | b
+> fight 3
+  WEEPINBELL used SLEEP POWDER!
+  Foe SLOWKING fell asleep!
+  Foe SLOWKING is fast asleep.
+  -> menu; you WEEPINBELL 111/111 , foe: SLOWKING lv55 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv41 hp 111/111 
+    foe: SLOWKING lv55 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 9 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 13 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 147/147 SLP
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 0/217 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 169/176 PAR
+    last text: What will WEEPINBELL do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:46:16Z took 2.51s
+$ switch TYPHLOSION | fight 2 | b
+> switch TYPHLOSION
+  SLOWKING♂
+  WEEPINBELL, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe SLOWKING is fast asleep.
+  -> menu; out now: TYPHLOSION 147/147
+> fight 2
+  TYPHLOSION is fast asleep.
+  Foe SLOWKING woke up!
+  Foe SLOWKING used SURF!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv50 hp 0/147 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv50 0/147 FNT
+    party 2: HARIYAMA lv51 0/217 FNT
+    party 3: LUGIA lv52 169/176 PAR
+    party 4: WEEPINBELL lv41 111/111 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv50 0/151 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:46:23Z took 3.74s
+$ switch 3 | fight 2 | fight 2 | fight 2 | b
+> switch 3
+  SLOWKING♂
+  Go! LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 169/176
+> fight 2
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  LUGIA used STEEL WING!
+  LUGIA’s attack missed!
+  -> menu; you LUGIA 169/176 PAR, foe: SLOWKING lv55 HP bar 48/48 
+> fight 2
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  LUGIA is paralyzed! It can’t move!
+  -> menu; you LUGIA 169/176 PAR, foe: SLOWKING lv55 HP bar 48/48 
+> fight 2
+  Foe SLOWKING used SURF!
+  LUGIA used STEEL WING!
+  LUGIA’s attack missed!
+  -> menu; you LUGIA 52/176 PAR, foe: SLOWKING lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv52 hp 52/176 PAR
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 0/147 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 0/217 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 52/176 PAR
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:46:26Z took 1.18s
+$ fight 4 | b
+> fight 4
+  Foe SLOWKING used SURF!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv52 hp 0/176 
+    foe: SLOWKING lv55 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv52 0/176 FNT
+    party 2: HARIYAMA lv51 0/217 FNT
+    party 3: TYPHLOSION lv50 0/147 FNT
+    party 4: WEEPINBELL lv41 111/111 
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv50 0/151 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:46:31Z took 2.37s
+$ switch 4 | fight 3 | fight 1 | b
+> switch 4
+  SLOWKING♂
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 111/111
+> fight 3
+  WEEPINBELL used SLEEP POWDER!
+  Foe SLOWKING fell asleep!
+  Foe SLOWKING is fast asleep.
+  -> menu; you WEEPINBELL 111/111 , foe: SLOWKING lv55 HP bar 48/48 SLP
+> fight 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe SLOWKING is fast asleep.
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 111/111 , foe: SLOWKING lv55 HP bar 47/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv41 hp 111/111 
+    foe: SLOWKING lv55 HP bar 47/48 SLP
+      move 1: VINE_WHIP GRASS pp 8 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 12 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HYPNO lv50 0/151 FNT
+    party 2: TYPHLOSION lv50 0/147 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv51 0/217 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: LUGIA lv52 0/176 FNT
+    last text: What will WEEPINBELL do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T05:46:35Z took 2.65s
+$ fight 1 | fight 1 | fight 1 | fight 1 | b
+> fight 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe SLOWKING is fast asleep.
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 111/111 , foe: SLOWKING lv55 HP bar 47/48 SLP
+> fight 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe SLOWKING woke up!
+  Foe SLOWKING used SURF!
+  A critical hit!
+  It’s not very effective…
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 1
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 1
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv41 hp 0/111 
+    foe: SLOWKING lv55 HP bar 44/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 12 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv41 0/111 FNT
+    party 2: HARIYAMA lv51 0/217 FNT
+    party 3: TYPHLOSION lv50 0/147 FNT
+    party 4: LUGIA lv52 0/176 FNT
+    party 5: GYARADOS lv48 163/163 
+    party 6: HYPNO lv50 0/151 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T05:46:39Z took 2.88s
+$ switch 5 | fight 4 | fight 2 | fight 2 | fight 2 | b
+> switch 5
+  SLOWKING♂
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe SLOWKING’s ATTACK!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 163/163
+> fight 4
+  GYARADOS used WHIRLPOOL!
+  GYARADOS’s attack missed!
+  Foe SLOWKING used PSYCHIC!
+  GYARADOS fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
+  DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 2
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 2
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 2
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T05:46:42Z took 0.86s
+$ text 100 | state | bag | shot
+> text 100
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 4180293  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+> bag
+  ITEMS: AWAKENING x1, ETHER x1, SUPER_POTION x1, ANTIDOTE x2, MOON_STONE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/wren/shots/wren-1798004802251.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T05:46:45Z took 0.93s
+$ save | state
+> save
+  saved
+> state
+  frame 4180953  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
