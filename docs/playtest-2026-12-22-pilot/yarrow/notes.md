@@ -10,3 +10,5 @@ Prior knowledge of this particular game's story: nothing beyond the briefing. (I
 - 11m: healed at Pokemon Center (south of the tower area). Next: find Underground entrance. No clue on screen says where it is; I will explore.
 - 12m: Underground found (grey house west of Pokemon Center). Its building had no sign I saw; I found it by trying doors. BASEMENT KEY opened the orange door at the far end.
 - 13-15m: rival (SILVER) ambushed in basement; battle. Lost Typhlosion (fainted to Magneton after Meganium), won overall. Hesitation: Piloswine has no Ground move here.
+- 19m: basement shutter puzzle. CLUE (grunt): "Open one shutter, another closes." Found switches labelled 1,2,3 (no order clue seen yet). Turned on 2, then 1, then 3; exploring to see what opened. Hesitation: no map of which switch moves which shutter.
+- 21m: CLUE (second grunt): "The switch on the end is the one to press first, but..." Turning all off, then SWITCH 3 (an end) first, then 2, then 1. Hesitation: two ends (1 and 3), and the sentence trails off.

@@ -49234,3 +49234,1845 @@ $ frames 200 | press A | frames 200 | b
     last text: MUSCLE gained a boosted 2223 EXP. Points! /
 [TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T04:01:43Z took 0.31s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797998503674.png
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:01:46Z took 0.52s
+$ press A | frames 300 | b
+> press A
+  frame=2176060
+> frames 300
+  frame=2176360
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv36 hp 0/109 
+    foe: WEEZING lv40 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: PSYCHIC PSYCHC pp 7 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv36 0/109 FNT
+    party 2: WEEPINBELL lv24 68/68 
+    party 3: SUDOWOODO lv29 87/87 
+    party 4: HARIYAMA lv39 86/167 
+    party 5: TYPHLOSION lv36 107/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: MUSCLE gained a boosted 2223 EXP. Points! /
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:01:47Z took 0.27s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797998507752.png
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:01:51Z took 0.82s
+$ press A | frames 90 | switch HARIYAMA | b
+> press A
+  frame=2176378
+> frames 90
+  frame=2176468
+> switch HARIYAMA
+  WEEZING♂
+  Go! MUSCLE!
+  MUSCLE♂
+  TEAM ROCKET EXECUTIVE sent out VICTREEBEL!
+  VICTREEBEL♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 86/167
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv39 hp 86/167 
+    foe: VICTREEBEL lv40 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv39 86/167 
+    party 2: WEEPINBELL lv24 68/68 
+    party 3: SUDOWOODO lv29 87/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 107/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: What will MUSCLE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:01:55Z took 2.64s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  VICTREEBEL♂
+  MUSCLE, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe VICTREEBEL used RAZOR LEAF!
+  It’s not very effective…
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 91/107
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL was burned!
+  Foe VICTREEBEL used RAZOR LEAF!
+  It’s not very effective…
+  Foe VICTREEBEL is hurt by its burn!
+  Foe VICTREEBEL fainted! /
+  MUSCLE gained a boosted 1225 EXP. Points! /
+  MUSCLE grew to LV. 40! /
+  MUSCLE is trying to learn BELLY DRUM. /
+  But, MUSCLE can’t learn more than four moves. /
+  Delete a move to make room for BELLY DRUM?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv36 hp 76/107 
+    foe: VICTREEBEL lv40 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 23 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv24 68/68 
+    party 3: SUDOWOODO lv29 87/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: Delete a move to make room for BELLY DRUM?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:01:57Z took 0.71s
+$ learn no | text 80 | state
+> learn no
+  MUSCLE did not learn BELLY DRUM. /
+  TYPHLOSION gained 817 EXP. Points! /
+  TEAM ROCKET EXECUTIVE is about to use GYARADOS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 2180536  not in the overworld (menu, battle or script screen)
+  map TeamRocketBase_B3F (43.85)  x 8 y 5  money 48384
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    HARIYAMA     lv 40  hp 91/172      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 24  hp 68/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 29  hp 87/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 36  hp 76/107      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 42  hp 121/141     DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:01:58Z took 0.46s
+$ press B | frames 90 | press B | frames 90 | b
+> press B
+  frame=2180552
+> frames 90
+  frame=2180642
+> press B
+  frame=2180658
+> frames 90
+  frame=2180748
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv36 hp 76/107 
+    foe: GYARADOS lv42 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 23 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv24 68/68 
+    party 3: SUDOWOODO lv29 87/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: GYARADOS♂
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:02:03Z took 1.79s
+$ switch WEEPINBELL | fight 3 | b
+> switch WEEPINBELL
+  GYARADOS♂
+  TYPHLOSION, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe GYARADOS used HYDRO PUMP!
+  Foe GYARADOS’s attack missed!
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 68/68
+> fight 3
+  Foe GYARADOS used HYDRO PUMP!
+  It’s not very effective…
+  WEEPINBELL used SLEEP POWDER!
+  Foe GYARADOS fell asleep!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 26/68 , foe: GYARADOS lv42 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv24 hp 26/68 
+    foe: GYARADOS lv42 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: ACID POISON pp 30 power 40 accuracy 100  The foe is sprayed with a harsh, hide- melting acid that may lower DEFENSE.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv24 26/68 
+    party 3: SUDOWOODO lv29 87/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: What will WEEPINBELL do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:02:06Z took 1.53s
+$ switch SUDOWOODO | fight 4 | b
+> switch SUDOWOODO
+  GYARADOS♂
+  WEEPINBELL, that’s enough! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  Foe GYARADOS is fast asleep.
+  -> menu; out now: SUDOWOODO 87/87
+> fight 4
+  Foe GYARADOS woke up!
+  Foe GYARADOS used TWISTER!
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you SUDOWOODO 72/87 , foe: GYARADOS lv42 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv29 hp 72/87 
+    foe: GYARADOS lv42 HP bar 25/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv24 26/68 
+    party 3: SUDOWOODO lv29 72/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: What will SUDOWOODO do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:02:08Z took 0.89s
+$ fight 4 | b
+> fight 4
+  Foe GYARADOS used TWISTER!
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you SUDOWOODO 57/87 , foe: GYARADOS lv42 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv29 hp 57/87 
+    foe: GYARADOS lv42 HP bar 1/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv24 26/68 
+    party 3: SUDOWOODO lv29 57/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: What will SUDOWOODO do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T04:02:11Z took 1.56s
+$ fight 1 | b
+> fight 1
+  Foe GYARADOS used TWISTER!
+  SUDOWOODO used STRENGTH!
+  Foe GYARADOS fainted! /
+  WEEPINBELL gained 642 EXP. Points! /
+  WEEPINBELL grew to LV. 25! /
+  SUDOWOODO gained 642 EXP. Points! /
+  TYPHLOSION gained 642 EXP. Points! /
+  Player defeated TEAM ROCKET EXECUTIVE! /
+  I… I couldn’t do a thing… / GIOVANNI, please forgive me…
+  DEBUG got ¥1344 for winning! /
+  -> battle over; a script is running (use text): No, I can’t let this affect me. / I have to inform the others…
+> b
+  not in a battle
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:02:12Z took 0.49s
+$ text 80 | look
+> text 80
+  "No, I can’t let this affect me. / I have to inform the others…"
+  -> free to move
+> look
+  TeamRocketBase_B3F (8,5) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#N##.....#.N.....
+     3 +#.....#....###.#.......
+     4 +#.....#....###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#..N.
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#..N...###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) SPEAROW
+    (21, 7) ROCKET_F
+    (5, 14) ROCKET_M TRAINER sight 3
+    (23, 11) SCIENTIST
+    (11, 15) SCIENTIST TRAINER sight 3
+    (24, 14) ROCKET_M
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (8,5) facing UP; free to move]
+
+### 2026-12-23T04:02:15Z took 0.47s
+$ travel 7 3 | press UP | press A | text 80 | map
+> travel 7 3
+  at (7,3)
+> press UP
+  frame=2186637
+> press A
+  frame=2186653
+> text 80
+  "MURKROW: The password is… / HAIL GIOVANNI."
+  -> free to move
+> map
+  TeamRocketBase_B3F (7,3) facing UP; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..D..#N##.....#.N.........D.#+
+     3 +#.....#@...###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#..N.....#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#....N...#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#..N...###...#........N..D.#+
+    15 +#.#........N...#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) SPEAROW
+    (21, 7) ROCKET_F
+    (5, 14) ROCKET_M TRAINER sight 3
+    (23, 11) SCIENTIST
+    (11, 15) SCIENTIST TRAINER sight 3
+    (24, 14) ROCKET_M
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (7,3) facing UP; free to move]
+
+### 2026-12-23T04:02:19Z took 0.75s
+$ travel 3 2 | frames 200 | travel 14 13 | look
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B2F (3,2)
+> frames 200
+  frame=2187250
+> travel 14 13
+  no way found from (3, 2) to (14,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T04:02:22Z took 1.67s
+$ travel 27 2 | frames 200 | map | travel 14 13 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B3F (27,2)
+> frames 200
+  frame=2187735
+> map
+  TeamRocketBase_B3F (27,2) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..D..#N##.....#.N.........@.#+
+     3 +#.....#....###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#..N.....#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#....N...#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#..N...###...#........N..D.#+
+    15 +#.#........N...#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) SPEAROW
+    (21, 7) ROCKET_F
+    (5, 14) ROCKET_M TRAINER sight 3
+    (23, 11) SCIENTIST
+    (11, 15) SCIENTIST TRAINER sight 3
+    (24, 14) ROCKET_M
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+> travel 14 13
+  at (14,13)
+> look
+  TeamRocketBase_B3F (14,13) facing LEFT; free to move
+       0         1         2        
+       01234567890123456789012345678
+     4 #.....#....###.#..##########.
+     5 #.....#........#..#........#.
+     6 #..D..#.#....#.#..#.######.#.
+     7 #.....#.#....#.#..#..N.....#.
+     8 #.....#........#..#........#.
+     9 #.....####SS####..#........#N
+    10 #.............N#..#.#N####.#.
+    11 ################..#....N...#.
+    12 #N#N####..........#........#.
+    13 #.#.SSSS.###..@...###..#####.
+    14 #.#..N...###...#........N..D.
+    15 #.#........N...#.............
+    16 #..............#.............
+    17 #############################
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) SPEAROW
+    (21, 7) ROCKET_F
+    (5, 14) ROCKET_M TRAINER sight 3
+    (23, 11) SCIENTIST
+    (11, 15) SCIENTIST TRAINER sight 3
+    (24, 14) ROCKET_M
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (14,13) facing LEFT; free to move]
+
+### 2026-12-23T04:02:27Z took 1.41s
+$ travel 27 2 | frames 200 | travel 14 13 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B2F (27,2)
+> frames 200
+  frame=2188413
+> travel 14 13
+  no way found from (27, 2) to (14,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (27,2) facing RIGHT; free to move]
+
+### 2026-12-23T04:02:30Z took 0.71s
+$ map | travel 28 8 | look
+> map
+  TeamRocketBase_B2F (27,2) facing RIGHT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#...N........................#+
+     2 +#..D..##################...@.#+
+     3 +#.....#................#.....#+
+     4 +##########..SSSSSS..####.....#+
+     5 +#.....#N....S####S....N#.....#+
+     6 +#..D..####..S####S..########.#+
+     7 +#.....#N....S####S....N###S#.#+
+     8 +#.########..S####S..######...#+
+     9 +#.....#N....SSSSSS....N#.....#+
+    10 +#..N..####..........##########+
+    11 +#.....#................#.....#+
+    12 +##############SS########.....#+
+    13 +#......................#.N...#+
+    14 +#..D.................N.#...D.#+
+    15 +#.....###########....###.....#+
+    16 +#.....#......................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 5) ELECTRODE
+    (22, 5) ELECTRODE
+    (7, 7) ELECTRODE
+    (22, 7) ELECTRODE
+    (7, 9) ELECTRODE
+    (22, 9) ELECTRODE
+    (25, 13) ROCKET_M TRAINER sight 3
+    (4, 1) ROCKET_M TRAINER sight 1
+    (21, 14) ROCKET_M TRAINER sight 4
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+> travel 28 8
+  at (28,8)
+> look
+  TeamRocketBase_B2F (28,8) facing DOWN; free to move
+             2         3
+       45678901234567890
+    -1 +++++++++++++++++
+     0 ################+
+     1 ...............#+
+     2 ##########...D.#+
+     3 .........#.....#+
+     4 SSSS..####.....#+
+     5 ###S....N#.....#+
+     6 ###S..########.#+
+     7 ###S....N###S#.#+
+     8 ###S..######..@#+
+     9 SSSS....N#.....#+
+    10 ......##########+
+    11 .........#.....#+
+    12 SS########.....#+
+    13 .........#.N...#+
+    14 .......N.#...D.#+
+    15 ###....###.....#+
+    16 ...............#+
+    17 ################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 5) ELECTRODE
+    (22, 5) ELECTRODE
+    (7, 7) ELECTRODE
+    (22, 7) ELECTRODE
+    (7, 9) ELECTRODE
+    (22, 9) ELECTRODE
+    (25, 13) ROCKET_M TRAINER sight 3
+    (4, 1) ROCKET_M TRAINER sight 1
+    (21, 14) ROCKET_M TRAINER sight 4
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (28,8) facing DOWN; free to move]
+
+### 2026-12-23T04:02:35Z took 1.33s
+$ travel 27 2 | frames 200 | travel 27 14 | frames 200 | travel 14 13 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B3F (-7,-7)
+> frames 200
+  frame=2188820
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B2F (27,14)
+> frames 200
+  frame=2189369
+> travel 14 13
+  at (14,13)
+> look
+  TeamRocketBase_B2F (14,13) facing LEFT; free to move
+       0         1         2        
+       01234567890123456789012345678
+     4 ##########..SSSSSS..####.....
+     5 #.....#N....S####S....N#.....
+     6 #..D..####..S####S..########.
+     7 #.....#N....S####S....N###S#.
+     8 #.########..S####S..######...
+     9 #.....#N....SSSSSS....N#.....
+    10 #..N..####..........#########
+    11 #.....#................#.....
+    12 ##############SS########.....
+    13 #.............@........#.N...
+    14 #..D.................N.#...D.
+    15 #.....###########....###.....
+    16 #.....#......................
+    17 #############################
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 5) ELECTRODE
+    (22, 5) ELECTRODE
+    (7, 7) ELECTRODE
+    (22, 7) ELECTRODE
+    (7, 9) ELECTRODE
+    (22, 9) ELECTRODE
+    (25, 13) ROCKET_M TRAINER sight 3
+    (4, 1) ROCKET_M TRAINER sight 1
+    (21, 14) ROCKET_M TRAINER sight 4
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (14,13) facing LEFT; free to move]
+
+### 2026-12-23T04:02:37Z took 0.45s
+$ press UP | frames 20 | press A | text 80 | look
+> press UP
+  frame=2189546
+> frames 20
+  frame=2189566
+> press A
+  frame=2189582
+> text 80
+  "The door’s closed… / DEBUG entered the password. / The door opened!"
+  -> free to move
+> look
+  TeamRocketBase_B2F (14,13) facing UP; free to move
+       0         1         2        
+       01234567890123456789012345678
+     4 ##########..SSSSSS..####.....
+     5 #.....#N....S####S....N#.....
+     6 #..D..####..S####S..########.
+     7 #.....#N....S####S....N###S#.
+     8 #.########..S####S..######...
+     9 #.....#N....SSSSSS....N#.....
+    10 #..N..####..........#########
+    11 #.....#................#.....
+    12 ##############SS########.....
+    13 #.............@........#.N...
+    14 #..D.................N.#...D.
+    15 #.....###########....###.....
+    16 #.....#......................
+    17 #############################
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 5) ELECTRODE
+    (22, 5) ELECTRODE
+    (7, 7) ELECTRODE
+    (22, 7) ELECTRODE
+    (7, 9) ELECTRODE
+    (22, 9) ELECTRODE
+    (25, 13) ROCKET_M TRAINER sight 3
+    (4, 1) ROCKET_M TRAINER sight 1
+    (21, 14) ROCKET_M TRAINER sight 4
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (14,13) facing UP; free to move]
+
+### 2026-12-23T04:02:40Z took 1.25s
+$ walk UP 3 | text 60 | look
+> walk UP 3
+  at (14,11), moved 2 of 3 (blocked or turned)
+> text 60
+  "Hold it right there!"
+  "We can’t have a brat like you on the loose. / It’s harmful to TEAM ROCKET’s pride, you see. / However strong you may be, you can’t take both of us at the same time. / Sorry, baby. Now get ready to be thrashed."
+  "Hey! Don’t be so selfish. Spread the fun around."
+  "What? You had an accomplice? / Where is your sense of honor? / As the interim boss in place of GIOVANNI, I’ll show you how wrong it is to meddle with TEAM ROCKET!"
+  -> a menu or scene opened (look at a shot)
+> look
+  TeamRocketBase_B2F (14,11) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+       0         1         2        
+       01234567890123456789012345678
+     2 #..D..##################...D.
+     3 #.....#................#.....
+     4 ##########..SSSSSS..####.....
+     5 #.....#N....S####S....N#.....
+     6 #..D..####..S####S..########.
+     7 #.....#N....S####S....N###S#.
+     8 #.########..S####S..######...
+     9 #.....#N....SSSSSS....N#.....
+    10 #..N..####..........#########
+    11 #.....#.....NN@.N.N....#.....
+    12 ##############SS########.....
+    13 #......................#.N...
+    14 #..D.................N.#...D.
+    15 #.....###########....###.....
+    16 #.....#......................
+    17 #############################
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 11) LANCE
+    (13, 11) DRAGONITE
+    (16, 11) ROCKET_F
+    (18, 11) ROCKET_M
+    (7, 5) ELECTRODE
+    (22, 5) ELECTRODE
+    (7, 7) ELECTRODE
+    (22, 7) ELECTRODE
+    (7, 9) ELECTRODE
+    (22, 9) ELECTRODE
+    (25, 13) ROCKET_M TRAINER sight 3
+    (4, 1) ROCKET_M TRAINER sight 1
+    (21, 14) ROCKET_M TRAINER sight 4
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+  text: What? You had an accomplice? / Where is your sense of honor? / As the interim boss in place of GIOVANNI, I’ll show you how wrong it is to meddle with TEAM ROCKET!
+[TeamRocketBase_B2F (14,11) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:02:43Z took 1.02s
+$ wait battle-menu 2000 | b | shot
+> wait battle-menu 2000
+  battle-menu at frame 2191748
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 91/172 
+    foe: ARBOK lv40 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 121/141 
+    last text: What will MUSCLE do?
+> shot
+  .reclamation/emu/wren/shots/wren-1797998563223.png
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:02:47Z took 1.67s
+$ switch GYARADOS | fight 2 | b
+> switch GYARADOS
+  ARBOK♀
+  MUSCLE, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe ARBOK’s ATTACK!
+  Foe ARBOK used ACID!
+  GYARADOS’s DEFENSE fell!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 111/141
+> fight 2
+  GYARADOS used SURF!
+  Foe ARBOK used BITE!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 100/141 , foe: ARBOK lv40 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv42 hp 100/141 
+    foe: ARBOK lv40 HP bar 26/48 
+      move 1: DRAGON_RAGE DRAGON pp 10 power - accuracy 100  The foe is hit with a shock wave that always inflicts 40- HP damage.
+      move 2: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: What will GYARADOS do?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:02:49Z took 0.87s
+$ fight 2 | b
+> fight 2
+  GYARADOS used SURF!
+  A critical hit!
+  Foe ARBOK fainted! /
+  MUSCLE gained a boosted 945 EXP. Points! /
+  GYARADOS gained 630 EXP. Points! /
+  TEAM ROCKET EXECUTIVE is about to use WOBBUFFET. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv42 hp 100/141 
+    foe: ARBOK lv40 HP bar 0/48 
+      move 1: DRAGON_RAGE DRAGON pp 10 power - accuracy 100  The foe is hit with a shock wave that always inflicts 40- HP damage.
+      move 2: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: TEAM ROCKET EXECUTIVE is about to use WOBBUFFET. / Will DEBUG change POKéMON?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:02:55Z took 1.11s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  ARBOK♀
+  GYARADOS, good! Come back!
+  Go! MUSCLE!
+  MUSCLEod! Come back!
+  MUSCLE♂
+  TEAM ROCKET EXECUTIVE sent out WOBBUFFET!
+  WOBBUFFET♀
+  -> menu; out now: HARIYAMA 91/172
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe WOBBUFFET flinched!
+  -> menu; you HARIYAMA 91/172 , foe: WOBBUFFET lv40 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 91/172 
+    foe: WOBBUFFET lv40 HP bar 41/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv40 91/172 
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: What will MUSCLE do?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:02:57Z took 0.80s
+$ fight 4 | b
+> fight 4
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  Foe WOBBUFFET used COUNTER!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 23/172 , foe: WOBBUFFET lv40 HP bar 33/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 23/172 
+    foe: WOBBUFFET lv40 HP bar 33/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv40 23/172 
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: What will MUSCLE do?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:03:00Z took 0.69s
+$ fight 3 | b
+> fight 3
+  MUSCLE used SURF!
+  Foe WOBBUFFET used COUNTER!
+  But it failed!
+  -> menu; you HARIYAMA 23/172 , foe: WOBBUFFET lv40 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 23/172 
+    foe: WOBBUFFET lv40 HP bar 26/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv40 23/172 
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: What will MUSCLE do?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:03:02Z took 0.98s
+$ fight 3 | b
+> fight 3
+  MUSCLE used SURF!
+  Foe WOBBUFFET used MIRROR COAT!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv40 hp 0/172 
+    foe: WOBBUFFET lv40 HP bar 18/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv40 0/172 FNT
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: 
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:03:06Z took 0.35s
+$ press A | frames 90 | shot
+> press A
+  frame=2197254
+> frames 90
+  frame=2197344
+> shot
+  .reclamation/emu/wren/shots/wren-1797998586517.png
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:03:10Z took 1.25s
+$ switch GYARADOS | fight 1 | b
+> switch GYARADOS
+  WOBBUFFET♀
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe WOBBUFFET’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 100/141
+> fight 1
+  GYARADOS used DRAGON RAGE!
+  Foe WOBBUFFET used SAFEGUARD!
+  Foe’s party is covered by a veil!
+  -> menu; you GYARADOS 100/141 , foe: WOBBUFFET lv40 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv42 hp 100/141 
+    foe: WOBBUFFET lv40 HP bar 9/48 
+      move 1: DRAGON_RAGE DRAGON pp 9 power - accuracy 100  The foe is hit with a shock wave that always inflicts 40- HP damage.
+      move 2: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv40 0/172 FNT
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: What will GYARADOS do?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:03:12Z took 0.79s
+$ fight 1 | b
+> fight 1
+  GYARADOS used DRAGON RAGE!
+  Foe WOBBUFFET fainted! /
+  GYARADOS gained 1516 EXP. Points! /
+  TEAM ROCKET EXECUTIVE is about to use LICKITUNG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv42 hp 100/141 
+    foe: WOBBUFFET lv40 HP bar 0/48 
+      move 1: DRAGON_RAGE DRAGON pp 8 power - accuracy 100  The foe is hit with a shock wave that always inflicts 40- HP damage.
+      move 2: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv40 0/172 FNT
+    party 2: WEEPINBELL lv25 29/71 
+    party 3: SUDOWOODO lv29 43/87 
+    party 4: HYPNO lv36 0/109 FNT
+    party 5: TYPHLOSION lv36 76/107 
+    party 6: GYARADOS lv42 100/141 
+    last text: TEAM ROCKET EXECUTIVE is about to use LICKITUNG. / Will DEBUG change POKéMON?
+[TeamRocketBase_B2F (14,11) facing RIGHT; battle]
+
+### 2026-12-23T04:03:16Z took 2.64s
+$ auto 2 | b
+> auto 2
+  TEAM ROCKET EXECUTIVE is about to use LICKITUNG. / Will DEBUG change POKéMON?
+  TEAM ROCKET EXECUTIVE is about to use LICKITUNG. / Will DEBUG change POKéMON?
+  TEAM ROCKET EXECUTIVE sent out LICKITUNG!
+  LICKITUNG♀
+  What will GYARADOS do?
+  GYARADOS used SURF!
+  Foe LICKITUNG used SLAM!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 79/141 , foe: LICKITUNG lv42 HP bar 32/48 
+  GYARADOS used SURF!
+  Foe LICKITUNG used KNOCK OFF!
+  -> menu; you GYARADOS 74/141 , foe: LICKITUNG lv42 HP bar 15/48 
+  GYARADOS used SURF!
+  Foe LICKITUNG used KNOCK OFF!
+  Foe’s party is no longer protected by SAFEGUARD!
+  -> menu; you GYARADOS 69/141 , foe: LICKITUNG lv42 HP bar 1/48 
+  GYARADOS used SURF!
+  Foe LICKITUNG fainted! /
+  GYARADOS gained 1143 EXP. Points! /
+  Player defeated TEAM ROCKET EXECUTIVE! /
+  Tch, you really are strong. / It’s too bad. / If you were to join TEAM ROCKET, you could become an EXECUTIVE.
+  DEBUG got ¥1344 for winning! /
+  -> battle over; a script is running (use text): …This hideout is done for… / But that’s fine. The broadcast experiment was a total success. / It doesn’t matter what happens to this hideout now. / We
+> b
+  not in a battle
+[TeamRocketBase_B2F (14,11) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T04:03:18Z took 1.49s
+$ text 100 | state | look
+> text 100
+  "…This hideout is done for… / But that’s fine. The broadcast experiment was a total success. / It doesn’t matter what happens to this hideout now. / We have much bigger plans. / You’ll come to appreciate TEAM ROCKET’s true power soon enough. / Enjoy yourself while you can… / Fufufufu…"
+  "LANCE: That did it. We defeated all the ROCKETS here. / But I’m concerned about the young guy I battled in the process…"
+  "Sorry, DEBUG. I saw how well you were doing, so I just hung back. / Now all there is left to do is to turn off that odd radio signal."
+  "It’s this machine that’s causing all the problems. / I don’t see a switch on it… / We have no choice. We have to make all the ELECTRODE faint. / That should stop this machine from transmitting that strange signal. / It’s no fault of the POKéMON, so it makes me feel guilty. / DEBUG, let’s split the job."
+  -> free to move
+> state
+  frame 2203476  overworld
+  map TeamRocketBase_B2F (43.84)  x 11 y 11  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    HARIYAMA     lv 40  hp 0/172       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 25  hp 29/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 29  hp 43/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 36  hp 76/107      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 42  hp 69/141      DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+> look
+  TeamRocketBase_B2F (11,11) facing DOWN; free to move
+        0         1         2     
+        01234567890123456789012345
+     2 +#..D..##################..
+     3 +#.....#................#..
+     4 +##########..SSSSSS..####..
+     5 +#.....#N....S####S....N#..
+     6 +#..D..####..S####S..######
+     7 +#.....#N....S####S....N###
+     8 +#.########..S####S..######
+     9 +#.....#N....SSSSSS....N#..
+    10 +#..N..####..........######
+    11 +#.....#....@...........#..
+    12 +##############SS########..
+    13 +#......................#..
+    14 +#..D...................#..
+    15 +#.....###########....###..
+    16 +#.....#...................
+    17 +##########################
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 5) ELECTRODE
+    (22, 5) ELECTRODE
+    (7, 7) ELECTRODE
+    (22, 7) ELECTRODE
+    (7, 9) ELECTRODE
+    (22, 9) ELECTRODE
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (11,11) facing DOWN; free to move]
+
+### 2026-12-23T04:03:23Z took 1.69s
+$ lead SUDOWOODO | use SUPER_POTION SUDOWOODO | goto 8 5 | press LEFT | press A | text 60 | state
+> lead SUDOWOODO
+  party now: SUDOWOODO, WEEPINBELL, HARIYAMA, HYPNO, TYPHLOSION, GYARADOS
+> use SUPER_POTION SUDOWOODO
+  chose party member 1: SUDOWOODO lv29
+  -> now SUDOWOODO 87/87
+> goto 8 5
+  at (8,5)
+> press LEFT
+  frame=2205231
+> press A
+  frame=2205247
+> text 60
+  "EXIT"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 2205387  not in the overworld (menu, battle or script screen)
+  map TeamRocketBase_B2F (43.84)  x 8 y 5  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    SUDOWOODO    lv 29  hp 87/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    WEEPINBELL   lv 25  hp 29/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 0/172       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 36  hp 76/107      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 42  hp 69/141      DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+[TeamRocketBase_B2F (8,5) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:03:26Z took 1.34s
+$ wait battle-menu 1500 | auto 1 | text 60 | state
+> wait battle-menu 1500
+  battle-menu at frame 2205797
+> auto 1
+  Wild ELECTRODE used SELFDESTRUCT!
+  It’s not very effective…
+  Wild ELECTRODE fainted! /
+  SUDOWOODO gained 814 EXP. Points! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 2206545  overworld
+  map TeamRocketBase_B2F (43.84)  x 8 y 5  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    SUDOWOODO    lv 29  hp 49/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    WEEPINBELL   lv 25  hp 29/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 0/172       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 36  hp 76/107      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 42  hp 69/141      DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+[TeamRocketBase_B2F (8,5) facing LEFT; free to move]
+
+### 2026-12-23T04:03:30Z took 1.95s
+$ goto 8 7 | press LEFT | press A | text 60 | wait battle-menu 1500 | auto 1 | text 60 | state
+> goto 8 7
+  at (8,7)
+> press LEFT
+  frame=2206626
+> press A
+  frame=2206642
+> text 60
+  "EXIT"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 2207192
+> auto 1
+  Wild ELECTRODE used SONICBOOM!
+  SUDOWOODO used STRENGTH!
+  -> menu; you SUDOWOODO 29/87 , foe: ELECTRODE lv38 HP bar 34/48 
+  Wild ELECTRODE used SELFDESTRUCT!
+  It’s not very effective…
+  SUDOWOODO fainted! /
+  Wild ELECTRODE fainted! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 2208580  overworld
+  map TeamRocketBase_B2F (43.84)  x 8 y 7  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    SUDOWOODO    lv 29  hp 0/87      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    WEEPINBELL   lv 25  hp 29/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 0/172       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 36  hp 76/107      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 42  hp 69/141      DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+[TeamRocketBase_B2F (8,7) facing LEFT; free to move]
+
+### 2026-12-23T04:03:35Z took 4.00s
+$ lead TYPHLOSION | goto 8 9 | press LEFT | press A | text 60 | wait battle-menu 1500 | auto 4 | text 60 | state
+> lead TYPHLOSION
+  party now: TYPHLOSION, WEEPINBELL, HARIYAMA, HYPNO, SUDOWOODO, GYARADOS
+> goto 8 9
+  at (8,9)
+> press LEFT
+  frame=2209321
+> press A
+  frame=2209337
+> text 60
+  "EXIT"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 2209947
+> auto 4
+  Wild ELECTRODE used ROLLOUT!
+  Wild ELECTRODE’s attack missed!
+  TYPHLOSION used FLAME WHEEL!
+  -> menu; you TYPHLOSION 76/107 , foe: ELECTRODE lv38 HP bar 29/48 
+  Wild ELECTRODE used SELFDESTRUCT!
+  TYPHLOSION fainted! /
+  Wild ELECTRODE fainted! /
+  -> battle over; a script is running (use text): EXIT
+> text 60
+  "EXIT"
+  "LANCE: That odd signal has finally stopped. / The LAKE should be back to normal. / You’re the hero! Let me thank you on behalf of all the POKéMON. / Oh, yes. You should take this. / I found it here, but I don’t have any need for it."
+  "Obtained the HM09!"
+  "DEBUG put the HM09 in the TM CASE."
+  "That’s WHIRLPOOL. Teach it to a POKéMON to get across wild water. / But keep this in mind. / You can use that out of battle only with the BADGE from MAHOGANY GYM."
+  "DEBUG… / TEAM ROCKET took the team you became CHAMPION with, and still you came this far with new partners. / Your old team is out there. I believe you’ll bring them home. / And when you do, I hope you’ll find this journey has made you an even greater POKéMON MASTER. / I look forward to seeing you again!"
+  -> free to move
+> state
+  frame 2212859  overworld
+  map TeamRocketBase_B2F (43.84)  x 14 y 11  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    TYPHLOSION   lv 36  hp 0/107       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 25  hp 29/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 0/172       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    SUDOWOODO    lv 29  hp 0/87      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 42  hp 69/141      DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+[TeamRocketBase_B2F (14,11) facing DOWN; free to move]
+
+### 2026-12-23T04:03:44Z took 6.26s
+$ lead GYARADOS | travel 3 14 | frames 200 | travel 27 2 | frames 100 | look
+> lead GYARADOS
+  party now: GYARADOS, WEEPINBELL, HARIYAMA, HYPNO, SUDOWOODO, TYPHLOSION
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B1F (-7,-7)
+> frames 200
+  frame=2213934
+> travel 27 2
+  ran from ELECTRODE lv38: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from VOLTORB lv38: -> battle over
+  ran from VOLTORB lv38: -> menu
+  -> could not run; the battle is yours (b shows it)
+> frames 100
+  frame=2219925
+> look
+  TeamRocketBase_B1F (3,7) facing UP; battle
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +#.....S...........
+     2 +#.................
+     3 +#.................
+     4 +#.....###.########
+     5 +###...#...........
+     6 +#.....#.######....
+     7 +#..@..#.######....
+     8 +#.....############
+     9 +#.....#...........
+    10 +#.....#..#########
+    11 +#..S..#...........
+    12 +#.....#......##...
+    13 +#.....#......##...
+    14 +#..D..############
+    15 +#....D..S.....N...
+    16 +#.................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: EXIT
+[TeamRocketBase_B1F (3,7) facing UP; battle]
+
+### 2026-12-23T04:03:46Z took 0.99s
+$ wait battle-menu 900 | run | frames 90 | travel 27 2 | frames 100 | state
+> wait battle-menu 900
+  battle-menu at frame 2219925
+> run
+  Got away safely! /
+  -> battle over
+> frames 90
+  frame=2220215
+> travel 27 2
+  went through a door or stairs: now in MahoganyTown_Mart (27,2)
+> frames 100
+  frame=2220618
+> state
+  frame 2220618  overworld
+  map MahoganyTown_Mart (43.80)  x 7 y 1  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    GYARADOS     lv 42  hp 0/141       DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+    WEEPINBELL   lv 25  hp 29/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 0/172       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 0/109     @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    SUDOWOODO    lv 29  hp 0/87      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TYPHLOSION   lv 36  hp 0/107       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[MahoganyTown_Mart (7,1) facing RIGHT; free to move]
+
+### 2026-12-23T04:03:50Z took 1.63s
+$ goto 4 7 | walk DOWN 1 | frames 100 | text 30 | goto 15 13 | text 30 | goto 7 4 | press UP | press A | text 60 | press A | text 80 | state
+> goto 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> walk DOWN 1
+  at (11,8), moved 1 of 1
+> frames 100
+  frame=2220995
+> text 30
+  -> free to move
+> goto 15 13
+  went through the door: now in MahoganyTown_PokemonCenter_1F (7,8)
+> text 30
+  "EXIT"
+  -> free to move
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=2221339
+> press A
+  frame=2221355
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=2221503
+> text 80
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 2222103  overworld
+  map MahoganyTown_PokemonCenter_1F (43.82)  x 7 y 4  money 51072
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    GYARADOS     lv 42  hp 141/141     DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+    WEEPINBELL   lv 25  hp 71/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 172/172     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 109/109   @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    SUDOWOODO    lv 29  hp 87/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TYPHLOSION   lv 36  hp 107/107     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[MahoganyTown_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T04:03:54Z took 1.36s
+$ save | goto 7 8 | walk DOWN 1 | frames 60 | goto 11 7 | goto 4 4 | press LEFT | press A | text 60 | shot
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in MahoganyTown (15,13)
+> walk DOWN 1
+  at (15,14), moved 1 of 1
+> frames 60
+  frame=2223130
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> goto 4 4
+  at (4,4)
+> press LEFT
+  frame=2223416
+> press A
+  frame=2223432
+> text 60
+  -> free to move
+> shot
+  .reclamation/emu/wren/shots/wren-1797998634057.png
+[MahoganyTown_Mart (4,4) facing LEFT; free to move]
+
+### 2026-12-23T04:03:57Z took 0.44s
+$ goto 4 3 | press LEFT | frames 20 | press A | text 60 | shot
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=2223475
+> frames 20
+  frame=2223495
+> press A
+  frame=2223511
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797998637670.png
+[MahoganyTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:04:03Z took 2.51s
+$ press B | frames 60 | press B | frames 60 | text 20 | press A | text 60 | buy HYPER_POTION 8 | buy REVIVE 4 | bag
+> press B
+  frame=2223669
+> frames 60
+  frame=2223729
+> press B
+  frame=2223745
+> frames 60
+  frame=2223805
+> text 20
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=2223921
+> text 60
+  -> a menu or scene opened (look at a shot)
+> buy HYPER_POTION 8
+  bought HYPER_POTION x8: spent 9600, money now 41472
+> buy REVIVE 4
+  bought REVIVE x4: spent 6000, money now 35472
+> bag
+  ITEMS: AWAKENING x4, ETHER x1, HYPER_POTION x8, REVIVE x4
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1
+  POKE BALLS: POKE_BALL x7, GREAT_BALL x1
+  TMs: HM01 x1, HM03 x1, HM04 x1, TM01 x1, TM23 x1, TM30 x1, TM45 x1, TM47 x1, HM09 x1
+  BERRIES: -
+[MahoganyTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T04:04:06Z took 1.22s
+$ lead TYPHLOSION | goto 4 7 | walk DOWN 1 | frames 60 | goto 6 13 | map
+> lead TYPHLOSION
+  party now: TYPHLOSION, WEEPINBELL, HARIYAMA, HYPNO, SUDOWOODO, GYARADOS
+> goto 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> walk DOWN 1
+  at (11,8), moved 1 of 1
+> frames 60
+  frame=2227654
+> goto 6 13
+  went through the door: now in MahoganyGym (5,17)
+> map
+  MahoganyGym (5,17) facing UP; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +############+
+     2 +#.=====.===#+
+     3 +#=====N====#+
+     4 +#==N.=.====#+
+     5 +#======.===#+
+     6 +#====N=====#+
+     7 +#====.====.#+
+     8 +#.=========#+
+     9 +#=====N====#+
+    10 +#==.==.===.#+
+    11 +#=======.==#+
+    12 +#==========#+
+    13 +#===.==.===#+
+    14 +#==.=..=.==#+
+    15 +#==.S..SN==#+
+    16 +#.=......=.#+
+    17 +#N=..@D..=N#+
+    18 +############+
+    19 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) BEAUTY TRAINER sight 1
+    (1, 17) ROCKER TRAINER sight 1
+    (10, 17) BEAUTY TRAINER sight 1
+    (6, 9) ROCKER TRAINER sight 1
+    (3, 4) ROCKER TRAINER sight 1
+    (8, 15) GYM_GUY
+    (6, 3) PRYCE
+  doors/warps: (5,17)->MAHOGANY_TOWN; (6,17)->MAHOGANY_TOWN
+  signs/hidden: (4,15) (7,15)
+[MahoganyGym (5,17) facing UP; free to move]
+
+### 2026-12-23T04:04:09Z took 0.85s
+$ goto 6 4 | look
+> goto 6 4
+  stopped at (5, 7): a battle started (b shows it)
+> look
+  MahoganyGym (5,7) facing UP; battle
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +############+
+     2 +#.=====.===#+
+     3 +#=====N====#+
+     4 +#==N.=.====#+
+     5 +#======.===#+
+     6 +#====N=====#+
+     7 +#====@====.#+
+     8 +#.=========#+
+     9 +#=====N====#+
+    10 +#==.==.===.#+
+    11 +#=======.==#+
+    12 +#==========#+
+    13 +#===.==.===#+
+    14 +#==.=..=.==#+
+    15 +#==.S..SN==#+
+    16 +#.=......=.#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) BEAUTY TRAINER sight 1
+    (1, 17) ROCKER TRAINER sight 1
+    (10, 17) BEAUTY TRAINER sight 1
+    (6, 9) ROCKER TRAINER sight 1
+    (3, 4) ROCKER TRAINER sight 1
+    (8, 15) GYM_GUY
+    (6, 3) PRYCE
+  doors/warps: (5,17)->MAHOGANY_TOWN; (6,17)->MAHOGANY_TOWN
+  signs/hidden: (4,15) (7,15)
+  text: To get to PRYCE, our GYM LEADER, you need to think before you skate.
+[MahoganyGym (5,7) facing UP; battle]
+
+### 2026-12-23T04:04:11Z took 0.88s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 2229316
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv36 hp 107/107 
+    foe: JYNX lv41 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv36 107/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 172/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will TYPHLOSION do?
+[MahoganyGym (5,7) facing UP; battle]
+
+### 2026-12-23T04:04:14Z took 1.84s
+$ auto 4 | text 60 | state
+> auto 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe JYNX used DOUBLESLAP!
+  A critical hit!
+  Hit 2 time(s)!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 98/107 , foe: JYNX lv41 HP bar 19/48 
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe JYNX fainted! /
+  TYPHLOSION gained 601 EXP. Points! /
+  HYPNO gained 601 EXP. Points! /
+  Player defeated COOLTRAINER ROXANNE! /
+  I wouldn’t lose to you in skiing!
+  DEBUG got ¥1476 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 2231246  overworld
+  map MahoganyGym (43.86)  x 5 y 7  money 36948
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    TYPHLOSION   lv 36  hp 98/107      QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 25  hp 71/71       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 40  hp 172/172     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 36  hp 109/109   @EXP_SHARE  HYPNOSIS, DISABLE, PSYCHIC, HEADBUTT
+    SUDOWOODO    lv 29  hp 87/87     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    GYARADOS     lv 42  hp 141/141     DRAGON_RAGE, SURF (HM03), TWISTER, HYDRO_PUMP
+[MahoganyGym (5,7) facing UP; free to move]
+
+### 2026-12-23T04:04:16Z took 0.66s
+$ goto 6 4 | look
+> goto 6 4
+  at (6,4)
+> look
+  MahoganyGym (6,4) facing RIGHT; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +############+
+     2 +#.=====.===#+
+     3 +#=====N====#+
+     4 +#==N.=@====#+
+     5 +#======.===#+
+     6 +#====N=====#+
+     7 +#====.====.#+
+     8 +#.=========#+
+     9 +#=====N====#+
+    10 +#==.==.===.#+
+    11 +#=======.==#+
+    12 +#==========#+
+    13 +#===.==.===#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) BEAUTY TRAINER sight 1
+    (1, 17) ROCKER TRAINER sight 1
+    (10, 17) BEAUTY TRAINER sight 1
+    (6, 9) ROCKER TRAINER sight 1
+    (3, 4) ROCKER TRAINER sight 1
+    (8, 15) GYM_GUY
+    (6, 3) PRYCE
+  doors/warps: (5,17)->MAHOGANY_TOWN; (6,17)->MAHOGANY_TOWN
+  signs/hidden: (4,15) (7,15)
+[MahoganyGym (6,4) facing RIGHT; free to move]
+
+### 2026-12-23T04:04:19Z took 1.47s
+$ press UP | press A | text 80 | wait battle-menu 1500 | b
+> press UP
+  frame=2231677
+> press A
+  frame=2231693
+> text 80
+  "POKéMON have many experiences in their lives, just like we do. I, too, have seen and suffered much in my life. / Since I am your elder, let me show you what I mean. / I have been with POKéMON since before you were born. / I do not lose easily. / I, PRYCE--the winter trainer-- shall demonstrate my power!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 2233019
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv36 hp 98/107 
+    foe: DEWGONG lv42 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 23 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 172/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will TYPHLOSION do?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:22Z took 1.66s
+$ switch HARIYAMA | fight 4 | b
+> switch HARIYAMA
+  DEWGONG♂
+  TYPHLOSION, that’s enough! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe DEWGONG used SURF!
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 117/172
+> fight 4
+  Foe DEWGONG used SURF!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you HARIYAMA 66/172 , foe: DEWGONG lv42 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 66/172 
+    foe: DEWGONG lv42 HP bar 14/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will MUSCLE do?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:25Z took 1.24s
+$ fight 4 | b
+> fight 4
+  Foe DEWGONG used REST!
+  Foe DEWGONG went to sleep!
+  Foe DEWGONG regained health!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 66/172 , foe: DEWGONG lv42 HP bar 13/48 SLP
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 66/172 
+    foe: DEWGONG lv42 HP bar 13/48 SLP
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will MUSCLE do?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:27Z took 1.11s
+$ fight 4 | b
+> fight 4
+  Foe DEWGONG is fast asleep.
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe DEWGONG fainted! /
+  TYPHLOSION gained 396 EXP. Points! /
+  MUSCLE gained a boosted 594 EXP. Points! /
+  HYPNO gained 792 EXP. Points! /
+  LEADER PRYCE is about to use DELIBIRD. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv40 hp 66/172 
+    foe: DEWGONG lv42 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: LEADER PRYCE is about to use DELIBIRD. / Will DEBUG change POKéMON?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:30Z took 1.61s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  DEWGONG♂
+  MUSCLE, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  LEADER PRYCE sent out DELIBIRD!
+  DELIBIRD♂
+  -> menu; out now: TYPHLOSION 98/107
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe DELIBIRD fainted! /
+  TYPHLOSION gained 823 EXP. Points! /
+  HYPNO gained 823 EXP. Points! /
+  LEADER PRYCE is about to use PILOSWINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv36 hp 98/107 
+    foe: DELIBIRD lv42 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 22 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: LEADER PRYCE is about to use PILOSWINE. / Will DEBUG change POKéMON?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:36Z took 1.98s
+$ switch GYARADOS | fight 2 | b
+> switch GYARADOS
+  DELIBIRD♂
+  TYPHLOSION, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  LEADER PRYCE sent out PILOSWINE!
+  PILOSWINE♂
+  GYARADOS’s INTIMIDATE cuts Foe PILOSWINE’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 141/141
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe PILOSWINE used BLIZZARD!
+  Foe PILOSWINE’s attack missed!
+  Foe PILOSWINE’s SITRUS BERRY restored health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 141/141 , foe: PILOSWINE lv45 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv42 hp 141/141 
+    foe: PILOSWINE lv45 HP bar 28/48 
+      move 1: DRAGON_RAGE DRAGON pp 10 power - accuracy 100  The foe is hit with a shock wave that always inflicts 40- HP damage.
+      move 2: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will GYARADOS do?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:38Z took 0.90s
+$ fight 4 | b
+> fight 4
+  GYARADOS used HYDRO PUMP!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  HYPNO gained 771 EXP. Points! /
+  GYARADOS gained 771 EXP. Points! /
+  LEADER PRYCE is about to use CLOYSTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv42 hp 141/141 
+    foe: PILOSWINE lv45 HP bar 0/48 
+      move 1: DRAGON_RAGE DRAGON pp 10 power - accuracy 100  The foe is hit with a shock wave that always inflicts 40- HP damage.
+      move 2: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: TWISTER DRAGON pp 20 power 40 accuracy 100  A vicious twister attacks the foe. It may make the foe flinch.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: LEADER PRYCE is about to use CLOYSTER. / Will DEBUG change POKéMON?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:42Z took 1.36s
+$ switch HYPNO | fight 3 | b
+> switch HYPNO
+  PILOSWINE♂
+  GYARADOS, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  LEADER PRYCE sent out CLOYSTER!
+  CLOYSTER♂
+  What will HYPNO do?
+  -> menu; out now: HYPNO 109/109
+> fight 3
+  HYPNO used PSYCHIC!
+  Foe CLOYSTER used SPIKES!
+  SPIKES were scattered all around the opponent’s side!
+  What will HYPNO do?
+  -> menu; you HYPNO 109/109 , foe: CLOYSTER lv43 HP bar 19/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv36 hp 109/109 
+    foe: CLOYSTER lv43 HP bar 19/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will HYPNO do?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:43Z took 0.67s
+$ fight 3 | b
+> fight 3
+  Foe CLOYSTER used PROTECT!
+  Foe CLOYSTER protected itself!
+  HYPNO used PSYCHIC!
+  Foe CLOYSTER protected itself!
+  -> menu; you HYPNO 109/109 , foe: CLOYSTER lv43 HP bar 19/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv36 hp 109/109 
+    foe: CLOYSTER lv43 HP bar 19/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv36 109/109 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: What will HYPNO do?
+[MahoganyGym (6,4) facing UP; battle]
+
+### 2026-12-23T04:04:46Z took 1.20s
+$ fight 3 | b
+> fight 3
+  Foe CLOYSTER used PROTECT!
+  But it failed!
+  HYPNO used PSYCHIC!
+  Foe CLOYSTER fainted! /
+  HYPNO gained 1869 EXP. Points! /
+  HYPNO♂
+  HYPNO grew to LV. 37! /
+  LEADER PRYCE is about to use SNEASEL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HYPNO lv37 hp 112/112 
+    foe: CLOYSTER lv43 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: PSYCHIC PSYCHC pp 7 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: TYPHLOSION lv36 98/107 
+    party 2: WEEPINBELL lv25 71/71 
+    party 3: HARIYAMA lv40 66/172 
+    party 4: HYPNO lv37 112/112 
+    party 5: SUDOWOODO lv29 87/87 
+    party 6: GYARADOS lv42 141/141 
+    last text: LEADER PRYCE is about to use SNEASEL. / Will DEBUG change POKéMON?
+[MahoganyGym (6,4) facing UP; battle]
+

@@ -68,3 +68,21 @@
 - Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN♂, SUDOWOODO.
 - Money 10056. Super Potion x9, Potion, X Attack, Awakening, Poke Ball x6, TM30, TM45, HM01, HM05, SquirtBottle, VS Seeker.
 - Next: visit Bill's house in Goldenrod (gift). Then follow clues: Gym Guy-type NPC in Ecruteak Center spoke of a GYARADOS swarm at the LAKE OF RAGE; ROUTE38 (west) or ROUTE42 (east) out of Ecruteak. MEMORY of Johto games: west leads to Olivine (next gym). Buy Poke Balls; bring Zubat and Butterfree up.
+
+## Part 5
+- Ecruteak Dance Theater: man offered a gift for beating all 5 KIMONO GIRLS (Eeveelutions lv25) -> HM03 SURF. Geodude -> GRAVELER (25).
+- West via Route 38/39 (trainers) to Olivine. Good Rod house (13,15) -> GOOD ROD (`use GOOD_ROD` facing water works).
+- Gym Guy/Silver: Jasmine is at the LIGHTHOUSE with a sick Pokemon.
+- CAUGHT MAGIKARP lv30 by fishing in Olivine (reason: needed a Surf user; FireRed memory). Deposited BUTTERFREE for it. Shared XP in lighthouse -> lv31 -> GYARADOS, taught SURF.
+- LOSS to GOLD outside lighthouse (Whirlwind shuffles team); won rematch with Graveler leading.
+- Lighthouse: 4F has one-way holes (goto walks into them). Way up: 3F -> 4F (13,3), walk left, fall to 3F, ladder (9,5) -> 4F -> (9,7) -> 5F -> (9,15) -> 6F. Way down: 6F hole at (16,5).
+- Jasmine asked for medicine -> surfed Routes 40/41 to CIANWOOD; pharmacy gave SECRETPOTION. BAYLEEF -> MEGANIUM (32), learned BODY SLAM (forgot PoisonPowder).
+- Cianwood gym (Chuck) is blocked by boulders: probably needs STRENGTH (not owned). Suicune is standing in Cianwood (10,14), not approached.
+- LOSS to JASMINE (Magneton39, Omastar40, Skarmory39, Steelix42 Sitrus, Scizor41). Bought 12 HYPER POTION at Olivine Mart (`buy` works facing left at (4,3)) -> WON rematch: Graveler vs Magneton, Meganium vs Omastar, Gyarados vs Skarmory/Steelix/Scizor, Pidgeotto Sand-Attack x4 on Scizor first. Got TM23 IRON TAIL.
+- Togepi is hatched (party screen shows a normal Togepi lv5). Elm wanted to see it.
+
+## Where things stand (end of Part 5, clock 66, saved in Olivine Center, healed)
+- Party: GYARADOS34 (Surf; best attacker), MEGANIUM34 (starter), GRAVELER29 (Magnitude/Rollout), PIDGEOTTO29 (flyer, support), ZUBAT16 (needs training; Golbat soon from memory), TOGEPI5 (kept: hatched egg, collector).
+- Boxed: BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
+- Money 40976. Hyper Potion x8, Super Potion x2, Potion, X Attack, Awakening, Ether, Poke Ball x3, TM23, TM30, TM45, HM01, HM03, HM05, Good Rod.
+- Next: ask around Olivine for STRENGTH (cafe at (7,21); MEMORY of Johto games) and go back to CHUCK in Cianwood; or LAKE OF RAGE (Gyarados swarm, Mahogany) via Route 42 east of Ecruteak. Buy balls; catch a flyer/Electric for variety; Bill's Goldenrod gift still not collected.
