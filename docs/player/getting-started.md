@@ -119,4 +119,13 @@ To make a backup, save inside the game first. Then:
 - **mGBA:** close the game. Unless you changed the save folder in the settings, the `.sav` file is next to your game and has the same name. Copy it somewhere safe. To restore it, put it back under that name.
 - **Delta:** press and hold the game, then choose **Manage Save File → Export Save File**. To restore it, choose **Import Save File** in the same menu.
 
-Back up before you install an update. Each release's notes say whether older saves work with it.
+## Update to a new version
+
+1. Read **Updating your save** in the new release's notes.
+2. In the game, go into a Pokémon Center and save there (**START → SAVE**). A new version may have changed the map you were standing on.
+3. Back up your `.sav` file, as above.
+4. Apply the new patch to your **original FireRed ROM**, not to the game you already patched.
+5. Give the new game your save. In mGBA, keep the `.sav` next to it with the same name. In Delta, use **Import Save File**.
+6. Choose **CONTINUE**, not a save state.
+
+Something wrong? Go back to the older game and your backup, and [tell us](../../../../issues/new/choose).

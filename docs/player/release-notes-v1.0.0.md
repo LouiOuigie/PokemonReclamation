@@ -56,7 +56,9 @@ Back up your save before you patch or update. Use the game's own SAVE, not emula
 
 This is the first release, so there is no earlier version to update from. Saves from playtest builds are not supported.
 
-**TODO (#114):** say what we can promise about v1.0.0 saves in the next release.
+**You can start now and keep your save.** We plan for in-game saves from v1.0.0 to work in every later v1 update, with nothing to convert. Before each update we load a save from the release before it, play on, save and continue. Its notes will list the versions we tested. If an update can't use your save, its notes will say so at the top, and the older version will stay available.
+
+This covers in-game saves only, not emulator save states. The guide explains [how to update](https://github.com/LouiOuigie/PokemonTBD/blob/main/docs/player/getting-started.md#update-to-a-new-version).
 
 ## Found a bug?
 
