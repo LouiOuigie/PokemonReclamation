@@ -17713,3 +17713,2584 @@ $ travel 16 11 | press UP | press A | text 60 | wait battle-menu 1500 | b
     last text: What will QUILAVA do?
 [NationalPark (16,11) facing RIGHT; battle]
 
+### 2026-12-23T03:06:44Z took 3.23s
+$ auto 4 | b
+> auto 4
+  Foe RAICHU used THUNDERSHOCK!
+  QUILAVA used EMBER!
+  -> menu; you QUILAVA 37/71 PAR, foe: RAICHU lv22 HP bar 32/48 
+  Foe RAICHU used THUNDERSHOCK!
+  QUILAVA used EMBER!
+  Foe RAICHU’s ORAN BERRY restored health!
+  -> menu; you QUILAVA 27/71 PAR, foe: RAICHU lv22 HP bar 23/48 
+  Foe RAICHU used THUNDERBOLT!
+  QUILAVA used EMBER!
+  Foe RAICHU was burned!
+  Foe RAICHU is hurt by its burn!
+  Foe RAICHU fainted! /
+  QUILAVA gained 286 EXP. Points! /
+  MUSCLE gained a boosted 429 EXP. Points! /
+  Player defeated POKéFAN WILLIAM! /
+  M-my POKéMON!
+  DEBUG got ¥1760 for winning! /
+  -> battle over
+> b
+  not in a battle
+[NationalPark (16,11) facing RIGHT; free to move]
+
+### 2026-12-23T03:06:47Z took 1.48s
+$ travel 27 24 | press UP | press A | text 60 | wait battle-menu 1500 | b
+> travel 27 24
+  stopped at (24, 23): a script or conversation started (use text): The world of POKéMON is deep. / There are still lots of things we don’t know. / But I know more than you do!
+> press UP
+  frame=1179743
+> press A
+  frame=1179759
+> text 60
+  "The world of POKéMON is deep. / There are still lots of things we don’t know. / But I know more than you do!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1180565
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 2/71 PAR
+    foe: ODDISH lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 15 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 2/71 PAR
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv22 66/66 
+    last text: What will QUILAVA do?
+[NationalPark (24,23) facing DOWN; battle]
+
+### 2026-12-23T03:06:50Z took 1.91s
+$ switch DROWZEE | fight 3 | b
+> switch DROWZEE
+  ODDISH♂
+  QUILAVA, that’s enough! Come back!
+  Go! DROWZEE!
+  DROWZEE♂
+  Foe ODDISH used SWEET SCENT!
+  DROWZEE’s evasiveness fell!
+  -> menu; out now: DROWZEE 52/52
+> fight 3
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  Foe ODDISH used SWEET SCENT!
+  DROWZEE’s evasiveness fell!
+  -> menu; you DROWZEE 52/52 , foe: ODDISH lv20 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 52/52 
+    foe: ODDISH lv20 HP bar 25/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv27 2/71 PAR
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv22 66/66 
+    last text: What will DROWZEE do?
+[NationalPark (24,23) facing DOWN; battle]
+
+### 2026-12-23T03:06:52Z took 0.95s
+$ fight 3 | b
+> fight 3
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  Foe ODDISH used STUN SPORE!
+  DROWZEE is paralyzed! It may be unable to move!
+  -> menu; you DROWZEE 52/52 PAR, foe: ODDISH lv20 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 52/52 PAR
+    foe: ODDISH lv20 HP bar 2/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 23 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv27 2/71 PAR
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 PAR
+    party 5: MAKUHITA lv22 66/66 
+    last text: What will DROWZEE do?
+[NationalPark (24,23) facing DOWN; battle]
+
+### 2026-12-23T03:06:55Z took 1.31s
+$ fight 3 | b
+> fight 3
+  Foe ODDISH used SWEET SCENT!
+  DROWZEE’s evasiveness fell!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  Foe ODDISH fainted! /
+  QUILAVA gained 82 EXP. Points! /
+  DROWZEE gained 82 EXP. Points! /
+  MUSCLE gained a boosted 249 EXP. Points! /
+  SCHOOL KID JACK is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 52/52 PAR
+    foe: ODDISH lv20 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 22 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv27 2/71 PAR
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 PAR
+    party 5: MAKUHITA lv22 66/66 
+    last text: SCHOOL KID JACK is about to use VOLTORB. / Will DEBUG change POKéMON?
+[NationalPark (24,23) facing DOWN; battle]
+
+### 2026-12-23T03:06:57Z took 1.18s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe VOLTORB used TACKLE!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 47/52 PAR, foe: VOLTORB lv23 HP bar 33/48 
+> fight 4
+  Foe VOLTORB used SPARK!
+  DROWZEE used HEADBUTT!
+  What will DROWZEE do?
+  -> menu; you DROWZEE 33/52 PAR, foe: VOLTORB lv23 HP bar 19/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 33/52 PAR
+    foe: VOLTORB lv23 HP bar 19/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 22 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv27 2/71 PAR
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 33/52 PAR
+    party 5: MAKUHITA lv22 66/66 
+    last text: What will DROWZEE do?
+[NationalPark (24,23) facing DOWN; battle]
+
+### 2026-12-23T03:07:00Z took 2.11s
+$ fight 4 | fight 4 | text 60 | state
+> fight 4
+  Foe VOLTORB used SCREECH!
+  DROWZEE’s DEFENSE harshly fell!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 33/52 PAR, foe: VOLTORB lv23 HP bar 6/48 
+> fight 4
+  Foe VOLTORB used SCREECH!
+  DROWZEE’s DEFENSE harshly fell!
+  DROWZEE used HEADBUTT!
+  Foe VOLTORB fainted! /
+  DROWZEE gained 253 EXP. Points! /
+  MUSCLE gained a boosted 379 EXP. Points! /
+  MUSCLE grew to LV. 23! /
+  Player defeated SCHOOL KID JACK! /
+  Wha-wha-what?
+  DEBUG got ¥460 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1187297  overworld
+  map NationalPark (44.42)  x 24 y 23  money 11944
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 2/71        QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 0/63        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 33/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 69/69     @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[NationalPark (24,23) facing DOWN; free to move]
+
+### 2026-12-23T03:07:04Z took 0.88s
+$ travel 10 47 | travel 4 9 | look
+> travel 10 47
+  went through (walking DOWN): now in Route35_NationalParkGate (4,2)
+> travel 4 9
+  went through (walking DOWN): now in Route35 (4,6)
+> look
+  Route35 (4,6) facing DOWN; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 +                  +
+     0 +##################.
+     1 +##################.
+     2 +##################.
+     3 +##################.
+     4 +##################.
+     5 +####DD############.
+     6 +##..@..N..########.
+     7 +##.S......########N
+     8 +##........,,,,,,,,,
+     9 +##........,,,,,,,,,
+    10 +####N..N##########,
+    11 +##.#....#.########,
+    12 +##.#....#.########,
+    13 +##.#....#.########,
+    14 +##.#....#.########,
+    15 +##.#....#.########,
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 20) CAMPER TRAINER sight 3
+    (9, 20) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (4, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 10) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+  text: Wha-wha-what?
+[Route35 (4,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:07:08Z took 2.68s
+$ text 30 | travel 11 32 | travel 4 9 | walk down 1 | travel 15 30 | travel 7 4 | press A | text 60 | press A | text 60 | state
+> text 30
+  "Wha-wha-what?"
+  -> free to move
+> travel 11 32
+  went through (walking DOWN): now in Route35_GoldenrodGate (4,2)
+> travel 4 9
+  went through (walking DOWN): now in GoldenrodCity (20,6)
+> walk down 1
+  at (20,7), moved 1 of 1
+> travel 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> travel 7 4
+  at (7,4)
+> press A
+  frame=1189100
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1189248
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 1189808  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 11944
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 71/71       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 69/69     @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:07:11Z took 1.02s
+$ travel 7 8 | walk down 1 | travel 26 30 | look
+> travel 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> walk down 1
+  at (15,31), moved 1 of 1
+> travel 26 30
+  went through the door: now in GoldenrodCity_DepartmentStore_1F (2,14)
+> look
+  GoldenrodCity_DepartmentStore_1F (2,14) facing UP; free to move
+        0         1   
+        01234567890123
+     5 +...........##+
+     6 +...........N.+
+     7 +#............+
+     8 +...#######...+
+     9 +...#.....#.N.+
+    10 +...#..N..#.N.+
+    11 +...######S...+
+    12 +.............+
+    13 +#...........#+
+    14 +..@.......D..+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 10) WORKER_F
+    (11, 6) GENTLEMAN
+    (11, 9) WOMAN_2
+    (11, 10) BUG_CATCHER
+  doors/warps: (2,14)->GOLDENROD_CITY; (10,14)->GOLDENROD_CITY; (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (4,2)->GOLDENROD_CITY_DEPARTMENT_STORE_2F
+  signs/hidden: (9,11) (8,1)
+[GoldenrodCity_DepartmentStore_1F (2,14) facing UP; free to move]
+
+### 2026-12-23T03:07:13Z took 0.79s
+$ travel 4 2 | look
+> travel 4 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_2F (3,2)
+> look
+  GoldenrodCity_DepartmentStore_2F (3,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +####S#D######+
+     2 +###@.....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.......###+
+     6 +.N#.......N..+
+     7 +..#..........+
+     8 +.N#....##.##.+
+     9 +###....##.##.+
+    10 +.....N.##.##.+
+    11 +.###....N....+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 8) CLERK
+    (1, 6) CLERK
+    (5, 10) YOUNGSTER
+    (10, 6) COOLTRAINER_F
+    (8, 11) GENTLEMAN
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_3F
+  signs/hidden: (4,1)
+[GoldenrodCity_DepartmentStore_2F (3,2) facing RIGHT; free to move]
+
+### 2026-12-23T03:07:15Z took 0.89s
+$ travel 3 8 | press LEFT | press A | text 30 | shot
+> travel 3 8
+  at (3,8)
+> press LEFT
+  frame=1190732
+> press A
+  frame=1190748
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797995235382.png
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:07:19Z took 0.52s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 30 | shot
+> press DOWN
+  frame=1190906
+> press DOWN
+  frame=1190922
+> press DOWN
+  frame=1190938
+> press DOWN
+  frame=1190954
+> press DOWN
+  frame=1190970
+> press DOWN
+  frame=1190986
+> press DOWN
+  frame=1191002
+> press DOWN
+  frame=1191018
+> press DOWN
+  frame=1191034
+> press DOWN
+  frame=1191050
+> frames 30
+  frame=1191080
+> shot
+  .reclamation/emu/wren/shots/wren-1797995239108.png
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:07:24Z took 1.79s
+$ press A | text 20 | buy SUPER_POTION 10 | state
+> press A
+  frame=1191098
+> text 20
+  "Is there anything else I can do?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> buy SUPER_POTION 10
+  bought SUPER_POTION x10: spent 7000, money now 4944
+> state
+  frame 1192700  overworld
+  map GoldenrodCity_DepartmentStore_2F (43.33)  x 3 y 8  money 4944
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 71/71       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 69/69     @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; free to move]
+
+### 2026-12-23T03:07:26Z took 0.67s
+$ travel 3 6 | press LEFT | press A | text 30 | press A | frames 40 | shot
+> travel 3 6
+  at (3,6)
+> press LEFT
+  frame=1192757
+> press A
+  frame=1192773
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1192929
+> frames 40
+  frame=1192969
+> shot
+  .reclamation/emu/wren/shots/wren-1797995246292.png
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:07:31Z took 0.60s
+$ press B | press B | press B | frames 30 | press B | text 30 | look
+> press B
+  frame=1192987
+> press B
+  frame=1193003
+> press B
+  frame=1193019
+> frames 30
+  frame=1193049
+> press B
+  frame=1193065
+> text 30
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> look
+  GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +####S#D######+
+     2 +###D.....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.......###+
+     6 +.N#@.......N.+
+     7 +..#..........+
+     8 +.N#....##.##.+
+     9 +###....##.##.+
+    10 +.....N.##.##.+
+    11 +.###....N....+
+    12 +.......##.##.+
+    13 +.###...##.##.+
+    14 +.......##.##.+
+    15 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 8) CLERK
+    (1, 6) CLERK
+    (5, 10) YOUNGSTER
+    (11, 6) COOLTRAINER_F
+    (8, 11) GENTLEMAN
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_3F
+  signs/hidden: (4,1)
+  text: ¥600
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:07:33Z took 0.84s
+$ press B | text 30 | press B | text 30 | shot
+> press B
+  frame=1193221
+> text 30
+  "Is there anything else I can do?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press B
+  frame=1193509
+> text 30
+  "Please come again!"
+  -> free to move
+> shot
+  .reclamation/emu/wren/shots/wren-1797995253739.png
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; free to move]
+
+### 2026-12-23T03:07:37Z took 1.32s
+$ travel 3 2 | travel 2 14 | travel 15 30 | travel 7 4 | lead MUSCLE | save | state
+> travel 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_1F (4,2)
+> travel 2 14
+  went through (walking DOWN): now in GoldenrodCity (26,30)
+> travel 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> travel 7 4
+  at (7,4)
+> lead MUSCLE
+  no MUSCLE in the party: QUILAVA, TOGEPI, WEEPINBELL, DROWZEE, MAKUHITA
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:07:39Z took 1.51s
+$ lead MAKUHITA | save | state
+> lead MAKUHITA
+  party now: MAKUHITA, TOGEPI, WEEPINBELL, DROWZEE, QUILAVA
+> save
+  saved
+> state
+  frame 1195953  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 4944
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 23  hp 69/69     @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 27  hp 71/71       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:07:42Z took 1.10s
+$ travel 7 8 | walk down 1 | travel 28 7 | look
+> travel 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> walk down 1
+  at (15,31), moved 1 of 1
+> travel 28 7
+  went through the door: now in GoldenrodCity_Gym (2,17)
+> look
+  GoldenrodCity_Gym (2,17) facing UP; free to move
+        0         1      
+        01234567890123456
+     8 +.####..#..#...#..
+     9 +..#...........##.
+    10 +...##.#.##..#...#
+    11 +.#..#..........##
+    12 +..#.##........#..
+    13 +#....#...N......#
+    14 +##..#.#.####..###
+    15 +#S..SN###..##.#..
+    16 +#......##....##.#
+    17 +..@D......##.....
+    18 +#################
+    19 ++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+[GoldenrodCity_Gym (2,17) facing UP; free to move]
+
+### 2026-12-23T03:07:45Z took 2.06s
+$ travel 8 4 | press UP | press A | text 60
+> travel 8 4
+  at (8,4)
+> press UP
+  frame=1197655
+> press A
+  frame=1197671
+> text 60
+  "Hi! I’m WHITNEY! / Everyone was into POKéMON, so I got into it too! / POKéMON are super-cute! / You want to battle? I’m warning you--I’m good!"
+  -> a menu or scene opened (look at a shot)
+[GoldenrodCity_Gym (8,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:07:48Z took 1.15s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1198637
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: CLEFAIRY lv22 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 71/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:07:50Z took 0.58s
+$ fight 1 | b
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe CLEFAIRY flinched!
+  -> menu; you MAKUHITA 69/69 , foe: CLEFAIRY lv22 HP bar 39/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: CLEFAIRY lv22 HP bar 39/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 71/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:07:52Z took 0.94s
+$ fight 4 | b
+> fight 4
+  Foe CLEFAIRY used ENCORE!
+  MUSCLE got an ENCORE!
+  MUSCLE used FAKE OUT!
+  But it failed!
+  -> menu; you MAKUHITA 69/69 , foe: CLEFAIRY lv22 HP bar 39/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: CLEFAIRY lv22 HP bar 39/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 71/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:07:54Z took 0.95s
+$ switch QUILAVA | b
+> switch QUILAVA
+  CLEFAIRY♀
+  MUSCLE, come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  Foe CLEFAIRY used MIMIC!
+  But it failed!
+  What will QUILAVA do?
+  -> menu; out now: QUILAVA 71/71
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: CLEFAIRY lv22 HP bar 39/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 71/71 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:07:58Z took 2.49s
+$ auto 2 | b
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Foe CLEFAIRY used DOUBLESLAP!
+  Hit 3 time(s)!
+  -> menu; you QUILAVA 61/71 , foe: CLEFAIRY lv22 HP bar 20/48 
+  QUILAVA used AERIAL ACE!
+  Foe CLEFAIRY used METRONOME!
+  Foe CLEFAIRY used SCARY FACE!
+  Foe CLEFAIRY’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 61/71 , foe: CLEFAIRY lv22 HP bar 2/48 
+  LEADER WHITNEY used SUPER POTION!
+  Foe CLEFAIRY’s SUPER POTION restored health!
+  QUILAVA used AERIAL ACE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 61/71 , foe: CLEFAIRY lv22 HP bar 22/48 
+  QUILAVA used AERIAL ACE!
+  A critical hit!
+  Foe CLEFAIRY fainted! /
+  MUSCLE gained a boosted 357 EXP. Points! /
+  QUILAVA gained 79 EXP. Points! /
+  LEADER WHITNEY is about to use MILTANK. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 61/71 
+    foe: CLEFAIRY lv22 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: LEADER WHITNEY is about to use MILTANK. / Will DEBUG change POKéMON?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:01Z took 1.40s
+$ switch MAKUHITA | b
+> switch MAKUHITA
+  CLEFAIRY♀
+  QUILAVA, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  LEADER WHITNEY sent out MILTANK!
+  MILTANK♀
+  What will MUSCLE do?
+  -> menu; out now: MAKUHITA 69/69
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:03Z took 0.61s
+$ fight 1 | b
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe MILTANK flinched!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 44/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 44/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:06Z took 1.71s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used ATTRACT!
+  MUSCLE fell in love!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:08Z took 0.75s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used STOMP!
+  MUSCLE flinched!
+  -> menu; you MAKUHITA 26/69 , foe: MILTANK lv24 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 26/69 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 26/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:11Z took 1.10s
+$ use SUPER_POTION MAKUHITA | b
+> use SUPER_POTION MAKUHITA
+  chose party member 1: MAKUHITA lv23
+  Foe MILTANK used STOMP!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 25/69 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 25/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:16Z took 1.29s
+$ switch WEEPINBELL | b
+> switch WEEPINBELL
+  MILTANK♀
+  MUSCLE, OK! Come back!
+  Do it! WEEPINBELL!
+  WEEPINBELL♀
+  Foe MILTANK used STOMP!
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 31/63
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 31/63 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: MAKUHITA lv23 25/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 31/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will WEEPINBELL do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:19Z took 0.84s
+$ fight 3 | b
+> fight 3
+  Foe MILTANK used STOMP!
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv22 hp 0/63 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv22 0/63 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: MAKUHITA lv23 25/69 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:22Z took 0.70s
+$ switch 4 | b
+> switch 4
+  MILTANK♀
+  Do it! DROWZEE!
+  DROWZEE♂
+  What will DROWZEE do?
+  -> menu; out now: DROWZEE 52/52
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 52/52 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: MAKUHITA lv23 25/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will DROWZEE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:24Z took 1.45s
+$ fight 1 | b
+> fight 1
+  Foe MILTANK used ATTRACT!
+  DROWZEE fell in love!
+  DROWZEE is in love with Foe MILTANK!
+  DROWZEE is immobilized by love!
+  What will DROWZEE do?
+  -> menu; you DROWZEE 52/52 , foe: MILTANK lv24 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 52/52 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: MAKUHITA lv23 25/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will DROWZEE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:26Z took 1.00s
+$ fight 1 | b
+> fight 1
+  Foe MILTANK used STOMP!
+  DROWZEE is in love with Foe MILTANK!
+  DROWZEE is immobilized by love!
+  -> menu; you DROWZEE 11/52 , foe: MILTANK lv24 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 11/52 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: MAKUHITA lv23 25/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 11/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will DROWZEE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:32Z took 0.56s
+$ use SUPER_POTION MAKUHITA | b
+> use SUPER_POTION MAKUHITA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv19 hp 11/52 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: MAKUHITA lv23 25/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 11/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will DROWZEE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:34Z took 0.45s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797995313980.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:37Z took 0.44s
+$ press A | frames 60 | shot
+> press A
+  frame=1209159
+> frames 60
+  frame=1209219
+> shot
+  .reclamation/emu/wren/shots/wren-1797995316985.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:40Z took 0.31s
+$ press RIGHT | press DOWN | frames 20 | shot
+> press RIGHT
+  frame=1209237
+> press DOWN
+  frame=1209253
+> frames 20
+  frame=1209273
+> shot
+  .reclamation/emu/wren/shots/wren-1797995320125.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:44Z took 0.52s
+$ press A | frames 180 | shot
+> press A
+  frame=1209291
+> frames 180
+  frame=1209471
+> shot
+  .reclamation/emu/wren/shots/wren-1797995324071.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:48Z took 1.11s
+$ press A | frames 600 | b
+> press A
+  frame=1209489
+> frames 600
+  frame=1210089
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 11/52 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 11/52 
+    party 5: QUILAVA lv27 61/71 
+    last text: What will DROWZEE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:50Z took 0.78s
+$ fight 1 | b
+> fight 1
+  Foe MILTANK used ROLLOUT!
+  DROWZEE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv19 hp 0/52 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: MAKUHITA lv23 69/69 
+    party 4: WEEPINBELL lv22 0/63 FNT
+    party 5: QUILAVA lv27 61/71 
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:08:54Z took 0.64s
+$ switch 3 | b
+> switch 3
+  MILTANK♀
+  Do it! MUSCLE!
+  MUSCLE♂
+  -> menu; out now: MAKUHITA 69/69
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 28/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:55Z took 0.69s
+$ fight 1 | b
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe MILTANK flinched!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 24/48 
+      move 1: FAKE_OUT NORMAL pp 6 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:08:58Z took 1.74s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used ATTRACT!
+  MUSCLE fell in love!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 8/48 
+      move 1: FAKE_OUT NORMAL pp 6 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:01Z took 1.07s
+$ fight 4 | b
+> fight 4
+  LEADER WHITNEY used SUPER POTION!
+  Foe MILTANK’s SUPER POTION restored health!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE is immobilized by love!
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: FAKE_OUT NORMAL pp 6 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:04Z took 0.95s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used STOMP!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE is immobilized by love!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 26/69 , foe: MILTANK lv24 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 26/69 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: FAKE_OUT NORMAL pp 6 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 26/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 61/71 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:08Z took 0.83s
+$ switch QUILAVA | b
+> switch QUILAVA
+  MILTANK♀
+  MUSCLE, that’s enough! Come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  Foe MILTANK used STOMP!
+  -> menu; out now: QUILAVA 39/71
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 39/71 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: MAKUHITA lv23 26/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 39/71 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:11Z took 1.24s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used ATTRACT!
+  QUILAVA fell in love!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  -> menu; you QUILAVA 39/71 , foe: MILTANK lv24 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 39/71 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: MAKUHITA lv23 26/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 39/71 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:13Z took 0.71s
+$ use SUPER_POTION MAKUHITA | shot
+> use SUPER_POTION MAKUHITA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797995353858.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:09:15Z took 0.45s
+$ press A | frames 60 | press RIGHT | frames 10 | shot
+> press A
+  frame=1215719
+> frames 60
+  frame=1215779
+> press RIGHT
+  frame=1215795
+> frames 10
+  frame=1215805
+> shot
+  .reclamation/emu/wren/shots/wren-1797995355561.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:09:18Z took 0.45s
+$ press DOWN | press DOWN | press DOWN | frames 10 | shot
+> press DOWN
+  frame=1215823
+> press DOWN
+  frame=1215839
+> press DOWN
+  frame=1215855
+> frames 10
+  frame=1215865
+> shot
+  .reclamation/emu/wren/shots/wren-1797995358772.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:09:22Z took 0.94s
+$ press A | frames 180 | press A | frames 600 | b
+> press A
+  frame=1215883
+> frames 180
+  frame=1216063
+> press A
+  frame=1216079
+> frames 600
+  frame=1216679
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 16/71 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 16/71 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:24Z took 0.63s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used STOMP!
+  QUILAVA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv27 hp 0/71 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 0/71 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 0/52 FNT
+    party 4: WEEPINBELL lv22 0/63 FNT
+    party 5: MAKUHITA lv23 69/69 
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:09:25Z took 0.75s
+$ switch 5 | b
+> switch 5
+  MILTANK♀
+  Go! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: MAKUHITA 69/69
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 37/48 
+      move 1: FAKE_OUT NORMAL pp 6 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 0/71 FNT
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:29Z took 1.66s
+$ fight 1 | fight 4 | b
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe MILTANK flinched!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 33/48 
+> fight 4
+  Foe MILTANK used ATTRACT!
+  MUSCLE fell in love!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 16/48 
+      move 1: FAKE_OUT NORMAL pp 5 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 69/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 0/71 FNT
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:31Z took 0.95s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used STOMP!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 26/69 , foe: MILTANK lv24 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 26/69 
+    foe: MILTANK lv24 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 5 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 6 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 26/69 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: QUILAVA lv27 0/71 FNT
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:34Z took 0.70s
+$ fight 3 | b
+> fight 3
+  Foe MILTANK used STOMP!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MAKUHITA lv23 hp 0/69 
+    foe: MILTANK lv24 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 5 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 6 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 0/69 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 0/52 FNT
+    party 4: WEEPINBELL lv22 0/63 FNT
+    party 5: QUILAVA lv27 0/71 FNT
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:09:38Z took 1.69s
+$ switch 2 | fight 3 | b
+> switch 2
+  MILTANK♀
+  Your foe’s weak! Get ’em, TOGEPI!
+  TOGEPI♂
+  -> menu; out now: TOGEPI 19/19
+> fight 3
+  Foe MILTANK used ROLLOUT!
+  TOGEPI fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against LEADER WHITNEY!
+  DEBUG paid ¥648 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:09:50Z took 1.75s
+$ text 40 | lead QUILAVA | state
+> text 40
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> lead QUILAVA
+  party now: QUILAVA, TOGEPI, WEEPINBELL, DROWZEE, MAKUHITA
+> state
+  frame 1223379  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 4296
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 71/71       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 69/69     @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:09:55Z took 3.43s
+$ save | travel 7 8 | walk down 1 | travel 28 7 | travel 8 4 | press UP | press A | text 60 | wait battle-menu 1500 | b
+> save
+  saved
+> travel 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> walk down 1
+  at (15,31), moved 1 of 1
+> travel 28 7
+  went through the door: now in GoldenrodCity_Gym (2,17)
+> travel 8 4
+  at (8,4)
+> press UP
+  frame=1225811
+> press A
+  frame=1225827
+> text 60
+  "Hi! I’m WHITNEY! / Everyone was into POKéMON, so I got into it too! / POKéMON are super-cute! / You want to battle? I’m warning you--I’m good!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1226793
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: CLEFAIRY lv22 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 69/69 
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:09:58Z took 1.61s
+$ auto 2 | b
+> auto 2
+  QUILAVA used AERIAL ACE!
+  A critical hit!
+  Foe CLEFAIRY’s CUTE CHARM infatuated QUILAVA!
+  Foe CLEFAIRY used DOUBLESLAP!
+  A critical hit!
+  Hit 5 time(s)!
+  -> menu; you QUILAVA 51/71 , foe: CLEFAIRY lv22 HP bar 15/48 
+  QUILAVA is in love with Foe CLEFAIRY!
+  QUILAVA used AERIAL ACE!
+  Foe CLEFAIRY fainted! /
+  QUILAVA gained 159 EXP. Points! /
+  MUSCLE gained a boosted 238 EXP. Points! /
+  LEADER WHITNEY is about to use MILTANK. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 51/71 
+    foe: CLEFAIRY lv22 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 51/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 69/69 
+    last text: LEADER WHITNEY is about to use MILTANK. / Will DEBUG change POKéMON?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:01Z took 1.94s
+$ switch MAKUHITA | fight 1 | fight 2 | b
+> switch MAKUHITA
+  CLEFAIRY♀
+  QUILAVA, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  LEADER WHITNEY sent out MILTANK!
+  MILTANK♀
+  What will MUSCLE do?
+  -> menu; out now: MAKUHITA 69/69
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe MILTANK flinched!
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 44/48 
+> fight 2
+  Foe MILTANK used ATTRACT!
+  MUSCLE fell in love!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE is immobilized by love!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 44/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 44/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv27 51/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 69/69 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:04Z took 1.08s
+$ switch WEEPINBELL | b
+> switch WEEPINBELL
+  MILTANK♀
+  MUSCLE, come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe MILTANK used STOMP!
+  A critical hit!
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: WEEPINBELL 0/63
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv22 hp 0/63 
+    foe: MILTANK lv24 HP bar 44/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv22 0/63 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: MAKUHITA lv23 69/69 
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 51/71 
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:10:07Z took 1.60s
+$ switch 3 | fight 1 | fight 4 | b
+> switch 3
+  MILTANK♀
+  Go! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: MAKUHITA 69/69
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe MILTANK flinched!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 41/48 
+> fight 4
+  Foe MILTANK used ATTRACT!
+  MUSCLE fell in love!
+  MUSCLE is in love with Foe MILTANK!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  -> menu; you MAKUHITA 69/69 , foe: MILTANK lv24 HP bar 23/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv23 hp 69/69 
+    foe: MILTANK lv24 HP bar 23/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv27 51/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 69/69 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:10Z took 0.88s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used STOMP!
+  A critical hit!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MAKUHITA lv23 hp 0/69 
+    foe: MILTANK lv24 HP bar 23/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv23 0/69 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: QUILAVA lv27 51/71 
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:10:13Z took 0.88s
+$ switch 5 | fight 4 | b
+> switch 5
+  MILTANK♀
+  Do it! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 51/71
+> fight 4
+  Foe MILTANK used STOMP!
+  QUILAVA used EMBER!
+  -> menu; you QUILAVA 30/71 , foe: MILTANK lv24 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 30/71 
+    foe: MILTANK lv24 HP bar 18/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 30/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:17Z took 0.73s
+$ fight 2 | b
+> fight 2
+  LEADER WHITNEY used SUPER POTION!
+  Foe MILTANK’s SUPER POTION restored health!
+  QUILAVA used AERIAL ACE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 30/71 , foe: MILTANK lv24 HP bar 40/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 30/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 30/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:22Z took 0.51s
+$ use SUPER_POTION QUILAVA | shot
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797995422941.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:10:24Z took 0.36s
+$ press A | frames 90 | shot
+> press A
+  frame=1235855
+> frames 90
+  frame=1235945
+> shot
+  .reclamation/emu/wren/shots/wren-1797995424619.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:10:28Z took 1.24s
+$ press A | frames 180 | press A | frames 600 | b
+> press A
+  frame=1235963
+> frames 180
+  frame=1236143
+> press A
+  frame=1236159
+> frames 600
+  frame=1236759
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:30Z took 0.51s
+$ fight 3 | b
+> fight 3
+  Foe MILTANK used STOMP!
+  QUILAVA flinched!
+  -> menu; you QUILAVA 24/71 , foe: MILTANK lv24 HP bar 40/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 24/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 24/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:33Z took 1.30s
+$ use SUPER_POTION QUILAVA | press A | frames 90 | press A | frames 180 | press A | frames 600 | b
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> press A
+  frame=1237477
+> frames 90
+  frame=1237567
+> press A
+  frame=1237583
+> frames 180
+  frame=1237763
+> press A
+  frame=1237779
+> frames 600
+  frame=1238379
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:35Z took 0.75s
+$ fight 3 | b
+> fight 3
+  QUILAVA used SMOKESCREEN!
+  Foe MILTANK’s accuracy fell!
+  Foe MILTANK used STOMP!
+  -> menu; you QUILAVA 28/71 , foe: MILTANK lv24 HP bar 40/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 28/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 19 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 28/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:38Z took 1.34s
+$ use SUPER_POTION QUILAVA | press A | frames 90 | press A | frames 180 | press A | frames 600 | b | bag
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> press A
+  frame=1239339
+> frames 90
+  frame=1239429
+> press A
+  frame=1239445
+> frames 180
+  frame=1239625
+> press A
+  frame=1239641
+> frames 600
+  frame=1240241
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 19 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:41Z took 1.28s
+$ fight 3 | b
+> fight 3
+  QUILAVA used SMOKESCREEN!
+  Foe MILTANK’s accuracy fell!
+  Foe MILTANK used ATTRACT!
+  QUILAVA fell in love!
+  -> menu; you QUILAVA 71/71 , foe: MILTANK lv24 HP bar 40/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 40/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:44Z took 0.85s
+$ fight 2 | b
+> fight 2
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA used AERIAL ACE!
+  Foe MILTANK used STOMP!
+  -> menu; you QUILAVA 48/71 , foe: MILTANK lv24 HP bar 32/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 32/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:46Z took 0.87s
+$ fight 2 | b
+> fight 2
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  Foe MILTANK used STOMP!
+  Foe MILTANK’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 48/71 , foe: MILTANK lv24 HP bar 32/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 32/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:48Z took 0.90s
+$ fight 2 | b
+> fight 2
+  Foe MILTANK used STOMP!
+  Foe MILTANK’s attack missed!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA used AERIAL ACE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 48/71 , foe: MILTANK lv24 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 24/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:50Z took 0.77s
+$ fight 2 | b
+> fight 2
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA used AERIAL ACE!
+  Foe MILTANK used STOMP!
+  Foe MILTANK’s attack missed!
+  -> menu; you QUILAVA 48/71 , foe: MILTANK lv24 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 17/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:52Z took 0.82s
+$ fight 2 | b
+> fight 2
+  LEADER WHITNEY used SUPER POTION!
+  Foe MILTANK’s SUPER POTION restored health!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  -> menu; you QUILAVA 48/71 , foe: MILTANK lv24 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:55Z took 0.72s
+$ fight 3 | b
+> fight 3
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  Foe MILTANK used STOMP!
+  -> menu; you QUILAVA 26/71 , foe: MILTANK lv24 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 26/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 26/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:10:58Z took 1.31s
+$ use SUPER_POTION QUILAVA | press A | frames 90 | press A | frames 180 | press A | frames 600 | b
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> press A
+  frame=1245121
+> frames 90
+  frame=1245211
+> press A
+  frame=1245227
+> frames 180
+  frame=1245407
+> press A
+  frame=1245423
+> frames 600
+  frame=1246023
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 27/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 27/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:11:02Z took 1.31s
+$ use SUPER_POTION QUILAVA | press A | frames 90 | press A | frames 180 | press A | frames 600 | b | bag
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> press A
+  frame=1246403
+> frames 90
+  frame=1246493
+> press A
+  frame=1246509
+> frames 180
+  frame=1246689
+> press A
+  frame=1246705
+> frames 600
+  frame=1247305
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x4
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:11:48Z took 0.72s
+$ look | b | state | bag
+> look
+  GoldenrodCity_Gym (8,4) facing UP; battle
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +##................##+
+     2 +N......#####........+
+     3 +..######N...######..+
+     4 +...###.#@.###.###..#+
+     5 +.#..#....##....#...N+
+     6 +.#..#....N....#.....+
+     7 +....#..#..#...#.##..+
+     8 +.####..#..#...#..##.+
+     9 +..#...........##..#.+
+    10 +...##.#.##..#...#.#.+
+    11 +.#..#..........##.#.+
+    12 +..#.##........#...#.+
+    13 +#....#...N......##..+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+  text: QUILAVA’s HP was restored by 44 point(s).
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 18 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+> state
+  frame 1247305  not in the overworld (menu, battle or script screen)
+  map GoldenrodCity_Gym (43.30)  x 8 y 4  money 4296
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 71/71       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 0/63        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 0/69      @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x4
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:11:50Z took 0.29s
+$ look
+> look
+  GoldenrodCity_Gym (8,4) facing UP; battle
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +##................##+
+     2 +N......#####........+
+     3 +..######N...######..+
+     4 +...###.#@.###.###..#+
+     5 +.#..#....##....#...N+
+     6 +.#..#....N....#.....+
+     7 +....#..#..#...#.##..+
+     8 +.####..#..#...#..##.+
+     9 +..#...........##..#.+
+    10 +...##.#.##..#...#.#.+
+    11 +.#..#..........##.#.+
+    12 +..#.##........#...#.+
+    13 +#....#...N......##..+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+  text: QUILAVA’s HP was restored by 44 point(s).
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:01Z took 1.06s
+$ fight 3 | b
+> fight 3
+  Foe MILTANK used STOMP!
+  Foe MILTANK’s attack missed!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA used SMOKESCREEN!
+  Foe MILTANK’s accuracy fell!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 71/71 , foe: MILTANK lv24 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:03Z took 0.82s
+$ fight 2 | b
+> fight 2
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  Foe MILTANK used STOMP!
+  Foe MILTANK’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 71/71 , foe: MILTANK lv24 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:05Z took 0.92s
+$ fight 2 | b
+> fight 2
+  Foe MILTANK used STOMP!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  -> menu; you QUILAVA 48/71 , foe: MILTANK lv24 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 48/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 48/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:07Z took 0.71s
+$ fight 2 | b
+> fight 2
+  Foe MILTANK used STOMP!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  -> menu; you QUILAVA 28/71 , foe: MILTANK lv24 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 28/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 28/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:10Z took 1.41s
+$ use SUPER_POTION QUILAVA | press A | frames 90 | press A | frames 180 | press A | frames 600 | b | bag
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> press A
+  frame=1250097
+> frames 90
+  frame=1250187
+> press A
+  frame=1250203
+> frames 180
+  frame=1250383
+> press A
+  frame=1250399
+> frames 600
+  frame=1250999
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 71/71 
+    foe: MILTANK lv24 HP bar 46/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 71/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x3
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:13Z took 0.92s
+$ fight 2 | b
+> fight 2
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA used AERIAL ACE!
+  Foe MILTANK used ROLLOUT!
+  It’s super effective!
+  -> menu; you QUILAVA 57/71 , foe: MILTANK lv24 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 57/71 
+    foe: MILTANK lv24 HP bar 38/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 57/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:16Z took 0.95s
+$ fight 2 | b
+> fight 2
+  Foe MILTANK used ROLLOUT!
+  It’s super effective!
+  QUILAVA is in love with Foe MILTANK!
+  QUILAVA is immobilized by love!
+  -> menu; you QUILAVA 29/71 , foe: MILTANK lv24 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 29/71 
+    foe: MILTANK lv24 HP bar 38/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 29/71 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: What will QUILAVA do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:21Z took 1.41s
+$ switch DROWZEE | b
+> switch DROWZEE
+  MILTANK♀
+  QUILAVA, that’s enough! Come back!
+  Go! DROWZEE!
+  DROWZEE♂
+  Foe MILTANK used ROLLOUT!
+  A critical hit!
+  DROWZEE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: DROWZEE 0/52
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv19 hp 0/52 
+    foe: MILTANK lv24 HP bar 38/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: QUILAVA lv27 29/71 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:12:25Z took 0.99s
+$ switch 2 | fight 2 | b
+> switch 2
+  MILTANK♀
+  Go! TOGEPI!
+  TOGEPI♂
+  What will TOGEPI do?
+  -> menu; out now: TOGEPI 19/19
+> fight 2
+  Foe MILTANK used ROLLOUT!
+  TOGEPI fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TOGEPI lv5 hp 0/19 
+    foe: MILTANK lv24 HP bar 38/48 
+      move 1: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 2: CHARM NORMAL pp 20 power - accuracy 100  The foe is charmed by the user’s cute appeals, sharply cutting its ATTACK.
+      move 3: METRONOME NORMAL pp 10 power - accuracy -  Waggles a finger and stimulates the brain into using any move at random.
+    party 1: TOGEPI lv5 0/19 FNT
+    party 2: DROWZEE lv19 0/52 FNT
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: QUILAVA lv27 29/71 
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:12:30Z took 1.18s
+$ switch 4 | use SUPER_POTION QUILAVA | shot
+> switch 4
+  MILTANK♀
+  Go! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 29/71
+> use SUPER_POTION QUILAVA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797995550672.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:12:32Z took 0.90s
+$ press A | frames 90 | shot
+> press A
+  frame=1255249
+> frames 90
+  frame=1255339
+> shot
+  .reclamation/emu/wren/shots/wren-1797995552906.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:12:36Z took 0.99s
+$ press A | frames 180 | press A | frames 600 | b
+> press A
+  frame=1255357
+> frames 180
+  frame=1255537
+> press A
+  frame=1255553
+> frames 600
+  frame=1256153
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv27 hp 0/71 
+    foe: MILTANK lv24 HP bar 38/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 17 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv27 0/71 FNT
+    party 2: TOGEPI lv5 0/19 FNT
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: MAKUHITA lv23 0/69 FNT
+    last text: QUILAVA fainted! /
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:45Z took 0.40s
+$ text 60 | state | bag
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1256153  not in the overworld (menu, battle or script screen)
+  map GoldenrodCity_Gym (43.30)  x 8 y 4  money 4296
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 0/71        QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 0/19        GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 0/63        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 0/69      @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:47Z took 1.03s
+$ press A | frames 600 | text 60 | look
+> press A
+  frame=1256169
+> frames 600
+  frame=1256769
+> text 60
+  -> a battle started (b shows it)
+> look
+  GoldenrodCity_Gym (8,4) facing UP; battle
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +##................##+
+     2 +N......#####........+
+     3 +..######N...######..+
+     4 +...###.#@.###.###..#+
+     5 +.#..#....##....#...N+
+     6 +.#..#....N....#.....+
+     7 +....#..#..#...#.##..+
+     8 +.####..#..#...#..##.+
+     9 +..#...........##..#.+
+    10 +...##.#.##..#...#.#.+
+    11 +.#..#..........##.#.+
+    12 +..#.##........#...#.+
+    13 +#....#...N......##..+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+  text: QUILAVA’s HP was restored by 42 point(s).
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:49Z took 0.30s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797995569136.png
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:52Z took 1.12s
+$ press A | frames 200 | press A | frames 200 | press A | frames 200 | press A | frames 300 | text 60 | state | bag
+> press A
+  frame=1256787
+> frames 200
+  frame=1256987
+> press A
+  frame=1257003
+> frames 200
+  frame=1257203
+> press A
+  frame=1257219
+> frames 200
+  frame=1257419
+> press A
+  frame=1257435
+> frames 300
+  frame=1257735
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1257735  not in the overworld (menu, battle or script screen)
+  map GoldenrodCity_Gym (43.30)  x 8 y 4  money 4296
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    QUILAVA      lv 27  hp 0/71        QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 0/19        GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 0/63        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    MAKUHITA     lv 23  hp 0/69      @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+> bag
+  ITEMS: AWAKENING x1, SUPER_POTION x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:12:54Z took 0.81s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797995574686.png
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+

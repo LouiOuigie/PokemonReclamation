@@ -123,7 +123,8 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - `juniper` and `spruce` both say part of the trouble was their own play: several tiles per move, from still screenshots.
 - All three wanted someone in Mahogany to say where to go next. `juniper` was also misled by "Are you off to see the GYARADOS rampage at the LAKE?", which is said at any point in the story: `MahoganyTown_EventScript_Gramps` checks nothing.
 - Elm offers to heal and does not: `game-faults/elm-does-not-heal/`, found by `laurel`.
-- Goldenrod Gym: a beaten trainer can block the only corridor until you leave and return: `game-faults/goldenrod-gym-corridor/`, found by `wren`.
+- Withdrawn: Goldenrod Gym is not blocked by a beaten trainer. The route-finder missed the way round (`tool-faults/goto-goldenrod-gym/`).
+- The machine restarted at 03:11 UTC with six players running. Nothing was lost (`*/cut-*`); all six resumed from the same frame about a minute later.
 - Follow-ups, running: `poplar` repeats Ice Path with one line of advice about the route; `alder` starts on its second floor.
 
 ---

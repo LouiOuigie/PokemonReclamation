@@ -19,3 +19,8 @@ Next: heal; level Swinub once (should become Piloswine); teach HM07 Waterfall if
 
 ## Part 2
 - 14 min: took over at Dragon Shrine. Direction: Route 45 -> 46 -> 29 -> New Bark -> east by water (memory of GSC).
+- 15 min: Move Deleter (Blackthorn) removed Whirlpool; taught Poliwrath HM07 Waterfall.
+- 16 min: Tohjo Falls -> Route 27 (man said "first step into KANTO"). Exp.Share moved Golbat -> Swinub.
+- 18 min: LOSS to Psychic Richard (Route 26, Espeon L55), whited out to Blackthorn (-6240). Bought Hyper/Revive. Beat him on retry (Ampharos: Light Screen, Thunder Wave, Thunder Punch).
+- 20 min: Swinub evolved -> Piloswine (L48). Route 26 heal house woman (face her from the side) heals.
+- 22 min: in Victory Road (trainers hard: L54-56). Computer restarted; game intact. Route: ladder (2,50) then (14,32)...

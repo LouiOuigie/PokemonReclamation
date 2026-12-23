@@ -9,5 +9,7 @@ Each folder has a save (`session.json`, `state.ss`) and `log.log`, the commands 
 | `switch-prompt` | `b429df5f4` | `auto 1`, `press B` | "Will DEBUG change POKeMON?" never advances |
 | `buy` | `6d1c11cab` | `buy FULL_RESTORE 1` with a shop menu already open | "shop cursor did not reach FULL_RESTORE". With the menu closed first, it buys |
 | `text-first-question` | `a12f8a3d` | `press A`, `text 60` at Elm's table | The first line seen is "You'll take CYNDAQUIL, the FIRE POKeMON?". `text` skips its stop on the first line (`and i`), presses A and answers YES. Changed `aspen`'s starter |
+| `auto-disabled-move` | `a12f8a3d`, blackthorn | `auto 3` | Kadabra disables THUNDERPUNCH; `auto` chooses it again until "stopped: 60 turns" |
+| `goto-goldenrod-gym` | ROM `6d1c11ca`, tool `a12f8a3d` | `goto 8 4` | "a person stands in the only way", but the west side is open: (0,7), (2,7), (2,4), then row 1 east. After beating Victoria at (0,5) and walking to (2,4), `goto 8 4` finds the rest |
 
 The saves are supervisor copies made after the players' runs.

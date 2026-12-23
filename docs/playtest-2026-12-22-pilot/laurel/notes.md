@@ -21,3 +21,7 @@
 
 ## Part 2
 - Direction: heal, take the aide's Egg, then Route 32 -> Union Cave -> Azalea (from Part 1 plan).
+- 16 min: deposited SPINARAK; aide's Egg gave TOGEPI (joined already hatched, lv5). Beat GOLD leaving Violet; GOLD: black uniforms near AZALEA TOWN (main clue).
+- 16-18: Route 32 trainers cleared. Caught BELLSPROUT, EKANS (both boxed). CHIKORITA -> BAYLEEF lv16 (forgot GROWL for POISONPOWDER). Heal at Route 32 Center (16,45).
+- 19-20: Union Cave. Caught SANDSHREW (boxed). Items: X Attack, Great Ball, Potion, Awakening. ZUBAT training by lead-then-switch. No Mareep seen.
+- (A computer restart interrupted at 20 min; clock excludes the break.)

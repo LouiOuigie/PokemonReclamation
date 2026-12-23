@@ -87,3 +87,10 @@ Prior knowledge of this game's story: nothing
 - Would do next (supervisor permitting): level MUSCLE to ~22-23 (Exp. Share) and get Quilava ~30, buy 8+ Super Potions and 2-3 Revives (grind first for money: trainers are mostly used up on R34/R35; R35 bug catcher at (18,7) untouched). In the fight: Quilava on Clefairy; Weepinbell Sleep Powder on Miltank; switch Muscle in while it sleeps; heal before Stomp can KO (~39-55 dmg); Rollout doubles each turn.
 - Harness: in battle `use POTION DROWZEE` says "no party screen opened" (did it by presses).
 - Harness bug: `auto 1` with Vine Whip Disabled loops 60 turns re-selecting it (use `fight N` with another move).
+
+## Part 7 (from 85 min; stop at 125, the next badge, or red flag; max 3 tries at WHITNEY)
+- [85-88m] Prep: Goldenrod Underground (4 trainers, south entrance (9,30)), Route 35 (2 trainers) and National Park (4 trainers) gave money + XP via Exp. Share on MUSCLE: 18 -> 23, learned FAKE OUT (over Focus Energy). Declined Whirlwind. Money reached 11944; bought 10 Super Potions (Dept Store 2F, clerk (1,8); no Revives at either 2F counter). Weepinbell fainted once on Route 35 (my `auto 2` repeated Growth).
+- [90m] WHITNEY try 1 of 3: LOST. Miltank at 1/48 HP when MUSCLE fell. Encore can lock Fake Out. Her lineup this time: Clefairy, then Miltank. Attract works on the males (Muscle, Quilava, Drowzee); Weepinbell is female.
+- [91-92m] Try 2: Quilava led (beat Clefairy), Muscle fell to a critical Stomp. Quilava left: Smokescreen + Aerial Ace + Super Potions is working.
+- [92m] Restart of the computer (supervisor said; not the game). Battle intact, mid try 2: Quilava 71/71, Miltank 46/48, 4 Super Potions.
+- Harness: in battle `use SUPER_POTION X` stops on the USE prompt: press A, frames 90, (move cursor to X), press A, frames 180, press A, frames 600.

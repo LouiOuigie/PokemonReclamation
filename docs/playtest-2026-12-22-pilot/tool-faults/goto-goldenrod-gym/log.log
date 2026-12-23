@@ -1,0 +1,50 @@
+game build 6d1c11cab (summons), play tool a12f8a3dd
+> goto 8 4
+  stopped at (19, 8): a script or conversation started (use text): Give it your best shot, or I’ll take you down!
+[GoldenrodCity_Gym (19,8) facing UP; script or conversation running (use text)]
+  BELLSPROUT gained 147 EXP. Points! /
+  BELLSPROUT grew to LV. 16! /
+  BEAUTY SAMANTHA is about to use MEOWTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[GoldenrodCity_Gym (19,8) facing UP; battle]
+> look
+  GoldenrodCity_Gym (19,8) facing UP; free to move
+            1         2
+       5678901234567890
+    -1 ++++++++++++++++
+     0 ###############+
+     1 .............##+
+     2 ..#####........+
+     3 ###N...######..+
+     4 #.#..###.###..#+
+     5 ....##....#....+
+     6 ....N....#.....+
+     7 ..#..#...#.##.N+
+     8 ..#..#...#..##@+
+     9 .........##..#.+
+    10 .#.##..#...#.#.+
+    11 ..........##.#.+
+    12 #........#...#.+
+    13 #...N......##..+
+    14 .#.####..###.#.+
+    15 N###..##.#.....+
+    16 ..##....##.#...+
+    17 .....##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 7) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+[GoldenrodCity_Gym (19,8) facing UP; free to move]
+> walk UP 1
+  at (19,8), moved 0 of 1 (blocked or turned)
+> walk LEFT 1
+  at (19,8), moved 0 of 1 (blocked or turned)
+> goto 8 4
+  blocked at (19, 8): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+[GoldenrodCity_Gym (19,8) facing RIGHT; free to move]
