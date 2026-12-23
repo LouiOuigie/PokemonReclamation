@@ -192,6 +192,10 @@
 - 181-198: preparation (17 min of clock). Unfought money: Route 26 fisher, VR (14,15) and (4,11) hiker, Route 34 VS Seeker (Brandon Y1600) + the three sisters at the bottom of Route 34 (3-6,45-47, never fought; Y3500 total, one gives Soft Sand). Route 28 and Route 22 are closed by the gate police.
 - Grinding is very cheap in clock time: VR entrance floor `grind 12 65 15 67 move N 15` (lv49-57 wilds; Golbats are the danger), heal at Route 26 heal house (~1 min per loop). Gyarados 50->55, Suicune 51->56 (Gyarados declined HYPER BEAM).
 - Dept Store 2F upper clerk sells REVIVE; Hyper Potions at Mahogany mart.
+- 199-203: BEAT GOLD first try this part (Umbreon54, Politoed56, Sudowoodo55, Pidgeot54, Heracross55, Typhlosion = the sixth). Suicune Rain Dance + Surf beat Umbreon; Ampharos beat Politoed; Gyarados DD + Waterfall on Heracross.
+- INDIGO PLATEAU Center (Route 23 north of VR): nurse (13,12) face up; clerk (2,7) face left sells Full Restore, Max Potion, Revive. League door at (4,1).
+- 203-209: more levels near VR top (13-16,11-12) and Brandon rematches (Y1600 each; VS Seeker after healing in Goldenrod) for money.
+- 211: LOSS 1 to ELITE FOUR WILL (Xatu54, Girafarig56, Slowking55 +2 unseen; Full Restores; Calm Mind). Clue learned: GEN 3 split here — Water/Grass/Electric/Ice moves are SPECIAL, so Dragon Dance does NOT boost Waterfall. Plan: level Ampharos on Route 26 water.
 
 ## Part 11
 - 154: ELM (New Bark lab) gave MASTER BALL and the route: surf east, Route 27 -> Tohjo Falls -> Route 26 -> gate -> Victory Road -> Indigo Plateau.

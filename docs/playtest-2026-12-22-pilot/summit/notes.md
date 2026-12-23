@@ -3,6 +3,12 @@
 
 What I already know about this game's ending: nothing about this ROM hack. From memory of the official games I know that Gold/Silver have a silent trainer (Red) at the top of Mt. Silver; I don't know if this hack does that.
 
+## Part 2
+- 17 min: home in Pallet. Mom: "PROF. OAK, next door, was looking for you" -> lab.
+- 18 min: Oak asks to battle as a trainer. LOST (first attempt, his Metagross was nearly down). No items allowed. He says come again. Retrying with Ampharos lead.
+- 20 min: LOST to Oak again (his Mew lv100, level with 35/48 of its HP bar).
+- 22 min: LOST a third time (Mew at 31/48). Surprise: Mew appears last, holds a Lum Berry, uses Softboiled. STOPPED: three losses in a row to the same opponent. Game left in Oak's lab, free to move, party healed, NOT saved since before attempt 1 (save is from ~18 min).
+
 ## Log
 - ~16 min: Ending: Blue gives AURORA TICKET -> Lance names me Pokemon Master -> Hall of Fame -> credits -> title. Continue -> quest recap -> wake in Pallet Town. Story finished; stopping.
 - ~15 min: BEAT BLUE at summit (Jirachi, Tyranitar, Charizard lv100, Vaporeon, Raikou, Latias). Superb finish: ended with Latias 3HP, Ampharos 11HP. Now reading ending.

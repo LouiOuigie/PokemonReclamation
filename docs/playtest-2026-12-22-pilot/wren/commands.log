@@ -111026,3 +111026,2312 @@ $ fight 4 | b
     last text: ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
 [JohtoLeague_WillsRoom (6,6) facing UP; battle]
 
+### 2026-12-23T08:55:49Z took 3.70s
+$ switch HYPNO | fight 2 | b
+> switch HYPNO
+  JYNX♀
+  TYPHLOSION, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  -> menu; out now: HYPNO 170/170
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING used THUNDER WAVE!
+  HYPNO’s party is protected by SAFEGUARD!
+  Ally’s party is no longer protected by SAFEGUARD!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you HYPNO 170/170 , foe: SLOWKING lv55 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv57 hp 170/170 
+    foe: SLOWKING lv55 HP bar 26/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 149/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: TYPHLOSION lv56 96/164 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:55:52Z took 1.75s
+$ fight 2 | b
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  HYPNO gained 966 EXP. Points! /
+  MUSCLE gained a boosted 1449 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HYPNO lv57 hp 170/170 
+    foe: SLOWKING lv55 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 149/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: TYPHLOSION lv56 96/164 
+    last text: ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:55:56Z took 2.83s
+$ switch HARIYAMA | fight 4 | b
+> switch HARIYAMA
+  SLOWKING♂
+  HYPNO, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  -> menu; out now: HARIYAMA 233/233
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 65/233 , foe: GIRAFARIG lv56 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv55 hp 65/233 
+    foe: GIRAFARIG lv56 HP bar 20/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 149/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 65/233 
+    party 6: TYPHLOSION lv56 96/164 
+    last text: What will MUSCLE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:01Z took 1.63s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv55 hp 0/233 
+    foe: GIRAFARIG lv56 HP bar 20/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv55 0/233 FNT
+    party 2: GYARADOS lv58 46/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv56 96/164 
+    party 5: HYPNO lv57 170/170 
+    party 6: LUGIA lv56 149/189 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:56:04Z took 2.35s
+$ switch LUGIA | fight 4 | b
+> switch LUGIA
+  GIRAFARIG♂
+  Do it! LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 149/189
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe GIRAFARIG used AGILITY!
+  Foe GIRAFARIG’s SPEED sharply rose!
+  What will LUGIA do?
+  -> menu; you LUGIA 149/189 , foe: GIRAFARIG lv56 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 149/189 
+    foe: GIRAFARIG lv56 HP bar 2/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 149/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv56 96/164 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:07Z took 1.55s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe GIRAFARIG’s FULL RESTORE restored health!
+  LUGIA used STEEL WING!
+  -> menu; you LUGIA 149/189 , foe: GIRAFARIG lv56 HP bar 33/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 149/189 
+    foe: GIRAFARIG lv56 HP bar 33/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 4 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 149/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv56 96/164 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:11Z took 2.02s
+$ fight 4 | b
+> fight 4
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA used HYDRO PUMP!
+  What will LUGIA do?
+  -> menu; you LUGIA 97/189 , foe: GIRAFARIG lv56 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 97/189 
+    foe: GIRAFARIG lv56 HP bar 14/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 3 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 97/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv56 96/164 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:14Z took 2.12s
+$ fight 4 | b
+> fight 4
+  Foe GIRAFARIG used THUNDERBOLT!
+  It’s super effective!
+  LUGIA used HYDRO PUMP!
+  Foe GIRAFARIG fainted! /
+  LUGIA gained 1788 EXP. Points! /
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 43/189 
+    foe: GIRAFARIG lv56 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 2 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv56 96/164 
+    last text: ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:19Z took 2.75s
+$ switch HYPNO | fight 2 | b
+> switch HYPNO
+  GIRAFARIG♂
+  LUGIA, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  ELITE FOUR WILL sent out ESPEON!
+  ESPEON♂
+  -> menu; out now: HYPNO 170/170
+> fight 2
+  Foe ESPEON used CALM MIND!
+  Foe ESPEON’s SP. ATK rose!
+  Foe ESPEON’s SP. DEF rose!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ESPEON’s SP. DEF fell!
+  -> menu; you HYPNO 170/170 , foe: ESPEON lv57 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv57 hp 170/170 
+    foe: ESPEON lv57 HP bar 12/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 12 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv58 46/195 
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 170/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv56 96/164 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:23Z took 2.67s
+$ fight 2 | b
+> fight 2
+  Foe ESPEON used BITE!
+  It’s super effective!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ESPEON fainted! /
+  HYPNO gained 2406 EXP. Points! /
+  Player defeated ELITE FOUR WILL! /
+  I… I can’t believe it…
+  DEBUG got ¥5700 for winning! /
+  -> battle over; a script is running (use text): I… I can’t believe it…
+> b
+  not in a battle
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:56:36Z took 1.64s
+$ text 60 | state | travel 6 2 | frames 90 | lead TYPHLOSION | state
+> text 60
+  "I… I can’t believe it…"
+  "I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead."
+  -> free to move
+> state
+  frame 5190893  overworld
+  map JohtoLeague_WillsRoom (44.86)  x 6 y 6  money 5700
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 58  hp 46/195      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 56  hp 43/189      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 57  hp 93/170      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 0/233     @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 56  hp 96/164      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+> travel 6 2
+  went through a door or stairs: now in JohtoLeague_DorisRoom (6,10)
+> frames 90
+  frame=5191238
+> lead TYPHLOSION
+  party now: TYPHLOSION, LUGIA, WEEPINBELL, HYPNO, HARIYAMA, GYARADOS
+> state
+  frame 5191958  overworld
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 10  money 5700
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 56  hp 96/164      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    LUGIA        lv 56  hp 43/189      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 57  hp 93/170      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 0/233     @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 58  hp 46/195      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[JohtoLeague_DorisRoom (6,10) facing UP; free to move]
+
+### 2026-12-23T08:56:41Z took 3.53s
+$ travel 6 5 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 4 | b
+> travel 6 5
+  at (6,6), facing UP toward (6,5) (press A to talk or read)
+> press A
+  frame=5192039
+> text 60
+  "Oh, a challenger. Mind the flowers. / I am DORI of the ELITE FOUR. This garden is my pride. / Every bloom here is lovely, and every one of them is poison. / Sleep, paralysis, a slow sap of your strength… / A garden wins by patience. Let us see how long you last!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5192515
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 5193361
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL used GROWTH!
+  Foe VICTREEBEL’s SP. ATK rose!
+  Foe VICTREEBEL’s LEFTOVERS restored its HP a little!
+  -> menu; you TYPHLOSION 96/164 , foe: VICTREEBEL lv55 HP bar 13/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv56 hp 96/164 
+    foe: VICTREEBEL lv55 HP bar 13/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 22 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv56 96/164 
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:44Z took 1.45s
+$ fight 4 | b
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  TYPHLOSION gained 2250 EXP. Points! /
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv56 hp 96/164 
+    foe: VICTREEBEL lv55 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 21 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv56 96/164 
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:48Z took 2.67s
+$ fight 4 | fight 4 | b
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VENOMOTH used SLEEP POWDER!
+  Foe VENOMOTH’s attack missed!
+  -> menu; you TYPHLOSION 96/164 , foe: VENOMOTH lv55 HP bar 13/48 
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  TYPHLOSION gained 1626 EXP. Points! /
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv56 hp 96/164 
+    foe: VENOMOTH lv55 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 19 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv56 96/164 
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:52Z took 2.35s
+$ fight 4 | b
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VILEPLUME used SLUDGE BOMB!
+  TYPHLOSION was poisoned!
+  TYPHLOSION is hurt by poison!
+  Foe VILEPLUME’s SITRUS BERRY restored health!
+  -> menu; you TYPHLOSION 19/164 PSN, foe: VILEPLUME lv57 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv56 hp 19/164 PSN
+    foe: VILEPLUME lv57 HP bar 25/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 18 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv56 19/164 PSN
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:56:56Z took 1.34s
+$ fight 4 | b
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  A critical hit!
+  It’s super effective!
+  Foe VILEPLUME fainted! /
+  TYPHLOSION gained 2247 EXP. Points! /
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv56 hp 19/164 PSN
+    foe: VILEPLUME lv57 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 17 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv56 19/164 PSN
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:00Z took 1.27s
+$ fight 4 | b
+> fight 4
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI sent out VENUSAUR!
+  VENUSAUR♂
+  TYPHLOSION is hurt by poison!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv56 hp 0/164 
+    foe: VENUSAUR lv58 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 17 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv56 0/164 FNT
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: 
+[JohtoLeague_DorisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:57:12Z took 1.70s
+$ switch HYPNO | fight 3 | b
+> switch HYPNO
+  VENUSAUR♂
+  Go! HYPNO!
+  HYPNO♂
+  -> menu; out now: HYPNO 93/170
+> fight 3
+  HYPNO used PSYCHIC!
+  A critical hit!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  HYPNO gained 2584 EXP. Points! /
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HYPNO lv57 hp 93/170 
+    foe: VENUSAUR lv58 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 11 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: TYPHLOSION lv56 0/164 FNT
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 46/195 
+    last text: ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:18Z took 2.89s
+$ switch GYARADOS | fight 1 | b
+> switch GYARADOS
+  VENUSAUR♂
+  HYPNO, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  ELITE FOUR DORI sent out JUMPLUFF!
+  JUMPLUFF♀
+  GYARADOS’s INTIMIDATE cuts Foe JUMPLUFF’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 46/195
+> fight 1
+  Foe JUMPLUFF used GIGA DRAIN!
+  GYARADOS had its energy drained!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  -> menu; you GYARADOS 20/195 , foe: JUMPLUFF lv56 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 20/195 
+    foe: JUMPLUFF lv56 HP bar 3/48 
+      move 1: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv56 0/164 FNT
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 20/195 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:23Z took 1.29s
+$ fight 1 | b
+> fight 1
+  ELITE FOUR DORI used FULL RESTORE!
+  Foe JUMPLUFF’s FULL RESTORE restored health!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 20/195 , foe: JUMPLUFF lv56 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 20/195 
+    foe: JUMPLUFF lv56 HP bar 3/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv56 0/164 FNT
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 20/195 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:26Z took 1.50s
+$ fight 1 | b
+> fight 1
+  ELITE FOUR DORI used FULL RESTORE!
+  Foe JUMPLUFF’s FULL RESTORE restored health!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 20/195 , foe: JUMPLUFF lv56 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 20/195 
+    foe: JUMPLUFF lv56 HP bar 6/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv56 0/164 FNT
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv57 93/170 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 20/195 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:29Z took 1.47s
+$ fight 1 | b
+> fight 1
+  Foe JUMPLUFF used GIGA DRAIN!
+  GYARADOS had its energy drained!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv58 hp 0/195 
+    foe: JUMPLUFF lv56 HP bar 9/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv58 0/195 FNT
+    party 2: LUGIA lv56 43/189 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: TYPHLOSION lv56 0/164 FNT
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: HYPNO lv57 93/170 
+    last text: 
+[JohtoLeague_DorisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:57:34Z took 3.32s
+$ switch HYPNO | fight 3 | b
+> switch HYPNO
+  JUMPLUFF♀
+  Go for it, HYPNO!
+  HYPNO♂
+  -> menu; out now: HYPNO 93/170
+> fight 3
+  Foe JUMPLUFF used GIGA DRAIN!
+  HYPNO had its energy drained!
+  HYPNO used PSYCHIC!
+  Foe JUMPLUFF fainted! /
+  HYPNO gained 2112 EXP. Points! /
+  HYPNO♂
+  HYPNO grew to LV. 58! /
+  Player defeated ELITE FOUR DORI! /
+  Oh… You pulled me up by the roots.
+  DEBUG got ¥5800 for winning! /
+  -> battle over; a script is running (use text): Oh… You pulled me up by the roots.
+> b
+  not in a battle
+[JohtoLeague_DorisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:57:38Z took 0.73s
+$ text 60 | state | look
+> text 60
+  "Oh… You pulled me up by the roots."
+  "You did not wilt. I respect that. / What you lost was taken in a day. What you grew took a whole region. / The next room has no tricks in it. Only strength. Go on."
+  -> free to move
+> state
+  frame 5209482  overworld
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 6  money 11500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 56  hp 0/164       EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    LUGIA        lv 56  hp 43/189      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 73/173      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 0/233     @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 58  hp 0/195       ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+> look
+  JohtoLeague_DorisRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#...........#+
+     4 +##.........##+
+     5 +#.....N.....#+
+     6 +#.....@.....#+
+     7 +#...........#+
+     8 +##.........##+
+     9 +#...........#+
+    10 +#...........#+
+    11 +#..#.....#..#+
+    12 +#...........#+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) DORI
+  doors/warps: (6,2)->JOHTO_LEAGUE_ANDREWS_ROOM
+[JohtoLeague_DorisRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T08:57:41Z took 1.31s
+$ lead LUGIA | travel 6 2 | frames 90 | look
+> lead LUGIA
+  party now: LUGIA, TYPHLOSION, WEEPINBELL, HYPNO, HARIYAMA, GYARADOS
+> travel 6 2
+  went through (walking UP): now in JohtoLeague_AndrewsRoom (6,9)
+> frames 90
+  frame=5210341
+> look
+  JohtoLeague_AndrewsRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) ANDREW
+  doors/warps: 
+[JohtoLeague_AndrewsRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T08:57:45Z took 2.08s
+$ travel 6 5 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> travel 6 5
+  at (6,6), facing UP toward (6,5) (press A to talk or read)
+> press A
+  frame=5210374
+> text 60
+  "I am ANDREW of the ELITE FOUR. / No fire, no ice, no ghosts. My POKéMON are plain ones. / People call them ordinary. I call them honest. They simply hit hard. / I hear you once held the highest seat in KANTO. Good. / Then you know what real strength feels like. Have some more!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5210850
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 5211696
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 43/189 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 2 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 43/189 
+    party 2: TYPHLOSION lv56 0/164 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 73/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:50Z took 2.95s
+$ fight 3 | fight 3 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  -> menu; you LUGIA 86/189 , foe: FEAROW lv56 HP bar 42/48 
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe FEAROW used AGILITY!
+  Foe FEAROW’s SPEED sharply rose!
+  What will LUGIA do?
+  -> menu; you LUGIA 180/189 , foe: FEAROW lv56 HP bar 42/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 180/189 
+    foe: FEAROW lv56 HP bar 42/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 17 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 2 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 180/189 
+    party 2: TYPHLOSION lv56 0/164 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 73/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:55Z took 2.86s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  LUGIA used HYDRO PUMP!
+  -> menu; you LUGIA 122/189 , foe: FEAROW lv56 HP bar 16/48 
+> fight 4
+  Foe FEAROW used DOUBLE-EDGE!
+  A critical hit!
+  Foe FEAROW is hit with recoil!
+  LUGIA used HYDRO PUMP!
+  Foe FEAROW fainted! /
+  LUGIA gained 1944 EXP. Points! /
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 20/189 
+    foe: FEAROW lv56 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 17 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 20/189 
+    party 2: TYPHLOSION lv56 0/164 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 73/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:57:59Z took 2.95s
+$ switch HYPNO | fight 3 | fight 3 | b
+> switch HYPNO
+  FEAROW♂
+  LUGIA, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  ELITE FOUR ANDREW sent out KANGASKHAN!
+  KANGASKHAN♀
+  What will HYPNO do?
+  -> menu; out now: HYPNO 73/173
+> fight 3
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  HYPNO fainted! /
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv58 hp 0/173 
+    foe: KANGASKHAN lv57 HP bar 44/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 11 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 0/173 FNT
+    party 2: TYPHLOSION lv56 0/164 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv56 20/189 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:58:03Z took 2.35s
+$ switch LUGIA | fight 2 | fight 2 | b
+> switch LUGIA
+  KANGASKHAN♀
+  Go! LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 20/189
+> fight 2
+  LUGIA used STEEL WING!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  LUGIA fainted! /
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 2
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv56 hp 0/189 
+    foe: KANGASKHAN lv57 HP bar 35/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 18 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 17 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 0/189 FNT
+    party 2: TYPHLOSION lv56 0/164 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 0/173 FNT
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:58:07Z took 2.90s
+$ switch WEEPINBELL | fight 3 | fight 1 | fight 1 | fight 1 | fight 1 | b
+> switch WEEPINBELL
+  KANGASKHAN♀
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 111/111
+> fight 3
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  WEEPINBELL fainted! /
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR ANDREW!
+  DEBUG paid ¥6960 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 1
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 1
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 1
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 1
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:58:13Z took 3.17s
+$ text 60 | state | travel 1 7 | buy REVIVE 3 | bag
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 5222134  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 56  hp 164/164     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 173/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 233/233   @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+> travel 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> buy REVIVE 3
+  bought REVIVE x3: spent 4500, money now 40
+> bag
+  ITEMS: ANTIDOTE x2, MOON_STONE x1, FULL_HEAL x1, REVIVE x3
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T08:58:22Z took 5.14s
+$ lead GYARADOS | save | travel 4 1 | frames 90 | travel 6 5 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 1 | b
+> lead GYARADOS
+  party now: GYARADOS, TYPHLOSION, WEEPINBELL, HYPNO, HARIYAMA, LUGIA
+> save
+  saved
+> travel 4 1
+  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
+> frames 90
+  frame=5225447
+> travel 6 5
+  at (6,6), facing UP toward (6,5) (press A to talk or read)
+> press A
+  frame=5225528
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5225964
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 5227026
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 195/195 , foe: XATU lv54 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 195/195 
+    foe: XATU lv54 HP bar 24/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv58 195/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 189/189 
+    last text: What will GYARADOS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:25Z took 1.76s
+$ fight 1 | b
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe XATU was frozen solid!
+  Foe XATU’s LUM BERRY cured its ice problem!
+  Foe XATU used PSYCHIC!
+  -> menu; you GYARADOS 112/195 , foe: XATU lv54 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 112/195 
+    foe: XATU lv54 HP bar 10/48 
+      move 1: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 189/189 
+    last text: What will GYARADOS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:29Z took 2.49s
+$ switch LUGIA | fight 1 | b
+> switch LUGIA
+  XATU♂
+  GYARADOS, good! Come back!
+  Go for it, LUGIA!
+  LUGIA
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe XATU’s FULL RESTORE restored health!
+  What will LUGIA do?
+  -> menu; out now: LUGIA 189/189
+> fight 1
+  LUGIA used SAFEGUARD!
+  Ally’s party is covered by a veil!
+  Foe XATU used PSYCHIC!
+  It’s not very effective…
+  -> menu; you LUGIA 160/189 , foe: XATU lv54 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 160/189 
+    foe: XATU lv54 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 160/189 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:33Z took 2.80s
+$ fight 2 | fight 2 | fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  -> menu; you LUGIA 160/189 , foe: XATU lv54 HP bar 33/48 
+> fight 2
+  LUGIA used STEEL WING!
+  Foe XATU used CONFUSE RAY!
+  LUGIA’s party is protected by SAFEGUARD!
+  What will LUGIA do?
+  -> menu; you LUGIA 160/189 , foe: XATU lv54 HP bar 18/48 
+> fight 2
+  LUGIA used STEEL WING!
+  Foe XATU used CONFUSE RAY!
+  LUGIA’s party is protected by SAFEGUARD!
+  -> menu; you LUGIA 160/189 , foe: XATU lv54 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 160/189 
+    foe: XATU lv54 HP bar 4/48 
+      move 1: SAFEGUARD NORMAL pp 24 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 160/189 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:38Z took 3.07s
+$ fight 3 | fight 1 | fight 2 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe XATU used PSYCHIC!
+  It’s not very effective…
+  Ally’s party is no longer protected by SAFEGUARD!
+  What will LUGIA do?
+  -> menu; you LUGIA 154/189 , foe: XATU lv54 HP bar 4/48 
+> fight 1
+  LUGIA used SAFEGUARD!
+  Ally’s party is covered by a veil!
+  Foe XATU used PSYCHIC!
+  It’s not very effective…
+  What will LUGIA do?
+  -> menu; you LUGIA 121/189 , foe: XATU lv54 HP bar 4/48 
+> fight 2
+  LUGIA used STEEL WING!
+  Foe XATU fainted! /
+  GYARADOS gained 493 EXP. Points! /
+  MUSCLE gained a boosted 1482 EXP. Points! /
+  LUGIA gained 493 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 121/189 
+    foe: XATU lv54 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 21 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 121/189 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:46Z took 2.24s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  It’s super effective!
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  -> menu; you LUGIA 33/189 , foe: JYNX lv55 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 33/189 
+    foe: JYNX lv55 HP bar 7/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 20 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 33/189 
+    last text: What will LUGIA do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:49Z took 1.33s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  A critical hit!
+  It’s super effective!
+  Foe JYNX fainted! /
+  MUSCLE gained a boosted 1210 EXP. Points! /
+  LUGIA gained 807 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 33/189 
+    foe: JYNX lv55 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 233/233 
+    party 6: LUGIA lv56 33/189 
+    last text: ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:53Z took 2.68s
+$ switch HARIYAMA | fight 4 | b
+> switch HARIYAMA
+  JYNX♀
+  LUGIA, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  -> menu; out now: HARIYAMA 233/233
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE used VITAL THROW!
+  Ally’s party is no longer protected by SAFEGUARD!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 79/233 , foe: GIRAFARIG lv56 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv55 hp 79/233 
+    foe: GIRAFARIG lv56 HP bar 21/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 79/233 
+    party 6: LUGIA lv56 33/189 
+    last text: What will MUSCLE do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:58:56Z took 1.23s
+$ fight 2 | b
+> fight 2
+  Foe GIRAFARIG used PSYCHIC!
+  It’s super effective!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv55 hp 0/233 
+    foe: GIRAFARIG lv56 HP bar 21/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv55 0/233 FNT
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: LUGIA lv56 33/189 
+    party 6: GYARADOS lv58 112/195 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:59:02Z took 2.53s
+$ switch LUGIA | fight 4 | b
+> switch LUGIA
+  GIRAFARIG♂
+  Do it! LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 33/189
+> fight 4
+  Foe GIRAFARIG used CRUNCH!
+  It’s super effective!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv56 hp 0/189 
+    foe: GIRAFARIG lv56 HP bar 21/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 19 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 0/189 FNT
+    party 2: TYPHLOSION lv56 164/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: GYARADOS lv58 112/195 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:59:06Z took 2.25s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  GIRAFARIG♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 164/164
+> fight 1
+  Foe GIRAFARIG used PSYCHIC!
+  TYPHLOSION used EARTHQUAKE!
+  -> menu; you TYPHLOSION 102/164 , foe: GIRAFARIG lv56 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv56 hp 102/164 
+    foe: GIRAFARIG lv56 HP bar 1/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv56 102/164 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 0/189 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:11Z took 3.05s
+$ fight 4 | b
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  TYPHLOSION used FLAME WHEEL!
+  A critical hit!
+  Foe GIRAFARIG fainted! /
+  TYPHLOSION gained 1788 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 57! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv57 hp 44/166 
+    foe: GIRAFARIG lv56 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv57 44/166 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 0/189 FNT
+    last text: ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:16Z took 2.96s
+$ switch HYPNO | fight 2 | b
+> switch HYPNO
+  GIRAFARIG♂
+  TYPHLOSION, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  -> menu; out now: HYPNO 173/173
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you HYPNO 173/173 , foe: SLOWKING lv55 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv58 hp 173/173 
+    foe: SLOWKING lv55 HP bar 21/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv57 44/166 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 0/189 FNT
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:19Z took 1.40s
+$ fight 2 | b
+> fight 2
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  HYPNO gained 1932 EXP. Points! /
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HYPNO lv58 hp 173/173 
+    foe: SLOWKING lv55 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv57 44/166 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 0/189 FNT
+    last text: ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:23Z took 3.23s
+$ fight 2 | fight 2 | b
+> fight 2
+  Foe ESPEON used CALM MIND!
+  Foe ESPEON’s SP. ATK rose!
+  Foe ESPEON’s SP. DEF rose!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  -> menu; you HYPNO 173/173 , foe: ESPEON lv57 HP bar 5/48 
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe ESPEON’s FULL RESTORE restored health!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ESPEON’s SP. DEF fell!
+  -> menu; you HYPNO 173/173 , foe: ESPEON lv57 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv58 hp 173/173 
+    foe: ESPEON lv57 HP bar 10/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 11 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv58 112/195 
+    party 2: TYPHLOSION lv57 44/166 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 173/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 0/189 FNT
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:26Z took 1.84s
+$ fight 2 | b
+> fight 2
+  Foe ESPEON used BITE!
+  It’s super effective!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ESPEON fainted! /
+  HYPNO gained 2406 EXP. Points! /
+  Player defeated ELITE FOUR WILL! /
+  I… I can’t believe it…
+  DEBUG got ¥5700 for winning! /
+  -> battle over; a script is running (use text): I… I can’t believe it…
+> b
+  not in a battle
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:59:34Z took 2.39s
+$ text 60 | travel 6 2 | frames 90 | use REVIVE LUGIA | lead TYPHLOSION | state | bag
+> text 60
+  "I… I can’t believe it…"
+  "I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead."
+  -> free to move
+> travel 6 2
+  went through a door or stairs: now in JohtoLeague_DorisRoom (6,10)
+> frames 90
+  frame=5251815
+> use REVIVE LUGIA
+  chose party member 6: LUGIA lv56
+  -> now LUGIA 94/189
+> lead TYPHLOSION
+  party now: TYPHLOSION, GYARADOS, WEEPINBELL, HYPNO, HARIYAMA, LUGIA
+> state
+  frame 5253569  overworld
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 10  money 5740
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 57  hp 44/166      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 58  hp 112/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 91/173      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 0/233     @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 56  hp 94/189      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+> bag
+  ITEMS: ANTIDOTE x2, MOON_STONE x1, FULL_HEAL x1, REVIVE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: -
+[JohtoLeague_DorisRoom (6,10) facing UP; free to move]
+
+### 2026-12-23T08:59:39Z took 3.61s
+$ travel 6 5 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 4 | b
+> travel 6 5
+  at (6,6), facing UP toward (6,5) (press A to talk or read)
+> press A
+  frame=5253650
+> text 60
+  "Oh, a challenger. Mind the flowers. / I am DORI of the ELITE FOUR. This garden is my pride. / Every bloom here is lovely, and every one of them is poison. / Sleep, paralysis, a slow sap of your strength… / A garden wins by patience. Let us see how long you last!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5254126
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 5254986
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  TYPHLOSION gained 2250 EXP. Points! /
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv57 hp 44/166 
+    foe: VICTREEBEL lv55 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 23 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv57 44/166 
+    party 2: GYARADOS lv58 112/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:44Z took 3.65s
+$ fight 4 | fight 4 | b
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  TYPHLOSION gained 1626 EXP. Points! /
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VILEPLUME used SLUDGE BOMB!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv57 hp 0/166 
+    foe: VILEPLUME lv57 HP bar 4/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 21 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: TYPHLOSION lv57 0/166 FNT
+    party 2: GYARADOS lv58 112/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: 
+[JohtoLeague_DorisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:59:50Z took 2.73s
+$ switch GYARADOS | fight 1 | b
+> switch GYARADOS
+  VILEPLUME♀
+  Your foe’s weak! Get ’em, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe VILEPLUME’s ATTACK!
+  Foe VILEPLUME’s SITRUS BERRY restored health!
+  -> menu; out now: GYARADOS 112/195
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe VILEPLUME fainted! /
+  GYARADOS gained 2247 EXP. Points! /
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 112/195 
+    foe: VILEPLUME lv57 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv57 0/166 FNT
+    party 2: GYARADOS lv58 112/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:53Z took 2.11s
+$ fight 1 | b
+> fight 1
+  Foe JUMPLUFF used GIGA DRAIN!
+  GYARADOS had its energy drained!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe JUMPLUFF was frozen solid!
+  -> menu; you GYARADOS 87/195 , foe: JUMPLUFF lv56 HP bar 8/48 FRZ
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 87/195 
+    foe: JUMPLUFF lv56 HP bar 8/48 FRZ
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv57 0/166 FNT
+    party 2: GYARADOS lv58 87/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T08:59:57Z took 1.55s
+$ use REVIVE TYPHLOSION | b
+> use REVIVE TYPHLOSION
+  chose party member 2: TYPHLOSION lv57
+  ELITE FOUR DORI used FULL RESTORE!
+  Foe JUMPLUFF’s FULL RESTORE restored health!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 87/195 
+    foe: JUMPLUFF lv56 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv57 83/166 
+    party 2: GYARADOS lv58 87/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:00Z took 1.85s
+$ fight 1 | b
+> fight 1
+  Foe JUMPLUFF used GIGA DRAIN!
+  GYARADOS had its energy drained!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 63/195 , foe: JUMPLUFF lv56 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 63/195 
+    foe: JUMPLUFF lv56 HP bar 5/48 
+      move 1: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv57 83/166 
+    party 2: GYARADOS lv58 63/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:02Z took 1.62s
+$ fight 1 | b
+> fight 1
+  ELITE FOUR DORI used FULL RESTORE!
+  Foe JUMPLUFF’s FULL RESTORE restored health!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 63/195 , foe: JUMPLUFF lv56 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 63/195 
+    foe: JUMPLUFF lv56 HP bar 10/48 
+      move 1: ICE_BEAM ICE pp 4 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv57 83/166 
+    party 2: GYARADOS lv58 63/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: What will GYARADOS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:06Z took 2.13s
+$ fight 1 | b
+> fight 1
+  Foe JUMPLUFF used GIGA DRAIN!
+  GYARADOS had its energy drained!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe JUMPLUFF fainted! /
+  GYARADOS gained 2112 EXP. Points! /
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv58 hp 40/195 
+    foe: JUMPLUFF lv56 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 3 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv57 83/166 
+    party 2: GYARADOS lv58 40/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: LUGIA lv56 94/189 
+    last text: ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:12Z took 3.13s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  JUMPLUFF♀
+  GYARADOS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR DORI sent out VENUSAUR!
+  VENUSAUR♂
+  -> menu; out now: TYPHLOSION 83/166
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  A critical hit!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  TYPHLOSION gained 2584 EXP. Points! /
+  Player defeated ELITE FOUR DORI! /
+  Oh… You pulled me up by the roots.
+  DEBUG got ¥5800 for winning! /
+  -> battle over; a script is running (use text): Oh… You pulled me up by the roots.
+> b
+  not in a battle
+[JohtoLeague_DorisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:00:19Z took 2.96s
+$ text 60 | travel 6 2 | frames 90 | use REVIVE HARIYAMA | lead LUGIA | state
+> text 60
+  "Oh… You pulled me up by the roots."
+  "You did not wilt. I respect that. / What you lost was taken in a day. What you grew took a whole region. / The next room has no tricks in it. Only strength. Go on."
+  -> free to move
+> travel 6 2
+  went through (walking UP): now in JohtoLeague_AndrewsRoom (6,9)
+> frames 90
+  frame=5268632
+> use REVIVE HARIYAMA
+  chose party member 5: HARIYAMA lv55
+  -> now HARIYAMA 116/233
+> lead LUGIA
+  party now: LUGIA, GYARADOS, WEEPINBELL, HYPNO, HARIYAMA, TYPHLOSION
+> state
+  frame 5270474  overworld
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 7  money 11540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 56  hp 94/189      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 58  hp 40/195      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 91/173      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 116/233   @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 57  hp 83/166      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[JohtoLeague_AndrewsRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T09:00:25Z took 3.83s
+$ travel 6 5 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 3 | b
+> travel 6 5
+  at (6,6), facing UP toward (6,5) (press A to talk or read)
+> press A
+  frame=5270507
+> text 60
+  "I am ANDREW of the ELITE FOUR. / No fire, no ice, no ghosts. My POKéMON are plain ones. / People call them ordinary. I call them honest. They simply hit hard. / I hear you once held the highest seat in KANTO. Good. / Then you know what real strength feels like. Have some more!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5270983
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 5271829
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe FEAROW used AGILITY!
+  Foe FEAROW’s SPEED sharply rose!
+  -> menu; you LUGIA 188/189 , foe: FEAROW lv56 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 188/189 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 188/189 
+    party 2: GYARADOS lv58 40/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 116/233 
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:29Z took 2.92s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  LUGIA used HYDRO PUMP!
+  What will LUGIA do?
+  -> menu; you LUGIA 133/189 , foe: FEAROW lv56 HP bar 21/48 
+> fight 4
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  LUGIA used HYDRO PUMP!
+  Foe FEAROW fainted! /
+  LUGIA gained 972 EXP. Points! /
+  MUSCLE gained a boosted 1458 EXP. Points! /
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 75/189 
+    foe: FEAROW lv56 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 3 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 75/189 
+    party 2: GYARADOS lv58 40/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 116/233 
+    party 6: TYPHLOSION lv57 83/166 
+    last text: ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:36Z took 3.84s
+$ switch HARIYAMA | fight 1 | fight 4 | b
+> switch HARIYAMA
+  FEAROW♂
+  LUGIA, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  ELITE FOUR ANDREW sent out KANGASKHAN!
+  KANGASKHAN♀
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 116/233
+> fight 1
+  Foe KANGASKHAN used FAKE OUT!
+  MUSCLE flinched!
+  -> menu; you HARIYAMA 83/233 , foe: KANGASKHAN lv57 HP bar 48/48 
+> fight 4
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  MUSCLE fainted! /
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv55 hp 0/233 
+    foe: KANGASKHAN lv57 HP bar 44/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv55 0/233 FNT
+    party 2: GYARADOS lv58 40/195 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: LUGIA lv56 75/189 
+    party 6: TYPHLOSION lv57 83/166 
+    last text: Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:00:42Z took 2.81s
+$ switch GYARADOS | fight 2 | b
+> switch GYARADOS
+  KANGASKHAN♀
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe KANGASKHAN’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 40/195
+> fight 2
+  GYARADOS used SURF!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  GYARADOS fainted! /
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv58 hp 0/195 
+    foe: KANGASKHAN lv57 HP bar 30/48 
+      move 1: ICE_BEAM ICE pp 3 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv58 0/195 FNT
+    party 2: HARIYAMA lv55 0/233 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: LUGIA lv56 75/189 
+    party 6: TYPHLOSION lv57 83/166 
+    last text: Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:00:47Z took 2.61s
+$ switch LUGIA | fight 4 | b
+> switch LUGIA
+  KANGASKHAN♀
+  Do it! LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 75/189
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you LUGIA 44/189 , foe: KANGASKHAN lv57 HP bar 15/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 44/189 
+    foe: KANGASKHAN lv57 HP bar 15/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 2 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 44/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:50Z took 1.46s
+$ fight 4 | b
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  What will LUGIA do?
+  -> menu; you LUGIA 11/189 , foe: KANGASKHAN lv57 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 11/189 
+    foe: KANGASKHAN lv57 HP bar 1/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 19 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 1 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 11/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:53Z took 1.35s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe KANGASKHAN’s FULL RESTORE restored health!
+  LUGIA used STEEL WING!
+  -> menu; you LUGIA 11/189 , foe: KANGASKHAN lv57 HP bar 39/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 11/189 
+    foe: KANGASKHAN lv57 HP bar 39/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 18 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 1 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 11/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:00:56Z took 1.50s
+$ fight 3 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe KANGASKHAN used SHADOW BALL!
+  It’s super effective!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you LUGIA 78/189 , foe: KANGASKHAN lv57 HP bar 40/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 78/189 
+    foe: KANGASKHAN lv57 HP bar 40/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 18 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 17 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 1 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 78/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:03Z took 3.03s
+$ fight 4 | fight 2 | b
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe KANGASKHAN used SHADOW BALL!
+  It’s super effective!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you LUGIA 50/189 , foe: KANGASKHAN lv57 HP bar 27/48 
+> fight 2
+  LUGIA used STEEL WING!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you LUGIA 18/189 , foe: KANGASKHAN lv57 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 18/189 
+    foe: KANGASKHAN lv57 HP bar 16/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 17 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 17 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 18/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:07Z took 3.22s
+$ fight 3 | fight 2 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  What will LUGIA do?
+  -> menu; you LUGIA 77/189 , foe: KANGASKHAN lv57 HP bar 14/48 
+> fight 2
+  LUGIA used STEEL WING!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  What will LUGIA do?
+  -> menu; you LUGIA 47/189 , foe: KANGASKHAN lv57 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 47/189 
+    foe: KANGASKHAN lv57 HP bar 4/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 16 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 16 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 47/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:10Z took 1.15s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe KANGASKHAN fainted! /
+  LUGIA gained 2137 EXP. Points! /
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 47/189 
+    foe: KANGASKHAN lv57 HP bar 0/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 15 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 16 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 47/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:16Z took 2.14s
+$ fight 3 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe GRANBULL used BODY SLAM!
+  -> menu; you LUGIA 78/189 , foe: GRANBULL lv58 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 78/189 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 15 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 15 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 78/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:21Z took 3.41s
+$ fight 3 | fight 3 | b
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe GRANBULL used SHADOW BALL!
+  It’s super effective!
+  -> menu; you LUGIA 107/189 , foe: GRANBULL lv58 HP bar 48/48 
+> fight 3
+  LUGIA used RECOVER!
+  LUGIA regained health!
+  Foe GRANBULL used BULK UP!
+  Foe GRANBULL’s ATTACK rose!
+  Foe GRANBULL’s DEFENSE rose!
+  What will LUGIA do?
+  -> menu; you LUGIA 189/189 , foe: GRANBULL lv58 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 189/189 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 15 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 13 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 189/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:29Z took 1.30s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe GRANBULL used BULK UP!
+  Foe GRANBULL’s ATTACK rose!
+  Foe GRANBULL’s DEFENSE rose!
+  -> menu; you LUGIA 189/189 , foe: GRANBULL lv58 HP bar 43/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 189/189 
+    foe: GRANBULL lv58 HP bar 43/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 14 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 13 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 189/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:35Z took 3.15s
+$ fight 2 | fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe GRANBULL used BULK UP!
+  Foe GRANBULL’s ATTACK rose!
+  Foe GRANBULL’s DEFENSE rose!
+  -> menu; you LUGIA 189/189 , foe: GRANBULL lv58 HP bar 39/48 
+> fight 2
+  LUGIA used STEEL WING!
+  LUGIA’s DEFENSE rose!
+  Foe GRANBULL used SHADOW BALL!
+  It’s super effective!
+  What will LUGIA do?
+  -> menu; you LUGIA 74/189 , foe: GRANBULL lv58 HP bar 36/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 74/189 
+    foe: GRANBULL lv58 HP bar 36/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 12 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 13 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 74/189 
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:01:38Z took 1.41s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe GRANBULL used BODY SLAM!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv56 hp 0/189 
+    foe: GRANBULL lv58 HP bar 33/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 11 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 13 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 0 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 0/189 FNT
+    party 2: HARIYAMA lv55 0/233 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 91/173 
+    party 5: GYARADOS lv58 0/195 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:01:44Z took 2.03s
+$ switch HYPNO | fight 3 | b
+> switch HYPNO
+  GRANBULL♀
+  Do it! HYPNO!
+  HYPNO♂
+  What will HYPNO do?
+  -> menu; out now: HYPNO 91/173
+> fight 3
+  HYPNO used PSYCHIC!
+  Foe GRANBULL used EARTHQUAKE!
+  HYPNO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv58 hp 0/173 
+    foe: GRANBULL lv58 HP bar 15/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 10 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 0/173 FNT
+    party 2: HARIYAMA lv55 0/233 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: LUGIA lv56 0/189 FNT
+    party 5: GYARADOS lv58 0/195 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:01:48Z took 1.53s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  GRANBULL♀
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 83/166
+> fight 4
+  TYPHLOSION used FLAME WHEEL!
+  Foe GRANBULL fainted! /
+  TYPHLOSION gained 2211 EXP. Points! /
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv57 hp 83/166 
+    foe: GRANBULL lv58 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 19 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: LUGIA lv56 0/189 FNT
+    party 2: GYARADOS lv58 0/195 FNT
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv58 0/173 FNT
+    party 5: HARIYAMA lv55 0/233 FNT
+    party 6: TYPHLOSION lv57 83/166 
+    last text: ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
