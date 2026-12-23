@@ -19,6 +19,10 @@
 - Route: Blackthorn south (Route 45, 46, 29) -> New Bark -> Route 27 -> Tohjo Falls -> Route 26 -> Victory Road gate. (Picked from memory of GSC.)
 - 19 min: Route 26 Psychic Richard's ESPEON 55 (Morning Sun) fainted 3; won. Ampharos Light Screen + Thunder Punch beat it. Free full heal in the house at Route26 (15,57).
 
+- 22 min: Victory Road: COOLTRAINERs are L54-57 (tough). Rival GOLD blocks the exit (Umbreon54 Feraligatr57 Heracross55 Politoed56 Sudowoodo55 Pidgeot54). Lost once (Pidgeot vs bare Ampharos, out of Thunder Punch PP). Won rematch 27 min: Disable Umbreon's Faint Attack/Toxic, Wobbuffet Counter EQ, Mirror Coat Politoed.
+- Blackthorn Mart stocks Revive/Hyper/Max Potion/Full Heal; bought for the rematch.
+- 29 min: at INDIGO PLATEAU Center, Poliwrath returned to Box 1, Tangela back. Taught Ampharos Iron Tail over Cotton Spore.
+
 ## Where part 1 left the game
 - Saved inside DRAGON SHRINE with all 8 Johto badges. $25808. 14 min on the tool clock. No losses.
 - Party: Ampharos 51 (kept; paralysis, Light Screen), Golbat 46 (confuse, trap), Tangela 46 (stun, drain), Wobbuffet 45 (counter/trap, holds Exp Share), Lickitung 48 (Disable, Ice Beam, Surf, Strength), Gligar 47 (Screech, defence).

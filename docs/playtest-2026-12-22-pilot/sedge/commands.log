@@ -14125,3 +14125,2301 @@ $ switch 6 | fight 4 | fight 4 | b
     last text: What will POLIWRATH do?
 [VictoryRoad_Johto (14,9) facing DOWN; battle]
 
+### 2026-12-23T04:05:43Z took 4.09s
+$ fight 4 | fight 4 | fight 4 | b
+> fight 4
+  POLIWRATH snapped out of confusion!
+  POLIWRATH used STRENGTH!
+  Foe UMBREON used FAINT ATTACK!
+  It’s not very effective…
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 156/169 , foe: UMBREON lv54 HP bar 25/48 
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe UMBREON used CONFUSE RAY!
+  POLIWRATH became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 156/169 , foe: UMBREON lv54 HP bar 11/48 
+> fight 4
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used FAINT ATTACK!
+  It’s not very effective…
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 126/169 , foe: UMBREON lv54 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv51 hp 126/169 
+    foe: UMBREON lv54 HP bar 14/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 11 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: AMPHAROS lv53 117/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv50 260/260 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 126/169 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:05:46Z took 2.30s
+$ fight 4 | fight 4 | b
+> fight 4
+  POLIWRATH snapped out of confusion!
+  POLIWRATH used STRENGTH!
+  Foe UMBREON fainted! /
+  AMPHAROS gained 379 EXP. Points! /
+  WOBBUFFET gained 1138 EXP. Points! /
+  WOBBUFFET grew to LV. 51! /
+  LICKITUNG gained 379 EXP. Points! /
+  POLIWRATH gained 379 EXP. Points! /
+  PKMN TRAINER GOLD is about to use PIDGEOT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  Foe PIDGEOT used AERIAL ACE!
+  It’s super effective!
+  POLIWRATH used STRENGTH!
+  -> menu; you POLIWRATH 59/169 , foe: PIDGEOT lv54 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv51 hp 59/169 
+    foe: PIDGEOT lv54 HP bar 35/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: AMPHAROS lv53 117/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv51 265/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:05:51Z took 2.26s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  PIDGEOT♂
+  POLIWRATH, come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe PIDGEOT used AERIAL ACE!
+  It’s not very effective…
+  AMPHAROS is hurt by poison!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 85/174
+> fight 3
+  Foe PIDGEOT used QUICK ATTACK!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe PIDGEOT fainted! /
+  AMPHAROS gained 496 EXP. Points! /
+  WOBBUFFET gained 994 EXP. Points! /
+  POLIWRATH gained 496 EXP. Points! /
+  PKMN TRAINER GOLD is about to use FERALIGATR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 55/174 TOX
+    foe: PIDGEOT lv54 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 2 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv51 265/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: PKMN TRAINER GOLD is about to use FERALIGATR. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:05:56Z took 1.94s
+$ switch WOBBUFFET | fight 1 | b
+> switch WOBBUFFET
+  PIDGEOT♂
+  AMPHAROS, good! Come back!
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  PKMN TRAINER GOLD sent out FERALIGATR!
+  FERALIGATR♂
+  -> menu; out now: WOBBUFFET 265/265
+> fight 1
+  Foe FERALIGATR used EARTHQUAKE!
+  WOBBUFFET used COUNTER!
+  Foe FERALIGATR fainted! /
+  WOBBUFFET gained 2565 EXP. Points! /
+  PKMN TRAINER GOLD is about to use HERACROSS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv51 hp 179/265 
+    foe: FERALIGATR lv57 HP bar 0/48 
+      move 1: COUNTER FIGHT pp 19 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 20 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv51 179/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: PKMN TRAINER GOLD is about to use HERACROSS. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:05:59Z took 2.35s
+$ switch GOLBAT | fight 1 | fight 1 | b
+> switch GOLBAT
+  FERALIGATR♂
+  WOBBUFFET, good! Come back!
+  Go! GOLBAT!
+  GOLBAT♀
+  PKMN TRAINER GOLD sent out HERACROSS!
+  HERACROSS♂
+  What will GOLBAT do?
+  -> menu; out now: GOLBAT 131/131
+> fight 1
+  GOLBAT used WING ATTACK!
+  It’s super effective!
+  Foe HERACROSS used SWORDS DANCE!
+  Foe HERACROSS’s ATTACK sharply rose!
+  -> menu; you GOLBAT 131/131 , foe: HERACROSS lv55 HP bar 3/48 
+> fight 1
+  GOLBAT used WING ATTACK!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  GOLBAT gained 1177 EXP. Points! /
+  WOBBUFFET gained 1177 EXP. Points! /
+  PKMN TRAINER GOLD is about to use POLITOED. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv46 hp 131/131 
+    foe: HERACROSS lv55 HP bar 0/48 
+      move 1: WING_ATTACK FLYING pp 33 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 2: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+      move 3: AIR_CUTTER FLYING pp 25 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 4: MEAN_LOOK NORMAL pp 5 power - accuracy 100  The foe is fixed with a mean look that prevents it from escaping.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv51 179/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: PKMN TRAINER GOLD is about to use POLITOED. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:06:02Z took 1.55s
+$ switch WOBBUFFET | fight 2 | b
+> switch WOBBUFFET
+  HERACROSS♂
+  GOLBAT, good! Come back!
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  PKMN TRAINER GOLD sent out POLITOED!
+  POLITOED♂
+  -> menu; out now: WOBBUFFET 179/265
+> fight 2
+  Foe POLITOED used SURF!
+  WOBBUFFET used MIRROR COAT!
+  -> menu; you WOBBUFFET 96/265 , foe: POLITOED lv56 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv51 hp 96/265 
+    foe: POLITOED lv56 HP bar 1/48 
+      move 1: COUNTER FIGHT pp 19 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 19 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv51 96/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: What will WOBBUFFET do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:06:05Z took 1.64s
+$ switch GOLBAT | fight 1 | b
+> switch GOLBAT
+  POLITOED♂
+  WOBBUFFET, good! Come back!
+  Your foe’s weak! Get ’em, GOLBAT!
+  GOLBAT♀
+  PKMN TRAINER GOLD used FULL RESTORE!
+  Foe POLITOED’s FULL RESTORE restored health!
+  -> menu; out now: GOLBAT 131/131
+> fight 1
+  GOLBAT used WING ATTACK!
+  Foe POLITOED used HYPNOSIS!
+  Foe POLITOED’s attack missed!
+  -> menu; you GOLBAT 131/131 , foe: POLITOED lv56 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv46 hp 131/131 
+    foe: POLITOED lv56 HP bar 38/48 
+      move 1: WING_ATTACK FLYING pp 32 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 2: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+      move 3: AIR_CUTTER FLYING pp 25 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 4: MEAN_LOOK NORMAL pp 5 power - accuracy 100  The foe is fixed with a mean look that prevents it from escaping.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: WOBBUFFET lv51 96/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: What will GOLBAT do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:06:09Z took 1.40s
+$ use MAX_POTION WOBBUFFET | switch WOBBUFFET | fight 2 | b
+> use MAX_POTION WOBBUFFET
+  chose party member 2: WOBBUFFET lv51
+  Foe POLITOED used HYPNOSIS!
+  GOLBAT fell asleep!
+  -> menu
+> switch WOBBUFFET
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:06:11Z took 0.26s
+$ shot | b
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998771024.png
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv46 hp 131/131 SLP
+    foe: POLITOED lv56 HP bar 38/48 
+      move 1: WING_ATTACK FLYING pp 32 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 2: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+      move 3: AIR_CUTTER FLYING pp 25 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 4: MEAN_LOOK NORMAL pp 5 power - accuracy 100  The foe is fixed with a mean look that prevents it from escaping.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv46 131/131 SLP
+    party 3: WOBBUFFET lv51 265/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: What will GOLBAT do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:06:14Z took 2.37s
+$ switch 3 | fight 2 | b
+> switch 3
+  POLITOED♂
+  GOLBAT, that’s enough! Come back!
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  Foe POLITOED used ICE BEAM!
+  -> menu; out now: WOBBUFFET 208/265
+> fight 2
+  Foe POLITOED used SURF!
+  WOBBUFFET used MIRROR COAT!
+  Foe POLITOED fainted! /
+  GOLBAT gained 555 EXP. Points! /
+  GOLBAT grew to LV. 47! /
+  WOBBUFFET gained 1665 EXP. Points! /
+  PKMN TRAINER GOLD is about to use SUDOWOODO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv51 hp 118/265 
+    foe: POLITOED lv56 HP bar 0/48 
+      move 1: COUNTER FIGHT pp 19 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 18 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv53 55/174 TOX
+    party 2: GOLBAT lv47 134/134 SLP
+    party 3: WOBBUFFET lv51 118/265 
+    party 4: LICKITUNG lv49 59/159 TOX
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: POLIWRATH lv51 59/169 
+    last text: PKMN TRAINER GOLD is about to use SUDOWOODO. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T04:06:18Z took 2.09s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  POLITOED♂
+  WOBBUFFET, good! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  PKMN TRAINER GOLD sent out SUDOWOODO!
+  SUDOWOODO♂
+  -> menu; out now: POLIWRATH 59/169
+> fight 3
+  POLIWRATH used SURF!
+  A critical hit!
+  It’s super effective!
+  Foe SUDOWOODO fainted! /
+  WOBBUFFET gained 795 EXP. Points! /
+  POLIWRATH gained 795 EXP. Points! /
+  Player defeated PKMN TRAINER GOLD! /
+  Ha… I really thought I had you.
+  DEBUG got ¥3420 for winning! /
+  -> battle over; a script is running (use text): GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION befo
+> b
+  not in a battle
+[VictoryRoad_Johto (14,9) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:06:20Z took 0.95s
+$ text 60 | look | state
+> text 60
+  "GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  VictoryRoad_Johto (14,9) facing DOWN; script or conversation running (use text)
+       0         1         2  
+       01234567890123456789012
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############D#######+
+     7 ############....######+
+     8 #############..#######+
+     9 #######..####.@#######+
+    10 ######....##..N.######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.D..#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+    (14, 10) GOLD
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+  text: GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!
+> state
+  frame 647224  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 9  money 14496
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 53  hp 55/174      THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 47  hp 134/134     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    WOBBUFFET    lv 51  hp 118/265   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 49  hp 59/159      STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 0/129       QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    POLIWRATH    lv 51  hp 59/169      WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+[VictoryRoad_Johto (14,9) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T04:06:22Z took 0.55s
+$ frames 90 | press A | frames 90 | text 60 | state | shot
+> frames 90
+  frame=647314
+> press A
+  frame=647330
+> frames 90
+  frame=647420
+> text 60
+  "GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!"
+  -> free to move
+> state
+  frame 647540  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 9  money 14496
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 53  hp 55/174      THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 47  hp 134/134     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    WOBBUFFET    lv 51  hp 118/265   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 49  hp 59/159      STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 0/129       QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    POLIWRATH    lv 51  hp 59/169      WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998782713.png
+[VictoryRoad_Johto (14,9) facing DOWN; free to move]
+
+### 2026-12-23T04:06:25Z took 1.15s
+$ save | travel 14 6 | look
+> save
+  saved
+> travel 14 6
+  at (14,6)
+> look
+  Route23 (14,6) facing UP; a menu or scene, not the overworld (look at a shot)
+       0         1         2  
+       01234567890123456789012
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############@#######+
+     7 ############....######+
+     8 #########S###..#######+
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #......##...........##+
+    12 #.....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) POLICEMAN
+    (13, 49) POLICEMAN
+    (19, 30) POLICEMAN
+    (16, 49) POLICEMAN
+    (8, 39) POLICEMAN
+    (6, 58) POLICEMAN
+    (12, 54) POLICEMAN
+    (12, 29) POLICEMAN
+  doors/warps: 
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (14,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:06:26Z took 0.46s
+$ frames 90 | travel 10 0 | map
+> frames 90
+  frame=648767
+> travel 10 0
+  at (10,0)
+> map
+  Route23 (10,0) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +          +++           +
+     0 +##########@..##D########+
+     1 +#######..#...#..########+
+     2 +#######.#........#######+
+     3 +#######.##..#.#..#######+
+     4 +######.#.#..#.#.########+
+     5 +#######...#..#..########+
+     6 +#######...#..#...#######+
+     7 +######..#.#.#.....######+
+     8 +######..#S#.#...#.######+
+     9 +#######..#.#.#..#.######+
+    10 +#######..#.#.#..#.######+
+    11 +######.#..#..#....######+
+    12 +#########.#..#.#..######+
+    13 +#######.#.#..#.#..######+
+    14 +#######.#.#..#.#.#######+
+    15 +#######.#......#.#######+
+    16 +###..#............#..###+
+    17 +##....................##+
+    18 +##.S..................##+
+    19 +##....................##+
+    20 +###################...##+
+    21 +###################...##+
+    22 +###################...##+
+    23 +###################...##+
+    24 +###################...##+
+    25 +####################..##+
+    26 +#####################.##+
+    27 +#####################.##+
+    28 +#####D############D##.##+
+    29 +##S#...##########.N...##+
+    30 +##.......########.....##+
+    31 +##.S....#########.....##+
+    32 +##.......########.....##+
+    33 +###......###############+
+    34 +##......################+
+    35 +####..N#.###############+
+    36 +##......################+
+    37 +##.......###############+
+    38 +##.#....################+
+    39 +##......################+
+    40 +###......###############+
+    41 +##.#...#.###############+
+    42 +###.......###,,,,..S..##+
+    43 +##.#.......##,,,......##+
+    44 +##.........##,,,......##+
+    45 +######......###.......##+
+    46 +######......###.......##+
+    47 +#########.............##+
+    48 +#########.............##+
+    49 +#########.............##+
+    50 +#########.............##+
+    51 +#########.............##+
+    52 +###..#..#......#########+
+    53 +##.............#########+
+    54 +##.............#########+
+    55 +############...#########+
+    56 +############...#########+
+    57 +############...#########+
+    58 +############...#########+
+    59 +############...#########+
+    60 +############...#########+
+    61 +#########,,#..N#..######+
+    62 +########,,,,.......#####+
+    63 +########,,,,,......#####+
+    64 +########,,,##......#####+
+    65 +########,,,##,,,,,,#####+
+    66 +#########...#,,,,,,#####+
+    67 +#########.S.#,,,,,,#####+
+    68 +#########...#..##..#####+
+    69 +#########...#..##..#####+
+    70 +########,,,##...#..#####+
+    71 +########,,,##...#..#####+
+    72 +########..,,,..#...#S###+
+    73 +#########.,,,..#...#,###+
+    74 +##########........,,,,##+
+    75 +##########........,,,,##+
+    76 +##########........,,,,##+
+    77 +########..............##+
+    78 +########..............##+
+    79 +########.~~~~~~.########+
+    80 +########.~~~~~~.########+
+    81 +########.~~~~~~.########+
+    82 +########.~~~~~~.########+
+    83 +##.......~~~~~~.......##+
+    84 +##.~~~~~~~~~~~~~~~~~~.##+
+    85 +##.~~~~~~~~~~~~~~~~~~.##+
+    86 +##.~~~~~~~~~~~~~~~~~~.##+
+    87 +##.~~~~~~~~~~~~~~~~~~.##+
+    88 +##.~~~~~~~~~~~~~~~~~~.##+
+    89 +##.~~~~~~~~~~~~~~~~~~.##+
+    90 +#######~~~##############+
+    91 +#######~~~##############+
+    92 +#######~~~##############+
+    93 +#######~~~##############+
+    94 +#####.#~~~N........#####+
+    95 +#####.~~~~~~~~~~~~.#####+
+    96 +#####.~~~~~~~~~~~~.#####+
+    97 +#####.~~~~~~~~~~~~.#####+
+    98 +#####.~~~~~~~~~~~~.#####+
+    99 +#####.~~......~~~~.#####+
+   100 +#####.~~......~~~~.#####+
+   101 +#####.~~...S..~~~~.#####+
+   102 +#####.~~......~~~~.#####+
+   103 +##....~~......~~~~.#####+
+   104 +##.~~~~~~~~~~~~~~~.#####+
+   105 +##.~~~~~~~~~~~~~~~.#####+
+   106 +##.~~~~~~~~~~~~~~~.#####+
+   107 +##.~~~~~~~~~~~~~~~.#####+
+   108 +#############~~~########+
+   109 +#############~~~########+
+   110 +#############~~~########+
+   111 +#############~~~########+
+   112 +##..........#~~~N.....##+
+   113 +##.~~~~~~~~~~~~~~~~~~.##+
+   114 +##.~~~~~~~~~~~~~~~~~~.##+
+   115 +##.~~~~~~~~~~~~~~~~~~.##+
+   116 +##.~~~~~~~~~~~~~~~~~~.##+
+   117 +##.~~~~~~~~~~~~~~~~~~.##+
+   118 +############...#########+
+   119 +############...#########+
+   120 +############...#########+
+   121 +############...#########+
+   122 +############...#########+
+   123 +##.........#..N#......##+
+   124 +##....................##+
+   125 +##....................##+
+   126 +##....................##+
+   127 +##...####...############+
+   128 +##.S.####...############+
+   129 +##...####...############+
+   130 +##...####...############+
+   131 +##......#...#.........##+
+   132 +####..................##+
+   133 +####..................##+
+   134 +####..................##+
+   135 +####..................##+
+   136 +######...###############+
+   137 +######...###############+
+   138 +######...###############+
+   139 +######...###############+
+   140 +###..#..N#...........###+
+   141 +##....................##+
+   142 +####................####+
+   143 +####................####+
+   144 +######..............####+
+   145 +#############...########+
+   146 +#############...########+
+   147 +#############...########+
+   148 +#############...########+
+   149 +#######.....#..N#..#####+
+   150 +#######.............####+
+   151 +#######.............####+
+   152 +#######...............##+
+   153 +#######.D.##############+
+   154 +########################+
+   155 +########################+
+   156 +########################+
+   157 +########################+
+   158 +########################+
+   159 +########################+
+   160 +                         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+    (18, 29) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE; (15,0)->VICTORY_ROAD_JOHTO
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (10,0) facing LEFT; free to move]
+
+### 2026-12-23T04:06:28Z took 0.35s
+$ travel 10 0 | walk up 2 | look
+> travel 10 0
+  at (10,0)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (10,19)
+> look
+  IndigoPlateau_Exterior (10,19) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########@..###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (10,19) facing UP; free to move]
+
+### 2026-12-23T04:06:30Z took 0.55s
+$ travel 11 6 | look
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> look
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: DEBUG saved the game.
+[IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:06:35Z took 0.79s
+$ text 60 | goto 13 12 | walk up 1 | press A | text 60
+> text 60
+  "DEBUG saved the game."
+  -> free to move
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=649394
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:06:38Z took 1.88s
+$ press A | text 60 | state | goto 3 4 | walk up 1 | press A | text 60
+> press A
+  frame=649782
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 650662  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 14496
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 53  hp 174/174     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 47  hp 134/134     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    WOBBUFFET    lv 51  hp 265/265   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 49  hp 159/159     STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    POLIWRATH    lv 51  hp 169/169     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+> goto 3 4
+  at (3,4)
+> walk up 1
+  at (3,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=651055
+> text 60
+  "GOLD: This is it, DEBUG. / Everything since NEW BARK TOWN comes down to what’s past that door. / Good luck. I mean it!"
+  -> free to move
+[IndigoPlateau_PokemonCenter_1F (3,4) facing UP; free to move]
+
+### 2026-12-23T04:06:43Z took 0.89s
+$ goto 17 10 | walk up 1 | press A | text 60 | shot
+> goto 17 10
+  at (17,10)
+> walk up 1
+  at (17,10), moved 0 of 1 (blocked or turned)
+> press A
+  frame=652065
+> text 60
+  "DEBUG booted up the PC."
+  "Which PC should be accessed?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998803859.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:06:46Z took 0.65s
+$ press A | frames 60 | press A | frames 120 | press A | frames 90 | press DOWN | press DOWN | press A | frames 150 | press DOWN | frames 40 | shot
+> press A
+  frame=652305
+> frames 60
+  frame=652365
+> press A
+  frame=652381
+> frames 120
+  frame=652501
+> press A
+  frame=652517
+> frames 90
+  frame=652607
+> press DOWN
+  frame=652623
+> press DOWN
+  frame=652639
+> press A
+  frame=652655
+> frames 150
+  frame=652805
+> press DOWN
+  frame=652821
+> frames 40
+  frame=652861
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998806080.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:06:49Z took 0.51s
+$ press DOWN | frames 20 | press A | frames 180 | press UP | frames 30 | shot
+> press DOWN
+  frame=652879
+> frames 20
+  frame=652899
+> press A
+  frame=652915
+> frames 180
+  frame=653095
+> press UP
+  frame=653111
+> frames 30
+  frame=653141
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998809738.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:06:54Z took 0.56s
+$ press LEFT | frames 30 | press A | frames 90 | press RIGHT | frames 30 | press UP | frames 30 | press UP | frames 30 | press A | frames 60 | shot
+> press LEFT
+  frame=653159
+> frames 30
+  frame=653189
+> press A
+  frame=653205
+> frames 90
+  frame=653295
+> press RIGHT
+  frame=653311
+> frames 30
+  frame=653341
+> press UP
+  frame=653357
+> frames 30
+  frame=653387
+> press UP
+  frame=653403
+> frames 30
+  frame=653433
+> press A
+  frame=653449
+> frames 60
+  frame=653509
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998814890.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:06:58Z took 0.42s
+$ press START | frames 20 | press A | frames 150 | shot
+> press START
+  frame=653527
+> frames 20
+  frame=653547
+> press A
+  frame=653563
+> frames 150
+  frame=653713
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998818377.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:02Z took 0.48s
+$ press RIGHT | frames 120 | press UP | frames 30 | press LEFT | frames 30 | shot
+> press RIGHT
+  frame=653731
+> frames 120
+  frame=653851
+> press UP
+  frame=653867
+> frames 30
+  frame=653897
+> press LEFT
+  frame=653913
+> frames 30
+  frame=653943
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998822230.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:06Z took 0.63s
+$ press LEFT | frames 40 | press A | frames 90 | press RIGHT | frames 30 | press UP | frames 30 | press UP | frames 30 | press A | frames 60 | shot
+> press LEFT
+  frame=653961
+> frames 40
+  frame=654001
+> press A
+  frame=654017
+> frames 90
+  frame=654107
+> press RIGHT
+  frame=654123
+> frames 30
+  frame=654153
+> press UP
+  frame=654169
+> frames 30
+  frame=654199
+> press UP
+  frame=654215
+> frames 30
+  frame=654245
+> press A
+  frame=654261
+> frames 60
+  frame=654321
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998826304.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:10Z took 0.36s
+$ press UP | frames 60 | shot
+> press UP
+  frame=654339
+> frames 60
+  frame=654399
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998830256.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:13Z took 0.36s
+$ press LEFT | frames 90 | shot
+> press LEFT
+  frame=654417
+> frames 90
+  frame=654507
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998833716.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:17Z took 0.50s
+$ press RIGHT | frames 150 | press UP | frames 90 | shot
+> press RIGHT
+  frame=654525
+> frames 150
+  frame=654675
+> press UP
+  frame=654691
+> frames 90
+  frame=654781
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998837733.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:21Z took 0.45s
+$ press A | frames 120 | press RIGHT | frames 40 | shot
+> press A
+  frame=654799
+> frames 120
+  frame=654919
+> press RIGHT
+  frame=654935
+> frames 40
+  frame=654975
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998841021.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:24Z took 0.43s
+$ press UP | frames 30 | press UP | frames 30 | press A | frames 60 | shot
+> press UP
+  frame=654993
+> frames 30
+  frame=655023
+> press UP
+  frame=655039
+> frames 30
+  frame=655069
+> press A
+  frame=655085
+> frames 60
+  frame=655145
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998844549.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:28Z took 0.37s
+$ press UP | frames 30 | press UP | frames 60 | shot
+> press UP
+  frame=655163
+> frames 30
+  frame=655193
+> press UP
+  frame=655209
+> frames 60
+  frame=655269
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998848592.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:32Z took 0.70s
+$ press A | frames 120 | press RIGHT | frames 30 | press DOWN | frames 30 | press DOWN | frames 30 | press DOWN | frames 30 | press DOWN | frames 30 | press A | frames 60 | shot
+> press A
+  frame=655287
+> frames 120
+  frame=655407
+> press RIGHT
+  frame=655423
+> frames 30
+  frame=655453
+> press DOWN
+  frame=655469
+> frames 30
+  frame=655499
+> press DOWN
+  frame=655515
+> frames 30
+  frame=655545
+> press DOWN
+  frame=655561
+> frames 30
+  frame=655591
+> press DOWN
+  frame=655607
+> frames 30
+  frame=655637
+> press A
+  frame=655653
+> frames 60
+  frame=655713
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998852300.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:35Z took 0.60s
+$ press DOWN | frames 15 | press DOWN | frames 15 | press A | frames 90 | press A | frames 150 | shot
+> press DOWN
+  frame=655731
+> frames 15
+  frame=655746
+> press DOWN
+  frame=655762
+> frames 15
+  frame=655777
+> press A
+  frame=655793
+> frames 90
+  frame=655883
+> press A
+  frame=655899
+> frames 150
+  frame=656049
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998855744.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:36Z took 0.38s
+$ press B | frames 120 | shot
+> press B
+  frame=656067
+> frames 120
+  frame=656187
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998856167.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:39Z took 0.33s
+$ press A | frames 60 | shot
+> press A
+  frame=656205
+> frames 60
+  frame=656265
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998859655.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:07:43Z took 0.88s
+$ press DOWN | frames 15 | press DOWN | frames 15 | press A | frames 150 | press B | frames 90 | press A | frames 120 | press B | frames 60 | press B | frames 60 | press B | frames 60 | state
+> press DOWN
+  frame=656283
+> frames 15
+  frame=656298
+> press DOWN
+  frame=656314
+> frames 15
+  frame=656329
+> press A
+  frame=656345
+> frames 150
+  frame=656495
+> press B
+  frame=656511
+> frames 90
+  frame=656601
+> press A
+  frame=656617
+> frames 120
+  frame=656737
+> press B
+  frame=656753
+> frames 60
+  frame=656813
+> press B
+  frame=656829
+> frames 60
+  frame=656889
+> press B
+  frame=656905
+> frames 60
+  frame=656965
+> state
+  frame 656965  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 14496
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 53  hp 174/174     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 47  hp 134/134     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    WOBBUFFET    lv 51  hp 265/265   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 49  hp 159/159     STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T04:07:53Z took 3.52s
+$ teach TM23 AMPHAROS COTTON_SPORE | save | bag | goto 4 2 | text 60 | look
+> teach TM23 AMPHAROS COTTON_SPORE
+  chose party member 1: AMPHAROS lv53
+  -> AMPHAROS now knows THUNDER_WAVE, IRON_TAIL, THUNDER_PUNCH, LIGHT_SCREEN
+> save
+  saved
+> bag
+  ITEMS: POTION x5, SUPER_POTION x9, AWAKENING x2, HYPER_POTION x7, FULL_HEAL x7, REVIVE x8, MAX_POTION x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x5
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+> goto 4 2
+  at (4,2)
+> text 60
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (4,2) facing UP; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#.@.#..##########
+     3 +...N.N...##########
+     4 +........###########
+     5 +##.......##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (4,2) facing UP; free to move]
+
+### 2026-12-23T04:07:54Z took 0.44s
+$ goto 4 1 | text 60 | look | shot
+> goto 4 1
+  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
+> text 60
+  "DEBUG saved the game."
+  -> free to move
+> look
+  JohtoLeague_WillsRoom (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#####.@.#####+
+    11 +#####...#####+
+    12 +#####...#####+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) COOLTRAINER_M
+  doors/warps: 
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797998874774.png
+[JohtoLeague_WillsRoom (6,10) facing UP; free to move]
+
+### 2026-12-23T04:07:58Z took 2.12s
+$ goto 6 6 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> walk up 1
+  at (6,6), moved 0 of 1 (blocked or turned)
+> press A
+  frame=661710
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 663720
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 174/174 
+    foe: XATU lv54 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv51 265/265 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:08:01Z took 1.33s
+$ fight 3 | b
+> fight 3
+  Foe XATU used CALM MIND!
+  Foe XATU’s SP. ATK rose!
+  Foe XATU’s SP. DEF rose!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 174/174 , foe: XATU lv54 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 174/174 
+    foe: XATU lv54 HP bar 12/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 14 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv51 265/265 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:08:04Z took 1.82s
+$ fight 3 | b
+> fight 3
+  Foe XATU used PSYCHIC!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe XATU fainted! /
+  AMPHAROS gained 988 EXP. Points! /
+  WOBBUFFET gained 988 EXP. Points! /
+  WOBBUFFET grew to LV. 52! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 81/174 
+    foe: XATU lv54 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 81/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:08:07Z took 2.13s
+$ switch WOBBUFFET | fight 2 | b
+> switch WOBBUFFET
+  XATU♂
+  AMPHAROS, good! Come back!
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  ELITE FOUR WILL sent out JYNX!
+  JYNX♀
+  -> menu; out now: WOBBUFFET 270/270
+> fight 2
+  Foe JYNX used LOVELY KISS!
+  WOBBUFFET fell asleep!
+  WOBBUFFET is fast asleep.
+  -> menu; you WOBBUFFET 270/270 SLP, foe: JYNX lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv52 hp 270/270 SLP
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 20 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv53 81/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 SLP
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will WOBBUFFET do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:08:11Z took 2.06s
+$ switch LICKITUNG | fight 1 | b
+> switch LICKITUNG
+  JYNX♀
+  WOBBUFFET, that’s enough! Come back!
+  Go! LICKITUNG!
+  LICKITUNG♂
+  Foe JYNX used ICE BEAM!
+  What will LICKITUNG do?
+  -> menu; out now: LICKITUNG 60/159
+> fight 1
+  Foe JYNX used ICE BEAM!
+  LICKITUNG fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LICKITUNG lv49 hp 0/159 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv49 0/159 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: AMPHAROS lv53 81/174 
+    party 4: WOBBUFFET lv52 270/270 SLP
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:08:14Z took 1.40s
+$ switch 3 | fight 2 | b
+> switch 3
+  JYNX♀
+  Go! AMPHAROS!
+  AMPHAROS♀
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 81/174
+> fight 2
+  Foe JYNX used LOVELY KISS!
+  AMPHAROS fell asleep!
+  AMPHAROS is fast asleep.
+  -> menu; you AMPHAROS 81/174 SLP, foe: JYNX lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 81/174 SLP
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 81/174 SLP
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 SLP
+    party 4: LICKITUNG lv49 0/159 FNT
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will AMPHAROS do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:08:18Z took 1.75s
+$ use AWAKENING AMPHAROS | fight 2 | b
+> use AWAKENING AMPHAROS
+  chose party member 1: AMPHAROS lv53
+  JYNX♀
+  Foe JYNX used ICE BEAM!
+  -> menu
+> fight 2
+  Foe JYNX used ICE BEAM!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv53 hp 0/174 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 0/174 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: LICKITUNG lv49 0/159 FNT
+    party 4: WOBBUFFET lv52 270/270 SLP
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:08:22Z took 2.22s
+$ switch 4 | use AWAKENING WOBBUFFET | fight 2 | b
+> switch 4
+  JYNX♀
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  -> menu; out now: WOBBUFFET 270/270
+> use AWAKENING WOBBUFFET
+  chose party member 1: WOBBUFFET lv52
+  JYNX♀
+  Foe JYNX used ICE BEAM!
+  -> menu
+> fight 2
+  Foe JYNX used LOVELY KISS!
+  WOBBUFFET fell asleep!
+  WOBBUFFET is fast asleep.
+  -> menu; you WOBBUFFET 154/270 SLP, foe: JYNX lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv52 hp 154/270 SLP
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 20 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv53 0/174 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 154/270 SLP
+    party 4: LICKITUNG lv49 0/159 FNT
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will WOBBUFFET do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:08:26Z took 1.85s
+$ fight 2 | fight 2 | fight 2 | b
+> fight 2
+  Foe JYNX used ICE BEAM!
+  WOBBUFFET is fast asleep.
+  -> menu; you WOBBUFFET 52/270 SLP, foe: JYNX lv55 HP bar 48/48 
+> fight 2
+  Foe JYNX used ICE BEAM!
+  WOBBUFFET fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 2
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WOBBUFFET lv52 hp 0/270 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 20 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: WOBBUFFET lv52 0/270 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: LICKITUNG lv49 0/159 FNT
+    party 4: AMPHAROS lv53 0/174 FNT
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:08:30Z took 1.72s
+$ switch 5 | fight 3 | fight 3 | b
+> switch 5
+  JYNX♀
+  Go! GLIGAR!
+  GLIGAR♀
+  -> menu; out now: GLIGAR 129/129
+> fight 3
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  GLIGAR fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GLIGAR lv47 hp 0/129 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: GLIGAR lv47 0/129 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: LICKITUNG lv49 0/159 FNT
+    party 4: AMPHAROS lv53 0/174 FNT
+    party 5: WOBBUFFET lv52 0/270 FNT
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:08:33Z took 1.50s
+$ switch 2 | fight 1 | b
+> switch 2
+  JYNX♀
+  Go! GOLBAT!
+  GOLBAT♀
+  -> menu; out now: GOLBAT 134/134
+> fight 1
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  GOLBAT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GOLBAT lv47 hp 0/134 
+    foe: JYNX lv55 HP bar 48/48 
+      move 1: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 2: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+      move 3: AIR_CUTTER FLYING pp 25 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 4: MEAN_LOOK NORMAL pp 5 power - accuracy 100  The foe is fixed with a mean look that prevents it from escaping.
+    party 1: GOLBAT lv47 0/134 FNT
+    party 2: GLIGAR lv47 0/129 FNT
+    party 3: LICKITUNG lv49 0/159 FNT
+    party 4: AMPHAROS lv53 0/174 FNT
+    party 5: WOBBUFFET lv52 0/270 FNT
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:08:37Z took 2.68s
+$ switch 6 | fight 2 | fight 2 | b
+> switch 6
+  JYNX♀
+  Go! TANGELA!
+  TANGELA♂
+  -> menu; out now: TANGELA 121/121
+> fight 2
+  Foe JYNX used ICE BEAM!
+  It’s super effective!
+  TANGELA fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
+  DEBUG paid ¥6360 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 2
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:08:47Z took 1.60s
+$ text 60 | state | goto 11 16 | travel 10 19 | walk down 2 | travel 15 0 | look
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 683496  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 8136
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 53  hp 174/174     THUNDER_WAVE, IRON_TAIL, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 47  hp 134/134     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    WOBBUFFET    lv 52  hp 270/270   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 49  hp 159/159     STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> travel 10 19
+  at (10,19)
+> walk down 2
+  went through a warp to Route23 (10,0)
+> travel 15 0
+  at (15,0)
+> look
+  VictoryRoad_Johto (15,0) facing UP; a menu or scene, not the overworld (look at a shot)
+                1         2    
+       123456789012345678901234
+    -1          +++           +
+     0 #########...##@########+
+     1 ######..#...#..########+
+     2 #####v.#........v######+
+     3 ######.##..#.#..#######+
+     4 #####.#.#..#.#.########+
+     5 ##vv##...#..#..###vv###+
+     6 ######...#..#...#######+
+     7 #####..#.#.#.....######+
+     8 #####..#.#.#...#.######+
+     9 ######..#.#.N..#.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) ITEM_BALL
+    (8, 140) ITEM_BALL
+    (14, 123) ITEM_BALL
+    (16, 112) ITEM_BALL
+    (10, 94) ITEM_BALL
+    (14, 61) COOLTRAINER_M TRAINER sight 1
+    (6, 35) COOLTRAINER_F TRAINER sight 4
+    (18, 29) BLACK_BELT TRAINER sight 2
+    (13, 9) YOUNGSTER TRAINER sight 3
+    (13, 10) COOLTRAINER_M TRAINER sight 3
+    (10, 11) COOLTRAINER_F TRAINER sight 3
+    (12, 11) HIKER TRAINER sight 1
+    (10, 12) GOLD
+  doors/warps: (2,50)->VICTORY_ROAD_JOHTO
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (15,0) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:08:51Z took 1.74s
+$ frames 90 | travel 14 17 | look
+> frames 90
+  frame=684175
+> travel 14 17
+  ran from ONIX lv49: -> battle over
+  ran from DONPHAN lv50: -> battle over
+  at (14,17)
+> look
+  VictoryRoad_Johto (14,17) facing LEFT; free to move
+       0         1         2  
+       01234567890123456789012
+     8 #############..#######+
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#.@......#+
+    18 ####.#..##..#.D..#####+
+    19 ##...#......#####..###+
+    20 ##...##########...D###+
+    21 ###.......>.......####+
+    22 ####......>.....######+
+    23 ######################+
+    24 ######################+
+    25 ######################+
+    26 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,17) facing LEFT; free to move]
+
+### 2026-12-23T04:08:53Z took 0.97s
+$ travel 14 16 | travel 14 14 | look
+> travel 14 16
+  at (14,17), facing UP toward (14,16) (press A to talk or read)
+> travel 14 14
+  ran from DONPHAN lv50: -> battle over
+  at (14,14)
+> look
+  VictoryRoad_Johto (14,14) facing LEFT; free to move
+       0         1         2  
+       01234567890123456789012
+     5 ######################+
+     6 ##############D#######+
+     7 ############....######+
+     8 #############..#######+
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########....@...#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.D..#####+
+    19 ##...#......#####..###+
+    20 ##...##########...D###+
+    21 ###.......>.......####+
+    22 ####......>.....######+
+    23 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,14) facing LEFT; free to move]
+
+### 2026-12-23T04:08:55Z took 0.58s
+$ walk down 1 | press A | text 60
+> walk down 1
+  at (14,14), moved 0 of 1 (blocked or turned)
+> press A
+  frame=686800
+> text 60
+  "I beat every GYM in JOHTO with these four. You’re next!"
+  -> a menu or scene opened (look at a shot)
+[VictoryRoad_Johto (14,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:08:58Z took 0.96s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 688002
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 174/174 
+    foe: MILTANK lv54 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:02Z took 1.80s
+$ switch WOBBUFFET | fight 1 | fight 1 | b
+> switch WOBBUFFET
+  MILTANK♀
+  AMPHAROS, that’s enough! Come back!
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  Foe MILTANK used BODY SLAM!
+  A critical hit!
+  -> menu; out now: WOBBUFFET 125/270
+> fight 1
+  Foe MILTANK used BIDE!
+  WOBBUFFET used COUNTER!
+  But it failed!
+  -> menu; you WOBBUFFET 125/270 , foe: MILTANK lv54 HP bar 48/48 
+> fight 1
+  Foe MILTANK is storing energy!
+  WOBBUFFET used COUNTER!
+  But it failed!
+  -> menu; you WOBBUFFET 125/270 , foe: MILTANK lv54 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv52 hp 125/270 
+    foe: MILTANK lv54 HP bar 48/48 
+      move 1: COUNTER FIGHT pp 18 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 20 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 125/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will WOBBUFFET do?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:05Z took 1.63s
+$ switch GLIGAR | fight 3 | fight 3 | b
+> switch GLIGAR
+  MILTANK♀
+  WOBBUFFET, that’s enough! Come back!
+  Go! GLIGAR!
+  GLIGAR♀
+  Foe MILTANK unleashed energy!
+  But it failed!
+  -> menu; out now: GLIGAR 129/129
+> fight 3
+  Foe MILTANK used BIDE!
+  GLIGAR used SLASH!
+  What will GLIGAR do?
+  -> menu; you GLIGAR 129/129 , foe: MILTANK lv54 HP bar 41/48 
+> fight 3
+  Foe MILTANK is storing energy!
+  GLIGAR used SLASH!
+  -> menu; you GLIGAR 129/129 , foe: MILTANK lv54 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: GLIGAR lv47 hp 129/129 
+    foe: MILTANK lv54 HP bar 35/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 18 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 40 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 125/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: TANGELA lv46 121/121 
+    last text: What will GLIGAR do?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:08Z took 1.90s
+$ fight 4 | fight 3 | fight 3 | b
+> fight 4
+  Foe MILTANK unleashed energy!
+  GLIGAR used SCREECH!
+  Foe MILTANK’s DEFENSE harshly fell!
+  -> menu; you GLIGAR 45/129 , foe: MILTANK lv54 HP bar 35/48 
+> fight 3
+  Foe MILTANK used BODY SLAM!
+  GLIGAR used SLASH!
+  -> menu; you GLIGAR 3/129 , foe: MILTANK lv54 HP bar 23/48 
+> fight 3
+  Foe MILTANK used BODY SLAM!
+  GLIGAR fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GLIGAR lv47 hp 0/129 
+    foe: MILTANK lv54 HP bar 23/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 17 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 39 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: GLIGAR lv47 0/129 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: AMPHAROS lv53 174/174 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: WOBBUFFET lv52 125/270 
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[VictoryRoad_Johto (14,14) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:09:12Z took 3.20s
+$ switch 4 | fight 1 | fight 1 | fight 1 | b
+> switch 4
+  MILTANK♀
+  Do it! LICKITUNG!
+  LICKITUNG♂
+  -> menu; out now: LICKITUNG 159/159
+> fight 1
+  Foe MILTANK used BODY SLAM!
+  LICKITUNG is paralyzed! It may be unable to move!
+  LICKITUNG used STRENGTH!
+  -> menu; you LICKITUNG 106/159 PAR, foe: MILTANK lv54 HP bar 8/48 
+> fight 1
+  Foe MILTANK used BODY SLAM!
+  LICKITUNG used STRENGTH!
+  Foe MILTANK fainted! /
+  AMPHAROS gained 385 EXP. Points! /
+  WOBBUFFET gained 1542 EXP. Points! /
+  LICKITUNG gained 385 EXP. Points! /
+  COOLTRAINER NADIA is about to use DONPHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 1
+  Foe DONPHAN used EARTHQUAKE!
+  LICKITUNG fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LICKITUNG lv49 hp 0/159 
+    foe: DONPHAN lv55 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv49 0/159 FNT
+    party 2: GOLBAT lv47 134/134 
+    party 3: AMPHAROS lv53 174/174 
+    party 4: GLIGAR lv47 0/129 FNT
+    party 5: WOBBUFFET lv52 125/270 
+    party 6: TANGELA lv46 121/121 
+    last text: 
+[VictoryRoad_Johto (14,14) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T04:09:17Z took 2.76s
+$ switch 6 | fight 1 | fight 1 | b
+> switch 6
+  DONPHAN♀
+  Go! TANGELA!
+  TANGELA♂
+  -> menu; out now: TANGELA 121/121
+> fight 1
+  TANGELA used MEGA DRAIN!
+  It’s super effective!
+  Foe DONPHAN had its energy drained!
+  Foe DONPHAN used EARTHQUAKE!
+  It’s not very effective…
+  What will TANGELA do?
+  -> menu; you TANGELA 89/121 , foe: DONPHAN lv55 HP bar 26/48 
+> fight 1
+  TANGELA used MEGA DRAIN!
+  It’s super effective!
+  Foe DONPHAN had its energy drained!
+  Foe DONPHAN used EARTHQUAKE!
+  It’s not very effective…
+  -> menu; you TANGELA 90/121 , foe: DONPHAN lv55 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: TANGELA lv46 hp 90/121 
+    foe: DONPHAN lv55 HP bar 2/48 
+      move 1: MEGA_DRAIN GRASS pp 8 power 40 accuracy 100  A tough attack that drains half the damage it inflicted to restore HP.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: SLAM NORMAL pp 20 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: TICKLE NORMAL pp 20 power - accuracy 100  The foe is made to laugh, reducing its ATTACK and DEFENSE stats.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 125/270 
+    party 4: LICKITUNG lv49 0/159 FNT
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: TANGELA lv46 90/121 
+    last text: What will TANGELA do?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:19Z took 1.22s
+$ fight 1 | b
+> fight 1
+  TANGELA used MEGA DRAIN!
+  It’s super effective!
+  Foe DONPHAN had its energy drained!
+  Foe DONPHAN fainted! /
+  WOBBUFFET gained 1113 EXP. Points! /
+  TANGELA gained 1113 EXP. Points! /
+  COOLTRAINER NADIA is about to use SCIZOR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TANGELA lv46 hp 94/121 
+    foe: DONPHAN lv55 HP bar 0/48 
+      move 1: MEGA_DRAIN GRASS pp 7 power 40 accuracy 100  A tough attack that drains half the damage it inflicted to restore HP.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: SLAM NORMAL pp 20 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: TICKLE NORMAL pp 20 power - accuracy 100  The foe is made to laugh, reducing its ATTACK and DEFENSE stats.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 125/270 
+    party 4: LICKITUNG lv49 0/159 FNT
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: TANGELA lv46 94/121 
+    last text: COOLTRAINER NADIA is about to use SCIZOR. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:23Z took 2.96s
+$ switch GOLBAT | fight 2 | fight 1 | fight 1 | b
+> switch GOLBAT
+  DONPHAN♀
+  TANGELA, good! Come back!
+  Go! GOLBAT!
+  GOLBAT♀
+  COOLTRAINER NADIA sent out SCIZOR!
+  SCIZOR♀
+  -> menu; out now: GOLBAT 134/134
+> fight 2
+  GOLBAT used CONFUSE RAY!
+  Foe SCIZOR became confused!
+  Foe SCIZOR is confused!
+  It hurt itself in its confusion!
+  -> menu; you GOLBAT 134/134 , foe: SCIZOR lv56 HP bar 38/48 
+> fight 1
+  GOLBAT used WING ATTACK!
+  Foe SCIZOR snapped out of confusion!
+  Foe SCIZOR used SLASH!
+  -> menu; you GOLBAT 71/134 , foe: SCIZOR lv56 HP bar 28/48 
+> fight 1
+  GOLBAT used WING ATTACK!
+  Foe SCIZOR used SLASH!
+  -> menu; you GOLBAT 2/134 , foe: SCIZOR lv56 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: GOLBAT lv47 hp 2/134 
+    foe: SCIZOR lv56 HP bar 18/48 
+      move 1: WING_ATTACK FLYING pp 33 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 2: CONFUSE_RAY GHOST pp 9 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+      move 3: AIR_CUTTER FLYING pp 25 power 55 accuracy 95  The foe is hit with razor-like wind. It has a high critical-hit ratio.
+      move 4: MEAN_LOOK NORMAL pp 5 power - accuracy 100  The foe is fixed with a mean look that prevents it from escaping.
+    party 1: AMPHAROS lv53 174/174 
+    party 2: GOLBAT lv47 2/134 
+    party 3: WOBBUFFET lv52 125/270 
+    party 4: LICKITUNG lv49 0/159 FNT
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: TANGELA lv46 94/121 
+    last text: What will GOLBAT do?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:28Z took 3.04s
+$ switch AMPHAROS | fight 3 | fight 3 | b
+> switch AMPHAROS
+  SCIZOR♀
+  GOLBAT, OK! Come back!
+  Go for it, AMPHAROS!
+  AMPHAROS♀
+  Foe SCIZOR used SLASH!
+  -> menu; out now: AMPHAROS 121/174
+> fight 3
+  AMPHAROS used THUNDERPUNCH!
+  Foe SCIZOR fainted! /
+  AMPHAROS gained 600 EXP. Points! /
+  GOLBAT gained 600 EXP. Points! /
+  WOBBUFFET gained 1200 EXP. Points! /
+  COOLTRAINER NADIA is about to use MISDREAVUS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  Foe MISDREAVUS used PERISH SONG!
+  All affected POKéMON will faint in three turns!
+  AMPHAROS used THUNDERPUNCH!
+  Foe MISDREAVUS’s PERISH count fell to 3!
+  AMPHAROS’s PERISH count fell to 3!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 121/174 , foe: MISDREAVUS lv55 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 121/174 
+    foe: MISDREAVUS lv55 HP bar 10/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 15 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv53 121/174 
+    party 2: GOLBAT lv47 2/134 
+    party 3: WOBBUFFET lv52 125/270 
+    party 4: LICKITUNG lv49 0/159 FNT
+    party 5: GLIGAR lv47 0/129 FNT
+    party 6: TANGELA lv46 94/121 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,14) facing DOWN; battle]
+
+### 2026-12-23T04:09:30Z took 1.51s
+$ fight 3 | b
+> fight 3
+  Foe MISDREAVUS used PSYBEAM!
+  AMPHAROS used THUNDERPUNCH!
+  Foe MISDREAVUS fainted! /
+  AMPHAROS gained 865 EXP. Points! /
+  WOBBUFFET gained 865 EXP. Points! /
+  Player defeated COOLTRAINER NADIA! /
+  You’re stronger than any LEADER!
+  DEBUG got ¥2016 for winning! /
+  -> battle over
+> b
+  not in a battle
+[VictoryRoad_Johto (14,14) facing DOWN; free to move]
+
+### 2026-12-23T04:09:38Z took 3.06s
+$ text 60 | travel 14 6 | frames 90 | travel 10 0 | walk up 2 | travel 11 6 | text 60 | goto 13 12 | walk up 1 | press A | text 60 | press A | text 60 | state
+> text 60
+  -> free to move
+> travel 14 6
+  ran from DONPHAN lv50: -> battle over
+  at (14,6)
+> frames 90
+  frame=711619
+> travel 10 0
+  at (10,0)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (10,19)
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> text 60
+  "You’re stronger than any LEADER!"
+  -> free to move
+> goto 13 12
+  at (13,12)
+> walk up 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=712231
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=712619
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 713499  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 10152
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 53  hp 174/174     THUNDER_WAVE, IRON_TAIL, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 47  hp 134/134     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    WOBBUFFET    lv 52  hp 270/270   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 49  hp 159/159     STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T04:09:45Z took 2.61s
+$ lead TANGELA | goto 11 16 | travel 10 19 | walk down 2 | travel 15 0 | frames 90 | travel 4 12
+> lead TANGELA
+  party now: TANGELA, GOLBAT, WOBBUFFET, LICKITUNG, GLIGAR, AMPHAROS
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> travel 10 19
+  at (10,19)
+> walk down 2
+  went through a warp to Route23 (10,0)
+> travel 15 0
+  at (15,0)
+> frames 90
+  frame=714942
+> travel 4 12
+  ran from DONPHAN lv50: -> battle over
+  stopped at (5, 11): a script or conversation started (use text): Wahaha! Rocks above, rocks below! My kind of place!
+[VictoryRoad_Johto (5,11) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T04:09:48Z took 1.15s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=716030
+> text 60
+  "Wahaha! Rocks above, rocks below! My kind of place!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 717068
+> b
+  TRAINER battle; battle
+    you: TANGELA lv46 hp 121/121 
+    foe: GOLEM lv55 HP bar 48/48 
+      move 1: MEGA_DRAIN GRASS pp 10 power 40 accuracy 100  A tough attack that drains half the damage it inflicted to restore HP.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: SLAM NORMAL pp 20 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: TICKLE NORMAL pp 20 power - accuracy 100  The foe is made to laugh, reducing its ATTACK and DEFENSE stats.
+    party 1: TANGELA lv46 121/121 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: AMPHAROS lv53 174/174 
+    last text: What will TANGELA do?
+[VictoryRoad_Johto (5,11) facing LEFT; battle]
+
+### 2026-12-23T04:09:50Z took 1.41s
+$ fight 1 | b
+> fight 1
+  TANGELA used MEGA DRAIN!
+  It’s super effective!
+  Foe GOLEM had its energy drained!
+  Foe GOLEM used EARTHQUAKE!
+  It’s not very effective…
+  -> menu; you TANGELA 89/121 , foe: GOLEM lv55 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: TANGELA lv46 hp 89/121 
+    foe: GOLEM lv55 HP bar 5/48 
+      move 1: MEGA_DRAIN GRASS pp 9 power 40 accuracy 100  A tough attack that drains half the damage it inflicted to restore HP.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: SLAM NORMAL pp 20 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: TICKLE NORMAL pp 20 power - accuracy 100  The foe is made to laugh, reducing its ATTACK and DEFENSE stats.
+    party 1: TANGELA lv46 89/121 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: AMPHAROS lv53 174/174 
+    last text: What will TANGELA do?
+[VictoryRoad_Johto (5,11) facing LEFT; battle]
+
+### 2026-12-23T04:09:53Z took 1.21s
+$ fight 1 | b
+> fight 1
+  TANGELA used MEGA DRAIN!
+  It’s super effective!
+  Foe GOLEM had its energy drained!
+  Foe GOLEM fainted! /
+  TANGELA gained 1042 EXP. Points! /
+  WOBBUFFET gained 1042 EXP. Points! /
+  HIKER OSCAR is about to use PILOSWINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TANGELA lv46 hp 97/121 
+    foe: GOLEM lv55 HP bar 0/48 
+      move 1: MEGA_DRAIN GRASS pp 8 power 40 accuracy 100  A tough attack that drains half the damage it inflicted to restore HP.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: SLAM NORMAL pp 20 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: TICKLE NORMAL pp 20 power - accuracy 100  The foe is made to laugh, reducing its ATTACK and DEFENSE stats.
+    party 1: TANGELA lv46 97/121 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: AMPHAROS lv53 174/174 
+    last text: HIKER OSCAR is about to use PILOSWINE. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (5,11) facing LEFT; battle]
+
+### 2026-12-23T04:09:56Z took 1.85s
+$ switch AMPHAROS | fight 2 | b
+> switch AMPHAROS
+  GOLEM♂
+  TANGELA, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  HIKER OSCAR sent out PILOSWINE!
+  PILOSWINE♂
+  -> menu; out now: AMPHAROS 174/174
+> fight 2
+  AMPHAROS used IRON TAIL!
+  It’s super effective!
+  Foe PILOSWINE used TAKE DOWN!
+  Foe PILOSWINE is hit with recoil!
+  -> menu; you AMPHAROS 124/174 , foe: PILOSWINE lv56 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 124/174 
+    foe: PILOSWINE lv56 HP bar 18/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 14 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: TANGELA lv46 97/121 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: AMPHAROS lv53 124/174 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (5,11) facing LEFT; battle]
+
+### 2026-12-23T04:09:58Z took 0.97s
+$ fight 2 | b
+> fight 2
+  AMPHAROS used IRON TAIL!
+  AMPHAROS’s attack missed!
+  Foe PILOSWINE used MIST!
+  Foe became shrouded in MIST!
+  -> menu; you AMPHAROS 124/174 , foe: PILOSWINE lv56 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv53 hp 124/174 
+    foe: PILOSWINE lv56 HP bar 18/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 13 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: TANGELA lv46 97/121 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: AMPHAROS lv53 124/174 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (5,11) facing LEFT; battle]
+
+### 2026-12-23T04:10:02Z took 2.85s
+$ fight 2 | fight 2 | b
+> fight 2
+  AMPHAROS used IRON TAIL!
+  It’s super effective!
+  Foe PILOSWINE fainted! /
+  WOBBUFFET gained 960 EXP. Points! /
+  AMPHAROS gained 960 EXP. Points! /
+  AMPHAROS♀
+  AMPHAROS grew to LV. 54! /
+  HIKER OSCAR is about to use STEELIX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 2
+  AMPHAROS used IRON TAIL!
+  It’s not very effective…
+  Foe STEELIX used SANDSTORM!
+  A sandstorm brewed!
+  The sandstorm rages.
+  AMPHAROS is buffeted by the sandstorm!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 117/178 , foe: STEELIX lv55 HP bar 44/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv54 hp 117/178 
+    foe: STEELIX lv55 HP bar 44/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: IRON_TAIL STEEL pp 11 power 100 accuracy 75  An attack with a steel-hard tail. It may lower the foe’s DEFENSE stat.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: TANGELA lv46 97/121 
+    party 2: GOLBAT lv47 134/134 
+    party 3: WOBBUFFET lv52 270/270 
+    party 4: LICKITUNG lv49 159/159 
+    party 5: GLIGAR lv47 129/129 
+    party 6: AMPHAROS lv54 117/178 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (5,11) facing LEFT; battle]
+
