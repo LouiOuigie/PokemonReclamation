@@ -491,6 +491,13 @@ class Play:
         return '\n'.join(out)
 
     # --- conversations
+    def choosing(self):
+        """Is a YES/NO box or a list of choices waiting for an answer in the field?"""
+        e = self.emu
+        want = {e.addr(f) | 1 for f in ('Task_YesNoMenu_HandleInput', 'Task_MultichoiceMenu_HandleInput')}
+        tasks = e.read(e.addr('gTasks'), 16 * 40)  # include/task.h
+        return any(active and func in want for func, active in struct.iter_unpack('<IB35x', tasks))
+
     def text(self, limit=40):
         e = self.emu
         out, last, same = [], None, 0
@@ -513,6 +520,11 @@ class Play:
                     out.append('"' + t + '"')
                 last, same = t, 0
                 if t.rstrip().endswith('?') and i:
+                    for _ in range(20):         # it is still printing: wait for its box, or the answer is lost
+                        if self.choosing():
+                            break
+                        e.raw('frames 10')
+                    e.raw('frames 12')
                     out.append('-> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again')
                     break
             else:
@@ -520,6 +532,10 @@ class Play:
                 if same >= 20:
                     out.append('-> still busy and the text has not changed: a menu or choice is probably open (look at a shot)')
                     break
+            if self.choosing():                 # also when it was up already: an A here would answer it
+                e.raw('frames 12')              # the box ignores its first frames, and would lose the answer
+                out.append('-> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again')
+                break
             e.raw('press A 4 36')
         else:
             out.append(f'-> still talking after {limit} presses; `text` again')
