@@ -105,3 +105,6 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 202-207m: Ghost Gym invisible floor. HESITATION but fun: fall = back to start, route found by trial and error. From entrance: up4, right2, up4, left3, up2, right3, up2, left1, up1. Pidgeotto learned Wing Attack.
 - 208-211m: LOSS 1 to MORTY (Haunter25, Misdreavus26, Stantler27), Stantler almost down. Bought Super Potions, Revives, Awakenings.
 - 212-217m: LOSS 2 to MORTY: Stantler down, Misdreavus on a sliver; revived too few/too late. Hypnosis + confusion slow and tense.
+- 218-223m: LOSS 3 to MORTY. Beat Haunter, Stantler, Misdreavus; saw his 4th, GENGAR L29, for the first time; fell with it at about half health or less earlier. Hypnosis/confusion, Morty healing, Dream Eater (inferred) decided it.
+- 223m: STOPPED (three losses to the same opponent). Healed, standing in Ecruteak Pokemon Center. Pidgeotto30, Bayleef23, Geodude24, Poliwag9, Togepi5. No save, no reset.
+- Next idea: something with a Bite/Dark or Normal-immune answer, a few levels on Pidgeotto/Bayleef, carry Awakenings and use them when asleep vs Gengar, X Attack on Pidgeotto.

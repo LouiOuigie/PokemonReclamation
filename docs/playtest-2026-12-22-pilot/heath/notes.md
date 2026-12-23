@@ -79,3 +79,6 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - 3F drop -> 1F plant wing (Scientist Ted; Sudowoodo fainted). Basement stairs only took me from the right side.
 - min 149: found MEW Lv70 among plants. min 150: CAUGHT with 4th Ultra Ball (1 Flamethrower + burn). Sent to PC (party full). STOPPED (assignment done). Not saved by me.
 - Party: Typhlosion65, Gyarados62, Piloswine63, Ampharos67, Noctowl57, Sudowoodo60 (fainted).
+
+## Part 8
+- Start (min 150, budget to 195). Plan: save, then more leaders.
