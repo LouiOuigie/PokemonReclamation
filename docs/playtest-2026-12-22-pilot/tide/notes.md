@@ -45,3 +45,5 @@ Next would do (only if supervisor allows another try): train to ~56+ across team
 - 40 min: wild lv 49-57 in Victory Road (lower section, y43) = good XP. Caught URSARING50 (physical; Slash/Thrash). Tangela -> BOX1. PC is at (17,10) facing UP in Indigo Center.
 - 43-54 min: grind loop (VictoryRoad_Johto 14-20,11, Poliwrath Surf lead, Exp.Share rotated, free heal at Indigo) very fast: Poliwrath66, Golbat58, Ursaring56, Piloswine55. Prep done in 16 min. Now to the League.
 - 55 min: BEAT WILL (first try this session). Ampharos (Light Screen/Thunder) vs Xatu+Slowking, Ursaring Snore vs Jynx (Lovely Kiss), Poliwrath Surf/Strength vs Girafarig/Espeon. +5700.
+- 56-58 min: beat DORI (poison/grass: Golbat, Poliwrath Ice Beam) and ANDREW (normal types; Ursaring at end needs Screech/strong hits; he uses Full Restore).
+- 59 min: LOSS #1 to KAREN (dark): Umbreon57, Murkrow58, Houndoom60, Gengar57 (Thunderbolt, Hypnosis, Destiny Bond). No heals left was the cause. Buy Revive/Hyper first.

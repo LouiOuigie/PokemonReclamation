@@ -5347,3 +5347,1741 @@ $ fight 3
   -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
 [BlackthornGym_1F (1,15) facing LEFT; battle]
 
+### 2026-12-23T03:47:13Z took 1.93s
+$ fight 4 | text 40
+> fight 4
+  Foe DRATINI used SAFEGUARD!
+  Foe’s party is covered by a veil!
+  LICKITUNG used ICE BEAM!
+  It’s super effective!
+  -> menu; you LICKITUNG 93/156 , foe: DRATINI lv49 HP bar 1/48 
+> text 40
+  -> a battle started (b shows it)
+[BlackthornGym_1F (1,15) facing LEFT; battle]
+
+### 2026-12-23T03:47:16Z took 1.50s
+$ fight 3 | b
+> fight 3
+  Foe DRATINI used AGILITY!
+  Foe DRATINI’s SPEED sharply rose!
+  LICKITUNG used SLAM!
+  Foe DRATINI fainted! /
+  LICKITUNG gained 351 EXP. Points! /
+  WOBBUFFET gained 351 EXP. Points! /
+  COOLTRAINER PAUL is about to use DRATINI. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 93/156 
+    foe: DRATINI lv49 HP bar 0/48 
+      move 1: WRAP NORMAL pp 20 power 15 accuracy 85  A long body or vines are used to wrap the foe for two to five turns.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv48 93/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 168/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: COOLTRAINER PAUL is about to use DRATINI. / Will DEBUG change POKéMON?
+[BlackthornGym_1F (1,15) facing LEFT; battle]
+
+### 2026-12-23T03:47:20Z took 2.78s
+$ fight 4 | fight 4 | fight 3
+> fight 4
+  Foe DRATINI used SLAM!
+  Foe DRATINI’s attack missed!
+  LICKITUNG used ICE BEAM!
+  A critical hit!
+  It’s super effective!
+  Foe DRATINI fainted! /
+  LICKITUNG gained 351 EXP. Points! /
+  WOBBUFFET gained 351 EXP. Points! /
+  Player defeated COOLTRAINER PAUL! /
+  My dragon POKéMON lost?
+  DEBUG got ¥1764 for winning! /
+  -> battle over
+> fight 4
+  -> battle over
+> fight 3
+  -> battle over
+[BlackthornGym_1F (1,15) facing LEFT; free to move]
+
+### 2026-12-23T03:47:22Z took 0.72s
+$ text 30 | goto 1 7 | look
+> text 30
+  -> free to move
+> goto 1 7
+  went through a door or stairs: now in BlackthornGym_2F (1,7)
+> look
+  BlackthornGym_2F (1,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#.N.+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.@..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+    15 +..#....#.#+
+    16 +..#..#N..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (8, 2) PUSHABLE_BOULDER
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (1,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:47:26Z took 0.39s
+$ map | shot
+> map
+  BlackthornGym_2F (1,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#.N.+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.@..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+    15 +..#....#.#+
+    16 +..#..#N..#+
+    17 +..#..#...#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (8, 2) PUSHABLE_BOULDER
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997646468.png
+[BlackthornGym_2F (1,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:47:35Z took 3.63s
+$ teach HM04 LICKITUNG WRAP | goto 8 1 | press DOWN | press A | text 60 | shot
+> teach HM04 LICKITUNG WRAP
+  chose party member 1: LICKITUNG lv48
+  -> LICKITUNG now knows STRENGTH (HM04), DISABLE, SLAM, ICE_BEAM
+> goto 8 1
+  blocked at (0, 3): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> press DOWN
+  frame=153994
+> press A
+  frame=154010
+> text 60
+  -> free to move
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997654991.png
+[BlackthornGym_2F (0,4) facing DOWN; free to move]
+
+### 2026-12-23T03:47:46Z took 1.27s
+$ goto 2 2 | press DOWN | press A | text 60 | shot
+> goto 2 2
+  blocked at (0, 3): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> press DOWN
+  frame=154757
+> press A
+  frame=154773
+> text 60
+  -> free to move
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997665993.png
+[BlackthornGym_2F (0,4) facing DOWN; free to move]
+
+### 2026-12-23T03:48:04Z took 0.74s
+$ goto 1 7 | frames 60 | goto 7 9 | map
+> goto 1 7
+  went through a door or stairs: now in BlackthornGym_1F (1,7)
+> frames 60
+  frame=154960
+> goto 7 9
+  no way found from (1, 7) to (7,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[BlackthornGym_1F (1,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:48:05Z took 0.42s
+$ map
+> map
+  BlackthornGym_1F (1,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +###.#.#.#N+
+     3 +###..N..#.+
+     4 +###.....#.+
+     5 +#########.+
+     6 +....##N.#.+
+     7 +.@..##..#.+
+     8 +....#...#.+
+     9 +..###..D##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+    13 +..##......+
+    14 +.N.#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+[BlackthornGym_1F (1,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:48:20Z took 0.95s
+$ goto 1 7 | frames 60 | goto 3 13 | goto 8 1 | look
+> goto 1 7
+  at (3, 7): stepped off the warp at (1,7) without going through
+> frames 60
+  frame=155230
+> goto 3 13
+  at (4,13), facing LEFT toward (3,13) (press A to talk or read)
+> goto 8 1
+  no way found from (4, 13) to (8,1): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[BlackthornGym_1F (4,13) facing LEFT; free to move]
+
+### 2026-12-23T03:48:23Z took 0.88s
+$ goto 1 7 | look
+> goto 1 7
+  went through a door or stairs: now in BlackthornGym_2F (1,7)
+> look
+  BlackthornGym_2F (1,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#.N.+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.@..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+    15 +..#....#.#+
+    16 +..#..#N..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (8, 2) PUSHABLE_BOULDER
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (1,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:48:25Z took 0.92s
+$ goto 1 9 | goto 3 9 | goto 3 13 | goto 8 13 | goto 8 10 | look
+> goto 1 9
+  at (1,9)
+> goto 3 9
+  at (3,9)
+> goto 3 13
+  stopped at (3, 11): a script or conversation started (use text): I can’t allow a nameless trainer past me! / CLAIR would be livid if I did!
+> goto 8 13
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[BlackthornGym_2F (3,11) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:48:28Z took 1.72s
+$ press A | text 60 | press A | wait battle-menu 1500 | b
+> press A
+  frame=156325
+> text 60
+  "I can’t allow a nameless trainer past me! / CLAIR would be livid if I did!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=156521
+> wait battle-menu 1500
+  battle-menu at frame 157363
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 93/156 
+    foe: SEADRA lv52 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv48 93/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 168/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_2F (3,11) facing DOWN; battle]
+
+### 2026-12-23T03:48:33Z took 2.97s
+$ switch AMPHAROS | fight 3 | fight 3
+> switch AMPHAROS
+  SEADRA♀
+  LICKITUNG, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe SEADRA used HYDRO PUMP!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 98/168
+> fight 3
+  Foe SEADRA used AGILITY!
+  Foe SEADRA’s SPEED sharply rose!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe SEADRA fainted! /
+  LICKITUNG gained 430 EXP. Points! /
+  WOBBUFFET gained 862 EXP. Points! /
+  AMPHAROS gained 430 EXP. Points! /
+  Player defeated COOLTRAINER FRAN! /
+  Awww… I lost…
+  DEBUG got ¥1872 for winning! /
+  -> battle over
+> fight 3
+  -> battle over
+[BlackthornGym_2F (3,11) facing DOWN; free to move]
+
+### 2026-12-23T03:48:35Z took 0.93s
+$ goto 3 13 | goto 8 13 | goto 8 10 | goto 6 5 | look
+> goto 3 13
+  at (3,13)
+> goto 8 13
+  at (8,13)
+> goto 8 10
+  at (8,10)
+> goto 6 5
+  at (6,5)
+> look
+  BlackthornGym_2F (6,5) facing LEFT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#.N.+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.@...+
+     6 +....#.##..+
+     7 +.D..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (8, 2) PUSHABLE_BOULDER
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (6,5) facing LEFT; free to move]
+
+### 2026-12-23T03:48:38Z took 1.14s
+$ goto 8 1 | press DOWN | press A | text 60 | shot
+> goto 8 1
+  blocked at (9, 5): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> press DOWN
+  frame=161430
+> press A
+  frame=161446
+> text 60
+  -> free to move
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997718760.png
+[BlackthornGym_2F (9,6) facing DOWN; free to move]
+
+### 2026-12-23T03:48:45Z took 0.75s
+$ goto 5 1 | press RIGHT | press A | text 60 | shot
+> goto 5 1
+  stopped at (5, 1): a script or conversation started (use text): Awww… I lost…
+> press RIGHT
+  frame=161777
+> press A
+  frame=161793
+> text 60
+  "It’s not as if we all use dragon-type POKéMON."
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997725861.png
+[BlackthornGym_2F (5,1) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:48:48Z took 0.97s
+$ frames 300 | wait battle-menu 1500 | b
+> frames 300
+  frame=162275
+> wait battle-menu 1500
+  battle-menu at frame 162809
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 93/156 
+    foe: HORSEA lv49 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv48 93/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 98/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_2F (5,1) facing UP; battle]
+
+### 2026-12-23T03:48:52Z took 2.51s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  HORSEA♂
+  LICKITUNG, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe HORSEA used AGILITY!
+  Foe HORSEA’s SPEED sharply rose!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 98/168
+> fight 3
+  Foe HORSEA used AGILITY!
+  Foe HORSEA’s SPEED sharply rose!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe HORSEA fainted! /
+  LICKITUNG gained 217 EXP. Points! /
+  WOBBUFFET gained 435 EXP. Points! /
+  AMPHAROS gained 217 EXP. Points! /
+  COOLTRAINER CODY is about to use SEADRA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv51 hp 98/168 
+    foe: HORSEA lv49 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: LICKITUNG lv48 93/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 98/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: COOLTRAINER CODY is about to use SEADRA. / Will DEBUG change POKéMON?
+[BlackthornGym_2F (5,1) facing UP; battle]
+
+### 2026-12-23T03:48:56Z took 2.20s
+$ fight 3 | fight 3 | state
+> fight 3
+  Foe SEADRA used HYDRO PUMP!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe SEADRA fainted! /
+  WOBBUFFET gained 846 EXP. Points! /
+  AMPHAROS gained 846 EXP. Points! /
+  Player defeated COOLTRAINER CODY! /
+  Rats! If only I had a dragon!
+  DEBUG got ¥1836 for winning! /
+  -> battle over
+> fight 3
+  -> battle over
+> state
+  frame 167923  overworld
+  map BlackthornGym_2F (43.105)  x 5 y 1  money 16800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    LICKITUNG    lv 48  hp 93/156      STRENGTH (HM04), DISABLE, SLAM, ICE_BEAM
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 43  hp 224/224   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    AMPHAROS     lv 51  hp 32/168      THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+[BlackthornGym_2F (5,1) facing UP; free to move]
+
+### 2026-12-23T03:48:58Z took 0.61s
+$ press RIGHT | press A | text 60 | shot
+> press RIGHT
+  frame=167939
+> press A
+  frame=167955
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997738449.png
+[BlackthornGym_2F (5,1) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:49:00Z took 0.84s
+$ press A | text 60 | walk RIGHT 3 | look
+> press A
+  frame=168345
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  "LICKITUNG used STRENGTH! / LICKITUNG’s STRENGTH made it possible to move boulders around!"
+  -> free to move
+> walk RIGHT 3
+  at (7,1), moved 2 of 3 (blocked or turned)
+> look
+  BlackthornGym_2F (7,1) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N..@N.+
+     2 +##..#.#.N.+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (8, 2) PUSHABLE_BOULDER
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (8, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (7,1) facing RIGHT; free to move]
+
+### 2026-12-23T03:49:03Z took 0.64s
+$ walk RIGHT 1 | walk DOWN 2 | look | shot
+> walk RIGHT 1
+  at (8,1), moved 1 of 1
+> walk DOWN 2
+  at (8,3), moved 2 of 2
+> look
+  BlackthornGym_2F (8,3) facing DOWN; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N....N+
+     2 +##..#.#...+
+     3 +..NN#.#.@.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (9, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+  text: LICKITUNG used STRENGTH! / LICKITUNG’s STRENGTH made it possible to move boulders around!
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997743300.png
+[BlackthornGym_2F (8,3) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:49:05Z took 0.55s
+$ frames 120 | text 40 | look | shot
+> frames 120
+  frame=169205
+> text 40
+  "LICKITUNG used STRENGTH! / LICKITUNG’s STRENGTH made it possible to move boulders around!"
+  -> free to move
+> look
+  BlackthornGym_1F (7,6) facing DOWN; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +###.#.#..N+
+     3 +###..N....+
+     4 +###.....#.+
+     5 +#########.+
+     6 +....##N@#.+
+     7 +.D..##..#.+
+     8 +....#...#.+
+     9 +..###..D##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+    13 +..##......+
+    14 +.N.#..#...+
+    15 +...S..SN..+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997745715.png
+[BlackthornGym_1F (7,6) facing DOWN; free to move]
+
+### 2026-12-23T03:49:15Z took 0.60s
+$ goto 7 9 | frames 100 | look
+> goto 7 9
+  went through a door or stairs: now in BlackthornGym_2F (7,9)
+> frames 100
+  frame=169456
+> look
+  BlackthornGym_2F (7,9) facing DOWN; free to move
+        0         1
+        01234567890
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#...+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#...D.+
+     8 +..###...#.+
+     9 +....#..@#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+    15 +..#....#.#+
+    16 +..#..#N..#+
+    17 +..#..#...#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (7,9) facing DOWN; free to move]
+
+### 2026-12-23T03:49:18Z took 1.56s
+$ goto 6 17 | press UP | press A | text 60 | look
+> goto 6 17
+  blocked at (4, 17): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> press UP
+  frame=170361
+> press A
+  frame=170377
+> text 60
+  -> free to move
+> look
+  BlackthornGym_2F (4,16) facing UP; free to move
+        0         1
+        01234567890
+     7 +.D..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+    15 +..#....#.#+
+    16 +..#.@#N..#+
+    17 +..#..#...#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (4,16) facing UP; free to move]
+
+### 2026-12-23T03:49:24Z took 2.39s
+$ goto 7 13 | goto 7 17 | goto 6 17 | look
+> goto 7 13
+  at (7,13)
+> goto 7 17
+  blocked at (4, 17): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> goto 6 17
+  blocked at (4, 17): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> look
+  BlackthornGym_2F (4,17) facing DOWN; free to move
+        0         1
+        01234567890
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#N#+
+    15 +..#....#.#+
+    16 +..#..#N..#+
+    17 +..#.@#...#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 14) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (4,17) facing DOWN; free to move]
+
+### 2026-12-23T03:49:33Z took 0.74s
+$ goto 8 13 | press DOWN | press A | text 60 | shot
+> goto 8 13
+  at (8,13)
+> press DOWN
+  frame=172164
+> press A
+  frame=172180
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997773099.png
+[BlackthornGym_2F (8,13) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:49:36Z took 2.55s
+$ press A | text 60 | walk DOWN 3 | goto 7 17 | goto 6 17 | look
+> press A
+  frame=172570
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  "LICKITUNG used STRENGTH! / LICKITUNG’s STRENGTH made it possible to move boulders around!"
+  -> free to move
+> walk DOWN 3
+  at (8,15), moved 2 of 3 (blocked or turned)
+> goto 7 17
+  blocked at (4, 17): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> goto 6 17
+  blocked at (4, 17): a person stands in the only way (a beaten trainer never moves: look for another way, such as a ladder from the floor below)
+> look
+  BlackthornGym_2F (4,17) facing DOWN; free to move
+        0         1
+        01234567890
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#.#+
+    15 +..#....#.#+
+    16 +..#..#N.N#+
+    17 +..#.@#...#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 16) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (4,17) facing DOWN; free to move]
+
+### 2026-12-23T03:49:39Z took 0.71s
+$ goto 8 15 | walk DOWN 1 | walk LEFT 1 | walk DOWN 1 | walk LEFT 1 | look
+> goto 8 15
+  at (8,15)
+> walk DOWN 1
+  at (8,16), moved 1 of 1
+> walk LEFT 1
+  at (7,16), moved 1 of 1
+> walk DOWN 1
+  at (7,17), moved 1 of 1
+> walk LEFT 1
+  at (6,17), moved 1 of 1
+> look
+  BlackthornGym_2F (6,17) facing LEFT; free to move
+        0         1
+        01234567890
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#.#+
+    15 +..#....#.#+
+    16 +..#..#N..#+
+    17 +..#..#@.N#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 16) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 17) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (6,17) facing LEFT; free to move]
+
+### 2026-12-23T03:49:42Z took 0.56s
+$ walk UP 9 | look | shot
+> walk UP 9
+  at (6,13), moved 4 of 9 (blocked or turned)
+> look
+  BlackthornGym_2F (6,13) facing UP; free to move
+        0         1
+        01234567890
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#...D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N.N#..+
+    12 +..#.##...#+
+    13 +..#...@..#+
+    14 +..#....#.#+
+    15 +..#....#.#+
+    16 +..#..#...#+
+    17 +..#..#..N#+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 11) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 17) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997781984.png
+[BlackthornGym_2F (6,13) facing UP; free to move]
+
+### 2026-12-23T03:49:44Z took 0.64s
+$ frames 60 | walk UP 1 | walk UP 1 | walk UP 1 | walk UP 1 | walk UP 1 | look
+> frames 60
+  frame=175447
+> walk UP 1
+  at (6,12), moved 1 of 1
+> walk UP 1
+  at (6,11), moved 1 of 1
+> walk UP 1
+  at (6,10), moved 1 of 1
+> walk UP 1
+  at (6,9), moved 1 of 1
+> walk UP 1
+  at (6,8), moved 1 of 1
+> look
+  BlackthornGym_2F (6,8) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#...+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#.N.D.+
+     8 +..###.@.#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#.#+
+    15 +..#....#.#+
+    16 +..#..#...#+
+    17 +..#..#..N#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (6, 7) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 17) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (6,8) facing UP; free to move]
+
+### 2026-12-23T03:49:47Z took 0.66s
+$ walk LEFT 1 | walk UP 1 | walk RIGHT 1 | frames 60 | walk RIGHT 1 | frames 200 | text 40 | look | shot
+> walk LEFT 1
+  at (5,8), moved 1 of 1
+> walk UP 1
+  at (5,7), moved 1 of 1
+> walk RIGHT 1
+  at (5,7), moved 0 of 1 (blocked or turned)
+> frames 60
+  frame=176018
+> walk RIGHT 1
+  at (6,7), moved 1 of 1
+> frames 200
+  frame=176259
+> text 40
+  -> free to move
+> look
+  BlackthornGym_2F (6,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#...+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#.@ND.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#.#+
+    15 +..#....#.#+
+    16 +..#..#...#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (7, 7) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 17) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997787391.png
+[BlackthornGym_2F (6,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:49:49Z took 0.48s
+$ walk RIGHT 1 | frames 200 | text 40 | look
+> walk RIGHT 1
+  at (7,7), moved 1 of 1
+> frames 200
+  frame=176534
+> text 40
+  -> free to move
+> look
+  BlackthornGym_2F (7,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +....N.N...+
+     2 +##..#.#...+
+     3 +..NN#.#.D.+
+     4 +....#.####+
+     5 +..D.#.....+
+     6 +....#.##..+
+     7 +.D..#..@D.+
+     8 +..###...#.+
+     9 +....#..D#.+
+    10 +..#.##.#..+
+    11 +..#.N..#..+
+    12 +..#.##...#+
+    13 +..#......#+
+    14 +..#....#.#+
+    15 +..#....#.#+
+    16 +..#..#...#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) COOLTRAINER_M TRAINER sight 1
+    (4, 11) COOLTRAINER_F TRAINER sight 1
+    (2, 3) PUSHABLE_BOULDER
+    (3, 3) PUSHABLE_BOULDER
+    (6, 1) PUSHABLE_BOULDER
+    (8, 17) PUSHABLE_BOULDER
+  doors/warps: (1,7)->BLACKTHORN_GYM_1F; (7,9)->BLACKTHORN_GYM_1F; (2,5)->BLACKTHORN_GYM_1F; (8,7)->BLACKTHORN_GYM_1F; (8,3)->BLACKTHORN_GYM_1F
+[BlackthornGym_2F (7,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:49:51Z took 0.44s
+$ goto 7 9 | frames 100 | map
+> goto 7 9
+  went through a door or stairs: now in BlackthornGym_1F (7,9)
+> frames 100
+  frame=176735
+> map
+  BlackthornGym_1F (7,9) facing DOWN; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +###.#.#..N+
+     3 +###..N....+
+     4 +###.....#.+
+     5 +#########.+
+     6 +....##N...+
+     7 +.D..##....+
+     8 +....#...#.+
+     9 +..###..@##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+    13 +..##......+
+    14 +.N.#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+[BlackthornGym_1F (7,9) facing DOWN; free to move]
+
+### 2026-12-23T03:49:57Z took 3.01s
+$ use HYPER_POTION AMPHAROS | use SUPER_POTION LICKITUNG | save | state
+> use HYPER_POTION AMPHAROS
+  chose party member 5: AMPHAROS lv51
+  -> now AMPHAROS 168/168
+> use SUPER_POTION LICKITUNG
+  chose party member 1: LICKITUNG lv48
+  -> now LICKITUNG 143/156
+> save
+  saved
+> state
+  frame 180335  overworld
+  map BlackthornGym_1F (43.104)  x 7 y 9  money 16800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    LICKITUNG    lv 48  hp 143/156     STRENGTH (HM04), DISABLE, SLAM, ICE_BEAM
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 43  hp 224/224   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    AMPHAROS     lv 51  hp 168/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+[BlackthornGym_1F (7,9) facing DOWN; free to move]
+
+### 2026-12-23T03:49:59Z took 0.56s
+$ goto 5 4 | look
+> goto 5 4
+  stopped at (9, 3): a script or conversation started (use text): Dragons are sacred POKéMON. / They are full of life energy. / If you’re not serious, you won’t be able to beat them.
+> look
+  BlackthornGym_1F (9,3) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +###.#.#..N+
+     3 +###..N...@+
+     4 +###.....#.+
+     5 +#########.+
+     6 +....##N...+
+     7 +.D..##....+
+     8 +....#...#.+
+     9 +..###..D##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+  text: Dragons are sacred POKéMON. / They are full of life energy. / If you’re not serious, you won’t be able to beat them.
+[BlackthornGym_1F (9,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:50:02Z took 1.35s
+$ press A | text 60 | press A | wait battle-menu 1500 | b
+> press A
+  frame=180672
+> text 60
+  "Dragons are sacred POKéMON. / They are full of life energy. / If you’re not serious, you won’t be able to beat them."
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=181148
+> wait battle-menu 1500
+  battle-menu at frame 182010
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 143/156 
+    foe: DRATINI lv49 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv48 143/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 168/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (9,3) facing UP; battle]
+
+### 2026-12-23T03:50:06Z took 1.96s
+$ fight 1 | fight 1 | b
+> fight 1
+  Foe DRATINI used SAFEGUARD!
+  Foe’s party is covered by a veil!
+  LICKITUNG used STRENGTH!
+  What will LICKITUNG do?
+  -> menu; you LICKITUNG 143/156 , foe: DRATINI lv49 HP bar 19/48 
+> fight 1
+  Foe DRATINI used AGILITY!
+  Foe DRATINI’s SPEED sharply rose!
+  LICKITUNG used STRENGTH!
+  Foe DRATINI fainted! /
+  LICKITUNG gained 351 EXP. Points! /
+  WOBBUFFET gained 351 EXP. Points! /
+  COOLTRAINER LOLA is about to use DRAGONAIR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 143/156 
+    foe: DRATINI lv49 HP bar 0/48 
+      move 1: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv48 143/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 168/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: COOLTRAINER LOLA is about to use DRAGONAIR. / Will DEBUG change POKéMON?
+[BlackthornGym_1F (9,3) facing UP; battle]
+
+### 2026-12-23T03:50:09Z took 2.04s
+$ fight 4 | fight 1 | b
+> fight 4
+  Foe DRAGONAIR used DRAGON RAGE!
+  LICKITUNG used ICE BEAM!
+  It’s super effective!
+  -> menu; you LICKITUNG 103/156 , foe: DRAGONAIR lv51 HP bar 18/48 
+> fight 1
+  Foe DRAGONAIR used AGILITY!
+  Foe DRAGONAIR’s SPEED sharply rose!
+  LICKITUNG used STRENGTH!
+  -> menu; you LICKITUNG 103/156 , foe: DRAGONAIR lv51 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 103/156 
+    foe: DRAGONAIR lv51 HP bar 4/48 
+      move 1: STRENGTH (HM04) NORMAL pp 12 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: LICKITUNG lv48 103/156 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: AMPHAROS lv51 168/168 
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (9,3) facing UP; battle]
+
+### 2026-12-23T03:50:11Z took 1.51s
+$ fight 1 | text 40 | state
+> fight 1
+  Foe DRAGONAIR used DRAGON RAGE!
+  LICKITUNG used STRENGTH!
+  Foe DRAGONAIR fainted! /
+  LICKITUNG gained 786 EXP. Points! /
+  WOBBUFFET gained 786 EXP. Points! /
+  Player defeated COOLTRAINER LOLA! /
+  Way to go!
+  DEBUG got ¥1836 for winning! /
+  -> battle over
+> text 40
+  -> free to move
+> state
+  frame 187842  overworld
+  map BlackthornGym_1F (43.104)  x 9 y 3  money 18636
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    LICKITUNG    lv 48  hp 63/156      STRENGTH (HM04), DISABLE, SLAM, ICE_BEAM
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 43  hp 224/224   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    AMPHAROS     lv 51  hp 168/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+[BlackthornGym_1F (9,3) facing UP; free to move]
+
+### 2026-12-23T03:50:18Z took 3.44s
+$ use HYPER_POTION LICKITUNG | lead AMPHAROS | save | goto 5 4 | press UP | press A | text 100 | look
+> use HYPER_POTION LICKITUNG
+  chose party member 1: LICKITUNG lv48
+  -> now LICKITUNG 156/156
+> lead AMPHAROS
+  party now: AMPHAROS, GOLBAT, TANGELA, WOBBUFFET, LICKITUNG, GLIGAR
+> save
+  saved
+> goto 5 4
+  at (5,4)
+> press UP
+  frame=190901
+> press A
+  frame=190917
+> text 100
+  "I am CLAIR. / The world’s best dragon master. / I can hold my own against even the POKéMON LEAGUE’s ELITE FOUR. / Do you still want to take me on? / …Fine. Let’s do it! / As a GYM LEADER, I will use my full power against any opponent!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  BlackthornGym_1F (5,4) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +###.#.#..N+
+     3 +###..N....+
+     4 +###..@..#.+
+     5 +#########.+
+     6 +....##N...+
+     7 +.D..##....+
+     8 +....#...#.+
+     9 +..###..D##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+    13 +..##......+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+  text: I am CLAIR. / The world’s best dragon master. / I can hold my own against even the POKéMON LEAGUE’s ELITE FOUR. / Do you still want to take me on? / …Fine. Let’s do it! / As a GYM LEADER, I will use my full power against any opponent!
+[BlackthornGym_1F (5,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:50:21Z took 1.63s
+$ press A | wait battle-menu 1800 | b
+> press A
+  frame=191733
+> wait battle-menu 1800
+  battle-menu at frame 193141
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv51 hp 168/168 
+    foe: GYARADOS lv50 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 12 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 156/156 
+    party 6: GLIGAR lv47 129/129 
+    last text: What will AMPHAROS do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:24Z took 1.75s
+$ fight 3 | b
+> fight 3
+  Foe GYARADOS used DRAGON DANCE!
+  Foe GYARADOS’s ATTACK rose!
+  Foe GYARADOS’s SPEED rose!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe GYARADOS fainted! /
+  AMPHAROS gained 1146 EXP. Points! /
+  WOBBUFFET gained 1146 EXP. Points! /
+  LEADER CLAIR is about to use DRAGONAIR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv51 hp 168/168 
+    foe: GYARADOS lv50 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 11 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 156/156 
+    party 6: GLIGAR lv47 129/129 
+    last text: LEADER CLAIR is about to use DRAGONAIR. / Will DEBUG change POKéMON?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:27Z took 1.98s
+$ switch LICKITUNG | fight 4 | b
+> switch LICKITUNG
+  GYARADOS♀
+  AMPHAROS, good! Come back!
+  Go! LICKITUNG!
+  LICKITUNG♂
+  LEADER CLAIR sent out DRAGONAIR!
+  DRAGONAIR♀
+  -> menu; out now: LICKITUNG 156/156
+> fight 4
+  Foe DRAGONAIR used THUNDER WAVE!
+  LICKITUNG is paralyzed! It may be unable to move!
+  LICKITUNG used ICE BEAM!
+  It’s super effective!
+  What will LICKITUNG do?
+  -> menu; you LICKITUNG 156/156 PAR, foe: DRAGONAIR lv50 HP bar 15/48 
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 156/156 PAR
+    foe: DRAGONAIR lv50 HP bar 15/48 
+      move 1: STRENGTH (HM04) NORMAL pp 11 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 156/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:30Z took 0.89s
+$ fight 1 | b
+> fight 1
+  Foe DRAGONAIR used SURF!
+  LICKITUNG used STRENGTH!
+  What will LICKITUNG do?
+  -> menu; you LICKITUNG 120/156 PAR, foe: DRAGONAIR lv50 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 120/156 PAR
+    foe: DRAGONAIR lv50 HP bar 3/48 
+      move 1: STRENGTH (HM04) NORMAL pp 10 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 120/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:32Z took 0.95s
+$ fight 1 | b
+> fight 1
+  LEADER CLAIR used FULL RESTORE!
+  Foe DRAGONAIR’s FULL RESTORE restored health!
+  LICKITUNG used STRENGTH!
+  What will LICKITUNG do?
+  -> menu; you LICKITUNG 120/156 PAR, foe: DRAGONAIR lv50 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 120/156 PAR
+    foe: DRAGONAIR lv50 HP bar 35/48 
+      move 1: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 120/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:34Z took 0.81s
+$ fight 4 | b
+> fight 4
+  Foe DRAGONAIR used SURF!
+  LICKITUNG is paralyzed! It can’t move!
+  What will LICKITUNG do?
+  -> menu; you LICKITUNG 88/156 PAR, foe: DRAGONAIR lv50 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 88/156 PAR
+    foe: DRAGONAIR lv50 HP bar 35/48 
+      move 1: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 88/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:36Z took 1.25s
+$ fight 4 | b
+> fight 4
+  Foe DRAGONAIR used SURF!
+  LICKITUNG used ICE BEAM!
+  It’s super effective!
+  What will LICKITUNG do?
+  -> menu; you LICKITUNG 53/156 PAR, foe: DRAGONAIR lv50 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 53/156 PAR
+    foe: DRAGONAIR lv50 HP bar 5/48 
+      move 1: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 4 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv43 224/224 
+    party 5: LICKITUNG lv48 53/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will LICKITUNG do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:39Z took 1.51s
+$ fight 1 | b
+> fight 1
+  Foe DRAGONAIR used SURF!
+  LICKITUNG used STRENGTH!
+  Foe DRAGONAIR fainted! /
+  WOBBUFFET gained 771 EXP. Points! /
+  WOBBUFFET grew to LV. 44! /
+  LICKITUNG gained 771 EXP. Points! /
+  LEADER CLAIR is about to use DRAGONAIR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LICKITUNG lv48 hp 18/156 PAR
+    foe: DRAGONAIR lv50 HP bar 0/48 
+      move 1: STRENGTH (HM04) NORMAL pp 8 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: SLAM NORMAL pp 18 power 80 accuracy 75  The foe is struck with a long tail, vines, etc.
+      move 4: ICE_BEAM ICE pp 4 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 229/229 
+    party 5: LICKITUNG lv48 18/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: LEADER CLAIR is about to use DRAGONAIR. / Will DEBUG change POKéMON?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:43Z took 1.59s
+$ switch WOBBUFFET | fight 2 | b
+> switch WOBBUFFET
+  DRAGONAIR♀
+  LICKITUNG, good! Come back!
+  Go! WOBBUFFET!
+  WOBBUFFET♀
+  LEADER CLAIR sent out DRAGONAIR!
+  DRAGONAIR♀
+  -> menu; out now: WOBBUFFET 229/229
+> fight 2
+  Foe DRAGONAIR used ICE BEAM!
+  WOBBUFFET used MIRROR COAT!
+  -> menu; you WOBBUFFET 185/229 , foe: DRAGONAIR lv51 HP bar 15/48 
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv44 hp 185/229 
+    foe: DRAGONAIR lv51 HP bar 15/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 19 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 185/229 
+    party 5: LICKITUNG lv48 18/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will WOBBUFFET do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:46Z took 1.39s
+$ fight 2 | b
+> fight 2
+  Foe DRAGONAIR used ICE BEAM!
+  WOBBUFFET used MIRROR COAT!
+  Foe DRAGONAIR fainted! /
+  WOBBUFFET gained 1572 EXP. Points! /
+  LEADER CLAIR is about to use KINGDRA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv44 hp 135/229 
+    foe: DRAGONAIR lv51 HP bar 0/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 18 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 135/229 
+    party 5: LICKITUNG lv48 18/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: LEADER CLAIR is about to use KINGDRA. / Will DEBUG change POKéMON?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:48Z took 1.20s
+$ fight 2 | b
+> fight 2
+  Foe KINGDRA used SMOKESCREEN!
+  WOBBUFFET’s accuracy fell!
+  WOBBUFFET used MIRROR COAT!
+  But it failed!
+  -> menu; you WOBBUFFET 135/229 , foe: KINGDRA lv53 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv44 hp 135/229 
+    foe: KINGDRA lv53 HP bar 48/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 17 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 135/229 
+    party 5: LICKITUNG lv48 18/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will WOBBUFFET do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:51Z took 1.53s
+$ fight 2 | b
+> fight 2
+  Foe KINGDRA used SURF!
+  WOBBUFFET used MIRROR COAT!
+  Foe KINGDRA fainted! /
+  WOBBUFFET gained 2349 EXP. Points! /
+  LEADER CLAIR is about to use MILOTIC. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WOBBUFFET lv44 hp 39/229 
+    foe: KINGDRA lv53 HP bar 0/48 
+      move 1: COUNTER FIGHT pp 20 power - accuracy 100  A retaliation move that counters any physical hit with double the damage.
+      move 2: MIRROR_COAT PSYCHC pp 16 power - accuracy 100  A retaliation move that pays back the foe’s special attack double.
+      move 3: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 4: DESTINY_BOND GHOST pp 5 power - accuracy -  If the user faints, the foe delivering the final hit also faints.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 39/229 
+    party 5: LICKITUNG lv48 18/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: LEADER CLAIR is about to use MILOTIC. / Will DEBUG change POKéMON?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:55Z took 2.35s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  KINGDRA♀
+  WOBBUFFET, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  LEADER CLAIR sent out MILOTIC!
+  MILOTIC♀
+  -> menu; out now: AMPHAROS 168/168
+> fight 3
+  Foe MILOTIC used TOXIC!
+  AMPHAROS is badly poisoned!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  AMPHAROS is hurt by poison!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 158/168 TOX, foe: MILOTIC lv52 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv51 hp 158/168 TOX
+    foe: MILOTIC lv52 HP bar 20/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 10 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 158/168 TOX
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 39/229 
+    party 5: LICKITUNG lv48 18/156 PAR
+    party 6: GLIGAR lv47 129/129 
+    last text: What will AMPHAROS do?
+[BlackthornGym_1F (5,4) facing UP; battle]
+
+### 2026-12-23T03:50:58Z took 1.69s
+$ fight 3 | b
+> fight 3
+  Foe MILOTIC used SURF!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe MILOTIC fainted! /
+  AMPHAROS gained 1186 EXP. Points! /
+  WOBBUFFET gained 1186 EXP. Points! /
+  Player defeated LEADER CLAIR! /
+  I lost? / I don’t believe it. There must be some mistake…
+  DEBUG got ¥5300 for winning! /
+  -> battle over; a script is running (use text): I won’t admit this. / I may have lost, but you’re still not ready for the POKéMON LEAGUE. / I know. You should take the dragon user challenge. / Behin
+> b
+  not in a battle
+[BlackthornGym_1F (5,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:00Z took 0.91s
+$ text 120 | state
+> text 120
+  "I won’t admit this. / I may have lost, but you’re still not ready for the POKéMON LEAGUE. / I know. You should take the dragon user challenge. / Behind this GYM is a place called DRAGON’S DEN. / There is a small shrine at its center. Go there. / If you can prove that you’ve lost your lazy ideals, I will recognize you as a trainer worthy of a GYM BADGE!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> state
+  frame 212891  overworld
+  map BlackthornGym_1F (43.104)  x 5 y 4  money 23936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    AMPHAROS     lv 51  hp 99/168      THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 44  hp 39/229    @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 48  hp 18/156      STRENGTH (HM04), DISABLE, SLAM, ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+[BlackthornGym_1F (5,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:05Z took 2.05s
+$ press A | text 60 | goto 7 9 | frames 100 | goto 1 7 | frames 100 | goto 4 17 | walk DOWN 1 | frames 100 | look
+> press A
+  frame=212907
+> text 60
+  "I won’t admit this. / I may have lost, but you’re still not ready for the POKéMON LEAGUE. / I know. You should take the dragon user challenge. / Behind this GYM is a place called DRAGON’S DEN. / There is a small shrine at its center. Go there. / If you can prove that you’ve lost your lazy ideals, I will recognize you as a trainer worthy of a GYM BADGE!"
+  -> free to move
+> goto 7 9
+  went through a door or stairs: now in BlackthornGym_2F (7,9)
+> frames 100
+  frame=213684
+> goto 1 7
+  went through a door or stairs: now in BlackthornGym_1F (1,7)
+> frames 100
+  frame=214109
+> goto 4 17
+  went through (walking DOWN): now in BlackthornCity (19,12)
+> walk DOWN 1
+  at (19,13), moved 1 of 1
+> frames 100
+  frame=214623
+> look
+  BlackthornCity (19,13) facing DOWN; free to move
+            1         2         3   
+       56789012345678901234567890123
+     4 #############~~~~~~##########
+     5 #############~~~~~~##########
+     6 #######~~~~~~~~~~~~~~########
+     7 #######~~~~~~~~~~~~~~########
+     8 #######~~~~......~~~~########
+     9 #######~~~~######~~~~########
+    10 #######~~~~######~~~~########
+    11 #######~~~~######~~~~########
+    12 #######~~~~..#D#.....########
+    13 #######~~~~.SN@......########
+    14 #####............##..########
+    15 #####....N.......##..########
+    16 #####......########..########
+    17 #####vvv.vv########vv########
+    18 #####........######..######..
+    19 #####..####..######..######..
+    20 #......####....##N...##......
+    21 #vvv.vv#D##vvv.##vvvv#######.
+    22 #....................######..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 13) BOY
+    (24, 31) BLACK_BELT
+    (9, 25) COOLTRAINER_F
+    (14, 15) YOUNGSTER
+    (35, 19) COOLTRAINER_F
+    (22, 20) YOUNGSTER
+  doors/warps: (19,12)->BLACKTHORN_GYM_1F; (13,21)->BLACKTHORN_CITY_DRAGON_SPEECH_HOUSE; (29,23)->BLACKTHORN_CITY_EMYS_HOUSE; (16,29)->BLACKTHORN_CITY_MART; (21,29)->BLACKTHORN_CITY_POKEMON_CENTER_1F; (9,31)->BLACKTHORN_CITY_MOVE_DELETERS_HOUSE; (36,9)->ICE_PATH_1F; (20,2)->DRAGONS_DEN_1F
+  signs/hidden: (34,24) (17,13) (7,31) (21,3) (5,25)
+  connections: down->ROUTE45
+[BlackthornCity (19,13) facing DOWN; free to move]
+

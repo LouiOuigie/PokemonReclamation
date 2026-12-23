@@ -30433,3 +30433,2890 @@ $ travel 23 27 | goto 7 4 | press UP | press A | text 60 | save | state | shot
   .reclamation/emu/laurel/shots/laurel-1797997392838.png
 [EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
 
+### 2026-12-23T03:47:14Z took 0.33s
+$ look | state | bag | map
+> look
+  EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N....@.....N.+
+     5 +...............+
+     6 +#.........N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+> state
+  frame 1075797  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 10056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 70/70       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 55/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 75/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x9
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: HM01 x1, HM05 x1, TM45 x1, TM30 x1
+  BERRIES: -
+> map
+  EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N....@.....N.+
+     5 +...............+
+     6 +#.........N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:47:19Z took 1.67s
+$ travel 13 5 | walk up 1 | press A | text 60 | travel 2 5 | press A | text 60 | travel 9 6 | press A | text 60 | travel 7 8 | look | map
+> travel 13 5
+  at (13,5)
+> walk up 1
+  at (13,5), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1076014
+> text 60
+  "LAKE OF RAGE… / The appearance of a GYARADOS swarm… / I smell a conspiracy. I know it!"
+  -> free to move
+> travel 2 5
+  at (2,5)
+> press A
+  frame=1076375
+> text 60
+  -> free to move
+> travel 9 6
+  at (9,6)
+> press A
+  frame=1076528
+> text 60
+  "The way the KIMONO GIRLS dance is marvelous. Just like the way they use their POKéMON."
+  -> free to move
+> travel 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> look
+  EcruteakCity (23,27) facing DOWN; script or conversation running (use text)
+        1         2         3       
+       90123456789012345678901234567
+    18 .........................####
+    19 .............####..####..####
+    20 .............####..####..####
+    21 ......S....NS#D##..##D#..####
+    22 N........................####
+    23 .........................####
+    24 #...........#####........####
+    25 #..####.....#####..####..####
+    26 #..####.....#####..####......
+    27 ...#D##.....##@##..####......
+    28 .........................####
+    29 ............N............####
+    30 ########..###################
+    31 ########..###################
+    32 ########..###################
+    33 ########..###################
+    34 ########..###################
+    35 ########..###################
+    36 +       +++++++      ++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+  text: The way the KIMONO GIRLS dance is marvelous. Just like the way they use their POKéMON.
+> map
+  EcruteakCity (23,27) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +################....####################+
+     1 +########################################+
+     2 +####################D.........##########+
+     3 +####################D.........##########+
+     4 +############################.....#######+
+     5 +#####D######################.....#######+
+     6 +##.......#######################.###D###+
+     7 +##.N....########################........+
+     8 +######..####....#....#############..#.##+
+     9 +##.N....##########################.....#+
+    10  ##S......#..########################..S#+
+    11  ##..vvvvv#..######D#################...#+
+    12  ##....................~~~~~~############+
+    13  ##....................~~~~~~############+
+    14  ##........N............S~~~~############+
+    15  ##..####....####..N.....~~~~############+
+    16 +##..####....####..................######+
+    17 +##..####....####..................######+
+    18 +..................................###### 
+    19 +....####..............####..####..###### 
+    20  ##..####..............####..####..###### 
+    21  ##..#D##.......S....NS#D##..##D#..###### 
+    22  ##.......N........................###### 
+    23  ##................................###### 
+    24  ##..######...........#####........######+
+    25  ##..######..####.....#####..####..######+
+    26  ##..######..####.....#####..####........+
+    27  ##....#D#...#D##.....##@##..####........+
+    28 +##......S.........................###### 
+    29 +##...................N............###### 
+    30 +#################..##################### 
+    31 +#################..##################### 
+    32 +#################..##################### 
+    33 +#################..##################### 
+    34 +#################..##################### 
+    35 +#################..##################### 
+    36 +++++++++++       +++++++      +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+  text: The way the KIMONO GIRLS dance is marvelous. Just like the way they use their POKéMON.
+[EcruteakCity (23,27) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:47:21Z took 0.63s
+$ text 30 | travel 23 21 | look | map
+> text 30
+  "The way the KIMONO GIRLS dance is marvelous. Just like the way they use their POKéMON."
+  -> free to move
+> travel 23 21
+  went through the door: now in EcruteakCity_DanceTheater (5,13)
+> look
+  EcruteakCity_DanceTheater (5,13) facing UP; free to move
+        0         1  
+        0123456789012
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+    13 +.....@D.....+
+    14 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+> map
+  EcruteakCity_DanceTheater (5,13) facing UP; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+    13 +.....@D.....+
+    14 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (5,13) facing UP; free to move]
+
+### 2026-12-23T03:47:23Z took 0.92s
+$ travel 7 11 | press A | text 60 | travel 9 10 | press RIGHT | frames 20 | press A | text 60 | travel 3 7 | press A | text 60 | look
+> travel 7 11
+  at (7,11)
+> press A
+  frame=1077283
+> text 60
+  -> free to move
+> travel 9 10
+  at (9,10)
+> press RIGHT
+  frame=1077348
+> frames 20
+  frame=1077368
+> press A
+  frame=1077384
+> text 60
+  "That man’s always with his MACHOKE. / Says he wants a POKéMON that can SURF and dance. / Is he trying to make a synchronized swimming POKéMON?"
+  -> free to move
+> travel 3 7
+  at (3,7)
+> press A
+  frame=1077793
+> text 60
+  -> free to move
+> look
+  EcruteakCity_DanceTheater (3,7) facing LEFT; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +...@........+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+    13 +.....DD.....+
+    14 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (3,7) facing LEFT; free to move]
+
+### 2026-12-23T03:47:26Z took 0.91s
+$ press UP | frames 20 | press A | text 60 | travel 7 9 | press RIGHT | frames 10 | shot | travel 7 10 | look
+> press UP
+  frame=1077809
+> frames 20
+  frame=1077829
+> press A
+  frame=1077845
+> text 60
+  "The KIMONO GIRLS are so beautiful… / But they have to go through rigorous training. / And they have to learn to follow customs before appearing in public. / But if you love something, anything is possible."
+  -> free to move
+> travel 7 9
+  at (7,9)
+> press RIGHT
+  frame=1078326
+> frames 10
+  frame=1078336
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997646299.png
+> travel 7 10
+  at (8,10), facing LEFT toward (7,10) (press A to talk or read)
+> look
+  EcruteakCity_DanceTheater (8,10) facing LEFT; free to move
+        0         1  
+        0123456789012
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N@.N.+
+    11 +............+
+    12 +............+
+    13 +.....DD.....+
+    14 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (8,10) facing LEFT; free to move]
+
+### 2026-12-23T03:47:28Z took 0.89s
+$ press A | text 60 | shot
+> press A
+  frame=1078395
+> text 60
+  "Not only are the KIMONO GIRLS great dancers, they’re also skilled at POKéMON. / I always challenge them, but I’ve never even left a scratch…"
+  "Lad! If you can defeat all the KIMONO GIRLS, I’ll give you a gift."
+  -> free to move
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997648363.png
+[EcruteakCity_DanceTheater (8,10) facing LEFT; free to move]
+
+### 2026-12-23T03:47:32Z took 1.75s
+$ travel 1 3 | travel 0 3 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> travel 1 3
+  at (1,3)
+> travel 0 3
+  stopped at (0, 3): a script or conversation started (use text): Lad! If you can defeat all the KIMONO GIRLS, I’ll give you a gift.
+> walk up 1
+  at (0,3), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1079271
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1079987
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv26 hp 70/70 
+    foe: FLAREON lv25 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv26 70/70 
+    party 2: GEODUDE lv24 55/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_DanceTheater (0,3) facing LEFT; battle]
+
+### 2026-12-23T03:47:35Z took 1.30s
+$ switch GEODUDE | b
+> switch GEODUDE
+  FLAREON♂
+  PIDGEOTTO, that’s enough! Come back!
+  Go! GEODUDE!
+  GEODUDE♂
+  Foe FLAREON used EMBER!
+  It’s not very effective…
+  -> menu; out now: GEODUDE 38/55
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 38/55 
+    foe: FLAREON lv25 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv26 70/70 
+    party 2: GEODUDE lv24 38/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_DanceTheater (0,3) facing LEFT; battle]
+
+### 2026-12-23T03:47:37Z took 1.11s
+$ fight 3 | b
+> fight 3
+  Foe FLAREON used QUICK ATTACK!
+  It’s not very effective…
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 5!
+  A critical hit!
+  It’s super effective!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 33/55 , foe: FLAREON lv25 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 33/55 
+    foe: FLAREON lv25 HP bar 7/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv26 70/70 
+    party 2: GEODUDE lv24 33/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_DanceTheater (0,3) facing LEFT; battle]
+
+### 2026-12-23T03:47:40Z took 1.42s
+$ fight 4 | text 60 | look
+> fight 4
+  Foe FLAREON used SAND-ATTACK!
+  GEODUDE’s accuracy fell!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe FLAREON fainted! /
+  PIDGEOTTO gained 529 EXP. Points! /
+  GEODUDE gained 529 EXP. Points! /
+  Player defeated LADY NAOKO! /
+  Oh, you are very strong.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> look
+  EcruteakCity_DanceTheater (0,3) facing LEFT; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +@...........+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (0,3) facing LEFT; free to move]
+
+### 2026-12-23T03:47:44Z took 1.15s
+$ travel 2 2 | press UP | frames 20 | press A | text 60 | wait battle-menu 1500 | b
+> travel 2 2
+  at (2,2)
+> press UP
+  frame=1082864
+> frames 20
+  frame=1082884
+> press A
+  frame=1082900
+> text 60
+  "I always dance with my POKéMON. / Of course, I also train them."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1083716
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv26 hp 70/70 
+    foe: ESPEON lv25 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv26 70/70 
+    party 2: GEODUDE lv24 33/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_DanceTheater (2,2) facing UP; battle]
+
+### 2026-12-23T03:47:47Z took 1.58s
+$ auto 3 | b
+> auto 3
+  Foe ESPEON used CONFUSION!
+  PIDGEOTTO used STEEL WING!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 42/70 , foe: ESPEON lv25 HP bar 35/48 
+  Foe ESPEON used CONFUSION!
+  PIDGEOTTO used STEEL WING!
+  -> menu; you PIDGEOTTO 11/70 , foe: ESPEON lv25 HP bar 22/48 
+  -> stopped: PIDGEOTTO is at 11/70 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv26 hp 11/70 
+    foe: ESPEON lv25 HP bar 22/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 23 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv26 11/70 
+    party 2: GEODUDE lv24 33/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_DanceTheater (2,2) facing UP; battle]
+
+### 2026-12-23T03:47:52Z took 3.19s
+$ switch BAYLEEF | auto 3 | b
+> switch BAYLEEF
+  ESPEON♂
+  PIDGEOTTO, OK! Come back!
+  Do it! BAYLEEF!
+  BAYLEEF♂
+  Foe ESPEON used CONFUSION!
+  -> menu; out now: BAYLEEF 51/75
+> auto 3
+  Foe ESPEON used SAND-ATTACK!
+  BAYLEEF’s accuracy fell!
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  -> menu; you BAYLEEF 51/75 , foe: ESPEON lv25 HP bar 22/48 
+  Foe ESPEON used QUICK ATTACK!
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  -> menu; you BAYLEEF 44/75 , foe: ESPEON lv25 HP bar 22/48 
+  Foe ESPEON used SAND-ATTACK!
+  BAYLEEF’s accuracy fell!
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  -> menu; you BAYLEEF 44/75 , foe: ESPEON lv25 HP bar 22/48 
+  Foe ESPEON used QUICK ATTACK!
+  BAYLEEF used RAZOR LEAF!
+  A critical hit!
+  Foe ESPEON fainted! /
+  PIDGEOTTO gained 526 EXP. Points! /
+  BAYLEEF gained 526 EXP. Points! /
+  Player defeated LADY SAYO! /
+  Oh, so close! I almost had you.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_DanceTheater (2,2) facing UP; free to move]
+
+### 2026-12-23T03:47:56Z took 2.05s
+$ use SUPER_POTION PIDGEOTTO | state | travel 6 3 | press UP | frames 20 | press A | text 60 | wait battle-menu 1500 | b
+> use SUPER_POTION PIDGEOTTO
+  chose party member 1: PIDGEOTTO lv26
+  -> now PIDGEOTTO 61/70
+> state
+  frame 1089362  overworld
+  map EcruteakCity_DanceTheater (43.51)  x 2 y 2  money 20056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 61/70       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 33/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 38/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> travel 6 3
+  at (6,3)
+> press UP
+  frame=1089467
+> frames 20
+  frame=1089487
+> press A
+  frame=1089503
+> text 60
+  "Isn’t my barrette pretty? / Oh. A POKéMON battle?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1090309
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv26 hp 61/70 
+    foe: UMBREON lv25 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 23 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv26 61/70 
+    party 2: GEODUDE lv24 33/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 38/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_DanceTheater (6,3) facing UP; battle]
+
+### 2026-12-23T03:47:59Z took 1.78s
+$ auto 1 | b
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe UMBREON used PURSUIT!
+  -> menu; you PIDGEOTTO 47/70 , foe: UMBREON lv25 HP bar 38/48 
+  PIDGEOTTO used AERIAL ACE!
+  Foe UMBREON used PURSUIT!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 33/70 , foe: UMBREON lv25 HP bar 28/48 
+  Foe UMBREON used QUICK ATTACK!
+  PIDGEOTTO used AERIAL ACE!
+  -> menu; you PIDGEOTTO 23/70 , foe: UMBREON lv25 HP bar 17/48 
+  PIDGEOTTO used AERIAL ACE!
+  Foe UMBREON used PURSUIT!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 9/70 , foe: UMBREON lv25 HP bar 7/48 
+  -> stopped: PIDGEOTTO is at 9/70 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv26 hp 9/70 
+    foe: UMBREON lv25 HP bar 7/48 
+      move 1: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 23 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv26 9/70 
+    party 2: GEODUDE lv24 33/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 38/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_DanceTheater (6,3) facing UP; battle]
+
+### 2026-12-23T03:48:01Z took 1.07s
+$ fight 4 | state
+> fight 4
+  PIDGEOTTO used QUICK ATTACK!
+  Foe UMBREON used PURSUIT!
+  PIDGEOTTO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 1092583  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_DanceTheater (43.51)  x 6 y 3  money 20056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 0/70        AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 33/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 38/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_DanceTheater (6,3) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:48:02Z took 0.63s
+$ switch 4 | b
+> switch 4
+  UMBREON♂
+  Your foe’s weak! Get ’em, BAYLEEF!
+  BAYLEEF♂
+  -> menu; out now: BAYLEEF 38/75
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 38/75 
+    foe: UMBREON lv25 HP bar 1/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 21 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv26 0/70 FNT
+    party 2: GEODUDE lv24 33/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv26 38/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_DanceTheater (6,3) facing UP; battle]
+
+### 2026-12-23T03:48:05Z took 1.59s
+$ fight 3 | text 60 | use SUPER_POTION BAYLEEF | state
+> fight 3
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  Foe UMBREON used PURSUIT!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 28/75 , foe: UMBREON lv25 HP bar 1/48 
+> text 60
+  -> a battle started (b shows it)
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv26
+  Foe UMBREON used SAND-ATTACK!
+  BAYLEEF’s accuracy fell!
+  What will BAYLEEF do?
+  -> menu
+> state
+  frame 1094031  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_DanceTheater (43.51)  x 6 y 3  money 20056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 0/70        AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 33/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 75/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_DanceTheater (6,3) facing UP; battle]
+
+### 2026-12-23T03:48:08Z took 1.43s
+$ auto 3 | look | state
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  Foe UMBREON fainted! /
+  BAYLEEF gained 1054 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 27! /
+  Player defeated LADY ZUKI! /
+  I don’t have any POKéMON left…
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> look
+  EcruteakCity_DanceTheater (6,3) facing UP; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +......@.....+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+> state
+  frame 1095337  overworld
+  map EcruteakCity_DanceTheater (43.51)  x 6 y 3  money 25056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 0/70        AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 33/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 77/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_DanceTheater (6,3) facing UP; free to move]
+
+### 2026-12-23T03:48:11Z took 1.00s
+$ travel 5 13 | walk down 1 | look
+> travel 5 13
+  went through (walking DOWN): now in EcruteakCity (23,21)
+> walk down 1
+  at (23,22), moved 1 of 1
+> look
+  EcruteakCity (23,22) facing DOWN; free to move
+        1         2         3       
+       90123456789012345678901234567
+    13 .............~~~~~~##########
+    14 .N............S~~~~##########
+    15 ...####..N.....~~~~##########
+    16 ...####..................####
+    17 ...####..................####
+    18 .........................####
+    19 .............####..####..####
+    20 .............####..####..####
+    21 ......S....NS#D##..##D#..####
+    22 N.............@..........####
+    23 .........................####
+    24 #...........#####........####
+    25 #..####.....#####..####..####
+    26 #..####.....#####..####......
+    27 ...#D##.....##D##..####......
+    28 .........................####
+    29 ............N............####
+    30 ########..###################
+    31 ########..###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (23,22) facing DOWN; free to move]
+
+### 2026-12-23T03:48:15Z took 2.66s
+$ travel 23 27 | travel 7 4 | press A | text 60 | travel 7 8 | travel 23 21 | travel 9 2 | state
+> travel 23 27
+  went through the door: now in EcruteakCity_PokemonCenter_1F (7,8)
+> travel 7 4
+  at (7,4)
+> press A
+  frame=1096170
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> travel 23 21
+  went through the door: now in EcruteakCity_DanceTheater (5,13)
+> travel 9 2
+  at (9,2)
+> state
+  frame 1097705  overworld
+  map EcruteakCity_DanceTheater (43.51)  x 9 y 2  money 25056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 26  hp 70/70       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 55/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 77/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_DanceTheater (9,2) facing LEFT; free to move]
+
+### 2026-12-23T03:48:18Z took 1.28s
+$ press UP | frames 20 | press A | text 60 | wait battle-menu 1500 | b
+> press UP
+  frame=1097721
+> frames 20
+  frame=1097741
+> press A
+  frame=1097757
+> text 60
+  "Oh, you’re a cute trainer. Would you like to battle?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1098583
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv26 hp 70/70 
+    foe: VAPOREON lv25 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv26 70/70 
+    party 2: GEODUDE lv24 55/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv27 77/77 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_DanceTheater (9,2) facing UP; battle]
+
+### 2026-12-23T03:48:23Z took 3.86s
+$ switch BAYLEEF | auto 3 | state | look
+> switch BAYLEEF
+  VAPOREON♂
+  PIDGEOTTO, that’s enough! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  Foe VAPOREON used QUICK ATTACK!
+  What will BAYLEEF do?
+  -> menu; out now: BAYLEEF 70/77
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe VAPOREON used SAND-ATTACK!
+  BAYLEEF’s accuracy fell!
+  -> menu; you BAYLEEF 70/77 , foe: VAPOREON lv25 HP bar 30/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe VAPOREON used SAND-ATTACK!
+  BAYLEEF’s accuracy fell!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 70/77 , foe: VAPOREON lv25 HP bar 14/48 
+  BAYLEEF used RAZOR LEAF!
+  A critical hit!
+  It’s super effective!
+  Foe VAPOREON fainted! /
+  PIDGEOTTO gained 525 EXP. Points! /
+  PIDGEOTTO grew to LV. 27! /
+  PIDGEOTTO is trying to learn WING ATTACK. /
+  But, PIDGEOTTO can’t learn more than four moves. /
+  Delete a move to make room for WING ATTACK?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 1101769  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_DanceTheater (43.51)  x 9 y 2  money 25056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 55/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 70/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> look
+  EcruteakCity_DanceTheater (9,2) facing UP; battle
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N..@.N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+  text: ?È 27 ♂
+[EcruteakCity_DanceTheater (9,2) facing UP; battle]
+
+### 2026-12-23T03:48:26Z took 0.98s
+$ learn no | text 60 | state
+> learn no
+  PIDGEOTTO did not learn WING ATTACK. /
+  BAYLEEF gained 525 EXP. Points! /
+  Player defeated LADY KUNI! /
+  You’re stronger than you look.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1102463  overworld
+  map EcruteakCity_DanceTheater (43.51)  x 9 y 2  money 30056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 24  hp 55/55       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 70/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_DanceTheater (9,2) facing UP; free to move]
+
+### 2026-12-23T03:48:31Z took 3.48s
+$ travel 11 3 | press UP | frames 20 | press A | text 60 | wait battle-menu 1500 | switch GEODUDE | fight 3 | b
+> travel 11 3
+  at (11,3)
+> press UP
+  frame=1102536
+> frames 20
+  frame=1102556
+> press A
+  frame=1102572
+> text 60
+  "Do you like my dancing? I’m good at POKéMON too."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1103378
+> switch GEODUDE
+  JOLTEON♂
+  PIDGEOTTO, that’s enough! Come back!
+  Go! GEODUDE!
+  GEODUDE♂
+  Foe JOLTEON used THUNDERSHOCK!
+  It doesn’t affect GEODUDE…
+  -> menu; out now: GEODUDE 55/55
+> fight 3
+  Foe JOLTEON used SAND-ATTACK!
+  GEODUDE’s accuracy fell!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 7!
+  It’s super effective!
+  -> menu; you GEODUDE 55/55 , foe: JOLTEON lv25 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv24 hp 55/55 
+    foe: JOLTEON lv25 HP bar 6/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GEODUDE lv24 55/55 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv27 70/77 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[EcruteakCity_DanceTheater (11,3) facing UP; battle]
+
+### 2026-12-23T03:48:35Z took 2.27s
+$ auto 3 | text 60 | state | shot
+> auto 3
+  Foe JOLTEON used SAND-ATTACK!
+  GEODUDE’s accuracy fell!
+  GEODUDE used MAGNITUDE!
+  MAGNITUDE 8!
+  It’s super effective!
+  Foe JOLTEON fainted! /
+  PIDGEOTTO gained 526 EXP. Points! /
+  GEODUDE gained 526 EXP. Points! /
+  GEODUDE♂
+  GEODUDE grew to LV. 25! /
+  Player defeated LADY MIKI! /
+  Ooh, you’re good at POKéMON too.
+  DEBUG got ¥5000 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1106738  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_DanceTheater (43.51)  x 11 y 3  money 35056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 25  hp 57/57       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 70/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997715048.png
+[EcruteakCity_DanceTheater (11,3) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:48:38Z took 1.05s
+$ text 60 | frames 600 | text 60 | state | shot
+> text 60
+  -> a battle started (b shows it)
+> frames 600
+  frame=1107340
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1107340  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_DanceTheater (43.51)  x 11 y 3  money 35056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 25  hp 57/57       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 70/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997718447.png
+[EcruteakCity_DanceTheater (11,3) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:48:41Z took 1.29s
+$ frames 900 | press A | frames 200 | shot
+> frames 900
+  frame=1108242
+> press A
+  frame=1108258
+> frames 200
+  frame=1108458
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997721955.png
+[EcruteakCity_DanceTheater (11,3) facing UP; free to move]
+
+### 2026-12-23T03:48:43Z took 0.32s
+$ state
+> state
+  frame 1108460  overworld
+  map EcruteakCity_DanceTheater (43.51)  x 11 y 3  money 35056
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 25  hp 65/65       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 70/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_DanceTheater (11,3) facing UP; free to move]
+
+### 2026-12-23T03:48:46Z took 1.05s
+$ travel 8 10 | press LEFT | frames 20 | press A | text 80 | bag
+> travel 8 10
+  at (8,10)
+> press LEFT
+  frame=1108645
+> frames 20
+  frame=1108665
+> press A
+  frame=1108681
+> text 80
+  "Not only are the KIMONO GIRLS great dancers, they’re also skilled at POKéMON. / I always challenge them, but I’ve never even left a scratch…"
+  "The way you battled, it was like watching a dance. / It was a rare treat to see! / I want you to have this. Don’t worry --take it!"
+  "Obtained the HM03!"
+  "DEBUG put the HM03 in the TM CASE."
+  "That’s SURF. / It’s a move that lets POKéMON swim across water."
+  -> free to move
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x7
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: HM01 x1, HM05 x1, TM45 x1, TM30 x1, HM03 x1
+  BERRIES: -
+[EcruteakCity_DanceTheater (8,10) facing LEFT; free to move]
+
+### 2026-12-23T03:48:52Z took 0.55s
+$ travel 5 13 | walk down 1 | travel 0 22 | walk left 1 | look | map
+> travel 5 13
+  went through (walking DOWN): now in EcruteakCity (23,21)
+> walk down 1
+  at (23,22), moved 1 of 1
+> travel 0 22
+  no way found from (23, 22) to (0,22): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[EcruteakCity (23,22) facing DOWN; free to move]
+
+### 2026-12-23T03:48:54Z took 0.72s
+$ travel 0 18 | walk left 1 | look
+> travel 0 18
+  at (0,18)
+> walk left 1
+  went through a warp to Route38 (39,8)
+  (you stand on a door mat: `goto 39 8` goes through it, walking LEFT)
+> look
+  Route38 (39,8) facing LEFT; free to move
+            3         4
+       5678901234567890
+    -1 +++++++++++++++ 
+     0 ############### 
+     1 ############### 
+     2 ############### 
+     3 .############## 
+     4 .############## 
+     5 .......######## 
+     6 ,,,,,...######. 
+     7 ,,,,,S..######. 
+     8 #####..D######@+
+     9 ........######.+
+    10 .......######## 
+    11 ###..########## 
+    12 .....########## 
+    13 ############### 
+    14 ############### 
+    15 ############### 
+    16 ############### 
+    17 ############### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) YOUNGSTER TRAINER sight 1
+    (15, 3) LASS TRAINER sight 2
+    (12, 15) YOUNGSTER TRAINER sight 1
+    (19, 9) BEAUTY TRAINER sight 1
+    (48, 12) SAILOR TRAINER sight 2
+    (49, 4) BEAUTY TRAINER sight 1
+    (12, 10) ITEM_BALL
+  doors/warps: (32,8)->ROUTE38_ECRUTEAK_GATE; (39,8)->ROUTE38_ECRUTEAK_GATE
+  signs/hidden: (30,7) (5,13)
+  connections: left->ROUTE39; right->ECRUTEAK_CITY
+[Route38 (39,8) facing LEFT; free to move]
+
+### 2026-12-23T03:48:55Z took 0.43s
+$ goto 39 8 | look
+> goto 39 8
+  went through (walking LEFT): now in Route38_EcruteakGate (11,5)
+> look
+  Route38_EcruteakGate (11,5) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +##....N....##+
+     3 +#.#########.#+
+     4 +#...........#+
+     5 +#D.........@#+
+     6 +#...........#+
+     7 +#.#########.#+
+     8 +##.........##+
+     9 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) POLICEMAN
+  doors/warps: (11,5)->ROUTE38; (1,5)->ROUTE38
+[Route38_EcruteakGate (11,5) facing LEFT; free to move]
+
+### 2026-12-23T03:48:57Z took 0.59s
+$ goto 1 5 | look
+> goto 1 5
+  went through (walking LEFT): now in Route38 (32,8)
+> look
+  Route38 (32,8) facing LEFT; free to move
+         2         3         4
+       89012345678901234567890
+    -1 ++++++++++++++++++++++ 
+     0 ###################### 
+     1 ###################### 
+     2 ###################### 
+     3 ........############## 
+     4 ######..############## 
+     5 ######N.......######## 
+     6 ,,,,,,,,,,,,...######. 
+     7 ,,,,,,,,,,,,S..######. 
+     8 ############..@######D+
+     9 .N.............######.+
+    10 ..............######## 
+    11 ##########..########## 
+    12 ...#........########## 
+    13 vvv#..################ 
+    14 ......################ 
+    15 ###################### 
+    16 ###################### 
+    17 ###################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) YOUNGSTER TRAINER sight 1
+    (15, 3) LASS TRAINER sight 2
+    (12, 15) YOUNGSTER TRAINER sight 1
+    (19, 9) BEAUTY TRAINER sight 1
+    (24, 5) SAILOR TRAINER sight 2
+    (5, 8) BEAUTY TRAINER sight 1
+    (12, 10) ITEM_BALL
+  doors/warps: (32,8)->ROUTE38_ECRUTEAK_GATE; (39,8)->ROUTE38_ECRUTEAK_GATE
+  signs/hidden: (30,7) (5,13)
+  connections: left->ROUTE39; right->ECRUTEAK_CITY
+[Route38 (32,8) facing LEFT; free to move]
+
+### 2026-12-23T03:48:59Z took 0.63s
+$ travel 1 9 | look
+> travel 1 9
+  stopped at (24, 6): a script or conversation started (use text): I’ve been overseas, so I know about all sorts of POKéMON!
+> look
+  Route38 (24,6) facing LEFT; script or conversation running (use text)
+       1         2         3        
+       01234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 ####..#######################
+     3 ####.N..........#############
+     4 ,,,,....######..#############
+     5 ,,,,....######N.......#######
+     6 ######,,,,,,,,@,,,,,...######
+     7 ######,,,,,,,,,,,,,,S..######
+     8 <...################..D######
+     9 <...#....N.............######
+    10 <.N.#.................#######
+    11 <...##..##########..#########
+    12 #..........#........#########
+    13 #vvvvvvvvvv#..###############
+    14 ..............###############
+    15 ..N.#########################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) YOUNGSTER TRAINER sight 1
+    (15, 3) LASS TRAINER sight 2
+    (12, 15) YOUNGSTER TRAINER sight 1
+    (19, 9) BEAUTY TRAINER sight 1
+    (24, 5) SAILOR TRAINER sight 2
+    (5, 8) BEAUTY TRAINER sight 1
+    (12, 10) ITEM_BALL
+  doors/warps: (32,8)->ROUTE38_ECRUTEAK_GATE; (39,8)->ROUTE38_ECRUTEAK_GATE
+  signs/hidden: (30,7) (5,13)
+  connections: left->ROUTE39; right->ECRUTEAK_CITY
+  text: I’ve been overseas, so I know about all sorts of POKéMON!
+[Route38 (24,6) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:49:01Z took 0.97s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I’ve been overseas, so I know about all sorts of POKéMON!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1111316
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv27 hp 72/72 
+    foe: WOOPER lv29 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GRAVELER lv25 65/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv27 70/77 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[Route38 (24,6) facing LEFT; battle]
+
+### 2026-12-23T03:49:04Z took 1.72s
+$ switch BAYLEEF | auto 3 | text 60 | b
+> switch BAYLEEF
+  WOOPER♂
+  PIDGEOTTO, that’s enough! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  Foe WOOPER used SLAM!
+  -> menu; out now: BAYLEEF 59/77
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe WOOPER fainted! /
+  PIDGEOTTO gained 160 EXP. Points! /
+  BAYLEEF gained 160 EXP. Points! /
+  Player defeated SAILOR HARRY! /
+  Your skill is world class!
+  DEBUG got ¥928 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route38 (24,6) facing LEFT; free to move]
+
+### 2026-12-23T03:49:05Z took 0.62s
+$ travel 1 9 | look
+> travel 1 9
+  stopped at (15, 5): a script or conversation started (use text): You seem to be good at POKéMON. / If you are, how about giving me some advice?
+> look
+  Route38 (15,5) facing LEFT; script or conversation running (use text)
+                1         2         
+       12345678901234567890123456789
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 ###N.########################
+     2 ###..########..##############
+     3 ###..########............####
+     4 ###..,,,,,,,,.N..######..####
+     5 ###..,,,,,,,,.@..######N.....
+     6 ###..##,,######,,,,,,,,,,,,,,
+     7 ###..##,,######,,,,,,,,,,,,,,
+     8 ....N##,,<...################
+     9 .....##,,<...#....N..........
+    10 ......>,,<.N.#...............
+    11 ......>,,<...##..##########..
+    12 ###...>,,#..........#........
+    13 ###.S.>,,#vvvvvvvvvv#..######
+    14 ###...#................######
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) YOUNGSTER TRAINER sight 1
+    (15, 4) LASS TRAINER sight 2
+    (12, 15) YOUNGSTER TRAINER sight 1
+    (19, 9) BEAUTY TRAINER sight 1
+    (24, 5) SAILOR TRAINER sight 2
+    (5, 8) BEAUTY TRAINER sight 1
+    (12, 10) ITEM_BALL
+  doors/warps: (32,8)->ROUTE38_ECRUTEAK_GATE; (39,8)->ROUTE38_ECRUTEAK_GATE
+  signs/hidden: (30,7) (5,13)
+  connections: left->ROUTE39; right->ECRUTEAK_CITY
+  text: You seem to be good at POKéMON. / If you are, how about giving me some advice?
+[Route38 (15,5) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:49:08Z took 1.03s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "You seem to be good at POKéMON. / If you are, how about giving me some advice?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1114094
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv27 hp 72/72 
+    foe: FLAAFFY lv28 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GRAVELER lv25 65/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv27 59/77 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[Route38 (15,5) facing LEFT; battle]
+
+### 2026-12-23T03:49:11Z took 1.71s
+$ switch GRAVELER | auto 3 | text 60 | b | state
+> switch GRAVELER
+  FLAAFFY♀
+  PIDGEOTTO, that’s enough! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  Foe FLAAFFY used THUNDER WAVE!
+  It doesn’t affect GRAVELER…
+  -> menu; out now: GRAVELER 65/65
+> auto 3
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 9!
+  It’s super effective!
+  Foe FLAAFFY fainted! /
+  PIDGEOTTO gained 351 EXP. Points! /
+  GRAVELER gained 351 EXP. Points! /
+  LASS DANA is about to use PSYDUCK. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv25 hp 65/65 
+    foe: FLAAFFY lv28 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 27 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GRAVELER lv25 65/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv27 59/77 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: LASS DANA is about to use PSYDUCK. / Will DEBUG change POKéMON?
+> state
+  frame 1115740  not in the overworld (menu, battle or script screen)
+  map Route38 (44.45)  x 15 y 5  money 35984
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 25  hp 65/65       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 27  hp 59/77       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[Route38 (15,5) facing LEFT; battle]
+
+### 2026-12-23T03:49:14Z took 2.53s
+$ switch BAYLEEF | auto 3 | text 60 | b
+> switch BAYLEEF
+  FLAAFFY♀
+  GRAVELER, good! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  LASS DANA sent out PSYDUCK!
+  PSYDUCK♀
+  -> menu; out now: BAYLEEF 59/77
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe PSYDUCK used SCRATCH!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 53/77 , foe: PSYDUCK lv28 HP bar 9/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe PSYDUCK fainted! /
+  BAYLEEF gained 480 EXP. Points! /
+  Player defeated LASS DANA! /
+  I see. So you can battle that way.
+  DEBUG got ¥448 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route38 (15,5) facing LEFT; free to move]
+
+### 2026-12-23T03:49:17Z took 1.46s
+$ travel 1 9 | look
+> travel 1 9
+  ran from RATICATE lv26: -> battle over
+  stopped at (5, 7): a script or conversation started (use text): Don’t you think my POKéMON and I are beautiful?
+> look
+  Route38 (5,7) facing DOWN; script or conversation running (use text)
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0  ####################
+     1  ####N.##############
+     2  ####..########..####
+     3  ####..########......
+     4  ####..,,,,,,,,.N..##
+     5  ####..,,,,,,,,....##
+     6  ####..##,,######,,,,
+     7  ####.@##,,######,,,,
+     8 +.....N##,,<...######
+     9 +......##,,<...#....N
+    10 +.......>,,<.N.#.....
+    11 +.......>,,<...##..##
+    12  ####...>,,#.........
+    13  ####.S.>,,#vvvvvvvvv
+    14  ####...#............
+    15  ####vvv#....N.######
+    16  ####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 1) YOUNGSTER TRAINER sight 1
+    (15, 4) LASS TRAINER sight 2
+    (12, 15) YOUNGSTER TRAINER sight 1
+    (19, 9) BEAUTY TRAINER sight 1
+    (24, 5) SAILOR TRAINER sight 2
+    (5, 8) BEAUTY TRAINER sight 1
+    (12, 10) ITEM_BALL
+  doors/warps: (32,8)->ROUTE38_ECRUTEAK_GATE; (39,8)->ROUTE38_ECRUTEAK_GATE
+  signs/hidden: (30,7) (5,13)
+  connections: left->ROUTE39; right->ECRUTEAK_CITY
+  text: Don’t you think my POKéMON and I are beautiful?
+[Route38 (5,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:49:19Z took 1.00s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Don’t you think my POKéMON and I are beautiful?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1119623
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv27 hp 72/72 
+    foe: CORSOLA lv29 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GRAVELER lv25 65/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv27 53/77 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[Route38 (5,7) facing DOWN; battle]
+
+### 2026-12-23T03:49:24Z took 3.59s
+$ switch BAYLEEF | auto 3 | text 60 | b
+> switch BAYLEEF
+  CORSOLA♀
+  PIDGEOTTO, that’s enough! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  Foe CORSOLA used SPIKE CANNON!
+  Hit 5 time(s)!
+  What will BAYLEEF do?
+  -> menu; out now: BAYLEEF 28/77
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe CORSOLA fainted! /
+  PIDGEOTTO gained 351 EXP. Points! /
+  BAYLEEF gained 351 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 28! /
+  Player defeated BEAUTY OLIVIA! /
+  We drink MOOMOO MILK every day.
+  DEBUG got ¥2088 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route38 (5,7) facing DOWN; free to move]
+
+### 2026-12-23T03:49:25Z took 0.49s
+$ travel 1 9 | walk left 2 | look | state
+> travel 1 9
+  at (1,9)
+> walk left 2
+  went through a warp to Route39 (19,9)
+> look
+  Route39 (19,9) facing LEFT; free to move
+            1         2
+       5678901234567890
+     0 ...############ 
+     1 ############### 
+     2 ###...######### 
+     3 D##.N.######### 
+     4 ......#....#### 
+     5 ....S##....#### 
+     6 ...........#### 
+     7 ........N.S#### 
+     8 ...####........+
+     9 ......#.......@+
+    10 ......#........+
+    11 .N....#........+
+    12 ......#....#### 
+    13 S..N..#....#### 
+    14 ......#....#### 
+    15 ......#....#### 
+    16 ......#....#### 
+    17 #######....#### 
+    18 ###........####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 29) SAILOR TRAINER sight 5
+    (10, 22) FAT_MAN TRAINER sight 4
+    (11, 19) WOMAN_2 TRAINER sight 4
+    (13, 7) YOUNGSTER TRAINER sight 1
+    (4, 22) WOMAN_2 TRAINER sight 1
+    (25, 8) MILTANK
+    (6, 11) MILTANK
+    (4, 15) MILTANK
+    (8, 13) MILTANK
+    (9, 3) ITEM_BALL
+  doors/warps: (1,3)->ROUTE39_BARN; (5,3)->ROUTE39_FARMHOUSE
+  signs/hidden: (5,13) (15,7) (9,5) (5,31)
+  connections: right->ROUTE38; down->OLIVINE_CITY
+> state
+  frame 1122657  overworld
+  map Route39 (44.47)  x 19 y 9  money 38520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 27  hp 72/72       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 25  hp 65/65       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 31/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[Route39 (19,9) facing LEFT; free to move]
+
+### 2026-12-23T03:49:27Z took 0.71s
+$ travel 13 33 | look | map
+> travel 13 33
+  stopped at (15, 19): a script or conversation started (use text): Such darling POKéMON. / Let’s show our POKéMON together at the same time.
+> look
+  Route39 (15,19) facing DOWN; script or conversation running (use text)
+                1         2
+       12345678901234567890
+    10 ..........#........+
+    11 .....N....#........+
+    12 ..N.......#....#### 
+    13 ....S..N..#....#### 
+    14 ..........#....#### 
+    15 ...N......#....#### 
+    16 ..........#....#### 
+    17 ###########....#### 
+    18 #######........####+
+    19 #######......N@####+
+    20 ###,,<.........####+
+    21 ###,,<.........####+
+    22 ###N,<...N...######+
+    23 ###,,##..vvvv######+
+    24 ###,,<.......######+
+    25 ###,,##..vvvv######+
+    26 ###,,<.......######+
+    27 ###,,##..vvvv######+
+    28 ###..........######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 29) SAILOR TRAINER sight 5
+    (10, 22) FAT_MAN TRAINER sight 4
+    (14, 19) WOMAN_2 TRAINER sight 4
+    (13, 7) YOUNGSTER TRAINER sight 1
+    (4, 22) WOMAN_2 TRAINER sight 1
+    (3, 12) MILTANK
+    (6, 11) MILTANK
+    (4, 15) MILTANK
+    (8, 13) MILTANK
+    (9, 3) ITEM_BALL
+  doors/warps: (1,3)->ROUTE39_BARN; (5,3)->ROUTE39_FARMHOUSE
+  signs/hidden: (5,13) (15,7) (9,5) (5,31)
+  connections: right->ROUTE38; down->OLIVINE_CITY
+  text: Such darling POKéMON. / Let’s show our POKéMON together at the same time.
+> map
+  Route39 (15,19) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +........############ 
+     1 +#################### 
+     2 +########...######### 
+     3 +#D###D##.N.######### 
+     4 +#..........#....#### 
+     5 +####.....S##....#### 
+     6 +#...............#### 
+     7 +#............N.S#### 
+     8 +####....####........+
+     9 +#..........#........+
+    10 +#..........#........+
+    11 +#.....N....#........+
+    12 +#..N.......#....#### 
+    13 +#....S..N..#....#### 
+    14 +#..........#....#### 
+    15 +#...N......#....#### 
+    16 +#..........#....#### 
+    17 +############....#### 
+    18 +########........####+
+    19 +########......N@####+
+    20 +####,,<.........####+
+    21 +####,,<.........####+
+    22 +####N,<...N...######+
+    23 +####,,##..vvvv######+
+    24 +####,,<.......######+
+    25 +####,,##..vvvv######+
+    26 +####,,<.......######+
+    27 +####,,##..vvvv######+
+    28 +####..........######+
+    29 +###..........N######+
+    30 +###...........######+
+    31 +##...S........######+
+    32 +##............######+
+    33 +##............######+
+    34 +########....########+
+    35 +########....########+
+    36          ++++         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 29) SAILOR TRAINER sight 5
+    (10, 22) FAT_MAN TRAINER sight 4
+    (14, 19) WOMAN_2 TRAINER sight 4
+    (13, 7) YOUNGSTER TRAINER sight 1
+    (4, 22) WOMAN_2 TRAINER sight 1
+    (3, 12) MILTANK
+    (6, 11) MILTANK
+    (4, 15) MILTANK
+    (8, 13) MILTANK
+    (9, 3) ITEM_BALL
+  doors/warps: (1,3)->ROUTE39_BARN; (5,3)->ROUTE39_FARMHOUSE
+  signs/hidden: (5,13) (15,7) (9,5) (5,31)
+  connections: right->ROUTE38; down->OLIVINE_CITY
+  text: Such darling POKéMON. / Let’s show our POKéMON together at the same time.
+[Route39 (15,19) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:49:29Z took 1.07s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Such darling POKéMON. / Let’s show our POKéMON together at the same time."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1123796
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv27 hp 72/72 
+    foe: PIKACHU lv27 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GRAVELER lv25 65/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 31/80 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[Route39 (15,19) facing DOWN; battle]
+
+### 2026-12-23T03:49:33Z took 2.08s
+$ switch GRAVELER | auto 3 | text 60 | b
+> switch GRAVELER
+  PIKACHU♀
+  PIDGEOTTO, that’s enough! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  Foe PIKACHU used QUICK ATTACK!
+  It’s not very effective…
+  -> menu; out now: GRAVELER 62/65
+> auto 3
+  Foe PIKACHU used QUICK ATTACK!
+  It’s not very effective…
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 7!
+  It’s super effective!
+  Foe PIKACHU fainted! /
+  PIDGEOTTO gained 237 EXP. Points! /
+  GRAVELER gained 237 EXP. Points! /
+  Player defeated POKéFAN RUTH! /
+  I don’t mind losing.
+  DEBUG got ¥2160 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route39 (15,19) facing DOWN; free to move]
+
+### 2026-12-23T03:49:35Z took 0.91s
+$ travel 13 34 | walk down 3 | look
+> travel 13 34
+  stopped at (12, 29): a script or conversation started (use text): I just got back to OLIVINE. / So how about a POKéMON battle?
+> walk down 3
+  at (12,29), moved 0 of 3 (blocked or turned)
+> look
+  Route39 (12,29) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    20 +####,,<.........####+
+    21 +####,,<.........####+
+    22 +####N,<...N...######+
+    23 +####,,##..vvvv######+
+    24 +####,,<.......######+
+    25 +####,,##..vvvv######+
+    26 +####,,<.......######+
+    27 +####,,##..vvvv######+
+    28 +####..........######+
+    29 +###.........@N######+
+    30 +###...........######+
+    31 +##...S........######+
+    32 +##............######+
+    33 +##............######+
+    34 +########....########+
+    35 +########....########+
+    36          ++++         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 29) SAILOR TRAINER sight 5
+    (10, 22) FAT_MAN TRAINER sight 4
+    (14, 19) WOMAN_2 TRAINER sight 4
+    (13, 7) YOUNGSTER TRAINER sight 1
+    (4, 22) WOMAN_2 TRAINER sight 1
+    (3, 12) MILTANK
+    (6, 11) MILTANK
+    (4, 15) MILTANK
+    (8, 13) MILTANK
+    (9, 3) ITEM_BALL
+  doors/warps: (1,3)->ROUTE39_BARN; (5,3)->ROUTE39_FARMHOUSE
+  signs/hidden: (5,13) (15,7) (9,5) (5,31)
+  connections: right->ROUTE38; down->OLIVINE_CITY
+  text: I just got back to OLIVINE. / So how about a POKéMON battle?
+[Route39 (12,29) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:49:37Z took 0.98s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I just got back to OLIVINE. / So how about a POKéMON battle?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1127193
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv27 hp 72/72 
+    foe: POLIWHIRL lv27 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv27 72/72 
+    party 2: GRAVELER lv25 60/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 31/80 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[Route39 (12,29) facing DOWN; battle]
+
+### 2026-12-23T03:49:40Z took 1.84s
+$ auto 1 | text 60 | b | state
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe POLIWHIRL used HYPNOSIS!
+  Foe POLIWHIRL’s attack missed!
+  -> menu; you PIDGEOTTO 72/72 , foe: POLIWHIRL lv27 HP bar 31/48 
+  PIDGEOTTO used AERIAL ACE!
+  Foe POLIWHIRL used WATER GUN!
+  A critical hit!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 48/72 , foe: POLIWHIRL lv27 HP bar 14/48 
+  PIDGEOTTO used AERIAL ACE!
+  Foe POLIWHIRL fainted! /
+  PIDGEOTTO gained 757 EXP. Points! /
+  PIDGEOTTO♂
+  PIDGEOTTO grew to LV. 28! /
+  SAILOR EUGENE is about to use RATICATE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv28 hp 50/74 
+    foe: POLIWHIRL lv27 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv28 50/74 
+    party 2: GRAVELER lv25 60/65 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 31/80 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: SAILOR EUGENE is about to use RATICATE. / Will DEBUG change POKéMON?
+> state
+  frame 1129087  not in the overworld (menu, battle or script screen)
+  map Route39 (44.47)  x 12 y 29  money 40680
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 28  hp 50/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 25  hp 60/65       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 31/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[Route39 (12,29) facing DOWN; battle]
+
+### 2026-12-23T03:49:45Z took 3.30s
+$ switch GRAVELER | auto 3 | text 60 | b
+> switch GRAVELER
+  POLIWHIRL♂
+  PIDGEOTTO, good! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  SAILOR EUGENE sent out RATICATE!
+  RATICATE♂
+  What will GRAVELER do?
+  -> menu; out now: GRAVELER 60/65
+> auto 3
+  Foe RATICATE used QUICK ATTACK!
+  A critical hit!
+  It’s not very effective…
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 7!
+  -> menu; you GRAVELER 50/65 , foe: RATICATE lv27 HP bar 20/48 
+  Foe RATICATE used TAIL WHIP!
+  GRAVELER’s DEFENSE fell!
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 6!
+  What will GRAVELER do?
+  -> menu; you GRAVELER 50/65 , foe: RATICATE lv27 HP bar 1/48 
+  Foe RATICATE used QUICK ATTACK!
+  A critical hit!
+  It’s not very effective…
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 7!
+  Foe RATICATE fainted! /
+  GRAVELER gained 670 EXP. Points! /
+  GRAVELER♂
+  GRAVELER grew to LV. 26! /
+  SAILOR EUGENE is about to use KRABBY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv26 hp 38/67 
+    foe: RATICATE lv27 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 23 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv28 50/74 
+    party 2: GRAVELER lv26 38/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 31/80 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: SAILOR EUGENE is about to use KRABBY. / Will DEBUG change POKéMON?
+[Route39 (12,29) facing DOWN; battle]
+
+### 2026-12-23T03:49:48Z took 2.39s
+$ switch BAYLEEF | auto 3 | text 60 | b | state
+> switch BAYLEEF
+  RATICATE♂
+  GRAVELER, good! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  SAILOR EUGENE sent out KRABBY!
+  KRABBY♂
+  -> menu; out now: BAYLEEF 31/80
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  Foe KRABBY used MUD SHOT!
+  It’s not very effective…
+  BAYLEEF’s SPEED fell!
+  -> menu; you BAYLEEF 24/80 , foe: KRABBY lv29 HP bar 48/48 
+  Foe KRABBY used MUD SHOT!
+  Foe KRABBY’s attack missed!
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Foe KRABBY fainted! /
+  BAYLEEF gained 714 EXP. Points! /
+  Player defeated SAILOR EUGENE! /
+  Awaaargh!
+  DEBUG got ¥928 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 1135321  overworld
+  map Route39 (44.47)  x 12 y 29  money 41608
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 28  hp 50/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 26  hp 38/67       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 24/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[Route39 (12,29) facing DOWN; free to move]
+
+### 2026-12-23T03:49:50Z took 0.47s
+$ travel 13 34 | walk down 3 | look | map
+> travel 13 34
+  at (13,33), facing DOWN toward (13,34) (press A to talk or read)
+> walk down 3
+  at (13,33), moved 0 of 3 (blocked or turned)
+> look
+  Route39 (13,33) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    24 +####,,<.......######+
+    25 +####,,##..vvvv######+
+    26 +####,,<.......######+
+    27 +####,,##..vvvv######+
+    28 +####..........######+
+    29 +###..........N######+
+    30 +###...........######+
+    31 +##...S........######+
+    32 +##............######+
+    33 +##...........@######+
+    34 +########....########+
+    35 +########....########+
+    36          ++++         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 29) SAILOR TRAINER sight 5
+    (10, 22) FAT_MAN TRAINER sight 4
+    (14, 19) WOMAN_2 TRAINER sight 4
+    (13, 7) YOUNGSTER TRAINER sight 1
+    (4, 22) WOMAN_2 TRAINER sight 1
+    (3, 12) MILTANK
+    (6, 11) MILTANK
+    (4, 15) MILTANK
+    (8, 13) MILTANK
+    (9, 3) ITEM_BALL
+  doors/warps: (1,3)->ROUTE39_BARN; (5,3)->ROUTE39_FARMHOUSE
+  signs/hidden: (5,13) (15,7) (9,5) (5,31)
+  connections: right->ROUTE38; down->OLIVINE_CITY
+> map
+  Route39 (13,33) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +........############ 
+     1 +#################### 
+     2 +########...######### 
+     3 +#D###D##.N.######### 
+     4 +#..........#....#### 
+     5 +####.....S##....#### 
+     6 +#...............#### 
+     7 +#............N.S#### 
+     8 +####....####........+
+     9 +#..........#........+
+    10 +#..........#........+
+    11 +#.....N....#........+
+    12 +#..N.......#....#### 
+    13 +#....S..N..#....#### 
+    14 +#..........#....#### 
+    15 +#...N......#....#### 
+    16 +#..........#....#### 
+    17 +############....#### 
+    18 +########........####+
+    19 +########......N.####+
+    20 +####,,<.........####+
+    21 +####,,<.........####+
+    22 +####N,<...N...######+
+    23 +####,,##..vvvv######+
+    24 +####,,<.......######+
+    25 +####,,##..vvvv######+
+    26 +####,,<.......######+
+    27 +####,,##..vvvv######+
+    28 +####..........######+
+    29 +###..........N######+
+    30 +###...........######+
+    31 +##...S........######+
+    32 +##............######+
+    33 +##...........@######+
+    34 +########....########+
+    35 +########....########+
+    36          ++++         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 29) SAILOR TRAINER sight 5
+    (10, 22) FAT_MAN TRAINER sight 4
+    (14, 19) WOMAN_2 TRAINER sight 4
+    (13, 7) YOUNGSTER TRAINER sight 1
+    (4, 22) WOMAN_2 TRAINER sight 1
+    (3, 12) MILTANK
+    (6, 11) MILTANK
+    (4, 15) MILTANK
+    (8, 13) MILTANK
+    (9, 3) ITEM_BALL
+  doors/warps: (1,3)->ROUTE39_BARN; (5,3)->ROUTE39_FARMHOUSE
+  signs/hidden: (5,13) (15,7) (9,5) (5,31)
+  connections: right->ROUTE38; down->OLIVINE_CITY
+[Route39 (13,33) facing DOWN; free to move]
+
+### 2026-12-23T03:49:51Z took 0.40s
+$ travel 9 35 | walk down 2 | look | map
+> travel 9 35
+  at (9,35)
+> walk down 2
+  went through a warp to OlivineCity (19,0)
+> look
+  OlivineCity (19,0) facing DOWN; free to move
+            1         2         3   
+       56789012345678901234567890123
+    -1 +++++        ++++        ++++
+     0 #############.@..############
+     1 #############....############
+     2 #############....############
+     3 #############....############
+     4 #############....############
+     5 #############....############
+     6 #############....############
+     7 ##......#####....############
+     8 #############....##........##
+     9 #############....############
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, -7) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+> map
+  OlivineCity (19,0) facing DOWN; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 +++++++++++        ++++        +++++++++++
+     0 +##################.@..##################+
+     1 +##################....##################+
+     2 +##################....##################+
+     3 +##################....##################+
+     4 +##################....##################+
+     5 +##################....##################+
+     6 +##################....##################+
+     7 +#######......#####....##################+
+     8 +##################....##........########+
+     9 +##################....##################+
+    10 +######.#######........#.################+
+    11 +######.S.#D#.#...S....#.#D###D##########+
+    12 +######................#.........########+
+    13 +######......####....N.#.........########+
+    14 +########..########......~~~~####~~######+
+    15 +######......#D##..####..~~~~####~~######+
+    16 +######............####..~~~~####~~####~~+
+    17 +######............##D#..~~~~####~~####~~+
+    18  ######....######........~~~~####~~####~~+
+    19  ################........~~~~####~~####~~+
+    20  ################........~~~~####~~##~~~~+
+    21  #######D#####D##.N......~~~~####~~##~~~~+
+    22 +............................####~~~#~~~~+
+    23 +...#........................####~~~#~~~~+
+    24 +..........##~~~~##..S.~~~~..####~~~#~~~~+
+    25 +..........##~~~~##....~~~~..####~~~#####+
+    26 +~~~~~~~~~~~~~~~~~~....~~~~..####~~~~~~~#+
+    27 +~~~~~~~~~~~~~~~~~~#..#~~~~..#D##~~~~~~~#+
+    28 +~~~~~~~~~~~~~~~~~~####~~~~....S.~~~~~~~#+
+    29 +~~~~~~~~~~~~~~~~~~####~~~~......~~~~~~.#+
+    30 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~###+
+    31 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~#~~+
+    32  ##################~~~~################~~+
+    33  ~~~~~~~~~~~~~~~~##~~~~##~~~~~~~~~~~~~~..+
+    34  ########################################+
+    35  ########################################+
+    36  +++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, -7) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+[OlivineCity (19,0) facing DOWN; free to move]
+
+### 2026-12-23T03:49:55Z took 2.08s
+$ travel 13 21 | travel 7 4 | press A | text 60 | save | look
+> travel 13 21
+  went through the door: now in OlivineCity_PokemonCenter_1F (7,8)
+> travel 7 4
+  at (7,4)
+> press A
+  frame=1136158
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> look
+  OlivineCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N....@.....N.+
+     5 +...............+
+     6 +#........N.##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (9, 6) OLD_MAN_1
+    (2, 4) FISHER
+    (13, 4) WOMAN_3
+  doors/warps: (7,8)->OLIVINE_CITY
+[OlivineCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:49:58Z took 1.57s
+$ travel 13 5 | walk up 1 | press A | text 60 | travel 2 5 | press A | text 60 | travel 9 7 | press A | text 60 | travel 7 8 | travel 13 15 | look
+> travel 13 5
+  at (13,5)
+> walk up 1
+  at (13,5), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1137851
+> text 60
+  "There’s a person in CIANWOOD CITY across the sea. / I heard him bragging about his rare POKéMON."
+  -> free to move
+> travel 2 5
+  at (2,5)
+> press A
+  frame=1138212
+> text 60
+  -> free to move
+> travel 9 7
+  at (9,7)
+> press A
+  frame=1138381
+> text 60
+  -> free to move
+> travel 7 8
+  went through (walking DOWN): now in OlivineCity (13,21)
+> travel 13 15
+  went through the door: now in OlivineCity_GoodRodHouse (4,7)
+> look
+  OlivineCity_GoodRodHouse (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +..N........+
+     4 +.....##....+
+     5 +.....##....+
+     6 +...........+
+     7 +#...@.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_MAN_1
+  doors/warps: (4,7)->OLIVINE_CITY
+[OlivineCity_GoodRodHouse (4,7) facing UP; free to move]
+
+### 2026-12-23T03:50:00Z took 0.48s
+$ travel 3 3 | press LEFT | frames 20 | press A | shot | press A | frames 60 | shot
+> travel 3 3
+  at (3,3)
+> press LEFT
+  frame=1138955
+> frames 20
+  frame=1138975
+> press A
+  frame=1138991
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997800517.png
+> press A
+  frame=1139009
+> frames 60
+  frame=1139069
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997800577.png
+[OlivineCity_GoodRodHouse (3,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:50:03Z took 0.46s
+$ press A | frames 90 | shot | press A | frames 90 | shot
+> press A
+  frame=1139087
+> frames 90
+  frame=1139177
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997803180.png
+> press A
+  frame=1139195
+> frames 90
+  frame=1139285
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997803270.png
+[OlivineCity_GoodRodHouse (3,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:50:06Z took 0.51s
+$ press A | frames 90 | press A | frames 90 | press A | frames 90 | shot
+> press A
+  frame=1139303
+> frames 90
+  frame=1139393
+> press A
+  frame=1139409
+> frames 90
+  frame=1139499
+> press A
+  frame=1139515
+> frames 90
+  frame=1139605
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997806149.png
+[OlivineCity_GoodRodHouse (3,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:50:09Z took 0.41s
+$ text 60 | bag | look
+> text 60
+  "DEBUG put the GOOD ROD in the KEY ITEMS POCKET."
+  "Fish aren’t found in the sea alone. / They go wherever there is water."
+  -> free to move
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x7
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1
+  POKE BALLS: POKE_BALL x6
+  TMs: HM01 x1, HM05 x1, TM45 x1, TM30 x1, HM03 x1
+  BERRIES: -
+> look
+  OlivineCity_GoodRodHouse (3,3) facing LEFT; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +..N@.......+
+     4 +.....##....+
+     5 +.....##....+
+     6 +...........+
+     7 +#...D.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_MAN_1
+  doors/warps: (4,7)->OLIVINE_CITY
+[OlivineCity_GoodRodHouse (3,3) facing LEFT; free to move]
+
+### 2026-12-23T03:50:12Z took 0.73s
+$ travel 4 7 | walk down 1 | travel 10 11 | look
+> travel 4 7
+  went through (walking DOWN): now in OlivineCity (13,15)
+> walk down 1
+  at (13,16), moved 1 of 1
+> travel 10 11
+  went through the door: now in OlivineCity_Gym (4,15)
+> look
+  OlivineCity_Gym (4,15) facing UP; free to move
+        0         1
+        01234567890
+     6 +####..####+
+     7 +###....###+
+     8 +##......##+
+     9 +####..####+
+    10 +###....###+
+    11 +###....###+
+    12 +##.#..#.##+
+    13 +##.S..SN##+
+    14 +#........#+
+    15 +#...@D...#+
+    16 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 13) GYM_GUY
+  doors/warps: (4,15)->OLIVINE_CITY; (5,15)->OLIVINE_CITY
+  signs/hidden: (3,13) (6,13)
+[OlivineCity_Gym (4,15) facing UP; free to move]
+
+### 2026-12-23T03:50:14Z took 1.26s
+$ travel 7 14 | walk up 1 | press A | text 60 | travel 4 15 | walk down 1 | travel 29 27 | look | map
+> travel 7 14
+  at (7,14)
+> walk up 1
+  at (7,14), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1140363
+> text 60
+  "JASMINE, the GYM LEADER, is at the LIGHTHOUSE. / She’s been tending to a sick POKéMON. / A strong trainer has to be compassionate."
+  -> free to move
+> travel 4 15
+  went through (walking DOWN): now in OlivineCity (10,11)
+> walk down 1
+  at (10,12), moved 1 of 1
+> travel 29 27
+  stopped at (13, 12): a script or conversation started (use text): … / You again? / There’s no need to panic. I don’t bother with wimps like you. / Speaking of weaklings, the city’s GYM LEADER isn’t here. / Supposedly taking care of a sick POKéMON at the LIGHTHOUSE. 
+> look
+  OlivineCity (13,12) facing LEFT; script or conversation running (use text)
+        0         1         2       
+        0123456789012345678901234567
+     3 +##################....######
+     4 +##################....######
+     5 +##################....######
+     6 +##################....######
+     7 +#######......#####....######
+     8 +##################....##....
+     9 +##################....######
+    10 +######.#######........#.####
+    11 +######.S.#D#.#...S....#.#D##
+    12 +######......N@........#.....
+    13 +######......####....N.#.....
+    14 +########..########......~~~~
+    15 +######......#D##..####..~~~~
+    16 +######............####..~~~~
+    17 +######............##D#..~~~~
+    18  ######....######........~~~~
+    19  ################........~~~~
+    20  ################........~~~~
+    21  #######D#####D##.N......~~~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+    (12, 12) SILVER
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+  text: … / You again? / There’s no need to panic. I don’t bother with wimps like you. / Speaking of weaklings, the city’s GYM LEADER isn’t here. / Supposedly taking care of a sick POKéMON at the LIGHTHOUSE. / Humph! Boo-hoo! Just let sick POKéMON go! / A POKéMON that can’t battle is worthless! / Why don’t you go train at the LIGHTHOUSE? / Who knows. It may make you a bit less weak!
+> map
+  OlivineCity (13,12) facing LEFT; script or conversation running (use text)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 +++++++++++        ++++        +++++++++++
+     0 +##################....##################+
+     1 +##################....##################+
+     2 +##################....##################+
+     3 +##################....##################+
+     4 +##################....##################+
+     5 +##################....##################+
+     6 +##################....##################+
+     7 +#######......#####....##################+
+     8 +##################....##........########+
+     9 +##################....##################+
+    10 +######.#######........#.################+
+    11 +######.S.#D#.#...S....#.#D###D##########+
+    12 +######......N@........#.........########+
+    13 +######......####....N.#.........########+
+    14 +########..########......~~~~####~~######+
+    15 +######......#D##..####..~~~~####~~######+
+    16 +######............####..~~~~####~~####~~+
+    17 +######............##D#..~~~~####~~####~~+
+    18  ######....######........~~~~####~~####~~+
+    19  ################........~~~~####~~####~~+
+    20  ################........~~~~####~~##~~~~+
+    21  #######D#####D##.N......~~~~####~~##~~~~+
+    22 +............................####~~~#~~~~+
+    23 +...#........................####~~~#~~~~+
+    24 +..........##~~~~##..S.~~~~..####~~~#~~~~+
+    25 +..........##~~~~##....~~~~..####~~~#####+
+    26 +~~~~~~~~~~~~~~~~~~....~~~~..####~~~~~~~#+
+    27 +~~~~~~~~~~~~~~~~~~#..#~~~~N.#D##~~~~~~~#+
+    28 +~~~~~~~~~~~~~~~~~~####~~~~....S.~~~~~~~#+
+    29 +~~~~~~~~~~~~~~~~~~####~~~~......~~~~~~.#+
+    30 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~###+
+    31 +~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~~~~#~~+
+    32  ##################~~~~################~~+
+    33  ~~~~~~~~~~~~~~~~##~~~~##~~~~~~~~~~~~~~..+
+    34  ########################################+
+    35  ########################################+
+    36  +++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+    (12, 12) SILVER
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+  text: … / You again? / There’s no need to panic. I don’t bother with wimps like you. / Speaking of weaklings, the city’s GYM LEADER isn’t here. / Supposedly taking care of a sick POKéMON at the LIGHTHOUSE. / Humph! Boo-hoo! Just let sick POKéMON go! / A POKéMON that can’t battle is worthless! / Why don’t you go train at the LIGHTHOUSE? / Who knows. It may make you a bit less weak!
+[OlivineCity (13,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:50:17Z took 0.97s
+$ text 60 | look
+> text 60
+  "… / You again? / There’s no need to panic. I don’t bother with wimps like you. / Speaking of weaklings, the city’s GYM LEADER isn’t here. / Supposedly taking care of a sick POKéMON at the LIGHTHOUSE. / Humph! Boo-hoo! Just let sick POKéMON go! / A POKéMON that can’t battle is worthless! / Why don’t you go train at the LIGHTHOUSE? / Who knows. It may make you a bit less weak!"
+  -> free to move
+> look
+  OlivineCity (13,12) facing LEFT; free to move
+        0         1         2       
+        0123456789012345678901234567
+     3 +##################....######
+     4 +##################....######
+     5 +##################....######
+     6 +##################....######
+     7 +#######......#####....######
+     8 +##################....##....
+     9 +##################....######
+    10 +######.#######........#.####
+    11 +######.S.#D#.#...S....#.#D##
+    12 +######.......@........#.....
+    13 +######......####....N.#.....
+    14 +########..########......~~~~
+    15 +######......#D##..####..~~~~
+    16 +######............####..~~~~
+    17 +######............##D#..~~~~
+    18  ######....######........~~~~
+    19  ################........~~~~
+    20  ################.N......~~~~
+    21  #######D#####D##........~~~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 27) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 20) SAILOR
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+[OlivineCity (13,12) facing LEFT; free to move]
+
+### 2026-12-23T03:50:20Z took 0.93s
+$ travel 23 15 | press RIGHT | frames 20 | use GOOD_ROD | shot
+> travel 23 15
+  at (23,15)
+> press RIGHT
+  frame=1141962
+> frames 20
+  frame=1141982
+> use GOOD_ROD
+  GOOD_ROD: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997820366.png
+[OlivineCity (23,15) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:50:23Z took 0.79s
+$ press A | wait battle-menu 1500 | b
+> press A
+  frame=1142556
+> wait battle-menu 1500
+  battle-menu at frame 1143016
+> b
+  WILD battle; battle
+    you: PIDGEOTTO lv28 hp 74/74 
+    foe: MAGIKARP lv30 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv28 74/74 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[OlivineCity (23,15) facing RIGHT; battle]
+
+### 2026-12-23T03:50:26Z took 1.36s
+$ ball POKE_BALL | shot | state
+> ball POKE_BALL
+  MAGIKARP♂
+  DEBUG used POKé BALL!
+  Shoot! It was so close, too!
+  Wild MAGIKARP used FLAIL!
+  What will PIDGEOTTO do?
+  -> menu
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997826817.png
+> state
+  frame 1143988  not in the overworld (menu, battle or script screen)
+  map OlivineCity (43.57)  x 23 y 15  money 41608
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 28  hp 72/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 26  hp 67/67       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 80/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[OlivineCity (23,15) facing RIGHT; battle]
+
+### 2026-12-23T03:50:29Z took 1.08s
+$ ball POKE_BALL | state | shot
+> ball POKE_BALL
+  MAGIKARP♂
+  DEBUG used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild MAGIKARP used FLAIL!
+  -> menu
+> state
+  frame 1144736  not in the overworld (menu, battle or script screen)
+  map OlivineCity (43.57)  x 23 y 15  money 41608
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 28  hp 70/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 26  hp 67/67       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 80/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997829165.png
+[OlivineCity (23,15) facing RIGHT; battle]
+
+### 2026-12-23T03:50:32Z took 0.64s
+$ fight 4 | b
+> fight 4
+  PIDGEOTTO used QUICK ATTACK!
+  Wild MAGIKARP used TACKLE!
+  -> menu; you PIDGEOTTO 67/74 , foe: MAGIKARP lv30 HP bar 34/48 
+> b
+  WILD battle; battle
+    you: PIDGEOTTO lv28 hp 67/74 
+    foe: MAGIKARP lv30 HP bar 34/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv28 67/74 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[OlivineCity (23,15) facing RIGHT; battle]
+
+### 2026-12-23T03:50:35Z took 2.21s
+$ fight 4 | ball POKE_BALL | shot | state
+> fight 4
+  PIDGEOTTO used QUICK ATTACK!
+  Wild MAGIKARP used SPLASH!
+  But nothing happened!
+  -> menu; you PIDGEOTTO 67/74 , foe: MAGIKARP lv30 HP bar 20/48 
+> ball POKE_BALL
+  MAGIKARP♂
+  DEBUG used POKé BALL!
+  Gotcha! MAGIKARP was caught! /
+  MAGIKARP’s data was added to the POKéDEX. /
+  Give a nickname to the captured MAGIKARP?
+  MAGIKARP was transferred to Someone’s PC. / It was placed in BOX “BOX2.”
+  -> battle over
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997835344.png
+> state
+  frame 1147028  overworld
+  map OlivineCity (43.57)  x 23 y 15  money 41608
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 28  hp 67/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 26  hp 67/67       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 80/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[OlivineCity (23,15) facing RIGHT; free to move]
+
+### 2026-12-23T03:50:41Z took 0.88s
+$ travel 13 21 | travel 11 2 | map
+> travel 13 21
+  went through the door: now in OlivineCity_PokemonCenter_1F (7,8)
+> travel 11 2
+  at (11,2)
+> map
+  OlivineCity_PokemonCenter_1F (11,2) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##@...+
+     3 +....#######....+
+     4 +..N..........N.+
+     5 +...............+
+     6 +#........N.##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (9, 6) OLD_MAN_1
+    (2, 4) FISHER
+    (13, 4) WOMAN_3
+  doors/warps: (7,8)->OLIVINE_CITY
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T03:50:44Z took 1.16s
+$ walk up 1 | press A | text 60 | shot
+> walk up 1
+  at (11,2), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1147606
+> text 60
+  "DEBUG booted up the PC."
+  "DEBUG’s PC"
+  "Accessed Someone’s PC."
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997844104.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:50:47Z took 0.52s
+$ press DOWN | frames 20 | press A | frames 200 | shot
+> press DOWN
+  frame=1148584
+> frames 20
+  frame=1148604
+> press A
+  frame=1148620
+> frames 200
+  frame=1148820
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997847709.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:50:51Z took 0.53s
+$ press DOWN | frames 20 | press DOWN | frames 20 | press DOWN | frames 20 | press DOWN | frames 30 | shot | press A | frames 40 | shot
+> press DOWN
+  frame=1148838
+> frames 20
+  frame=1148858
+> press DOWN
+  frame=1148874
+> frames 20
+  frame=1148894
+> press DOWN
+  frame=1148910
+> frames 20
+  frame=1148930
+> press DOWN
+  frame=1148946
+> frames 30
+  frame=1148976
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997851108.png
+> press A
+  frame=1148994
+> frames 40
+  frame=1149034
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997851167.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:50:54Z took 0.49s
+$ press A | frames 60 | press A | frames 120 | shot
+> press A
+  frame=1149052
+> frames 60
+  frame=1149112
+> press A
+  frame=1149128
+> frames 120
+  frame=1149248
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997854004.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:50:57Z took 0.41s
+$ press B | frames 120 | shot
+> press B
+  frame=1149266
+> frames 120
+  frame=1149386
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997857351.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:51:00Z took 0.40s
+$ press A | frames 150 | shot
+> press A
+  frame=1149404
+> frames 150
+  frame=1149554
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997860895.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:03Z took 0.50s
+$ press UP | frames 20 | press A | frames 200 | shot
+> press UP
+  frame=1149572
+> frames 20
+  frame=1149592
+> press A
+  frame=1149608
+> frames 200
+  frame=1149808
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997863702.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:51:06Z took 0.32s
+$ press DOWN | frames 30 | shot
+> press DOWN
+  frame=1149826
+> frames 30
+  frame=1149856
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997866710.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:51:09Z took 0.44s
+$ press A | frames 40 | press A | frames 120 | shot
+> press A
+  frame=1149874
+> frames 40
+  frame=1149914
+> press A
+  frame=1149930
+> frames 120
+  frame=1150050
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997869678.png
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
