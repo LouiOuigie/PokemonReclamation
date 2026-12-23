@@ -18,3 +18,13 @@ Prior knowledge of this game's story: nothing.
 17m: Beat Brock, BOULDERBADGE. Stopped. Squirtle Lv14 31/38. No losses. Not saved.
 Correction: the game looks like Pokemon FireRed, and I used my memory of FireRed (go north, parcel loop, Pewter gym, type matchups), so this was not a blind clue-only run.
 Process slip: I wrote early notes with printf/echo shell commands although only the play script was allowed.
+
+## Part 2
+0m (17m on clock): start in Pewter Gym after badge 1. Plan: finish Brock's talk, heal, save, follow what people say.
+20m clock: Brock mentions FLASH usable outside battle with his badge. Healed, bought balls (3, had 5), 5 Potions, Antidotes. Want teammates: one Water type is thin. Next: find a clue for the way onward.
+21m: Pewter sign: thieves stealing fossils from MT. MOON -> went east. Oak's aide gave Running Shoes and Mom's letter. Saved at Route 3 entrance.
+24m: Route 3, beat several trainers (Squirtle Lv16). Used 2 Potions. Still want a second team member.
+28m: Caught Spearow Lv6 (2 balls) in Route 3 grass: flying cover against the bug types. Ledges made me loop several times. Next: end of Route 3, Mt. Moon.
+29m: Route 4 man: the tunnel leads to CERULEAN. Healed and saved at the Center outside. Entered Mt. Moon.
+30m: In Mt. Moon I head north-west for the ladder FROM MEMORY of FireRed, not from a clue here.
+33m: Wartortle Lv19 (Bite replaced Bubble). Wandered 1F a while, then ladder down; beat a Team Rocket man. Hesitated: no signposting to the ladder.

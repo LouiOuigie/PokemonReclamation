@@ -88,6 +88,25 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 
 Each player has `commands.log` (every command, its output and seconds), `notes.md` (their own words, with the line naming their model left out) and one folder per checkpoint holding `session.json` and `state.ss`. The ROM is not included: rebuild it at `6d1c11ca` with `tools/reclamation.py rebuild-all summons league --no-release`, copy a checkpoint folder to `.reclamation/emu/NAME`, and run commands from the project root.
 
+# Third wave, 2026-12-23
+
+Louie started these alongside `river`'s full Kanto journey. All are blind. `larch`, `maple` and `sorrel` play `b429df5f` from debug starts; `river` stays on `6d1c11ca`.
+
+| Session | Start -> goal | Result so far |
+|---|---|---|
+| `larch` | `reclamation`, full party (57-64) -> the ending | Beat Max first try, 1 Revive used, saw the whole ending |
+| `maple` | Same, but only Ampharos, Gyarados and Piloswine | Lost twice. First try: no items used. Second: beat four, lost to a revived Lapras with Blaze still unseen |
+| `sorrel` | `icepath`, Mahogany -> next new town | Out of ideas in Ice Path 1F after 12 min, 0 losses |
+| `river` | Boulder Badge save -> next badge | Still playing |
+
+- **The stolen team's refusals happen, but fast players miss them.** `larch` and `maple` did not mention any at first. The supervisor replayed their exact inputs and read the battle text: Nidoking "looked over" once in `maple`'s first battle, and Jolteon, Snorlax and Lapras refused in `larch`'s. Told to read every message, `maple` noticed them unprompted and called it the best moment.
+- `larch` thought it was odd that Lapras came back. Max had used a Revive; the message passed unseen.
+- `larch` found no way out of the hideout after the ending. The supervisor walked a copy as far as B1F: the way is open, by B2F and round through B3F.
+- **Help given to `maple` after its first loss:** a reminder that the bag's items may be used, and to read every battle message.
+- `sorrel` wanted a line in Mahogany pointing to the next town, and an exit to aim for in Ice Path.
+
+---
+
 # Second wave, 2026-12-23
 
 Louie started this wave after the first-hour report. `river`, `flint` and `wren` play the build above, `6d1c11ca` (`river` uses its normal game ROM). `hazel`, `birch` and `rowan` play `b429df5f`, where Route 30's sign reads "MR. POKeMON'S HOUSE / UP THE PATH TO THE RIGHT!".
