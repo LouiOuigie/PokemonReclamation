@@ -126,11 +126,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `laurel` | Summons with Chikorita, route-finder, plays as a collector -> first new badge | Zephyr Badge in 15 min, second try: Pidgey 14, Geodude 12, Chikorita 10, Butterfree 10, Zubat 6, Spinarak 5. `laurel/end/` |
 | `laurel`, second part | Zephyr Badge save, a fresh player -> next badge | Hive Badge in 12 min, second try against Bugsy: Pidgeotto 19, Bayleef 19, Geodude 16, Butterfree 14, Zubat 9, Egg. `laurel/end-3/` |
 | `laurel`, third part | A fresh player, not told of `wren`'s losses -> next badge | Plain Badge in 10 min, second try against Whitney: Bayleef 23, Geodude 21, Pidgeotto 20, Butterfree 14, Zubat 11, Egg. `laurel/end-4/`. Continues |
-| `laurel`, fourth part | A fresh player -> next badge | Fog Badge in 12 min, Morty on the first try with 3 Revives, 0 losses: Pidgeotto 26, Bayleef 26, Geodude 24, Zubat 16, Butterfree 15, Egg. `laurel/end-5/`. Paused to keep the Johto journeys near their 30% share |
+| `laurel`, fourth part | A fresh player -> next badge | Fog Badge in 12 min, Morty on the first try with 3 Revives, 0 losses: Pidgeotto 26, Bayleef 26, Geodude 24, Zubat 16, Butterfree 15, Egg. `laurel/end-5/`. Continues |
 | `alder` | Ice Path from its second floor (`juniper`'s save, walked down by the route-finder), blind | Out of ideas on the boulder floors after 18 min, 0 losses. `alder/end/` |
 | `poplar` | `icepath`, blind, same words plus one line of route advice | Out of ideas on Ice Path 1F after 21 min, 0 losses. Followed the advice across the big sheet by about 14 min, then stuck on a second patch of ice. `poplar/end/` |
 | `sedge` | `blackthorn` on `23c45f4f`, route-finder, must build its own six around status moves and defence, at most one of the five supplied -> eighth badge, then the League | Running |
-| `osier` | `icepath` on `23c45f4f`, blind, given the new Ice Path entry from `docs/player/faq.md` | Running |
+| `osier` | `icepath` on `23c45f4f`, blind, given the new Ice Path entry from `docs/player/faq.md` | Out of ideas on Ice Path 1F after 17 min, 0 losses. Reached the big sheet at about 13 min and left it on the east side, then could not find the gap. `osier/end/` |
 | `linden` | `reclamation` on `23c45f4f`, blind, only Typhlosion 64, Sudowoodo 58 and Noctowl 57: the half of the party `maple` left out. Told from the start that items may be used and to read each message -> the ending | Running |
 | `yarrow` | `radiotower` on `23c45f4f`, blind, the same words as `cedar` | Running |
 | `cedar` | `radiotower`, blind -> settle the trouble in Goldenrod | Found the false Director, the Basement Key and the warehouse, beat Silver; out of ideas at the shutter switches after 24 min, 0 losses. `cedar/end/` |
@@ -150,7 +150,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - `laurel` and `briar` also met a beaten Gym trainer standing in the one-tile corridor there. Both left the Gym and came back, which resets it, and did not find the west side. It cost them little.
 - The machine restarted at 03:11 UTC with six players running. Nothing was lost (`*/cut-*`); all six resumed from the same frame about a minute later.
 - The route-finder also reached the B1F ladder from `poplar`'s last position. **Ice Path so far: five blind players, 78 active minutes, none through.** Four tried the first floor (one with advice), one the second.
-- **Decided: Ice Path stays as it is.** Louie, sent a playtest ROM of `23c45f4f` that opens in Mahogany, wrote: "Ice path looks fine to me". No more players will be sent there for this question; `osier`, already running, finishes its check of the FAQ hint.
+- **Decided: Ice Path stays as it is.** Louie, sent a playtest ROM of `23c45f4f` that opens in Mahogany, wrote: "Ice path looks fine to me". No more players will be sent there for this question; `osier`'s check of the FAQ hint: Mahogany and Route 44 were clear, nothing misled it, and two things were missing: the way from the entrance to the big sheet, and how to recognise the gap. The shortest way is in `osier/supervisor-check/route.log`.
 
 ---
 
