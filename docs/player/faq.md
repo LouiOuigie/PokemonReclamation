@@ -110,6 +110,25 @@ It is meant to be the hardest part of Johto. If you came straight from the last 
 
 </details>
 
+### I'm stuck in the hideout under Mahogany Town.
+
+The locked doors need passwords, and the Rockets on the lowest floor know them. Battle them and listen to what they say afterwards. The diamond-shaped tiles on the floor take you between floors.
+
+<details>
+<summary>Show me the way down</summary>
+
+On the second floor down, follow the corridor to the right, past the locked door. Near its end there is a gap in the wall below you. Go down through it, right along the bottom, then up to the next diamond-shaped tile.
+
+</details>
+
+<details>
+<summary>Show me who knows the passwords</summary>
+
+1. The boss's room on the lowest floor needs **two** passwords. Two of the Rockets on that floor each know one.
+2. The locked door on the floor above needs another. After the battle in the boss's room, talk to the **Murkrow** there.
+
+</details>
+
 ### How do the switches under Goldenrod work?
 
 The **order** matters, not just which switches are on. Most shutters open and close out of sight. The Rockets down there talk about it, so listen to them after you beat them.
