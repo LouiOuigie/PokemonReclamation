@@ -32,3 +32,7 @@ Prior knowledge of this game's story: nothing
 - [27m] Elm phoned in a panic, line went dead -> hurry to New Bark. At Cherrygrove east exit, red-haired rival (???) battled me (Chikorita L5). Won.
 - [29m] Elm: police matter (rival SILVER stole a Pokemon). CLUE: nearest GYM is in VIOLET CITY, north of ROUTE 30 and ROUTE 31. Next: Violet City.
 - [31m] Cyndaquil L13, healed at Cherrygrove. Heading Route 30 -> Route 31 -> Violet City.
+- [34m] Reached VIOLET CITY via Route 31 gatehouse, L13. Healing, then the Gym. Small hesitation: ledge gap just before the gatehouse.
+- [36m] Violet Gym: two trainers beaten (Spearow, Pidgeys), used 1 Potion at 2 HP. Cyndaquil L14 knows EMBER. Next: heal, then FALKNER.
+- [38m] LOSS 3 overall (1st vs FALKNER): Noctowl L14 beat Quilava L14 after all Potions; its HP seemed to come back mid-fight. Next: buy Potions, retry.
+- [39m] GOAL: ZEPHYRBADGE from FALKNER (2nd try; Ember burn, 1 Potion; Falkner heals Noctowl with a Potion). Quilava L15 18/43. Stopped in post-badge dialogue. Not saved. wren-452574.png

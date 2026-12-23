@@ -63,6 +63,10 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 - Concluded: a signposting problem, not a blocked map. `pine` and `cove` share `moss`'s save, so these are four players but only two separate journeys to Route 30.
 - **Hint given:** after it stopped, `wren` was told to take the right-hand path at that sign. `wren/end/` is its save from before the hint. Everything later is assisted.
 
+### After the hint
+
+`wren` (assisted) reached Mr. Pokemon's house about a minute after the fork, delivered the egg, beat the red-haired rival and earned the Zephyr Badge from Falkner on its second try: Quilava Lv15, 17 more minutes, 1 more loss. It wrote that the hint alone was enough, and wanted a sign to Violet City on Route 31.
+
 ## First set, notes
 
 **Seen in the logs and saves**
