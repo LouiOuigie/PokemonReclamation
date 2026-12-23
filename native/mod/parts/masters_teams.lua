@@ -4,7 +4,7 @@
 -- script specials are parts/masters.lua's.
 --
 -- Hooked where every trainer battle gets its party, Trainers.foeFromId.
--- Not ported: vs_seeker.c's level boost for JOHTO's rematch teams.
+-- JOHTO's VS Seeker rematch teams are parts/rematches.lua's.
 return function(mod, ctx)
   local Trainers = require("src.core.game3.scripting.trainers")
   local Prize = require("src.core.game3.battle.prize")

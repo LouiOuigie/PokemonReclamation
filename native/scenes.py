@@ -86,4 +86,6 @@ SCENES = [
          notes='the whole chain and three endings; not walked between towns'),
     dict(name='mt-mortar', what="The Karate King's followers, the boulder and Tyrogue", driver='scene_mt_mortar',
          start='scenario mtmortar', status='passes', notes='upper floor and basement not tested'),
+    dict(name='rematches', what="Johto's VS SEEKER rematches", driver='scene_rematches', start='scenario violetcity',
+         status='passes', notes="the ROM's own table; badges and League flags set by hand; no double-battle rematch"),
 ]

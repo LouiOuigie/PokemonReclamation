@@ -61,11 +61,13 @@ return function(mod, ctx)
     return nextFn(trainerId)
   end)
 
-  ctx.special("CountBeatenMastersLeaders", function()
+  local function beatenLeaders()
     local n = 0
     for _, id in ipairs(LEADERS) do if beaten(id) then n = n + 1 end end
     return n
-  end)
+  end
+  ctx.special("CountBeatenMastersLeaders", beatenLeaders)
+  ctx.exports.beatenMastersLeaders = beatenLeaders -- parts/rematches.lua
 
   -- For LANCE: the names still to beat, three to a line, in gStringVar4; how many.
   ctx.special("BufferMastersLeadersLeft", function(script, adapters)
