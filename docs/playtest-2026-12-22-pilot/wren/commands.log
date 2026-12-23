@@ -38393,3 +38393,728 @@ $ auto 4
   -> battle over
 [OlivineLighthouse_2F (14,8) facing UP; free to move]
 
+### 2026-12-23T03:43:31Z took 0.46s
+$ goto 5 3 | look
+> goto 5 3
+  went through a door or stairs: now in OlivineLighthouse_3F (5,3)
+> look
+  OlivineLighthouse_3F (5,3) facing LEFT; free to move
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +####################
+     1 +####.###.###.#######
+     2 +####..##NN##....####
+     3 +####.@##..##.D..####
+     4 +##....##..##......##
+     5 +##....##.D##.N....##
+     6 +##..##########....##
+     7 +##..##########....##
+     8 +##..##########....##
+     9 +##.N##########....##
+    10 +##..##########....##
+    11 +##..##########....##
+    12 +##....######......##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 2) SAILOR TRAINER sight 1
+    (13, 5) GENTLEMAN TRAINER sight 4
+    (3, 9) YOUNGSTER TRAINER sight 3
+    (8, 2) ITEM_BALL
+  doors/warps: (5,3)->OLIVINE_LIGHTHOUSE_2F; (13,3)->OLIVINE_LIGHTHOUSE_4F; (9,5)->OLIVINE_LIGHTHOUSE_4F
+[OlivineLighthouse_3F (5,3) facing LEFT; free to move]
+
+### 2026-12-23T03:43:32Z took 0.51s
+$ goto 13 3 | look
+> goto 13 3
+  stopped at (3, 6): a script or conversation started (use text): Why are you here? Are you just going to gawk? I suggest that you leave!
+> look
+  OlivineLighthouse_3F (3,6) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +####.###.###.#####
+     2 +####..##NN##....##
+     3 +####.D##..##.D..##
+     4 +##....##..##......
+     5 +##....##.D##.N....
+     6 +##.@##########....
+     7 +##.N##########....
+     8 +##..##########....
+     9 +##..##########....
+    10 +##..##########....
+    11 +##..##########....
+    12 +##....######......
+    13 +##....######......
+    14 +####............##
+    15 +####............##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 2) SAILOR TRAINER sight 1
+    (13, 5) GENTLEMAN TRAINER sight 4
+    (3, 7) YOUNGSTER TRAINER sight 3
+    (8, 2) ITEM_BALL
+  doors/warps: (5,3)->OLIVINE_LIGHTHOUSE_2F; (13,3)->OLIVINE_LIGHTHOUSE_4F; (9,5)->OLIVINE_LIGHTHOUSE_4F
+  text: Why are you here? Are you just going to gawk? I suggest that you leave!
+[OlivineLighthouse_3F (3,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:43:35Z took 1.72s
+$ text 40 | wait battle-menu 1500 | auto 4
+> text 40
+  "Why are you here? Are you just going to gawk? I suggest that you leave!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1849370
+> auto 4
+  QUILAVA used FLAME WHEEL!
+  Foe PIDGEY fainted! /
+  QUILAVA gained 159 EXP. Points! /
+  HYPNO gained 159 EXP. Points! /
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[OlivineLighthouse_3F (3,6) facing DOWN; battle]
+
+### 2026-12-23T03:43:41Z took 4.55s
+$ auto 4 | auto 4 | auto 4 | auto 4 | state
+> auto 4
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO sent out PIDGEY!
+  PIDGEY♂
+  What will QUILAVA do?
+  QUILAVA used FLAME WHEEL!
+  Foe PIDGEY fainted! /
+  QUILAVA gained 147 EXP. Points! /
+  HYPNO gained 147 EXP. Points! /
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO sent out PIDGEY!
+  PIDGEY♂
+  What will QUILAVA do?
+  QUILAVA used FLAME WHEEL!
+  Foe PIDGEY fainted! /
+  QUILAVA gained 169 EXP. Points! /
+  HYPNO gained 169 EXP. Points! /
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO sent out PIDGEY!
+  PIDGEY♂
+  What will QUILAVA do?
+  QUILAVA used FLAME WHEEL!
+  Foe PIDGEY fainted! /
+  QUILAVA gained 147 EXP. Points! /
+  HYPNO gained 147 EXP. Points! /
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO is about to use PIDGEY. / Will DEBUG change POKéMON?
+  BIRD KEEPER THEO sent out PIDGEY!
+  PIDGEY♂
+  What will QUILAVA do?
+  QUILAVA used FLAME WHEEL!
+  Foe PIDGEY fainted! /
+  QUILAVA gained 147 EXP. Points! /
+  HYPNO gained 147 EXP. Points! /
+  Player defeated BIRD KEEPER THEO! /
+  You really are concerned…
+  DEBUG got ¥600 for winning! /
+  -> battle over
+> state
+  frame 1854444  overworld
+  map OlivineLighthouse_3F (43.67)  x 3 y 6  money 21696
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 58/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 24  hp 68/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 79/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 36  hp 127/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 28  hp 86/86     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineLighthouse_3F (3,6) facing DOWN; free to move]
+
+### 2026-12-23T03:43:43Z took 0.77s
+$ goto 13 3 | look
+> goto 13 3
+  stopped at (14, 5): a script or conversation started (use text): I travel the world to train my POKéMON. I wish to battle with you.
+> look
+  OlivineLighthouse_3F (14,5) facing UP; script or conversation running (use text)
+       0         1         2
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ####.###.###.#######+
+     2 ####..##NN##....####+
+     3 ####.D##..##.D..####+
+     4 ##....##..##......##+
+     5 ##....##.D##.N@...##+
+     6 ##..##########....##+
+     7 ##.N##########....##+
+     8 ##..##########....##+
+     9 ##..##########....##+
+    10 ##..##########....##+
+    11 ##..##########....##+
+    12 ##....######......##+
+    13 ##....######......##+
+    14 ####............####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 2) SAILOR TRAINER sight 1
+    (13, 5) GENTLEMAN TRAINER sight 4
+    (3, 7) YOUNGSTER TRAINER sight 3
+    (8, 2) ITEM_BALL
+  doors/warps: (5,3)->OLIVINE_LIGHTHOUSE_2F; (13,3)->OLIVINE_LIGHTHOUSE_4F; (9,5)->OLIVINE_LIGHTHOUSE_4F
+  text: I travel the world to train my POKéMON. I wish to battle with you.
+[OlivineLighthouse_3F (14,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:43:45Z took 1.23s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "I travel the world to train my POKéMON. I wish to battle with you."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1855837
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv33 hp 58/85 
+    foe: GROWLITHE lv28 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 15 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv33 58/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv24 68/68 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 127/155 
+    party 6: HYPNO lv28 86/86 
+    last text: What will QUILAVA do?
+[OlivineLighthouse_3F (14,5) facing UP; battle]
+
+### 2026-12-23T03:43:49Z took 2.05s
+$ auto 2 | auto 2 | auto 2 | state
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE used EMBER!
+  It’s not very effective…
+  What will QUILAVA do?
+  -> menu; you QUILAVA 52/85 , foe: GROWLITHE lv28 HP bar 28/48 
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE used LEER!
+  QUILAVA’s DEFENSE fell!
+  -> menu; you QUILAVA 52/85 , foe: GROWLITHE lv28 HP bar 9/48 
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE fainted! /
+  QUILAVA gained 273 EXP. Points! /
+  HYPNO gained 273 EXP. Points! /
+  HYPNO grew to LV. 29! /
+  HYPNO is trying to learn MEDITATE. /
+  But, HYPNO can’t learn more than four moves. /
+  Delete a move to make room for MEDITATE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> auto 2
+  Delete a move to make room for MEDITATE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> auto 2
+  Delete a move to make room for MEDITATE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 1857707  not in the overworld (menu, battle or script screen)
+  map OlivineLighthouse_3F (43.67)  x 14 y 5  money 21696
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 52/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 24  hp 68/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 79/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 36  hp 127/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 29  hp 89/89     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineLighthouse_3F (14,5) facing UP; battle]
+
+### 2026-12-23T03:43:50Z took 0.59s
+$ learn no | text 40 | look
+> learn no
+  HYPNO did not learn MEDITATE. /
+  GENTLEMAN PRESTON is about to use GROWLITHE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 40
+  -> a battle started (b shows it)
+> look
+  OlivineLighthouse_3F (14,5) facing UP; battle
+       0         1         2
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ####.###.###.#######+
+     2 ####..##NN##....####+
+     3 ####.D##..##.D..####+
+     4 ##....##..##......##+
+     5 ##....##.D##.N@...##+
+     6 ##..##########....##+
+     7 ##.N##########....##+
+     8 ##..##########....##+
+     9 ##..##########....##+
+    10 ##..##########....##+
+    11 ##..##########....##+
+    12 ##....######......##+
+    13 ##....######......##+
+    14 ####............####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 2) SAILOR TRAINER sight 1
+    (13, 5) GENTLEMAN TRAINER sight 4
+    (3, 7) YOUNGSTER TRAINER sight 3
+    (8, 2) ITEM_BALL
+  doors/warps: (5,3)->OLIVINE_LIGHTHOUSE_2F; (13,3)->OLIVINE_LIGHTHOUSE_4F; (9,5)->OLIVINE_LIGHTHOUSE_4F
+  text: ?È 29 ♂
+[OlivineLighthouse_3F (14,5) facing UP; battle]
+
+### 2026-12-23T03:43:55Z took 3.89s
+$ wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | state
+> wait battle-menu 1500
+  battle-menu at frame 1858631
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE used EMBER!
+  It’s not very effective…
+  -> menu; you QUILAVA 46/85 , foe: GROWLITHE lv28 HP bar 33/48 
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE used EMBER!
+  It’s not very effective…
+  -> menu; you QUILAVA 40/85 , foe: GROWLITHE lv28 HP bar 20/48 
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE used ODOR SLEUTH!
+  Foe GROWLITHE identified QUILAVA!
+  -> menu; you QUILAVA 40/85 , foe: GROWLITHE lv28 HP bar 7/48 
+  QUILAVA used AERIAL ACE!
+  Foe GROWLITHE fainted! /
+  QUILAVA gained 273 EXP. Points! /
+  HYPNO gained 273 EXP. Points! /
+  Player defeated GENTLEMAN PRESTON! /
+  …sigh… I must train some more…
+  DEBUG got ¥2016 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> state
+  frame 1862085  overworld
+  map OlivineLighthouse_3F (43.67)  x 14 y 5  money 23712
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 40/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 24  hp 68/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 79/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 36  hp 127/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 29  hp 89/89     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineLighthouse_3F (14,5) facing UP; free to move]
+
+### 2026-12-23T03:43:57Z took 0.36s
+$ goto 13 3 | look
+> goto 13 3
+  went through a door or stairs: now in OlivineLighthouse_4F (13,3)
+> look
+  OlivineLighthouse_4F (13,3) facing LEFT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####.###.###.#######+
+     2 +####..##...N....####+
+     3 +####..##.....@..####+
+     4 +##....##..##......##+
+     5 +##.D..##.D##......##+
+     6 +##..####..####....##+
+     7 +##..####.D####....##+
+     8 +##..##########....##+
+     9 +##..##########....##+
+    10 +##..##########....##+
+    11 +##..##########....##+
+    12 +##....######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 14) SAILOR TRAINER sight 3
+    (11, 2) LASS TRAINER sight 1
+  doors/warps: (13,3)->OLIVINE_LIGHTHOUSE_3F; (9,5)->OLIVINE_LIGHTHOUSE_3F; (3,5)->OLIVINE_LIGHTHOUSE_5F; (9,7)->OLIVINE_LIGHTHOUSE_5F
+[OlivineLighthouse_4F (13,3) facing LEFT; free to move]
+
+### 2026-12-23T03:43:59Z took 0.64s
+$ goto 3 5 | look
+> goto 3 5
+  stopped at (6, 14): a script or conversation started (use text): JASMINE must be worried sick about the POKéMON here. / She won’t even smile these days.
+> look
+  OlivineLighthouse_4F (6,14) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     5 +##.D..##.D##......##+
+     6 +##..####..####....##+
+     7 +##..####.D####....##+
+     8 +##..##########....##+
+     9 +##..##########....##+
+    10 +##..##########....##+
+    11 +##..##########....##+
+    12 +##....######......##+
+    13 +##....######......##+
+    14 +####..@N........####+
+    15 +####............####+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 14) SAILOR TRAINER sight 3
+    (11, 2) LASS TRAINER sight 1
+  doors/warps: (13,3)->OLIVINE_LIGHTHOUSE_3F; (9,5)->OLIVINE_LIGHTHOUSE_3F; (3,5)->OLIVINE_LIGHTHOUSE_5F; (9,7)->OLIVINE_LIGHTHOUSE_5F
+  text: JASMINE must be worried sick about the POKéMON here. / She won’t even smile these days.
+[OlivineLighthouse_4F (6,14) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:44:01Z took 1.05s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "JASMINE must be worried sick about the POKéMON here. / She won’t even smile these days."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1863321
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv33 hp 40/85 
+    foe: KRABBY lv28 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 15 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv33 40/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv24 68/68 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 127/155 
+    party 6: HYPNO lv29 89/89 
+    last text: What will QUILAVA do?
+[OlivineLighthouse_4F (6,14) facing UP; battle]
+
+### 2026-12-23T03:44:04Z took 1.99s
+$ switch WEEPINBELL | auto 1 | state
+> switch WEEPINBELL
+  KRABBY♂
+  QUILAVA, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe KRABBY used HARDEN!
+  Foe KRABBY’s DEFENSE rose!
+  -> menu; out now: WEEPINBELL 68/68
+> auto 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe KRABBY fainted! /
+  QUILAVA gained 172 EXP. Points! /
+  WEEPINBELL gained 172 EXP. Points! /
+  HYPNO gained 345 EXP. Points! /
+  SAILOR KENT is about to use KRABBY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 1864829  not in the overworld (menu, battle or script screen)
+  map OlivineLighthouse_4F (43.68)  x 6 y 14  money 23712
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 40/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 24  hp 68/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 79/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 36  hp 127/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 29  hp 89/89     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineLighthouse_4F (6,14) facing UP; battle]
+
+### 2026-12-23T03:44:07Z took 1.62s
+$ auto 1 | text 40 | goto 3 5 | look
+> auto 1
+  SAILOR KENT is about to use KRABBY. / Will DEBUG change POKéMON?
+  SAILOR KENT is about to use KRABBY. / Will DEBUG change POKéMON?
+  SAILOR KENT sent out KRABBY!
+  KRABBY♂
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe KRABBY fainted! /
+  WEEPINBELL gained 369 EXP. Points! /
+  HYPNO gained 369 EXP. Points! /
+  Player defeated SAILOR KENT! /
+  I can’t manage a smile either…
+  DEBUG got ¥960 for winning! /
+  -> battle over
+> text 40
+  -> free to move
+> goto 3 5
+  went through a door or stairs: now in OlivineLighthouse_5F (3,5)
+> look
+  OlivineLighthouse_5F (3,5) facing UP; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +####.###.###.#####
+     2 +####............##
+     3 +####....N.......##
+     4 +##....######......
+     5 +##.@..######......
+     6 +##..####..####....
+     7 +##..####.D####....
+     8 +##..##......##....
+     9 +##..##......##....
+    10 +##..##......##....
+    11 +##..##..N...##....
+    12 +##..##......##.N..
+    13 +##NS##......##....
+    14 +######......##..##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 11) SAILOR TRAINER sight 3
+    (8, 3) YOUNGSTER TRAINER sight 4
+    (15, 12) ITEM_BALL
+    (6, 15) ITEM_BALL
+    (2, 13) ITEM_BALL
+  doors/warps: (3,5)->OLIVINE_LIGHTHOUSE_4F; (9,7)->OLIVINE_LIGHTHOUSE_4F; (9,15)->OLIVINE_LIGHTHOUSE_6F
+  signs/hidden: (3,13)
+[OlivineLighthouse_5F (3,5) facing UP; free to move]
+
+### 2026-12-23T03:44:09Z took 0.33s
+$ goto 9 15 | look
+> goto 9 15
+  no way found from (3, 5) to (9,15): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[OlivineLighthouse_5F (3,5) facing UP; free to move]
+
+### 2026-12-23T03:44:12Z took 0.49s
+$ goto 3 5 | goto 9 7 | look
+> goto 3 5
+  at (4, 5): stepped off the warp at (3,5) without going through
+> goto 9 7
+  no way found from (4, 5) to (9,7): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[OlivineLighthouse_5F (4,5) facing RIGHT; free to move]
+
+### 2026-12-23T03:44:13Z took 0.39s
+$ goto 3 5 | look
+> goto 3 5
+  went through a door or stairs: now in OlivineLighthouse_4F (3,5)
+> look
+  OlivineLighthouse_4F (3,5) facing LEFT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +####.###.###.#####
+     2 +####..##...N....##
+     3 +####..##.....D..##
+     4 +##....##..##......
+     5 +##.@..##.D##......
+     6 +##..####..####....
+     7 +##..####.D####....
+     8 +##..##########....
+     9 +##..##########....
+    10 +##..##########....
+    11 +##..##########....
+    12 +##....######......
+    13 +##....######......
+    14 +####...N........##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 14) SAILOR TRAINER sight 3
+    (11, 2) LASS TRAINER sight 1
+  doors/warps: (13,3)->OLIVINE_LIGHTHOUSE_3F; (9,5)->OLIVINE_LIGHTHOUSE_3F; (3,5)->OLIVINE_LIGHTHOUSE_5F; (9,7)->OLIVINE_LIGHTHOUSE_5F
+[OlivineLighthouse_4F (3,5) facing LEFT; free to move]
+
+### 2026-12-23T03:44:24Z took 0.79s
+$ goto 9 7 | look
+> goto 9 7
+  stopped at (11, 3): a script or conversation started (use text): JASMINE is this city’s GYM LEADER. / I mean to bring her back with me. / Nobody had better get in my way!
+> look
+  OlivineLighthouse_4F (11,3) facing LEFT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####.###.###.#######+
+     2 +####..##...N....####+
+     3 +####..##...@.D..####+
+     4 +##....##..##......##+
+     5 +##.D..##.D##......##+
+     6 +##..####..####....##+
+     7 +##..####.D####....##+
+     8 +##..##########....##+
+     9 +##..##########....##+
+    10 +##..##########....##+
+    11 +##..##########....##+
+    12 +##....######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 14) SAILOR TRAINER sight 3
+    (11, 2) LASS TRAINER sight 1
+  doors/warps: (13,3)->OLIVINE_LIGHTHOUSE_3F; (9,5)->OLIVINE_LIGHTHOUSE_3F; (3,5)->OLIVINE_LIGHTHOUSE_5F; (9,7)->OLIVINE_LIGHTHOUSE_5F
+  text: JASMINE is this city’s GYM LEADER. / I mean to bring her back with me. / Nobody had better get in my way!
+[OlivineLighthouse_4F (11,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:44:26Z took 1.08s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "JASMINE is this city’s GYM LEADER. / I mean to bring her back with me. / Nobody had better get in my way!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1867821
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv33 hp 40/85 
+    foe: MARILL lv31 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 15 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv33 40/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv24 68/68 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 127/155 
+    party 6: HYPNO lv29 89/89 
+    last text: What will QUILAVA do?
+[OlivineLighthouse_4F (11,3) facing LEFT; battle]
+
+### 2026-12-23T03:44:30Z took 3.35s
+$ switch WEEPINBELL | auto 1 | state
+> switch WEEPINBELL
+  MARILL♀
+  QUILAVA, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe MARILL used DOUBLE-EDGE!
+  Foe MARILL is hit with recoil!
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 52/68
+> auto 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe MARILL used DOUBLE-EDGE!
+  Foe MARILL is hit with recoil!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 35/68 , foe: MARILL lv31 HP bar 22/48 
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe MARILL used DOUBLE-EDGE!
+  Foe MARILL is hit with recoil!
+  -> menu; you WEEPINBELL 20/68 , foe: MARILL lv31 HP bar 1/48 
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe MARILL fainted! /
+  QUILAVA gained 96 EXP. Points! /
+  WEEPINBELL gained 96 EXP. Points! /
+  HYPNO gained 192 EXP. Points! /
+  Player defeated LASS CONNIE! /
+  Aaack! My POKéMON!
+  DEBUG got ¥496 for winning! /
+  -> battle over
+> state
+  frame 1870883  overworld
+  map OlivineLighthouse_4F (43.68)  x 11 y 3  money 25168
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5]
+  party (6):
+    QUILAVA      lv 33  hp 40/85       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 24  hp 20/68       VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 79/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 36  hp 127/155     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 29  hp 89/89     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[OlivineLighthouse_4F (11,3) facing LEFT; free to move]
+
+### 2026-12-23T03:44:32Z took 0.44s
+$ goto 9 7 | look
+> goto 9 7
+  went through a door or map edge: now in OlivineLighthouse_3F (9,3)
+> look
+  OlivineLighthouse_3F (9,3) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####.###.###.#######+
+     2 +####..##NN##....####+
+     3 +####.D##.@##.D..####+
+     4 +##....##..##......##+
+     5 +##....##.D##.N....##+
+     6 +##..##########....##+
+     7 +##..##########....##+
+     8 +##..##########....##+
+     9 +##.N##########....##+
+    10 +##..##########....##+
+    11 +##..##########....##+
+    12 +##....######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 2) SAILOR TRAINER sight 1
+    (13, 5) GENTLEMAN TRAINER sight 4
+    (3, 9) YOUNGSTER TRAINER sight 3
+    (8, 2) ITEM_BALL
+  doors/warps: (5,3)->OLIVINE_LIGHTHOUSE_2F; (13,3)->OLIVINE_LIGHTHOUSE_4F; (9,5)->OLIVINE_LIGHTHOUSE_4F
+[OlivineLighthouse_3F (9,3) facing DOWN; free to move]
+
+### 2026-12-23T03:44:35Z took 0.40s
+$ walk down 2 | look
+> walk down 2
+  at (9,3), moved 0 of 2 (blocked or turned)
+> look
+  OlivineLighthouse_3F (9,3) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####.###.###.#######+
+     2 +####..##NN##....####+
+     3 +####.D##.@##.D..####+
+     4 +##....##..##......##+
+     5 +##....##.D##.N....##+
+     6 +##..##########....##+
+     7 +##..##########....##+
+     8 +##..##########....##+
+     9 +##.N##########....##+
+    10 +##..##########....##+
+    11 +##..##########....##+
+    12 +##....######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 2) SAILOR TRAINER sight 1
+    (13, 5) GENTLEMAN TRAINER sight 4
+    (3, 9) YOUNGSTER TRAINER sight 3
+    (8, 2) ITEM_BALL
+  doors/warps: (5,3)->OLIVINE_LIGHTHOUSE_2F; (13,3)->OLIVINE_LIGHTHOUSE_4F; (9,5)->OLIVINE_LIGHTHOUSE_4F
+  text: Sailors are both kind and strong. How about you?
+[OlivineLighthouse_3F (9,3) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:44:37Z took 1.03s
+$ text 40 | wait battle-menu 1500 | b
+> text 40
+  "Sailors are both kind and strong. How about you?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1871922
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv33 hp 40/85 
+    foe: POLIWHIRL lv30 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 15 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv33 40/85 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv24 20/68 
+    party 4: SUDOWOODO lv28 79/85 
+    party 5: HARIYAMA lv36 127/155 
+    party 6: HYPNO lv29 89/89 
+    last text: What will QUILAVA do?
+[OlivineLighthouse_3F (9,3) facing DOWN; battle]
+

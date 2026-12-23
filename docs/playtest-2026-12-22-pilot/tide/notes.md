@@ -43,3 +43,4 @@ Next would do (only if supervisor allows another try): train to ~56+ across team
 ## Part 3
 - 38 min: took over at Indigo Center. Plan (from Part 2 notes): catch Ursaring, train vs Will.
 - 40 min: wild lv 49-57 in Victory Road (lower section, y43) = good XP. Caught URSARING50 (physical; Slash/Thrash). Tangela -> BOX1. PC is at (17,10) facing UP in Indigo Center.
+- 43-54 min: grind loop (VictoryRoad_Johto 14-20,11, Poliwrath Surf lead, Exp.Share rotated, free heal at Indigo) very fast: Poliwrath66, Golbat58, Ursaring56, Piloswine55. Prep done in 16 min. Now to the League.

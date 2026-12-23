@@ -3677,3 +3677,563 @@ $ run | text 30 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk
   (that failed: the rest of this call is skipped)
 [DarkCave_BlackthornEntrance (22,3) facing RIGHT; free to move]
 
+### 2026-12-23T03:43:31Z took 2.86s
+$ walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | wait battle-menu 1500 | b | run | text 30 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | wait battle-menu 1500 | b
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 86651
+> b
+  WILD battle; battle
+    you: AMPHAROS lv51 hp 120/168 
+    foe: GEODUDE lv46 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 19 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 11 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 120/168 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: TYPHLOSION lv53 162/162 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    party 6: GOLBAT lv46 131/131 
+    last text: What will AMPHAROS do?
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk LEFT 2
+  at (20,3), moved 0 of 2 (blocked or turned)
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; free to move]
+
+### 2026-12-23T03:43:34Z took 1.20s
+$ walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | walk LEFT 2 | walk RIGHT 2 | wait battle-menu 1500 | b
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  at (22,3), moved 2 of 2
+> walk LEFT 2
+  at (20,3), moved 2 of 2
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 90220
+> b
+  WILD battle; battle
+    you: AMPHAROS lv51 hp 120/168 
+    foe: WOBBUFFET lv43 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 19 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 11 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 120/168 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: TYPHLOSION lv53 162/162 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    party 6: GOLBAT lv46 131/131 
+    last text: What will AMPHAROS do?
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle]
+
+### 2026-12-23T03:43:39Z took 1.12s
+$ fight 1 | ball ULTRA_BALL
+> fight 1
+  AMPHAROS used THUNDER WAVE!
+  Wild WOBBUFFET is paralyzed! It may be unable to move!
+  Wild WOBBUFFET used SAFEGUARD!
+  Foe’s party is covered by a veil!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 120/168 , foe: WOBBUFFET lv43 HP bar 48/48 PAR
+> ball ULTRA_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:43:40Z took 0.36s
+$ frames 120 | shot
+> frames 120
+  frame=91456
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997420799.png
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:43:44Z took 0.91s
+$ press A | frames 90 | wait battle-menu 1500 | b
+> press A
+  frame=91474
+> frames 90
+  frame=91564
+> wait battle-menu 1500
+  battle-menu at frame 92260
+> b
+  WILD battle; battle
+    you: AMPHAROS lv51 hp 120/168 
+    foe: WOBBUFFET lv43 HP bar 48/48 PAR
+      move 1: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 11 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 120/168 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: TYPHLOSION lv53 162/162 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    party 6: GOLBAT lv46 131/131 
+    last text: What will AMPHAROS do?
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle]
+
+### 2026-12-23T03:43:46Z took 1.32s
+$ ball ULTRA_BALL | frames 90 | shot
+> ball ULTRA_BALL
+  WOBBUFFET♀
+  DEBUG used ULTRA BALL!
+  Oh, no! The POKéMON broke free!
+  Wild WOBBUFFET used DESTINY BOND!
+  Wild WOBBUFFET is trying to take its foe with it!
+  -> menu
+> frames 90
+  frame=93548
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997426533.png
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle]
+
+### 2026-12-23T03:43:48Z took 1.09s
+$ ball ULTRA_BALL | frames 90 | b
+> ball ULTRA_BALL
+  WOBBUFFET♀
+  DEBUG used ULTRA BALL!
+  Aww! It appeared to be caught!
+  Wild WOBBUFFET used COUNTER!
+  But it failed!
+  -> menu
+> frames 90
+  frame=94580
+> b
+  WILD battle; battle
+    you: AMPHAROS lv51 hp 120/168 
+    foe: WOBBUFFET lv43 HP bar 48/48 PAR
+      move 1: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 11 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 120/168 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: TYPHLOSION lv53 162/162 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    party 6: GOLBAT lv46 131/131 
+    last text: What will AMPHAROS do?
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle]
+
+### 2026-12-23T03:43:51Z took 1.74s
+$ ball ULTRA_BALL | frames 90 | ball ULTRA_BALL | frames 90 | b
+> ball ULTRA_BALL
+  WOBBUFFET♀
+  DEBUG used ULTRA BALL!
+  Oh, no! The POKéMON broke free!
+  Wild WOBBUFFET used DESTINY BOND!
+  Wild WOBBUFFET is trying to take its foe with it!
+  Foe’s party is no longer protected by SAFEGUARD!
+  What will AMPHAROS do?
+  -> menu
+> frames 90
+  frame=96160
+> ball ULTRA_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> frames 90
+  frame=96444
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv51 hp 120/168 
+    foe: WOBBUFFET lv43 HP bar 48/48 PAR
+      move 1: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 11 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 120/168 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: TYPHLOSION lv53 162/162 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    party 6: GOLBAT lv46 131/131 
+    last text: What will AMPHAROS do?
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:43:55Z took 1.83s
+$ press A | frames 90 | wait battle-menu 1500 | b | shot
+> press A
+  frame=96460
+> frames 90
+  frame=96550
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:43:57Z took 0.38s
+$ text 60 | shot | state
+> text 60
+  "ULTRA BALL is selected."
+  -> free to move
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997436935.png
+> state
+  frame 98098  overworld
+  map DarkCave_BlackthornEntrance (44.97)  x 22 y 3  money 20928
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    AMPHAROS     lv 51  hp 120/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    PIDGEOT      lv 51  hp 161/161     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 53  hp 162/162     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT (HM01)
+    POLIWRATH    lv 50  hp 165/165     WATER_GUN, WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    PILOSWINE    lv 50  hp 175/175     ENDURE, TAKE_DOWN, FURY_ATTACK, ROCK_SMASH (HM06)
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; free to move]
+
+### 2026-12-23T03:43:58Z took 0.27s
+$ bag | shot
+> bag
+  ITEMS: POTION x5, SUPER_POTION x15, EXP_SHARE x1, AWAKENING x3, HYPER_POTION x10, FULL_HEAL x3, FULL_RESTORE x3, REVIVE x3
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM13 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997438891.png
+[DarkCave_BlackthornEntrance (22,3) facing RIGHT; free to move]
+
+### 2026-12-23T03:44:05Z took 0.87s
+$ travel 23 3 | frames 150 | press START | frames 30 | press A | frames 100 | press RIGHT | press A | frames 40 | press DOWN | press A | frames 150 | shot
+> travel 23 3
+  went through (walking DOWN): now in Route45 (2,6)
+> frames 150
+  frame=98421
+> press START
+  frame=98437
+> frames 30
+  frame=98467
+> press A
+  frame=98483
+> frames 100
+  frame=98583
+> press RIGHT
+  frame=98599
+> press A
+  frame=98615
+> frames 40
+  frame=98655
+> press DOWN
+  frame=98671
+> press A
+  frame=98687
+> frames 150
+  frame=98837
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997445966.png
+[Route45 (2,6) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:44:08Z took 0.46s
+$ press UP | frames 10 | press UP | frames 40 | shot
+> press UP
+  frame=98855
+> frames 10
+  frame=98865
+> press UP
+  frame=98881
+> frames 40
+  frame=98921
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997448836.png
+[Route45 (2,6) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:44:11Z took 0.43s
+$ press RIGHT | frames 10 | press DOWN | frames 40 | shot
+> press RIGHT
+  frame=98939
+> frames 10
+  frame=98949
+> press DOWN
+  frame=98965
+> frames 40
+  frame=99005
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997451766.png
+[Route45 (2,6) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:44:15Z took 1.08s
+$ press A | frames 400 | text 40 | goto 16 29 | walk UP 1 | frames 100 | look
+> press A
+  frame=99023
+> frames 400
+  frame=99423
+> text 40
+  "Do what with this PKMN?"
+  -> free to move
+> goto 16 29
+  went through the door: now in BlackthornCity_Mart (4,7)
+> walk UP 1
+  at (4,6), moved 1 of 1
+> frames 100
+  frame=99795
+> look
+  BlackthornCity_Mart (4,6) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#...N..#+
+     3 +..N#.....N.+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##.@..##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (7, 2) COOLTRAINER_M
+    (9, 3) BLACK_BELT
+  doors/warps: (4,7)->BLACKTHORN_CITY
+[BlackthornCity_Mart (4,6) facing UP; free to move]
+
+### 2026-12-23T03:44:19Z took 1.63s
+$ goto 2 5 | press UP | buy ULTRA_BALL 8 | state
+> goto 2 5
+  at (2,5)
+> press UP
+  frame=99860
+> buy ULTRA_BALL 8
+  bought ULTRA_BALL x8: spent 9600, money now 11328
+> state
+  frame 101280  overworld
+  map BlackthornCity_Mart (43.100)  x 2 y 5  money 11328
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    AMPHAROS     lv 51  hp 120/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    PIDGEOT      lv 51  hp 161/161     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 53  hp 162/162     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT (HM01)
+    POLIWRATH    lv 50  hp 165/165     WATER_GUN, WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    PILOSWINE    lv 50  hp 175/175     ENDURE, TAKE_DOWN, FURY_ATTACK, ROCK_SMASH (HM06)
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+[BlackthornCity_Mart (2,5) facing UP; free to move]
+
+### 2026-12-23T03:44:23Z took 2.69s
+$ goto 4 7 | walk DOWN 1 | frames 100 | goto 21 29 | walk UP 1 | frames 100 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | goto 11 3 | press UP | press A | frames 60 | press A | frames 60 | press A | frames 60 | shot
+> goto 4 7
+  went through (walking DOWN): now in BlackthornCity (16,29)
+> walk DOWN 1
+  at (16,30), moved 1 of 1
+> frames 100
+  frame=101618
+> goto 21 29
+  went through the door: now in BlackthornCity_PokemonCenter_1F (7,8)
+> walk UP 1
+  at (7,7), moved 1 of 1
+> frames 100
+  frame=101975
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=102040
+> press A
+  frame=102056
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=102444
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 3
+  at (11,3)
+> press UP
+  frame=103706
+> press A
+  frame=103722
+> frames 60
+  frame=103782
+> press A
+  frame=103798
+> frames 60
+  frame=103858
+> press A
+  frame=103874
+> frames 60
+  frame=103934
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997463577.png
+[BlackthornCity_PokemonCenter_1F (11,3) facing UP; free to move]
+
+### 2026-12-23T03:44:25Z took 0.39s
+$ look | press UP | press A | frames 90 | shot
+> look
+  BlackthornCity_PokemonCenter_1F (11,3) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######@...+
+     4 +..N........N...+
+     5 +..........N....+
+     6 +#..........##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 5) GENTLEMAN
+    (2, 4) LITTLE_GIRL
+    (11, 4) COOLTRAINER_M
+  doors/warps: (7,8)->BLACKTHORN_CITY
+> press UP
+  frame=103952
+> press A
+  frame=103968
+> frames 90
+  frame=104058
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997465187.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:44:28Z took 0.58s
+$ press A | frames 90 | press A | frames 90 | press A | frames 90 | shot
+> press A
+  frame=104076
+> frames 90
+  frame=104166
+> press A
+  frame=104182
+> frames 90
+  frame=104272
+> press A
+  frame=104288
+> frames 90
+  frame=104378
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997468181.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:44:31Z took 0.43s
+$ press A | frames 90 | press A | frames 90 | shot
+> press A
+  frame=104396
+> frames 90
+  frame=104486
+> press A
+  frame=104502
+> frames 90
+  frame=104592
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997471004.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:44:33Z took 0.40s
+$ frames 60 | press A | frames 90 | shot
+> frames 60
+  frame=104654
+> press A
+  frame=104670
+> frames 90
+  frame=104760
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997473850.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:44:37Z took 0.45s
+$ press DOWN | press A | frames 150 | shot
+> press DOWN
+  frame=104778
+> press A
+  frame=104794
+> frames 150
+  frame=104944
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997477215.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:44:41Z took 0.48s
+$ press RIGHT | frames 30 | press DOWN | frames 30 | press A | frames 60 | shot
+> press RIGHT
+  frame=104962
+> frames 30
+  frame=104992
+> press DOWN
+  frame=105008
+> frames 30
+  frame=105038
+> press A
+  frame=105054
+> frames 60
+  frame=105114
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997480984.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+

@@ -66,5 +66,5 @@
 ## Where things stand (end of Part 4, clock 49, saved in Ecruteak Center, healed)
 - Party: PIDGEOTTO26 (ace, finished Morty), BAYLEEF26 (starter), GEODUDE24 (tank), ZUBAT16 (in training, has Bite), BUTTERFREE15 (powders/Confusion), EGG (`state` says TOGEPI; still unhatched when last seen on the party screen).
 - Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN♂, SUDOWOODO.
-- Money 10056. Super Potion x9, Potion, X Attack, Awakening, Revive x0, Poke Ball x6, TM30, TM45, HM01, HM05, SquirtBottle, VS Seeker.
+- Money 10056. Super Potion x9, Potion, X Attack, Awakening, Poke Ball x6, TM30, TM45, HM01, HM05, SquirtBottle, VS Seeker.
 - Next: visit Bill's house in Goldenrod (gift). Then follow clues: Gym Guy-type NPC in Ecruteak Center spoke of a GYARADOS swarm at the LAKE OF RAGE; ROUTE38 (west) or ROUTE42 (east) out of Ecruteak. MEMORY of Johto games: west leads to Olivine (next gym). Buy Poke Balls; bring Zubat and Butterfree up.
