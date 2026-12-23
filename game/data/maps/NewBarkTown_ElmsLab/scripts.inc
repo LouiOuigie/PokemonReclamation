@@ -33,7 +33,11 @@ NewBarkTown_ElmsLab_EventScript_Elm::
 	release
 	end
 
+@ He keeps his word: "come back here and I will see to them." (He only said it until 2026-12-23.)
 NewBarkTown_ElmsLab_EventScript_ElmAfterStarter::
+	msgbox NewBarkTown_ElmsLab_Text_ElmSeesToPokemon
+	closemessage
+	call EventScript_OutOfCenterPartyHeal
 	msgbox NewBarkTown_ElmsLab_Text_ElmErrandReminder
 	release
 	end

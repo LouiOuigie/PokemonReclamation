@@ -105,12 +105,16 @@ NewBarkTown_ElmsLab_Text_ElmErrand::
     .string "If your POKéMON are hurt, come\n"
     .string "back here and I will see to them.$"
 
+NewBarkTown_ElmsLab_Text_ElmSeesToPokemon::
+    .string "ELM: Ah, {PLAYER}. Let me see to\n"
+    .string "your POKéMON.$"
+
 NewBarkTown_ElmsLab_Text_ElmErrandReminder::
-    .string "ELM: MR. POKéMON's house is on\n"
-    .string "ROUTE 30, north of CHERRYGROVE\l"
-    .string "CITY. Take ROUTE 29 west.\p"
-    .string "If your POKéMON are hurt, come\n"
-    .string "back here and I will see to them.$"
+    .string "ELM: There, good as new.\p"
+    .string "MR. POKéMON's house is on ROUTE 30,\n"
+    .string "north of CHERRYGROVE CITY. Take\l"
+    .string "ROUTE 29 west.\p"
+    .string "Come back whenever they are hurt.$"
 
 NewBarkTown_ElmsLab_Text_ElmsOtherMon::
     .string "It contains a POKéMON raised by\n"

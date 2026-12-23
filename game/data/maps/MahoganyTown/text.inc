@@ -90,3 +90,17 @@ MahoganyTown_Text_OakWeWillWait::
 
 MahoganyTown_Text_Dragonite::
     .string "DRAGONITE: Bawoo!$"
+
+MahoganyTown_Text_GrampsMagikarp::
+    .string "MAGIKARP have returned to the LAKE\n"
+    .string "OF RAGE.\p"
+    .string "That should be good news for the\n"
+    .string "anglers there.$"
+
+MahoganyTown_Text_GrampsRoadEast::
+    .string "The road east is open again!\p"
+    .string "Take ROUTE 44 to the ICE PATH. It\n"
+    .string "runs under the mountain, and\l"
+    .string "BLACKTHORN CITY is on the far side.\p"
+    .string "The GYM LEADER there trains DRAGON\n"
+    .string "POKéMON. Dress warmly!$"

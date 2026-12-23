@@ -44,8 +44,26 @@ MahoganyTown_EventScript_Merchant::
 	msgbox MahoganyTown_Text_Merchant, MSGBOX_NPC
 	end
 
+@ Crystal's two lines, and between the RADIO TOWER and CLAIR's badge one that says where the road goes: three
+@ of three blind playtesters did not know (issue 77).
 MahoganyTown_EventScript_Gramps::
-	msgbox MahoganyTown_Text_Gramps, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_unset FLAG_CLEARED_ROCKET_HIDEOUT, MahoganyTown_EventScript_GrampsGyarados
+	goto_if_unset FLAG_CLEARED_RADIO_TOWER, MahoganyTown_EventScript_GrampsMagikarp
+	goto_if_set FLAG_JOHTO_BADGE08_GET, MahoganyTown_EventScript_GrampsMagikarp
+	msgbox MahoganyTown_Text_GrampsRoadEast
+	release
+	end
+
+MahoganyTown_EventScript_GrampsGyarados::
+	msgbox MahoganyTown_Text_Gramps
+	release
+	end
+
+MahoganyTown_EventScript_GrampsMagikarp::
+	msgbox MahoganyTown_Text_GrampsMagikarp
+	release
 	end
 
 MahoganyTown_EventScript_Fisher::

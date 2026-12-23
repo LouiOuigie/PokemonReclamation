@@ -661,6 +661,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - (Done 2026-12-22.) Crystal's rival battle in MT. MOON is LEAF's: `docs/masters-league-plan.md`, "LEAF".
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
 - Day and night, planned for version 2.
+- (Done 2026-12-23, from the playtests of issue #77.) PROF. ELM heals the POKéMON until the Mystery Egg is brought back, as he always said he would. MAHOGANY's old man has Crystal's second line once the hideout is cleared, and between the RADIO TOWER and CLAIR's badge one (the agent's) that names ROUTE 44, the ICE PATH and BLACKTHORN CITY. Checks: `tools/tests/check_elm_heals.py`, `check_mahogany_gramps.py`.
 - MEW, ESPEON, UMBREON and the second MT. MOON fossil with its evolution (issue #109): after the first release (the project owner, 2026-12-22). The release notes list them as missing.
 - (Checked 2026-12-22, issue #101.) **Original FireRed 1.0 saves load as they are:** no flag, variable, item, species, move, trainer or map number has moved, and our data is in space FireRed left unused. A rematch won in FireRed is not recorded there, so it must be won again for the Summons. Check: `tools/tests/check_saves.py`, story `firered`.
 - (Done 2026-12-22.) ROUTE 30's sign to MR. POKéMON's house says UP THE PATH TO THE RIGHT, not Crystal's STRAIGHT AHEAD: three of four blind playtesters missed the gap beside it (issue #77).
