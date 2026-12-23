@@ -54,6 +54,8 @@ CherrygroveCity_EventScript_SilverAmbush::
 	waitmovement 0
 	textcolor NPC_TEXT_COLOR_MALE
 	msgbox CherrygroveCity_Text_SilverBeforeBattle
+	@ Hide Silver on re-entry even if a loss interrupts the script.
+	setflag FLAG_HIDE_CHERRYGROVE_CITY_SILVER
 	copyvar VAR_0x8009, VAR_0x8008
 	call_if_eq VAR_JOHTO_STARTER, 0, CherrygroveCity_EventScript_BattleSilverChikorita
 	call_if_eq VAR_JOHTO_STARTER, 1, CherrygroveCity_EventScript_BattleSilverCyndaquil
@@ -69,7 +71,6 @@ CherrygroveCity_EventScript_SilverAmbush::
 	call_if_eq VAR_0x8009, 0, CherrygroveCity_EventScript_SilverLeavesFromTopRow
 	call_if_eq VAR_0x8009, 1, CherrygroveCity_EventScript_SilverLeavesFromBottomRow
 	removeobject LOCALID_CHERRYGROVE_SILVER
-	setflag FLAG_HIDE_CHERRYGROVE_CITY_SILVER
 	setvar VAR_MAP_SCENE_CHERRYGROVE_CITY, 2
 	fadedefaultbgm
 	releaseall

@@ -48,6 +48,8 @@ Route30_MrPokemonsHouse_EventScript_Errand::
 	setflag FLAG_HIDE_NEW_BARK_TOWN_SILVER
 	clearflag FLAG_HIDE_ELMS_LAB_OFFICER
 	setvar VAR_MAP_SCENE_CHERRYGROVE_CITY, 1
+	@ The lab scene starts at the door. A blackout would put us beside Elm instead.
+	setrespawn HEAL_LOCATION_CHERRYGROVE_CITY
 	setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB, 4
 	releaseall
 	end

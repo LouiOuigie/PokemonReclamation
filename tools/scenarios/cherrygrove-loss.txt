@@ -1,0 +1,51 @@
+# From Summons. Run with tools/reclamation.py emu run playtest --script tools/scenarios/cherrygrove-loss.txt --no-save --sheet
+# Wake in the lab to set the last heal location. Skip straight to Elm's errand.
+frames 300
+mash B 80 20
+setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 0
+warp NewBarkTown_ElmsLab 6 4
+mash B 80 20
+setvar VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB 3
+setvar VAR_JOHTO_STARTER 0
+warp Route30_MrPokemonsHouse 4 8
+mash B 150 18
+flag FLAG_GOT_MYSTERY_EGG
+# Never visit a Center. Leave one sleeping Pokemon at 1 HP so Silver wins.
+warp CherrygroveCity 37 14
+frames 60
+w32 gPlayerParty+80 7
+w16 gPlayerParty+86 1
+w16 gPlayerParty+186 0
+w16 gPlayerParty+286 0
+w16 gPlayerParty+386 0
+w16 gPlayerParty+486 0
+w16 gPlayerParty+586 0
+walk right 1
+clip
+mash A 195 14
+mash B 140 15
+# Cherrygrove Center, lab scene 4 pending. Down moves from (7,4) to (7,6).
+var VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB
+state
+shot
+press down 30
+state
+shot
+clip end
+# Silver stays hidden until the rematch. Win, then enter the lab at the door.
+flag FLAG_HIDE_CHERRYGROVE_CITY_SILVER
+warp CherrygroveCity 37 14
+frames 60
+shot
+walk right 1
+win
+mash B 60 15
+var VAR_MAP_SCENE_CHERRYGROVE_CITY
+warp NewBarkTown_ElmsLab 6 12
+mash B 140 15
+# Lab scene 5 complete. Down moves from (6,4) to (6,6).
+var VAR_MAP_SCENE_NEW_BARK_TOWN_ELMS_LAB
+state
+press down 30
+state
+shot
