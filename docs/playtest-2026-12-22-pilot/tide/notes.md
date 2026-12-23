@@ -30,3 +30,12 @@ Next: heal; level Swinub once (should become Piloswine); teach HM07 Waterfall if
 - 29 min: LOSS #1 to Elite Four WILL (Xatu, Jynx, Slowking, Girafarig, Espeon57). Money 0. Back at Indigo Center. Plan: brief training in Victory Road, try catching Ursaring.
 - 30-32 min: trained on 4 Victory Road trainers (Cooltrainer Nadia, Psychic Oswin, Black Belt Rowan, Tessa); Exp.Share -> Gligar.
 - 33 min: LOSS #2 to WILL (bad confusion/paralysis; Calm Mind Psychic). ONE MORE LOSS TO WILL = STOP. Before retry: items, catch Ursaring, train.
+- 34-36 min: Max Revive in Victory Road (13,49). Beat Route27 Psychic Gilbert, Ctr Brian, Ctr Blake + Route26 Fisher Scott (XP + money; Ampharos56, Gligar49). Exp.Share -> Tangela. 3rd try at Will (last allowed).
+- 38 min: LOSS #3 to WILL -> STOPPED (rule: three losses to same opponent). Lost on the last Pokemon (Espeon57). Ampharos57 learned THUNDER over Cotton Spore.
+
+## Where the game stands (end of Part 2)
+Saved at Indigo Plateau Pokemon Center, healed. Money 0. 16 badges. Gold beaten (try 2). Elite Four: 0 beaten (Will 3 losses).
+Party: Ampharos57 (Thunder Wave/Thunder/Thunder Punch/Light Screen; main threat vs water/flying), Poliwrath52 (Ice Beam/Surf/Strength/Waterfall), Piloswine51 (Lance's counter; Jynx answer), Golbat51 (Shadow Ball, Exp: Slowking/Xatu), Gligar49 (Faint Attack), Tangela47 (holds Exp.Share). BOX1 untouched: Typhlosion53, Piloswine50, Pidgeot51.
+Bag: Hyper x5, Super x15, Revive x3, Full Heal x3, Awakening x2, Poke Ball x9, Ultra x1.
+Will: Xatu54, Jynx55, Slowking55, Girafarig56, Espeon57 (Full Restores). Psychic moves are the problem.
+Next would do (only if supervisor allows another try): train to ~56+ across team, catch a strong physical attacker (Ursaring, seen in Victory Road lower section); vs Will: Light Screen turn 1 (lasts 5 turns), Thunder Punch is SPECIAL (Calm Mind weakens it), use physical moves (Take Down, Strength, Shadow Ball) on Calm Mind users. Unfought trainers left: Route27 (58,13), (72,10), (37,6); Victory Road hiker (4,11, reachable only via ladder (1,12)).

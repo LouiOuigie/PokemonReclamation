@@ -77,3 +77,9 @@ Prior knowledge of this game's story: nothing
 - [71-72m] Caught DROWZEE L19 (Route 34; psychic, for the team). Bellsprout learned SLEEP POWDER over Wrap. Beat 3 Route 34 trainers. In Goldenrod, healed + saved. Next: Gym.
 
 (A new player takes over here, in Goldenrod Gym, before any battle in it.)
+
+## Branch
+- Dept store 5F person offers MAKUHITA for an ABRA -> hunting ABRA to beat Normal gym. None in ~12 encounters in Route 34's lower grass.
+- Note: "TOGEPI" in state is still an unhatched EGG (party screen).
+- Caught ABRA on Route 35 grass (top patch, row 9, 2nd ball; Poke Ball only), traded on Dept 5F for MAKUHITA "MUSCLE" L18 (Sitrus Berry). Egg hatched -> TOGEPI. Weepinbell evolved. Saved in Goldenrod, bought 6 Super Potions (Dept 2F, lower clerk). Next: Goldenrod Gym trainers, then Whitney.
+- Route 35: trainers ambush in a chain (Burglar then Juggler with 4+ Voltorb). LOSS 1 (to JUGGLER IRWIN, party already worn). Potions 7->4.

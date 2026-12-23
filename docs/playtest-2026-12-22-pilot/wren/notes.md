@@ -104,3 +104,21 @@ Prior knowledge of this game's story: nothing
 - Party: QUILAVA 27, MAKUHITA "MUSCLE" 23 (Fake Out, Sand Attack, Arm Thrust, Vital Throw; holds Exp. Share), WEEPINBELL 22 (female), DROWZEE 19, TOGEPI 5.
 - Would do next (if allowed): don't go back underlevelled. Get Muscle 27+ and Quilava 30+, or catch a FEMALE bulky/Rock type (female Geodude: Attract can't hit it, resists Stomp and Rollout). Weepinbell is the only female now. Earn money again before buying potions (Underground + most R35/National Park trainers are used up).
 - Fight notes: Quilava beats Clefairy every time with Aerial Ace. Miltank: Stomp ~22 on Quilava, ~32 on Weepinbell, ~43 on Muscle, crits KO Muscle from full; Rollout doubles each turn (5 turns); she carries Super Potions. Fake Out flinches her; Smokescreen/Sand Attack work.
+
+## Part 8 (from 95 min; stop at 145, Morty's badge, or red flag)
+- [95-97m] Training: about 2 minutes on Route 35 wilds (lv20-24). MUSCLE 23 -> HARIYAMA at 24 (HP 72 -> 106; FireRed memory told me it evolves at 24). Fun: yes, the evolution was the best moment. Poison fainted it once on the walk back.
+- [97m] BEAT WHITNEY, 1st of 3 new tries: Quilava on Clefairy, Hariyama Vital Throw ~60% of Miltank per hit, Quilava on Teddiursa. PLAINBADGE (talk to the gym lass, then Whitney again).
+- [99-101m] Clues: flower shop girl's sister FLORIA on Route 36 south of the odd tree (reach from the Goldenrod side past the school kid at (33,14); Violet side does not connect). After meeting them, talk to the shop woman twice -> SQUIRTBOTTLE.
+- [101m] Caught SUDOWOODO L28 (female, Rock Slide). Ecruteak via Route 37.
+- [102m] Ecruteak Gym: "MORTY is absent" -> Burned Tower (rival SILVER there, then beasts in the basement) -> Morty returns.
+- [104m] Gym invisible floor, safe path from door: (4,13) (6,13) (6,9) (3,9) (3,7) (6,7) (6,5) (5,5) (5,2). Muscle learned KNOCK OFF over Sand Attack.
+- [106m] LOSS 1 vs MORTY (Haunter 25, Stantler 27, Gengar 29 with Hypnosis + Dream Eater, Sitrus, Full Heal). Rock Slide did ~30/48 on Gengar. Plan: Awakenings, Super Potions, Hard Stone on Sudowoodo.
+- [107-108m] BEAT MORTY (2nd try), FOGBADGE + TM30 Shadow Ball. Haunter: Quilava Ember. Stantler: Hariyama Vital Throw (one hit). Gengar: Sudowoodo Rock Slide x3, woke it with an Awakening. Misdreavus: Quilava Ember. Used 2 Awakenings.
+
+### Handoff (end of Part 8)
+- State: Ecruteak Pokemon Center, party healed, SAVED after the badge. 4 Johto badges. Money 3860.
+- Party: HARIYAMA "MUSCLE" 31 (holds Exp. Share), QUILAVA 30, SUDOWOODO 28 (Hard Stone; Rock Slide), WEEPINBELL 22 (Cut, Sleep Powder), DROWZEE 20, TOGEPI 5. Why: Hariyama for Normal types, Quilava starter, Sudowoodo hits hardest at Ghosts, Weepinbell for Cut and sleep.
+- Bag: 5 Super Potions, 2 Awakenings, 2 Revives, 7 Poke Balls, TM30, TM45, TM47, HM01.
+- Would do next: no next-Gym clue collected yet; talk to people in Ecruteak (west Route 38 and east Route 42 are both open exits). Train Weepinbell/Drowzee with the Exp. Share. Quilava probably learns Flame Wheel soon (FireRed memory).
+
+## Part 9 (from 108 min; stop at 148, next badge, or red flag)

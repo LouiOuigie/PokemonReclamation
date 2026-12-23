@@ -37,3 +37,19 @@
 - Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW (CATERPIE's line is in the party as Butterfree).
 - Money 8300. Potion x1, Super Potion x1, X Attack, Awakening, Poke Ball x9, Net Ball x1, TM47, HM05 Flash.
 - Next: west out of Azalea to ILEX FOREST (gate door at 2,13); third gym probably Goldenrod beyond it (MEMORY of Johto games, no NPC said so yet). HIVEBADGE allows CUT outside battle; CUT not yet obtained. Walk with the Egg. No MAREEP seen so far.
+
+## Part 3
+- Direction: west to Ilex Forest (from Part 2 plan). Beat SILVER at Azalea's west edge. Taught PIDGEOTTO Steel Wing (forgot Gust).
+- Ilex: herded FARFETCH'D for the apprentice (walk up, press A, approach from another side) -> boss gave HM01 CUT. BAYLEEF forgot Tackle for Cut; cut tree at (10,27). ERIKA at the shrine (story talk only).
+- Route 34 -> Goldenrod. Center lady gave VS SEEKER (rematches work: Youngster Samuel ~1000 XP, Pokefan Brandon Y1600, both on Route 34).
+- Gym (Normal; Gym Guy says Fighting). LOSS to WHITNEY (Clefairy22, Teddiursa23, Miltank24): Attract (male team) + Rollout.
+- Trained on Route 34 (Bayleef 22, Geodude 20), bought 13 Super Potions at Dept Store 2F (lower clerk).
+- WIN: Geodude on Clefairy, Bayleef poisons Miltank (PoisonPowder), Geodude resists Rollout/Stomp and finishes. PLAINBADGE (talk to the lass, then Whitney again) + TM45 Attract. BAYLEEF forgot Reflect for SYNTHESIS.
+- Surprise: the EGG still hasn't hatched ("almost ready to hatch"). `state` calls it TOGEPI; it cannot battle.
+- No new catches this part (no time spent hunting).
+
+## Where things stand (end of Part 3, clock 37, saved in Goldenrod Center)
+- Party: BAYLEEF23 (starter; poisoned Miltank), GEODUDE21 (hero vs Whitney), PIDGEOTTO20 (flyer, main attacker), BUTTERFREE14 (powders; female, so Attract-proof vs males' problem), ZUBAT11 (training), EGG.
+- Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW.
+- Money 4276. Super Potion x12, Potion, X Attack, Awakening, Poke Ball x9, Net Ball, HM01, HM05, TM45.
+- Next: no NPC has named the next goal yet. Ask around Goldenrod (Radio Tower, Bill's family house), then Route 35 north; MEMORY of Johto games says Ecruteak is the next gym. Catch something on Route 34/35 (Drowzee/Abra from memory) and level Zubat.

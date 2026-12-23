@@ -1,0 +1,3993 @@
+### 2026-12-23T03:24:41Z took 0.46s
+$ look | state | bag | shot
+> look
+  GoldenrodCity_Gym (2,17) facing UP; free to move
+        0         1      
+        01234567890123456
+     8 +.####..#..#...#..
+     9 +..#...........##.
+    10 +...##.#.##..#...#
+    11 +.#..#..........##
+    12 +..#.##........#..
+    13 +#....#...N......#
+    14 +##..#.#.####..###
+    15 +#S..SN###..##.#..
+    16 +#......##....##.#
+    17 +..@D......##.....
+    18 +#################
+    19 ++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+> state
+  frame 879727  overworld
+  map GoldenrodCity_Gym (43.30)  x 2 y 17  money 8800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    QUILAVA      lv 23  hp 61/61       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 15  hp 41/41     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+> bag
+  ITEMS: POTION x7, AWAKENING x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x11
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/briar/shots/briar-1797996281828.png
+[GoldenrodCity_Gym (2,17) facing UP; free to move]
+
+### 2026-12-23T03:24:45Z took 0.36s
+$ walk down 1 | map
+> walk down 1
+  went through a warp to GoldenrodCity (28,7)
+> map
+  GoldenrodCity (28,7) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++                        ++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##................######................##+
+     3 +#########.........######................##+
+     4 +#########...#####.######.########.########+
+     5 +#################.##DD##.########..###..##+
+     6 +#################........########..###..##+
+     7 +##########D###D##..........#@#....S#D#..##+
+     8 +#########S...S..........S...............##+
+     9 +#########...............................##+
+    10 +#########.......N.......................##+
+    11 +#########...............................##+
+    12 +#########.########.......########.####..##+
+    13 +#########.########.......########.####..##+
+    14 +#########.########.......########.####..##+
+    15 +#####D###.#D######.......########.#D##..##+
+    16 +##..S.......S...........................##+
+    17 +##......................................##+
+    18 +##.....N.......................N........##+
+    19 +##.....................S................##+
+    20 +##......###########.....................##+
+    21 +##.####...#######..................####.##+
+    22 +##.####...#######.......#########..####.##+
+    23 +##.####...#######.......#########..####.##+
+    24 +##.#D##...###D###.......#########..#D##.##+
+    25 +##..............S.......#########.......##+
+    26 +##...................N..#########.......##+
+    27 +##.####....#.#####......#########..####.##+
+    28 +##.####.####.#####......#########..####.##+
+    29 +##.####.####.#####......#########..####.##+
+    30 +##.####.#D##S##D##S.....##D###D##.S#D##.##+
+    31 +##.....................S................##+
+    32 +##......................................##+
+    33 +##........N..............N..............##+
+    34 +####################..####################+
+    35 +####################..####################+
+    36 +####################..####################+
+    37 +####################..####################+
+    38 +####################..####################+
+    39 +####################..####################+
+    40 +++++++++++          ++            +++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+  text: DEBUG saved the game.
+[GoldenrodCity (28,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:24:48Z took 0.91s
+$ text 30 | goto 26 30 | map
+> text 30
+  "DEBUG saved the game."
+  -> free to move
+> goto 26 30
+  went through the door: now in GoldenrodCity_DepartmentStore_1F (2,14)
+> map
+  GoldenrodCity_DepartmentStore_1F (2,14) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######D#S####+
+     2 +####D.....###+
+     3 +####......###+
+     4 +####......###+
+     5 +...........##+
+     6 +...........N.+
+     7 +#............+
+     8 +...#######...+
+     9 +...#.....#.N.+
+    10 +...#..N..#.N.+
+    11 +...######S...+
+    12 +.............+
+    13 +#...........#+
+    14 +..@.......D..+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 10) WORKER_F
+    (11, 6) GENTLEMAN
+    (11, 9) WOMAN_2
+    (11, 10) BUG_CATCHER
+  doors/warps: (2,14)->GOLDENROD_CITY; (10,14)->GOLDENROD_CITY; (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (4,2)->GOLDENROD_CITY_DEPARTMENT_STORE_2F
+  signs/hidden: (9,11) (8,1)
+[GoldenrodCity_DepartmentStore_1F (2,14) facing UP; free to move]
+
+### 2026-12-23T03:24:50Z took 0.81s
+$ goto 11 7 | press UP | press A | text 40 | goto 11 8 | press DOWN | press A | text 40 | goto 6 9 | press DOWN | press A | text 40
+> goto 11 7
+  at (11,7)
+> press UP
+  frame=880585
+> press A
+  frame=880601
+> text 40
+  -> free to move
+> goto 11 8
+  at (11,8)
+> press DOWN
+  frame=880642
+> press A
+  frame=880658
+> text 40
+  "I’m raring to shop again today!"
+  -> free to move
+> goto 6 9
+  at (6,7), facing DOWN toward (6,9) (press A to talk or read)
+> press DOWN
+  frame=880875
+> press A
+  frame=880891
+> text 40
+  -> free to move
+[GoldenrodCity_DepartmentStore_1F (6,7) facing DOWN; free to move]
+
+### 2026-12-23T03:24:52Z took 0.45s
+$ goto 4 2 | map
+> goto 4 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_2F (3,2)
+> map
+  GoldenrodCity_DepartmentStore_2F (3,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +####S#D######+
+     2 +###@.....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.......###+
+     6 +.N#.........N+
+     7 +..#..........+
+     8 +.N#....##.##.+
+     9 +###..N.##.##.+
+    10 +.......##.##.+
+    11 +.###....N....+
+    12 +.......##.##.+
+    13 +.###...##.##.+
+    14 +.......##.##.+
+    15 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 8) CLERK
+    (1, 6) CLERK
+    (5, 9) YOUNGSTER
+    (12, 6) COOLTRAINER_F
+    (8, 11) GENTLEMAN
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_3F
+  signs/hidden: (4,1)
+[GoldenrodCity_DepartmentStore_2F (3,2) facing RIGHT; free to move]
+
+### 2026-12-23T03:24:56Z took 1.72s
+$ goto 5 10 | press UP | press A | text 40 | goto 12 7 | press UP | press A | text 40 | goto 8 10 | press DOWN | press A | text 40 | goto 9 2 | map
+> goto 5 10
+  at (4,10), facing RIGHT toward (5,10) (press A to talk or read)
+> press UP
+  frame=881317
+> press A
+  frame=881333
+> text 40
+  -> free to move
+> goto 12 7
+  at (12,7)
+> press UP
+  frame=881526
+> press A
+  frame=881542
+> text 40
+  -> free to move
+> goto 8 10
+  at (9,10), facing LEFT toward (8,10) (press A to talk or read)
+> press DOWN
+  frame=881679
+> press A
+  frame=881695
+> text 40
+  -> free to move
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_3F (9,2)
+> map
+  GoldenrodCity_DepartmentStore_3F (9,2) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######D#S####+
+     2 +###D.....@###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +...........##+
+     6 +...........N.+
+     7 +.............+
+     8 +##S##S#.#####+
+     9 +........#.N.#+
+    10 +........#...#+
+    11 +##S##S#.#####+
+    12 +.............+
+    13 +....N........+
+    14 +#...........#+
+    15 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 9) CLERK
+    (11, 6) YOUNGSTER
+    (4, 13) ROCKER
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_2F; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_4F
+  signs/hidden: (8,1) (2,8) (5,8) (2,11) (5,11)
+[GoldenrodCity_DepartmentStore_3F (9,2) facing LEFT; free to move]
+
+### 2026-12-23T03:24:59Z took 1.44s
+$ goto 11 7 | press UP | press A | text 40 | goto 4 12 | press DOWN | press A | text 40 | goto 3 2 | map
+> goto 11 7
+  at (11,7)
+> press UP
+  frame=882063
+> press A
+  frame=882079
+> text 40
+  "I, I, I’m really impatient! / I use X SPEED in battle to speed up my POKéMON."
+  -> free to move
+> goto 4 12
+  at (4,12)
+> press DOWN
+  frame=882456
+> press A
+  frame=882472
+> text 40
+  -> free to move
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_4F (3,2)
+> map
+  GoldenrodCity_DepartmentStore_4F (3,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +####S#D######+
+     2 +###@.....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..........###+
+     6 +......N......+
+     7 +.##..###.###.+
+     8 +.##.....N....+
+     9 +.##..###.###.+
+    10 +.............+
+    11 +..........N..+
+    12 +########.....+
+    13 +...N...#.....+
+    14 +.......#.##..+
+    15 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 13) CLERK
+    (6, 6) COOLTRAINER_M
+    (10, 11) BUG_CATCHER
+    (8, 8) GBA_KID
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_3F; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_5F
+  signs/hidden: (4,1)
+[GoldenrodCity_DepartmentStore_4F (3,2) facing RIGHT; free to move]
+
+### 2026-12-23T03:25:02Z took 1.62s
+$ goto 6 7 | press UP | press A | text 40 | goto 8 9 | press UP | press A | text 40 | goto 10 12 | press UP | press A | text 40 | goto 9 2 | map
+> goto 6 7
+  at (6,8), facing UP toward (6,7) (press A to talk or read)
+> press UP
+  frame=883022
+> press A
+  frame=883038
+> text 40
+  "Wow! Tons of POKéMON stuff!"
+  -> free to move
+> goto 8 9
+  at (8,9)
+> press UP
+  frame=883287
+> press A
+  frame=883303
+> text 40
+  "I know four POKéMON that evolve late: MACHOKE, KADABRA, HAUNTER and, um, GRAVELER. / You have to raise them all the way to level 42! / Others need an item, like the stones they sell right here."
+  -> free to move
+> goto 10 12
+  at (10,12)
+> press UP
+  frame=883728
+> press A
+  frame=883744
+> text 40
+  -> free to move
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_5F (9,2)
+> map
+  GoldenrodCity_DepartmentStore_5F (9,2) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######D#S####+
+     2 +###D.....@###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.....N.###+
+     6 +.N#........N.+
+     7 +.N#..........+
+     8 +###....##.##.+
+     9 +......N##.##.+
+    10 +.............+
+    11 +.##.##.......+
+    12 +.##.##.##.##.+
+    13 +.##.##.##.##.+
+    14 +#...........#+
+    15 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 7) CLERK
+    (6, 9) LASS
+    (11, 6) GENTLEMAN
+    (1, 6) WORKER_F
+    (8, 5) COOLTRAINER_M
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_4F; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_ROOF
+  signs/hidden: (8,1)
+[GoldenrodCity_DepartmentStore_5F (9,2) facing LEFT; free to move]
+
+### 2026-12-23T03:25:04Z took 1.37s
+$ goto 6 8 | press DOWN | press A | text 40 | goto 11 7 | press UP | press A | text 40 | goto 8 6 | press UP | press A | text 40 | goto 3 2 | map
+> goto 6 8
+  at (6,8)
+> press DOWN
+  frame=884248
+> press A
+  frame=884264
+> text 40
+  -> free to move
+> goto 11 7
+  at (11,7)
+> press UP
+  frame=884401
+> press A
+  frame=884417
+> text 40
+  -> free to move
+> goto 8 6
+  at (8,6)
+> press UP
+  frame=884498
+> press A
+  frame=884514
+> text 40
+  "I’m looking for the POKéMON ABRA! / Wanna trade one for my MAKUHITA?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_Roof (15,6)
+> map
+  GoldenrodCity_DepartmentStore_Roof (15,6) facing LEFT; free to move
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +###################+
+     1 +###################+
+     2 +###################+
+     3 +#........#SSS#S####+
+     4 +#....N..........###+
+     5 +#...##...N......###+
+     6 +#...##.........@###+
+     7 +#...............###+
+     8 +#..N.........N..###+
+     9 +###################+
+    10 +###################+
+    11 +###################+
+    12 +###################+
+    13 +###################+
+    14 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 5) MAN
+    (5, 4) WOMAN_2
+    (3, 8) FISHER
+    (13, 8) LITTLE_GIRL
+  doors/warps: (15,6)->GOLDENROD_CITY_DEPARTMENT_STORE_5F
+  signs/hidden: (14,3) (10,3) (11,3) (12,3)
+[GoldenrodCity_DepartmentStore_Roof (15,6) facing LEFT; free to move]
+
+### 2026-12-23T03:25:08Z took 0.43s
+$ goto 15 6 | look
+> goto 15 6
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_5F (3,2)
+> look
+  GoldenrodCity_DepartmentStore_5F (3,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######D#S####+
+     2 +###@.....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.....N.###+
+     6 +.N#........N.+
+     7 +.N#..........+
+     8 +###...N##.##.+
+     9 +.......##.##.+
+    10 +.............+
+    11 +.##.##.......+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 7) CLERK
+    (6, 8) LASS
+    (11, 6) GENTLEMAN
+    (1, 6) WORKER_F
+    (8, 5) COOLTRAINER_M
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_4F; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_ROOF
+  signs/hidden: (8,1)
+[GoldenrodCity_DepartmentStore_5F (3,2) facing RIGHT; free to move]
+
+### 2026-12-23T03:25:11Z took 1.59s
+$ goto 9 2 | goto 3 2 | goto 9 2 | goto 3 2 | goto 2 14 | travel 20 43 | map
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_4F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_3F (3,2)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_2F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_1F (4,2)
+> goto 2 14
+  went through (walking DOWN): now in GoldenrodCity (26,30)
+> travel 20 43
+  went through a door or map edge: now in Route34 (11,0)
+> map
+  Route34 (11,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1            ++             
+     0 +##########.@############+
+     1 +##########..############+
+     2 +##########..############+
+     3 +##########..############+
+     4 +########..............##+
+     5 +########..............##+
+     6 +##~~~~~~,,....S.......##+
+     7 +##~~~~~~,,............##+
+     8 +##~~~~~~,,.....N......##+
+     9 +##~~~~~~,,............##+
+    10 +##~~~~~~..............##+
+    11 +##~~~~~~..N...........##+
+    12 +##~~~~~~.......#####..##+
+    13 +##~~~~~~.......#####..##+
+    14 +##~~~~~~.......#####..##+
+    15 +##~~~~~~...S..##D###..##+
+    16 +##~~~~~~..............##+
+    17 +##~~~~~~..............##+
+    18 +##~~~~~~......##########+
+    19 +##~~~~~~....S.#......###+
+    20 +##~~~~~~~~.N..#......###+
+    21 +##~~~~~~~~....#......###+
+    22 +##~~~~~~~~....#......###+
+    23 +##~~~~~~~~....##########+
+    24 +##~~~~~~~~....,,,,,,..##+
+    25 +##~~~~~~~~....,,,,,,..##+
+    26 +##~~~~~~~~....,,,,,,..##+
+    27 +##~~~~~~~~....,,,,,,..##+
+    28 +##~~~~~~..............##+
+    29 +##~~~~~~...........N..##+
+    30 +##~~~~~~,,,,....,,,,..##+
+    31 +##~~~~~~,,,,....,,,,..##+
+    32 +##~~~~~~,,,,....,,,,..##+
+    33 +##~~~~~~,,,,....,,,,..##+
+    34 +##~~~~~~..............##+
+    35 +##~~~~~~N.......N.....##+
+    36 +##~~~~~~..............##+
+    37 +##~~~~~~..............##+
+    38 +##~~~~~~.S............##+
+    39 +##~~~~~~.....S........##+
+    40 +##~~~~~~####..........##+
+    41 +##~~~~~~####..........##+
+    42 +##......#####.DD.#######+
+    43 +##......################+
+    44 +##......################+
+    45 +##.N..N.################+
+    46 +##......################+
+    47 +##..N...################+
+    48 +##############..########+
+    49 +#############....#######+
+    50 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (14, -7) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (11,0) facing DOWN; free to move]
+
+### 2026-12-23T03:25:15Z took 0.79s
+$ goto 17 24 | walk right 4 | walk left 4
+> goto 17 24
+  at (17,24)
+> walk right 4
+  at (21,24), moved 4 of 4
+> walk left 4
+  at (17,24), moved 4 of 4
+[Route34 (17,24) facing LEFT; free to move]
+
+### 2026-12-23T03:25:17Z took 0.66s
+$ walk right 5 | walk down 1 | walk left 5 | walk down 1 | walk right 5 | walk down 1 | walk left 5 | walk up 3 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | look
+> walk right 5
+  at (21,24), moved 4 of 5 (blocked or turned)
+> walk down 1
+  at (21,25), moved 1 of 1
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> look
+  Route34 (17,25) facing LEFT; battle
+              1         2    
+       3456789012345678901234
+    16 ~~~~~..............##+
+    17 ~~~~~..............##+
+    18 ~~~~~......##########+
+    19 ~~~~~....S.#......###+
+    20 ~~~~~~~.N..#......###+
+    21 ~~~~~~~....#......###+
+    22 ~~~~~~~....#......###+
+    23 ~~~~~~~....##########+
+    24 ~~~~~~~....,,,,,,..##+
+    25 ~~~~~~~....,,,@,,..##+
+    26 ~~~~~~~....,,,,,,..##+
+    27 ~~~~~~~N...,,,,,,..##+
+    28 ~~~~~..............##+
+    29 ~~~~~...........N..##+
+    30 ~~~~~,,,,....,,,,..##+
+    31 ~~~~~,,,,....,,,,..##+
+    32 ~~~~~,,,,....,,,,..##+
+    33 ~~~~~,,,,....,,,,..##+
+    34 ~~~~~..............##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+  text: Awww! Oh, well…
+[Route34 (17,25) facing LEFT; battle]
+
+### 2026-12-23T03:25:19Z took 0.33s
+$ b
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 61/61 
+    foe: RATTATA lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 61/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv15 41/41 
+    party 4: DROWZEE lv19 52/52 
+    last text: RATTATA♀
+[Route34 (17,25) facing LEFT; battle]
+
+### 2026-12-23T03:25:23Z took 1.99s
+$ auto 4 | text 30 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | b
+> auto 4
+  RATTATA♀
+  Wild RATTATA appeared! /
+  Go! QUILAVA!
+  QUILAVA♂
+  QUILAVA used EMBER!
+  Wild RATTATA used TAIL WHIP!
+  QUILAVA’s DEFENSE fell!
+  -> menu; you QUILAVA 61/61 , foe: RATTATA lv19 HP bar 17/48 
+  QUILAVA used EMBER!
+  Wild RATTATA fainted! /
+  QUILAVA gained 77 EXP. Points! /
+  BELLSPROUT gained 77 EXP. Points! /
+  -> battle over
+> text 30
+  -> free to move
+> walk left 4
+  at (13,25), moved 4 of 4
+> walk right 4
+  at (17,25), moved 4 of 4
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 61/61 
+    foe: RATTATA lv19 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 61/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv15 41/41 
+    party 4: DROWZEE lv19 52/52 
+    last text: DROWZEE♂
+[Route34 (16,25) facing LEFT; battle]
+
+### 2026-12-23T03:25:25Z took 0.47s
+$ frames 200 | b
+> frames 200
+  frame=889115
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 61/61 
+    foe: DROWZEE lv19 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 61/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv15 41/41 
+    party 4: DROWZEE lv19 52/52 
+    last text: Wild DROWZEE appeared! /
+[Route34 (16,25) facing LEFT; battle]
+
+### 2026-12-23T03:25:28Z took 1.95s
+$ auto 2 | text 30 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | b
+> auto 2
+  Wild DROWZEE appeared! /
+  Go! QUILAVA!
+  QUILAVA♂
+  QUILAVA used AERIAL ACE!
+  Wild DROWZEE used HEADBUTT!
+  -> menu; you QUILAVA 54/61 , foe: DROWZEE lv19 HP bar 24/48 
+  QUILAVA used AERIAL ACE!
+  A critical hit!
+  Wild DROWZEE fainted! /
+  QUILAVA gained 138 EXP. Points! /
+  BELLSPROUT gained 138 EXP. Points! /
+  BELLSPROUT grew to LV. 16! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 4
+  at (20,25), moved 4 of 4
+> walk left 4
+  at (16,25), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 54/61 
+    foe: DROWZEE lv19 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 54/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: DROWZEE lv19 52/52 
+    last text: RATTATA♀
+[Route34 (16,25) facing RIGHT; battle]
+
+### 2026-12-23T03:25:30Z took 0.46s
+$ frames 200 | b
+> frames 200
+  frame=891146
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 54/61 
+    foe: RATTATA lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 54/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: DROWZEE lv19 52/52 
+    last text: Wild RATTATA appeared! /
+[Route34 (16,25) facing RIGHT; battle]
+
+### 2026-12-23T03:25:33Z took 1.63s
+$ auto 2 | text 30 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | frames 200 | b
+> auto 2
+  Wild RATTATA appeared! /
+  Go! QUILAVA!
+  QUILAVA♂
+  QUILAVA used AERIAL ACE!
+  A critical hit!
+  Wild RATTATA fainted! /
+  QUILAVA gained 81 EXP. Points! /
+  BELLSPROUT gained 81 EXP. Points! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 4
+  at (20,25), moved 4 of 4
+> walk left 4
+  at (16,25), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=892492
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 54/61 
+    foe: RATTATA lv20 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 54/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: DROWZEE lv19 52/52 
+    last text: Wild RATTATA appeared! /
+[Route34 (18,25) facing RIGHT; battle]
+
+### 2026-12-23T03:25:37Z took 2.12s
+$ auto 2 | text 30 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | frames 200 | b
+> auto 2
+  Wild RATTATA appeared! /
+  Go! QUILAVA!
+  QUILAVA♂
+  Wild RATTATA used QUICK ATTACK!
+  QUILAVA used AERIAL ACE!
+  -> menu; you QUILAVA 46/61 , foe: RATTATA lv20 HP bar 23/48 
+  Wild RATTATA used QUICK ATTACK!
+  QUILAVA used AERIAL ACE!
+  Wild RATTATA fainted! /
+  QUILAVA gained 81 EXP. Points! /
+  BELLSPROUT gained 81 EXP. Points! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 4
+  at (21,25), moved 3 of 4 (blocked or turned)
+> walk left 4
+  at (17,25), moved 4 of 4
+> walk right 4
+  at (21,25), moved 4 of 4
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=894402
+> b
+  WILD battle; battle
+    you: QUILAVA lv23 hp 37/61 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv23 37/61 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: DROWZEE lv19 52/52 
+    last text: Wild DROWZEE appeared! /
+[Route34 (19,25) facing LEFT; battle]
+
+### 2026-12-23T03:25:42Z took 3.70s
+$ auto 2 | text 30 | lead DROWZEE | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | frames 200 | b
+> auto 2
+  Wild DROWZEE appeared! /
+  Go! QUILAVA!
+  QUILAVA♂
+  QUILAVA used AERIAL ACE!
+  Wild DROWZEE used CONFUSION!
+  -> menu; you QUILAVA 28/61 , foe: DROWZEE lv18 HP bar 24/48 
+  QUILAVA used AERIAL ACE!
+  A critical hit!
+  Wild DROWZEE fainted! /
+  QUILAVA gained 131 EXP. Points! /
+  QUILAVA♂
+  QUILAVA grew to LV. 24! /
+  BELLSPROUT gained 131 EXP. Points! /
+  -> battle over
+> text 30
+  -> free to move
+> lead DROWZEE
+  party now: DROWZEE, TOGEPI, BELLSPROUT, QUILAVA
+> walk right 4
+  at (21,25), moved 2 of 4 (blocked or turned)
+> walk left 4
+  at (17,25), moved 4 of 4
+> walk right 4
+  at (21,25), moved 4 of 4
+> walk left 4
+  at (17,25), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=897559
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 52/52 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 52/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild DROWZEE appeared! /
+[Route34 (19,25) facing RIGHT; battle]
+
+### 2026-12-23T03:25:58Z took 13.69s
+$ auto 4 | text 30 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | frames 200 | b
+> auto 4
+  Wild DROWZEE appeared! /
+  Go! DROWZEE!
+  DROWZEE♂
+  Wild DROWZEE used CONFUSION!
+  It’s not very effective…
+  DROWZEE became confused!
+  DROWZEE is confused!
+  It hurt itself in its confusion!
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 48/48 
+  Wild DROWZEE used HYPNOSIS!
+  DROWZEE stayed awake using its INSOMNIA!
+  DROWZEE is confused!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  Wild DROWZEE used DISABLE!
+  DROWZEE’s HEADBUTT was disabled!
+  DROWZEE’s HEADBUTT is disabled! /
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  DROWZEE’s HEADBUTT is disabled! /
+  TYPE/NORMAL
+  -> menu; you DROWZEE 42/52 , foe: DROWZEE lv18 HP bar 31/48 
+  -> stopped: 60 turns
+> text 30
+  -> a battle started (b shows it)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=911767
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 42/52 
+    foe: DROWZEE lv18 HP bar 31/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 42/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: QUILAVA lv24 30/63 
+    last text: What will DROWZEE do?
+[Route34 (19,25) facing RIGHT; battle]
+
+### 2026-12-23T03:26:02Z took 2.53s
+$ fight 3 | fight 3 | fight 3 | b
+> fight 3
+  Wild DROWZEE used CONFUSION!
+  It’s not very effective…
+  DROWZEE snapped out of confusion!
+  DROWZEE used CONFUSION!
+  A critical hit!
+  It’s not very effective…
+  DROWZEE is disabled no more!
+  -> menu; you DROWZEE 40/52 , foe: DROWZEE lv18 HP bar 23/48 
+> fight 3
+  Wild DROWZEE used HYPNOSIS!
+  DROWZEE stayed awake using its INSOMNIA!
+  DROWZEE used CONFUSION!
+  It’s not very effective…
+  -> menu; you DROWZEE 40/52 , foe: DROWZEE lv18 HP bar 19/48 
+> fight 3
+  Wild DROWZEE used CONFUSION!
+  It’s not very effective…
+  DROWZEE used CONFUSION!
+  It’s not very effective…
+  -> menu; you DROWZEE 38/52 , foe: DROWZEE lv18 HP bar 15/48 
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 38/52 
+    foe: DROWZEE lv18 HP bar 15/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 22 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 38/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv16 43/43 
+    party 4: QUILAVA lv24 30/63 
+    last text: What will DROWZEE do?
+[Route34 (19,25) facing RIGHT; battle]
+
+### 2026-12-23T03:26:06Z took 1.84s
+$ fight 4 | text 30 | lead BELLSPROUT | goto 18 31 | frames 200 | b
+> fight 4
+  Wild DROWZEE used DISABLE!
+  DROWZEE’s CONFUSION was disabled!
+  DROWZEE used HEADBUTT!
+  Wild DROWZEE fainted! /
+  DROWZEE gained 131 EXP. Points! /
+  BELLSPROUT gained 131 EXP. Points! /
+  -> battle over
+> text 30
+  -> free to move
+> lead BELLSPROUT
+  party now: BELLSPROUT, TOGEPI, DROWZEE, QUILAVA
+> goto 18 31
+  stopped at (19, 26): a script or conversation started (use text): I just got my POKéMON back from the DAY-CARE. / Let’s see how much stronger it got!
+> frames 200
+  frame=915866
+> b
+  not in a battle
+[Route34 (19,26) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:26:09Z took 0.85s
+$ text 60 | frames 600 | b
+> text 60
+  "I just got my POKéMON back from the DAY-CARE. / Let’s see how much stronger it got!"
+  -> a menu or scene opened (look at a shot)
+> frames 600
+  frame=916606
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv16 hp 43/43 
+    foe: SNUBBULL lv20 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv16 43/43 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: POKéFAN BRANDON would like to battle! /
+[Route34 (19,26) facing DOWN; battle]
+
+### 2026-12-23T03:26:12Z took 2.08s
+$ fight 3 | fight 4 | fight 4 | b
+> fight 3
+  BELLSPROUT used SLEEP POWDER!
+  Foe SNUBBULL fell asleep!
+  Foe SNUBBULL is fast asleep.
+  -> menu; you BELLSPROUT 43/43 , foe: SNUBBULL lv20 HP bar 48/48 SLP
+> fight 4
+  BELLSPROUT used CUT!
+  BELLSPROUT’s attack missed!
+  Foe SNUBBULL is fast asleep.
+  -> menu; you BELLSPROUT 43/43 , foe: SNUBBULL lv20 HP bar 48/48 SLP
+> fight 4
+  BELLSPROUT used CUT!
+  Foe SNUBBULL is fast asleep.
+  -> menu; you BELLSPROUT 43/43 , foe: SNUBBULL lv20 HP bar 41/48 SLP
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv16 hp 43/43 
+    foe: SNUBBULL lv20 HP bar 41/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv16 43/43 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: What will BELLSPROUT do?
+[Route34 (19,26) facing DOWN; battle]
+
+### 2026-12-23T03:26:15Z took 1.68s
+$ fight 1 | fight 1 | fight 1 | b
+> fight 1
+  BELLSPROUT used VINE WHIP!
+  Foe SNUBBULL is fast asleep.
+  -> menu; you BELLSPROUT 43/43 , foe: SNUBBULL lv20 HP bar 29/48 SLP
+> fight 1
+  BELLSPROUT used VINE WHIP!
+  A critical hit!
+  Foe SNUBBULL woke up!
+  Foe SNUBBULL used LICK!
+  Foe SNUBBULL’s ORAN BERRY restored health!
+  What will BELLSPROUT do?
+  -> menu; you BELLSPROUT 34/43 , foe: SNUBBULL lv20 HP bar 16/48 
+> fight 1
+  BELLSPROUT used VINE WHIP!
+  Foe SNUBBULL used CHARM!
+  BELLSPROUT’s ATTACK harshly fell!
+  -> menu; you BELLSPROUT 34/43 , foe: SNUBBULL lv20 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv16 hp 34/43 
+    foe: SNUBBULL lv20 HP bar 3/48 
+      move 1: VINE_WHIP GRASS pp 7 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv16 34/43 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: What will BELLSPROUT do?
+[Route34 (19,26) facing DOWN; battle]
+
+### 2026-12-23T03:26:17Z took 0.94s
+$ fight 1 | text 60 | state
+> fight 1
+  BELLSPROUT used VINE WHIP!
+  Foe SNUBBULL fainted! /
+  BELLSPROUT gained 270 EXP. Points! /
+  BELLSPROUT♀
+  BELLSPROUT grew to LV. 17! /
+  BELLSPROUT is trying to learn POISONPOWDER. /
+  But, BELLSPROUT can’t learn more than four moves. /
+  Delete a move to make room for POISONPOWDER?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 921520  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 19 y 26  money 8800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    BELLSPROUT   lv 17  hp 36/45     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    DROWZEE      lv 19  hp 38/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 24  hp 30/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route34 (19,26) facing DOWN; battle]
+
+### 2026-12-23T03:26:20Z took 0.76s
+$ learn no | text 60 | b
+> learn no
+  BELLSPROUT did not learn POISONPOWDER. /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route34 (19,26) facing DOWN; free to move]
+
+### 2026-12-23T03:26:23Z took 0.91s
+$ goto 18 31 | walk right 3 | walk left 3 | walk down 1 | walk right 3 | walk left 3 | walk down 1 | walk right 3 | walk left 3 | frames 200 | b
+> goto 18 31
+  at (18,31)
+> walk right 3
+  at (21,31), moved 3 of 3
+> walk left 3
+  at (18,31), moved 3 of 3
+> walk down 1
+  at (18,32), moved 1 of 1
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=922786
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: PIDGEY lv20 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild PIDGEY appeared! /
+[Route34 (19,32) facing RIGHT; battle]
+
+### 2026-12-23T03:26:26Z took 1.25s
+$ run | text 30 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | frames 200 | b
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 3
+  at (21,32), moved 2 of 3 (blocked or turned)
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=923848
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild DROWZEE appeared! /
+[Route34 (18,32) facing RIGHT; battle]
+
+### 2026-12-23T03:26:31Z took 2.34s
+$ run | text 30 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | frames 200 | b | run | text 30 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | frames 200 | b
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=924986
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild DROWZEE appeared! /
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=926018
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: DITTO lv18 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild DITTO appeared! /
+[Route34 (19,32) facing RIGHT; battle]
+
+### 2026-12-23T03:26:36Z took 2.90s
+$ run | text 30 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | frames 200 | b | run | text 30 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | frames 200 | b | run | text 30 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | frames 200 | b
+> run
+  Can’t escape! /
+  Wild DITTO used TRANSFORM!
+  Wild DITTO transformed into BELLSPROUT!
+  -> menu
+> text 30
+  -> a battle started (b shows it)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=926752
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: BELLSPROUT lv18 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: What will BELLSPROUT do?
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 3
+  at (21,32), moved 2 of 3 (blocked or turned)
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=927818
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: DROWZEE lv18 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild DROWZEE appeared! /
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  at (18,32), moved 3 of 3
+> walk right 3
+  at (21,32), moved 3 of 3
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=928796
+> b
+  WILD battle; battle
+    you: BELLSPROUT lv17 hp 36/45 
+    foe: RATTATA lv19 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 36/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Wild RATTATA appeared! /
+[Route34 (18,32) facing LEFT; battle]
+
+### 2026-12-23T03:26:39Z took 0.88s
+$ run | text 30 | travel 15 -1 | map
+> run
+  Can’t escape! /
+  Wild RATTATA used TAIL WHIP!
+  BELLSPROUT’s DEFENSE fell!
+  -> menu
+> text 30
+  -> a battle started (b shows it)
+> travel 15 -1
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route34 (18,32) facing LEFT; battle]
+
+### 2026-12-23T03:26:42Z took 0.52s
+$ run | text 30 | travel 15 -1 | state
+> run
+  Can’t escape! /
+  Wild RATTATA used QUICK ATTACK!
+  -> menu
+> text 30
+  -> a battle started (b shows it)
+> travel 15 -1
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route34 (18,32) facing LEFT; battle]
+
+### 2026-12-23T03:26:44Z took 1.50s
+$ fight 1 | fight 4 | fight 4 | b
+> fight 1
+  Wild RATTATA used TAIL WHIP!
+  BELLSPROUT’s DEFENSE fell!
+  BELLSPROUT used VINE WHIP!
+  -> menu; you BELLSPROUT 17/45 , foe: RATTATA lv19 HP bar 31/48 
+> fight 4
+  Wild RATTATA used HYPER FANG!
+  BELLSPROUT fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  Use next POKéMON?
+  Use next POKéMON?
+  Can’t escape! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: BELLSPROUT lv17 hp 0/45 
+    foe: RATTATA lv19 HP bar 31/48 
+      move 1: VINE_WHIP GRASS pp 5 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 0/45 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 38/52 
+    party 4: QUILAVA lv24 30/63 
+    last text: Can’t escape! /
+[Route34 (18,32) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:26:47Z took 1.10s
+$ switch 4 | fight 4 | b
+> switch 4
+  RATTATA♂
+  Do it! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 30/63
+> fight 4
+  QUILAVA used EMBER!
+  Wild RATTATA fainted! /
+  QUILAVA gained 154 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[Route34 (18,32) facing LEFT; free to move]
+
+### 2026-12-23T03:26:48Z took 0.38s
+$ travel 15 -1 | travel 15 30 | look
+> travel 15 -1
+  no way found from (18, 32) to (15,-1): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route34 (18,32) facing LEFT; free to move]
+
+### 2026-12-23T03:26:51Z took 1.38s
+$ travel 12 0 | travel 15 -1 | look
+> travel 12 0
+  ran from RATTATA lv19: -> battle over
+  at (11,0), facing RIGHT toward (12,0) (press A to talk or read)
+> travel 15 -1
+  no way found from (11, 0) to (15,-1): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route34 (11,0) facing RIGHT; free to move]
+
+### 2026-12-23T03:26:52Z took 0.32s
+$ travel 12 -1 | look
+> travel 12 -1
+  went through a door or map edge: now in GoldenrodCity (21,39)
+> look
+  GoldenrodCity (21,39) facing UP; free to move
+          1         2         3     
+       78901234567890123456789012345
+    30 .#D##S##D##S.....##D###D##.S#
+    31 ................S............
+    32 .............................
+    33 ...N..............N..........
+    34 #############..##############
+    35 #############..##############
+    36 #############..##############
+    37 #############..##############
+    38 #############..##############
+    39 #############.@##############
+    40 +++          ++            ++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (25, 48) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+[GoldenrodCity (21,39) facing UP; free to move]
+
+### 2026-12-23T03:26:54Z took 0.54s
+$ goto 15 30 | map
+> goto 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> map
+  GoldenrodCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##...N+
+     3 +....#######....+
+     4 +......N........+
+     5 +..N............+
+     6 +#..........##..+
+     7 +...........##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (6, 4) COOLTRAINER_F
+    (14, 2) GBA_KID
+    (2, 5) LASS
+  doors/warps: (7,8)->GOLDENROD_CITY
+  text: Do what with this PKMN?
+[GoldenrodCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:26:57Z took 0.87s
+$ text 10 | goto 7 4 | press UP | press A | text 60 | state | goto 7 8 | map
+> text 10
+  "Do what with this PKMN?"
+  -> free to move
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=933282
+> press A
+  frame=933298
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> state
+  frame 933430  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 10400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    BELLSPROUT   lv 17  hp 0/45      @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    DROWZEE      lv 19  hp 38/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 24  hp 30/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> map
+  GoldenrodCity (15,30) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++                        ++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##................######................##+
+     3 +#########.........######................##+
+     4 +#########...#####.######.########.########+
+     5 +#################.##DD##.########..###..##+
+     6 +#################........########..###..##+
+     7 +##########D###D##..........#D#....S#D#..##+
+     8 +#########S...S..........S...............##+
+     9 +#########...............................##+
+    10 +#########.......N.......................##+
+    11 +#########...............................##+
+    12 +#########.########.......########.####..##+
+    13 +#########.########.......########.####..##+
+    14 +#########.########.......########.####..##+
+    15 +#####D###.#D######.......########.#D##..##+
+    16 +##..S.......S...........................##+
+    17 +##......................................##+
+    18 +##.....N.......................N........##+
+    19 +##.....................S................##+
+    20 +##......###########.....................##+
+    21 +##.####...#######..................####.##+
+    22 +##.####...#######.......#########..####.##+
+    23 +##.####...#######.......#########..####.##+
+    24 +##.#D##...###D###.......#########..#D##.##+
+    25 +##..............S.......#########.......##+
+    26 +##...................N..#########.......##+
+    27 +##.####....#.#####......#########..####.##+
+    28 +##.####.####.#####......#########..####.##+
+    29 +##.####.####.#####......#########..####.##+
+    30 +##.####.#D##S##@##S.....##D###D##.S#D##.##+
+    31 +##.....................S................##+
+    32 +##......................................##+
+    33 +##........N..............N..............##+
+    34 +####################..####################+
+    35 +####################..####################+
+    36 +####################..####################+
+    37 +####################..####################+
+    38 +####################..####################+
+    39 +####################..####################+
+    40 +++++++++++          ++            +++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+  text: We hope to see you again!
+[GoldenrodCity (15,30) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:27:00Z took 1.23s
+$ text 10 | goto 15 30 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | state
+> text 10
+  "We hope to see you again!"
+  -> free to move
+> goto 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=934030
+> press A
+  frame=934046
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=934194
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 934754  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 10400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    BELLSPROUT   lv 17  hp 45/45     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:27:02Z took 0.97s
+$ goto 7 8 | travel 20 5 | map
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> travel 20 5
+  went through a door or stairs: now in Route35_GoldenrodGate (4,9)
+> map
+  Route35_GoldenrodGate (4,9) facing UP; free to move
+        0         
+        0123456789
+    -1 +++++++++++
+     0 +#########+
+     1 +####D####+
+     2 +..#...#..+
+     3 +#.#..N#.#+
+     4 +..#...#..+
+     5 +..#N..#N.+
+     6 +#.#...#.#+
+     7 +..#...#..+
+     8 +..#...#..+
+     9 +#.#.@.#.#+
+    10 +#########+
+    11 +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 5) POLICEMAN
+    (7, 5) WOMAN_2
+    (5, 3) FISHER
+  doors/warps: (4,9)->GOLDENROD_CITY; (4,1)->ROUTE35
+[Route35_GoldenrodGate (4,9) facing UP; free to move]
+
+### 2026-12-23T03:27:04Z took 0.73s
+$ goto 5 4 | press UP | press A | text 40 | goto 4 1 | map
+> goto 5 4
+  at (5,4)
+> press UP
+  frame=935447
+> press A
+  frame=935463
+> text 40
+  "I wonder how many kinds of POKéMON there are in the world. / Three years ago, PROF. OAK said there were 150 different kinds."
+  -> free to move
+> goto 4 1
+  went through a door or stairs: now in Route35 (11,32)
+> map
+  Route35 (11,32) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +                  ++     
+     0 +##################..####+
+     1 +##################..####+
+     2 +##################..####+
+     3 +##################..####+
+     4 +##################..####+
+     5 +####DD############..####+
+     6 +##.....N..########..####+
+     7 +##.S......########N.####+
+     8 +##........,,,,,,,,,,####+
+     9 +##........,,,,,,,,,,####+
+    10 +####N..N##########,,####+
+    11 +##.#....#.########,,####+
+    12 +##.#....#.########,,####+
+    13 +##.#....#.########,,####+
+    14 +##.#....#.########,,####+
+    15 +##.#....#.########,,####+
+    16 +##.#....#......N##,,####+
+    17 +##.#....#.......##,,####+
+    18 +##.#....#######.##,,####+
+    19 +##.#..N.......#.##,,####+
+    20 +##.#.....NN...#.##,,####+
+    21 +##.#..........#.##,,####+
+    22 +##.#..........#.##,,####+
+    23 +##.#######....#.##,,####+
+    24 +##....~~~~....#.##,,####+
+    25 +##....~~~~....#.##,,####+
+    26 +##....~~~~..N.#.....####+
+    27 +##....~~~~....#.....####+
+    28 +######~~~~....#.N.######+
+    29 +######~~~~....#...######+
+    30 +######~~~~....#.########+
+    31 +######~~~~...S#.########+
+    32 +##.......#.@D.#.......##+
+    33 +##.......######.......##+
+    34 +########################+
+    35 +##......########......##+
+    36 +########################+
+    37 +########################+
+    38 +########################+
+    39 +########################+
+    40                           
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 20) CAMPER TRAINER sight 3
+    (9, 20) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (4, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 10) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+[Route35 (11,32) facing UP; free to move]
+
+### 2026-12-23T03:27:08Z took 1.56s
+$ travel 18 22 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | frames 200 | b
+> travel 18 22
+  stopped at (11, 26): a script or conversation started (use text): Are you going to the GYM? Me too!
+> walk up 4
+  at (11,26), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (11,26), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (11,26), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (11,26), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (11,26), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (11,26), moved 0 of 4 (blocked or turned)
+> frames 200
+  frame=937149
+> b
+  not in a battle
+[Route35 (11,26) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:27:09Z took 0.69s
+$ text 60 | frames 400 | b
+> text 60
+  "Are you going to the GYM? Me too!"
+  -> a menu or scene opened (look at a shot)
+> frames 400
+  frame=937649
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv17 hp 45/45 
+    foe: VULPIX lv23 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 45/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 52/52 
+    party 4: QUILAVA lv24 63/63 
+    last text: PICNICKER KIM would like to battle! /
+[Route35 (11,26) facing UP; battle]
+
+### 2026-12-23T03:27:13Z took 2.43s
+$ switch DROWZEE | fight 4 | fight 4 | b
+> switch DROWZEE
+  VULPIX♀
+  BELLSPROUT, that’s enough! Come back!
+  Go! DROWZEE!
+  DROWZEE♂
+  Foe VULPIX used QUICK ATTACK!
+  A critical hit!
+  What will DROWZEE do?
+  -> menu; out now: DROWZEE 36/52
+> fight 4
+  Foe VULPIX used CONFUSE RAY!
+  DROWZEE became confused!
+  DROWZEE is confused!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 36/52 , foe: VULPIX lv23 HP bar 27/48 
+> fight 4
+  Foe VULPIX used QUICK ATTACK!
+  DROWZEE snapped out of confusion!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 27/52 , foe: VULPIX lv23 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 27/52 
+    foe: VULPIX lv23 HP bar 9/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 13 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: BELLSPROUT lv17 45/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 27/52 
+    party 4: QUILAVA lv24 63/63 
+    last text: What will DROWZEE do?
+[Route35 (11,26) facing UP; battle]
+
+### 2026-12-23T03:27:15Z took 1.01s
+$ fight 4 | text 60 | b | state
+> fight 4
+  DROWZEE used HEADBUTT!
+  Foe VULPIX fainted! /
+  BELLSPROUT gained 231 EXP. Points! /
+  DROWZEE gained 76 EXP. Points! /
+  Player defeated PICNICKER KIM! /
+  Oh. I couldn’t win…
+  DEBUG got ¥460 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 940993  overworld
+  map Route35 (44.37)  x 11 y 26  money 10860
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    BELLSPROUT   lv 17  hp 45/45     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    DROWZEE      lv 19  hp 27/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (11,26) facing UP; free to move]
+
+### 2026-12-23T03:27:19Z took 2.38s
+$ travel 18 22 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | frames 200 | b
+> travel 18 22
+  stopped at (8, 19): a script or conversation started (use text): I’ve been getting POKéMON data off my radio. I think I’m good.
+> walk up 4
+  at (8,19), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (8,19), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (8,19), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (8,19), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (8,19), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (8,19), moved 0 of 4 (blocked or turned)
+> frames 200
+  frame=942378
+> b
+  not in a battle
+[Route35 (8,19) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:27:21Z took 0.67s
+$ text 60 | frames 400 | b
+> text 60
+  "I’ve been getting POKéMON data off my radio. I think I’m good."
+  -> a menu or scene opened (look at a shot)
+> frames 400
+  frame=942878
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv17 hp 45/45 
+    foe: DIGLETT lv18 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv17 45/45 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 27/52 
+    party 4: QUILAVA lv24 63/63 
+    last text: CAMPER IVAN would like to battle! /
+[Route35 (8,19) facing LEFT; battle]
+
+### 2026-12-23T03:27:24Z took 2.19s
+$ auto 1 | b
+> auto 1
+  CAMPER IVAN would like to battle! /
+  CAMPER IVAN sent out DIGLETT!
+  DIGLETT♂
+  Go! BELLSPROUT!
+  BELLSPROUT♀
+  What will BELLSPROUT do?
+  Foe DIGLETT used MAGNITUDE!
+  MAGNITUDE 4!
+  BELLSPROUT used VINE WHIP!
+  It’s super effective!
+  What will BELLSPROUT do?
+  -> menu; you BELLSPROUT 42/45 , foe: DIGLETT lv18 HP bar 3/48 
+  Foe DIGLETT used GROWL!
+  BELLSPROUT’s ATTACK fell!
+  BELLSPROUT used VINE WHIP!
+  It’s super effective!
+  Foe DIGLETT fainted! /
+  BELLSPROUT gained 312 EXP. Points! /
+  BELLSPROUT♀
+  BELLSPROUT grew to LV. 18! /
+  CAMPER IVAN is about to use DIGLETT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv18 hp 44/47 
+    foe: DIGLETT lv18 HP bar 0/48 
+      move 1: VINE_WHIP GRASS pp 8 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv18 44/47 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 27/52 
+    party 4: QUILAVA lv24 63/63 
+    last text: CAMPER IVAN is about to use DIGLETT. / Will DEBUG change POKéMON?
+[Route35 (8,19) facing LEFT; battle]
+
+### 2026-12-23T03:27:27Z took 1.97s
+$ auto 1 | b
+> auto 1
+  CAMPER IVAN is about to use DIGLETT. / Will DEBUG change POKéMON?
+  CAMPER IVAN is about to use DIGLETT. / Will DEBUG change POKéMON?
+  CAMPER IVAN sent out DIGLETT!
+  DIGLETT♂
+  Foe DIGLETT used FURY SWIPES!
+  Hit 3 time(s)!
+  BELLSPROUT used VINE WHIP!
+  It’s super effective!
+  What will BELLSPROUT do?
+  -> menu; you BELLSPROUT 29/47 , foe: DIGLETT lv22 HP bar 8/48 
+  Foe DIGLETT used FURY SWIPES!
+  Hit 3 time(s)!
+  BELLSPROUT used VINE WHIP!
+  It’s super effective!
+  Foe DIGLETT fainted! /
+  BELLSPROUT gained 381 EXP. Points! /
+  CAMPER IVAN is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv18 hp 14/47 
+    foe: DIGLETT lv22 HP bar 0/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv18 14/47 
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv19 27/52 
+    party 4: QUILAVA lv24 63/63 
+    last text: CAMPER IVAN is about to use ZUBAT. / Will DEBUG change POKéMON?
+[Route35 (8,19) facing LEFT; battle]
+
+### 2026-12-23T03:27:31Z took 2.52s
+$ switch QUILAVA | auto 4 | text 60 | state
+> switch QUILAVA
+  DIGLETT♂
+  BELLSPROUT, good! Come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  CAMPER IVAN sent out ZUBAT!
+  ZUBAT♂
+  -> menu; out now: QUILAVA 63/63
+> auto 4
+  QUILAVA used EMBER!
+  Foe ZUBAT used SUPERSONIC!
+  QUILAVA became confused!
+  -> menu; you QUILAVA 63/63 , foe: ZUBAT lv18 HP bar 11/48 
+  QUILAVA is confused!
+  It hurt itself in its confusion!
+  Foe ZUBAT used ASTONISH!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 50/63 , foe: ZUBAT lv18 HP bar 11/48 
+  QUILAVA snapped out of confusion!
+  QUILAVA used EMBER!
+  Foe ZUBAT fainted! /
+  BELLSPROUT gained 103 EXP. Points! /
+  QUILAVA gained 103 EXP. Points! /
+  Player defeated CAMPER IVAN! /
+  I give!
+  DEBUG got ¥440 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 950154  overworld
+  map Route35 (44.37)  x 8 y 19  money 11300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    BELLSPROUT   lv 18  hp 14/47     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    DROWZEE      lv 19  hp 27/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    QUILAVA      lv 24  hp 50/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (8,19) facing LEFT; free to move]
+
+### 2026-12-23T03:27:35Z took 1.92s
+$ lead DROWZEE | travel 18 22 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | frames 200 | b
+> lead DROWZEE
+  party now: DROWZEE, TOGEPI, BELLSPROUT, QUILAVA
+> travel 18 22
+  stopped at (6, 10): a script or conversation started (use text): I’m practicing my fire breathing.
+> walk up 4
+  at (6,10), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (6,10), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (6,10), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (6,10), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (6,10), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (6,10), moved 0 of 4 (blocked or turned)
+> frames 200
+  frame=952153
+> b
+  not in a battle
+[Route35 (6,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:27:37Z took 0.68s
+$ text 60 | frames 400 | b
+> text 60
+  "I’m practicing my fire breathing."
+  -> a menu or scene opened (look at a shot)
+> frames 400
+  frame=952653
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 27/52 
+    foe: MAGMAR lv19 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 12 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 27/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv18 14/47 
+    party 4: QUILAVA lv24 50/63 
+    last text: BURGLAR WALT would like to battle! /
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:27:39Z took 1.45s
+$ fight 4 | fight 4 | fight 4 | b
+> fight 4
+  Foe MAGMAR used FIRE PUNCH!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 7/52 , foe: MAGMAR lv19 HP bar 34/48 
+> fight 4
+  Foe MAGMAR used FIRE PUNCH!
+  DROWZEE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 4
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv19 hp 0/52 
+    foe: MAGMAR lv19 HP bar 34/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv18 14/47 
+    party 4: QUILAVA lv24 50/63 
+    last text: 
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:27:42Z took 1.03s
+$ switch 4 | fight 4 | b
+> switch 4
+  MAGMAR♂
+  Go! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 50/63
+> fight 4
+  QUILAVA used EMBER!
+  It’s not very effective…
+  Foe MAGMAR used LEER!
+  QUILAVA’s DEFENSE fell!
+  -> menu; you QUILAVA 50/63 , foe: MAGMAR lv19 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 50/63 
+    foe: MAGMAR lv19 HP bar 28/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv18 14/47 
+    party 4: QUILAVA lv24 50/63 
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:27:44Z took 1.38s
+$ auto 2 | text 60 | state
+> auto 2
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR used FIRE PUNCH!
+  It’s not very effective…
+  -> menu; you QUILAVA 39/63 , foe: MAGMAR lv19 HP bar 6/48 
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR fainted! /
+  BELLSPROUT gained 339 EXP. Points! /
+  BELLSPROUT grew to LV. 19! /
+  BELLSPROUT is trying to learn STUN SPORE. /
+  But, BELLSPROUT can’t learn more than four moves. /
+  Delete a move to make room for STUN SPORE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 956329  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 11300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 19  hp 17/50     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 39/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:27:46Z took 0.65s
+$ learn no | text 60 | state
+> learn no
+  BELLSPROUT did not learn STUN SPORE. /
+  QUILAVA gained 339 EXP. Points! /
+  BURGLAR WALT is about to use MAGMAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 956777  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 11300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 19  hp 17/50     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 39/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:27:49Z took 2.30s
+$ auto 2 | b
+> auto 2
+  BURGLAR WALT is about to use MAGMAR. / Will DEBUG change POKéMON?
+  BURGLAR WALT is about to use MAGMAR. / Will DEBUG change POKéMON?
+  BURGLAR WALT sent out MAGMAR!
+  MAGMAR♂
+  Foe MAGMAR used LEER!
+  QUILAVA’s DEFENSE fell!
+  QUILAVA used AERIAL ACE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 39/63 , foe: MAGMAR lv21 HP bar 32/48 
+  Foe MAGMAR used SMOG!
+  QUILAVA used AERIAL ACE!
+  -> menu; you QUILAVA 30/63 , foe: MAGMAR lv21 HP bar 14/48 
+  Foe MAGMAR used FIRE PUNCH!
+  It’s not very effective…
+  QUILAVA used AERIAL ACE!
+  Foe MAGMAR fainted! /
+  BELLSPROUT gained 375 EXP. Points! /
+  QUILAVA gained 375 EXP. Points! /
+  Player defeated BURGLAR WALT! /
+  Ow! I scorched the tip of my nose!
+  DEBUG got ¥1848 for winning! /
+  -> battle over; a script is running (use text): Ow! I scorched the tip of my nose!
+> b
+  not in a battle
+[Route35 (6,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:27:51Z took 0.49s
+$ text 60 | state | travel 18 22 | look
+> text 60
+  "Ow! I scorched the tip of my nose!"
+  "Behold my graceful BALL dexterity!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 959549  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 13148
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 19  hp 17/50     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 16/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+> travel 18 22
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route35 (6,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:27:53Z took 0.58s
+$ frames 400 | b
+> frames 400
+  frame=959949
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv19 hp 17/50 
+    foe: VOLTORB lv10 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv19 17/50 
+    party 4: QUILAVA lv24 16/63 
+    last text: JUGGLER IRWIN would like to battle! /
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:27:56Z took 2.04s
+$ auto 1 | b
+> auto 1
+  JUGGLER IRWIN would like to battle! /
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  Go! BELLSPROUT!
+  BELLSPROUT♀
+  BELLSPROUT used VINE WHIP!
+  Foe VOLTORB used CHARGE!
+  Foe VOLTORB began charging power!
+  What will BELLSPROUT do?
+  -> menu; you BELLSPROUT 17/50 , foe: VOLTORB lv10 HP bar 10/48 
+  Foe VOLTORB used CHARGE!
+  Foe VOLTORB began charging power!
+  BELLSPROUT used VINE WHIP!
+  A critical hit!
+  Foe VOLTORB fainted! /
+  BELLSPROUT gained 219 EXP. Points! /
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv19 hp 17/50 
+    foe: VOLTORB lv10 HP bar 0/48 
+      move 1: VINE_WHIP GRASS pp 4 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv19 17/50 
+    party 4: QUILAVA lv24 16/63 
+    last text: JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:00Z took 3.02s
+$ auto 1 | auto 1 | text 80 | b | state
+> auto 1
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  Foe VOLTORB used CHARGE!
+  Foe VOLTORB began charging power!
+  BELLSPROUT used VINE WHIP!
+  -> menu; you BELLSPROUT 17/50 , foe: VOLTORB lv14 HP bar 23/48 
+  Foe VOLTORB used TACKLE!
+  BELLSPROUT used VINE WHIP!
+  Foe VOLTORB fainted! /
+  BELLSPROUT gained 309 EXP. Points! /
+  BELLSPROUT♀
+  BELLSPROUT grew to LV. 20! /
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  Foe VOLTORB used SCREECH!
+  BELLSPROUT’s DEFENSE harshly fell!
+  BELLSPROUT used VINE WHIP!
+  -> menu; you BELLSPROUT 16/52 , foe: VOLTORB lv18 HP bar 32/48 
+  Foe VOLTORB used SCREECH!
+  BELLSPROUT’s DEFENSE harshly fell!
+  BELLSPROUT used VINE WHIP!
+  -> menu; you BELLSPROUT 16/52 , foe: VOLTORB lv18 HP bar 16/48 
+  -> stopped: no move with PP in slot 1
+> text 80
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv20 hp 16/52 
+    foe: VOLTORB lv18 HP bar 16/48 
+      move 1: VINE_WHIP GRASS pp 0 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 16/52 
+    party 4: QUILAVA lv24 16/63 
+    last text: What will BELLSPROUT do?
+> state
+  frame 965505  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 13148
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 20  hp 16/52     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 16/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:02Z took 0.80s
+$ fight 4 | text 80 | b
+> fight 4
+  Foe VOLTORB used SCREECH!
+  Foe VOLTORB’s attack missed!
+  BELLSPROUT used CUT!
+  Foe VOLTORB fainted! /
+  BELLSPROUT gained 396 EXP. Points! /
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 80
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: BELLSPROUT lv20 hp 16/52 
+    foe: VOLTORB lv18 HP bar 0/48 
+      move 1: VINE_WHIP GRASS pp 0 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 29 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 16/52 
+    party 4: QUILAVA lv24 16/63 
+    last text: JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:05Z took 1.53s
+$ fight 4 | fight 4 | fight 4 | text 80 | b | state
+> fight 4
+  Foe VOLTORB used SPARK!
+  It’s not very effective…
+  BELLSPROUT used CUT!
+  -> menu; you BELLSPROUT 6/52 , foe: VOLTORB lv22 HP bar 36/48 
+> fight 4
+  Foe VOLTORB used SPARK!
+  A critical hit!
+  It’s not very effective…
+  BELLSPROUT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 4
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 80
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BELLSPROUT lv20 hp 0/52 
+    foe: VOLTORB lv22 HP bar 36/48 
+      move 1: VINE_WHIP GRASS pp 0 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: BELLSPROUT lv20 0/52 FNT
+    party 2: DROWZEE lv19 0/52 FNT
+    party 3: TOGEPI lv5 19/19 
+    party 4: QUILAVA lv24 16/63 
+    last text: 
+> state
+  frame 967769  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 6 y 10  money 13148
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    BELLSPROUT   lv 20  hp 0/52      @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 0/52        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    QUILAVA      lv 24  hp 16/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:08Z took 0.94s
+$ switch 4 | fight 2 | b
+> switch 4
+  VOLTORB
+  Go! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 16/63
+> fight 2
+  QUILAVA used AERIAL ACE!
+  It’s not very effective…
+  Foe VOLTORB used SPARK!
+  -> menu; you QUILAVA 1/63 , foe: VOLTORB lv22 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 1/63 
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 1/63 
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:11Z took 1.00s
+$ use POTION QUILAVA | b
+> use POTION QUILAVA
+  chose party member 1: QUILAVA lv24
+  Foe VOLTORB used SPARK!
+  QUILAVA is paralyzed! It may be unable to move!
+  What will QUILAVA do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 8/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 8/63 PAR
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:13Z took 0.52s
+$ use POTION QUILAVA | b
+> use POTION QUILAVA
+  POTION: no party screen opened (this item may not need a target; look at a shot)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv24 hp 8/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 8/63 PAR
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:14Z took 0.27s
+$ shot
+> shot
+  .reclamation/emu/briar/shots/briar-1797996494573.png
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:17Z took 0.34s
+$ press A | frames 90 | shot
+> press A
+  frame=969901
+> frames 90
+  frame=969991
+> shot
+  .reclamation/emu/briar/shots/briar-1797996497175.png
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:20Z took 0.69s
+$ press A | frames 120 | press A | frames 120 | press A | frames 200 | b
+> press A
+  frame=970009
+> frames 120
+  frame=970129
+> press A
+  frame=970145
+> frames 120
+  frame=970265
+> press A
+  frame=970281
+> frames 200
+  frame=970481
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 28/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 28/63 PAR
+    last text: QUILAVA’s DEFENSE harshly fell!
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:22Z took 0.93s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe VOLTORB used SCREECH!
+  Foe VOLTORB’s attack missed!
+  QUILAVA is paralyzed! It can’t move!
+  -> menu; you QUILAVA 28/63 PAR, foe: VOLTORB lv22 HP bar 25/48 
+> fight 4
+  Foe VOLTORB used SPARK!
+  QUILAVA is paralyzed! It can’t move!
+  -> menu; you QUILAVA 13/63 PAR, foe: VOLTORB lv22 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 13/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 13/63 PAR
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:24Z took 0.51s
+$ use POTION QUILAVA | b
+> use POTION QUILAVA
+  POTION: no party screen opened (this item may not need a target; look at a shot)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv24 hp 13/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 13/63 PAR
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:26Z took 0.73s
+$ press A | frames 90 | press A | frames 120 | press A | frames 120 | press A | frames 200 | b
+> press A
+  frame=971729
+> frames 90
+  frame=971819
+> press A
+  frame=971835
+> frames 120
+  frame=971955
+> press A
+  frame=971971
+> frames 120
+  frame=972091
+> press A
+  frame=972107
+> frames 200
+  frame=972307
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 13/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 13/63 PAR
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:27Z took 0.30s
+$ shot | bag
+> shot
+  .reclamation/emu/briar/shots/briar-1797996507789.png
+> bag
+  ITEMS: POTION x4, AWAKENING x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x11
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:32Z took 0.73s
+$ fight 4 | b
+> fight 4
+  Foe VOLTORB used SCREECH!
+  QUILAVA’s DEFENSE harshly fell!
+  QUILAVA is paralyzed! It can’t move!
+  -> menu; you QUILAVA 13/63 PAR, foe: VOLTORB lv22 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 13/63 PAR
+    foe: VOLTORB lv22 HP bar 25/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 0/52 FNT
+    party 4: QUILAVA lv24 13/63 PAR
+    last text: What will QUILAVA do?
+[Route35 (6,10) facing UP; battle]
+
+### 2026-12-23T03:28:35Z took 2.29s
+$ fight 4 | fight 4 | text 80 | b | state
+> fight 4
+  Foe VOLTORB used SCREECH!
+  QUILAVA’s DEFENSE harshly fell!
+  QUILAVA is paralyzed! It can’t move!
+  -> menu; you QUILAVA 13/63 PAR, foe: VOLTORB lv22 HP bar 25/48 
+> fight 4
+  Foe VOLTORB used SPARK!
+  QUILAVA fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against JUGGLER IRWIN!
+  DEBUG paid ¥576 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 80
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 975371  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 12572
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 20  hp 52/52     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:28:39Z took 1.30s
+$ goto 7 8 | travel 20 5 | goto 4 1 | look
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> travel 20 5
+  went through a door or stairs: now in Route35_GoldenrodGate (4,9)
+> goto 4 1
+  went through a door or stairs: now in Route35 (11,32)
+> look
+  Route35 (11,32) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    23 +##.#######....#.##,,####+
+    24 +##....~~~~....#.##,,####+
+    25 +##....~~~~....#.##,,####+
+    26 +##....~~~~..N.#.....####+
+    27 +##....~~~~....#.....####+
+    28 +######~~~~....#.N.######+
+    29 +######~~~~....#...######+
+    30 +######~~~~....#.########+
+    31 +######~~~~...S#.########+
+    32 +##.......#.@D.#.......##+
+    33 +##.......######.......##+
+    34 +########################+
+    35 +##......########......##+
+    36 +########################+
+    37 +########################+
+    38 +########################+
+    39 +########################+
+    40                           
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 20) CAMPER TRAINER sight 3
+    (9, 20) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (4, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 10) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+[Route35 (11,32) facing UP; free to move]
+
+### 2026-12-23T03:28:44Z took 1.81s
+$ travel 18 25 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | walk up 4 | walk down 4 | frames 200 | look | b
+> travel 18 25
+  stopped at (7, 12): a script or conversation started (use text): Behold my graceful BALL dexterity!
+> walk up 4
+  at (7,12), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (7,12), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (7,12), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (7,12), moved 0 of 4 (blocked or turned)
+> walk up 4
+  at (7,12), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (7,12), moved 0 of 4 (blocked or turned)
+> frames 200
+  frame=977637
+> look
+  Route35 (7,12) facing UP; script or conversation running (use text)
+        0         1         2 
+        0123456789012345678901
+     3 +##################..##
+     4 +##################..##
+     5 +####DD############..##
+     6 +##.....N..########..##
+     7 +##.S......########N.##
+     8 +##........,,,,,,,,,,##
+     9 +##........,,,,,,,,,,##
+    10 +####N...##########,,##
+    11 +##.#...N#.########,,##
+    12 +##.#...@#.########,,##
+    13 +##.#....#.########,,##
+    14 +##.#....#.########,,##
+    15 +##.#....#.########,,##
+    16 +##.#....#......N##,,##
+    17 +##.#....#.......##,,##
+    18 +##.#....#######.##,,##
+    19 +##.#..N.......#.##,,##
+    20 +##.#.....NN...#.##,,##
+    21 +##.#..........#.##,,##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 20) CAMPER TRAINER sight 3
+    (9, 20) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (4, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 11) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+  text: Behold my graceful BALL dexterity!
+> b
+  not in a battle
+[Route35 (7,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:28:48Z took 1.75s
+$ text 60 | frames 400 | auto 4 | b
+> text 60
+  "Behold my graceful BALL dexterity!"
+  -> a menu or scene opened (look at a shot)
+> frames 400
+  frame=978137
+> auto 4
+  JUGGLER IRWIN would like to battle! /
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  Go! DROWZEE!
+  DROWZEE♂
+  What will DROWZEE do?
+  Foe VOLTORB used TACKLE!
+  A critical hit!
+  DROWZEE used HEADBUTT!
+  Foe VOLTORB fainted! /
+  DROWZEE gained 109 EXP. Points! /
+  BELLSPROUT gained 109 EXP. Points! /
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 47/52 
+    foe: VOLTORB lv10 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 14 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 47/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv20 52/52 
+    party 4: QUILAVA lv24 63/63 
+    last text: JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+[Route35 (7,12) facing UP; battle]
+
+### 2026-12-23T03:28:52Z took 3.60s
+$ auto 4 | auto 4 | b
+> auto 4
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  Foe VOLTORB used CHARGE!
+  Foe VOLTORB began charging power!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 47/52 , foe: VOLTORB lv14 HP bar 20/48 
+  Foe VOLTORB used TACKLE!
+  A critical hit!
+  DROWZEE used HEADBUTT!
+  Foe VOLTORB fainted! /
+  DROWZEE gained 154 EXP. Points! /
+  BELLSPROUT gained 154 EXP. Points! /
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  Foe VOLTORB used SONICBOOM!
+  DROWZEE used HEADBUTT!
+  -> menu; you DROWZEE 21/52 , foe: VOLTORB lv18 HP bar 26/48 
+  Foe VOLTORB used CHARGE!
+  Foe VOLTORB began charging power!
+  DROWZEE used HEADBUTT!
+  A critical hit!
+  Foe VOLTORB fainted! /
+  DROWZEE gained 198 EXP. Points! /
+  BELLSPROUT gained 198 EXP. Points! /
+  BELLSPROUT grew to LV. 21! /
+  JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 21/52 
+    foe: VOLTORB lv18 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 10 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv21 54/54 
+    party 4: QUILAVA lv24 63/63 
+    last text: JUGGLER IRWIN is about to use VOLTORB. / Will DEBUG change POKéMON?
+[Route35 (7,12) facing UP; battle]
+
+### 2026-12-23T03:28:55Z took 1.72s
+$ switch QUILAVA | auto 4 | b
+> switch QUILAVA
+  VOLTORB
+  DROWZEE, good! Come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  JUGGLER IRWIN sent out VOLTORB!
+  VOLTORB
+  -> menu; out now: QUILAVA 63/63
+> auto 4
+  QUILAVA used EMBER!
+  Foe VOLTORB used SPARK!
+  A critical hit!
+  -> menu; you QUILAVA 34/63 , foe: VOLTORB lv22 HP bar 27/48 
+  QUILAVA used EMBER!
+  Foe VOLTORB used SONICBOOM!
+  -> menu; you QUILAVA 14/63 , foe: VOLTORB lv22 HP bar 4/48 
+  -> stopped: QUILAVA is at 14/63 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv24 hp 14/63 
+    foe: VOLTORB lv22 HP bar 4/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv21 54/54 
+    party 4: QUILAVA lv24 14/63 
+    last text: What will QUILAVA do?
+[Route35 (7,12) facing UP; battle]
+
+### 2026-12-23T03:28:58Z took 0.97s
+$ fight 1 | b | text 80 | state
+> fight 1
+  QUILAVA used QUICK ATTACK!
+  Foe VOLTORB fainted! /
+  BELLSPROUT gained 241 EXP. Points! /
+  QUILAVA gained 241 EXP. Points! /
+  Player defeated JUGGLER IRWIN! /
+  Whew! That was a jolt!
+  DEBUG got ¥880 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv24 hp 14/63 
+    foe: VOLTORB lv22 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: BELLSPROUT lv21 54/54 
+    party 4: QUILAVA lv24 14/63 
+    last text: DEBUG got ¥880 for winning! /
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 985747  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 7 y 12  money 13452
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 21/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    BELLSPROUT   lv 21  hp 54/54     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 14/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (7,12) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:59Z took 0.28s
+$ shot
+> shot
+  .reclamation/emu/briar/shots/briar-1797996539623.png
+[Route35 (7,12) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:29:03Z took 1.38s
+$ frames 900 | press A | frames 300 | press A | text 80 | shot | state
+> frames 900
+  frame=986649
+> press A
+  frame=986665
+> frames 300
+  frame=986965
+> press A
+  frame=986981
+> text 80
+  -> a battle started (b shows it)
+> shot
+  .reclamation/emu/briar/shots/briar-1797996543475.png
+> state
+  frame 986983  not in the overworld (menu, battle or script screen)
+  map Route35 (44.37)  x 7 y 12  money 13452
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 21/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 21  hp 60/60     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 14/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (7,12) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:29:05Z took 0.63s
+$ frames 300 | press B | frames 200 | text 80 | look
+> frames 300
+  frame=987283
+> press B
+  frame=987299
+> frames 200
+  frame=987499
+> text 80
+  -> free to move
+> look
+  Route35 (7,12) facing UP; free to move
+        0         1         2 
+        0123456789012345678901
+     3 +##################..##
+     4 +##################..##
+     5 +####DD############..##
+     6 +##.....N..########..##
+     7 +##.S......########N.##
+     8 +##........,,,,,,,,,,##
+     9 +##........,,,,,,,,,,##
+    10 +####N...##########,,##
+    11 +##.#...N#.########,,##
+    12 +##.#...@#.########,,##
+    13 +##.#....#.########,,##
+    14 +##.#....#.########,,##
+    15 +##.#....#.########,,##
+    16 +##.#....#......N##,,##
+    17 +##.#....#.......##,,##
+    18 +##.#....#######.##,,##
+    19 +##.#..N.......#.##,,##
+    20 +##.#.....NN...#.##,,##
+    21 +##.#..........#.##,,##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 20) CAMPER TRAINER sight 3
+    (9, 20) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (4, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 11) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+[Route35 (7,12) facing UP; free to move]
+
+### 2026-12-23T03:29:08Z took 0.63s
+$ travel 11 32 | goto 4 1 | goto 7 8 | goto 15 30 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | state
+> travel 11 32
+  stopped at (9, 22): a script or conversation started (use text): My boyfriend’s weak, so I can’t rely on him.
+> goto 4 1
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route35 (9,22) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:29:10Z took 0.61s
+$ frames 400 | b
+> frames 400
+  frame=988230
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 21/52 
+    foe: PIKACHU lv24 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 10 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 60/60 
+    party 4: QUILAVA lv24 14/63 
+    last text: PICNICKER BROOKE would like to battle! /
+[Route35 (9,22) facing RIGHT; battle]
+
+### 2026-12-23T03:29:14Z took 2.04s
+$ switch WEEPINBELL | fight 3 | b
+> switch WEEPINBELL
+  PIKACHU♀
+  DROWZEE, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe PIKACHU used GROWL!
+  WEEPINBELL’s ATTACK fell!
+  -> menu; out now: WEEPINBELL 60/60
+> fight 3
+  Foe PIKACHU used GROWL!
+  WEEPINBELL’s ATTACK fell!
+  WEEPINBELL used SLEEP POWDER!
+  Foe PIKACHU fell asleep!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 60/60 , foe: PIKACHU lv24 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv21 hp 60/60 
+    foe: PIKACHU lv24 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 60/60 
+    party 4: QUILAVA lv24 14/63 
+    last text: What will WEEPINBELL do?
+[Route35 (9,22) facing RIGHT; battle]
+
+### 2026-12-23T03:29:17Z took 2.08s
+$ fight 2 | fight 1 | fight 1 | fight 1 | b
+> fight 2
+  Foe PIKACHU is fast asleep.
+  WEEPINBELL used GROWTH!
+  WEEPINBELL’s SP. ATK rose!
+  -> menu; you WEEPINBELL 60/60 , foe: PIKACHU lv24 HP bar 48/48 SLP
+> fight 1
+  Foe PIKACHU is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 60/60 , foe: PIKACHU lv24 HP bar 19/48 SLP
+> fight 1
+  Foe PIKACHU is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  Foe PIKACHU fainted! /
+  DROWZEE gained 105 EXP. Points! /
+  WEEPINBELL gained 315 EXP. Points! /
+  Player defeated PICNICKER BROOKE! /
+  Oh, my! You’re so strong!
+  DEBUG got ¥480 for winning! /
+  -> battle over
+> fight 1
+  -> battle over
+> b
+  not in a battle
+[Route35 (9,22) facing RIGHT; free to move]
+
+### 2026-12-23T03:29:19Z took 0.54s
+$ travel 11 32 | state | look
+> travel 11 32
+  stopped at (10, 22): a script or conversation started (use text): I’m gonna show my girlfriend I’m hot stuff!
+> state
+  frame 992477  overworld
+  map Route35 (44.37)  x 10 y 22  money 13932
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 21/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 21  hp 60/60     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 14/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+> look
+  Route35 (10,22) facing RIGHT; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    13 +##.#....#.########,,####+
+    14 +##.#....#.########,,####+
+    15 +##.#....#.########,,####+
+    16 +##.#....#......N##,,####+
+    17 +##.#....#.......##,,####+
+    18 +##.#....#######.##,,####+
+    19 +##.#..N.......#.##,,####+
+    20 +##.#..........#.##,,####+
+    21 +##.#.....NN...#.##,,####+
+    22 +##.#......@...#.##,,####+
+    23 +##.#######....#.##,,####+
+    24 +##....~~~~....#.##,,####+
+    25 +##....~~~~....#.##,,####+
+    26 +##....~~~~..N.#.....####+
+    27 +##....~~~~....#.....####+
+    28 +######~~~~....#.N.######+
+    29 +######~~~~....#...######+
+    30 +######~~~~....#.########+
+    31 +######~~~~...S#.########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 19) CAMPER TRAINER sight 2
+    (10, 21) CAMPER TRAINER sight 3
+    (9, 21) PICNICKER TRAINER sight 3
+    (12, 26) PICNICKER TRAINER sight 1
+    (16, 28) YOUNGSTER TRAINER sight 1
+    (4, 10) POKE_MANIAC TRAINER sight 2
+    (18, 7) BUG_CATCHER TRAINER sight 3
+    (7, 11) ROCKER TRAINER sight 2
+    (7, 6) POLICEMAN TRAINER sight 0
+    (15, 16) ITEM_BALL
+  doors/warps: (11,32)->ROUTE35_GOLDENROD_GATE; (12,32)->ROUTE35_GOLDENROD_GATE; (4,5)->ROUTE35_NATIONAL_PARK_GATE; (5,5)->ROUTE35_NATIONAL_PARK_GATE
+  signs/hidden: (3,7) (13,31)
+  connections: down->GOLDENROD_CITY; up->ROUTE36
+  text: I’m gonna show my girlfriend I’m hot stuff!
+[Route35 (10,22) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:29:21Z took 0.69s
+$ text 60 | frames 400 | b
+> text 60
+  "I’m gonna show my girlfriend I’m hot stuff!"
+  -> a menu or scene opened (look at a shot)
+> frames 400
+  frame=992977
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv19 hp 21/52 
+    foe: SANDSHREW lv21 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 10 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 60/60 
+    party 4: QUILAVA lv24 14/63 
+    last text: CAMPER ELLIOT would like to battle! /
+[Route35 (10,22) facing RIGHT; battle]
+
+### 2026-12-23T03:29:24Z took 1.94s
+$ switch WEEPINBELL | auto 1 | b
+> switch WEEPINBELL
+  SANDSHREW♂
+  DROWZEE, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe SANDSHREW used DEFENSE CURL!
+  Foe SANDSHREW’s DEFENSE rose!
+  -> menu; out now: WEEPINBELL 60/60
+> auto 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe SANDSHREW fainted! /
+  DROWZEE gained 103 EXP. Points! /
+  WEEPINBELL gained 312 EXP. Points! /
+  CAMPER ELLIOT is about to use MARILL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv21 hp 60/60 
+    foe: SANDSHREW lv21 HP bar 0/48 
+      move 1: VINE_WHIP GRASS pp 7 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 39 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv21 60/60 
+    party 4: QUILAVA lv24 14/63 
+    last text: CAMPER ELLIOT is about to use MARILL. / Will DEBUG change POKéMON?
+[Route35 (10,22) facing RIGHT; battle]
+
+### 2026-12-23T03:29:28Z took 3.06s
+$ auto 1 | auto 1 | auto 1 | text 80 | state
+> auto 1
+  CAMPER ELLIOT is about to use MARILL. / Will DEBUG change POKéMON?
+  CAMPER ELLIOT is about to use MARILL. / Will DEBUG change POKéMON?
+  CAMPER ELLIOT sent out MARILL!
+  MARILL♂
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe MARILL used ROLLOUT!
+  -> menu; you WEEPINBELL 57/60 , foe: MARILL lv23 HP bar 24/48 
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe MARILL fainted! /
+  WEEPINBELL gained 285 EXP. Points! /
+  WEEPINBELL♀
+  WEEPINBELL grew to LV. 22! /
+  Player defeated CAMPER ELLIOT! /
+  I wish you would have lost for me…
+  DEBUG got ¥460 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> auto 1
+  not in a battle
+> text 80
+  -> free to move
+> state
+  frame 998267  overworld
+  map Route35 (44.37)  x 10 y 22  money 14392
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (4):
+    DROWZEE      lv 19  hp 21/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 22  hp 60/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 14/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+[Route35 (10,22) facing RIGHT; free to move]
+
+### 2026-12-23T03:29:31Z took 1.40s
+$ travel 11 32 | goto 4 1 | goto 7 8 | goto 15 30 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | state
+> travel 11 32
+  went through (walking DOWN): now in Route35_GoldenrodGate (4,2)
+> goto 4 1
+  went through a door or stairs: now in Route35 (11,32)
+> goto 7 8
+  at (7,8)
+> goto 15 30
+  stopped at (17, 9): a battle started (b shows it)
+> goto 7 4
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route35 (17,9) facing RIGHT; battle]
+
+### 2026-12-23T03:29:33Z took 0.61s
+$ frames 200 | b
+> frames 200
+  frame=999245
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 21/52 
+    foe: NIDORAN_M lv20 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 10 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 60/63 
+    party 4: QUILAVA lv24 14/63 
+    last text: Wild NIDORAN♂ appeared! /
+[Route35 (17,9) facing RIGHT; battle]
+
+### 2026-12-23T03:29:36Z took 1.12s
+$ run | text 30 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | frames 200 | b
+> run
+  Got away safely! /
+  -> battle over
+> text 30
+  -> free to move
+> walk left 4
+  at (13,9), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=1000123
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 21/52 
+    foe: ABRA lv18 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 10 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 60/63 
+    party 4: QUILAVA lv24 14/63 
+    last text: Wild ABRA appeared! /
+[Route35 (16,9) facing RIGHT; battle]
+
+### 2026-12-23T03:29:38Z took 1.47s
+$ ball POKE_BALL
+> ball POKE_BALL
+  ABRA♂
+  DEBUG used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild ABRA used TELEPORT!
+  Wild ABRA fled from battle!
+  -> battle over
+[Route35 (16,9) facing RIGHT; free to move]
+
+### 2026-12-23T03:29:41Z took 0.82s
+$ walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | frames 200 | b
+> walk left 4
+  at (12,9), moved 4 of 4
+> walk right 4
+  at (16,9), moved 4 of 4
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 200
+  frame=1001809
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 21/52 
+    foe: ABRA lv18 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 10 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 21/52 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 60/63 
+    party 4: QUILAVA lv24 14/63 
+    last text: Wild ABRA appeared! /
+[Route35 (15,9) facing LEFT; battle]
+
+### 2026-12-23T03:29:44Z took 1.67s
+$ ball POKE_BALL | state
+> ball POKE_BALL
+  ABRA♂
+  DEBUG used POKé BALL!
+  Gotcha! ABRA was caught! /
+  Give a nickname to the captured ABRA?
+  -> battle over; CAUGHT (now in the party)
+> state
+  frame 1003151  overworld
+  map Route35 (44.37)  x 15 y 9  money 14392
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    DROWZEE      lv 19  hp 21/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 22  hp 60/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 14/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    ABRA         lv 18  hp 37/37       TELEPORT
+[Route35 (15,9) facing LEFT; free to move]
+
+### 2026-12-23T03:29:47Z took 0.74s
+$ text 10 | travel 11 32 | look
+> text 10
+  -> free to move
+> travel 11 32
+  went through (walking DOWN): now in Route35_GoldenrodGate (4,2)
+> look
+  Route35_GoldenrodGate (4,2) facing DOWN; script or conversation running (use text)
+        0         
+        0123456789
+    -1 +++++++++++
+     0 +#########+
+     1 +####D####+
+     2 +..#.@.#..+
+     3 +#.#..N#.#+
+     4 +..#...#..+
+     5 +..#N..#N.+
+     6 +#.#...#.#+
+     7 +..#...#..+
+     8 +..#...#..+
+     9 +#.#.D.#.#+
+    10 +#########+
+    11 +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 5) POLICEMAN
+    (7, 5) WOMAN_2
+    (5, 3) FISHER
+  doors/warps: (4,9)->GOLDENROD_CITY; (4,1)->ROUTE35
+  text: POKé BALL is selected.
+[Route35_GoldenrodGate (4,2) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:29:48Z took 0.54s
+$ text 10 | goto 4 9 | look
+> text 10
+  "POKé BALL is selected."
+  -> free to move
+> goto 4 9
+  went through (walking DOWN): now in GoldenrodCity (20,6)
+> look
+  GoldenrodCity (20,6) facing DOWN; script or conversation running (use text)
+           1         2         3    
+       67890123456789012345678901234
+    -1 +++                        ++
+     0 #############################
+     1 #############################
+     2 ............######...........
+     3 ###.........######...........
+     4 ###...#####.######.########.#
+     5 ###########.##DD##.########..
+     6 ###########...@....########..
+     7 ####D###D##..........#D#....S
+     8 ###S...S..........S..........
+     9 ###..........................
+    10 ###.......N..................
+    11 ###..........................
+    12 ###.########.......########.#
+    13 ###.########.......########.#
+    14 ###.########.......########.#
+    15 ###.#D######.......########.#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+  text: POKé BALL is selected.
+[GoldenrodCity (20,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:29:53Z took 3.10s
+$ text 10 | goto 15 30 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | goto 7 8 | goto 26 30 | goto 4 2 | goto 9 2 | goto 3 2 | goto 9 2 | goto 8 6 | press UP | press A | text 40
+> text 10
+  "POKé BALL is selected."
+  -> free to move
+> goto 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1004336
+> press A
+  frame=1004352
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1004500
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> goto 26 30
+  went through the door: now in GoldenrodCity_DepartmentStore_1F (2,14)
+> goto 4 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_2F (3,2)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_3F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_4F (3,2)
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_5F (9,2)
+> goto 8 6
+  at (8,6)
+> press UP
+  frame=1006529
+> press A
+  frame=1006545
+> text 40
+  "I’m looking for the POKéMON ABRA! / Wanna trade one for my MAKUHITA?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:29:55Z took 0.39s
+$ press A | text 60 | shot
+> press A
+  frame=1006653
+> text 60
+  "I’m looking for the POKéMON ABRA! / Wanna trade one for my MAKUHITA?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/briar/shots/briar-1797996595186.png
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:29:58Z took 0.36s
+$ press DOWN | frames 20 | press DOWN | frames 20 | press DOWN | frames 20 | press DOWN | frames 20 | shot
+> press DOWN
+  frame=1006771
+> frames 20
+  frame=1006791
+> press DOWN
+  frame=1006807
+> frames 20
+  frame=1006827
+> press DOWN
+  frame=1006843
+> frames 20
+  frame=1006863
+> press DOWN
+  frame=1006879
+> frames 20
+  frame=1006899
+> shot
+  .reclamation/emu/briar/shots/briar-1797996598463.png
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:00Z took 0.33s
+$ press A | frames 60 | shot
+> press A
+  frame=1006917
+> frames 60
+  frame=1006977
+> shot
+  .reclamation/emu/briar/shots/briar-1797996600896.png
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:30:03Z took 1.56s
+$ frames 1800 | text 80 | state
+> frames 1800
+  frame=1008779
+> text 80
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1008839  not in the overworld (menu, battle or script screen)
+  map GoldenrodCity_DepartmentStore_5F (43.36)  x 8 y 6  money 14392
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 22  hp 63/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    ABRA         lv 18  hp 37/37       TELEPORT
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:04Z took 0.27s
+$ shot
+> shot
+  .reclamation/emu/briar/shots/briar-1797996604919.png
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:08Z took 0.83s
+$ press A | frames 600 | text 80 | state
+> press A
+  frame=1008857
+> frames 600
+  frame=1009457
+> text 80
+  "Hey, thanks!"
+  -> free to move
+> state
+  frame 1009497  overworld
+  map GoldenrodCity_DepartmentStore_5F (43.36)  x 8 y 6  money 14392
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 22  hp 63/63     @EXP_SHARE  VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_DepartmentStore_5F (8,6) facing UP; free to move]
+
+### 2026-12-23T03:30:13Z took 2.15s
+$ hold EXP_SHARE MAKUHITA | state | goto 9 2 | goto 3 2 | goto 9 2 | goto 3 2 | goto 3 6 | press LEFT | press A | text 30 | shot
+> hold EXP_SHARE MAKUHITA
+  took EXP_SHARE from WEEPINBELL into the bag
+  chose party member 5: MAKUHITA lv18
+  -> MAKUHITA holds SITRUS_BERRY
+> state
+  frame 1011143  overworld
+  map GoldenrodCity_DepartmentStore_5F (43.36)  x 8 y 6  money 14392
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_4F (9,2)
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_3F (3,2)
+> goto 9 2
+  stopped at (5, 2): a script or conversation started (use text): Huh?
+> goto 3 2
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_DepartmentStore_3F (5,2) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:16Z took 1.05s
+$ frames 900 | press A | frames 200 | press A | text 60 | shot
+> frames 900
+  frame=1012658
+> press A
+  frame=1012674
+> frames 200
+  frame=1012874
+> press A
+  frame=1012890
+> text 60
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/briar/shots/briar-1797996616144.png
+[GoldenrodCity_DepartmentStore_3F (5,2) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:19Z took 0.55s
+$ press B | frames 20 | press START | frames 20 | press A | frames 200 | shot | state
+> press B
+  frame=1012968
+> frames 20
+  frame=1012988
+> press START
+  frame=1013004
+> frames 20
+  frame=1013024
+> press A
+  frame=1013040
+> frames 200
+  frame=1013240
+> shot
+  .reclamation/emu/briar/shots/briar-1797996618935.png
+> state
+  frame 1013242  overworld
+  map GoldenrodCity_DepartmentStore_3F (43.34)  x 5 y 2  money 14392
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_DepartmentStore_3F (5,2) facing RIGHT; free to move]
+
+### 2026-12-23T03:30:21Z took 0.74s
+$ goto 9 2 | goto 3 6 | press LEFT | press A | text 30 | shot
+> goto 9 2
+  went through (walking RIGHT): now in GoldenrodCity_DepartmentStore_2F (9,2)
+> goto 3 6
+  at (3,6)
+> press LEFT
+  frame=1013577
+> press A
+  frame=1013593
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/briar/shots/briar-1797996621364.png
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:24Z took 0.45s
+$ press B | frames 40 | press B | text 30 | goto 3 8 | press LEFT | press A | text 30 | shot
+> press B
+  frame=1013751
+> frames 40
+  frame=1013791
+> press B
+  frame=1013807
+> text 30
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> goto 3 8
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:26Z took 0.78s
+$ press B | text 30 | press B | text 30 | goto 3 8 | press LEFT | press A | text 30 | shot
+> press B
+  frame=1013963
+> text 30
+  "Is there anything else I can do?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press B
+  frame=1014251
+> text 30
+  "Please come again!"
+  -> free to move
+> goto 3 8
+  at (3,8)
+> press LEFT
+  frame=1014388
+> press A
+  frame=1014404
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/briar/shots/briar-1797996626313.png
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:30:30Z took 1.62s
+$ buy SUPER_POTION 6 | press B | frames 40 | press B | text 30 | press B | text 30 | press B | text 30 | bag | state
+> buy SUPER_POTION 6
+  bought SUPER_POTION x6: spent 4200, money now 10192
+> press B
+  frame=1015944
+> frames 40
+  frame=1015984
+> press B
+  frame=1016000
+> text 30
+  -> free to move
+> press B
+  frame=1016016
+> text 30
+  -> free to move
+> press B
+  frame=1016032
+> text 30
+  -> free to move
+> bag
+  ITEMS: POTION x4, AWAKENING x1, EXP_SHARE x1, SUPER_POTION x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM47 x1
+  BERRIES: -
+> state
+  frame 1016032  overworld
+  map GoldenrodCity_DepartmentStore_2F (43.33)  x 3 y 8  money 10192
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; free to move]
+
+### 2026-12-23T03:30:35Z took 2.09s
+$ hold EXP_SHARE TOGEPI | lead MAKUHITA | save | state
+> hold EXP_SHARE TOGEPI
+  chose party member 2: TOGEPI lv5
+  -> TOGEPI holds EXP_SHARE
+> lead MAKUHITA
+  party now: MAKUHITA, TOGEPI, WEEPINBELL, QUILAVA, DROWZEE
+> save
+  saved
+> state
+  frame 1018044  overworld
+  map GoldenrodCity_DepartmentStore_2F (43.33)  x 3 y 8  money 10192
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (5):
+    MAKUHITA     lv 18  hp 56/56     @SITRUS_BERRY  FOCUS_ENERGY, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    TOGEPI       lv  5  hp 19/19     @EXP_SHARE  GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 24  hp 63/63       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; free to move]
+

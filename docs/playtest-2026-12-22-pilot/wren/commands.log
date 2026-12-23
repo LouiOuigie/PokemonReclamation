@@ -27407,3 +27407,3046 @@ $ walk right 2 | walk up 4 | press RIGHT | frames 20 | press A | text 60 | look
   signs/hidden: (3,15) (6,15)
 [EcruteakCity_Gym (6,9) facing RIGHT; free to move]
 
+### 2026-12-23T03:24:41Z took 0.38s
+$ walk left 1 | frames 40 | look
+> walk left 1
+  at (5,9), moved 1 of 1
+> frames 40
+  frame=1457837
+> look
+  EcruteakCity_Gym (5,9) facing LEFT; free to move
+        0         1
+        01234567890
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##...@.N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,9) facing LEFT; free to move]
+
+### 2026-12-23T03:24:44Z took 0.61s
+$ walk left 1 | frames 40 | walk left 1 | frames 40 | walk left 1 | frames 40 | walk up 1 | frames 40 | walk up 1 | frames 40 | look
+> walk left 1
+  at (4,9), moved 1 of 1
+> frames 40
+  frame=1457918
+> walk left 1
+  at (3,9), moved 1 of 1
+> frames 40
+  frame=1457999
+> walk left 1
+  at (2,9), moved 1 of 1
+> frames 40
+  frame=1458080
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1458187
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1458276
+> look
+  EcruteakCity_Gym (4,13) facing UP; free to move
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N@...##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:24:47Z took 0.98s
+$ walk right 2 | walk up 4 | walk left 3 | frames 40 | walk up 1 | frames 40 | walk up 1 | frames 40 | text 40
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> frames 40
+  frame=1458559
+> walk up 1
+  at (3,8), moved 1 of 1
+> frames 40
+  frame=1458648
+> walk up 1
+  at (3,7), moved 1 of 1
+> frames 40
+  frame=1458729
+> text 40
+  "Fine. I shall tell you the secret of the invisible floor. / The path is right before our eyes!"
+  "I spent the spring with my POKéMON. / Then summer, fall and winter… / Then spring came again. We have lived together for a long time."
+  -> a menu or scene opened (look at a shot)
+[EcruteakCity_Gym (3,7) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:24:52Z took 3.08s
+$ wait battle-menu 1500 | auto 4 | b
+> wait battle-menu 1500
+  battle-menu at frame 1459635
+> auto 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used NIGHT SHADE!
+  -> menu; you QUILAVA 50/76 , foe: HAUNTER lv26 HP bar 26/48 
+  QUILAVA used EMBER!
+  Foe HAUNTER used CONFUSE RAY!
+  QUILAVA became confused!
+  -> menu; you QUILAVA 50/76 , foe: HAUNTER lv26 HP bar 2/48 
+  QUILAVA is confused!
+  QUILAVA used EMBER!
+  Foe HAUNTER fainted! /
+  QUILAVA gained 351 EXP. Points! /
+  QUILAVA♂
+  QUILAVA grew to LV. 30! /
+  MUSCLE gained a boosted 526 EXP. Points! /
+  Player defeated EXPERT JEFFREY! /
+  Wins and losses, I experienced both.
+  DEBUG got ¥1040 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (3,7) facing UP; free to move]
+
+### 2026-12-23T03:24:55Z took 0.82s
+$ walk up 1 | frames 40 | walk up 1 | frames 40 | walk right 1 | frames 40 | walk right 1 | frames 40 | walk right 1 | frames 40 | text 40 | look
+> walk up 1
+  at (3,6), moved 1 of 1
+> frames 40
+  frame=1462498
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1462605
+> walk right 1
+  at (5,14), moved 1 of 1
+> frames 40
+  frame=1462694
+> walk right 1
+  at (5,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=1462814
+> walk right 1
+  at (5,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=1462934
+> text 40
+  -> free to move
+> look
+  EcruteakCity_Gym (5,14) facing RIGHT; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#.@#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,14) facing RIGHT; free to move]
+
+### 2026-12-23T03:24:58Z took 1.75s
+$ goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 3 | walk right 1 | frames 40 | walk right 1 | frames 40 | walk right 1 | frames 40 | walk up 1 | frames 40 | text 40 | state
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 3
+  at (3,6), moved 3 of 3
+> walk right 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1463439
+> walk right 1
+  at (5,14), moved 1 of 1
+> frames 40
+  frame=1463528
+> walk right 1
+  at (5,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=1463648
+> walk up 1
+  at (5,13), moved 1 of 1
+> frames 40
+  frame=1463737
+> text 40
+  -> free to move
+> state
+  frame 1463737  overworld
+  map EcruteakCity_Gym (43.52)  x 5 y 13  money 8772
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 53/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 28  hp 122/122   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (5,13) facing UP; free to move]
+
+### 2026-12-23T03:25:02Z took 0.88s
+$ goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 1 | frames 40 | walk right 1 | frames 40 | walk up 1 | frames 40 | look
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 1
+  at (4,7), moved 1 of 1
+> frames 40
+  frame=1464159
+> walk right 1
+  at (5,7), moved 1 of 1
+> frames 40
+  frame=1464240
+> walk up 1
+  at (5,6), moved 1 of 1
+> frames 40
+  frame=1464329
+> look
+  EcruteakCity_Gym (5,6) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##...@..##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Wins and losses, I experienced both.
+[EcruteakCity_Gym (5,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:25:05Z took 0.48s
+$ text 20 | walk up 1 | frames 40 | walk right 1 | frames 40 | text 40 | look
+> text 20
+  "Wins and losses, I experienced both."
+  -> free to move
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1464498
+> walk right 1
+  at (5,13), moved 1 of 1
+> frames 40
+  frame=1464587
+> text 40
+  -> free to move
+> look
+  EcruteakCity_Gym (5,13) facing RIGHT; free to move
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N.@..##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,13) facing RIGHT; free to move]
+
+### 2026-12-23T03:25:08Z took 0.91s
+$ goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 2 | walk up 1 | walk right 1 | frames 40 | walk up 1 | frames 40 | text 40 | look
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 2
+  at (5,7), moved 2 of 2
+> walk up 1
+  at (5,6), moved 1 of 1
+> walk right 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1465174
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1465263
+> text 40
+  -> free to move
+> look
+  EcruteakCity_Gym (4,13) facing UP; free to move
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N@...##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:25:18Z took 0.92s
+$ goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 2 | walk right 1 | frames 120 | state
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 2
+  at (5,7), moved 2 of 2
+> walk right 1
+  at (6,7), moved 1 of 1
+> frames 120
+  frame=1465813
+> state
+  frame 1465813  overworld
+  map EcruteakCity_Gym (43.52)  x 6 y 7  money 8772
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 53/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 28  hp 122/122   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (6,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:25:20Z took 0.86s
+$ walk up 1 | frames 120 | state | walk up 1 | frames 120 | state | text 40
+> walk up 1
+  at (6,6), moved 1 of 1
+> frames 120
+  frame=1465982
+> state
+  frame 1465982  overworld
+  map EcruteakCity_Gym (43.52)  x 6 y 6  money 8772
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 53/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 28  hp 122/122   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> walk up 1
+  at (6,5), moved 1 of 1
+> frames 120
+  frame=1466143
+> state
+  frame 1466143  overworld
+  map EcruteakCity_Gym (43.52)  x 6 y 5  money 8772
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 53/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 28  hp 122/122   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> text 40
+  "I shall win!"
+  -> a menu or scene opened (look at a shot)
+[EcruteakCity_Gym (6,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:25:23Z took 1.32s
+$ wait battle-menu 1500 | auto 4 | b
+> wait battle-menu 1500
+  battle-menu at frame 1466899
+> auto 4
+  QUILAVA used EMBER!
+  Foe GASTLY fainted! /
+  QUILAVA gained 223 EXP. Points! /
+  MUSCLE gained a boosted 334 EXP. Points! /
+  CHANNELER MARTHA is about to use HAUNTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 53/79 
+    foe: GASTLY lv22 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 21 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 53/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv28 122/122 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: CHANNELER MARTHA is about to use HAUNTER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:25:26Z took 1.88s
+$ auto 4 | b
+> auto 4
+  CHANNELER MARTHA is about to use HAUNTER. / Will DEBUG change POKéMON?
+  CHANNELER MARTHA is about to use HAUNTER. / Will DEBUG change POKéMON?
+  CHANNELER MARTHA sent out HAUNTER!
+  HAUNTER♀
+  QUILAVA used EMBER!
+  Foe HAUNTER used CONFUSE RAY!
+  QUILAVA became confused!
+  -> menu; you QUILAVA 53/79 , foe: HAUNTER lv24 HP bar 20/48 
+  QUILAVA is confused!
+  It hurt itself in its confusion!
+  Foe HAUNTER used NIGHT SHADE!
+  -> menu; you QUILAVA 17/79 , foe: HAUNTER lv24 HP bar 20/48 
+  -> stopped: QUILAVA is at 17/79 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 17/79 
+    foe: HAUNTER lv24 HP bar 20/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 20 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 17/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv28 122/122 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:25:29Z took 2.10s
+$ switch DROWZEE | auto 3 | b
+> switch DROWZEE
+  HAUNTER♀
+  QUILAVA, OK! Come back!
+  Do it! DROWZEE!
+  DROWZEEE!
+  DROWZEE♂
+  Foe HAUNTER used CURSE!
+  Foe HAUNTER cut its own HP and laid a CURSE on DROWZEE!
+  Foe HAUNTER fainted! /
+  QUILAVA gained 162 EXP. Points! /
+  DROWZEE gained 162 EXP. Points! /
+  DROWZEE♂
+  DROWZEE grew to LV. 20! /
+  MUSCLE gained a boosted 486 EXP. Points! /
+  MUSCLE grew to LV. 29! /
+  MUSCLE is trying to learn KNOCK OFF. /
+  But, MUSCLE can’t learn more than four moves. /
+  Delete a move to make room for KNOCK OFF?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it; out now: DROWZEE 54/54
+> auto 3
+  Delete a move to make room for KNOCK OFF?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv20 hp 54/54 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv30 17/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: Delete a move to make room for KNOCK OFF?
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:25:33Z took 1.23s
+$ learn SAND_ATTACK | b | text 30 | state
+> learn SAND_ATTACK
+  HAUNTER♀
+  1, 2, and… … … Poof! /
+  MUSCLE forgot SAND-ATTACK. /
+  And… /
+  MUSCLE learned KNOCK OFF! /
+  CHANNELER MARTHA is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv20 hp 54/54 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv30 17/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: CHANNELER MARTHA is about to use GASTLY. / Will DEBUG change POKéMON?
+> text 30
+  -> a battle started (b shows it)
+> state
+  frame 1472919  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_Gym (43.52)  x 6 y 5  money 8772
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 17/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:25:36Z took 2.28s
+$ auto 3 | b
+> auto 3
+  CHANNELER MARTHA is about to use GASTLY. / Will DEBUG change POKéMON?
+  CHANNELER MARTHA is about to use GASTLY. / Will DEBUG change POKéMON?
+  CHANNELER MARTHA sent out GASTLY!
+  GASTLY♀
+  DROWZEE is afflicted by the CURSE!
+  What will DROWZEE do?
+  Foe GASTLY used CURSE!
+  But it failed!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  DROWZEE is afflicted by the CURSE!
+  What will DROWZEE do?
+  -> menu; you DROWZEE 28/54 , foe: GASTLY lv24 HP bar 12/48 
+  Foe GASTLY used CURSE!
+  But it failed!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  DROWZEE gained 243 EXP. Points! /
+  MUSCLE gained a boosted 364 EXP. Points! /
+  Player defeated CHANNELER MARTHA! /
+  I, I, I lost!
+  DEBUG got ¥768 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (6,5) facing UP; free to move]
+
+### 2026-12-23T03:25:42Z took 3.20s
+$ walk down 2 | walk left 3 | walk down 2 | walk right 3 | walk down 4 | walk left 2 | walk down 1 | goto 4 17 | walk down 2 | text 5 | travel 23 28 | walk up 1 | frames 100 | goto 7 4 | press A | text 30 | press A | text 30 | save | goto 7 7 | walk down 2 | text 5 | travel 7 28 | walk up 1 | frames 100 | state
+> walk down 2
+  at (6,7), moved 2 of 2
+> walk left 3
+  at (3,7), moved 3 of 3
+> walk down 2
+  at (3,9), moved 2 of 2
+> walk right 3
+  at (6,9), moved 3 of 3
+> walk down 4
+  at (6,13), moved 4 of 4
+> walk left 2
+  at (4,13), moved 2 of 2
+> walk down 1
+  at (4,14), moved 1 of 1
+> goto 4 17
+  went through (walking DOWN): now in EcruteakCity (7,27)
+> walk down 2
+  at (7,29), moved 2 of 2
+> text 5
+  -> free to move
+> travel 23 28
+  at (23,28)
+> walk up 1
+  at (23,27), moved 1 of 1
+> frames 100
+  frame=1476403
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1476484
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1476632
+> text 30
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 7
+  at (7,7)
+> walk down 2
+  went through a warp to EcruteakCity (23,27)
+> text 5
+  "DEBUG saved the game."
+  -> free to move
+> travel 7 28
+  at (7,28)
+> walk up 1
+  at (7,27), moved 1 of 1
+> frames 100
+  frame=1478514
+> state
+  frame 1478514  overworld
+  map EcruteakCity_Gym (43.52)  x 4 y 17  money 9540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (4,17) facing UP; free to move]
+
+### 2026-12-23T03:25:46Z took 0.97s
+$ goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | frames 60 | walk up 1 | frames 120 | state
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> frames 60
+  frame=1479094
+> walk up 1
+  at (6,4), moved 1 of 1
+> frames 120
+  frame=1479255
+> state
+  frame 1479255  overworld
+  map EcruteakCity_Gym (43.52)  x 4 y 14  money 9540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:25:49Z took 1.08s
+$ goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | walk left 1 | frames 120 | state | walk up 1 | frames 120 | state
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> walk left 1
+  at (5,5), moved 1 of 1
+> frames 120
+  frame=1479903
+> state
+  frame 1479903  overworld
+  map EcruteakCity_Gym (43.52)  x 5 y 5  money 9540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> walk up 1
+  at (5,4), moved 1 of 1
+> frames 120
+  frame=1480072
+> state
+  frame 1480072  overworld
+  map EcruteakCity_Gym (43.52)  x 5 y 4  money 9540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (5,4) facing UP; free to move]
+
+### 2026-12-23T03:25:52Z took 1.20s
+$ walk up 1 | frames 120 | walk up 1 | frames 120 | state | press UP | frames 10 | press A | text 60
+> walk up 1
+  at (5,3), moved 1 of 1
+> frames 120
+  frame=1480233
+> walk up 1
+  at (5,2), moved 1 of 1
+> frames 120
+  frame=1480394
+> state
+  frame 1480394  overworld
+  map EcruteakCity_Gym (43.52)  x 5 y 2  money 9540
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> press UP
+  frame=1480410
+> frames 10
+  frame=1480420
+> press A
+  frame=1480436
+> text 60
+  "Good of you to have come. / Here in ECRUTEAK, POKéMON have been revered. / It’s said that a rainbow-colored POKéMON will come down to appear before a truly powerful trainer. / I believed that tale, so I have secretly trained here all my life. / As a result, I can now see what others cannot. / Just a bit more… / With a little more, I could see a future in which I meet the POKéMON of rainbow colors. / You’re going to help me reach that level!"
+  -> a menu or scene opened (look at a shot)
+[EcruteakCity_Gym (5,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:25:55Z took 0.87s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1481832
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: HAUNTER lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:25:57Z took 0.68s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  A critical hit!
+  Foe HAUNTER used HYPNOSIS!
+  Foe HAUNTER’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 79/79 , foe: HAUNTER lv25 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: HAUNTER lv25 HP bar 8/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:25:59Z took 0.70s
+$ fight 2 | b
+> fight 2
+  LEADER MORTY used HYPER POTION!
+  Foe HAUNTER’s HYPER POTION restored health!
+  QUILAVA used AERIAL ACE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 79/79 , foe: HAUNTER lv25 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: HAUNTER lv25 HP bar 20/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:01Z took 0.62s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used HYPNOSIS!
+  Foe HAUNTER’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 79/79 , foe: HAUNTER lv25 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: HAUNTER lv25 HP bar 1/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:03Z took 0.74s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER fainted! /
+  QUILAVA gained 337 EXP. Points! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  LEADER MORTY is about to use STANTLER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: HAUNTER lv25 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: LEADER MORTY is about to use STANTLER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:06Z took 1.59s
+$ switch HARIYAMA | fight 4 | b
+> switch HARIYAMA
+  HAUNTER♂
+  QUILAVA, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  LEADER MORTY sent out STANTLER!
+  STANTLER♂
+  Foe STANTLER’s INTIMIDATE cuts MUSCLE’s ATTACK!
+  -> menu; out now: HARIYAMA 126/126
+> fight 4
+  Foe STANTLER used HYPNOSIS!
+  MUSCLE fell asleep!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 126/126 SLP, foe: STANTLER lv27 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv29 hp 126/126 SLP
+    foe: STANTLER lv27 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 SLP
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will MUSCLE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:09Z took 1.08s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe STANTLER used SAND-ATTACK!
+  MUSCLE’s accuracy fell!
+  MUSCLE is fast asleep.
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 126/126 SLP, foe: STANTLER lv27 HP bar 48/48 
+> fight 4
+  Foe STANTLER used STOMP!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 96/126 SLP, foe: STANTLER lv27 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv29 hp 96/126 SLP
+    foe: STANTLER lv27 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 96/126 SLP
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will MUSCLE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:13Z took 2.30s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe STANTLER used STOMP!
+  MUSCLE woke up!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe STANTLER fainted! /
+  MUSCLE gained a boosted 1431 EXP. Points! /
+  LEADER MORTY is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  MUSCLE fell asleep!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 67/126 SLP, foe: GENGAR lv29 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv29 hp 67/126 SLP
+    foe: GENGAR lv29 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will MUSCLE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:16Z took 1.31s
+$ switch QUILAVA | fight 4 | b
+> switch QUILAVA
+  GENGAR♂
+  MUSCLE, that’s enough! Come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  Foe GENGAR used DREAM EATER!
+  QUILAVA wasn’t affected!
+  -> menu; out now: QUILAVA 79/79
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  QUILAVA fell asleep!
+  QUILAVA is fast asleep.
+  -> menu; you QUILAVA 79/79 SLP, foe: GENGAR lv29 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 SLP
+    foe: GENGAR lv29 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:19Z took 0.86s
+$ use AWAKENING QUILAVA | shot
+> use AWAKENING QUILAVA
+  chose party member 1: QUILAVA lv30
+  Foe GENGAR used SHADOW BALL!
+  What will QUILAVA do?
+  -> menu
+> shot
+  .reclamation/emu/wren/shots/wren-1797996379643.png
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:21Z took 0.82s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  QUILAVA fell asleep!
+  QUILAVA is fast asleep.
+  What will QUILAVA do?
+  -> menu; you QUILAVA 52/79 SLP, foe: GENGAR lv29 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 52/79 SLP
+    foe: GENGAR lv29 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 52/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:24Z took 1.63s
+$ switch SUDOWOODO | fight 4 | b
+> switch SUDOWOODO
+  GENGAR♂
+  QUILAVA, that’s enough! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  Foe GENGAR used SHADOW BALL!
+  -> menu; out now: SUDOWOODO 69/85
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  SUDOWOODO used ROCK SLIDE!
+  Foe GENGAR’s SITRUS BERRY restored health!
+  -> menu; you SUDOWOODO 69/85 , foe: GENGAR lv29 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 69/85 
+    foe: GENGAR lv29 HP bar 37/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 52/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 69/85 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:26Z took 0.85s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  SUDOWOODO fell asleep!
+  SUDOWOODO is fast asleep.
+  -> menu; you SUDOWOODO 69/85 SLP, foe: GENGAR lv29 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 69/85 SLP
+    foe: GENGAR lv29 HP bar 37/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 52/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 69/85 SLP
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:32Z took 1.41s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe GENGAR used MEAN LOOK!
+  SUDOWOODO can’t escape now!
+  SUDOWOODO woke up!
+  SUDOWOODO used ROCK SLIDE!
+  -> menu; you SUDOWOODO 69/85 , foe: GENGAR lv29 HP bar 7/48 
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  SUDOWOODO fell asleep!
+  SUDOWOODO is fast asleep.
+  -> menu; you SUDOWOODO 69/85 SLP, foe: GENGAR lv29 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 69/85 SLP
+    foe: GENGAR lv29 HP bar 7/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 52/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 69/85 SLP
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:35Z took 1.80s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe GENGAR used DREAM EATER!
+  SUDOWOODO’s dream was eaten!
+  SUDOWOODO is fast asleep.
+  -> menu; you SUDOWOODO 24/85 SLP, foe: GENGAR lv29 HP bar 20/48 
+> fight 4
+  Foe GENGAR used DREAM EATER!
+  SUDOWOODO’s dream was eaten!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv28 hp 0/85 
+    foe: GENGAR lv29 HP bar 27/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: SUDOWOODO lv28 0/85 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: QUILAVA lv30 52/79 SLP
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:26:37Z took 0.55s
+$ switch 4 | b
+> switch 4
+  GENGAR♂
+  Do it! DROWZEE!
+  DROWZEE♂
+  What will DROWZEE do?
+  -> menu; out now: DROWZEE 54/54
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv20 hp 54/54 
+    foe: GENGAR lv29 HP bar 27/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv30 52/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 0/85 FNT
+    last text: What will DROWZEE do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:39Z took 0.85s
+$ fight 3 | b
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  It’s super effective!
+  DROWZEE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv20 hp 0/54 
+    foe: GENGAR lv29 HP bar 27/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv20 0/54 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: SUDOWOODO lv28 0/85 FNT
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: QUILAVA lv30 52/79 SLP
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:26:45Z took 1.17s
+$ switch 3 | fight 3 | b
+> switch 3
+  GENGAR♂
+  Do it! WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 63/63
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  WEEPINBELL used SLEEP POWDER!
+  Foe GENGAR fell asleep!
+  -> menu; you WEEPINBELL 26/63 , foe: GENGAR lv29 HP bar 27/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 26/63 
+    foe: GENGAR lv29 HP bar 27/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv30 52/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 26/63 
+    party 4: DROWZEE lv20 0/54 FNT
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 0/85 FNT
+    last text: What will WEEPINBELL do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:49Z took 1.61s
+$ switch QUILAVA | fight 4 | b
+> switch QUILAVA
+  GENGAR♂
+  WEEPINBELL, that’s enough! Come back!
+  Do it! QUILAVA!
+  QUILAVA♂
+  LEADER MORTY used FULL HEAL!
+  Foe GENGAR’s FULL HEAL woke it from its sleep!
+  -> menu; out now: QUILAVA 52/79
+> fight 4
+  Foe GENGAR used DREAM EATER!
+  QUILAVA’s dream was eaten!
+  QUILAVA woke up!
+  QUILAVA used EMBER!
+  -> menu; you QUILAVA 10/79 , foe: GENGAR lv29 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 10/79 
+    foe: GENGAR lv29 HP bar 21/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 21 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 10/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 26/63 
+    party 4: DROWZEE lv20 0/54 FNT
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: SUDOWOODO lv28 0/85 FNT
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:26:57Z took 0.79s
+$ fight 2 | b
+> fight 2
+  Foe GENGAR used SHADOW BALL!
+  QUILAVA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv30 hp 0/79 
+    foe: GENGAR lv29 HP bar 21/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 21 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 0/79 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv20 0/54 FNT
+    party 4: SUDOWOODO lv28 0/85 FNT
+    party 5: HARIYAMA lv29 67/126 SLP
+    party 6: WEEPINBELL lv22 26/63 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:27:03Z took 1.37s
+$ switch 5 | fight 2 | fight 2 | b
+> switch 5
+  GENGAR♂
+  Do it! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 67/126
+> fight 2
+  Foe GENGAR used DREAM EATER!
+  It’s super effective!
+  MUSCLE’s dream was eaten!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> fight 2
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv29 hp 0/126 
+    foe: GENGAR lv29 HP bar 41/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv29 0/126 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv20 0/54 FNT
+    party 4: SUDOWOODO lv28 0/85 FNT
+    party 5: QUILAVA lv30 0/79 FNT
+    party 6: WEEPINBELL lv22 26/63 
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:27:06Z took 1.01s
+$ switch 6 | fight 3 | b
+> switch 6
+  GENGAR♂
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 26/63
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv22 hp 0/63 
+    foe: GENGAR lv29 HP bar 41/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv22 0/63 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: DROWZEE lv20 0/54 FNT
+    party 4: SUDOWOODO lv28 0/85 FNT
+    party 5: QUILAVA lv30 0/79 FNT
+    party 6: HARIYAMA lv29 0/126 FNT
+    last text: 
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:27:08Z took 1.06s
+$ switch 2 | fight 3 | b
+> switch 2
+  GENGAR♂
+  Go! TOGEPI!
+  TOGEPI♂
+  What will TOGEPI do?
+  -> menu; out now: TOGEPI 19/19
+> fight 3
+  Foe GENGAR used HYPNOSIS!
+  TOGEPI fell asleep!
+  TOGEPI is fast asleep.
+  -> menu; you TOGEPI 19/19 SLP, foe: GENGAR lv29 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: TOGEPI lv5 hp 19/19 SLP
+    foe: GENGAR lv29 HP bar 41/48 
+      move 1: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 2: CHARM NORMAL pp 20 power - accuracy 100  The foe is charmed by the user’s cute appeals, sharply cutting its ATTACK.
+      move 3: METRONOME NORMAL pp 10 power - accuracy -  Waggles a finger and stimulates the brain into using any move at random.
+    party 1: QUILAVA lv30 0/79 FNT
+    party 2: TOGEPI lv5 19/19 SLP
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv20 0/54 FNT
+    party 5: HARIYAMA lv29 0/126 FNT
+    party 6: SUDOWOODO lv28 0/85 FNT
+    last text: What will TOGEPI do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:12Z took 2.12s
+$ fight 3 | fight 3 | text 30 | state | look
+> fight 3
+  Foe GENGAR used DREAM EATER!
+  TOGEPI’s dream was eaten!
+  TOGEPI fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against LEADER MORTY!
+  DEBUG paid ¥1080 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 3
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 30
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 1506536  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 8460
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> look
+  EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N....@.....N.+
+     5 +...............+
+     6 +#.N.......N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (2, 6) BILL
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:27:19Z took 1.36s
+$ hold HARD_STONE SUDOWOODO | goto 7 7 | walk down 2 | text 5 | travel 30 22 | walk up 1 | frames 100 | map
+> hold HARD_STONE SUDOWOODO
+  chose party member 6: SUDOWOODO lv28
+  -> SUDOWOODO holds HARD_STONE
+> goto 7 7
+  at (7,7)
+> walk down 2
+  went through a warp to EcruteakCity (23,27)
+> text 5
+  "EXIT"
+  -> free to move
+> travel 30 22
+  at (30,22)
+> walk up 1
+  at (30,21), moved 1 of 1
+> frames 100
+  frame=1507848
+> map
+  EcruteakCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N...#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) POKE_MANIAC
+    (9, 5) OLD_WOMAN
+  doors/warps: (4,7)->ECRUTEAK_CITY
+[EcruteakCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T03:27:25Z took 0.39s
+$ goto 3 3 | press LEFT | frames 10 | press A | text 30 | shot
+> goto 3 3
+  at (3,5), facing UP toward (3,3) (press A to talk or read)
+> press LEFT
+  frame=1507929
+> frames 10
+  frame=1507939
+> press A
+  frame=1507955
+> text 30
+  -> free to move
+> shot
+  .reclamation/emu/wren/shots/wren-1797996445476.png
+[EcruteakCity_Mart (3,5) facing LEFT; free to move]
+
+### 2026-12-23T03:27:27Z took 0.49s
+$ goto 4 3 | press LEFT | frames 10 | press A | text 30 | shot
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1508030
+> frames 10
+  frame=1508040
+> press A
+  frame=1508056
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797996447250.png
+[EcruteakCity_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:27:30Z took 0.39s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 30 | shot
+> press DOWN
+  frame=1508214
+> press DOWN
+  frame=1508230
+> press DOWN
+  frame=1508246
+> press DOWN
+  frame=1508262
+> press DOWN
+  frame=1508278
+> press DOWN
+  frame=1508294
+> press DOWN
+  frame=1508310
+> press DOWN
+  frame=1508326
+> frames 30
+  frame=1508356
+> shot
+  .reclamation/emu/wren/shots/wren-1797996450386.png
+[EcruteakCity_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:27:37Z took 3.52s
+$ press B | frames 40 | press B | frames 40 | text 20 | buy SUPER_POTION 5 | buy AWAKENING 4 | buy REVIVE 2 | bag | state
+> press B
+  frame=1508374
+> frames 40
+  frame=1508414
+> press B
+  frame=1508430
+> frames 40
+  frame=1508470
+> text 20
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> buy SUPER_POTION 5
+  bought SUPER_POTION x5: spent 3500, money now 4960
+> buy AWAKENING 4
+  bought AWAKENING x4: spent 1000, money now 3960
+> buy REVIVE 2
+  bought REVIVE x2: spent 3000, money now 960
+> bag
+  ITEMS: SUPER_POTION x5, AWAKENING x4, REVIVE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, TM47 x1, TM45 x1
+  BERRIES: -
+> state
+  frame 1512426  overworld
+  map EcruteakCity_Mart (43.48)  x 4 y 3  money 960
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 29  hp 126/126   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T03:27:43Z took 3.27s
+$ goto 4 7 | walk down 2 | text 5 | save | travel 7 28 | walk up 1 | frames 100 | goto 4 13 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | walk left 1 | walk up 3 | press UP | frames 10 | press A | text 60 | wait battle-menu 1500 | b
+> goto 4 7
+  went through (walking DOWN): now in EcruteakCity (30,21)
+> walk down 2
+  at (30,23), moved 2 of 2
+> text 5
+  -> free to move
+> save
+  saved
+> travel 7 28
+  at (7,28)
+> walk up 1
+  at (7,27), moved 1 of 1
+> frames 100
+  frame=1513817
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> walk left 1
+  at (5,5), moved 1 of 1
+> walk up 3
+  at (5,2), moved 3 of 3
+> press UP
+  frame=1514483
+> frames 10
+  frame=1514493
+> press A
+  frame=1514509
+> text 60
+  "Good of you to have come. / Here in ECRUTEAK, POKéMON have been revered. / It’s said that a rainbow-colored POKéMON will come down to appear before a truly powerful trainer. / I believed that tale, so I have secretly trained here all my life. / As a result, I can now see what others cannot. / Just a bit more… / With a little more, I could see a future in which I meet the POKéMON of rainbow colors. / You’re going to help me reach that level!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1515905
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: HAUNTER lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:45Z took 0.78s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used NIGHT SHADE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 54/79 , foe: HAUNTER lv25 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 54/79 
+    foe: HAUNTER lv25 HP bar 28/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 54/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:47Z took 1.25s
+$ fight 4 | fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used HYPNOSIS!
+  QUILAVA fell asleep!
+  -> menu; you QUILAVA 54/79 SLP, foe: HAUNTER lv25 HP bar 8/48 
+> fight 4
+  LEADER MORTY used HYPER POTION!
+  Foe HAUNTER’s HYPER POTION restored health!
+  QUILAVA is fast asleep.
+  -> menu; you QUILAVA 54/79 SLP, foe: HAUNTER lv25 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 54/79 SLP
+    foe: HAUNTER lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 54/79 SLP
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:49Z took 0.78s
+$ use AWAKENING QUILAVA | b
+> use AWAKENING QUILAVA
+  chose party member 1: QUILAVA lv30
+  Foe HAUNTER used SHADOW PUNCH!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 41/79 
+    foe: HAUNTER lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:52Z took 0.61s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used HYPNOSIS!
+  Foe HAUNTER’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 41/79 , foe: HAUNTER lv25 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 41/79 
+    foe: HAUNTER lv25 HP bar 28/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv29 126/126 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:54Z took 1.29s
+$ fight 4 | fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used HYPNOSIS!
+  Foe HAUNTER’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 41/79 , foe: HAUNTER lv25 HP bar 9/48 
+> fight 4
+  QUILAVA used EMBER!
+  Foe HAUNTER fainted! /
+  QUILAVA gained 337 EXP. Points! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  MUSCLE grew to LV. 30! /
+  LEADER MORTY is about to use STANTLER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 41/79 
+    foe: HAUNTER lv25 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 20 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: LEADER MORTY is about to use STANTLER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:27:58Z took 1.83s
+$ switch HARIYAMA | fight 4 | b
+> switch HARIYAMA
+  HAUNTER♂
+  QUILAVA, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  LEADER MORTY sent out STANTLER!
+  STANTLER♂
+  Foe STANTLER’s INTIMIDATE cuts MUSCLE’s ATTACK!
+  -> menu; out now: HARIYAMA 130/130
+> fight 4
+  Foe STANTLER used SAND-ATTACK!
+  MUSCLE’s accuracy fell!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe STANTLER fainted! /
+  MUSCLE gained a boosted 1431 EXP. Points! /
+  LEADER MORTY is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv30 hp 130/130 
+    foe: STANTLER lv27 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: LEADER MORTY is about to use GENGAR. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:01Z took 1.54s
+$ switch SUDOWOODO | fight 4 | b
+> switch SUDOWOODO
+  STANTLER♂
+  MUSCLE, good! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  LEADER MORTY sent out GENGAR!
+  GENGAR♂
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 85/85
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  SUDOWOODO used ROCK SLIDE!
+  Foe GENGAR’s SITRUS BERRY restored health!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 85/85 , foe: GENGAR lv29 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 85/85 
+    foe: GENGAR lv29 HP bar 35/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:04Z took 0.84s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  SUDOWOODO fell asleep!
+  SUDOWOODO is fast asleep.
+  -> menu; you SUDOWOODO 85/85 SLP, foe: GENGAR lv29 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 85/85 SLP
+    foe: GENGAR lv29 HP bar 35/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 85/85 SLP
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:05Z took 0.50s
+$ use AWAKENING SUDOWOODO | b
+> use AWAKENING SUDOWOODO
+  AWAKENING: no party screen opened (this item may not need a target; look at a shot)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv28 hp 85/85 SLP
+    foe: GENGAR lv29 HP bar 35/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 85/85 SLP
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:07Z took 0.27s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1797996487255.png
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:10Z took 0.36s
+$ press A | frames 90 | shot
+> press A
+  frame=1524667
+> frames 90
+  frame=1524757
+> shot
+  .reclamation/emu/wren/shots/wren-1797996490634.png
+[EcruteakCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:28:14Z took 0.89s
+$ press A | frames 180 | press A | frames 600 | b
+> press A
+  frame=1524775
+> frames 180
+  frame=1524955
+> press A
+  frame=1524971
+> frames 600
+  frame=1525571
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 69/85 
+    foe: GENGAR lv29 HP bar 35/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 9 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 69/85 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:16Z took 0.80s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used SHADOW BALL!
+  SUDOWOODO used ROCK SLIDE!
+  -> menu; you SUDOWOODO 53/85 , foe: GENGAR lv29 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 53/85 
+    foe: GENGAR lv29 HP bar 7/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 53/85 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:18Z took 1.19s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used SHADOW BALL!
+  SUDOWOODO’s SP. DEF fell!
+  SUDOWOODO used ROCK SLIDE!
+  Foe GENGAR fainted! /
+  MUSCLE gained a boosted 883 EXP. Points! /
+  SUDOWOODO gained 589 EXP. Points! /
+  LEADER MORTY is about to use MISDREAVUS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 37/85 
+    foe: GENGAR lv29 HP bar 0/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 7 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 37/85 
+    last text: LEADER MORTY is about to use MISDREAVUS. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:22Z took 1.26s
+$ switch QUILAVA | fight 4 | b
+> switch QUILAVA
+  GENGAR♂
+  SUDOWOODO, good! Come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  LEADER MORTY sent out MISDREAVUS!
+  MISDREAVUS♂
+  What will QUILAVA do?
+  -> menu; out now: QUILAVA 41/79
+> fight 4
+  QUILAVA used EMBER!
+  Foe MISDREAVUS used MEAN LOOK!
+  QUILAVA can’t escape now!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 41/79 , foe: MISDREAVUS lv26 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 41/79 
+    foe: MISDREAVUS lv26 HP bar 35/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 19 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 41/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 37/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:24Z took 0.75s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe MISDREAVUS used PSYWAVE!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 23/79 , foe: MISDREAVUS lv26 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 23/79 
+    foe: MISDREAVUS lv26 HP bar 22/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 18 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 23/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv30 130/130 
+    party 6: SUDOWOODO lv28 37/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:28:27Z took 1.33s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  A critical hit!
+  Foe MISDREAVUS fainted! /
+  QUILAVA gained 409 EXP. Points! /
+  MUSCLE gained a boosted 613 EXP. Points! /
+  MUSCLE grew to LV. 31! /
+  Player defeated LEADER MORTY! /
+  I’m not good enough yet… / All right. This BADGE is yours.
+  DEBUG got ¥2900 for winning! /
+  -> battle over; a script is running (use text): DEBUG received the FOGBADGE from MORTY!
+> b
+  not in a battle
+[EcruteakCity_Gym (5,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:28:30Z took 1.14s
+$ text 80 | state | shot
+> text 80
+  "DEBUG received the FOGBADGE from MORTY!"
+  "By having FOGBADGE, POKéMON up to L50 will obey you. / Also, POKéMON that know SURF will be able to use that move anytime. / I want you to have this too."
+  "DEBUG received TM30 from MORTY!"
+  "DEBUG put the TM30 in the TM CASE."
+  "It’s SHADOW BALL. It causes damage and may lower SP. DEF. / Use it if it appeals to you."
+  -> free to move
+> state
+  frame 1531263  overworld
+  map EcruteakCity_Gym (43.52)  x 5 y 2  money 3860
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    QUILAVA      lv 30  hp 23/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 31  hp 134/134   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 37/85     @HARD_STONE  MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> shot
+  .reclamation/emu/wren/shots/wren-1797996510382.png
+[EcruteakCity_Gym (5,2) facing UP; free to move]
+
+### 2026-12-23T03:28:36Z took 3.12s
+$ walk down 3 | walk right 1 | walk down 2 | walk left 3 | walk down 2 | walk right 3 | walk down 4 | walk left 2 | walk down 1 | goto 4 17 | walk down 2 | text 5 | travel 23 28 | walk up 1 | frames 100 | goto 7 4 | press A | text 30 | press A | text 30 | save | state | shot
+> walk down 3
+  at (5,5), moved 3 of 3
+> walk right 1
+  at (6,5), moved 1 of 1
+> walk down 2
+  at (6,7), moved 2 of 2
+> walk left 3
+  at (3,7), moved 3 of 3
+> walk down 2
+  at (3,9), moved 2 of 2
+> walk right 3
+  at (6,9), moved 3 of 3
+> walk down 4
+  at (6,13), moved 4 of 4
+> walk left 2
+  at (4,13), moved 2 of 2
+> walk down 1
+  at (4,14), moved 1 of 1
+> goto 4 17
+  went through (walking DOWN): now in EcruteakCity (7,27)
+> walk down 2
+  at (7,29), moved 2 of 2
+> text 5
+  -> free to move
+> travel 23 28
+  at (23,28)
+> walk up 1
+  at (23,27), moved 1 of 1
+> frames 100
+  frame=1532462
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1532543
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1532691
+> text 30
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1533979  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 3860
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 31  hp 134/134   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> shot
+  .reclamation/emu/wren/shots/wren-1797996516278.png
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:29:40Z took 0.33s
+$ look | state | map
+> look
+  EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N....@.....N.+
+     5 +...............+
+     6 +#.N.......N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (2, 6) BILL
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+> state
+  frame 1533981  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 3860
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    QUILAVA      lv 30  hp 79/79       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 31  hp 134/134   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> map
+  EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N....@.....N.+
+     5 +...............+
+     6 +#.N.......N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (2, 6) BILL
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:29:43Z took 0.53s
+$ goto 2 7 | walk LEFT 0 | look
+> goto 2 7
+  at (2,7)
+> walk LEFT 0
+  at (1,7), moved 1 of 0
+> look
+  EcruteakCity_PokemonCenter_1F (1,7) facing LEFT; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N..........N.+
+     5 +...............+
+     6 +#.N.......N##..+
+     7 +.@.........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (2, 6) BILL
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+[EcruteakCity_PokemonCenter_1F (1,7) facing LEFT; free to move]
+
+### 2026-12-23T03:29:46Z took 1.33s
+$ goto 3 6 | walk LEFT 0 | goto 2 5 | walk UP 1 | press A | text 60 | goto 9 6 | walk RIGHT 1 | press A | text 60 | goto 13 5 | walk UP 1 | press A | text 60 | look
+> goto 3 6
+  at (3,6)
+> walk LEFT 0
+  at (3,6), moved 0 of 0
+> goto 2 5
+  at (2,5)
+> walk UP 1
+  at (2,5), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1534394
+> text 60
+  "MORTY, the GYM LEADER, is soooo cool. / His POKéMON are really tough too."
+  -> free to move
+> goto 9 6
+  at (9,6)
+> walk RIGHT 1
+  at (9,6), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1534747
+> text 60
+  "The way the KIMONO GIRLS dance is marvelous. Just like the way they use their POKéMON."
+  -> free to move
+> goto 13 5
+  at (13,5)
+> walk UP 1
+  at (13,5), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1535092
+> text 60
+  "LAKE OF RAGE… / The appearance of a GYARADOS swarm… / I smell a conspiracy. I know it!"
+  -> free to move
+> look
+  EcruteakCity_PokemonCenter_1F (13,5) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N..........N.+
+     5 +.............@.+
+     6 +#.N.......N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (2, 6) BILL
+    (10, 6) FAT_MAN
+    (2, 4) COOLTRAINER_F
+    (13, 4) GYM_GUY
+  doors/warps: (7,8)->ECRUTEAK_CITY
+[EcruteakCity_PokemonCenter_1F (13,5) facing UP; free to move]
+
+### 2026-12-23T03:29:49Z took 0.69s
+$ goto 7 8 | walk DOWN 1 | frames 120 | map
+> goto 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> walk DOWN 1
+  at (23,28), moved 1 of 1
+> frames 120
+  frame=1535690
+> map
+  EcruteakCity (23,28) facing DOWN; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +################....####################+
+     1 +########################################+
+     2 +####################D.........##########+
+     3 +####################D.........##########+
+     4 +############################.....#######+
+     5 +#####D######################.....#######+
+     6 +##.......#######################.###D###+
+     7 +##.N....########################........+
+     8 +######..####....#....#############..#.##+
+     9 +##.N....##########################.....#+
+    10  ##S......#..########################..S#+
+    11  ##..vvvvv#..######D#################...#+
+    12  ##....................~~~~~~############+
+    13  ##....................~~~~~~############+
+    14  ##........N............S~~~~############+
+    15  ##..####....####..N.....~~~~############+
+    16 +##..####....####..................######+
+    17 +##..####....####..................######+
+    18 +..................................###### 
+    19 +....####..............####..####..###### 
+    20  ##..####..............####..####..###### 
+    21  ##..#D##.......S....NS#D##..##D#..###### 
+    22  ##.......N........................###### 
+    23  ##................................###### 
+    24  ##..######...........#####........######+
+    25  ##..######..####.....#####..####..######+
+    26  ##..######..####.....#####..####........+
+    27  ##....#D#...#D##.....##D##..####........+
+    28 +##......S..............@..........###### 
+    29 +##..................N.............###### 
+    30 +#################..##################### 
+    31 +#################..##################### 
+    32 +#################..##################### 
+    33 +#################..##################### 
+    34 +#################..##################### 
+    35 +#################..##################### 
+    36 +++++++++++       +++++++      +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (20, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (23,28) facing DOWN; free to move]
+
+### 2026-12-23T03:29:52Z took 1.34s
+$ goto 20 28 | walk RIGHT 0 | goto 19 29 | walk RIGHT 1 | press A | text 60 | goto 9 23 | walk UP 1 | press A | text 60 | goto 10 15 | walk UP 1 | press A | text 60 | goto 18 16 | walk UP 1 | press A | text 60 | look
+> goto 20 28
+  at (20,28)
+> walk RIGHT 0
+  at (20,28), moved 0 of 0
+> goto 19 29
+  at (19,29)
+> walk RIGHT 1
+  at (20,29), moved 1 of 1
+> press A
+  frame=1535922
+> text 60
+  "I’m going to practice at the DANCE THEATER. Care to join me?"
+  -> free to move
+> goto 9 23
+  at (9,23)
+> walk UP 1
+  at (9,22), moved 1 of 1
+> press A
+  frame=1536260
+> text 60
+  -> free to move
+> goto 10 15
+  at (10,15)
+> walk UP 1
+  at (10,15), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1536429
+> text 60
+  "I hear POKéMON are rampaging at the LAKE OF RAGE. I’d like to see that."
+  -> free to move
+> goto 18 16
+  at (18,16)
+> walk UP 1
+  at (18,15), moved 1 of 1
+> press A
+  frame=1536760
+> text 60
+  -> free to move
+> look
+  EcruteakCity (18,15) facing UP; free to move
+             1         2         3  
+       45678901234567890123456789012
+     6 .....#######################.
+     7 ....########################.
+     8 ##..####....#....############
+     9 ....#########################
+    10 .....#..#####################
+    11 vvvvv#..######D##############
+    12 ..................~~~~~~#####
+    13 ..................~~~~~~#####
+    14 ......N............S~~~~#####
+    15 ####....####..@.....~~~~#####
+    16 ####....####...N.............
+    17 ####....####.................
+    18 .............................
+    19 ####..............####..####.
+    20 ####..............####..####.
+    21 #D##.......S....NS#D##..##D#.
+    22 .....N.......................
+    23 .............................
+    24 ######...........#####.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 16) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (18,15) facing UP; free to move]
+
+### 2026-12-23T03:29:55Z took 0.99s
+$ goto 19 17 | walk UP 1 | press A | text 60 | goto 20 22 | walk UP 1 | press A | text 60 | goto 23 22 | walk UP 1 | frames 120 | map
+> goto 19 17
+  at (19,17)
+> walk UP 1
+  at (19,17), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1536897
+> text 60
+  -> free to move
+> goto 20 22
+  at (20,22)
+> walk UP 1
+  at (20,22), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1537058
+> text 60
+  "Ah, child. Have you learned to dance like the KIMONO GIRLS? / If you go to their DANCE THEATER, an odd old man will give you something nice, I hear."
+  -> free to move
+> goto 23 22
+  at (23,22)
+> walk UP 1
+  at (23,21), moved 1 of 1
+> frames 120
+  frame=1537521
+> map
+  EcruteakCity_DanceTheater (5,13) facing UP; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+    13 +.....@D.....+
+    14 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (5,13) facing UP; free to move]
+
+### 2026-12-23T03:29:58Z took 1.24s
+$ goto 7 11 | walk UP 1 | press A | text 60 | goto 3 7 | walk UP 1 | press A | text 60 | look
+> goto 7 11
+  at (7,11)
+> walk UP 1
+  at (7,11), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1537682
+> text 60
+  "Not only are the KIMONO GIRLS great dancers, they’re also skilled at POKéMON. / I always challenge them, but I’ve never even left a scratch…"
+  "Lad! If you can defeat all the KIMONO GIRLS, I’ll give you a gift."
+  -> free to move
+> goto 3 7
+  at (3,7)
+> walk UP 1
+  at (3,7), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1538275
+> text 60
+  "The KIMONO GIRLS are so beautiful… / But they have to go through rigorous training. / And they have to learn to follow customs before appearing in public. / But if you love something, anything is possible."
+  -> free to move
+> look
+  EcruteakCity_DanceTheater (3,7) facing UP; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N....N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +...@........+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+    12 +............+
+    13 +.....DD.....+
+    14 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (3,7) facing UP; free to move]
+
+### 2026-12-23T03:30:02Z took 1.16s
+$ goto 0 3 | press UP | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> goto 0 3
+  at (0,3)
+> press UP
+  frame=1538772
+> press A
+  frame=1538788
+> text 60
+  "You have lovely POKéMON. May I see them in battle?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1538984
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1539590
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: FLAREON lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_DanceTheater (0,3) facing UP; battle]
+
+### 2026-12-23T03:30:05Z took 2.08s
+$ switch SUDOWOODO | auto 4 | b
+> switch SUDOWOODO
+  FLAREON♂
+  QUILAVA, that’s enough! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  Foe FLAREON used EMBER!
+  It’s not very effective…
+  -> menu; out now: SUDOWOODO 78/85
+> auto 4
+  Foe FLAREON used QUICK ATTACK!
+  A critical hit!
+  It’s not very effective…
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  Foe FLAREON fainted! /
+  QUILAVA gained 264 EXP. Points! /
+  MUSCLE gained a boosted 793 EXP. Points! /
+  SUDOWOODO gained 264 EXP. Points! /
+  Player defeated LADY NAOKO! /
+  Oh, you are very strong.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_DanceTheater (0,3) facing UP; free to move]
+
+### 2026-12-23T03:30:08Z took 1.13s
+$ goto 2 2 | walk UP 1 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> goto 2 2
+  at (2,2)
+> walk UP 1
+  at (2,2), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1541893
+> text 60
+  "I always dance with my POKéMON. / Of course, I also train them."
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1542089
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1542705
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 79/79 
+    foe: ESPEON lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 69/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_DanceTheater (2,2) facing UP; battle]
+
+### 2026-12-23T03:30:14Z took 3.35s
+$ switch SUDOWOODO | auto 4 | b
+> switch SUDOWOODO
+  ESPEON♂
+  QUILAVA, that’s enough! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♀
+  Foe ESPEON used QUICK ATTACK!
+  It’s not very effective…
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 66/85
+> auto 4
+  Foe ESPEON used QUICK ATTACK!
+  It’s not very effective…
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 64/85 , foe: ESPEON lv25 HP bar 48/48 
+  Foe ESPEON used SAND-ATTACK!
+  SUDOWOODO’s accuracy fell!
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 64/85 , foe: ESPEON lv25 HP bar 48/48 
+  Foe ESPEON used CONFUSION!
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 39/85 , foe: ESPEON lv25 HP bar 48/48 
+  Foe ESPEON used SAND-ATTACK!
+  SUDOWOODO’s accuracy fell!
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 39/85 , foe: ESPEON lv25 HP bar 48/48 
+  Foe ESPEON used SAND-ATTACK!
+  SUDOWOODO’s accuracy fell!
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 39/85 , foe: ESPEON lv25 HP bar 48/48 
+  Foe ESPEON used CONFUSION!
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 14/85 , foe: ESPEON lv25 HP bar 48/48 
+  -> stopped: SUDOWOODO is at 14/85 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv28 hp 14/85 
+    foe: ESPEON lv25 HP bar 48/48 
+      move 1: MIMIC NORMAL pp 10 power - accuracy 100  The user copies the move last used by the foe for the rest of the battle.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 3 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: QUILAVA lv30 79/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 14/85 
+    last text: What will SUDOWOODO do?
+[EcruteakCity_DanceTheater (2,2) facing UP; battle]
+
+### 2026-12-23T03:30:18Z took 2.61s
+$ switch QUILAVA | auto 2 | b
+> switch QUILAVA
+  ESPEON♂
+  SUDOWOODO, that’s enough! Come back!
+  Go! QUILAVA!
+  QUILAVA♂
+  Foe ESPEON used SAND-ATTACK!
+  QUILAVA’s accuracy fell!
+  -> menu; out now: QUILAVA 79/79
+> auto 2
+  Foe ESPEON used SAND-ATTACK!
+  QUILAVA’s accuracy fell!
+  QUILAVA used AERIAL ACE!
+  -> menu; you QUILAVA 79/79 , foe: ESPEON lv25 HP bar 29/48 
+  Foe ESPEON used SAND-ATTACK!
+  QUILAVA’s accuracy fell!
+  QUILAVA used AERIAL ACE!
+  -> menu; you QUILAVA 79/79 , foe: ESPEON lv25 HP bar 12/48 
+  Foe ESPEON used QUICK ATTACK!
+  QUILAVA used AERIAL ACE!
+  Foe ESPEON fainted! /
+  QUILAVA gained 262 EXP. Points! /
+  MUSCLE gained a boosted 789 EXP. Points! /
+  SUDOWOODO gained 262 EXP. Points! /
+  Player defeated LADY SAYO! /
+  Oh, so close! I almost had you.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_DanceTheater (2,2) facing UP; free to move]
+
+### 2026-12-23T03:30:21Z took 1.20s
+$ goto 6 3 | walk UP 0 | press UP | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 3
+  stopped at (6, 3): a script or conversation started (use text): Oh, so close! I almost had you.
+> walk UP 0
+  at (6,3), moved 0 of 0
+> press UP
+  frame=1549457
+> press A
+  frame=1549473
+> text 60
+  "Isn’t my barrette pretty? / Oh. A POKéMON battle?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1549629
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1550235
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 72/79 
+    foe: UMBREON lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 72/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 14/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_DanceTheater (6,3) facing RIGHT; battle]
+
+### 2026-12-23T03:30:25Z took 2.00s
+$ switch HARIYAMA | auto 4 | b
+> switch HARIYAMA
+  UMBREON♂
+  QUILAVA, that’s enough! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe UMBREON used SAND-ATTACK!
+  MUSCLE’s accuracy fell!
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 134/134
+> auto 4
+  Foe UMBREON used SAND-ATTACK!
+  MUSCLE’s accuracy fell!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe UMBREON fainted! /
+  QUILAVA gained 262 EXP. Points! /
+  MUSCLE gained a boosted 1183 EXP. Points! /
+  Player defeated LADY ZUKI! /
+  I don’t have any POKéMON left…
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_DanceTheater (6,3) facing RIGHT; free to move]
+
+### 2026-12-23T03:30:27Z took 1.17s
+$ goto 9 2 | walk UP 0 | press UP | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> goto 9 2
+  stopped at (9, 2): a script or conversation started (use text): I don’t have any POKéMON left…
+> walk UP 0
+  at (9,2), moved 0 of 0
+> press UP
+  frame=1552633
+> press A
+  frame=1552649
+> text 60
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1552725
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1553371
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv30 hp 72/79 
+    foe: VAPOREON lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv30 72/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 14/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_DanceTheater (9,2) facing RIGHT; battle]
+
+### 2026-12-23T03:30:31Z took 2.49s
+$ switch WEEPINBELL | auto 1 | b
+> switch WEEPINBELL
+  VAPOREON♂
+  QUILAVA, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Foe VAPOREON used SAND-ATTACK!
+  WEEPINBELL’s accuracy fell!
+  What will WEEPINBELL do?
+  -> menu; out now: WEEPINBELL 63/63
+> auto 1
+  Foe VAPOREON used QUICK ATTACK!
+  A critical hit!
+  WEEPINBELL used VINE WHIP!
+  WEEPINBELL’s attack missed!
+  -> menu; you WEEPINBELL 41/63 , foe: VAPOREON lv25 HP bar 48/48 
+  Foe VAPOREON used QUICK ATTACK!
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 29/63 , foe: VAPOREON lv25 HP bar 37/48 
+  Foe VAPOREON used WATER GUN!
+  A critical hit!
+  It’s not very effective…
+  WEEPINBELL used VINE WHIP!
+  A critical hit!
+  It’s super effective!
+  -> menu; you WEEPINBELL 6/63 , foe: VAPOREON lv25 HP bar 17/48 
+  -> stopped: WEEPINBELL is at 6/63 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv22 hp 6/63 
+    foe: VAPOREON lv25 HP bar 17/48 
+      move 1: VINE_WHIP GRASS pp 7 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv30 72/79 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 14/85 
+    last text: What will WEEPINBELL do?
+[EcruteakCity_DanceTheater (9,2) facing RIGHT; battle]
+
+### 2026-12-23T03:30:35Z took 2.02s
+$ switch QUILAVA | auto 2 | b
+> switch QUILAVA
+  VAPOREON♂
+  WEEPINBELL, OK! Come back!
+  Go for it, QUILAVA!
+  QUILAVA♂
+  Foe VAPOREON used QUICK ATTACK!
+  -> menu; out now: QUILAVA 64/79
+> auto 2
+  Foe VAPOREON used QUICK ATTACK!
+  QUILAVA used AERIAL ACE!
+  -> menu; you QUILAVA 56/79 , foe: VAPOREON lv25 HP bar 5/48 
+  QUILAVA used AERIAL ACE!
+  Foe VAPOREON fainted! /
+  QUILAVA gained 262 EXP. Points! /
+  QUILAVA♂
+  QUILAVA grew to LV. 31! /
+  QUILAVA is trying to learn FLAME WHEEL. /
+  But, QUILAVA can’t learn more than four moves. /
+  Delete a move to make room for FLAME WHEEL?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv31 hp 58/81 
+    foe: VAPOREON lv25 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv31 58/81 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv31 134/134 
+    party 6: SUDOWOODO lv28 14/85 
+    last text: Delete a move to make room for FLAME WHEEL?
+[EcruteakCity_DanceTheater (9,2) facing RIGHT; battle]
+
+### 2026-12-23T03:30:38Z took 1.38s
+$ learn EMBER | text 60 | look
+> learn EMBER
+  VAPOREON♂
+  1, 2, and… … … Poof! /
+  QUILAVA forgot EMBER. /
+  And… /
+  QUILAVA learned FLAME WHEEL! /
+  WEEPINBELL gained 262 EXP. Points! /
+  MUSCLE gained a boosted 787 EXP. Points! /
+  MUSCLE grew to LV. 32! /
+  Player defeated LADY KUNI! /
+  You’re stronger than you look.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> look
+  EcruteakCity_DanceTheater (9,2) facing RIGHT; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +..N......N..+
+     2 +N.....N..@.N+
+     3 +............+
+     4 +#.########.#+
+     5 +............+
+     6 +...N.SS.....+
+     7 +............+
+     8 +......N.....+
+     9 +............+
+    10 +.......N..N.+
+    11 +............+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 2) BEAUTY TRAINER sight 1
+    (2, 1) BEAUTY TRAINER sight 1
+    (6, 2) BEAUTY TRAINER sight 1
+    (9, 1) BEAUTY TRAINER sight 1
+    (11, 2) BEAUTY TRAINER sight 1
+    (7, 10) GENTLEMAN
+    (6, 8) MACHOKE
+    (10, 10) COOLTRAINER_M
+    (3, 6) OLD_WOMAN
+  doors/warps: (5,13)->ECRUTEAK_CITY; (6,13)->ECRUTEAK_CITY
+  signs/hidden: (5,6) (6,6)
+[EcruteakCity_DanceTheater (9,2) facing RIGHT; free to move]
+

@@ -10,3 +10,9 @@ Prior knowledge of this particular game's story: only the briefing (ex-KANTO cha
 - 5F: "Director" bait is an impostor (mentions MAHOGANY). Beat Rocket Executive (Weezing, Gyarados, Victreebel).
 - Clue: real DIRECTOR is in the UNDERGROUND WAREHOUSE, "far end of the UNDERGROUND". Got BASEMENT KEY.
 - Next: go down, heal (Typhlosion 67/156 or less, PP low on Flame Wheel), find the Underground.
+- 10 min: healed at Pokemon Center; found UNDERGROUND ENTRANCE (sign). Basement Key opened orange door in side passage -> warehouse. Diamond floor tile warps back to that door.
+- Hesitated: tunnel staircases (which side to step from); south stairs took many tries (just the south exit).
+- Rival SILVER in warehouse: won (Typhlosion, Ampharos, Pidgeot).
+- Switch puzzle. Clues: "Open one shutter, another closes."; "Change the order of switching. That'll change the ways the shutters open and close."
+- Tried on-order 2,1 / 2,1,3 / 3,2,1 / 1,2,3 / 1,2 (3 off): west lower shutter near an item ball stayed closed. Not all areas checked in each setting; I lost track of the map.
+- 24 min: STOP, out of good ideas (pause rule). Director not found. Save not touched.

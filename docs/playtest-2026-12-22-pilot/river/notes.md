@@ -85,3 +85,6 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 
 ## Part 6
 76m: Start in Celadon Center (badges 4). Plan: listen in Celadon for the next clue.
+76-79m: Game Corner Rocket guarding a poster (beat him, press poster: switch) -> Rocket Hideout. B3F is an arrow-tile maze (route-finder can't do it). Solved: from arrival walk L to (9,13), U2 to (9,11), L1 -> (8,9), R4, U2 to row 7, L7 to (5,7), D2, L1 -> (2,9), D1 D1 -> (6,11), L2, D3 to row 14, L3, D2 to (1,16), R2 -> slides to (7,20); then goto (5,25), (14,25), stairs (15,18). B4F: Rocket at (4,2) drops LIFT KEY (got it). Next: elevator (B2F door 28,16) to B4F for Giovanni.
+84m: SOLVED B2F arrow maze to the elevator (don't use goto from inside the maze). From B1F->B2F (28,2): goto 13 8, L1 -> (5,4), goto 3 8, D3 -> (7,6), goto 9 6, D2, D1 -> (9,9), L1 -> (8,11), R1, R1 -> wait -> (14,13), L1, L1 -> (10,15), R3, D3 -> (13,18), U1, L1 -> wait -> (8,19), R1, D1 -> (13,20), R6 (stops 15,20), U3, R13, U1 = elevator (28,16).
+Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH SCOPE.
