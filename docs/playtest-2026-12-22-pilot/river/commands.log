@@ -113730,3 +113730,79 @@ $ travel 17 30 | walk DOWN 2 | look | press START | frames 40 | shot
   .reclamation/emu/river/shots/river-1798052718296.png
 [FourIsland (38,14) facing DOWN; script or conversation running (use text)]
 
+### 2026-12-23T19:05:24Z took 2.23s
+$ press B | text 20 | travel 10 28 | look
+> press B
+  frame=1038547
+> text 20
+  -> free to move
+> travel 10 28
+  went through (walking DOWN): now in FourIsland_Harbor (8,3)
+> look
+  FourIsland_Harbor (8,3) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +........@........+
+     4 +#######...#######+
+     5 +#######...#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->FOUR_ISLAND
+  text: BLASTOISE used SURF!
+[FourIsland_Harbor (8,3) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:05:26Z took 0.69s
+$ text 30 | goto 8 5 | press A | text 40 | shot
+> text 30
+  "BLASTOISE used SURF!"
+  -> free to move
+> goto 8 5
+  at (8,5)
+> press A
+  frame=1039691
+> text 40
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798052726073.png
+[FourIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:05:29Z took 0.62s
+$ press DOWN | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press A | frames 60 | shot
+> press DOWN
+  frame=1039881
+> frames 10
+  frame=1039891
+> press DOWN
+  frame=1039907
+> frames 10
+  frame=1039917
+> press DOWN
+  frame=1039933
+> frames 10
+  frame=1039943
+> press DOWN
+  frame=1039959
+> frames 10
+  frame=1039969
+> press A
+  frame=1039985
+> frames 60
+  frame=1040045
+> shot
+  .reclamation/emu/river/shots/river-1798052729773.png
+[FourIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+

@@ -128874,3 +128874,101 @@ $ travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel
   (that failed: the rest of this call is skipped)
 [Route34 (18,29) facing RIGHT; free to move]
 
+### 2026-12-23T19:05:25Z took 6.82s
+$ travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2 | state
+> travel 8 37
+  ran from DROWZEE lv19: -> battle over
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=648704
+> press A
+  frame=648720
+> frames 100
+  frame=648820
+> press A
+  frame=648836
+> frames 100
+  frame=648936
+> press RIGHT
+  frame=648952
+> press A
+  frame=648968
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 649996
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  PILOSWINEed ROAR!
+  PILOSWINE♂
+  PILOSWINE was dragged out! /
+  -> menu; you PILOSWINE 21/170 PAR, foe: GRANBULL lv49 HP bar 26/48 
+  -> stopped: a different POKeMON is out
+> state
+  frame 650608  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 18 y 29  money 33000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    URSARING     lv 54  hp 133/163     REST, SLASH, SNORE, THRASH
+    PILOSWINE    lv 50  hp 21/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 121/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 79/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PIDGEOT      lv 38  hp 8/113       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:05:30Z took 3.05s
+$ switch GYARADOS | auto 2 | state
+> switch GYARADOS
+  GRANBULL♀
+  PILOSWINE, that’s enough! Come back!
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used RAGE!
+  -> menu; out now: GYARADOS 114/224
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  URSARING gained 622 EXP. Points! /
+  PILOSWINE gained 622 EXP. Points! /
+  PILOSWINE grew to LV. 51! /
+  GYARADOS gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> state
+  frame 652810  overworld
+  map Route34 (44.34)  x 18 y 29  money 34600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    URSARING     lv 54  hp 133/163     REST, SLASH, SNORE, THRASH
+    PILOSWINE    lv 51  hp 24/173    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 114/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 79/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PIDGEOT      lv 38  hp 8/113       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; free to move]
+
