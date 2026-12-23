@@ -50,6 +50,31 @@ Own **60 Kanto species** (numbers 1 to 151), then talk to Oak in his lab. You mu
 
 </details>
 
+### I'm stuck on the Sevii Islands quest.
+
+The order matters. If someone stands in front of a door in **Ruin Valley**, you need to help Lorelei on Four Island first.
+
+<details>
+<summary>Show me the steps</summary>
+
+You need the National Pokédex to start, and Cut, Surf, Strength, Rock Smash and Waterfall on the way. A man in the Ember Spa on One Island gives you Rock Smash. Waterfall lies in Icefall Cave.
+
+1. **One Island:** climb Mt. Ember and beat the two Rockets there. Go into the cave they opened and all the way down to the Ruby. Give it to Celio. He gives you the pass for the other islands.
+2. **Four Island:** go through Icefall Cave to the far end and help Lorelei.
+3. **Six Island:** the man in Ruin Valley is gone now. Stand right in front of the door, open your party and use Cut.
+4. Inside, take the stairs down. On each floor the dots on the stone tell you which hole to take, and a wrong one drops you back on the first floor. The Sapphire is at the bottom. A thief takes it from you there, but lets slip a password.
+5. **Five Island:** go to the Rocket Warehouse in the Meadow. The two passwords you have heard open the door. Beat the Rockets there, then the Scientist in the top right to get the Sapphire.
+6. **One Island:** give the Sapphire to Celio.
+
+</details>
+
+<details>
+<summary>Show me which holes to take</summary>
+
+Up, left, right, down.
+
+</details>
+
 ### Do I have to play all of Kanto first?
 
 Yes. Johto comes after FireRed's story. There is no shortcut to it.
