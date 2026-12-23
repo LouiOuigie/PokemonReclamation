@@ -46,7 +46,7 @@ def wrong(by: tuple[int, int, int]) -> int:
 
 with emu:
     run('frames 300', 'setflag FLAG_CHEAT_REPEL')
-    for name in ('PalletTown 12 12', 'CeruleanCity 22 21', 'Route24 11 20', 'OneIsland 14 10', 'NewBarkTown 13 7', 'GoldenrodCity 14 23', 'Route42 20 10'):
+    for name in ('PalletTown 12 12', 'CeruleanCity 22 21', 'Route24 11 20', 'OneIsland 14 10', 'NewBarkTown 13 8', 'GoldenrodCity 14 25', 'Route42 20 10'):
         run(f'warp {name}', 'frames 120')
         clock(12)
         day = wrong(DAY)
