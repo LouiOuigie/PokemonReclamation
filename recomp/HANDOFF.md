@@ -1,5 +1,9 @@
 # Native Theft and Reclamation on Gen1Recomp: handoff
 
+**This file records the first experiment (2026-12-07 to 12-11).** The native game of today is
+described in `native/README.md`; its results and the recommendation are in
+`docs/adr/native-experiment-on-gen1recomp.md`.
+
 An experiment, started 2026-12-07: PokemonTBD's Theft, Lockout and Reclamation played on
 [bryanthaboi/gen1recomp](https://github.com/bryanthaboi/gen1recomp)'s FireRed runtime (a native
 re-implementation in Lua on the LÖVE engine, fed from a clean FireRed ROM) instead of the ROM hack.

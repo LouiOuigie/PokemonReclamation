@@ -9,6 +9,7 @@ record; its capture code (`recomp/clip.py`, `recomp/mix.py`, `recomp/drivers/rec
     tools/native.py play            build, import if the ROM changed, launch
     tools/native.py run DRIVER      play native/drivers/DRIVER.lua off-screen; PASS/FAIL lines,
                                     log and screenshots in .tbd/native/DRIVER/
+    tools/native.py suite           every driver, six at a time, one line each (about 7 minutes)
     tools/native.py scenes [NAME]   the scene checklist (native/scenes.py), or replay scenes
     tools/native.py sheet DIR       a driver's numbered screenshots in one picture
     tools/native.py film OUT ITEM.. clips with sound; an item is a frames folder, a part of one

@@ -1,5 +1,15 @@
 # Questions for the project owner
 
+## Open on 2026-12-22
+
+1. Accept the recommendation in `docs/adr/native-experiment-on-gen1recomp.md` (ship the ROM, keep
+   this branch for later)?
+2. The team's history (`native/mod/parts/history.lua`): keep it, and are its lines right?
+3. Night battles use a night background (`DayNight.battleLight`). Keep?
+4. ROM hack bugs found here, not changed on main: losing to Silver at Cherrygrove leaves the player
+   stuck in Elm's lab; the Masters Elite Four and Champion Gold open with Blue's portrait; Max wears
+   the grunt sprite in the Theft cabin; the S.S. Anne can be boarded after the Send-off.
+
 ## Working decisions given on 2026-12-13 (questions 1 to 13 below are answered by these)
 
 - **Day and night**: Crystal's time bands and encounter splits as a starting point where the routes

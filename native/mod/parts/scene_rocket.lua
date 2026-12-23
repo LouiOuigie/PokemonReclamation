@@ -124,7 +124,7 @@ return function(mod, ctx)
   -- fldeff_whirlpool.c: surfing and facing a whirlpool (MB_WHIRLPOOL, Route
   -- 41's), A runs EventScript_Whirlpool; its field effect flashes the Pokemon's
   -- picture and turns the cell into open sea until the map is loaded again.
-  -- Not ported: the party menu's WHIRLPOOL entry.
+  -- The party menu's WHIRLPOOL entry is in whirlpool.lua.
   local Field = require("src.core.game3.field")
   local Collision = require("src.core.game3.collision")
   local MB_WHIRLPOOL, CALM_WATER, FLDEFF_USE_WHIRLPOOL = 0x14, 0x12B, 70

@@ -42,3 +42,55 @@ through a 384-line change in our engine fork: all 200 added maps, 1082 trainers 
 22 seconds, with doors, scripts and trainer battles working as data. What stays hand work on
 either route is the ROM hack's C code. Details and commands: `recomp/HANDOFF.md`; open questions:
 `recomp/QUESTIONS.md`. No decision is recorded here yet: the project owner chooses the route.
+
+## What the whole-story experiment found (2026-12-22)
+
+The ROM hack's ROM (main `b429df5f4`) is imported by the engine fork, and `native/mod/` supplies
+what the hack does in C (about 7,200 lines of Lua). Every implemented original scene on the
+checklist (`tools/native.py scenes`, 31 entries) can be played; 29 pass, 2 are partial. Each
+entry's note says what was shortened, set by hand or not tested.
+
+**Recommendation, for the project owner to accept or reject: do not switch now.** Ship the FireRed
+ROM on 2026-12-29 and keep this branch as the candidate for what comes after version 1.
+
+### Measured, same machine, same day, both sides already built once
+
+| Task | ROM hack | Native |
+|---|---|---|
+| Change a line of dialogue and see it in its scene | 11 s build + 12 s emulator = 23 s | 33 s build and import + 24 s run = 57 s |
+| Change a battle rule and test it | 11.5 s build + 12 s emulator = 24 s | 24 s run, no build |
+| Open another story point | 11 s build | 17 s run, no build |
+| Every native driver, pass or fail | no equivalent single command | 399 s, 40 drivers, one command |
+
+So native does not make everyday edits faster. The commands compared are not identical tests: the
+native ones check the outcome, the ROM one takes pictures. What is easier natively is adding things
+the GBA has no room for, and changing a rule without a build.
+
+### Keeping up with main
+
+One day of main's changes: new scripts, text and an object arrived with the import, by themselves.
+One C change (a full PC at the Reclamation, issue 113) had to be written again in Lua. While both
+versions exist, every change to the hack's C is done twice.
+
+### What blocks a switch
+
+1. **The iPhone.** The owner plays there. The engine has an iPhone app, but ours was never built or
+   run: it needs Xcode, which this Mac lacks, and the app is sideloaded. A ROM patch opens in any emulator.
+2. **Nobody has played it through.** The scenes are tested one by one, many from a scenario start,
+   with most battles shortened. There is no start-to-finish run and no play test by a person beyond
+   the first Theft and New Bark builds.
+3. **How players get it.** Each player would have to supply a FireRed ROM, apply our patch, and import
+   it; no installer for our fork exists. The engine's licence asks for its credit line and does not
+   allow its launcher to be reused.
+4. **The engine moves and has bugs.** 73 upstream commits in this stretch (merged without a conflict),
+   and several FireRed errors found and fixed in our fork along the way.
+5. **Known differences**: sealed PC boxes are not hidden during the Lockout, the Magnet Train's fade
+   has a fixed length, the Mystic Ticket is not given at the Hall of Fame, the Unown puzzles and the
+   Bug Contest use ordinary menus, signs use the dialogue frame.
+
+### What would change the recommendation
+
+Our build running on the owner's iPhone, one person playing from New Game to the Reclamation, and a
+version 2 idea that the GBA cannot hold. The team's history is such an idea only in full: six
+Pokemon with a few bytes each might fit the roughly 360 bytes ADR 0003 has left; a record on every
+boxed Pokemon does not.
