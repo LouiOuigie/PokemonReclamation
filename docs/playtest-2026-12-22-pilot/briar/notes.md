@@ -1,0 +1,79 @@
+# Player wren — notes
+Prior knowledge of this game's story: nothing
+
+## Log
+- [1m] Save starts postgame in Pallet (player "DEBUG"). Oak: ship to JOHTO leaves from VERMILION HARBOR; "bring your very best team, I will meet you at the dock". Next: go to Vermilion harbor.
+- Party: BLAZE 74, LAPRAS 70, SNORLAX 69, NIDOKING 69, JOLTEON 68, DRAGONITE 66
+- [2m] Dragonite knows FLY -> flew to Vermilion.
+- [2m] Small hesitation: getting onto the harbor pier. Water separates city from pier; wandered west to the Gym before finding the white entrance far east.
+- [2m] Sailor: Oak holds my ticket, "waiting just up the pier". Next: talk to Oak.
+- [3-5m] Oak battle on the pier (after "Are you ready?" YES). Won first try; Blaze fainted to Arcanine. Warning "no going back for other POKEMON" gave me a short pause.
+- [5m] Surprise: on the ship Team Rocket (executive MAX) takes all POKEMON, items and money; PC boxes locked. Scripted story, not a bug. Oak warned "no going back for other POKEMON" but nothing hinted I could lose them. Not saving.
+- [6m] Woke in New Bark Town, Elm's lab. Chose CYNDAQUIL (first ball I checked; fire starter).
+- [7m] LOSS 1: lab battle vs rival GOLD (Totodile L5). Cyndaquil fainted; I didn't use Potion. Story continues.
+- [8m] Elm: visit MR. POKEMON, ROUTE 30 north of CHERRYGROVE; go west on ROUTE 29. Elm heals. Heading west.
+- [9m] Hesitation: Route 29, a vertical ledge blocks the westward path; spent ~1 min finding the way around. Sign seen but clue wanted: which way past the ledge.
+- [10-11m] Hesitation: Route 29 ledge maze (one-way ledges); lost ~1-2 min hunting the gap. Wanted a sign/arrow pointing the way through to Cherrygrove.
+- [12m] Reached CHERRYGROVE. Next: heal at Pokemon Center, then north on ROUTE 30 to Mr. Pokemon (Elm's clue).
+- [13m] Small hesitation: finding the Route 30 exit from Cherrygrove (narrow gap in the trees, both ends of the north path dead-end). No sign seen pointing to it.
+- [14m] Berry house on Route 30 is not Mr. Pokemon's (checked it by mistake). Sign: "Mr. Pokemon's house straight ahead".
+- [14m] LOSS 2: blacked out to wild PIDGEY L5 (I kept fighting at 3 HP, lost 56). My choice, not a bug.
+- [15-17m] Hesitation: Route 30 upper section is a tree-column maze; couldn't see the way north past the "Mr. Pokemon straight ahead" sign. "Straight ahead" was not literal for me. Wanted a clearer path or second sign.
+- [18m] Beat two trainers on Route 30 (incl. YOUNGSTER MIKEY). Cyndaquil L10, 7/28 HP. Route north goes west of the sign, not "straight".
+- [19m] Surprise: walked north into ROUTE 31 without seeing Mr. Pokemon's house; turning back to look for an eastern branch. HP 3/30.
+- [21m] Still can't reach the house with the mailbox east of the Route 30 tree wall. Overshot to ROUTE 31 (cave, sign). HP low (3/30), fleeing wilds.
+- [22m] PAUSED (out of ideas): cannot find the way to the house with the mailbox east of the Route 30 tree wall. Probed from north and from berry tree side. Game left running, not saved. Screenshot wren-230907.png
+
+## Part 2 (new 30 minutes)
+- HINT GIVEN by supervisor: at the "MR. POKEMON'S HOUSE STRAIGHT AHEAD!" sign on Route 30, take the path that goes up right beside the sign (right-hand fork); I had taken the left one.
+- Start: 22 min on the clock, Route 30 by the berry tree, Cyndaquil L11 3/30. Plan: heal first (Cherrygrove), then the right fork.
+- [25m] Healed at Cherrygrove, bought Potions. Took the right fork; reached the house (Mr. Pokemon) after about a minute of tree columns.
+- [25m] Got MYSTERY EGG from Mr. Pokemon; he rested my Pokemon. Clue: take it to PROF. ELM (New Bark). Next: Route 30 south, Cherrygrove, Route 29 east.
+- [27m] Elm phoned in a panic, line went dead -> hurry to New Bark. At Cherrygrove east exit, red-haired rival (???) battled me (Chikorita L5). Won.
+- [29m] Elm: police matter (rival SILVER stole a Pokemon). CLUE: nearest GYM is in VIOLET CITY, north of ROUTE 30 and ROUTE 31. Next: Violet City.
+- [31m] Cyndaquil L13, healed at Cherrygrove. Heading Route 30 -> Route 31 -> Violet City.
+- [34m] Reached VIOLET CITY via Route 31 gatehouse, L13. Healing, then the Gym. Small hesitation: ledge gap just before the gatehouse.
+- [36m] Violet Gym: two trainers beaten (Spearow, Pidgeys), used 1 Potion at 2 HP. Cyndaquil L14 knows EMBER. Next: heal, then FALKNER.
+- [38m] LOSS 3 overall (1st vs FALKNER): Noctowl L14 beat Quilava L14 after all Potions; its HP seemed to come back mid-fight. Next: buy Potions, retry.
+- [39m] GOAL: ZEPHYRBADGE from FALKNER (2nd try; Ember burn, 1 Potion; Falkner heals Noctowl with a Potion). Quilava L15 18/43. Stopped in post-badge dialogue. Not saved. wren-452574.png
+
+## Part 3 (new 30 minutes, no hints)
+- Start at 39 min on the clock, Violet Gym after ZEPHYRBADGE. Plan: finish dialogue, heal, follow clues to the next Gym.
+- [65m] Falkner gave TM40; Elm's aide gave an EGG to carry. No next-Gym place named yet. Next: heal, look for signs/people.
+- Surprise (harness, not game): play-time counter read 65-66 at the start of part 3, then 41 (wren-464849.png). No game progress lost. Will stop around 69 on the new reading.
+- Violet City sign says only "City of Nostalgic Scents". Exploring the city for the way onward.
+- [41m] Sign at south exit: "ROUTE 32 AHEAD - UNION CAVE - AZALEA TOWN". Going south (hoping next Gym is Azalea).
+- [42m] LOSS (part 3 #1): GOLD at Violet south exit (Pidgey L12, Totodile L15). Water beat Quilava L16; I did not use a Potion at 17 HP. No warning before the battle.
+- [43m] LOSS (part 3 #2): GOLD again, Totodile L15, after 3 Potions. Counting the lab loss, that is 3 losses in a row to GOLD -> PAUSED per rule. Game left on the faint message (wren-502725.png). Not saved. 3 Potions should remain.
+- Correction: 4 Potions were used in that fight, so 2 should remain (not 3; not checked in the bag).
+
+## Part 4 (new 30 minutes; max 3 more tries at GOLD)
+- Supervisor: the clock jump was their correction (break counted as play).
+- Plan: buy POKE BALLS + POTIONS in Violet, catch BELLSPROUT (Grass) on Route 31, train it a little if cheap, then face GOLD.
+- [46m] PREP: caught BELLSPROUT L7 (Vine Whip) on Route 31; taught Quilava TM40 AERIAL ACE over Leer (power 60, never misses). About 2 min of play. Next: heal, check Potions, face GOLD.
+- [47m] BEAT GOLD (attempt 1 of 3). Aerial Ace took Totodile to about half in one hit (Tackle needed many); Quilava fell from 30 HP; Bellsprout finished with 2 Vine Whips (3/24 left). Prep was ~2-3 min, no grinding. No Potions used.
+- [48m] GOLD after battle: people in black uniforms seen south near AZALEA TOWN -> go south (Route 32, Union Cave). Heal first.
+- [49m] Hesitation: Route 32 tree row near the top; spent about half a minute finding the real gap (west).
+- [52m] Route 32: beat camper, two fishermen, bird keeper. Quilava L18. Entering UNION CAVE (sign). 
+- [53m] Union Cave: beat HIKER DANIEL's Onix with Bellsprout (L10, 9/31). Feeling way south through cave; no signs inside.
+- [54m] Disclosure: while checking the bag around 46m I opened the START-menu "DEBUG" entry by mistake (menu cursor memory). It showed the TRAINER CARD (DEBUG is the player name). Nothing changed. Also once opened the SAVE prompt and cancelled with B; nothing saved.
+- [54m] Union Cave: beat HIKER RUSSELL (3 Geodude) with Bellsprout, now L12. A hiker said "headed to AZALEA".
+- [59m] Hesitation (major): Union Cave maze, ~6 min. Light patch (exit-like) at east edge; can't see how to reach it. Also Rocket crate with person below (west), unreachable so far. Clue wanted: a sign/person giving direction to exit.
+- [59m] Out of Union Cave (south side). Heading for AZALEA.
+- [60m] Reached AZALEA (healed). Hesitation: a man stands in front of the Gym door and only talks about SLOWPOKETAIL. Looking around town for what moves him (GOLD mentioned black uniforms).
+- [61m] Gym sign: LEADER BUGSY. A Rocket grunt guards SLOWPOKE WELL ("Now scram!"). Looking for someone in town who can help (houses).
+- [62m] KURT (green house): Team Rocket at SLOWPOKE WELL cutting tails; he is going there. Follow him.
+
+## Part 5 (after harness restart; stop by 82 min on the clock)
+- [62m] In SLOWPOKE WELL. GOLD is here too, KURT ahead.
+- [64m] Well: beat Rocket grunts, Quilava L20. Healed to 52/54 (1 Potion left). About to face the Rocket in charge (GOLD warned they wiped their team).
+- [65m] MAX at Slowpoke Well fought me with my stolen BLAZE L74. Both of mine fainted; story continued with no blackout (scripted loss). Surprise, and a good one.
+- [67m] GOAL: beat BUGSY first try, HIVEBADGE. Quilava L22 (18/59), Bellsprout L13. No Potion used in the fight. Stopped in post-badge dialogue, not saved.
+
+## Part 6 (start 67 min; stop at 107, next badge, or red flag)
+- [68m] Got TM47 (Bugsy) and EXP. SHARE (Elm's aide in Azalea PC). Beat rival SILVER at Azalea west exit (Ember). Healed, saved, bought 6 balls + 6 Potions.
+- "TOGEPI lv5" in `state` is really the EGG (shot shows EGG). `hold EXP_SHARE TOGEPI` reports "holds NONE"; gave it to Bellsprout via bag menu. Next: Ilex Forest (west), catch teammates.
+- [71m] Ilex: herded FARFETCH'D (youngster's clue) back -> HM01 CUT; Bellsprout knows it; cut tree at (10,27). Met ERIKA at shrine. Now Route 34, heading north to Goldenrod.
+- [71-72m] Caught DROWZEE L19 (Route 34; psychic, for the team). Bellsprout learned SLEEP POWDER over Wrap. Beat 3 Route 34 trainers. In Goldenrod, healed + saved. Next: Gym.
+
+(A new player takes over here, in Goldenrod Gym, before any battle in it.)

@@ -82,3 +82,6 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 - Unused: SELECT-register the Bicycle. Wartortle evolves at 36.
 - Next (no clue heard yet; FireRed memory): Game Corner in Celadon (Rocket hideout, Silph Scope), then Pokemon Tower in Lavender. Buy Super Potions/Antidotes first; a Fire type (Route 7/8 Growlithe/Vulpix) would round out the team.
 - Tool quirks seen: `auto N` loops up to 60 turns if the move is disabled; `use SUPER_POTION` in battle once stopped on the bag USE screen (press A, pick member with A).
+
+## Part 6
+76m: Start in Celadon Center (badges 4). Plan: listen in Celadon for the next clue.

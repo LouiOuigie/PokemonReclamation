@@ -25189,3 +25189,2221 @@ $ goto 3 5 | press UP | frames 10 | press A | text 60 | bag
   BERRIES: -
 [GoldenrodCity_FlowerShop (3,5) facing UP; free to move]
 
+### 2026-12-23T03:21:46Z took 2.91s
+$ travel 4 7 | walk down 2 | text 5 | travel 21 6 | walk up 1 | text 5 | walk up 2 | goto 4 2 | walk up 1 | walk up 2 | text 5 | travel 18 0 | walk up 2 | text 5 | travel 37 10 | press UP | frames 10 | state
+> travel 4 7
+  went through (walking DOWN): now in GoldenrodCity (36,7)
+> walk down 2
+  at (36,9), moved 2 of 2
+> text 5
+  -> free to move
+> travel 21 6
+  at (21,6)
+> walk up 1
+  at (21,5), moved 1 of 1
+> text 5
+  "DEBUG put the SQUIRTBOTTLE in the KEY ITEMS POCKET."
+  -> free to move
+> walk up 2
+  at (4,7), moved 2 of 2
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> walk up 2
+  went through a warp to Route35 (11,32)
+  (you stand on a door mat: `goto 11 32` goes through it, walking DOWN)
+> text 5
+  -> free to move
+> travel 18 0
+  ran from NIDORAN_F lv20: -> battle over
+  at (18,0)
+> walk up 2
+  went through a warp to Route36 (18,21)
+> text 5
+  -> free to move
+> travel 37 10
+  at (37,10)
+> press UP
+  frame=1393949
+> frames 10
+  frame=1393959
+> state
+  frame 1393959  overworld
+  map Route36 (44.39)  x 37 y 10  money 4104
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (5):
+    QUILAVA      lv 28  hp 67/74       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 26  hp 114/114   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+[Route36 (37,10) facing UP; free to move]
+
+### 2026-12-23T03:21:49Z took 0.94s
+$ save | press A | text 40
+> save
+  saved
+> press A
+  frame=1394643
+> text 40
+  "It’s a weird tree. Use the SQUIRTBOTTLE?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[Route36 (37,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:21:51Z took 1.02s
+$ press A | text 40 | wait battle-menu 1500 | b
+> press A
+  frame=1394711
+> text 40
+  "DEBUG used the SQUIRTBOTTLE."
+  "The weird tree doesn’t like the SQUIRTBOTTLE! / The weird tree attacked!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1395411
+> b
+  WILD battle; battle
+    you: QUILAVA lv28 hp 67/74 
+    foe: SUDOWOODO lv28 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    last text: What will QUILAVA do?
+[Route36 (37,10) facing UP; battle]
+
+### 2026-12-23T03:21:56Z took 2.09s
+$ switch WEEPINBELL | fight 3 | b
+> switch WEEPINBELL
+  SUDOWOODO♀
+  QUILAVA, that’s enough! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  Wild SUDOWOODO used ROCK SLIDE!
+  -> menu; out now: WEEPINBELL 9/63
+> fight 3
+  WEEPINBELL used SLEEP POWDER!
+  Wild SUDOWOODO fell asleep!
+  Wild SUDOWOODO is fast asleep.
+  -> menu; you WEEPINBELL 9/63 , foe: SUDOWOODO lv28 HP bar 48/48 SLP
+> b
+  WILD battle; battle
+    you: WEEPINBELL lv22 hp 9/63 
+    foe: SUDOWOODO lv28 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 9/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    last text: What will WEEPINBELL do?
+[Route36 (37,10) facing UP; battle]
+
+### 2026-12-23T03:22:00Z took 1.20s
+$ fight 1 | b
+> fight 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Wild SUDOWOODO is fast asleep.
+  -> menu; you WEEPINBELL 9/63 , foe: SUDOWOODO lv28 HP bar 34/48 SLP
+> b
+  WILD battle; battle
+    you: WEEPINBELL lv22 hp 9/63 
+    foe: SUDOWOODO lv28 HP bar 34/48 SLP
+      move 1: VINE_WHIP GRASS pp 9 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 9/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    last text: What will WEEPINBELL do?
+[Route36 (37,10) facing UP; battle]
+
+### 2026-12-23T03:22:02Z took 1.17s
+$ fight 1 | ball POKE_BALL | b
+> fight 1
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Wild SUDOWOODO woke up!
+  Wild SUDOWOODO used FLAIL!
+  WEEPINBELL fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> ball POKE_BALL
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: WEEPINBELL lv22 hp 0/63 
+    foe: SUDOWOODO lv28 HP bar 21/48 
+      move 1: VINE_WHIP GRASS pp 8 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    last text: Use next POKéMON?
+[Route36 (37,10) facing UP; battle]
+
+### 2026-12-23T03:22:05Z took 1.75s
+$ switch DROWZEE | ball POKE_BALL | b
+> switch DROWZEE
+  SUDOWOODO♀
+  Do it! DROWZEE!
+  DROWZEE♂
+  -> menu; out now: DROWZEE 52/52
+> ball POKE_BALL
+  SUDOWOODO♀
+  DEBUG used POKé BALL!
+  Aww! It appeared to be caught!
+  Wild SUDOWOODO used MIMIC!
+  But it failed!
+  -> menu
+> b
+  WILD battle; battle
+    you: DROWZEE lv19 hp 52/52 
+    foe: SUDOWOODO lv28 HP bar 21/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    last text: What will DROWZEE do?
+[Route36 (37,10) facing UP; battle]
+
+### 2026-12-23T03:22:08Z took 1.60s
+$ ball POKE_BALL | b
+> ball POKE_BALL
+  SUDOWOODO♀
+  DEBUG used POKé BALL!
+  Gotcha! SUDOWOODO was caught! /
+  SUDOWOODO’s data was added to the POKéDEX. /
+  Give a nickname to the captured SUDOWOODO?
+  -> battle over; CAUGHT (now in the party)
+> b
+  not in a battle
+[Route36 (37,10) facing UP; free to move]
+
+### 2026-12-23T03:22:11Z took 0.50s
+$ text 10 | state | travel 31 0 | walk up 2 | text 5 | map
+> text 10
+  -> free to move
+> state
+  frame 1400853  overworld
+  map Route36 (44.39)  x 37 y 10  money 4104
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 28  hp 67/74       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 0/63        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 26  hp 114/114   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 38/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> travel 31 0
+  at (31,0)
+> walk up 2
+  went through a warp to Route37 (9,17)
+> text 5
+  -> free to move
+> map
+  Route37 (9,17) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######.......######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N...##......##+
+     7 +####vv..vv##......##+
+     8 +####......####..N.##+
+     9 +####......####....##+
+    10 +####..##..####..,,##+
+    11 +####..##..####..,,##+
+    12 +####..NN..####,,,,##+
+    13 +####......####,,,,##+
+    14 +#####....#####,,,,##+
+    15 +#####....#####,,,,##+
+    16 +#####.........,,####+
+    17 +#####....@....,,####+
+    18       ++++++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (16, 8) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+[Route37 (9,17) facing UP; free to move]
+
+### 2026-12-23T03:22:14Z took 1.07s
+$ travel 10 0 | walk up 2 | text 10 | map
+> travel 10 0
+  stopped at (7, 6): a script or conversation started (use text): POKéMON can’t do a thing if they are asleep. / I’ll show you how scary that is!
+> walk up 2
+  at (7,6), moved 0 of 2 (blocked or turned)
+> text 10
+  "POKéMON can’t do a thing if they are asleep. / I’ll show you how scary that is!"
+  -> a menu or scene opened (look at a shot)
+> map
+  Route37 (7,6) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######.......######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N@..##......##+
+     7 +####vv..vv##....N.##+
+     8 +####......####....##+
+     9 +####......####....##+
+    10 +####..##..####..,,##+
+    11 +####..##..####..,,##+
+    12 +####..NN..####,,,,##+
+    13 +####......####,,,,##+
+    14 +#####....#####,,,,##+
+    15 +#####....#####,,,,##+
+    16 +#####.........,,####+
+    17 +#####.........,,####+
+    18       ++++++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (16, 7) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+  text: POKéMON can’t do a thing if they are asleep. / I’ll show you how scary that is!
+[Route37 (7,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:22:16Z took 1.49s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1402236
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv28 hp 67/74 
+    foe: DROWZEE lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    party 6: SUDOWOODO lv28 38/85 
+    last text: What will QUILAVA do?
+[Route37 (7,6) facing UP; battle]
+
+### 2026-12-23T03:22:28Z took 10.50s
+$ auto 4 | b
+> auto 4
+  QUILAVA used EMBER!
+  Foe DROWZEE used DISABLE!
+  QUILAVA’s EMBER was disabled!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  QUILAVA’s EMBER is disabled! /
+  TYPE/FIRE
+  -> menu; you QUILAVA 67/74 , foe: DROWZEE lv25 HP bar 36/48 
+  -> stopped: 60 turns
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv28 hp 67/74 
+    foe: DROWZEE lv25 HP bar 36/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv28 67/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    party 6: SUDOWOODO lv28 38/85 
+    last text: What will QUILAVA do?
+[Route37 (7,6) facing UP; battle]
+
+### 2026-12-23T03:22:33Z took 3.15s
+$ switch HARIYAMA | auto 4 | b
+> switch HARIYAMA
+  DROWZEE♂
+  QUILAVA, come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe DROWZEE used HYPNOSIS!
+  Foe DROWZEE’s attack missed!
+  -> menu; out now: HARIYAMA 114/114
+> auto 4
+  Foe DROWZEE used HYPNOSIS!
+  MUSCLE fell asleep!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 114/114 SLP, foe: DROWZEE lv25 HP bar 36/48 
+  Foe DROWZEE used DISABLE!
+  But it failed!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 114/114 SLP, foe: DROWZEE lv25 HP bar 36/48 
+  Foe DROWZEE used DISABLE!
+  But it failed!
+  MUSCLE woke up!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  -> menu; you HARIYAMA 114/114 , foe: DROWZEE lv25 HP bar 10/48 
+  Foe DROWZEE used DISABLE!
+  Foe DROWZEE’s attack missed!
+  MUSCLE used VITAL THROW!
+  It’s not very effective…
+  Foe DROWZEE fainted! /
+  QUILAVA gained 136 EXP. Points! /
+  MUSCLE gained a boosted 613 EXP. Points! /
+  Player defeated PSYCHIC GREG! /
+  I lost. That’s pretty sad…
+  DEBUG got ¥500 for winning! /
+  -> battle over
+> b
+  not in a battle
+[Route37 (7,6) facing UP; free to move]
+
+### 2026-12-23T03:22:35Z took 1.06s
+$ travel 10 0 | text 10 | look
+> travel 10 0
+  ran from LEDYBA lv22: -> battle over
+  at (10,0)
+> text 10
+  -> free to move
+> look
+  Route37 (10,0) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######...@...######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N...##......##+
+     7 +####vv..vv##....N.##+
+     8 +####......####....##+
+     9 +####......####....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (16, 7) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+[Route37 (10,0) facing RIGHT; free to move]
+
+### 2026-12-23T03:22:37Z took 0.38s
+$ walk up 2 | text 10 | map
+> walk up 2
+  at (10,0), moved 0 of 2 (blocked or turned)
+> text 10
+  -> free to move
+> map
+  Route37 (10,0) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1         ++            
+     0 +#######...@...######+
+     1 +#######.......######+
+     2 +####S.,,,,##..######+
+     3 +####.S,,,,##vv######+
+     4 +####,,,,,,##......##+
+     5 +####,,,,,,##......##+
+     6 +####..N...##......##+
+     7 +####vv..vv##...N..##+
+     8 +####......####....##+
+     9 +####......####....##+
+    10 +####..##..####..,,##+
+    11 +####..##..####..,,##+
+    12 +####..NN..####,,,,##+
+    13 +####......####,,,,##+
+    14 +#####....#####,,,,##+
+    15 +#####....#####,,,,##+
+    16 +#####.........,,####+
+    17 +#####.........,,####+
+    18       ++++++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 12) LITTLE_GIRL TRAINER sight 1
+    (7, 12) LITTLE_GIRL TRAINER sight 1
+    (6, 6) YOUNGSTER TRAINER sight 1
+    (15, 7) BUG_CATCHER
+  signs/hidden: (5,3) (4,2)
+  connections: down->ROUTE36; up->ECRUTEAK_CITY
+[Route37 (10,0) facing UP; free to move]
+
+### 2026-12-23T03:22:41Z took 0.40s
+$ goto 7 0 | walk up 2 | text 10 | map
+> goto 7 0
+  at (7,0)
+> walk up 2
+  went through a warp to EcruteakCity (17,35)
+> text 10
+  -> free to move
+> map
+  EcruteakCity (17,35) facing UP; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +################....####################+
+     1 +########################################+
+     2 +####################D.........##########+
+     3 +####################D.........##########+
+     4 +############################.....#######+
+     5 +#####D######################.....#######+
+     6 +##.......#######################.###D###+
+     7 +##.N....########################........+
+     8 +######..####....#....#############..#.##+
+     9 +##......##########################.....#+
+    10  ##S......#..########################..S#+
+    11  ##..vvvvv#..######D#################...#+
+    12  ##....................~~~~~~############+
+    13  ##....................~~~~~~############+
+    14  ##........N............S~~~~############+
+    15  ##..####....####..N.....~~~~############+
+    16 +##..####....####..................######+
+    17 +##..####....####..................######+
+    18 +..................................###### 
+    19 +....####..............####..####..###### 
+    20  ##..####..............####..####..###### 
+    21  ##..#D##.......S....NS#D##..##D#..###### 
+    22  ##.......N........................###### 
+    23  ##................................###### 
+    24  ##..######...........#####........######+
+    25  ##..######..####.....#####..####..######+
+    26  ##..######..####.....#####..####........+
+    27  ##....#D#...#D##.....##D##..####........+
+    28 +##......S.........................###### 
+    29 +##...................N............###### 
+    30 +#################..##################### 
+    31 +#################..##################### 
+    32 +#################..##################### 
+    33 +#################..##################### 
+    34 +#################..##################### 
+    35 +#################@.##################### 
+    36 +++++++++++       +++++++      +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (16, 42) LASS
+    (25, 43) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+[EcruteakCity (17,35) facing UP; free to move]
+
+### 2026-12-23T03:22:47Z took 2.64s
+$ travel 23 28 | walk up 1 | frames 100 | goto 7 4 | press A | text 30 | press A | text 30 | save | goto 7 7 | walk down 2 | text 5 | travel 7 28 | walk up 1 | frames 100 | map
+> travel 23 28
+  at (23,28)
+> walk up 1
+  at (23,27), moved 1 of 1
+> frames 100
+  frame=1419688
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1419769
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1419917
+> text 30
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 7
+  at (7,7)
+> walk down 2
+  went through a warp to EcruteakCity (23,27)
+> text 5
+  "DEBUG saved the game."
+  -> free to move
+> travel 7 28
+  at (7,28)
+> walk up 1
+  at (7,27), moved 1 of 1
+> frames 100
+  frame=1421799
+> map
+  EcruteakCity_Gym (4,17) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#N.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....@D....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+    (4, 14) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,17) facing UP; free to move]
+
+### 2026-12-23T03:22:50Z took 0.55s
+$ goto 6 14 | text 30 | press A | text 30 | look
+> goto 6 14
+  stopped at (4, 16): a script or conversation started (use text): MORTY, the GYM LEADER, is absent. / Sorry, but you’ll have to leave. / Hohohoho.
+> text 30
+  "MORTY, the GYM LEADER, is absent. / Sorry, but you’ll have to leave. / Hohohoho."
+  -> free to move
+> press A
+  frame=1422136
+> text 30
+  -> free to move
+> look
+  EcruteakCity_Gym (4,17) facing DOWN; free to move
+        0         1
+        01234567890
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#N.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....@D....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+    (4, 14) OLD_MAN_2
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,17) facing DOWN; free to move]
+
+### 2026-12-23T03:22:53Z took 1.00s
+$ walk down 1 | walk down 1 | frames 100 | text 10 | travel 5 6 | walk up 1 | frames 100 | map
+> walk down 1
+  went through a warp to EcruteakCity (7,27)
+> walk down 1
+  at (7,28), moved 1 of 1
+> frames 100
+  frame=1422400
+> text 10
+  -> free to move
+> travel 5 6
+  at (5,6)
+> walk up 1
+  at (5,5), moved 1 of 1
+> frames 100
+  frame=1422819
+> map
+  BurnedTower_1F (9,15) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +###........##....###+
+     2 +####..##...###N.####+
+     3 +##.#..#....##...#.##+
+     4 +##....###.#####N..##+
+     5 +##....#.#....##...##+
+     6 +###...#.####.###..##+
+     7 +###..##.S#...#.#..##+
+     8 +##...##.####.#....##+
+     9 +##...##.N.D..#....##+
+    10 +###.###.....###..###+
+    11 +###..########S#..###+
+    12 +####..####..N.##..##+
+    13 +##.....#.......#..##+
+    14 +####..........N..###+
+    15 +###....D.@D......###+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 4) ROCK_SMASH_ROCK
+    (12, 12) EUSINE
+    (8, 9) SILVER
+    (14, 14) MORTY
+    (14, 2) ITEM_BALL
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,9)->BURNED_TOWER_B1F; (7,15)->BURNED_TOWER_B1F
+  signs/hidden: (8,7) (13,11)
+[BurnedTower_1F (9,15) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:22:55Z took 0.33s
+$ text 60 | look
+> text 60
+  -> free to move
+> look
+  BurnedTower_1F (9,15) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     6 +###...#.####.###..##+
+     7 +###..##.S#...#.#..##+
+     8 +##...##.####.#....##+
+     9 +##...##.N.D..#....##+
+    10 +###.###.....###..###+
+    11 +###..########S#..###+
+    12 +####..####..N.##..##+
+    13 +##.....#.......#..##+
+    14 +####.............###+
+    15 +###....D.@D...N..###+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 4) ROCK_SMASH_ROCK
+    (12, 12) EUSINE
+    (8, 9) SILVER
+    (14, 15) MORTY
+    (14, 2) ITEM_BALL
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,9)->BURNED_TOWER_B1F; (7,15)->BURNED_TOWER_B1F
+  signs/hidden: (8,7) (13,11)
+[BurnedTower_1F (9,15) facing UP; free to move]
+
+### 2026-12-23T03:22:56Z took 0.63s
+$ goto 13 15 | press RIGHT | frames 10 | press A | text 60 | look
+> goto 13 15
+  at (13,15)
+> press RIGHT
+  frame=1422952
+> frames 10
+  frame=1422962
+> press A
+  frame=1422978
+> text 60
+  "MORTY: ECRUTEAK’s GYM LEADER has to study what are said to be the legendary POKéMON --SUICUNE, ENTEI and RAIKOU. / EUSINE is here, so I’ve decided to investigate the TOWER with him."
+  -> free to move
+> look
+  BurnedTower_1F (13,15) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+     6 +###...#.####.###..##+
+     7 +###..##.S#...#.#..##+
+     8 +##...##.####.#....##+
+     9 +##...##.N.D..#....##+
+    10 +###.###.....###..###+
+    11 +###..########S#..###+
+    12 +####..####..N.##..##+
+    13 +##.....#.......#..##+
+    14 +####.............###+
+    15 +###....D.DD..@N..###+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 4) ROCK_SMASH_ROCK
+    (12, 12) EUSINE
+    (8, 9) SILVER
+    (14, 15) MORTY
+    (14, 2) ITEM_BALL
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,9)->BURNED_TOWER_B1F; (7,15)->BURNED_TOWER_B1F
+  signs/hidden: (8,7) (13,11)
+[BurnedTower_1F (13,15) facing RIGHT; free to move]
+
+### 2026-12-23T03:22:59Z took 0.61s
+$ goto 8 10 | text 30 | press A | text 30 | look
+> goto 8 10
+  stopped at (3, 11): a battle started (b shows it)
+> text 30
+  -> a battle started (b shows it)
+> press A
+  frame=1423568
+> text 30
+  -> a battle started (b shows it)
+> look
+  BurnedTower_1F (3,11) facing LEFT; battle
+        0         1       
+        012345678901234567
+     2 +####..##...###N.##
+     3 +##.#..#....##...#.
+     4 +##....###.#####N..
+     5 +##....#.#....##...
+     6 +###...#.####.###..
+     7 +###..##.S#...#.#..
+     8 +##...##.####.#....
+     9 +##...##.N.D..#....
+    10 +###.###.....###..#
+    11 +###@.########S#..#
+    12 +####..####..N.##..
+    13 +##.....#.......#..
+    14 +####..........N..#
+    15 +###....D.DD......#
+    16 +##################
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 4) ROCK_SMASH_ROCK
+    (12, 12) EUSINE
+    (8, 9) SILVER
+    (14, 14) MORTY
+    (14, 2) ITEM_BALL
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,9)->BURNED_TOWER_B1F; (7,15)->BURNED_TOWER_B1F
+  signs/hidden: (8,7) (13,11)
+  text: MORTY: ECRUTEAK’s GYM LEADER has to study what are said to be the legendary POKéMON --SUICUNE, ENTEI and RAIKOU. / EUSINE is here, so I’ve decided to investigate the TOWER with him.
+[BurnedTower_1F (3,11) facing LEFT; battle]
+
+### 2026-12-23T03:23:01Z took 0.59s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1423854
+> b
+  WILD battle; battle
+    you: QUILAVA lv28 hp 74/74 
+    foe: ZUBAT lv22 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv28 74/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[BurnedTower_1F (3,11) facing LEFT; battle]
+
+### 2026-12-23T03:23:04Z took 1.19s
+$ run | goto 8 10 | text 30 | state
+> run
+  Got away safely! /
+  -> battle over
+> goto 8 10
+  stopped at (10, 9): a script or conversation started (use text): …… …… …… …Oh, it’s you. / I came looking for some legendary POKéMON that they say roosts here. / But there’s nothing here! / Nothing after all the trouble of coming to this dump? No way! / It’s all yo
+> text 30
+  "…… …… …… …Oh, it’s you. / I came looking for some legendary POKéMON that they say roosts here. / But there’s nothing here! / Nothing after all the trouble of coming to this dump? No way! / It’s all your fault!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1424838  not in the overworld (menu, battle or script screen)
+  map BurnedTower_1F (43.55)  x 10 y 9  money 4604
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 28  hp 74/74       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 26  hp 114/114   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[BurnedTower_1F (10,9) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:23:06Z took 0.92s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1425494
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv28 hp 74/74 
+    foe: HAUNTER lv24 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv28 74/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:23:08Z took 1.24s
+$ fight 4 | b
+> fight 4
+  Foe HAUNTER used MEAN LOOK!
+  QUILAVA can’t escape now!
+  QUILAVA used EMBER!
+  Foe HAUNTER was burned!
+  Foe HAUNTER is hurt by its burn!
+  -> menu; you QUILAVA 74/74 , foe: HAUNTER lv24 HP bar 19/48 BRN
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv28 hp 74/74 
+    foe: HAUNTER lv24 HP bar 19/48 BRN
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv28 74/74 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv26 114/114 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:23:11Z took 1.68s
+$ fight 2 | b
+> fight 2
+  QUILAVA used AERIAL ACE!
+  Foe HAUNTER fainted! /
+  QUILAVA gained 324 EXP. Points! /
+  QUILAVA♂
+  QUILAVA grew to LV. 29! /
+  MUSCLE gained a boosted 486 EXP. Points! /
+  MUSCLE grew to LV. 27! /
+  PKMN TRAINER SILVER is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv27 118/118 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: PKMN TRAINER SILVER is about to use ZUBAT. / Will DEBUG change POKéMON?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:23:13Z took 1.04s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe ZUBAT used SUPERSONIC!
+  Foe ZUBAT’s attack missed!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 76/76 , foe: ZUBAT lv24 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: ZUBAT lv24 HP bar 16/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv27 118/118 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will QUILAVA do?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:23:15Z took 0.85s
+$ fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  Foe ZUBAT fainted! /
+  QUILAVA gained 138 EXP. Points! /
+  MUSCLE gained a boosted 207 EXP. Points! /
+  PKMN TRAINER SILVER is about to use BAYLEEF. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: ZUBAT lv24 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv27 118/118 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: PKMN TRAINER SILVER is about to use BAYLEEF. / Will DEBUG change POKéMON?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:23:19Z took 2.43s
+$ fight 4 | fight 4 | fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  It’s super effective!
+  Foe BAYLEEF used GROWL!
+  QUILAVA’s ATTACK fell!
+  -> menu; you QUILAVA 76/76 , foe: BAYLEEF lv26 HP bar 24/48 
+> fight 4
+  QUILAVA used EMBER!
+  It’s super effective!
+  Foe BAYLEEF used POISONPOWDER!
+  Foe BAYLEEF’s attack missed!
+  -> menu; you QUILAVA 76/76 , foe: BAYLEEF lv26 HP bar 1/48 
+> fight 4
+  QUILAVA used EMBER!
+  It’s super effective!
+  Foe BAYLEEF fainted! /
+  QUILAVA gained 391 EXP. Points! /
+  MUSCLE gained a boosted 586 EXP. Points! /
+  PKMN TRAINER SILVER is about to use MAGNEMITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: BAYLEEF lv26 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 19 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv27 118/118 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: PKMN TRAINER SILVER is about to use MAGNEMITE. / Will DEBUG change POKéMON?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:23:22Z took 1.68s
+$ fight 4 | fight 4 | b
+> fight 4
+  QUILAVA used EMBER!
+  It’s super effective!
+  Foe MAGNEMITE fainted! /
+  QUILAVA gained 208 EXP. Points! /
+  MUSCLE gained a boosted 312 EXP. Points! /
+  Player defeated PKMN TRAINER SILVER! /
+  …Humph! / This is why I hate battling wimps. / There’s no challenge in it.
+  DEBUG got ¥1560 for winning! /
+  -> battle over; a script is running (use text): …Aw, whatever. / You would never be able to catch a legendary POKéMON anyway.
+> fight 4
+  -> battle over; a script is running (use text): …Aw, whatever. / You would never be able to catch a legendary POKéMON anyway.
+> b
+  not in a battle
+[BurnedTower_1F (10,9) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:23:24Z took 0.62s
+$ text 60 | map
+> text 60
+  "…Aw, whatever. / You would never be able to catch a legendary POKéMON anyway."
+  "Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!"
+  -> free to move
+> map
+  BurnedTower_B1F (10,9) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#N....N#.#####+
+     4 +#####.#...N..#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...@..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########...##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (7, 3) RAIKOU
+    (12, 3) ENTEI
+    (10, 4) SUICUNE
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,9) facing DOWN; free to move]
+
+### 2026-12-23T03:23:26Z took 0.44s
+$ goto 10 6 | walk up 1 | text 60 | map
+> goto 10 6
+  stopped at (10, 8): a battle started (b shows it)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> text 60
+  -> a battle started (b shows it)
+> map
+  BurnedTower_B1F (10,8) facing UP; battle
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#N....N#.#####+
+     4 +#####.#...N..#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####.....@....##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########...##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (7, 3) RAIKOU
+    (12, 3) ENTEI
+    (10, 4) SUICUNE
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+  text: Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!
+[BurnedTower_B1F (10,8) facing UP; battle]
+
+### 2026-12-23T03:23:28Z took 0.93s
+$ wait battle-menu 1500 | run | map
+> wait battle-menu 1500
+  battle-menu at frame 1433378
+> run
+  Got away safely! /
+  -> battle over
+> map
+  BurnedTower_B1F (10,8) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#N....N#.#####+
+     4 +#####.#...N..#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####.....@....##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########...##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (7, 3) RAIKOU
+    (12, 3) ENTEI
+    (10, 4) SUICUNE
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,8) facing UP; free to move]
+
+### 2026-12-23T03:23:30Z took 0.76s
+$ travel 10 5 | text 60 | map
+> travel 10 5
+  stopped at (10, 6): a script or conversation started (use text): Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!
+> text 60
+  "Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!"
+  -> free to move
+> map
+  BurnedTower_B1F (10,6) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#...@..#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########..N##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+    (10, 12) EUSINE
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,6) facing UP; free to move]
+
+### 2026-12-23T03:23:33Z took 0.96s
+$ goto 10 11 | press DOWN | frames 10 | press A | text 60 | look
+> goto 10 11
+  at (10,11)
+> press DOWN
+  frame=1434316
+> frames 10
+  frame=1434326
+> press A
+  frame=1434342
+> text 60
+  "EUSINE: I dug a hole here, too… / I was shocked! / SUICUNE raced by like a blur, right in front of my eyes! / For ten years I chased SUICUNE, and I finally got to see it. / I’m all choked up! / DEBUG, I owe this all to you! / Thank you! / I heard that the legendary POKéMON of ECRUTEAK test chosen humans by allowing them to get close. / I’m going to track SUICUNE. / DEBUG, let’s meet again! / Farewell!"
+  -> free to move
+> look
+  BurnedTower_B1F (10,11) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########@#####.###+
+    12 +########...##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,11) facing DOWN; free to move]
+
+### 2026-12-23T03:23:36Z took 0.96s
+$ travel 7 15 | text 30 | map
+> travel 7 15
+  ran from RATTATA lv22: -> battle over
+  went through a door or stairs: now in BurnedTower_1F (7,15)
+> text 30
+  -> free to move
+> map
+  BurnedTower_1F (7,15) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +###........##....###+
+     2 +####..##...###N.####+
+     3 +##.#..#....##...#.##+
+     4 +##....###.#####N..##+
+     5 +##....#.#....##...##+
+     6 +###...#.####.###..##+
+     7 +###..##.S#...#.#..##+
+     8 +##...##.####.#....##+
+     9 +##...##......#....##+
+    10 +###.###.....###..###+
+    11 +###..########S#..###+
+    12 +####..####....##..##+
+    13 +##.....#.......#..##+
+    14 +####.............###+
+    15 +###....@.DD......###+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 4) ROCK_SMASH_ROCK
+    (14, 2) ITEM_BALL
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (7,15)->BURNED_TOWER_B1F
+  signs/hidden: (8,7) (13,11)
+[BurnedTower_1F (7,15) facing DOWN; free to move]
+
+### 2026-12-23T03:23:40Z took 2.45s
+$ goto 9 15 | walk down 2 | frames 60 | text 10 | travel 23 28 | walk up 1 | frames 100 | goto 7 4 | press A | text 30 | press A | text 30 | save | state
+> goto 9 15
+  went through (walking DOWN): now in EcruteakCity (5,5)
+> walk down 2
+  at (5,7), moved 2 of 2
+> frames 60
+  frame=1436119
+> text 10
+  -> free to move
+> travel 23 28
+  at (23,28)
+> walk up 1
+  at (23,27), moved 1 of 1
+> frames 100
+  frame=1436680
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1436761
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1436909
+> text 30
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1438197  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 6164
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 29  hp 76/76       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 27  hp 118/118   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:23:43Z took 1.22s
+$ goto 7 7 | walk down 2 | text 5 | travel 7 28 | walk up 1 | frames 100 | goto 5 2 | text 40 | look
+> goto 7 7
+  at (7,7)
+> walk down 2
+  went through a warp to EcruteakCity (23,27)
+> text 5
+  "DEBUG saved the game."
+  -> free to move
+> travel 7 28
+  at (7,28)
+> walk up 1
+  at (7,27), moved 1 of 1
+> frames 100
+  frame=1438790
+> goto 5 2
+  stopped at (4, 13): a script or conversation started (use text): Can you inflict any damage on our POKéMON?
+> text 40
+  "Can you inflict any damage on our POKéMON?"
+  -> a menu or scene opened (look at a shot)
+> look
+  EcruteakCity_Gym (4,13) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N@...##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Can you inflict any damage on our POKéMON?
+[EcruteakCity_Gym (4,13) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:23:47Z took 1.33s
+$ wait battle-menu 1500 | auto 4 | b
+> wait battle-menu 1500
+  battle-menu at frame 1439786
+> auto 4
+  QUILAVA used EMBER!
+  Foe GASTLY fainted! /
+  QUILAVA gained 202 EXP. Points! /
+  MUSCLE gained a boosted 303 EXP. Points! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv27 118/118 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (4,13) facing UP; battle]
+
+### 2026-12-23T03:23:50Z took 1.85s
+$ auto 4 | auto 4 | text 30 | b | state
+> auto 4
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  QUILAVA used EMBER!
+  Foe GASTLY fainted! /
+  QUILAVA gained 202 EXP. Points! /
+  MUSCLE gained a boosted 303 EXP. Points! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  QUILAVA used EMBER!
+  Foe GASTLY fainted! /
+  QUILAVA gained 202 EXP. Points! /
+  MUSCLE gained a boosted 303 EXP. Points! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 22 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv27 118/118 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+> state
+  frame 1442308  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_Gym (43.52)  x 4 y 13  money 6164
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 29  hp 76/76       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 27  hp 118/118   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (4,13) facing UP; battle]
+
+### 2026-12-23T03:23:52Z took 1.29s
+$ auto 4 | b
+> auto 4
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  QUILAVA used EMBER!
+  Foe GASTLY fainted! /
+  QUILAVA gained 202 EXP. Points! /
+  MUSCLE gained a boosted 303 EXP. Points! /
+  MUSCLE grew to LV. 28! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 76/76 
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 21 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 76/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv28 122/122 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (4,13) facing UP; battle]
+
+### 2026-12-23T03:23:55Z took 1.26s
+$ auto 4 | b
+> auto 4
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  QUILAVA used EMBER!
+  Foe GASTLY fainted! /
+  QUILAVA gained 202 EXP. Points! /
+  MUSCLE gained a boosted 303 EXP. Points! /
+  Player defeated EXPERT PING! /
+  Ah! Well done!
+  DEBUG got ¥800 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:23:58Z took 1.57s
+$ goto 5 2 | text 40 | wait battle-menu 1500 | b
+> goto 5 2
+  stopped at (4, 14): something took control for a moment; look
+> text 40
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:24:00Z took 0.53s
+$ look | goto 5 2 | text 40 | look
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+> goto 5 2
+  stopped at (4, 14): something took control for a moment; look
+> text 40
+  -> free to move
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:24:04Z took 0.31s
+$ goto 4 13 | shot
+> goto 4 13
+  at (4,13)
+> shot
+  .reclamation/emu/wren/shots/wren-1797996244299.png
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:24:09Z took 0.51s
+$ walk right 1 | frames 30 | walk right 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | look
+> walk right 1
+  at (5,13), moved 1 of 1
+> frames 30
+  frame=1446784
+> walk right 1
+  at (6,13), moved 1 of 1
+> frames 30
+  frame=1446855
+> walk up 1
+  at (6,12), moved 1 of 1
+> frames 30
+  frame=1446934
+> walk up 1
+  at (6,11), moved 1 of 1
+> frames 30
+  frame=1447005
+> look
+  EcruteakCity_Gym (6,11) facing UP; free to move
+        0         1
+        01234567890
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##....@.##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (6,11) facing UP; free to move]
+
+### 2026-12-23T03:24:11Z took 0.46s
+$ walk up 1 | frames 30 | walk up 1 | frames 30 | shot | look
+> walk up 1
+  at (6,10), moved 1 of 1
+> frames 30
+  frame=1447076
+> walk up 1
+  at (6,9), moved 1 of 1
+> frames 30
+  frame=1447147
+> shot
+  .reclamation/emu/wren/shots/wren-1797996251084.png
+> look
+  EcruteakCity_Gym (6,9) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##....@N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Ah! Well done!
+[EcruteakCity_Gym (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:24:15Z took 2.43s
+$ text 40 | wait battle-menu 1500 | auto 4 | b
+> text 40
+  "Ah! Well done!"
+  "Stumped by our invisible floor? / Defeat me if you want a hint!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1448025
+> auto 4
+  QUILAVA used EMBER!
+  Foe HAUNTER used CURSE!
+  Foe HAUNTER cut its own HP and laid a CURSE on QUILAVA!
+  QUILAVA is afflicted by the CURSE!
+  -> menu; you QUILAVA 57/76 , foe: HAUNTER lv24 HP bar 1/48 
+  QUILAVA used EMBER!
+  Foe HAUNTER fainted! /
+  QUILAVA gained 324 EXP. Points! /
+  MUSCLE gained a boosted 486 EXP. Points! /
+  CHANNELER GRACE is about to use HAUNTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv29 hp 57/76 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 18 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv29 57/76 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: DROWZEE lv19 52/52 
+    party 5: HARIYAMA lv28 122/122 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: CHANNELER GRACE is about to use HAUNTER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (6,9) facing UP; battle]
+
+### 2026-12-23T03:24:18Z took 1.78s
+$ auto 4 | text 30 | state | look
+> auto 4
+  CHANNELER GRACE is about to use HAUNTER. / Will DEBUG change POKéMON?
+  CHANNELER GRACE is about to use HAUNTER. / Will DEBUG change POKéMON?
+  CHANNELER GRACE sent out HAUNTER!
+  HAUNTER♀
+  QUILAVA is afflicted by the CURSE!
+  What will QUILAVA do?
+  QUILAVA used EMBER!
+  Foe HAUNTER used NIGHT SHADE!
+  QUILAVA is afflicted by the CURSE!
+  QUILAVA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 30
+  -> a battle started (b shows it)
+> state
+  frame 1451119  not in the overworld (menu, battle or script screen)
+  map EcruteakCity_Gym (43.52)  x 6 y 9  money 6964
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 29  hp 0/76        QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 28  hp 122/122   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+> look
+  EcruteakCity_Gym (6,9) facing UP; battle (another screen: party, bag, summary)
+        0         1
+        01234567890
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##....@N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Choose a POKéMON.
+[EcruteakCity_Gym (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:24:22Z took 2.22s
+$ switch DROWZEE | auto 3 | b
+> switch DROWZEE
+  HAUNTER♀
+  Do it! DROWZEE!
+  DROWZEE♂
+  -> menu; out now: DROWZEE 52/52
+> auto 3
+  Foe HAUNTER used SPITE!
+  But it failed!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  -> menu; you DROWZEE 52/52 , foe: HAUNTER lv24 HP bar 1/48 
+  Foe HAUNTER used NIGHT SHADE!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  Foe HAUNTER fainted! /
+  DROWZEE gained 324 EXP. Points! /
+  MUSCLE gained a boosted 486 EXP. Points! /
+  Player defeated CHANNELER GRACE! /
+  Wha-what?
+  DEBUG got ¥768 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (6,9) facing UP; free to move]
+
+### 2026-12-23T03:24:29Z took 3.10s
+$ walk down 4 | walk left 2 | walk down 1 | goto 4 17 | walk down 2 | text 5 | travel 23 28 | walk up 1 | frames 100 | goto 7 4 | press A | text 30 | press A | text 30 | save | goto 7 7 | walk down 2 | text 5 | travel 7 28 | walk up 1 | frames 100 | state
+> walk down 4
+  at (6,13), moved 4 of 4
+> walk left 2
+  at (4,13), moved 2 of 2
+> walk down 1
+  at (4,14), moved 1 of 1
+> goto 4 17
+  went through (walking DOWN): now in EcruteakCity (7,27)
+> walk down 2
+  at (7,29), moved 2 of 2
+> text 5
+  -> free to move
+> travel 23 28
+  at (23,28)
+> walk up 1
+  at (23,27), moved 1 of 1
+> frames 100
+  frame=1454091
+> goto 7 4
+  at (7,4)
+> press A
+  frame=1454172
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1454320
+> text 30
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 7
+  at (7,7)
+> walk down 2
+  went through a warp to EcruteakCity (23,27)
+> text 5
+  "DEBUG saved the game."
+  -> free to move
+> travel 7 28
+  at (7,28)
+> walk up 1
+  at (7,27), moved 1 of 1
+> frames 100
+  frame=1456254
+> state
+  frame 1456254  overworld
+  map EcruteakCity_Gym (43.52)  x 4 y 17  money 7732
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    QUILAVA      lv 29  hp 76/76       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, EMBER
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 63/63       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 28  hp 122/122   @EXP_SHARE  FAKE_OUT, SAND_ATTACK, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85       MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_Gym (4,17) facing UP; free to move]
+
+### 2026-12-23T03:24:32Z took 0.74s
+$ goto 4 13 | walk right 2 | walk up 4 | walk up 1 | frames 40 | walk up 1 | frames 40 | look
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk up 1
+  at (6,8), moved 1 of 1
+> frames 40
+  frame=1456563
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1456670
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:24:35Z took 0.90s
+$ goto 4 13 | walk right 2 | walk up 4 | walk up 1 | frames 40 | walk left 1 | frames 40 | walk left 1 | frames 40 | walk left 1 | frames 40 | walk up 1 | frames 40 | look
+> goto 4 13
+  at (4,13)
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk up 1
+  at (6,8), moved 1 of 1
+> frames 40
+  frame=1456938
+> walk left 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1457045
+> walk left 1
+  at (4,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=1457165
+> walk left 1
+  at (4,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=1457285
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1457374
+> look
+  EcruteakCity_Gym (4,13) facing UP; free to move
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N@...##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:24:37Z took 0.61s
+$ walk right 2 | walk up 4 | press RIGHT | frames 20 | press A | text 60 | look
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> press RIGHT
+  frame=1457552
+> frames 20
+  frame=1457572
+> press A
+  frame=1457588
+> text 60
+  "Fine. I shall tell you the secret of the invisible floor. / The path is right before our eyes!"
+  -> free to move
+> look
+  EcruteakCity_Gym (6,9) facing RIGHT; free to move
+        0         1
+        01234567890
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##....@N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (6,9) facing RIGHT; free to move]
+

@@ -120,6 +120,8 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `laurel` | Summons with Chikorita, route-finder, plays as a collector -> first new badge | Zephyr Badge in 15 min, second try: Pidgey 14, Geodude 12, Chikorita 10, Butterfree 10, Zubat 6, Spinarak 5. `laurel/end/` |
 | `laurel`, second part | Zephyr Badge save, a fresh player -> next badge | Hive Badge in 12 min, second try against Bugsy: Pidgeotto 19, Bayleef 19, Geodude 16, Butterfree 14, Zubat 9, Egg. `laurel/end-3/` |
 | `alder` | Ice Path from its second floor (`juniper`'s save, walked down by the route-finder), blind | Out of ideas on the boulder floors after 18 min, 0 losses. `alder/end/` |
+| `poplar` | `icepath`, blind, same words plus one line of route advice | Out of ideas on Ice Path 1F after 21 min, 0 losses. Followed the advice across the big sheet by about 14 min, then stuck on a second patch of ice. `poplar/end/` |
+| `briar` | Branch of `wren` in Goldenrod Gym before any battle there (rebuilt by replaying its inputs, `briar/start/`), route-finder, not told of `wren`'s losses -> beat the leader | Running |
 | `aspen` | Summons, collector | Stopped after 2 min: the play tool chose Cyndaquil for it (`tool-faults/text-first-question/`). Replaced by `laurel` |
 
 - **Three of three blind players have stopped on Ice Path's first floor**, after 12, 13 and 14 minutes. The supervisor's route-finder reached the B1F ladder from where `sorrel` and `juniper` stopped, so they were not trapped (`spruce` not tested). A rough model of the floor needs about 12 slides from `juniper`'s spot.
@@ -130,7 +132,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - **Whitney, six losses running for `wren`.** Critical Stomps, Attract on its male Pokemon and Rollout decided them. She has Clefairy 22, Teddiursa 23, Miltank 24, as `docs/adr/0004` intends. In December's first run a level 29 Graveler beat her without trouble, so this may be the team rather than the leader.
 - Withdrawn: Goldenrod Gym is not blocked by a beaten trainer. The route-finder missed the way round (`tool-faults/goto-goldenrod-gym/`).
 - The machine restarted at 03:11 UTC with six players running. Nothing was lost (`*/cut-*`); all six resumed from the same frame about a minute later.
-- Follow-ups, running: `poplar` repeats Ice Path with one line of advice about the route; `alder` starts on its second floor.
+- The route-finder also reached the B1F ladder from `poplar`'s last position. **Ice Path so far: five blind players, 78 active minutes, none through.** Four tried the first floor (one with advice), one the second.
 
 ---
 

@@ -15,3 +15,4 @@ Note: I ran one "frames 1" (wait only, no button) before creating this file.
 - 11-12 min: HESITATED on the sheet: sliding puzzle, east side looks walled by a rock column; mapping stops one slide at a time. Wanted: where on the east side the sheet's exit is.
 - 14 min: got off the big sheet's east side (top-left corner -> down -> right -> down -> right). Matches Hiker.
 - 15-18 min: HESITATED: second small ice patch with rocks; ladder visible but rock rows block it. Picking up an item ball opened one tile but not the route. Wanted: which way round to the ladder.
+- 21 min: PAUSED (out of ideas) on the second ice patch, ladder not reached, Blackthorn not reached. Party Typhlosion 49, Pidgeot 47, Ampharos 47, Poliwrath 46, Piloswine 46. No losses. Save not touched.
