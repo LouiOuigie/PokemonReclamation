@@ -143,6 +143,7 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Next (no clue heard about the route; Giovanni only said the badge lets you challenge the POKeMON LEAGUE; route is FireRed memory): Route 22 west of Viridian (likely rival fight) -> Route 23 -> Victory Road (needs Strength; teach HM04 to Snorlax; TM26 also fits Snorlax) -> League. Train Fearow, Snorlax, Diglett first; they lag far behind.
 
 ## Part 10
+(Part 11 is at the end of this file.)
 127m: Plan (FireRed memory): catch ZAPDOS at Power Plant with the Master Ball (replaces Rattata; answers Water/Flying at the League), then Route 22 -> Victory Road, training on the way.
 130m: CAUGHT ZAPDOS Lv50 (3 min from Viridian: Fly Route 10, surf south). Rattata deposited. Taught Zapdos TM34 Shock Wave; Snorlax TM26 Earthquake + HM04 Strength. Healed + saved.
 131-144m: Route 22 Gary won; Victory Road (boulder switches; cliffs make `map`/`travel` misleading, use `shot` to find stairs). Indigo Plateau 145m.
@@ -154,4 +155,4 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Party: Zapdos Lv61 (Thunder Wave, Agility, Shock Wave, Drill Peck; declined Charge; carries everything), Blastoise Lv54 (Dig, Water Pulse, Bite, Surf; second carrier), Kadabra Lv38 (dies in one hit at the League), Snorlax Lv32 (Strength, Yawn, Rest, Earthquake; Strength user), Fearow Lv28 (Fly), Diglett Lv21 (Cut). Rattata is in the PC.
 - Bag: Full Heal x2, Awakening x3, Moon Stone, TM04; no Full Restore or Revive (buy at the Plateau mart, left counter). TMs 06/09/19/32/38/39/50 were sold.
 - Why it fails: only two POKeMON are strong enough; items run out by Lance; Zapdos has only 7-ish Shock Wave/Drill Peck left by then and dies to Dragonite's Outrage/Hyper Beam.
-- Next: needs a new go-ahead (stop rule). Before retrying, level a third member (Snorlax, or catch another strong one such as Articuno for an Ice move against Lance, from FireRed memory) and/or raise Blastoise; spend money on Revive + Full Restore and save Full Restores for Lance and Gary.
+- Next: needs a new go-ahead (stop rule). (Given: see Part 11.) Before retrying, level a third member (Snorlax, or catch another strong one such as Articuno for an Ice move against Lance, from FireRed memory) and/or raise Blastoise; spend money on Revive + Full Restore and save Full Restores for Lance and Gary.

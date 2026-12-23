@@ -70678,3 +70678,2415 @@ $ save | shot | state | bag
   BERRIES: -
 [IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
 
+### 2026-12-23T06:44:55Z took 0.34s
+$ look | state | bag
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 3157618  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 10290
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 61  hp 183/183     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 54  hp 164/164     DIG, WATER_PULSE, BITE, SURF (HM03)
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> bag
+  ITEMS: AWAKENING x3, MOON_STONE x1, FULL_HEAL x2
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T06:45:29Z took 0.61s
+$ walk down 3 | walk left 2 | walk down 3 | shot
+> walk down 3
+  at (13,15), moved 3 of 3
+> walk left 2
+  at (11,15), moved 2 of 2
+> walk down 3
+  went through a warp to IndigoPlateau_Exterior (11,6)
+> shot
+  .reclamation/emu/river/shots/river-1798008329131.png
+[IndigoPlateau_Exterior (11,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T06:45:30Z took 0.40s
+$ text 30 | press START | frames 30 | shot
+> text 30
+  "RIVER saved the game."
+  -> free to move
+> press START
+  frame=3157980
+> frames 30
+  frame=3158010
+> shot
+  .reclamation/emu/river/shots/river-1798008330825.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T06:45:34Z took 0.50s
+$ press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 90 | press DOWN | frames 15 | press A | frames 30 | shot
+> press UP
+  frame=3158028
+> frames 10
+  frame=3158038
+> press UP
+  frame=3158054
+> frames 10
+  frame=3158064
+> press UP
+  frame=3158080
+> frames 10
+  frame=3158090
+> press A
+  frame=3158106
+> frames 90
+  frame=3158196
+> press DOWN
+  frame=3158212
+> frames 15
+  frame=3158227
+> press A
+  frame=3158243
+> frames 30
+  frame=3158273
+> shot
+  .reclamation/emu/river/shots/river-1798008334373.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:45:38Z took 0.48s
+$ press DOWN | frames 10 | press A | frames 200 | shot
+> press DOWN
+  frame=3158291
+> frames 10
+  frame=3158301
+> press A
+  frame=3158317
+> frames 200
+  frame=3158517
+> shot
+  .reclamation/emu/river/shots/river-1798008338659.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:45:43Z took 0.52s
+$ press RIGHT | frames 10 | press RIGHT | frames 10 | press RIGHT | frames 10 | press RIGHT | frames 10 | press RIGHT | frames 10 | press RIGHT | frames 10 | press RIGHT | frames 10 | press RIGHT | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | shot
+> press RIGHT
+  frame=3158535
+> frames 10
+  frame=3158545
+> press RIGHT
+  frame=3158561
+> frames 10
+  frame=3158571
+> press RIGHT
+  frame=3158587
+> frames 10
+  frame=3158597
+> press RIGHT
+  frame=3158613
+> frames 10
+  frame=3158623
+> press RIGHT
+  frame=3158639
+> frames 10
+  frame=3158649
+> press RIGHT
+  frame=3158665
+> frames 10
+  frame=3158675
+> press RIGHT
+  frame=3158691
+> frames 10
+  frame=3158701
+> press RIGHT
+  frame=3158717
+> frames 10
+  frame=3158727
+> press DOWN
+  frame=3158743
+> frames 10
+  frame=3158753
+> press DOWN
+  frame=3158769
+> frames 10
+  frame=3158779
+> press DOWN
+  frame=3158795
+> frames 10
+  frame=3158805
+> shot
+  .reclamation/emu/river/shots/river-1798008343538.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:45:46Z took 0.34s
+$ press RIGHT | frames 10 | press RIGHT | frames 20 | shot
+> press RIGHT
+  frame=3158823
+> frames 10
+  frame=3158833
+> press RIGHT
+  frame=3158849
+> frames 20
+  frame=3158869
+> shot
+  .reclamation/emu/river/shots/river-1798008346653.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:45:50Z took 0.74s
+$ press LEFT | frames 20 | shot | press A | frames 400 | look
+> press LEFT
+  frame=3158887
+> frames 20
+  frame=3158907
+> shot
+  .reclamation/emu/river/shots/river-1798008349783.png
+> press A
+  frame=3158925
+> frames 400
+  frame=3159325
+> look
+  CeladonCity (48,12) facing LEFT; script or conversation running (use text)
+             4         5         6
+       456789012345678901234567890
+     3 ......................####+
+     4 ####..##############..####+
+     5 ####..##############..####+
+     6 ..................##..####+
+     7 ..................##..####+
+     8 #################.##..####+
+     9 #################.##..####+
+    10 #################.######## 
+    11 ##############D##.######## 
+    12 ..............@...........+
+    13 ..........................+
+    14 ..N.N.....................+
+    15 ..........................+
+    16 ..................######## 
+    17 #######...........######## 
+    18 #######...################ 
+    19 #######...################ 
+    20 #####D#...##########.S#### 
+    21 D####.#...##########..#### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+  text: Do what with this PKMN?
+[CeladonCity (48,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T06:45:52Z took 0.35s
+$ text 30 | goto 1 14 | walk left 6 | map
+> text 30
+  "Do what with this PKMN?"
+  -> free to move
+> goto 1 14
+  no way found from (48, 12) to (1,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeladonCity (48,12) facing DOWN; free to move]
+
+### 2026-12-23T06:45:55Z took 1.49s
+$ map | walk down 2 | walk left 40 | look
+> map
+  CeladonCity (48,12) facing DOWN; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +############################################################+
+     1 +############################################################+
+     2 +####....................................................####+
+     3 +####.N..................................................####+
+     4 +####.....................####.D.######..##############..####+
+     5 +#########.........####################..##############..####+
+     6 +#########################..#######..................##..####+
+     7 +#########################..#######..................##..####+
+     8 +#########################..########################.##..####+
+     9 +#########################..########################.##..####+
+    10  #########################N.########################.######## 
+    11  #########################.S###D#################D##.######## 
+    12  ####.....#########..............................@...........+
+    13  ####.....#########..........................................+
+    14  ####.....##D###D##S.................N.N.....................+
+    15  ####........................................................+
+    16  ####.............................S..................######## 
+    17  ####...................##################...........######## 
+    18  ####.......N..........S##################...################ 
+    19  ####........###........#..N...###########...################ 
+    20  ####........###........#......#########D#...##########.S#### 
+    21  ####...................#~~~~~~####D####.#...##########..#### 
+    22 +..................N....#~~~~~~#.....................N...#### 
+    23 +.......................#~~~~~~###S####S##...#S########..#### 
+    24 +..............................N.....................##..#### 
+    25  ########............................................##..#### 
+    26  ########........####............######################..#### 
+    27  ########################........######################..#### 
+    28  ########################........######################..#### 
+    29  ########################........#####D###D#######D####..#### 
+    30 +####.....N#D#.......####................................####+
+    31 +####............S...####................................####+
+    32 +####................####................................####+
+    33 +####vvvvvv..vvvvvvvv####................................####+
+    34 +####................####################.##########.....####+
+    35 +####....................################N##########.....####+
+    36 +####......................................##..........######+
+    37 +####......................................##################+
+    38 +############################################################+
+    39 +############################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+> walk down 2
+  at (48,14), moved 2 of 2
+> walk left 40
+  at (39,14), moved 9 of 40 (blocked or turned)
+> look
+  CeladonCity (39,14) facing LEFT; free to move
+            3         4         5   
+       56789012345678901234567890123
+     5 #############..##############
+     6 ..#######..................##
+     7 ..#######..................##
+     8 ..########################.##
+     9 ..########################.##
+    10 N.########################.##
+    11 .S###D#################D##.##
+    12 .............................
+    13 .............................
+    14 ...........N.N@..............
+    15 .............................
+    16 ........S..................##
+    17 ################...........##
+    18 ################...##########
+    19 .N...###########...##########
+    20 .....#########D#...##########
+    21 ~~~~~####D####.#...##########
+    22 ~~~~~#.....................N.
+    23 ~~~~~###S####S##...#S########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (39,14) facing LEFT; free to move]
+
+### 2026-12-23T06:45:58Z took 1.39s
+$ goto 24 13 | walk left 30 | map
+> goto 24 13
+  at (24,13)
+> walk left 30
+  at (18,13), moved 6 of 30 (blocked or turned)
+> map
+  CeladonCity (18,13) facing LEFT; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +############################################################+
+     1 +############################################################+
+     2 +####....................................................####+
+     3 +####.N..................................................####+
+     4 +####.....................####.D.######..##############..####+
+     5 +#########.........####################..##############..####+
+     6 +#########################..#######..................##..####+
+     7 +#########################..#######..................##..####+
+     8 +#########################..########################.##..####+
+     9 +#########################..########################.##..####+
+    10  #########################N.########################.######## 
+    11  #########################.S###D#################D##.######## 
+    12  ####.....#########..........................................+
+    13  ####.....#########@.........................................+
+    14  ####.....##D###D##S.................N.N.....................+
+    15  ####........................................................+
+    16  ####.............................S..................######## 
+    17  ####...................##################...........######## 
+    18  ####..................S##################...################ 
+    19  ####........###........#..N...###########...################ 
+    20  ####.......N###........#......#########D#...##########.S#### 
+    21  ####...................#~~~~~~####D####.#...##########..#### 
+    22 +.......................#~~~~~~#.....................N...#### 
+    23 +..................N....#~~~~~~###S####S##...#S########..#### 
+    24 +..............................N.....................##..#### 
+    25  ########............................................##..#### 
+    26  ########........####............######################..#### 
+    27  ########################........######################..#### 
+    28  ########################........######################..#### 
+    29  ########################........#####D###D#######D####..#### 
+    30 +####.....N#D#.......####................................####+
+    31 +####............S...####................................####+
+    32 +####................####................................####+
+    33 +####vvvvvv..vvvvvvvv####................................####+
+    34 +####................####################.##########.....####+
+    35 +####....................################N##########.....####+
+    36 +####......................................##..........######+
+    37 +####......................................##################+
+    38 +############################################################+
+    39 +############################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 20) LITTLE_GIRL
+    (18, 23) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (18,13) facing LEFT; free to move]
+
+### 2026-12-23T06:46:01Z took 1.63s
+$ goto 6 15 | walk left 40 | map
+> goto 6 15
+  at (6,15)
+> walk left 40
+  at (4,15), moved 2 of 40 (blocked or turned)
+> map
+  CeladonCity (4,15) facing LEFT; free to move
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +############################################################+
+     1 +############################################################+
+     2 +####....................................................####+
+     3 +####.N..................................................####+
+     4 +####.....................####.D.######..##############..####+
+     5 +#########.........####################..##############..####+
+     6 +#########################..#######..................##..####+
+     7 +#########################..#######..................##..####+
+     8 +#########################..########################.##..####+
+     9 +#########################..########################.##..####+
+    10  #########################N.########################.######## 
+    11  #########################.S###D#################D##.######## 
+    12  ####.....#########..........................................+
+    13  ####.....#########..........................................+
+    14  ####.....##D###D##S.................N.N.....................+
+    15  ####@.......................................................+
+    16  ####.............................S..................######## 
+    17  ####...................##################...........######## 
+    18  ####..................S##################...################ 
+    19  ####........###........#..N...###########...################ 
+    20  ####........###N.......#......#########D#...##########.S#### 
+    21  ####...................#~~~~~~####D####.#...##########..#### 
+    22 +..................N....#~~~~~~#.....................N...#### 
+    23 +.......................#~~~~~~###S####S##...#S########..#### 
+    24 +..............................N.....................##..#### 
+    25  ########............................................##..#### 
+    26  ########........####............######################..#### 
+    27  ########################........######################..#### 
+    28  ########################........######################..#### 
+    29  ########################........#####D###D#######D####..#### 
+    30 +####.....N#D#.......####................................####+
+    31 +####............S...####................................####+
+    32 +####................####................................####+
+    33 +####vvvvvv..vvvvvvvv####................................####+
+    34 +####................####################.##########.....####+
+    35 +####....................################N##########.....####+
+    36 +####......................................##..........######+
+    37 +####......................................##################+
+    38 +############################################################+
+    39 +############################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (15, 20) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (4,15) facing LEFT; free to move]
+
+### 2026-12-23T06:46:04Z took 0.52s
+$ goto 1 23 | walk left 3 | map
+> goto 1 23
+  at (1,23)
+> walk left 3
+  went through a warp to Route16 (47,13)
+> map
+  Route16 (47,13) facing LEFT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~############################################## 
+     1 +~~############################################## 
+     2 +~~############################################## 
+     3 +~.#######.....################################## 
+     4 +~############################################### 
+     5 +~#.......#D###.......######...N..,,,,,,,,,###### 
+     6 +~#..................D######D.....,,,,,,,,,###### 
+     7 +~#...................######......,,,,,,,,,###### 
+     8 +~#...................######...............###### 
+     9 +~#...................######...............###### 
+    10 +~#############################............###### 
+    11 +~#...................######..####S#######N###### 
+    12 +~#......N...N...N....######...###...............+
+    13 +~#..................D#....#D...S...............@+
+    14 +~#....N...N...N......######...###...............+
+    15 +~#.............################################# 
+    16 +~#.............################################# 
+    17 +~#....S........################################# 
+    18 +~#.............################################# 
+    19 +~#.............################################# 
+    20 ++ +++++++++++++         ++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (57, 20) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (47,13) facing LEFT; free to move]
+
+### 2026-12-23T06:46:06Z took 0.51s
+$ goto 32 13 | press LEFT | frames 20 | press A | text 60
+> goto 32 13
+  at (32,13)
+> press LEFT
+  frame=3162827
+> frames 20
+  frame=3162847
+> press A
+  frame=3162863
+> text 60
+  -> free to move
+[Route16 (31,13) facing LEFT; free to move]
+
+### 2026-12-23T06:46:09Z took 0.45s
+$ walk right 2 | press LEFT | frames 30 | look | press A | frames 60 | shot
+> walk right 2
+  at (33,13), moved 2 of 2
+> press LEFT
+  frame=3162944
+> frames 30
+  frame=3162974
+> look
+  Route16 (33,13) facing LEFT; free to move
+        2         3         4       
+       90123456789012345678901234567
+     4 #############################
+     5 ..######...NN.,,,,,,,,,######
+     6 .D######D.....,,,,,,,,,######
+     7 ..######......,,,,,,,,,######
+     8 ..######...............######
+     9 ..######...............######
+    10 ###########............######
+    11 ..######..####S#######N######
+    12 ..######...###...............
+    13 .D#....#D...S.@..............
+    14 ..######...###...............
+    15 #############################
+    16 #############################
+    17 #############################
+    18 #############################
+    19 #############################
+    20      ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+> press A
+  frame=3162990
+> frames 60
+  frame=3163050
+> shot
+  .reclamation/emu/river/shots/river-1798008369204.png
+[Route16 (33,13) facing LEFT; free to move]
+
+### 2026-12-23T06:46:11Z took 0.37s
+$ walk left 1 | press A | frames 60 | text 60
+> walk left 1
+  at (32,13), moved 1 of 1
+> press A
+  frame=3163109
+> frames 60
+  frame=3163169
+> text 60
+  -> free to move
+[Route16 (32,13) facing LEFT; free to move]
+
+### 2026-12-23T06:46:16Z took 0.41s
+$ walk left 1 | press A | frames 60 | text 60 | state
+> walk left 1
+  at (31,13), moved 1 of 1
+> press A
+  frame=3163226
+> frames 60
+  frame=3163286
+> text 60
+  -> free to move
+> state
+  frame 3163286  overworld
+  map Route16 (3.34)  x 31 y 13  money 10290
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 61  hp 183/183     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 54  hp 164/164     DIG, WATER_PULSE, BITE, SURF (HM03)
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[Route16 (31,13) facing LEFT; free to move]
+
+### 2026-12-23T06:46:29Z took 0.49s
+$ press START | frames 30 | press A | frames 90 | press RIGHT | frames 15 | press A | frames 30 | shot
+> press START
+  frame=3163302
+> frames 30
+  frame=3163332
+> press A
+  frame=3163348
+> frames 90
+  frame=3163438
+> press RIGHT
+  frame=3163454
+> frames 15
+  frame=3163469
+> press A
+  frame=3163485
+> frames 30
+  frame=3163515
+> shot
+  .reclamation/emu/river/shots/river-1798008389112.png
+[Route16 (31,13) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:46:32Z took 0.57s
+$ press DOWN | frames 10 | press A | frames 200 | shot
+> press DOWN
+  frame=3163533
+> frames 10
+  frame=3163543
+> press A
+  frame=3163559
+> frames 200
+  frame=3163759
+> shot
+  .reclamation/emu/river/shots/river-1798008392451.png
+[Route16 (31,13) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:46:35Z took 0.57s
+$ press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press UP | frames 10 | press UP | frames 10 | press UP | frames 20 | shot
+> press LEFT
+  frame=3163777
+> frames 10
+  frame=3163787
+> press LEFT
+  frame=3163803
+> frames 10
+  frame=3163813
+> press LEFT
+  frame=3163829
+> frames 10
+  frame=3163839
+> press LEFT
+  frame=3163855
+> frames 10
+  frame=3163865
+> press LEFT
+  frame=3163881
+> frames 10
+  frame=3163891
+> press LEFT
+  frame=3163907
+> frames 10
+  frame=3163917
+> press LEFT
+  frame=3163933
+> frames 10
+  frame=3163943
+> press LEFT
+  frame=3163959
+> frames 10
+  frame=3163969
+> press UP
+  frame=3163985
+> frames 10
+  frame=3163995
+> press UP
+  frame=3164011
+> frames 10
+  frame=3164021
+> press UP
+  frame=3164037
+> frames 20
+  frame=3164057
+> shot
+  .reclamation/emu/river/shots/river-1798008395376.png
+[Route16 (31,13) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:46:38Z took 0.32s
+$ press RIGHT | frames 20 | shot
+> press RIGHT
+  frame=3164075
+> frames 20
+  frame=3164095
+> shot
+  .reclamation/emu/river/shots/river-1798008398038.png
+[Route16 (31,13) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:46:41Z took 0.70s
+$ press A | frames 400 | map
+> press A
+  frame=3164113
+> frames 400
+  frame=3164513
+> map
+  IndigoPlateau_Exterior (11,7) facing LEFT; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########...###########+
+    20 +          +++           +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+  text: Do what with this PKMN?
+[IndigoPlateau_Exterior (11,7) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T06:46:43Z took 0.56s
+$ text 30 | goto 12 19 | walk down 3 | map
+> text 30
+  "Do what with this PKMN?"
+  -> free to move
+> goto 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> map
+  Route23 (12,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +          +++           +
+     0 +##########..@###########+
+     1 +#######..#...#..########+
+     2 +#######.#........#######+
+     3 +#######.##..#.#..#######+
+     4 +######.#.#..#.#.########+
+     5 +#######...#..#..########+
+     6 +#######...#..#...#######+
+     7 +######..#.#.#.....######+
+     8 +######..#S#.#...#.######+
+     9 +#######..#.#.#..#.######+
+    10 +#######..#.#.#..#.######+
+    11 +######.#..#..#....######+
+    12 +#########.#..#.#..######+
+    13 +#######.#.#..#.#..######+
+    14 +#######.#.#..#.#.#######+
+    15 +#######.#......#.#######+
+    16 +###..#............#..###+
+    17 +##....................##+
+    18 +##.S..................##+
+    19 +##....................##+
+    20 +###################...##+
+    21 +###################...##+
+    22 +###################...##+
+    23 +###################...##+
+    24 +###################...##+
+    25 +####################..##+
+    26 +#####################.##+
+    27 +#####################.##+
+    28 +#####D############D##.##+
+    29 +##S#...##########.....##+
+    30 +##.......########.....##+
+    31 +##.S....#########.....##+
+    32 +##.......########.....##+
+    33 +###......###############+
+    34 +##......################+
+    35 +####..N#.###############+
+    36 +##......################+
+    37 +##.......###############+
+    38 +##.#....################+
+    39 +##......################+
+    40 +###......###############+
+    41 +##.#...#.###############+
+    42 +###.......###,,,,..S..##+
+    43 +##.#.......##,,,......##+
+    44 +##.........##,,,......##+
+    45 +######......###.......##+
+    46 +######......###.......##+
+    47 +#########.............##+
+    48 +#########.............##+
+    49 +#########.............##+
+    50 +#########.............##+
+    51 +#########.............##+
+    52 +###..#..#......#########+
+    53 +##.............#########+
+    54 +##.............#########+
+    55 +############...#########+
+    56 +############...#########+
+    57 +############...#########+
+    58 +############...#########+
+    59 +############...#########+
+    60 +############...#########+
+    61 +#########,,#..N#..######+
+    62 +########,,,,.......#####+
+    63 +########,,,,,......#####+
+    64 +########,,,##......#####+
+    65 +########,,,##,,,,,,#####+
+    66 +#########...#,,,,,,#####+
+    67 +#########.S.#,,,,,,#####+
+    68 +#########...#..##..#####+
+    69 +#########...#..##..#####+
+    70 +########,,,##...#..#####+
+    71 +########,,,##...#..#####+
+    72 +########..,,,..#...#S###+
+    73 +#########.,,,..#...#,###+
+    74 +##########........,,,,##+
+    75 +##########........,,,,##+
+    76 +##########........,,,,##+
+    77 +########..............##+
+    78 +########..............##+
+    79 +########.~~~~~~.########+
+    80 +########.~~~~~~.########+
+    81 +########.~~~~~~.########+
+    82 +########.~~~~~~.########+
+    83 +##.......~~~~~~.......##+
+    84 +##.~~~~~~~~~~~~~~~~~~.##+
+    85 +##.~~~~~~~~~~~~~~~~~~.##+
+    86 +##.~~~~~~~~~~~~~~~~~~.##+
+    87 +##.~~~~~~~~~~~~~~~~~~.##+
+    88 +##.~~~~~~~~~~~~~~~~~~.##+
+    89 +##.~~~~~~~~~~~~~~~~~~.##+
+    90 +#######~~~##############+
+    91 +#######~~~##############+
+    92 +#######~~~##############+
+    93 +#######~~~##############+
+    94 +#####.#~~~N........#####+
+    95 +#####.~~~~~~~~~~~~.#####+
+    96 +#####.~~~~~~~~~~~~.#####+
+    97 +#####.~~~~~~~~~~~~.#####+
+    98 +#####.~~~~~~~~~~~~.#####+
+    99 +#####.~~......~~~~.#####+
+   100 +#####.~~......~~~~.#####+
+   101 +#####.~~...S..~~~~.#####+
+   102 +#####.~~......~~~~.#####+
+   103 +##....~~......~~~~.#####+
+   104 +##.~~~~~~~~~~~~~~~.#####+
+   105 +##.~~~~~~~~~~~~~~~.#####+
+   106 +##.~~~~~~~~~~~~~~~.#####+
+   107 +##.~~~~~~~~~~~~~~~.#####+
+   108 +#############~~~########+
+   109 +#############~~~########+
+   110 +#############~~~########+
+   111 +#############~~~########+
+   112 +##..........#~~~N.....##+
+   113 +##.~~~~~~~~~~~~~~~~~~.##+
+   114 +##.~~~~~~~~~~~~~~~~~~.##+
+   115 +##.~~~~~~~~~~~~~~~~~~.##+
+   116 +##.~~~~~~~~~~~~~~~~~~.##+
+   117 +##.~~~~~~~~~~~~~~~~~~.##+
+   118 +############...#########+
+   119 +############...#########+
+   120 +############...#########+
+   121 +############...#########+
+   122 +############...#########+
+   123 +##.........#..N#......##+
+   124 +##....................##+
+   125 +##....................##+
+   126 +##....................##+
+   127 +##...####...############+
+   128 +##.S.####...############+
+   129 +##...####...############+
+   130 +##...####...############+
+   131 +##......#...#.........##+
+   132 +####..................##+
+   133 +####..................##+
+   134 +####..................##+
+   135 +####..................##+
+   136 +######...###############+
+   137 +######...###############+
+   138 +######...###############+
+   139 +######...###############+
+   140 +###..#..N#...........###+
+   141 +##....................##+
+   142 +####................####+
+   143 +####................####+
+   144 +######..............####+
+   145 +#############...########+
+   146 +#############...########+
+   147 +#############...########+
+   148 +#############...########+
+   149 +#######.....#..N#..#####+
+   150 +#######.............####+
+   151 +#######.............####+
+   152 +#######...............##+
+   153 +#######.D.##############+
+   154 +########################+
+   155 +########################+
+   156 +########################+
+   157 +########################+
+   158 +########################+
+   159 +########################+
+   160 +                         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (12,0) facing DOWN; free to move]
+
+### 2026-12-23T06:46:46Z took 0.94s
+$ goto 18 28 | map
+> goto 18 28
+  went through a door or stairs: now in VictoryRoad_2F (18,28)
+> map
+  VictoryRoad_2F (18,28) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2    
+        0123456789012345678901234
+    -1 +          +++           +
+     0 +##########...###########+
+     1 +#######..#...#..########+
+     2 +######v.#........v######+
+     3 +#######.##..#.#..#######+
+     4 +######.#.#..#.#.########+
+     5 +###vv##...#..#..###vv###+
+     6 +#######...#..#...#######+
+     7 +######..#.#.#.....######+
+     8 +######..#.#.#...#.######+
+     9 +#######..#.#.N..#.######+
+    10 +#######..#.#.N..#.######+
+    11 +######.#..N.N#....######+
+    12 +#########.N..#.#..######+
+    13 +#######.#.#..#.#..######+
+    14 +#######.#.#..#.#.#######+
+    15 +#######.#......#.#######+
+    16 +###..#............#..###+
+    17 +##....................##+
+    18 +##....................##+
+    19 +##....................##+
+    20 +###################...##+
+    21 +###################...##+
+    22 +###################...##+
+    23 +###################...##+
+    24 +###################...##+
+    25 +####################..##+
+    26 +#####################.##+
+    27 +#####################.##+
+    28 +#####.############@##.##+
+    29 +##.#...##########.....##+
+    30 +##.......########.....##+
+    31 +##.#....#########.....##+
+    32 +##.......########.....##+
+    33 +###......###############+
+    34 +##......################+
+    35 +####..N#.###############+
+    36 +##......################+
+    37 +##.......###############+
+    38 +##.#....################+
+    39 +##......################+
+    40 +###......###############+
+    41 +##.#...#.###############+
+    42 +###.......###,,,,..#..##+
+    43 +##.#.......##,,,......##+
+    44 +##.........##,,,......##+
+    45 +######......###.......##+
+    46 +######......###.......##+
+    47 +#########.............##+
+    48 +#########.............##+
+    49 +#########.............##+
+    50 +#########.............##+
+    51 +#########.............##+
+    52 +###..#..#......#########+
+    53 +##.............#########+
+    54 +##.............#########+
+    55 +############>..#########+
+    56 +############...#########+
+    57 +############...v########+
+    58 +############...#########+
+    59 +############...#########+
+    60 +############...#########+
+    61 +#########,,#..N#..######+
+    62 +########,,,,.......#####+
+    63 +########,,,,,......#####+
+    64 +########,,,##......#####+
+    65 +########,,,##,,,,,,#####+
+    66 +#########...#,,,,,,#####+
+    67 +#########...#,,,,,,#####+
+    68 +#########...#..##..#####+
+    69 +#########...#..##..#####+
+    70 +########,,,##...#..#####+
+    71 +########,,,##...#..#####+
+    72 +########..,,,..#...#####+
+    73 +#########.,,,..#...#,###+
+    74 +##########........,,,,##+
+    75 +##########........,,,,##+
+    76 +##########........,,,,##+
+    77 +########..............##+
+    78 +########..............##+
+    79 +########.~~~~~~.########+
+    80 +########.~~~~~~.########+
+    81 +########.~~~~~~.########+
+    82 +########.~~~~~~.########+
+    83 +##.......~~~~~~.......##+
+    84 +##.~~~~~~~~~~~~~~~~~~.##+
+    85 +##.~~~~~~~~~~~~~~~~~~.##+
+    86 +##.~~~~~~~~~~~~~~~~~~.##+
+    87 +##.~~~~~~~~~~~~~~~~~~.##+
+    88 +##.~~~~~~~~~~~~~~~~~~.##+
+    89 +##....................##+
+    90 +#######...##############+
+    91 +#######...v#############+
+    92 +#######~~~##############+
+    93 +#######~~~##############+
+    94 +#####.#~~~N........#####+
+    95 +#####.~~~~~~~~~~~~.#####+
+    96 +#####.~~~~~~~~~~~~.#####+
+    97 +#####.~~~~~~~~~~~~.#####+
+    98 +#####.~~~~~~~~~~~~.#####+
+    99 +#####.~~......~~~~.#####+
+   100 +#####.~~......~~~~.#####+
+   101 +#####.~~......~~~~.#####+
+   102 +#####.~~......~~~~.#####+
+   103 +##....~~......~~~~.#####+
+   104 +##.~~~~~~~~~~~~~~~.#####+
+   105 +##.~~~~~~~~~~~~~~~.#####+
+   106 +##.~~~~~~~~~~~~~~~.#####+
+   107 +##.................#####+
+   108 +#############...########+
+   109 +#############...v#######+
+   110 +#############~~~########+
+   111 +#############~~~########+
+   112 +##..........#~~~N.....##+
+   113 +##.~~~~~~~~~~~~~~~~~~.##+
+   114 +##.~~~~~~~~~~~~~~~~~~.##+
+   115 +##.~~~~~~~~~~~~~~~~~~.##+
+   116 +##.~~~~~~~~~~~~~~~~~~.##+
+   117 +##..........~~~.......##+
+   118 +############vvv#########+
+   119 +############...#########+
+   120 +############...v########+
+   121 +############...#########+
+   122 +############...#########+
+   123 +##.........#..N#......##+
+   124 +##....................##+
+   125 +##....................##+
+   126 +##....................##+
+   127 +##...####...############+
+   128 +##...####...############+
+   129 +##...####...############+
+   130 +##...####...############+
+   131 +##......#...#.........##+
+   132 +####..................##+
+   133 +####..................##+
+   134 +####..................##+
+   135 +###v.<>...............##+
+   136 +######...###############+
+   137 +######...v##############+
+   138 +######...###############+
+   139 +######...###############+
+   140 +###..#..N#...........###+
+   141 +##....................##+
+   142 +####................####+
+   143 +####................####+
+   144 +######......<>......####+
+   145 +#############...########+
+   146 +#############...v#######+
+   147 +#############...########+
+   148 +#############...########+
+   149 +#######.....#..N#..#####+
+   150 +#######.............####+
+   151 +#######.............####+
+   152 +#######...............##+
+   153 +#######...##############+
+   154 +########################+
+   155 +########################+
+   156 +########################+
+   157 +########################+
+   158 +########################+
+   159 +########################+
+   160 +                         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POKE_MANIAC TRAINER sight 1
+    (8, 140) BLACK_BELT TRAINER sight 4
+    (14, 123) ROCKER TRAINER sight 4
+    (16, 112) MAN TRAINER sight 1
+    (10, 94) ROCKER TRAINER sight 3
+    (14, 61) ITEM_BALL
+    (6, 35) ITEM_BALL
+    (13, 9) ITEM_BALL
+    (13, 10) PUSHABLE_BOULDER
+    (10, 11) PUSHABLE_BOULDER
+    (12, 11) PUSHABLE_BOULDER
+    (10, 12) COOLTRAINER_M
+  doors/warps: 
+[VictoryRoad_2F (18,28) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:46:48Z took 0.39s
+$ frames 120 | map
+> frames 120
+  frame=3165250
+> map
+  VictoryRoad_2F (48,12) facing UP; script or conversation running (use text)
+        0         1         2         3         4         5 
+        0123456789012345678901234567890123456789012345678901
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +##########################################.........+
+     1 +#######################..................##........+
+     2 +####................###..................#.#.......+
+     3 +###D..................#..................##........+
+     4 +###....N#.............#..................###.......+
+     5 +###...................#.............N....###..#....+
+     6 +########.#####...N....#...N.########.....###.......+
+     7 +##......N#...#........#............#....N#######...+
+     8 +#............#........#...........#########....####+
+     9 +#D#..........#........#...........D#..D#N.......###+
+    10 +#......#.....#.........#...........#.............##+
+    11 +##.....#.....#......N..#...........#.............##+
+    12 +##.....##.######.......#...........#......#####.@.#+
+    13 +##...........#N#####...#.N.........########...#####+
+    14 +##...........#.....#...#..................#......#.+
+    15 +###..........#.....#............##........##.......+
+    16 +###..........#.....#...........N##..#..#...##......+
+    17 +##....N......#.....#.............#..D..#...#.......+
+    18 +##.#.....#####.....####.#######.########...#.#.....+
+    19 +##....########....................D........#.......+
+    20 +#################..........................#.......+
+    21 +############################################.......+
+    22 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 4) POKE_MANIAC TRAINER sight 1
+    (20, 11) BLACK_BELT TRAINER sight 4
+    (31, 16) ROCKER TRAINER sight 4
+    (26, 6) MAN TRAINER sight 1
+    (36, 5) ROCKER TRAINER sight 3
+    (17, 6) ITEM_BALL
+    (40, 7) ITEM_BALL
+    (25, 13) ITEM_BALL
+    (14, 13) ITEM_BALL
+    (8, 7) PUSHABLE_BOULDER
+    (6, 17) PUSHABLE_BOULDER
+    (40, 9) COOLTRAINER_M
+  doors/warps: (1,9)->VICTORY_ROAD_1F; (3,3)->VICTORY_ROAD_3F; (34,9)->VICTORY_ROAD_3F; (38,9)->VICTORY_ROAD_3F; (36,17)->VICTORY_ROAD_3F; (48,12)->ROUTE23; (34,19)->VICTORY_ROAD_3F
+  text: VICTORY ROAD
+[VictoryRoad_2F (48,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:46:51Z took 0.35s
+$ text 30 | travel 40 8 | press UP | press A | text 60 | state | bag
+> text 30
+  "VICTORY ROAD"
+  -> free to move
+> travel 40 8
+  no way found from (48, 12) to (40,8): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_2F (48,12) facing UP; free to move]
+
+### 2026-12-23T06:46:53Z took 0.30s
+$ shot | goto 34 19 | goto 25 14 | goto 40 9
+> shot
+  .reclamation/emu/river/shots/river-1798008413414.png
+> goto 34 19
+  no way found from (48, 12) to (34,19): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_2F (48,12) facing UP; free to move]
+
+### 2026-12-23T06:46:58Z took 0.76s
+$ lead BLASTOISE | grind 48 14 48 17 move SURF 6
+> lead BLASTOISE
+  party now: BLASTOISE, FEAROW, ZAPDOS, DIGLETT, SNORLAX, KADABRA
+> grind 48 14 48 17 move SURF 6
+  error: choose a move: grind X1 Y1 X2 Y2 move MOVE [N] [HP%] (MOVE = 1-4)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_2F (48,12) facing UP; free to move]
+
+### 2026-12-23T06:47:00Z took 0.28s
+$ grind 48 14 48 17 move 4 6 40
+> grind 48 14 48 17 move 4 6 40
+  -> no way found from (48, 12) to (48,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_2F (48,12) facing UP; free to move]
+
+### 2026-12-23T06:47:03Z took 0.33s
+$ grind 47 12 49 12 move 4 6 40
+> grind 47 12 49 12 move 4 6 40
+  -> no way found from (47, 12) to (49,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_2F (47,12) facing LEFT; free to move]
+
+### 2026-12-23T06:47:05Z took 0.48s
+$ grind 47 12 48 12 move 4 5 40
+> grind 47 12 48 12 move 4 5 40
+  -> went through (walking DOWN): now in Route23 (18,29)
+[Route23 (18,29) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T06:47:07Z took 0.52s
+$ text 30 | goto 18 28 | text 30 | walk left 4 | map
+> text 30
+  "EXIT"
+  -> free to move
+> goto 18 28
+  went through a door or stairs: now in VictoryRoad_2F (18,28)
+> text 30
+  -> a menu or scene opened (look at a shot)
+> walk left 4
+  went through a warp to VictoryRoad_2F (48,12)
+  (you stand on a door mat: `goto 48 12` goes through it, walking DOWN)
+> map
+  VictoryRoad_2F (48,12) facing UP; free to move
+        0         1         2         3         4         5 
+        0123456789012345678901234567890123456789012345678901
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +##########################################.........+
+     1 +#######################..................##........+
+     2 +####................###..................#.#.......+
+     3 +###D..................#..................##........+
+     4 +###....N#.............#..................###.......+
+     5 +###...................#.............N....###..#....+
+     6 +########.#####...N....#...N.########.....###.......+
+     7 +##......N#...#........#............#....N#######...+
+     8 +#............#........#...........#########....####+
+     9 +#D#..........#........#...........D#..D#N.......###+
+    10 +#......#.....#.........#...........#.............##+
+    11 +##.....#.....#......N..#...........#.............##+
+    12 +##.....##.######.......#...........#......#####.@.#+
+    13 +##...........#N#####...#.N.........########...#####+
+    14 +##...........#.....#...#..................#......#.+
+    15 +###..........#.....#............##........##.......+
+    16 +###..........#.....#...........N##..#..#...##......+
+    17 +##....N......#.....#.............#..D..#...#.......+
+    18 +##.#.....#####.....####.#######.########...#.#.....+
+    19 +##....########....................D........#.......+
+    20 +#################..........................#.......+
+    21 +############################################.......+
+    22 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 4) POKE_MANIAC TRAINER sight 1
+    (20, 11) BLACK_BELT TRAINER sight 4
+    (31, 16) ROCKER TRAINER sight 4
+    (26, 6) MAN TRAINER sight 1
+    (36, 5) ROCKER TRAINER sight 3
+    (17, 6) ITEM_BALL
+    (40, 7) ITEM_BALL
+    (25, 13) ITEM_BALL
+    (14, 13) ITEM_BALL
+    (8, 7) PUSHABLE_BOULDER
+    (6, 17) PUSHABLE_BOULDER
+    (40, 9) COOLTRAINER_M
+  doors/warps: (1,9)->VICTORY_ROAD_1F; (3,3)->VICTORY_ROAD_3F; (34,9)->VICTORY_ROAD_3F; (38,9)->VICTORY_ROAD_3F; (36,17)->VICTORY_ROAD_3F; (48,12)->ROUTE23; (34,19)->VICTORY_ROAD_3F
+[VictoryRoad_2F (48,12) facing UP; free to move]
+
+### 2026-12-23T06:47:21Z took 1.79s
+$ goto 48 12 | text 30 | lead ZAPDOS | goto 12 0 | walk up 2 | text 30 | goto 11 6 | look
+> goto 48 12
+  went through (walking DOWN): now in Route23 (18,29)
+> text 30
+  "VICTORY ROAD"
+  -> free to move
+> lead ZAPDOS
+  party now: ZAPDOS, FEAROW, BLASTOISE, DIGLETT, SNORLAX, KADABRA
+> goto 12 0
+  at (12,0)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> text 30
+  -> free to move
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> look
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: EXIT
+[IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:47:24Z took 1.02s
+$ text 30 | goto 1 7 | press LEFT | press A | text 30 | look | shot
+> text 30
+  "EXIT"
+  -> free to move
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press LEFT
+  frame=3168181
+> press A
+  frame=3168197
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> look
+  IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1      
+        01234567890123456
+    -1 ++++++++++++++++++
+     0 +#################
+     1 +####D############
+     2 +..#...#..########
+     3 +.....N...########
+     4 +........#########
+     5 +##.......########
+     6 +.#......#########
+     7 +N#@......########
+     8 +##......#########
+     9 +..........#######
+    10 +.##.......###N.##
+    11 +.##.......#######
+    12 +.................
+    13 +.................
+    14 +#D.....N.........
+    15 +.................
+    16 +...........D.....
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: ¥600
+> shot
+  .reclamation/emu/river/shots/river-1798008444926.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T06:47:30Z took 2.79s
+$ buy FULL_RESTORE 2 | buy REVIVE 2 | bag | state | shot
+> buy FULL_RESTORE 2
+  bought FULL_RESTORE x2: spent 6000, money now 4290
+> buy REVIVE 2
+  bought REVIVE x2: spent 3000, money now 1290
+> bag
+  ITEMS: AWAKENING x3, MOON_STONE x1, FULL_HEAL x2, FULL_RESTORE x2, REVIVE x2
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+> state
+  frame 3171533  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 1290
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 61  hp 183/183     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 54  hp 164/164     DIG, WATER_PULSE, BITE, SURF (HM03)
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> shot
+  .reclamation/emu/river/shots/river-1798008450030.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T06:47:35Z took 2.60s
+$ goto 13 12 | press UP | press A | text 30 | press A | text 60 | save | look
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=3171817
+> press A
+  frame=3171833
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3172221
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T06:47:37Z took 0.90s
+$ goto 4 2 | walk up 1 | text 60 | look
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> text 60
+  "RIVER saved the game."
+  -> free to move
+> look
+  PokemonLeague_LoreleisRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) LORELEI
+  doors/warps: 
+[PokemonLeague_LoreleisRoom (6,7) facing UP; free to move]
+
+### 2026-12-23T06:47:41Z took 2.34s
+$ walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3174738
+> text 60
+  "Welcome to the POKéMON LEAGUE. / I am LORELEI of the ELITE FOUR. / No one can best me when it comes to icy POKéMON. / Freezing moves are powerful. / Your POKéMON will be at my mercy when they are frozen solid. / Hahaha! Are you ready?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3176892
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv61 hp 183/183 
+    foe: DEWGONG lv52 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv61 183/183 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv54 164/164 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:47:45Z took 2.14s
+$ fight 3
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG used ICE BEAM!
+  It’s super effective!
+  ZAPDOS was frozen solid!
+  -> menu; you ZAPDOS 92/183 FRZ, foe: DEWGONG lv52 HP bar 5/48 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:47:50Z took 1.90s
+$ switch BLASTOISE | fight 3
+> switch BLASTOISE
+  DEWGONG♀
+  ZAPDOS, good! Come back!
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe DEWGONG’s FULL RESTORE restored health!
+  -> menu; out now: BLASTOISE 164/164
+> fight 3
+  BLASTOISE used BITE!
+  Foe DEWGONG flinched!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 164/164 , foe: DEWGONG lv52 HP bar 39/48 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:47:57Z took 4.70s
+$ auto 3
+> auto 3
+  BLASTOISE used BITE!
+  Foe DEWGONG used HAIL!
+  It started to hail!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 154/164 , foe: DEWGONG lv52 HP bar 31/48 
+  BLASTOISE used BITE!
+  A critical hit!
+  Foe DEWGONG flinched!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 144/164 , foe: DEWGONG lv52 HP bar 15/48 
+  BLASTOISE used BITE!
+  Foe DEWGONG used SAFEGUARD!
+  Foe’s party is covered by a veil!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 134/164 , foe: DEWGONG lv52 HP bar 7/48 
+  BLASTOISE used BITE!
+  Foe DEWGONG fainted! /
+  ZAPDOS gained 979 EXP. Points! /
+  BLASTOISE gained 979 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 55! /
+  BLASTOISE is trying to learn SKULL BASH. /
+  But, BLASTOISE can’t learn more than four moves. /
+  Delete a move to make room for SKULL BASH?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:01Z took 1.54s
+$ learn DIG | text 30
+> learn DIG
+  DEWGONG♀
+  1, 2, and… … … Poof! /
+  BLASTOISE forgot DIG. /
+  And… /
+  BLASTOISE learned SKULL BASH! /
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 30
+  -> a battle started (b shows it)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:07Z took 2.24s
+$ press B | frames 400 | use FULL_HEAL ZAPDOS | b
+> press B
+  frame=3186386
+> frames 400
+  frame=3186786
+> use FULL_HEAL ZAPDOS
+  chose party member 3: ZAPDOS lv61
+  Foe CLOYSTER used SPIKES!
+  SPIKES were scattered all around the opponent’s side!
+  The hail stopped.
+  What will BLASTOISE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv55 hp 127/167 
+    foe: CLOYSTER lv51 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv61 92/183 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv55 127/167 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:12Z took 2.58s
+$ switch ZAPDOS | fight 3
+> switch ZAPDOS
+  CLOYSTER♀
+  BLASTOISE, that’s enough! Come back!
+  Go! ZAPDOS!
+  ZAPDOS
+  Foe CLOYSTER used PROTECT!
+  But it failed!
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 92/183
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe CLOYSTER fainted! /
+  ZAPDOS gained 1108 EXP. Points! /
+  BLASTOISE gained 1108 EXP. Points! /
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:15Z took 2.30s
+$ fight 3
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe SLOWBRO fainted! /
+  ZAPDOS gained 1827 EXP. Points! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:23Z took 2.23s
+$ fight 3
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS used ICE BEAM!
+  It’s super effective!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:48:26Z took 1.31s
+$ switch BLASTOISE | b
+> switch BLASTOISE
+  LAPRAS♀
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  BLASTOISE is hurt by SPIKES!
+  Foe LAPRAS’s SITRUS BERRY restored health!
+  -> menu; out now: BLASTOISE 107/167
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv55 hp 107/167 
+    foe: LAPRAS lv54 HP bar 20/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv61 0/183 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv55 107/167 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:33Z took 5.84s
+$ auto 3
+> auto 3
+  BLASTOISE used BITE!
+  Foe LAPRAS used BODY SLAM!
+  -> menu; you BLASTOISE 80/167 , foe: LAPRAS lv54 HP bar 13/48 
+  BLASTOISE used BITE!
+  Foe LAPRAS flinched!
+  -> menu; you BLASTOISE 80/167 , foe: LAPRAS lv54 HP bar 6/48 
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe LAPRAS’s FULL RESTORE restored health!
+  BLASTOISE used BITE!
+  -> menu; you BLASTOISE 80/167 , foe: LAPRAS lv54 HP bar 41/48 
+  BLASTOISE used BITE!
+  Foe LAPRAS flinched!
+  -> menu; you BLASTOISE 80/167 , foe: LAPRAS lv54 HP bar 35/48 
+  BLASTOISE used BITE!
+  Foe LAPRAS flinched!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 80/167 , foe: LAPRAS lv54 HP bar 28/48 
+  BLASTOISE used BITE!
+  Foe LAPRAS used BODY SLAM!
+  -> menu; you BLASTOISE 53/167 , foe: LAPRAS lv54 HP bar 20/48 
+  BLASTOISE used BITE!
+  Foe LAPRAS flinched!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 53/167 , foe: LAPRAS lv54 HP bar 14/48 
+  BLASTOISE used BITE!
+  A critical hit!
+  Foe LAPRAS flinched!
+  -> menu; you BLASTOISE 53/167 , foe: LAPRAS lv54 HP bar 1/48 
+  BLASTOISE used BITE!
+  Foe LAPRAS fainted! /
+  BLASTOISE gained 2533 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:39Z took 2.85s
+$ fight 1 | fight 1
+> fight 1
+  BLASTOISE lowered its head!
+  BLASTOISE’s DEFENSE rose!
+  Foe JYNX used LOVELY KISS!
+  BLASTOISE fell asleep!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 53/167 SLP, foe: JYNX lv54 HP bar 48/48 
+> fight 1
+  BLASTOISE is fast asleep.
+  Foe JYNX used ATTRACT!
+  BLASTOISE fell in love!
+  -> menu; you BLASTOISE 53/167 SLP, foe: JYNX lv54 HP bar 48/48 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:44Z took 1.55s
+$ switch SNORLAX | b
+> switch SNORLAX
+  JYNX♀
+  BLASTOISE, that’s enough! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  SNORLAX is hurt by SPIKES!
+  Foe JYNX used ICE PUNCH!
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 35/148
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv32 hp 35/148 
+    foe: JYNX lv54 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 10 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv61 0/183 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv55 53/167 SLP
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 35/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will SNORLAX do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:48:47Z took 1.59s
+$ use REVIVE ZAPDOS | b
+> use REVIVE ZAPDOS
+  chose party member 3: ZAPDOS lv61
+  Foe JYNX used ICE PUNCH!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv32 hp 0/148 
+    foe: JYNX lv54 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 10 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv32 0/148 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv61 91/183 
+    party 4: DIGLETT lv21 36/36 
+    party 5: BLASTOISE lv55 53/167 SLP
+    party 6: KADABRA lv38 90/90 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:48:50Z took 1.88s
+$ switch ZAPDOS | fight 4
+> switch ZAPDOS
+  JYNX♀
+  Go! ZAPDOS!
+  ZAPDOS
+  -> menu; out now: ZAPDOS 91/183
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe JYNX used ICE PUNCH!
+  It’s super effective!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:48:52Z took 0.92s
+$ switch BLASTOISE | b
+> switch BLASTOISE
+  JYNX♀
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  BLASTOISE is hurt by SPIKES!
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 33/167
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv55 hp 33/167 SLP
+    foe: JYNX lv54 HP bar 5/48 
+      move 1: SKULL_BASH NORMAL pp 14 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 11 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv61 0/183 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv55 33/167 SLP
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 90/90 
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:00Z took 1.60s
+$ use FULL_RESTORE BLASTOISE | b
+> use FULL_RESTORE BLASTOISE
+  chose party member 1: BLASTOISE lv55
+  Foe JYNX used ICE PUNCH!
+  It’s not very effective…
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv55 hp 141/167 
+    foe: JYNX lv54 HP bar 5/48 
+      move 1: SKULL_BASH NORMAL pp 14 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 11 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv61 0/183 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv55 141/167 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 90/90 
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:02Z took 1.42s
+$ auto 3
+> auto 3
+  BLASTOISE used BITE!
+  It’s super effective!
+  Foe JYNX fainted! /
+  BLASTOISE gained 1584 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  …Things shouldn’t be this way!
+  RIVER got ¥5400 for winning! /
+  -> battle over; a script is running (use text): …Things shouldn’t be this way!
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:49:08Z took 1.17s
+$ text 60 | lead BLASTOISE | map
+> text 60
+  "…Things shouldn’t be this way!"
+  "You’re better than I thought. Go on ahead. / You only got a taste of the POKéMON LEAGUE’s power."
+  -> free to move
+> lead BLASTOISE
+  party now: BLASTOISE, FEAROW, ZAPDOS, DIGLETT, SNORLAX, KADABRA
+> map
+  PokemonLeague_LoreleisRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) LORELEI
+  doors/warps: (6,2)->POKEMON_LEAGUE_BRUNOS_ROOM
+[PokemonLeague_LoreleisRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T06:49:12Z took 2.87s
+$ goto 6 2 | text 60 | look | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_BrunosRoom (6,9)
+> text 60
+  "EXIT"
+  -> free to move
+> look
+  PokemonLeague_BrunosRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) BRUNO
+  doors/warps: 
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3211992
+> text 60
+  "I am BRUNO of the ELITE FOUR! / Through rigorous training, people and POKéMON can become stronger without limit. / I’ve lived and trained with my fighting POKéMON! And that will never change! / RIVER! / We will grind you down with our superior power! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:13Z took 0.29s
+$ b
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv55 hp 141/167 
+    foe: ONIX lv51 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 14 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv55 141/167 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv61 0/183 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 90/90 
+    last text: Go! BLASTOISE!
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:16Z took 1.40s
+$ fight 2
+> fight 2
+  BLASTOISE used WATER PULSE!
+  It’s super effective!
+  Foe ONIX fainted! /
+  BLASTOISE gained 1179 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HITMONCHAN. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:20Z took 1.67s
+$ fight 4
+> fight 4
+  BLASTOISE used SURF!
+  Foe HITMONCHAN used ROCK TOMB!
+  BLASTOISE’s SPEED fell!
+  -> menu; you BLASTOISE 122/167 , foe: HITMONCHAN lv53 HP bar 25/48 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:24Z took 3.26s
+$ auto 4
+> auto 4
+  Foe HITMONCHAN used SKY UPPERCUT!
+  Foe HITMONCHAN’s attack missed!
+  BLASTOISE used SURF!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 122/167 , foe: HITMONCHAN lv53 HP bar 3/48 
+  ELITE FOUR BRUNO used FULL RESTORE!
+  Foe HITMONCHAN’s FULL RESTORE restored health!
+  BLASTOISE used SURF!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 122/167 , foe: HITMONCHAN lv53 HP bar 23/48 
+  Foe HITMONCHAN used SKY UPPERCUT!
+  BLASTOISE used SURF!
+  Foe HITMONCHAN fainted! /
+  BLASTOISE gained 1590 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:27Z took 1.50s
+$ auto 4
+> auto 4
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO sent out HITMONLEE!
+  HITMONLEE♂
+  What will BLASTOISE do?
+  Foe HITMONLEE used MEGA KICK!
+  BLASTOISE used SURF!
+  -> menu; you BLASTOISE 21/167 , foe: HITMONLEE lv53 HP bar 12/48 
+  -> stopped: BLASTOISE is at 21/167 (at or below 25%)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:32Z took 1.41s
+$ switch FEAROW | b
+> switch FEAROW
+  HITMONLEE♂
+  BLASTOISE, good! Come back!
+  Go for it, FEAROW!
+  FEAROW♀
+  Foe HITMONLEE used FACADE!
+  FEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: FEAROW 0/76
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: FEAROW lv28 hp 0/76 
+    foe: HITMONLEE lv53 HP bar 12/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 0/76 FNT
+    party 2: BLASTOISE lv55 21/167 
+    party 3: ZAPDOS lv61 0/183 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 90/90 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:49:34Z took 1.39s
+$ switch KADABRA | fight 2
+> switch KADABRA
+  HITMONLEE♂
+  Go for it, KADABRA!
+  KADABRA♀
+  -> menu; out now: KADABRA 90/90
+> fight 2
+  Foe HITMONLEE used FACADE!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:49:38Z took 1.95s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  HITMONLEE♂
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 21/167
+> fight 4
+  BLASTOISE used SURF!
+  Foe HITMONLEE fainted! /
+  BLASTOISE gained 1578 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 56! /
+  ELITE FOUR BRUNO is about to use MACHAMP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv56 hp 24/170 
+    foe: HITMONLEE lv53 HP bar 0/48 
+      move 1: SKULL_BASH NORMAL pp 14 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv56 24/170 
+    party 2: FEAROW lv28 0/76 FNT
+    party 3: ZAPDOS lv61 0/183 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 0/90 FNT
+    last text: ELITE FOUR BRUNO is about to use MACHAMP. / Will RIVER change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:45Z took 5.17s
+$ press B | frames 400 | use FULL_RESTORE BLASTOISE | auto 4
+> press B
+  frame=3225006
+> frames 400
+  frame=3225406
+> use FULL_RESTORE BLASTOISE
+  chose party member 1: BLASTOISE lv56
+  Foe MACHAMP used CROSS CHOP!
+  Foe MACHAMP’s attack missed!
+  -> menu
+> auto 4
+  BLASTOISE used SURF!
+  Foe MACHAMP used SCARY FACE!
+  BLASTOISE’s SPEED harshly fell!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 170/170 , foe: MACHAMP lv56 HP bar 25/48 
+  Foe MACHAMP used CROSS CHOP!
+  BLASTOISE used SURF!
+  Foe MACHAMP’s SITRUS BERRY restored health!
+  -> menu; you BLASTOISE 101/170 , foe: MACHAMP lv56 HP bar 12/48 
+  Foe MACHAMP used CROSS CHOP!
+  BLASTOISE used SURF!
+  Foe MACHAMP fainted! /
+  BLASTOISE gained 2316 EXP. Points! /
+  ELITE FOUR BRUNO is about to use ONIX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:49:49Z took 2.49s
+$ fight 2 | text 60 | state | bag
+> fight 2
+  Foe ONIX used EARTHQUAKE!
+  BLASTOISE used WATER PULSE!
+  It’s super effective!
+  Foe ONIX fainted! /
+  BLASTOISE gained 1249 EXP. Points! /
+  Player defeated ELITE FOUR BRUNO! /
+  Why? How could I lose?
+  RIVER got ¥5600 for winning! /
+  -> battle over; a script is running (use text): Why? How could I lose?
+> text 60
+  "Why? How could I lose?"
+  "My job is done. Go face your next challenge."
+  -> free to move
+> state
+  frame 3232110  overworld
+  map PokemonLeague_BrunosRoom (1.76)  x 6 y 6  money 12290
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 56  hp 6/170       SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 0/76        PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 61  hp 0/183       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 0/148       STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 0/90        PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> bag
+  ITEMS: AWAKENING x3, MOON_STONE x1, FULL_HEAL x1, REVIVE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+[PokemonLeague_BrunosRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T06:49:56Z took 1.82s
+$ goto 6 2 | text 60 | walk up 1 | press A | text 60 | frames 600 | b
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_AgathasRoom (6,9)
+> text 60
+  "My job is done. Go face your next challenge."
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3232466
+> text 60
+  "I am AGATHA of the ELITE FOUR. / I hear OAK’s taken a lot of interest in you, child. / That old duff was once tough and handsome. / But that was decades ago. He’s a shadow of his former self. / Now he just wants to fiddle with his POKéDEX. / He’s wrong. POKéMON are for battling! / RIVER! I’ll show you how a real TRAINER battles!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> frames 600
+  frame=3233866
+> b
+  not in a battle
+[PokemonLeague_AgathasRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:49:59Z took 1.87s
+$ shot | press A | wait battle-menu 1500 | b
+> shot
+  .reclamation/emu/river/shots/river-1798008598082.png
+> press A
+  frame=3233884
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:00Z took 0.33s
+$ b
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv56 hp 6/170 
+    foe: GENGAR lv54 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 14 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 6 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv56 6/170 
+    party 2: FEAROW lv28 0/76 FNT
+    party 3: ZAPDOS lv61 0/183 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 0/90 FNT
+    last text: Go! BLASTOISE!
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:02Z took 0.45s
+$ auto 4
+> auto 4
+  Go! BLASTOISE!
+  BLASTOISE♂
+  -> stopped: BLASTOISE is at 6/170 (at or below 25%)
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:04Z took 1.06s
+$ fight 4
+> fight 4
+  Foe GENGAR used SHADOW PUNCH!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:50:08Z took 2.74s
+$ switch DIGLETT | fight 4 | b
+> switch DIGLETT
+  GENGAR♀
+  Go! DIGLETT!
+  DIGLETT♀
+  What will DIGLETT do?
+  -> menu; out now: DIGLETT 36/36
+> fight 4
+  Foe GENGAR used SHADOW PUNCH!
+  DIGLETT fainted! /
+  RIVER is out of usable POKéMON! / Player lost against ELITE FOUR AGATHA!
+  RIVER paid ¥7320 as the prize money… / … … … … / RIVER whited out!
+  -> battle over; a script is running (use text): RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:50:18Z took 5.03s
+$ text 60 | state | goto 1 7 | press LEFT | press A | text 30 | buy FULL_RESTORE 1 | buy REVIVE 1 | bag
+> text 60
+  "RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 3239206  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4970
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 56  hp 170/170     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 61  hp 183/183     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press LEFT
+  frame=3239487
+> press A
+  frame=3239503
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy FULL_RESTORE 1
+  bought FULL_RESTORE x1: spent 3000, money now 1970
+> buy REVIVE 1
+  bought REVIVE x1: spent 1500, money now 470
+> bag
+  ITEMS: AWAKENING x3, MOON_STONE x1, FULL_HEAL x1, FULL_RESTORE x1, REVIVE x2
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T06:50:24Z took 3.55s
+$ lead ZAPDOS | goto 4 2 | walk up 1 | text 60 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> lead ZAPDOS
+  party now: ZAPDOS, FEAROW, BLASTOISE, DIGLETT, SNORLAX, KADABRA
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> text 60
+  "EXIT"
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3243794
+> text 60
+  "Welcome to the POKéMON LEAGUE. / I am LORELEI of the ELITE FOUR. / No one can best me when it comes to icy POKéMON. / Freezing moves are powerful. / Your POKéMON will be at my mercy when they are frozen solid. / Hahaha! Are you ready?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3245948
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv61 hp 183/183 
+    foe: DEWGONG lv52 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv61 183/183 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv56 170/170 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:33Z took 6.43s
+$ auto 3
+> auto 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG used HAIL!
+  It started to hail!
+  Hail continues to fall.
+  ZAPDOS is pelted by HAIL!
+  -> menu; you ZAPDOS 172/183 , foe: DEWGONG lv52 HP bar 6/48 
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe DEWGONG’s FULL RESTORE restored health!
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Hail continues to fall.
+  ZAPDOS is pelted by HAIL!
+  -> menu; you ZAPDOS 161/183 , foe: DEWGONG lv52 HP bar 8/48 
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG fainted! /
+  ZAPDOS gained 1960 EXP. Points! /
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:38Z took 3.57s
+$ auto 3
+> auto 3
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI sent out SLOWBRO!
+  SLOWBRO♀
+  Hail continues to fall.
+  ZAPDOS is pelted by HAIL!
+  Foe SLOWBRO is pelted by HAIL!
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe SLOWBRO fainted! /
+  ZAPDOS gained 1827 EXP. Points! /
+  ZAPDOS
+  ZAPDOS grew to LV. 62! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:43Z took 3.69s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS used CONFUSE RAY!
+  ZAPDOS became confused!
+  The hail stopped.
+  Foe LAPRAS’s SITRUS BERRY restored health!
+  -> menu; you ZAPDOS 142/186 , foe: LAPRAS lv54 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 142/186 
+    foe: LAPRAS lv54 HP bar 21/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 15 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 142/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv56 170/170 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+

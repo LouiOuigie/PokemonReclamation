@@ -104,6 +104,20 @@
 - 127-134: trained on ROUTE 45 (south of Blackthorn; fly back to heal) and the two gym trainers on Clair's floor. SWINUB -> PILOSWINE at 48. Route 45 gave a NUGGET (6,51) and Revive (5,66). Sold 2 Nuggets, bought 15 Hyper Potions + 2 Revives at Blackthorn Mart.
 - 132: lost to Camper Quentin (Route 45, Tauros) - careless; -4700.
 - 135-138: LOSS to CLAIR (1st this part). Her MILOTIC has RECOVER (also Toxic, Ice Beam, Surf): chip damage is useless, need big hits.
+- 139-141: unfought trainers for money: ROUTE 45 (hikers), ROUTE 44 (all). VS Seeker found no rematch on 44/45. MEGANIUM learned LIGHT SCREEN (forgot Synthesis).
+- 142-145: LOSS 2 to CLAIR (beat Gyarados + Milotic). What worked: THUNDER WAVE on Milotic (my team then moves first) + LIGHT SCREEN.
+- 145-147: ROUTE 43 trainers, sold Protein (Ice Path 1F item ball), Ether, spare balls. Bought Revives + Hyper Potions.
+- 147-151: BEAT CLAIR (3rd try). Used up all Hyper Potions, 4 of 5 Revives.
+- 152-153: Clair's clue: DRAGON'S DEN behind the gym (surf, door at Blackthorn 20,2). B1F shrine door (19,29). Elder quiz: kind answers (Pal, Strategy, Anybody, Love, and BOTH for strong/weak; memory of Johto games). A wrong answer makes him repeat ("didn't quite catch that"). RISINGBADGE (8th Johto). Saved in Blackthorn Center.
+- No new catches this part (the team needed money and levels, not another member).
+
+## Where things stand (end of Part 10, clock 153, saved in Blackthorn Center, healed) <- CURRENT
+- Party: GYARADOS46 (finished Kingdra and Dragonair), PILOSWINE48 (evolved this part; Electric-proof), AMPHAROS45 (Thunder Wave/Light Screen: key vs Milotic), MEGANIUM43 (starter; finished Milotic), GRAVELER37 (Rock Blast new), PIDGEOTTO34 (flyer; evolves at 36).
+- Why unchanged: all six contributed against Clair.
+- Boxed: GOLBAT26, RED GYARADOS42, EEVEE, TOGEPI, BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
+- Money 8048. 1 Revive, no potions. Poke Ball x3, Great x2, Ultra x1 (buy balls before collecting).
+- Badges: all 8 Johto. RISINGBADGE allows Waterfall.
+- Next: buy balls and potions; Waterfall HM and the way to the POKEMON LEAGUE (Elder mentioned it; MEMORY: east of New Bark, Route 27 -> Victory Road). Also Ecruteak TIN TOWER (Clear Bell) and Whirl Islands (Silver Wing) for collecting; items left in Dragon's Den B1F; train Pidgeotto to 36, box Pokemon worth raising.
 
 ## Part 5
 - Ecruteak Dance Theater: man offered a gift for beating all 5 KIMONO GIRLS (Eeveelutions lv25) -> HM03 SURF. Geodude -> GRAVELER (25).
@@ -171,3 +185,5 @@
 - Boxed: GOLBAT26, RED GYARADOS42, EEVEE, TOGEPI, BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
 - Money now 3508; NO Hyper Potions, 6 Revives. (The last save, made just before fight 3, holds 8208, 23 Hyper Potions, 11 Revives. I did not reload.)
 - Next: do NOT walk straight back to Clair. Train first (Swinub -> Piloswine, others toward 45+; possibly unfought gym trainers at 1F (6,6), (9,2), the (1,14) one is beaten; wild Ice Path lv46-49), earn money (sell NUGGET, VS Seeker), buy 20+ Hyper Potions. A stronger move for Ampharos would help (Thunder Shock is its only attack).
+
+>>> NEWEST STATE is in "Part 10" above (filed above Part 5): CLAIR beaten, 8th badge, saved in Blackthorn Center at clock 153.
