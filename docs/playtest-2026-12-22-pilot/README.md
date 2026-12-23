@@ -108,7 +108,7 @@ Louie started these alongside `river`'s full Kanto journey. All are blind. `larc
 
 | Session | Start -> goal | Result so far |
 |---|---|---|
-| `larch` | `reclamation`, full party (57-64) -> the ending | Beat Max first try, 1 Revive used, saw the whole ending |
+| `larch` | `reclamation`, full party (57-64) -> the ending | Beat Max first try, 1 Revive used, saw the whole ending. With the route out as a hint: home to Pallet Town, credits, CONTINUE, then built its six at Viridian's PC. 23 min in all |
 | `maple` | Same, but only Ampharos, Gyarados and Piloswine | Beat Max on the third try, 5 Hyper Potions, only Gyarados fainted; 19 min in all. First try: no items used. Second: beat four, lost to a revived Lapras with Blaze still unseen |
 | `sorrel` | `icepath`, Mahogany -> next new town | Out of ideas in Ice Path 1F after 12 min, 0 losses |
 | `river` | Boulder Badge save -> next badge | Out of ideas in Mt. Moon 1F after 22 min, 0 losses: Wartortle Lv19, Spearow Lv6. No help given |
@@ -117,7 +117,8 @@ Louie started these alongside `river`'s full Kanto journey. All are blind. `larc
 - `larch` thought it was odd that Lapras came back. Max had used a Revive; the message passed unseen.
 - `larch` found no way out of the hideout after the ending. **Partly a test artifact:** the debug start skips the walk in, which shows a normal player the way. The supervisor walked a copy as far as B1F: the way is open, by B2F and round through B3F.
 - **Blaze has not attacked anyone yet.** In `larch`'s battle it refused both turns; in `maple`'s it refused once and fell to one critical Thunderbolt. Both players named Blaze as the emotional peak; `maple` called its fall "the one flat note". Two battles only.
-- Asked which six they would take: `larch` Blaze, Lapras, Snorlax, Dragonite, Typhlosion, Ampharos; `maple` Blaze, Lapras, Snorlax, Ampharos, Piloswine, Typhlosion. Both mix the two teams.
+- Asked which six they would take: `larch` Blaze, Lapras, Snorlax, Dragonite, Typhlosion, Ampharos; `maple` Blaze, Lapras, Snorlax, Ampharos, Piloswine, Typhlosion. Both mix the two teams. `larch` then really did it (`larch/end-3/`), and called leaving its other Johto Pokemon "a fairly hard choice".
+- After the credits `larch`'s progress was there under CONTINUE. The "Previously on your quest..." recap showed a hideout room although it had already reached Pallet Town (`larch/recap.png`). Not investigated.
 - **Help given to `larch`:** after it paused twice for the exit, the route back to the shop and a warning about the floor traps.
 - **Help given to `maple` after its first loss:** a reminder that the bag's items may be used, and to read every battle message.
 - `sorrel` wanted a line in Mahogany pointing to the next town, and an exit to aim for in Ice Path.

@@ -43,3 +43,5 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 - Bag: Super Potion x4, Antidote x2, Paralyze Heal x1, Poke Ball x6, Dome Fossil, Star Piece, TM09, TM39.
 - Next (partly FireRed memory, no clue heard yet): talk to people in Cerulean, go north (Route 24/25, Bill; expect the rival), catch a Grass or Electric teammate, find CUT (HM01).
 - Tool quirks: at "Will RIVER change POKeMON?" use `press A`, `frames 200`, `press B`, `frames 400`, then `fight N`. `buy` failed in the Cerulean Mart ("cursor did not reach"); buy with presses and `shot`.
+
+## Part 4

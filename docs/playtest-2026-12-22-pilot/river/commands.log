@@ -4558,3 +4558,281 @@ $ travel 8 18 | walk DOWN 1 | travel 22 19 | travel 7 4 | press UP | press A | t
   .reclamation/emu/river/shots/river-1797990692345.png
 [CeruleanCity_PokemonCenter_1F (7,4) facing UP; free to move]
 
+### 2026-12-23T01:52:19Z took 0.50s
+$ look | state | bag | map
+> look
+  CeruleanCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +...N#######....+
+     4 +.....N.@.......+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +...N...D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (5, 4) ROCKER
+    (3, 8) YOUNGSTER
+    (3, 3) LASS
+  doors/warps: (7,8)->CERULEAN_CITY; (1,6)->CERULEAN_CITY_POKEMON_CENTER_2F
+> state
+  frame 629622  overworld
+  map CeruleanCity_PokemonCenter_1F (7.3)  x 7 y 4  money 4912
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 22  hp 61/61       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv  9  hp 26/26       PECK, GROWL, LEER
+> bag
+  ITEMS: ANTIDOTE x2, PARALYZE_HEAL x1, STAR_PIECE x1, SUPER_POTION x4
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1
+  POKE BALLS: POKE_BALL x6
+  TMs: TM09 x1, TM39 x1
+  BERRIES: -
+> map
+  CeruleanCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +...N#######....+
+     4 +.....N.@.......+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +...N...D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (5, 4) ROCKER
+    (3, 8) YOUNGSTER
+    (3, 3) LASS
+  doors/warps: (7,8)->CERULEAN_CITY; (1,6)->CERULEAN_CITY_POKEMON_CENTER_2F
+[CeruleanCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T01:52:23Z took 1.03s
+$ goto 5 5 | press UP | press A | text 60 | goto 4 8 | press LEFT | goto 7 8 | walk DOWN 1 | frames 60 | look | map
+> goto 5 5
+  at (5,5)
+> press UP
+  frame=629695
+> press A
+  frame=629711
+> text 60
+  -> free to move
+> goto 4 8
+  at (5,8), facing LEFT toward (4,8) (press A to talk or read)
+> press LEFT
+  frame=629800
+> goto 7 8
+  went through (walking DOWN): now in CeruleanCity (22,19)
+> walk DOWN 1
+  at (22,20), moved 1 of 1
+> frames 60
+  frame=630074
+> look
+  CeruleanCity (22,20) facing DOWN; free to move
+         1         2         3      
+       89012345678901234567890123456
+    11 ##D######D####......##D####..
+    12 ......................N...#..
+    13 ..........................#..
+    14 ..........................#..
+    15 .....#######..............#..
+    16 ...vv############.........#..
+    17 .....##D#########.........#..
+    18 ............#####vvv#######..
+    19 ............##D##...#######..
+    20 ..............@.....#######vv
+    21 ...................S..#D#....
+    22 ........N.................N..
+    23 .N...........................
+    24 ....####.....................
+    25 ...S####....S................
+    26 ...S####.....###############.
+    27 ...S####.....###############.
+    28 ...S#DD#.....##D#####D######.
+    29 .............................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (30, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 22) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (26, 31) SLOWBRO
+    (27, 31) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+> map
+  CeruleanCity (22,20) facing DOWN; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++    +++++ +++ +++ +++++++++++++++++++
+     0 +################~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     1 +################~~~~~#...#vvv#~~~~~~~~~~~~~~~~~~+
+     2 +####~~~~~~~~~~~~~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     3 +####~~~~~~~~~~~~~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     4 +####~~~~~~~~~~~~~~~~~#...#...###################+
+     5 +####~~~###############...#...#.........#########+
+     6 +####~~~#.............#...#...#...N.....#########+
+     7 +####~~~#..........S..#...#...#.........#########+
+     8 +####~~~##.D.##########.......#.D.##...##########+
+     9 +####~~~###############......#######...##########+
+    10  ####~~~###############......#######...########## 
+    11  ####~~~###D######D####......##D####......#######+
+    12  #D##~~~#......................N...#......####### 
+    13 +.N..~~~#..........................#......####### 
+    14 +....~~~#..........................#......####### 
+    15  ....~~~#.....#######..............#......####### 
+    16 +~~~~~~~#...vv############.........#......#......+
+    17 +~~~~~~~#.....##D#########.........#......####### 
+    18 +~~~~~~~#............#####vvv#######.............+
+    19  ########............##D##...#######.............+
+    20 +......................@.....#######vvv#..####### 
+    21 +...........................S..#D#.....#..#......+
+    22 +................N.................N...#..####### 
+    23  #######..N............................#..####### 
+    24  #######.....####......................#..####### 
+    25  #######....S####....S.................#..####### 
+    26  #######....S####.....###############..#..####### 
+    27  #######....S####.....###############..#..####### 
+    28  #######....S#DD#.....##D#####D######..#..####### 
+    29  #######...............................#..####### 
+    30 +#######.....N.........................#..#######+
+    31 +#######...................NN..........#..#######+
+    32 +###################S######N############..#######+
+    33 +#######..................................#######+
+    34 +#######..................................#######+
+    35 +###############....#........#....###############+
+    36 +###############....#vvvvvvvv#....###############+
+    37 +###############....#........#....###############+
+    38 +###############....#........#....###############+
+    39 +###############....#........#....###############+
+    40 +               ++++ ++++++++ ++++               +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (30, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 22) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (26, 31) SLOWBRO
+    (27, 31) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (22,20) facing DOWN; free to move]
+
+### 2026-12-23T01:52:27Z took 1.39s
+$ travel 23 1 | look
+> travel 23 1
+  stopped at (22, 6): a script or conversation started (use text): GARY: Yo! RIVER! / You’re still struggling along back here? / I’m doing great! I caught a bunch of strong and smart POKéMON! / Here, let me see what you caught, RIVER!
+> look
+  CeruleanCity (22,6) facing UP; script or conversation running (use text)
+         1         2         3      
+       89012345678901234567890123456
+    -1 ++++    +++++ +++ +++ +++++++
+     0 ########~~~~~#...#...#~~~~~~~
+     1 ########~~~~~#...#vvv#~~~~~~~
+     2 ~~~~~~~~~~~~~#...#...#~~~~~~~
+     3 ~~~~~~~~~~~~~#...#...#~~~~~~~
+     4 ~~~~~~~~~~~~~#...#...########
+     5 ##############N..#...#.......
+     6 .............#@..#...#...N...
+     7 ..........S..#...#...#.......
+     8 #.D.##########.......#.D.##..
+     9 ##############......#######..
+    10 ##############......#######..
+    11 ##D######D####......##D####..
+    12 ......................N...#..
+    13 ..........................#..
+    14 ..........................#..
+    15 .....#######..............#..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (30, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (26, 31) SLOWBRO
+    (27, 31) LASS
+    (34, 22) YOUNGSTER
+    (22, 5) BLUE
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+  text: GARY: Yo! RIVER! / You’re still struggling along back here? / I’m doing great! I caught a bunch of strong and smart POKéMON! / Here, let me see what you caught, RIVER!
+[CeruleanCity (22,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T01:52:30Z took 2.06s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "GARY: Yo! RIVER! / You’re still struggling along back here? / I’m doing great! I caught a bunch of strong and smart POKéMON! / Here, let me see what you caught, RIVER!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 632111
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv22 hp 61/61 
+    foe: PIDGEOTTO lv17 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv22 61/61 
+    party 2: SPEAROW lv9 26/26 
+    last text: What will WARTORTLE do?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:34Z took 2.70s
+$ auto 2 | b
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe PIDGEOTTO used SAND-ATTACK!
+  WARTORTLE’s accuracy fell!
+  -> menu; you WARTORTLE 61/61 , foe: PIDGEOTTO lv17 HP bar 19/48 
+  Foe PIDGEOTTO used QUICK ATTACK!
+  WARTORTLE used WATER PULSE!
+  Foe PIDGEOTTO fainted! /
+  WARTORTLE gained 411 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 23! /
+  RIVAL GARY is about to use BULBASAUR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: PIDGEOTTO lv17 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use BULBASAUR. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
