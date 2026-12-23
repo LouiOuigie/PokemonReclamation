@@ -180,3 +180,14 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 351-353m: HESITATION: Cianwood Gym boulder puzzle. Pushed the middle one and jammed it, 4-5 resets. Working: stand left, push left boulder up; down, right 2, push right boulder up; up 1, push middle left; go up the middle.
 - 354-356m: BEAT CHUCK first try: STORMBADGE. Pidgeot did almost all; Bayleef fainted chipping Poliwrath. Saved in Gym 356m. STOPPED (assignment complete). Party: Pidgeot37, Bayleef30 (fainted), Graveler37, Poliwag9, Togepi6. 3 Hyper Potions.
 - Next idea: Chuck's wife outside gives FLY (FAQ); then Jasmine again (up to 2 tries) with Pidgeot, or Mahogany route.
+
+## Part 16
+- 356m: Start in Cianwood Gym. Goal: next badge -> Jasmine (clue: FAQ, earlier notes). Chuck's wife outside gave HM02 FLY; taught Pidgeot over Gust.
+- 358-362m: Flew to Olivine, then Ecruteak. Wanted a Magnemite (my notes: Route 38) as a Skarmory answer. HESITATION: gatehouse hidden; then Route 38 bush rows kept me out of the grass. Gave up after ~3 min. TM Case showed only HMs.
+- 363m: Bought Hyper Potions. Sand-Attack plan failed: Skarmory has Keen Eye.
+- 371m: LOSS 1 to Jasmine. Fly + X Attack + potions beat Skarmory. A 5th Pokemon I had not seen, SCIZOR, swept me.
+- 376m: LOSS 2. New plan worked: Graveler with 3 Defense Curls. Lost with Steelix nearly down; I picked STRENGTH instead of MAGNITUDE (cursor resets on a new send-out).
+- 381m: LOSS 3. Omastar down; Skarmory outlasted Graveler's Rock Throw PP (15). No revives, few potions.
+- STOPPED (three losses in a row). Standing healed in a Pokemon Center (Olivine). Graveler38, Pidgeot37, Bayleef32 (not yet evolved), Poliwag9, Togepi6. ~3 Hyper Potions. Last save: in Jasmine's Gym just before loss 3 (~376m). Did not save after it, no reset.
+- Jasmine seen: Magneton39, Omastar40, Skarmory39, Scizor41, Steelix42. Her order after Magneton/Omastar varies and she switches.
+- Next idea: don't just retry. Raise Bayleef/Graveler several levels, get a Fire type for Scizor/Skarmory, earn money, buy potions + revives (Ecruteak mart sells Revive).
