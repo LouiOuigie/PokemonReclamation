@@ -1,4 +1,5 @@
 # Notes (session clover)
+(Part 6 is at the bottom.)
 Prior knowledge of this particular game's story: nothing beyond the briefing. (General knowledge of Pokemon Johto geography: Route 45 leads down from Blackthorn to Route 46 and Route 29, then New Bark.)
 
 ## Log

@@ -21,3 +21,6 @@ Prior knowledge of this game's story: nothing beyond the briefing and Part 1 not
 - 16 min: party healed after loss. No held items, no REVIVE, BERRY POUCH empty, FLY "can't use that here". No way to a shop seen.
 - Item balls seen behind thin walls, couldn't reach. Note on wall east of start still unread. Pads lead to M (MAX room), Voltorb room, ball room.
 - TRY 1 LOST (about 21 min). NOCTOWL HYPNOSIS slept LAPRAS; SUDOWOODO LOW KICK did ~40%. Surprise: "LAPRAS looked over at DEBUG..." (my name?) and later LAPRAS seemed to skip an attack. Think old team may remember me.
+- After try 1: bag 2 HYPER POTION, 2 FULL RESTORE (used one stayed used). Got TM46 from a ball in a pad room; other balls unreachable.
+- TRY 2 LOST (25 min). HYPNOSIS missed, ICE BEAM took most of NOCTOWL's HP; HYPER POTION; ICE BEAM then KO'd it. SURF KO'd PILOSWINE and SUDOWOODO, THUNDERBOLT KO'd GYARADOS. No "DEBUG" message seen this time.
+- STOPPED at 26 min: two tries used (3 losses to MAX in total). Walking freely in the hideout. Not saved, not reset.

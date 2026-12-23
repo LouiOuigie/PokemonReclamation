@@ -28,3 +28,9 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, six JOHTO badges; GYAR
 - 47-50 min: (second A on the door entered both passwords) beat the executive in GIOVANNI's office; MURKROW: "HAIL GIOVANNI". -> the other locked door downstairs (guess: generator).
 - 52-54 min: password opened it; tag battle with LANCE vs TEAM ROCKET EXECUTIVE won.
 - 54 min: LANCE: the machine causing it is stopped from transmitting. Trouble settled. STOPPED here (inside the base, generator room). Not saved by me.
+
+## Part 3
+Known story: ex-KANTO Champion, lost team to TEAM ROCKET, restarted in JOHTO, six badges; just stopped the ROCKET machine under MAHOGANY with LANCE. (I also know the GSC plot generally: next is MAHOGANY gym PRYCE (ice), then Radio Tower takeover in GOLDENROD. Hack may differ; will note real clues.)
+- Start (54 min). Goal: leave base, get 7th badge. Clue: assignment + journal.
+- 55 min: surprise, the generator room was NOT finished: 3 ELECTRODEs left (LANCE: "Leave this side to me"). No line said "defeat them". Self-destructs fainted PIDGEOT, TYPHLOSION, GYARADOS. The walls around them took fiddling.
+- 58 min: LANCE: signal stopped, gave HM09 WHIRLPOOL, "your old team is out there". Named NO next goal. Comes from my knowledge: MAHOGANY GYM next. Now finding the way out.
