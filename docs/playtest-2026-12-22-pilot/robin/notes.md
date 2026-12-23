@@ -12,3 +12,7 @@ Prior knowledge of this game's story: nothing beyond the assignment brief (I kno
 - 4-6 min: Three grunts, easy. Surprise (my error): the battle cursor resets to TACKLE each battle, so I used TACKLE where I meant EMBER.
 - 6-7 min: MAX, the boss, has my CHARIZARD, "BLAZE", Lv74. Each of my three fell to one FLAMETHROWER. Loss looked scripted (no blackout penalty seen, story went on). "Your old team doesn't even hold back for you." Rockets left with the tails. That stung; I want it back.
 - Woke in Azalea Pokemon Center, healed.
+- 8 min: Found GYM (west of Center). Guide: bugs don't like fire.
+- 9-10 min: Hesitated over the gym floor layout (holes, trainers blocking lanes); found the way by trial and error. Trainer says "You saved all the SLOWPOKE?"
+- 10-11 min: Beat BUGSY with Quilava only (Butterfree 18, Pineco 18, Scyther 21). Quilava paralyzed, ended 15/61, now Lv21; swapped TACKLE for QUICK ATTACK.
+- 12 min: HIVEBADGE obtained. STOP. Game not saved by me. Party Quilava 21 (PAR, 15/61), Pidgeotto 18, Mareep 16. Screenshot robin-151148.
