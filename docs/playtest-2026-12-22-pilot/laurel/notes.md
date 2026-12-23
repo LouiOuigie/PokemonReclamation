@@ -117,3 +117,32 @@
 - Boxed: BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
 - Money 40976. Hyper Potion x8, Super Potion x2, Potion, X Attack, Awakening, Ether, Poke Ball x3, TM23, TM30, TM45, HM01, HM03, HM05, Good Rod.
 - Next: ask around Olivine for STRENGTH (cafe at (7,21); MEMORY of Johto games) and go back to CHUCK in Cianwood; or LAKE OF RAGE (Gyarados swarm, Mahogany) via Route 42 east of Ecruteak. Buy balls; catch a flyer/Electric for variety; Bill's Goldenrod gift still not collected.
+
+## Part 8
+- 83: Direction: Goldenrod Radio Tower (radio broadcast, from Part 7). Taught GYARADOS ICE BEAM (forgot Tackle).
+- 84: Collected BILL's gift: EEVEE (went to BOX2; ELM says it may evolve in new ways).
+- 85: Tower 5F fake director -> BASEMENT KEY (real director in Underground warehouse).
+- 86-87: ZUBAT -> Wing Attack, evolved to GOLBAT 22. Nugget at Underground (1,24). Key door at (13,8).
+- 89: LOSS to SILVER in the switch rooms (no Revive owned). Bought 12 Hyper Potions at Olivine Mart; rematch WON (Gyarados>Sneasel, Graveler Magnitude one-shots Magneton, Meganium>Feraligatr, Ampharos>Golbat/Kadabra).
+- 92: Switches ON in order 3, 2, 1 (MEMORY of Johto games) opened the way. 95: Director gave KEYCARD ("open the shutters on 3F"). TM35 FLAMETHROWER in warehouse; warehouse stairs (17,2) lead to Dept Store 1F.
+- 96: LOSS to EXECUTIVE MAX (Radio Tower 5F). Rematch WON: Ampharos sets LIGHT SCREEN vs Golbat; Meganium Body Slam paralyzes Nidoking (it knows Thunderbolt/EQ/Megahorn/Sludge Bomb); Gyarados Surf finishes. Then Muk, Golbat, Mightyena, Houndoom (Sitrus + Hyper Potion). GYARADOS 40 learned HYDRO PUMP (forgot Flail).
+- 98: Radio Tower FREED. Got CLEAR BELL, SILVER WING. Director: "something is going on at the TIN TOWER" (Ecruteak). Silver Wing: Whirl Islands off Cianwood (Route 41).
+- 99: Bought 15 Hyper Potions (Mahogany Mart, `buy HYPER_POTION N` facing left at 4,3). Went for Blackthorn: Route 44 east -> Ice Path.
+- 101-107: STUCK in Ice Path B2F (details below). Walked out, healed, saved in Mahogany. No 8th badge.
+
+### Ice Path (what worked)
+- 1F from Route 44: goto 14 18; walk right, down, right, down, right (1 each, frames 40-60 between) -> (21,24). travel 16 15; walk up, left, up, left, down, left, up, left, down, right, down, right -> (17,9). travel 38 6 -> B1F.
+- 1F way out: from (38,6) travel 17 10; walk left, down, right, down; travel 21 24; walk left, up, left, up, left; travel 5 20.
+- 1F exit to Blackthorn (37,28) is reached from ladder (38,14) by jumping the ledges, so it needs the basement route.
+- B1F: talk to a boulder for Strength, then walk into it. A boulder pushed into a hole appears on B2F at the SAME coordinates (checked with (13,14)). Holes: (12,3),(5,8),(6,13),(13,14); falling in lands you at (12,5),(5,7),(5,13),(13,13). Unpushed boulders reset when you leave the floor.
+- B2F goal is the ladder (10,12). CONCLUSION (worked out, not tried): one boulder in hole (5,8) is enough: then fall through (6,13), walk UP (stops 5,9), walk RIGHT (to 9,9), walk to (10,12). I could not find how to push a boulder into (5,8); that is the thing to solve.
+  - (8,9) boulder: from (9,10) side push it left to (6,9) (first push (9,10) boulder right from (8,10)); from (6,10) push up; problem is it then blocks column 6. It would need to reach (5,7) and be pushed down from (5,6).
+- B1F boulder into (13,14) (does not help): push (12,8) down from (12,7) to open the right side; (18,8) right once, down to row 13, left to col 16, down to row 14, left into hole.
+- Way back up from B2F: from anywhere on the ice, slide to (19,15), walk up to (19,4), goto 18 2.
+
+## Where things stand (end of Part 8, clock 107, saved in Mahogany Center, healed)
+- Party: AMPHAROS42 (lead; Light Screen mattered vs MAX), GYARADOS40 (carry: Surf/Ice Beam/Hydro Pump), MEGANIUM39 (starter), GRAVELER35 (Strength, Magnitude), PIDGEOTTO33 (Fly; evolves 36), GOLBAT26 (evolved this part; still training).
+- Why unchanged: all six earn their place; no new catches (only ran from Ice Path wilds: Delibird, Swinub, Golbat).
+- Boxed: RED GYARADOS42, EEVEE (new), TOGEPI, BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
+- Money 56736. Hyper Potion x18, Ether, X Attack, Awakening, Nugget (sell), Great Ball x12, Poke Ball x3, Ultra Ball, TM01, TM23, TM30, TM35 Flamethrower, TM45, HM09, Clear Bell, Silver Wing.
+- Next: solve the Ice Path boulder for (5,8) -> Blackthorn gym (dragons; Ice Beam on Gyarados; Clair from MEMORY). Or check TIN TOWER in Ecruteak (Director's clue) first: it may be worth doing for the collector.

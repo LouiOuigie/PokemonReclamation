@@ -113,3 +113,20 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Bag: Super Potion x4, Revive x3, Full Heal x3, Awakening x3, Master Ball, Poke Ball x1, Moon Stone, Fresh Water, TM04, Card Key.
 - Next (no clue heard yet; FireRed memory): Blaine on Cinnabar is 7th. Needs Surf (Safari Zone secret house, West area) and Strength (give Gold Teeth to Warden). Surf south from Pallet or Fuchsia's Route 19. Buy Super Potions first. Underlevelled: Snorlax, Fearow, Diglett.
 - Tool quirks: `goto` often reports "no way"/"person in the way" around terraces (Safari), card-key doors and warp pads; short `walk` legs work. In Safari terraces, look at shots for the stairs.
+
+## Part 8
+108m: Saffron. No in-game clue pointed onward that I heard; headed for Surf from FireRed memory. Bought 10 Hyper Potions.
+110m: Route 16: cut tree (41,11), house (10,5) -> HM02 FLY (FireRed memory). Taught Fearow over Growl.
+110-117m: Safari Zone (Fly to Fuchsia). Got HM03 SURF, GOLD TEETH, TM32. Taught Surf to Blastoise over Withdraw. Warden -> HM04 STRENGTH (not taught).
+  Route (first run failed on step limit): Center (43,15) -> East: stairs via (30,28),(36,24),(30,24),(30,26),(24,24), walk up to (24,9), right to (33,9), left 1, down 5, right 3, up 7, right 3, then (9,9) west -> North: (38,28), (30,25), up 4, left 7, down 8, (10,33) door -> West, secret house (12,7).
+118m: Flew to Pallet, surfed south to Cinnabar. Gym door locked; townsperson: Pokemon Mansion.
+119-122m: Mansion: 2F statue (2,16) OFF, go (9,3) -> 3F, statue (12,5), drop through (19,18) to 1F, stairs (25,27). B1F: statue (24,29), back east and north, statue (27,5), SECRET KEY ball at (5,7). Dug out.
+122m: Cinnabar quiz answers: yes, no, no, no, yes, no.
+123m: Beat Blaine with Blastoise Surf (7th, VOLCANOBADGE, TM38 Fire Blast). Declined Bill's One Island trip (he waits in the Cinnabar Center). Healed + saved. STOPPED: assignment done. No losses (Diglett fainted once to Electrode Selfdestruct).
+
+### Handover (end of Part 8)
+- Saved inside Cinnabar Island Pokemon Center. Badges 7. Money 36866.
+- Party: Blastoise Lv44 (Dig, Water Pulse, Bite, Surf; anchor), Fearow Lv26 (Peck, Fly, Pursuit, Fury Attack), Kadabra Lv37 (Psybeam, Psychic, Recover, Flash; second attacker), Diglett Lv21 (Fury Swipes, Cut, Magnitude, Dig; Cut, electric immunity), Rattata Lv4 (filler, swap it), Snorlax Lv31 (Headbutt, Yawn, Rest, Snore; bulk).
+- Bag: Hyper Potion x9, Super Potion x4, Max Potion, Full Restore, Elixir, Revive x3, Full Heal x3, Awakening x3, Master Ball, Poke Ball x1, Moon Stone; HM01-05, TMs incl. TM38; Secret Key, Card Key.
+- Next (no clue heard yet; FireRed memory): talk to Bill in the Center (Sevii detour), then 8th gym in Viridian (Giovanni, Ground: Surf is strong). Then Victory Road needs Strength (teach HM04, Snorlax fits). Level Fearow, Diglett, Snorlax first; they lag badly.
+- Tool quirks: `walk`/`travel` stop on Safari/wild battles; `travel` can't plan across Safari or Mansion elevation/gates (go leg by leg). START menu remembers its cursor, so check with a shot. `press START` during a battle message opened the bag once (press B).
