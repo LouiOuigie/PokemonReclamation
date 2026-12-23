@@ -327,6 +327,29 @@ You can leap a gap only from the side with the **golden edge**, so many paths go
 
 </details>
 
+### I'm lost in Union Cave.
+
+<details>
+<summary>Show me the way from Route 32 to Azalea Town</summary>
+
+1. From the entrance, go left along the top, then around the west side of the water to the hiker in the middle.
+2. From the hiker, go **right**, then down the narrow corridor on the east side.
+3. Where the cave widens, go **left**, all the way to the west side, and down.
+4. At the bottom, go right to the far end, then down to Route 33. Azalea Town is to the west.
+
+You don't need the ladders.
+
+</details>
+
+### I can't get back down the Olivine Lighthouse.
+
+<details>
+<summary>Show me the way down</summary>
+
+Jump. The holes on the **right side** are the way down, and the fall doesn't hurt. On the top floor, step into the hole there. On each floor you land on, walk two steps down into the next one, until you reach the ground floor.
+
+</details>
+
 ### I'm lost in the Ice Path.
 
 On ice you slide until something stops you, so look for the rock that will stop you where you want to go. Look for ladders, not doors. Below the first floor you need **STRENGTH**.
@@ -349,6 +372,29 @@ Push a boulder into a hole and it lands on the floor below. There it stops you w
 There are four boulders and four holes. Push **all four** down before you take the ladder. Each boulder can reach only **one** of the holes, so if one won't go where you want, try another hole.
 
 A boulder goes back to where it started if you leave the floor, or just walk far enough away. That helps when one is stuck, but finish pushing one before you go looking for the next. Boulders that have fallen stay down.
+
+</details>
+
+<details>
+<summary>Show me where to push each boulder</summary>
+
+![The boulder floor, with a numbered line from each boulder to its hole](ice-path-boulders.png)
+
+Dark places are walls and rocks, bright ones are floor. **START** is the ladder you came down. Press **A** at a boulder to use Strength, then push them in this order:
+
+1. **Boulder 1:** right 1, down 3, up 1, left 5, down 1, right 1. To reach it, go up the west side, across the top, and down in the middle.
+2. **Boulder 2:** left 2, up 3, down 1, left 1, down 1.
+3. **Boulder 3:** right 1, down 5, left 3, down 1, left 3. To reach it, walk along the very bottom and up the east side. Go no further right than the line shows: against the east wall it's stuck.
+4. **Boulder 4:** up 2, left 1, up 2, right 2, up 1, left 1.
+
+Then take the ladder marked **WAY ON**.
+
+</details>
+
+<details>
+<summary>Show me the last stretch, back on the first floor</summary>
+
+You don't need another ladder. From the one you came up, go right and hop down the ledge to the south. You slide a little. Then keep to the right and walk down to the exit.
 
 </details>
 
