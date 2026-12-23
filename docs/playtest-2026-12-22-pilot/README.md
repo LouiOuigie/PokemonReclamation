@@ -119,9 +119,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `wren`, second part | Trained in the Goldenrod Underground, Route 35 and National Park, 15 Super Potions -> Whitney | Three more losses in 10 min; her Miltank survived the first with 1 of 48 bar units. Quilava 27, Makuhita 23, Weepinbell 22, Drowzee 19, Togepi 5; money 0. `wren/end-8/`. Now allowed up to 25 min to train or change its team |
 | `laurel` | Summons with Chikorita, route-finder, plays as a collector -> first new badge | Zephyr Badge in 15 min, second try: Pidgey 14, Geodude 12, Chikorita 10, Butterfree 10, Zubat 6, Spinarak 5. `laurel/end/` |
 | `laurel`, second part | Zephyr Badge save, a fresh player -> next badge | Hive Badge in 12 min, second try against Bugsy: Pidgeotto 19, Bayleef 19, Geodude 16, Butterfree 14, Zubat 9, Egg. `laurel/end-3/` |
+| `alder` | Ice Path from its second floor (`juniper`'s save, walked down by the route-finder), blind | Out of ideas on the boulder floors after 18 min, 0 losses. `alder/end/` |
 | `aspen` | Summons, collector | Stopped after 2 min: the play tool chose Cyndaquil for it (`tool-faults/text-first-question/`). Replaced by `laurel` |
 
 - **Three of three blind players have stopped on Ice Path's first floor**, after 12, 13 and 14 minutes. The supervisor's route-finder reached the B1F ladder from where `sorrel` and `juniper` stopped, so they were not trapped (`spruce` not tested). A rough model of the floor needs about 12 slides from `juniper`'s spot.
+- **`alder` worked out the idea but not the solution.** After about 5 min it concluded that B1F's boulders must drop through the holes to stop your slides on the ice below. It then could not get a boulder to a hole through the rocks. It wanted a line linking boulders to holes, a hint which goes where, and rocks that look less like floor. It fell through a hole by surprise, and nothing trapped it.
 - `juniper` and `spruce` both say part of the trouble was their own play: several tiles per move, from still screenshots.
 - All three wanted someone in Mahogany to say where to go next. `juniper` was also misled by "Are you off to see the GYARADOS rampage at the LAKE?", which is said at any point in the story: `MahoganyTown_EventScript_Gramps` checks nothing.
 - Elm offers to heal and does not: `game-faults/elm-does-not-heal/`, found by `laurel`.

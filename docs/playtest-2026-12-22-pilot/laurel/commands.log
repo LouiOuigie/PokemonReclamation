@@ -15967,3 +15967,1551 @@ $ travel 4 15 | travel 18 18 | goto 7 4 | press A | text 60 | save | state | bag
   .reclamation/emu/laurel/shots/laurel-1797995974482.png
 [AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move]
 
+### 2026-12-23T03:20:13Z took 0.39s
+$ look | state | bag | map
+> look
+  AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +.......@.......+
+     5 +............N..+
+     6 +#.........N##..+
+     7 +....N......##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) FISHER
+    (10, 6) SCIENTIST
+  doors/warps: (7,8)->AZALEA_TOWN
+> state
+  frame 591683  overworld
+  map AzaleaTown_PokemonCenter_1F (43.24)  x 7 y 4  money 8300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    PIDGEOTTO    lv 19  hp 53/53       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 16  hp 40/40       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 19  hp 57/57       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM05 x1, TM47 x1
+  BERRIES: -
+> map
+  AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +.......@.......+
+     5 +............N..+
+     6 +#.........N##..+
+     7 +....N......##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) FISHER
+    (10, 6) SCIENTIST
+  doors/warps: (7,8)->AZALEA_TOWN
+[AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:20:16Z took 0.59s
+$ goto 7 8 | walk down 1 | map
+> goto 7 8
+  went through (walking DOWN): now in AzaleaTown (18,18)
+> walk down 1
+  at (18,19), moved 1 of 1
+> map
+  AzaleaTown (18,19) facing DOWN; free to move
+        0         1         2         3         4    
+        012345678901234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++
+     0 +############################################+
+     1 +############################################+
+     2 +####....................................####+
+     3 +####........S...................#####...####+
+     4 +####............................#####...####+
+     5 +####..######........####........##D##...####+
+     6 +####...#####........####.......S.....S..####+
+     7 +####..##D##S........##D#................####+
+     8 +####....................................####+
+     9 +####................S...N...............####+
+    10 +###.....................................#### 
+    11 +###..S..................................#### 
+    12 +##......................................#### 
+    13 +##D.........N...........................#### 
+    14 +###.....................................#### 
+    15 +###.............#####...................#### 
+    16 +####............#####.....######........#### 
+    17 +####..######....#####......#####........#### 
+    18 +####..######....##D##.....##D###.S..........+
+    19 +####..######......@.........................+
+    20 +####.S..#D#...........N.................#### 
+    21 +####....................................#### 
+    22 +####....................................#### 
+    23 +####....................................#### 
+    24 +############################################+
+    25 +############################################+
+    26 ++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 9) OLD_MAN_2
+    (22, 20) WOMAN_1
+    (12, 13) YOUNGSTER
+  doors/warps: (18,18)->AZALEA_TOWN_POKEMON_CENTER_1F; (28,18)->AZALEA_TOWN_CHARCOAL_KILN; (22,7)->AZALEA_TOWN_MART; (8,7)->AZALEA_TOWN_KURTS_HOUSE; (9,20)->AZALEA_TOWN_GYM; (34,5)->SLOWPOKE_WELL_B1F; (2,13)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (20,9) (11,7) (33,18) (5,11) (31,6) (5,20) (12,3) (37,6)
+  connections: right->ROUTE33
+[AzaleaTown (18,19) facing DOWN; free to move]
+
+### 2026-12-23T03:20:21Z took 3.32s
+$ teach TM47 PIDGEOTTO GUST | goto 3 13 | text 40 | look
+> teach TM47 PIDGEOTTO GUST
+  chose party member 1: PIDGEOTTO lv19
+  -> PIDGEOTTO now knows AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+> goto 3 13
+  stopped at (3, 13): a script or conversation started (use text): EXIT
+> text 40
+  "EXIT"
+  "SILVER: …Tell me something. / Is it true that TEAM ROCKET is back? / What? You went down that WELL after them? You? / Quit lying. Somebody who lets his POKéMON get stolen couldn’t scare off anyone. / Show me how weak you really are!"
+  -> a menu or scene opened (look at a shot)
+> look
+  AzaleaTown (3,13) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+        0         1       
+        012345678901234567
+     4 +####..............
+     5 +####..######......
+     6 +####...#####......
+     7 +####..##D##S......
+     8 +####..............
+     9 +####..............
+    10 +###...............
+    11 +###..S............
+    12 +##................
+    13 +##D@N........N....
+    14 +###...............
+    15 +###.............##
+    16 +####............##
+    17 +####..######....##
+    18 +####..######....##
+    19 +####..######......
+    20 +####.S..#D#.......
+    21 +####..............
+    22 +####..............
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 13) SILVER
+    (24, 9) OLD_MAN_2
+    (22, 20) WOMAN_1
+    (13, 13) YOUNGSTER
+  doors/warps: (18,18)->AZALEA_TOWN_POKEMON_CENTER_1F; (28,18)->AZALEA_TOWN_CHARCOAL_KILN; (22,7)->AZALEA_TOWN_MART; (8,7)->AZALEA_TOWN_KURTS_HOUSE; (9,20)->AZALEA_TOWN_GYM; (34,5)->SLOWPOKE_WELL_B1F; (2,13)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (20,9) (11,7) (33,18) (5,11) (31,6) (5,20) (12,3) (37,6)
+  connections: right->ROUTE33
+  text: SILVER: …Tell me something. / Is it true that TEAM ROCKET is back? / What? You went down that WELL after them? You? / Quit lying. Somebody who lets his POKéMON get stolen couldn’t scare off anyone. / Show me how weak you really are!
+[AzaleaTown (3,13) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:20:23Z took 1.02s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 595505
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv19 hp 53/53 
+    foe: GASTLY lv16 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv19 53/53 
+    party 2: GEODUDE lv16 40/40 
+    party 3: BAYLEEF lv19 57/57 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[AzaleaTown (3,13) facing RIGHT; battle]
+
+### 2026-12-23T03:20:26Z took 1.39s
+$ auto 1 | b
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on PIDGEOTTO!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 325 EXP. Points! /
+  PKMN TRAINER SILVER is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv19 hp 53/53 
+    foe: GASTLY lv16 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv19 53/53 
+    party 2: GEODUDE lv16 40/40 
+    party 3: BAYLEEF lv19 57/57 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: PKMN TRAINER SILVER is about to use ZUBAT. / Will DEBUG change POKéMON?
+[AzaleaTown (3,13) facing RIGHT; battle]
+
+### 2026-12-23T03:20:29Z took 0.94s
+$ switch GEODUDE | b
+> switch GEODUDE
+  GASTLY♂
+  PIDGEOTTO, good! Come back!
+  Go! GEODUDE!
+  GEODUDE♂
+  PKMN TRAINER SILVER sent out ZUBAT!
+  ZUBAT♂
+  -> menu; out now: GEODUDE 40/40
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv16 hp 40/40 
+    foe: ZUBAT lv18 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv19 53/53 
+    party 2: GEODUDE lv16 40/40 
+    party 3: BAYLEEF lv19 57/57 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[AzaleaTown (3,13) facing RIGHT; battle]
+
+### 2026-12-23T03:20:31Z took 1.44s
+$ auto 4 | b
+> auto 4
+  Foe ZUBAT used SUPERSONIC!
+  Foe ZUBAT’s attack missed!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 40/40 , foe: ZUBAT lv18 HP bar 4/48 
+  Foe ZUBAT used BITE!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  GEODUDE gained 207 EXP. Points! /
+  PKMN TRAINER SILVER is about to use CROCONAW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv16 hp 29/40 
+    foe: ZUBAT lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv19 53/53 
+    party 2: GEODUDE lv16 29/40 
+    party 3: BAYLEEF lv19 57/57 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: PKMN TRAINER SILVER is about to use CROCONAW. / Will DEBUG change POKéMON?
+[AzaleaTown (3,13) facing RIGHT; battle]
+
+### 2026-12-23T03:20:33Z took 1.20s
+$ switch BAYLEEF | b
+> switch BAYLEEF
+  ZUBAT♂
+  GEODUDE, good! Come back!
+  Go! BAYLEEF!
+  BBAYLEEF!
+  BAYLEEF♂
+  PKMN TRAINER SILVER sent out CROCONAW!
+  CROCONAW♂
+  -> menu; out now: BAYLEEF 57/57
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv19 hp 57/57 
+    foe: CROCONAW lv20 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 53/53 
+    party 2: GEODUDE lv16 29/40 
+    party 3: BAYLEEF lv19 57/57 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown (3,13) facing RIGHT; battle]
+
+### 2026-12-23T03:20:37Z took 2.45s
+$ auto 3 | b
+> auto 3
+  Foe CROCONAW used LEER!
+  BAYLEEF’s DEFENSE fell!
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  -> menu; you BAYLEEF 57/57 , foe: CROCONAW lv20 HP bar 20/48 
+  Foe CROCONAW used SCRATCH!
+  BAYLEEF used RAZOR LEAF!
+  A critical hit!
+  It’s super effective!
+  Foe CROCONAW fainted! /
+  BAYLEEF gained 612 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 20! /
+  Player defeated PKMN TRAINER SILVER! /
+  …Humph! Useless POKéMON!
+  DEBUG got ¥1200 for winning! /
+  -> battle over; a script is running (use text): SILVER: I hate the weak. / POKéMON, TRAINERS, it makes no difference. I’m going to be strong and wipe out the weak. / That goes for TEAM ROCKET too. T
+> b
+  not in a battle
+[AzaleaTown (3,13) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:20:39Z took 0.98s
+$ text 60 | state | goto 2 13 | map
+> text 60
+  "SILVER: I hate the weak. / POKéMON, TRAINERS, it makes no difference. I’m going to be strong and wipe out the weak. / That goes for TEAM ROCKET too. They act big in a gang, but alone they’re nothing. / Stay out of my way. A weakling like you is only a distraction."
+  -> free to move
+> state
+  frame 602449  overworld
+  map AzaleaTown (43.23)  x 3 y 13  money 9500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    PIDGEOTTO    lv 19  hp 53/53       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 16  hp 29/40       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 20  hp 49/59       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> goto 2 13
+  went through (walking LEFT): now in IlexForestAzaleaGate (11,5)
+> map
+  IlexForestAzaleaGate (11,5) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +##....N....##+
+     3 +#N#########.#+
+     4 +#...........#+
+     5 +#D.........@#+
+     6 +#...........#+
+     7 +#.#########.#+
+     8 +##.........##+
+     9 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) POLICEMAN
+    (1, 3) OLD_WOMAN
+  doors/warps: (1,5)->ILEX_FOREST; (11,5)->AZALEA_TOWN
+[IlexForestAzaleaGate (11,5) facing LEFT; free to move]
+
+### 2026-12-23T03:20:42Z took 0.97s
+$ lead ZUBAT | goto 1 5 | map
+> lead ZUBAT
+  party now: ZUBAT, GEODUDE, BAYLEEF, PIDGEOTTO, BUTTERFREE, TOGEPI
+> goto 1 5
+  went through (walking LEFT): now in IlexForest (5,44)
+> map
+  IlexForest (5,44) facing LEFT; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######.#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,.,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####N,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.@############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 33) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (5,44) facing LEFT; free to move]
+
+### 2026-12-23T03:20:45Z took 1.59s
+$ travel 9 31 | walk up 1 | press A | text 60 | look
+> travel 9 31
+  ran from KAKUNA lv15: -> menu
+  -> could not run; the battle is yours (b shows it)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> press A
+  frame=604591
+> text 60
+  -> a battle started (b shows it)
+> look
+  IlexForest (8,31) facing RIGHT; battle
+        0         1         2  
+        01234567890123456789012
+    22 +##.####################
+    23 +##.####################
+    24 +##.######.S.##########,
+    25 +##.######.N.#####.....,
+    26 +##..........#####.####.
+    27 +##########N######.#####
+    28 +##########.#####,,#####
+    29 +##########.#####,,#####
+    30 +####,,,..N.#####,,,,,,,
+    31 +####,,,,@,.#####,.,,,,,
+    32 +####,,####.#####,,#####
+    33 +####,,####.#####N,#####
+    34 +####,,####.#####.#####N
+    35 +##..,,####.#####.#####,
+    36 +##,,######,,,,,,.#####,
+    37 +##,,######,,.,,,.#####,
+    38 +##,,###################
+    39 +##,,###################
+    40 +##,,###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 33) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+  text: EXIT
+[IlexForest (8,31) facing RIGHT; battle]
+
+### 2026-12-23T03:20:46Z took 0.29s
+$ b
+> b
+  WILD battle; battle
+    you: ZUBAT lv9 hp 28/28 
+    foe: KAKUNA lv15 HP bar 48/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+    party 1: ZUBAT lv9 28/28 
+    party 2: GEODUDE lv16 29/40 
+    party 3: BAYLEEF lv20 49/59 
+    party 4: PIDGEOTTO lv19 53/53 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will ZUBAT do?
+[IlexForest (8,31) facing RIGHT; battle]
+
+### 2026-12-23T03:20:48Z took 0.60s
+$ switch PIDGEOTTO | auto 1
+> switch PIDGEOTTO
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[IlexForest (8,31) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:20:49Z took 0.30s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797996049657.png
+[IlexForest (8,31) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:20:52Z took 0.52s
+$ press B | frames 120 | shot
+> press B
+  frame=604871
+> frames 120
+  frame=604991
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797996052860.png
+[IlexForest (8,31) facing RIGHT; battle]
+
+### 2026-12-23T03:20:57Z took 3.17s
+$ switch PIDGEOTTO | auto 1 | b
+> switch PIDGEOTTO
+  KAKUNA♀
+  ZUBAT, that’s enough! Come back!
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  Wild KAKUNA used HARDEN!
+  Wild KAKUNA’s DEFENSE rose!
+  What will PIDGEOTTO do?
+  -> menu; out now: PIDGEOTTO 53/53
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  It’s super effective!
+  Wild KAKUNA used HARDEN!
+  Wild KAKUNA’s DEFENSE rose!
+  -> menu; you PIDGEOTTO 53/53 , foe: KAKUNA lv15 HP bar 18/48 
+  PIDGEOTTO used AERIAL ACE!
+  It’s super effective!
+  Wild KAKUNA fainted! /
+  ZUBAT gained 76 EXP. Points! /
+  PIDGEOTTO gained 76 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[IlexForest (8,31) facing RIGHT; free to move]
+
+### 2026-12-23T03:20:59Z took 0.71s
+$ walk right 1 | travel 9 31 | walk up 1 | press A | text 60 | look
+> walk right 1
+  at (9,31), moved 1 of 1
+> travel 9 31
+  at (9,31)
+> walk up 1
+  at (9,31), moved 0 of 1 (blocked or turned)
+> press A
+  frame=607262
+> text 60
+  "Oh, man… My boss is going to be steaming… / The FARFETCH’D that CUTS trees for charcoal took off on me. / I can’t go looking for it here in the ILEX FOREST. / It’s too big, dark and scary for me…"
+  -> free to move
+> look
+  IlexForest (9,31) facing UP; free to move
+        0         1         2   
+        012345678901234567890123
+    22 +##.#####################
+    23 +##.#####################
+    24 +##.######.S.##########,,
+    25 +##.######.N.#####.....,,
+    26 +##..........#####.####..
+    27 +##########N######.######
+    28 +##########.#####,,######
+    29 +##########.#####,,######
+    30 +####,,,..N.#####,,,,,,,,
+    31 +####,,,,,@.#####,.,,,,,,
+    32 +####,,####.#####,,######
+    33 +####,,####.#####N,######
+    34 +####,,####.#####.#####N,
+    35 +##..,,####.#####.#####,,
+    36 +##,,######,,,,,,.#####,,
+    37 +##,,######,,.,,,.#####,,
+    38 +##,,####################
+    39 +##,,####################
+    40 +##,,####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 33) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (9,31) facing UP; free to move]
+
+### 2026-12-23T03:21:01Z took 0.87s
+$ travel 16 34 | walk up 1 | press A | text 60 | state
+> travel 16 34
+  at (16,34)
+> walk up 1
+  at (16,34), moved 0 of 1 (blocked or turned)
+> press A
+  frame=607768
+> text 60
+  "It’s the missing POKéMON!"
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> state
+  frame 607928  overworld
+  map IlexForest (44.31)  x 16 y 34  money 9500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    GEODUDE      lv 16  hp 29/40       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 20  hp 49/59       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    PIDGEOTTO    lv 19  hp 53/53       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[IlexForest (16,34) facing UP; free to move]
+
+### 2026-12-23T03:21:02Z took 0.32s
+$ map
+> map
+  IlexForest (16,34) facing UP; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######N#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,.,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####@#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 27) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (16,34) facing UP; free to move]
+
+### 2026-12-23T03:21:07Z took 1.63s
+$ travel 17 26 | walk down 1 | press A | text 60 | shot | map
+> travel 17 26
+  ran from METAPOD lv15: -> battle over
+  at (17,26)
+> walk down 1
+  at (17,26), moved 0 of 1 (blocked or turned)
+> press A
+  frame=609060
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797996067189.png
+> map
+  IlexForest (17,26) facing DOWN; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####@####..........##+
+    27 +##########N######.#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,N,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 31) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (17,26) facing DOWN; free to move]
+
+### 2026-12-23T03:21:09Z took 0.53s
+$ travel 17 30 | walk down 1 | press A | text 60 | map
+> travel 17 30
+  at (17,30)
+> walk down 1
+  at (17,30), moved 0 of 1 (blocked or turned)
+> press A
+  frame=609319
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> map
+  IlexForest (17,30) facing DOWN; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######.#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,@,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,.,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,N,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 37) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (17,30) facing DOWN; free to move]
+
+### 2026-12-23T03:21:11Z took 0.72s
+$ travel 12 36 | walk down 1 | press A | text 60 | map
+> travel 12 36
+  at (12,36)
+> walk down 1
+  at (12,36), moved 0 of 1 (blocked or turned)
+> press A
+  frame=609632
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> map
+  IlexForest (12,36) facing DOWN; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######.#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,N,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,@,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 31) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (12,36) facing DOWN; free to move]
+
+### 2026-12-23T03:21:14Z took 0.68s
+$ travel 17 32 | walk up 1 | press A | text 60 | state | map
+> travel 17 32
+  at (17,32)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> press A
+  frame=610068
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 610068  not in the overworld (menu, battle or script screen)
+  map IlexForest (44.31)  x 17 y 32  money 9500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    GEODUDE      lv 16  hp 29/40       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 20  hp 49/59       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    PIDGEOTTO    lv 19  hp 53/53       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> map
+  IlexForest (17,32) facing UP; battle
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######.#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,N,,,,,,.#####,,##+
+    32 +####,,####.#####,@######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 31) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+  text: FARFETCH’D: Kwaa!
+[IlexForest (17,32) facing UP; battle]
+
+### 2026-12-23T03:21:15Z took 0.34s
+$ b
+> b
+  WILD battle; battle
+    you: ZUBAT lv9 hp 28/28 
+    foe: CATERPIE lv13 HP bar 48/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+    party 1: ZUBAT lv9 28/28 
+    party 2: GEODUDE lv16 29/40 
+    party 3: BAYLEEF lv20 49/59 
+    party 4: PIDGEOTTO lv19 53/53 
+    party 5: BUTTERFREE lv14 42/42 
+    party 6: TOGEPI lv5 19/19 
+    last text: CATERPIE♀
+[IlexForest (17,32) facing UP; battle]
+
+### 2026-12-23T03:21:20Z took 3.44s
+$ switch PIDGEOTTO | auto 1 | press A | text 60 | map
+> switch PIDGEOTTO
+  CATERPIE♀
+  ZUBAT, that’s enough! Come back!
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  Wild CATERPIE used STRING SHOT!
+  PIDGEOTTO’s SPEED fell!
+  What will PIDGEOTTO do?
+  -> menu; out now: PIDGEOTTO 53/53
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  It’s super effective!
+  Wild CATERPIE fainted! /
+  ZUBAT gained 49 EXP. Points! /
+  PIDGEOTTO gained 49 EXP. Points! /
+  -> battle over
+> press A
+  frame=612056
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> map
+  IlexForest (17,32) facing UP; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######N#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,..N.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,.,,,,,,.#####,,##+
+    32 +####,,####.#####,@######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 27) FARFETCHD
+    (9, 30) YOUNGSTER
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (17,32) facing UP; free to move]
+
+### 2026-12-23T03:21:25Z took 1.70s
+$ travel 17 26 | walk down 1 | press A | text 60 | travel 17 30 | walk down 1 | press A | text 60 | travel 13 37 | walk left 1 | press A | text 60 | state | map
+> travel 17 26
+  at (17,26)
+> walk down 1
+  at (17,26), moved 0 of 1 (blocked or turned)
+> press A
+  frame=612561
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> travel 17 30
+  at (17,30)
+> walk down 1
+  at (17,30), moved 0 of 1 (blocked or turned)
+> press A
+  frame=612818
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> travel 13 37
+  at (13,37)
+> walk left 1
+  at (13,37), moved 0 of 1 (blocked or turned)
+> press A
+  frame=613131
+> text 60
+  "FARFETCH’D: Kwaa!"
+  -> free to move
+> state
+  frame 613291  overworld
+  map IlexForest (44.31)  x 13 y 37  money 9500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    GEODUDE      lv 16  hp 29/40       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 20  hp 49/59       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    PIDGEOTTO    lv 19  hp 53/53       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> map
+  IlexForest (13,37) facing LEFT; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########N######.#############.##+
+    28 +##########.#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,NNN.#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,.,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.@,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 30) FARFETCHD
+    (9, 30) YOUNGSTER
+    (7, 30) BLACK_BELT
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (13,37) facing LEFT; free to move]
+
+### 2026-12-23T03:21:28Z took 2.15s
+$ travel 7 31 | walk up 1 | press A | text 60 | bag | look
+> travel 7 31
+  ran from CATERPIE lv13: -> battle over
+  at (7,31)
+> walk up 1
+  at (7,31), moved 0 of 1 (blocked or turned)
+> press A
+  frame=614184
+> text 60
+  "Ah! My FARFETCH’D! / You found it for us, kid? / Without it, we wouldn’t be able to CUT trees for charcoal. / Thanks, kid! / Now, how can I thank you… / I know! Here, take this."
+  "DEBUG received HM01 from the CHARCOAL MAN."
+  "DEBUG put the HM01 in the TM CASE."
+  "That’s the CUT HM. Teach that to a POKéMON to clear small trees. / Of course, you have to have the GYM BADGE from AZALEA to use it."
+  -> free to move
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM05 x1, HM01 x1
+  BERRIES: -
+> look
+  IlexForest (7,31) facing UP; free to move
+        0         1         2 
+        0123456789012345678901
+    22 +##.###################
+    23 +##.###################
+    24 +##.######.S.##########
+    25 +##.######.N.#####.....
+    26 +##..........#####.####
+    27 +##########N######.####
+    28 +##########.#####,,####
+    29 +##########.#####,,####
+    30 +####,,,....#####,,,,,,
+    31 +####,,,@,,.#####,.,,,,
+    32 +####,,####.#####,,####
+    33 +####,,####.#####.,####
+    34 +####,,####.#####.#####
+    35 +##..,,####.#####.#####
+    36 +##,,######,,,,,,.#####
+    37 +##,,######,,.,,,.#####
+    38 +##,,##################
+    39 +##,,##################
+    40 +##,,##################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 27) CUT_TREE
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (7,31) facing UP; free to move]
+
+### 2026-12-23T03:21:33Z took 2.52s
+$ teach HM01 BAYLEEF TACKLE | travel 10 28 | walk up 1 | press A | text 60 | map
+> teach HM01 BAYLEEF TACKLE
+  chose party member 3: BAYLEEF lv20
+  -> BAYLEEF now knows CUT (HM01), POISON_POWDER, RAZOR_LEAF, REFLECT
+> travel 10 28
+  at (10,28)
+> walk up 1
+  at (10,28), moved 0 of 1 (blocked or turned)
+> press A
+  frame=617084
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "BAYLEEF used CUT!"
+  -> free to move
+> map
+  IlexForest (10,28) facing UP; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#################.......,,,,######+
+     3 +##############N...######,,,,.N####+
+     4 +################.#######....######+
+     5 +################.#######v.vv######+
+     6 +############,,...#######,,.....###+
+     7 +###D########,,##########,,####..##+
+     8 +##,.,,####,,,,##########.######.##+
+     9 +##,,,,....,,,S#####N####.######.##+
+    10 +##,,,,~~~~~~#######.,,##.######.##+
+    11 +##,,,,~~~~~~########,,...######.##+
+    12 +######~~~~~~,,,,.......########.##+
+    13 +######~~~~~~,,,,.#############..##+
+    14 +######~~~~...##.#############..###+
+    15 +######~~~~,,###.############...###+
+    16 +#####......####.<N#.####S,....####+
+    17 +####..,,,,#####.<...####,,########+
+    18 +####..##,,#########......#########+
+    19 +###S.S##,,.N######################+
+    20 +##,,..############################+
+    21 +##,,.#############################+
+    22 +##.###############################+
+    23 +##.###############################+
+    24 +##.######.S.##########,,<....>,.##+
+    25 +##.######.N.#####.....,,#vv.v#,,##+
+    26 +##..........#####.####..........##+
+    27 +##########.######.#############.##+
+    28 +##########@#####,,#############.##+
+    29 +##########.#####,,#############.##+
+    30 +####,,,....#####,,,,,,,,.#####,,##+
+    31 +####,,,,,,.#####,.,,,,,,.#####,,##+
+    32 +####,,####.#####,,######,,####,,##+
+    33 +####,,####.#####.,######.,.....,##+
+    34 +####,,####.#####.#####N,.#####,,##+
+    35 +##..,,####.#####.#####,,.#####,,##+
+    36 +##,,######,,,,,,.#####,,######.###+
+    37 +##,,######,,.,,,.#####,,.......###+
+    38 +##,,##############################+
+    39 +##,,##############################+
+    40 +##,,##############################+
+    41 +##,,##############################+
+    42 +##,,..############################+
+    43 +##,,..############################+
+    44 +##,,.D############################+
+    45 +##,,..############################+
+    46 +##################################+
+    47 +##################################+
+    48 +##################################+
+    49 +##################################+
+    50 +##################################+
+    51 +##################################+
+    52 +##################################+
+    53 +##################################+
+    54 +##################################+
+    55 +##################################+
+    56 +##################################+
+    57 +##################################+
+    58 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+    (10, 25) ERIKA
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (10,28) facing UP; free to move]
+
+### 2026-12-23T03:21:35Z took 1.15s
+$ travel 10 26 | walk up 1 | press A | text 60 | look
+> travel 10 26
+  stopped at (10, 26): a script or conversation started (use text): … … …
+> walk up 1
+  at (10,26), moved 0 of 1 (blocked or turned)
+> press A
+  frame=617685
+> text 60
+  "ERIKA: Oh! DEBUG? How lovely to see you so far from CELADON. / I’ve come to pay my respects. This SHRINE is for the one who protects the forest."
+  "They say it wanders through time, and flowers bloom wherever it goes. / And when it shows itself, a bright future is waiting for us."
+  "…I heard what TEAM ROCKET did. Your POKéMON must miss you so. / I said a prayer for them, and one for you. / Good luck, DEBUG. I know you will bring them home."
+  -> free to move
+> look
+  IlexForest (10,26) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+    17 +####..,,,,#####.<...####,
+    18 +####..##,,#########......
+    19 +###S.S##,,.N#############
+    20 +##,,..###################
+    21 +##,,.####################
+    22 +##.######################
+    23 +##.######################
+    24 +##.######.S.##########,,<
+    25 +##.######...#####.....,,#
+    26 +##........@.#####.####...
+    27 +##########.######.#######
+    28 +##########.#####,,#######
+    29 +##########.#####,,#######
+    30 +####,,,....#####,,,,,,,,.
+    31 +####,,,,,,.#####,.,,,,,,.
+    32 +####,,####.#####,,######,
+    33 +####,,####.#####.,######.
+    34 +####,,####.#####.#####N,.
+    35 +##..,,####.#####.#####,,.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 16) ROCKER
+    (14, 3) BUG_CATCHER TRAINER sight 3
+    (22, 34) ITEM_BALL
+    (11, 19) ITEM_BALL
+    (19, 9) ITEM_BALL
+    (29, 3) ITEM_BALL
+  doors/warps: (3,7)->ROUTE34_ILEX_FOREST_GATE; (5,44)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (5,19) (10,24) (13,9) (24,16) (3,19)
+[IlexForest (10,26) facing LEFT; free to move]
+
+### 2026-12-23T03:21:37Z took 0.29s
+$ travel 14 4 | text 60 | look
+> travel 14 4
+  no way found from (10, 26) to (14,4): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[IlexForest (10,26) facing LEFT; free to move]
+
