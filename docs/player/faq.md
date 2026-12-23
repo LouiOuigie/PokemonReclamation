@@ -346,7 +346,7 @@ On ice you slide until something stops you, so look for the rock that will stop 
 
 Push a boulder into a hole and it lands on the floor below. There it stops you when you slide.
 
-There are four boulders and four holes. Push **all four** down before you take the ladder. Any boulder can go into any hole.
+There are four boulders and four holes. Push **all four** down before you take the ladder. Each boulder can reach only **one** of the holes, so if one won't go where you want, try another hole.
 
 A boulder goes back to where it started if you leave the floor, or just walk far enough away. That helps when one is stuck, but finish pushing one before you go looking for the next. Boulders that have fallen stay down.
 
