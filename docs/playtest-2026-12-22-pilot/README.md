@@ -230,6 +230,10 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Out of Goldenrod's Gym, blind: `dill` beat Whitney and then could not find the way out** (second part, clock 40 -> 50; `7f6b459b1`). It had walked in by trial and error; losses had always put it back at the Pokemon Center, so nobody had walked out before.
+  - **Not a fault: the way is open.** The supervisor's route-finder walked from Whitney, and from where `dill` stopped, straight out of the door, with every Trainer where the battles had left them. `dill`'s complaint: "floor art doesn't show which edges block".
+  - Its suggestion, not made: a short way out once the badge is won.
+  - **Intervention:** the supervisor walked it out; a fresh player goes on from the street. `dill/end-2/`.
 - **Clair and the Dragon's Den, blind: `mallow` won the Rising Badge on the first try, no losses** (28 min; 1:08 on the game's clock; `ecab1ebb8`; prepared team 50-53). It guessed Dragons from Ice Beam lying unused in the TM case, taught it to Piloswine, and the Gym guide confirmed it.
   - Clair was "properly hard": three fainted, about eight Hyper Potions, Milotic the longest. Her Gym's and the Den's Trainers were easy.
   - "The withheld badge was the best surprise": Clair's refusal, the shrine quiz, the elder's threat to tell Lance.
