@@ -20,6 +20,8 @@
 
 ## Players
 
+**No player is running.**
+
 | Player | Where it stands | Next |
 |---|---|---|
 | `river` | Full game on one save, route-finder. Vermilion pier before Oak, 80 species; lost to him 3 times | Prepare, up to 3 more tries, then Johto. Brief ready: `river/prompt-22.md`. A full run, so not first under the new limits |
@@ -30,7 +32,7 @@
 | `tansy` | Seven badges, lost in the Ice Path's first floor | Paused |
 | `bramble` | Eight badges, in Johto's Victory Road, team 39-54, saved at its entrance | A full run; not first |
 | `sage` | Two badges, lost among the holes in Goldenrod's Gym; saved at Goldenrod's Center | A full run; not first |
-| `nettle` | **Still running when this was written** | See below |
+| `nettle` | Route 30, no badge, never saved | A full run; not first |
 
 ## Suggested next two players (post-game)
 1. `laurel` (route-finder): beat Giovanni and take on the Masters Elite Four.
@@ -49,6 +51,8 @@ No crash, freeze or lost progress is open.
 - After the Radio Tower the Director sends the player to the Tin Tower, the FAQ's badge table says Blackthorn, and no character was heard to name Blackthorn (two players).
 - Ice Path first floor: the FAQ's "follow the floor back to the left" hides two dips; players want a landmark.
 - Goldenrod's Gym: holes are hard to tell from floor, even with the FAQ.
+- A sailor on the Vermilion pier says "Welcome to the S.S. ANNE!" during the voyage to Johto (seen once, not reproduced).
+- Cherrygrove's north exit is a one-tile gap that players miss.
 - Ilex Forest's north exit and the Farfetch'd chase are hard to follow; Olivine's café with the Strength sailor has no sign.
 - Meeting MAX at the Slowpoke Well: losing six Pokémon one by one drags.
 - Radio Tower: side staircases work from one row only; shutter switches give no feedback; no heal between the two Executives on 5F.
