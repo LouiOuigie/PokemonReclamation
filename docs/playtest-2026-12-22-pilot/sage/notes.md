@@ -60,3 +60,6 @@ Prior knowledge of this game's story: only the brief and Parts 1-3 notes (ex-Cha
 - [106] KURT thanked me, gave a ball (works on water mons) and pointed to the GYM. Goal giver: Kurt. Entered Azalea Gym (Bug).
 - [108] Gym double battle 1 won; CATERPIE evolved to METAPOD. Fun.
 - [109] Gym: beat 3 bug catchers/twins; Croconaw 24. Heading to leader (pink-haired kid in the middle). Plain brick floor with holes is hard to read.
+- [111] LOSS 1 vs BUGSY: Butterfree (Stun Spore) + Pineco (Protect) wore down Croconaw; Scyther Lv21 untouched. My bench is too low (Pidgey 9). Plan: buy potions, lead Croconaw, retry.
+- [112] Bought 6 Super Potions + 2 Paralyz Heals. Gym floor: walking back to BUGSY among defeated trainers and holes took ~1 min of trial and error.
+- [115] WON vs BUGSY (2nd try): Croconaw 25 (25/70 left), Water Gun + 4 Super Potions + 1 Paralyz Heal. HIVE BADGE (CUT usable). STOP: next badge won. Party: Croconaw 25, Metapod 8, Egg, Pidgey 9, Hoppip 7, Zubat 14 (LEDYBA still boxed). Not saved; session left running.

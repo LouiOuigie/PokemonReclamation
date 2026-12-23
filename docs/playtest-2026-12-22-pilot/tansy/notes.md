@@ -118,3 +118,6 @@ Known about this story: only the assignment text and Parts 1-7 above (seven badg
 - 240 min: won that Golbat fight with Gyarados (Hydro Pump). Saved in the warehouse. No Revives in bag; warehouse maze round the teal walls is fiddly.
 - 244 min: LOSS 1 vs second warehouse grunt (Grimer 42, Weezing 39) with only Gyarados (1 PP-starved) + Pidgeotto. Blacked out to Goldenrod Center, healed. Next: back via Underground, grunt again, then the Director (man beside him).
 - 245-248 min: back via Underground (switches stayed ON; hesitated ~1 min re-finding the warp room). Typhlosion 56 swept the grunts. Found the DIRECTOR. Next: listen to what they say.
+- 248 min: DIRECTOR gave KEYCARD: open the shutters on Radio Tower 3F. Saved. Very clear goal.
+- 249-251 min: warehouse exit came out in the Dept Store (surprise). Radio Tower is north-west; two doors looked alike (dull).
+- 252-254 min: keycard opened 3F; grunts on 4F, an EXECUTIVE; one grunt Hypno disabled Flame Wheel. Saved on 5F. Next: boss here.
