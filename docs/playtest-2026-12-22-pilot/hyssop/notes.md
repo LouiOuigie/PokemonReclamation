@@ -7,3 +7,6 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 5m: Team Rocket took all Pokemon, items, money, PC. Big gut punch.
 - 6m: Elm, New Bark. Took CHIKORITA (rule). Beat Gold (Cyndaquil L5).
 - 7m: Elm -> Mr. Pokemon, Route 30 north of Cherrygrove; go west on Route 29. Elm heals me.
+- 9m: Looked long for Route 29 exit (hidden gap in trees SW-ish of lab; the red-haired kid stared). Caught PIDGEY. Route 29 ledges/trees confusing: looped several times near 11-12m.
+- 18m: HESITATION: Route 29 ledges/tree maze, very hard to find the way west from screen; looped many times. No NPC/sign told the path. Chikorita L8.
+- 20m: Reached CHERRYGROVE, healed. Route 29 took ~11 minutes (ledges). Next: Route 30 north, Mr. Pokemon (clue: Elm).

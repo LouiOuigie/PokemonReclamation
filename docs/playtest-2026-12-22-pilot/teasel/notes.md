@@ -17,3 +17,7 @@ Rule: only GYARADOS, PILOSWINE, SUDOWOODO, NOCTOWL. Never send/heal TYPHLOSION o
 ## Part 2
 Prior knowledge of this game's story: nothing beyond the briefing and Part 1 notes.
 - Took over at 13 min on the forced party screen. Finishing the lost battle with weak moves (TYPHLOSION/AMPHAROS).
+- Hesitated: party screen cursor sat on CANCEL so A did nothing; moved cursor up.
+- 16 min: party healed after loss. No held items, no REVIVE, BERRY POUCH empty, FLY "can't use that here". No way to a shop seen.
+- Item balls seen behind thin walls, couldn't reach. Note on wall east of start still unread. Pads lead to M (MAX room), Voltorb room, ball room.
+- TRY 1 LOST (about 21 min). NOCTOWL HYPNOSIS slept LAPRAS; SUDOWOODO LOW KICK did ~40%. Surprise: "LAPRAS looked over at DEBUG..." (my name?) and later LAPRAS seemed to skip an attack. Think old team may remember me.

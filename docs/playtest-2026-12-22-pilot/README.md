@@ -230,6 +230,13 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Across the sea, blind: `tansy` fetched the medicine, beat Chuck, and then got lost in the lighthouse with it** (third part, clock 56 -> 96; 5:04 on the game's clock; a build of 10:52 UTC, **before** the floor numbers of `9d16f6282`). Losses: Youngster Owen (33-35), Chuck once, a swimmer's Gyarados. Typhlosion 42, Krabby 30, Flaaffy 28, Pidgeotto 26.
+  - **It solved "nobody can learn Surf" by itself in about 8 min:** an old fisherman's Good Rod, a level 30 Krabby on the first cast. It found the house by chance, and knew from other Pokemon games that Krabby can learn Surf.
+  - Good: dropping down the lighthouse's holes; Strength "paying off" at Chuck's boulders; the way out, "quick and pleasantly open", 2 min.
+  - Dull: the way back, about 10 min with one loss and one spell lost among the rocks of Route 41.
+  - The lighthouse on the old build: "identical floor layouts, couldn't tell which floor I was on". It asked for floor numbers, which the game now has.
+  - **Next, a direct test of that change:** the supervisor saved the game inside the old build, loaded it in `7f6b459b1` (same place, party, money, badges), and a fresh player goes on from the third floor, not told about the numbers. `tansy/end-3/`.
+- **`bramble` goes on the same way** on `7f6b459b1`, from the Mahogany base to the seventh badge and beyond, with the team it built.
 - **The Reclamation with only Gyarados, Piloswine, Sudowoodo and Noctowl, again: `teasel` also lost to Max's Lapras alone** (first try, 13 min; `9d16f6282`). None of his Pokemon fainted. Lapras 70 has Surf, Ice Beam, Thunderbolt, Confuse Ray and Water Absorb; Max switched it out while it slept, and healed it. All five Revives were spent.
   - So two of two players lost with these four, while `cypress` won on the first try with the same four **and Ampharos**. An Electric attack against Lapras looks like the difference (concluded, not tested).
   - It could not finish losing: the rule forbade the last two Pokemon. That was the supervisor's rule, not a fault of the game. A fresh player goes on with two more tries. `teasel/end/`.

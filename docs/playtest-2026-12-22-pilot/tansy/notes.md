@@ -47,3 +47,10 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 76-78 min: BEAT Chuck (retry). Hyper Potions on Poliwrath made it long. STORMBADGE, TM01. Next: sail back to Olivine, lighthouse.
 - 79-81 min: my mistake: sailed back without healing. Beat Swimmer Berke with Krabby alone; LOSS to a swimmer's Gyarados L34. Back in Cianwood. Heal, Flaaffy first, resail.
 - 82-84 min: return trip much harder than outbound: rock maze, trainers, wild battles; got turned around (dull part, no map or direction clue).
+- 89 min: reached Olivine by retracing outbound moves in reverse after ~6 min lost.
+- 89-93 min: climbing lighthouse again: identical floor layouts, couldn't tell which floor I was on (dull/confusing, wanted floor sign).
+- 96 min: STOPPED, stuck in the lighthouse (my own navigation, no crash). SECRETPOTION in bag, not delivered. Standing on an upper floor (probably 3F) next to a ladder, menus closed, not saved. Screenshot .reclamation/emu/tansy/tansy-1105616.png. Last inputs: walk UP 1, LEFT 5, DOWN 1, frames 150. Party Typhlosion 42, Pidgeotto 26, Flaaffy 28, Krabby 30. 5 badges. Losses this session: Youngster Owen 1, Chuck 1, a swimmer (Gyarados) 1.
+
+## Part 4
+Known about this story: only the assignment text and Parts 1-3 above.
+- 96 min: taking over (limit: 40 min, so ~136). On a lighthouse floor, floor number unknown. Trainer up-right, ladder lower-right. Plan: map the floor, find the way up.
