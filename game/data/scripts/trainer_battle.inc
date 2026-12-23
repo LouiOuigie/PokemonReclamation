@@ -41,9 +41,10 @@ EventScript_NotEnoughMonsForDoubleBattle::
 EventScript_NoDoubleTrainerBattle::
 	gotopostbattlescript
 
+@ Pokémon Reclamation: FireRed also reveals VAR_LAST_TALKED here, should they be a disguised trainer (it has none).
+@ In a step-on scene that is whoever was talked to last, on any map. If a walking person here has the same number and
+@ the scene froze them in mid-step, the wait never ended (issue 77).
 EventScript_DoNoIntroTrainerBattle::
-	applymovement VAR_LAST_TALKED, Movement_RevealTrainer
-	waitmovement 0
 	special PlayTrainerEncounterMusic
 	goto_if_questlog EventScript_EndQuestLogBattle
 	dotrainerbattle
