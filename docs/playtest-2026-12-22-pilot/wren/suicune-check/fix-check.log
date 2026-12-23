@@ -1,0 +1,169 @@
+== FIX CHECK, build 8f0fb8437: run away, leave, come back
+> goto 36 6
+  went through the door: now in TinTower_1F (9,14)
+> text 100
+  "I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who possess the power and soul of truth. / Please, do go on and enter the TIN TOWER ahead. / SUICUNE will put you to the test."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 17073
+> run
+  Got away safely! /
+  -> battle over; a script is running (use text): I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who p
+> text 100
+  "I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who possess the power and soul of truth. / Please, do go on and enter the TIN TOWER ahead. / SUICUNE will put you to the test."
+  "EUSINE: That was incredible! / I never dreamed I’d see a battle with SUICUNE up close… / I’ve chased SUICUNE for ten years, and it chose to test you, DEBUG. / I think I understand now. SUICUNE wasn’t running away from me. / It was waiting for a trainer worth its trust. / I’ll keep searching for the other legends. Thank you, DEBUG!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+[TinTower_1F (9,12) facing RIGHT; script or conversation running (use text)]
+> press A
+  frame=18197
+> text 100
+  "EUSINE: That was incredible! / I never dreamed I’d see a battle with SUICUNE up close… / I’ve chased SUICUNE for ten years, and it chose to test you, DEBUG. / I think I understand now. SUICUNE wasn’t running away from me. / It was waiting for a trainer worth its trust. / I’ll keep searching for the other legends. Thank you, DEBUG!"
+  -> free to move
+[TinTower_1F (9,12) facing RIGHT; free to move]
+> goto 9 15
+  went through (walking DOWN): now in EcruteakCity (36,6)
+> goto 36 6
+  went through the door: now in TinTower_1F (9,15)
+> goto 9 11
+  at (9,11)
+> look
+  TinTower_1F (9,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     2 +###.......D......###+
+     3 +###..............###+
+     4 +###...########...###+
+     5 +###...########...###+
+     6 +####..########N.####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###..N########...###+
+    10 +####..###N####..####+
+    11 +####.....@.N....####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########....########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 10) SUICUNE
+    (5, 9) OLD_MAN_1
+    (11, 11) OLD_MAN_1
+    (14, 6) OLD_MAN_1
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+> press UP
+  frame=19047
+> press A
+  frame=19063
+> frames 400
+  frame=19463
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv50 hp 154/154 
+    foe: SUICUNE lv50 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 24 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv50 154/154 
+    party 2: PIDGEOT lv47 149/149 
+    party 3: AMPHAROS lv47 156/156 
+    party 4: POLIWRATH lv46 153/153 
+    party 5: PILOSWINE lv46 162/162 
+    last text: Wild SUICUNE appeared! /
+[TinTower_1F (9,11) facing UP; battle]
+
+== FIX CHECK: lose (team set to 1 HP, cheats off), come back
+  FLAG_CHEAT_ONE_HIT_KO=False
+  FLAG_CHEAT_NO_DAMAGE=False
+  FLAG_CHEAT_REPEL=False
+[(157, 1), (18, 0), (181, 0), (62, 0), (221, 0)]
+> goto 36 6
+  went through the door: now in TinTower_1F (9,14)
+> text 100
+  "I see… / We, the WISE TRIO, have been given the responsibility of protecting the legendary POKéMON. We are to allow passage only to those people who possess the power and soul of truth. / Please, do go on and enter the TIN TOWER ahead. / SUICUNE will put you to the test."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 17077
+> fight 1
+  TYPHLOSION used EMBER!
+  It’s not very effective…
+  Wild SUICUNE used BUBBLEBEAM!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  DEBUG is out of usable POKéMON! /
+  DEBUG panicked and lost ¥5000… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+> text 100
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> text 100
+  -> free to move
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+> goto 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> goto 18 11
+  went through the door: now in EcruteakCity_TinTowerEntrance (4,17)
+> goto 5 3
+  stopped at (17, 15): a script or conversation started (use text): Your POKéMON have been healed to perfect health. / We hope you excel!
+> goto 17 3
+  went through a door or stairs: now in EcruteakCity_WiseTriosRoom (1,4)
+> goto 7 4
+  went through (walking RIGHT): now in EcruteakCity (20,2)
+> goto 36 6
+  went through the door: now in TinTower_1F (9,14)
+> look
+  TinTower_1F (9,14) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     5 +###...########...###+
+     6 +####..########..####+
+     7 +####..########..####+
+     8 +####..########..####+
+     9 +###...#N#N##N#...###+
+    10 +####..########..####+
+    11 +####............####+
+    12 +####............####+
+    13 +###..............###+
+    14 +########.@..########+
+    15 +########.DD.########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 9) SUICUNE
+    (7, 9) RAIKOU
+    (12, 9) ENTEI
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (10,2)->TIN_TOWER_2F
+  text: Your POKéMON have been healed to perfect health. / We hope you excel!
+> text 100
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> a menu or scene opened (look at a shot)
+> goto 9 11
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[TinTower_1F (9,12) facing UP; a menu or scene, not the overworld (look at a shot)]
+> wait battle-menu 1500
+  battle-menu at frame 23121
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv50 hp 154/154 
+    foe: SUICUNE lv50 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv50 154/154 
+    party 2: PIDGEOT lv47 149/149 
+    party 3: AMPHAROS lv47 156/156 
+    party 4: POLIWRATH lv46 153/153 
+    party 5: PILOSWINE lv46 162/162 
+    last text: What will TYPHLOSION do?
+[TinTower_1F (9,12) facing UP; battle]

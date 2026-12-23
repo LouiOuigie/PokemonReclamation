@@ -69,6 +69,22 @@
 - Money 10056. Super Potion x9, Potion, X Attack, Awakening, Poke Ball x6, TM30, TM45, HM01, HM05, SquirtBottle, VS Seeker.
 - Next: visit Bill's house in Goldenrod (gift). Then follow clues: Gym Guy-type NPC in Ecruteak Center spoke of a GYARADOS swarm at the LAKE OF RAGE; ROUTE38 (west) or ROUTE42 (east) out of Ecruteak. MEMORY of Johto games: west leads to Olivine (next gym). Buy Poke Balls; bring Zubat and Butterfree up.
 
+## Part 6
+- 66: Olivine cafe sailor (4,3) gave HM04 STRENGTH ("move boulders"); taught GRAVELER (forgot Defense Curl). Going to CHUCK in Cianwood.
+- 66: Olivine Mart: bought 15 Great Balls, 4 Hyper Potions. Surfed (7,25 facing down) Routes 40/41. Swimmers there are lv34-37; Graveler as lead fainted to a wild TENTACOOL on water (lead GYARADOS at sea).
+- 68: Gym boulders: talk to a boulder for Strength. Route through: push (5,7) up once from (5,8); push (3,7) up once from (3,8); stand at (3,7) and walk RIGHT (shoves middle boulder); then up to (4,2). Leaving the gym resets boulders.
+- 68: ZUBAT lead-then-switch in the gym -> lv17. GYARADOS learned TWISTER (forgot Splash).
+- 70: beat CHUCK first try -> STORMBADGE + TM01 Focus Punch. Pidgeotto beat Primeape, fell to Machoke Rock Slide; Gyarados took Machoke/Hitmontop; Meganium's Razor Leaf beat Poliwrath. STORMBADGE allows FLY (HM02 not owned). STOPPED (assignment met).
+
+## Where things stand (end of Part 6, clock 70, saved in Cianwood Center, healed)
+- Party: PIDGEOTTO30, ZUBAT17 (in training; lead it, then switch), GYARADOS35 (Surf; carried this part), MEGANIUM35 (starter; beat Poliwrath), TOGEPI5 (collector keep), GRAVELER29 (Strength).
+- Kept the team unchanged: no new catches (only Tentacool/Tentacruel seen, ran from them).
+- Boxed: BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
+- Money 35116. Hyper Potion x11, Super Potion x2, Potion, X Attack, Awakening, Ether, Great Ball x15, Poke Ball x3, TM01, TM23, TM30, TM45, HM01, HM03, HM04, HM05, Good Rod.
+- Next: LAKE OF RAGE / Mahogany (Route 42 east of Ecruteak; Ecruteak Center NPC spoke of a Gyarados swarm) for the next badge. No NPC in Cianwood asked yet; an HM02 FLY giver may be outside the gym (MEMORY of Johto games). SUICUNE stands at Cianwood (10,14). Bill's Goldenrod gift still not collected. Surf back east from Cianwood to reach Olivine.
+
+## Part 7
+
 ## Part 5
 - Ecruteak Dance Theater: man offered a gift for beating all 5 KIMONO GIRLS (Eeveelutions lv25) -> HM03 SURF. Geodude -> GRAVELER (25).
 - West via Route 38/39 (trainers) to Olivine. Good Rod house (13,15) -> GOOD ROD (`use GOOD_ROD` facing water works).
