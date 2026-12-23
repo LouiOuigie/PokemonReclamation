@@ -131,6 +131,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `wren`, sixth part | Mineral Badge save, a fresh player -> next badge | Glacier Badge in 12 min, 0 losses: Lake of Rage, the red Gyarados caught with the last Great Ball, the Rocket base, Pryce on the first try. Gyarados 42, Hariyama 40, Typhlosion 37, Hypno 37, Sudowoodo 29, Weepinbell 25. `wren/end-12/`. Continues to the Radio Tower |
 | `wren`, seventh part | Glacier Badge save, a fresh player -> next badge | Radio Tower: the shutters opened at once (order remembered from the older games), Director rescued, one loss to Silver, then three in a row to the last Rocket executive (Golbat 45, Nidoking 46, Muk 45, Mightyena 46, Houndoom 48) in 15 min; the third left only Houndoom. Hariyama 43, Gyarados 43, Hypno 40, Typhlosion 38, Weepinbell 36, Sudowoodo 30. `wren/end-13/`. Continues as a planned experiment: up to 25 min of its own preparation, at most three more losses to that executive |
 | `wren`, eighth part | The same save, a fresh player -> eighth badge | Beat the last Rocket executive on the first try after shopping only, by leading with Hypno; Tin Tower, Ice Path, Clair on the first try with only Hariyama standing; **Rising Badge, 0 losses: all eight Johto badges.** Hariyama 46, Gyarados 44, Hypno 40, Weepinbell 39, Typhlosion 38, Sudowoodo 30. The game's clock read 12:57. `wren/end-14/`. Continues to the League |
+| `wren`, ninth part | Rising Badge save, a fresh player -> the League | Caught Lugia with the Master Ball; lost once each to two Trainers on the way, beat Gold on the third try, then **three losses in a row to Will**, best try two of his five down. Lugia 51, Hariyama 49, Typhlosion 49, Gyarados 46, Hypno 42, Weepinbell 41; money 0. The game's clock went from 12:57 to 16:37. `wren/end-15/`. Continues as a planned experiment: up to 25 min of its own preparation, at most three more losses to Will |
 | `laurel` | Summons with Chikorita, route-finder, plays as a collector -> first new badge | Zephyr Badge in 15 min, second try: Pidgey 14, Geodude 12, Chikorita 10, Butterfree 10, Zubat 6, Spinarak 5. `laurel/end/` |
 | `laurel`, second part | Zephyr Badge save, a fresh player -> next badge | Hive Badge in 12 min, second try against Bugsy: Pidgeotto 19, Bayleef 19, Geodude 16, Butterfree 14, Zubat 9, Egg. `laurel/end-3/` |
 | `laurel`, third part | A fresh player, not told of `wren`'s losses -> next badge | Plain Badge in 10 min, second try against Whitney: Bayleef 23, Geodude 21, Pidgeotto 20, Butterfree 14, Zubat 11, Egg. `laurel/end-4/`. Continues |
@@ -205,6 +206,19 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 
   The minutes still say how the testing effort was shared out. They must not be read as how long a part of the game takes.
 - **So `tide`'s "16 min" of preparation was about 3.5 hours of play**, and it trained twice more: its training commands add up to 8.4 of its 16 hours. The League win shows it can be done with a team mostly caught in Johto, not that it is comfortable.
+- **All three home-made teams were stopped at the start of the League.** `tide` lost three times in a row to Will and needed about 8 hours of training; `sedge` lost to him four times in six runs and never beat Dori; `wren`, raised through all of Johto, lost three times in a row. Only `wren` answers for a natural team, and running from wild Pokemon kept its levels down.
+- **Levels compared** (`game/src/data/trainer_parties.h`, `22e8195b0` and later):
+
+  | Step | Johto | Kanto's first League |
+  |---|---|---|
+  | Eighth Gym | Clair 50-53 | Giovanni 42-50 |
+  | First | Will 54-57 | Lorelei 51-54 |
+  | Second | Dori 55-58 | Bruno 51-56 |
+  | Third | Andrew 56-59 | Agatha 53-58 |
+  | Fourth | Karen 57-60 | Lance 54-60 |
+  | Champion | Silver 59-63 | 57-63 |
+
+  The end matches Kanto; the start is about three levels higher. Suggested, for Louie to decide: give Johto's four the levels of Kanto's four and leave Silver as he is. Not tested.
 - `tide` met the League with a team of levels 47-57 against Will's 54-57.
 - `sedge`, with a quite different team, met the same step: levels 46-53 against Will's 54-57 and Dori's 55. It called the jump steep. Both teams started from the supplied Blackthorn save, so this says little yet about a team raised through all of Johto; `wren` and `laurel` can show that.
 - `sedge` reported that losing "takes all your money". It does not: a loss costs 120 times the highest level (`ComputeWhiteOutMoneyLoss`), and its first cost 6,360 of 50,236. It then spent 32,800 on healing, and later 12,000, and had nothing left after its fourth loss.

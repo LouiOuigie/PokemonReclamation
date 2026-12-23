@@ -43906,3 +43906,557 @@ $ goto 0 8 | look
   doors/warps: (11,5)->ROUTE42; (1,5)->ROUTE42
 [Route42_EcruteakGate (1,5) facing RIGHT; free to move]
 
+### 2026-12-23T05:24:55Z took 1.09s
+$ goto 11 5 | travel 13 9 | press RIGHT | press A | text 60 | look
+> goto 11 5
+  went through (walking RIGHT): now in Route42 (7,8)
+> travel 13 9
+  at (13,9)
+> press RIGHT
+  frame=1540754
+> press A
+  frame=1540770
+> text 60
+  "The water is dyed a deep blue… Would you like to SURF?"
+  "GYARADOS used SURF!"
+  -> free to move
+> look
+  Route42 (14,9) facing RIGHT SURFING; free to move
+       0         1         2        
+       01234567890123456789012345678
+     0 #############################
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ######..######~~~~###########
+     5 ########S#D###~~~~###########
+     6 .######.......~~~~~~#########
+     7 .######.......~~~~~~#########
+     8 D######D......~~~~~~#########
+     9 .######.......@~~~~~########D
+    10 ########S.##~~~~##~~.........
+    11 ##........##..~~S#~~.........
+    12 ####N...######~~~~~~~~.......
+    13 ####....######~~~~~~..##N####
+    14 ##############~~~~~~####....#
+    15 ##############......#####....
+    16 ##########################..#
+    17 ##########################..#
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (14,9) facing RIGHT; free to move]
+
+### 2026-12-23T05:24:58Z took 0.69s
+$ travel 22 10 | state | look
+> travel 22 10
+  at (22,10)
+> state
+  frame 1541156  overworld
+  map Route42 (44.52)  x 22 y 10  money 35116
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    ZUBAT        lv 17  hp 45/45       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    PIDGEOTTO    lv 30  hp 79/79       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    GYARADOS     lv 35  hp 122/122     TWISTER, TACKLE, FLAIL, SURF (HM03)
+    MEGANIUM     lv 35  hp 111/111     CUT (HM01), BODY_SLAM, RAZOR_LEAF, SYNTHESIS
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    GRAVELER     lv 29  hp 74/74       ROLLOUT, STRENGTH (HM04), MAGNITUDE, ROCK_THROW
+> look
+  Route42 (22,10) facing RIGHT; free to move
+         1         2         3      
+       89012345678901234567890123456
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ######~~~~###################
+     5 S#D###~~~~###################
+     6 ......~~~~~~############~~~~~
+     7 ......~~~~~~############~~~~~
+     8 ......~~~~~~############.N~~~
+     9 ......~~~~~~########D###..~~~
+    10 S.##~~~~##~~..@...........~~#
+    11 ..##..~~S#~~..............~~#
+    12 ######~~~~~~~~.......#####~~~
+    13 ######~~~~~~..##N#########...
+    14 ######~~~~~~####....#########
+    15 ######......#####......######
+    16 ##################..#########
+    17 ##################..#########
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (22,10) facing RIGHT; free to move]
+
+### 2026-12-23T05:25:01Z took 0.96s
+$ travel 39 10 | look
+> travel 39 10
+  at (39,10)
+> look
+  Route42 (39,10) facing RIGHT SURFING; free to move
+            3         4         5   
+       56789012345678901234567890123
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ###########################..
+     5 ###########################..
+     6 #######~~~~~~~~##########....
+     7 #######~~~~~~~~######D###....
+     8 #######.N~~~~~~~~.....N......
+     9 ###D###..~~~~~~~~...S.....N..
+    10 .........~~##~@N.............
+    11 .........~~##................
+    12 ....#####~~~~########,,,,,,,,
+    13 #########....########,,,,,,,,
+    14 ...##########################
+    15 ......#######################
+    16 #..##########################
+    17 #..##########################
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (39,10) facing RIGHT; free to move]
+
+### 2026-12-23T05:25:04Z took 1.88s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=1541699
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route42 (39,10) facing RIGHT; free to move]
+
+### 2026-12-23T05:25:06Z took 0.62s
+$ walk right 1 | frames 120 | text 60 | look
+> walk right 1
+  at (39,10), moved 0 of 1 (blocked or turned)
+> frames 120
+  frame=1543401
+> text 60
+  -> free to move
+> look
+  Route42 (39,10) facing RIGHT SURFING; free to move
+            3         4         5   
+       56789012345678901234567890123
+     1 #############################
+     2 #############################
+     3 #############################
+     4 ###########################..
+     5 ###########################..
+     6 #######~~~~~~~~##########....
+     7 #######~~~~~~~~######D###....
+     8 #######.N~~~~~~~~.....N......
+     9 ###D###..~~~~~~~~...S.....N..
+    10 .........~~##~@N.............
+    11 .........~~##................
+    12 ....#####~~~~########,,,,,,,,
+    13 #########....########,,,,,,,,
+    14 ...##########################
+    15 ......#######################
+    16 #..##########################
+    17 #..##########################
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (39,10) facing RIGHT; free to move]
+
+### 2026-12-23T05:25:09Z took 1.36s
+$ travel 46 9 | look
+> travel 46 9
+  ran from GOLDEEN lv35: -> battle over
+  at (46,9)
+> look
+  Route42 (46,9) facing DOWN; free to move
+               4         5         6
+       23456789012345678901234567890
+     0 ############################ 
+     1 ############################ 
+     2 ############################ 
+     3 ############################ 
+     4 ####################........+
+     5 ####################........+
+     6 ~~~~~~~~##########..........+
+     7 ~~~~~~~~######D###..........+
+     8 .N~~~~~~~~.....N......S.#### 
+     9 ..~~~~~~~~...S@....N....#### 
+    10 ..~~##~~N.............###### 
+    11 ..~~##................###### 
+    12 ##~~~~########,,,,,,,,###### 
+    13 ##....########,,,,,,,,###### 
+    14 ############################ 
+    15 ############################ 
+    16 ############################ 
+    17 ############################ 
+    18 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 8) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (46,9) facing DOWN; free to move]
+
+### 2026-12-23T05:25:11Z took 0.63s
+$ travel 55 8 | look
+> travel 55 8
+  stopped at (47, 10): a script or conversation started (use text): HEY! / This is my secret place! Get lost, you outsider!
+> look
+  Route42 (47,10) facing RIGHT; script or conversation running (use text)
+              4         5         6
+       3456789012345678901234567890
+     1 ########################### 
+     2 ########################### 
+     3 ########################### 
+     4 ###################........+
+     5 ###################........+
+     6 ~~~~~~~##########..........+
+     7 ~~~~~~~######D###..........+
+     8 N~~~~~~~~............S.#### 
+     9 .~~~~~~~~...S.N...N....#### 
+    10 .~~##~~N......@......###### 
+    11 .~~##................###### 
+    12 #~~~~########,,,,,,,,###### 
+    13 #....########,,,,,,,,###### 
+    14 ########################### 
+    15 ########################### 
+    16 ########################### 
+    17 ########################### 
+    18 ++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 9) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+  text: HEY! / This is my secret place! Get lost, you outsider!
+[Route42 (47,10) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T05:25:13Z took 1.24s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "HEY! / This is my secret place! Get lost, you outsider!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1545255
+> b
+  TRAINER battle; battle
+    you: ZUBAT lv17 hp 45/45 
+    foe: NIDORINA lv31 HP bar 48/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: ZUBAT lv17 45/45 
+    party 2: PIDGEOTTO lv30 79/79 
+    party 3: GYARADOS lv35 122/122 
+    party 4: MEGANIUM lv35 111/111 
+    party 5: TOGEPI lv5 19/19 
+    party 6: GRAVELER lv29 74/74 
+    last text: What will ZUBAT do?
+[Route42 (47,10) facing RIGHT; battle]
+
+### 2026-12-23T05:25:16Z took 1.44s
+$ switch GRAVELER | b
+> switch GRAVELER
+  NIDORINA♀
+  ZUBAT, that’s enough! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  Foe NIDORINA used DOUBLE KICK!
+  It’s super effective!
+  Hit 2 time(s)!
+  -> menu; out now: GRAVELER 57/74
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv29 hp 57/74 
+    foe: NIDORINA lv31 HP bar 48/48 
+      move 1: ROLLOUT ROCK pp 20 power 30 accuracy 90  A 5-turn rolling attack that becomes stronger each time it hits.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: ZUBAT lv17 45/45 
+    party 2: PIDGEOTTO lv30 79/79 
+    party 3: GYARADOS lv35 122/122 
+    party 4: MEGANIUM lv35 111/111 
+    party 5: TOGEPI lv5 19/19 
+    party 6: GRAVELER lv29 57/74 
+    last text: What will GRAVELER do?
+[Route42 (47,10) facing RIGHT; battle]
+
+### 2026-12-23T05:25:20Z took 2.22s
+$ fight 3 | b
+> fight 3
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 9!
+  A critical hit!
+  It’s super effective!
+  Foe NIDORINA fainted! /
+  ZUBAT gained 388 EXP. Points! /
+  ZUBAT grew to LV. 18! /
+  GRAVELER gained 388 EXP. Points! /
+  GRAVELER♂
+  GRAVELER grew to LV. 30! /
+  POKéMANIAC SHANE is about to use NIDORINO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv30 hp 59/76 
+    foe: NIDORINA lv31 HP bar 0/48 
+      move 1: ROLLOUT ROCK pp 20 power 30 accuracy 90  A 5-turn rolling attack that becomes stronger each time it hits.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: ZUBAT lv18 47/47 
+    party 2: PIDGEOTTO lv30 79/79 
+    party 3: GYARADOS lv35 122/122 
+    party 4: MEGANIUM lv35 111/111 
+    party 5: TOGEPI lv5 19/19 
+    party 6: GRAVELER lv30 59/76 
+    last text: POKéMANIAC SHANE is about to use NIDORINO. / Will DEBUG change POKéMON?
+[Route42 (47,10) facing RIGHT; battle]
+
+### 2026-12-23T05:25:23Z took 2.29s
+$ fight 3 | b
+> fight 3
+  Foe NIDORINO used POISON STING!
+  It’s not very effective…
+  GRAVELER was poisoned!
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 4!
+  It’s super effective!
+  GRAVELER is hurt by poison!
+  -> menu; you GRAVELER 49/76 PSN, foe: NIDORINO lv31 HP bar 36/48 
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv30 hp 49/76 PSN
+    foe: NIDORINO lv31 HP bar 36/48 
+      move 1: ROLLOUT ROCK pp 20 power 30 accuracy 90  A 5-turn rolling attack that becomes stronger each time it hits.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: MAGNITUDE GROUND pp 28 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: ZUBAT lv18 47/47 
+    party 2: PIDGEOTTO lv30 79/79 
+    party 3: GYARADOS lv35 122/122 
+    party 4: MEGANIUM lv35 111/111 
+    party 5: TOGEPI lv5 19/19 
+    party 6: GRAVELER lv30 49/76 PSN
+    last text: What will GRAVELER do?
+[Route42 (47,10) facing RIGHT; battle]
+
+### 2026-12-23T05:25:26Z took 1.87s
+$ auto 3 | state | look
+> auto 3
+  Foe NIDORINO used HORN ATTACK!
+  It’s not very effective…
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 9!
+  It’s super effective!
+  Foe NIDORINO fainted! /
+  GRAVELER gained 783 EXP. Points! /
+  Player defeated POKéMANIAC SHANE! /
+  I should have used my MOON STONE…
+  DEBUG got ¥1488 for winning! /
+  -> battle over
+> state
+  frame 1550991  overworld
+  map Route42 (44.52)  x 47 y 10  money 36604
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6]
+  party (6):
+    ZUBAT        lv 18  hp 47/47       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    PIDGEOTTO    lv 30  hp 79/79       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    GYARADOS     lv 35  hp 122/122     TWISTER, TACKLE, FLAIL, SURF (HM03)
+    MEGANIUM     lv 35  hp 111/111     CUT (HM01), BODY_SLAM, RAZOR_LEAF, SYNTHESIS
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    GRAVELER     lv 30  hp 45/76       ROLLOUT, STRENGTH (HM04), MAGNITUDE, ROCK_THROW
+> look
+  Route42 (47,10) facing RIGHT; free to move
+              4         5         6
+       3456789012345678901234567890
+     1 ########################### 
+     2 ########################### 
+     3 ########################### 
+     4 ###################........+
+     5 ###################........+
+     6 ~~~~~~~##########..........+
+     7 ~~~~~~~######D###..........+
+     8 N~~~~~~~~............S.#### 
+     9 .~~~~~~~~...S.N...N....#### 
+    10 .~~##~~N......@......###### 
+    11 .~~##................###### 
+    12 #~~~~########,,,,,,,,###### 
+    13 #....########,,,,,,,,###### 
+    14 ########################### 
+    15 ########################### 
+    16 ########################### 
+    17 ########################### 
+    18 ++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (51, 9) HIKER TRAINER sight 3
+    (47, 9) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+[Route42 (47,10) facing RIGHT; free to move]
+
+### 2026-12-23T05:25:28Z took 0.34s
+$ travel 59 9 | look
+> travel 59 9
+  no way found from (47, 10) to (59,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route42 (47,10) facing RIGHT; free to move]
+
+### 2026-12-23T05:25:29Z took 0.66s
+$ travel 58 6 | look | map
+> travel 58 6
+  stopped at (48, 9): a script or conversation started (use text): Ah, it’s good to be outside! I feel so free!
+> look
+  Route42 (48,9) facing UP; script or conversation running (use text)
+             4         5         6
+       456789012345678901234567890
+     0 ########################## 
+     1 ########################## 
+     2 ########################## 
+     3 ########################## 
+     4 ##################........+
+     5 ##################........+
+     6 ~~~~~~##########..........+
+     7 ~~~~~~######D###..........+
+     8 ~~~~~~~~............S.#### 
+     9 ~~~~~~~~...S.N@N......#### 
+    10 ~~##~~N.............###### 
+    11 ~~##................###### 
+    12 ~~~~########,,,,,,,,###### 
+    13 ....########,,,,,,,,###### 
+    14 ########################## 
+    15 ########################## 
+    16 ########################## 
+    17 ########################## 
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (49, 9) HIKER TRAINER sight 3
+    (47, 9) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+  text: Ah, it’s good to be outside! I feel so free!
+> map
+  Route42 (48,9) facing UP; script or conversation running (use text)
+        0         1         2         3         4         5         6
+        0123456789012345678901234567890123456789012345678901234567890
+    -1  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0  ############################################################ 
+     1  ############################################################ 
+     2  ############################################################ 
+     3  ############################################################ 
+     4  ######..######~~~~##################################........+
+     5  ########S#D###~~~~##################################........+
+     6  .######.......~~~~~~############~~~~~~~~##########..........+
+     7  .######.......~~~~~~############~~~~~~~~######D###..........+
+     8 +D######D......~~~~~~############.N~~~~~~~~............S.#### 
+     9 +.######.......~~~~~~########D###..~~~~~~~~...S.N@N......#### 
+    10  ########S.##~~~~##~~..............~~##~~N.............###### 
+    11  ##........##..~~S#~~..............~~##................###### 
+    12  ####N...######~~~~~~~~.......#####~~~~########,,,,,,,,###### 
+    13  ####....######~~~~~~..##N#########....########,,,,,,,,###### 
+    14  ##############~~~~~~####....################################ 
+    15  ##############......#####......############################# 
+    16  ##########################..################################ 
+    17  ##########################..################################ 
+    18 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (40, 10) FISHER TRAINER sight 1
+    (49, 9) HIKER TRAINER sight 3
+    (47, 9) POKE_MANIAC TRAINER sight 3
+    (4, 12) ITEM_BALL
+    (33, 8) ITEM_BALL
+    (24, 13) CUT_TREE
+  doors/warps: (0,8)->ROUTE42_ECRUTEAK_GATE; (7,8)->ROUTE42_ECRUTEAK_GATE; (10,5)->MT_MORTAR_1F_OUTSIDE; (46,7)->MT_MORTAR_1F_OUTSIDE; (28,9)->MT_MORTAR_1F_OUTSIDE
+  signs/hidden: (8,10) (8,5) (45,9) (54,8) (16,11)
+  connections: left->ECRUTEAK_CITY; right->MAHOGANY_TOWN
+  text: Ah, it’s good to be outside! I feel so free!
+[Route42 (48,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T05:25:32Z took 1.11s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Ah, it’s good to be outside! I feel so free!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1551976
+> b
+  TRAINER battle; battle
+    you: ZUBAT lv18 hp 47/47 
+    foe: DIGLETT lv29 HP bar 48/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: ZUBAT lv18 47/47 
+    party 2: PIDGEOTTO lv30 79/79 
+    party 3: GYARADOS lv35 122/122 
+    party 4: MEGANIUM lv35 111/111 
+    party 5: TOGEPI lv5 19/19 
+    party 6: GRAVELER lv30 45/76 PSN
+    last text: What will ZUBAT do?
+[Route42 (48,9) facing UP; battle]
+
