@@ -23,3 +23,8 @@ Prior knowledge of this game's story: nothing (only the brief: Champion of Kanto
 - [44 min] LOSS 3 overall (2nd to FALKNER). Bought 8 Potions at Violet Mart (₽4044 - never needed money before, forgot the shop). Retry.
 - [47 min] WON vs FALKNER (3rd try): Totodile 15, used all 8 Potions, ended 5 HP. Got badge (FLASH) + TM40 Aerial Ace, ₽1400. STOP: first gym leader in new region beaten.
 - [48 min] Stopped in Violet Gym after badge. Party: Totodile 15 (5/41 HP), Pidgey 4, Sentret 3. Did not save; emulator session left running.
+
+## Part 2
+Prior knowledge of this game's story: only what the brief and Part 1 notes say (ex-Champion of Kanto, lost team to Team Rocket, got Totodile from Elm, just beat Falkner). Nothing else.
+- [48-51 min] Falkner gave no clear "next". Elm's AIDE outside the gym gave me an EGG. Signpost south of Violet ('ROUTE 32 AHEAD, UNION CAVE - AZALEA TOWN') is my next-goal clue. Healed, bought 8 balls, potions, antidotes. (Game calls me 'DEBUG'.) Pokemon Center was hard to find at night; the GYM's pokeball emblem fooled me.
+- [52 min] GOLD stopped me on Route 32 exit. LOSS 1 vs Gold: Chikorita 15 Razor Leaf took Totodile 41->0 in one hit after it beat Pidgey 12. Pidgey 4/Sentret 3 couldn't finish. Plan: train Pidgey (flying beats grass).

@@ -127,3 +127,6 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 261m: Reached ROUTE 39 (path leaves south-west of the grass field, past the lower youngster). About 9 minutes lost.
 - 263m: OLIVINE. Silver outside a house by the Gym taunted me ("sick POKEMON"), no fight. Healed 264m. Next (FAQ): Lighthouse, then Surf to Cianwood, medicine, CHUCK.
 - 264-265m: RED FLAG, STOPPED. At the Lighthouse door GOLD called "DEBUG! Wait up!"; the box "Before you go in, let's see whose team is better!" never closes and no battle starts. Tried A, B, START, SELECT, DOWN, walk LEFT, waits up to ~30s; water still animates. Last screenshot .reclamation/emu/hyssop/hyssop-1809481.png. No reset, no save. Party: Pidgeotto33, Bayleef24+, Graveler28, Poliwag9 (Surf), Togepi5.
+
+## Part 11
+- 265m: Start outside Olivine Lighthouse (game fixed, put back before the hang). Stop at ~315m. Next (FAQ, Part 10): Lighthouse, Cianwood medicine, CHUCK. Save first.
