@@ -230,6 +230,13 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **`clover`, sixth part, assisted: a team built in play beat the whole Johto Elite Four twice, and lost twice to Champion Silver** (clock 103 -> 155; 4:51 -> 11:55 on the game's clock). The second loss was very close: Piloswine, the last one standing, took out Swampert, Crobat and Magneton.
+  - Levels when it beat Will at last: Typhlosion 60, Ampharos 57, Poliwrath 53, Pidgeot 51, Piloswine 50, after 8 min of its own preparation. At the last run: Poliwrath 68, Typhlosion 63, Piloswine 62, Ampharos 60, Pidgeot 57, Ursaring 56. Silver: 59-63.
+  - **Preparation is what changed it:** Flamethrower at level 60, Thunder, Earthquake from an item ball in Victory Road ("the best find of the session"), Revives bought with sold balls. Then seven hours on the game's clock, battles included.
+  - Its view: the Champion is hard "mainly because you arrive straight from Karen with no shop or heal in between".
+  - Fun: beating Karen, finding Earthquake. Dull: the same wild fights in the same patch of cave, and all four again after each loss to Silver.
+  - Eight losses in all since Victory Road (Gold 1, Will 4, Karen 1, Silver 2): the run's limit. `clover/end-6/`. **Continues as a new planned experiment:** up to 20 min of preparation, at most three more lost runs, and on into the Reclamation if it wins.
+  - Play tool, for LouiOuigie/PokemonTBD#88: `switch` during Mean Look leaves the party screen open and calls it a fainted-Pokemon screen.
 - **The floor numbers work: `tansy` climbed the lighthouse from 3F to the top in about 8 min and delivered the medicine** (fourth part, clock 96 -> 125; 6:19 on the game's clock; `7f6b459b1`, moved there by an in-game save). The player before it had given up on the same climb, on the build without numbers, after about 7 min. This one was not told about them.
   - "LIGHTHOUSE 2F/3F/4F" was "the most useful clue in the building. It fades quickly." Two players are not a proof, but this is the result the change was made for.
   - What it still guessed: that dropping through a hole beside a Trainer on 4F is the way on, and which ladders go up.

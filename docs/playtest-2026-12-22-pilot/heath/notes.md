@@ -32,3 +32,5 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 58: Indigo Plateau shop sells Revive + Full Restore. Bought 10 of each (₽53992 -> ₽8992).
 - min 61: surprise leader WATTSON before Surge; Piloswine swept with EQ (nice moment).
 - min 65: LOSS #1 vs LT. SURGE (Magneton67, Ampharos68, Electabuzz70, Lanturn69...). Mistake: didn't check PP; Piloswine's 10 EQ were spent on Wattson. Next: fresh PP, retry now.
+- min 71: BEAT LT. SURGE 2nd try (Magneton, Ampharos, Electabuzz, Lanturn, Zapdos72!, Jolteon71). Zapdos was the surprise; Sudowoodo/Ampharos/Piloswine finished it. 3 of 8. Got TM24 Thunderbolt -> teach Gyarados (over Ice Beam), then Misty.
+- min 72: taught Gyarados Thunderbolt. Surprise outside Vermilion Gym: rival GOLD (Umbreon67, Sudowoodo69, Feraligatr72, Heracross70, Politoed71). LOST to Gold at min 77 (-₽7800), not a LEADER; woke at Indigo. Next: fly to Cerulean, lead Gyarados/Ampharos.

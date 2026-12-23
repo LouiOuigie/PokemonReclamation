@@ -31,3 +31,5 @@ Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, t
 - 53-59 min: Route 35 (gate north of Gym), 4 trainers, poison+paralysis, then National Park. Park exit hard to find (~1.5 min): gate building on the east side.
 - 60 min: ROUTE 36.
 - 63 min: found wiggly tree (A on it: nothing). Floria (flower shop's little sister): water made it wiggle; "I'll tell my sis and borrow her water bottle". Next: back to Goldenrod flower shop, get the bottle, return.
+- 68 min: flower shop. Floria just repeats "If I beat WHITNEY..." (looked like a dead end); the SISTER then gave SQUIRTBOTTLE ("you're better than WHITNEY"). Back to the tree.
+- 70 min: used SquirtBottle, Sudowoodo Lv28 attacked; Flaaffy Brick Break x2 + Thunder Wave, fainted; Quilava finished. Path open. Next: north, to the next gym town.

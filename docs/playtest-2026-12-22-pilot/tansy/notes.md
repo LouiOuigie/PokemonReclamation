@@ -63,3 +63,11 @@ Known about this story: only the assignment text and Parts 1-3 above.
 - 116-118 min: Flaaffy -> Ampharos (Thunder Punch). BEAT Jasmine 3rd try. MINERALBADGE, TM23.
 - 119-125 min: looked for the next destination (Jasmine, Center, cafe, old man, signs, Route 39, a house, Key Items): no explicit pointer found. Best lead is the old Lake of Rage rumour -> Ecruteak's east road (inference).
 - 125 min: STOPPED inside a house north of Olivine's Center (fisherman), dialogue closed, not saved by me. Party Typhlosion 45+, Ampharos 30, Krabby 30, Pidgeotto 26. 6 badges. Losses this part: Jasmine 2.
+
+## Part 5
+Known about this story: only the assignment text and Parts 1-4 above (Rocket took my old team, six badges, Lake of Rage / Gyarados rumours, Eusine/beasts, Jasmine done).
+- 125 min: taking over (limit: 40 min, so ~165). Goal: find the next destination. Best lead from before: Lake of Rage rumour -> east of Ecruteak.
+- 125-129 min: walking there. Lost ~3 min at the top of Route 39: the farm hedges hide the east turn to Route 38 (no direction sign).
+- 130 min: back in Ecruteak. Next: east gatehouse -> Mt. Mortar side -> hopefully Mahogany / Lake of Rage.
+- 133 min: MAHOGANY TOWN (surf across Route 42, trainer with Nidorina/Nidorino on the way, Typhlosion 46). Next: townsfolk, heal, then north.
+- 134 min: Mahogany Center NPC: "TEAM ROCKET has come back? I saw men in black at LAKE OF RAGE." Clear goal. Healed. Next: north to the lake.

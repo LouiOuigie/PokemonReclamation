@@ -65,3 +65,18 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - 96 min: LOSS to WILL (1st E4 loss). Beat Xatu, Slowking, Jynx, Girafarig 56; lost to Espeon 57 at ~25% HP with Typhlosion 58 last. Mistake: didn't heal Typhlosion mid-fight. Changes: teach Typhlosion Iron Tail; vs Espeon use Ampharos Light Screen + Thunder Wave, then physical hits; heal before <50%.
 - 100 min: LOSS #2 in a row to WILL (at Jynx 55: sleep + heavy hits; I kept attacking asleep and switched sleepers around instead of curing). Next: cure sleep at once (Awakening/Full Heal), heal at <60%, Light Screen + Thunder Wave with Ampharos vs Jynx/Espeon, Flame Wheel on Jynx. A third loss = stop.
 - 103 min: LOSS #3 in a row to WILL. STOPPED (rule). Got to his last POKeMON (Espeon 57) with Light Screen + Thunder Wave working; Espeon's HP was back up at the end (healed, I didn't see how), OHKO'd Typhlosion. Game left at the "whited out" screen; no save, no reset.
+
+## Part 6
+- 103-111: trained on Victory Road wilds and trainers (Oscar, Nadia, Rowan, Oswin). Typhlosion learned Flamethrower (60, over Ember), Ampharos Thunder (57, over Cotton Spore).
+- 112-117: BEAT WILL, Dori, Andrew. LOSS 5 to KAREN (ran out of Flamethrower PP and healing).
+- 117-122: taught Typhlosion Strength (over Quick Attack). LOSS 6 to WILL (Espeon at +2; Psychic PP stall nearly worked).
+- 122-131: found TM26 EARTHQUAKE (item ball at VR (4,29), via doors near (1,12)); Piloswine got it. Sold Max Repels and Balls (shop SELL) for Revives/Max Potions.
+- 131-136: beat all four E4. LOSS 7 to Champion SILVER (only Piloswine left).
+- 136-148: long wild training (cheap on the clock: ~40 battles per minute). Caught URSARING with the MASTER BALL as sixth member.
+- 149-155: beat all four E4 again without a loss. LOSS 8 to SILVER, very close: killed Sneasel 59, Swampert 63, Crobat 60, Magneton 61; Gengar 61 finished the last (Piloswine). RUN OVER (8 losses).
+
+### Where the game stands (final)
+Saved in Indigo Plateau Pokemon Center, party healed. No further attempts allowed by the rule (8 losses).
+Party: Poliwrath 68 (main tank: Waterfall/Surf), Typhlosion 63 (Flamethrower), Piloswine 62 (Earthquake/Ice Beam), Ampharos 60 (Thunder, Light Screen), Pidgeot 57 (Fly, immune to EQ/ghost), Ursaring 56 (Slash/Thrash).
+Money ¥16180. Bag: 1 Full Heal, 2 Awakening.
+If play were allowed: buy ~4 Full Restores + 4 Revives; carry Revives to SILVER; Ice Beam/EQ on Piloswine for him; SILVER seen: Sneasel 59, Swampert 63, Crobat 60, Magneton 61, Gengar 61, probably one more.
