@@ -94,3 +94,13 @@ Prior knowledge of this game's story: nothing
 - [91-92m] Try 2: Quilava led (beat Clefairy), Muscle fell to a critical Stomp. Quilava left: Smokescreen + Aerial Ace + Super Potions is working.
 - [92m] Restart of the computer (supervisor said; not the game). Battle intact, mid try 2: Quilava 71/71, Miltank 46/48, 4 Super Potions.
 - Harness: in battle `use SUPER_POTION X` stops on the USE prompt: press A, frames 90, (move cursor to X), press A, frames 180, press A, frames 600.
+- [93m] WHITNEY try 2 (end): LOST. Miltank's 5th Rollout KO'd Quilava (Miltank 38/48).
+- [93m] Bought 5 Super Potions (now 7), saved in Goldenrod PC.
+- [95m] WHITNEY try 3: LOST. Critical Stomp KO'd a full-HP Muscle on turn 3. Sleep Powder landed once (she woke next turn). All 7 potions used. PAUSED (3 more tries used; stop rule).
+
+### Handoff (end of Part 7)
+- State: Goldenrod Pokemon Center, party healed, free to move. 2 Johto badges. WHITNEY not beaten. Money 0 now (last save, made just before try 3: money 148, 7 Super Potions; NOT saved since). No reset done.
+- Bag now: 1 Awakening, 9 Poke Balls, TM47, HM01. No potions.
+- Party: QUILAVA 27, MAKUHITA "MUSCLE" 23 (Fake Out, Sand Attack, Arm Thrust, Vital Throw; holds Exp. Share), WEEPINBELL 22 (female), DROWZEE 19, TOGEPI 5.
+- Would do next (if allowed): don't go back underlevelled. Get Muscle 27+ and Quilava 30+, or catch a FEMALE bulky/Rock type (female Geodude: Attract can't hit it, resists Stomp and Rollout). Weepinbell is the only female now. Earn money again before buying potions (Underground + most R35/National Park trainers are used up).
+- Fight notes: Quilava beats Clefairy every time with Aerial Ace. Miltank: Stomp ~22 on Quilava, ~32 on Weepinbell, ~43 on Muscle, crits KO Muscle from full; Rollout doubles each turn (5 turns); she carries Super Potions. Fake Out flinches her; Smokescreen/Sand Attack work.

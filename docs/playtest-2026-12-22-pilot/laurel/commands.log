@@ -12647,3 +12647,1458 @@ $ wait battle-menu 1500 | b
     last text: What will BAYLEEF do?
 [SlowpokeWell_B1F (19,13) facing UP; battle]
 
+### 2026-12-23T03:12:58Z took 1.69s
+$ auto 3
+> auto 3
+  Foe RATTATA used TAIL WHIP!
+  BAYLEEF’s DEFENSE fell!
+  BAYLEEF used RAZOR LEAF!
+  Foe RATTATA fainted! /
+  BAYLEEF gained 171 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 17! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[SlowpokeWell_B1F (19,13) facing UP; battle]
+
+### 2026-12-23T03:13:01Z took 2.60s
+$ auto 3
+> auto 3
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  What will BAYLEEF do?
+  BAYLEEF used RAZOR LEAF!
+  Foe RATTATA used TAIL WHIP!
+  BAYLEEF’s DEFENSE fell!
+  -> menu; you BAYLEEF 52/52 , foe: RATTATA lv14 HP bar 7/48 
+  BAYLEEF used RAZOR LEAF!
+  Foe RATTATA fainted! /
+  BAYLEEF gained 171 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Arrgh! This is NOT my day!
+  DEBUG got ¥448 for winning! /
+  -> battle over
+[SlowpokeWell_B1F (19,13) facing UP; free to move]
+
+### 2026-12-23T03:13:02Z took 0.76s
+$ auto 3
+> auto 3
+  not in a battle
+[SlowpokeWell_B1F (19,13) facing UP; free to move]
+
+### 2026-12-23T03:13:06Z took 2.81s
+$ goto 14 8 | text 60 | wait battle-menu 1500 | b
+> goto 14 8
+  at (14,7), facing DOWN toward (14,8) (press A to talk or read)
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SlowpokeWell_B1F (14,7) facing DOWN; free to move]
+
+### 2026-12-23T03:13:08Z took 0.40s
+$ look
+> look
+  SlowpokeWell_B1F (14,7) facing DOWN; free to move
+       0         1         2      
+       012345678901234567890123456
+    -1 +++++++++++++++++++++++++++
+     0 ##########################+
+     1 ##########################+
+     2 ##########################+
+     3 ###....................###+
+     4 ###.N....N.............###+
+     5 ###..N........N........###+
+     6 ###.N..................###+
+     7 ###...........@........###+
+     8 #################......###+
+     9 #################......###+
+    10 #################......###+
+    11 #################......###+
+    12 #################..N...###+
+    13 ###########............###+
+    14 ###########............###+
+    15 ###########............###+
+    16 ###########.......N....###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 16) OLD_MAN_1
+    (19, 12) ROCKET_M TRAINER sight 3
+    (14, 5) ROCKET_M TRAINER sight 3
+    (9, 4) ROCKET_F TRAINER sight 3
+    (5, 5) EXECUTIVE_MAX
+    (4, 4) SLOWPOKE
+    (4, 6) SLOWPOKE
+  doors/warps: (20,19)->AZALEA_TOWN
+[SlowpokeWell_B1F (14,7) facing DOWN; free to move]
+
+### 2026-12-23T03:13:11Z took 1.30s
+$ goto 14 6 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 14 6
+  at (14,6)
+> walk up 1
+  at (14,6), moved 0 of 1 (blocked or turned)
+> press A
+  frame=462231
+> text 60
+  "Quit taking SLOWPOKETAILS? / If we obeyed you, TEAM ROCKET’s rep would be ruined!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 463057
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 52/52 
+    foe: RATTATA lv13 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 22 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: BAYLEEF lv17 52/52 
+    party 2: GEODUDE lv14 36/36 
+    party 3: PIDGEY lv14 35/35 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[SlowpokeWell_B1F (14,6) facing UP; battle]
+
+### 2026-12-23T03:13:13Z took 1.06s
+$ auto 3
+> auto 3
+  BAYLEEF used RAZOR LEAF!
+  Foe RATTATA fainted! /
+  BAYLEEF gained 157 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[SlowpokeWell_B1F (14,6) facing UP; battle]
+
+### 2026-12-23T03:13:21Z took 7.84s
+$ auto 3 | b | state
+> auto 3
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe ZUBAT used LEECH LIFE!
+  It’s super effective!
+  BAYLEEF had its energy drained!
+  -> menu; you BAYLEEF 47/52 , foe: ZUBAT lv15 HP bar 42/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe ZUBAT used ASTONISH!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 44/52 , foe: ZUBAT lv15 HP bar 35/48 
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  Foe ZUBAT used ASTONISH!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 41/52 , foe: ZUBAT lv15 HP bar 35/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe ZUBAT used LEECH LIFE!
+  It’s super effective!
+  BAYLEEF had its energy drained!
+  -> menu; you BAYLEEF 36/52 , foe: ZUBAT lv15 HP bar 29/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe ZUBAT used ASTONISH!
+  A critical hit!
+  -> menu; you BAYLEEF 29/52 , foe: ZUBAT lv15 HP bar 22/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe ZUBAT used ASTONISH!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 26/52 , foe: ZUBAT lv15 HP bar 14/48 
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe ZUBAT used LEECH LIFE!
+  It’s super effective!
+  BAYLEEF had its energy drained!
+  -> menu; you BAYLEEF 21/52 , foe: ZUBAT lv15 HP bar 9/48 
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  Foe ZUBAT used LEECH LIFE!
+  It’s super effective!
+  BAYLEEF had its energy drained!
+  -> menu; you BAYLEEF 16/52 , foe: ZUBAT lv15 HP bar 11/48 
+  BAYLEEF used RAZOR LEAF!
+  BAYLEEF’s attack missed!
+  Foe ZUBAT used LEECH LIFE!
+  It’s super effective!
+  BAYLEEF had its energy drained!
+  -> menu; you BAYLEEF 11/52 , foe: ZUBAT lv15 HP bar 14/48 
+  -> stopped: BAYLEEF is at 11/52 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 11/52 
+    foe: ZUBAT lv15 HP bar 14/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 12 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: BAYLEEF lv17 11/52 
+    party 2: GEODUDE lv14 36/36 
+    party 3: PIDGEY lv14 35/35 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+> state
+  frame 470583  not in the overworld (menu, battle or script screen)
+  map SlowpokeWell_B1F (44.12)  x 14 y 6  money 7288
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    BAYLEEF      lv 17  hp 11/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    GEODUDE      lv 14  hp 36/36       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 14  hp 35/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[SlowpokeWell_B1F (14,6) facing UP; battle]
+
+### 2026-12-23T03:13:26Z took 3.39s
+$ switch GEODUDE | auto 4
+> switch GEODUDE
+  ZUBAT♂
+  BAYLEEF, good! Come back!
+  Go for it, GEODUDE!
+  GEODUDE♂
+  Foe ZUBAT used ASTONISH!
+  -> menu; out now: GEODUDE 33/36
+> auto 4
+  Foe ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  BAYLEEF gained 85 EXP. Points! /
+  GEODUDE gained 85 EXP. Points! /
+  GEODUDE♂
+  GEODUDE grew to LV. 15! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[SlowpokeWell_B1F (14,6) facing UP; battle]
+
+### 2026-12-23T03:13:31Z took 3.34s
+$ auto 4
+> auto 4
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  Foe ZUBAT used SUPERSONIC!
+  GEODUDE became confused!
+  GEODUDE is confused!
+  It hurt itself in its confusion!
+  -> menu; you GEODUDE 28/38 , foe: ZUBAT lv15 HP bar 48/48 
+  Foe ZUBAT used ASTONISH!
+  GEODUDE snapped out of confusion!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  GEODUDE gained 172 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Just… Too strong…
+  DEBUG got ¥480 for winning! /
+  -> battle over
+[SlowpokeWell_B1F (14,6) facing UP; free to move]
+
+### 2026-12-23T03:13:32Z took 0.94s
+$ auto 4 | state
+> auto 4
+  not in a battle
+> state
+  frame 475597  overworld
+  map SlowpokeWell_B1F (44.12)  x 14 y 6  money 7768
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    BAYLEEF      lv 17  hp 11/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    GEODUDE      lv 15  hp 25/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 14  hp 35/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[SlowpokeWell_B1F (14,6) facing UP; free to move]
+
+### 2026-12-23T03:13:36Z took 1.96s
+$ lead PIDGEY | goto 9 5 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> lead PIDGEY
+  party now: PIDGEY, GEODUDE, BAYLEEF, ZUBAT, BUTTERFREE, TOGEPI
+> goto 9 5
+  at (9,5)
+> walk up 1
+  at (9,5), moved 0 of 1 (blocked or turned)
+> press A
+  frame=476380
+> text 60
+  "Stop taking TAILS? / Yeah, just try to defeat all of us!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 477196
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv14 hp 35/35 
+    foe: ZUBAT lv15 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv14 35/35 
+    party 2: GEODUDE lv15 25/38 
+    party 3: BAYLEEF lv17 11/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[SlowpokeWell_B1F (9,5) facing UP; battle]
+
+### 2026-12-23T03:13:41Z took 3.73s
+$ auto 3
+> auto 3
+  PIDGEY used GUST!
+  Foe ZUBAT used LEECH LIFE!
+  It’s not very effective…
+  PIDGEY had its energy drained!
+  -> menu; you PIDGEY 34/35 , foe: ZUBAT lv15 HP bar 35/48 
+  PIDGEY used GUST!
+  Foe ZUBAT used LEECH LIFE!
+  It’s not very effective…
+  PIDGEY had its energy drained!
+  -> menu; you PIDGEY 33/35 , foe: ZUBAT lv15 HP bar 22/48 
+  PIDGEY used GUST!
+  Foe ZUBAT used LEECH LIFE!
+  It’s not very effective…
+  PIDGEY had its energy drained!
+  -> menu; you PIDGEY 32/35 , foe: ZUBAT lv15 HP bar 9/48 
+  PIDGEY used GUST!
+  Foe ZUBAT fainted! /
+  PIDGEY gained 172 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use EKANS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[SlowpokeWell_B1F (9,5) facing UP; battle]
+
+### 2026-12-23T03:13:47Z took 4.31s
+$ auto 3
+> auto 3
+  TEAM ROCKET GRUNT is about to use EKANS. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT is about to use EKANS. / Will DEBUG change POKéMON?
+  TEAM ROCKET GRUNT sent out EKANS!
+  EKANS♀
+  Foe EKANS’s INTIMIDATE cuts PIDGEY’s ATTACK!
+  PIDGEY used GUST!
+  Foe EKANS used LEER!
+  PIDGEY’s DEFENSE fell!
+  -> menu; you PIDGEY 32/35 , foe: EKANS lv16 HP bar 40/48 
+  PIDGEY used GUST!
+  Foe EKANS used BITE!
+  -> menu; you PIDGEY 24/35 , foe: EKANS lv16 HP bar 32/48 
+  PIDGEY used GUST!
+  Foe EKANS used POISON STING!
+  -> menu; you PIDGEY 16/35 , foe: EKANS lv16 HP bar 24/48 
+  PIDGEY used GUST!
+  Foe EKANS used WRAP!
+  Foe EKANS’s attack missed!
+  -> menu; you PIDGEY 16/35 , foe: EKANS lv16 HP bar 18/48 
+  PIDGEY used GUST!
+  Foe EKANS used LEER!
+  PIDGEY’s DEFENSE fell!
+  -> menu; you PIDGEY 16/35 , foe: EKANS lv16 HP bar 11/48 
+  PIDGEY used GUST!
+  Foe EKANS used LEER!
+  PIDGEY’s DEFENSE fell!
+  -> menu; you PIDGEY 16/35 , foe: EKANS lv16 HP bar 3/48 
+  PIDGEY used GUST!
+  Foe EKANS fainted! /
+  PIDGEY gained 211 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 15! /
+  Player defeated TEAM ROCKET GRUNT! /
+  You rotten brat!
+  DEBUG got ¥512 for winning! /
+  -> battle over
+[SlowpokeWell_B1F (9,5) facing UP; free to move]
+
+### 2026-12-23T03:13:47Z took 0.86s
+$ auto 3 | state
+> auto 3
+  not in a battle
+> state
+  frame 485680  overworld
+  map SlowpokeWell_B1F (44.12)  x 9 y 5  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 18/37       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 25/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 11/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[SlowpokeWell_B1F (9,5) facing UP; free to move]
+
+### 2026-12-23T03:13:51Z took 1.07s
+$ travel 20 19 | look
+> travel 20 19
+  went through (walking DOWN): now in AzaleaTown (34,6)
+> look
+  AzaleaTown (34,6) facing DOWN; script or conversation running (use text)
+       2         3         4    
+       0123456789012345678901234
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 ....................####+
+     3 ............#####...####+
+     4 ............#####...####+
+     5 ####........##D##...####+
+     6 ####.......S..@..S..####+
+     7 ##D#................####+
+     8 ....................####+
+     9 S...N...............####+
+    10 ....................#### 
+    11 ....................#### 
+    12 ....................#### 
+    13 ....................#### 
+    14 ....................#### 
+    15 #...................#### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 21) ROCKET_M
+    (24, 9) OLD_MAN_2
+    (22, 20) WOMAN_1
+    (12, 13) YOUNGSTER
+  doors/warps: (18,18)->AZALEA_TOWN_POKEMON_CENTER_1F; (28,18)->AZALEA_TOWN_CHARCOAL_KILN; (22,7)->AZALEA_TOWN_MART; (8,7)->AZALEA_TOWN_KURTS_HOUSE; (9,20)->AZALEA_TOWN_GYM; (34,5)->SLOWPOKE_WELL_B1F; (2,13)->ILEX_FOREST_AZALEA_GATE
+  signs/hidden: (20,9) (11,7) (33,18) (5,11) (31,6) (5,20) (12,3) (37,6)
+  connections: right->ROUTE33
+  text: You rotten brat!
+[AzaleaTown (34,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:13:55Z took 2.59s
+$ text 60 | travel 18 18 | goto 7 4 | press A | text 60 | travel 7 8 | travel 19 20 | save | state
+> text 60
+  "You rotten brat!"
+  -> free to move
+> travel 18 18
+  went through the door: now in AzaleaTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press A
+  frame=486774
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 7 8
+  went through (walking DOWN): now in AzaleaTown (18,18)
+> travel 19 20
+  at (19,20)
+> save
+  saved
+> state
+  frame 488524  overworld
+  map AzaleaTown (43.23)  x 19 y 20  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 37/37       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown (19,20) facing RIGHT; free to move]
+
+### 2026-12-23T03:13:58Z took 1.74s
+$ lead GEODUDE | travel 34 5 | frames 120 | goto 5 6 | look
+> lead GEODUDE
+  party now: GEODUDE, PIDGEY, BAYLEEF, ZUBAT, BUTTERFREE, TOGEPI
+> travel 34 5
+  went through a door or stairs: now in SlowpokeWell_B1F (34,5)
+> frames 120
+  frame=489585
+> goto 5 6
+  stopped at (18, 6): a battle started (b shows it)
+> look
+  SlowpokeWell_B1F (18,6) facing LEFT; battle
+             1         2      
+       45678901234567890123456
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ...................###+
+     4 N....N.............###+
+     5 .N........N........###+
+     6 N.............@....###+
+     7 ...................###+
+     8 #############......###+
+     9 #############......###+
+    10 #############..N...###+
+    11 #############......###+
+    12 #############......###+
+    13 #######............###+
+    14 #######............###+
+    15 #######............###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 16) OLD_MAN_1
+    (19, 10) ROCKET_M TRAINER sight 3
+    (14, 5) ROCKET_M TRAINER sight 3
+    (9, 4) ROCKET_F TRAINER sight 3
+    (5, 5) EXECUTIVE_MAX
+    (4, 4) SLOWPOKE
+    (4, 6) SLOWPOKE
+  doors/warps: (20,19)->AZALEA_TOWN
+  text: EXIT
+[SlowpokeWell_B1F (18,6) facing LEFT; battle]
+
+### 2026-12-23T03:14:01Z took 1.14s
+$ wait battle-menu 1500 | run | goto 5 6 | walk up 1 | look
+> wait battle-menu 1500
+  battle-menu at frame 490294
+> run
+  Can’t escape! /
+  Wild ZUBAT used ASTONISH!
+  -> menu
+> goto 5 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SlowpokeWell_B1F (18,6) facing LEFT; battle]
+
+### 2026-12-23T03:14:03Z took 1.07s
+$ run | goto 5 6 | look
+> run
+  Can’t escape! /
+  Wild ZUBAT used SUPERSONIC!
+  GEODUDE became confused!
+  What will GEODUDE do?
+  -> menu
+> goto 5 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SlowpokeWell_B1F (18,6) facing LEFT; battle]
+
+### 2026-12-23T03:14:05Z took 1.23s
+$ auto 4 | state
+> auto 4
+  Wild ZUBAT used SUPERSONIC!
+  GEODUDE is already confused!
+  GEODUDE is confused!
+  GEODUDE used ROCK THROW!
+  A critical hit!
+  It’s super effective!
+  Wild ZUBAT fainted! /
+  GEODUDE gained 100 EXP. Points! /
+  -> battle over
+> state
+  frame 492112  overworld
+  map SlowpokeWell_B1F (44.12)  x 18 y 6  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 15  hp 35/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 15  hp 37/37       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[SlowpokeWell_B1F (18,6) facing LEFT; free to move]
+
+### 2026-12-23T03:14:07Z took 0.66s
+$ goto 5 6 | walk up 1 | look
+> goto 5 6
+  at (5,6)
+> walk up 1
+  at (5,6), moved 0 of 1 (blocked or turned)
+> look
+  SlowpokeWell_B1F (5,6) facing UP; free to move
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +####################
+     1 +####################
+     2 +####################
+     3 +###.................
+     4 +###.N....N..........
+     5 +###..N........N.....
+     6 +###.N@..............
+     7 +###.................
+     8 +#################...
+     9 +#################...
+    10 +#################..N
+    11 +#################...
+    12 +#################...
+    13 +###########.........
+    14 +###########.........
+    15 +###########.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 16) OLD_MAN_1
+    (19, 10) ROCKET_M TRAINER sight 3
+    (14, 5) ROCKET_M TRAINER sight 3
+    (9, 4) ROCKET_F TRAINER sight 3
+    (5, 5) EXECUTIVE_MAX
+    (4, 4) SLOWPOKE
+    (4, 6) SLOWPOKE
+  doors/warps: (20,19)->AZALEA_TOWN
+[SlowpokeWell_B1F (5,6) facing UP; free to move]
+
+### 2026-12-23T03:14:10Z took 1.76s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=492417
+> text 60
+  "MAX: Well, well. If it isn’t the great KANTO CHAMPION. / Crawling down a WELL after us, with a team of little JOHTO POKéMON. How the mighty fall. / Remember your CHARIZARD? It takes orders from me now. / Let’s see if it remembers you!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 493513
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv15 hp 35/38 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GEODUDE lv15 35/38 
+    party 2: PIDGEY lv15 37/37 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[SlowpokeWell_B1F (5,6) facing UP; battle]
+
+### 2026-12-23T03:14:13Z took 0.80s
+$ fight 4 | b
+> fight 4
+  Foe BLAZE used DRAGON CLAW!
+  GEODUDE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GEODUDE lv15 hp 0/38 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GEODUDE lv15 0/38 FNT
+    party 2: PIDGEY lv15 37/37 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:16Z took 0.60s
+$ switch BAYLEEF | b
+> switch BAYLEEF
+  BLAZE♂
+  Go! BAYLEEF!
+  BAYLEEF♂
+  -> menu; out now: BAYLEEF 52/52
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 52/52 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: GEODUDE lv15 0/38 FNT
+    party 2: PIDGEY lv15 37/37 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[SlowpokeWell_B1F (5,6) facing UP; battle]
+
+### 2026-12-23T03:14:18Z took 0.80s
+$ fight 3 | b
+> fight 3
+  Foe BLAZE used DRAGON CLAW!
+  BAYLEEF fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BAYLEEF lv17 hp 0/52 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: BAYLEEF lv17 0/52 FNT
+    party 2: PIDGEY lv15 37/37 
+    party 3: GEODUDE lv15 0/38 FNT
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:20Z took 0.53s
+$ switch TOGEPI | b
+> switch TOGEPI
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: BAYLEEF 0/52
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BAYLEEF lv17 hp 0/52 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: BAYLEEF lv17 0/52 FNT
+    party 2: PIDGEY lv15 37/37 
+    party 3: GEODUDE lv15 0/38 FNT
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:21Z took 0.31s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995661462.png
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:25Z took 0.43s
+$ press B | frames 90 | shot
+> press B
+  frame=495235
+> frames 90
+  frame=495325
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995665208.png
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:28Z took 0.65s
+$ press B | frames 60 | switch PIDGEY | b
+> press B
+  frame=495343
+> frames 60
+  frame=495403
+> switch PIDGEY
+  BLAZE♂
+  Go! PIDGEY!
+  PIDGEY♂
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 37/37
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv15 hp 37/37 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: GEODUDE lv15 0/38 FNT
+    party 2: PIDGEY lv15 37/37 
+    party 3: BAYLEEF lv17 0/52 FNT
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[SlowpokeWell_B1F (5,6) facing UP; battle]
+
+### 2026-12-23T03:14:30Z took 0.92s
+$ fight 2 | b
+> fight 2
+  Foe BLAZE used DRAGON CLAW!
+  PIDGEY fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEY lv15 hp 0/37 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: BAYLEEF lv17 0/52 FNT
+    party 3: GEODUDE lv15 0/38 FNT
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:32Z took 1.21s
+$ switch BUTTERFREE | fight 4 | b
+> switch BUTTERFREE
+  BLAZE♂
+  Go! BUTTERFREE!
+  BUTTERFREE♀
+  -> menu; out now: BUTTERFREE 40/40
+> fight 4
+  Foe BLAZE used FLAMETHROWER!
+  It’s super effective!
+  BUTTERFREE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BUTTERFREE lv13 hp 0/40 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: BUTTERFREE lv13 0/40 FNT
+    party 2: BAYLEEF lv17 0/52 FNT
+    party 3: GEODUDE lv15 0/38 FNT
+    party 4: ZUBAT lv9 28/28 
+    party 5: PIDGEY lv15 0/37 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[SlowpokeWell_B1F (5,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:14:35Z took 1.43s
+$ switch ZUBAT | fight 2 | b
+> switch ZUBAT
+  BLAZE♂
+  Go! ZUBAT!
+  ZUBAT♂
+  What will ZUBAT do?
+  -> menu; out now: ZUBAT 28/28
+> fight 2
+  Foe BLAZE used AERIAL ACE!
+  ZUBAT fainted! /
+  MAX: BLAZE, come back!
+  Pathetic. Your old team doesn’t even hold back for you.
+  -> battle over; a script is running (use text): MAX: Ha! This is the team that beat the ELITE FOUR? / Without you holding them back, they’re finally worth something. / We’ve got all the SLOWPOKETAIL
+> b
+  not in a battle
+[SlowpokeWell_B1F (5,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:14:39Z took 1.83s
+$ text 60 | look | state
+> text 60
+  "MAX: Ha! This is the team that beat the ELITE FOUR? / Without you holding them back, they’re finally worth something. / We’ve got all the SLOWPOKETAILS we need anyway. Pull out, everyone! / Run along home, CHAMPION. Oh, wait. You can’t."
+  "Oh, you’re awake! / Some people from town carried you up out of the SLOWPOKE WELL. / Don’t worry, your POKéMON are fully healed. / They say TEAM ROCKET cleared out of town. And KURT was asking for you, too."
+  -> free to move
+> look
+  AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +.......@.......+
+     5 +............N..+
+     6 +#.........N##..+
+     7 +....N......##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) FISHER
+    (10, 6) SCIENTIST
+  doors/warps: (7,8)->AZALEA_TOWN
+> state
+  frame 499413  overworld
+  map AzaleaTown_PokemonCenter_1F (43.24)  x 7 y 4  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 15  hp 37/37       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:14:44Z took 0.96s
+$ travel 7 8 | travel 8 7 | look
+> travel 7 8
+  went through (walking DOWN): now in AzaleaTown (18,18)
+> travel 8 7
+  went through the door: now in AzaleaTown_KurtsHouse (4,8)
+> look
+  AzaleaTown_KurtsHouse (4,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#####S###S#SS+
+     2 +.............+
+     3 +...N.........+
+     4 +......##.....+
+     5 +......##.....+
+     6 +.........NN..+
+     7 +.............+
+     8 +#...@.......#+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 3) OLD_MAN_1
+    (9, 6) LITTLE_GIRL
+    (10, 6) SLOWPOKE
+  doors/warps: (4,8)->AZALEA_TOWN
+  signs/hidden: (11,1) (12,1) (9,1) (5,1)
+[AzaleaTown_KurtsHouse (4,8) facing UP; free to move]
+
+### 2026-12-23T03:14:46Z took 1.23s
+$ goto 3 4 | walk up 1 | press A | text 60 | state | bag
+> goto 3 4
+  at (3,4)
+> walk up 1
+  at (3,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=500154
+> text 60
+  "KURT: DEBUG! You’re up and about. Good! / You stood up to that ROCKET boss when I couldn’t even stand up. / Whatever you did, they’ve cleared out, and the SLOWPOKE are safe. / I like your style! Take this, with an old craftsman’s thanks."
+  "DEBUG received a NET BALL from KURT."
+  "DEBUG put the NET BALL in the POKé BALLS POCKET."
+  "KURT: That BALL works best on POKéMON that live in the water, and on BUG POKéMON too. / Speaking of BUGS, this town’s GYM LEADER knows them inside out."
+  -> free to move
+> state
+  frame 500874  overworld
+  map AzaleaTown_KurtsHouse (43.26)  x 3 y 4  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 15  hp 37/37       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> bag
+  ITEMS: POTION x4, X_ATTACK x1, AWAKENING x1, SUPER_POTION x3
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM05 x1, TM40 x1
+  BERRIES: -
+[AzaleaTown_KurtsHouse (3,4) facing UP; free to move]
+
+### 2026-12-23T03:14:52Z took 3.11s
+$ travel 4 8 | text 60 | teach TM40 PIDGEY TACKLE | state
+> travel 4 8
+  went through (walking DOWN): now in AzaleaTown (8,7)
+> text 60
+  "KURT: That BALL works best on POKéMON that live in the water, and on BUG POKéMON too. / Speaking of BUGS, this town’s GYM LEADER knows them inside out."
+  -> free to move
+> teach TM40 PIDGEY TACKLE
+  chose party member 2: PIDGEY lv15
+  -> PIDGEY now knows AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+> state
+  frame 503255  overworld
+  map AzaleaTown (43.23)  x 8 y 8  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 15  hp 37/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown (8,8) facing DOWN; free to move]
+
+### 2026-12-23T03:14:55Z took 1.81s
+$ lead PIDGEY | travel 19 20 | save | travel 9 20 | look
+> lead PIDGEY
+  party now: PIDGEY, GEODUDE, BAYLEEF, ZUBAT, BUTTERFREE, TOGEPI
+> travel 19 20
+  at (19,20)
+> save
+  saved
+> travel 9 20
+  went through the door: now in AzaleaTown_Gym (5,15)
+> look
+  AzaleaTown_Gym (5,15) facing UP; free to move
+        0         1
+        01234567890
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#....#N.+
+     9 +..##..##..+
+    10 +....NN....+
+    11 +..........+
+    12 +##.#..#.##+
+    13 +##.S..S.##+
+    14 +###....N##+
+    15 +###.D@..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 2) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+[AzaleaTown_Gym (5,15) facing UP; free to move]
+
+### 2026-12-23T03:14:58Z took 1.30s
+$ goto 6 14 | walk right 1 | press A | text 60 | goto 4 11 | state | look
+> goto 6 14
+  at (6,14)
+> walk right 1
+  at (6,14), moved 0 of 1 (blocked or turned)
+> press A
+  frame=505091
+> text 60
+  "Yo, challenger! / BUGSY’s young, but his knowledge of bug POKéMON is for real. / It’s going to be tough without my advice. Let’s see… / Bug POKéMON don’t like fire. / FLYING-type moves are super-effective too."
+  -> free to move
+> goto 4 11
+  stopped at (5, 13): a script or conversation started (use text): MAY: You want to see the LEADER? We come first!
+> state
+  frame 505676  overworld
+  map AzaleaTown_Gym (43.28)  x 5 y 13  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 37/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> look
+  AzaleaTown_Gym (5,13) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     4 +..##..##..+
+     5 +..#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#....#N.+
+     9 +..##..##..+
+    10 +....N.....+
+    11 +..........+
+    12 +##.#.N#.##+
+    13 +##.S.@S.##+
+    14 +###....N##+
+    15 +###.DD..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 12) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 2) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+  text: MAY: You want to see the LEADER? We come first!
+[AzaleaTown_Gym (5,13) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:15:00Z took 1.29s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "MAY: You want to see the LEADER? We come first!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 506536
+> b
+  TRAINER battle (double); battle
+    you: PIDGEY lv15 hp 37/37 
+    foe: SPINARAK lv16 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 37/37 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:03Z took 0.74s
+$ fight 1 | shot | b
+> fight 1
+  TYPE/FLYING
+  -> menu; you PIDGEY 37/37 , foe: SPINARAK lv16 HP bar 48/48 
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995703179.png
+> b
+  TRAINER battle (double); battle
+    you: PIDGEY lv15 hp 37/37 
+    foe: SPINARAK lv16 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 37/37 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:06Z took 0.38s
+$ press A | frames 30 | press A | frames 30 | shot
+> press A
+  frame=506862
+> frames 30
+  frame=506892
+> press A
+  frame=506908
+> frames 30
+  frame=506938
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995706955.png
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:10Z took 0.40s
+$ press A | frames 60 | shot
+> press A
+  frame=506956
+> frames 60
+  frame=507016
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995710271.png
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:14Z took 0.52s
+$ press A | frames 30 | press DOWN | frames 10 | press RIGHT | frames 10 | press A | frames 30 | shot
+> press A
+  frame=507034
+> frames 30
+  frame=507064
+> press DOWN
+  frame=507080
+> frames 10
+  frame=507090
+> press RIGHT
+  frame=507106
+> frames 10
+  frame=507116
+> press A
+  frame=507132
+> frames 30
+  frame=507162
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995714094.png
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:17Z took 1.19s
+$ press A | frames 900 | shot | state
+> press A
+  frame=507180
+> frames 900
+  frame=508080
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995717636.png
+> state
+  frame 508082  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 13  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 37/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:21Z took 1.22s
+$ press B | frames 200 | press B | frames 200 | press B | frames 200 | press B | frames 200 | shot | state
+> press B
+  frame=508098
+> frames 200
+  frame=508298
+> press B
+  frame=508314
+> frames 200
+  frame=508514
+> press B
+  frame=508530
+> frames 200
+  frame=508730
+> press B
+  frame=508746
+> frames 200
+  frame=508946
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995721689.png
+> state
+  frame 508948  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 13  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 33/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:25Z took 1.15s
+$ press B | frames 300 | press B | frames 300 | press B | frames 300 | press B | frames 300 | shot
+> press B
+  frame=508964
+> frames 300
+  frame=509264
+> press B
+  frame=509280
+> frames 300
+  frame=509580
+> press B
+  frame=509596
+> frames 300
+  frame=509896
+> press B
+  frame=509912
+> frames 300
+  frame=510212
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995725709.png
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:28Z took 0.32s
+$ text 60 | state | look
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 510214  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 13  money 8280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 33/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> look
+  AzaleaTown_Gym (5,13) facing UP; battle
+        0         1
+        01234567890
+     4 +..##..##..+
+     5 +..#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#....#N.+
+     9 +..##..##..+
+    10 +....N.....+
+    11 +..........+
+    12 +##.#.N#.##+
+    13 +##.S.@S.##+
+    14 +###....N##+
+    15 +###.DD..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 12) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 2) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+  text: MAY: You want to see the LEADER? We come first!
+[AzaleaTown_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:15:31Z took 1.77s
+$ press B | frames 300 | press B | frames 300 | press B | frames 300 | press B | frames 200 | shot | state
+> press B
+  frame=510230
+> frames 300
+  frame=510530
+> press B
+  frame=510546
+> frames 300
+  frame=510846
+> press B
+  frame=510862
+> frames 300
+  frame=511162
+> press B
+  frame=511178
+> frames 200
+  frame=511378
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995731212.png
+> state
+  frame 511380  overworld
+  map AzaleaTown_Gym (43.28)  x 5 y 13  money 8664
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 33/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 17  hp 52/52       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,13) facing UP; free to move]
+
+### 2026-12-23T03:15:34Z took 0.86s
+$ goto 5 8 | look
+> goto 5 8
+  at (5,8)
+> look
+  AzaleaTown_Gym (5,8) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +N.........+
+     3 +.....N....+
+     4 +..##..##..+
+     5 +..#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#..@.#N.+
+     9 +..##..##..+
+    10 +....N.....+
+    11 +..........+
+    12 +##.#.N#.##+
+    13 +##.S..S.##+
+    14 +###....N##+
+    15 +###.DD..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 12) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 2) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+[AzaleaTown_Gym (5,8) facing UP; free to move]
+
+### 2026-12-23T03:15:39Z took 1.64s
+$ save | press A | text 60 | wait battle-menu 1500 | b
+> save
+  saved
+> press A
+  frame=512185
+> text 60
+  "I’m BUGSY! I never lose when it comes to BUG POKéMON. / My research is going to make me the authority on BUG POKéMON! / Let me show you what I’ve learned from my studies."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 513161
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv15 hp 33/37 
+    foe: BUTTERFREE lv18 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 33/37 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:15:42Z took 1.12s
+$ fight 1 | b
+> fight 1
+  Foe BUTTERFREE used SUPERSONIC!
+  PIDGEY became confused!
+  PIDGEY is confused!
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  -> menu; you PIDGEY 33/37 , foe: BUTTERFREE lv18 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv15 hp 33/37 
+    foe: BUTTERFREE lv18 HP bar 24/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 33/37 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:15:44Z took 0.96s
+$ fight 1 | b
+> fight 1
+  Foe BUTTERFREE used CONFUSION!
+  PIDGEY is confused!
+  It hurt itself in its confusion!
+  What will PIDGEY do?
+  -> menu; you PIDGEY 8/37 , foe: BUTTERFREE lv18 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv15 hp 8/37 
+    foe: BUTTERFREE lv18 HP bar 24/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 8/37 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:15:47Z took 1.96s
+$ switch GEODUDE | auto 4 | b
+> switch GEODUDE
+  BUTTERFREE♂
+  PIDGEY, OK! Come back!
+  Do it! GEODUDE!
+  GEODUDE♂
+  Foe BUTTERFREE used CONFUSION!
+  -> menu; out now: GEODUDE 12/38
+> auto 4
+  Foe BUTTERFREE used CONFUSION!
+  GEODUDE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GEODUDE lv15 hp 0/38 
+    foe: BUTTERFREE lv18 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GEODUDE lv15 0/38 FNT
+    party 2: PIDGEY lv15 8/37 
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+

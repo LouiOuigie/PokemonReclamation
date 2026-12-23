@@ -25,3 +25,5 @@
 - 16-18: Route 32 trainers cleared. Caught BELLSPROUT, EKANS (both boxed). CHIKORITA -> BAYLEEF lv16 (forgot GROWL for POISONPOWDER). Heal at Route 32 Center (16,45).
 - 19-20: Union Cave. Caught SANDSHREW (boxed). Items: X Attack, Great Ball, Potion, Awakening. ZUBAT training by lead-then-switch. No Mareep seen.
 - (A computer restart interrupted at 20 min; clock excludes the break.)
+- CORRECTION: "TOGEPI" in `state` is still an unhatched EGG (party screen/summary shows EGG; "should hatch soon"). The tool lists it as TOGEPI lv5.
+- 20-22: Azalea. Bought balls/Super Potions. Rockets at Slowpoke Well (Kurt, Rocket at gym door "GYM's closed"). Cleared grunts; MAX used my old CHARIZARD "BLAZE" lv74: SCRIPTED loss (whole team fainted, woke at Center healed, no money lost). Rockets left; Kurt is asking for me. Butterfree forgot Harden for PoisonPowder.
