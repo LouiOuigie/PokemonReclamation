@@ -71,6 +71,26 @@ Kanto opens again at the end of the main story.
 
 Still stuck? It may be a bug. [Tell us where you are](../../../../issues/new/choose).
 
+### I'm lost in the Ice Path.
+
+On ice you slide until something stops you, so look for the rock that will stop you where you want to go. Look for ladders, not doors. Below the first floor you need **STRENGTH**.
+
+<details>
+<summary>Show me the first floor</summary>
+
+1. Cross the big sheet of ice in the northwest and get off on its **east** side.
+2. Go up through the gap in the rocks to the long corridor along the **top** of the cave. Don't go straight east: that leads onto a second patch of ice.
+3. Follow it east almost to the end, then come down through the gap. The ladder is on the right.
+
+</details>
+
+<details>
+<summary>Show me what the boulders are for</summary>
+
+Push a boulder into a hole and it lands on the floor below. There it stops you when you slide. If a boulder gets stuck, leave the floor and come back.
+
+</details>
+
 ## Pokémon
 
 ### How do trade evolutions work?

@@ -661,6 +661,11 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - (Done 2026-12-22.) Crystal's rival battle in MT. MOON is LEAF's: `docs/masters-league-plan.md`, "LEAF".
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
 - Day and night, planned for version 2.
+- (Reviewed 2026-12-23, playtests of issue #77; nothing changed in the game for these.)
+  - **MAX's refused orders** are not too easy to miss for a person: each line stays a full second after it prints and no button skips it; with two turns a POKéMON a player sees about two from the first five, the ace refuses 80% of its turns, and MAX says "They held back. For you." The AI players skipped past them.
+  - **"Previously on your quest"** after the homecoming's credits shows the hideout, because the battle there is the last event FireRed records; the save is in PALLET TOWN.
+  - **ROUTE 29's ledges** (88 steps from east to west, one ledge) and the **UNION CAVE** (61 steps) are passable and Crystal's. **The ICE PATH's 1F** stopped three of three blind AI players; its map stays, and MAHOGANY's old man now names the way. A person should try all three.
+  - **GOLDENROD's GYM** is not shut by SAMANTHA and VICTORIA: with both stopped in the way WHITNEY is still reached by the west side.
 - (Done 2026-12-23, from the playtests of issue #77.) PROF. ELM heals the POKéMON until the Mystery Egg is brought back, as he always said he would. MAHOGANY's old man has Crystal's second line once the hideout is cleared, and between the RADIO TOWER and CLAIR's badge one (the agent's) that names ROUTE 44, the ICE PATH and BLACKTHORN CITY. Checks: `tools/tests/check_elm_heals.py`, `check_mahogany_gramps.py`.
 - MEW, ESPEON, UMBREON and the second MT. MOON fossil with its evolution (issue #109): after the first release (the project owner, 2026-12-22). The release notes list them as missing.
 - (Checked 2026-12-22, issue #101.) **Original FireRed 1.0 saves load as they are:** no flag, variable, item, species, move, trainer or map number has moved, and our data is in space FireRed left unused. A rematch won in FireRed is not recorded there, so it must be won again for the Summons. Check: `tools/tests/check_saves.py`, story `firered`.
