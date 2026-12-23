@@ -129112,3 +129112,1235 @@ $ run | travel 14 6 | frames 90 | goto 11 0 | walk up 40 | frames 90 | goto 11 6
     URSARING     lv 62  hp 194/194     REST, SLASH, SNORE, THRASH
 [IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
 
+### 2026-12-23T09:54:13Z took 5.86s
+$ goto 1 7 | press A | text 60 | press A | frames 120 | press B | frames 120 | buy REVIVE 6 | frames 120 | press A | text 60 | press A | frames 120 | press B | frames 120 | buy FULL_RESTORE 2 | frames 120 | goto 8 12 | save | text 60 | state | bag
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press A
+  frame=7006654
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=7006810
+> frames 120
+  frame=7006930
+> press B
+  frame=7006946
+> frames 120
+  frame=7007066
+> buy REVIVE 6
+  bought REVIVE x6: spent 9000, money now 6580
+> frames 120
+  frame=7008724
+> press A
+  frame=7008740
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=7008896
+> frames 120
+  frame=7009016
+> press B
+  frame=7009032
+> frames 120
+  frame=7009152
+> buy FULL_RESTORE 2
+  bought FULL_RESTORE x2: spent 6000, money now 580
+> frames 120
+  frame=7010722
+> goto 8 12
+  at (8,12)
+> save
+  saved
+> text 60
+  -> free to move
+> state
+  frame 7011617  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 8 y 12  money 580
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 71  hp 236/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 69  hp 199/199   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 70  hp 294/294     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 59  hp 176/176     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 194/194     REST, SLASH, SNORE, THRASH
+> bag
+  ITEMS: ANTIDOTE x1, MOON_STONE x1, REVIVE x6, FULL_RESTORE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, BERRY_POUCH x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: ORAN_BERRY x1
+[IndigoPlateau_PokemonCenter_1F (8,12) facing RIGHT; free to move]
+
+### 2026-12-23T09:54:19Z took 4.51s
+$ lead GYARADOS | goto 4 1 | frames 120 | goto 6 6 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 1 | fight 1 | b
+> lead GYARADOS
+  GYARADOS is already first
+> goto 4 1
+  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
+> frames 120
+  frame=7012101
+> goto 6 6
+  at (6,6)
+> press A
+  frame=7012182
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=7012618
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 7013680
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe XATU used PSYCHIC!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 193/236 , foe: XATU lv54 HP bar 13/48 
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe XATU fainted! /
+  GYARADOS gained 988 EXP. Points! /
+  TYPHLOSION gained 988 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv71 hp 193/236 
+    foe: XATU lv54 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv71 193/236 
+    party 2: TYPHLOSION lv69 199/199 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 176/176 
+    party 6: URSARING lv62 194/194 
+    last text: ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:23Z took 2.74s
+$ switch URSARING | fight 4 | b
+> switch URSARING
+  XATU♂
+  GYARADOS, good! Come back!
+  Go! URSARING!
+  URSARING♂
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  -> menu; out now: URSARING 194/194
+> fight 4
+  Foe GIRAFARIG used PSYCHIC!
+  URSARING used THRASH!
+  Foe GIRAFARIG fainted! /
+  TYPHLOSION gained 894 EXP. Points! /
+  URSARING gained 894 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: URSARING lv62 hp 137/194 
+    foe: GIRAFARIG lv56 HP bar 0/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 19 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: GYARADOS lv71 193/236 
+    party 2: TYPHLOSION lv69 199/199 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 176/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:27Z took 2.51s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  GIRAFARIG♂
+  URSARING, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR WILL sent out JYNX!
+  JYNX♀
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 199/199
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe JYNX fainted! /
+  TYPHLOSION gained 1614 EXP. Points! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv69 hp 199/199 
+    foe: JYNX lv55 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: GYARADOS lv71 193/236 
+    party 2: TYPHLOSION lv69 199/199 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 176/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:32Z took 3.59s
+$ switch HYPNO | fight 2 | fight 2 | b
+> switch HYPNO
+  JYNX♀
+  TYPHLOSION, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  -> menu; out now: HYPNO 176/176
+> fight 2
+  HYPNO used SHADOW BALL!
+  A critical hit!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  TYPHLOSION gained 966 EXP. Points! /
+  HYPNO gained 966 EXP. Points! /
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 2
+  Foe ESPEON used CALM MIND!
+  Foe ESPEON’s SP. ATK rose!
+  Foe ESPEON’s SP. DEF rose!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  What will HYPNO do?
+  -> menu; you HYPNO 176/176 , foe: ESPEON lv57 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv59 hp 176/176 
+    foe: ESPEON lv57 HP bar 8/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 13 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv71 193/236 
+    party 2: TYPHLOSION lv69 199/199 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 176/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:36Z took 2.37s
+$ fight 2 | fight 2 | b
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe ESPEON’s FULL RESTORE restored health!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  -> menu; you HYPNO 176/176 , foe: ESPEON lv57 HP bar 7/48 
+> fight 2
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe ESPEON’s FULL RESTORE restored health!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ESPEON’s SP. DEF fell!
+  What will HYPNO do?
+  -> menu; you HYPNO 176/176 , foe: ESPEON lv57 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv59 hp 176/176 
+    foe: ESPEON lv57 HP bar 9/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 11 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: GYARADOS lv71 193/236 
+    party 2: TYPHLOSION lv69 199/199 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 176/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will HYPNO do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:39Z took 1.89s
+$ fight 2 | fight 2 | b
+> fight 2
+  Foe ESPEON used BITE!
+  It’s super effective!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ESPEON fainted! /
+  TYPHLOSION gained 1203 EXP. Points! /
+  HYPNO gained 1203 EXP. Points! /
+  Player defeated ELITE FOUR WILL! /
+  I… I can’t believe it…
+  DEBUG got ¥5700 for winning! /
+  -> battle over; a script is running (use text): I… I can’t believe it…
+> fight 2
+  -> battle over; a script is running (use text): I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead.
+> b
+  not in a battle
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:54:49Z took 7.89s
+$ text 60 | lead TYPHLOSION | goto 6 2 | frames 120 | goto 6 6 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 4 | fight 4 | fight 4 | fight 4 | b
+> text 60
+  "I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead."
+  -> free to move
+> lead TYPHLOSION
+  party now: TYPHLOSION, GYARADOS, LUGIA, HARIYAMA, HYPNO, URSARING
+> goto 6 2
+  went through a door or stairs: now in JohtoLeague_DorisRoom (6,10)
+> frames 120
+  frame=7026571
+> goto 6 6
+  at (6,6)
+> press A
+  frame=7026652
+> text 60
+  "Oh, a challenger. Mind the flowers. / I am DORI of the ELITE FOUR. This garden is my pride. / Every bloom here is lovely, and every one of them is poison. / Sleep, paralysis, a slow sap of your strength… / A garden wins by patience. Let us see how long you last!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=7027128
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 7027974
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  TYPHLOSION gained 2250 EXP. Points! /
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  TYPHLOSION gained 1626 EXP. Points! /
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VILEPLUME fainted! /
+  TYPHLOSION gained 2247 EXP. Points! /
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  TYPHLOSION gained 2583 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 70! /
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv70 hp 202/202 
+    foe: VENUSAUR lv58 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: TYPHLOSION lv70 202/202 
+    party 2: GYARADOS lv71 193/236 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:53Z took 2.39s
+$ fight 4 | text 60 | state
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe JUMPLUFF fainted! /
+  TYPHLOSION gained 2112 EXP. Points! /
+  Player defeated ELITE FOUR DORI! /
+  Oh… You pulled me up by the roots.
+  DEBUG got ¥5800 for winning! /
+  -> battle over; a script is running (use text): Oh… You pulled me up by the roots.
+> text 60
+  "Oh… You pulled me up by the roots."
+  "You did not wilt. I respect that. / What you lost was taken in a day. What you grew took a whole region. / The next room has no tricks in it. Only strength. Go on."
+  -> free to move
+> state
+  frame 7034890  overworld
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 6  money 12080
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 70  hp 202/202   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    GYARADOS     lv 71  hp 193/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 70  hp 294/294     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 59  hp 94/176      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 137/194     REST, SLASH, SNORE, THRASH
+[JohtoLeague_DorisRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T09:54:59Z took 4.46s
+$ lead GYARADOS | goto 6 2 | frames 120 | goto 6 6 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 1 | b
+> lead GYARADOS
+  party now: GYARADOS, TYPHLOSION, LUGIA, HARIYAMA, HYPNO, URSARING
+> goto 6 2
+  went through (walking UP): now in JohtoLeague_AndrewsRoom (6,9)
+> frames 120
+  frame=7035828
+> goto 6 6
+  at (6,6)
+> press A
+  frame=7035861
+> text 60
+  "I am ANDREW of the ELITE FOUR. / No fire, no ice, no ghosts. My POKéMON are plain ones. / People call them ordinary. I call them honest. They simply hit hard. / I hear you once held the highest seat in KANTO. Good. / Then you know what real strength feels like. Have some more!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=7036337
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 7037409
+> fight 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe FEAROW used AGILITY!
+  Foe FEAROW’s SPEED sharply rose!
+  -> menu; you GYARADOS 193/236 , foe: FEAROW lv56 HP bar 13/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv71 hp 193/236 
+    foe: FEAROW lv56 HP bar 13/48 
+      move 1: ICE_BEAM ICE pp 7 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv71 193/236 
+    party 2: TYPHLOSION lv70 202/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will GYARADOS do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:02Z took 1.64s
+$ fight 1 | b
+> fight 1
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe FEAROW fainted! /
+  GYARADOS gained 972 EXP. Points! /
+  TYPHLOSION gained 972 EXP. Points! /
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv71 hp 158/236 
+    foe: FEAROW lv56 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 202/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 294/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:06Z took 2.91s
+$ switch HARIYAMA | fight 1 | fight 4 | b
+> switch HARIYAMA
+  FEAROW♂
+  GYARADOS, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  ELITE FOUR ANDREW sent out URSARING!
+  URSARING♂
+  -> menu; out now: HARIYAMA 294/294
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe URSARING flinched!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 294/294 , foe: URSARING lv59 HP bar 37/48 
+> fight 4
+  Foe URSARING used SLASH!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe URSARING fainted! /
+  TYPHLOSION gained 1194 EXP. Points! /
+  MUSCLE gained a boosted 1791 EXP. Points! /
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 230/294 
+    foe: URSARING lv59 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 202/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 230/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:10Z took 1.92s
+$ fight 4 | b
+> fight 4
+  Foe TAUROS used DOUBLE-EDGE!
+  Foe TAUROS is hit with recoil!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 147/294 , foe: TAUROS lv56 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 147/294 
+    foe: TAUROS lv56 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 202/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 147/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will MUSCLE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:12Z took 1.29s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe TAUROS’s FULL RESTORE restored health!
+  MUSCLE used SEISMIC TOSS!
+  What willed SEISMIC TOSS!
+  -> menu; you HARIYAMA 147/294 , foe: TAUROS lv56 HP bar 27/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 147/294 
+    foe: TAUROS lv56 HP bar 27/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 19 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 202/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 147/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will MUSCLE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:15Z took 1.56s
+$ fight 4 | b
+> fight 4
+  Foe TAUROS used DOUBLE-EDGE!
+  Foe TAUROS is hit with recoil!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe TAUROS fainted! /
+  TYPHLOSION gained 1266 EXP. Points! /
+  MUSCLE gained a boosted 1899 EXP. Points! /
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 65/294 
+    foe: TAUROS lv56 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 19 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 202/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 65/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:21Z took 3.39s
+$ switch TYPHLOSION | fight 4 | fight 4 | b
+> switch TYPHLOSION
+  TAUROS♂
+  MUSCLE, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR ANDREW sent out KANGASKHAN!
+  KANGASKHAN♀
+  -> menu; out now: TYPHLOSION 202/202
+> fight 4
+  Foe KANGASKHAN used FAKE OUT!
+  TYPHLOSION flinched!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 182/202 , foe: KANGASKHAN lv57 HP bar 48/48 
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe KANGASKHAN used EARTHQUAKE!
+  It’s super effective!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you TYPHLOSION 120/202 , foe: KANGASKHAN lv57 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv70 hp 120/202 
+    foe: KANGASKHAN lv57 HP bar 17/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 8 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 120/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 65/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:24Z took 1.07s
+$ fight 4 | b
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe KANGASKHAN fainted! /
+  TYPHLOSION gained 2136 EXP. Points! /
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv70 hp 120/202 
+    foe: KANGASKHAN lv57 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 7 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 120/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 65/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:27Z took 1.99s
+$ fight 4 | b
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe GRANBULL used BULK UP!
+  Foe GRANBULL’s ATTACK rose!
+  Foe GRANBULL’s DEFENSE rose!
+  -> menu; you TYPHLOSION 120/202 , foe: GRANBULL lv58 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv70 hp 120/202 
+    foe: GRANBULL lv58 HP bar 4/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 6 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: GYARADOS lv71 158/236 
+    party 2: TYPHLOSION lv70 120/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: HARIYAMA lv70 65/294 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:30Z took 1.60s
+$ fight 4 | text 60 | state | bag
+> fight 4
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe GRANBULL’s FULL RESTORE restored health!
+  TYPHLOSION used FLAMETHROWER!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 120/202 , foe: GRANBULL lv58 HP bar 7/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 7050943  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 12080
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 71  hp 158/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 70  hp 120/202   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 70  hp 65/294      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 59  hp 94/176      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 137/194     REST, SLASH, SNORE, THRASH
+> bag
+  ITEMS: ANTIDOTE x1, MOON_STONE x1, REVIVE x6, FULL_RESTORE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, BERRY_POUCH x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:33Z took 1.60s
+$ fight 4 | text 60 | state
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe GRANBULL fainted! /
+  TYPHLOSION gained 2211 EXP. Points! /
+  Player defeated ELITE FOUR ANDREW! /
+  Hah! Beaten fair and square!
+  DEBUG got ¥5900 for winning! /
+  -> battle over; a script is running (use text): Hah! Beaten fair and square!
+> text 60
+  "Hah! Beaten fair and square!"
+  "That was a plain, honest win. The best kind there is. / One more stands before the CHAMPION. Her room is dark. / Mind your step."
+  -> free to move
+> state
+  frame 7052105  overworld
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 17980
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 71  hp 158/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 70  hp 120/202   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    HARIYAMA     lv 70  hp 65/294      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 59  hp 94/176      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 137/194     REST, SLASH, SNORE, THRASH
+[JohtoLeague_AndrewsRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T09:55:40Z took 4.57s
+$ lead HARIYAMA | goto 6 2 | frames 120 | goto 6 6 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | fight 1 | fight 4 | b
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, LUGIA, GYARADOS, HYPNO, URSARING
+> goto 6 2
+  went through (walking UP): now in JohtoLeague_KarensRoom (6,12)
+> frames 120
+  frame=7053074
+> goto 6 6
+  at (6,6)
+> press A
+  frame=7053155
+> text 60
+  "I am KAREN of the ELITE FOUR. / You’re DEBUG? The CHAMPION who lost everything? / How amusing. / I love dark-type POKéMON. I find their wild, tough image appealing. / And they are so strong. / Think you can take them? Just try to entertain me. Let’s go."
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=7053631
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 7054407
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe UMBREON flinched!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 65/294 , foe: UMBREON lv57 HP bar 43/48 
+> fight 4
+  Foe UMBREON used FAINT ATTACK!
+  It’s not very effective…
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you HARIYAMA 49/294 , foe: UMBREON lv57 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 49/294 
+    foe: UMBREON lv57 HP bar 9/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 19 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 6 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 49/294 
+    party 2: TYPHLOSION lv70 120/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: GYARADOS lv71 158/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will MUSCLE do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:42Z took 0.87s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR KAREN withdrew UMBREON!
+  ELITE FOUR KAREN sent out GENGAR!
+  GENGAR♀
+  MUSCLE used SEISMIC TOSS!
+  It doesn’t affect Foe GENGAR…
+  -> menu; you HARIYAMA 49/294 , foe: GENGAR lv57 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 49/294 
+    foe: GENGAR lv57 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 8 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 6 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 49/294 
+    party 2: TYPHLOSION lv70 120/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: GYARADOS lv71 158/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will MUSCLE do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:45Z took 2.19s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  GENGAR♀
+  MUSCLE, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe GENGAR used PSYCHIC!
+  TYPHLOSION’s SP. DEF fell!
+  -> menu; out now: TYPHLOSION 67/202
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe GENGAR fainted! /
+  MUSCLE gained a boosted 868 EXP. Points! /
+  TYPHLOSION gained 1738 EXP. Points! /
+  ELITE FOUR KAREN is about to use TYRANITAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv70 hp 67/202 
+    foe: GENGAR lv57 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 3 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 49/294 
+    party 2: TYPHLOSION lv70 67/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: GYARADOS lv71 158/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR KAREN is about to use TYRANITAR. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:54Z took 5.62s
+$ switch GYARADOS | fight 2 | fight 2 | b
+> switch GYARADOS
+  GENGAR♀
+  TYPHLOSION, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  ELITE FOUR KAREN sent out TYRANITAR!
+  TYRANITAR♀
+  Foe TYRANITAR’s SAND STREAM whipped up a sandstorm!
+  GYARADOS’s INTIMIDATE cuts Foe TYRANITAR’s ATTACK!
+  The sandstorm rages.
+  GYARADOS is buffeted by the sandstorm!
+  -> menu; out now: GYARADOS 144/236
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe TYRANITAR used ROCK SLIDE!
+  It’s super effective!
+  The sandstorm rages.
+  GYARADOS is buffeted by the sandstorm!
+  Foe TYRANITAR’s SITRUS BERRY restored health!
+  -> menu; you GYARADOS 77/236 , foe: TYRANITAR lv59 HP bar 29/48 
+> fight 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe TYRANITAR used CRUNCH!
+  The sandstorm rages.
+  GYARADOS is buffeted by the sandstorm!
+  -> menu; you GYARADOS 12/236 , foe: TYRANITAR lv59 HP bar 2/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv71 hp 12/236 
+    foe: TYRANITAR lv59 HP bar 2/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: HARIYAMA lv70 49/294 
+    party 2: TYPHLOSION lv70 67/202 
+    party 3: LUGIA lv58 196/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will GYARADOS do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:58Z took 3.00s
+$ switch LUGIA | fight 2 | b
+> switch LUGIA
+  TYRANITAR♀
+  GYARADOS, good! Come back!
+  Your foe’s weak! Get ’em, LUGIA!
+  LUGIA
+  ELITE FOUR KAREN used FULL RESTORE!
+  Foe TYRANITAR’s FULL RESTORE restored health!
+  The sandstorm rages.
+  LUGIA is buffeted by the sandstorm!
+  What will LUGIA do?
+  -> menu; out now: LUGIA 184/196
+> fight 2
+  LUGIA used STEEL WING!
+  LUGIA’s attack missed!
+  Foe TYRANITAR used CRUNCH!
+  It’s super effective!
+  The sandstorm rages.
+  LUGIA is buffeted by the sandstorm!
+  -> menu; you LUGIA 86/196 , foe: TYRANITAR lv59 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv58 hp 86/196 
+    foe: TYRANITAR lv59 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv70 49/294 
+    party 2: TYPHLOSION lv70 67/202 
+    party 3: LUGIA lv58 86/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: What will LUGIA do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:56:03Z took 2.16s
+$ use FULL_RESTORE HARIYAMA | b
+> use FULL_RESTORE HARIYAMA
+  chose party member 2: HARIYAMA lv70
+  Foe TYRANITAR used CRUNCH!
+  It’s super effective!
+  The sandstorm rages.
+  LUGIA is buffeted by the sandstorm!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv58 hp 0/196 
+    foe: TYRANITAR lv59 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv58 0/196 FNT
+    party 2: HARIYAMA lv70 294/294 
+    party 3: GYARADOS lv71 12/236 
+    party 4: TYPHLOSION lv70 67/202 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: 
+[JohtoLeague_KarensRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:56:08Z took 3.14s
+$ switch HARIYAMA | fight 1 | fight 4 | b
+> switch HARIYAMA
+  TYRANITAR♀
+  Go! MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 294/294
+> fight 1
+  MUSCLE used FAKE OUT!
+  It’s not very effective…
+  Foe TYRANITAR flinched!
+  The sandstorm rages.
+  MUSCLE is buffeted by the sandstorm!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 276/294 , foe: TYRANITAR lv59 HP bar 44/48 
+> fight 4
+  Foe TYRANITAR used ICE BEAM!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe TYRANITAR fainted! /
+  MUSCLE gained a boosted 1032 EXP. Points! /
+  TYPHLOSION gained 1377 EXP. Points! /
+  GYARADOS gained 688 EXP. Points! /
+  ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 215/294 
+    foe: TYRANITAR lv59 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 5 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 215/294 
+    party 2: TYPHLOSION lv70 67/202 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 137/194 
+    last text: ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:56:13Z took 2.77s
+$ switch URSARING | fight 2 | b
+> switch URSARING
+  TYRANITAR♀
+  MUSCLE, good! Come back!
+  Go! URSARING!
+  URSARING♂
+  ELITE FOUR KAREN sent out MURKROW!
+  MURKROW♀
+  The sandstorm rages.
+  Foe MURKROW is buffeted by the sandstorm!
+  URSARING is buffeted by the sandstorm!
+  -> menu; out now: URSARING 125/194
+> fight 2
+  Foe MURKROW used THUNDER WAVE!
+  URSARING is paralyzed! It may be unable to move!
+  URSARING used SLASH!
+  Foe MURKROW fainted! /
+  TYPHLOSION gained 664 EXP. Points! /
+  URSARING gained 664 EXP. Points! /
+  ELITE FOUR KAREN is about to use UMBREON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: URSARING lv62 hp 125/194 PAR
+    foe: MURKROW lv58 HP bar 0/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 19 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 19 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: HARIYAMA lv70 215/294 
+    party 2: TYPHLOSION lv70 67/202 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 125/194 PAR
+    last text: ELITE FOUR KAREN is about to use UMBREON. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:56:18Z took 3.63s
+$ switch HARIYAMA | fight 4 | b
+> switch HARIYAMA
+  MURKROW♀
+  URSARING, good! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  ELITE FOUR KAREN sent out UMBREON!
+  UMBREON♂
+  The sandstorm rages.
+  MUSCLE is buffeted by the sandstorm!
+  Foe UMBREON is buffeted by the sandstorm!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: HARIYAMA 197/294
+> fight 4
+  ELITE FOUR KAREN used FULL RESTORE!
+  Foe UMBREON’s FULL RESTORE restored health!
+  MUSCLE used VITAL THROW!
+  A critical hit!
+  It’s super effective!
+  Foe UMBREON fainted! /
+  MUSCLE gained a boosted 1804 EXP. Points! /
+  TYPHLOSION gained 1203 EXP. Points! /
+  TYPHLOSION grew to LV. 71! /
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 197/294 
+    foe: UMBREON lv57 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 4 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 197/294 
+    party 2: TYPHLOSION lv71 70/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 125/194 PAR
+    last text: ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:56:23Z took 3.12s
+$ fight 4 | b
+> fight 4
+  Foe HOUNDOOM used FLAMETHROWER!
+  MUSCLE was burned!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Foe HOUNDOOM fainted! /
+  MUSCLE gained a boosted 1966 EXP. Points! /
+  TYPHLOSION gained 1311 EXP. Points! /
+  Player defeated ELITE FOUR KAREN! /
+  Well, aren’t you good. I like that in a TRAINER.
+  DEBUG got ¥6000 for winning! /
+  -> battle over; a script is running (use text): Well, aren’t you good. I like that in a TRAINER.
+> b
+  not in a battle
+[JohtoLeague_KarensRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:56:33Z took 3.42s
+$ text 60 | use REVIVE LUGIA | lead HARIYAMA | state | bag | goto 6 2 | frames 120 | text 60 | wait battle-menu 2500 | b
+> text 60
+  "Well, aren’t you good. I like that in a TRAINER."
+  "Strong POKéMON. Weak POKéMON. That is only how people see them. / A skilled TRAINER wins with the ones they care for. / You have done it with two teams. Go on. The CHAMPION is waiting."
+  -> free to move
+> use REVIVE LUGIA
+  chose party member 3: LUGIA lv58
+  -> now LUGIA 98/196
+> lead HARIYAMA
+  HARIYAMA is already first
+> state
+  frame 7080385  overworld
+  map JohtoLeague_KarensRoom (44.89)  x 6 y 6  money 23980
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 70  hp 78/294      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 71  hp 70/205    @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 98/196      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 71  hp 12/236      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 59  hp 94/176      HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 125/194     REST, SLASH, SNORE, THRASH
+> bag
+  ITEMS: ANTIDOTE x1, MOON_STONE x1, REVIVE x5, FULL_RESTORE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, BERRY_POUCH x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: ORAN_BERRY x1
+> goto 6 2
+  went through a door or stairs: now in JohtoLeague_ChampionsRoom (6,9)
+> frames 120
+  frame=7080850
+> text 60
+  "SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the strongest team there is! / As the CHAMPION, I’ll prove it!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 2500
+  battle-menu at frame 7082300
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 78/294 BRN
+    foe: SNEASEL lv59 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 7 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 3 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 78/294 BRN
+    party 2: TYPHLOSION lv71 70/205 
+    party 3: LUGIA lv58 98/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 125/194 PAR
+    last text: What will MUSCLE do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:56:38Z took 2.17s
+$ fight 1 | fight 4 | b
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe SNEASEL’s INNER FOCUS prevents flinching!
+  Foe SNEASEL used ICE BEAM!
+  MUSCLE is hurt by its burn!
+  -> menu; you HARIYAMA 8/294 BRN, foe: SNEASEL lv59 HP bar 23/48 
+> fight 4
+  Foe SNEASEL used QUICK ATTACK!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv70 hp 0/294 
+    foe: SNEASEL lv59 HP bar 23/48 
+      move 1: FAKE_OUT NORMAL pp 6 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 3 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 0/294 FNT
+    party 2: TYPHLOSION lv71 70/205 
+    party 3: LUGIA lv58 98/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 125/194 PAR
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:56:42Z took 1.95s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  SNEASEL♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 70/205
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  A critical hit!
+  It’s super effective!
+  Foe SNEASEL fainted! /
+  TYPHLOSION gained 1668 EXP. Points! /
+  CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 70/205 
+    foe: SNEASEL lv59 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 2 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 0/294 FNT
+    party 2: TYPHLOSION lv71 70/205 
+    party 3: LUGIA lv58 98/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 125/194 PAR
+    last text: CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:56:52Z took 2.42s
+$ switch URSARING | fight 4 | b
+> switch URSARING
+  SNEASEL♂
+  TYPHLOSION, good! Come back!
+  Go! URSARING!
+  URSARING♂
+  CHAMPION SILVER sent out SWAMPERT!
+  SWAMPERT♂
+  What will URSARING do?
+  -> menu; out now: URSARING 125/194
+> fight 4
+  Foe SWAMPERT used EARTHQUAKE!
+  A critical hit!
+  URSARING fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: URSARING lv62 hp 0/194 
+    foe: SWAMPERT lv63 HP bar 48/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 19 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 19 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: URSARING lv62 0/194 FNT
+    party 2: HARIYAMA lv70 0/294 FNT
+    party 3: LUGIA lv58 98/196 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: TYPHLOSION lv71 70/205 
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+

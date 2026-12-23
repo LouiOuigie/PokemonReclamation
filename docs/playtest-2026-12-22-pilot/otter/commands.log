@@ -11350,3 +11350,524 @@ $ fight 1 | b
     last text: 
 [PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T09:54:14Z took 5.32s
+$ switch AMPHAROS | auto 1 | state
+> switch AMPHAROS
+  ARTICUNO
+  Go! AMPHAROS!
+  AMPHAROS♂
+  -> menu; out now: AMPHAROS 266/302
+> auto 1
+  Foe ARTICUNO used ICE BEAM!
+  A critical hit!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  -> menu; you AMPHAROS 93/302 , foe: ARTICUNO lv86 HP bar 18/48 
+  Foe ARTICUNO used ICE BEAM!
+  AMPHAROS used THUNDERBOLT!
+  A critical hit!
+  It’s super effective!
+  Foe ARTICUNO fainted! /
+  AMPHAROS gained 3961 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  It’s… melting…
+  DEBUG got ¥8600 for winning! /
+  -> battle over; a script is running (use text): It’s… melting…
+> state
+  frame 784557  overworld
+  map PokemonLeague_LoreleisRoom (1.75)  x 6 y 6  money 8600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 88  hp 10/302      THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    NOCTOWL      lv 86  hp 312/312     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    TYPHLOSION   lv 88  hp 68/281      FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    SNORLAX      lv 70  hp 0/340       BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    GYARADOS     lv 87  hp 208/307     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    SUDOWOODO    lv 85  hp 0/258       ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:54:26Z took 1.53s
+$ text 60 | lead GYARADOS | press START | frames 30 | shot
+> text 60
+  "It’s… melting…"
+  "LORELEI: ARTICUNO and I will feel this one for a while. / Go on ahead. BRUNO has been punching the walls since morning."
+  -> free to move
+> lead GYARADOS
+  party now: GYARADOS, NOCTOWL, TYPHLOSION, SNORLAX, AMPHAROS, SUDOWOODO
+> press START
+  frame=785789
+> frames 30
+  frame=785819
+> shot
+  .reclamation/emu/otter/shots/otter-1798019666580.png
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:54:29Z took 1.50s
+$ press B | frames 30 | use FULL_HEAL TYPHLOSION | state | bag
+> press B
+  frame=785837
+> frames 30
+  frame=785867
+> use FULL_HEAL TYPHLOSION
+  chose party member 3: TYPHLOSION lv88
+  -> now TYPHLOSION 68/281
+> state
+  frame 787015  overworld
+  map PokemonLeague_LoreleisRoom (1.75)  x 6 y 6  money 8600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 87  hp 208/307     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    NOCTOWL      lv 86  hp 312/312     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    TYPHLOSION   lv 88  hp 68/281      FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    SNORLAX      lv 70  hp 0/340       BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    AMPHAROS     lv 88  hp 10/302      THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    SUDOWOODO    lv 85  hp 0/258       ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+> bag
+  ITEMS: REVIVE x1, FULL_HEAL x3
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+[PokemonLeague_LoreleisRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T09:54:33Z took 2.02s
+$ goto 6 2 | frames 200 | text 60 | goto 6 6 | press A | text 60 | frames 600 | text 60 | b
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_BrunosRoom (6,9)
+> frames 200
+  frame=787434
+> text 60
+  -> free to move
+> goto 6 6
+  at (6,6)
+> press A
+  frame=787467
+> text 60
+  "BRUNO: DEBUG! I felt your footsteps through the floor! / You’ll find no legend beside me. I have no use for one. / My fists, my POKéMON, and every day we have trained. That is all I bring. It is enough! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> frames 600
+  frame=788867
+> text 60
+  "BRUNO: DEBUG! I felt your footsteps through the floor! / You’ll find no legend beside me. I have no use for one. / My fists, my POKéMON, and every day we have trained. That is all I bring. It is enough! / Hoo hah!"
+  -> a menu or scene opened (look at a shot)
+> b
+  not in a battle
+[PokemonLeague_BrunosRoom (6,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:54:34Z took 0.31s
+$ shot
+> shot
+  .reclamation/emu/otter/shots/otter-1798019674852.png
+[PokemonLeague_BrunosRoom (6,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:54:39Z took 2.05s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 790451
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 208/307 
+    foe: STEELIX lv83 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 208/307 
+    party 2: NOCTOWL lv86 312/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 10/302 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:42Z took 2.52s
+$ auto 3
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe STEELIX used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 145/307 , foe: STEELIX lv83 HP bar 14/48 
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe STEELIX fainted! /
+  GYARADOS gained 3486 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HERACROSS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:46Z took 2.43s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  STEELIX♂
+  GYARADOS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR BRUNO sent out HERACROSS!
+  HERACROSS♂
+  -> menu; out now: TYPHLOSION 68/281
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  TYPHLOSION gained 3685 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv88 hp 68/281 
+    foe: HERACROSS lv86 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 13 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: GYARADOS lv87 145/307 
+    party 2: NOCTOWL lv86 312/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 10/302 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: ELITE FOUR BRUNO is about to use HITMONLEE. / Will DEBUG change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:50Z took 2.32s
+$ switch NOCTOWL | fight 1 | b
+> switch NOCTOWL
+  HERACROSS♂
+  TYPHLOSION, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  ELITE FOUR BRUNO sent out HITMONLEE!
+  HITMONLEE♂
+  -> menu; out now: NOCTOWL 312/312
+> fight 1
+  Foe HITMONLEE used BULK UP!
+  Foe HITMONLEE’s ATTACK rose!
+  Foe HITMONLEE’s DEFENSE rose!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 312/312 , foe: HITMONLEE lv86 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv86 hp 312/312 
+    foe: HITMONLEE lv86 HP bar 26/48 
+      move 1: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: GYARADOS lv87 145/307 
+    party 2: NOCTOWL lv86 312/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 10/302 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will NOCTOWL do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:53Z took 1.82s
+$ fight 1 | b
+> fight 1
+  Foe HITMONLEE used ROCK SLIDE!
+  It’s super effective!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  -> menu; you NOCTOWL 65/312 , foe: HITMONLEE lv86 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv86 hp 65/312 
+    foe: HITMONLEE lv86 HP bar 6/48 
+      move 1: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: GYARADOS lv87 145/307 
+    party 2: NOCTOWL lv86 65/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 10/302 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will NOCTOWL do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:54:58Z took 1.93s
+$ switch AMPHAROS | b
+> switch AMPHAROS
+  HITMONLEE♂
+  NOCTOWL, good! Come back!
+  Go for it, AMPHAROS!
+  AMPHAROS♂
+  ELITE FOUR BRUNO used FULL RESTORE!
+  Foe HITMONLEE’s FULL RESTORE restored health!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 10/302
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv88 hp 10/302 
+    foe: HITMONLEE lv86 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 7 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: GYARADOS lv87 145/307 
+    party 2: NOCTOWL lv86 65/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 10/302 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will AMPHAROS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:02Z took 1.14s
+$ fight 1 | b
+> fight 1
+  Foe HITMONLEE used HI JUMP KICK!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv88 hp 0/302 
+    foe: HITMONLEE lv86 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 7 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: AMPHAROS lv88 0/302 FNT
+    party 2: TYPHLOSION lv88 68/281 
+    party 3: GYARADOS lv87 145/307 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: NOCTOWL lv86 65/312 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:55:08Z took 2.30s
+$ switch GYARADOS | fight 3 | b
+> switch GYARADOS
+  HITMONLEE♂
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe HITMONLEE’s ATTACK!
+  -> menu; out now: GYARADOS 145/307
+> fight 3
+  GYARADOS used SURF!
+  Foe HITMONLEE used BULK UP!
+  Foe HITMONLEE’s ATTACK rose!
+  Foe HITMONLEE’s DEFENSE rose!
+  -> menu; you GYARADOS 145/307 , foe: HITMONLEE lv86 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 145/307 
+    foe: HITMONLEE lv86 HP bar 35/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 145/307 
+    party 2: NOCTOWL lv86 65/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 0/302 FNT
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:11Z took 1.69s
+$ fight 3 | b
+> fight 3
+  GYARADOS used SURF!
+  Foe HITMONLEE used ROCK SLIDE!
+  It’s super effective!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv87 hp 0/307 
+    foe: HITMONLEE lv86 HP bar 23/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 0/307 FNT
+    party 2: TYPHLOSION lv88 68/281 
+    party 3: AMPHAROS lv88 0/302 FNT
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: NOCTOWL lv86 65/312 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:55:25Z took 1.99s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  HITMONLEE♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 68/281
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe HITMONLEE fainted! /
+  NOCTOWL gained 1279 EXP. Points! /
+  TYPHLOSION gained 1279 EXP. Points! /
+  ELITE FOUR BRUNO is about to use MACHAMP. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv88 hp 68/281 
+    foe: HITMONLEE lv86 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: GYARADOS lv87 0/307 FNT
+    party 2: NOCTOWL lv86 65/312 
+    party 3: TYPHLOSION lv88 68/281 
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 0/302 FNT
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: ELITE FOUR BRUNO is about to use MACHAMP. / Will DEBUG change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:55:50Z took 2.32s
+$ switch NOCTOWL | fight 1 | b
+> switch NOCTOWL
+  HITMONLEE♂
+  TYPHLOSION, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  ELITE FOUR BRUNO sent out MACHAMP!
+  MACHAMP♂
+  -> menu; out now: NOCTOWL 65/312
+> fight 1
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  Foe MACHAMP used CROSS CHOP!
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NOCTOWL lv86 hp 0/312 
+    foe: MACHAMP lv88 HP bar 28/48 
+      move 1: PSYCHIC PSYCHC pp 7 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv86 0/312 FNT
+    party 2: GYARADOS lv87 0/307 FNT
+    party 3: AMPHAROS lv88 0/302 FNT
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: TYPHLOSION lv88 68/281 
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:55:57Z took 2.21s
+$ switch TYPHLOSION | use REVIVE GYARADOS | b
+> switch TYPHLOSION
+  MACHAMP♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 68/281
+> use REVIVE GYARADOS
+  chose party member 2: GYARADOS lv87
+  Foe MACHAMP used ROCK SLIDE!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv88 hp 0/281 
+    foe: MACHAMP lv88 HP bar 28/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv88 0/281 FNT
+    party 2: GYARADOS lv87 153/307 
+    party 3: AMPHAROS lv88 0/302 FNT
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: NOCTOWL lv86 0/312 FNT
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:56:00Z took 2.27s
+$ switch GYARADOS | fight 3 | b
+> switch GYARADOS
+  MACHAMP♂
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe MACHAMP’s ATTACK!
+  -> menu; out now: GYARADOS 153/307
+> fight 3
+  GYARADOS used SURF!
+  Foe MACHAMP used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 56/307 , foe: MACHAMP lv88 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv87 hp 56/307 
+    foe: MACHAMP lv88 HP bar 17/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv87 56/307 
+    party 2: NOCTOWL lv86 0/312 FNT
+    party 3: TYPHLOSION lv88 0/281 FNT
+    party 4: SNORLAX lv70 0/340 FNT
+    party 5: AMPHAROS lv88 0/302 FNT
+    party 6: SUDOWOODO lv85 0/258 FNT
+    last text: What will GYARADOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:56:07Z took 2.47s
+$ fight 3 | b
+> fight 3
+  GYARADOS used SURF!
+  Foe MACHAMP used ROCK SLIDE!
+  It’s super effective!
+  GYARADOS fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR BRUNO!
+  DEBUG paid ¥8600 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:56:12Z took 1.60s
+$ text 60 | press A | text 60 | state | bag | shot
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=813831
+> text 60
+  "Your POKéMON have been healed to perfect health. / If your POKéMON’s energy, HP, is down, please come see us. / If you’re planning to go far in the field, you should buy some POTIONS at the POKéMON MART. / We hope you excel!"
+  -> free to move
+> state
+  frame 813911  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 87  hp 307/307     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    NOCTOWL      lv 86  hp 312/312     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+    TYPHLOSION   lv 88  hp 281/281     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    SNORLAX      lv 70  hp 340/340     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    AMPHAROS     lv 88  hp 302/302     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    SUDOWOODO    lv 85  hp 258/258     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+> bag
+  ITEMS: FULL_HEAL x3
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+> shot
+  .reclamation/emu/otter/shots/otter-1798019772072.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+

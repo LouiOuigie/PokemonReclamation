@@ -273,3 +273,4 @@ Prior knowledge of this game's story: nothing
 - [316m] Run: WILL, DORI, ANDREW beaten; LOSS 1 vs KAREN (last mon Houndoom 60 at 4/48). Full Restore works in battle and was decisive vs Andrew.
 - [318-321m] Another run: all four ELITE FOUR beaten (KAREN with a Full Restore on Gyarados at the end). Entering CHAMPION SILVER, 2nd try.
 - [323m] LOSS 2 in a row vs CHAMPION SILVER (very close: Swampert at 17/48). His order: Sneasel 59, Alakazam 61, Gengar 61, Crobat 60, Swampert 63, a 6th not yet seen. One more try allowed. Training first (Exp. Share to TYPHLOSION).
+- [328m] Trained ~4 min: Gyarados 71, Typhlosion 69, Muscle 70. Bought 6 Revive + 2 Full Restore, saved.
