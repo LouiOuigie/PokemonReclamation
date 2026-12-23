@@ -88,6 +88,20 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 
 Each player has `commands.log` (every command, its output and seconds), `notes.md` (their own words, with the line naming their model left out) and one folder per checkpoint holding `session.json` and `state.ss`. The ROM is not included: rebuild it at `6d1c11ca` with `tools/reclamation.py rebuild-all summons league --no-release`, copy a checkpoint folder to `.reclamation/emu/NAME`, and run commands from the project root.
 
+# The long Kanto journey, `river`
+
+One save on `6d1c11ca`, from a new game. Blind until Mt. Moon; from there with the map and route-finder (Louie's choice), so assisted. From stage 3 a fresh player takes over at each stage with only the brief and `river/notes.md`.
+
+| Stage | Result | Party | Active min | Losses | Save |
+|---|---|---|---|---|---|
+| 1, blind | Boulder Badge | Squirtle 14 | 17 | 0 | `river/end/` |
+| 2, blind | Out of ideas in Mt. Moon | Wartortle 19, Spearow 6 | 21 | 0 | `river/end-2/` |
+| 3, route-finder | Cascade Badge, Misty first try | Wartortle 22, Spearow 9 | 4 | 0 | `river/end-3/` |
+
+The three Mt. Moon map layouts are identical to stock FireRed.
+
+---
+
 # Third wave, 2026-12-23
 
 Louie started these alongside `river`'s full Kanto journey. All are blind. `larch`, `maple` and `sorrel` play `b429df5f` from debug starts; `river` stays on `6d1c11ca`.

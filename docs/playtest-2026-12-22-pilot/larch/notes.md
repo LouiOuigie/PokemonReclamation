@@ -42,3 +42,12 @@ Left out: JOLTEON (AMPHAROS covers Electric) and NIDOKING, plus GYARADOS, PILOSW
 - Walked the start floor and office floor again. A paper on a wall to the right of the start area: could not reach it.
 - Checked Key Items: BERRY POUCH, TM CASE, BICYCLE. No ESCAPE ROPE.
 - Paused at 14 min: out of ideas for the way out. Game not saved, menus closed.
+
+### Part 3 (written at the end)
+- HELP RECEIVED: supervisor hint with the pad route out, the MAHOGANY shop stairs, and floor traps (heal first).
+- Followed the pads out. Needed some trial and error on the floor with the bottom walk.
+- OAK and LANCE met me outside. An A press for dialogue picked YES to "Shall we go home?" before I had read it.
+- PALLET scene, then credits, title screen, CONTINUE: progress kept, standing outside home.
+- Flew (NOCTOWL) to VIRIDIAN CENTER. Party now: TYPHLOSION 64, AMPHAROS 61, BLAZE 74, SNORLAX 69, LAPRAS 70, DRAGONITE 66.
+- Next: the LEAGUE (LANCE: "Until we meet there"), maybe GYM LEADERS first (OAK).
+- Stopped at 23 min, inside the VIRIDIAN CENTER. I did not use SAVE.

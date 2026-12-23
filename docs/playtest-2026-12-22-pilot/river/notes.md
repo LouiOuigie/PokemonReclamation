@@ -33,3 +33,13 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 
 ## Part 3 (map and route-finder allowed)
 39m: `map` shows 3 ladders on 1F: (5,6), (19,14), (31,16). Clue for going on: Route 4 man (tunnel leads to CERULEAN). Try (5,6) NW, partly from FireRed memory.
+41m: That was right: 1F (5,6) -> B1F -> B2F (22,18) -> beat Rockets + Super Nerd, took DOME FOSSIL -> B2F (5,10) -> B1F (45,4) exit -> east to CERULEAN. Spearow fainted once (lv13 Rattata); Wartortle Lv20, Spearow Lv7.
+42m: Healed + saved Cerulean Center, bought 4 Super Potions. Trying the Cerulean Gym next (Water; Bite for Starmie is FireRed memory).
+43m: Beat Misty (2nd badge, CASCADEBADGE; CUT now usable outside battle). Taught TM03 Water Pulse over Water Gun. Healed + saved. Stopped: assignment done. No battle losses.
+
+### Where the game stands
+- Saved inside Cerulean City Pokemon Center. Badges: Boulder, Cascade. Money 4912.
+- Party: Wartortle Lv22 (Tackle, Water Pulse, Bite, Withdraw), the only fighter; Spearow Lv9 (Peck, Growl, Leer), caught as cover against bugs, trained by switching it in then out so it shares EXP.
+- Bag: Super Potion x4, Antidote x2, Paralyze Heal x1, Poke Ball x6, Dome Fossil, Star Piece, TM09, TM39.
+- Next (partly FireRed memory, no clue heard yet): talk to people in Cerulean, go north (Route 24/25, Bill; expect the rival), catch a Grass or Electric teammate, find CUT (HM01).
+- Tool quirks: at "Will RIVER change POKeMON?" use `press A`, `frames 200`, `press B`, `frames 400`, then `fight N`. `buy` failed in the Cerulean Mart ("cursor did not reach"); buy with presses and `shot`.
