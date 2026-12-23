@@ -558,15 +558,11 @@ The rest of Crystal's mountain, as `docs/mt-mortar-plan.md` planned it. The choi
 - **Also done:** Route 35 (Route +8), Route 36 (Route +8), Route 37 (Route +8).
 - **To add as maps are built:** Routes 38–39 (Route), 42 (Town), 43 and the Lake of Rage (Lake), 44–45 (Canyon).
 
-## Ruins of Alph (parked on 2026-12-02)
+## Ruins of Alph
 
-- **Done and checked headless:** the Kabuto puzzle (solve, the "ESCAPE" message, tremors, holes, the fall into the Inner Chamber, FLAG_SOLVED_KABUTO_PUZZLE), wild Unown limited to A–K at level 12, and Research Center Scientist 1's "appeared" line. `tools/reclamation.py check ruins` replays it all from a fresh Violet City game.
-- **To do:**
-  - the Omanyte, Aerodactyl and Ho-Oh puzzles;
-  - the four wall openings (Escape Rope, Water Stone, Flash, Ho-Oh in front) and the item and word rooms;
-  - the scientists' "all four solved" lines;
-  - whether a hole draws under the player's own tile.
-- Extend `check ruins` as each puzzle is finished.
+- **Done:** all four puzzles, each dropping the player into the Inner Chamber; wild UNOWN there, A–K, L–R, S–W and X–Z, one group for each puzzle; the four walls (ESCAPE ROPE, WATER STONE, FLASH, HO-OH in front) with an item room and a word room behind each; the scientists' lines, and the BELDUM for all 26 letters.
+- **Checks:** `tools/reclamation.py check ruins` (KABUTO's puzzle from a fresh game), `tools/tests/check_ruins_all_four.py` (all four puzzles, HO-OH's wall, the scientists), `tools/scenarios/unown-prize.txt`. The other three walls and all the rooms were walked by the playtest supervisor (#77, 2026-12-23).
+- Until 2026-12-23 this file, README.md and the release notes' draft still said only KABUTO's puzzle worked.
 - The Ruins have not been play-tested by the project owner yet.
 
 ## The Theft and the PC

@@ -26,7 +26,6 @@ You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, n
 
 ## What isn't finished
 
-- **Ruins of Alph:** one of the four puzzles works. The others and the inner rooms aren't built.
 - **Day and night:** not in the game, so there is no Espeon or Umbreon.
 - **Pokédex:** by our count, 246 of the first 251 Pokémon can be obtained in one save.
 

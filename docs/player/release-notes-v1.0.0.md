@@ -28,7 +28,6 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 
 ## Known limitations
 
-- **Ruins of Alph:** only one of the four puzzles works. The rest, and the inner rooms, are not built.
 - **No day and night.** Espeon and Umbreon can't be obtained.
 - **Pokédex:** by our count, 246 of the first 251 can be obtained in one save. Also missing are Mew and the Mt. Moon fossil you didn't choose, with its evolution.
 - **Post-game:** its battles and dialogue haven't been tuned from a full play-through by a person.
