@@ -6,7 +6,11 @@ Give a fresh player **only** the [blind brief](blind.md) for discovery, pacing o
 
 You supervise. Start three fresh subagents in parallel, each with its own emulator session. Give each player only their brief and assignment below. Keep this plan, other reports and the question you’re investigating out of blind players’ context. If a player already saw the answers, record that exposure and use someone fresh for the blind test.
 
-Use a checkout at one recorded revision. Finish the [headless setup](../../README.md#headless-playtesting-on-linux-and-macos) through `emu build`. Run the following once from the project root with unused session names. Players share the built files. Keep those files unchanged while sessions depend on them.
+Before **each new run**, pull and rebase on the latest main (`git pull --rebase origin main` from a clean main checkout). Record the commit with `git rev-parse HEAD`. Rebuild if it changed. If you skip the update, record the specific reason with the revision.
+
+For example, resume an existing emulator checkpoint on its original build, or pin a build to reproduce a bug or compare two strategies. If another player still needs that checkout, use a separate checkout for the fresh run or wait. Keep the evidence branch separate from the build checkout.
+
+Finish the [headless setup](../../README.md#headless-playtesting-on-linux-and-macos) through `emu build`. Run the following once from the project root with unused session names. Players share the built files. Keep those files unchanged while sessions depend on them.
 
 ```sh
 tools/reclamation.py lint
