@@ -104657,3 +104657,2032 @@ $ press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press UP |
   .reclamation/emu/laurel/shots/laurel-1798015710533.png
 [MahoganyTown (15,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
 
+### 2026-12-23T08:48:59Z took 27.19s
+$ press A | frames 250 | press B | frames 200 | goto 19 8 | walk RIGHT 1 | press A | text 20 | walk RIGHT 8 | travel 26 5 | frames 120 | travel 8 13 | walk UP 1 | press A | text 30 | frames 200 | walk UP 3 | travel 25 15 | travel 79 10 | walk RIGHT 2 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | state
+> press A
+  frame=3971311
+> frames 250
+  frame=3971561
+> press B
+  frame=3971577
+> frames 200
+  frame=3971777
+> goto 19 8
+  at (19,8)
+> walk RIGHT 1
+  at (19,8), moved 0 of 1 (blocked or turned)
+> press A
+  frame=3971994
+> text 20
+  "The water is dyed a deep blue… Would you like to SURF?"
+  "GYARADOS used SURF!"
+  -> free to move
+> walk RIGHT 8
+  went through a warp to Route27 (0,6)
+> travel 26 5
+  ran from TENTACOOL lv38: -> battle over
+  went through a door or stairs: now in TohjoFalls (26,5)
+> frames 120
+  frame=3974969
+> travel 8 13
+  at (8,13)
+> walk UP 1
+  at (8,12), moved 1 of 1
+> press A
+  frame=3975590
+> text 30
+  "It’s a large waterfall. Would you like to use WATERFALL?"
+  "GYARADOS used WATERFALL."
+  -> free to move
+> frames 200
+  frame=3976190
+> walk UP 3
+  at (8,4), moved 3 of 3
+> travel 25 15
+  ran from GOLDEEN lv46: -> battle over
+  ran from SLOWPOKE lv46: -> battle over
+  went through (walking DOWN): now in Route27 (36,6)
+> travel 79 10
+  ran from RATICATE lv48: -> battle over
+  ran from DODUO lv46: -> battle over
+  at (79,10)
+> walk RIGHT 2
+  went through a warp to Route26 (0,100)
+> travel 7 6
+  ran from TENTACOOL lv48: -> battle over
+  ran from TENTACOOL lv48: -> battle over
+  ran from RATICATE lv46: -> battle over
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3987178
+> state
+  frame 3987178  overworld
+  map VictoryRoad_Johto (44.85)  x 10 y 68  money 1144
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 188/188     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (10,68) facing UP; free to move]
+
+### 2026-12-23T08:49:14Z took 12.85s
+$ travel 2 50 | travel 2 36 | travel 14 32 | travel 14 18 | travel 14 8 | look
+> travel 2 50
+  ran from ONIX lv49: -> battle over
+  ran from SANDSLASH lv52: -> battle over
+  stopped at (2, 36): a script or conversation started (use text): GYARADOS used SURF!
+> travel 2 36
+  at (1, 36): stepped off the warp at (2,36) without going through
+> travel 14 32
+  ran from GRAVELER lv57: -> battle over
+  ran from GRAVELER lv54: -> battle over
+  ran from GRAVELER lv55: -> battle over
+  ran from GOLBAT lv51: -> battle over
+  stopped at (14, 18): a script or conversation started (use text): GYARADOS used SURF!
+> travel 14 18
+  at (15, 18): stepped off the warp at (14,18) without going through
+> travel 14 8
+  ran from GRAVELER lv57: -> battle over
+  stopped at (14, 9): a script or conversation started (use text): GOLD: DEBUG! Hey! Wait up!
+> look
+  VictoryRoad_Johto (14,9) facing UP; script or conversation running (use text)
+       0         1         2  
+       01234567890123456789012
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############D#######+
+     7 ############....######+
+     8 #############..#######+
+     9 #######..####.@#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####....N......#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.D..#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+    (14, 12) GOLD
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+  text: GOLD: DEBUG! Hey! Wait up!
+[VictoryRoad_Johto (14,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:49:17Z took 1.40s
+$ text 30 | frames 200 | b
+> text 30
+  "GOLD: DEBUG! Hey! Wait up!"
+  "GOLD: I knew I’d catch you here! / Eight BADGES each, and the LEAGUE right through that door. / I’ve got a whole new team. AIPOM’s at home, keeping MOM company. / Before the ELITE FOUR, I want to know which of us is stronger. / One last time. Let’s go!"
+  -> a menu or scene opened (look at a shot)
+> frames 200
+  frame=3996316
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 188/188 
+    foe: UMBREON lv54 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 188/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: UMBREON♂
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:23Z took 3.52s
+$ fight 3 | b
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe UMBREON used TOXIC!
+  GYARADOS is badly poisoned!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 177/188 TOX, foe: UMBREON lv54 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 177/188 TOX
+    foe: UMBREON lv54 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:27Z took 2.54s
+$ fight 1 | b
+> fight 1
+  GYARADOS used WATERFALL!
+  Foe UMBREON used CONFUSE RAY!
+  GYARADOS became confused!
+  GYARADOS is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you GYARADOS 155/188 TOX, foe: UMBREON lv54 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 155/188 TOX
+    foe: UMBREON lv54 HP bar 41/48 
+      move 1: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:36Z took 4.91s
+$ switch SUICUNE | fight 2 | b
+> switch SUICUNE
+  UMBREON♂
+  GYARADOS, come back!
+  Go! SUICUNE!
+  SUICUNE
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 162/181
+> fight 2
+  SUICUNE used RAIN DANCE!
+  It started to rain!
+  Foe UMBREON used TOXIC!
+  SUICUNE is badly poisoned!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 151/181 TOX, foe: UMBREON lv54 HP bar 46/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 151/181 TOX
+    foe: UMBREON lv54 HP bar 46/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 4 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 151/181 TOX
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:41Z took 3.27s
+$ fight 1 | b
+> fight 1
+  SUICUNE used SURF!
+  Foe UMBREON used CONFUSE RAY!
+  SUICUNE became confused!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you SUICUNE 129/181 TOX, foe: UMBREON lv54 HP bar 27/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 129/181 TOX
+    foe: UMBREON lv54 HP bar 27/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 4 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 129/181 TOX
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:46Z took 3.11s
+$ fight 1 | b
+> fight 1
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you SUICUNE 96/181 TOX, foe: UMBREON lv54 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 96/181 TOX
+    foe: UMBREON lv54 HP bar 20/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 4 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 96/181 TOX
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:50Z took 2.55s
+$ fight 1 | b
+> fight 1
+  SUICUNE is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used FAINT ATTACK!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 20/181 TOX, foe: UMBREON lv54 HP bar 23/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 20/181 TOX
+    foe: UMBREON lv54 HP bar 23/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 4 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 20/181 TOX
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:56Z took 4.22s
+$ switch MEGANIUM | fight 2 | b
+> switch MEGANIUM
+  UMBREON♂
+  SUICUNE, OK! Come back!
+  Do it! MEGANIUM!
+  MEGANIUM♂
+  Foe UMBREON used FAINT ATTACK!
+  The rain stopped.
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: MEGANIUM 126/150
+> fight 2
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON is paralyzed! It may be unable to move!
+  Foe UMBREON’s SYNCHRONIZE paralyzed MEGANIUM! It may be unable to move!
+  Foe UMBREON is paralyzed! It can’t move!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 126/150 PAR, foe: UMBREON lv54 HP bar 20/48 PAR
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv48 hp 126/150 PAR
+    foe: UMBREON lv54 HP bar 20/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 20/181 TOX
+    party 3: MEGANIUM lv48 126/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will MEGANIUM do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:49:59Z took 2.57s
+$ fight 2 | b
+> fight 2
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 126/150 PAR, foe: UMBREON lv54 HP bar 39/48 PAR
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv48 hp 126/150 PAR
+    foe: UMBREON lv54 HP bar 39/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 13 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: GYARADOS lv55 155/188 TOX
+    party 2: SUICUNE lv56 20/181 TOX
+    party 3: MEGANIUM lv48 126/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will MEGANIUM do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:07Z took 4.62s
+$ switch GYARADOS | fight 3 | b
+> switch GYARADOS
+  UMBREON♂
+  MEGANIUM, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe UMBREON’s ATTACK!
+  Foe UMBREON is paralyzed! It can’t move!
+  GYARADOS is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: GYARADOS 144/188
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe UMBREON is paralyzed! It can’t move!
+  GYARADOS is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 122/188 TOX, foe: UMBREON lv54 HP bar 45/48 PAR
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 122/188 TOX
+    foe: UMBREON lv54 HP bar 45/48 PAR
+      move 1: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 122/188 TOX
+    party 2: SUICUNE lv56 20/181 TOX
+    party 3: MEGANIUM lv48 126/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:25Z took 6.20s
+$ switch MEGANIUM | fight 2 | fight 2 | b
+> switch MEGANIUM
+  UMBREON♂
+  GYARADOS, that’s enough! Come back!
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: MEGANIUM 102/150
+> fight 2
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 78/150 PAR, foe: UMBREON lv54 HP bar 43/48 PAR
+> fight 2
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON used CONFUSE RAY!
+  MEGANIUM became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 78/150 PAR, foe: UMBREON lv54 HP bar 37/48 PAR
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv48 hp 78/150 PAR
+    foe: UMBREON lv54 HP bar 37/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: GYARADOS lv55 122/188 TOX
+    party 2: SUICUNE lv56 20/181 TOX
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will MEGANIUM do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:29Z took 2.25s
+$ use HYPER_POTION SUICUNE | b | shot
+> use HYPER_POTION SUICUNE
+  chose party member 3: SUICUNE lv56
+  Foe UMBREON is paralyzed! It can’t move!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv48 hp 78/150 PAR
+    foe: UMBREON lv54 HP bar 39/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: GYARADOS lv55 122/188 TOX
+    party 2: SUICUNE lv56 181/181 TOX
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will MEGANIUM do?
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015829508.png
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:39Z took 8.57s
+$ switch SUICUNE | fight 2 | fight 1 | b
+> switch SUICUNE
+  UMBREON♂
+  MEGANIUM, come back!
+  Go! SUICUNE!
+  SUICUNE
+  Foe UMBREON used FAINT ATTACK!
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: SUICUNE 150/181
+> fight 2
+  SUICUNE used RAIN DANCE!
+  It started to rain!
+  Foe UMBREON used CONFUSE RAY!
+  SUICUNE became confused!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 128/181 TOX, foe: UMBREON lv54 HP bar 45/48 PAR
+> fight 1
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Foe UMBREON used FAINT ATTACK!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 74/181 TOX, foe: UMBREON lv54 HP bar 26/48 PAR
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 74/181 TOX
+    foe: UMBREON lv54 HP bar 26/48 PAR
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 122/188 TOX
+    party 2: SUICUNE lv56 74/181 TOX
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:44Z took 3.42s
+$ fight 1 | b
+> fight 1
+  SUICUNE is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used FAINT ATTACK!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  SUICUNE fainted! /
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUICUNE lv56 hp 0/181 
+    foe: UMBREON lv54 HP bar 29/48 PAR
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv56 0/181 FNT
+    party 2: GYARADOS lv55 122/188 TOX
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: Foe UMBREON’s LEFTOVERS restored its HP a little!
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:50:49Z took 3.53s
+$ switch 2 | fight 4 | b
+> switch 2
+  UMBREON♂
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe UMBREON’s ATTACK!
+  -> menu; out now: GYARADOS 122/188
+> fight 4
+  GYARADOS used SURF!
+  Foe UMBREON is paralyzed! It can’t move!
+  Rain continues to fall.
+  GYARADOS is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you GYARADOS 111/188 TOX, foe: UMBREON lv54 HP bar 16/48 PAR
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 111/188 TOX
+    foe: UMBREON lv54 HP bar 16/48 PAR
+      move 1: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 111/188 TOX
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:53Z took 2.55s
+$ fight 4 | b
+> fight 4
+  GYARADOS used SURF!
+  Foe UMBREON used FAINT ATTACK!
+  The rain stopped.
+  GYARADOS is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 68/188 TOX, foe: UMBREON lv54 HP bar 3/48 PAR
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 68/188 TOX
+    foe: UMBREON lv54 HP bar 3/48 PAR
+      move 1: WATERFALL (HM07) WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 68/188 TOX
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:50:57Z took 2.57s
+$ fight 1 | b
+> fight 1
+  PKMN TRAINER GOLD used FULL RESTORE!
+  Foe UMBREON’s FULL RESTORE restored health!
+  GYARADOS used WATERFALL!
+  GYARADOS is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 35/188 TOX, foe: UMBREON lv54 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 35/188 TOX
+    foe: UMBREON lv54 HP bar 41/48 
+      move 1: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:03Z took 3.14s
+$ switch PILOSWINE | fight 4 | b
+> switch PILOSWINE
+  UMBREON♂
+  GYARADOS, that’s enough! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  PKMN TRAINER GOLD withdrew UMBREON!
+  PKMN TRAINER GOLD sent out POLITOED!
+  POLITOED♂
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 166/166
+> fight 4
+  Foe POLITOED used SURF!
+  It’s super effective!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PILOSWINE lv49 hp 0/166 
+    foe: POLITOED lv56 HP bar 48/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: PILOSWINE lv49 0/166 FNT
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: GYARADOS lv55 35/188 TOX
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:51:07Z took 2.62s
+$ switch 6 | fight 2 | b
+> switch 6
+  POLITOED♂
+  Go! AMPHAROS!
+  AMPHAROS♀
+  -> menu; out now: AMPHAROS 155/155
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe POLITOED used HYPNOSIS!
+  AMPHAROS fell asleep!
+  -> menu; you AMPHAROS 155/155 SLP, foe: POLITOED lv56 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 155/155 SLP
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 SLP
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:11Z took 1.76s
+$ use REVIVE SUICUNE | b | shot
+> use REVIVE SUICUNE
+  chose party member 2: SUICUNE lv56
+  Foe POLITOED used SURF!
+  What will AMPHAROS do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 85/155 SLP
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 85/155 SLP
+    last text: What will AMPHAROS do?
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015871654.png
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:14Z took 1.42s
+$ fight 2 | b
+> fight 2
+  Foe POLITOED used SURF!
+  AMPHAROS is fast asleep.
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 19/155 SLP, foe: POLITOED lv56 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 19/155 SLP
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 
+    party 3: MEGANIUM lv48 78/150 PAR
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 19/155 SLP
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:19Z took 3.61s
+$ switch MEGANIUM | fight 3 | b
+> switch MEGANIUM
+  POLITOED♂
+  AMPHAROS, OK! Come back!
+  Do it! MEGANIUM!
+  MEGANIUM♂
+  Foe POLITOED used ICE BEAM!
+  It’s super effective!
+  -> menu; out now: MEGANIUM 1/150
+> fight 3
+  Foe POLITOED used SURF!
+  A critical hit!
+  It’s not very effective…
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv48 hp 0/150 
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv48 0/150 FNT
+    party 2: SUICUNE lv56 90/181 
+    party 3: AMPHAROS lv50 19/155 SLP
+    party 4: GYARADOS lv55 35/188 TOX
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:51:23Z took 2.46s
+$ switch 2 | use HYPER_POTION AMPHAROS | b
+> switch 2
+  POLITOED♂
+  Do it! SUICUNE!
+  SUICUNE
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 90/181
+> use HYPER_POTION AMPHAROS
+  chose party member 3: AMPHAROS lv50
+  Foe POLITOED used HYPNOSIS!
+  SUICUNE fell asleep!
+  What will SUICUNE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 90/181 SLP
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 155/155 SLP
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:28Z took 2.51s
+$ switch AMPHAROS | fight 2 | b
+> switch AMPHAROS
+  POLITOED♂
+  SUICUNE, that’s enough! Come back!
+  Do it! AMPHAROS!
+  AMPHAROS♀
+  Foe POLITOED used PSYCHIC!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 115/155
+> fight 2
+  Foe POLITOED used SURF!
+  AMPHAROS is fast asleep.
+  -> menu; you AMPHAROS 52/155 SLP, foe: POLITOED lv56 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 52/155 SLP
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 52/155 SLP
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:31Z took 1.79s
+$ use HYPER_POTION AMPHAROS | b
+> use HYPER_POTION AMPHAROS
+  chose party member 1: AMPHAROS lv50
+  Foe POLITOED used SURF!
+  What will AMPHAROS do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 86/155 SLP
+    foe: POLITOED lv56 HP bar 30/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 86/155 SLP
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:34Z took 1.48s
+$ fight 2 | b
+> fight 2
+  Foe POLITOED used SURF!
+  AMPHAROS woke up!
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  -> menu; you AMPHAROS 18/155 , foe: POLITOED lv56 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 18/155 
+    foe: POLITOED lv56 HP bar 14/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 28 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 18/155 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:39Z took 2.69s
+$ use HYPER_POTION AMPHAROS | fight 2 | b
+> use HYPER_POTION AMPHAROS
+  chose party member 1: AMPHAROS lv50
+  Foe POLITOED used ICE BEAM!
+  What will AMPHAROS do?
+  -> menu
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe POLITOED fainted! /
+  SUICUNE gained 1110 EXP. Points! /
+  AMPHAROS gained 1110 EXP. Points! /
+  PKMN TRAINER GOLD is about to use SUDOWOODO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 109/155 
+    foe: POLITOED lv56 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 27 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 90/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 109/155 
+    last text: PKMN TRAINER GOLD is about to use SUDOWOODO. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:47Z took 2.18s
+$ switch SUICUNE | fight 1 | b
+> switch SUICUNE
+  POLITOED♂
+  AMPHAROS, good! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  PKMN TRAINER GOLD sent out SUDOWOODO!
+  SUDOWOODO♂
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 90/181
+> fight 1
+  SUICUNE is fast asleep.
+  Foe SUDOWOODO used ROCK SLIDE!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 47/181 SLP, foe: SUDOWOODO lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 47/181 SLP
+    foe: SUDOWOODO lv55 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 47/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 109/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:50Z took 1.07s
+$ fight 1 | b
+> fight 1
+  SUICUNE is fast asleep.
+  Foe SUDOWOODO used ROCK SLIDE!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 2/181 SLP, foe: SUDOWOODO lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 2/181 SLP
+    foe: SUDOWOODO lv55 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 35/188 TOX
+    party 2: SUICUNE lv56 2/181 SLP
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 109/155 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:51:57Z took 1.93s
+$ use HYPER_POTION GYARADOS | b
+> use HYPER_POTION GYARADOS
+  chose party member 4: GYARADOS lv55
+  Foe SUDOWOODO used ROCK SLIDE!
+  SUICUNE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUICUNE lv56 hp 0/181 
+    foe: SUDOWOODO lv55 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv56 0/181 FNT
+    party 2: MEGANIUM lv48 0/150 FNT
+    party 3: AMPHAROS lv50 109/155 
+    party 4: GYARADOS lv55 188/188 TOX
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:52:01Z took 2.91s
+$ switch 4 | fight 4 | b
+> switch 4
+  SUDOWOODO♂
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe SUDOWOODO’s ATTACK!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 177/188
+> fight 4
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe SUDOWOODO fainted! /
+  GYARADOS gained 1590 EXP. Points! /
+  PKMN TRAINER GOLD is about to use UMBREON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 177/188 TOX
+    foe: SUDOWOODO lv55 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 109/155 
+    last text: PKMN TRAINER GOLD is about to use UMBREON. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:09Z took 3.94s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  SUDOWOODO♂
+  GYARADOS, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  PKMN TRAINER GOLD sent out UMBREON!
+  UMBREON♂
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 109/155
+> fight 3
+  AMPHAROS used THUNDER WAVE!
+  Foe UMBREON is paralyzed! It may be unable to move!
+  Foe UMBREON’s SYNCHRONIZE paralyzed AMPHAROS! It may be unable to move!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you AMPHAROS 81/155 PAR, foe: UMBREON lv54 HP bar 47/48 PAR
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 81/155 PAR
+    foe: UMBREON lv54 HP bar 47/48 PAR
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 27 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 19 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 0/181 FNT
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 81/155 PAR
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:14Z took 3.27s
+$ use REVIVE SUICUNE | fight 1 | b
+> use REVIVE SUICUNE
+  chose party member 4: SUICUNE lv56
+  Foe UMBREON is paralyzed! It can’t move!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu
+> fight 1
+  AMPHAROS is paralyzed! It can’t move!
+  Foe UMBREON used FAINT ATTACK!
+  -> menu; you AMPHAROS 50/155 PAR, foe: UMBREON lv54 HP bar 48/48 PAR
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv50 hp 50/155 PAR
+    foe: UMBREON lv54 HP bar 48/48 PAR
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 27 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 19 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 90/181 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 50/155 PAR
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:21Z took 3.34s
+$ use HYPER_POTION SUICUNE | switch SUICUNE | fight 2 | b
+> use HYPER_POTION SUICUNE
+  chose party member 4: SUICUNE lv56
+  Foe UMBREON used FAINT ATTACK!
+  What will AMPHAROS do?
+  -> menu
+> switch SUICUNE
+  UMBREON♂
+  AMPHAROS, that’s enough! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  Foe UMBREON is paralyzed! It can’t move!
+  -> menu; out now: SUICUNE 181/181
+> fight 2
+  SUICUNE used RAIN DANCE!
+  It started to rain!
+  Foe UMBREON is paralyzed! It can’t move!
+  Rain continues to fall.
+  -> menu; you SUICUNE 181/181 , foe: UMBREON lv54 HP bar 48/48 PAR
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 181/181 
+    foe: UMBREON lv54 HP bar 48/48 PAR
+      move 1: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:27Z took 4.65s
+$ fight 1 | fight 1 | b
+> fight 1
+  SUICUNE used SURF!
+  Foe UMBREON used CONFUSE RAY!
+  SUICUNE became confused!
+  Rain continues to fall.
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 181/181 , foe: UMBREON lv54 HP bar 26/48 PAR
+> fight 1
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Foe UMBREON is paralyzed! It can’t move!
+  Rain continues to fall.
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 181/181 , foe: UMBREON lv54 HP bar 7/48 PAR
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 181/181 
+    foe: UMBREON lv54 HP bar 7/48 PAR
+      move 1: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:31Z took 2.39s
+$ fight 1 | b
+> fight 1
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Foe UMBREON fainted! /
+  SUICUNE gained 1138 EXP. Points! /
+  AMPHAROS gained 1138 EXP. Points! /
+  PKMN TRAINER GOLD is about to use PIDGEOT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 181/181 
+    foe: UMBREON lv54 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: PKMN TRAINER GOLD is about to use PIDGEOT. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:36Z took 3.09s
+$ fight 1 | b
+> fight 1
+  SUICUNE is confused!
+  It hurt itself in its confusion!
+  Foe PIDGEOT used AERIAL ACE!
+  The rain stopped.
+  What will SUICUNE do?
+  -> menu; you SUICUNE 140/181 , foe: PIDGEOT lv54 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 140/181 
+    foe: PIDGEOT lv54 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 140/181 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:39Z took 1.66s
+$ fight 1 | b
+> fight 1
+  SUICUNE snapped out of confusion!
+  SUICUNE used SURF!
+  Foe PIDGEOT used AERIAL ACE!
+  -> menu; you SUICUNE 110/181 , foe: PIDGEOT lv54 HP bar 19/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv56 hp 110/181 
+    foe: PIDGEOT lv54 HP bar 19/48 
+      move 1: SURF (HM03) WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv56 110/181 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:43Z took 2.63s
+$ fight 1 | b
+> fight 1
+  SUICUNE used SURF!
+  Foe PIDGEOT fainted! /
+  SUICUNE gained 1989 EXP. Points! /
+  SUICUNE
+  SUICUNE grew to LV. 57! /
+  PKMN TRAINER GOLD is about to use HERACROSS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv57 hp 113/184 
+    foe: PIDGEOT lv54 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 7 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 177/188 TOX
+    party 2: SUICUNE lv57 113/184 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: PKMN TRAINER GOLD is about to use HERACROSS. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:52Z took 3.65s
+$ switch GYARADOS | fight 3 | b
+> switch GYARADOS
+  PIDGEOT♂
+  SUICUNE, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  PKMN TRAINER GOLD sent out HERACROSS!
+  HERACROSS♂
+  GYARADOS’s INTIMIDATE cuts Foe HERACROSS’s ATTACK!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 166/188
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe HERACROSS used MEGAHORN!
+  Foe HERACROSS’s attack missed!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 144/188 TOX, foe: HERACROSS lv55 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 144/188 TOX
+    foe: HERACROSS lv55 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 17 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 144/188 TOX
+    party 2: SUICUNE lv57 113/184 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:52:56Z took 2.28s
+$ fight 1 | b
+> fight 1
+  GYARADOS used WATERFALL!
+  A critical hit!
+  Foe HERACROSS used SWORDS DANCE!
+  Foe HERACROSS’s ATTACK sharply rose!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 111/188 TOX, foe: HERACROSS lv55 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 111/188 TOX
+    foe: HERACROSS lv55 HP bar 25/48 
+      move 1: WATERFALL (HM07) WATER pp 12 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 17 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 111/188 TOX
+    party 2: SUICUNE lv57 113/184 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: What will GYARADOS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:53:00Z took 2.09s
+$ fight 1 | b
+> fight 1
+  GYARADOS used WATERFALL!
+  Foe HERACROSS used MEGAHORN!
+  It’s not very effective…
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv55 hp 0/188 
+    foe: HERACROSS lv55 HP bar 13/48 
+      move 1: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 17 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 0/188 FNT
+    party 2: MEGANIUM lv48 0/150 FNT
+    party 3: SUICUNE lv57 113/184 
+    party 4: AMPHAROS lv50 21/155 PAR
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:53:04Z took 1.87s
+$ switch 3 | fight 3 | b
+> switch 3
+  HERACROSS♂
+  Go for it, SUICUNE!
+  SUICUNE
+  -> menu; out now: SUICUNE 113/184
+> fight 3
+  SUICUNE used GUST!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  SUICUNE gained 2356 EXP. Points! /
+  PKMN TRAINER GOLD is about to use TYPHLOSION. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv57 hp 113/184 
+    foe: HERACROSS lv55 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 7 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 2 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 34 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv55 0/188 FNT
+    party 2: SUICUNE lv57 113/184 
+    party 3: MEGANIUM lv48 0/150 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv50 21/155 PAR
+    last text: PKMN TRAINER GOLD is about to use TYPHLOSION. / Will DEBUG change POKéMON?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:53:09Z took 3.35s
+$ fight 1 | b
+> fight 1
+  Foe TYPHLOSION used EARTHQUAKE!
+  SUICUNE used SURF!
+  It’s super effective!
+  Foe TYPHLOSION fainted! /
+  SUICUNE gained 2551 EXP. Points! /
+  Player defeated PKMN TRAINER GOLD! /
+  Ha… I really thought I had you.
+  DEBUG got ¥3420 for winning! /
+  -> battle over; a script is running (use text): GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION befo
+> b
+  not in a battle
+[VictoryRoad_Johto (14,9) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:53:11Z took 1.02s
+$ text 40 | state | look
+> text 40
+  "GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!"
+  -> free to move
+> state
+  frame 4065498  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 9  money 4564
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 0/188       WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 57  hp 84/184      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 0/150       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 0/166     @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 21/155      LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+> look
+  VictoryRoad_Johto (14,9) facing DOWN; free to move
+       0         1         2  
+       01234567890123456789012
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############D#######+
+     7 ############....######+
+     8 #############..#######+
+     9 #######..####.@#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.D..#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,9) facing DOWN; free to move]
+
+### 2026-12-23T08:53:14Z took 0.74s
+$ travel 14 6 | frames 120 | look | map
+> travel 14 6
+  at (14,6)
+> frames 120
+  frame=4065699
+> look
+  Route23 (15,1) facing DOWN; free to move
+                1         2    
+       123456789012345678901234
+    -1          +++           +
+     0 #########...##D########+
+     1 ######..#...#.@########+
+     2 ######.#........#######+
+     3 ######.##..#.#..#######+
+     4 #####.#.#..#.#.########+
+     5 ######...#..#..########+
+     6 ######...#..#...#######+
+     7 #####..#.#.#.....######+
+     8 #####..#S#.#...#.######+
+     9 ######..#.#.#..#.######+
+    10 ######..#.#.#..#.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+    (18, 29) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE; (15,0)->VICTORY_ROAD_JOHTO
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+> map
+  Route23 (15,1) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +          +++           +
+     0 +##########...##D########+
+     1 +#######..#...#.@########+
+     2 +#######.#........#######+
+     3 +#######.##..#.#..#######+
+     4 +######.#.#..#.#.########+
+     5 +#######...#..#..########+
+     6 +#######...#..#...#######+
+     7 +######..#.#.#.....######+
+     8 +######..#S#.#...#.######+
+     9 +#######..#.#.#..#.######+
+    10 +#######..#.#.#..#.######+
+    11 +######.#..#..#....######+
+    12 +#########.#..#.#..######+
+    13 +#######.#.#..#.#..######+
+    14 +#######.#.#..#.#.#######+
+    15 +#######.#......#.#######+
+    16 +###..#............#..###+
+    17 +##....................##+
+    18 +##.S..................##+
+    19 +##....................##+
+    20 +###################...##+
+    21 +###################...##+
+    22 +###################...##+
+    23 +###################...##+
+    24 +###################...##+
+    25 +####################..##+
+    26 +#####################.##+
+    27 +#####################.##+
+    28 +#####D############D##.##+
+    29 +##S#...##########.N...##+
+    30 +##.......########.....##+
+    31 +##.S....#########.....##+
+    32 +##.......########.....##+
+    33 +###......###############+
+    34 +##......################+
+    35 +####..N#.###############+
+    36 +##......################+
+    37 +##.......###############+
+    38 +##.#....################+
+    39 +##......################+
+    40 +###......###############+
+    41 +##.#...#.###############+
+    42 +###.......###,,,,..S..##+
+    43 +##.#.......##,,,......##+
+    44 +##.........##,,,......##+
+    45 +######......###.......##+
+    46 +######......###.......##+
+    47 +#########.............##+
+    48 +#########.............##+
+    49 +#########.............##+
+    50 +#########.............##+
+    51 +#########.............##+
+    52 +###..#..#......#########+
+    53 +##.............#########+
+    54 +##.............#########+
+    55 +############...#########+
+    56 +############...#########+
+    57 +############...#########+
+    58 +############...#########+
+    59 +############...#########+
+    60 +############...#########+
+    61 +#########,,#..N#..######+
+    62 +########,,,,.......#####+
+    63 +########,,,,,......#####+
+    64 +########,,,##......#####+
+    65 +########,,,##,,,,,,#####+
+    66 +#########...#,,,,,,#####+
+    67 +#########.S.#,,,,,,#####+
+    68 +#########...#..##..#####+
+    69 +#########...#..##..#####+
+    70 +########,,,##...#..#####+
+    71 +########,,,##...#..#####+
+    72 +########..,,,..#...#S###+
+    73 +#########.,,,..#...#,###+
+    74 +##########........,,,,##+
+    75 +##########........,,,,##+
+    76 +##########........,,,,##+
+    77 +########..............##+
+    78 +########..............##+
+    79 +########.~~~~~~.########+
+    80 +########.~~~~~~.########+
+    81 +########.~~~~~~.########+
+    82 +########.~~~~~~.########+
+    83 +##.......~~~~~~.......##+
+    84 +##.~~~~~~~~~~~~~~~~~~.##+
+    85 +##.~~~~~~~~~~~~~~~~~~.##+
+    86 +##.~~~~~~~~~~~~~~~~~~.##+
+    87 +##.~~~~~~~~~~~~~~~~~~.##+
+    88 +##.~~~~~~~~~~~~~~~~~~.##+
+    89 +##.~~~~~~~~~~~~~~~~~~.##+
+    90 +#######~~~##############+
+    91 +#######~~~##############+
+    92 +#######~~~##############+
+    93 +#######~~~##############+
+    94 +#####.#~~~N........#####+
+    95 +#####.~~~~~~~~~~~~.#####+
+    96 +#####.~~~~~~~~~~~~.#####+
+    97 +#####.~~~~~~~~~~~~.#####+
+    98 +#####.~~~~~~~~~~~~.#####+
+    99 +#####.~~......~~~~.#####+
+   100 +#####.~~......~~~~.#####+
+   101 +#####.~~...S..~~~~.#####+
+   102 +#####.~~......~~~~.#####+
+   103 +##....~~......~~~~.#####+
+   104 +##.~~~~~~~~~~~~~~~.#####+
+   105 +##.~~~~~~~~~~~~~~~.#####+
+   106 +##.~~~~~~~~~~~~~~~.#####+
+   107 +##.~~~~~~~~~~~~~~~.#####+
+   108 +#############~~~########+
+   109 +#############~~~########+
+   110 +#############~~~########+
+   111 +#############~~~########+
+   112 +##..........#~~~N.....##+
+   113 +##.~~~~~~~~~~~~~~~~~~.##+
+   114 +##.~~~~~~~~~~~~~~~~~~.##+
+   115 +##.~~~~~~~~~~~~~~~~~~.##+
+   116 +##.~~~~~~~~~~~~~~~~~~.##+
+   117 +##.~~~~~~~~~~~~~~~~~~.##+
+   118 +############...#########+
+   119 +############...#########+
+   120 +############...#########+
+   121 +############...#########+
+   122 +############...#########+
+   123 +##.........#..N#......##+
+   124 +##....................##+
+   125 +##....................##+
+   126 +##....................##+
+   127 +##...####...############+
+   128 +##.S.####...############+
+   129 +##...####...############+
+   130 +##...####...############+
+   131 +##......#...#.........##+
+   132 +####..................##+
+   133 +####..................##+
+   134 +####..................##+
+   135 +####..................##+
+   136 +######...###############+
+   137 +######...###############+
+   138 +######...###############+
+   139 +######...###############+
+   140 +###..#..N#...........###+
+   141 +##....................##+
+   142 +####................####+
+   143 +####................####+
+   144 +######..............####+
+   145 +#############...########+
+   146 +#############...########+
+   147 +#############...########+
+   148 +#############...########+
+   149 +#######.....#..N#..#####+
+   150 +#######.............####+
+   151 +#######.............####+
+   152 +#######...............##+
+   153 +#######.D.##############+
+   154 +########################+
+   155 +########################+
+   156 +########################+
+   157 +########################+
+   158 +########################+
+   159 +########################+
+   160 +                         
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+    (18, 29) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE; (15,0)->VICTORY_ROAD_JOHTO
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (15,1) facing DOWN; free to move]
+
+### 2026-12-23T08:53:16Z took 0.64s
+$ goto 11 0 | walk UP 2 | frames 120 | look | map
+> goto 11 0
+  at (11,0)
+> walk UP 2
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 120
+  frame=4065933
+> look
+  IndigoPlateau_Exterior (11,19) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########.@.###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+> map
+  IndigoPlateau_Exterior (11,19) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##.....##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########.@.###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,19) facing UP; free to move]
+
+### 2026-12-23T08:53:18Z took 0.66s
+$ goto 11 6 | look | map
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> look
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!
+> map
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+    -1 +++++++++++++++++++++++++++
+     0 +#########################+
+     1 +####D####################+
+     2 +..#...#..################+
+     3 +...N.N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!
+[IndigoPlateau_PokemonCenter_1F (11,16) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:53:22Z took 1.94s
+$ text 5 | goto 13 12 | press UP | press A | text 30 | goto 7 15 | press UP | frames 20 | press A | text 30
+> text 5
+  "GOLD: That settles it. You’re the real thing, DEBUG. / You know, when we both got our POKéMON from PROF. ELM, I had no idea you’d been a CHAMPION before. / Go show them it wasn’t luck. / I’ll be at the PLATEAU. I want to see you walk through that door!"
+  -> free to move
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=4066334
+> press A
+  frame=4066350
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 15
+  at (7,15)
+> press UP
+  frame=4067279
+> frames 20
+  frame=4067299
+> press A
+  frame=4067315
+> text 30
+  "Yo! Champ in the making! / At the POKéMON LEAGUE, you will face the ELITE FOUR all in a row. / If you lose, you have to start all over again! / This is it! Go for it!"
+  -> free to move
+[IndigoPlateau_PokemonCenter_1F (7,15) facing UP; free to move]
+
+### 2026-12-23T08:53:25Z took 1.03s
+$ goto 2 7 | press LEFT | frames 20 | press A | frames 60 | press A | frames 40 | press A | frames 40 | shot
+> goto 2 7
+  at (2,7)
+> press LEFT
+  frame=4067828
+> frames 20
+  frame=4067848
+> press A
+  frame=4067864
+> frames 60
+  frame=4067924
+> press A
+  frame=4067940
+> frames 40
+  frame=4067980
+> press A
+  frame=4067996
+> frames 40
+  frame=4068036
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016005634.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:53:34Z took 0.63s
+$ press B | frames 90 | press B | frames 90 | press A | frames 60 | bag | goto 5 4 | press UP | press A | text 30 | goto 3 4 | press UP | press A | text 30
+> press B
+  frame=4068054
+> frames 90
+  frame=4068144
+> press B
+  frame=4068160
+> frames 90
+  frame=4068250
+> press A
+  frame=4068266
+> frames 60
+  frame=4068326
+> bag
+  ITEMS: X_ATTACK x1, AWAKENING x1, MOON_STONE x1, HYPER_POTION x1, SOFT_SAND x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+> goto 5 4
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:53:37Z took 0.71s
+$ press B | frames 90 | press B | frames 90 | press B | frames 90 | shot
+> press B
+  frame=4068342
+> frames 90
+  frame=4068432
+> press B
+  frame=4068448
+> frames 90
+  frame=4068538
+> press B
+  frame=4068554
+> frames 90
+  frame=4068644
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016017025.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T08:53:40Z took 0.89s
+$ press A | frames 60 | goto 5 4 | press UP | press A | text 30 | goto 3 4 | press UP | press A | text 30
+> press A
+  frame=4068662
+> frames 60
+  frame=4068722
+> goto 5 4
+  at (5,4)
+> press UP
+  frame=4068843
+> press A
+  frame=4068859
+> text 30
+  "From here on, you face the ELITE FOUR one by one. / If you win, a door opens to the next TRAINER. Good luck!"
+  -> free to move
+> goto 3 4
+  at (3,4)
+> press UP
+  frame=4069076
+> press A
+  frame=4069092
+> text 30
+  "GOLD: This is it, DEBUG. / Everything since NEW BARK TOWN comes down to what’s past that door. / Good luck. I mean it!"
+  -> free to move
+[IndigoPlateau_PokemonCenter_1F (3,4) facing UP; free to move]
+
+### 2026-12-23T08:53:48Z took 1.70s
+$ goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15 0 | walk UP 2 | frames 200 | state | look
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk DOWN 1
+  at (11,7), moved 1 of 1
+> travel 11 19
+  at (11,19)
+> walk DOWN 2
+  went through a warp to Route23 (11,0)
+> frames 100
+  frame=4070097
+> travel 15 0
+  at (15,0)
+> walk UP 2
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 200
+  frame=4070471
+> state
+  frame 4070471  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 7  money 4564
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 188/188     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 57  hp 184/184     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+> look
+  VictoryRoad_Johto (14,7) facing DOWN; free to move
+       0         1         2  
+       01234567890123456789012
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############D#######+
+     7 ############..@.######+
+     8 #############..#######+
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (13, 49) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,7) facing DOWN; free to move]
+
