@@ -173,3 +173,4 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 ## Part 12
 175m: Plan: VS Seeker rematches on routes near Fuchsia (XP + money), raising Kadabra and Snorlax.
 178-184m: Surprise: Routes 13/14/15 trainers were never fought (no VS Seeker needed). Kadabra evolved into ALAKAZAM Lv42 on Route 15; Snorlax 32->38, Body Slam replaced Yawn. Money 4470->25458. Next: Route 12 and Cycling Road trainers.
+185-195m: Route 12, 16/17/18 and sea Routes 19/20 trainers. ALAKAZAM and SNORLAX both Lv45 (training took ~20 game minutes, 175-195). Money 40170. No losses. Now: shop at Plateau, League.

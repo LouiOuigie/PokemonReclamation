@@ -101453,3 +101453,2194 @@ $ travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 9
     LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
 [VictoryRoad_Johto (19,12) facing UP; battle]
 
+### 2026-12-23T08:23:04Z took 2.06s
+$ switch HYPNO | auto 3 | state
+> switch HYPNO
+  GOLBAT♂
+  MUSCLE, come back!
+  Go! HYPNO!
+  HYPNO♂
+  Wild GOLBAT used POISON FANG!
+  What will HYPNO do?
+  -> menu; out now: HYPNO 121/151
+> auto 3
+  HYPNO used PSYCHIC!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 448 EXP. Points! /
+  GYARADOS gained 598 EXP. Points! /
+  GYARADOS grew to LV. 49! /
+  HYPNO gained 299 EXP. Points! /
+  -> battle over
+> state
+  frame 4228069  overworld
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 61/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 49  hp 166/166   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 121/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (19,12) facing UP; free to move]
+
+### 2026-12-23T08:23:30Z took 15.47s
+$ lead GYARADOS | grind 12 11 19 12 move 2 12 | state
+> lead GYARADOS
+  party now: GYARADOS, TYPHLOSION, WEEPINBELL, HARIYAMA, HYPNO, LUGIA
+> grind 12 11 19 12 move 2 12
+  1. GRAVELER lv57: -> battle over  (lead lv49 166/166)
+  2. GRAVELER lv49: -> battle over  (lead lv49 166/166)
+  3. ONIX lv50: -> battle over  (lead lv49 166/166)
+  4. GRAVELER lv49: -> battle over  (lead lv49 166/166)
+  5. GRAVELER lv50: -> battle over  (lead lv49 166/166)
+  6. GOLBAT lv49: -> battle over  (lead lv49 111/166)
+  7. GOLBAT lv50: -> stopped: GYARADOS is at 50/166 (at or below 35%)  (lead lv49 50/166)
+  Wild GOLBAT used POISON FANG!
+  GYARADOS used SURF!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 85/166 TOX, foe: GOLBAT lv50 HP bar 33/48 
+  Wild GOLBAT used POISON FANG!
+  GYARADOS used SURF!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 50/166 TOX, foe: GOLBAT lv50 HP bar 17/48 
+  -> stopped: GYARADOS is at 50/166 (at or below 35%)
+> state
+  frame 4244056  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 49  hp 50/166    @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 61/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 50  hp 121/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (19,12) facing RIGHT; battle]
+
+### 2026-12-23T08:23:34Z took 1.25s
+$ auto 2 | state
+> auto 2
+  Wild GOLBAT used MEAN LOOK!
+  GYARADOS can’t escape now!
+  GYARADOS used SURF!
+  A critical hit!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1220 EXP. Points! /
+  -> battle over
+> state
+  frame 4245078  overworld
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 49  hp 50/166    @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 61/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 50  hp 121/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (19,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:23:48Z took 11.37s
+$ hold EXP_SHARE LUGIA | lead LUGIA | grind 12 11 19 12 move 2 14 | state
+> hold EXP_SHARE LUGIA
+  took EXP_SHARE from GYARADOS into the bag
+  chose party member 6: LUGIA lv52
+  -> LUGIA holds EXP_SHARE
+> lead LUGIA
+  party now: LUGIA, TYPHLOSION, WEEPINBELL, HARIYAMA, HYPNO, GYARADOS
+> grind 12 11 19 12 move 2 14
+  1. ONIX lv52: -> battle over  (lead lv52 144/176)
+  2. GOLBAT lv49: -> battle over  (lead lv52 75/176)
+  3. DONPHAN lv50: -> stopped: LUGIA is at 52/176 (at or below 35%)  (lead lv52 52/176)
+  LUGIA used STEEL WING!
+  Wild DONPHAN used FURY ATTACK!
+  Hit 2 time(s)!
+  LUGIA is hurt by poison!
+  -> menu; you LUGIA 52/176 TOX, foe: DONPHAN lv50 HP bar 39/48 
+  -> stopped: LUGIA is at 52/176 (at or below 35%)
+> state
+  frame 4257296  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 52  hp 52/176    @EXP_SHARE  SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 61/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 50  hp 121/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    GYARADOS     lv 49  hp 46/166      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (19,12) facing RIGHT; battle]
+
+### 2026-12-23T08:23:51Z took 1.10s
+$ fight 4 | state
+> fight 4
+  LUGIA used HYDRO PUMP!
+  A critical hit!
+  It’s super effective!
+  Wild DONPHAN fainted! /
+  LUGIA gained 1350 EXP. Points! /
+  -> battle over
+> state
+  frame 4258170  overworld
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 52  hp 52/176    @EXP_SHARE  SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 61/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    HYPNO        lv 50  hp 121/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    GYARADOS     lv 49  hp 46/166      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (19,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:23:57Z took 4.19s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | hold EXP_SHARE HYPNO | lead HYPNO | state
+> travel 14 6
+  ran from GOLBAT lv49: -> battle over
+  at (14,6)
+> frames 90
+  frame=4259130
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4259326
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4259745
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4259893
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> hold EXP_SHARE HYPNO
+  took EXP_SHARE from LUGIA into the bag
+  chose party member 5: HYPNO lv50
+  -> HYPNO holds EXP_SHARE
+> lead HYPNO
+  party now: HYPNO, TYPHLOSION, WEEPINBELL, HARIYAMA, LUGIA, GYARADOS
+> state
+  frame 4262523  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 49  hp 166/166     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T08:24:08Z took 8.81s
+$ travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 10 | state
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4262869
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4263130
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4263405
+> grind 12 11 19 12 move 3 10
+  1. GOLBAT lv50: -> battle over  (lead lv51 83/153)
+  2. URSARING lv50: -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO  (lead lv51 0/153)
+  HYPNO used PSYCHIC!
+  Wild URSARING used SNORE!
+  But it failed!
+  HYPNO is hurt by poison!
+  What will HYPNO do?
+  -> menu; you HYPNO 73/153 TOX, foe: URSARING lv50 HP bar 31/48 
+  HYPNO used PSYCHIC!
+  Wild URSARING’s SP. DEF fell!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  HYPNO is hurt by poison!
+  -> menu; you HYPNO 55/153 TOX, foe: URSARING lv50 HP bar 48/48 SLP
+  HYPNO used PSYCHIC!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  HYPNO is hurt by poison!
+  HYPNO fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 4271172  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 51  hp 0/153     @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 49  hp 166/166     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (12,11) facing DOWN; battle]
+
+### 2026-12-23T08:24:10Z took 0.96s
+$ fight 3 | switch HARIYAMA | auto 4 | state
+> fight 3
+  Use next POKéMON?
+  Use next POKéMON?
+  Got away safely! /
+  -> battle over
+> switch HARIYAMA
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (12,12) facing DOWN; free to move]
+
+### 2026-12-23T08:24:29Z took 16.67s
+$ hold EXP_SHARE HARIYAMA | lead HARIYAMA | grind 12 11 19 12 move 3 10 | state
+> hold EXP_SHARE HARIYAMA
+  took EXP_SHARE from HYPNO into the bag
+  chose party member 4: HARIYAMA lv51
+  -> HARIYAMA holds EXP_SHARE
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, WEEPINBELL, HYPNO, LUGIA, GYARADOS
+> grind 12 11 19 12 move 3 10
+  1. ONIX lv52: -> battle over  (lead lv51 209/217)
+  2. SANDSLASH lv52: -> battle over  (lead lv51 209/217)
+  3. RHYHORN lv49: -> battle over  (lead lv52 213/221)
+  4. ONIX lv52: -> battle over  (lead lv52 180/221)
+  5. GRAVELER lv51: -> battle over  (lead lv52 180/221)
+  6. GRAVELER lv57: -> battle over  (lead lv52 180/221)
+  7. GRAVELER lv56: -> battle over  (lead lv52 180/221)
+  8. ONIX lv52: -> battle over  (lead lv52 172/221)
+  9. GOLBAT lv50: -> stopped: HARIYAMA is at 46/221 (at or below 35%)  (lead lv52 46/221)
+  Wild GOLBAT used POISON FANG!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 135/221 , foe: GOLBAT lv50 HP bar 35/48 
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 46/221 , foe: GOLBAT lv50 HP bar 24/48 
+  -> stopped: HARIYAMA is at 46/221 (at or below 35%)
+> state
+  frame 4289181  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 52  hp 46/221    @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 0/153       HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 49  hp 166/166     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (13,12) facing RIGHT; battle]
+
+### 2026-12-23T08:24:34Z took 3.38s
+$ switch LUGIA | fight 2 | auto 2 | state
+> switch LUGIA
+  GOLBAT♀
+  MUSCLE, OK! Come back!
+  Do it! LUGIA!
+  LUGIA
+  Wild GOLBAT used CONFUSE RAY!
+  LUGIA became confused!
+  -> menu; out now: LUGIA 176/176
+> fight 2
+  LUGIA is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used CONFUSE RAY!
+  LUGIA is already confused!
+  -> menu; you LUGIA 163/176 , foe: GOLBAT lv50 HP bar 24/48 
+> auto 2
+  LUGIA snapped out of confusion!
+  LUGIA used STEEL WING!
+  Wild GOLBAT used POISON FANG!
+  LUGIA is badly poisoned!
+  LUGIA is hurt by poison!
+  What will LUGIA do?
+  -> menu; you LUGIA 133/176 TOX, foe: GOLBAT lv50 HP bar 7/48 
+  LUGIA used STEEL WING!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 1372 EXP. Points! /
+  LUGIA gained 305 EXP. Points! /
+  -> battle over
+> state
+  frame 4292645  overworld
+  map VictoryRoad_Johto (44.85)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 52  hp 46/221    @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 0/153       HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 133/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 49  hp 166/166     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (13,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:24:55Z took 15.93s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | hold EXP_SHARE TYPHLOSION | lead TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 4 16 | state
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4292848
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4293045
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4293464
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4293612
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from HARIYAMA into the bag
+  chose party member 2: TYPHLOSION lv50
+  -> TYPHLOSION holds EXP_SHARE
+> lead TYPHLOSION
+  party now: TYPHLOSION, HARIYAMA, WEEPINBELL, HYPNO, LUGIA, GYARADOS
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4296460
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4296721
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4296996
+> grind 12 11 19 12 move 4 16
+  1. RHYHORN lv50: -> battle over  (lead lv50 147/147)
+  2. URSARING lv50: -> battle over  (lead lv50 147/147)
+  3. DONPHAN lv50: -> battle over  (lead lv50 137/147)
+  4. ONIX lv51: -> battle over  (lead lv50 93/147)
+  5. GOLBAT lv50: -> stopped: TYPHLOSION is at 40/147 (at or below 35%)  (lead lv50 40/147)
+  TYPHLOSION used FLAME WHEEL!
+  Wild GOLBAT used POISON FANG!
+  TYPHLOSION is badly poisoned!
+  TYPHLOSION is hurt by poison!
+  -> menu; you TYPHLOSION 58/147 TOX, foe: GOLBAT lv50 HP bar 30/48 
+  TYPHLOSION used FLAME WHEEL!
+  Wild GOLBAT used MEAN LOOK!
+  TYPHLOSION can’t escape now!
+  TYPHLOSION is hurt by poison!
+  -> menu; you TYPHLOSION 40/147 TOX, foe: GOLBAT lv50 HP bar 13/48 
+  -> stopped: TYPHLOSION is at 40/147 (at or below 35%)
+> state
+  frame 4309809  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 50  hp 40/147    @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 52  hp 221/221     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 153/153     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 49  hp 166/166     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (18,12) facing RIGHT; battle]
+
+### 2026-12-23T08:24:58Z took 1.19s
+$ auto 4 | state
+> auto 4
+  TYPHLOSION used FLAME WHEEL!
+  Wild GOLBAT fainted! /
+  TYPHLOSION gained 1220 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 51! /
+  -> battle over
+> state
+  frame 4310887  overworld
+  map VictoryRoad_Johto (44.85)  x 18 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 51  hp 43/150    @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 52  hp 221/221     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 153/153     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 49  hp 166/166     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (18,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:25:05Z took 5.60s
+$ hold EXP_SHARE GYARADOS | lead GYARADOS | grind 12 11 19 12 move 2 14 | state
+> hold EXP_SHARE GYARADOS
+  took EXP_SHARE from TYPHLOSION into the bag
+  chose party member 6: GYARADOS lv49
+  -> GYARADOS holds EXP_SHARE
+> lead GYARADOS
+  party now: GYARADOS, HARIYAMA, WEEPINBELL, HYPNO, LUGIA, TYPHLOSION
+> grind 12 11 19 12 move 2 14
+  1. GRAVELER lv52: -> battle over  (lead lv49 166/166)
+  2. GRAVELER lv56: -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it  (lead lv50 169/169)
+  GYARADOS used SURF!
+  It’s super effective!
+  Wild GRAVELER fainted! /
+  GYARADOS gained 1072 EXP. Points! /
+  GYARADOS♀
+  GYARADOS grew to LV. 50! /
+  GYARADOS is trying to learn DRAGON DANCE. /
+  But, GYARADOS can’t learn more than four moves. /
+  Delete a move to make room for DRAGON DANCE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 4316625  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 50  hp 169/169   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HARIYAMA     lv 52  hp 221/221     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 153/153     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 51  hp 41/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (15,12) facing RIGHT; battle]
+
+### 2026-12-23T08:25:25Z took 17.53s
+$ learn no | grind 12 11 19 12 move 2 10 | state
+> learn no
+  GYARADOS did not learn DRAGON DANCE. /
+  -> battle over
+> grind 12 11 19 12 move 2 10
+  1. URSARING lv50: -> battle over  (lead lv50 100/169)
+  2. GRAVELER lv52: -> battle over  (lead lv50 100/169)
+  3. GRAVELER lv51: -> battle over  (lead lv50 100/169)
+  4. RHYHORN lv50: -> battle over  (lead lv50 100/169)
+  5. GRAVELER lv51: -> battle over  (lead lv50 100/169)
+  6. ONIX lv49: -> battle over  (lead lv50 100/169)
+  7. GRAVELER lv57: -> battle over  (lead lv50 100/169)
+  8. GOLBAT lv49: -> stopped: no move with PP in slot 2  (lead lv50 73/169)
+  Wild GOLBAT used POISON FANG!
+  GYARADOS is badly poisoned!
+  GYARADOS used SURF!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 73/169 TOX, foe: GOLBAT lv49 HP bar 32/48 
+  -> stopped: no move with PP in slot 2
+> state
+  frame 4333933  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 50  hp 73/169    @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HARIYAMA     lv 52  hp 221/221     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 153/153     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 51  hp 30/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (13,11) facing LEFT; battle]
+
+### 2026-12-23T08:25:38Z took 10.72s
+$ auto 1 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | hold EXP_SHARE HYPNO | lead HYPNO | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 10 | state
+> auto 1
+  Wild GOLBAT used MEAN LOOK!
+  GYARADOS can’t escape now!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 53/169 TOX, foe: GOLBAT lv49 HP bar 10/48 
+  Wild GOLBAT used POISON FANG!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1196 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4336126
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4336322
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4336741
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4336889
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> hold EXP_SHARE HYPNO
+  took EXP_SHARE from GYARADOS into the bag
+  chose party member 4: HYPNO lv51
+  -> HYPNO holds EXP_SHARE
+> lead HYPNO
+  party now: HYPNO, HARIYAMA, WEEPINBELL, GYARADOS, LUGIA, TYPHLOSION
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4339865
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4340126
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4340401
+> grind 12 11 19 12 move 3 10
+  1. GRAVELER lv49: -> battle over  (lead lv51 55/153)
+  2. GOLBAT lv50: -> stopped: HYPNO is at 31/153 (at or below 35%)  (lead lv51 31/153)
+  HYPNO used PSYCHIC!
+  It’s super effective!
+  Wild GOLBAT used POISON FANG!
+  -> menu; you HYPNO 31/153 , foe: GOLBAT lv50 HP bar 6/48 
+  -> stopped: HYPNO is at 31/153 (at or below 35%)
+> state
+  frame 4344486  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 51  hp 31/153    @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 52  hp 221/221     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 50  hp 169/169     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 51  hp 150/150     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (19,12) facing RIGHT; battle]
+
+### 2026-12-23T08:26:04Z took 23.11s
+$ fight 3 | lead GYARADOS | grind 12 11 19 12 move 2 15 | state
+> fight 3
+  HYPNO used PSYCHIC!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  HYPNO gained 1220 EXP. Points! /
+  -> battle over
+> lead GYARADOS
+  party now: GYARADOS, HARIYAMA, WEEPINBELL, HYPNO, LUGIA, TYPHLOSION
+> grind 12 11 19 12 move 2 15
+  1. GRAVELER lv49: -> battle over  (lead lv50 169/169)
+  2. GOLBAT lv49: -> battle over  (lead lv50 169/169)
+  3. ONIX lv53: -> battle over  (lead lv51 172/172)
+  4. ONIX lv49: -> battle over  (lead lv51 172/172)
+  5. ONIX lv51: -> battle over  (lead lv51 172/172)
+  6. DONPHAN lv50: -> battle over  (lead lv51 172/172)
+  7. ONIX lv51: -> battle over  (lead lv51 172/172)
+  8. GOLBAT lv49: -> battle over  (lead lv51 136/172)
+  9. GOLBAT lv50: -> stopped: GYARADOS is at 48/172 (at or below 35%)  (lead lv51 48/172)
+  GYARADOS used SURF!
+  Wild GOLBAT used POISON FANG!
+  GYARADOS is badly poisoned!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 113/172 TOX, foe: GOLBAT lv50 HP bar 33/48 
+  GYARADOS used SURF!
+  Wild GOLBAT used POISON FANG!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 78/172 TOX, foe: GOLBAT lv50 HP bar 17/48 
+  GYARADOS used SURF!
+  Wild GOLBAT used MEAN LOOK!
+  GYARADOS can’t escape now!
+  GYARADOS is hurt by poison!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 48/172 TOX, foe: GOLBAT lv50 HP bar 2/48 
+  -> stopped: GYARADOS is at 48/172 (at or below 35%)
+> state
+  frame 4366932  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 51  hp 48/172      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HARIYAMA     lv 52  hp 221/221     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 51  hp 31/153    @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 51  hp 150/150     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (14,11) facing LEFT; battle]
+
+### 2026-12-23T08:26:24Z took 18.09s
+$ auto 1 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead HARIYAMA | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 15 | state
+> auto 1
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 610 EXP. Points! /
+  HYPNO gained 610 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4367896
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4368092
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4368511
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4368659
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead HARIYAMA
+  party now: HARIYAMA, GYARADOS, WEEPINBELL, HYPNO, LUGIA, TYPHLOSION
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4370215
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4370476
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4370751
+> grind 12 11 19 12 move 3 15
+  1. GRAVELER lv56: -> battle over  (lead lv53 225/225)
+  2. ONIX lv52: -> battle over  (lead lv53 225/225)
+  3. ONIX lv52: -> battle over  (lead lv53 195/225)
+  4. GRAVELER lv54: -> battle over  (lead lv53 195/225)
+  5. DONPHAN lv50: -> battle over  (lead lv53 188/225)
+  6. URSARING lv50: -> stopped: HARIYAMA is at 6/225 (at or below 35%)  (lead lv53 6/225)
+  MUSCLE used SURF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you HARIYAMA 188/225 , foe: URSARING lv50 HP bar 48/48 SLP
+  MUSCLE used SURF!
+  Wild URSARING is fast asleep.
+  -> menu; you HARIYAMA 188/225 , foe: URSARING lv50 HP bar 38/48 SLP
+  MUSCLE used SURF!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  A critical hit!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 80/225 , foe: URSARING lv50 HP bar 27/48 SLP
+  MUSCLE used SURF!
+  Wild URSARING woke up!
+  Wild URSARING used SNORE!
+  But it failed!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 80/225 , foe: URSARING lv50 HP bar 16/48 
+  MUSCLE used SURF!
+  Wild URSARING used THRASH!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 6/225 , foe: URSARING lv50 HP bar 5/48 
+  -> stopped: HARIYAMA is at 6/225 (at or below 35%)
+> state
+  frame 4383790  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 6/225       FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 51  hp 150/150     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (14,12) facing RIGHT; battle]
+
+### 2026-12-23T08:26:31Z took 4.42s
+$ switch GYARADOS | auto 2 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | state
+> switch GYARADOS
+  URSARING♀
+  MUSCLE, good! Come back!
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild URSARING’s ATTACK!
+  Wild URSARING used THRASH!
+  Wild URSARING became confused due to fatigue!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 135/172
+> auto 2
+  GYARADOS used SURF!
+  Wild URSARING fainted! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  GYARADOS gained 337 EXP. Points! /
+  HYPNO gained 675 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4385895
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4386091
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4386511
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4386659
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 4387259  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 51  hp 150/150     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T08:26:48Z took 14.33s
+$ lead LUGIA | hold EXP_SHARE TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 20 | state
+> lead LUGIA
+  party now: LUGIA, GYARADOS, WEEPINBELL, HYPNO, HARIYAMA, TYPHLOSION
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from HYPNO into the bag
+  chose party member 6: TYPHLOSION lv51
+  -> TYPHLOSION holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4389685
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4389946
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4390221
+> grind 12 11 19 12 move 2 20
+  1. GRAVELER lv49: -> battle over  (lead lv52 159/176)
+  2. RHYHORN lv50: -> battle over  (lead lv52 115/176)
+  3. RHYHORN lv52: -> stopped: LUGIA is at 50/176 (at or below 35%)  (lead lv52 50/176)
+  LUGIA used STEEL WING!
+  It’s super effective!
+  Wild RHYHORN used TAKE DOWN!
+  Wild RHYHORN is hit with recoil!
+  What will LUGIA do?
+  -> menu; you LUGIA 95/176 , foe: RHYHORN lv52 HP bar 26/48 
+  LUGIA used STEEL WING!
+  LUGIA’s attack missed!
+  Wild RHYHORN used ROCK BLAST!
+  Wild RHYHORN’s attack missed!
+  -> menu; you LUGIA 95/176 , foe: RHYHORN lv52 HP bar 26/48 
+  LUGIA used STEEL WING!
+  LUGIA’s attack missed!
+  Wild RHYHORN used ROCK BLAST!
+  It’s super effective!
+  Hit 2 time(s)!
+  What will LUGIA do?
+  -> menu; you LUGIA 50/176 , foe: RHYHORN lv52 HP bar 26/48 
+  -> stopped: LUGIA is at 50/176 (at or below 35%)
+> state
+  frame 4399187  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 52  hp 50/176      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 51  hp 150/150   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (19,12) facing RIGHT; battle]
+
+### 2026-12-23T08:27:11Z took 20.80s
+$ switch GYARADOS | auto 2 | lead GYARADOS | grind 12 11 19 12 move 2 15 | state
+> switch GYARADOS
+  RHYHORN♂
+  LUGIA, OK! Come back!
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild RHYHORN’s ATTACK!
+  Wild RHYHORN used EARTHQUAKE!
+  It doesn’t affect GYARADOS…
+  -> menu; out now: GYARADOS 172/172
+> auto 2
+  GYARADOS used SURF!
+  It’s super effective!
+  Wild RHYHORN fainted! /
+  LUGIA gained 250 EXP. Points! /
+  LUGIA grew to LV. 53! /
+  GYARADOS gained 250 EXP. Points! /
+  TYPHLOSION gained 501 EXP. Points! /
+  -> battle over
+> lead GYARADOS
+  party now: GYARADOS, LUGIA, WEEPINBELL, HYPNO, HARIYAMA, TYPHLOSION
+> grind 12 11 19 12 move 2 15
+  1. ONIX lv53: -> battle over  (lead lv51 172/172)
+  2. ONIX lv49: -> battle over  (lead lv51 172/172)
+  3. GRAVELER lv56: -> battle over  (lead lv51 172/172)
+  4. GOLBAT lv49: -> battle over  (lead lv51 151/172)
+  5. URSARING lv50: -> stopped: GYARADOS is at 27/172 (at or below 35%)  (lead lv51 27/172)
+  GYARADOS used SURF!
+  Wild URSARING used THRASH!
+  -> menu; you GYARADOS 107/172 , foe: URSARING lv50 HP bar 32/48 
+  GYARADOS used SURF!
+  Wild URSARING used THRASH!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 69/172 , foe: URSARING lv50 HP bar 16/48 
+  GYARADOS used SURF!
+  Wild URSARING used THRASH!
+  Wild URSARING became confused due to fatigue!
+  -> menu; you GYARADOS 27/172 , foe: URSARING lv50 HP bar 1/48 
+  -> stopped: GYARADOS is at 27/172 (at or below 35%)
+> state
+  frame 4414698  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 51  hp 27/172      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 53/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 51  hp 150/150   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (12,11) facing LEFT; battle]
+
+### 2026-12-23T08:27:26Z took 12.81s
+$ switch HARIYAMA | fight 3 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead HARIYAMA | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 15 | state
+> switch HARIYAMA
+  URSARING♂
+  GYARADOS, good! Come back!
+  Your foe’s weak! Get ’em, MUSCLE!
+  MUSCLE♂
+  Wild URSARING is confused!
+  It hurt itself in its confusion!
+  Wild URSARING fainted! /
+  GYARADOS gained 337 EXP. Points! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  TYPHLOSION gained 675 EXP. Points! /
+  -> battle over; out now: HARIYAMA 225/225
+> fight 3
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4416305
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4416502
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4416921
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4417069
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead HARIYAMA
+  party now: HARIYAMA, LUGIA, WEEPINBELL, HYPNO, GYARADOS, TYPHLOSION
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4418721
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4418982
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4419257
+> grind 12 11 19 12 move 3 15
+  1. RHYDON lv52: -> battle over  (lead lv53 171/225)
+  2. GRAVELER lv51: -> battle over  (lead lv53 171/225)
+  3. GOLBAT lv51: -> stopped: HARIYAMA is at 54/225 (at or below 35%)  (lead lv53 54/225)
+  Wild GOLBAT used POISON FANG!
+  MUSCLE is badly poisoned!
+  MUSCLE used SURF!
+  A critical hit!
+  MUSCLE is hurt by poison!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 124/225 TOX, foe: GOLBAT lv51 HP bar 29/48 
+  Wild GOLBAT used MEAN LOOK!
+  MUSCLE can’t escape now!
+  MUSCLE used SURF!
+  MUSCLE is hurt by poison!
+  -> menu; you HARIYAMA 96/225 TOX, foe: GOLBAT lv51 HP bar 20/48 
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MUSCLE used SURF!
+  MUSCLE is hurt by poison!
+  -> menu; you HARIYAMA 54/225 TOX, foe: GOLBAT lv51 HP bar 11/48 
+  -> stopped: HARIYAMA is at 54/225 (at or below 35%)
+> state
+  frame 4425831  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 54/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 51  hp 150/150   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (16,12) facing RIGHT; battle]
+
+### 2026-12-23T08:27:28Z took 0.72s
+$ switch LUGIA | auto 2 | lead TYPHLOSION | hold EXP_SHARE HYPNO | grind 12 11 19 12 move 4 15 | state
+> switch LUGIA
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: HARIYAMA 54/225
+> auto 2
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> lead TYPHLOSION
+  lead works from the overworld only: battle (another screen: party, bag, summary)
+> hold EXP_SHARE HYPNO
+  take works from the overworld only: battle (another screen: party, bag, summary)
+  could not take EXP_SHARE back (look at a shot)
+> grind 12 11 19 12 move 4 15
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 4426171  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 54/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 51  hp 150/150   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (16,12) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:27:29Z took 0.44s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1798014449698.png
+[VictoryRoad_Johto (16,12) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:27:33Z took 0.55s
+$ press A | frames 90 | press B | frames 90 | b
+> press A
+  frame=4426189
+> frames 90
+  frame=4426279
+> press B
+  frame=4426295
+> frames 90
+  frame=4426385
+> b
+  WILD battle; battle
+    you: HARIYAMA lv53 hp 54/225 TOX
+    foe: GOLBAT lv51 HP bar 11/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv53 54/225 TOX
+    party 2: LUGIA lv53 179/179 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv52 156/156 
+    party 5: GYARADOS lv51 172/172 
+    party 6: TYPHLOSION lv51 150/150 
+    last text: What will MUSCLE do?
+[VictoryRoad_Johto (16,12) facing RIGHT; battle]
+
+### 2026-12-23T08:27:35Z took 1.14s
+$ fight 3 | b
+> fight 3
+  Wild GOLBAT used AIR CUTTER!
+  A critical hit!
+  It’s super effective!
+  MUSCLE fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: HARIYAMA lv53 hp 0/225 
+    foe: GOLBAT lv51 HP bar 11/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv53 0/225 FNT
+    party 2: LUGIA lv53 179/179 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv52 156/156 
+    party 5: GYARADOS lv51 172/172 
+    party 6: TYPHLOSION lv51 150/150 
+    last text: Use next POKéMON?
+[VictoryRoad_Johto (16,12) facing RIGHT; battle]
+
+### 2026-12-23T08:27:38Z took 1.81s
+$ switch LUGIA | fight 2 | state
+> switch LUGIA
+  GOLBAT♀
+  Go for it, LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 179/179
+> fight 2
+  LUGIA used STEEL WING!
+  A critical hit!
+  Wild GOLBAT fainted! /
+  LUGIA gained 622 EXP. Points! /
+  TYPHLOSION gained 622 EXP. Points! /
+  -> battle over
+> state
+  frame 4428307  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 0/225       FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    TYPHLOSION   lv 51  hp 150/150   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+[VictoryRoad_Johto (16,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:27:52Z took 12.10s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead TYPHLOSION | hold EXP_SHARE HYPNO | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 4 20 | state
+> travel 14 6
+  ran from RHYHORN lv50: -> battle over
+  at (14,6)
+> frames 90
+  frame=4429231
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4429427
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4429846
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4429994
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead TYPHLOSION
+  party now: TYPHLOSION, LUGIA, WEEPINBELL, HYPNO, GYARADOS, HARIYAMA
+> hold EXP_SHARE HYPNO
+  took EXP_SHARE from TYPHLOSION into the bag
+  chose party member 4: HYPNO lv52
+  -> HYPNO holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4432972
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4433234
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4433509
+> grind 12 11 19 12 move 4 20
+  1. RHYHORN lv51: -> battle over  (lead lv51 150/150)
+  2. GRAVELER lv49: -> battle over  (lead lv51 17/150)
+  -> stopped: the lead is below 35% HP
+> state
+  frame 4438456  overworld
+  map VictoryRoad_Johto (44.85)  x 12 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 51  hp 17/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    GYARADOS     lv 51  hp 172/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (12,11) facing DOWN; free to move]
+
+### 2026-12-23T08:28:13Z took 18.85s
+$ lead GYARADOS | grind 12 11 19 12 move 2 15 | state
+> lead GYARADOS
+  party now: GYARADOS, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, HARIYAMA
+> grind 12 11 19 12 move 2 15
+  1. GOLBAT lv49: -> battle over  (lead lv51 146/172)
+  2. GOLBAT lv50: -> battle over  (lead lv51 132/172)
+  3. GOLBAT lv49: -> battle over  (lead lv51 132/172)
+  4. GRAVELER lv55: -> battle over  (lead lv51 132/172)
+  5. GOLBAT lv50: -> battle over  (lead lv51 112/172)
+  6. GRAVELER lv54: -> battle over  (lead lv51 112/172)
+  7. GOLBAT lv49: -> stopped: no move with PP in slot 2  (lead lv51 112/172)
+  -> stopped: no move with PP in slot 2
+> state
+  frame 4455781  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 51  hp 112/172     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 51  hp 17/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (19,11) facing UP; battle]
+
+### 2026-12-23T08:28:20Z took 6.04s
+$ auto 1 | lead HARIYAMA | grind 12 11 19 12 move 3 15 | state
+> auto 1
+  GYARADOS used ICE BEAM!
+  A critical hit!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 598 EXP. Points! /
+  GYARADOS♀
+  GYARADOS grew to LV. 52! /
+  HYPNO gained 598 EXP. Points! /
+  -> battle over
+> lead HARIYAMA
+  party now: HARIYAMA, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, GYARADOS
+> grind 12 11 19 12 move 3 15
+  1. URSARING lv50: -> stopped: HARIYAMA is at 24/225 (at or below 35%)  (lead lv53 24/225)
+  MUSCLE used SURF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 225/225 , foe: URSARING lv50 HP bar 48/48 SLP
+  MUSCLE used SURF!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  -> menu; you HARIYAMA 171/225 , foe: URSARING lv50 HP bar 39/48 SLP
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  MUSCLE used SURF!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 113/225 , foe: URSARING lv50 HP bar 30/48 SLP
+  MUSCLE used SURF!
+  Wild URSARING woke up!
+  Wild URSARING used THRASH!
+  Wild URSARING’s SITRUS BERRY restored health!
+  -> menu; you HARIYAMA 24/225 , foe: URSARING lv50 HP bar 30/48 
+  -> stopped: HARIYAMA is at 24/225 (at or below 35%)
+> state
+  frame 4461714  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 24/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 52  hp 156/156   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 51  hp 17/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 115/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (16,12) facing RIGHT; battle]
+
+### 2026-12-23T08:28:26Z took 3.45s
+$ switch LUGIA | auto 4 | state
+> switch LUGIA
+  URSARING♂
+  MUSCLE, OK! Come back!
+  Do it! LUGIA!
+  LUGIA
+  Wild URSARING used THRASH!
+  -> menu; out now: LUGIA 139/179
+> auto 4
+  LUGIA used HYDRO PUMP!
+  LUGIA’s attack missed!
+  Wild URSARING used THRASH!
+  Wild URSARING became confused due to fatigue!
+  What will LUGIA do?
+  -> menu; you LUGIA 93/179 , foe: URSARING lv50 HP bar 30/48 
+  LUGIA used HYDRO PUMP!
+  Wild URSARING is confused!
+  Wild URSARING used SNORE!
+  But it failed!
+  -> menu; you LUGIA 93/179 , foe: URSARING lv50 HP bar 14/48 
+  LUGIA used HYDRO PUMP!
+  Wild URSARING fainted! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  LUGIA gained 337 EXP. Points! /
+  HYPNO gained 675 EXP. Points! /
+  HYPNO grew to LV. 53! /
+  -> battle over
+> state
+  frame 4464892  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 24/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 93/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 51  hp 17/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 115/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (16,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:28:30Z took 1.47s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead GYARADOS | hold EXP_SHARE TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 15 | state
+> travel 14 6
+  ran from GOLBAT lv50: -> menu
+  -> could not run; the battle is yours (b shows it)
+> frames 90
+  frame=4466143
+> travel 12 1
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (14,7) facing UP; battle]
+
+### 2026-12-23T08:28:31Z took 0.31s
+$ b
+> b
+  WILD battle; battle
+    you: HARIYAMA lv53 hp 24/225 
+    foe: GOLBAT lv50 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv53 24/225 
+    party 2: LUGIA lv53 93/179 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HYPNO lv53 159/159 
+    party 5: TYPHLOSION lv51 17/150 
+    party 6: GYARADOS lv52 115/175 
+    last text: What will MUSCLE do?
+[VictoryRoad_Johto (14,7) facing UP; battle]
+
+### 2026-12-23T08:28:33Z took 0.64s
+$ run | frames 60 | state
+> run
+  Got away safely! /
+  -> battle over
+> frames 60
+  frame=4466403
+> state
+  frame 4466403  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 7  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 24/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 93/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 51  hp 17/150      EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 115/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (14,7) facing UP; free to move]
+
+### 2026-12-23T08:28:56Z took 21.37s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead GYARADOS | hold EXP_SHARE TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 15 | state
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4466550
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4466746
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4467166
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4467314
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead GYARADOS
+  party now: GYARADOS, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, HARIYAMA
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from HYPNO into the bag
+  chose party member 5: TYPHLOSION lv51
+  -> TYPHLOSION holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4470404
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4470665
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4470940
+> grind 12 11 19 12 move 2 15
+  1. DONPHAN lv50: -> battle over  (lead lv52 156/175)
+  2. ONIX lv49: -> battle over  (lead lv52 156/175)
+  3. GRAVELER lv57: -> battle over  (lead lv52 156/175)
+  4. GOLBAT lv49: -> battle over  (lead lv52 156/175)
+  5. GOLBAT lv49: -> battle over  (lead lv52 137/175)
+  6. GRAVELER lv57: -> battle over  (lead lv52 137/175)
+  7. URSARING lv50: -> stopped: GYARADOS is at 49/175 (at or below 35%)  (lead lv52 49/175)
+  GYARADOS used SURF!
+  Wild URSARING used THRASH!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 93/175 , foe: URSARING lv50 HP bar 32/48 
+  GYARADOS used SURF!
+  Wild URSARING used THRASH!
+  Wild URSARING’s ORAN BERRY restored health!
+  -> menu; you GYARADOS 49/175 , foe: URSARING lv50 HP bar 19/48 
+  -> stopped: GYARADOS is at 49/175 (at or below 35%)
+> state
+  frame 4488129  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 49/175      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (14,11) facing LEFT; battle]
+
+### 2026-12-23T08:29:02Z took 2.77s
+$ switch HARIYAMA | fight 3 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead HARIYAMA | hold EXP_SHARE HYPNO | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 15 | state
+> switch HARIYAMA
+  URSARING♀
+  GYARADOS, OK! Come back!
+  Do it! MUSCLE!
+  MUSCLE♂
+  Wild URSARING used THRASH!
+  Wild URSARING became confused due to fatigue!
+  -> menu; out now: HARIYAMA 169/225
+> fight 3
+  MUSCLE used SURF!
+  Wild URSARING is confused!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 169/225 , foe: URSARING lv50 HP bar 48/48 SLP
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (14,11) facing LEFT; battle]
+
+### 2026-12-23T08:29:14Z took 9.50s
+$ run | frames 60 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead HARIYAMA | hold EXP_SHARE HYPNO | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 15 | state
+> run
+  Got away safely! /
+  -> battle over
+> frames 60
+  frame=4490429
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4490616
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4490813
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4491232
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4491380
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead HARIYAMA
+  party now: HARIYAMA, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, GYARADOS
+> hold EXP_SHARE HYPNO
+  took EXP_SHARE from TYPHLOSION into the bag
+  chose party member 4: HYPNO lv53
+  -> HYPNO holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4494452
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4494713
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4494988
+> grind 12 11 19 12 move 3 15
+  1. GRAVELER lv49: -> battle over  (lead lv53 225/225)
+  2. URSARING lv50: -> stopped: HARIYAMA is at 74/225 (at or below 35%)  (lead lv53 74/225)
+  MUSCLE used SURF!
+  Wild URSARING used THRASH!
+  -> menu; you HARIYAMA 144/225 , foe: URSARING lv50 HP bar 37/48 
+  MUSCLE used SURF!
+  Wild URSARING used THRASH!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 74/225 , foe: URSARING lv50 HP bar 27/48 
+  -> stopped: HARIYAMA is at 74/225 (at or below 35%)
+> state
+  frame 4498169  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 74/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 175/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (19,11) facing UP; battle]
+
+### 2026-12-23T08:29:19Z took 3.93s
+$ switch LUGIA | auto 4 | lead TYPHLOSION | grind 12 11 19 12 move 4 10 | state
+> switch LUGIA
+  URSARING♀
+  MUSCLE, OK! Come back!
+  Do it! LUGIA!
+  LUGIA
+  Wild URSARING used THRASH!
+  Wild URSARING became confused due to fatigue!
+  -> menu; out now: LUGIA 141/179
+> auto 4
+  LUGIA used HYDRO PUMP!
+  LUGIA’s attack missed!
+  Wild URSARING is confused!
+  Wild URSARING used THRASH!
+  -> menu; you LUGIA 99/179 , foe: URSARING lv50 HP bar 27/48 
+  LUGIA used HYDRO PUMP!
+  LUGIA’s attack missed!
+  Wild URSARING is confused!
+  Wild URSARING used THRASH!
+  -> menu; you LUGIA 59/179 , foe: URSARING lv50 HP bar 27/48 
+  LUGIA used HYDRO PUMP!
+  Wild URSARING snapped out of confusion!
+  Wild URSARING used THRASH!
+  Wild URSARING became confused due to fatigue!
+  -> menu; you LUGIA 22/179 , foe: URSARING lv50 HP bar 7/48 
+  -> stopped: LUGIA is at 22/179 (at or below 25%)
+> lead TYPHLOSION
+  lead works from the overworld only: battle
+> grind 12 11 19 12 move 4 10
+  1. URSARING lv50: -> stopped: LUGIA is at 22/179 (at or below 35%)  (lead lv53 74/225)
+  -> stopped: LUGIA is at 22/179 (at or below 35%)
+> state
+  frame 4501347  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 74/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 22/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 175/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (19,11) facing UP; battle]
+
+### 2026-12-23T08:29:25Z took 4.96s
+$ switch GYARADOS | auto 2 | state
+> switch GYARADOS
+  URSARING♀
+  LUGIA, good! Come back!
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Wild URSARING’s ATTACK!
+  Wild URSARING is confused!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; out now: GYARADOS 175/175
+> auto 2
+  GYARADOS used SURF!
+  Wild URSARING is fast asleep.
+  -> menu; you GYARADOS 175/175 , foe: URSARING lv50 HP bar 32/48 SLP
+  GYARADOS used SURF!
+  Wild URSARING is fast asleep.
+  -> menu; you GYARADOS 175/175 , foe: URSARING lv50 HP bar 17/48 SLP
+  GYARADOS used SURF!
+  Wild URSARING woke up!
+  Wild URSARING is confused!
+  Wild URSARING used SLASH!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 146/175 , foe: URSARING lv50 HP bar 1/48 
+  GYARADOS used SURF!
+  Wild URSARING fainted! /
+  MUSCLE gained a boosted 337 EXP. Points! /
+  LUGIA gained 225 EXP. Points! /
+  HYPNO gained 675 EXP. Points! /
+  GYARADOS gained 225 EXP. Points! /
+  -> battle over
+> state
+  frame 4505493  overworld
+  map VictoryRoad_Johto (44.85)  x 19 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 74/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 22/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 146/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (19,11) facing UP; free to move]
+
+### 2026-12-23T08:29:47Z took 20.00s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead GYARADOS | hold EXP_SHARE LUGIA | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 15 | state
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4505720
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4505916
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4506335
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4506483
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead GYARADOS
+  party now: GYARADOS, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, HARIYAMA
+> hold EXP_SHARE LUGIA
+  took EXP_SHARE from HYPNO into the bag
+  chose party member 2: LUGIA lv53
+  -> LUGIA holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4509539
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4509800
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4510075
+> grind 12 11 19 12 move 2 15
+  1. GRAVELER lv49: -> battle over  (lead lv52 175/175)
+  2. GRAVELER lv54: -> battle over  (lead lv52 175/175)
+  3. ONIX lv49: -> battle over  (lead lv52 175/175)
+  4. ONIX lv51: -> battle over  (lead lv52 175/175)
+  5. GOLBAT lv51: -> battle over  (lead lv52 158/175)
+  6. URSARING lv50: -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO  (lead lv52 0/175)
+  GYARADOS used SURF!
+  Wild URSARING used SLASH!
+  A critical hit!
+  -> menu; you GYARADOS 69/175 , foe: URSARING lv50 HP bar 34/48 
+  GYARADOS used SURF!
+  Wild URSARING used SLASH!
+  A critical hit!
+  GYARADOS fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 4522400  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 0/175       ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179   @EXP_SHARE  SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (12,11) facing LEFT; battle]
+
+### 2026-12-23T08:29:49Z took 0.54s
+$ run | frames 60 | state
+> run
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> frames 60
+  frame=4522460
+> state
+  frame 4522460  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 0/175       ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179   @EXP_SHARE  SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (12,11) facing LEFT; battle]
+
+### 2026-12-23T08:29:52Z took 1.63s
+$ switch HARIYAMA | fight 3 | state
+> switch HARIYAMA
+  URSARING♀
+  Do it! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 225/225
+> fight 3
+  MUSCLE used SURF!
+  Wild URSARING used SLASH!
+  A critical hit!
+  -> menu; you HARIYAMA 102/225 , foe: URSARING lv50 HP bar 12/48 
+> state
+  frame 4523564  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 0/175       ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179   @EXP_SHARE  SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 102/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (12,11) facing LEFT; battle]
+
+### 2026-12-23T08:29:55Z took 1.45s
+$ fight 3 | frames 60 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead LUGIA | hold EXP_SHARE TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 15 | state
+> fight 3
+  MUSCLE used SURF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 102/225 , foe: URSARING lv50 HP bar 48/48 SLP
+> frames 60
+  frame=4524478
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (12,11) facing LEFT; battle]
+
+### 2026-12-23T08:30:24Z took 26.39s
+$ run | frames 60 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead LUGIA | hold EXP_SHARE TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 15 | state
+> run
+  Got away safely! /
+  -> battle over
+> frames 60
+  frame=4524738
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4524941
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4525137
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4525556
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4525704
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead LUGIA
+  party now: LUGIA, GYARADOS, WEEPINBELL, HYPNO, TYPHLOSION, HARIYAMA
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from LUGIA into the bag
+  chose party member 5: TYPHLOSION lv52
+  -> TYPHLOSION holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4528584
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4528845
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4529120
+> grind 12 11 19 12 move 2 15
+  1. GOLBAT lv50: -> battle over  (lead lv53 179/179)
+  2. GOLBAT lv51: -> battle over  (lead lv53 162/179)
+  3. ONIX lv50: -> battle over  (lead lv53 131/179)
+  4. URSARING lv50: -> stopped: LUGIA is at 54/179 (at or below 35%)  (lead lv53 54/179)
+  LUGIA used STEEL WING!
+  Wild URSARING used SNORE!
+  But it failed!
+  -> menu; you LUGIA 131/179 , foe: URSARING lv50 HP bar 34/48 
+  LUGIA used STEEL WING!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you LUGIA 131/179 , foe: URSARING lv50 HP bar 48/48 SLP
+  LUGIA used STEEL WING!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  -> menu; you LUGIA 103/179 , foe: URSARING lv50 HP bar 35/48 SLP
+  LUGIA used STEEL WING!
+  Wild URSARING is fast asleep.
+  -> menu; you LUGIA 103/179 , foe: URSARING lv50 HP bar 23/48 SLP
+  LUGIA used STEEL WING!
+  LUGIA’s attack missed!
+  Wild URSARING woke up!
+  Wild URSARING used SNORE!
+  But it failed!
+  -> menu; you LUGIA 103/179 , foe: URSARING lv50 HP bar 23/48 
+  LUGIA used STEEL WING!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you LUGIA 103/179 , foe: URSARING lv50 HP bar 48/48 SLP
+  LUGIA used STEEL WING!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  -> menu; you LUGIA 74/179 , foe: URSARING lv50 HP bar 36/48 SLP
+  LUGIA used STEEL WING!
+  Wild URSARING is fast asleep.
+  What will LUGIA do?
+  -> menu; you LUGIA 74/179 , foe: URSARING lv50 HP bar 22/48 SLP
+  LUGIA used STEEL WING!
+  Wild URSARING woke up!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you LUGIA 74/179 , foe: URSARING lv50 HP bar 48/48 SLP
+  LUGIA used STEEL WING!
+  LUGIA’s DEFENSE rose!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  -> menu; you LUGIA 54/179 , foe: URSARING lv50 HP bar 34/48 SLP
+  -> stopped: LUGIA is at 54/179 (at or below 35%)
+> state
+  frame 4547159  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 53  hp 54/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 52  hp 175/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (18,12) facing RIGHT; battle]
+
+### 2026-12-23T08:30:28Z took 2.48s
+$ switch HARIYAMA | auto 4 | state
+> switch HARIYAMA
+  URSARING♀
+  LUGIA, come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Wild URSARING is fast asleep.
+  -> menu; out now: HARIYAMA 225/225
+> auto 4
+  Wild URSARING woke up!
+  Wild URSARING used THRASH!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Wild URSARING fainted! /
+  LUGIA gained 337 EXP. Points! /
+  TYPHLOSION gained 675 EXP. Points! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  -> battle over
+> state
+  frame 4549109  overworld
+  map VictoryRoad_Johto (44.85)  x 18 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 53  hp 54/179      SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 52  hp 175/175     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 142/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (18,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:30:55Z took 23.66s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead GYARADOS | hold EXP_SHARE TYPHLOSION | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 2 15 | state
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4549336
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4549532
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4549951
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4550099
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead GYARADOS
+  party now: GYARADOS, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, HARIYAMA
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from TYPHLOSION into the bag
+  chose party member 5: TYPHLOSION lv52
+  -> TYPHLOSION holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4553091
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4553352
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4553627
+> grind 12 11 19 12 move 2 15
+  1. GOLBAT lv49: -> battle over  (lead lv52 161/175)
+  2. ONIX lv50: -> battle over  (lead lv52 161/175)
+  3. ONIX lv52: -> battle over  (lead lv52 161/175)
+  4. GOLBAT lv49: -> battle over  (lead lv52 123/175)
+  5. RHYHORN lv50: -> battle over  (lead lv52 123/175)
+  6. ONIX lv51: -> battle over  (lead lv52 123/175)
+  7. URSARING lv50: -> stopped: GYARADOS is at 43/175 (at or below 35%)  (lead lv52 43/175)
+  GYARADOS used SURF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 123/175 , foe: URSARING lv50 HP bar 48/48 SLP
+  GYARADOS used SURF!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  A critical hit!
+  -> menu; you GYARADOS 43/175 , foe: URSARING lv50 HP bar 32/48 SLP
+  -> stopped: GYARADOS is at 43/175 (at or below 35%)
+> state
+  frame 4569858  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 43/175      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 225/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (19,12) facing RIGHT; battle]
+
+### 2026-12-23T08:30:59Z took 2.64s
+$ switch HARIYAMA | auto 4 | state
+> switch HARIYAMA
+  URSARING♂
+  GYARADOS, OK! Come back!
+  Do it! MUSCLE!
+  MUSCLE♂
+  Wild URSARING is fast asleep.
+  -> menu; out now: HARIYAMA 225/225
+> auto 4
+  Wild URSARING woke up!
+  Wild URSARING used SLASH!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  Wild URSARING fainted! /
+  GYARADOS gained 337 EXP. Points! /
+  TYPHLOSION gained 675 EXP. Points! /
+  MUSCLE gained a boosted 505 EXP. Points! /
+  -> battle over
+> state
+  frame 4571722  overworld
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 43/175      ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 53  hp 180/225     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+[VictoryRoad_Johto (19,12) facing RIGHT; free to move]
+
+### 2026-12-23T08:31:20Z took 18.07s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | lead HARIYAMA | hold EXP_SHARE GYARADOS | travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 15 | state
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=4571957
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4572153
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4572572
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4572720
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead HARIYAMA
+  party now: HARIYAMA, LUGIA, WEEPINBELL, HYPNO, TYPHLOSION, GYARADOS
+> hold EXP_SHARE GYARADOS
+  took EXP_SHARE from TYPHLOSION into the bag
+  chose party member 6: GYARADOS lv52
+  -> GYARADOS holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4575824
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4576085
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4576360
+> grind 12 11 19 12 move 3 15
+  1. URSARING lv50: -> battle over  (lead lv53 169/225)
+  2. GOLBAT lv51: -> stopped: HARIYAMA is at 54/225 (at or below 35%)  (lead lv53 54/225)
+  Wild GOLBAT used POISON FANG!
+  MUSCLE is badly poisoned!
+  MUSCLE used SURF!
+  MUSCLE is hurt by poison!
+  -> menu; you HARIYAMA 125/225 TOX, foe: GOLBAT lv51 HP bar 38/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MUSCLE became confused!
+  MUSCLE is confused!
+  It hurt itself in its confusion!
+  MUSCLE is hurt by poison!
+  -> menu; you HARIYAMA 54/225 TOX, foe: GOLBAT lv51 HP bar 38/48 
+  -> stopped: HARIYAMA is at 54/225 (at or below 35%)
+> state
+  frame 4585820  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 53  hp 54/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 53  hp 179/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 52  hp 153/153     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    GYARADOS     lv 52  hp 175/175   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (13,12) facing RIGHT; battle]
+
+### 2026-12-23T08:31:37Z took 15.79s
+$ switch LUGIA | auto 2 | lead TYPHLOSION | grind 12 11 19 12 move 4 20 | state
+> switch LUGIA
+  GOLBAT♀
+  MUSCLE, come back!
+  Go! LUGIA!
+  LUGIA
+  Wild GOLBAT used MEAN LOOK!
+  LUGIA can’t escape now!
+  -> menu; out now: LUGIA 179/179
+> auto 2
+  LUGIA used STEEL WING!
+  Wild GOLBAT used CONFUSE RAY!
+  LUGIA became confused!
+  -> menu; you LUGIA 179/179 , foe: GOLBAT lv51 HP bar 22/48 
+  LUGIA is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used CONFUSE RAY!
+  LUGIA is already confused!
+  -> menu; you LUGIA 166/179 , foe: GOLBAT lv51 HP bar 22/48 
+  LUGIA is confused!
+  LUGIA used STEEL WING!
+  Wild GOLBAT used POISON FANG!
+  -> menu; you LUGIA 151/179 , foe: GOLBAT lv51 HP bar 8/48 
+  LUGIA snapped out of confusion!
+  LUGIA used STEEL WING!
+  Wild GOLBAT fainted! /
+  MUSCLE gained a boosted 466 EXP. Points! /
+  LUGIA gained 311 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  GYARADOS grew to LV. 53! /
+  -> battle over
+> lead TYPHLOSION
+  party now: TYPHLOSION, LUGIA, WEEPINBELL, HYPNO, HARIYAMA, GYARADOS
+> grind 12 11 19 12 move 4 20
+  1. RHYHORN lv52: -> battle over  (lead lv53 101/155)
+  2. GOLBAT lv49: -> battle over  (lead lv53 101/155)
+  3. GRAVELER lv56: -> battle over  (lead lv53 0/155)
+  -> stopped: the lead is below 35% HP
+> state
+  frame 4599047  overworld
+  map VictoryRoad_Johto (44.85)  x 13 y 11  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 53  hp 0/155       EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    LUGIA        lv 53  hp 151/179     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 53  hp 159/159     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 53  hp 49/225      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 53  hp 179/179   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[VictoryRoad_Johto (13,11) facing LEFT; free to move]
+
