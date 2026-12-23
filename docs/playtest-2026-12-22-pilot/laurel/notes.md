@@ -188,6 +188,11 @@
 
 >>> NEWEST STATE is in "Part 11" below.
 
+## Part 12 (GOLD rematch and LEAGUE; see end of section for state)
+- 181-198: preparation (17 min of clock). Unfought money: Route 26 fisher, VR (14,15) and (4,11) hiker, Route 34 VS Seeker (Brandon Y1600) + the three sisters at the bottom of Route 34 (3-6,45-47, never fought; Y3500 total, one gives Soft Sand). Route 28 and Route 22 are closed by the gate police.
+- Grinding is very cheap in clock time: VR entrance floor `grind 12 65 15 67 move N 15` (lv49-57 wilds; Golbats are the danger), heal at Route 26 heal house (~1 min per loop). Gyarados 50->55, Suicune 51->56 (Gyarados declined HYPER BEAM).
+- Dept Store 2F upper clerk sells REVIVE; Hyper Potions at Mahogany mart.
+
 ## Part 11
 - 154: ELM (New Bark lab) gave MASTER BALL and the route: surf east, Route 27 -> Tohjo Falls -> Route 26 -> gate -> Victory Road -> Indigo Plateau.
 - 155-158: Tohjo Falls needs Waterfall: HM07 was the item ball at Ice Path 1F (32,8). Taught GYARADOS (forgot Twister).

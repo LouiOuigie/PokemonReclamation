@@ -101895,3 +101895,2765 @@ $ switch GYARADOS | fight 2 | b
   not in a battle
 [VictoryRoad_Johto (12,65) facing DOWN; free to move]
 
+### 2026-12-23T08:38:23Z took 17.30s
+$ lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> lead GYARADOS
+  party now: GYARADOS, SUICUNE, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 4 15
+  1. GOLBAT lv50: -> battle over  (lead lv50 120/172)
+  2. DONPHAN lv50: -> battle over  (lead lv50 100/172)
+  3. ONIX lv49: -> battle over  (lead lv51 98/175)
+  4. ONIX lv53: -> battle over  (lead lv51 97/175)
+  5. ONIX lv49: -> battle over  (lead lv51 96/175)
+  6. GOLBAT lv50: -> stopped: GYARADOS is at 32/175 (at or below 35%)  (lead lv51 32/175)
+  GYARADOS used SURF!
+  Wild GOLBAT used POISON FANG!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 69/175 TOX, foe: GOLBAT lv50 HP bar 26/48 
+  GYARADOS used SURF!
+  Wild GOLBAT used POISON FANG!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 32/175 TOX, foe: GOLBAT lv50 HP bar 5/48 
+  -> stopped: GYARADOS is at 32/175 (at or below 35%)
+> state
+  frame 3688947  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 65  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 51  hp 32/175      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 52  hp 169/169     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 46  hp 0/144       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,65) facing UP; battle]
+
+### 2026-12-23T08:38:27Z took 2.09s
+$ switch SUICUNE | fight 4 | b | state
+> switch SUICUNE
+  GOLBAT♀
+  GYARADOS, good! Come back!
+  Go for it, SUICUNE!
+  SUICUNE
+  Wild GOLBAT used AIR CUTTER!
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 156/169
+> fight 4
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 610 EXP. Points! /
+  SUICUNE gained 610 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+> state
+  frame 3690449  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 65  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 51  hp 32/175      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 52  hp 156/169     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 46  hp 0/144       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,65) facing UP; free to move]
+
+### 2026-12-23T08:38:34Z took 5.21s
+$ travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | state
+> travel 10 68
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 15 57
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=3691727
+> frames 20
+  frame=3691747
+> press A
+  frame=3691763
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3693508
+> state
+  frame 3693508  overworld
+  map VictoryRoad_Johto (44.85)  x 10 y 68  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 51  hp 175/175     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 52  hp 169/169     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 46  hp 144/144     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (10,68) facing UP; free to move]
+
+### 2026-12-23T08:39:06Z took 27.98s
+$ lead SUICUNE | grind 12 65 15 67 move 1 15 | state
+> lead SUICUNE
+  party now: SUICUNE, GYARADOS, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 1 15
+  1. GOLBAT lv49: -> battle over  (lead lv52 132/169)
+  2. DONPHAN lv50: -> battle over  (lead lv52 131/169)
+  3. ONIX lv52: -> battle over  (lead lv52 130/169)
+  4. ONIX lv52: -> battle over  (lead lv53 132/172)
+  5. RHYHORN lv50: -> battle over  (lead lv53 130/172)
+  6. DONPHAN lv50: -> battle over  (lead lv53 128/172)
+  7. ONIX lv51: -> battle over  (lead lv53 127/172)
+  8. GRAVELER lv54: -> battle over  (lead lv53 127/172)
+  9. GOLBAT lv49: -> battle over  (lead lv53 94/172)
+  10. GRAVELER lv55: -> battle over  (lead lv53 89/172)
+  11. DONPHAN lv50: -> battle over  (lead lv53 89/172)
+  12. GRAVELER lv49: -> battle over  (lead lv53 84/172)
+  13. ONIX lv50: -> battle over  (lead lv53 82/172)
+  14. GOLBAT lv49: -> stopped: no move with PP in slot 1  (lead lv53 81/172)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 3715108  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 53  hp 81/172      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 51  hp 175/175     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 46  hp 144/144     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (13,67) facing RIGHT; battle]
+
+### 2026-12-23T08:39:45Z took 37.47s
+$ auto 4 | lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> auto 4
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Wild GOLBAT used AIR CUTTER!
+  SUICUNE is hurt by poison!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 49/172 TOX, foe: GOLBAT lv49 HP bar 20/48 
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  SUICUNE gained 1197 EXP. Points! /
+  SUICUNE
+  SUICUNE grew to LV. 54! /
+  -> battle over
+> lead GYARADOS
+  party now: GYARADOS, SUICUNE, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 4 15
+  1. GRAVELER lv53: -> battle over  (lead lv51 175/175)
+  2. GRAVELER lv56: -> battle over  (lead lv51 175/175)
+  3. GRAVELER lv55: -> battle over  (lead lv51 175/175)
+  4. GRAVELER lv56: -> battle over  (lead lv51 175/175)
+  5. GRAVELER lv51: -> battle over  (lead lv51 175/175)
+  6. ONIX lv52: -> battle over  (lead lv51 175/175)
+  7. GRAVELER lv51: -> battle over  (lead lv51 175/175)
+  8. GRAVELER lv53: -> battle over  (lead lv52 179/179)
+  9. DONPHAN lv50: -> battle over  (lead lv52 171/179)
+  10. GOLBAT lv51: -> battle over  (lead lv52 140/179)
+  11. ONIX lv49: -> battle over  (lead lv52 138/179)
+  12. ONIX lv52: -> battle over  (lead lv52 137/179)
+  13. GRAVELER lv49: -> stopped: no move with PP in slot 4  (lead lv52 134/179)
+  -> stopped: no move with PP in slot 4
+> state
+  frame 3741327  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 52  hp 134/179     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 54  hp 29/175      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 46  hp 144/144     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,67) facing UP; battle]
+
+### 2026-12-23T08:39:52Z took 5.87s
+$ auto 1 | lead MEGANIUM | grind 12 65 15 67 move 3 20 | state
+> auto 1
+  GYARADOS used WATERFALL!
+  It’s super effective!
+  Wild GRAVELER fainted! /
+  GYARADOS gained 938 EXP. Points! /
+  -> battle over
+> lead MEGANIUM
+  party now: MEGANIUM, SUICUNE, GYARADOS, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 3 20
+  1. ONIX lv49: -> battle over  (lead lv46 144/144)
+  2. GOLBAT lv50: -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO  (lead lv46 0/144)
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you MEGANIUM 90/144 , foe: GOLBAT lv50 HP bar 44/48 
+  Wild GOLBAT used POISON FANG!
+  A critical hit!
+  It’s super effective!
+  MEGANIUM fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 3746225  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 65  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 46  hp 0/144       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 54  hp 26/175      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 52  hp 131/179     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (12,65) facing DOWN; battle]
+
+### 2026-12-23T08:39:57Z took 2.72s
+$ switch GYARADOS | fight 2 | travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | state
+> switch GYARADOS
+  GOLBAT♀
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Wild GOLBAT’s ATTACK!
+  GYARADOS is hurt by poison!
+  -> menu; out now: GYARADOS 120/179
+> fight 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT was frozen solid!
+  Wild GOLBAT is frozen solid!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 98/179 TOX, foe: GOLBAT lv50 HP bar 14/48 FRZ
+> travel 10 68
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (12,65) facing DOWN; battle]
+
+### 2026-12-23T08:40:05Z took 6.26s
+$ fight 2 | travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | state
+> fight 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1221 EXP. Points! /
+  -> battle over
+> travel 10 68
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 15 57
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=3750244
+> frames 20
+  frame=3750264
+> press A
+  frame=3750280
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3752026
+> state
+  frame 3752026  overworld
+  map VictoryRoad_Johto (44.85)  x 10 y 68  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 46  hp 144/144     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 54  hp 175/175     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 52  hp 179/179     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (10,68) facing UP; free to move]
+
+### 2026-12-23T08:40:18Z took 10.70s
+$ grind 12 65 15 67 move 3 20 | state
+> grind 12 65 15 67 move 3 20
+  1. GRAVELER lv53: -> battle over  (lead lv47 147/147)
+  2. URSARING lv50: -> stopped: MEGANIUM is at 30/147 (at or below 35%)  (lead lv47 30/147)
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING used SLASH!
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 36/48 
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 48/48 SLP
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING is fast asleep.
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 36/48 SLP
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING is fast asleep.
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 25/48 SLP
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING woke up!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 48/48 SLP
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING is fast asleep.
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 35/48 SLP
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING is fast asleep.
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 95/147 , foe: URSARING lv50 HP bar 24/48 SLP
+  MEGANIUM used RAZOR LEAF!
+  Wild URSARING woke up!
+  Wild URSARING used THRASH!
+  -> menu; you MEGANIUM 30/147 , foe: URSARING lv50 HP bar 13/48 
+  -> stopped: MEGANIUM is at 30/147 (at or below 35%)
+> state
+  frame 3759901  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 47  hp 30/147      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 54  hp 175/175     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 52  hp 179/179     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,67) facing UP; battle]
+
+### 2026-12-23T08:40:21Z took 1.24s
+$ fight 3 | lead SUICUNE | grind 12 65 15 67 move 1 20 | state
+> fight 3
+  MEGANIUM used RAZOR LEAF!
+  MEGANIUM’s attack missed!
+  Wild URSARING used THRASH!
+  MEGANIUM fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> lead SUICUNE
+  lead works from the overworld only: battle
+> grind 12 65 15 67 move 1 20
+  the first POKeMON in the party has fainted: heal it or put a healthy one first (Start -> POKeMON -> SWITCH)
+> state
+  frame 3760571  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 47  hp 0/147       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 54  hp 175/175     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 52  hp 179/179     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,67) facing UP; battle]
+
+### 2026-12-23T08:40:51Z took 28.53s
+$ switch SUICUNE | fight 1 | lead SUICUNE | grind 12 65 15 67 move 1 15 | state
+> switch SUICUNE
+  URSARING♂
+  Go for it, SUICUNE!
+  SUICUNE
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 175/175
+> fight 1
+  SUICUNE used SURF!
+  Wild URSARING fainted! /
+  SUICUNE gained 1350 EXP. Points! /
+  -> battle over
+> lead SUICUNE
+  party now: SUICUNE, MEGANIUM, GYARADOS, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 1 15
+  1. ONIX lv51: -> battle over  (lead lv54 175/175)
+  2. ONIX lv49: -> battle over  (lead lv54 175/175)
+  3. GOLBAT lv50: -> battle over  (lead lv54 152/175)
+  4. GOLBAT lv50: -> battle over  (lead lv54 152/175)
+  5. ONIX lv52: -> battle over  (lead lv54 152/175)
+  6. GRAVELER lv49: -> battle over  (lead lv54 152/175)
+  7. GOLBAT lv51: -> battle over  (lead lv54 152/175)
+  8. DONPHAN lv50: -> battle over  (lead lv54 152/175)
+  9. GRAVELER lv53: -> battle over  (lead lv55 155/178)
+  10. GRAVELER lv54: -> battle over  (lead lv55 155/178)
+  11. DONPHAN lv50: -> battle over  (lead lv55 155/178)
+  12. GOLBAT lv49: -> stopped: no move with PP in slot 1  (lead lv55 155/178)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 3780547  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 66  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 55  hp 155/178     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 47  hp 0/147       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 52  hp 179/179     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,66) facing UP; battle]
+
+### 2026-12-23T08:41:23Z took 30.93s
+$ auto 4 | lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> auto 4
+  SUICUNE used AURORA BEAM!
+  A critical hit!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  SUICUNE gained 1197 EXP. Points! /
+  -> battle over
+> lead GYARADOS
+  party now: GYARADOS, MEGANIUM, SUICUNE, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 4 15
+  1. DONPHAN lv50: -> battle over  (lead lv52 171/179)
+  2. ONIX lv50: -> battle over  (lead lv52 171/179)
+  3. ONIX lv50: -> battle over  (lead lv52 171/179)
+  4. ONIX lv50: -> battle over  (lead lv52 171/179)
+  5. DONPHAN lv50: -> battle over  (lead lv53 174/182)
+  6. RHYHORN lv52: -> battle over  (lead lv53 174/182)
+  7. GRAVELER lv53: -> battle over  (lead lv53 174/182)
+  8. GRAVELER lv56: -> battle over  (lead lv53 174/182)
+  9. GOLBAT lv50: -> battle over  (lead lv53 154/182)
+  10. GRAVELER lv49: -> battle over  (lead lv53 154/182)
+  11. GOLBAT lv50: -> stopped: no move with PP in slot 4  (lead lv53 103/182)
+  GYARADOS used SURF!
+  Wild GOLBAT used AIR CUTTER!
+  A critical hit!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 103/182 , foe: GOLBAT lv50 HP bar 28/48 
+  GYARADOS used SURF!
+  Wild GOLBAT used MEAN LOOK!
+  GYARADOS can’t escape now!
+  -> menu; you GYARADOS 103/182 , foe: GOLBAT lv50 HP bar 7/48 
+  -> stopped: no move with PP in slot 4
+> state
+  frame 3802985  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 66  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 53  hp 103/182     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 47  hp 0/147       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 55  hp 155/178     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,66) facing UP; battle]
+
+### 2026-12-23T08:41:46Z took 20.72s
+$ auto 2 | travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | grind 12 65 15 67 move 4 15 | state
+> auto 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1221 EXP. Points! /
+  -> battle over
+> travel 10 68
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 15 57
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=3805009
+> frames 20
+  frame=3805029
+> press A
+  frame=3805045
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3806790
+> grind 12 65 15 67 move 4 15
+  1. GOLBAT lv51: -> battle over  (lead lv53 99/182)
+  2. URSARING lv50: -> battle over  (lead lv53 68/182)
+  3. GOLBAT lv51: -> stopped: GYARADOS is at 50/182 (at or below 35%)  (lead lv53 50/182)
+  GYARADOS used SURF!
+  Wild GOLBAT used AIR CUTTER!
+  -> menu; you GYARADOS 50/182 , foe: GOLBAT lv51 HP bar 21/48 
+  -> stopped: GYARADOS is at 50/182 (at or below 35%)
+> state
+  frame 3816873  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 53  hp 50/182      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 47  hp 147/147     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 55  hp 178/178     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,67) facing RIGHT; battle]
+
+### 2026-12-23T08:41:55Z took 6.81s
+$ auto 2 | lead MEGANIUM | grind 12 65 15 67 move 2 14 | state
+> auto 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1245 EXP. Points! /
+  GYARADOS♂
+  GYARADOS grew to LV. 54! /
+  -> battle over
+> lead MEGANIUM
+  party now: MEGANIUM, GYARADOS, SUICUNE, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 2 14
+  1. GOLBAT lv51: -> stopped: MEGANIUM is at 47/147 (at or below 35%)  (lead lv47 47/147)
+  Wild GOLBAT used CONFUSE RAY!
+  MEGANIUM became confused!
+  MEGANIUM is confused!
+  It hurt itself in its confusion!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 134/147 , foe: GOLBAT lv51 HP bar 48/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MEGANIUM is already confused!
+  MEGANIUM snapped out of confusion!
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 134/147 , foe: GOLBAT lv51 HP bar 32/48 
+  Wild GOLBAT used POISON FANG!
+  It’s super effective!
+  MEGANIUM used BODY SLAM!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 93/147 , foe: GOLBAT lv51 HP bar 17/48 
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MEGANIUM used BODY SLAM!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 47/147 , foe: GOLBAT lv51 HP bar 2/48 
+  -> stopped: MEGANIUM is at 47/147 (at or below 35%)
+> state
+  frame 3822009  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 47  hp 47/147      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 54  hp 53/185      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 55  hp 178/178     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (13,67) facing RIGHT; battle]
+
+### 2026-12-23T08:42:31Z took 33.97s
+$ auto 1 | travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | grind 12 65 15 67 move 3 25 | state
+> auto 1
+  Wild GOLBAT used MEAN LOOK!
+  MEGANIUM can’t escape now!
+  MEGANIUM used CUT!
+  Wild GOLBAT fainted! /
+  MEGANIUM gained 1245 EXP. Points! /
+  -> battle over
+> travel 10 68
+  ran from RHYHORN lv50: -> battle over
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 15 57
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=3824741
+> frames 20
+  frame=3824761
+> press A
+  frame=3824777
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3826523
+> grind 12 65 15 67 move 3 25
+  1. GRAVELER lv57: -> battle over  (lead lv47 147/147)
+  2. GRAVELER lv53: -> battle over  (lead lv47 147/147)
+  3. GRAVELER lv54: -> battle over  (lead lv47 147/147)
+  4. GRAVELER lv57: -> battle over  (lead lv47 147/147)
+  5. URSARING lv50: -> battle over  (lead lv48 102/150)
+  6. ONIX lv49: -> battle over  (lead lv48 102/150)
+  7. GRAVELER lv56: -> battle over  (lead lv48 102/150)
+  8. GOLBAT lv51: -> stopped: MEGANIUM is at 5/150 (at or below 35%)  (lead lv48 5/150)
+  Wild GOLBAT used MEAN LOOK!
+  MEGANIUM can’t escape now!
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you MEGANIUM 102/150 , foe: GOLBAT lv51 HP bar 45/48 
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you MEGANIUM 102/150 , foe: GOLBAT lv51 HP bar 42/48 
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  -> menu; you MEGANIUM 55/150 , foe: GOLBAT lv51 HP bar 39/48 
+  Wild GOLBAT used CONFUSE RAY!
+  MEGANIUM became confused!
+  MEGANIUM is confused!
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you MEGANIUM 55/150 , foe: GOLBAT lv51 HP bar 37/48 
+  MEGANIUM snapped out of confusion!
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 5/150 , foe: GOLBAT lv51 HP bar 34/48 
+  -> stopped: MEGANIUM is at 5/150 (at or below 35%)
+> state
+  frame 3844811  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 65  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 48  hp 5/150       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 54  hp 185/185     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 55  hp 178/178     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (12,65) facing LEFT; battle]
+
+### 2026-12-23T08:42:35Z took 0.82s
+$ switch SUICUNE | fight 4 | lead SUICUNE | grind 12 65 15 67 move 1 15 | state
+> switch SUICUNE
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: MEGANIUM 5/150
+> fight 4
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> lead SUICUNE
+  lead works from the overworld only: battle (another screen: party, bag, summary)
+> grind 12 65 15 67 move 1 15
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 3845167  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 65  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 48  hp 5/150       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 54  hp 185/185     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 55  hp 178/178     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (12,65) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:42:38Z took 1.67s
+$ press A | frames 40 | press B | frames 60 | fight 3 | b
+> press A
+  frame=3845183
+> frames 40
+  frame=3845223
+> press B
+  frame=3845239
+> frames 60
+  frame=3845299
+> fight 3
+  MEGANIUM used RAZOR LEAF!
+  It’s not very effective…
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  MEGANIUM fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: MEGANIUM lv48 hp 0/150 
+    foe: GOLBAT lv51 HP bar 30/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 6 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv48 0/150 FNT
+    party 2: GYARADOS lv54 185/185 
+    party 3: SUICUNE lv55 178/178 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv49 152/152 
+    last text: Use next POKéMON?
+[VictoryRoad_Johto (12,65) facing LEFT; battle]
+
+### 2026-12-23T08:42:41Z took 1.77s
+$ switch SUICUNE | fight 4 | b
+> switch SUICUNE
+  GOLBAT♀
+  Do it! SUICUNE!
+  SUICUNE
+  -> menu; out now: SUICUNE 178/178
+> fight 4
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Wild GOLBAT used AIR CUTTER!
+  -> menu; you SUICUNE 155/178 , foe: GOLBAT lv51 HP bar 2/48 
+> b
+  WILD battle; battle
+    you: SUICUNE lv55 hp 155/178 
+    foe: GOLBAT lv51 HP bar 2/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 19 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: MEGANIUM lv48 0/150 FNT
+    party 2: GYARADOS lv54 185/185 
+    party 3: SUICUNE lv55 155/178 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv49 152/152 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (12,65) facing LEFT; battle]
+
+### 2026-12-23T08:43:17Z took 34.49s
+$ fight 3 | lead SUICUNE | grind 12 65 15 67 move 1 15 | state
+> fight 3
+  SUICUNE used GUST!
+  Wild GOLBAT fainted! /
+  SUICUNE gained 1245 EXP. Points! /
+  -> battle over
+> lead SUICUNE
+  party now: SUICUNE, GYARADOS, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 1 15
+  1. GOLBAT lv50: -> battle over  (lead lv55 118/178)
+  2. ONIX lv50: -> battle over  (lead lv55 118/178)
+  3. GRAVELER lv55: -> battle over  (lead lv55 118/178)
+  4. GRAVELER lv54: -> battle over  (lead lv55 118/178)
+  5. DONPHAN lv50: -> battle over  (lead lv55 118/178)
+  6. GOLBAT lv51: -> battle over  (lead lv56 103/181)
+  7. GRAVELER lv55: -> battle over  (lead lv56 103/181)
+  8. ONIX lv49: -> battle over  (lead lv56 103/181)
+  9. ONIX lv49: -> battle over  (lead lv56 103/181)
+  10. ONIX lv50: -> battle over  (lead lv56 103/181)
+  11. GOLBAT lv49: -> battle over  (lead lv56 91/181)
+  12. GRAVELER lv49: -> battle over  (lead lv56 91/181)
+  13. ONIX lv52: -> stopped: no move with PP in slot 1  (lead lv56 91/181)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 3870330  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 12 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 56  hp 91/181      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 54  hp 185/185     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 48  hp 0/150       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (12,67) facing DOWN; battle]
+
+### 2026-12-23T08:43:27Z took 7.32s
+$ auto 3 | travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> auto 3
+  SUICUNE used GUST!
+  It’s not very effective…
+  Wild ONIX used SLAM!
+  Wild ONIX’s attack missed!
+  -> menu; you SUICUNE 91/181 , foe: ONIX lv52 HP bar 45/48 
+  SUICUNE used GUST!
+  A critical hit!
+  It’s not very effective…
+  Wild ONIX used SANDSTORM!
+  A sandstorm brewed!
+  The sandstorm rages.
+  SUICUNE is buffeted by the sandstorm!
+  -> menu; you SUICUNE 80/181 , foe: ONIX lv52 HP bar 38/48 
+  SUICUNE used GUST!
+  It’s not very effective…
+  Wild ONIX used SANDSTORM!
+  But it failed!
+  The sandstorm rages.
+  SUICUNE is buffeted by the sandstorm!
+  -> menu; you SUICUNE 69/181 , foe: ONIX lv52 HP bar 36/48 
+  SUICUNE used GUST!
+  It’s not very effective…
+  Wild ONIX used SLAM!
+  The sandstorm rages.
+  SUICUNE is buffeted by the sandstorm!
+  -> menu; you SUICUNE 46/181 , foe: ONIX lv52 HP bar 33/48 
+  SUICUNE used GUST!
+  It’s not very effective…
+  Wild ONIX used IRON TAIL!
+  It’s not very effective…
+  The sandstorm rages.
+  SUICUNE is buffeted by the sandstorm!
+  -> menu; you SUICUNE 28/181 , foe: ONIX lv52 HP bar 30/48 
+  -> stopped: SUICUNE is at 28/181 (at or below 25%)
+> travel 10 68
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (12,67) facing DOWN; battle]
+
+### 2026-12-23T08:43:31Z took 2.68s
+$ switch GYARADOS | fight 4 | b
+> switch GYARADOS
+  ONIX♀
+  SUICUNE, OK! Come back!
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Wild ONIX’s ATTACK!
+  Wild ONIX used IRON TAIL!
+  It’s not very effective…
+  The sandstorm subsided.
+  -> menu; out now: GYARADOS 178/185
+> fight 4
+  GYARADOS used SURF!
+  It’s super effective!
+  Wild ONIX fainted! /
+  SUICUNE gained 401 EXP. Points! /
+  GYARADOS gained 401 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[VictoryRoad_Johto (12,67) facing DOWN; free to move]
+
+### 2026-12-23T08:44:03Z took 30.89s
+$ travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> travel 10 68
+  ran from GRAVELER lv55: -> battle over
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 15 57
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=3878882
+> frames 20
+  frame=3878902
+> press A
+  frame=3878918
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3880664
+> lead GYARADOS
+  party now: GYARADOS, SUICUNE, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 12 65 15 67 move 4 15
+  1. GRAVELER lv49: -> battle over  (lead lv54 185/185)
+  2. GOLBAT lv49: -> battle over  (lead lv54 103/185)
+  3. RHYHORN lv49: -> battle over  (lead lv54 103/185)
+  4. URSARING lv50: -> battle over  (lead lv54 69/185)
+  5. GOLBAT lv51: -> stopped: GYARADOS is at 28/185 (at or below 35%)  (lead lv54 28/185)
+  GYARADOS used SURF!
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS became confused!
+  -> menu; you GYARADOS 69/185 , foe: GOLBAT lv51 HP bar 24/48 
+  GYARADOS is confused!
+  GYARADOS used SURF!
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS is already confused!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 69/185 , foe: GOLBAT lv51 HP bar 1/48 
+  GYARADOS is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used POISON FANG!
+  -> menu; you GYARADOS 28/185 , foe: GOLBAT lv51 HP bar 1/48 
+  -> stopped: GYARADOS is at 28/185 (at or below 35%)
+> state
+  frame 3895739  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 66  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 54  hp 28/185      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (14,66) facing UP; battle]
+
+### 2026-12-23T08:44:18Z took 11.06s
+$ switch SUICUNE | fight 3 | travel 10 68 | travel 8 10 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | travel 9 56 | use VS_SEEKER | shot
+> switch SUICUNE
+  GOLBAT♀
+  GYARADOS, good! Come back!
+  Your foe’s weak! Get ’em, SUICUNE!
+  SUICUNE
+  Wild GOLBAT used CONFUSE RAY!
+  SUICUNE became confused!
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 181/181
+> fight 3
+  SUICUNE is confused!
+  SUICUNE used GUST!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 622 EXP. Points! /
+  SUICUNE gained 622 EXP. Points! /
+  -> battle over
+> travel 10 68
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 15 57
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=3898819
+> frames 20
+  frame=3898839
+> press A
+  frame=3898855
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3900601
+> travel 9 56
+  ran from GRAVELER lv55: -> battle over
+  at (9,55), facing DOWN toward (9,56) (press A to talk or read)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015458105.png
+[VictoryRoad_Johto (9,55) facing DOWN; free to move]
+
+### 2026-12-23T08:44:27Z took 4.08s
+$ travel 10 68 | travel 8 10 | travel 7 8 | travel 8 1 | walk UP 1 | frames 200 | lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> travel 10 68
+  ran from GOLBAT lv51: -> battle over
+  ran from ONIX lv52: -> battle over
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> travel 7 8
+  at (7,8)
+> travel 8 1
+  no way found from (7, 8) to (8,1): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route26 (7,8) facing DOWN; free to move]
+
+### 2026-12-23T08:44:50Z took 21.73s
+$ travel 7 6 | travel 8 1 | walk UP 1 | frames 200 | lead GYARADOS | grind 12 65 15 67 move 4 15 | state
+> travel 7 6
+  went through a door or stairs: now in VictoryRoadGate (8,10)
+> travel 8 1
+  at (8,1)
+> walk UP 1
+  went through a warp to VictoryRoad_Johto (10,68)
+  (you stand on a door mat: `goto 10 68` goes through it, walking DOWN)
+> frames 200
+  frame=3905082
+> lead GYARADOS
+  GYARADOS is already first
+> grind 12 65 15 67 move 4 15
+  1. GRAVELER lv51: -> battle over  (lead lv54 185/185)
+  2. GOLBAT lv49: -> battle over  (lead lv54 165/185)
+  3. GOLBAT lv49: -> battle over  (lead lv54 165/185)
+  4. DONPHAN lv50: -> battle over  (lead lv54 165/185)
+  5. GOLBAT lv51: -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it  (lead lv55 91/188)
+  GYARADOS used SURF!
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS became confused!
+  -> menu; you GYARADOS 165/185 , foe: GOLBAT lv51 HP bar 24/48 
+  GYARADOS is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used CONFUSE RAY!
+  GYARADOS is already confused!
+  -> menu; you GYARADOS 143/185 , foe: GOLBAT lv51 HP bar 24/48 
+  GYARADOS is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used POISON FANG!
+  GYARADOS is badly poisoned!
+  GYARADOS is hurt by poison!
+  -> menu; you GYARADOS 88/185 TOX, foe: GOLBAT lv51 HP bar 24/48 
+  GYARADOS snapped out of confusion!
+  GYARADOS used SURF!
+  Wild GOLBAT fainted! /
+  GYARADOS gained 1245 EXP. Points! /
+  GYARADOS♂
+  GYARADOS grew to LV. 55! /
+  GYARADOS is trying to learn HYPER BEAM. /
+  But, GYARADOS can’t learn more than four moves. /
+  Delete a move to make room for HYPER BEAM?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 3919236  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 13 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 91/188      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (13,67) facing RIGHT; battle]
+
+### 2026-12-23T08:44:54Z took 0.90s
+$ learn no | text 20 | state
+> learn no
+  GYARADOS did not learn HYPER BEAM. /
+  -> battle over
+> text 20
+  -> free to move
+> state
+  frame 3919638  overworld
+  map VictoryRoad_Johto (44.85)  x 13 y 67  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 91/188      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 152/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (13,67) facing RIGHT; free to move]
+
+### 2026-12-23T08:45:03Z took 1.60s
+$ travel 10 68 | travel 8 10 | walk DOWN 1 | press START | frames 30 | press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | shot
+> travel 10 68
+  went through (walking DOWN): now in VictoryRoadGate (8,2)
+> travel 8 10
+  went through (walking DOWN): now in Route26 (7,7)
+> walk DOWN 1
+  at (7,8), moved 1 of 1
+> press START
+  frame=3920075
+> frames 30
+  frame=3920105
+> press A
+  frame=3920121
+> frames 60
+  frame=3920181
+> press UP
+  frame=3920197
+> frames 10
+  frame=3920207
+> press UP
+  frame=3920223
+> frames 10
+  frame=3920233
+> press A
+  frame=3920249
+> frames 30
+  frame=3920279
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015502987.png
+[Route26 (7,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:06Z took 0.83s
+$ press B | frames 20 | press B | frames 60 | press B | frames 40 | press START | frames 30 | press UP | press A | frames 60 | shot
+> press B
+  frame=3920297
+> frames 20
+  frame=3920317
+> press B
+  frame=3920333
+> frames 60
+  frame=3920393
+> press B
+  frame=3920409
+> frames 40
+  frame=3920449
+> press START
+  frame=3920465
+> frames 30
+  frame=3920495
+> press UP
+  frame=3920511
+> press A
+  frame=3920527
+> frames 60
+  frame=3920587
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015506919.png
+[Route26 (7,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:10Z took 0.72s
+$ press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | press DOWN | press A | frames 90 | shot
+> press UP
+  frame=3920605
+> frames 10
+  frame=3920615
+> press UP
+  frame=3920631
+> frames 10
+  frame=3920641
+> press UP
+  frame=3920657
+> frames 10
+  frame=3920667
+> press A
+  frame=3920683
+> frames 30
+  frame=3920713
+> press DOWN
+  frame=3920729
+> press A
+  frame=3920745
+> frames 90
+  frame=3920835
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015510688.png
+[Route26 (7,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:14Z took 0.71s
+$ press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press UP | frames 20 | shot
+> press LEFT
+  frame=3920853
+> press LEFT
+  frame=3920869
+> press LEFT
+  frame=3920885
+> press LEFT
+  frame=3920901
+> press LEFT
+  frame=3920917
+> press LEFT
+  frame=3920933
+> press LEFT
+  frame=3920949
+> press LEFT
+  frame=3920965
+> press LEFT
+  frame=3920981
+> press LEFT
+  frame=3920997
+> press LEFT
+  frame=3921013
+> press LEFT
+  frame=3921029
+> press UP
+  frame=3921045
+> frames 20
+  frame=3921065
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015514888.png
+[Route26 (7,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:18Z took 1.11s
+$ press A | frames 250 | press B | frames 200 | look | map
+> press A
+  frame=3921083
+> frames 250
+  frame=3921333
+> press B
+  frame=3921349
+> frames 200
+  frame=3921549
+> look
+  GoldenrodCity (15,31) facing DOWN; free to move
+                1         2         
+       12345678901234567890123456789
+    22 #.####...#######.......######
+    23 #.####...#######.......######
+    24 #.#D##...###D###.......######
+    25 #..............S.......######
+    26 #...................N..######
+    27 #.####....#.#####......######
+    28 #.####.####.#####......######
+    29 #.####.####.#####......######
+    30 #.####.#D##S##D##S.....##D###
+    31 #.............@.......S......
+    32 #............................
+    33 #........N..............N....
+    34 ###################..########
+    35 ###################..########
+    36 ###################..########
+    37 ###################..########
+    38 ###################..########
+    39 ###################..########
+    40 +++++++++          ++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+> map
+  GoldenrodCity (15,31) facing DOWN; free to move
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++                        ++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##................######................##+
+     3 +#########.........######................##+
+     4 +#########...#####.######.########.########+
+     5 +#################.##DD##.########..###..##+
+     6 +#################........########..###..##+
+     7 +##########D###D##..........#D#....S#D#..##+
+     8 +#########S...S..........S...............##+
+     9 +#########...............................##+
+    10 +#########.......N.......................##+
+    11 +#########...............................##+
+    12 +#########.########.......########.####..##+
+    13 +#########.########.......########.####..##+
+    14 +#########.########.......########.####..##+
+    15 +#####D###.#D######.......########.#D##..##+
+    16 +##..S.......S...........................##+
+    17 +##......................................##+
+    18 +##.....N.......................N........##+
+    19 +##.....................S................##+
+    20 +##......###########.....................##+
+    21 +##.####...#######..................####.##+
+    22 +##.####...#######.......#########..####.##+
+    23 +##.####...#######.......#########..####.##+
+    24 +##.#D##...###D###.......#########..#D##.##+
+    25 +##..............S.......#########.......##+
+    26 +##...................N..#########.......##+
+    27 +##.####....#.#####......#########..####.##+
+    28 +##.####.####.#####......#########..####.##+
+    29 +##.####.####.#####......#########..####.##+
+    30 +##.####.#D##S##D##S.....##D###D##.S#D##.##+
+    31 +##.............@.......S................##+
+    32 +##......................................##+
+    33 +##........N..............N..............##+
+    34 +####################..####################+
+    35 +####################..####################+
+    36 +####################..####################+
+    37 +####################..####################+
+    38 +####################..####################+
+    39 +####################..####################+
+    40 +++++++++++          ++            +++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+[GoldenrodCity (15,31) facing DOWN; free to move]
+
+### 2026-12-23T08:45:23Z took 2.28s
+$ goto 15 30 | goto 7 4 | press UP | press A | text 30 | goto 7 8 | walk DOWN 1 | goto 18 39 | walk DOWN 3 | look | map
+> goto 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=3921814
+> press A
+  frame=3921830
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> walk DOWN 1
+  at (15,31), moved 1 of 1
+> goto 18 39
+  no way found from (15, 31) to (18,39): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity (15,31) facing DOWN; free to move]
+
+### 2026-12-23T08:45:24Z took 0.44s
+$ goto 23 39 | walk DOWN 3 | map
+> goto 23 39
+  no way found from (15, 31) to (23,39): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity (15,31) facing DOWN; free to move]
+
+### 2026-12-23T08:45:27Z took 0.76s
+$ goto 20 39 | walk DOWN 3 | map
+> goto 20 39
+  at (20,39)
+> walk DOWN 3
+  went through a warp to Route34 (10,0)
+> map
+  Route34 (10,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1            ++             
+     0 +##########@.############+
+     1 +##########..############+
+     2 +##########..############+
+     3 +##########..############+
+     4 +########..............##+
+     5 +########..............##+
+     6 +##~~~~~~,,....S.......##+
+     7 +##~~~~~~,,............##+
+     8 +##~~~~~~,,.....N......##+
+     9 +##~~~~~~,,............##+
+    10 +##~~~~~~..............##+
+    11 +##~~~~~~..N...........##+
+    12 +##~~~~~~.......#####..##+
+    13 +##~~~~~~.......#####..##+
+    14 +##~~~~~~.......#####..##+
+    15 +##~~~~~~...S..##D###..##+
+    16 +##~~~~~~..............##+
+    17 +##~~~~~~..............##+
+    18 +##~~~~~~......##########+
+    19 +##~~~~~~....S.#......###+
+    20 +##~~~~~~~~.N..#......###+
+    21 +##~~~~~~~~....#......###+
+    22 +##~~~~~~~~....#......###+
+    23 +##~~~~~~~~....##########+
+    24 +##~~~~~~~~....,,,,,,..##+
+    25 +##~~~~~~~~....,,,,,,..##+
+    26 +##~~~~~~~~....,,,,,,..##+
+    27 +##~~~~~~~~....,,,,,,..##+
+    28 +##~~~~~~..............##+
+    29 +##~~~~~~...........N..##+
+    30 +##~~~~~~,,,,....,,,,..##+
+    31 +##~~~~~~,,,,....,,,,..##+
+    32 +##~~~~~~,,,,....,,,,..##+
+    33 +##~~~~~~,,,,....,,,,..##+
+    34 +##~~~~~~..............##+
+    35 +##~~~~~~N.......N.....##+
+    36 +##~~~~~~..............##+
+    37 +##~~~~~~..............##+
+    38 +##~~~~~~.S............##+
+    39 +##~~~~~~.....S........##+
+    40 +##~~~~~~####..........##+
+    41 +##~~~~~~####..........##+
+    42 +##......#####.DD.#######+
+    43 +##......################+
+    44 +##......################+
+    45 +##.N..N.################+
+    46 +##......################+
+    47 +##..N...################+
+    48 +##############..########+
+    49 +#############....#######+
+    50 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (16, -7) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (10,0) facing DOWN; free to move]
+
+### 2026-12-23T08:45:30Z took 1.62s
+$ travel 15 33 | use VS_SEEKER | shot
+> travel 15 33
+  at (15,33)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015530832.png
+[Route34 (15,33) facing RIGHT; free to move]
+
+### 2026-12-23T08:45:33Z took 0.50s
+$ walk DOWN 1 | press A | text 40 | look
+> walk DOWN 1
+  at (15,34), moved 1 of 1
+> press A
+  frame=3923859
+> text 40
+  -> free to move
+> look
+  Route34 (15,34) facing DOWN; free to move
+                1         2    
+       123456789012345678901234
+    25 #~~~~~~~~....,,,,,,..##+
+    26 #~~~~~~~~....,,,,,,..##+
+    27 #~~~~~~~~N...,,,,,,..##+
+    28 #~~~~~~..............##+
+    29 #~~~~~~...........N..##+
+    30 #~~~~~~,,,,....,,,,..##+
+    31 #~~~~~~,,,,....,,,,..##+
+    32 #~~~~~~,,,,....,,,,..##+
+    33 #~~~~~~,,,,....,,,,..##+
+    34 #~~~~~~.......@......##+
+    35 #~~~~~~N.......N.....##+
+    36 #~~~~~~..............##+
+    37 #~~~~~~..............##+
+    38 #~~~~~~.S............##+
+    39 #~~~~~~.....S........##+
+    40 #~~~~~~####..........##+
+    41 #~~~~~~####..........##+
+    42 #......#####.DD.#######+
+    43 #......################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (15,34) facing DOWN; free to move]
+
+### 2026-12-23T08:45:37Z took 0.93s
+$ goto 15 35 | press RIGHT | frames 20 | press A | text 40 | look | shot
+> goto 15 35
+  at (15,35)
+> press RIGHT
+  frame=3923892
+> frames 20
+  frame=3923912
+> press A
+  frame=3923928
+> text 40
+  "I’ve been training here every day! Let’s battle!"
+  -> a menu or scene opened (look at a shot)
+> look
+  Route34 (15,35) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+                1         2    
+       123456789012345678901234
+    26 #~~~~~~~~....,,,,,,..##+
+    27 #~~~~~~~~N...,,,,,,..##+
+    28 #~~~~~~..............##+
+    29 #~~~~~~...........N..##+
+    30 #~~~~~~,,,,....,,,,..##+
+    31 #~~~~~~,,,,....,,,,..##+
+    32 #~~~~~~,,,,....,,,,..##+
+    33 #~~~~~~,,,,....,,,,..##+
+    34 #~~~~~~..............##+
+    35 #~~~~~~N......@N.....##+
+    36 #~~~~~~..............##+
+    37 #~~~~~~..............##+
+    38 #~~~~~~.S............##+
+    39 #~~~~~~.....S........##+
+    40 #~~~~~~####..........##+
+    41 #~~~~~~####..........##+
+    42 #......#####.DD.#######+
+    43 #......################+
+    44 #......################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+  text: I’ve been training here every day! Let’s battle!
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015536979.png
+[Route34 (15,35) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:42Z took 3.19s
+$ frames 300 | auto 4 | b
+> frames 300
+  frame=3924410
+> auto 4
+  YOUNGSTER SAMUEL would like to battle! /
+  YOUNGSTER SAMUEL sent out RATICATE!
+  RATICATE♂
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe RATICATE’s ATTACK!
+  GYARADOS used SURF!
+  Foe RATICATE used SUPER FANG!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 94/188 , foe: RATICATE lv46 HP bar 6/48 
+  GYARADOS used SURF!
+  Foe RATICATE fainted! /
+  GYARADOS gained 1143 EXP. Points! /
+  YOUNGSTER SAMUEL is about to use SANDSLASH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 94/188 
+    foe: RATICATE lv46 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 94/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv49 152/152 
+    last text: YOUNGSTER SAMUEL is about to use SANDSLASH. / Will DEBUG change POKéMON?
+[Route34 (15,35) facing RIGHT; battle]
+
+### 2026-12-23T08:45:45Z took 2.58s
+$ switch SUICUNE | auto 1
+> switch SUICUNE
+  RATICATE♂
+  GYARADOS, good! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  YOUNGSTER SAMUEL sent out SANDSLASH!
+  SANDSLASH♂
+  -> menu; out now: SUICUNE 181/181
+> auto 1
+  SUICUNE used SURF!
+  It’s super effective!
+  Foe SANDSLASH fainted! /
+  SUICUNE gained 1711 EXP. Points! /
+  YOUNGSTER SAMUEL is about to use FEAROW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route34 (15,35) facing RIGHT; battle]
+
+### 2026-12-23T08:45:51Z took 4.56s
+$ switch PIDGEOT | switch AMPHAROS | fight 2 | b
+> switch PIDGEOT
+  SANDSLASH♂
+  SUICUNE, good! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  YOUNGSTER SAMUEL sent out FEAROW!
+  FEAROW♂
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 107/107
+> switch AMPHAROS
+  FEAROW♂
+  PIDGEOT, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe FEAROW used MIRROR MOVE!
+  The MIRROR MOVE failed!
+  -> menu; out now: AMPHAROS 152/152
+> fight 2
+  Foe FEAROW used MIRROR MOVE!
+  The MIRROR MOVE failed!
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe FEAROW fainted! /
+  PIDGEOT gained 814 EXP. Points! /
+  AMPHAROS gained 814 EXP. Points! /
+  YOUNGSTER SAMUEL is about to use FEAROW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv49 hp 152/152 
+    foe: FEAROW lv47 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 94/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv49 152/152 
+    last text: YOUNGSTER SAMUEL is about to use FEAROW. / Will DEBUG change POKéMON?
+[Route34 (15,35) facing RIGHT; battle]
+
+### 2026-12-23T08:45:56Z took 4.01s
+$ switch PIDGEOT | switch AMPHAROS | fight 2 | text 40 | state
+> switch PIDGEOT
+  FEAROW♂
+  AMPHAROS, good! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  YOUNGSTER SAMUEL sent out FEAROW!
+  FEAROW♂
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 107/107
+> switch AMPHAROS
+  FEAROW♂
+  PIDGEOT, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe FEAROW used MIRROR MOVE!
+  The MIRROR MOVE failed!
+  -> menu; out now: AMPHAROS 152/152
+> fight 2
+  Foe FEAROW used PURSUIT!
+  AMPHAROS’s STATIC paralyzed Foe FEAROW! It may be unable to move!
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  -> menu; you AMPHAROS 143/152 , foe: FEAROW lv47 HP bar 8/48 PAR
+> text 40
+  -> a battle started (b shows it)
+> state
+  frame 3932714  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 15 y 35  money 5940
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 94/188      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 143/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[Route34 (15,35) facing RIGHT; battle]
+
+### 2026-12-23T08:46:00Z took 2.23s
+$ fight 2 | text 40 | state
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe FEAROW fainted! /
+  PIDGEOT gained 814 EXP. Points! /
+  AMPHAROS gained 814 EXP. Points! /
+  Player defeated YOUNGSTER SAMUEL! /
+  Beaten by a passing stranger!
+  DEBUG got ¥240 for winning! /
+  -> battle over
+> text 40
+  -> free to move
+> state
+  frame 3933718  overworld
+  map Route34 (44.34)  x 15 y 35  money 6180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 94/188      WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 36  hp 107/107     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 49  hp 143/152     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[Route34 (15,35) facing RIGHT; free to move]
+
+### 2026-12-23T08:46:03Z took 1.02s
+$ travel 19 30 | press UP | frames 20 | press A | text 40 | look
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=3933823
+> frames 20
+  frame=3933843
+> press A
+  frame=3933859
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> look
+  Route34 (19,30) facing UP; a menu or scene, not the overworld (look at a shot)
+            1         2    
+       56789012345678901234
+    21 ~~~~~....#......###+
+    22 ~~~~~....#......###+
+    23 ~~~~~....##########+
+    24 ~~~~~....,,,,,,..##+
+    25 ~~~~~....,,,,,,..##+
+    26 ~~~~~....,,,,,,..##+
+    27 ~~~~~N...,,,,,,..##+
+    28 ~~~..............##+
+    29 ~~~...........N..##+
+    30 ~~~,,,,....,,,@..##+
+    31 ~~~,,,,....,,,,..##+
+    32 ~~~,,,,....,,,,..##+
+    33 ~~~,,,,....,,,,..##+
+    34 ~~~..............##+
+    35 ~~~N.......N.....##+
+    36 ~~~..............##+
+    37 ~~~..............##+
+    38 ~~~.S............##+
+    39 ~~~.....S........##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+  text: My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!
+[Route34 (19,30) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:46:10Z took 5.50s
+$ frames 300 | auto 1
+> frames 300
+  frame=3934339
+> auto 1
+  POKéFAN BRANDON would like to battle! /
+  POKéFAN BRANDON sent out GRANBULL!
+  GRANBULL♀
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL’s INTIMIDATE cuts GYARADOS’s ATTACK!
+  GYARADOS used WATERFALL!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 52/188 , foe: GRANBULL lv49 HP bar 21/48 
+  GYARADOS used WATERFALL!
+  Foe GRANBULL fainted! /
+  GYARADOS gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T08:46:19Z took 6.96s
+$ travel 10 0 | walk UP 2 | travel 15 30 | goto 7 4 | press UP | press A | text 30 | goto 7 8 | walk DOWN 1 | goto 20 39 | walk DOWN 3 | travel 15 33 | use VS_SEEKER | frames 120 | shot
+> travel 10 0
+  ran from RATTATA lv21: -> battle over
+  at (10,0)
+> walk UP 2
+  went through a warp to GoldenrodCity (20,39)
+> travel 15 30
+  went through the door: now in GoldenrodCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=3938970
+> press A
+  frame=3938986
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> walk DOWN 1
+  at (15,31), moved 1 of 1
+> goto 20 39
+  at (20,39)
+> walk DOWN 3
+  went through a warp to Route34 (10,0)
+> travel 15 33
+  at (15,33)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 120
+  frame=3941026
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015579881.png
+[Route34 (15,33) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T08:46:24Z took 1.07s
+$ text 10 | travel 10 28 | press UP | frames 20 | press A | text 30 | look
+> text 10
+  "The other TRAINERS don’t appear to be ready for battle. / Let’s wait till later."
+  -> free to move
+> travel 10 28
+  at (10,28)
+> press UP
+  frame=3941221
+> frames 20
+  frame=3941241
+> press A
+  frame=3941257
+> text 30
+  "You’re too strong to be a practice partner."
+  -> free to move
+> look
+  Route34 (10,28) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    19 +##~~~~~~....S.#......###+
+    20 +##~~~~~~~~.N..#......###+
+    21 +##~~~~~~~~....#......###+
+    22 +##~~~~~~~~....#......###+
+    23 +##~~~~~~~~....##########+
+    24 +##~~~~~~~~....,,,,,,..##+
+    25 +##~~~~~~~~....,,,,,,..##+
+    26 +##~~~~~~~~....,,,,,,..##+
+    27 +##~~~~~~~~N...,,,,,,..##+
+    28 +##~~~~~~..@...........##+
+    29 +##~~~~~~...........N..##+
+    30 +##~~~~~~,,,,....,,,,..##+
+    31 +##~~~~~~,,,,....,,,,..##+
+    32 +##~~~~~~,,,,....,,,,..##+
+    33 +##~~~~~~,,,,....,,,,..##+
+    34 +##~~~~~~..............##+
+    35 +##~~~~~~N.......N.....##+
+    36 +##~~~~~~..............##+
+    37 +##~~~~~~..............##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (10,28) facing UP; free to move]
+
+### 2026-12-23T08:46:27Z took 1.17s
+$ travel 15 9 | press UP | frames 20 | press A | text 30 | look
+> travel 15 9
+  at (15,9)
+> press UP
+  frame=3941562
+> frames 20
+  frame=3941582
+> press A
+  frame=3941598
+> text 30
+  "Maybe I should take one to a DAY-CARE. Or maybe use some items…"
+  -> free to move
+> look
+  Route34 (15,9) facing UP; free to move
+                1         2    
+       123456789012345678901234
+     0 #########..############+
+     1 #########..############+
+     2 #########..############+
+     3 #########..############+
+     4 #######..............##+
+     5 #######..............##+
+     6 #~~~~~~,,....S.......##+
+     7 #~~~~~~,,............##+
+     8 #~~~~~~,,.....N......##+
+     9 #~~~~~~,,.....@......##+
+    10 #~~~~~~..............##+
+    11 #~~~~~~..N...........##+
+    12 #~~~~~~.......#####..##+
+    13 #~~~~~~.......#####..##+
+    14 #~~~~~~.......#####..##+
+    15 #~~~~~~...S..##D###..##+
+    16 #~~~~~~..............##+
+    17 #~~~~~~..............##+
+    18 #~~~~~~......##########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (15,9) facing UP; free to move]
+
+### 2026-12-23T08:46:31Z took 2.33s
+$ travel 6 46 | press UP | frames 20 | press A | text 30 | look
+> travel 6 46
+  at (6,46)
+> press UP
+  frame=3942519
+> frames 20
+  frame=3942539
+> press A
+  frame=3942555
+> text 30
+  "IRENE: Kyaaah! Someone found us!"
+  -> a menu or scene opened (look at a shot)
+> look
+  Route34 (6,46) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+    37 +##~~~~~~.............
+    38 +##~~~~~~.S...........
+    39 +##~~~~~~.....S.......
+    40 +##~~~~~~####.........
+    41 +##~~~~~~####.........
+    42 +##......#####.DD.####
+    43 +##......#############
+    44 +##......#############
+    45 +##.N..N.#############
+    46 +##....@.#############
+    47 +##..N...#############
+    48 +##############..#####
+    49 +#############....####
+    50 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+  text: IRENE: Kyaaah! Someone found us!
+[Route34 (6,46) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:46:35Z took 2.86s
+$ frames 300 | auto 4
+> frames 300
+  frame=3942995
+> auto 4
+  COOLTRAINER IRENE would like to battle! /
+  COOLTRAINER IRENE sent out GOLDEEN!
+  GOLDEEN♀
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GOLDEEN’s ATTACK!
+  GYARADOS used SURF!
+  It’s not very effective…
+  Foe GOLDEEN fainted! /
+  GYARADOS gained 688 EXP. Points! /
+  COOLTRAINER IRENE is about to use SEAKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route34 (6,46) facing UP; battle]
+
+### 2026-12-23T08:46:39Z took 2.91s
+$ switch AMPHAROS | fight 2 | fight 2 | b
+> switch AMPHAROS
+  GOLDEEN♀
+  GYARADOS, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  COOLTRAINER IRENE sent out SEAKING!
+  SEAKING♀
+  -> menu; out now: AMPHAROS 152/152
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe SEAKING fainted! /
+  AMPHAROS gained 1128 EXP. Points! /
+  Player defeated COOLTRAINER IRENE! /
+  IRENE: Ohhh! Too strong!
+  DEBUG got ¥1116 for winning! /
+  -> battle over
+> fight 2
+  -> battle over
+> b
+  not in a battle
+[Route34 (6,46) facing UP; free to move]
+
+### 2026-12-23T08:46:42Z took 1.33s
+$ travel 3 46 | press UP | frames 20 | press A | text 30 | frames 300 | b
+> travel 3 46
+  stopped at (4, 46): a script or conversation started (use text): KATE: You sure were mean to my little sisters!
+> press UP
+  frame=3946390
+> frames 20
+  frame=3946410
+> press A
+  frame=3946426
+> text 30
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=3946786
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 188/188 
+    foe: SHELLDER lv33 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 188/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv49 152/152 
+    last text: COOLTRAINER KATE would like to battle! /
+[Route34 (4,46) facing LEFT; battle]
+
+### 2026-12-23T08:46:48Z took 4.59s
+$ switch AMPHAROS | auto 2 | b
+> switch AMPHAROS
+  SHELLDER♀
+  GYARADOS, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe SHELLDER used ICICLE SPEAR!
+  Hit 3 time(s)!
+  -> menu; out now: AMPHAROS 149/152
+> auto 2
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe SHELLDER fainted! /
+  GYARADOS gained 342 EXP. Points! /
+  AMPHAROS gained 342 EXP. Points! /
+  COOLTRAINER KATE is about to use CLOYSTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv49 hp 149/152 
+    foe: SHELLDER lv33 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 28 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: GYARADOS lv55 188/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv49 149/152 
+    last text: COOLTRAINER KATE is about to use CLOYSTER. / Will DEBUG change POKéMON?
+[Route34 (4,46) facing LEFT; battle]
+
+### 2026-12-23T08:46:53Z took 3.57s
+$ auto 2 | text 40 | look
+> auto 2
+  COOLTRAINER KATE is about to use CLOYSTER. / Will DEBUG change POKéMON?
+  COOLTRAINER KATE is about to use CLOYSTER. / Will DEBUG change POKéMON?
+  COOLTRAINER KATE sent out CLOYSTER!
+  CLOYSTER♀
+  What will AMPHAROS do?
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe CLOYSTER fainted! /
+  AMPHAROS gained 1522 EXP. Points! /
+  AMPHAROS♀
+  AMPHAROS grew to LV. 50! /
+  Player defeated COOLTRAINER KATE! /
+  KATE: No! I can’t believe I lost.
+  DEBUG got ¥1260 for winning! /
+  -> battle over; a script is running (use text): KATE: You’re too strong. I didn’t stand a chance. / Here. You deserve this.
+> text 40
+  "KATE: You’re too strong. I didn’t stand a chance. / Here. You deserve this."
+  "DEBUG received SOFT SAND."
+  "DEBUG put the SOFT SAND in the ITEMS POCKET."
+  "KATE: I’m sorry we jumped you. / We never expected anyone to find us here. You sure startled us."
+  -> free to move
+> look
+  Route34 (4,46) facing LEFT; free to move
+        0         1        
+        0123456789012345678
+    37 +##~~~~~~...........
+    38 +##~~~~~~.S.........
+    39 +##~~~~~~.....S.....
+    40 +##~~~~~~####.......
+    41 +##~~~~~~####.......
+    42 +##......#####.DD.##
+    43 +##......###########
+    44 +##......###########
+    45 +##.N..N.###########
+    46 +##..@...###########
+    47 +##..N...###########
+    48 +##############..###
+    49 +#############....##
+    50 ++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (4,46) facing LEFT; free to move]
+
+### 2026-12-23T08:46:56Z took 1.19s
+$ press DOWN | frames 20 | press A | text 30 | frames 300 | b
+> press DOWN
+  frame=3951646
+> frames 20
+  frame=3951666
+> press A
+  frame=3951682
+> text 30
+  "KATE: I’m sorry we jumped you. / We never expected anyone to find us here. You sure startled us."
+  -> free to move
+> frames 300
+  frame=3952142
+> b
+  not in a battle
+[Route34 (4,46) facing DOWN; free to move]
+
+### 2026-12-23T08:47:00Z took 1.24s
+$ goto 3 46 | press UP | frames 20 | press A | text 30 | frames 300 | b
+> goto 3 46
+  at (3,46)
+> press UP
+  frame=3952183
+> frames 20
+  frame=3952203
+> press A
+  frame=3952219
+> text 30
+  "JENN: You can’t beat IRENE and go unpunished!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=3952659
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv55 hp 188/188 
+    foe: STARYU lv31 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv55 188/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 150/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv50 152/155 
+    last text: COOLTRAINER JENN would like to battle! /
+[Route34 (3,46) facing UP; battle]
+
+### 2026-12-23T08:47:07Z took 5.51s
+$ switch MEGANIUM | auto 3 | switch PIDGEOT | b
+> switch MEGANIUM
+  STARYU
+  GYARADOS, that’s enough! Come back!
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe STARYU used SWIFT!
+  -> menu; out now: MEGANIUM 147/150
+> auto 3
+  MEGANIUM used RAZOR LEAF!
+  It’s super effective!
+  Foe STARYU fainted! /
+  GYARADOS gained 351 EXP. Points! /
+  MEGANIUM gained 351 EXP. Points! /
+  COOLTRAINER JENN is about to use STARMIE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> switch PIDGEOT
+  STARYU
+  MEGANIUM, good! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  COOLTRAINER JENN sent out STARMIE!
+  STARMIE
+  -> menu; out now: PIDGEOT 107/107
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv36 hp 107/107 
+    foe: STARMIE lv33 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: GYARADOS lv55 188/188 
+    party 2: SUICUNE lv56 181/181 
+    party 3: MEGANIUM lv48 147/150 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv36 107/107 
+    party 6: AMPHAROS lv50 152/155 
+    last text: What will PIDGEOT do?
+[Route34 (3,46) facing UP; battle]
+
+### 2026-12-23T08:47:13Z took 5.18s
+$ switch AMPHAROS | auto 2 | text 40 | state
+> switch AMPHAROS
+  STARMIE
+  PIDGEOT, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe STARMIE used CONFUSE RAY!
+  AMPHAROS became confused!
+  -> menu; out now: AMPHAROS 152/155
+> auto 2
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  Foe STARMIE used SWIFT!
+  -> menu; you AMPHAROS 125/155 , foe: STARMIE lv33 HP bar 48/48 
+  AMPHAROS snapped out of confusion!
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe STARMIE fainted! /
+  PIDGEOT gained 730 EXP. Points! /
+  PIDGEOT grew to LV. 37! /
+  AMPHAROS gained 730 EXP. Points! /
+  Player defeated COOLTRAINER JENN! /
+  JENN: So sorry, IRENE! Sis!
+  DEBUG got ¥1188 for winning! /
+  -> battle over
+> text 40
+  -> free to move
+> state
+  frame 3958627  overworld
+  map Route34 (44.34)  x 3 y 46  money 11344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 188/188     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 147/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 125/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[Route34 (3,46) facing UP; free to move]
+
+### 2026-12-23T08:47:21Z took 5.86s
+$ travel 10 0 | walk UP 2 | travel 26 30 | look
+> travel 10 0
+  ran from TENTACOOL lv23: -> battle over
+  ran from TENTACOOL lv28: -> battle over
+  at (10,0)
+> walk UP 2
+  went through a warp to GoldenrodCity (20,39)
+> travel 26 30
+  went through the door: now in GoldenrodCity_DepartmentStore_1F (2,14)
+> look
+  GoldenrodCity_DepartmentStore_1F (2,14) facing UP; free to move
+        0         1   
+        01234567890123
+     5 +...........##+
+     6 +...........N.+
+     7 +#............+
+     8 +...#######...+
+     9 +...#.....#.N.+
+    10 +...#..N..#.N.+
+    11 +...######S...+
+    12 +.............+
+    13 +#...........#+
+    14 +..@.......D..+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 10) WORKER_F
+    (11, 6) GENTLEMAN
+    (11, 9) WOMAN_2
+    (11, 10) BUG_CATCHER
+  doors/warps: (2,14)->GOLDENROD_CITY; (10,14)->GOLDENROD_CITY; (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (4,2)->GOLDENROD_CITY_DEPARTMENT_STORE_2F
+  signs/hidden: (9,11) (8,1)
+[GoldenrodCity_DepartmentStore_1F (2,14) facing UP; free to move]
+
+### 2026-12-23T08:47:24Z took 1.11s
+$ travel 4 2 | look
+> travel 4 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_2F (3,2)
+> look
+  GoldenrodCity_DepartmentStore_2F (3,2) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +####S#D######+
+     2 +###@.....D###+
+     3 +###.......###+
+     4 +###.......###+
+     5 +..#.......###+
+     6 +.N#........N.+
+     7 +..#..........+
+     8 +.N#....##.##.+
+     9 +###....##.##.+
+    10 +.......##.##.+
+    11 +.###.N..N....+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 8) CLERK
+    (1, 6) CLERK
+    (5, 11) YOUNGSTER
+    (11, 6) COOLTRAINER_F
+    (8, 11) GENTLEMAN
+  doors/warps: (6,1)->GOLDENROD_CITY_DEPARTMENT_STORE_ELEVATOR; (3,2)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (9,2)->GOLDENROD_CITY_DEPARTMENT_STORE_3F
+  signs/hidden: (4,1)
+[GoldenrodCity_DepartmentStore_2F (3,2) facing RIGHT; free to move]
+
+### 2026-12-23T08:47:27Z took 0.96s
+$ goto 3 8 | press LEFT | frames 20 | press A | text 20 | shot
+> goto 3 8
+  at (3,8)
+> press LEFT
+  frame=3962021
+> frames 20
+  frame=3962041
+> press A
+  frame=3962057
+> text 20
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015647365.png
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:47:31Z took 0.75s
+$ press B | frames 30 | press B | frames 30 | text 10 | goto 3 6 | press LEFT | frames 20 | press A | text 20 | press A | frames 40 | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 20 | shot
+> press B
+  frame=3962215
+> frames 30
+  frame=3962245
+> press B
+  frame=3962261
+> frames 30
+  frame=3962291
+> text 10
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> goto 3 6
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:47:33Z took 0.84s
+$ press B | frames 40 | press B | frames 40 | text 10 | goto 3 6 | press LEFT | frames 20 | press A | text 20 | shot
+> press B
+  frame=3962407
+> frames 40
+  frame=3962447
+> press B
+  frame=3962463
+> frames 40
+  frame=3962503
+> text 10
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> goto 3 6
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:47:34Z took 0.44s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015654886.png
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:47:39Z took 0.79s
+$ press B | frames 90 | press B | frames 90 | shot
+> press B
+  frame=3962621
+> frames 90
+  frame=3962711
+> press B
+  frame=3962727
+> frames 90
+  frame=3962817
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015658966.png
+[GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T08:47:42Z took 0.93s
+$ press A | frames 60 | goto 3 6 | press LEFT | frames 20 | press A | frames 60 | press A | frames 40 | press A | frames 40 | shot
+> press A
+  frame=3962835
+> frames 60
+  frame=3962895
+> goto 3 6
+  at (3,6)
+> press LEFT
+  frame=3962952
+> frames 20
+  frame=3962972
+> press A
+  frame=3962988
+> frames 60
+  frame=3963048
+> press A
+  frame=3963064
+> frames 40
+  frame=3963104
+> press A
+  frame=3963120
+> frames 40
+  frame=3963160
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015662507.png
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:47:49Z took 2.65s
+$ press B | frames 90 | press B | frames 90 | press A | frames 60 | buy REVIVE 2 | bag | state
+> press B
+  frame=3963178
+> frames 90
+  frame=3963268
+> press B
+  frame=3963284
+> frames 90
+  frame=3963374
+> press A
+  frame=3963390
+> frames 60
+  frame=3963450
+> buy REVIVE 2
+  bought REVIVE x2: spent 3000, money now 8344
+> bag
+  ITEMS: X_ATTACK x1, AWAKENING x1, MOON_STONE x1, HYPER_POTION x1, SOFT_SAND x1, REVIVE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+> state
+  frame 3964608  overworld
+  map GoldenrodCity_DepartmentStore_2F (43.33)  x 3 y 6  money 8344
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 188/188     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 147/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 125/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[GoldenrodCity_DepartmentStore_2F (3,6) facing LEFT; free to move]
+
+### 2026-12-23T08:47:53Z took 1.58s
+$ text 10 | travel 3 2 | travel 2 14 | press START | frames 30 | press A | frames 60 | shot
+> text 10
+  -> free to move
+> travel 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_1F (4,2)
+> travel 2 14
+  went through (walking DOWN): now in GoldenrodCity (26,30)
+> press START
+  frame=3965138
+> frames 30
+  frame=3965168
+> press A
+  frame=3965184
+> frames 60
+  frame=3965244
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015673299.png
+[GoldenrodCity (26,31) facing DOWN; free to move]
+
+### 2026-12-23T08:47:55Z took 0.53s
+$ press START | frames 30 | shot
+> press START
+  frame=3965262
+> frames 30
+  frame=3965292
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015675370.png
+[GoldenrodCity (26,31) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:47:59Z took 1.02s
+$ press UP | press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | press DOWN | press A | frames 90 | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press UP | press UP | press UP | press UP | press UP | press UP | frames 20 | shot
+> press UP
+  frame=3965310
+> press A
+  frame=3965326
+> frames 60
+  frame=3965386
+> press UP
+  frame=3965402
+> frames 10
+  frame=3965412
+> press UP
+  frame=3965428
+> frames 10
+  frame=3965438
+> press UP
+  frame=3965454
+> frames 10
+  frame=3965464
+> press A
+  frame=3965480
+> frames 30
+  frame=3965510
+> press DOWN
+  frame=3965526
+> press A
+  frame=3965542
+> frames 90
+  frame=3965632
+> press RIGHT
+  frame=3965648
+> press RIGHT
+  frame=3965664
+> press RIGHT
+  frame=3965680
+> press RIGHT
+  frame=3965696
+> press RIGHT
+  frame=3965712
+> press RIGHT
+  frame=3965728
+> press RIGHT
+  frame=3965744
+> press UP
+  frame=3965760
+> press UP
+  frame=3965776
+> press UP
+  frame=3965792
+> press UP
+  frame=3965808
+> press UP
+  frame=3965824
+> press UP
+  frame=3965840
+> frames 20
+  frame=3965860
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015679637.png
+[GoldenrodCity (26,31) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:48:06Z took 3.64s
+$ press A | frames 250 | press B | frames 200 | goto 15 13 | goto 7 4 | press UP | press A | text 30 | goto 7 8 | walk DOWN 1 | goto 11 7 | look
+> press A
+  frame=3965878
+> frames 250
+  frame=3966128
+> press B
+  frame=3966144
+> frames 200
+  frame=3966344
+> goto 15 13
+  went through the door: now in MahoganyTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=3966609
+> press A
+  frame=3966625
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 8
+  went through (walking DOWN): now in MahoganyTown (15,13)
+> walk DOWN 1
+  at (15,14), moved 1 of 1
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> look
+  MahoganyTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######D###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+[MahoganyTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T08:48:10Z took 2.37s
+$ goto 4 3 | press LEFT | frames 20 | buy HYPER_POTION 6 | press B | frames 40 | bag | state
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=3967925
+> frames 20
+  frame=3967945
+> buy HYPER_POTION 6
+  bought HYPER_POTION x6: spent 7200, money now 1144
+> press B
+  frame=3969143
+> frames 40
+  frame=3969183
+> bag
+  ITEMS: X_ATTACK x1, AWAKENING x1, MOON_STONE x1, HYPER_POTION x7, SOFT_SAND x1, REVIVE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+> state
+  frame 3969183  overworld
+  map MahoganyTown_Mart (43.80)  x 4 y 3  money 1144
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 188/188     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[MahoganyTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T08:48:19Z took 2.83s
+$ goto 4 7 | walk DOWN 1 | goto 15 13 | goto 7 4 | save | goto 7 8 | walk DOWN 1 | state
+> goto 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> walk DOWN 1
+  at (11,8), moved 1 of 1
+> goto 15 13
+  went through the door: now in MahoganyTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in MahoganyTown (15,13)
+> walk DOWN 1
+  at (15,14), moved 1 of 1
+> state
+  frame 3970667  overworld
+  map MahoganyTown (43.79)  x 15 y 14  money 1144
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 55  hp 188/188     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 56  hp 181/181     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[MahoganyTown (15,14) facing DOWN; free to move]
+
+### 2026-12-23T08:48:22Z took 0.52s
+$ press START | frames 30 | shot
+> press START
+  frame=3970683
+> frames 30
+  frame=3970713
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015702232.png
+[MahoganyTown (15,14) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:48:26Z took 0.51s
+$ press UP | press UP | press UP | frames 10 | shot
+> press UP
+  frame=3970731
+> press UP
+  frame=3970747
+> press UP
+  frame=3970763
+> frames 10
+  frame=3970773
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015706208.png
+[MahoganyTown (15,14) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:48:30Z took 1.19s
+$ press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | press DOWN | press A | frames 90 | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 20 | shot
+> press A
+  frame=3970791
+> frames 60
+  frame=3970851
+> press UP
+  frame=3970867
+> frames 10
+  frame=3970877
+> press UP
+  frame=3970893
+> frames 10
+  frame=3970903
+> press UP
+  frame=3970919
+> frames 10
+  frame=3970929
+> press A
+  frame=3970945
+> frames 30
+  frame=3970975
+> press DOWN
+  frame=3970991
+> press A
+  frame=3971007
+> frames 90
+  frame=3971097
+> press RIGHT
+  frame=3971113
+> press RIGHT
+  frame=3971129
+> press RIGHT
+  frame=3971145
+> press RIGHT
+  frame=3971161
+> press DOWN
+  frame=3971177
+> press DOWN
+  frame=3971193
+> press DOWN
+  frame=3971209
+> press DOWN
+  frame=3971225
+> press DOWN
+  frame=3971241
+> press DOWN
+  frame=3971257
+> press DOWN
+  frame=3971273
+> frames 20
+  frame=3971293
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798015710533.png
+[MahoganyTown (15,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+

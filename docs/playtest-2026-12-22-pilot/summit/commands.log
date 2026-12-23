@@ -1,0 +1,3425 @@
+### 2026-12-23T08:38:26Z took 0.37s
+$ look
+> look
+  VictoryRoadGate (3,6) facing UP; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +########D########+
+     2 +###...........###+
+     3 +#....#.....#....#+
+     4 +#...............#+
+     5 +#...............#+
+     6 +#D.@#.......#..D#+
+     7 +#...............#+
+     8 +#.....N.........#+
+     9 +#....#.....#....#+
+    10 +###.....D.....###+
+    11 +#################+
+    12 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) POLICEMAN
+  doors/warps: (8,10)->ROUTE26; (8,1)->VICTORY_ROAD_JOHTO; (1,6)->ROUTE28; (15,6)->ROUTE22_NORTH_ENTRANCE
+[VictoryRoadGate (3,6) facing UP; free to move]
+
+### 2026-12-23T08:38:27Z took 0.46s
+$ state | bag | shot
+> state
+  frame 550  overworld
+  map VictoryRoadGate (44.84)  x 3 y 6  money 50000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 95  hp 302/302     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 95  hp 325/325     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 334/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 95  hp 344/344     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 287/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 344/344     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+> bag
+  ITEMS: HYPER_POTION x10, FULL_RESTORE x5, REVIVE x5, POTION x5
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1
+  POKE BALLS: ULTRA_BALL x40
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+> shot
+  .reclamation/emu/summit/shots/summit-1798015107754.png
+[VictoryRoadGate (3,6) facing UP; free to move]
+
+### 2026-12-23T08:38:28Z took 0.51s
+$ goto 6 8 | look
+> goto 6 8
+  at (5,8), facing RIGHT toward (6,8) (press A to talk or read)
+> look
+  VictoryRoadGate (5,8) facing RIGHT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +########D########+
+     2 +###...........###+
+     3 +#....#.....#....#+
+     4 +#...............#+
+     5 +#...............#+
+     6 +#D..#.......#..D#+
+     7 +#...............#+
+     8 +#....@N.........#+
+     9 +#....#.....#....#+
+    10 +###.....D.....###+
+    11 +#################+
+    12 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) POLICEMAN
+  doors/warps: (8,10)->ROUTE26; (8,1)->VICTORY_ROAD_JOHTO; (1,6)->ROUTE28; (15,6)->ROUTE22_NORTH_ENTRANCE
+[VictoryRoadGate (5,8) facing RIGHT; free to move]
+
+### 2026-12-23T08:38:30Z took 1.02s
+$ press A | text 60 | look
+> press A
+  frame=617
+> text 60
+  "Oh! The eight BADGES of JOHTO! / Please, go right on through! VICTORY ROAD is straight ahead."
+  -> free to move
+> look
+  VictoryRoadGate (5,8) facing RIGHT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +########D########+
+     2 +###...........###+
+     3 +#....#.....#....#+
+     4 +#...............#+
+     5 +#...............#+
+     6 +#D..#.......#..D#+
+     7 +#...............#+
+     8 +#....@N.........#+
+     9 +#....#.....#....#+
+    10 +###.....D.....###+
+    11 +#################+
+    12 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) POLICEMAN
+  doors/warps: (8,10)->ROUTE26; (8,1)->VICTORY_ROAD_JOHTO; (1,6)->ROUTE28; (15,6)->ROUTE22_NORTH_ENTRANCE
+[VictoryRoadGate (5,8) facing RIGHT; free to move]
+
+### 2026-12-23T08:38:32Z took 0.54s
+$ goto 1 6 | look | map
+> goto 1 6
+  went through (walking LEFT): now in Route28 (33,5)
+> look
+  Route28 (33,5) facing DOWN; script or conversation running (use text)
+        2         3         4
+       9012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 #####################+
+     1 #####################+
+     2 ######S######....####+
+     3 #......##############+
+     4 ...########..########+
+     5 ###########.S#@######+
+     6 .########........####+
+     7 v########........####+
+     8 ,~~~~..#.N...########+
+     9 ,......#vvv.#########+
+    10 ,,,,,,,,,,,..########+
+    11 ,,,,,,,,,,,..########+
+    12 #~~~~~~~~############+
+    13 #..~~~~~~############+
+    14 .,,~~~~~~############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (28, 8) COOLTRAINER_M TRAINER sight 2
+    (17, 6) COOLTRAINER_F TRAINER sight 3
+  doors/warps: (33,5)->VICTORY_ROAD_GATE; (7,3)->ROUTE28_HOUSE
+  signs/hidden: (31,5) (25,2)
+  connections: left->MT_SILVER_EXTERIOR
+  text: Oh! The eight BADGES of JOHTO! / Please, go right on through! VICTORY ROAD is straight ahead.
+> map
+  Route28 (33,5) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1  +++++++++++++++++++++++++++++++++++++++++
+     0  ######....##############################+
+     1  ########################################+
+     2  #########################S######....####+
+     3 +......#D############......##############+
+     4  ####..................########..########+
+     5  ####vvvvvv####################.S#@######+
+     6  ####,,,,,,,,..#..N..########........####+
+     7  ####,,,,,,,,..#vv.vv########........####+
+     8  ####....##..,,,,..,,~~~~..#.N...########+
+     9  ####....##..,,,,..,,......#vvv.#########+
+    10  ########....##..##,,,,,,,,,,,,..########+
+    11  ########vvvv##..##,,,,,,,,,,,,..########+
+    12 +,,..,,,,,,..,,,,####~~~~~~~~############+
+    13 +,,..,,,,,,..,,,,####..~~~~~~############+
+    14  ##############......,,~~~~~~############+
+    15  ##############......,,......############+
+    16  ########################################+
+    17  ########################################+
+    18 ++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (28, 8) COOLTRAINER_M TRAINER sight 2
+    (17, 6) COOLTRAINER_F TRAINER sight 3
+  doors/warps: (33,5)->VICTORY_ROAD_GATE; (7,3)->ROUTE28_HOUSE
+  signs/hidden: (31,5) (25,2)
+  connections: left->MT_SILVER_EXTERIOR
+  text: Oh! The eight BADGES of JOHTO! / Please, go right on through! VICTORY ROAD is straight ahead.
+[Route28 (33,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:38:35Z took 0.49s
+$ text 60 | look | shot
+> text 60
+  "Oh! The eight BADGES of JOHTO! / Please, go right on through! VICTORY ROAD is straight ahead."
+  -> free to move
+> look
+  Route28 (33,6) facing DOWN; free to move
+        2         3         4
+       9012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 #####################+
+     1 #####################+
+     2 ######S######....####+
+     3 #......##############+
+     4 ...########..########+
+     5 ###########.S#D######+
+     6 .########.....@..####+
+     7 v########........####+
+     8 ,~~~~..#.N...########+
+     9 ,......#vvv.#########+
+    10 ,,,,,,,,,,,..########+
+    11 ,,,,,,,,,,,..########+
+    12 #~~~~~~~~############+
+    13 #..~~~~~~############+
+    14 .,,~~~~~~############+
+    15 .,,......############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (28, 8) COOLTRAINER_M TRAINER sight 2
+    (17, 6) COOLTRAINER_F TRAINER sight 3
+  doors/warps: (33,5)->VICTORY_ROAD_GATE; (7,3)->ROUTE28_HOUSE
+  signs/hidden: (31,5) (25,2)
+  connections: left->MT_SILVER_EXTERIOR
+> shot
+  .reclamation/emu/summit/shots/summit-1798015115023.png
+[Route28 (33,6) facing DOWN; free to move]
+
+### 2026-12-23T08:38:37Z took 0.58s
+$ goto 31 5 | press A | text 30
+> goto 31 5
+  at (31,6), facing UP toward (31,5) (press A to talk or read)
+> press A
+  frame=1303
+> text 30
+  "ROUTE 28 / WEST: MT. SILVER EAST: POKéMON LEAGUE"
+  -> free to move
+[Route28 (31,6) facing UP; free to move]
+
+### 2026-12-23T08:38:38Z took 0.58s
+$ travel 28 9 | look
+> travel 28 9
+  stopped at (30, 8): a script or conversation started (use text): The officer let you by? Then you must be DEBUG!
+> look
+  Route28 (30,8) facing LEFT; script or conversation running (use text)
+           2         3         4
+       6789012345678901234567890
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 #########S######....####+
+     3 ####......##############+
+     4 ......########..########+
+     5 ##############.S#D######+
+     6 .N..########........####+
+     7 v.vv########........####+
+     8 ..,,~~~~..#..N@.########+
+     9 ..,,......#vvv.#########+
+    10 ##,,,,,,,,,,,,..########+
+    11 ##,,,,,,,,,,,,..########+
+    12 ####~~~~~~~~############+
+    13 ####..~~~~~~############+
+    14 ....,,~~~~~~############+
+    15 ....,,......############+
+    16 ########################+
+    17 ########################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (29, 8) COOLTRAINER_M TRAINER sight 2
+    (17, 6) COOLTRAINER_F TRAINER sight 3
+  doors/warps: (33,5)->VICTORY_ROAD_GATE; (7,3)->ROUTE28_HOUSE
+  signs/hidden: (31,5) (25,2)
+  connections: left->MT_SILVER_EXTERIOR
+  text: The officer let you by? Then you must be DEBUG!
+[Route28 (30,8) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T08:38:40Z took 1.43s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "The officer let you by? Then you must be DEBUG!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 2900
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: NIDOKING lv82 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[Route28 (30,8) facing LEFT; battle]
+
+### 2026-12-23T08:38:44Z took 2.07s
+$ fight 2
+> fight 2
+  TYPHLOSION used EARTHQUAKE!
+  It’s super effective!
+  Foe NIDOKING used EARTHQUAKE!
+  It’s super effective!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 139/302 , foe: NIDOKING lv82 HP bar 4/48 
+[Route28 (30,8) facing LEFT; battle]
+
+### 2026-12-23T08:38:47Z took 1.44s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used QUICK ATTACK!
+  Foe NIDOKING fainted! /
+  Foe NIDOKING’s POISON POINT poisoned TYPHLOSION!
+  TYPHLOSION gained 3426 EXP. Points! /
+  COOLTRAINER CORWIN is about to use URSARING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 139/302 PSN
+    foe: NIDOKING lv82 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 139/302 PSN
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: COOLTRAINER CORWIN is about to use URSARING. / Will DEBUG change POKéMON?
+[Route28 (30,8) facing LEFT; battle]
+
+### 2026-12-23T08:38:49Z took 1.29s
+$ switch SUDOWOODO | b
+> switch SUDOWOODO
+  NIDOKING♂
+  TYPHLOSION, good! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♂
+  COOLTRAINER CORWIN sent out URSARING!
+  URSARING♂
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 287/287
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv95 hp 287/287 
+    foe: URSARING lv84 HP bar 48/48 
+      move 1: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv95 139/302 PSN
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will SUDOWOODO do?
+[Route28 (30,8) facing LEFT; battle]
+
+### 2026-12-23T08:38:52Z took 1.56s
+$ auto 3
+> auto 3
+  SUDOWOODO used LOW KICK!
+  It’s super effective!
+  Foe URSARING fainted! /
+  SUDOWOODO gained 3402 EXP. Points! /
+  COOLTRAINER CORWIN is about to use AMPHAROS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route28 (30,8) facing LEFT; battle]
+
+### 2026-12-23T08:38:57Z took 2.87s
+$ switch PILOSWINE | fight 1 | b
+> switch PILOSWINE
+  URSARING♂
+  SUDOWOODO, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  COOLTRAINER CORWIN sent out AMPHAROS!
+  AMPHAROS♂
+  -> menu; out now: PILOSWINE 344/344
+> fight 1
+  PILOSWINE used EARTHQUAKE!
+  It’s super effective!
+  Foe AMPHAROS fainted! /
+  PILOSWINE gained 3450 EXP. Points! /
+  COOLTRAINER CORWIN is about to use KINGDRA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv95 hp 344/344 
+    foe: AMPHAROS lv83 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 4: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+    party 1: TYPHLOSION lv95 139/302 PSN
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: COOLTRAINER CORWIN is about to use KINGDRA. / Will DEBUG change POKéMON?
+[Route28 (30,8) facing LEFT; battle]
+
+### 2026-12-23T08:39:05Z took 5.91s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  AMPHAROS♂
+  PILOSWINE, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  COOLTRAINER CORWIN sent out KINGDRA!
+  KINGDRA♂
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 325/325
+> auto 1
+  Foe KINGDRA used RAIN DANCE!
+  It started to rain!
+  AMPHAROS used THUNDERBOLT!
+  Rain continues to fall.
+  -> menu; you AMPHAROS 325/325 , foe: KINGDRA lv85 HP bar 7/48 
+  Foe KINGDRA used HYPER BEAM!
+  AMPHAROS used THUNDERBOLT!
+  A critical hit!
+  Foe KINGDRA fainted! /
+  AMPHAROS gained 3769 EXP. Points! /
+  Player defeated COOLTRAINER CORWIN! /
+  No wonder LANCE talks about you!
+  DEBUG got ¥3060 for winning! /
+  -> battle over
+[Route28 (30,8) facing LEFT; free to move]
+
+### 2026-12-23T08:39:11Z took 3.33s
+$ use FULL_RESTORE TYPHLOSION | travel 17 7 | look
+> use FULL_RESTORE TYPHLOSION
+  chose party member 1: TYPHLOSION lv95
+  -> now TYPHLOSION 302/302
+> travel 17 7
+  stopped at (17, 8): a script or conversation started (use text): I’ve been camping here for a month to get ready for that mountain.
+> look
+  Route28 (17,8) facing LEFT; script or conversation running (use text)
+              1         2         3 
+       34567890123456789012345678901
+    -1 +++++++++++++++++++++++++++++
+     0 ###....######################
+     1 #############################
+     2 ######################S######
+     3 ...#D############......######
+     4 #..................########..
+     5 #vvvvvv####################.S
+     6 #,,,,,,,,..#.....########....
+     7 #,,,,,,,,..#vvNvv########....
+     8 #....##..,,,,.@,,~~~~..#..N..
+     9 #....##..,,,,..,,......#vvv.#
+    10 #####....##..##,,,,,,,,,,,,..
+    11 #####vvvv##..##,,,,,,,,,,,,..
+    12 .,,,,,,..,,,,####~~~~~~~~####
+    13 .,,,,,,..,,,,####..~~~~~~####
+    14 ###########......,,~~~~~~####
+    15 ###########......,,......####
+    16 #############################
+    17 #############################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (29, 8) COOLTRAINER_M TRAINER sight 2
+    (17, 7) COOLTRAINER_F TRAINER sight 3
+  doors/warps: (33,5)->VICTORY_ROAD_GATE; (7,3)->ROUTE28_HOUSE
+  signs/hidden: (31,5) (25,2)
+  connections: left->MT_SILVER_EXTERIOR
+  text: I’ve been camping here for a month to get ready for that mountain.
+[Route28 (17,8) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T08:39:14Z took 2.11s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I’ve been camping here for a month to get ready for that mountain."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 17028
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: ESPEON lv82 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 230/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[Route28 (17,8) facing LEFT; battle]
+
+### 2026-12-23T08:39:19Z took 3.50s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe ESPEON used CALM MIND!
+  Foe ESPEON’s SP. ATK rose!
+  Foe ESPEON’s SP. DEF rose!
+  -> menu; you TYPHLOSION 302/302 , foe: ESPEON lv82 HP bar 8/48 
+  TYPHLOSION used FLAMETHROWER!
+  Foe ESPEON fainted! /
+  TYPHLOSION gained 3460 EXP. Points! /
+  COOLTRAINER SABINE is about to use LANTURN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route28 (17,8) facing LEFT; battle]
+
+### 2026-12-23T08:39:25Z took 4.62s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  ESPEON♂
+  TYPHLOSION, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  COOLTRAINER SABINE sent out LANTURN!
+  LANTURN♀
+  -> menu; out now: PILOSWINE 344/344
+> auto 1
+  Foe LANTURN used SURF!
+  It’s super effective!
+  PILOSWINE used EARTHQUAKE!
+  It’s super effective!
+  Foe LANTURN fainted! /
+  PILOSWINE gained 2773 EXP. Points! /
+  COOLTRAINER SABINE is about to use BELLOSSOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route28 (17,8) facing LEFT; battle]
+
+### 2026-12-23T08:39:30Z took 3.30s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  LANTURN♀
+  PILOSWINE, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  COOLTRAINER SABINE sent out BELLOSSOM!
+  BELLOSSOM♀
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 302/302
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe BELLOSSOM fainted! /
+  TYPHLOSION gained 3312 EXP. Points! /
+  COOLTRAINER SABINE is about to use RAPIDASH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route28 (17,8) facing LEFT; battle]
+
+### 2026-12-23T08:39:37Z took 5.77s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  BELLOSSOM♀
+  TYPHLOSION, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  COOLTRAINER SABINE sent out RAPIDASH!
+  RAPIDASH♀
+  GYARADOS’s INTIMIDATE cuts Foe RAPIDASH’s ATTACK!
+  -> menu; out now: GYARADOS 334/334
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe RAPIDASH used AGILITY!
+  Foe RAPIDASH’s SPEED sharply rose!
+  -> menu; you GYARADOS 334/334 , foe: RAPIDASH lv85 HP bar 2/48 
+  Foe RAPIDASH used FIRE BLAST!
+  A critical hit!
+  It’s not very effective…
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe RAPIDASH fainted! /
+  GYARADOS gained 3496 EXP. Points! /
+  Player defeated COOLTRAINER SABINE! /
+  Back to my tent, then!
+  DEBUG got ¥3060 for winning! /
+  -> battle over
+[Route28 (17,8) facing LEFT; free to move]
+
+### 2026-12-23T08:39:38Z took 0.41s
+$ travel 7 3 | look
+> travel 7 3
+  no way found from (17, 8) to (7,3): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route28 (17,8) facing LEFT; free to move]
+
+### 2026-12-23T08:39:40Z took 0.40s
+$ map | shot
+> map
+  Route28 (17,8) facing LEFT; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1  +++++++++++++++++++++++++++++++++++++++++
+     0  ######....##############################+
+     1  ########################################+
+     2  #########################S######....####+
+     3 +......#D############......##############+
+     4  ####..................########..########+
+     5  ####vvvvvv####################.S#D######+
+     6  ####,,,,,,,,..#.....########........####+
+     7  ####,,,,,,,,..#vvNvv########........####+
+     8  ####....##..,,,,.@,,~~~~..#..N..########+
+     9  ####....##..,,,,..,,......#vvv.#########+
+    10  ########....##..##,,,,,,,,,,,,..########+
+    11  ########vvvv##..##,,,,,,,,,,,,..########+
+    12 +,,..,,,,,,..,,,,####~~~~~~~~############+
+    13 +,,..,,,,,,..,,,,####..~~~~~~############+
+    14  ##############......,,~~~~~~############+
+    15  ##############......,,......############+
+    16  ########################################+
+    17  ########################################+
+    18 ++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (29, 8) COOLTRAINER_M TRAINER sight 2
+    (17, 7) COOLTRAINER_F TRAINER sight 3
+  doors/warps: (33,5)->VICTORY_ROAD_GATE; (7,3)->ROUTE28_HOUSE
+  signs/hidden: (31,5) (25,2)
+  connections: left->MT_SILVER_EXTERIOR
+> shot
+  .reclamation/emu/summit/shots/summit-1798015180502.png
+[Route28 (17,8) facing LEFT; free to move]
+
+### 2026-12-23T08:39:44Z took 2.09s
+$ travel 0 12 | walk left 1 | look | map
+> travel 0 12
+  ran from DODUO lv63: -> battle over
+  at (0,12)
+> walk left 1
+  went through a warp to MtSilver_Exterior (39,30)
+> look
+  MtSilver_Exterior (39,30) facing LEFT; free to move
+            3         4
+       5678901234567890
+    21 .#vv.vv##......+
+    22 .......##.##### 
+    23 vvv##..##.##### 
+    24 ,,,##..##.##### 
+    25 ,,,###....##### 
+    26 ..N####..###### 
+    27 .vv####vv###### 
+    28 ...,,<.,,###### 
+    29 ...,,<.,,###### 
+    30 ###,,#....#..,@+
+    31 ###,,#vvvv#..,,+
+    32 ###..,,,,..,,## 
+    33 ###..,,,,..,,## 
+    34 ############### 
+    35 ############### 
+    36 ++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 26) BLACK_BELT TRAINER sight 2
+  doors/warps: (23,19)->MT_SILVER_POKEMON_CENTER_1F; (18,11)->MT_SILVER_1F
+  signs/hidden: (17,13) (9,25)
+  connections: right->ROUTE28
+> map
+  MtSilver_Exterior (39,30) facing LEFT; free to move
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +########################################+
+     1 +########################################+
+     2 +########################################+
+     3 +########################################+
+     4 +########################################+
+     5 +########################################+
+     6 +########################################+
+     7 +########################################+
+     8 +########################################+
+     9 +########################################+
+    10 +########################################+
+    11 +##################D#####################+
+    12 +################....####################+
+    13 +################.S..####################+
+    14 +################....####################+
+    15 +################....#.....##############+
+    16 +################..,,####################+
+    17 +################..,,####################+
+    18 +################,,,,#################### 
+    19 +################,,,,###D################ 
+    20 +##################,,<.....#.....######## 
+    21 +##################,,<.....#vv.vv##......+
+    22 +##################,,#...........##.##### 
+    23 +##################,,#vv.vvvv##..##.##### 
+    24 +########...>..~~~~..,,..,,,,##..##.##### 
+    25 +########.S.>..~~~~..,,..,,,,###....##### 
+    26 +####.......#,,~~~~~~####...N####..###### 
+    27 +#####.vvvvv#,,..~~~~#####.vv####vv###### 
+    28 +####,,,,..,,,,,,~~~~~~~~....,,<.,,###### 
+    29 +####,,,,..,,,,,,............,,<.,,###### 
+    30 +############################,,#....#..,@+
+    31 +############################,,#vvvv#..,,+
+    32 +############################..,,,,..,,## 
+    33 +############################..,,,,..,,## 
+    34 +######################################## 
+    35 +######################################## 
+    36 ++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 26) BLACK_BELT TRAINER sight 2
+  doors/warps: (23,19)->MT_SILVER_POKEMON_CENTER_1F; (18,11)->MT_SILVER_1F
+  signs/hidden: (17,13) (9,25)
+  connections: right->ROUTE28
+[MtSilver_Exterior (39,30) facing LEFT; free to move]
+
+### 2026-12-23T08:39:49Z took 1.92s
+$ travel 23 19
+> travel 23 19
+  ran from PONYTA lv64: -> battle over
+  stopped at (25, 26): a script or conversation started (use text): I punched this cliff a thousand times today! You’re next!
+[MtSilver_Exterior (25,26) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:39:53Z took 1.98s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I punched this cliff a thousand times today! You’re next!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 32173
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: HITMONTOP lv83 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 230/325 
+    party 3: GYARADOS lv95 252/334 
+    party 4: PILOSWINE lv95 211/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_Exterior (25,26) facing UP; battle]
+
+### 2026-12-23T08:39:57Z took 2.83s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe HITMONTOP used BULK UP!
+  Foe HITMONTOP’s ATTACK rose!
+  Foe HITMONTOP’s DEFENSE rose!
+  -> menu; you TYPHLOSION 302/302 , foe: HITMONTOP lv83 HP bar 16/48 
+  TYPHLOSION used FLAMETHROWER!
+  Foe HITMONTOP fainted! /
+  TYPHLOSION gained 2454 EXP. Points! /
+  BLACK BELT TORIN is about to use HARIYAMA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_Exterior (25,26) facing UP; battle]
+
+### 2026-12-23T08:40:03Z took 5.01s
+$ switch NOCTOWL | auto 1
+> switch NOCTOWL
+  HITMONTOP♂
+  TYPHLOSION, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  BLACK BELT TORIN sent out HARIYAMA!
+  HARIYAMA♂
+  -> menu; out now: NOCTOWL 344/344
+> auto 1
+  Foe HARIYAMA used FAKE OUT!
+  A critical hit!
+  NOCTOWL flinched!
+  -> menu; you NOCTOWL 276/344 , foe: HARIYAMA lv84 HP bar 48/48 
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  Foe HARIYAMA used CROSS CHOP!
+  -> menu; you NOCTOWL 129/344 , foe: HARIYAMA lv84 HP bar 16/48 
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  Foe HARIYAMA fainted! /
+  NOCTOWL gained 3312 EXP. Points! /
+  BLACK BELT TORIN is about to use PRIMEAPE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_Exterior (25,26) facing UP; battle]
+
+### 2026-12-23T08:40:08Z took 4.17s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  HARIYAMA♂
+  NOCTOWL, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  BLACK BELT TORIN sent out PRIMEAPE!
+  PRIMEAPE♂
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 211/344
+> auto 1
+  Foe PRIMEAPE used BULK UP!
+  Foe PRIMEAPE’s ATTACK rose!
+  Foe PRIMEAPE’s DEFENSE rose!
+  PILOSWINE used EARTHQUAKE!
+  -> menu; you PILOSWINE 211/344 , foe: PRIMEAPE lv85 HP bar 16/48 
+  Foe PRIMEAPE used CROSS CHOP!
+  Foe PRIMEAPE’s attack missed!
+  PILOSWINE used EARTHQUAKE!
+  Foe PRIMEAPE fainted! /
+  PILOSWINE gained 2713 EXP. Points! /
+  BLACK BELT TORIN is about to use MACHAMP. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_Exterior (25,26) facing UP; battle]
+
+### 2026-12-23T08:40:13Z took 3.01s
+$ switch NOCTOWL | auto 1
+> switch NOCTOWL
+  PRIMEAPE♂
+  PILOSWINE, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  BLACK BELT TORIN sent out MACHAMP!
+  MACHAMP♂
+  -> menu; out now: NOCTOWL 129/344
+> auto 1
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  Foe MACHAMP used CROSS CHOP!
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[MtSilver_Exterior (25,26) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:40:15Z took 0.99s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  MACHAMP♂
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 302/302
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: MACHAMP lv86 HP bar 19/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 230/325 
+    party 3: GYARADOS lv95 252/334 
+    party 4: PILOSWINE lv95 211/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 0/344 FNT
+    last text: What will TYPHLOSION do?
+[MtSilver_Exterior (25,26) facing UP; battle]
+
+### 2026-12-23T08:40:18Z took 1.94s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe MACHAMP fainted! /
+  TYPHLOSION gained 3556 EXP. Points! /
+  Player defeated BLACK BELT TORIN! /
+  The cliff never hit back like that!
+  DEBUG got ¥2064 for winning! /
+  -> battle over
+[MtSilver_Exterior (25,26) facing UP; free to move]
+
+### 2026-12-23T08:40:20Z took 0.69s
+$ travel 23 19 | look
+> travel 23 19
+  went through the door: now in MtSilver_PokemonCenter_1F (7,8)
+> look
+  MtSilver_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +...............+
+     5 +..........N....+
+     6 +#..........##..+
+     7 +...........##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 5) OLD_WOMAN
+  doors/warps: (7,8)->MT_SILVER_EXTERIOR
+  text: The cliff never hit back like that!
+[MtSilver_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:40:23Z took 1.81s
+$ text 30 | goto 10 5 | press A | text 60
+> text 30
+  "The cliff never hit back like that!"
+  -> free to move
+> goto 10 5
+  at (9,5), facing RIGHT toward (10,5) (press A to talk or read)
+> press A
+  frame=45599
+> text 60
+  "Trainers who seek power climb MT. SILVER. Many never reach the top. / A boy went up some time ago. He didn’t stop to rest, and he hasn’t come down. / If you get that far, tell him my soup is getting cold."
+  -> free to move
+[MtSilver_PokemonCenter_1F (9,5) facing RIGHT; free to move]
+
+### 2026-12-23T08:40:26Z took 1.12s
+$ goto 7 4 | walk up 1 | press A | text 60 | look
+> goto 7 4
+  at (7,4)
+> walk up 1
+  at (7,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=46552
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> look
+  MtSilver_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +.......@.......+
+     5 +..........N....+
+     6 +#..........##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 5) OLD_WOMAN
+  doors/warps: (7,8)->MT_SILVER_EXTERIOR
+  text: Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?
+[MtSilver_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:40:30Z took 2.73s
+$ press A | text 60 | save | state
+> press A
+  frame=46940
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 48642  overworld
+  map MtSilver_PokemonCenter_1F (44.114)  x 7 y 4  money 58184
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 95  hp 302/302     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 95  hp 325/325     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 334/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 95  hp 344/344     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 287/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 344/344     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+[MtSilver_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T08:40:33Z took 0.77s
+$ travel 7 8 | look
+> travel 7 8
+  went through (walking DOWN): now in MtSilver_Exterior (23,19)
+> look
+  MtSilver_Exterior (23,19) facing DOWN; script or conversation running (use text)
+        1         2         3       
+       90123456789012345678901234567
+    10 #############################
+    11 #########D###################
+    12 #######....##################
+    13 #######.S..##################
+    14 #######....##################
+    15 #######....#.....############
+    16 #######..,,##################
+    17 #######..,,##################
+    18 #######,,,,##################
+    19 #######,,,,###@##############
+    20 #########,,<.....#.....######
+    21 #########,,<.....#vv.vv##....
+    22 #########,,#...........##.###
+    23 #########,,#vv.vvvv##..##N###
+    24 ..>..~~~~..,,..,,,,##.N##.###
+    25 S.>..~~~~..,,..,,,,###....###
+    26 ..#,,~~~~~~####...N####..####
+    27 vv#,,..~~~~#####.vv####vv####
+    28 .,,,,,,~~~~~~~~....,,<.,,####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 26) BLACK_BELT TRAINER sight 2
+    (31, 24) CUT_TREE
+    (34, 23) CUT_TREE
+  doors/warps: (23,19)->MT_SILVER_POKEMON_CENTER_1F; (18,11)->MT_SILVER_1F
+  signs/hidden: (17,13) (9,25)
+  connections: right->ROUTE28
+  text: DEBUG saved the game.
+[MtSilver_Exterior (23,19) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:40:40Z took 5.37s
+$ text 20 | travel 9 26 | press A | text 30 | travel 17 14 | walk up 1 | press A | text 30
+> text 20
+  "DEBUG saved the game."
+  -> free to move
+> travel 9 26
+  ran from GOLBAT lv65: -> battle over
+  at (9,26)
+> press A
+  frame=50558
+> text 30
+  -> free to move
+> travel 17 14
+  ran from TANGELA lv63: -> battle over
+  at (17,14)
+> walk up 1
+  at (17,14), moved 0 of 1 (blocked or turned)
+> press A
+  frame=52217
+> text 30
+  "MT. SILVER / Beware! The wild POKéMON here are the strongest in two regions."
+  -> free to move
+[MtSilver_Exterior (17,14) facing UP; free to move]
+
+### 2026-12-23T08:40:42Z took 0.46s
+$ goto 31 25 | walk up 1 | press A | text 30
+> goto 31 25
+  no way found from (17, 14) to (31,25): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[MtSilver_Exterior (17,14) facing UP; free to move]
+
+### 2026-12-23T08:40:45Z took 0.51s
+$ travel 34 24 | walk up 1 | press A | text 30 | look
+> travel 34 24
+  no way found from (17, 14) to (34,24): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[MtSilver_Exterior (17,14) facing UP; free to move]
+
+### 2026-12-23T08:40:50Z took 0.59s
+$ travel 18 11 | look | map
+> travel 18 11
+  went through a door or stairs: now in MtSilver_1F (18,11)
+> look
+  MtSilver_1F (18,11) facing UP; a menu or scene, not the overworld (look at a shot)
+             1         2         3  
+       45678901234567890123456789012
+     2 #############################
+     3 #############################
+     4 #############################
+     5 #############################
+     6 #############################
+     7 #############################
+     8 #############################
+     9 #############################
+    10 #############################
+    11 ##############@##############
+    12 ############.S..#############
+    13 ############.#..#############
+    14 ############....#############
+    15 ############....#.....#######
+    16 ############..,,#############
+    17 ############..,,#############
+    18 ############,,,,#############
+    19 ############,,,,#############
+    20 ##############,,<.....#.....#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 26) COOLTRAINER_M TRAINER sight 3
+    (31, 24) HIKER TRAINER sight 4
+    (34, 23) POKE_MANIAC TRAINER sight 2
+  doors/warps: 
+  signs/hidden: (16,23) (17,12)
+> map
+  MtSilver_1F (18,11) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +N#######################################+
+     1 +########################################+
+     2 +########################################+
+     3 +########################################+
+     4 +########################################+
+     5 +########################################+
+     6 +########################################+
+     7 +########################################+
+     8 +########################################+
+     9 +########################################+
+    10 +########################################+
+    11 +##################@#####################+
+    12 +################.S..####################+
+    13 +################.#..####################+
+    14 +################....####################+
+    15 +################....#.....##############+
+    16 +################..,,####################+
+    17 +################..,,####################+
+    18 +################,,,,#################### 
+    19 +################,,,,#################### 
+    20 +##################,,<.....#.....######## 
+    21 +##################,,<.....#vv.vv##......+
+    22 +##################,,#...........##.##### 
+    23 +################S#,,#vv.vvvv##..##N##### 
+    24 +########...>..~~~~..,,..,,,,##.N##.##### 
+    25 +########...>..~~~~..,,..,,,,###....##### 
+    26 +####.......#,,~~~~~~####...N####..###### 
+    27 +#####.vvvvv#,,..~~~~#####.vv####vv###### 
+    28 +####,,,,..,,,,,,~~~~~~~~....,,<.,,###### 
+    29 +####,,,,..,,,,,,............,,<.,,###### 
+    30 +############################,,#....#..,,+
+    31 +############################,,#vvvv#..,,+
+    32 +############################..,,,,..,,## 
+    33 +############################..,,,,..,,## 
+    34 +######################################## 
+    35 +######################################## 
+    36 ++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 26) COOLTRAINER_M TRAINER sight 3
+    (31, 24) HIKER TRAINER sight 4
+    (34, 23) POKE_MANIAC TRAINER sight 2
+  doors/warps: 
+  signs/hidden: (16,23) (17,12)
+[MtSilver_1F (18,11) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:40:52Z took 0.54s
+$ frames 120 | shot | look
+> frames 120
+  frame=52726
+> shot
+  .reclamation/emu/summit/shots/summit-1798015252491.png
+> look
+  MtSilver_1F (9,33) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    24 +####.....##..#....##+
+    25 +###.......##.#vvvv##+
+    26 +##..####..........##+
+    27 +##vv####.......#####+
+    28 +##..####..##########+
+    29 +##..####..#....N.###+
+    30 +##...N.>..#......###+
+    31 +##vvvvv#..###.######+
+    32 +##...............###+
+    33 +########.@.#########+
+    34 +####################+
+    35 +####################+
+    36 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 15) COOLTRAINER_M TRAINER sight 3
+    (3, 16) HIKER TRAINER sight 4
+    (10, 2) POKE_MANIAC TRAINER sight 2
+    (15, 2) RS_BRENDAN
+    (4, 9) ITEM_BALL
+    (15, 29) ITEM_BALL
+    (5, 30) ITEM_BALL
+    (7, 18) ITEM_BALL
+  doors/warps: (9,33)->MT_SILVER_EXTERIOR; (15,1)->MT_SILVER_2F
+  signs/hidden: (16,23) (17,12)
+[MtSilver_1F (9,33) facing UP; free to move]
+
+### 2026-12-23T08:40:55Z took 0.90s
+$ travel 15 29 | press A | text 30 | look
+> travel 15 29
+  at (14,29), facing RIGHT toward (15,29) (press A to talk or read)
+> press A
+  frame=52825
+> text 30
+  "DEBUG found one PROTEIN!"
+  "DEBUG put the PROTEIN in the ITEMS POCKET."
+  -> free to move
+> look
+  MtSilver_1F (14,29) facing RIGHT; free to move
+       0         1         2
+       012345678901234567890
+    20 ###...########....##+
+    21 ###..........#vvvv##+
+    22 ###..........#....##+
+    23 ###########..#..S.##+
+    24 ####.....##..#....##+
+    25 ###.......##.#vvvv##+
+    26 ##..####..........##+
+    27 ##vv####.......#####+
+    28 ##..####..##########+
+    29 ##..####..#...@..###+
+    30 ##...N.>..#......###+
+    31 ##vvvvv#..###.######+
+    32 ##...............###+
+    33 ########.D.#########+
+    34 ####################+
+    35 ####################+
+    36 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 15) COOLTRAINER_M TRAINER sight 3
+    (3, 16) HIKER TRAINER sight 4
+    (10, 2) POKE_MANIAC TRAINER sight 2
+    (15, 2) RS_BRENDAN
+    (4, 9) ITEM_BALL
+    (5, 30) ITEM_BALL
+    (7, 18) ITEM_BALL
+  doors/warps: (9,33)->MT_SILVER_EXTERIOR; (15,1)->MT_SILVER_2F
+  signs/hidden: (16,23) (17,12)
+[MtSilver_1F (14,29) facing RIGHT; free to move]
+
+### 2026-12-23T08:41:02Z took 5.89s
+$ travel 5 30 | press A | text 30 | travel 7 18 | press A | text 30
+> travel 5 30
+  ran from GRAVELER lv65: -> battle over
+  at (4,30), facing RIGHT toward (5,30) (press A to talk or read)
+> press A
+  frame=54194
+> text 30
+  "DEBUG found one ESCAPE ROPE!"
+  "DEBUG put the ESCAPE ROPE in the ITEMS POCKET."
+  -> free to move
+> travel 7 18
+  ran from GRAVELER lv65: -> battle over
+  ran from GRAVELER lv65: -> battle over
+  at (8,18), facing LEFT toward (7,18) (press A to talk or read)
+> press A
+  frame=56531
+> text 30
+  "DEBUG found one ULTRA BALL!"
+  "DEBUG put the ULTRA BALL in the POKé BALLS POCKET."
+  -> free to move
+[MtSilver_1F (8,18) facing LEFT; free to move]
+
+### 2026-12-23T08:41:05Z took 1.26s
+$ travel 4 9 | press A | text 30 | look
+> travel 4 9
+  stopped at (15, 15): a script or conversation started (use text): This is the team BLUE had when he first became CHAMPION! / I watched that battle a hundred times. I know every move!
+> press A
+  frame=57148
+> text 30
+  "This is the team BLUE had when he first became CHAMPION! / I watched that battle a hundred times. I know every move!"
+  -> a menu or scene opened (look at a shot)
+> look
+  MtSilver_1F (15,15) facing UP; a menu or scene, not the overworld (look at a shot)
+                1         2
+       12345678901234567890
+     6 #....#..##......###+
+     7 #vvvv#..#...###.###+
+     8 #....#...######.###+
+     9 #.#N.#........#..##+
+    10 #....#........##.##+
+    11 #vvvv##.####..##.##+
+    12 #.........##..##S##+
+    13 #######....#..#####+
+    14 #########..#....###+
+    15 ##......#vv#.N@.###+
+    16 ##N.....#..#....###+
+    17 ##..###.#vv###.####+
+    18 ##..##..........###+
+    19 ##..###.........###+
+    20 ##...########....##+
+    21 ##..........#vvvv##+
+    22 ##..........#....##+
+    23 ##########..#..S.##+
+    24 ###.....##..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) COOLTRAINER_M TRAINER sight 3
+    (3, 16) HIKER TRAINER sight 4
+    (10, 2) POKE_MANIAC TRAINER sight 2
+    (15, 2) RS_BRENDAN
+    (4, 9) ITEM_BALL
+  doors/warps: (9,33)->MT_SILVER_EXTERIOR; (15,1)->MT_SILVER_2F
+  signs/hidden: (16,23) (17,12)
+  text: This is the team BLUE had when he first became CHAMPION! / I watched that battle a hundred times. I know every move!
+[MtSilver_1F (15,15) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:41:08Z took 1.65s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 58490
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: PIDGEOT lv82 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_1F (15,15) facing UP; battle]
+
+### 2026-12-23T08:41:12Z took 3.47s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  PIDGEOT♂
+  TYPHLOSION, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  Foe PIDGEOT used AERIAL ACE!
+  It’s not very effective…
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 306/325
+> auto 1
+  Foe PIDGEOT used FEATHERDANCE!
+  AMPHAROS’s ATTACK harshly fell!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe PIDGEOT fainted! /
+  TYPHLOSION gained 1510 EXP. Points! /
+  AMPHAROS gained 1510 EXP. Points! /
+  COOLTRAINER KAZ is about to use GYARADOS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (15,15) facing UP; battle]
+
+### 2026-12-23T08:41:17Z took 2.94s
+$ fight 1
+> fight 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe GYARADOS fainted! /
+  AMPHAROS gained 3943 EXP. Points! /
+  COOLTRAINER KAZ is about to use CHARIZARD. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (15,15) facing UP; battle]
+
+### 2026-12-23T08:41:23Z took 4.68s
+$ switch SUDOWOODO | auto 1
+> switch SUDOWOODO
+  GYARADOS♂
+  AMPHAROS, good! Come back!
+  Go! SUDOWOODO!
+  SUDOWOODO♂
+  COOLTRAINER KAZ sent out CHARIZARD!
+  CHARIZARD♂
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 287/287
+> auto 1
+  Foe CHARIZARD used EARTHQUAKE!
+  It’s super effective!
+  SUDOWOODO used ROCK SLIDE!
+  SUDOWOODO’s attack missed!
+  -> menu; you SUDOWOODO 207/287 , foe: CHARIZARD lv87 HP bar 48/48 
+  Foe CHARIZARD used EARTHQUAKE!
+  It’s super effective!
+  SUDOWOODO used ROCK SLIDE!
+  It’s super effective!
+  Foe CHARIZARD fainted! /
+  SUDOWOODO gained 3895 EXP. Points! /
+  COOLTRAINER KAZ is about to use EXEGGUTOR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (15,15) facing UP; battle]
+
+### 2026-12-23T08:41:27Z took 3.13s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  CHARIZARD♂
+  SUDOWOODO, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  COOLTRAINER KAZ sent out EXEGGUTOR!
+  EXEGGUTOR♂
+  -> menu; out now: TYPHLOSION 302/302
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe EXEGGUTOR fainted! /
+  TYPHLOSION gained 3861 EXP. Points! /
+  COOLTRAINER KAZ is about to use RHYDON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (15,15) facing UP; battle]
+
+### 2026-12-23T08:41:32Z took 3.29s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  EXEGGUTOR♂
+  TYPHLOSION, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  COOLTRAINER KAZ sent out RHYDON!
+  RHYDON♂
+  GYARADOS’s INTIMIDATE cuts Foe RHYDON’s ATTACK!
+  -> menu; out now: GYARADOS 334/334
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe RHYDON fainted! /
+  GYARADOS gained 3672 EXP. Points! /
+  COOLTRAINER KAZ is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (15,15) facing UP; battle]
+
+### 2026-12-23T08:41:37Z took 3.90s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  RHYDON♂
+  GYARADOS, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  COOLTRAINER KAZ sent out ALAKAZAM!
+  ALAKAZAM♂
+  -> menu; out now: PILOSWINE 344/344
+> auto 1
+  Foe ALAKAZAM used CALM MIND!
+  Foe ALAKAZAM’s SP. ATK rose!
+  Foe ALAKAZAM’s SP. DEF rose!
+  PILOSWINE used EARTHQUAKE!
+  Foe ALAKAZAM fainted! /
+  PILOSWINE gained 3307 EXP. Points! /
+  Player defeated COOLTRAINER KAZ! /
+  You knew every move, too!
+  DEBUG got ¥3132 for winning! /
+  -> battle over
+[MtSilver_1F (15,15) facing UP; free to move]
+
+### 2026-12-23T08:41:41Z took 3.11s
+$ travel 4 9 | look
+> travel 4 9
+  ran from GOLBAT lv65: -> battle over
+  ran from ONIX lv64: -> battle over
+  at (5,8), as near as the way goes
+> look
+  MtSilver_1F (5,8) facing DOWN; free to move
+        0         1         
+        01234567890123456789
+    -1 +++++++++++++++++++++
+     0 +####################
+     1 +###############D####
+     2 +###.......N..##N####
+     3 +###..........#..####
+     4 +###..........#..####
+     5 +#####.#..###.#...###
+     6 +##....#..##......###
+     7 +##vvvv#..#...###.###
+     8 +##...@#...######.###
+     9 +##.#N.#........#..##
+    10 +##....#........##.##
+    11 +##vvvv##.####..##.##
+    12 +##.........##..##S##
+    13 +########....#..#####
+    14 +##########..#....###
+    15 +###......#vv#.N..###
+    16 +###N.....#..#....###
+    17 +###..###.#vv###.####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) COOLTRAINER_M TRAINER sight 3
+    (3, 16) HIKER TRAINER sight 4
+    (10, 2) POKE_MANIAC TRAINER sight 2
+    (15, 2) RS_BRENDAN
+    (4, 9) ITEM_BALL
+  doors/warps: (9,33)->MT_SILVER_EXTERIOR; (15,1)->MT_SILVER_2F
+  signs/hidden: (16,23) (17,12)
+[MtSilver_1F (5,8) facing DOWN; free to move]
+
+### 2026-12-23T08:41:45Z took 0.95s
+$ travel 5 9 | walk left 1 | press A | text 30
+> travel 5 9
+  at (5,9)
+> walk left 1
+  at (5,9), moved 0 of 1 (blocked or turned)
+> press A
+  frame=76428
+> text 30
+  "DEBUG found one MAX ELIXIR!"
+  "DEBUG put the MAX ELIXIR in the ITEMS POCKET."
+  -> free to move
+[MtSilver_1F (5,9) facing LEFT; free to move]
+
+### 2026-12-23T08:41:47Z took 1.04s
+$ travel 10 3 | look
+> travel 10 3
+  stopped at (10, 3): a script or conversation started (use text): DEBUG put the MAX ELIXIR in the ITEMS POCKET.
+> look
+  MtSilver_1F (10,3) facing RIGHT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +###############D####+
+     2 +###.......N..##N####+
+     3 +###.......@..#..####+
+     4 +###..........#..####+
+     5 +#####.#..###.#...###+
+     6 +##....#..##......###+
+     7 +##vvvv#..#...###.###+
+     8 +##....#...######.###+
+     9 +##.#..#........#..##+
+    10 +##....#........##.##+
+    11 +##vvvv##.####..##.##+
+    12 +##.........##..##S##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) COOLTRAINER_M TRAINER sight 3
+    (3, 16) HIKER TRAINER sight 4
+    (10, 2) POKE_MANIAC TRAINER sight 2
+    (15, 2) RS_BRENDAN
+  doors/warps: (9,33)->MT_SILVER_EXTERIOR; (15,1)->MT_SILVER_2F
+  signs/hidden: (16,23) (17,12)
+  text: Heh heh. The rarest POKéMON live in the hardest places!
+[MtSilver_1F (10,3) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T08:41:50Z took 1.80s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Heh heh. The rarest POKéMON live in the hardest places!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 78285
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: KANGASKHAN lv84 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 306/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_1F (10,3) facing RIGHT; battle]
+
+### 2026-12-23T08:41:56Z took 4.69s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  KANGASKHAN♀
+  TYPHLOSION, that’s enough! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  Foe KANGASKHAN used FAKE OUT!
+  -> menu; out now: PILOSWINE 309/344
+> auto 1
+  Foe KANGASKHAN used BODY SLAM!
+  PILOSWINE used EARTHQUAKE!
+  -> menu; you PILOSWINE 237/344 , foe: KANGASKHAN lv84 HP bar 15/48 
+  Foe KANGASKHAN used BODY SLAM!
+  PILOSWINE is paralyzed! It may be unable to move!
+  PILOSWINE used EARTHQUAKE!
+  Foe KANGASKHAN fainted! /
+  TYPHLOSION gained 1575 EXP. Points! /
+  PILOSWINE gained 1575 EXP. Points! /
+  POKéMANIAC GIDEON is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (10,3) facing RIGHT; battle]
+
+### 2026-12-23T08:42:01Z took 3.40s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  KANGASKHAN♀
+  PILOSWINE, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  POKéMANIAC GIDEON sent out SLOWKING!
+  SLOWKING♂
+  -> menu; out now: AMPHAROS 306/325
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  AMPHAROS gained 2986 EXP. Points! /
+  POKéMANIAC GIDEON is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (10,3) facing RIGHT; battle]
+
+### 2026-12-23T08:42:05Z took 2.59s
+$ fight 1
+> fight 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  AMPHAROS gained 4035 EXP. Points! /
+  POKéMANIAC GIDEON is about to use DRAGONITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (10,3) facing RIGHT; battle]
+
+### 2026-12-23T08:42:12Z took 6.57s
+$ switch GYARADOS | auto 2
+> switch GYARADOS
+  LAPRAS♂
+  AMPHAROS, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  POKéMANIAC GIDEON sent out DRAGONITE!
+  DRAGONITE♂
+  GYARADOS’s INTIMIDATE cuts Foe DRAGONITE’s ATTACK!
+  -> menu; out now: GYARADOS 334/334
+> auto 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe DRAGONITE used THUNDER WAVE!
+  GYARADOS is paralyzed! It may be unable to move!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 334/334 PAR, foe: DRAGONITE lv87 HP bar 4/48 
+  Foe DRAGONITE used THUNDERBOLT!
+  It’s super effective!
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe DRAGONITE fainted! /
+  GYARADOS gained 4063 EXP. Points! /
+  Player defeated POKéMANIAC GIDEON! /
+  My precious collection!
+  DEBUG got ¥4176 for winning! /
+  -> battle over
+[MtSilver_1F (10,3) facing RIGHT; free to move]
+
+### 2026-12-23T08:42:15Z took 0.82s
+$ state | goto 15 2 | press A | text 60 | shot
+> state
+  frame 90861  overworld
+  map MtSilver_1F (44.110)  x 10 y 3  money 65492
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 95  hp 302/302     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 95  hp 306/325     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 156/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 95  hp 165/344     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 129/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 344/344     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+> goto 15 2
+  stopped at (14, 6): a battle started (b shows it)
+> press A
+  frame=91080
+> text 60
+  -> a battle started (b shows it)
+> shot
+  .reclamation/emu/summit/shots/summit-1798015335128.png
+[MtSilver_1F (14,6) facing RIGHT; battle]
+
+### 2026-12-23T08:42:16Z took 0.43s
+$ b
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: URSARING lv66 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 306/325 
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: PILOSWINE lv95 165/344 PAR
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: URSARING♂
+[MtSilver_1F (14,6) facing RIGHT; battle]
+
+### 2026-12-23T08:42:21Z took 2.80s
+$ run | goto 15 2 | press A | text 60 | shot
+> run
+  Got away safely! /
+  -> battle over
+> goto 15 2
+  stopped at (14, 4): a script or conversation started (use text): BRENDAN: DEBUG! I had a feeling you’d be the one to come. / BLUE is at the top. He beat me, and MAY, and SILVER, one after the other. / So the three of us are waiting our turn to try again. / But I ow
+> press A
+  frame=92003
+> text 60
+  "BRENDAN: DEBUG! I had a feeling you’d be the one to come. / BLUE is at the top. He beat me, and MAY, and SILVER, one after the other. / So the three of us are waiting our turn to try again. / But I owe you one from CELADON. And there’s a POKéMON you haven’t met!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/summit/shots/summit-1798015341023.png
+[MtSilver_1F (14,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:42:24Z took 0.63s
+$ press A | frames 90 | text 60 | shot
+> press A
+  frame=92821
+> frames 90
+  frame=92911
+> text 60
+  "BRENDAN: DEBUG! I had a feeling you’d be the one to come. / BLUE is at the top. He beat me, and MAY, and SILVER, one after the other. / So the three of us are waiting our turn to try again. / But I owe you one from CELADON. And there’s a POKéMON you haven’t met!"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/summit/shots/summit-1798015344224.png
+[MtSilver_1F (14,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:42:28Z took 1.73s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 94005
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 302/302 
+    foe: MANECTRIC lv86 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 302/302 
+    party 2: AMPHAROS lv95 306/325 
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: PILOSWINE lv95 165/344 PAR
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:31Z took 2.06s
+$ fight 2
+> fight 2
+  TYPHLOSION used EARTHQUAKE!
+  It’s super effective!
+  Foe MANECTRIC used THUNDER WAVE!
+  TYPHLOSION is paralyzed! It may be unable to move!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 302/302 PAR, foe: MANECTRIC lv86 HP bar 10/48 
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:34Z took 1.56s
+$ fight 3
+> fight 3
+  PKMN TRAINER BRENDAN used FULL RESTORE!
+  Foe MANECTRIC’s FULL RESTORE restored health!
+  TYPHLOSION used QUICK ATTACK!
+  -> menu; you TYPHLOSION 302/302 PAR, foe: MANECTRIC lv86 HP bar 39/48 
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:37Z took 2.12s
+$ fight 2 | b
+> fight 2
+  Foe MANECTRIC used THUNDERBOLT!
+  TYPHLOSION used EARTHQUAKE!
+  It’s super effective!
+  -> menu; you TYPHLOSION 193/302 PAR, foe: MANECTRIC lv86 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv95 hp 193/302 PAR
+    foe: MANECTRIC lv86 HP bar 3/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv95 193/302 PAR
+    party 2: AMPHAROS lv95 306/325 
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: PILOSWINE lv95 165/344 PAR
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:40Z took 1.18s
+$ fight 3
+> fight 3
+  TYPHLOSION used QUICK ATTACK!
+  Foe MANECTRIC fainted! /
+  TYPHLOSION gained 3096 EXP. Points! /
+  PKMN TRAINER BRENDAN is about to use SCEPTILE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:44Z took 2.94s
+$ fight 1 | b
+> fight 1
+  Foe SCEPTILE used LEECH SEED!
+  TYPHLOSION was seeded!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe SCEPTILE fainted! /
+  TYPHLOSION gained 4011 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 96! /
+  PKMN TRAINER BRENDAN is about to use ABSOL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 196/305 PAR
+    foe: SCEPTILE lv90 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 13 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 28 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 196/305 PAR
+    party 2: AMPHAROS lv95 306/325 
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: PILOSWINE lv95 165/344 PAR
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: PKMN TRAINER BRENDAN is about to use ABSOL. / Will DEBUG change POKéMON?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:50Z took 5.21s
+$ switch NOCTOWL | auto 4
+> switch NOCTOWL
+  SCEPTILE♂
+  TYPHLOSION, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  PKMN TRAINER BRENDAN sent out ABSOL!
+  ABSOL♂
+  What will NOCTOWL do?
+  -> menu; out now: NOCTOWL 344/344
+> auto 4
+  NOCTOWL used AERIAL ACE!
+  Foe ABSOL used SWORDS DANCE!
+  Foe ABSOL’s ATTACK sharply rose!
+  -> menu; you NOCTOWL 344/344 , foe: ABSOL lv87 HP bar 34/48 
+  NOCTOWL used AERIAL ACE!
+  Foe ABSOL used SWORDS DANCE!
+  Foe ABSOL’s ATTACK sharply rose!
+  -> menu; you NOCTOWL 344/344 , foe: ABSOL lv87 HP bar 21/48 
+  NOCTOWL used AERIAL ACE!
+  Foe ABSOL used IRON TAIL!
+  -> menu; you NOCTOWL 56/344 , foe: ABSOL lv87 HP bar 7/48 
+  -> stopped: NOCTOWL is at 56/344 (at or below 25%)
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:42:52Z took 1.32s
+$ fight 4 | b
+> fight 4
+  NOCTOWL used AERIAL ACE!
+  Foe ABSOL fainted! /
+  NOCTOWL gained 3243 EXP. Points! /
+  PKMN TRAINER BRENDAN is about to use GARDEVOIR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv95 hp 56/344 
+    foe: ABSOL lv87 HP bar 0/48 
+      move 1: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 12 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: TYPHLOSION lv96 196/305 PAR
+    party 2: AMPHAROS lv95 306/325 
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: PILOSWINE lv95 165/344 PAR
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 56/344 
+    last text: PKMN TRAINER BRENDAN is about to use GARDEVOIR. / Will DEBUG change POKéMON?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:00Z took 5.58s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  ABSOL♂
+  NOCTOWL, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  PKMN TRAINER BRENDAN sent out GARDEVOIR!
+  GARDEVOIR♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 196/305
+> auto 1
+  Foe GARDEVOIR used PSYCHIC!
+  TYPHLOSION used FLAMETHROWER!
+  Foe GARDEVOIR was burned!
+  Foe GARDEVOIR’s SYNCHRONIZE had no effect on TYPHLOSION!
+  Foe GARDEVOIR is hurt by its burn!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 96/305 PAR, foe: GARDEVOIR lv88 HP bar 6/48 BRN
+  Foe GARDEVOIR used PSYCHIC!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[MtSilver_1F (14,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:43:05Z took 3.57s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  GARDEVOIR♂
+  Go for it, AMPHAROS!
+  AMPHAROSHAROS!
+  AMPHAROS♂
+  Foe GARDEVOIR is hurt by its burn!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 306/325
+> auto 1
+  Foe GARDEVOIR used HYPNOSIS!
+  AMPHAROS fell asleep!
+  AMPHAROS is fast asleep.
+  Foe GARDEVOIR is hurt by its burn!
+  Foe GARDEVOIR fainted! /
+  AMPHAROS gained 3921 EXP. Points! /
+  PKMN TRAINER BRENDAN is about to use DEOXYS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:09Z took 1.63s
+$ switch PILOSWINE | b
+> switch PILOSWINE
+  GARDEVOIR♂
+  AMPHAROS, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  PKMN TRAINER BRENDAN sent out DEOXYS!
+  DEOXYS
+  -> menu; out now: PILOSWINE 165/344
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv95 hp 165/344 PAR
+    foe: DEOXYS lv91 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 7 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 4: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 306/325 SLP
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: PILOSWINE lv95 165/344 PAR
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 56/344 
+    last text: What will PILOSWINE do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:13Z took 2.47s
+$ fight 1 | b
+> fight 1
+  Foe DEOXYS used PSYCHO BOOST!
+  Foe DEOXYS’s SP. ATK harshly fell!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PILOSWINE lv95 hp 0/344 
+    foe: DEOXYS lv91 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 7 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 4: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+    party 1: PILOSWINE lv95 0/344 FNT
+    party 2: TYPHLOSION lv96 0/305 FNT
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: AMPHAROS lv95 306/325 SLP
+    party 5: SUDOWOODO lv95 129/287 
+    party 6: NOCTOWL lv95 56/344 
+    last text: 
+[MtSilver_1F (14,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:43:18Z took 2.87s
+$ switch SUDOWOODO | fight 1 | b
+> switch SUDOWOODO
+  DEOXYS
+  Go! SUDOWOODO!
+  SUDOWOODO♂
+  What will SUDOWOODO do?
+  -> menu; out now: SUDOWOODO 129/287
+> fight 1
+  Foe DEOXYS used PSYCHO BOOST!
+  A critical hit!
+  Foe DEOXYS’s SP. ATK harshly fell!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv95 hp 0/287 
+    foe: DEOXYS lv91 HP bar 48/48 
+      move 1: ROCK_SLIDE ROCK pp 8 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: SUDOWOODO lv95 0/287 FNT
+    party 2: TYPHLOSION lv96 0/305 FNT
+    party 3: GYARADOS lv95 156/334 PAR
+    party 4: AMPHAROS lv95 306/325 SLP
+    party 5: PILOSWINE lv95 0/344 FNT
+    party 6: NOCTOWL lv95 56/344 
+    last text: 
+[MtSilver_1F (14,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:43:23Z took 3.07s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  DEOXYS
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe DEOXYS’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 156/334
+> auto 3
+  Foe DEOXYS used SHADOW BALL!
+  GYARADOS used SURF!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 83/334 PAR, foe: DEOXYS lv91 HP bar 5/48 
+  -> stopped: GYARADOS is at 83/334 (at or below 25%)
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:26Z took 1.74s
+$ fight 3 | b
+> fight 3
+  PKMN TRAINER BRENDAN used FULL RESTORE!
+  Foe DEOXYS’s FULL RESTORE restored health!
+  GYARADOS is paralyzed! It can’t move!
+  -> menu; you GYARADOS 83/334 PAR, foe: DEOXYS lv91 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv95 hp 83/334 PAR
+    foe: DEOXYS lv91 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 306/325 SLP
+    party 3: GYARADOS lv95 83/334 PAR
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 56/344 
+    last text: What will GYARADOS do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:27Z took 0.50s
+$ auto 3
+> auto 3
+  -> stopped: GYARADOS is at 83/334 (at or below 25%)
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:30Z took 1.55s
+$ fight 3 | b
+> fight 3
+  Foe DEOXYS used SHADOW BALL!
+  GYARADOS used SURF!
+  -> menu; you GYARADOS 10/334 PAR, foe: DEOXYS lv91 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv95 hp 10/334 PAR
+    foe: DEOXYS lv91 HP bar 6/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 306/325 SLP
+    party 3: GYARADOS lv95 10/334 PAR
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 56/344 
+    last text: What will GYARADOS do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:39Z took 7.08s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  DEOXYS
+  GYARADOS, good! Come back!
+  Go for it, AMPHAROS!
+  AMPHAROS♂
+  Foe DEOXYS used SHADOW BALL!
+  -> menu; out now: AMPHAROS 227/325
+> auto 1
+  Foe DEOXYS used SHADOW BALL!
+  AMPHAROS is fast asleep.
+  -> menu; you AMPHAROS 155/325 SLP, foe: DEOXYS lv91 HP bar 6/48 
+  Foe DEOXYS used SHADOW BALL!
+  AMPHAROS is fast asleep.
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 85/325 SLP, foe: DEOXYS lv91 HP bar 6/48 
+  Foe DEOXYS used SUPERPOWER!
+  Foe DEOXYS’s ATTACK fell!
+  Foe DEOXYS’s DEFENSE fell!
+  AMPHAROS fainted! /
+  AMPHAROS’s STATIC paralyzed Foe DEOXYS! It may be unable to move!
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[MtSilver_1F (14,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:43:43Z took 2.23s
+$ switch NOCTOWL | fight 4 | b
+> switch NOCTOWL
+  DEOXYS
+  Go for it, NOCTOWL!
+  NOCTOWL♂
+  -> menu; out now: NOCTOWL 56/344
+> fight 4
+  NOCTOWL used AERIAL ACE!
+  Foe DEOXYS fainted! /
+  GYARADOS gained 2095 EXP. Points! /
+  NOCTOWL gained 2095 EXP. Points! /
+  PKMN TRAINER BRENDAN is about to use CROBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv95 hp 56/344 
+    foe: DEOXYS lv91 HP bar 0/48 
+      move 1: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 10 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 0/325 FNT
+    party 3: GYARADOS lv95 10/334 PAR
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 56/344 
+    last text: PKMN TRAINER BRENDAN is about to use CROBAT. / Will DEBUG change POKéMON?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:48Z took 2.66s
+$ press B | text 30 | wait battle-menu 1500 | use FULL_RESTORE NOCTOWL | b
+> press B
+  frame=123433
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 123721
+> use FULL_RESTORE NOCTOWL
+  chose party member 1: NOCTOWL lv95
+  Foe CROBAT used AERIAL ACE!
+  A critical hit!
+  What will NOCTOWL do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv95 hp 171/344 
+    foe: CROBAT lv89 HP bar 48/48 
+      move 1: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 10 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 0/325 FNT
+    party 3: GYARADOS lv95 10/334 PAR
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 171/344 
+    last text: What will NOCTOWL do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:52Z took 2.45s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used SLUDGE BOMB!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 57/344 , foe: CROBAT lv89 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv95 hp 57/344 
+    foe: CROBAT lv89 HP bar 25/48 
+      move 1: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 10 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 0/325 FNT
+    party 3: GYARADOS lv95 10/334 PAR
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 57/344 
+    last text: What will NOCTOWL do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:43:58Z took 3.62s
+$ use FULL_RESTORE NOCTOWL | b
+> use FULL_RESTORE NOCTOWL
+  chose party member 1: NOCTOWL lv95
+  Foe CROBAT used SLUDGE BOMB!
+  A critical hit!
+  NOCTOWL was poisoned!
+  NOCTOWL is hurt by poison!
+  What will NOCTOWL do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: NOCTOWL lv95 hp 85/344 PSN
+    foe: CROBAT lv89 HP bar 25/48 
+      move 1: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 10 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv95 0/325 FNT
+    party 3: GYARADOS lv95 10/334 PAR
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 85/344 PSN
+    last text: What will NOCTOWL do?
+[MtSilver_1F (14,4) facing UP; battle]
+
+### 2026-12-23T08:44:02Z took 1.85s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used SLUDGE BOMB!
+  NOCTOWL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: NOCTOWL lv95 hp 0/344 
+    foe: CROBAT lv89 HP bar 25/48 
+      move 1: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 2: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 3: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 4: AERIAL_ACE FLYING pp 10 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: NOCTOWL lv95 0/344 FNT
+    party 2: TYPHLOSION lv96 0/305 FNT
+    party 3: SUDOWOODO lv95 0/287 FNT
+    party 4: GYARADOS lv95 10/334 PAR
+    party 5: PILOSWINE lv95 0/344 FNT
+    party 6: AMPHAROS lv95 0/325 FNT
+    last text: 
+[MtSilver_1F (14,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:44:07Z took 3.49s
+$ switch GYARADOS | use REVIVE AMPHAROS | b
+> switch GYARADOS
+  CROBAT♂
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe CROBAT’s ATTACK!
+  -> menu; out now: GYARADOS 10/334
+> use REVIVE AMPHAROS
+  chose party member 6: AMPHAROS lv95
+  Foe CROBAT used SLUDGE BOMB!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv95 hp 0/334 
+    foe: CROBAT lv89 HP bar 25/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv95 0/334 FNT
+    party 2: TYPHLOSION lv96 0/305 FNT
+    party 3: SUDOWOODO lv95 0/287 FNT
+    party 4: NOCTOWL lv95 0/344 FNT
+    party 5: PILOSWINE lv95 0/344 FNT
+    party 6: AMPHAROS lv95 162/325 
+    last text: 
+[MtSilver_1F (14,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:44:13Z took 3.57s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  CROBAT♂
+  Do it! AMPHAROS!
+  AMPHAROS♂
+  -> menu; out now: AMPHAROS 162/325
+> auto 1
+  Foe CROBAT used SLUDGE BOMB!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe CROBAT fainted! /
+  AMPHAROS gained 3889 EXP. Points! /
+  Player defeated PKMN TRAINER BRENDAN! /
+  Even from space, it wasn’t enough!
+  DEBUG got ¥5460 for winning! /
+  -> battle over; a script is running (use text): BRENDAN: A meteorite fell near my home in HOENN, and I went up to look inside the crater. / DEOXYS was sitting there, looking at the stars. We’ve been
+[MtSilver_1F (14,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:44:16Z took 1.55s
+$ text 60 | look
+> text 60
+  "BRENDAN: A meteorite fell near my home in HOENN, and I went up to look inside the crater. / DEOXYS was sitting there, looking at the stars. We’ve been partners since. / Here, let me heal your POKéMON. It’s a long way up."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  MtSilver_1F (14,4) facing UP; script or conversation running (use text)
+       0         1         2
+       012345678901234567890
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ###############D####+
+     2 ###.......N..##.####+
+     3 ###..........#N.####+
+     4 ###..........#@.####+
+     5 #####.#..###.#...###+
+     6 ##....#..##......###+
+     7 ##vvvv#..#...###.###+
+     8 ##....#...######.###+
+     9 ##.#..#........#..##+
+    10 ##....#........##.##+
+    11 ##vvvv##.####..##.##+
+    12 ##.........##..##S##+
+    13 ########....#..#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 15) COOLTRAINER_M TRAINER sight 3
+    (3, 16) HIKER TRAINER sight 4
+    (10, 2) POKE_MANIAC TRAINER sight 2
+    (14, 3) RS_BRENDAN
+  doors/warps: (9,33)->MT_SILVER_EXTERIOR; (15,1)->MT_SILVER_2F
+  signs/hidden: (16,23) (17,12)
+  text: BRENDAN: A meteorite fell near my home in HOENN, and I went up to look inside the crater. / DEOXYS was sitting there, looking at the stars. We’ve been partners since. / Here, let me heal your POKéMON. It’s a long way up.
+[MtSilver_1F (14,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:44:18Z took 1.43s
+$ frames 200 | text 60 | shot
+> frames 200
+  frame=134045
+> text 60
+  "BRENDAN: A meteorite fell near my home in HOENN, and I went up to look inside the crater. / DEOXYS was sitting there, looking at the stars. We’ve been partners since. / Here, let me heal your POKéMON. It’s a long way up."
+  "BRENDAN: MAY is guarding the next room. She’s been practicing what she’ll say to you. / Go on! Don’t keep BLUE waiting."
+  -> free to move
+> shot
+  .reclamation/emu/summit/shots/summit-1798015458861.png
+[MtSilver_1F (14,4) facing UP; free to move]
+
+### 2026-12-23T08:44:21Z took 0.77s
+$ state | travel 15 1 | look
+> state
+  frame 134727  overworld
+  map MtSilver_1F (44.110)  x 14 y 4  money 70952
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 96  hp 305/305     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 95  hp 325/325     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 334/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 95  hp 344/344     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 287/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 344/344     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+> travel 15 1
+  went through a door or stairs: now in MtSilver_2F (17,31)
+> look
+  MtSilver_2F (17,31) facing UP; free to move
+              1         2         3
+       3456789012345678901234567890
+    22 #~~~~#......##....#########+
+    23 #~~~~#......####.##########+
+    24 ###~~#......##....#N#######+
+    25 ###~~###.#..####.##.#######+
+    26 ###~~~~~~#..##....#.#######+
+    27 ###~~~~~~#######.##..######+
+    28 ###~~~~~~####........######+
+    29 ###~~~~~~####........######+
+    30 #~~~~~~~~~~...........#####+
+    31 #~~~~~~~~~~S..@.......#####+
+    32 ###########################+
+    33 ###########################+
+    34 ###########################+
+    35 ###########################+
+    36 ++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 21) COOLTRAINER_M TRAINER sight 3
+    (12, 18) CHANNELER TRAINER sight 1
+    (8, 9) COOLTRAINER_M TRAINER sight 3
+    (11, 6) RS_MAY
+    (24, 10) ITEM_BALL
+    (22, 24) ITEM_BALL
+    (4, 20) ITEM_BALL
+  doors/warps: (17,31)->MT_SILVER_1F; (11,5)->MT_SILVER_3F; (13,21)->MT_SILVER_ITEM_ROOMS; (23,3)->MT_SILVER_ITEM_ROOMS
+  signs/hidden: (14,31)
+[MtSilver_2F (17,31) facing UP; free to move]
+
+### 2026-12-23T08:44:23Z took 1.55s
+$ goto 14 31 | press A | text 40 | travel 22 24 | press A | text 30 | look
+> goto 14 31
+  at (15,31), facing LEFT toward (14,31) (press A to talk or read)
+> press A
+  frame=134875
+> text 40
+  "DEBUG found one MAX POTION!"
+  "DEBUG put the MAX POTION in the ITEMS POCKET."
+  -> free to move
+> travel 22 24
+  at (22,25), facing UP toward (22,24) (press A to talk or read)
+> press A
+  frame=135292
+> text 30
+  "DEBUG found one ULTRA BALL!"
+  "DEBUG put the ULTRA BALL in the POKé BALLS POCKET."
+  -> free to move
+> look
+  MtSilver_2F (22,25) facing UP; free to move
+         1         2         3
+       89012345678901234567890
+    16 ....##################+
+    17 .............#########+
+    18 ....N........#########+
+    19 #########....#########+
+    20 #########....#########+
+    21 #####D###...N#########+
+    22 #......##....#########+
+    23 #......####.##########+
+    24 #......##....#.#######+
+    25 ###.#..####.##@#######+
+    26 ~~~~#..##....#.#######+
+    27 ~~~~#######.##..######+
+    28 ~~~~####........######+
+    29 ~~~~####........######+
+    30 ~~~~~~...........#####+
+    31 ~~~~~~S..D.......#####+
+    32 ######################+
+    33 ######################+
+    34 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 21) COOLTRAINER_M TRAINER sight 3
+    (12, 18) CHANNELER TRAINER sight 1
+    (8, 9) COOLTRAINER_M TRAINER sight 3
+    (11, 6) RS_MAY
+    (24, 10) ITEM_BALL
+    (4, 20) ITEM_BALL
+  doors/warps: (17,31)->MT_SILVER_1F; (11,5)->MT_SILVER_3F; (13,21)->MT_SILVER_ITEM_ROOMS; (23,3)->MT_SILVER_ITEM_ROOMS
+  signs/hidden: (14,31)
+[MtSilver_2F (22,25) facing UP; free to move]
+
+### 2026-12-23T08:44:28Z took 2.70s
+$ travel 24 10 | press A | text 30 | look
+> travel 24 10
+  ran from URSARING lv69: -> battle over
+  stopped at (19, 21): a script or conversation started (use text): Do you remember the day BLUE’s EEVEE evolved? / I rebuilt that team, all six of them, right down to JOLTEON!
+> press A
+  frame=136770
+> text 30
+  "Do you remember the day BLUE’s EEVEE evolved? / I rebuilt that team, all six of them, right down to JOLTEON!"
+  -> a menu or scene opened (look at a shot)
+> look
+  MtSilver_2F (19,21) facing UP; a menu or scene, not the overworld (look at a shot)
+            1         2         3
+       56789012345678901234567890
+    12 ..###~~~~####~~~~########+
+    13 ..###~~~~####~~~~########+
+    14 ...####~~~~~~~~~~########+
+    15 ......#~~~~~~~~~~########+
+    16 .......##################+
+    17 ##..............#########+
+    18 ##.....N........#########+
+    19 ############....#########+
+    20 .###########....#########+
+    21 .#######D###..@N#########+
+    22 ~~~#......##....#########+
+    23 ~~~#......####.##########+
+    24 #~~#......##....#.#######+
+    25 #~~###.#..####.##.#######+
+    26 #~~~~~~#..##....#.#######+
+    27 #~~~~~~#######.##..######+
+    28 #~~~~~~####........######+
+    29 #~~~~~~####........######+
+    30 ~~~~~~~~~...........#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 21) COOLTRAINER_M TRAINER sight 3
+    (12, 18) CHANNELER TRAINER sight 1
+    (8, 9) COOLTRAINER_M TRAINER sight 3
+    (11, 6) RS_MAY
+    (24, 10) ITEM_BALL
+    (4, 20) ITEM_BALL
+  doors/warps: (17,31)->MT_SILVER_1F; (11,5)->MT_SILVER_3F; (13,21)->MT_SILVER_ITEM_ROOMS; (23,3)->MT_SILVER_ITEM_ROOMS
+  signs/hidden: (14,31)
+  text: Do you remember the day BLUE’s EEVEE evolved? / I rebuilt that team, all six of them, right down to JOLTEON!
+[MtSilver_2F (19,21) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:44:31Z took 1.93s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 138162
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 305/305 
+    foe: SANDSLASH lv83 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 305/305 
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 344/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_2F (19,21) facing UP; battle]
+
+### 2026-12-23T08:44:38Z took 5.35s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  SANDSLASH♂
+  TYPHLOSION, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe SANDSLASH’s ATTACK!
+  Foe SANDSLASH used SLASH!
+  A critical hit!
+  -> menu; out now: GYARADOS 255/334
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe SANDSLASH fainted! /
+  TYPHLOSION gained 1449 EXP. Points! /
+  GYARADOS gained 1449 EXP. Points! /
+  COOLTRAINER GARY is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (19,21) facing UP; battle]
+
+### 2026-12-23T08:44:44Z took 5.33s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  SANDSLASH♂
+  GYARADOS, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  COOLTRAINER GARY sent out ALAKAZAM!
+  ALAKAZAM♂
+  -> menu; out now: PILOSWINE 344/344
+> auto 1
+  Foe ALAKAZAM used CALM MIND!
+  Foe ALAKAZAM’s SP. ATK rose!
+  Foe ALAKAZAM’s SP. DEF rose!
+  PILOSWINE used EARTHQUAKE!
+  Foe ALAKAZAM fainted! /
+  PILOSWINE gained 3348 EXP. Points! /
+  COOLTRAINER GARY is about to use JOLTEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (19,21) facing UP; battle]
+
+### 2026-12-23T08:44:49Z took 3.62s
+$ fight 1
+> fight 1
+  Foe JOLTEON used SHADOW BALL!
+  PILOSWINE used EARTHQUAKE!
+  It’s super effective!
+  Foe JOLTEON fainted! /
+  PILOSWINE gained 3714 EXP. Points! /
+  COOLTRAINER GARY is about to use EXEGGUTOR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (19,21) facing UP; battle]
+
+### 2026-12-23T08:44:54Z took 3.40s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  JOLTEON♂
+  PILOSWINE, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  COOLTRAINER GARY sent out EXEGGUTOR!
+  EXEGGUTOR♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 305/305
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe EXEGGUTOR fainted! /
+  TYPHLOSION gained 3861 EXP. Points! /
+  COOLTRAINER GARY is about to use CLOYSTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (19,21) facing UP; battle]
+
+### 2026-12-23T08:44:58Z took 3.22s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  EXEGGUTOR♂
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  COOLTRAINER GARY sent out CLOYSTER!
+  CLOYSTER♂
+  -> menu; out now: AMPHAROS 325/325
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe CLOYSTER fainted! /
+  AMPHAROS gained 3784 EXP. Points! /
+  COOLTRAINER GARY is about to use NINETALES. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (19,21) facing UP; battle]
+
+### 2026-12-23T08:45:05Z took 5.77s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  CLOYSTER♂
+  AMPHAROS, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  COOLTRAINER GARY sent out NINETALES!
+  NINETALES♀
+  GYARADOS’s INTIMIDATE cuts Foe NINETALES’s ATTACK!
+  -> menu; out now: GYARADOS 255/334
+> auto 3
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe NINETALES used FLAMETHROWER!
+  It’s not very effective…
+  -> menu; you GYARADOS 223/334 , foe: NINETALES lv86 HP bar 8/48 
+  GYARADOS used SURF!
+  It’s super effective!
+  Foe NINETALES fainted! /
+  GYARADOS gained 3279 EXP. Points! /
+  Player defeated COOLTRAINER GARY! /
+  They were stronger when he had them!
+  DEBUG got ¥3168 for winning! /
+  -> battle over
+[MtSilver_2F (19,21) facing UP; free to move]
+
+### 2026-12-23T08:45:11Z took 3.80s
+$ travel 4 20 | press A | text 30 | travel 13 21 | look
+> travel 4 20
+  at (5,20), facing LEFT toward (4,20) (press A to talk or read)
+> press A
+  frame=155117
+> text 30
+  "DEBUG found one PP UP!"
+  "DEBUG put the PP UP in the ITEMS POCKET."
+  -> free to move
+> travel 13 21
+  went through a door or stairs: now in MtSilver_ItemRooms (13,3)
+> look
+  MtSilver_ItemRooms (13,3) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +####............####+
+     3 +####..N......@..####+
+     4 +####################+
+     5 +####################+
+     6 +####################+
+     7 +####################+
+     8 +####################+
+     9 +####################+
+    10 +####..............##+
+    11 +####...........N..##+
+    12 +####....############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) ITEM_BALL
+    (15, 11) ITEM_BALL
+  doors/warps: (13,3)->MT_SILVER_2F; (7,15)->MT_SILVER_2F
+[MtSilver_ItemRooms (13,3) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:15Z took 2.49s
+$ frames 120 | travel 6 3 | press A | text 30 | travel 13 3 | look
+> frames 120
+  frame=156271
+> travel 6 3
+  at (7,3), facing LEFT toward (6,3) (press A to talk or read)
+> press A
+  frame=156352
+> text 30
+  "DEBUG found one MAX REVIVE!"
+  "DEBUG put the MAX REVIVE in the ITEMS POCKET."
+  -> free to move
+> travel 13 3
+  ran from LARVITAR lv60: -> battle over
+  went through (walking DOWN): now in MtSilver_2F (13,22)
+> look
+  MtSilver_2F (13,22) facing DOWN; script or conversation running (use text)
+        0         1         2       
+        0123456789012345678901234567
+    13 +#####..###~~~~####~~~~######
+    14 +#####...####~~~~~~~~~~######
+    15 +#####......#~~~~~~~~~~######
+    16 +#####.......################
+    17 +#######..............#######
+    18 +#######.....N........#######
+    19 +#################....#######
+    20 +####..###########....#######
+    21 +#####.#######D###...N#######
+    22 +####~~~~#....@.##....#######
+    23 +####~~~~#......####.########
+    24 +######~~#......##....#.#####
+    25 +######~~###.#..####.##.#####
+    26 +######~~~~~~#..##....#.#####
+    27 +######~~~~~~#######.##..####
+    28 +######~~~~~~####........####
+    29 +######~~~~~~####........####
+    30 +####~~~~~~~~~~...........###
+    31 +####~~~~~~~~~~S..D.......###
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 21) COOLTRAINER_M TRAINER sight 3
+    (12, 18) CHANNELER TRAINER sight 1
+    (8, 9) COOLTRAINER_M TRAINER sight 3
+    (11, 6) RS_MAY
+    (24, 10) ITEM_BALL
+  doors/warps: (17,31)->MT_SILVER_1F; (11,5)->MT_SILVER_3F; (13,21)->MT_SILVER_ITEM_ROOMS; (23,3)->MT_SILVER_ITEM_ROOMS
+  signs/hidden: (14,31)
+  text: DEBUG put the MAX REVIVE in the ITEMS POCKET.
+[MtSilver_2F (13,22) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:45:23Z took 6.03s
+$ text 30 | travel 24 10 | press A | text 30 | look
+> text 30
+  "DEBUG put the MAX REVIVE in the ITEMS POCKET."
+  -> free to move
+> travel 24 10
+  ran from QUAGSIRE lv67: -> battle over
+  ran from GOLBAT lv70: -> battle over
+  ran from GOLDUCK lv70: -> battle over
+  stopped at (12, 17): a script or conversation started (use text): The mountain… whispers… It knows… your name…
+> press A
+  frame=161148
+> text 30
+  "The mountain… whispers… It knows… your name…"
+  -> a menu or scene opened (look at a shot)
+> look
+  MtSilver_2F (12,17) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1         2      
+        012345678901234567890123456
+     8 +#####.........####~~~~#..##
+     9 +#####...N.....####~~~~#..##
+    10 +#####.........####~~~~#.N##
+    11 +#####..####.######~~~~#####
+    12 +#####..###~~~~####~~~~#####
+    13 +#####..###~~~~####~~~~#####
+    14 +#####...####~~~~~~~~~~#####
+    15 +#####......#~~~~~~~~~~#####
+    16 +#####.......###############
+    17 +#######.....@........######
+    18 +#######.....N........######
+    19 +#################....######
+    20 +####..###########....######
+    21 +#####.#######D###...N######
+    22 +####~~~~#......##....######
+    23 +####~~~~#......####.#######
+    24 +######~~#......##....#.####
+    25 +######~~###.#..####.##.####
+    26 +######~~~~~~#..##....#.####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 21) COOLTRAINER_M TRAINER sight 3
+    (12, 18) CHANNELER TRAINER sight 1
+    (8, 9) COOLTRAINER_M TRAINER sight 3
+    (11, 6) RS_MAY
+    (24, 10) ITEM_BALL
+  doors/warps: (17,31)->MT_SILVER_1F; (11,5)->MT_SILVER_3F; (13,21)->MT_SILVER_ITEM_ROOMS; (23,3)->MT_SILVER_ITEM_ROOMS
+  signs/hidden: (14,31)
+  text: The mountain… whispers… It knows… your name…
+[MtSilver_2F (12,17) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:45:26Z took 2.02s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 162260
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 305/305 
+    foe: MISDREAVUS lv85 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 305/305 
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 223/334 
+    party 4: PILOSWINE lv95 309/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_2F (12,17) facing LEFT; battle]
+
+### 2026-12-23T08:45:31Z took 4.03s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe MISDREAVUS was burned!
+  Foe MISDREAVUS used CONFUSE RAY!
+  TYPHLOSION became confused!
+  Foe MISDREAVUS is hurt by its burn!
+  Foe MISDREAVUS fainted! /
+  TYPHLOSION gained nted! /
+  TYPHLOSION gained 2677 EXP. Points! /
+  CHANNELER YSOLDE is about to use DUSCLOPS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (12,17) facing LEFT; battle]
+
+### 2026-12-23T08:45:37Z took 4.71s
+$ fight 2 | b
+> fight 2
+  TYPHLOSION is confused!
+  It hurt itself in its confusion!
+  Foe DUSCLOPS used CURSE!
+  Foe DUSCLOPS cut its own HP and laid a CURSE on TYPHLOSION!
+  TYPHLOSION is afflicted by the CURSE!
+  Foe DUSCLOPS’s LEFTOVERS restored its HP a little!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 201/305 , foe: DUSCLOPS lv86 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 201/305 
+    foe: DUSCLOPS lv86 HP bar 26/48 
+      move 1: FLAMETHROWER FIRE pp 13 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 201/305 
+    party 2: AMPHAROS lv95 325/325 
+    party 3: GYARADOS lv95 223/334 
+    party 4: PILOSWINE lv95 309/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_2F (12,17) facing LEFT; battle]
+
+### 2026-12-23T08:45:49Z took 9.80s
+$ switch GYARADOS | auto 3
+> switch GYARADOS
+  DUSCLOPS♀
+  TYPHLOSION, OK! Come back!
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe DUSCLOPS’s ATTACK!
+  Foe DUSCLOPS used SHADOW PUNCH!
+  Foe DUSCLOPS’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 196/334
+> auto 3
+  GYARADOS used SURF!
+  Foe DUSCLOPS used CONFUSE RAY!
+  GYARADOS became confused!
+  Foe DUSCLOPS’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 196/334 , foe: DUSCLOPS lv86 HP bar 15/48 
+  GYARADOS is confused!
+  It hurt itself in its confusion!
+  Foe DUSCLOPS used SHADOW PUNCH!
+  Foe DUSCLOPS’s LEFTOVERS restored its HP a little!
+  -> menu; you GYARADOS 122/334 , foe: DUSCLOPS lv86 HP bar 17/48 
+  GYARADOS snapped out of confusion!
+  GYARADOS used SURF!
+  Foe DUSCLOPS fainted! /
+  TYPHLOSION gained 1648 EXP. Points! /
+  GYARADOS gained 1648 EXP. Points! /
+  CHANNELER YSOLDE is about to use BANETTE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (12,17) facing LEFT; battle]
+
+### 2026-12-23T08:45:55Z took 4.97s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  DUSCLOPS♀
+  GYARADOS, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  CHANNELER YSOLDE sent out BANETTE!
+  BANETTE♀
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 325/325
+> auto 1
+  AMPHAROS used THUNDERBOLT!
+  Foe BANETTE fainted! /
+  AMPHAROS gained 3336 EXP. Points! /
+  AMPHAROS♂
+  AMPHAROS grew to LV. 96! /
+  CHANNELER YSOLDE is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (12,17) facing LEFT; battle]
+
+### 2026-12-23T08:46:04Z took 7.28s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  BANETTE♀
+  AMPHAROS, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  CHANNELER YSOLDE sent out GENGAR!
+  GENGAR♀
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 309/344
+> auto 1
+  Foe GENGAR used HYPNOSIS!
+  PILOSWINE fell asleep!
+  PILOSWINE is fast asleep.
+  -> menu; you PILOSWINE 309/344 SLP, foe: GENGAR lv88 HP bar 48/48 
+  Foe GENGAR used DREAM EATER!
+  PILOSWINE’s dream was eaten!
+  PILOSWINE is fast asleep.
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 216/344 SLP, foe: GENGAR lv88 HP bar 48/48 
+  Foe GENGAR used DREAM EATER!
+  PILOSWINE’s dream was eaten!
+  PILOSWINE woke up!
+  PILOSWINE used EARTHQUAKE!
+  Foe GENGAR makes GROUND moves miss with LEVITATE!
+  -> menu; you PILOSWINE 121/344 , foe: GENGAR lv88 HP bar 48/48 
+  -> stopped: observed immunity or failed move
+[MtSilver_2F (12,17) facing LEFT; battle]
+
+### 2026-12-23T08:46:13Z took 8.25s
+$ switch NOCTOWL | auto 1
+> switch NOCTOWL
+  GENGAR♀
+  PILOSWINE, that’s enough! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  Foe GENGAR used HYPNOSIS!
+  NOCTOWL stayed awake using its INSOMNIA!
+  What will NOCTOWL do?
+  -> menu; out now: NOCTOWL 344/344
+> auto 1
+  Foe GENGAR used THUNDERBOLT!
+  It’s super effective!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  What will NOCTOWL do?
+  -> menu; you NOCTOWL 210/344 , foe: GENGAR lv88 HP bar 6/48 
+  Foe GENGAR used THUNDERBOLT!
+  It’s super effective!
+  NOCTOWL used PSYCHIC!
+  It’s super effective!
+  Foe GENGAR fainted! /
+  PILOSWINE gained 1791 EXP. Points! /
+  NOCTOWL gained 1791 EXP. Points! /
+  Player defeated CHANNELER YSOLDE! /
+  The whispers… have stopped…
+  DEBUG got ¥2816 for winning! /
+  -> battle over
+[MtSilver_2F (12,17) facing LEFT; free to move]
+
+### 2026-12-23T08:46:22Z took 7.56s
+$ travel 24 10 | press A | text 30 | travel 23 3 | frames 120 | look
+> travel 24 10
+  ran from GOLDUCK lv70: -> battle over
+  ran from PARASECT lv68: -> battle over
+  at (23,10), facing RIGHT toward (24,10) (press A to talk or read)
+> press A
+  frame=186694
+> text 30
+  "DEBUG found one CALCIUM!"
+  "DEBUG put the CALCIUM in the ITEMS POCKET."
+  -> free to move
+> travel 23 3
+  ran from GOLDUCK lv70: -> battle over
+  went through a door or stairs: now in MtSilver_ItemRooms (7,15)
+> frames 120
+  frame=188049
+> look
+  MtSilver_ItemRooms (7,15) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     6 +####################+
+     7 +####################+
+     8 +####################+
+     9 +####################+
+    10 +####..............##+
+    11 +####...........N..##+
+    12 +####....############+
+    13 +####....############+
+    14 +####....############+
+    15 +####...@############+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 11) ITEM_BALL
+  doors/warps: (13,3)->MT_SILVER_2F; (7,15)->MT_SILVER_2F
+[MtSilver_ItemRooms (7,15) facing UP; free to move]
+
+### 2026-12-23T08:46:27Z took 2.90s
+$ travel 15 11 | press A | text 30 | travel 7 15 | frames 120 | state
+> travel 15 11
+  at (14,11), facing RIGHT toward (15,11) (press A to talk or read)
+> press A
+  frame=188162
+> text 30
+  "DEBUG found one FULL RESTORE!"
+  "DEBUG put the FULL RESTORE in the ITEMS POCKET."
+  -> free to move
+> travel 7 15
+  ran from GOLDUCK lv70: -> battle over
+  went through (walking DOWN): now in MtSilver_2F (23,4)
+> frames 120
+  frame=189603
+> state
+  frame 189603  overworld
+  map MtSilver_2F (44.111)  x 23 y 4  money 76936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 96  hp 201/305     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 96  hp 328/328     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 122/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 95  hp 121/344     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 287/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 76/344      PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+[MtSilver_2F (23,4) facing DOWN; free to move]
+
+### 2026-12-23T08:46:41Z took 11.40s
+$ use HYPER_POTION TYPHLOSION | use HYPER_POTION GYARADOS | use HYPER_POTION GYARADOS | use HYPER_POTION PILOSWINE | use HYPER_POTION NOCTOWL | use HYPER_POTION NOCTOWL | save
+> use HYPER_POTION TYPHLOSION
+  chose party member 1: TYPHLOSION lv96
+  -> now TYPHLOSION 305/305
+> use HYPER_POTION GYARADOS
+  chose party member 3: GYARADOS lv95
+  -> now GYARADOS 322/334
+> use HYPER_POTION GYARADOS
+  chose party member 3: GYARADOS lv95
+  -> now GYARADOS 334/334
+> use HYPER_POTION PILOSWINE
+  chose party member 4: PILOSWINE lv95
+  -> now PILOSWINE 321/344
+> use HYPER_POTION NOCTOWL
+  chose party member 6: NOCTOWL lv95
+  -> now NOCTOWL 276/344
+> use HYPER_POTION NOCTOWL
+  chose party member 6: NOCTOWL lv95
+  -> now NOCTOWL 344/344
+> save
+  saved
+[MtSilver_2F (23,4) facing DOWN; free to move]
+
+### 2026-12-23T08:46:44Z took 3.20s
+$ travel 11 6 | look
+> travel 11 6
+  ran from DONPHAN lv69: -> battle over
+  stopped at (11, 7): a script or conversation started (use text): GYARADOS used SURF!
+> look
+  MtSilver_2F (11,7) facing UP; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+    -1 +++++++++++++++++++++++++++
+     0 +##########################
+     1 +##########################
+     2 +##########################
+     3 +#######################D##
+     4 +###################......#
+     5 +###########D#######......#
+     6 +#########..N..#####......#
+     7 +#########..@..#######.#..#
+     8 +#####.........####~~~~#..#
+     9 +#####...N.....####~~~~#..#
+    10 +#####.........####~~~~#..#
+    11 +#####..####.######~~~~####
+    12 +#####..###~~~~####~~~~####
+    13 +#####..###~~~~####~~~~####
+    14 +#####...####~~~~~~~~~~####
+    15 +#####......#~~~~~~~~~~####
+    16 +#####.......##############
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 21) COOLTRAINER_M TRAINER sight 3
+    (12, 18) CHANNELER TRAINER sight 1
+    (8, 9) COOLTRAINER_M TRAINER sight 3
+    (11, 6) RS_MAY
+  doors/warps: (17,31)->MT_SILVER_1F; (11,5)->MT_SILVER_3F; (13,21)->MT_SILVER_ITEM_ROOMS; (23,3)->MT_SILVER_ITEM_ROOMS
+  signs/hidden: (14,31)
+  text: MAY: DEBUG! I knew it! I told BRENDAN you’d be here by tonight! / I had a speech ready and everything. Now I’ve forgotten it! / Oh, well. BLUE beat me, you beat me, and I’m tired of it. / Nobody goes through this door until I’ve had my rematch!
+[MtSilver_2F (11,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:46:49Z took 3.79s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "MAY: DEBUG! I knew it! I told BRENDAN you’d be here by tonight! / I had a speech ready and everything. Now I’ve forgotten it! / Oh, well. BLUE beat me, you beat me, and I’m tired of it. / Nobody goes through this door until I’ve had my rematch!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 201813
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 305/305 
+    foe: BRELOOM lv87 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 13 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 305/305 
+    party 2: AMPHAROS lv96 328/328 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 321/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:46:53Z took 2.70s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  A critical hit!
+  It’s super effective!
+  Foe BRELOOM fainted! /
+  TYPHLOSION gained 3075 EXP. Points! /
+  PKMN TRAINER MAY is about to use METAGROSS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:46:58Z took 3.38s
+$ fight 1 | b
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe METAGROSS used AGILITY!
+  Foe METAGROSS’s SPEED sharply rose!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 305/305 , foe: METAGROSS lv92 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 305/305 
+    foe: METAGROSS lv92 HP bar 3/48 
+      move 1: FLAMETHROWER FIRE pp 11 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 305/305 
+    party 2: AMPHAROS lv96 328/328 
+    party 3: GYARADOS lv95 334/334 
+    party 4: PILOSWINE lv95 321/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 344/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:05Z took 6.45s
+$ auto 1
+> auto 1
+  PKMN TRAINER MAY used FULL RESTORE!
+  Foe METAGROSS’s FULL RESTORE restored health!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 305/305 , foe: METAGROSS lv92 HP bar 3/48 
+  Foe METAGROSS used EARTHQUAKE!
+  It’s super effective!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe METAGROSS fainted! /
+  TYPHLOSION gained 4140 EXP. Points! /
+  PKMN TRAINER MAY is about to use MILOTIC. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:14Z took 7.53s
+$ switch AMPHAROS | auto 1
+> switch AMPHAROS
+  METAGROSS
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♂
+  PKMN TRAINER MAY sent out MILOTIC!
+  MILOTIC♀
+  -> menu; out now: AMPHAROS 328/328
+> auto 1
+  Foe MILOTIC used SURF!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe MILOTIC’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 238/328 , foe: MILOTIC lv89 HP bar 15/48 
+  Foe MILOTIC used SURF!
+  AMPHAROS used THUNDERBOLT!
+  It’s super effective!
+  Foe MILOTIC fainted! /
+  AMPHAROS gained 4062 EXP. Points! /
+  PKMN TRAINER MAY is about to use SALAMENCE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:23Z took 7.32s
+$ switch GYARADOS | auto 2
+> switch GYARADOS
+  MILOTIC♀
+  AMPHAROS, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♀
+  PKMN TRAINER MAY sent out SALAMENCE!
+  SALAMENCE♀
+  GYARADOS’s INTIMIDATE cuts Foe SALAMENCE’s ATTACK!
+  Foe SALAMENCE’s INTIMIDATE cuts GYARADOS’s ATTACK!
+  -> menu; out now: GYARADOS 334/334
+> auto 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe SALAMENCE used DRAGON CLAW!
+  -> menu; you GYARADOS 250/334 , foe: SALAMENCE lv90 HP bar 13/48 
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Foe SALAMENCE fainted! /
+  GYARADOS gained 4203 EXP. Points! /
+  PKMN TRAINER MAY is about to use SWAMPERT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:32Z took 6.20s
+$ switch NOCTOWL | auto 1
+> switch NOCTOWL
+  SALAMENCE♀
+  GYARADOS, good! Come back!
+  Go! NOCTOWL!
+  NOCTOWL♂
+  PKMN TRAINER MAY sent out SWAMPERT!
+  SWAMPERT♂
+  -> menu; out now: NOCTOWL 344/344
+> auto 1
+  NOCTOWL used PSYCHIC!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you NOCTOWL 200/344 , foe: SWAMPERT lv91 HP bar 38/48 
+  NOCTOWL used PSYCHIC!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you NOCTOWL 61/344 , foe: SWAMPERT lv91 HP bar 29/48 
+  -> stopped: NOCTOWL is at 61/344 (at or below 25%)
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:38Z took 2.76s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  SWAMPERT♂
+  NOCTOWL, that’s enough! Come back!
+  Do it! PILOSWINE!
+  PILOSWINE♂
+  Foe SWAMPERT used SURF!
+  It’s super effective!
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 73/344
+> auto 1
+  -> stopped: PILOSWINE is at 73/344 (at or below 25%)
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:47Z took 6.96s
+$ switch GYARADOS | auto 2
+> switch GYARADOS
+  SWAMPERT♂
+  PILOSWINE, that’s enough! Come back!
+  Do it! GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe SWAMPERT’s ATTACK!
+  Foe SWAMPERT used SURF!
+  It’s not very effective…
+  -> menu; out now: GYARADOS 208/334
+> auto 2
+  GYARADOS used ICE BEAM!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 128/334 , foe: SWAMPERT lv91 HP bar 21/48 
+  GYARADOS used ICE BEAM!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 48/334 , foe: SWAMPERT lv91 HP bar 13/48 
+  -> stopped: GYARADOS is at 48/334 (at or below 25%)
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:52Z took 2.32s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  SWAMPERT♂
+  GYARADOS, OK! Come back!
+  Go for it, TYPHLOSION!
+  TYPHLOSION♂
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 55/305
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv96 hp 55/305 
+    foe: SWAMPERT lv91 HP bar 13/48 
+      move 1: FLAMETHROWER FIRE pp 9 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 55/305 
+    party 2: AMPHAROS lv96 159/328 
+    party 3: GYARADOS lv95 48/334 
+    party 4: PILOSWINE lv95 73/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 61/344 
+    last text: What will TYPHLOSION do?
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:47:57Z took 2.69s
+$ fight 2 | b
+> fight 2
+  TYPHLOSION used EARTHQUAKE!
+  Foe SWAMPERT used EARTHQUAKE!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv96 hp 0/305 
+    foe: SWAMPERT lv91 HP bar 3/48 
+      move 1: FLAMETHROWER FIRE pp 9 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: GYARADOS lv95 48/334 
+    party 3: AMPHAROS lv96 159/328 
+    party 4: NOCTOWL lv95 61/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: PILOSWINE lv95 73/344 
+    last text: 
+[MtSilver_2F (11,7) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:48:01Z took 2.90s
+$ switch SUDOWOODO | fight 2 | b
+> switch SUDOWOODO
+  SWAMPERT♂
+  Your foe’s weak! Get ’em, SUDOWOODO!
+  SUDOWOODO♂
+  -> menu; out now: SUDOWOODO 287/287
+> fight 2
+  PKMN TRAINER MAY used FULL RESTORE!
+  Foe SWAMPERT’s FULL RESTORE restored health!
+  SUDOWOODO used STRENGTH!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 287/287 , foe: SWAMPERT lv91 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv95 hp 287/287 
+    foe: SWAMPERT lv91 HP bar 37/48 
+      move 1: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv96 159/328 
+    party 3: GYARADOS lv95 48/334 
+    party 4: PILOSWINE lv95 73/344 
+    party 5: SUDOWOODO lv95 287/287 
+    party 6: NOCTOWL lv95 61/344 
+    last text: What will SUDOWOODO do?
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:48:07Z took 3.44s
+$ fight 2 | b
+> fight 2
+  Foe SWAMPERT used SURF!
+  It’s super effective!
+  SUDOWOODO used STRENGTH!
+  A critical hit!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 25/287 , foe: SWAMPERT lv91 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: SUDOWOODO lv95 hp 25/287 
+    foe: SWAMPERT lv91 HP bar 17/48 
+      move 1: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: TYPHLOSION lv96 0/305 FNT
+    party 2: AMPHAROS lv96 159/328 
+    party 3: GYARADOS lv95 48/334 
+    party 4: PILOSWINE lv95 73/344 
+    party 5: SUDOWOODO lv95 25/287 
+    party 6: NOCTOWL lv95 61/344 
+    last text: What will SUDOWOODO do?
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:48:13Z took 3.15s
+$ use FULL_RESTORE GYARADOS | b
+> use FULL_RESTORE GYARADOS
+  chose party member 2: GYARADOS lv95
+  Foe SWAMPERT used EARTHQUAKE!
+  It’s super effective!
+  SUDOWOODO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUDOWOODO lv95 hp 0/287 
+    foe: SWAMPERT lv91 HP bar 17/48 
+      move 1: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: SUDOWOODO lv95 0/287 FNT
+    party 2: GYARADOS lv95 334/334 
+    party 3: AMPHAROS lv96 159/328 
+    party 4: NOCTOWL lv95 61/344 
+    party 5: TYPHLOSION lv96 0/305 FNT
+    party 6: PILOSWINE lv95 73/344 
+    last text: 
+[MtSilver_2F (11,7) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:48:21Z took 6.93s
+$ switch GYARADOS | auto 2
+> switch GYARADOS
+  SWAMPERT♂
+  Go for it, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe SWAMPERT’s ATTACK!
+  -> menu; out now: GYARADOS 334/334
+> auto 2
+  GYARADOS used ICE BEAM!
+  Foe SWAMPERT used ROCK SLIDE!
+  It’s super effective!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 269/334 , foe: SWAMPERT lv91 HP bar 10/48 
+  GYARADOS used ICE BEAM!
+  Foe SWAMPERT was frozen solid!
+  Foe SWAMPERT is frozen solid!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 269/334 , foe: SWAMPERT lv91 HP bar 2/48 FRZ
+  GYARADOS used ICE BEAM!
+  Foe SWAMPERT fainted! /
+  GYARADOS gained 1365 EXP. Points! /
+  PILOSWINE gained 1365 EXP. Points! /
+  NOCTOWL gained 1365 EXP. Points! /
+  PKMN TRAINER MAY is about to use MAGNETON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:48:25Z took 1.76s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  SWAMPERT♂
+  GYARADOS, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  PKMN TRAINER MAY sent out MAGNETON!
+  MAGNETON
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 73/344
+> auto 1
+  -> stopped: PILOSWINE is at 73/344 (at or below 25%)
+[MtSilver_2F (11,7) facing UP; battle]
+
+### 2026-12-23T08:48:28Z took 2.05s
+$ fight 1
+> fight 1
+  Foe MAGNETON used TRI ATTACK!
+  A critical hit!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[MtSilver_2F (11,7) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:48:34Z took 3.19s
+$ switch AMPHAROS | use REVIVE TYPHLOSION | b
+> switch AMPHAROS
+  MAGNETON
+  Go! AMPHAROS!
+  AMPHAROS♂
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 159/328
+> use REVIVE TYPHLOSION
+  chose party member 5: TYPHLOSION lv96
+  Foe MAGNETON used THUNDER WAVE!
+  AMPHAROS is paralyzed! It may be unable to move!
+  What will AMPHAROS do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv96 hp 159/328 PAR
+    foe: MAGNETON lv88 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 11 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+    party 1: TYPHLOSION lv96 152/305 
+    party 2: AMPHAROS lv96 159/328 PAR
+    party 3: GYARADOS lv95 269/334 
+    party 4: PILOSWINE lv95 0/344 FNT
+    party 5: SUDOWOODO lv95 0/287 FNT
+    party 6: NOCTOWL lv95 61/344 
+    last text: What will AMPHAROS do?
+[MtSilver_2F (11,7) facing UP; battle]
+
