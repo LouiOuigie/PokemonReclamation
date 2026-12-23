@@ -79,5 +79,11 @@ Prior knowledge of this game's story: nothing
 - [77m] Trained on Route 34/35; Bellsprout -> WEEPINBELL L21, Quilava L25.
 - [78m] LOSS 2 vs WHITNEY (Miltank L24: Stomp ~35-48 dmg, Attract; Sleep Powder works but Vine Whip only ~7/48). Do NOT risk a 3rd without a real change (Disable Stomp, or a Fighting type).
 - [80m] EGG hatched into TOGEPI. [81m] Lady^W Trader on Dept Store 5F (no other clue) offers MAKUHITA for ABRA; caught ABRA on Route 34 grass (~1 in 15) and traded it: MAKUHITA "MUSCLE" L18 (Arm Thrust, Vital Throw, Sitrus Berry). Gym guy said use fighting types.
+- [85m] LOSS 3 in a row vs WHITNEY -> PAUSED per rule. Very close: her Miltank was at ~23/48 (bar units) when Muscle fainted to Rollout. Game left on the white-out text in Goldenrod PC. No reset, not saved after the loss.
+
+### Handoff (end of Part 6)
+- State: Goldenrod Pokemon Center, party healed, 2 badges (Johto). WHITNEY not beaten. Money 4104. Bag: 2 Super Potions, 1 Awakening, 9 Poke Balls, TM47, HM01. Last in-game save: in this PC just BEFORE the third attempt (money/potions there are higher).
+- Party: QUILAVA 26 (starter; Ember/Aerial Ace), WEEPINBELL 22 (Cut, Sleep Powder; holds Exp. Share), DROWZEE 19 (Hypnosis/Disable), MAKUHITA "MUSCLE" 18 (anti-Miltank; its Sitrus Berry is used up), TOGEPI 5 (hatched today, Metronome, untrained).
+- Would do next (supervisor permitting): level MUSCLE to ~22-23 (Exp. Share) and get Quilava ~30, buy 8+ Super Potions and 2-3 Revives (grind first for money: trainers are mostly used up on R34/R35; R35 bug catcher at (18,7) untouched). In the fight: Quilava on Clefairy; Weepinbell Sleep Powder on Miltank; switch Muscle in while it sleeps; heal before Stomp can KO (~39-55 dmg); Rollout doubles each turn.
 - Harness: in battle `use POTION DROWZEE` says "no party screen opened" (did it by presses).
 - Harness bug: `auto 1` with Vine Whip Disabled loops 60 turns re-selecting it (use `fight N` with another move).

@@ -7986,3 +7986,1441 @@ $ walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | 
     last text: What will GEODUDE do?
 [DarkCave_VioletEntrance (2,14) facing DOWN; battle]
 
+### 2026-12-23T03:02:49Z took 2.66s
+$ switch PIDGEY | auto 3 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | wait battle-menu 1500 | b
+> switch PIDGEY
+  ZUBAT♀
+  GEODUDE, that’s enough! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  Wild ZUBAT used LEECH LIFE!
+  It’s not very effective…
+  PIDGEY had its energy drained!
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 32/33
+> auto 3
+  PIDGEY used GUST!
+  Wild ZUBAT fainted! /
+  GEODUDE gained 15 EXP. Points! /
+  PIDGEY gained 15 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 14! /
+  -> battle over
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 296631
+> b
+  WILD battle; battle
+    you: GEODUDE lv9 hp 10/27 
+    foe: ZUBAT lv6 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 12 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv9 10/27 
+    party 2: CHIKORITA lv9 24/29 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,15) facing UP; battle]
+
+### 2026-12-23T03:02:53Z took 1.12s
+$ auto 1 | state
+> auto 1
+  GEODUDE used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 8/27 , foe: ZUBAT lv6 HP bar 34/48 
+  GEODUDE used TACKLE!
+  Wild ZUBAT used ASTONISH!
+  -> menu; you GEODUDE 6/27 , foe: ZUBAT lv6 HP bar 17/48 
+  -> stopped: GEODUDE is at 6/27 (at or below 25%)
+> state
+  frame 297641  not in the overworld (menu, battle or script screen)
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GEODUDE      lv  9  hp 6/27        TACKLE, DEFENSE_CURL, MUD_SPORT
+    CHIKORITA    lv  9  hp 24/29       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 34/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[DarkCave_VioletEntrance (2,15) facing UP; battle]
+
+### 2026-12-23T03:02:55Z took 0.56s
+$ use POTION GEODUDE | shot
+> use POTION GEODUDE
+  POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994975095.png
+[DarkCave_VioletEntrance (2,15) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:58Z took 1.98s
+$ press A | frames 150 | press A | frames 200 | press A | frames 600 | auto 1 | state
+> press A
+  frame=298023
+> frames 150
+  frame=298173
+> press A
+  frame=298189
+> frames 200
+  frame=298389
+> press A
+  frame=298405
+> frames 600
+  frame=299005
+> auto 1
+  GEODUDE used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  -> menu; you GEODUDE 22/27 , foe: ZUBAT lv6 HP bar 4/48 
+  GEODUDE used TACKLE!
+  Wild ZUBAT fainted! /
+  GEODUDE gained 46 EXP. Points! /
+  -> battle over
+> state
+  frame 300145  overworld
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GEODUDE      lv  9  hp 22/27       TACKLE, DEFENSE_CURL, MUD_SPORT
+    CHIKORITA    lv  9  hp 24/29       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 34/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[DarkCave_VioletEntrance (2,15) facing UP; free to move]
+
+### 2026-12-23T03:03:02Z took 0.98s
+$ walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | wait battle-menu 1500 | b
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 300937
+> b
+  WILD battle; battle
+    you: GEODUDE lv9 hp 22/27 
+    foe: GEODUDE lv6 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 8 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv9 22/27 
+    party 2: CHIKORITA lv9 24/29 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,14) facing UP; battle]
+
+### 2026-12-23T03:03:07Z took 3.00s
+$ switch CHIKORITA | auto 3 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | wait battle-menu 1500 | b
+> switch CHIKORITA
+  GEODUDE♀
+  GEODUDE, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Wild GEODUDE used MUD SPORT!
+  Electricity’s power was weakened!
+  -> menu; out now: CHIKORITA 24/29
+> auto 3
+  CHIKORITA used RAZOR LEAF!
+  It’s super effective!
+  Wild GEODUDE fainted! /
+  GEODUDE gained 36 EXP. Points! /
+  GEODUDE grew to LV. 10! /
+  CHIKORITA gained 36 EXP. Points! /
+  CHIKORITA♂
+  CHIKORITA grew to LV. 10! /
+  -> battle over
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 304257
+> b
+  WILD battle; battle
+    you: GEODUDE lv10 hp 23/28 
+    foe: ZUBAT lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 8 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv10 23/28 
+    party 2: CHIKORITA lv10 26/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,15) facing UP; battle]
+
+### 2026-12-23T03:03:10Z took 1.29s
+$ auto 1 | state
+> auto 1
+  GEODUDE used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  -> menu; you GEODUDE 21/28 , foe: ZUBAT lv5 HP bar 17/48 
+  GEODUDE used TACKLE!
+  Wild ZUBAT fainted! /
+  GEODUDE gained 38 EXP. Points! /
+  -> battle over
+> state
+  frame 305421  overworld
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GEODUDE      lv 10  hp 21/28       TACKLE, DEFENSE_CURL, MUD_SPORT
+    CHIKORITA    lv 10  hp 26/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 34/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[DarkCave_VioletEntrance (2,15) facing UP; free to move]
+
+### 2026-12-23T03:03:13Z took 1.17s
+$ walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | wait battle-menu 1500 | b
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 306475
+> b
+  WILD battle; battle
+    you: GEODUDE lv10 hp 21/28 
+    foe: ZUBAT lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 6 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv10 21/28 
+    party 2: CHIKORITA lv10 26/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,15) facing UP; battle]
+
+### 2026-12-23T03:03:18Z took 2.34s
+$ auto 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | wait battle-menu 1500 | b
+> auto 1
+  GEODUDE used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 19/28 , foe: ZUBAT lv4 HP bar 14/48 
+  GEODUDE used TACKLE!
+  GEODUDE’s attack missed!
+  Wild ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  -> menu; you GEODUDE 17/28 , foe: ZUBAT lv4 HP bar 16/48 
+  GEODUDE used TACKLE!
+  Wild ZUBAT fainted! /
+  GEODUDE gained 30 EXP. Points! /
+  -> battle over
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 308983
+> b
+  WILD battle; battle
+    you: GEODUDE lv10 hp 17/28 
+    foe: ZUBAT lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 3 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv10 17/28 
+    party 2: CHIKORITA lv10 26/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,14) facing UP; battle]
+
+### 2026-12-23T03:03:21Z took 1.87s
+$ auto 1 | state
+> auto 1
+  GEODUDE used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  GEODUDE had its energy drained!
+  -> menu; you GEODUDE 15/28 , foe: ZUBAT lv5 HP bar 28/48 
+  GEODUDE used TACKLE!
+  Wild ZUBAT used LEECH LIFE!
+  A critical hit!
+  GEODUDE had its energy drained!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 10/28 , foe: ZUBAT lv5 HP bar 14/48 
+  GEODUDE used TACKLE!
+  A critical hit!
+  Wild ZUBAT fainted! /
+  GEODUDE gained 38 EXP. Points! /
+  -> battle over
+> state
+  frame 310951  overworld
+  map DarkCave_VioletEntrance (44.96)  x 2 y 14  money 1520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GEODUDE      lv 10  hp 10/28       TACKLE, DEFENSE_CURL, MUD_SPORT
+    CHIKORITA    lv 10  hp 26/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 34/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[DarkCave_VioletEntrance (2,14) facing UP; free to move]
+
+### 2026-12-23T03:03:24Z took 0.85s
+$ walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | wait battle-menu 1500 | b
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 311651
+> b
+  WILD battle; battle
+    you: GEODUDE lv10 hp 10/28 
+    foe: GEODUDE lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 0 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv10 10/28 
+    party 2: CHIKORITA lv10 26/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,15) facing DOWN; battle]
+
+### 2026-12-23T03:03:29Z took 2.01s
+$ switch CHIKORITA | auto 3 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | wait battle-menu 1500 | b
+> switch CHIKORITA
+  GEODUDE♂
+  GEODUDE, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Wild GEODUDE used TACKLE!
+  What will CHIKORITA do?
+  -> menu; out now: CHIKORITA 24/31
+> auto 3
+  CHIKORITA used RAZOR LEAF!
+  It’s super effective!
+  Wild GEODUDE fainted! /
+  GEODUDE gained 24 EXP. Points! /
+  CHIKORITA gained 24 EXP. Points! /
+  -> battle over
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 313739
+> b
+  WILD battle; battle
+    you: GEODUDE lv10 hp 10/28 
+    foe: GEODUDE lv4 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 0 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv10 10/28 
+    party 2: CHIKORITA lv10 24/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,14) facing UP; battle]
+
+### 2026-12-23T03:03:33Z took 2.36s
+$ switch CHIKORITA | auto 3 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | walk down 1 | walk up 1 | wait battle-menu 1500 | b
+> switch CHIKORITA
+  GEODUDE♂
+  GEODUDE, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Wild GEODUDE used TACKLE!
+  A critical hit!
+  -> menu; out now: CHIKORITA 19/31
+> auto 3
+  CHIKORITA used RAZOR LEAF!
+  It’s super effective!
+  Wild GEODUDE fainted! /
+  GEODUDE gained 24 EXP. Points! /
+  CHIKORITA gained 24 EXP. Points! /
+  -> battle over
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  at (2,14), moved 1 of 1
+> walk down 1
+  at (2,15), moved 1 of 1
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 1500
+  battle-menu at frame 315951
+> b
+  WILD battle; battle
+    you: GEODUDE lv10 hp 10/28 
+    foe: GEODUDE lv6 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 0 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+    party 1: GEODUDE lv10 10/28 
+    party 2: CHIKORITA lv10 19/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 34/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[DarkCave_VioletEntrance (2,15) facing UP; battle]
+
+### 2026-12-23T03:03:37Z took 2.04s
+$ switch CHIKORITA | auto 3 | state
+> switch CHIKORITA
+  GEODUDE♀
+  GEODUDE, that’s enough! Come back!
+  Go! CHIKORITA!
+  CHIKORITA♂
+  Wild GEODUDE used MUD SPORT!
+  Electricity’s power was weakened!
+  -> menu; out now: CHIKORITA 19/31
+> auto 3
+  CHIKORITA used RAZOR LEAF!
+  It’s super effective!
+  Wild GEODUDE fainted! /
+  GEODUDE gained 36 EXP. Points! /
+  GEODUDE grew to LV. 11! /
+  GEODUDE learned ROCK THROW! /
+  CHIKORITA gained 36 EXP. Points! /
+  -> battle over
+> state
+  frame 318057  overworld
+  map DarkCave_VioletEntrance (44.96)  x 2 y 15  money 1520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GEODUDE      lv 11  hp 12/30       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    CHIKORITA    lv 10  hp 19/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 34/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[DarkCave_VioletEntrance (2,15) facing UP; free to move]
+
+### 2026-12-23T03:03:43Z took 4.48s
+$ travel 3 15 | walk down 1 | travel 7 7 | travel 1 5 | walk left 1 | travel 31 30 | walk up 1 | goto 7 4 | press UP | press A | text 80 | save | goto 7 8 | walk down 1 | goto 21 19 | goto 5 2 | press UP | press A | text 60 | wait battle-menu 1500 | b
+> travel 3 15
+  went through (walking DOWN): now in Route31 (36,6)
+> walk down 1
+  at (36,7), moved 1 of 1
+> travel 7 7
+  went through (walking LEFT): now in Route31_VioletGate (11,5)
+> travel 1 5
+  went through (walking LEFT): now in VioletCity (36,29)
+> walk left 1
+  at (35,29), moved 1 of 1
+> travel 31 30
+  went through the door: now in VioletCity_PokemonCenter_1F (7,8)
+> walk up 1
+  at (7,7), moved 1 of 1
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=319337
+> press A
+  frame=319353
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in VioletCity (31,30)
+> walk down 1
+  at (31,31), moved 1 of 1
+> goto 21 19
+  went through the door: now in VioletCity_Gym (5,15)
+> goto 5 2
+  at (5,2)
+> press UP
+  frame=321678
+> press A
+  frame=321694
+> text 60
+  "I’m FALKNER, the VIOLET POKéMON GYM LEADER! / People say you can clip FLYING- type POKéMON’s wings with a jolt of electricity… / I won’t allow such insults to bird POKéMON! / I’ll show you the real power of the magnificent bird POKéMON!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 322770
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv11 hp 30/30 
+    foe: PIDGEY lv12 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GEODUDE lv11 30/30 
+    party 2: CHIKORITA lv10 31/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 35/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will GEODUDE do?
+[VioletCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:03:48Z took 3.54s
+$ auto 4 | b | state
+> auto 4
+  Foe PIDGEY used MUD-SLAP!
+  It’s super effective!
+  GEODUDE’s accuracy fell!
+  GEODUDE used ROCK THROW!
+  GEODUDE’s attack missed!
+  -> menu; you GEODUDE 25/30 , foe: PIDGEY lv12 HP bar 48/48 
+  Foe PIDGEY used MUD-SLAP!
+  It’s super effective!
+  GEODUDE’s accuracy fell!
+  GEODUDE used ROCK THROW!
+  GEODUDE’s attack missed!
+  -> menu; you GEODUDE 20/30 , foe: PIDGEY lv12 HP bar 48/48 
+  Foe PIDGEY used MUD-SLAP!
+  It’s super effective!
+  GEODUDE’s accuracy fell!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  -> menu; you GEODUDE 15/30 , foe: PIDGEY lv12 HP bar 1/48 
+  LEADER FALKNER used POTION!
+  Foe PIDGEY’s POTION restored health!
+  GEODUDE used ROCK THROW!
+  GEODUDE’s attack missed!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 15/30 , foe: PIDGEY lv12 HP bar 30/48 
+  Foe PIDGEY used MUD-SLAP!
+  It’s super effective!
+  GEODUDE’s accuracy fell!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe PIDGEY fainted! /
+  GEODUDE gained 141 EXP. Points! /
+  LEADER FALKNER is about to use NOCTOWL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv11 hp 10/30 
+    foe: PIDGEY lv12 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MUD_SPORT GROUND pp 15 power - accuracy 100  Weakens ELECTRIC- type attacks while the user is in the battle.
+      move 4: ROCK_THROW ROCK pp 10 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GEODUDE lv11 10/30 
+    party 2: CHIKORITA lv10 31/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 35/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: LEADER FALKNER is about to use NOCTOWL. / Will DEBUG change POKéMON?
+> state
+  frame 326406  not in the overworld (menu, battle or script screen)
+  map VioletCity_Gym (43.22)  x 5 y 2  money 1520
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    GEODUDE      lv 11  hp 10/30       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    CHIKORITA    lv 10  hp 31/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 35/35       TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[VioletCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:03:53Z took 1.03s
+$ switch PIDGEY | b
+> switch PIDGEY
+  PIDGEY♂
+  GEODUDE, good! Come back!
+  Go! PIDGEY!
+  PIDGEY♂
+  LEADER FALKNER sent out NOCTOWL!
+  NOCTOWL♂
+  What will PIDGEY do?
+  -> menu; out now: PIDGEY 35/35
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv14 hp 35/35 
+    foe: NOCTOWL lv14 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: GEODUDE lv11 10/30 
+    party 2: CHIKORITA lv10 31/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 35/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will PIDGEY do?
+[VioletCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:03:54Z took 0.64s
+$ use POTION GEODUDE | press A | frames 150 | shot
+> use POTION GEODUDE
+  POTION: no party screen opened (this item may not need a target; look at a shot)
+> press A
+  frame=327466
+> frames 150
+  frame=327616
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995034844.png
+[VioletCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:03:58Z took 0.98s
+$ press DOWN | frames 15 | press DOWN | frames 15 | press DOWN | frames 15 | press A | frames 200 | press A | frames 600 | b
+> press DOWN
+  frame=327634
+> frames 15
+  frame=327649
+> press DOWN
+  frame=327665
+> frames 15
+  frame=327680
+> press DOWN
+  frame=327696
+> frames 15
+  frame=327711
+> press A
+  frame=327727
+> frames 200
+  frame=327927
+> press A
+  frame=327943
+> frames 600
+  frame=328543
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv14 hp 7/35 
+    foe: NOCTOWL lv14 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: GEODUDE lv11 30/30 
+    party 2: CHIKORITA lv10 31/31 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv14 7/35 
+    party 5: ZUBAT lv6 22/22 
+    party 6: BUTTERFREE lv10 33/33 
+    last text: What will PIDGEY do?
+[VioletCity_Gym (5,2) facing UP; battle]
+
+### 2026-12-23T03:04:03Z took 3.85s
+$ switch GEODUDE | auto 4 | b | state
+> switch GEODUDE
+  NOCTOWL♂
+  PIDGEY, that’s enough! Come back!
+  Go! GEODUDE!
+  GEODUDE♂
+  Foe NOCTOWL used AERIAL ACE!
+  It’s not very effective…
+  -> menu; out now: GEODUDE 27/30
+> auto 4
+  Foe NOCTOWL used AERIAL ACE!
+  It’s not very effective…
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 24/30 , foe: NOCTOWL lv14 HP bar 27/48 
+  LEADER FALKNER used POTION!
+  Foe NOCTOWL’s POTION restored health!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  -> menu; you GEODUDE 24/30 , foe: NOCTOWL lv14 HP bar 26/48 
+  Foe NOCTOWL used AERIAL ACE!
+  It’s not very effective…
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe NOCTOWL’s ORAN BERRY restored health!
+  -> menu; you GEODUDE 21/30 , foe: NOCTOWL lv14 HP bar 17/48 
+  Foe NOCTOWL used AERIAL ACE!
+  It’s not very effective…
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe NOCTOWL fainted! /
+  GEODUDE gained 243 EXP. Points! /
+  GEODUDE♂
+  GEODUDE grew to LV. 12! /
+  PIDGEY gained 243 EXP. Points! /
+  Player defeated LEADER FALKNER! /
+  …Darn! My dad’s cherished bird POKéMON… / All right. Take this.
+  DEBUG got ¥1400 for winning! /
+  -> battle over; a script is running (use text): DEBUG received the ZEPHYRBADGE from FALKNER!
+> b
+  not in a battle
+> state
+  frame 333079  overworld
+  map VioletCity_Gym (43.22)  x 5 y 2  money 2920
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 12  hp 20/32       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    CHIKORITA    lv 10  hp 31/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 7/35        TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+[VioletCity_Gym (5,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:04:06Z took 1.13s
+$ text 100 | shot
+> text 100
+  "DEBUG received the ZEPHYRBADGE from FALKNER!"
+  "It’s the official POKéMON LEAGUE ZEPHYRBADGE. / It lets your POKéMON use FLASH out of battle."
+  "Here, take this too."
+  "DEBUG received TM40 from FALKNER."
+  "DEBUG put the TM40 in the TM CASE."
+  "TM40 contains AERIAL ACE. / It is a FLYING-type move that never misses. / There are POKéMON GYMS in cities and towns ahead. You should test your skills at them. / I’m going to train harder to become the greatest bird master!"
+  -> free to move
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995046273.png
+[VioletCity_Gym (5,2) facing UP; free to move]
+
+### 2026-12-23T03:04:08Z took 0.81s
+$ goto 4 15 | walk down 1 | goto 31 30 | walk up 1 | goto 7 4 | press UP | press A | text 80 | save | state | bag | shot
+> goto 4 15
+  went through (walking DOWN): now in VioletCity (21,19)
+> walk down 1
+  at (21,20), moved 1 of 1
+> goto 31 30
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VioletCity (21,20) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:04:10Z took 0.62s
+$ text 100 | look
+> text 100
+  "DEBUG! There you are!"
+  "I’m PROF. ELM’s aide. So you beat FALKNER! Congratulations! / The PROFESSOR has an EGG he wants a good TRAINER to look after, and he asked me to bring it to you."
+  "Oh! Your party is full. / An EGG travels with your POKéMON. Make room for it and speak to me. I’ll wait here."
+  -> free to move
+> look
+  VioletCity (21,20) facing DOWN; free to move
+          1         2         3     
+       78901234567890123456789012345
+    11 #~~~~~~~~~~~~................
+    12 #~~~~~~~~~~~~....N...........
+    13 #~~~~~~~~~~~~................
+    14 .............................
+    15 .............................
+    16 ...........######............
+    17 ##..####...######...######...
+    18 ##..####...######....#####...
+    19 ##..##D#..S..#D#....##D###S..
+    20 ........N.....@..S...........
+    21 ..............N..............
+    22 .............................
+    23 ......N......................
+    24 .............................
+    25 .............................
+    26 .............................
+    27 ....................N.#####..
+    28 ###........######.....#####..
+    29 ###.........#####.....#####..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 20) BALDING_MAN
+    (27, 27) LASS
+    (24, 12) BOY
+    (13, 23) OLD_MAN_1
+    (6, 26) YOUNGSTER
+    (21, 21) SCIENTIST
+  doors/warps: (13,19)->VIOLET_CITY_MART; (21,19)->VIOLET_CITY_GYM; (29,19)->VIOLET_CITY_EARLS_ACADEMY; (5,19)->VIOLET_CITY_NICKNAME_SPEECH_HOUSE; (31,30)->VIOLET_CITY_POKEMON_CENTER_1F; (20,30)->VIOLET_CITY_KYLES_HOUSE; (25,5)->VIOLET_CITY_SPROUT_TOWER_1F; (36,29)->ROUTE31_VIOLET_GATE
+  signs/hidden: (24,20) (17,19) (28,8) (33,19) (13,35) (39,18)
+  connections: down->ROUTE32; left->ROUTE36
+[VioletCity (21,20) facing DOWN; free to move]
+
+### 2026-12-23T03:04:12Z took 0.83s
+$ save | state | bag | shot
+> save
+  saved
+> state
+  frame 335865  overworld
+  map VioletCity (43.13)  x 21 y 20  money 2920
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 12  hp 20/32       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    CHIKORITA    lv 10  hp 31/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 7/35        TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+> bag
+  ITEMS: POTION x5
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM05 x1, TM40 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995052717.png
+[VioletCity (21,20) facing DOWN; free to move]
+
+### 2026-12-23T03:06:22Z took 0.46s
+$ look | state | bag
+> look
+  VioletCity (21,20) facing DOWN; free to move
+          1         2         3     
+       78901234567890123456789012345
+    11 #~~~~~~~~~~~~................
+    12 #~~~~~~~~~~~~....N...........
+    13 #~~~~~~~~~~~~................
+    14 .............................
+    15 .............................
+    16 ...........######............
+    17 ##..####...######...######...
+    18 ##..####...######....#####...
+    19 ##..##D#..S..#D#....##D###S..
+    20 ........N.....@..S...........
+    21 ..............N..............
+    22 .............................
+    23 ......N......................
+    24 .............................
+    25 .............................
+    26 .............................
+    27 ....................N.#####..
+    28 ###........######.....#####..
+    29 ###.........#####.....#####..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 20) BALDING_MAN
+    (27, 27) LASS
+    (24, 12) BOY
+    (13, 23) OLD_MAN_1
+    (6, 26) YOUNGSTER
+    (21, 21) SCIENTIST
+  doors/warps: (13,19)->VIOLET_CITY_MART; (21,19)->VIOLET_CITY_GYM; (29,19)->VIOLET_CITY_EARLS_ACADEMY; (5,19)->VIOLET_CITY_NICKNAME_SPEECH_HOUSE; (31,30)->VIOLET_CITY_POKEMON_CENTER_1F; (20,30)->VIOLET_CITY_KYLES_HOUSE; (25,5)->VIOLET_CITY_SPROUT_TOWER_1F; (36,29)->ROUTE31_VIOLET_GATE
+  signs/hidden: (24,20) (17,19) (28,8) (33,19) (13,35) (39,18)
+  connections: down->ROUTE32; left->ROUTE36
+> state
+  frame 335867  overworld
+  map VioletCity (43.13)  x 21 y 20  money 2920
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 12  hp 20/32       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    CHIKORITA    lv 10  hp 31/31       TACKLE, GROWL, RAZOR_LEAF
+    SPINARAK     lv  5  hp 19/19       POISON_STING, STRING_SHOT
+    PIDGEY       lv 14  hp 7/35        TACKLE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  6  hp 22/22       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 10  hp 33/33       TACKLE, STRING_SHOT, HARDEN, CONFUSION
+> bag
+  ITEMS: POTION x5
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM05 x1, TM40 x1
+  BERRIES: -
+[VioletCity (21,20) facing DOWN; free to move]
+
+### 2026-12-23T03:06:24Z took 0.52s
+$ travel 31 31 | look
+> travel 31 31
+  at (31,31)
+> look
+  VioletCity (31,31) facing RIGHT; free to move
+          2         3         4    
+       7890123456789012345678901234
+    22 .......................####+
+    23 .......................####+
+    24 .......................####+
+    25 .......................####+
+    26 ...................########+
+    27 ............#####...######.+
+    28 .######...N.#####...######.+
+    29 ..#####.....#####..D######.+
+    30 .##D###.....##D##...######.+
+    31 ..............@....########+
+    32 ...................########+
+    33 ...................########+
+    34 ...................########+
+    35 ...................########+
+    36 ###########################+
+    37 ###########################+
+    38 ###########################+
+    39 ###########################+
+    40          +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 20) BALDING_MAN
+    (27, 28) LASS
+    (24, 12) BOY
+    (12, 23) OLD_MAN_1
+    (6, 26) YOUNGSTER
+    (29, 21) SCIENTIST
+  doors/warps: (13,19)->VIOLET_CITY_MART; (21,19)->VIOLET_CITY_GYM; (29,19)->VIOLET_CITY_EARLS_ACADEMY; (5,19)->VIOLET_CITY_NICKNAME_SPEECH_HOUSE; (31,30)->VIOLET_CITY_POKEMON_CENTER_1F; (20,30)->VIOLET_CITY_KYLES_HOUSE; (25,5)->VIOLET_CITY_SPROUT_TOWER_1F; (36,29)->ROUTE31_VIOLET_GATE
+  signs/hidden: (24,20) (17,19) (28,8) (33,19) (13,35) (39,18)
+  connections: down->ROUTE32; left->ROUTE36
+[VioletCity (31,31) facing RIGHT; free to move]
+
+### 2026-12-23T03:06:27Z took 0.41s
+$ travel 31 30 | look
+> travel 31 30
+  went through the door: now in VioletCity_PokemonCenter_1F (7,8)
+> look
+  VioletCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +..N.#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#..........##..+
+     7 +....N......##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) YOUNGSTER
+    (2, 3) BOY
+  doors/warps: (7,8)->VIOLET_CITY
+  text: DEBUG saved the game.
+[VioletCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:06:30Z took 1.57s
+$ text 60 | goto 7 4 | walk up 1 | press A | text 60 | look
+> text 60
+  "DEBUG saved the game."
+  -> free to move
+> goto 7 4
+  at (7,4)
+> walk up 1
+  at (7,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=336403
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> look
+  VioletCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +..N.#######....+
+     4 +.......@.......+
+     5 +............N..+
+     6 +#..........##..+
+     7 +....N......##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) YOUNGSTER
+    (2, 3) BOY
+  doors/warps: (7,8)->VIOLET_CITY
+[VioletCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:06:33Z took 0.57s
+$ goto 11 2 | walk up 1 | press A | frames 60 | press A | frames 60 | shot
+> goto 11 2
+  at (11,2)
+> walk up 1
+  at (11,2), moved 0 of 1 (blocked or turned)
+> press A
+  frame=337364
+> frames 60
+  frame=337424
+> press A
+  frame=337440
+> frames 60
+  frame=337500
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995193411.png
+[VioletCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:06:36Z took 0.40s
+$ press A | frames 60 | press A | frames 60 | shot
+> press A
+  frame=337518
+> frames 60
+  frame=337578
+> press A
+  frame=337594
+> frames 60
+  frame=337654
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995196698.png
+[VioletCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:06:39Z took 0.36s
+$ press A | frames 90 | shot
+> press A
+  frame=337672
+> frames 90
+  frame=337762
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995199547.png
+[VioletCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+

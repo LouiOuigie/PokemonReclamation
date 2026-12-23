@@ -8,4 +8,16 @@
 - 8 min: party Pidgey9, Chikorita8 (Razor Leaf), Spinarak4, Metapod7, Zubat5, GEODUDE5 (Dark Cave off Route 31, caught vs Falkner's birds). Healed/saved at Violet.
 - 9-10 min: cleared Sprout Tower (great XP; got HM05 Flash). Butterfree evolved at 10 (Confusion). Gym trainers beaten.
 - 12 min: LOSS #1 to FALKNER (Pidgey lv12 alone beat us; he uses Potions; Aerial Ace/Mud-slap/Gust). Plan: Geodude to 11 for Rock Throw (memory of FireRed), catch MAREEP (Falkner: "jolt of electricity"), buy potions.
+- Route 32 south is blocked until Zephyr Badge (NPC at entrance), so no Mareep before Falkner. Route 36 west has lv20 NIDORAN (beat Butterfree; keep away when weak).
+- 14 min: trained Geodude in Dark Cave to 11 (Rock Throw). Second try beat FALKNER -> ZEPHYRBADGE + TM40 Aerial Ace.
+
+## Where things stand (15 min, saved in Violet City at 21,20)
+- Party: GEODUDE12 (gym winner), CHIKORITA10 (starter), PIDGEY14 (carried most fights), BUTTERFREE10 (Confusion), ZUBAT6, SPINARAK5 (least used; drop first).
+- Money 2920. Potion x5, Poke Ball x5, HM05 Flash, TM40 Aerial Ace.
+- Pidgey is at 7/35: heal first.
+- ELM's aide (scientist just below the gym, 21,21) has an EGG; party is full. Deposit SPINARAK at a PC, then talk to them.
+- Next: Route 32 south (trainers, Mareep?) -> Union Cave -> Azalea Town.
 - Tool fault (`use POTION x` in battle does the same): `ball POKE_BALL` in Dark Cave twice stopped on the bag's USE prompt; `press A` finished it.
+
+## Part 2
+- Direction: heal, take the aide's Egg, then Route 32 -> Union Cave -> Azalea (from Part 1 plan).
