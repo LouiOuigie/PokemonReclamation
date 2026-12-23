@@ -113438,3 +113438,173 @@ $ fight 2 | fight 2 | b
     last text: What will MEGANIUM do?
 [JohtoLeague_WillsRoom (6,6) facing UP; battle]
 
+### 2026-12-23T09:18:17Z took 3.22s
+$ fight 3 | fight 3 | b
+> fight 3
+  Foe SLOWKING used CALM MIND!
+  Foe SLOWKING’s SP. ATK rose!
+  Foe SLOWKING’s SP. DEF rose!
+  MEGANIUM used RAZOR LEAF!
+  It’s super effective!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  -> menu; you MEGANIUM 103/159 PAR, foe: SLOWKING lv55 HP bar 40/48 
+> fight 3
+  Foe SLOWKING used PSYCHIC!
+  MEGANIUM’s SP. DEF fell!
+  MEGANIUM used RAZOR LEAF!
+  MEGANIUM’s attack missed!
+  Ally’s LIGHT SCREEN wore off!
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 21/159 PAR, foe: SLOWKING lv55 HP bar 42/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv51 hp 21/159 PAR
+    foe: SLOWKING lv55 HP bar 42/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 23 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 28 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv57 0/175 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: GYARADOS lv61 0/208 FNT
+    party 4: PILOSWINE lv49 0/166 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: MEGANIUM lv51 21/159 PAR
+    last text: What will MEGANIUM do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:18:26Z took 0.97s
+$ fight 2 | b
+> fight 2
+  Foe SLOWKING used PSYCHIC!
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv51 hp 0/159 
+    foe: SLOWKING lv55 HP bar 42/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 23 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 28 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv51 0/159 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: AMPHAROS lv57 0/175 FNT
+    party 4: GYARADOS lv61 0/208 FNT
+    party 5: PIDGEOT lv37 110/110 
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:18:29Z took 2.06s
+$ switch 5 | fight 1 | b
+> switch 5
+  SLOWKING♂
+  Go! PIDGEOT!
+  PIDGEOT♂
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 110/110
+> fight 1
+  PIDGEOT used AERIAL ACE!
+  Foe SLOWKING used PSYCHIC!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOT lv37 hp 0/110 
+    foe: SLOWKING lv55 HP bar 40/48 
+      move 1: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv37 0/110 FNT
+    party 2: SUICUNE lv62 15/199 PAR
+    party 3: AMPHAROS lv57 0/175 FNT
+    party 4: GYARADOS lv61 0/208 FNT
+    party 5: MEGANIUM lv51 0/159 FNT
+    party 6: PILOSWINE lv49 0/166 FNT
+    last text: 
+[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:18:32Z took 1.18s
+$ switch 2 | auto 1 | text 30 | state
+> switch 2
+  SLOWKING♂
+  Go! SUICUNE!
+  SUICUNE
+  Foe SLOWKING’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 15/199
+> auto 1
+  -> stopped: SUICUNE is at 15/199 (at or below 25%)
+> text 30
+  -> a battle started (b shows it)
+> state
+  frame 4940220  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_WillsRoom (44.86)  x 6 y 6  money 1000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 0/175       LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 62  hp 15/199      SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 61  hp 0/208       WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 0/166     @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 0/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 0/159       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:18:36Z took 2.57s
+$ fight 1 | text 30 | state | shot
+> fight 1
+  Foe SLOWKING used SURF!
+  It’s not very effective…
+  SUICUNE fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
+  DEBUG paid ¥1000 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 30
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 4942402  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 62  hp 199/199     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 61  hp 208/208     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798017516207.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T09:18:39Z took 0.94s
+$ save | bag | state | shot
+> save
+  saved
+> bag
+  ITEMS: X_ATTACK x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x3, MAX_POTION x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1, TM35 x1, TM45 x1
+  BERRIES: -
+> state
+  frame 4943062  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 62  hp 199/199     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 61  hp 208/208     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    MEGANIUM     lv 51  hp 159/159     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798017519633.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+

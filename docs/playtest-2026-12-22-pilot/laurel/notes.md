@@ -198,6 +198,15 @@
 - 211: LOSS 1 to ELITE FOUR WILL (Xatu54, Girafarig56, Slowking55 +2 unseen; Full Restores; Calm Mind). Clue learned: GEN 3 split here — Water/Grass/Electric/Ice moves are SPECIAL, so Dragon Dance does NOT boost Waterfall. Plan: level Ampharos on Route 26 water.
 - 212-216: Ampharos 51->57 on Route 26 water (Tentacool; `grind 11 96 13 98 move 2 29`), learned THUNDER (forgot Cotton Spore) - huge vs Xatu/Slowking. Surprise: a wild RAIKOU lv50 appeared on Route 34 (ran; not caught).
 - 219: LOSS 2 to WILL (reached his 5th, ESPEON57, at ~65% HP; team: Xatu54, Jynx55, Girafarig56 (Thunderbolt on Gyarados), Slowking55, Espeon57; his Full Restores). Fix: LIGHT SCREEN early, more Max Potions.
+- 219-227: more money (Brandon Y1600 x10, VS Seeker needs ~100+ steps between) and levels. Also a wild ESPEON lv57 was reported once on Route 34 (ran; odd, unverified).
+- 229: LOSS 3 in a row to WILL -> STOPPED (assignment limit). Beat Xatu, Jynx, Girafarig; Slowking used Calm Mind x3 and my special attacks stopped mattering; Espeon not reached this time.
+
+### END OF PART 12 (clock 229, saved in INDIGO PLATEAU Center) <- CURRENT
+- GOLD is beaten. League: 3 straight losses to WILL (first Elite Four).
+- Party: AMPHAROS57 (Thunder, Light Screen; lead vs Will), SUICUNE62, GYARADOS61, MEGANIUM51 (Light Screen, Body Slam), PILOSWINE49, PIDGEOT37 (Fly; weak, swap or train). Same six as before: levels and money mattered more than new members.
+- Money 0. Revive x3, Max Potion x2.
+- Next, if allowed to retry: bring a PHYSICAL hitter for Slowking (Body Slam / Take Down / Earthquake; Gen 3 makes Water/Grass/Electric/Ice/Psychic/Dark special) and hit it with THUNDER before it stacks Calm Mind; keep Ampharos healthy for Slowking; buy ~8 Max Potions (Brandon rematches); raise Meganium/Piloswine to 58+. A boxed Umbreon/Heracross-type does not exist; the Eevee in BOX2 is unraised. Will's team: Xatu54, Jynx55, Girafarig56, Slowking55, Espeon57.
+- Collector leftovers: RAIKOU roams (seen Route 34, lv50); only Ultra x1, Great x2, Poke x3 balls.
 
 ## Part 11
 - 154: ELM (New Bark lab) gave MASTER BALL and the route: surf east, Route 27 -> Tohjo Falls -> Route 26 -> gate -> Victory Road -> Indigo Plateau.
