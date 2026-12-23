@@ -31,3 +31,6 @@ Known about this story: only the assignment text and the Part 1 log above (beast
 ## Part 3
 Known about this story: only the assignment text and Parts 1-2 (lost team to Rocket, four badges per assignment, HM03 from Kimono Girls, Jasmine needs CIANWOOD medicine for Amphy, rival Silver, Gold in Olivine, Eusine/beasts).
 - 56 min: taking over. Plan: check party; find a Surf learner (PC box / Mart balls / wild water Pokemon); get the item ball up here.
+- 56-57 min: down from the top in under a minute by dropping through floor holes (surprise, pleasant). Item ball walled off, skipped.
+- 58 min: healed. PC Box 1 empty. 10 Poke Balls. Center NPC: someone in Cianwood brags of rare Pokemon (no how-to). Old man outside lighthouse: sea dangerous at night, ships need beacon (so no ship?).
+- 59 min: Olivine Cafe sailor gave HM04 Strength (not what I need). Next: look for a fishing rod / shore west of town.

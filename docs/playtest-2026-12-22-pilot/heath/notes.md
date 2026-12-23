@@ -23,3 +23,5 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 44: Cerulean Gym: surprise leader WALLACE (Sootopolis, Hoenn) before Misty: "show me an illusion of water as fine as mine!" Beat him (Whiscash59 immune to electric, Tentacruel60, Ludicolo61, Kingdra62, Wailord63, Milotic64). Going out to heal before Misty.
 - min 48: LOSS #1 vs MISTY (Gyarados66, Poliwrath67, Vaporeon68, Lapras69, Starmie70). Only Starmie left. She said something down in the sea "answered" her. Plan: buy Revives at Cerulean Mart, retry with Ampharos first.
 - min 49: Cerulean Mart sells no Revives (balls, potions up to Super, status heals, rope, repel). min 53: LOSS #2 vs Misty. My error: did not heal Ampharos. 3rd try: keep Ampharos healthy with 3 Hyper Potions.
+- min 56: LOSS #3 in a row vs Misty, down to her last Pokemon (Starmie). STOPPED (assignment rule). Screen left on "Player lost against LEADER MISTY!" (not advanced; no save by me). Screenshot: .reclamation/emu/heath/heath-703105.png
+- Would try next: buy/find Revives elsewhere (Cerulean has none), level Ampharos or add a Grass/second Electric type, keep a healthy Electric for Starmie.

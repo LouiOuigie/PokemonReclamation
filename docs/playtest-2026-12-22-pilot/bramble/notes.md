@@ -24,3 +24,5 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, six JOHTO badges; GYAR
 - 23-35 min: trap floor (Voltorb/Geodude ambushes), warp panels looped me to entrance/shop several times; most confusing and dullest part. The LEFT panel finally led on; LANCE there.
 - 35 min: locked door; a GRUNT says only the boss knows the password -> look for the boss.
 - 39 min: beat SCIENTIST ROSS (research note) and a GRUNT, who gave the boss-room password (SLOWP...). -> back to the locked door.
+- 42-46 min: door still "closed" with one password; guessed there is a second (LANCE said "passwords"). Lost a lot of time navigating walls/warps to find SCIENTIST MITCH and the second GRUNT, who gave it. Door refusal didn't say "need two passwords" - wanted that hint.
+- 47-50 min: (second A on the door entered both passwords) beat the executive in GIOVANNI's office; MURKROW: "HAIL GIOVANNI". -> the other locked door downstairs (guess: generator).
