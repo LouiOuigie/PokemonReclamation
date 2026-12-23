@@ -20001,3 +20001,1700 @@ $ grind 12 43 19 43 move 2
   -> stopped: the lead is below 35% HP
 [VictoryRoad_Johto (17,43) facing LEFT; free to move]
 
+### 2026-12-23T03:31:05Z took 9.00s
+$ use SUPER_POTION POLIWRATH | use SUPER_POTION POLIWRATH | grind 12 43 19 43 move 2 | state
+> use SUPER_POTION POLIWRATH
+  chose party member 1: POLIWRATH lv53
+  -> now POLIWRATH 105/174
+> use SUPER_POTION POLIWRATH
+  chose party member 1: POLIWRATH lv53
+  -> now POLIWRATH 155/174
+> grind 12 43 19 43 move 2
+  1. GOLBAT lv50: -> battle over  (lead lv53 107/174)
+  2. GOLBAT lv50: -> battle over  (lead lv53 57/174)
+  -> stopped: the lead is below 35% HP
+> state
+  frame 1005725  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 43  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 57/174      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 47  hp 125/125     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[VictoryRoad_Johto (14,43) facing RIGHT; free to move]
+
+### 2026-12-23T03:31:13Z took 4.81s
+$ use SUPER_POTION POLIWRATH | use SUPER_POTION POLIWRATH | use SUPER_POTION POLIWRATH | grind 12 43 19 43 move 2
+> use SUPER_POTION POLIWRATH
+  chose party member 1: POLIWRATH lv53
+  -> now POLIWRATH 107/174
+> use SUPER_POTION POLIWRATH
+  chose party member 1: POLIWRATH lv53
+  -> now POLIWRATH 157/174
+> use SUPER_POTION POLIWRATH
+  chose party member 1: POLIWRATH lv53
+  -> now POLIWRATH 174/174
+> grind 12 43 19 43 move 2
+  1. URSARING lv50: -> stopped: no move with PP in slot 2  (lead lv53 174/174)
+  POLIWRATH used SURF!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  -> menu; you POLIWRATH 174/174 , foe: URSARING lv50 HP bar 48/48 SLP
+  -> stopped: no move with PP in slot 2
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:16Z took 1.11s
+$ ball ULTRA_BALL | look
+> ball ULTRA_BALL
+  URSARING♂
+  DEBUG used ULTRA BALL!
+  Oh, no! The POKéMON broke free!
+  Wild URSARING is fast asleep.
+  What will POLIWRATH do?
+  -> menu
+> look
+  VictoryRoad_Johto (15,43) facing LEFT; battle
+                1         2  
+       1234567890123456789012
+    34 ....########..##.D..#+
+    35 ..##########...#....#+
+    36 .D#........#...#vvvv#+
+    37 ..#........#..N.....#+
+    38 ..###.###..##.......#+
+    39 ......<N#...######..#+
+    40 #..#..<.#..N.....#..#+
+    41 ##....<.#........#..#+
+    42 ####..<.#####.####..#+
+    43 #######.......@.....#+
+    44 ##########........###+
+    45 #####################+
+    46 #####################+
+    47 #####################+
+    48 #####################+
+    49 .#..########.##N.####+
+    50 .D..########.###..###+
+    51 #.....####........###+
+    52 #......#####..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+  text: ULTRA BALL is selected.
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:19Z took 1.23s
+$ ball POKE_BALL
+> ball POKE_BALL
+  URSARING♂
+  DEBUG used POKé BALL!
+  Aargh! Almost had it!
+  Wild URSARING is fast asleep.
+  What will POLIWRATH do?
+  -> menu
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:19Z took 0.28s
+$ b
+> b
+  WILD battle; battle
+    you: POLIWRATH lv53 hp 174/174 
+    foe: URSARING lv50 HP bar 48/48 SLP
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 174/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:22Z took 1.15s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used STRENGTH!
+  Wild URSARING woke up!
+  Wild URSARING used SLASH!
+  A critical hit!
+  -> menu; you POLIWRATH 69/174 , foe: URSARING lv50 HP bar 33/48 
+> b
+  WILD battle; battle
+    you: POLIWRATH lv53 hp 69/174 
+    foe: URSARING lv50 HP bar 33/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 69/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:24Z took 0.58s
+$ ball POKE_BALL | b
+> ball POKE_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: POLIWRATH lv53 hp 69/174 
+    foe: URSARING lv50 HP bar 33/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 69/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,43) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:31:25Z took 0.58s
+$ shot
+> shot
+  .reclamation/emu/tide/shots/tide-1797996685692.png
+[VictoryRoad_Johto (15,43) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:31:29Z took 0.82s
+$ press A | frames 600 | shot
+> press A
+  frame=1014094
+> frames 600
+  frame=1014694
+> shot
+  .reclamation/emu/tide/shots/tide-1797996689293.png
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:32Z took 0.86s
+$ frames 600 | press A | frames 200 | shot
+> frames 600
+  frame=1015296
+> press A
+  frame=1015312
+> frames 200
+  frame=1015512
+> shot
+  .reclamation/emu/tide/shots/tide-1797996692529.png
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:35Z took 0.56s
+$ text 60 | press B | frames 200 | press B | frames 100 | shot | state
+> text 60
+  -> a battle started (b shows it)
+> press B
+  frame=1015530
+> frames 200
+  frame=1015730
+> press B
+  frame=1015746
+> frames 100
+  frame=1015846
+> shot
+  .reclamation/emu/tide/shots/tide-1797996695542.png
+> state
+  frame 1015848  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 43  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 69/174      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 47  hp 125/125     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:38Z took 0.62s
+$ frames 120 | press B | frames 200 | press B | frames 100 | look | state
+> frames 120
+  frame=1015968
+> press B
+  frame=1015984
+> frames 200
+  frame=1016184
+> press B
+  frame=1016200
+> frames 100
+  frame=1016300
+> look
+  VictoryRoad_Johto (15,43) facing LEFT; battle
+                1         2  
+       1234567890123456789012
+    34 ....########..##.D..#+
+    35 ..##########...#....#+
+    36 .D#........#...#vvvv#+
+    37 ..#........#..N.....#+
+    38 ..###.###..##.......#+
+    39 ......<N#...######..#+
+    40 #..#..<.#..N.....#..#+
+    41 ##....<.#........#..#+
+    42 ####..<.#####.####..#+
+    43 #######.......@.....#+
+    44 ##########........###+
+    45 #####################+
+    46 #####################+
+    47 #####################+
+    48 #####################+
+    49 .#..########.##N.####+
+    50 .D..########.###..###+
+    51 #.....####........###+
+    52 #......#####..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+  text: POKé BALL is selected.
+> state
+  frame 1016300  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 43  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 69/174      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 47  hp 125/125     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:40Z took 0.28s
+$ shot
+> shot
+  .reclamation/emu/tide/shots/tide-1797996700287.png
+[VictoryRoad_Johto (15,43) facing LEFT; battle]
+
+### 2026-12-23T03:31:43Z took 0.51s
+$ press B | frames 200 | press B | frames 100 | shot
+> press B
+  frame=1016318
+> frames 200
+  frame=1016518
+> press B
+  frame=1016534
+> frames 100
+  frame=1016634
+> shot
+  .reclamation/emu/tide/shots/tide-1797996703556.png
+[VictoryRoad_Johto (15,43) facing LEFT; free to move]
+
+### 2026-12-23T03:31:48Z took 1.78s
+$ travel 14 32 | frames 60 | look
+> travel 14 32
+  ran from GRAVELER lv56: -> battle over
+  stopped at (14, 18): a script or conversation started (use text): POKé BALL is selected.
+> frames 60
+  frame=1017787
+> look
+  VictoryRoad_Johto (14,18) facing UP; free to move
+       0         1         2  
+       01234567890123456789012
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.@..#####+
+    19 ##...#......#####..###+
+    20 ##...##########...D###+
+    21 ###.......>.......####+
+    22 ####......>.....######+
+    23 ######################+
+    24 ######################+
+    25 ######################+
+    26 ######################+
+    27 ##...#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 29) ITEM_BALL
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (8, 39) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T03:31:51Z took 1.65s
+$ travel 14 6 | travel 11 0 | frames 60 | look
+> travel 14 6
+  ran from GOLBAT lv51: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 11 0
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T03:31:53Z took 0.39s
+$ run | travel 14 6 | travel 11 0 | frames 60 | look
+> run
+  Can’t escape! /
+  -> menu
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T03:31:56Z took 1.96s
+$ fight 3 | b
+> fight 3
+  Wild GOLBAT used CONFUSE RAY!
+  POLIWRATH became confused!
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  -> menu; you POLIWRATH 53/174 , foe: GOLBAT lv51 HP bar 48/48 
+> b
+  WILD battle; battle
+    you: POLIWRATH lv53 hp 53/174 
+    foe: GOLBAT lv51 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 53/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T03:31:58Z took 0.60s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: POLIWRATH 53/174
+> fight 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: POLIWRATH lv53 hp 53/174 
+    foe: GOLBAT lv51 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 53/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,11) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:31:59Z took 0.32s
+$ shot
+> shot
+  .reclamation/emu/tide/shots/tide-1797996719589.png
+[VictoryRoad_Johto (15,11) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:32:02Z took 0.51s
+$ press B | frames 60 | press B | frames 60 | press B | frames 100 | b
+> press B
+  frame=1020654
+> frames 60
+  frame=1020714
+> press B
+  frame=1020730
+> frames 60
+  frame=1020790
+> press B
+  frame=1020806
+> frames 100
+  frame=1020906
+> b
+  WILD battle; battle
+    you: POLIWRATH lv53 hp 53/174 
+    foe: GOLBAT lv51 HP bar 48/48 
+      move 1: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 53/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T03:32:05Z took 1.40s
+$ fight 1 | b
+> fight 1
+  Wild GOLBAT used CONFUSE RAY!
+  POLIWRATH is already confused!
+  POLIWRATH snapped out of confusion!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 53/174 , foe: GOLBAT lv51 HP bar 4/48 
+> b
+  WILD battle; battle
+    you: POLIWRATH lv53 hp 53/174 
+    foe: GOLBAT lv51 HP bar 4/48 
+      move 1: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 0 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv53 53/174 
+    party 2: PILOSWINE lv51 177/177 
+    party 3: GLIGAR lv49 126/126 
+    party 4: TANGELA lv47 125/125 
+    party 5: AMPHAROS lv57 187/187 
+    party 6: GOLBAT lv52 154/154 
+    last text: What will POLIWRATH do?
+[VictoryRoad_Johto (15,11) facing LEFT; battle]
+
+### 2026-12-23T03:32:08Z took 2.02s
+$ fight 1 | travel 14 6 | travel 11 0 | frames 60 | look
+> fight 1
+  Wild GOLBAT used POISON FANG!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  POLIWRATH gained 622 EXP. Points! /
+  GOLBAT gained 622 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> travel 11 0
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route23 (14,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:10Z took 0.67s
+$ frames 200 | travel 11 0 | frames 60 | look
+> frames 200
+  frame=1023651
+> travel 11 0
+  at (11,0)
+> frames 60
+  frame=1023776
+> look
+  Route23 (11,0) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +          +++           +
+     0 +##########.@.##D########+
+     1 +#######..#...#..########+
+     2 +#######.#........#######+
+     3 +#######.##..#.#..#######+
+     4 +######.#.#..#.#.########+
+     5 +#######...#..#..########+
+     6 +#######...#..#...#######+
+     7 +######..#.#.#.....######+
+     8 +######..#S#.#...#.######+
+     9 +#######..#.#.#..#.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+    (18, 29) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE; (15,0)->VICTORY_ROAD_JOHTO
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (11,0) facing LEFT; free to move]
+
+### 2026-12-23T03:32:12Z took 0.91s
+$ walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 19 10 | map
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1023885
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1024193
+> travel 19 10
+  at (19,10)
+> map
+  IndigoPlateau_PokemonCenter_1F (19,10) facing RIGHT; free to move
+        0         1         2     
+        01234567890123456789012345
+    -1 +++++++++++++++++++++++++++
+     0 +#########################+
+     1 +####D####################+
+     2 +..#...#..################+
+     3 +...N.N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##..@.....+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (19,10) facing RIGHT; free to move]
+
+### 2026-12-23T03:32:14Z took 0.60s
+$ walk UP 1 | press A | frames 90 | press A | frames 90 | press A | frames 90 | shot
+> walk UP 1
+  at (19,10), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1024514
+> frames 90
+  frame=1024604
+> press A
+  frame=1024620
+> frames 90
+  frame=1024710
+> press A
+  frame=1024726
+> frames 90
+  frame=1024816
+> shot
+  .reclamation/emu/tide/shots/tide-1797996734697.png
+[IndigoPlateau_PokemonCenter_1F (19,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:18Z took 0.40s
+$ press B | frames 120 | shot
+> press B
+  frame=1024834
+> frames 120
+  frame=1024954
+> shot
+  .reclamation/emu/tide/shots/tide-1797996738074.png
+[IndigoPlateau_PokemonCenter_1F (19,10) facing UP; free to move]
+
+### 2026-12-23T03:32:23Z took 0.74s
+$ goto 17 10 | walk UP 1 | press A | frames 120 | shot
+> goto 17 10
+  at (17,10)
+> walk UP 1
+  at (17,10), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1025093
+> frames 120
+  frame=1025213
+> shot
+  .reclamation/emu/tide/shots/tide-1797996743707.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:32:26Z took 0.35s
+$ press A | frames 90 | shot
+> press A
+  frame=1025231
+> frames 90
+  frame=1025321
+> shot
+  .reclamation/emu/tide/shots/tide-1797996746863.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:32:29Z took 0.54s
+$ frames 90 | press A | frames 90 | press A | frames 120 | shot
+> frames 90
+  frame=1025413
+> press A
+  frame=1025429
+> frames 90
+  frame=1025519
+> press A
+  frame=1025535
+> frames 120
+  frame=1025655
+> shot
+  .reclamation/emu/tide/shots/tide-1797996749686.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:32:32Z took 0.46s
+$ press A | frames 200 | shot
+> press A
+  frame=1025673
+> frames 200
+  frame=1025873
+> shot
+  .reclamation/emu/tide/shots/tide-1797996752257.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:32:35Z took 0.61s
+$ press DOWN | frames 20 | press A | frames 200 | shot
+> press DOWN
+  frame=1025891
+> frames 20
+  frame=1025911
+> press A
+  frame=1025927
+> frames 200
+  frame=1026127
+> shot
+  .reclamation/emu/tide/shots/tide-1797996755403.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:38Z took 0.61s
+$ press DOWN | frames 20 | press DOWN | frames 20 | press DOWN | frames 20 | press A | frames 90 | shot
+> press DOWN
+  frame=1026145
+> frames 20
+  frame=1026165
+> press DOWN
+  frame=1026181
+> frames 20
+  frame=1026201
+> press DOWN
+  frame=1026217
+> frames 20
+  frame=1026237
+> press A
+  frame=1026253
+> frames 90
+  frame=1026343
+> shot
+  .reclamation/emu/tide/shots/tide-1797996758933.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:41Z took 0.37s
+$ press A | frames 90 | shot
+> press A
+  frame=1026361
+> frames 90
+  frame=1026451
+> shot
+  .reclamation/emu/tide/shots/tide-1797996761530.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:44Z took 0.67s
+$ press A | frames 200 | press B | frames 200 | shot
+> press A
+  frame=1026469
+> frames 200
+  frame=1026669
+> press B
+  frame=1026685
+> frames 200
+  frame=1026885
+> shot
+  .reclamation/emu/tide/shots/tide-1797996764721.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:47Z took 0.47s
+$ press A | frames 200 | shot
+> press A
+  frame=1026903
+> frames 200
+  frame=1027103
+> shot
+  .reclamation/emu/tide/shots/tide-1797996767951.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:32:50Z took 0.51s
+$ press UP | frames 20 | press A | frames 200 | shot
+> press UP
+  frame=1027121
+> frames 20
+  frame=1027141
+> press A
+  frame=1027157
+> frames 200
+  frame=1027357
+> shot
+  .reclamation/emu/tide/shots/tide-1797996770957.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:54Z took 0.37s
+$ press RIGHT | frames 20 | press RIGHT | frames 30 | shot
+> press RIGHT
+  frame=1027375
+> frames 20
+  frame=1027395
+> press RIGHT
+  frame=1027411
+> frames 30
+  frame=1027441
+> shot
+  .reclamation/emu/tide/shots/tide-1797996774183.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:32:57Z took 0.80s
+$ press A | frames 60 | press A | frames 200 | press B | frames 200 | shot
+> press A
+  frame=1027459
+> frames 60
+  frame=1027519
+> press A
+  frame=1027535
+> frames 200
+  frame=1027735
+> press B
+  frame=1027751
+> frames 200
+  frame=1027951
+> shot
+  .reclamation/emu/tide/shots/tide-1797996777323.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:33:00Z took 0.85s
+$ press A | frames 200 | press B | frames 100 | press B | frames 100 | press B | frames 100 | look | state
+> press A
+  frame=1027969
+> frames 200
+  frame=1028169
+> press B
+  frame=1028185
+> frames 100
+  frame=1028285
+> press B
+  frame=1028301
+> frames 100
+  frame=1028401
+> press B
+  frame=1028417
+> frames 100
+  frame=1028517
+> look
+  IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move
+              1         2     
+       34567890123456789012345
+     1 #D####################+
+     2 ...#..################+
+     3 N.N...################+
+     4 .....#################+
+     5 ......################+
+     6 .....#################+
+     7 ......################+
+     8 .....#################+
+     9 .......#######P#######+
+    10 .......###N.##@.......+
+    11 .......#######........+
+    12 ......................+
+    13 ...............##.##..+
+    14 ....N..........##.##..+
+    15 ......................+
+    16 ........D.............+
+    17 ######################+
+    18 +++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 1028517  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 31/174      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 50  hp 152/152     REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T03:33:04Z took 1.64s
+$ travel 13 12 | walk UP 1 | press A | text 60 | state
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1028718
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 1029998  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 174/174     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 50  hp 152/152     REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T03:33:20Z took 9.55s
+$ save | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | lead URSARING | grind 14 11 20 11 move 2 | state
+> save
+  saved
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1031359
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1031673
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1031846
+> lead URSARING
+  party now: URSARING, PILOSWINE, GLIGAR, AMPHAROS, GOLBAT, POLIWRATH
+> grind 14 11 20 11 move 2
+  1. ONIX lv52: -> stopped: URSARING is at 27/152 (at or below 35%)  (lead lv50 27/152)
+  Wild ONIX used SANDSTORM!
+  A sandstorm brewed!
+  URSARING used SLASH!
+  It’s not very effective…
+  The sandstorm rages.
+  URSARING is buffeted by the sandstorm!
+  -> menu; you URSARING 143/152 , foe: ONIX lv52 HP bar 39/48 
+  Wild ONIX used SAND TOMB!
+  URSARING was trapped by SAND TOMB!
+  URSARING used SLASH!
+  It’s not very effective…
+  The sandstorm rages.
+  URSARING is buffeted by the sandstorm!
+  URSARING is hurt by SAND TOMB!
+  -> menu; you URSARING 117/152 , foe: ONIX lv52 HP bar 30/48 
+  Wild ONIX used IRON TAIL!
+  URSARING used SLASH!
+  It’s not very effective…
+  The sandstorm rages.
+  URSARING is buffeted by the sandstorm!
+  URSARING is hurt by SAND TOMB!
+  -> menu; you URSARING 68/152 , foe: ONIX lv52 HP bar 21/48 
+  Wild ONIX used IRON TAIL!
+  URSARING used SLASH!
+  It’s not very effective…
+  The sandstorm rages.
+  URSARING is buffeted by the sandstorm!
+  URSARING was freed from SAND TOMB!
+  What will URSARING do?
+  -> menu; you URSARING 27/152 , foe: ONIX lv52 HP bar 13/48 
+  -> stopped: URSARING is at 27/152 (at or below 35%)
+> state
+  frame 1039019  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    URSARING     lv 50  hp 27/152      REST, SLASH, SNORE, THRASH
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    POLIWRATH    lv 53  hp 174/174     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+[VictoryRoad_Johto (18,11) facing RIGHT; battle]
+
+### 2026-12-23T03:33:38Z took 13.90s
+$ switch POLIWRATH | fight 2 | hold EXP_SHARE URSARING | lead POLIWRATH | grind 14 11 20 11 move 2 | state
+> switch POLIWRATH
+  ONIX♂
+  URSARING, good! Come back!
+  Go for it, POLIWRATH!
+  POLIWRATH♀
+  Wild ONIX used SANDSTORM!
+  But it failed!
+  The sandstorm subsided.
+  -> menu; out now: POLIWRATH 174/174
+> fight 2
+  POLIWRATH used SURF!
+  It’s super effective!
+  Wild ONIX fainted! /
+  URSARING gained 200 EXP. Points! /
+  GOLBAT gained 401 EXP. Points! /
+  POLIWRATH gained 200 EXP. Points! /
+  -> battle over
+> hold EXP_SHARE URSARING
+  took EXP_SHARE from GOLBAT into the bag
+  chose party member 1: URSARING lv50
+  -> URSARING holds EXP_SHARE
+> lead POLIWRATH
+  party now: POLIWRATH, PILOSWINE, GLIGAR, AMPHAROS, GOLBAT, URSARING
+> grind 14 11 20 11 move 2
+  1. DONPHAN lv50: -> battle over  (lead lv53 174/174)
+  2. RHYHORN lv49: -> battle over  (lead lv53 174/174)
+  3. DONPHAN lv50: -> battle over  (lead lv53 174/174)
+  4. GRAVELER lv52: -> battle over  (lead lv53 174/174)
+  5. GOLBAT lv51: -> stopped: POLIWRATH is at 33/174 (at or below 35%)  (lead lv53 33/174)
+  Wild GOLBAT used CONFUSE RAY!
+  POLIWRATH became confused!
+  POLIWRATH is confused!
+  POLIWRATH used SURF!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 174/174 , foe: GOLBAT lv51 HP bar 17/48 
+  Wild GOLBAT used AIR CUTTER!
+  A critical hit!
+  It’s super effective!
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  -> menu; you POLIWRATH 33/174 , foe: GOLBAT lv51 HP bar 17/48 
+  -> stopped: POLIWRATH is at 33/174 (at or below 35%)
+> state
+  frame 1053343  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 33/174      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 50  hp 27/152    @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T03:33:42Z took 1.66s
+$ fight 1 | use SUPER_POTION POLIWRATH | use SUPER_POTION POLIWRATH | use SUPER_POTION POLIWRATH | grind 14 11 20 11 move 2 | state
+> fight 1
+  Wild GOLBAT used POISON FANG!
+  POLIWRATH is badly poisoned!
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  POLIWRATH fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> use SUPER_POTION POLIWRATH
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> use SUPER_POTION POLIWRATH
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> use SUPER_POTION POLIWRATH
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> grind 14 11 20 11 move 2
+  the first POKeMON in the party has fainted: heal it or put a healthy one first (Start -> POKeMON -> SWITCH)
+> state
+  frame 1054607  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 18 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 0/174       ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 50  hp 27/152    @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T03:33:45Z took 2.04s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  GOLBAT♀
+  Go for it, AMPHAROS!
+  AMPHAROS♀
+  -> menu; out now: AMPHAROS 187/187
+> fight 3
+  Wild GOLBAT used MEAN LOOK!
+  AMPHAROS can’t escape now!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  AMPHAROS gained 622 EXP. Points! /
+  URSARING gained 622 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[VictoryRoad_Johto (18,11) facing LEFT; free to move]
+
+### 2026-12-23T03:33:50Z took 2.46s
+$ travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | state
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1056964
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1057138
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1057446
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1057639
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 1058919  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 53  hp 174/174     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 50  hp 152/152   @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T03:34:13Z took 20.66s
+$ travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | state
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1059208
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1059522
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1059695
+> grind 14 11 20 11 move 2
+  1. RHYHORN lv50: -> battle over  (lead lv53 174/174)
+  2. GRAVELER lv56: -> battle over  (lead lv53 174/174)
+  3. GRAVELER lv57: -> battle over  (lead lv53 174/174)
+  4. GRAVELER lv53: -> battle over  (lead lv53 174/174)
+  5. GOLBAT lv49: -> battle over  (lead lv54 177/177)
+  6. SANDSLASH lv52: -> battle over  (lead lv54 177/177)
+  7. ONIX lv51: -> battle over  (lead lv54 177/177)
+  8. GRAVELER lv54: -> battle over  (lead lv54 177/177)
+  9. URSARING lv50: -> battle over  (lead lv54 177/177)
+  10. ONIX lv50: -> battle over  (lead lv54 177/177)
+> state
+  frame 1078563  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 54  hp 177/177     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155   @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (14,11) facing RIGHT; free to move]
+
+### 2026-12-23T03:34:21Z took 6.19s
+$ grind 14 11 20 11 move 2 | state
+> grind 14 11 20 11 move 2
+  1. GOLBAT lv49: -> battle over  (lead lv54 177/177)
+  2. RHYHORN lv51: -> battle over  (lead lv54 177/177)
+  3. GOLBAT lv51: -> stopped: no move with PP in slot 2  (lead lv54 177/177)
+  -> stopped: no move with PP in slot 2
+> state
+  frame 1083775  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 17 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 54  hp 177/177     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155   @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (17,11) facing LEFT; battle]
+
+### 2026-12-23T03:34:51Z took 26.86s
+$ fight 1 | fight 1 | travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | hold EXP_SHARE GOLBAT | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | state
+> fight 1
+  Wild GOLBAT used MEAN LOOK!
+  POLIWRATH can’t escape now!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  -> menu; you POLIWRATH 177/177 , foe: GOLBAT lv51 HP bar 13/48 
+> fight 1
+  Wild GOLBAT used POISON FANG!
+  A critical hit!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  POLIWRATH gained 622 EXP. Points! /
+  URSARING gained 622 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1086656
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1086830
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1087138
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1087332
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> hold EXP_SHARE GOLBAT
+  took EXP_SHARE from URSARING into the bag
+  chose party member 5: GOLBAT lv52
+  -> GOLBAT holds EXP_SHARE
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1090497
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1090811
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1090984
+> grind 14 11 20 11 move 2
+  1. GRAVELER lv51: -> battle over  (lead lv54 177/177)
+  2. ONIX lv53: -> battle over  (lead lv54 177/177)
+  3. ONIX lv49: -> battle over  (lead lv54 177/177)
+  4. GRAVELER lv56: -> battle over  (lead lv54 177/177)
+  5. GOLBAT lv50: -> battle over  (lead lv54 177/177)
+  6. DONPHAN lv50: -> battle over  (lead lv54 177/177)
+  7. GRAVELER lv51: -> battle over  (lead lv54 177/177)
+  8. DONPHAN lv50: -> battle over  (lead lv54 177/177)
+  9. GRAVELER lv57: -> battle over  (lead lv55 181/181)
+  10. GRAVELER lv55: -> battle over  (lead lv55 181/181)
+> state
+  frame 1109104  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 55  hp 181/181     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 52  hp 154/154   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155     REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (14,11) facing LEFT; free to move]
+
+### 2026-12-23T03:35:04Z took 8.48s
+$ grind 14 11 20 11 move 2 | fight 1 | fight 1 | state
+> grind 14 11 20 11 move 2
+  1. ONIX lv51: -> battle over  (lead lv55 181/181)
+  2. GOLBAT lv49: -> battle over  (lead lv55 89/181)
+  3. ONIX lv51: -> battle over  (lead lv55 89/181)
+  4. RHYHORN lv50: -> stopped: no move with PP in slot 2  (lead lv55 89/181)
+  -> stopped: no move with PP in slot 2
+> fight 1
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  Wild RHYHORN fainted! /
+  POLIWRATH gained 482 EXP. Points! /
+  GOLBAT gained 482 EXP. Points! /
+  GOLBAT grew to LV. 53! /
+  -> battle over
+> fight 1
+  -> battle over
+> state
+  frame 1117916  overworld
+  map VictoryRoad_Johto (44.85)  x 17 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 55  hp 89/181      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 53  hp 157/157   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155     REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (17,11) facing LEFT; free to move]
+
+### 2026-12-23T03:35:13Z took 5.43s
+$ travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | press A | text 60 | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | fight 1 | fight 1 | state
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1118229
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1118403
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1118711
+> travel 13 12
+  at (13,12)
+> press A
+  frame=1118824
+> text 60
+  -> free to move
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1119113
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1119427
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1119600
+> grind 14 11 20 11 move 2
+  1. GOLBAT lv49: -> stopped: no move with PP in slot 2  (lead lv55 89/181)
+  -> stopped: no move with PP in slot 2
+> fight 1
+  Wild GOLBAT used MEAN LOOK!
+  POLIWRATH can’t escape now!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 89/181 , foe: GOLBAT lv49 HP bar 6/48 
+> fight 1
+  Wild GOLBAT used AIR CUTTER!
+  It’s super effective!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  POLIWRATH gained 598 EXP. Points! /
+  GOLBAT gained 598 EXP. Points! /
+  -> battle over
+> state
+  frame 1122859  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 55  hp 48/181      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 53  hp 157/157   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155     REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (16,11) facing RIGHT; free to move]
+
+### 2026-12-23T03:35:38Z took 22.60s
+$ travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | state
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1123172
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1123346
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1123654
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1123847
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1125416
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1125730
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1125903
+> grind 14 11 20 11 move 2
+  1. GRAVELER lv57: -> battle over  (lead lv55 181/181)
+  2. RHYHORN lv52: -> battle over  (lead lv55 181/181)
+  3. GRAVELER lv57: -> battle over  (lead lv55 181/181)
+  4. GRAVELER lv50: -> battle over  (lead lv55 181/181)
+  5. GOLBAT lv49: -> battle over  (lead lv55 142/181)
+  6. ONIX lv53: -> battle over  (lead lv55 142/181)
+  7. RHYHORN lv50: -> battle over  (lead lv55 142/181)
+  8. GOLBAT lv49: -> battle over  (lead lv55 105/181)
+  9. ONIX lv49: -> battle over  (lead lv55 105/181)
+  10. GOLBAT lv51: -> battle over  (lead lv55 105/181)
+> state
+  frame 1145366  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 55  hp 105/181     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 53  hp 157/157   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155     REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (16,11) facing RIGHT; free to move]
+
+### 2026-12-23T03:36:05Z took 24.10s
+$ grind 14 11 20 11 move 2 | fight 1 | fight 1 | travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | state
+> grind 14 11 20 11 move 2
+  1. GRAVELER lv52: -> battle over  (lead lv55 105/181)
+  2. URSARING lv50: -> stopped: no move with PP in slot 2  (lead lv55 105/181)
+  POLIWRATH used SURF!
+  Wild URSARING used SNORE!
+  But it failed!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 105/181 , foe: URSARING lv50 HP bar 26/48 
+  -> stopped: no move with PP in slot 2
+> fight 1
+  POLIWRATH used ICE BEAM!
+  Wild URSARING used SNORE!
+  But it failed!
+  -> menu; you POLIWRATH 105/181 , foe: URSARING lv50 HP bar 9/48 
+> fight 1
+  POLIWRATH used ICE BEAM!
+  Wild URSARING fainted! /
+  POLIWRATH gained 675 EXP. Points! /
+  GOLBAT gained 675 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1150483
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1150657
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1150965
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1151158
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1152727
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1153041
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1153214
+> grind 14 11 20 11 move 2
+  1. GOLBAT lv49: -> battle over  (lead lv56 184/184)
+  2. RHYHORN lv50: -> battle over  (lead lv56 184/184)
+  3. GRAVELER lv49: -> battle over  (lead lv56 184/184)
+  4. RHYHORN lv51: -> battle over  (lead lv56 184/184)
+  5. GRAVELER lv55: -> battle over  (lead lv56 184/184)
+  6. GRAVELER lv53: -> battle over  (lead lv56 184/184)
+  7. GRAVELER lv56: -> battle over  (lead lv56 184/184)
+  8. GRAVELER lv52: -> battle over  (lead lv56 184/184)
+  9. GRAVELER lv56: -> battle over  (lead lv56 184/184)
+  10. GOLBAT lv51: -> battle over  (lead lv56 140/184)
+> state
+  frame 1171879  overworld
+  map VictoryRoad_Johto (44.85)  x 18 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 56  hp 140/184     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 54  hp 160/160   @EXP_SHARE  AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 51  hp 155/155     REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (18,11) facing LEFT; free to move]
+
+### 2026-12-23T03:36:35Z took 27.54s
+$ hold EXP_SHARE URSARING | grind 14 11 20 11 move 2 | fight 1 | fight 1 | travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | state
+> hold EXP_SHARE URSARING
+  took EXP_SHARE from GOLBAT into the bag
+  chose party member 6: URSARING lv51
+  -> URSARING holds EXP_SHARE
+> grind 14 11 20 11 move 2
+  1. GOLBAT lv49: -> battle over  (lead lv56 119/184)
+  2. RHYHORN lv52: -> battle over  (lead lv56 119/184)
+  3. ONIX lv52: -> battle over  (lead lv56 119/184)
+  4. ONIX lv51: -> stopped: no move with PP in slot 2  (lead lv56 119/184)
+  -> stopped: no move with PP in slot 2
+> fight 1
+  POLIWRATH used ICE BEAM!
+  A critical hit!
+  It’s super effective!
+  Wild ONIX fainted! /
+  POLIWRATH gained 393 EXP. Points! /
+  URSARING gained 393 EXP. Points! /
+  -> battle over
+> fight 1
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1181087
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1181262
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1181570
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1181763
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1183332
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1183646
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1183819
+> grind 14 11 20 11 move 2
+  1. ONIX lv53: -> battle over  (lead lv56 184/184)
+  2. DONPHAN lv50: -> battle over  (lead lv56 184/184)
+  3. RHYHORN lv50: -> battle over  (lead lv56 184/184)
+  4. GOLBAT lv50: -> battle over  (lead lv56 142/184)
+  5. GRAVELER lv50: -> battle over  (lead lv56 142/184)
+  6. GOLBAT lv51: -> battle over  (lead lv57 102/187)
+  7. ONIX lv51: -> battle over  (lead lv57 102/187)
+  8. GRAVELER lv56: -> battle over  (lead lv57 102/187)
+  9. GRAVELER lv57: -> battle over  (lead lv57 102/187)
+  10. GRAVELER lv49: -> battle over  (lead lv57 102/187)
+> state
+  frame 1203522  overworld
+  map VictoryRoad_Johto (44.85)  x 15 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 57  hp 102/187     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 54  hp 160/160     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 52  hp 158/158   @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (15,11) facing RIGHT; free to move]
+
+### 2026-12-23T03:37:26Z took 47.14s
+$ grind 14 11 20 11 move 2 | fight 1 | fight 1 | travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | fight 1 | fight 1 | travel 14 6 | frames 200 | travel 11 0 | walk UP 1 | frames 60 | travel 11 6 | frames 60 | travel 13 12 | walk UP 1 | press A | text 60 | travel 11 16 | frames 60 | walk DOWN 14 | frames 60 | travel 15 0 | frames 60 | grind 14 11 20 11 move 2 | state
+> grind 14 11 20 11 move 2
+  1. DONPHAN lv50: -> battle over  (lead lv57 102/187)
+  2. DONPHAN lv50: -> battle over  (lead lv57 102/187)
+  3. GOLBAT lv51: -> stopped: no move with PP in slot 2  (lead lv57 102/187)
+  POLIWRATH used SURF!
+  Wild GOLBAT used CONFUSE RAY!
+  POLIWRATH became confused!
+  -> menu; you POLIWRATH 102/187 , foe: GOLBAT lv51 HP bar 16/48 
+  -> stopped: no move with PP in slot 2
+> fight 1
+  POLIWRATH is confused!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  POLIWRATH gained 622 EXP. Points! /
+  URSARING gained 622 EXP. Points! /
+  -> battle over
+> fight 1
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1210353
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1210527
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1210835
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1211028
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1212597
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1212911
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1213084
+> grind 14 11 20 11 move 2
+  1. GRAVELER lv54: -> battle over  (lead lv57 187/187)
+  2. DONPHAN lv50: -> battle over  (lead lv57 187/187)
+  3. RHYHORN lv49: -> battle over  (lead lv57 187/187)
+  4. ONIX lv49: -> battle over  (lead lv57 187/187)
+  5. GRAVELER lv51: -> battle over  (lead lv57 187/187)
+  6. ONIX lv52: -> battle over  (lead lv57 187/187)
+  7. GOLBAT lv50: -> battle over  (lead lv57 171/187)
+  8. GRAVELER lv49: -> battle over  (lead lv57 171/187)
+  9. GOLBAT lv51: -> battle over  (lead lv57 153/187)
+  10. GOLBAT lv51: -> battle over  (lead lv57 110/187)
+> fight 1
+  -> battle over
+> fight 1
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 200
+  frame=1235431
+> travel 11 0
+  at (11,0)
+> walk UP 1
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 60
+  frame=1235605
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 60
+  frame=1235913
+> travel 13 12
+  at (13,12)
+> walk UP 1
+  at (13,12), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1236106
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 60
+  frame=1237675
+> walk DOWN 14
+  went through a warp to Route23 (11,0)
+> frames 60
+  frame=1237989
+> travel 15 0
+  at (15,0)
+> frames 60
+  frame=1238163
+> grind 14 11 20 11 move 2
+  1. GRAVELER lv53: -> battle over  (lead lv57 187/187)
+  2. ONIX lv53: -> battle over  (lead lv58 190/190)
+  3. DONPHAN lv50: -> battle over  (lead lv58 190/190)
+  4. ONIX lv53: -> battle over  (lead lv58 190/190)
+  5. RHYDON lv52: -> battle over  (lead lv58 190/190)
+  6. RHYHORN lv50: -> battle over  (lead lv58 190/190)
+  7. RHYHORN lv49: -> battle over  (lead lv58 190/190)
+  8. GRAVELER lv55: -> battle over  (lead lv58 190/190)
+  9. GOLBAT lv51: -> battle over  (lead lv58 161/190)
+  10. GRAVELER lv52: -> battle over  (lead lv58 160/190)
+> state
+  frame 1256649  overworld
+  map VictoryRoad_Johto (44.85)  x 16 y 11  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 58  hp 160/190     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 51  hp 177/177     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GLIGAR       lv 49  hp 126/126     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    AMPHAROS     lv 57  hp 187/187     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 54  hp 160/160     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+    URSARING     lv 53  hp 161/161   @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[VictoryRoad_Johto (16,11) facing LEFT; free to move]
+

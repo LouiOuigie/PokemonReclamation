@@ -122,3 +122,7 @@ Prior knowledge of this game's story: nothing
 - Would do next: no next-Gym clue collected yet; talk to people in Ecruteak (west Route 38 and east Route 42 are both open exits). Train Weepinbell/Drowzee with the Exp. Share. Quilava probably learns Flame Wheel soon (FireRed memory).
 
 ## Part 9 (from 108 min; stop at 148, next badge, or red flag)
+- [108-110m] Ecruteak: old man outside said an odd old man at the DANCE THEATER gives something; beat all 5 Kimono Girls (first try, ~25000 money) -> HM03 SURF, taught to Hariyama (over Arm Thrust). Exp. Share moved to Drowzee. Bought Super Potions, Awakenings, Great Balls.
+- [111m] Olivine: Jasmine is at the LIGHTHOUSE with a sick POKeMON (gym guy). HM04 STRENGTH from sailor in the cafe (Sudowoodo, over Mimic). PC person mentioned CIANWOOD across the sea. Saved in Olivine PC. Heading to Cianwood (FireRed/Gold memory: its Gym is Fighting).
+- Harness: `auto 1` looped 60 turns again on a Disabled Vine Whip.
+- [112-113m] Surfed Route 40/41 to CIANWOOD (wild Tentacool/Tentacruel L34 often block running). Healed, saved. Clue (man in PC): Gym is Fighting, use Psychic; move the boulders right, go outside if stuck.

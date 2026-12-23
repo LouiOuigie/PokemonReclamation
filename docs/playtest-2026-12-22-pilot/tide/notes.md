@@ -39,3 +39,7 @@ Party: Ampharos57 (Thunder Wave/Thunder/Thunder Punch/Light Screen; main threat 
 Bag: Hyper x5, Super x15, Revive x3, Full Heal x3, Awakening x2, Poke Ball x9, Ultra x1.
 Will: Xatu54, Jynx55, Slowking55, Girafarig56, Espeon57 (Full Restores). Psychic moves are the problem.
 Next would do (only if supervisor allows another try): train to ~56+ across team, catch a strong physical attacker (Ursaring, seen in Victory Road lower section); vs Will: Light Screen turn 1 (lasts 5 turns), Thunder Punch is SPECIAL (Calm Mind weakens it), use physical moves (Take Down, Strength, Shadow Ball) on Calm Mind users. Unfought trainers left: Route27 (58,13), (72,10), (37,6); Victory Road hiker (4,11, reachable only via ladder (1,12)).
+
+## Part 3
+- 38 min: took over at Indigo Center. Plan (from Part 2 notes): catch Ursaring, train vs Will.
+- 40 min: wild lv 49-57 in Victory Road (lower section, y43) = good XP. Caught URSARING50 (physical; Slash/Thrash). Tangela -> BOX1. PC is at (17,10) facing UP in Indigo Center.

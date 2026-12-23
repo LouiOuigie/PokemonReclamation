@@ -82,4 +82,9 @@ Prior knowledge of this game's story: nothing
 - Dept store 5F person offers MAKUHITA for an ABRA -> hunting ABRA to beat Normal gym. None in ~12 encounters in Route 34's lower grass.
 - Note: "TOGEPI" in state is still an unhatched EGG (party screen).
 - Caught ABRA on Route 35 grass (top patch, row 9, 2nd ball; Poke Ball only), traded on Dept 5F for MAKUHITA "MUSCLE" L18 (Sitrus Berry). Egg hatched -> TOGEPI. Weepinbell evolved. Saved in Goldenrod, bought 6 Super Potions (Dept 2F, lower clerk). Next: Goldenrod Gym trainers, then Whitney.
+- Gym: beaten trainers can block the 1-tile path; leaving the gym resets them. All 4 gym trainers beaten.
+- [9m] LOSS vs WHITNEY #1 (Clefairy L22, Miltank L24: Attract, Stomp, heals). Muscle L19 Vital Throw = 1/4 of Miltank; Weepinbell Sleep Powder worked. Next: train Muscle (Hariyama at 24?, from memory) on Route 35 trainers.
+- [12m] GOAL: beat WHITNEY (2nd try), PLAINBADGE + TM45 ATTRACT. Clefairy: Quilava Aerial Ace. Miltank (female, Attract): Muscle Sand-Attack x4, Drowzee Hypnosis, Super Potions + Revives, Vital Throw; finish Teddiursa with Muscle. Whitney cries first: talk to the lass on the floor, then Whitney again. Healed + SAVED in Goldenrod PC.
+- STATE: Quilava 25 (main), Muscle/Makuhita 21 (Fighting, traded), Weepinbell 22 (Cut, Sleep Powder), Drowzee 19 (Hypnosis), Togepi 15 (hatched, Exp.Share; Yawn). Money 5100. Bag: 3 Super Potion, 1 Revive, 1 Awakening, 9 Poke Balls. (ABRA was traded away.)
+- NEXT: look in Goldenrod for the next lead (flower shop, Radio Tower); Route 35 north -> Route 36 unexplored. Level Muscle (evolves ~24, FireRed memory).
 - Route 35: trainers ambush in a chain (Burglar then Juggler with 4+ Voltorb). LOSS 1 (to JUGGLER IRWIN, party already worn). Potions 7->4.

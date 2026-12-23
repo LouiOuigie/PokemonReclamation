@@ -28876,3 +28876,4559 @@ $ press START | frames 60 | press A | frames 120 | press DOWN | press DOWN | pre
   .reclamation/emu/river/shots/river-1797996649717.png
 [RocketHideout_B4F (19,5) facing RIGHT; script or conversation running (use text)]
 
+### 2026-12-23T03:30:53Z took 1.24s
+$ press B | frames 90 | press START | frames 60 | press UP | press UP | press UP | press A | frames 120 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press DOWN | press A | frames 240 | press A | frames 120 | press A | frames 400 | look
+> press B
+  frame=1592383
+> frames 90
+  frame=1592473
+> press START
+  frame=1592489
+> frames 60
+  frame=1592549
+> press UP
+  frame=1592565
+> press UP
+  frame=1592581
+> press UP
+  frame=1592597
+> press A
+  frame=1592613
+> frames 120
+  frame=1592733
+> press DOWN
+  frame=1592749
+> press DOWN
+  frame=1592765
+> press DOWN
+  frame=1592781
+> press A
+  frame=1592797
+> frames 60
+  frame=1592857
+> press DOWN
+  frame=1592873
+> press DOWN
+  frame=1592889
+> press A
+  frame=1592905
+> frames 240
+  frame=1593145
+> press A
+  frame=1593161
+> frames 120
+  frame=1593281
+> press A
+  frame=1593297
+> frames 400
+  frame=1593697
+> look
+  RocketHideout_B4F (19,5) facing DOWN; free to move
+            1         2    
+       56789012345678901234
+    -1 ++++++++++++++++++++
+     0 ###################+
+     1 ###################+
+     2 ..#########.##.##.#+
+     3 ..#########..###..#+
+     4 ..#########.#...#.#+
+     5 .........###..@..##+
+     6 .........##S.###.S#+
+     7 .........###.....##+
+     8 ..##.....##.......#+
+     9 ####.....##.......#+
+    10 ####.....##.......#+
+    11 ..##.....##.......#+
+    12 ..##.....###..#####+
+    13 #.##.....###..#####+
+    14 #......####N..N.###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 2) ROCKET_M TRAINER sight 1
+    (19, 14) ROCKET_M TRAINER sight 0
+    (16, 14) ROCKET_M TRAINER sight 0
+    (1, 6) ITEM_BALL
+    (4, 14) ITEM_BALL
+    (6, 23) ITEM_BALL
+  doors/warps: (11,15)->ROCKET_HIDEOUT_B3F; (20,23)->ROCKET_HIDEOUT_ELEVATOR
+  signs/hidden: (22,6) (16,6)
+[RocketHideout_B4F (19,5) facing DOWN; free to move]
+
+### 2026-12-23T03:30:55Z took 0.49s
+$ press START | frames 60 | press A | frames 120 | shot
+> press START
+  frame=1593713
+> frames 60
+  frame=1593773
+> press A
+  frame=1593789
+> frames 120
+  frame=1593909
+> shot
+  .reclamation/emu/river/shots/river-1797996655637.png
+[RocketHideout_B4F (19,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:30:58Z took 0.55s
+$ press B | frames 90 | press B | frames 60 | press START | frames 60 | shot
+> press B
+  frame=1593927
+> frames 90
+  frame=1594017
+> press B
+  frame=1594033
+> frames 60
+  frame=1594093
+> press START
+  frame=1594109
+> frames 60
+  frame=1594169
+> shot
+  .reclamation/emu/river/shots/river-1797996658407.png
+[RocketHideout_B4F (19,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:31:01Z took 0.45s
+$ press UP | press UP | press UP | press UP | press A | frames 150 | shot
+> press UP
+  frame=1594187
+> press UP
+  frame=1594203
+> press UP
+  frame=1594219
+> press UP
+  frame=1594235
+> press A
+  frame=1594251
+> frames 150
+  frame=1594401
+> shot
+  .reclamation/emu/river/shots/river-1797996661131.png
+[RocketHideout_B4F (19,5) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:31:04Z took 0.54s
+$ press B | frames 150 | press DOWN | press A | frames 150 | shot
+> press B
+  frame=1594419
+> frames 150
+  frame=1594569
+> press DOWN
+  frame=1594585
+> press A
+  frame=1594601
+> frames 150
+  frame=1594751
+> shot
+  .reclamation/emu/river/shots/river-1797996664295.png
+[RocketHideout_B4F (19,5) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:31:07Z took 0.59s
+$ press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=1594769
+> press DOWN
+  frame=1594785
+> press DOWN
+  frame=1594801
+> press A
+  frame=1594817
+> frames 60
+  frame=1594877
+> press DOWN
+  frame=1594893
+> press DOWN
+  frame=1594909
+> press A
+  frame=1594925
+> frames 200
+  frame=1595125
+> shot
+  .reclamation/emu/river/shots/river-1797996667694.png
+[RocketHideout_B4F (19,5) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:31:12Z took 2.46s
+$ press A | frames 500 | goto 48 11 | goto 7 4 | press UP | press A | text 60 | press A | frames 600 | text 60 | state
+> press A
+  frame=1595143
+> frames 500
+  frame=1595643
+> goto 48 11
+  went through the door: now in CeladonCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1596101
+> press A
+  frame=1596117
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1596505
+> frames 600
+  frame=1597105
+> text 60
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 1597465  overworld
+  map CeladonCity_PokemonCenter_1F (10.12)  x 7 y 4  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[CeladonCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:31:17Z took 1.66s
+$ save | goto 7 8 | walk DOWN 1 | goto 60 16 | look
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in CeladonCity (48,11)
+> walk DOWN 1
+  at (48,12), moved 1 of 1
+> goto 60 16
+  went through a door or map edge: now in Route7 (0,5)
+> look
+  Route7 (0,5) facing RIGHT; free to move
+        0         1    
+        012345678901234
+    -1  +++++++++++++++
+     0  ###############
+     1  ###############
+     2 +..........>,,,,
+     3 +..........>,,,,
+     4 +..........>,,,,
+     5 +@.........>,,,,
+     6  ####......>,,,,
+     7  ####......>....
+     8  ####vv..vv#....
+     9  ####...........
+    10  ####...........
+    11  ####...........
+    12  ####vv####..vvv
+    13  ####..####.....
+    14  ####.S#D##.....
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (7,14)->UNDERGROUND_PATH_WEST_ENTRANCE; (15,10)->ROUTE7_EAST_ENTRANCE
+  signs/hidden: (5,14) (16,15)
+  connections: left->CELADON_CITY; right->SAFFRON_CITY_CONNECTION
+[Route7 (0,5) facing RIGHT; free to move]
+
+### 2026-12-23T03:31:19Z took 0.75s
+$ goto 7 14 | look | goto 2 2 | look
+> goto 7 14
+  went through the door: now in UndergroundPath_WestEntrance (6,8)
+> look
+  UndergroundPath_WestEntrance (6,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#...........#+
+     3 +..##.##..##..+
+     4 +..#..##D..#..+
+     5 +..#..##...#..+
+     6 +..##.N...##..+
+     7 +.............+
+     8 +#.....@.....#+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) BALDING_MAN
+  doors/warps: (6,8)->ROUTE7; (7,4)->UNDERGROUND_PATH_EAST_WEST_TUNNEL
+> goto 2 2
+  at (2,2)
+> look
+  UndergroundPath_WestEntrance (2,2) facing LEFT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#.@.........#+
+     3 +..##.##..##..+
+     4 +..#..##D..#..+
+     5 +..#..##...#..+
+     6 +..##.N...##..+
+     7 +.............+
+     8 +#.....D.....#+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) BALDING_MAN
+  doors/warps: (6,8)->ROUTE7; (7,4)->UNDERGROUND_PATH_EAST_WEST_TUNNEL
+[UndergroundPath_WestEntrance (2,2) facing LEFT; free to move]
+
+### 2026-12-23T03:31:21Z took 0.46s
+$ goto 7 4 | look
+> goto 7 4
+  went through (walking LEFT): now in UndergroundPath_EastWestTunnel (3,4)
+> look
+  UndergroundPath_EastWestTunnel (3,4) facing RIGHT; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +##################
+     2 +#.................
+     3 +###....S..........
+     4 +###@..............
+     5 +###..............S
+     6 +##################
+     7 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (76,3)->UNDERGROUND_PATH_EAST_ENTRANCE; (3,4)->UNDERGROUND_PATH_WEST_ENTRANCE
+  signs/hidden: (7,3) (17,5) (31,4) (45,3) (70,3) (55,2) (62,5)
+[UndergroundPath_EastWestTunnel (3,4) facing RIGHT; free to move]
+
+### 2026-12-23T03:31:23Z took 1.59s
+$ goto 76 3 | goto 7 8 | text 10 | look
+> goto 76 3
+  went through (walking RIGHT): now in UndergroundPath_EastEntrance (7,4)
+> goto 7 8
+  at (8, 8): stepped off the warp at (7,8) without going through
+> text 10
+  -> free to move
+> look
+  UndergroundPath_EastEntrance (8,8) facing RIGHT; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#...........#+
+     3 +..##.##..##..+
+     4 +..#..##D..#..+
+     5 +..#..##...#..+
+     6 +..##.N...##..+
+     7 +.............+
+     8 +#.....D.@...#+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) WOMAN_2
+  doors/warps: (6,8)->ROUTE8; (7,4)->UNDERGROUND_PATH_EAST_WEST_TUNNEL
+[UndergroundPath_EastEntrance (8,8) facing RIGHT; free to move]
+
+### 2026-12-23T03:31:25Z took 0.63s
+$ walk LEFT 2 | walk DOWN 1 | look | map
+> walk LEFT 2
+  at (6,8), moved 2 of 2
+> walk DOWN 1
+  went through a warp to Route8 (13,4)
+> look
+  Route8 (13,4) facing DOWN; script or conversation running (use text)
+        0         1         2       
+        0123456789012345678901234567
+    -1  ++++++++++++++++++++++++++++
+     0  ############################
+     1  ############....############
+     2  ################.........#..
+     3  ################.....N...#..
+     4  #############@##.........#..
+     5  ########........S..#vvvvv#..
+     6 +....####.N.........#.....#..
+     7  ##########.........#.....#..
+     8 +.######............#.....#..
+     9 +.######............#vvvvv#..
+    10 +.######D...........#.....#..
+    11 +.######............#........
+    12  ########...........#........
+    13 +....########.......#######..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (62, 14) LASS TRAINER sight 6
+    (55, 15) OLD_MAN_1 TRAINER sight 3
+    (51, 6) SCIENTIST TRAINER sight 4
+    (29, 3) LASS TRAINER sight 3
+    (29, 4) SCIENTIST TRAINER sight 6
+    (29, 5) LASS TRAINER sight 3
+    (29, 6) LASS TRAINER sight 6
+    (21, 3) OLD_MAN_1 TRAINER sight 1
+    (9, 6) SCIENTIST TRAINER sight 4
+    (33, 15) CUT_TREE
+    (47, 12) CUT_TREE
+    (40, 3) LITTLE_GIRL TRAINER sight 1
+    (41, 3) LITTLE_GIRL TRAINER sight 1
+    (14, 16) BIKER TRAINER sight 1
+    (24, 17) BIKER TRAINER sight 1
+  doors/warps: (13,4)->UNDERGROUND_PATH_EAST_ENTRANCE; (7,10)->ROUTE8_WEST_ENTRANCE
+  signs/hidden: (16,5) (42,10) (38,11) (42,15)
+  connections: left->SAFFRON_CITY_CONNECTION; right->LAVENDER_TOWN
+  text: RIVER saved the game.
+> map
+  Route8 (13,4) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0  ######################################################################## 
+     1  ############....######################################################## 
+     2  ################.........#..............................################ 
+     3  ################.....N...#...N..........NN..............################ 
+     4  #############@##.........#...N..........................################ 
+     5  ########........S..#vvvvv#...N..........................################ 
+     6 +....####.N.........#.....#...N.....................N....######......#### 
+     7  ##########.........#.....#..............................######......#### 
+     8 +.######............#.....#........#############.........######......#### 
+     9 +.######............#vvvvv#.......##.,,.,,.,,..##........######..........+
+    10 +.######D...........#.....#.......#...,,,,,S,,..#........######..........+
+    11 +.######............#.............#..,,S,.,,.,..#........######..........+
+    12  ########...........#.............#..,,,,,,,,,,.N........######......#### 
+    13 +....########.......#######.......#.,.,.,.,.,,,.#........######......#### 
+    14  ############.....................#.,,,,,,,,.,..#..............N.....#### 
+    15  ############.....................N..,.,.,,S,.,.#.......N............#### 
+    16  ############..N..................#.,.,,,.,,,,,.#....................#### 
+    17  ############............N........#....,.,,..,..#....................#### 
+    18  ############.....................#.....,.......#....................#### 
+    19  ######################################################################## 
+    20  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (62, 14) LASS TRAINER sight 6
+    (55, 15) OLD_MAN_1 TRAINER sight 3
+    (51, 6) SCIENTIST TRAINER sight 4
+    (29, 3) LASS TRAINER sight 3
+    (29, 4) SCIENTIST TRAINER sight 6
+    (29, 5) LASS TRAINER sight 3
+    (29, 6) LASS TRAINER sight 6
+    (21, 3) OLD_MAN_1 TRAINER sight 1
+    (9, 6) SCIENTIST TRAINER sight 4
+    (33, 15) CUT_TREE
+    (47, 12) CUT_TREE
+    (40, 3) LITTLE_GIRL TRAINER sight 1
+    (41, 3) LITTLE_GIRL TRAINER sight 1
+    (14, 16) BIKER TRAINER sight 1
+    (24, 17) BIKER TRAINER sight 1
+  doors/warps: (13,4)->UNDERGROUND_PATH_EAST_ENTRANCE; (7,10)->ROUTE8_WEST_ENTRANCE
+  signs/hidden: (16,5) (42,10) (38,11) (42,15)
+  connections: left->SAFFRON_CITY_CONNECTION; right->LAVENDER_TOWN
+  text: RIVER saved the game.
+[Route8 (13,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:31:27Z took 0.60s
+$ frames 60 | text 20 | travel 71 10 | travel 73 10 | look
+> frames 60
+  frame=1600979
+> text 20
+  -> free to move
+> travel 71 10
+  stopped at (13, 6): a script or conversation started (use text): You look good at POKéMON, but how is your chemistry grade?
+> travel 73 10
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route8 (13,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:31:29Z took 1.12s
+$ text 30 | press A | text 60 | wait battle-menu 1500 | b
+> text 30
+  "You look good at POKéMON, but how is your chemistry grade?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1601438
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1602316
+> b
+  TRAINER battle; battle
+    you: FEAROW lv23 hp 63/63 
+    foe: VOLTORB lv20 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv23 63/63 
+    party 2: KADABRA lv26 64/64 
+    party 3: WARTORTLE lv35 94/94 
+    party 4: DIGLETT lv20 35/35 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[Route8 (13,6) facing DOWN; battle]
+
+### 2026-12-23T03:31:33Z took 2.12s
+$ switch DIGLETT | text 60 | fight 3 | text 60 | state
+> switch DIGLETT
+  VOLTORB
+  FEAROW, that’s enough! Come back!
+  Go! DIGLETT!
+  DIGLETT♀
+  Foe VOLTORB used TACKLE!
+  Foe VOLTORB’s attack missed!
+  -> menu; out now: DIGLETT 35/35
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  DIGLETT used MAGNITUDE!
+  MAGNITUDE 6!
+  It’s super effective!
+  Foe VOLTORB used CHARGE!
+  Foe VOLTORB began charging power!
+  -> menu; you DIGLETT 35/35 , foe: VOLTORB lv20 HP bar 5/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1604456  not in the overworld (menu, battle or script screen)
+  map Route8 (3.26)  x 13 y 6  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route8 (13,6) facing DOWN; battle]
+
+### 2026-12-23T03:31:35Z took 1.53s
+$ fight 3 | text 60 | auto 3 | text 60 | state
+> fight 3
+  DIGLETT used MAGNITUDE!
+  MAGNITUDE 6!
+  It’s super effective!
+  Foe VOLTORB fainted! /
+  FEAROW gained 220 EXP. Points! /
+  DIGLETT gained 220 EXP. Points! /
+  DIGLETT♀
+  DIGLETT grew to LV. 21! /
+  DIGLETT is trying to learn FURY SWIPES. /
+  But, DIGLETT can’t learn more than four moves. /
+  Delete a move to make room for FURY SWIPES?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> auto 3
+  Delete a move to make room for FURY SWIPES?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1606066  not in the overworld (menu, battle or script screen)
+  map Route8 (3.26)  x 13 y 6  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route8 (13,6) facing DOWN; battle]
+
+### 2026-12-23T03:31:38Z took 1.37s
+$ learn SCRATCH | text 60 | state
+> learn SCRATCH
+  VOLTORB
+  1, 2, and… … … Poof! /
+  DIGLETT forgot SCRATCH. /
+  And… /
+  DIGLETT learned FURY SWIPES! /
+  SUPER NERD AIDAN is about to use KOFFING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1607474  not in the overworld (menu, battle or script screen)
+  map Route8 (3.26)  x 13 y 6  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route8 (13,6) facing DOWN; battle]
+
+### 2026-12-23T03:31:41Z took 1.98s
+$ switch KADABRA | text 60 | fight 1 | text 60 | state
+> switch KADABRA
+  VOLTORB
+  DIGLETT, good! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  SUPER NERD AIDAN sent out KOFFING!
+  KOFFING♂
+  -> menu; out now: KADABRA 64/64
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe KOFFING fainted! /
+  KADABRA gained 487 EXP. Points! /
+  SUPER NERD AIDAN is about to use VOLTORB. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1609246  not in the overworld (menu, battle or script screen)
+  map Route8 (3.26)  x 13 y 6  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route8 (13,6) facing DOWN; battle]
+
+### 2026-12-23T03:31:44Z took 1.78s
+$ fight 1 | text 60 | state
+> fight 1
+  KADABRA used PSYBEAM!
+  Foe VOLTORB fainted! /
+  KADABRA gained 441 EXP. Points! /
+  SUPER NERD AIDAN is about to use MAGNEMITE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1610500  not in the overworld (menu, battle or script screen)
+  map Route8 (3.26)  x 13 y 6  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route8 (13,6) facing DOWN; battle]
+
+### 2026-12-23T03:31:48Z took 2.35s
+$ switch DIGLETT | text 60 | fight 3 | text 60 | b
+> switch DIGLETT
+  VOLTORB
+  KADABRA, good! Come back!
+  Go! DIGLETT!
+  DIGLETT♀
+  SUPER NERD AIDAN sent out MAGNEMITE!
+  MAGNEMITE
+  -> menu; out now: DIGLETT 36/36
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  DIGLETT used MAGNITUDE!
+  MAGNITUDE 7!
+  It’s super effective!
+  Foe MAGNEMITE fainted! /
+  DIGLETT gained 381 EXP. Points! /
+  Player defeated SUPER NERD AIDAN! /
+  Ow! Meltdown!
+  RIVER got ¥480 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route8 (13,6) facing DOWN; free to move]
+
+### 2026-12-23T03:31:50Z took 1.35s
+$ travel 73 10 | look
+> travel 73 10
+  went through a door or map edge: now in LavenderTown (0,10)
+> look
+  LavenderTown (0,10) facing RIGHT; free to move
+        0         1    
+        012345678901234
+     1  ########.....##
+     2  #########....##
+     3  #########....##
+     4  #########...S##
+     5  #...##D##....##
+     6  #............##
+     7  #.........N....
+     8  #..............
+     9 +........#####..
+    10 +@.......#####..
+    11 +.......S##D##..
+    12  #...........N..
+    13  #..............
+    14  #..##########..
+    15  #..##########..
+    16  #..##D####D##..
+    17  #..............
+    18  #..............
+    19  ###########..##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) LITTLE_GIRL
+    (12, 12) WORKER_M
+    (10, 7) BOY
+  doors/warps: (18,6)->POKEMON_TOWER_1F; (6,5)->LAVENDER_TOWN_POKEMON_CENTER_1F; (10,11)->LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE; (5,16)->LAVENDER_TOWN_HOUSE1; (10,16)->LAVENDER_TOWN_HOUSE2; (20,15)->LAVENDER_TOWN_MART
+  signs/hidden: (12,4) (15,11) (21,7) (7,11)
+  connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
+[LavenderTown (0,10) facing RIGHT; free to move]
+
+### 2026-12-23T03:31:55Z took 3.64s
+$ goto 6 5 | goto 7 4 | press UP | press A | text 60 | press A | frames 600 | text 60 | save | state | goto 7 8 | walk DOWN 1 | goto 18 6 | look
+> goto 6 5
+  went through the door: now in LavenderTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1613817
+> press A
+  frame=1613833
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1614221
+> frames 600
+  frame=1614821
+> text 60
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1616245  overworld
+  map LavenderTown_PokemonCenter_1F (8.0)  x 7 y 4  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> goto 7 8
+  went through (walking DOWN): now in LavenderTown (6,5)
+> walk DOWN 1
+  at (6,6), moved 1 of 1
+> goto 18 6
+  at (18,6)
+> look
+  PokemonTower_1F (18,6) facing UP; a menu or scene, not the overworld (look at a shot)
+             1         2    
+       456789012345678901234
+    -1     +++++           +
+     0 ####.....###########+
+     1 ####.....###########+
+     2 #####....###########+
+     3 #####....###########+
+     4 #####...############+
+     5 ##P##....###########+
+     6 .........#####@#####+
+     7 ......N..........###+
+     8 ..................##+
+     9 ....#####.........##+
+    10 ....#####......N..##+
+    11 ...######..#......##+
+    12 ........N.........##+
+    13 ..............######+
+    14 #########.....######+
+    15 #########.....##PP##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) WORKER_F
+    (12, 12) CHANNELER
+    (10, 7) WOMAN_2
+    (2, 2) WOMAN_3
+  doors/warps: 
+[PokemonTower_1F (18,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:31:57Z took 0.43s
+$ frames 200 | text 20 | map
+> frames 200
+  frame=1616867
+> text 20
+  -> free to move
+> map
+  PokemonTower_1F (11,18) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +#########.....##########+
+     3 +#######.........########+
+     4 +#####.............######+
+     5 +####...............#####+
+     6 +###............N....####+
+     7 +###...............N.####+
+     8 +##.....N...........#####+
+     9 +##................D#####+
+    10 +##.................#####+
+    11 +##...................###+
+    12 +##......N......#########+
+    13 +###............#..N.####+
+    14 +###............#....####+
+    15 +####...........#...#####+
+    16 +######.........#.#######+
+    17 +#########.....##########+
+    18 +##########.@.###########+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 13) WORKER_F
+    (18, 7) CHANNELER
+    (15, 6) WOMAN_2
+    (7, 8) WOMAN_3
+    (8, 12) BALDING_MAN
+  doors/warps: (11,18)->LAVENDER_TOWN; (18,9)->POKEMON_TOWER_2F
+[PokemonTower_1F (11,18) facing UP; free to move]
+
+### 2026-12-23T03:31:58Z took 0.72s
+$ goto 18 9 | look | map
+> goto 18 9
+  went through (walking RIGHT): now in PokemonTower_2F (18,10)
+> look
+  PokemonTower_2F (18,10) facing LEFT; free to move
+             1         2    
+       456789012345678901234
+     1 ####################+
+     2 ####################+
+     3 #####.......########+
+     4 #####.........######+
+     5 ####........N..#####+
+     6 ................####+
+     7 ...#########....####+
+     8 ...###.........#####+
+     9 .#####...#####.#####+
+    10 D#####...#####@#####+
+    11 ...###.........#####+
+    12 ...###...........###+
+    13 #########.......####+
+    14 #########..####.####+
+    15 ...............#####+
+    16 ##...........#######+
+    17 ####################+
+    18 ####################+
+    19 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 5) BLUE
+    (3, 7) CHANNELER
+  doors/warps: (4,10)->POKEMON_TOWER_3F; (18,10)->POKEMON_TOWER_1F
+> map
+  PokemonTower_2F (18,10) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +#########.......########+
+     4 +#########.........######+
+     5 +########........N..#####+
+     6 +###.................####+
+     7 +###N...#########....####+
+     8 +####...###.........#####+
+     9 +####.#####...#####.#####+
+    10 +####D#####...#####@#####+
+    11 +####...###.........#####+
+    12 +##.....###...........###+
+    13 +###.#########.......####+
+    14 +#############..####.####+
+    15 +####...............#####+
+    16 +######...........#######+
+    17 +########################+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 5) BLUE
+    (3, 7) CHANNELER
+  doors/warps: (4,10)->POKEMON_TOWER_3F; (18,10)->POKEMON_TOWER_1F
+[PokemonTower_2F (18,10) facing LEFT; free to move]
+
+### 2026-12-23T03:32:02Z took 1.77s
+$ goto 16 6 | press UP | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> goto 16 6
+  stopped at (16, 6): a script or conversation started (use text): POKéMON TOWER
+> press UP
+  frame=1617489
+> press A
+  frame=1617505
+> text 60
+  "GARY: Hey, RIVER! What brings you here? Is your POKéMON dead? / Hey! It’s alive! / I can at least make them faint! Let’s go!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1618021
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1618879
+> b
+  TRAINER battle; battle
+    you: FEAROW lv23 hp 63/63 
+    foe: PIDGEOTTO lv25 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv23 63/63 
+    party 2: KADABRA lv26 64/64 
+    party 3: WARTORTLE lv35 94/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:06Z took 2.28s
+$ switch KADABRA | text 60 | fight 1 | text 60 | state
+> switch KADABRA
+  PIDGEOTTO♂
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe PIDGEOTTO used GUST!
+  What will KADABRA do?
+  -> menu; out now: KADABRA 46/64
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  Foe PIDGEOTTO used QUICK ATTACK!
+  KADABRA used PSYBEAM!
+  What will KADABRA do?
+  -> menu; you KADABRA 26/64 , foe: PIDGEOTTO lv25 HP bar 17/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1620387  not in the overworld (menu, battle or script screen)
+  map PokemonTower_2F (1.89)  x 16 y 6  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 26/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:09Z took 1.73s
+$ fight 1 | text 60 | state
+> fight 1
+  KADABRA used PSYBEAM!
+  Foe PIDGEOTTO fainted! /
+  FEAROW gained 301 EXP. Points! /
+  KADABRA gained 301 EXP. Points! /
+  RIVAL GARY is about to use GYARADOS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1621293  not in the overworld (menu, battle or script screen)
+  map PokemonTower_2F (1.89)  x 16 y 6  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 26/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 94/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:12Z took 1.79s
+$ switch WARTORTLE | text 60 | fight 3 | text 60 | state
+> switch WARTORTLE
+  PIDGEOTTO♂
+  KADABRA, good! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  RIVAL GARY sent out GYARADOS!
+  GYARADOS♂
+  Foe GYARADOS’s INTIMIDATE cuts WARTORTLE’s ATTACK!
+  -> menu; out now: WARTORTLE 94/94
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  WARTORTLE used BITE!
+  Foe GYARADOS used THRASH!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 76/94 , foe: GYARADOS lv23 HP bar 34/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1622899  not in the overworld (menu, battle or script screen)
+  map PokemonTower_2F (1.89)  x 16 y 6  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 26/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 76/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:15Z took 2.00s
+$ auto 3 | text 60 | state
+> auto 3
+  WARTORTLE used BITE!
+  Foe GYARADOS used THRASH!
+  A critical hit!
+  -> menu; you WARTORTLE 41/94 , foe: GYARADOS lv23 HP bar 20/48 
+  WARTORTLE used BITE!
+  Foe GYARADOS used THRASH!
+  Foe GYARADOS became confused due to fatigue!
+  -> menu; you WARTORTLE 25/94 , foe: GYARADOS lv23 HP bar 6/48 
+  WARTORTLE used BITE!
+  Foe GYARADOS fainted! /
+  WARTORTLE gained 1054 EXP. Points! /
+  RIVAL GARY is about to use IVYSAUR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1625123  not in the overworld (menu, battle or script screen)
+  map PokemonTower_2F (1.89)  x 16 y 6  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 26/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 25/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:20Z took 2.65s
+$ switch KADABRA | text 60 | fight 1 | text 60 | state
+> switch KADABRA
+  GYARADOS♂
+  WARTORTLE, good! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  RIVAL GARY sent out IVYSAUR!
+  IVYSAUR♂
+  -> menu; out now: KADABRA 26/64
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe IVYSAUR fainted! /
+  KADABRA gained 754 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 27! /
+  RIVAL GARY is about to use GROWLITHE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1627327  not in the overworld (menu, battle or script screen)
+  map PokemonTower_2F (1.89)  x 16 y 6  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 28/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 25/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:24Z took 1.86s
+$ switch WARTORTLE | text 60 | fight 2 | text 60 | state
+> switch WARTORTLE
+  IVYSAUR♂
+  KADABRA, good! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  RIVAL GARY sent out GROWLITHE!
+  GROWLITHE♂
+  Foe GROWLITHE’s INTIMIDATE cuts WARTORTLE’s ATTACK!
+  -> menu; out now: WARTORTLE 25/94
+> text 60
+  -> a battle started (b shows it)
+> fight 2
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe GROWLITHE fainted! /
+  WARTORTLE gained 429 EXP. Points! /
+  RIVAL GARY is about to use KADABRA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1629395  not in the overworld (menu, battle or script screen)
+  map PokemonTower_2F (1.89)  x 16 y 6  money 21898
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 28/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 25/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:28Z took 1.35s
+$ switch FEAROW | text 60 | fight 1 | text 60 | b
+> switch FEAROW
+  GROWLITHE♂
+  WARTORTLE, good! Come back!
+  Go! FEAROW!
+  FEAROW♀
+  RIVAL GARY sent out KADABRA!
+  KADABRA♂
+  -> menu; out now: FEAROW 63/63
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  FEAROW used PECK!
+  Foe KADABRA used KINESIS!
+  Foe KADABRA’s attack missed!
+  -> menu; you FEAROW 63/63 , foe: KADABRA lv20 HP bar 18/48 
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: FEAROW lv23 hp 63/63 
+    foe: KADABRA lv20 HP bar 18/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv23 63/63 
+    party 2: KADABRA lv27 28/66 
+    party 3: WARTORTLE lv35 25/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_2F (16,6) facing UP; battle]
+
+### 2026-12-23T03:32:31Z took 2.21s
+$ auto 3 | text 90 | state
+> auto 3
+  FEAROW used PURSUIT!
+  It’s super effective!
+  Foe KADABRA fainted! /
+  FEAROW gained 621 EXP. Points! /
+  FEAROW♀
+  FEAROW grew to LV. 24! /
+  Player defeated RIVAL GARY! /
+  What? You stinker! / I took it easy on you, too!
+  RIVER got ¥900 for winning! /
+  -> battle over; a script is running (use text): How’s your POKéDEX coming? I just caught a CUBONE! / I can’t find the bigger MAROWAK. Where could they be? / I bet there aren’t any left! / Well, I be
+> text 90
+  "How’s your POKéDEX coming? I just caught a CUBONE! / I can’t find the bigger MAROWAK. Where could they be? / I bet there aren’t any left! / Well, I better get going. I’ve got a lot to accomplish, unlike you. / Smell ya later!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> state
+  frame 1633187  overworld
+  map PokemonTower_2F (1.89)  x 16 y 6  money 22798
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 28/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 25/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:32:35Z took 2.65s
+$ frames 300 | text 20 | use SUPER_POTION WARTORTLE | use SUPER_POTION KADABRA | state
+> frames 300
+  frame=1633487
+> text 20
+  "How’s your POKéDEX coming? I just caught a CUBONE! / I can’t find the bigger MAROWAK. Where could they be? / I bet there aren’t any left! / Well, I better get going. I’ve got a lot to accomplish, unlike you. / Smell ya later!"
+  -> free to move
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv35
+  -> now WARTORTLE 75/94
+> use SUPER_POTION KADABRA
+  chose party member 2: KADABRA lv27
+  -> now KADABRA 66/66
+> state
+  frame 1636117  overworld
+  map PokemonTower_2F (1.89)  x 16 y 6  money 22798
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 66/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_2F (16,6) facing UP; free to move]
+
+### 2026-12-23T03:32:38Z took 0.68s
+$ travel 4 10 | look | map
+> travel 4 10
+  went through (walking LEFT): now in PokemonTower_3F (4,10)
+> look
+  PokemonTower_3F (4,10) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+     1 +###################
+     2 +#########....N#####
+     3 +#########.......###
+     4 +#########...N.....#
+     5 +####...............
+     6 +###...#############
+     7 +###...#............
+     8 +##....#..........#.
+     9 +####..#..N###...#..
+    10 +####@.#...###...#.D
+    11 +####..#.........#..
+    12 +##....#.........#..
+    13 +###...#...#######.#
+    14 +###.......N........
+    15 +#######..........##
+    16 +#######..........##
+    17 +###################
+    18 +###################
+    19 +###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) CHANNELER TRAINER sight 3
+    (9, 9) CHANNELER TRAINER sight 3
+    (12, 4) CHANNELER TRAINER sight 2
+    (13, 2) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_2F; (18,10)->POKEMON_TOWER_4F
+> map
+  PokemonTower_3F (4,10) facing RIGHT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +#########....N##########+
+     3 +#########.......########+
+     4 +#########...N.....######+
+     5 +####...............#####+
+     6 +###...#############.####+
+     7 +###...#.............####+
+     8 +##....#..........#.#####+
+     9 +####..#..N###...#..#####+
+    10 +####@.#...###...#.D#####+
+    11 +####..#.........#..#####+
+    12 +##....#.........#..#####+
+    13 +###...#...#######.######+
+    14 +###.......N.........####+
+    15 +#######..........#######+
+    16 +#######..........#######+
+    17 +########################+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) CHANNELER TRAINER sight 3
+    (9, 9) CHANNELER TRAINER sight 3
+    (12, 4) CHANNELER TRAINER sight 2
+    (13, 2) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_2F; (18,10)->POKEMON_TOWER_4F
+[PokemonTower_3F (4,10) facing RIGHT; free to move]
+
+### 2026-12-23T03:32:41Z took 1.59s
+$ travel 18 10 | look
+> travel 18 10
+  ran from GASTLY lv17: -> battle over
+  stopped at (10, 15): a script or conversation started (use text): Be gone! Malevolent spirit!
+> look
+  PokemonTower_3F (10,15) facing RIGHT; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+     6 +###...#############.####+
+     7 +###...#.............####+
+     8 +##....#..........#.#####+
+     9 +####..#..N###...#..#####+
+    10 +####D.#...###...#.D#####+
+    11 +####..#.........#..#####+
+    12 +##....#.........#..#####+
+    13 +###...#...#######.######+
+    14 +###.......N.........####+
+    15 +#######...@......#######+
+    16 +#######..........#######+
+    17 +########################+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) CHANNELER TRAINER sight 3
+    (9, 9) CHANNELER TRAINER sight 3
+    (12, 4) CHANNELER TRAINER sight 2
+    (13, 2) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_2F; (18,10)->POKEMON_TOWER_4F
+  text: Be gone! Malevolent spirit!
+[PokemonTower_3F (10,15) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:32:43Z took 1.18s
+$ text 30 | press A | text 60 | wait battle-menu 1500 | b
+> text 30
+  "Be gone! Malevolent spirit!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1637696
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1638574
+> b
+  TRAINER battle; battle
+    you: FEAROW lv24 hp 66/66 
+    foe: GASTLY lv22 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 19 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv24 66/66 
+    party 2: KADABRA lv27 66/66 
+    party 3: WARTORTLE lv35 75/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_3F (10,15) facing RIGHT; battle]
+
+### 2026-12-23T03:32:48Z took 2.82s
+$ switch KADABRA | text 60 | fight 1 | text 60 | fight 1 | text 60 | state
+> switch KADABRA
+  GASTLY♀
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on KADABRA!
+  KADABRA is afflicted by the CURSE!
+  What will KADABRA do?
+  -> menu; out now: KADABRA 50/66
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 223 EXP. Points! /
+  KADABRA gained 223 EXP. Points! /
+  Player defeated CHANNELER PATRICIA! /
+  Whew! The spirit left!
+  RIVER got ¥704 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> fight 1
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1641498  overworld
+  map PokemonTower_3F (1.90)  x 10 y 15  money 23502
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 50/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_3F (10,15) facing RIGHT; free to move]
+
+### 2026-12-23T03:32:50Z took 0.65s
+$ travel 18 10 | look
+> travel 18 10
+  went through (walking RIGHT): now in PokemonTower_4F (18,10)
+> look
+  PokemonTower_4F (18,10) facing LEFT; free to move
+             1         2    
+       456789012345678901234
+     1 ####################+
+     2 #####.....##########+
+     3 ###.........########+
+     4 #.....#...##########+
+     5 ..###.#.##....######+
+     6 ......#.....##..####+
+     7 ..###..####..N..####+
+     8 ......#........#####+
+     9 ......#........#####+
+    10 D..###..###...@#####+
+    11 ...#N..#N......#####+
+    12 N..###..###..#######+
+    13 .#.........N....####+
+    14 ..#.##...####...####+
+    15 .......#.......#####+
+    16 #####..N##...#######+
+    17 #######...##########+
+    18 ####################+
+    19 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 7) CHANNELER TRAINER sight 3
+    (15, 13) CHANNELER TRAINER sight 5
+    (4, 12) CHANNELER TRAINER sight 2
+    (12, 11) ITEM_BALL
+    (8, 11) ITEM_BALL
+    (11, 16) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_5F; (18,10)->POKEMON_TOWER_3F
+[PokemonTower_4F (18,10) facing LEFT; free to move]
+
+### 2026-12-23T03:32:51Z took 0.57s
+$ travel 4 10 | look
+> travel 4 10
+  stopped at (17, 9): a script or conversation started (use text): Be cursed with me! Kwaaah!
+> look
+  PokemonTower_4F (17,9) facing LEFT; script or conversation running (use text)
+              1         2    
+       3456789012345678901234
+     0 #####################+
+     1 #####################+
+     2 ######.....##########+
+     3 ####.........########+
+     4 ##.....#...##########+
+     5 #..###.#.##....######+
+     6 .......#.....##..####+
+     7 ...###..####.....####+
+     8 #......#......N.#####+
+     9 #......#......@.#####+
+    10 #D..###..###...D#####+
+    11 #...#N..#N......#####+
+    12 .N..###..###..#######+
+    13 ..#.........N....####+
+    14 ...#.##...####...####+
+    15 #.......#.......#####+
+    16 ######..N##...#######+
+    17 ########...##########+
+    18 #####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) CHANNELER TRAINER sight 3
+    (15, 13) CHANNELER TRAINER sight 5
+    (4, 12) CHANNELER TRAINER sight 2
+    (12, 11) ITEM_BALL
+    (8, 11) ITEM_BALL
+    (11, 16) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_5F; (18,10)->POKEMON_TOWER_3F
+  text: Be cursed with me! Kwaaah!
+[PokemonTower_4F (17,9) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:32:57Z took 4.92s
+$ text 30 | press A | text 60 | wait battle-menu 1500 | switch KADABRA | text 60 | fight 1 | text 60 | b
+> text 30
+  "Be cursed with me! Kwaaah!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1642172
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1643050
+> switch KADABRA
+  GASTLY♀
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on KADABRA!
+  KADABRA is afflicted by the CURSE!
+  -> menu; out now: KADABRA 34/66
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 234 EXP. Points! /
+  KADABRA gained 234 EXP. Points! /
+  CHANNELER LAUREL is about to use GASTLY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv27 hp 34/66 
+    foe: GASTLY lv23 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 15 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv24 66/66 
+    party 2: KADABRA lv27 34/66 
+    party 3: WARTORTLE lv35 75/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: CHANNELER LAUREL is about to use GASTLY. / Will RIVER change POKéMON?
+[PokemonTower_4F (17,9) facing LEFT; battle]
+
+### 2026-12-23T03:33:02Z took 2.05s
+$ auto 1 | text 60 | fight 1 | text 60 | state
+> auto 1
+  CHANNELER LAUREL is about to use GASTLY. / Will RIVER change POKéMON?
+  CHANNELER LAUREL is about to use GASTLY. / Will RIVER change POKéMON?
+  CHANNELER LAUREL sent out GASTLY!
+  GASTLY♀
+  KADABRA is afflicted by the CURSE!
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  KADABRA gained 468 EXP. Points! /
+  Player defeated CHANNELER LAUREL! /
+  What!
+  RIVER got ¥736 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> fight 1
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1647518  overworld
+  map PokemonTower_4F (1.91)  x 17 y 9  money 24238
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 18/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_4F (17,9) facing LEFT; free to move]
+
+### 2026-12-23T03:33:05Z took 2.16s
+$ use SUPER_POTION KADABRA | travel 4 10 | look
+> use SUPER_POTION KADABRA
+  chose party member 2: KADABRA lv27
+  -> now KADABRA 66/66
+> travel 4 10
+  stopped at (10, 13): a script or conversation started (use text): Huhuhu… Beat me not!
+> look
+  PokemonTower_4F (10,13) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+     4 +#####.....#...##########+
+     5 +####..###.#.##....######+
+     6 +###.......#.....##..####+
+     7 +###...###..####.....####+
+     8 +####......#......N.#####+
+     9 +####......#........#####+
+    10 +####D..###..###...D#####+
+    11 +####...#N..#N......#####+
+    12 +##..N..###..###..#######+
+    13 +###..#....@N........####+
+    14 +###...#.##...####...####+
+    15 +####.......#.......#####+
+    16 +#########..N##...#######+
+    17 +###########...##########+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) CHANNELER TRAINER sight 3
+    (11, 13) CHANNELER TRAINER sight 5
+    (4, 12) CHANNELER TRAINER sight 2
+    (12, 11) ITEM_BALL
+    (8, 11) ITEM_BALL
+    (11, 16) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_5F; (18,10)->POKEMON_TOWER_3F
+  text: Huhuhu… Beat me not!
+[PokemonTower_4F (10,13) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:33:10Z took 3.49s
+$ text 30 | press A | text 60 | wait battle-menu 1500 | switch KADABRA | text 60 | fight 1 | text 60 | state
+> text 30
+  "Huhuhu… Beat me not!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1649187
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1650055
+> switch KADABRA
+  GASTLY♀
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe GASTLY used CONFUSE RAY!
+  KADABRA became confused!
+  What will KADABRA do?
+  -> menu; out now: KADABRA 66/66
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA is confused!
+  It hurt itself in its confusion!
+  Foe GASTLY used SPITE!
+  But it failed!
+  -> menu; you KADABRA 56/66 , foe: GASTLY lv22 HP bar 48/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1652031  not in the overworld (menu, battle or script screen)
+  map PokemonTower_4F (1.91)  x 10 y 13  money 24238
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 56/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_4F (10,13) facing DOWN; battle]
+
+### 2026-12-23T03:33:14Z took 2.71s
+$ auto 1 | text 60 | state
+> auto 1
+  KADABRA is confused!
+  It hurt itself in its confusion!
+  Foe GASTLY used SPITE!
+  But it failed!
+  -> menu; you KADABRA 47/66 , foe: GASTLY lv22 HP bar 48/48 
+  KADABRA snapped out of confusion!
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 223 EXP. Points! /
+  KADABRA gained 223 EXP. Points! /
+  Player defeated CHANNELER JODY! /
+  Huh? Who? What?
+  RIVER got ¥704 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1654207  overworld
+  map PokemonTower_4F (1.91)  x 10 y 13  money 24942
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 47/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_4F (10,13) facing DOWN; free to move]
+
+### 2026-12-23T03:33:16Z took 0.85s
+$ travel 4 10 | look
+> travel 4 10
+  stopped at (6, 12): a script or conversation started (use text): Ghost! No! Kwaaah!
+> look
+  PokemonTower_4F (6,12) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     3 +#######.........#####
+     4 +#####.....#...#######
+     5 +####..###.#.##....###
+     6 +###.......#.....##..#
+     7 +###...###..####.....#
+     8 +####......#......N.##
+     9 +####......#........##
+    10 +####D..###..###...D##
+    11 +####...#N..#N......##
+    12 +##...N@###..###..####
+    13 +###..#.....N........#
+    14 +###...#.##...####...#
+    15 +####.......#.......##
+    16 +#########..N##...####
+    17 +###########...#######
+    18 +#####################
+    19 +#####################
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) CHANNELER TRAINER sight 3
+    (11, 13) CHANNELER TRAINER sight 5
+    (5, 12) CHANNELER TRAINER sight 2
+    (12, 11) ITEM_BALL
+    (8, 11) ITEM_BALL
+    (11, 16) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_5F; (18,10)->POKEMON_TOWER_3F
+  text: Ghost! No! Kwaaah!
+[PokemonTower_4F (6,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:33:21Z took 3.88s
+$ text 30 | press A | text 60 | wait battle-menu 1500 | switch KADABRA | text 60 | fight 1 | text 60 | state
+> text 30
+  "Ghost! No! Kwaaah!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1654596
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1655464
+> switch KADABRA
+  GASTLY♀
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on KADABRA!
+  KADABRA is afflicted by the CURSE!
+  What will KADABRA do?
+  -> menu; out now: KADABRA 31/66
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 243 EXP. Points! /
+  KADABRA gained 243 EXP. Points! /
+  Player defeated CHANNELER PAULA! /
+  Where is the ghost?
+  RIVER got ¥768 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1658348  overworld
+  map PokemonTower_4F (1.91)  x 6 y 12  money 25710
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 31/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_4F (6,12) facing UP; free to move]
+
+### 2026-12-23T03:33:23Z took 1.41s
+$ use SUPER_POTION KADABRA | travel 4 10 | look
+> use SUPER_POTION KADABRA
+  chose party member 2: KADABRA lv27
+  -> now KADABRA 66/66
+> travel 4 10
+  went through (walking LEFT): now in PokemonTower_5F (4,10)
+> look
+  PokemonTower_5F (4,10) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+     1 +###################
+     2 +#########.....#####
+     3 +#######S........###
+     4 +#####..####N.###..#
+     5 +####..##.......###.
+     6 +###................
+     7 +###.....#####......
+     8 +##...###....N..###.
+     9 +####.###...N...###.
+    10 +####@###.......###D
+    11 +####.#.......##....
+    12 +##...#.N..###......
+    13 +###..##..........##
+    14 +###..##.........#..
+    15 +####..####...###...
+    16 +######N....N.....##
+    17 +#########.....#####
+    18 +###################
+    19 +###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 4) CHANNELER TRAINER sight 2
+    (19, 7) CHANNELER TRAINER sight 3
+    (7, 12) CHANNELER TRAINER sight 2
+    (11, 16) CHANNELER TRAINER sight 2
+    (12, 8) CHANNELER
+    (6, 16) ITEM_BALL
+    (11, 9) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_4F; (18,10)->POKEMON_TOWER_6F
+  signs/hidden: (7,3)
+[PokemonTower_5F (4,10) facing RIGHT; free to move]
+
+### 2026-12-23T03:33:26Z took 0.87s
+$ travel 12 9 | press UP | press A | text 60 | state
+> travel 12 9
+  stopped at (11, 6): a script or conversation started (use text): You…shall… join…us…
+> press UP
+  frame=1660098
+> press A
+  frame=1660114
+> text 60
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1660174  not in the overworld (menu, battle or script screen)
+  map PokemonTower_5F (1.92)  x 11 y 6  money 25710
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 66/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_5F (11,6) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:33:29Z took 1.13s
+$ frames 300 | text 30 | wait battle-menu 1500 | b
+> frames 300
+  frame=1660474
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1661034
+> b
+  TRAINER battle; battle
+    you: FEAROW lv24 hp 66/66 
+    foe: GASTLY lv22 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 19 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv24 66/66 
+    party 2: KADABRA lv27 66/66 
+    party 3: WARTORTLE lv35 75/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_5F (11,6) facing RIGHT; battle]
+
+### 2026-12-23T03:33:34Z took 3.34s
+$ auto 3 | text 60 | auto 3 | text 60 | state
+> auto 3
+  FEAROW used PURSUIT!
+  It’s super effective!
+  Foe GASTLY used SPITE!
+  Reduced FEAROW’s PURSUIT by 3!
+  -> menu; you FEAROW 66/66 , foe: GASTLY lv22 HP bar 10/48 
+  FEAROW used PURSUIT!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 447 EXP. Points! /
+  Player defeated CHANNELER RUTH! /
+  What a nightmare!
+  RIVER got ¥704 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1663710  overworld
+  map PokemonTower_5F (1.92)  x 11 y 6  money 26414
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 24  hp 66/66       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 66/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_5F (11,6) facing RIGHT; free to move]
+
+### 2026-12-23T03:33:36Z took 0.65s
+$ travel 18 10 | look
+> travel 18 10
+  stopped at (16, 7): a script or conversation started (use text): Give…me… your…all…
+> look
+  PokemonTower_5F (16,7) facing RIGHT; script or conversation running (use text)
+               1         2    
+       23456789012345678901234
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 #######.....##########+
+     3 #####S........########+
+     4 ###..####..###..######+
+     5 ##..##...N...###.#####+
+     6 #.................####+
+     7 #.....#####...@N..####+
+     8 ...###....N..###.#####+
+     9 ##.###...N...###.#####+
+    10 ##D###.......###D#####+
+    11 ##.#.......##....#####+
+    12 ...#.N..###........###+
+    13 #..##..........#######+
+    14 #..##.........#...####+
+    15 ##..####...###...#####+
+    16 ####N....N.....#######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 5) CHANNELER TRAINER sight 2
+    (17, 7) CHANNELER TRAINER sight 3
+    (7, 12) CHANNELER TRAINER sight 2
+    (11, 16) CHANNELER TRAINER sight 2
+    (12, 8) CHANNELER
+    (6, 16) ITEM_BALL
+    (11, 9) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_4F; (18,10)->POKEMON_TOWER_6F
+  signs/hidden: (7,3)
+  text: Give…me… your…all…
+[PokemonTower_5F (16,7) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:33:42Z took 4.55s
+$ text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | auto 3 | text 60 | auto 3 | text 60 | state
+> text 30
+  "Give…me… your…all…"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1664107
+> frames 300
+  frame=1664407
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1664981
+> auto 3
+  FEAROW used PURSUIT!
+  A critical hit!
+  It’s super effective!
+  Foe HAUNTER used SPITE!
+  Reduced FEAROW’s PURSUIT by 2!
+  -> menu; you FEAROW 66/66 , foe: HAUNTER lv23 HP bar 2/48 
+  FEAROW used PURSUIT!
+  It’s super effective!
+  Foe HAUNTER fainted! /
+  FEAROW gained 621 EXP. Points! /
+  FEAROW♀
+  FEAROW grew to LV. 25! /
+  Player defeated CHANNELER TAMMY! /
+  Gasp!
+  RIVER got ¥736 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1668149  overworld
+  map PokemonTower_5F (1.92)  x 16 y 7  money 27150
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 25  hp 68/68       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 66/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_5F (16,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:33:43Z took 0.71s
+$ travel 18 10 | look
+> travel 18 10
+  went through (walking RIGHT): now in PokemonTower_6F (18,10)
+> look
+  PokemonTower_6F (18,10) facing LEFT; free to move
+             1         2    
+       456789012345678901234
+     1 ####################+
+     2 ####################+
+     3 ###.........########+
+     4 ##............######+
+     5 #.####...##...######+
+     6 .....N...##...N#####+
+     7 .........##..#######+
+     8 .........##......###+
+     9 #..#.....##....#####+
+    10 #..######N....@#####+
+    11 ....#####......#####+
+    12 .........####.##.###+
+    13 #...###....##..#####+
+    14 ....###..####.######+
+    15 #N#####..##N...#####+
+    16 ##..###D.##..#######+
+    17 #######.############+
+    18 ####################+
+    19 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 10) CHANNELER TRAINER sight 3
+    (18, 6) CHANNELER TRAINER sight 3
+    (9, 6) CHANNELER TRAINER sight 3
+    (5, 15) ITEM_BALL
+    (15, 15) ITEM_BALL
+  doors/warps: (11,16)->POKEMON_TOWER_7F; (18,10)->POKEMON_TOWER_5F
+[PokemonTower_6F (18,10) facing LEFT; free to move]
+
+### 2026-12-23T03:33:45Z took 0.82s
+$ travel 11 16 | look
+> travel 11 16
+  stopped at (16, 6): a script or conversation started (use text): Ke…ke…ke… ke…ke…ke!
+> look
+  PokemonTower_6F (16,6) facing UP; script or conversation running (use text)
+               1         2    
+       23456789012345678901234
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 #####.........########+
+     4 ####............######+
+     5 ###.####...##...######+
+     6 #......N...##.@N.#####+
+     7 #..........##..#######+
+     8 ...........##......###+
+     9 ###..#.....##....#####+
+    10 ###..######N....D#####+
+    11 ......#####......#####+
+    12 ...........####.##.###+
+    13 ###...###....##..#####+
+    14 #.....###..####.######+
+    15 ###N#####..##N...#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 10) CHANNELER TRAINER sight 3
+    (17, 6) CHANNELER TRAINER sight 3
+    (9, 6) CHANNELER TRAINER sight 3
+    (5, 15) ITEM_BALL
+    (15, 15) ITEM_BALL
+  doors/warps: (11,16)->POKEMON_TOWER_7F; (18,10)->POKEMON_TOWER_5F
+  text: Ke…ke…ke… ke…ke…ke!
+[PokemonTower_6F (16,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:33:48Z took 1.15s
+$ text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> text 30
+  "Ke…ke…ke… ke…ke…ke!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1668759
+> frames 300
+  frame=1669059
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1669629
+> b
+  TRAINER battle; battle
+    you: FEAROW lv25 hp 68/68 
+    foe: GASTLY lv24 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 10 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv25 68/68 
+    party 2: KADABRA lv27 66/66 
+    party 3: WARTORTLE lv35 75/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_6F (16,6) facing UP; battle]
+
+### 2026-12-23T03:33:51Z took 1.94s
+$ auto 3 | text 60 | auto 3 | text 60 | state
+> auto 3
+  FEAROW used PURSUIT!
+  A critical hit!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 487 EXP. Points! /
+  Player defeated CHANNELER JENNIFER! /
+  Keee!
+  RIVER got ¥768 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1671495  overworld
+  map PokemonTower_6F (1.93)  x 16 y 6  money 27918
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 25  hp 68/68       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 66/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 75/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_6F (16,6) facing UP; free to move]
+
+### 2026-12-23T03:33:55Z took 2.58s
+$ use SUPER_POTION WARTORTLE | travel 11 16 | look
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv35
+  -> now WARTORTLE 94/94
+> travel 11 16
+  ran from GASTLY lv14: -> battle over
+  stopped at (9, 8): a script or conversation started (use text): Urff… Kwaah!
+> look
+  PokemonTower_6F (9,8) facing LEFT; script or conversation running (use text)
+        0         1         2   
+        012345678901234567890123
+    -1 +++++++++++++++++++++++++
+     0 +########################
+     1 +########################
+     2 +########################
+     3 +#######.........########
+     4 +######............######
+     5 +#####.####...##...######
+     6 +###..........##..N.#####
+     7 +###......N...##..#######
+     8 +##.......@...##......###
+     9 +#####..#.....##....#####
+    10 +#####..######N....D#####
+    11 +##......#####......#####
+    12 +##...........####.##.###
+    13 +#####...###....##..#####
+    14 +###.....###..####.######
+    15 +#####N#####..##N...#####
+    16 +######..###D.##..#######
+    17 +###########.############
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 10) CHANNELER TRAINER sight 3
+    (17, 6) CHANNELER TRAINER sight 3
+    (9, 7) CHANNELER TRAINER sight 3
+    (5, 15) ITEM_BALL
+    (15, 15) ITEM_BALL
+  doors/warps: (11,16)->POKEMON_TOWER_7F; (18,10)->POKEMON_TOWER_5F
+  text: Urff… Kwaah!
+[PokemonTower_6F (9,8) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:34:01Z took 3.92s
+$ text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | auto 3 | text 60 | b
+> text 30
+  "Urff… Kwaah!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1673915
+> frames 300
+  frame=1674215
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1674775
+> auto 3
+  FEAROW used PURSUIT!
+  It’s super effective!
+  Foe GASTLY used SPITE!
+  Reduced FEAROW’s PURSUIT by 2!
+  -> menu; you FEAROW 68/68 , foe: GASTLY lv24 HP bar 9/48 
+  FEAROW used PURSUIT!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  FEAROW gained 487 EXP. Points! /
+  Player defeated CHANNELER EMILIA! /
+  Something fell out!
+  RIVER got ¥768 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+[PokemonTower_6F (9,8) facing LEFT; free to move]
+
+### 2026-12-23T03:34:06Z took 3.75s
+$ save | travel 11 16 | look
+> save
+  saved
+> travel 11 16
+  ran from GASTLY lv18: -> battle over
+  stopped at (11, 15): a script or conversation started (use text): Be gone… Intruders…
+> look
+  PokemonTower_6F (11,15) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+     6 +###..........##..N.#####+
+     7 +###......N...##..#######+
+     8 +##...........##......###+
+     9 +#####..#.....##....#####+
+    10 +#####..######N....D#####+
+    11 +##......#####......#####+
+    12 +##...........####.##.###+
+    13 +#####...###....##..#####+
+    14 +###.....###..####.######+
+    15 +#####N#####@.##N...#####+
+    16 +######..###D.##..#######+
+    17 +###########.############+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 10) CHANNELER TRAINER sight 3
+    (17, 6) CHANNELER TRAINER sight 3
+    (9, 7) CHANNELER TRAINER sight 3
+    (5, 15) ITEM_BALL
+    (15, 15) ITEM_BALL
+  doors/warps: (11,16)->POKEMON_TOWER_7F; (18,10)->POKEMON_TOWER_5F
+  text: Be gone… Intruders…
+[PokemonTower_6F (11,15) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:34:09Z took 1.64s
+$ text 30 | frames 300 | text 30 | wait battle-menu 1500 | b
+> text 30
+  "Be gone… Intruders…"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=1679514
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1680098
+> b
+  WILD battle; battle
+    you: FEAROW lv25 hp 68/68 
+    foe: MAROWAK lv30 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 5 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv25 68/68 
+    party 2: KADABRA lv27 66/66 
+    party 3: WARTORTLE lv35 94/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_6F (11,15) facing DOWN; battle]
+
+### 2026-12-23T03:34:13Z took 3.19s
+$ switch WARTORTLE | text 60 | fight 2 | text 60 | b
+> switch WARTORTLE
+  MAROWAK♀
+  FEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Wild MAROWAK used BONEMERANG!
+  Hit 2 time(s)!
+  -> menu; out now: WARTORTLE 59/94
+> text 60
+  -> a battle started (b shows it)
+> fight 2
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Wild MAROWAK became confused!
+  Wild MAROWAK is confused!
+  Wild MAROWAK used BONEMERANG!
+  Hit 2 time(s)!
+  -> menu; you WARTORTLE 26/94 , foe: MAROWAK lv30 HP bar 16/48 
+> text 60
+  -> a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: WARTORTLE lv35 hp 26/94 
+    foe: MAROWAK lv30 HP bar 16/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: FEAROW lv25 68/68 
+    party 2: KADABRA lv27 66/66 
+    party 3: WARTORTLE lv35 26/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will WARTORTLE do?
+[PokemonTower_6F (11,15) facing DOWN; battle]
+
+### 2026-12-23T03:34:16Z took 2.00s
+$ fight 2 | text 60 | state
+> fight 2
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Wild MAROWAK fainted! /
+  FEAROW gained 265 EXP. Points! /
+  WARTORTLE gained 265 EXP. Points! /
+  -> battle over; a script is running (use text): The ghost was the restless spirit of CUBONE’s mother!
+> text 60
+  "The ghost was the restless spirit of CUBONE’s mother!"
+  "The mother’s spirit was calmed. / It departed to the afterlife…"
+  -> free to move
+> state
+  frame 1684254  overworld
+  map PokemonTower_6F (1.93)  x 11 y 15  money 28686
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 25  hp 68/68       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 27  hp 66/66       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 26/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_6F (11,15) facing DOWN; free to move]
+
+### 2026-12-23T03:34:20Z took 2.55s
+$ use SUPER_POTION WARTORTLE | use SUPER_POTION WARTORTLE | goto 11 16 | look
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv35
+  -> now WARTORTLE 76/94
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv35
+  -> now WARTORTLE 94/94
+> goto 11 16
+  went through (walking LEFT): now in PokemonTower_7F (11,16)
+> look
+  PokemonTower_7F (11,16) facing RIGHT; free to move
+        0         1         2    
+        0123456789012345678901234
+     7 +#########.....##########+
+     8 +##.######....N######.###+
+     9 +#########.....##########+
+    10 +#########N....##########+
+    11 +#########.....##########+
+    12 +##########...#######.###+
+    13 +##########...###########+
+    14 +###.######...######.####+
+    15 +####.######...####.#####+
+    16 +###########@..##########+
+    17 +###########...##########+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 4) MR_FUJI
+    (9, 10) ROCKET_M TRAINER sight 4
+    (13, 8) ROCKET_M TRAINER sight 4
+    (9, 6) ROCKET_M TRAINER sight 4
+  doors/warps: (11,16)->POKEMON_TOWER_6F
+  signs/hidden: (11,4)
+[PokemonTower_7F (11,16) facing RIGHT; free to move]
+
+### 2026-12-23T03:34:24Z took 1.82s
+$ travel 11 5 | text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> travel 11 5
+  stopped at (11, 10): a script or conversation started (use text): What do you want? Why are you here?
+> text 30
+  "What do you want? Why are you here?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1687246
+> frames 300
+  frame=1687546
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1688096
+> b
+  TRAINER battle; battle
+    you: FEAROW lv25 hp 68/68 
+    foe: ZUBAT lv25 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 5 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv25 68/68 
+    party 2: KADABRA lv27 66/66 
+    party 3: WARTORTLE lv35 94/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_7F (11,10) facing UP; battle]
+
+### 2026-12-23T03:34:31Z took 5.71s
+$ switch KADABRA | text 60 | fight 1 | text 60 | auto 1 | text 60 | auto 1 | text 60 | b
+> switch KADABRA
+  ZUBAT♂
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe ZUBAT used WING ATTACK!
+  -> menu; out now: KADABRA 47/66
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  FEAROW gained 144 EXP. Points! /
+  KADABRA gained 144 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  KADABRA gained 288 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 28! /
+  TEAM ROCKET GRUNT is about to use GOLBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  TEAM ROCKET GRUNT is about to use GOLBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use GOLBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out GOLBAT!
+  GOLBAT♂
+  What will KADABRA do?
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GOLBAT fainted! /
+  KADABRA gained 915 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  I give up!
+  RIVER got ¥800 for winning! /
+  -> battle over; a script is running (use text): I’m not going to forget this!
+> text 60
+  "I’m not going to forget this!"
+  -> free to move
+> b
+  not in a battle
+[PokemonTower_7F (11,10) facing UP; free to move]
+
+### 2026-12-23T03:34:35Z took 1.82s
+$ travel 11 5 | text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> travel 11 5
+  stopped at (11, 8): a script or conversation started (use text): This old guy marched right up to our HIDEOUT. / Then, he starts ranting about how TEAM ROCKET’s abusing POKéMON. / So, we’re just talking it over as adults.
+> text 30
+  "This old guy marched right up to our HIDEOUT. / Then, he starts ranting about how TEAM ROCKET’s abusing POKéMON. / So, we’re just talking it over as adults."
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1694399
+> frames 300
+  frame=1694699
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1695259
+> b
+  TRAINER battle; battle
+    you: FEAROW lv25 hp 68/68 
+    foe: KOFFING lv26 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 5 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv25 68/68 
+    party 2: KADABRA lv28 50/69 
+    party 3: WARTORTLE lv35 94/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_7F (11,8) facing UP; battle]
+
+### 2026-12-23T03:34:41Z took 5.42s
+$ switch KADABRA | text 60 | fight 1 | text 60 | auto 1 | text 60 | b
+> switch KADABRA
+  KOFFING♂
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe KOFFING used SMOG!
+  KADABRA was poisoned!
+  KADABRA’s SYNCHRONIZE had no effect on Foe KOFFING!
+  KADABRA is hurt by poison!
+  -> menu; out now: KADABRA 31/69
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe KOFFING fainted! /
+  FEAROW gained 316 EXP. Points! /
+  FEAROW grew to LV. 26! /
+  KADABRA gained 316 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use DROWZEE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  TEAM ROCKET GRUNT is about to use DROWZEE. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use DROWZEE. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out DROWZEE!
+  DROWZEE♂
+  KADABRA is hurt by poison!
+  KADABRA used PSYBEAM!
+  It’s not very effective…
+  Foe DROWZEE used DISABLE!
+  KADABRA’s PSYBEAM was disabled!
+  KADABRA is hurt by poison!
+  -> menu; you KADABRA 15/69 PSN, foe: DROWZEE lv26 HP bar 35/48 
+  -> stopped: KADABRA is at 15/69 (at or below 25%)
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv28 hp 15/69 PSN
+    foe: DROWZEE lv26 HP bar 35/48 
+      move 1: PSYBEAM PSYCHC pp 7 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 15/69 PSN
+    party 3: WARTORTLE lv35 94/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will KADABRA do?
+[PokemonTower_7F (11,8) facing UP; battle]
+
+### 2026-12-23T03:34:48Z took 4.94s
+$ switch WARTORTLE | text 60 | fight 3 | text 60 | auto 3 | text 60 | state
+> switch WARTORTLE
+  DROWZEE♂
+  KADABRA, come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe DROWZEE used CONFUSION!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 84/94
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  WARTORTLE used BITE!
+  It’s super effective!
+  Foe DROWZEE fainted! /
+  KADABRA gained 283 EXP. Points! /
+  WARTORTLE gained 283 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Please! No more!
+  RIVER got ¥832 for winning! /
+  -> battle over; a script is running (use text): POKéMON are only good for making money. Why not use them? / You stay out of our business!
+> text 60
+  "POKéMON are only good for making money. Why not use them? / You stay out of our business!"
+  -> free to move
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1703225  overworld
+  map PokemonTower_7F (1.94)  x 11 y 8  money 30318
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 15/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 84/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_7F (11,8) facing UP; free to move]
+
+### 2026-12-23T03:34:53Z took 2.82s
+$ use SUPER_POTION KADABRA | travel 11 5 | text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> use SUPER_POTION KADABRA
+  chose party member 2: KADABRA lv28
+  -> now KADABRA 65/69
+> travel 11 5
+  stopped at (11, 6): a script or conversation started (use text): You’re not saving anyone, kid!
+> text 30
+  "You’re not saving anyone, kid!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1704766
+> frames 300
+  frame=1705066
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1705616
+> b
+  TRAINER battle; battle
+    you: FEAROW lv26 hp 70/70 
+    foe: ZUBAT lv23 HP bar 48/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 5 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 65/69 PSN
+    party 3: WARTORTLE lv35 84/94 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[PokemonTower_7F (11,6) facing UP; battle]
+
+### 2026-12-23T03:34:59Z took 4.66s
+$ switch WARTORTLE | text 60 | fight 3 | text 60 | auto 3 | text 60 | auto 3 | text 60 | auto 3 | text 60 | state
+> switch WARTORTLE
+  ZUBAT♂
+  FEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe ZUBAT used BITE!
+  -> menu; out now: WARTORTLE 80/94
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  WARTORTLE used BITE!
+  Foe ZUBAT used WING ATTACK!
+  -> menu; you WARTORTLE 72/94 , foe: ZUBAT lv23 HP bar 9/48 
+> text 60
+  -> a battle started (b shows it)
+> auto 3
+  WARTORTLE used BITE!
+  Foe ZUBAT fainted! /
+  FEAROW gained 132 EXP. Points! /
+  WARTORTLE gained 132 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 3
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  WARTORTLE used BITE!
+  Foe ZUBAT fainted! /
+  WARTORTLE gained 265 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 3
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATTATA. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out RATTATA!
+  RATTATA♂
+  WARTORTLE used BITE!
+  Foe RATTATA fainted! /
+  WARTORTLE gained 280 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 36! /
+  TEAM ROCKET GRUNT is about to use RATICATE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1710304  not in the overworld (menu, battle or script screen)
+  map PokemonTower_7F (1.94)  x 11 y 6  money 30318
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 65/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 36  hp 74/96       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_7F (11,6) facing UP; battle]
+
+### 2026-12-23T03:35:03Z took 2.98s
+$ auto 3 | text 120 | state
+> auto 3
+  TEAM ROCKET GRUNT is about to use RATICATE. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use RATICATE. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out RATICATE!
+  RATICATE♂
+  Foe RATICATE used QUICK ATTACK!
+  WARTORTLE used BITE!
+  -> menu; you WARTORTLE 65/96 , foe: RATICATE lv23 HP bar 20/48 
+  WARTORTLE used BITE!
+  Foe RATICATE fainted! /
+  WARTORTLE gained 571 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  Don’t fight us ROCKETS!
+  RIVER got ¥736 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 120
+  -> a battle started (b shows it)
+> state
+  frame 1712112  not in the overworld (menu, battle or script screen)
+  map PokemonTower_7F (1.94)  x 11 y 6  money 31054
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 65/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 36  hp 65/96       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_7F (11,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:35:04Z took 0.30s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797996904967.png
+[PokemonTower_7F (11,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:35:08Z took 1.37s
+$ frames 900 | press A | frames 200 | text 60 | state | shot
+> frames 900
+  frame=1713014
+> press A
+  frame=1713030
+> frames 200
+  frame=1713230
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1713230  not in the overworld (menu, battle or script screen)
+  map PokemonTower_7F (1.94)  x 11 y 6  money 31054
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 65/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 36  hp 65/96       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> shot
+  .reclamation/emu/river/shots/river-1797996908732.png
+[PokemonTower_7F (11,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:35:12Z took 0.88s
+$ frames 600 | text 90 | shot | state
+> frames 600
+  frame=1713832
+> text 90
+  -> a battle started (b shows it)
+> shot
+  .reclamation/emu/river/shots/river-1797996912132.png
+> state
+  frame 1713834  not in the overworld (menu, battle or script screen)
+  map PokemonTower_7F (1.94)  x 11 y 6  money 31054
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 65/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 80/111      DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_7F (11,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:35:14Z took 1.03s
+$ frames 300 | press B | frames 200 | press B | frames 200 | text 60 | state
+> frames 300
+  frame=1714134
+> press B
+  frame=1714150
+> frames 200
+  frame=1714350
+> press B
+  frame=1714366
+> frames 200
+  frame=1714566
+> text 60
+  -> free to move
+> state
+  frame 1714566  overworld
+  map PokemonTower_7F (1.94)  x 11 y 6  money 31054
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 65/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 80/111      DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PokemonTower_7F (11,6) facing UP; free to move]
+
+### 2026-12-23T03:35:18Z took 2.12s
+$ save | travel 11 5 | press UP | press A | text 90 | look
+> save
+  saved
+> travel 11 5
+  at (11,5)
+> press UP
+  frame=1715671
+> press A
+  frame=1715687
+> text 90
+  "MR. FUJI: Heh? You came to save me? / Thank you. But, I came here of my own free will. / I came to calm the spirit of CUBONE’s mother. / I think MAROWAK’s spirit has finally left us. / I must thank you for your kind concern. / Follow me to my home, POKéMON HOUSE, at the foot of this tower."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  PokemonTower_7F (11,5) facing UP; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +#########.###.##########+
+     3 +#######..#...#..########+
+     4 +#####..###.N.###..######+
+     5 +####.####..@..####.#####+
+     6 +###.#####.....#####.####+
+     7 +#########.....##########+
+     8 +##.######.....######.###+
+     9 +#########.....##########+
+    10 +#########.....##########+
+    11 +#########.....##########+
+    12 +##########...#######.###+
+    13 +##########...###########+
+    14 +###.######...######.####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 4) MR_FUJI
+  doors/warps: (11,16)->POKEMON_TOWER_6F
+  signs/hidden: (11,4)
+  text: MR. FUJI: Heh? You came to save me? / Thank you. But, I came here of my own free will. / I came to calm the spirit of CUBONE’s mother. / I think MAROWAK’s spirit has finally left us. / I must thank you for your kind concern. / Follow me to my home, POKéMON HOUSE, at the foot of this tower.
+[PokemonTower_7F (11,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:35:21Z took 1.37s
+$ frames 400 | text 60 | frames 300 | text 60 | state
+> frames 400
+  frame=1716887
+> text 60
+  "MR. FUJI: Heh? You came to save me? / Thank you. But, I came here of my own free will. / I came to calm the spirit of CUBONE’s mother. / I think MAROWAK’s spirit has finally left us. / I must thank you for your kind concern. / Follow me to my home, POKéMON HOUSE, at the foot of this tower."
+  -> free to move
+> frames 300
+  frame=1717287
+> text 60
+  -> free to move
+> state
+  frame 1717287  overworld
+  map LavenderTown_VolunteerPokemonHouse (8.2)  x 4 y 7  money 31054
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 65/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 80/111      DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[LavenderTown_VolunteerPokemonHouse (4,7) facing UP; free to move]
+
+### 2026-12-23T03:35:22Z took 0.51s
+$ press A | text 90 | bag | look
+> press A
+  frame=1717303
+> text 90
+  -> free to move
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x2, REVIVE x2, MOON_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+> look
+  LavenderTown_VolunteerPokemonHouse (4,7) facing UP; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +###SS#######+
+     2 +.......N#...+
+     3 +...N....#..#+
+     4 +#N...S#....#+
+     5 +#..N.##..N.#+
+     6 +.........N..+
+     7 +#...@......#+
+     8 +############+
+     9 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 3) MR_FUJI
+    (1, 4) NIDORINO
+    (9, 6) PSYDUCK
+    (9, 5) LITTLE_BOY
+    (3, 5) YOUNGSTER
+    (7, 2) LITTLE_GIRL
+  doors/warps: (4,7)->LAVENDER_TOWN
+  signs/hidden: (5,4) (3,1) (4,1)
+[LavenderTown_VolunteerPokemonHouse (4,7) facing UP; free to move]
+
+### 2026-12-23T03:35:26Z took 1.95s
+$ goto 3 4 | press UP | press A | text 90 | bag
+> goto 3 4
+  at (3,4)
+> press UP
+  frame=1717384
+> press A
+  frame=1717400
+> text 90
+  "MR. FUJI: RIVER… / Your POKéDEX quest is one that requires strong dedication. / Without deep love for POKéMON, your quest may fail. / I’m not sure if this will help you, but I’d like you to have it."
+  "RIVER received a POKé FLUTE from MR. FUJI."
+  "RIVER put the POKé FLUTE in the KEY ITEMS POCKET."
+  "Upon hearing the POKé FLUTE, sleeping POKéMON will spring awake. / Try using it on POKéMON that are sleeping obstacles."
+  -> free to move
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x2, REVIVE x2, MOON_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+[LavenderTown_VolunteerPokemonHouse (3,4) facing UP; free to move]
+
+### 2026-12-23T03:35:35Z took 2.98s
+$ goto 4 7 | walk DOWN 1 | look | goto 6 5 | goto 7 4 | press UP | press A | text 60 | press A | frames 600 | text 60 | goto 7 8 | walk DOWN 1 | goto 20 15 | look
+> goto 4 7
+  went through (walking DOWN): now in LavenderTown (10,11)
+> walk DOWN 1
+  at (10,12), moved 1 of 1
+> look
+  LavenderTown (10,12) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+     3  #########....###########+
+     4  #########...S###########+
+     5  #...##D##....###########+
+     6  #............#####D#####+
+     7  #.........N..........S##+
+     8  #.....................##+
+     9 +........#####.........##+
+    10 +........#####......N..##+
+    11 +.......S##D##..S......##+
+    12  #.........@.N.........##+
+    13  #.................######+
+    14  #..##########.....######+
+    15  #..##########.....##D###+
+    16  #..##D####D##.........##+
+    17  #.....................##+
+    18  #.....................##+
+    19  ###########..###########+
+    20 +           ++           +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) LITTLE_GIRL
+    (12, 12) WORKER_M
+    (10, 7) BOY
+  doors/warps: (18,6)->POKEMON_TOWER_1F; (6,5)->LAVENDER_TOWN_POKEMON_CENTER_1F; (10,11)->LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE; (5,16)->LAVENDER_TOWN_HOUSE1; (10,16)->LAVENDER_TOWN_HOUSE2; (20,15)->LAVENDER_TOWN_MART
+  signs/hidden: (12,4) (15,11) (21,7) (7,11)
+  connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
+> goto 6 5
+  went through the door: now in LavenderTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1719541
+> press A
+  frame=1719557
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1719945
+> frames 600
+  frame=1720545
+> text 60
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 8
+  went through (walking DOWN): now in LavenderTown (6,5)
+> walk DOWN 1
+  at (6,6), moved 1 of 1
+> goto 20 15
+  went through the door: now in LavenderTown_Mart (4,7)
+> look
+  LavenderTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N..N#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) BALDING_MAN
+    (9, 2) ROCKER
+    (9, 5) YOUNGSTER
+  doors/warps: (4,7)->LAVENDER_TOWN
+[LavenderTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T03:35:38Z took 2.22s
+$ goto 4 3 | press LEFT | press A | text 30 | buy SUPER_POTION 8 | bag
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1721574
+> press A
+  frame=1721590
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy SUPER_POTION 8
+  bought SUPER_POTION x8: spent 5600, money now 25454
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x10, REVIVE x2, MOON_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+[LavenderTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T03:35:41Z took 0.95s
+$ press B | frames 60 | press B | text 30 | goto 4 7 | walk DOWN 1 | travel 0 10 | walk LEFT 1 | look
+> press B
+  frame=1723624
+> frames 60
+  frame=1723684
+> press B
+  frame=1723700
+> text 30
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in LavenderTown (20,15)
+> walk DOWN 1
+  at (20,16), moved 1 of 1
+> travel 0 10
+  at (0,10)
+> walk LEFT 1
+  went through a warp to Route8 (71,10)
+> look
+  Route8 (71,10) facing LEFT; free to move
+          6         7  
+       7890123456789012
+     1 ############### 
+     2 ############### 
+     3 ############### 
+     4 ############### 
+     5 ############### 
+     6 #####......#### 
+     7 #####......#### 
+     8 #####......#### 
+     9 #####..........+
+    10 #####.........@+
+    11 #####..........+
+    12 #####......#### 
+    13 #####......#### 
+    14 .....N.....#### 
+    15 ...........#### 
+    16 ...........#### 
+    17 ...........#### 
+    18 ...........#### 
+    19 ############### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (62, 14) LASS TRAINER sight 6
+    (55, 15) OLD_MAN_1 TRAINER sight 3
+    (51, 6) SCIENTIST TRAINER sight 4
+    (29, 3) LASS TRAINER sight 3
+    (29, 4) SCIENTIST TRAINER sight 6
+    (29, 5) LASS TRAINER sight 3
+    (29, 6) LASS TRAINER sight 6
+    (21, 3) OLD_MAN_1 TRAINER sight 1
+    (9, 6) SCIENTIST TRAINER sight 4
+    (33, 15) CUT_TREE
+    (47, 12) CUT_TREE
+    (40, 3) LITTLE_GIRL TRAINER sight 1
+    (41, 3) LITTLE_GIRL TRAINER sight 1
+    (14, 16) BIKER TRAINER sight 1
+    (24, 17) BIKER TRAINER sight 1
+  doors/warps: (13,4)->UNDERGROUND_PATH_EAST_ENTRANCE; (7,10)->ROUTE8_WEST_ENTRANCE
+  signs/hidden: (16,5) (42,10) (38,11) (42,15)
+  connections: left->SAFFRON_CITY_CONNECTION; right->LAVENDER_TOWN
+[Route8 (71,10) facing LEFT; free to move]
+
+### 2026-12-23T03:35:44Z took 1.39s
+$ travel 13 4 | look
+> travel 13 4
+  went through the door: now in UndergroundPath_EastEntrance (6,8)
+> look
+  UndergroundPath_EastEntrance (6,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#...........#+
+     3 +..##.##..##..+
+     4 +..#..##D..#..+
+     5 +..#..##...#..+
+     6 +..##.N...##..+
+     7 +.............+
+     8 +#.....@.....#+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) WOMAN_2
+  doors/warps: (6,8)->ROUTE8; (7,4)->UNDERGROUND_PATH_EAST_WEST_TUNNEL
+[UndergroundPath_EastEntrance (6,8) facing UP; free to move]
+
+### 2026-12-23T03:35:47Z took 1.79s
+$ goto 7 4 | goto 3 4 | goto 6 8 | travel 0 5 | walk LEFT 1 | look
+> goto 7 4
+  went through (walking LEFT): now in UndergroundPath_EastWestTunnel (76,3)
+> goto 3 4
+  went through (walking LEFT): now in UndergroundPath_WestEntrance (7,4)
+> goto 6 8
+  went through (walking DOWN): now in Route7 (7,14)
+> travel 0 5
+  at (0,5)
+> walk LEFT 1
+  went through a warp to CeladonCity (59,15)
+> look
+  CeladonCity (59,15) facing LEFT; free to move
+            5         6
+       5678901234567890
+     6 .......##..####+
+     7 .......##..####+
+     8 ######.##..####+
+     9 ######.##..####+
+    10 ######.######## 
+    11 ###D##.######## 
+    12 ...............+
+    13 ...............+
+    14 ...............+
+    15 ..............@+
+    16 .......######## 
+    17 .......######## 
+    18 ############### 
+    19 ############### 
+    20 #########.S#### 
+    21 #########..#### 
+    22 .......N...#### 
+    23 S########..#### 
+    24 .......##..#### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (38, 14) FAT_MAN
+    (36, 14) POLIWRATH
+    (11, 18) LITTLE_GIRL
+    (18, 22) WOMAN_2
+    (30, 24) OLD_MAN_1
+    (26, 19) OLD_MAN_2
+    (9, 30) OLD_MAN_1
+    (52, 22) CUT_TREE
+    (40, 35) CUT_TREE
+    (25, 10) BOY
+    (5, 3) ITEM_BALL
+  doors/warps: (34,21)->CELADON_CITY_GAME_CORNER; (11,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (15,14)->CELADON_CITY_DEPARTMENT_STORE_1F; (30,11)->CELADON_CITY_CONDOMINIUMS_1F; (48,11)->CELADON_CITY_POKEMON_CENTER_1F; (39,20)->CELADON_CITY_GAME_CORNER_PRIZE_ROOM; (11,30)->CELADON_CITY_GYM; (37,29)->CELADON_CITY_RESTAURANT; (41,29)->CELADON_CITY_HOUSE1; (49,29)->CELADON_CITY_HOTEL; (30,4)->CELADON_CITY_CONDOMINIUMS_1F
+  signs/hidden: (45,23) (38,23) (33,23) (22,18) (26,11) (33,16) (18,14) (16,31) (55,20)
+  connections: left->ROUTE16; right->ROUTE7
+[CeladonCity (59,15) facing LEFT; free to move]
+
+### 2026-12-23T03:35:49Z took 1.12s
+$ goto 0 22 | walk LEFT 1 | look | map
+> goto 0 22
+  at (0,22)
+> walk LEFT 1
+  went through a warp to Route16 (47,12)
+> look
+  Route16 (47,12) facing LEFT; free to move
+              4        
+       3456789012345678
+     3 ############### 
+     4 ############### 
+     5 ,,,,,,,,,###### 
+     6 ,,,,,,,,,###### 
+     7 ,,,,,,,,,###### 
+     8 .........###### 
+     9 .........###### 
+    10 .........###### 
+    11 S#######N###### 
+    12 ..............@+
+    13 ...............+
+    14 ...............+
+    15 ############### 
+    16 ############### 
+    17 ############### 
+    18 ############### 
+    19 ############### 
+    20 +++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (57, 20) MAN TRAINER sight 1
+    (31, 13) SNORLAX
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+> map
+  Route16 (47,12) facing LEFT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~############################################## 
+     1 +~~############################################## 
+     2 +~~############################################## 
+     3 +~.#######.....################################## 
+     4 +~############################################### 
+     5 +~#.......#D###.......######...N..,,,,,,,,,###### 
+     6 +~#..................D######D.....,,,,,,,,,###### 
+     7 +~#...................######......,,,,,,,,,###### 
+     8 +~#...................######...............###### 
+     9 +~#...................######...............###### 
+    10 +~#############################............###### 
+    11 +~#...................######..####S#######N###### 
+    12 +~#......N...N...N....######...###..............@+
+    13 +~#..................D#....#D...N................+
+    14 +~#....N...N...N......######...###...............+
+    15 +~#.............################################# 
+    16 +~#.............################################# 
+    17 +~#....S........################################# 
+    18 +~#.............################################# 
+    19 +~#.............################################# 
+    20 ++ +++++++++++++         ++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (57, 20) MAN TRAINER sight 1
+    (31, 13) SNORLAX
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (47,12) facing LEFT; free to move]
+
+### 2026-12-23T03:35:53Z took 1.43s
+$ save | travel 32 13 | press LEFT | press A | text 60 | shot
+> save
+  saved
+> travel 32 13
+  at (32,13)
+> press LEFT
+  frame=1728205
+> press A
+  frame=1728221
+> text 60
+  "Want to use the POKé FLUTE?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1797996952995.png
+[Route16 (32,13) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:35:55Z took 1.04s
+$ press A | frames 600 | text 90 | b
+> press A
+  frame=1728371
+> frames 600
+  frame=1728971
+> text 90
+  "SNORLAX woke up! / It attacked in a grumpy rage!"
+  -> a menu or scene opened (look at a shot)
+> b
+  not in a battle
+[Route16 (32,13) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:35:57Z took 0.75s
+$ press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> press A
+  frame=1729287
+> frames 300
+  frame=1729587
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1729783
+> b
+  WILD battle; battle
+    you: FEAROW lv26 hp 70/70 
+    foe: SNORLAX lv30 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 69/69 
+    party 3: BLASTOISE lv36 111/111 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will FEAROW do?
+[Route16 (32,13) facing LEFT; battle]
+
+### 2026-12-23T03:36:03Z took 3.14s
+$ switch BLASTOISE | text 60 | fight 3 | text 60 | fight 3 | text 60 | b
+> switch BLASTOISE
+  SNORLAX♂
+  FEAROW, that’s enough! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  Wild SNORLAX used REST!
+  Wild SNORLAX’s HP is full!
+  -> menu; out now: BLASTOISE 111/111
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  BLASTOISE used BITE!
+  Wild SNORLAX used SNORE!
+  But it failed!
+  -> menu; you BLASTOISE 111/111 , foe: SNORLAX lv30 HP bar 39/48 
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  BLASTOISE used BITE!
+  Wild SNORLAX used REST!
+  Wild SNORLAX went to sleep!
+  Wild SNORLAX regained health!
+  Wild SNORLAX’s CHESTO BERRY woke it from its sleep!
+  -> menu; you BLASTOISE 111/111 , foe: SNORLAX lv30 HP bar 48/48 
+> text 60
+  -> a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: BLASTOISE lv36 hp 111/111 
+    foe: SNORLAX lv30 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 23 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 69/69 
+    party 3: BLASTOISE lv36 111/111 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will BLASTOISE do?
+[Route16 (32,13) facing LEFT; battle]
+
+### 2026-12-23T03:36:08Z took 2.34s
+$ fight 3 | text 60 | fight 3 | text 60 | fight 3 | text 60 | b
+> fight 3
+  BLASTOISE used BITE!
+  Wild SNORLAX used YAWN!
+  Wild SNORLAX made BLASTOISE drowsy!
+  -> menu; you BLASTOISE 111/111 , foe: SNORLAX lv30 HP bar 40/48 
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  BLASTOISE used BITE!
+  Wild SNORLAX used YAWN!
+  But it failed!
+  BLASTOISE fell asleep!
+  -> menu; you BLASTOISE 111/111 SLP, foe: SNORLAX lv30 HP bar 31/48 
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  BLASTOISE is fast asleep.
+  Wild SNORLAX used YAWN!
+  But it failed!
+  -> menu; you BLASTOISE 111/111 SLP, foe: SNORLAX lv30 HP bar 31/48 
+> text 60
+  -> a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: BLASTOISE lv36 hp 111/111 SLP
+    foe: SNORLAX lv30 HP bar 31/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 69/69 
+    party 3: BLASTOISE lv36 111/111 SLP
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will BLASTOISE do?
+[Route16 (32,13) facing LEFT; battle]
+
+### 2026-12-23T03:36:11Z took 2.63s
+$ ball POKE_BALL | text 60 | ball POKE_BALL | text 60 | b
+> ball POKE_BALL
+  SNORLAX♂
+  RIVER used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SNORLAX used REST!
+  Wild SNORLAX went to sleep!
+  Wild SNORLAX regained health!
+  -> menu
+> text 60
+  -> a battle started (b shows it)
+> ball POKE_BALL
+  SNORLAX♂
+  RIVER used POKé BALL!
+  Aargh! Almost had it!
+  Wild SNORLAX is fast asleep.
+  What will BLASTOISE do?
+  -> menu
+> text 60
+  -> a battle started (b shows it)
+> b
+  WILD battle; battle
+    you: BLASTOISE lv36 hp 111/111 SLP
+    foe: SNORLAX lv30 HP bar 48/48 SLP
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 69/69 
+    party 3: BLASTOISE lv36 111/111 SLP
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: PIDGEY lv3 15/15 
+    last text: What will BLASTOISE do?
+[Route16 (32,13) facing LEFT; battle]
+
+### 2026-12-23T03:36:16Z took 2.80s
+$ ball POKE_BALL | text 60 | ball POKE_BALL | text 60 | ball POKE_BALL | text 60 | b
+> ball POKE_BALL
+  SNORLAX♂
+  RIVER used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild SNORLAX is fast asleep.
+  -> menu
+> text 60
+  -> a battle started (b shows it)
+> ball POKE_BALL
+  SNORLAX♂
+  RIVER used POKé BALL!
+  Gotcha! SNORLAX was caught! /
+  SNORLAX’s data was added to the POKéDEX. /
+  Give a nickname to the captured SNORLAX?
+  SNORLAX was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+> text 60
+  -> free to move
+> ball POKE_BALL
+  balls are thrown in wild battles
+> text 60
+  -> free to move
+> b
+  not in a battle
+[Route16 (32,13) facing LEFT; free to move]
+
+### 2026-12-23T03:36:21Z took 2.40s
+$ travel 47 12 | walk RIGHT 1 | goto 48 11 | goto 7 4 | press UP | press A | text 60 | press A | frames 600 | text 60 | look
+> travel 47 12
+  at (47,12)
+> walk RIGHT 1
+  went through a warp to CeladonCity (0,22)
+> goto 48 11
+  went through the door: now in CeladonCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1740444
+> press A
+  frame=1740460
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1740848
+> frames 600
+  frame=1741448
+> text 60
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> look
+  CeladonCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +....N..@.......+
+     5 +............N..+
+     6 +#D.......N.##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (4, 4) GENTLEMAN
+    (9, 6) COOLTRAINER_F
+    (12, 5) YOUNGSTER
+  doors/warps: (7,8)->CELADON_CITY; (1,6)->CELADON_CITY_POKEMON_CENTER_2F
+[CeladonCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:36:23Z took 0.64s
+$ goto 11 2 | press UP | press A | text 30 | shot
+> goto 11 2
+  at (11,2)
+> press UP
+  frame=1741929
+> press A
+  frame=1741945
+> text 30
+  "RIVER booted up the PC."
+  "Which PC should be accessed?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1797996983443.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:36:25Z took 1.16s
+$ press A | text 30 | frames 60 | shot
+> press A
+  frame=1742225
+> text 30
+  "Accessed BILL’s PC."
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> frames 60
+  frame=1743205
+> shot
+  .reclamation/emu/river/shots/river-1797996985802.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:36:28Z took 0.49s
+$ press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=1743223
+> press A
+  frame=1743239
+> frames 200
+  frame=1743439
+> shot
+  .reclamation/emu/river/shots/river-1797996988681.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:32Z took 0.48s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 30 | press A | frames 60 | shot
+> press DOWN
+  frame=1743457
+> press DOWN
+  frame=1743473
+> press DOWN
+  frame=1743489
+> press DOWN
+  frame=1743505
+> press DOWN
+  frame=1743521
+> frames 30
+  frame=1743551
+> press A
+  frame=1743567
+> frames 60
+  frame=1743627
+> shot
+  .reclamation/emu/river/shots/river-1797996991998.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:34Z took 0.47s
+$ press A | frames 90 | press A | frames 90 | shot
+> press A
+  frame=1743645
+> frames 90
+  frame=1743735
+> press A
+  frame=1743751
+> frames 90
+  frame=1743841
+> shot
+  .reclamation/emu/river/shots/river-1797996994906.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:38Z took 0.38s
+$ press B | frames 90 | shot
+> press B
+  frame=1743859
+> frames 90
+  frame=1743949
+> shot
+  .reclamation/emu/river/shots/river-1797996998067.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:41Z took 0.59s
+$ press A | frames 120 | press UP | press A | frames 200 | shot
+> press A
+  frame=1743967
+> frames 120
+  frame=1744087
+> press UP
+  frame=1744103
+> press A
+  frame=1744119
+> frames 200
+  frame=1744319
+> shot
+  .reclamation/emu/river/shots/river-1797997001088.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:44Z took 0.37s
+$ press RIGHT | press RIGHT | frames 30 | shot
+> press RIGHT
+  frame=1744337
+> press RIGHT
+  frame=1744353
+> frames 30
+  frame=1744383
+> shot
+  .reclamation/emu/river/shots/river-1797997004214.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:47Z took 0.34s
+$ press A | frames 60 | shot
+> press A
+  frame=1744401
+> frames 60
+  frame=1744461
+> shot
+  .reclamation/emu/river/shots/river-1797997007469.png
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:36:50Z took 0.73s
+$ press A | frames 120 | press B | frames 90 | press A | frames 90 | press B | frames 90 | press B | text 30 | state
+> press A
+  frame=1744479
+> frames 120
+  frame=1744599
+> press B
+  frame=1744615
+> frames 90
+  frame=1744705
+> press A
+  frame=1744721
+> frames 90
+  frame=1744811
+> press B
+  frame=1744827
+> frames 90
+  frame=1744917
+> press B
+  frame=1744933
+> text 30
+  "RIVER’s PC"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> state
+  frame 1744945  overworld
+  map CeladonCity_PokemonCenter_1F (10.12)  x 11 y 2  money 25454
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 28  hp 69/69       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[CeladonCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:36:54Z took 2.26s
+$ press B | frames 90 | press B | frames 60 | save | goto 7 8 | walk DOWN 1 | goto 0 22 | walk LEFT 1 | travel 24 13 | look
+> press B
+  frame=1744961
+> frames 90
+  frame=1745051
+> press B
+  frame=1745067
+> frames 60
+  frame=1745127
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in CeladonCity (48,11)
+> walk DOWN 1
+  at (48,12), moved 1 of 1
+> goto 0 22
+  at (0,22)
+> walk LEFT 1
+  went through a warp to Route16 (47,12)
+> travel 24 13
+  no way found from (47, 12) to (24,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route16 (47,12) facing LEFT; free to move]
+
+### 2026-12-23T03:36:56Z took 0.63s
+$ travel 27 13 | look
+> travel 27 13
+  went through (walking LEFT): now in Route16_NorthEntrance_1F (11,12)
+> look
+  Route16_NorthEntrance_1F (11,12) facing LEFT; free to move
+        0         1   
+        01234567890123
+     3 +#D.........D#+
+     4 +#......N....#+
+     5 +#...........#+
+     6 +#############+
+     7 +#############+
+     8 +#.....N.....#+
+     9 +#############+
+    10 +#...........#+
+    11 +#...........#+
+    12 +#D.........@#+
+    13 +#...........#+
+    14 +#...........#+
+    15 +########..###+
+    16 +#......#.D###+
+    17 +#......#..###+
+    18 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) POLICEMAN
+    (7, 4) OLD_MAN_1
+  doors/warps: (1,3)->ROUTE16; (11,3)->ROUTE16; (1,12)->ROUTE16; (11,12)->ROUTE16; (9,16)->ROUTE16_NORTH_ENTRANCE_2F
+[Route16_NorthEntrance_1F (11,12) facing LEFT; free to move]
+
+### 2026-12-23T03:36:58Z took 0.66s
+$ goto 1 12 | look | map
+> goto 1 12
+  went through (walking LEFT): now in Route16 (20,13)
+> look
+  Route16 (20,13) facing LEFT; free to move
+           1         2         3    
+       67890123456789012345678901234
+     4 #############################
+     5 ...#D###.......######...NN.,,
+     6 ..............D######D.....,,
+     7 ...............######......,,
+     8 ...............######........
+     9 ...............######........
+    10 ########################.....
+    11 ...............######..####S#
+    12 ..N...N...N....######...###..
+    13 ..............@#....#D...S...
+    14 N...N...N......######...###..
+    15 .........####################
+    16 .........####################
+    17 S........####################
+    18 .........####################
+    19 .........####################
+    20 +++++++++         +++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+> map
+  Route16 (20,13) facing LEFT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~############################################## 
+     1 +~~############################################## 
+     2 +~~############################################## 
+     3 +~.#######.....################################## 
+     4 +~############################################### 
+     5 +~#.......#D###.......######...NN.,,,,,,,,,###### 
+     6 +~#..................D######D.....,,,,,,,,,###### 
+     7 +~#...................######......,,,,,,,,,###### 
+     8 +~#...................######...............###### 
+     9 +~#...................######...............###### 
+    10 +~#############################............###### 
+    11 +~#...................######..####S#######N###### 
+    12 +~#......N...N...N....######...###...............+
+    13 +~#..................@#....#D...S................+
+    14 +~#....N...N...N......######...###...............+
+    15 +~#.............################################# 
+    16 +~#.............################################# 
+    17 +~#....S........################################# 
+    18 +~#.............################################# 
+    19 +~#.............################################# 
+    20 ++ +++++++++++++         ++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (20,13) facing LEFT; free to move]
+
+### 2026-12-23T03:37:01Z took 0.53s
+$ travel 8 19 | walk DOWN 1 | look | map
+> travel 8 19
+  stopped at (16, 13): a script or conversation started (use text): What do you want?
+> walk DOWN 1
+  at (16,13), moved 0 of 1 (blocked or turned)
+> look
+  Route16 (16,13) facing LEFT; script or conversation running (use text)
+               1         2         3
+       23456789012345678901234567890
+     4 #############################
+     5 .......#D###.......######...N
+     6 ..................D######D...
+     7 ...................######....
+     8 ...................######....
+     9 ...................######....
+    10 ############################.
+    11 ...................######..##
+    12 ......N...N...N....######...#
+    13 ..............@...D#....#D...
+    14 ....N...N...N......######...#
+    15 .............################
+    16 .............################
+    17 ....S........################
+    18 .............################
+    19 .............################
+    20 +++++++++++++         +++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+  text: What do you want?
+> map
+  Route16 (16,13) facing LEFT; script or conversation running (use text)
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~############################################## 
+     1 +~~############################################## 
+     2 +~~############################################## 
+     3 +~.#######.....################################## 
+     4 +~############################################### 
+     5 +~#.......#D###.......######...NN.,,,,,,,,,###### 
+     6 +~#..................D######D.....,,,,,,,,,###### 
+     7 +~#...................######......,,,,,,,,,###### 
+     8 +~#...................######...............###### 
+     9 +~#...................######...............###### 
+    10 +~#############################............###### 
+    11 +~#...................######..####S#######N###### 
+    12 +~#......N...N...N....######...###...............+
+    13 +~#..............@...D#....#D...S................+
+    14 +~#....N...N...N......######...###...............+
+    15 +~#.............################################# 
+    16 +~#.............################################# 
+    17 +~#....S........################################# 
+    18 +~#.............################################# 
+    19 +~#.............################################# 
+    20 ++ +++++++++++++         ++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+  text: What do you want?
+[Route16 (16,13) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:37:04Z took 1.46s
+$ text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> text 30
+  "What do you want?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1747978
+> frames 300
+  frame=1748278
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1748802
+> b
+  TRAINER battle; battle
+    you: FEAROW lv26 hp 70/70 
+    foe: GRIMER lv29 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv26 70/70 
+    party 2: KADABRA lv28 69/69 
+    party 3: BLASTOISE lv36 111/111 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: What will FEAROW do?
+[Route16 (16,13) facing LEFT; battle]
+
+### 2026-12-23T03:37:09Z took 3.86s
+$ switch KADABRA | text 60 | fight 1 | text 60 | auto 1 | text 60 | auto 1 | text 60 | state
+> switch KADABRA
+  GRIMER♂
+  FEAROW, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe GRIMER used DISABLE!
+  But it failed!
+  What will KADABRA do?
+  -> menu; out now: KADABRA 69/69
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe GRIMER fainted! /
+  FEAROW gained 279 EXP. Points! /
+  KADABRA gained 279 EXP. Points! /
+  BIKER LAO is about to use KOFFING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  BIKER LAO is about to use KOFFING. / Will RIVER change POKéMON?
+  BIKER LAO is about to use KOFFING. / Will RIVER change POKéMON?
+  BIKER LAO sent out KOFFING!
+  KOFFING♂
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe KOFFING fainted! /
+  KADABRA gained 708 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 29! /
+  Player defeated BIKER LAO! /
+  Don’t you dare laugh!
+  RIVER got ¥580 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> auto 1
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1753330  overworld
+  map Route16 (3.34)  x 16 y 13  money 26034
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 70/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 29  hp 71/71       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[Route16 (16,13) facing LEFT; free to move]
+
+### 2026-12-23T03:37:11Z took 0.45s
+$ travel 8 19 | look
+> travel 8 19
+  stopped at (14, 13): a script or conversation started (use text): Nice BIKE! Hand it over!
+> look
+  Route16 (14,13) facing LEFT; script or conversation running (use text)
+       0         1         2        
+       01234567890123456789012345678
+     4 ~############################
+     5 ~#.......#D###.......######..
+     6 ~#..................D######D.
+     7 ~#...................######..
+     8 ~#...................######..
+     9 ~#...................######..
+    10 ~############################
+    11 ~#...................######..
+    12 ~#......N...N...N....######..
+    13 ~#............@.....D#....#D.
+    14 ~#....N...N...N......######..
+    15 ~#.............##############
+    16 ~#.............##############
+    17 ~#....S........##############
+    18 ~#.............##############
+    19 ~#.............##############
+    20 + +++++++++++++         +++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+  text: Nice BIKE! Hand it over!
+[Route16 (14,13) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:37:16Z took 1.82s
+$ text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | auto 1 | text 60 | auto 1 | text 60 | auto 1 | text 60 | b | state
+> text 30
+  "Nice BIKE! Hand it over!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1753653
+> frames 300
+  frame=1753953
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1754473
+> auto 1
+  FEAROW used PECK!
+  It’s super effective!
+  Foe MACHOP used REVENGE!
+  -> menu; you FEAROW 12/70 , foe: MACHOP lv28 HP bar 18/48 
+  -> stopped: FEAROW is at 12/70 (at or below 25%)
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  -> stopped: FEAROW is at 12/70 (at or below 25%)
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  -> stopped: FEAROW is at 12/70 (at or below 25%)
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: FEAROW lv26 hp 12/70 
+    foe: MACHOP lv28 HP bar 18/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv26 12/70 
+    party 2: KADABRA lv29 71/71 
+    party 3: BLASTOISE lv36 111/111 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: What will FEAROW do?
+> state
+  frame 1755199  not in the overworld (menu, battle or script screen)
+  map Route16 (3.34)  x 14 y 13  money 26034
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 12/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 29  hp 71/71       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[Route16 (14,13) facing LEFT; battle]
+
+### 2026-12-23T03:37:19Z took 2.03s
+$ switch KADABRA | text 60 | fight 1 | text 60 | state
+> switch KADABRA
+  MACHOP♂
+  FEAROW, OK! Come back!
+  Go for it, KADABRA!
+  KADABRA♀
+  Foe MACHOP used FORESIGHT!
+  Foe MACHOP identified KADABRA!
+  -> menu; out now: KADABRA 71/71
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MACHOP fainted! /
+  FEAROW gained 264 EXP. Points! /
+  KADABRA gained 264 EXP. Points! /
+  CUE BALL KOJI is about to use MANKEY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1757235  not in the overworld (menu, battle or script screen)
+  map Route16 (3.34)  x 14 y 13  money 26034
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 12/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 29  hp 71/71       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[Route16 (14,13) facing LEFT; battle]
+
+### 2026-12-23T03:37:23Z took 2.54s
+$ auto 1 | text 60 | auto 1 | text 60 | state
+> auto 1
+  CUE BALL KOJI is about to use MANKEY. / Will RIVER change POKéMON?
+  CUE BALL KOJI is about to use MANKEY. / Will RIVER change POKéMON?
+  CUE BALL KOJI sent out MANKEY!
+  MANKEY♂
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MANKEY fainted! /
+  KADABRA gained 444 EXP. Points! /
+  CUE BALL KOJI is about to use MACHOP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 1
+  CUE BALL KOJI is about to use MACHOP. / Will RIVER change POKéMON?
+  CUE BALL KOJI is about to use MACHOP. / Will RIVER change POKéMON?
+  CUE BALL KOJI sent out MACHOP!
+  MACHOP♂
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MACHOP fainted! /
+  KADABRA gained 528 EXP. Points! /
+  Player defeated CUE BALL KOJI! /
+  Knockout!
+  RIVER got ¥672 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1760121  overworld
+  map Route16 (3.34)  x 14 y 13  money 26706
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 26  hp 12/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 29  hp 71/71       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[Route16 (14,13) facing LEFT; free to move]
+
+### 2026-12-23T03:37:26Z took 1.86s
+$ use SUPER_POTION FEAROW | lead KADABRA | travel 8 19 | look
+> use SUPER_POTION FEAROW
+  chose party member 1: FEAROW lv26
+  -> now FEAROW 62/70
+> lead KADABRA
+  party now: KADABRA, FEAROW, BLASTOISE, DIGLETT, RATTATA, SNORLAX
+> travel 8 19
+  at (8,19)
+> look
+  Route16 (8,19) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+    10 +~######################
+    11 +~#...................##
+    12 +~#......N...N...N....##
+    13 +~#..................D#.
+    14 +~#....N...N...N......##
+    15 +~#.............########
+    16 +~#.............########
+    17 +~#....S........########
+    18 +~#.............########
+    19 +~#......@......########
+    20 ++ +++++++++++++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 12) BIKER TRAINER sight 1
+    (14, 14) BIKER TRAINER sight 1
+    (12, 12) BIKER TRAINER sight 1
+    (8, 12) BIKER TRAINER sight 1
+    (10, 14) BIKER TRAINER sight 1
+    (6, 14) BIKER TRAINER sight 1
+    (41, 11) CUT_TREE
+    (30, 5) BEAUTY TRAINER sight 1
+    (31, 5) MAN TRAINER sight 1
+  doors/warps: (10,5)->ROUTE16_HOUSE; (20,6)->ROUTE16_NORTH_ENTRANCE_1F; (27,6)->ROUTE16_NORTH_ENTRANCE_1F; (20,13)->ROUTE16_NORTH_ENTRANCE_1F; (27,13)->ROUTE16_NORTH_ENTRANCE_1F
+  signs/hidden: (6,17) (33,11) (31,13)
+  connections: down->ROUTE17; right->CELADON_CITY
+[Route16 (8,19) facing LEFT; free to move]
+
+### 2026-12-23T03:37:28Z took 0.32s
+$ walk DOWN 3 | look | map
+> walk DOWN 3
+  went through a warp to Route17 (8,7)
+> look
+  Route17 (8,7) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++ +++++++++++++        
+     0 +~#.............########
+     1 +~#.............########
+     2 +~#.............#.~~~~~~
+     3 +~#.............#.~~~~~~
+     4 +~#.............#.~~~~~~
+     5 +~#.............#.~~~~~~
+     6 +~#.............#.~~~~~~
+     7 +~#......@......#.~~~~~~
+     8 +~#.............#.......
+     9 +~#.............########
+    10 +~#....................#
+    11 +~#....................#
+    12 +~#....................#
+    13 +~#....................#
+    14 +~#....................#
+    15 +~#....................#
+    16 +~#.........N..........#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 18) BIKER TRAINER sight 1
+    (11, 16) BIKER TRAINER sight 1
+    (15, 24) BIKER TRAINER sight 1
+    (18, 41) BIKER TRAINER sight 1
+    (7, 38) BIKER TRAINER sight 5
+    (2, 61) BIKER TRAINER sight 4
+    (21, 61) BIKER TRAINER sight 3
+    (18, 94) BIKER TRAINER sight 1
+    (16, 134) BIKER TRAINER sight 1
+    (4, 116) BIKER TRAINER sight 1
+  signs/hidden: (12,97) (12,83) (12,68) (12,53) (12,125) (11,157) (18,83) (10,53) (4,68) (4,125) (14,157)
+  connections: up->ROUTE16; down->ROUTE18
+> map
+  Route17 (8,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++ +++++++++++++          
+     0 +~#.............#########+
+     1 +~#.............#########+
+     2 +~#.............#.~~~~~~~+
+     3 +~#.............#.~~~~~~~+
+     4 +~#.............#.~~~~~~~+
+     5 +~#.............#.~~~~~~~+
+     6 +~#.............#.~~~~~~~+
+     7 +~#......@......#.~~~~~~~+
+     8 +~#.............#.......~+
+     9 +~#.............########~+
+    10 +~#....................#~+
+    11 +~#....................#~+
+    12 +~#....................#~+
+    13 +~#....................#~+
+    14 +~#....................#~+
+    15 +~#....................#~+
+    16 +~#.........N..........#~+
+    17 +~#....................#~+
+    18 +~#..N.................#~+
+    19 +~#....................#~+
+    20 +~#....................#~+
+    21 +~#....................#~+
+    22 +~#....................#~+
+    23 +~#....................#~+
+    24 +~#.............N......#~+
+    25 +~#....................#~+
+    26 +~#....................#~+
+    27 +~#....................#~+
+    28 +~#....................#~+
+    29 +~#....................#~+
+    30 +~#...........~~~~.....#~+
+    31 +~#...........~~~~.....#~+
+    32 +~#...........~~~~.....#~+
+    33 +~#...........~~~~.....#~+
+    34 +~#...........~~~~.....#~+
+    35 +~#...........~~~~.....#~+
+    36 +~#...........~~~~.....#~+
+    37 +~#...........~~~~.....#~+
+    38 +~#.....N.....~~~~.....#~+
+    39 +~#...........~~~~.....#~+
+    40 +~#...........~~~~.....#~+
+    41 +~#...........~~~~.N...#~+
+    42 +~#...........~~~~.....#~+
+    43 +~#...........~~~~.....#~+
+    44 +~#....~~~~...~~~~.....#~+
+    45 +~#....~~~~...~~~~.....#~+
+    46 +~#....~~~~...~~~~.....#~+
+    47 +~#....~~~~...~~~~.....#~+
+    48 +~#....~~~~...~~~~.....#~+
+    49 +~#....~~~~...~~~~.....#~+
+    50 +~#....~~~~...~~~~.....#~+
+    51 +~#....~~~~...~~~~.....#~+
+    52 +~#....~~~~...~~~~.....#~+
+    53 +~#....~~~~S.S~~~~.....#~+
+    54 +~#....~~~~...~~~~.....#~+
+    55 +~#....~~~~...~~~~.....#~+
+    56 +~#....~~~~...~~~~.....#~+
+    57 +~#....~~~~...~~~~.....#~+
+    58 +~#....~~~~...~~~~.....#~+
+    59 +~#....~~~~...~~~~.....#~+
+    60 +~#....~~~~...~~~~.....#~+
+    61 +~#N...~~~~...~~~~....N#~+
+    62 +~#....~~~~...~~~~.....#~+
+    63 +~#....~~~~...~~~~.....#~+
+    64 +~#....~~~~...~~~~.....#~+
+    65 +~#....~~~~...~~~~.....#~+
+    66 +~#....~~~~...~~~~.....#~+
+    67 +~#....~~~~...~~~~.....#~+
+    68 +~#..S.~~~~..S~~~~.....#~+
+    69 +~#....~~~~...~~~~.....#~+
+    70 +~#....~~~~...~~~~.....#~+
+    71 +~#....~~~~...~~~~.....#~+
+    72 +~#....~~~~...~~~~.....#~+
+    73 +~#....~~~~...~~~~.....#~+
+    74 +~#....~~~~...~~~~.....#~+
+    75 +~#....~~~~...~~~~.....#~+
+    76 +~#....~~~~...~~~~.....#~+
+    77 +~#....~~~~...~~~~.....#~+
+    78 +~#....~~~~...~~~~.....#~+
+    79 +~#....~~~~...~~~~.....#~+
+    80 +~#....~~~~...~~~~.....#~+
+    81 +~#....~~~~...~~~~.....#~+
+    82 +~#....~~~~...~~~~.....#~+
+    83 +~#....~~~~..S~~~~.S...#~+
+    84 +~#....~~~~...~~~~.....#~+
+    85 +~#....~~~~...~~~~.....#~+
+    86 +~#....~~~~...~~~~.....#~+
+    87 +~#....~~~~...~~~~.....#~+
+    88 +~#....~~~~...~~~~.....#~+
+    89 +~#....~~~~...~~~~.....#~+
+    90 +~#....~~~~...~~~~.....#~+
+    91 +~#....~~~~...~~~~.....#~+
+    92 +~#....~~~~...~~~~.....#~+
+    93 +~#....~~~~...~~~~.....#~+
+    94 +~#...........~~~~.N...#~+
+    95 +~#...........~~~~.....#~+
+    96 +~#...........~~~~.....#~+
+    97 +~#..........S~~~~.....#~+
+    98 +~#......~~~~~~~~~.....#~+
+    99 +~#......~~~~~~~~~.....#~+
+   100 +~#......~~~~~~~~~.....#~+
+   101 +~#......~~~~~~~~~.....#~+
+   102 +~#......~~~~~~~~~.....#~+
+   103 +~#......~~~~~~~~~.....#~+
+   104 +~#......~~~~~~~~~.....#~+
+   105 +~#......~~~~~~~~~.....#~+
+   106 +~#......~~~~~~~~~.....#~+
+   107 +~#......~~~~~~~~~.....#~+
+   108 +~#......~~~~~~~~~.....#~+
+   109 +~#......~~~~~~~~~.....#~+
+   110 +~#......~~~~~~~~~.....#~+
+   111 +~#......~~~~~~~~~.....#~+
+   112 +~#......~~~~~~~~~.....#~+
+   113 +~#......~~~~~~~~~.....#~+
+   114 +~#......~~~~~~~~~.....#~+
+   115 +~#......~~~~~~~~~.....#~+
+   116 +~#..N...~~~~~~~~~.....#~+
+   117 +~#......~~~~~~~~~.....#~+
+   118 +~#......~~~~~~~~~.....#~+
+   119 +~#......~~~~~~~~~.....#~+
+   120 +~#......~~~~~~~~~.....#~+
+   121 +~#......~~~~~~~~~.....#~+
+   122 +~#....................#~+
+   123 +~#....................#~+
+   124 +~#....................#~+
+   125 +~#..S.......S.........#~+
+   126 +~#......~~~~~~~~~.....#~+
+   127 +~#......~~~~~~~~~.....#~+
+   128 +~#......~~~~~~~~~.....#~+
+   129 +~#......~~~~~~~~~.....#~+
+   130 +~#......~~~~~~~~~.....#~+
+   131 +~#......~~~~~~~~~.....#~+
+   132 +~#......~~~~~~~~~.....#~+
+   133 +~#....................#~+
+   134 +~#..............N.....#~+
+   135 +~#....................#~+
+   136 +~#....................#~+
+   137 +~#######...###...######~+
+   138 +~##~~~~#.........#~~###~+
+   139 +~##~~~~#.........#~~##~~+
+   140 +~~##~~~#.........#~##~~~+
+   141 +~~##~~~#.........#~##~~~+
+   142 +~~~##~~#.........#~##~~~+
+   143 +~~~##~~#.........#~##~~~+
+   144 +~~~##~~#.........#~##~~~+
+   145 +~~~##~~#.........#~####~+
+   146 +~~##~~~#.........#~~~##~+
+   147 +~~##~~~#.........#~~~##~+
+   148 +~##~~~~#.........#~~~##~+
+   149 +~##~~~~#.........#~~##~~+
+   150 +~##~~~~#.........#~~##~~+
+   151 +~##~~~~#.........#~~~##~+
+   152 +~~##~~~#.........#~####~+
+   153 +~~##~~~#.........#~##~~~+
+   154 +~~##~~~#.........#~~##~~+
+   155 +~~##~~~#.........#~~##~~+
+   156 +~~~##~~#.........#~~##~~+
+   157 +~~~##~~#...S..S..#~~##~~+
+   158 +~~~~##~#vvvv.vvvv#~##~~~+
+   159 +~~~~##~#.........#~##~~~+
+   160 ++++++   +++++++++   +++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 18) BIKER TRAINER sight 1
+    (11, 16) BIKER TRAINER sight 1
+    (15, 24) BIKER TRAINER sight 1
+    (18, 41) BIKER TRAINER sight 1
+    (7, 38) BIKER TRAINER sight 5
+    (2, 61) BIKER TRAINER sight 4
+    (21, 61) BIKER TRAINER sight 3
+    (18, 94) BIKER TRAINER sight 1
+    (16, 134) BIKER TRAINER sight 1
+    (4, 116) BIKER TRAINER sight 1
+  signs/hidden: (12,97) (12,83) (12,68) (12,53) (12,125) (11,157) (18,83) (10,53) (4,68) (4,125) (14,157)
+  connections: up->ROUTE16; down->ROUTE18
+[Route17 (8,7) facing DOWN; free to move]
+
+### 2026-12-23T03:37:31Z took 0.99s
+$ travel 13 159 | look
+> travel 13 159
+  stopped at (5, 61): a script or conversation started (use text): I need a little exercise!
+> look
+  Route17 (5,61) facing DOWN; script or conversation running (use text)
+        0         1         
+        01234567890123456789
+    52 +~#....~~~~...~~~~...
+    53 +~#....~~~~S.S~~~~...
+    54 +~#....~~~~...~~~~...
+    55 +~#....~~~~...~~~~...
+    56 +~#....~~~~...~~~~...
+    57 +~#....~~~~...~~~~...
+    58 +~#....~~~~...~~~~...
+    59 +~#....~~~~...~~~~...
+    60 +~#....~~~~...~~~~...
+    61 +~#..N@~~~~...~~~~...
+    62 +~#....~~~~...~~~~...
+    63 +~#....~~~~...~~~~...
+    64 +~#....~~~~...~~~~...
+    65 +~#....~~~~...~~~~...
+    66 +~#....~~~~...~~~~...
+    67 +~#....~~~~...~~~~...
+    68 +~#..S.~~~~..S~~~~...
+    69 +~#....~~~~...~~~~...
+    70 +~#....~~~~...~~~~...
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 18) BIKER TRAINER sight 1
+    (11, 15) BIKER TRAINER sight 1
+    (15, 24) BIKER TRAINER sight 1
+    (18, 41) BIKER TRAINER sight 1
+    (7, 38) BIKER TRAINER sight 5
+    (4, 61) BIKER TRAINER sight 4
+    (21, 61) BIKER TRAINER sight 3
+    (18, 94) BIKER TRAINER sight 1
+    (16, 134) BIKER TRAINER sight 1
+    (4, 116) BIKER TRAINER sight 1
+  signs/hidden: (12,97) (12,83) (12,68) (12,53) (12,125) (11,157) (18,83) (10,53) (4,68) (4,125) (14,157)
+  connections: up->ROUTE16; down->ROUTE18
+  text: I need a little exercise!
+[Route17 (5,61) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:37:33Z took 1.16s
+$ text 30 | press A | frames 300 | text 30 | wait battle-menu 1500 | b
+> text 30
+  "I need a little exercise!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1762870
+> frames 300
+  frame=1763170
+> text 30
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1763734
+> b
+  TRAINER battle; battle
+    you: KADABRA lv29 hp 71/71 
+    foe: MANKEY lv26 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 15 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv29 71/71 
+    party 2: FEAROW lv26 62/70 
+    party 3: BLASTOISE lv36 111/111 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 139/139 
+    last text: What will KADABRA do?
+[Route17 (5,61) facing DOWN; battle]
+
+### 2026-12-23T03:37:37Z took 2.39s
+$ auto 2 | text 60 | auto 2 | text 60 | auto 2 | text 60 | auto 2 | text 60 | state
+> auto 2
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe MANKEY fainted! /
+  KADABRA gained 411 EXP. Points! /
+  CUE BALL JAMAL is about to use MANKEY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 2
+  CUE BALL JAMAL is about to use MANKEY. / Will RIVER change POKéMON?
+  CUE BALL JAMAL is about to use MANKEY. / Will RIVER change POKéMON?
+  CUE BALL JAMAL sent out MANKEY!
+  MANKEY♂
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe MANKEY fainted! /
+  KADABRA gained 411 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 30! /
+  KADABRA is trying to learn FUTURE SIGHT. /
+  But, KADABRA can’t learn more than four moves. /
+  Delete a move to make room for FUTURE SIGHT?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> auto 2
+  Delete a move to make room for FUTURE SIGHT?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> auto 2
+  Delete a move to make room for FUTURE SIGHT?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1766480  not in the overworld (menu, battle or script screen)
+  map Route17 (3.35)  x 5 y 61  money 26706
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    KADABRA      lv 30  hp 73/73       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    FEAROW       lv 26  hp 62/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[Route17 (5,61) facing DOWN; battle]
+
+### 2026-12-23T03:37:43Z took 3.94s
+$ learn no | text 60 | auto 2 | text 60 | auto 2 | text 60 | state
+> learn no
+  KADABRA did not learn FUTURE SIGHT. /
+  CUE BALL JAMAL is about to use MACHAMP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 2
+  CUE BALL JAMAL is about to use MACHAMP. / Will RIVER change POKéMON?
+  CUE BALL JAMAL is about to use MACHAMP. / Will RIVER change POKéMON?
+  CUE BALL JAMAL sent out MACHAMP!
+  MACHAMP♂
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe MACHAMP used REVENGE!
+  It’s not very effective…
+  What will KADABRA do?
+  -> menu; you KADABRA 28/73 , foe: MACHAMP lv26 HP bar 8/48 
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe MACHAMP fainted! /
+  KADABRA gained 1074 EXP. Points! /
+  CUE BALL JAMAL is about to use MACHOP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> auto 2
+  CUE BALL JAMAL is about to use MACHOP. / Will RIVER change POKéMON?
+  CUE BALL JAMAL is about to use MACHOP. / Will RIVER change POKéMON?
+  CUE BALL JAMAL sent out MACHOP!
+  MACHOP♂
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe MACHOP fainted! /
+  KADABRA gained 489 EXP. Points! /
+  Player defeated CUE BALL JAMAL! /
+  Whew! Good workout!
+  RIVER got ¥624 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1771244  overworld
+  map Route17 (3.35)  x 5 y 65  money 27330
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    KADABRA      lv 30  hp 28/73       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    FEAROW       lv 26  hp 62/70       PECK, GROWL, PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 36  hp 111/111     DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    SNORLAX      lv 30  hp 139/139     HEADBUTT, YAWN, REST, SNORE
+[Route17 (5,65) facing DOWN; free to move]
+
