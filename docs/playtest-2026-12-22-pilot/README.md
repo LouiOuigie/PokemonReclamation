@@ -218,6 +218,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - Exciting: Surf as the Dance Theater's gift, Silver in the maze, the floor giving way and the beasts, then the sage's legend, which "landed better because I'd already seen them". Dull: Flareon's Sand-Attack; about 3 min lost in the tower's maze.
   - Townspeople gave it every goal but one: it met Silver by chance. It could not find the east tower and wanted someone to say where it is or why it is closed.
   - Small: the Kimono Girls battle as "LADY", in a sun hat. `tansy/end/`.
+- **The Radio Tower, blind: `fennel` freed the Director and lost once to Max on 5F** (clock 11 -> 52; 2:48 on the game's clock since Pryce's Gym; `9089387ed`). It stopped for lack of time, healed, in the Pokemon Center; a fresh player goes on.
+  - Exciting: the false Director, Silver's ambush, the Keycard shortcut, Max. Dull: the many one-move Grunt battles in the basement, about a third of which it would cut, and walking the shutter maze again.
+  - **Shutters, third blind player:** through in about 5 min, but with the order 3, 2, 1 from memory of the older games, not from the screen. All three blind players say they cannot see what a switch moves. One solved it from the game's hints, one from memory, one not at all. Idea for after the release: a sound, or show the shutter moving.
+  - It lost time finding the tower and the Underground: nobody in town says where they are. After the Keycard, nothing shows which shutter opened.
+  - Why it lost: Typhlosion was already down to a Wobbuffet's Destiny Bond, and Max's Nidoking beat the rest. `fennel/end-2/`.
 - **Goldenrod and Whitney, blind, with a team of its own: `dill` won the Plain Badge on the third try** (40 min; 2:03 on the game's clock; `e86f04621`; Quilava 24, Pidgeotto 22, Flaaffy 20, Drowzee 20, caught on Route 34).
   - "Hard, and the fun kind of hard: each loss pointed to a specific fix." It lost first to running out of Brick Break, then to Attract. It won by selling its Nugget for a second Brick Break, for Flaaffy, which is female and immune to Attract, with paralysis and Sand-Attack.
   - The Gym guide's "Fighting types" led it to Brick Break (3,000) on the Department Store's 5F: it needed no new Pokemon.

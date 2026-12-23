@@ -26,3 +26,6 @@ Known about the story: I was KANTO Champion, lost the team to TEAM ROCKET, resta
 - 42 min: freed the real DIRECTOR; got the KEYCARD. He begs for help with the RADIO TOWER -> go back to the tower and use the card. ~14 min left.
 - 44 min: warp tile dropped me in the dept store 1F (nice shortcut). Healed. Remembered a grey wall box on tower 3F; it said "KEYCARD slot". Good landmark.
 - 45-46 min: card opened a shutter on 3F (nothing on screen showed where; found it when a grunt commented). 5F, Rocket from MAHOGANY hideout; Wobbuffet's Destiny Bond fainted Typhlosion (my first faint). Ampharos in.
+- 47-49 min: lower part of 5F looked walled off; I wrongly went round via the fake Director's room before finding the way at the far east end of the right room. Lost ~2 min.
+- 49-51 min: EXECUTIVE MAX (5F). Lost (1st loss): Typhlosion already fainted; NIDOKING beat Poliwrath and Pidgeot; Ampharos (Thunderpunch) cannot hurt it.
+- 52 min: STOPPED in Goldenrod Pokecenter (blacked out, party healed). Trouble NOT settled. Not saved, not reset. Next: climb 1F->3F, through the KEYCARD shutter (check it is still open), up to 5F east, down at far east end; lead with Poliwrath/Typhlosion, keep Water for Nidoking.
