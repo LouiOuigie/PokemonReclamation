@@ -94,3 +94,4 @@ Known about this story: only the assignment text and Parts 1-5 above (six badges
 - 170-173 min: ELECTRODE (L38, self-destruct) wiped all but Krabby; Krabby's Mud Shot finished the last ones. Very tense and fun. No blackout. LANCE thanked me: hideout done. Next: listen for the new goal (Gym).
 - 174 min: LANCE gave HM09, says it needs MAHOGANY GYM badge; old team "is out there". Next: leave, heal, Gym. Surprise: floor traps (Koffing, Geodude); Krabby -> KINGLER.
 - 180 min: out of the hideout (the walk out took ~6 min: traps, identical floors, no exit arrow). Next: heal, Mahogany Gym.
+- 182 min: healed. Goal (from LANCE): Mahogany Gym. Team for it: Typhlosion (Fire) lead, Ampharos, Kingler.

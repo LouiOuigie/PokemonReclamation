@@ -73,3 +73,9 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 
 ## Part 7
 - Start (min 140, budget to 170): FAQ "Can I get Mew?" has the route: 1F left-half stairs -> 2F top-left stairs -> 3F statue red -> drop -> B1F. Need REPELs.
+- min 141: used Escape Rope to reach a known start; bought 1 Max Repel (already had 40 Ultra Balls).
+- 1F: the entrance-hall stairs (right of the hall) are the "left half" ones. 2F: the way to the top-left stairs was shuttered because I had left the switch pressed last session; FAQ doesn't say the starting state. Pressing the 2F statue opened it.
+- Statue eyes: I could not tell red from dark on screen; went by presses (3F once, basement once, top-right once). It worked.
+- 3F drop -> 1F plant wing (Scientist Ted; Sudowoodo fainted). Basement stairs only took me from the right side.
+- min 149: found MEW Lv70 among plants. min 150: CAUGHT with 4th Ultra Ball (1 Flamethrower + burn). Sent to PC (party full). STOPPED (assignment done). Not saved by me.
+- Party: Typhlosion65, Gyarados62, Piloswine63, Ampharos67, Noctowl57, Sudowoodo60 (fainted).

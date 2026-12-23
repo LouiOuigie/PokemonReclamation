@@ -202,3 +202,6 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 222m: Still wandering Berry Forest (~6 min). Got MAX ETHER. Wild battles keep interrupting. Losing some interest; no in-game direction cue toward Lostelle.
 224m: PAUSED (stuck in Berry Forest, ~8 game min looping). Not saved. No losses. Standing in the forest west of a pond with an item ball I could not reach. Zapdos 65 (173/195), Snorlax 45, Alakazam 46, Blastoise 59, Fearow 28, Diglett 21.
 Next idea: from the forest entrance, explore methodically to the far right/top past the pond; look for a lone girl; heal/buy Repels first.
+
+## Part 16
+224m: Friend's hint: from pond, back down one step and left, all the way down through trees, west along bottom, round water, up left edge. Following it.
