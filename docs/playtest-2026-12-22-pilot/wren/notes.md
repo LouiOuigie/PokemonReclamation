@@ -284,3 +284,18 @@ Prior knowledge of this game's story: nothing
 - Story lead (LANCE): MAX is back at the hideout under the MAHOGANY shop, in GIOVANNI's old office, with the player's original POKeMON.
 - Party: TYPHLOSION 71 (Exp. Share; EQ/Aerial Ace/Smokescreen/Flamethrower), GYARADOS 71 (Ice Beam/Surf/Waterfall/Whirlpool), HARIYAMA "MUSCLE" 70 (Fake Out/Seismic Toss/Surf/Vital Throw), URSARING 62 (new; Rest/Slash/Snore/Thrash, hit hard), HYPNO 59 (Shadow Ball/Psychic), LUGIA 58. WEEPINBELL, SUDOWOODO, TOGEPI in BOX2.
 - Would do next: answer YES to LANCE, stock up first if possible (Indigo clerk sells Full Restore/Revive), then take on MAX in Mahogany.
+
+## Part 18 (from 334 min; stop at six chosen after the ending, 394, or red flag)
+- [334m] Said "not yet" to LANCE, bought 6 Full Restore + 8 Revive at Indigo, said yes. Route in Rocket base to MAX (B3F (8,3)): B2F generator door still open; go B1F (3,14) -> B2F (27,14) -> B3F (27,2) -> B2F (3,2) -> B3F (3,2).
+- [335-337m] BEAT MAX first try, no faints. MAX used my old team (Lapras 70, Dragonite 66, Nidoking 68, Snorlax 69, Jolteon 68, Blaze 74), a Revive and several Full Restores. They often "hesitated"/"ignored MAX's order" (clue: the old team held back). MUSCLE, Gyarados, Typhlosion did the work; Ursaring finished Jolteon. 4 Full Restores used.
+- GIOVANNI made MAX give back everything. OAK/LANCE in Mahogany: go home -> PALLET. (While they wait, they block the only path to the Mahogany PC.)
+- [337-338m] Credits rolled on entering the house scene from Pallet; title screen -> CONTINUE (quest-log recap first; press B) resumes in Pallet, saved. MOM, then OAK gave the RAINBOW WING (HO-OH, TIN TOWER). GOLD: an announcement to the nation at INDIGO PLATEAU is waiting for me (not followed).
+- [339-341m] Viridian PC: chose six, saved. STOPPED (goal reached).
+
+### Handoff (end of Part 18)
+- State: Viridian City Pokemon Center (11,2), SAVED, free. Story ended (credits seen). Money 56828. Clock 341.
+- Party: MUSCLE/Hariyama 71, TYPHLOSION 72 (Exp. Share), GYARADOS 71, DRAGONITE 66 (FLY), JOLTEON 68, BLAZE/Charizard 74.
+- Why: Blaze (first partner, came home), Typhlosion (the from-nothing starter), Muscle (Fake Out, won many big fights), Gyarados (Surf/Waterfall), Dragonite (Fly), Jolteon (Electric, which the Johto team lacked).
+- Boxed: LUGIA 58, HYPNO 59, URSARING 62, LAPRAS 70, SNORLAX 69, NIDOKING 69 (and earlier others).
+- Bag: 2 Full Restore, 8 Revive at least (plus whatever was returned).
+- Would do next: fly to INDIGO PLATEAU for the announcement, then MAGNET TRAIN from SAFFRON and the TIN TOWER with the RAINBOW WING.
