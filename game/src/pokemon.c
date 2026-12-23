@@ -5853,6 +5853,24 @@ static bool32 IsSilverBattle(u16 trainerId)
     return StringCompare(gTrainers[trainerId].trainerName, sSilverName) == 0;
 }
 
+// The Kanto Leaders' Masters League battles play Crystal's Kanto gym theme (the project owner, 2026-12-23)
+static bool8 IsKantoMastersLeader(u16 trainer)
+{
+    switch (trainer)
+    {
+    case TRAINER_LEADER_BROCK_MASTERS:
+    case TRAINER_LEADER_MISTY_MASTERS:
+    case TRAINER_LEADER_LT_SURGE_MASTERS:
+    case TRAINER_LEADER_ERIKA_MASTERS:
+    case TRAINER_LEADER_KOGA_MASTERS:
+    case TRAINER_LEADER_SABRINA_MASTERS:
+    case TRAINER_LEADER_BLAINE_MASTERS:
+    case TRAINER_LEADER_GIOVANNI_MASTERS:
+        return TRUE;
+    }
+    return FALSE;
+}
+
 static u16 GetBattleBGM(void)
 {
     if (gBattleTypeFlags & BATTLE_TYPE_KYOGRE_GROUDON)
@@ -5882,6 +5900,8 @@ static u16 GetBattleBGM(void)
         case TRAINER_CLASS_LEADER:
             if (IsPlayerInJohto())
                 return MUS_VS_JOHTO_GYM_LEADER;
+            if (IsKantoMastersLeader(gTrainerBattleOpponent_A))
+                return MUS_VS_KANTO_GYM_LEADER;
             return MUS_VS_GYM_LEADER;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_GYM_LEADER;

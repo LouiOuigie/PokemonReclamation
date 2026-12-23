@@ -37,6 +37,10 @@ def foes(n: int) -> list[tuple[str, int]]:
     return [(NAME[m['species']], m['level']) for m in emu.party('gEnemyParty', n)]
 
 
+def song(leader: str, name: str) -> None:
+    check(f"{leader}'s battle plays {name}", emu.r32(emu.addr('gMPlayInfo_BGM')) == emu.addr(name))
+
+
 def talk(where: str, face: str, presses: int) -> None:
     run(f'warp {where}', 'frames 60', f'press {face}', 'press A 4 60', f'mash A {presses} 60', 'wait battle-menu 3000')
 
@@ -62,12 +66,14 @@ with emu:
     run('warp PewterCity_Gym 5 6', 'frames 60', 'walk right 1', 'frames 200', 'mash A 14 60', 'wait battle-menu 3000')
     team = foes(6)
     check("ROXANNE spots the player and has her team", team == [('RELICANTH', 58), ('RHYDON', 59), ('ARMALDO', 60), ('KABUTOPS', 61), ('AGGRON', 62), ('NOSEPASS', 63)], team)
+    song('ROXANNE', 'mus_vs_gym_leader')
     run('shot', 'win 60000 move 2', 'mash B 30 40')  # EARTHQUAKE: FLAMETHROWER's PP is for BROCK
     check('ROXANNE is beaten', beaten('LEADER_ROXANNE_MASTERS'))
     run('setflag FLAG_GOT_HELIX_FOSSIL')
     talk('PewterCity_Gym 6 6', 'UP', 14)
     team = foes(6)
     check("BROCK's team", team == [('TYRANITAR', 69), ('GOLEM', 65), ('CRADILY', 66), ('AERODACTYL', 67), ('OMASTAR', 68), ('REGIROCK', 70)], team)
+    song('BROCK', 'mus_vs_kanto_gym_leader')
     run('shot')
     print('      BROCK, as the game stores him:', emu.party('gEnemyParty', 6)[0])
     run('win 60000', 'mash B 60 40', 'shot')
@@ -91,6 +97,7 @@ with emu:
         run(*heal)
         talk(*talk_at, 16)
         check(f"{leader}'s team", foes(6) == team, foes(6))
+        song(leader, 'mus_vs_kanto_gym_leader')
         first = emu.party('gEnemyParty', 6)[0]
         print('     ', leader, 'as the game stores the first:', first)
         run('shot', f'win 60000 move {win}', 'mash B 60 40')

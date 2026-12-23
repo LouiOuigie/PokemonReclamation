@@ -141,6 +141,68 @@ CHAMPION_DRUMS = {
     ),
 }
 
+# Crystal's Kanto gym theme, with the beat of FireRed's own gym theme (mus_vs_gym_leader), which arranges the same tune:
+# kicks with the riff's two short notes and a snare roll under its long one; then a kick and a rim click trading
+# sixteenths under crash-cymbal eighths for the melody.  The song's phrases do not keep to the bar (the riff is seven
+# beats long and the loop ends on a half bar), so the part is written phrase by phrase and cut into bars.
+def _phrases(*phrases: dict[str, str]) -> dict[int, dict[str, str]]:
+    lanes = {k: "" for p in phrases for k in p}
+    for p in phrases:
+        length = max(map(len, p.values()))
+        assert all(len(v) == length for v in p.values()), p
+        for k in lanes:
+            lanes[k] += p.get(k, "." * length)
+    steps = max(map(len, lanes.values()))
+    return {b: {k: v[b * 16:b * 16 + 16].ljust(16, ".") for k, v in lanes.items()} for b in range(-(-steps // 16))}
+
+
+KANTO_GYM_DRUMS = {
+    **{k: CHAMPION_DRUMS[k] for k in ("kit", "hat")},
+    "crash": {"name": "Noise crash", "program": 126, "volume": 80, "gate": 18,
+              "C": {"key": 91, "x": 120, "o": 92}, "E": {"key": 91, "x": 104, "o": 60}},
+    "bars": _phrases(
+        # the opening run: the kick with the bass, a snare roll into the riff
+        {"K": "..x...x...x...x...x...x...x.x.x.", "S": "........................o.o.ooxx"},
+        # the riff, four times seven beats
+        {"K": "x.x.....x.x.....x.x.....x.x.", "S": "....x.o.....x.o.....x.oo....", "H": "....x.x.....x.x.....x.x.....",
+         "C": "x.........................o."},
+        {"K": "x.x.....x.x.....x.x.....x.x.", "S": "....xoxo....xoxo....xoxo....", "H": "....xxxx....xxxx....xxxx....",
+         "C": "x.........................o."},
+        {"K": "x.x.....x.x.....x.x.....x.x.", "S": "....xoxo....xoxo....xoxo....", "H": "....xxxx....xxxx....xxxx....",
+         "C": "x.........................o."},
+        {"K": "x.x.....x.x.....x.x.....x.x.", "S": "....xxxx....xxxx............", "H": "....xxxx....xxxx............",
+         "T": "....................1.2.3.45", "C": "x..........................."},
+        # the loop.  The melody, twice: two bars, then two of held notes
+        {"K": "x...xx..x..x.x..x...xx..x..x.x..", "R": "..x...x...x...x...x...x...x...x.",
+         "E": "..o.o.o.x.o.o.o.x.o.o.o.x.o.o.o.", "C": "x..............................."},
+        {"K": "x...xx..x..x.x..x...xx..x..x....", "R": "..x...x...x...x...x...x...x.....", "S": "............................xoxx",
+         "E": "x.o.o.o.x.o.o.o.x.o.o.o.x.o.o.o."},
+        {"K": "x...xx..x..x.x..x...xx..x..x.x..", "R": "..x...x...x...x...x...x...x...x.",
+         "E": "..o.o.o.x.o.o.o.x.o.o.o.x.o.o.o.", "C": "x..............................."},
+        {"K": "x...xx..x..x.x..x...xx..x.......", "R": "..x...x...x...x...x...x.........", "T": "..........................1.2345",
+         "E": "x.o.o.o.x.o.o.o.x.o.o.o.x......."},
+        # the riff again, twice
+        {"K": "x.x.....x.x.....x.x.....x.x.", "S": "....xoxo....xoxo....xoxo....", "H": "....xxxx....xxxx....xxxx....",
+         "C": "x.........................o."},
+        {"K": "x.x.....x.x.....x.x.....x.x.", "S": "....xoxo....xoxo....xxxx....", "H": "....xxxx....xxxx....xxxx....",
+         "C": "x.........................o."},
+        # the second melody: a plain beat
+        {"K": "x..x....x.x.....x..x....x.x.....", "S": "....x.......x.......x.......x...",
+         "H": "x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.", "C": "x..............................."},
+        {"K": "x..x....x.x.....x..x....x.x.....", "S": "....x.......x.......x.......x.xx",
+         "H": "x.o.x.o.x.o.x.o.x.o.x.o.x.o....."},
+        {"K": "x..x....x.x.....x..x....x.x.....", "S": "....x.......x.......x.......x...",
+         "H": "x.o.x.o.x.o.x.o.x.o.x.o.x.o.x.o.", "C": "x..............................."},
+        {"K": "x...x...x...x...x...x...x...x...", "S": "....x.......x...........oooooxxx", "R": "..................x...x.........",
+         "H": "x.x.x.x.x.x.x.x.x.x.x.x........."},
+        # two short notes and a long one, a step higher the second time
+        {"K": "x.x.x...x.x.....x..x....x.x.....", "S": "....x.......x.......x.......x...",
+         "H": "....x.o.x.o.x.o.x.o.x.o.x.o.x.o.", "C": "x...o..........................."},
+        {"K": "x.x.x...x.x.....x..x....x.......", "S": "....x.......x.......x.......xxxx", "T": "........................1.2.....",
+         "H": "....x.o.x.o.x.o.x.o.x.o.........", "C": "x...o..........................."},
+    ),
+}
+
 PROFILES = {
     # FireRed style: voicegroup173 (Pewter City's), sampled instruments.
     #   73 flute, 24 nylon guitar, 25 nylon guitar (soft attack),
@@ -625,6 +687,45 @@ PROFILES = {
                   ]},
             "3": {"name": "Square bass", "volume": 84, "pan": 0,
                   "velocity": {"base": 120, "per": 0},
+                  "program": 81},
+        },
+    },
+    # Kanto gym leader battle (Crystal's) on voicegroup155 (mus_vs_gym_leader's), arranged as FireRed arranged the same
+    # theme from Red and Blue: organ and square for the opening run over timpani, overdrive guitar on the riff with a
+    # distortion guitar doubling the bass, trumpet and horn on the melody, strings under it, PSG square bass.  Three
+    # channels in Crystal and no noise channel: the percussion is this project's own (KANTO_GYM_DRUMS).
+    "firered-kantogym": {
+        "midi_cfg": "-E -R50 -G155 -V090",
+        "drums_added": KANTO_GYM_DRUMS,
+        "pan_width": 32,
+        "vibrato": "explicit",
+        "vibrato_explicit": {"lfos": 44, "mod": 5, "min_ticks": 48, "programs": [60]},
+        "doubles": [
+            {"channel": 3, "name": "Timpani", "volume": 92, "pan": 0, "velocity": {"base": 112, "per": 0},
+             "program": 47, "spans": [(0, 384)]},
+            {"channel": 3, "name": "Bass guitar double", "volume": 58, "pan": 24, "velocity": {"base": 116, "per": 0},
+             "program": 62, "transpose": 12, "spans": [(384, 1728), (3264, 3936)]},
+        ],
+        "channels": {
+            "1": {"name": "Dist guitar / Strings", "volume": 58, "pan": -24,
+                  "velocity": {"base": 72, "per": 4},
+                  "rules": [
+                      {"before": 384, "program": 17, "volume": 84},
+                      {"fade_negative": True, "program": 48, "volume": 72, "level_add": 6},
+                      {"fade_min": 1, "fade_max": 5, "program": 62},
+                      {"program": 48, "volume": 72},
+                  ]},
+            "2": {"name": "Overdrive / Trumpet / Horn", "volume": 90, "pan": 8,
+                  "velocity": {"base": 64, "per": 4},
+                  "rules": [
+                      {"before": 384, "program": 80, "volume": 64},
+                      {"before": 1728, "program": 29, "volume": 84},
+                      {"key_min": 84, "program": 48, "volume": 84},
+                      {"fade_min": 1, "fade_max": 5, "program": 56},
+                      {"program": 60},
+                  ]},
+            "3": {"name": "Square bass", "volume": 84, "pan": 0,
+                  "velocity": {"base": 116, "per": 0},
                   "program": 81},
         },
     },
@@ -1350,6 +1451,8 @@ class TrackBuilder:
 
 def match_rule(rule: Json, note: Note, chan_no: int) -> bool:
     duty, volume, fade, _, _ = note.attrs
+    if note.start >= rule.get("before", note.start + 1):
+        return False
     if "duty" in rule and rule["duty"] != duty:
         return False
     if "if_volume" in rule and rule["if_volume"] != volume:
@@ -1515,15 +1618,18 @@ def convert(asm_path: str, out_path: str, profile: Json, song: str | None = None
     report = {"song": song, "tempo": tempos[0][1], "bpm": bpm0, "ppqn": PPQN,
               "loop_start": loop_start, "end": end, "channels": {}}
 
-    for no in sorted(runs):
-        if no in profile.get("mute_channels", []):
-            continue
-        cfg = profile["channels"].get(str(no))
+    # "doubles": a channel played again by a second instrument, in the given spans of ticks only
+    doubles = profile.get("doubles", [])
+    parts = [(no, profile["channels"].get(str(no)), no - 1) for no in sorted(runs) if no not in profile.get("mute_channels", [])]
+    parts += [(d["channel"], d, len(runs) + i) for i, d in enumerate(doubles)]
+    for no, cfg, midi_chan in parts:
         if cfg is None:
             raise ConvertError("profile has no entry for channel %d" % no)
         r = runs[no]
         notes = extend_channel(r, end)
-        tb = TrackBuilder(no - 1, cfg.get("name", "Channel %d" % no))
+        if "spans" in cfg:
+            notes = [n for n in notes if any(a <= n.start < b for a, b in cfg["spans"])]
+        tb = TrackBuilder(midi_chan, cfg.get("name", "Channel %d" % no))
         pan_width = profile.get("pan_width", 40)
         vib_scale = profile.get("vibrato_scale", 1.0)
         vib_mode = profile.get("vibrato", "lfodl")
@@ -1595,15 +1701,16 @@ def convert(asm_path: str, out_path: str, profile: Json, song: str | None = None
                         tb.cc(on, 1, vib_explicit.get("mod", 5))
                         tb.cc(n.start + n.dur, 1, 0)
         tracks.append(track_chunk(tb.ev))
-        report["channels"][no] = {
-            "notes": count,
-            "loop_start": r.loop_start, "loop_end": r.loop_end,
-            "own_loop_len": None if r.loop_start is None else r.loop_end - r.loop_start,
-        }
+        if midi_chan < len(runs):
+            report["channels"][no] = {
+                "notes": count,
+                "loop_start": r.loop_start, "loop_end": r.loop_end,
+                "own_loop_len": None if r.loop_start is None else r.loop_end - r.loop_start,
+            }
 
     added = profile.get("drums_added")
     if added:
-        tracks += added_drum_tracks(added, len(runs), end, loop_start)
+        tracks += added_drum_tracks(added, len(runs) + len(doubles), end, loop_start)
         report["drums_added"] = len(added["bars"])
 
     with open(out_path, "wb") as f:
@@ -1635,9 +1742,11 @@ def added_drum_tracks(part: Json, first_chan: int, end: int, loop_start: int | N
     """The tracks of a drum part this project wrote (see CHAMPION_DRUMS): one per voice."""
     bar, step = PPQN * 4, PPQN // 4
     bars = part["bars"]
-    if sorted(bars) != list(range(end // bar)) or end % bar or (loop_start or 0) % bar:
-        raise ConvertError("the added drum part has bars %d-%d; the song has %d whole bars to its end (tick %d)"
-                           % (min(bars), max(bars), end // bar, end))
+    whole = -(-end // bar)                                   # the last bar may be cut short; its lanes must rest there
+    if (sorted(bars) != list(range(whole)) or (loop_start or 0) % bar
+            or any(v[end % bar // step:].strip(".") for v in bars[whole - 1].values() if end % bar)):
+        raise ConvertError("the added drum part has bars %d-%d; the song has %d to its end (tick %d)"
+                           % (min(bars), max(bars), whole, end))
     out = []
     for i, voice in enumerate(v for k, v in part.items() if k != "bars"):
         tb = TrackBuilder(first_chan + i, voice["name"])
@@ -1800,7 +1909,7 @@ def cmd_music(argv: Sequence[str] = ()) -> int:
     program    fixed MIDI program, or
     rules      list of dicts; the first one whose conditions all match a note
                wins.  Conditions: duty, if_volume, fade, fade_min, fade_max,
-               fade_negative, wave,
+               fade_negative, wave, before (tick),
                key_min, key_max (sounding MIDI key before transpose).
                Results: program, transpose, volume, velocity, level_add.
     drums      (noise channel) {drum name from drumkits.asm: {"program", "key",
