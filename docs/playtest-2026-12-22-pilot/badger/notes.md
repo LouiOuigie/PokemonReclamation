@@ -19,4 +19,6 @@ Known of the story: from the brief: ex-KANTO champion, lost team to Rocket, 6 JO
 - 20 min: grunt at table (bet "beat me and I'll tell") -> password 1: RATICATE TAIL. Re-talk replays his whole speech before the password. Next: find second password.
 - 22 min: password 2: SLOWPOKETAIL (grunt behind counter near research note). Both obtained. Next: the locked door (boss quarters, per Lance).
 - 23-26 min: locked corridor door says "needs a password" with no prompt even holding both. No clue what next. Saw an orange door in B3F side room, no way to it from below. Wandered research floor maze (lost several minutes). Found unused diamond top-right -> machines and Voltorb/Electrode room.
+- 27 min: warp maze in Electrode room led to Silver (lost to "guy in cape", bothered by "you don't love and trust your mons") - good scene. His door = boss door.
+- 28 min: "entered the two passwords. The door opened!" Very satisfying.
 - Hint from supervisor: on B2F, from arrival diamond go corridor all the way east, past locked door; gap in wall below, go down, round end of wall along bottom to other diamond.
