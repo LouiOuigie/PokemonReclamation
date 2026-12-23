@@ -29,3 +29,12 @@ Known about the story: I was KANTO Champion, lost the team to TEAM ROCKET, resta
 - 47-49 min: lower part of 5F looked walled off; I wrongly went round via the fake Director's room before finding the way at the far east end of the right room. Lost ~2 min.
 - 49-51 min: EXECUTIVE MAX (5F). Lost (1st loss): Typhlosion already fainted; NIDOKING beat Poliwrath and Pidgeot; Ampharos (Thunderpunch) cannot hurt it.
 - 52 min: STOPPED in Goldenrod Pokecenter (blacked out, party healed). Trouble NOT settled. Not saved, not reset. Next: climb 1F->3F, through the KEYCARD shutter (check it is still open), up to 5F east, down at far east end; lead with Poliwrath/Typhlosion, keep Water for Nidoking.
+
+## Part 3
+Known about the story: ex-KANTO Champion, 7 JOHTO badges; ROCKET holds the RADIO TOWER; DIRECTOR freed, KEYCARD shutter on 3F opened; lost once to EXECUTIVE on 5F. Budget: 52 -> 92 min.
+- 52: party Typhlosion 53, Pidgeot 44, Ampharos 46, Poliwrath 43; 3 Hyper Potion, 2 Full Restore. Went straight back, no shopping.
+- 53-57: hesitated a lot in the tower: stairs look alike and the 3F shutter gap (just right of the card slot, far southeast) is easy to miss. Went up the west side to a dead end first. Clue wanted: a visible shutter-open moment or a floor sign.
+- 57: 5F, far east, down: a ROCKET EXECUTIVE (not MAX, as I wrote at 49-51 min: this one speaks of MAX, then apologises to MAX after losing). Nidoking was the threat again (Thunderbolt, Earthquake); Surf got it low, Poliwrath fainted, Pidgeot finished.
+- 59-61: Golbat, Nidoking, Muk, Mightyena, Houndoom. Ampharos fainted to Houndoom. Won.
+- 62: ROCKET pulled out. DIRECTOR gave CLEAR BELL (TIN TOWER: ROCKET whispering about it) and SILVER WING (a POKeMON sleeps in the WHIRL ISLANDS). MAX said GIOVANNI will hear the broadcast, and my old team is getting stronger.
+- 63: trouble settled. Next goal: TIN TOWER (ECRUTEAK is my game knowledge). Stopped on 5F. Not saved, not reset.
