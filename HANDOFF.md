@@ -139,7 +139,8 @@ tools/native.py suite                  # every driver, six at a time, about 7 mi
 native/measure.sh                      # how long an edit takes, ROM against native, about 5 minutes
 ```
 
-A film with sound. `run ... --speed 1` records at real speed, `film` joins the recordings:
+A film with sound. `run ... --speed 1` records at real speed (about 10 minutes for these three, one after
+the other), `film` joins the recordings:
 
 ```sh
 tools/native.py run film_reel --speed 1
@@ -157,7 +158,11 @@ choose the cuts again after each recording.
 
 ## What works
 
-Last full run, 2026-12-22, on the code that is on this branch: **40 of 40 drivers pass** in 397 s.
+Full run on 2026-12-22, on a quiet Mac: **40 of 40 drivers pass** in 397 s. Repeated the same evening
+in a new clone of this branch while other sessions kept the Mac busy: 38 of 40 in 969 s, and the two
+that failed (`basics`, `scene_slowpoke_well`) passed when run again alone. **Battles are random**: in
+both, a wild or stolen Pokémon knocked out the player's lead in one hit, and the driver does not know
+how to go on from there. So run a failed driver once more alone before looking for a bug.
 
 - **The story.** All 30 scenes on the checklist can be played, from Oak's Summons through the Theft,
   Johto, the Reclamation and the way home to the Masters League and Oak's last battle. 28 pass, 2 are partial.

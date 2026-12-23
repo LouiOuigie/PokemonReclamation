@@ -7,7 +7,8 @@
 # Needs the headless emulator (README.md, "Headless playtesting"). It edits two files in game/
 # and puts them back, also when stopped with Ctrl-C.
 # The two sides are not the same test: the native drivers check the outcome, the ROM's scenario
-# only takes pictures.
+# only takes pictures. Compare times only from one run, on a quiet Mac: with other work going on
+# every number grows, and not evenly.
 cd "$(dirname "$0")/.."
 zmodload zsh/datetime
 TEXT=game/data/maps/TeamRocketBase_B3F/text.inc
@@ -40,6 +41,7 @@ timed tools/reclamation.py build-playtest reclamation
 timed tools/reclamation.py emu run playtest --script tools/scenarios/reclamation-giovanni.txt --no-save --sheet
 echo "- native"
 timed tools/native.py import
+echo "  (expected to fail one check: the driver compares GIOVANNI's words, and sees the edit)"
 timed tools/native.py run scene_reclamation theft reclaim
 cp $KEEP/text.inc $TEXT
 

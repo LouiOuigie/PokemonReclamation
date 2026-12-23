@@ -357,6 +357,7 @@ def film(out: str, items: list[str]) -> None:
         if not item.startswith('card:') and os.path.exists(log) and not (
                 os.path.exists(track) and os.path.getmtime(track) > os.path.getmtime(log)):
             mix.mix(item)  # the clip's soundtrack, from what the engine played
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     clip.film(out, items)
 
 
