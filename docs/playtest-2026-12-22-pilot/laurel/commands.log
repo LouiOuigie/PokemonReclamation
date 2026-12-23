@@ -109365,3 +109365,406 @@ $ switch GYARADOS | auto 4 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | 
     GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
 [Route26_HealHouse (3,3) facing LEFT; free to move]
 
+### 2026-12-23T09:04:55Z took 21.91s
+$ goto 4 7 | walk DOWN 1 | travel 11 96 | grind 11 96 13 98 move 2 29 | state
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 11 96
+  ran from TENTACOOL lv48: -> battle over
+  at (11,96)
+> grind 11 96 13 98 move 2 29
+  1. TENTACOOL lv43: -> battle over  (lead lv55 170/170)
+  2. TENTACOOL lv48: -> battle over  (lead lv55 154/170)
+  3. TENTACOOL lv43: -> battle over  (lead lv55 154/170)
+  4. TENTACOOL lv48: -> battle over  (lead lv56 143/172)
+  5. TENTACOOL lv48: -> battle over  (lead lv56 123/172)
+  6. TENTACOOL lv43: -> battle over  (lead lv56 110/172)
+  7. TENTACOOL lv48: -> battle over  (lead lv56 110/172)
+  8. TENTACOOL lv48: -> battle over  (lead lv56 68/172)
+  9. TENTACOOL lv48: -> stopped: AMPHAROS is at 54/172 (at or below 35%)  (lead lv56 54/172)
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Wild TENTACOOL used WRAP!
+  AMPHAROS was WRAPPED by Wild TENTACOOL!
+  AMPHAROS is hurt by WRAP!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 54/172 , foe: TENTACOOL lv48 HP bar 10/48 
+  -> stopped: AMPHAROS is at 54/172 (at or below 35%)
+> state
+  frame 4488478  not in the overworld (menu, battle or script screen)
+  map Route26 (44.79)  x 12 y 96  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 56  hp 54/172      LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+    SUICUNE      lv 59  hp 190/190     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 50  hp 156/156     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+[Route26 (12,96) facing LEFT; battle]
+
+### 2026-12-23T09:05:17Z took 20.89s
+$ auto 2 | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | travel 11 96 | grind 11 96 13 98 move 2 29 | state
+> auto 2
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Wild TENTACOOL fainted! /
+  AMPHAROS gained 720 EXP. Points! /
+  -> battle over
+> travel 15 57
+  ran from TENTACOOL lv48: -> battle over
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=4490473
+> frames 20
+  frame=4490493
+> press A
+  frame=4490509
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> travel 11 96
+  at (11,96)
+> grind 11 96 13 98 move 2 29
+  1. TENTACOOL lv43: -> battle over  (lead lv56 159/172)
+  2. TENTACOOL lv43: -> battle over  (lead lv56 159/172)
+  3. TENTACRUEL lv48: -> battle over  (lead lv56 159/172)
+  4. TENTACOOL lv43: -> battle over  (lead lv56 146/172)
+  5. TENTACOOL lv43: -> battle over  (lead lv56 146/172)
+  6. TENTACOOL lv48: -> battle over  (lead lv56 127/172)
+  7. TENTACOOL lv48: -> battle over  (lead lv56 113/172)
+  8. TENTACOOL lv48: -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it  (lead lv57 116/175)
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Wild TENTACOOL used BARRIER!
+  Wild TENTACOOL’s DEFENSE sharply rose!
+  -> menu; you AMPHAROS 113/172 , foe: TENTACOOL lv48 HP bar 6/48 
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Wild TENTACOOL fainted! /
+  AMPHAROS gained 720 EXP. Points! /
+  AMPHAROS♀
+  AMPHAROS grew to LV. 57! /
+  AMPHAROS is trying to learn THUNDER. /
+  But, AMPHAROS can’t learn more than four moves. /
+  Delete a move to make room for THUNDER?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 4507704  not in the overworld (menu, battle or script screen)
+  map Route26 (44.79)  x 13 y 96  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 116/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+    SUICUNE      lv 59  hp 190/190     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 50  hp 156/156     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+[Route26 (13,96) facing UP; battle]
+
+### 2026-12-23T09:05:20Z took 1.06s
+$ learn COTTON_SPORE | text 30 | state
+> learn COTTON_SPORE
+  TENTACOOL♂
+  1, 2, and… … … Poof! /
+  AMPHAROS forgot COTTON SPORE. /
+  And… /
+  AMPHAROS learned THUNDER! /
+  -> battle over
+> text 30
+  -> free to move
+> state
+  frame 4508544  overworld
+  map Route26 (44.79)  x 13 y 96  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 57  hp 116/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 59  hp 190/190     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 50  hp 156/156     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+[Route26 (13,96) facing UP; free to move]
+
+### 2026-12-23T09:05:27Z took 3.90s
+$ lead GYARADOS | travel 15 57 | goto 3 3 | press LEFT | frames 20 | press A | text 40 | goto 4 7 | walk DOWN 1 | press START | frames 30 | shot
+> lead GYARADOS
+  party now: GYARADOS, SUICUNE, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> travel 15 57
+  ran from PONYTA lv50: -> battle over
+  went through the door: now in Route26_HealHouse (4,7)
+> goto 3 3
+  at (3,3)
+> press LEFT
+  frame=4510779
+> frames 20
+  frame=4510799
+> press A
+  frame=4510815
+> text 40
+  "Your POKéMON look a little tired. / You should rest them a while."
+  "There! / Your POKéMON are looking good! / Keep at it!"
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in Route26 (15,57)
+> walk DOWN 1
+  at (15,58), moved 1 of 1
+> press START
+  frame=4511525
+> frames 30
+  frame=4511555
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016727789.png
+[Route26 (15,58) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:05:31Z took 0.76s
+$ press A | frames 60 | press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 30 | press DOWN | press A | frames 90 | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press LEFT | press UP | frames 20 | shot
+> press A
+  frame=4511573
+> frames 60
+  frame=4511633
+> press UP
+  frame=4511649
+> frames 10
+  frame=4511659
+> press UP
+  frame=4511675
+> frames 10
+  frame=4511685
+> press UP
+  frame=4511701
+> frames 10
+  frame=4511711
+> press A
+  frame=4511727
+> frames 30
+  frame=4511757
+> press DOWN
+  frame=4511773
+> press A
+  frame=4511789
+> frames 90
+  frame=4511879
+> press LEFT
+  frame=4511895
+> press LEFT
+  frame=4511911
+> press LEFT
+  frame=4511927
+> press LEFT
+  frame=4511943
+> press LEFT
+  frame=4511959
+> press LEFT
+  frame=4511975
+> press LEFT
+  frame=4511991
+> press LEFT
+  frame=4512007
+> press LEFT
+  frame=4512023
+> press LEFT
+  frame=4512039
+> press LEFT
+  frame=4512055
+> press LEFT
+  frame=4512071
+> press UP
+  frame=4512087
+> frames 20
+  frame=4512107
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798016731744.png
+[Route26 (15,58) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:05:38Z took 3.47s
+$ press A | frames 250 | press B | frames 200 | goto 20 39 | walk DOWN 3 | lead MEGANIUM | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | b
+> press A
+  frame=4512125
+> frames 250
+  frame=4512375
+> press B
+  frame=4512391
+> frames 200
+  frame=4512591
+> goto 20 39
+  at (20,39)
+> walk DOWN 3
+  went through a warp to Route34 (10,0)
+> lead MEGANIUM
+  party now: MEGANIUM, SUICUNE, GYARADOS, PILOSWINE, PIDGEOT, AMPHAROS
+> travel 19 32
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4514395
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4514444
+> frames 20
+  frame=4514464
+> press A
+  frame=4514480
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4514960
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv50 hp 156/156 
+    foe: GRANBULL lv49 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv50 156/156 
+    party 2: SUICUNE lv59 190/190 
+    party 3: GYARADOS lv59 201/201 
+    party 4: PILOSWINE lv49 166/166 
+    party 5: PIDGEOT lv37 110/110 
+    party 6: AMPHAROS lv57 175/175 
+    last text: POKéFAN BRANDON would like to battle! /
+[Route34 (19,30) facing UP; battle]
+
+### 2026-12-23T09:05:44Z took 4.06s
+$ auto 2 | state
+> auto 2
+  POKéFAN BRANDON would like to battle! /
+  POKéFAN BRANDON sent out GRANBULL!
+  GRANBULL♀
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe GRANBULL’s INTIMIDATE cuts MEGANIUM’s ATTACK!
+  What will MEGANIUM do?
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL is paralyzed! It may be unable to move!
+  Foe GRANBULL is paralyzed! It can’t move!
+  -> menu; you MEGANIUM 156/156 , foe: GRANBULL lv49 HP bar 36/48 PAR
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL is paralyzed! It can’t move!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 156/156 , foe: GRANBULL lv49 HP bar 24/48 PAR
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL is paralyzed! It can’t move!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 156/156 , foe: GRANBULL lv49 HP bar 16/48 PAR
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL is paralyzed! It can’t move!
+  -> menu; you MEGANIUM 156/156 , foe: GRANBULL lv49 HP bar 4/48 PAR
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL fainted! /
+  MEGANIUM gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> state
+  frame 4518786  overworld
+  map Route34 (44.34)  x 19 y 30  money 1600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 50  hp 156/156     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 59  hp 190/190     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[Route34 (19,30) facing UP; free to move]
+
+### 2026-12-23T09:05:54Z took 6.07s
+$ travel 10 1 | travel 6 40 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | auto 2 | travel 10 1 | travel 6 40 | travel 19 32 | use VS_SEEKER | frames 200 | text 20 | travel 19 30 | press UP | frames 20 | press A | text 40 | frames 300 | auto 2 | state
+> travel 10 1
+  ran from RAIKOU lv50: -> battle over
+  at (10,1)
+> travel 6 40
+  at (6,40)
+> travel 19 32
+  ran from TENTACOOL lv23: -> battle over
+  at (19,32)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=4522523
+> text 20
+  -> free to move
+> travel 19 30
+  at (19,30)
+> press UP
+  frame=4522572
+> frames 20
+  frame=4522592
+> press A
+  frame=4522608
+> text 40
+  "My POKéMON came back from the DAY-CARE again! / Let’s see what it learned this time!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=4523088
+> auto 2
+  POKéFAN BRANDON would like to battle! /
+  POKéFAN BRANDON sent out GRANBULL!
+  GRANBULL♀
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe GRANBULL’s INTIMIDATE cuts MEGANIUM’s ATTACK!
+  What will MEGANIUM do?
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL used ROAR!
+  PILOSWINE♂
+  PILOSWINE was dragged out! /
+  -> menu; you PILOSWINE 166/166 , foe: GRANBULL lv49 HP bar 37/48 
+  -> stopped: a different POKeMON is out
+> travel 10 1
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route34 (19,30) facing UP; battle]
+
+### 2026-12-23T09:05:58Z took 1.86s
+$ switch SUICUNE | fight 1 | text 30 | state
+> switch SUICUNE
+  GRANBULL♀
+  PILOSWINE, that’s enough! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  Foe GRANBULL used LICK!
+  -> menu; out now: SUICUNE 183/190
+> fight 1
+  SUICUNE used SURF!
+  Foe GRANBULL fainted! /
+  MEGANIUM gained 622 EXP. Points! /
+  SUICUNE gained 622 EXP. Points! /
+  PILOSWINE gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> text 30
+  -> free to move
+> state
+  frame 4526082  overworld
+  map Route34 (44.34)  x 19 y 30  money 3200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 50  hp 156/156     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    SUICUNE      lv 59  hp 183/190     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 59  hp 201/201     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 57  hp 175/175     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+[Route34 (19,30) facing UP; free to move]
+

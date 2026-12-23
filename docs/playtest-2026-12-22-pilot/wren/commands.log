@@ -114323,3 +114323,218 @@ $ travel 6 5 | press A | text 60 | press A | text 60 | wait battle-menu 1500 | f
     last text: What will LUGIA do?
 [JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
 
+### 2026-12-23T09:04:37Z took 2.26s
+$ fight 4 | fight 4 | b
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe FEAROW used AGILITY!
+  Foe FEAROW’s SPEED sharply rose!
+  -> menu; you LUGIA 137/189 , foe: FEAROW lv56 HP bar 21/48 
+> fight 4
+  Foe FEAROW used DOUBLE-EDGE!
+  A critical hit!
+  Foe FEAROW is hit with recoil!
+  LUGIA used HYDRO PUMP!
+  LUGIA’s attack missed!
+  What will LUGIA do?
+  -> menu; you LUGIA 33/189 , foe: FEAROW lv56 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv56 hp 33/189 
+    foe: FEAROW lv56 HP bar 11/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 18 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 3 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 33/189 
+    party 2: TYPHLOSION lv58 0/169 FNT
+    party 3: WEEPINBELL lv41 54/111 
+    party 4: HYPNO lv58 14/173 
+    party 5: HARIYAMA lv55 116/233 
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:04:45Z took 1.52s
+$ switch HYPNO | b
+> switch HYPNO
+  FEAROW♂
+  LUGIA, good! Come back!
+  Go for it, HYPNO!
+  HYPNO♂
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe FEAROW’s FULL RESTORE restored health!
+  -> menu; out now: HYPNO 14/173
+> b
+  TRAINER battle; battle
+    you: HYPNO lv58 hp 14/173 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 10 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: LUGIA lv56 33/189 
+    party 2: TYPHLOSION lv58 0/169 FNT
+    party 3: WEEPINBELL lv41 54/111 
+    party 4: HYPNO lv58 14/173 
+    party 5: HARIYAMA lv55 116/233 
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: What will HYPNO do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:04:54Z took 0.95s
+$ fight 3 | b
+> fight 3
+  Foe FEAROW used STEEL WING!
+  HYPNO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv58 hp 0/173 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 10 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 0/173 FNT
+    party 2: TYPHLOSION lv58 0/169 FNT
+    party 3: WEEPINBELL lv41 54/111 
+    party 4: LUGIA lv56 33/189 
+    party 5: HARIYAMA lv55 116/233 
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:04:57Z took 1.19s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  FEAROW♂
+  Go! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 116/233
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe FEAROW flinched!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 116/233 , foe: FEAROW lv56 HP bar 37/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv55 hp 116/233 
+    foe: FEAROW lv56 HP bar 37/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: LUGIA lv56 33/189 
+    party 2: TYPHLOSION lv58 0/169 FNT
+    party 3: WEEPINBELL lv41 54/111 
+    party 4: HYPNO lv58 0/173 FNT
+    party 5: HARIYAMA lv55 116/233 
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: What will MUSCLE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T09:04:59Z took 1.17s
+$ fight 2 | b
+> fight 2
+  Foe FEAROW used DRILL PECK!
+  It’s super effective!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv55 hp 0/233 
+    foe: FEAROW lv56 HP bar 37/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 20 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv55 0/233 FNT
+    party 2: TYPHLOSION lv58 0/169 FNT
+    party 3: WEEPINBELL lv41 54/111 
+    party 4: LUGIA lv56 33/189 
+    party 5: HYPNO lv58 0/173 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:05:04Z took 1.92s
+$ switch LUGIA | fight 3 | b
+> switch LUGIA
+  FEAROW♂
+  Go! LUGIA!
+  LUGIA
+  -> menu; out now: LUGIA 33/189
+> fight 3
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv56 hp 0/189 
+    foe: FEAROW lv56 HP bar 34/48 
+      move 1: SAFEGUARD NORMAL pp 23 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 18 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 18 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 3 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv56 0/189 FNT
+    party 2: TYPHLOSION lv58 0/169 FNT
+    party 3: WEEPINBELL lv41 54/111 
+    party 4: HARIYAMA lv55 0/233 FNT
+    party 5: HYPNO lv58 0/173 FNT
+    party 6: GYARADOS lv58 0/195 FNT
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:05:08Z took 2.30s
+$ switch WEEPINBELL | fight 3 | fight 2 | b
+> switch WEEPINBELL
+  FEAROW♂
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 54/111
+> fight 3
+  Foe FEAROW used DRILL PECK!
+  It’s super effective!
+  WEEPINBELL fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR ANDREW!
+  DEBUG paid ¥6960 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> fight 2
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:05:12Z took 1.89s
+$ text 60 | save | state | bag | shot
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> save
+  saved
+> state
+  frame 5370544  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4620
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 58  hp 169/169     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 173/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 233/233   @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+> bag
+  ITEMS: ANTIDOTE x2, MOON_STONE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/wren/shots/wren-1798016712716.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+

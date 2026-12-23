@@ -245,3 +245,16 @@ Prior knowledge of this game's story: nothing
 - [237m] Found TM26 Earthquake (item ball (4,29)); taught Typhlosion over Quick Attack. One unfought trainer (PSYCHIC OSWIN, (15,37)). Money 520 after buying 1 Full Heal.
 - [253m] BEAT WILL (1st try at 54-55; got 5700). Order: Hypno Shadow Ball on Xatu; Lugia; Typhlosion Flame Wheel one-shot Jynx; Hypno on Slowking; Typhlosion EQ on Girafarig; Gyarados soaked while Full Heal cured Hypno; Hypno SB + Lugia on Espeon. Next room is DORIS, no heal between.
 - [253-265m] LOSS DORI #1 (team fainted after Will), LOSS DORI #2 (got to her last, VENUSAUR 58; Typhlosion Flame Wheel swept, Victreebel/Venomoth/Vileplume/Jumpluff/Venusaur). WILL beaten twice more, then lost twice (crits; last one very close). Losing pays ALL money in the league. Sold TM45/TM01/TM23 (1500 each) -> 3 Revives, all used. Now: 1 more loss to either ends it. Training again first.
+- [265-270m] Trained again (~19 min total in Part 16). Levels: Gyarados 58, Hypno 57, Typhlosion 56, Lugia 55, Muscle 55.
+- [271-280m] WILL beaten 3 more times (5 wins in all), DORI beaten 3 times. ANDREW (3rd, Normal types) beat me 3 times in a row -> STOPPED per rule at 280.
+- Correction: a league loss does NOT take all money; it took ¥6960 at Andrew, leaving ~4600 = 3 Revives each run.
+
+### Handoff (end of Part 16)
+- State: Indigo Plateau Pokemon Center (13,12), healed, SAVED after the last loss. Money 4620. 16 badges. Door (4,1) -> Will.
+- Party: LUGIA 56 (Safeguard/Steel Wing/Recover/Hydro Pump), TYPHLOSION 58 (Earthquake/Aerial Ace/Smokescreen/Flame Wheel), HARIYAMA "MUSCLE" 55 (holds Exp. Share), GYARADOS 58 (Ice Beam/Surf/Waterfall/Whirlpool), HYPNO 58 (Shadow Ball/Psychic/Hypnosis), WEEPINBELL 41. Same six all part. SUDOWOODO 30, TOGEPI in BOX2.
+- Bag: 2 Antidotes, Moon Stone. No TMs left to sell (sold Attract, Focus Punch, Iron Tail).
+- Would do next: buy 3 Revives, train more (grind 12 11 19 12 in Victory Road from the (15,0) door on Route 23; cheap on the clock), and replace WEEPINBELL with something trained (a second Fighting type would be ideal for Andrew).
+- WILL recipe (worked 5/8): lead Gyarados, Ice Beam x2 on Xatu; Lugia finishes, casting Safeguard when Xatu is nearly down; Typhlosion Flame Wheel x2 on Jynx; Hypno Shadow Ball x2 on Slowking; Muscle Vital Throw on Girafarig then Typhlosion Earthquake / Lugia; Hypno Shadow Ball on Espeon. He uses several Full Restores.
+- DORI: Typhlosion lead Flame Wheel; Gyarados Ice Beam (Jumpluff, Vileplume); Hypno Psychic. (Victreebel, Venomoth, Vileplume, Jumpluff, Venusaur 58.)
+- ANDREW: Fearow 56, Kangaskhan 57 (Shell Bell, Double-Edge, Shadow Ball), Granbull 58 (Bulk Up, Earthquake: use Psychic/Fire, not Steel Wing), Tauros 56 (Earthquake), 5th never seen. Full Restores. Lugia Recover stalls Double-Edge; keep Muscle healthy for him.
+- Harness: under Golbat's Mean Look, `switch` leaves the party screen open (press A, frames 90, press B). After `buy`, `text` presses back into the BUY list; use press B with long waits. `use REVIVE X` works in and out of battle.
