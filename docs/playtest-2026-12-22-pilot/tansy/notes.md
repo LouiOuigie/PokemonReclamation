@@ -95,3 +95,5 @@ Known about this story: only the assignment text and Parts 1-5 above (six badges
 - 174 min: LANCE gave HM09, says it needs MAHOGANY GYM badge; old team "is out there". Next: leave, heal, Gym. Surprise: floor traps (Koffing, Geodude); Krabby -> KINGLER.
 - 180 min: out of the hideout (the walk out took ~6 min: traps, identical floors, no exit arrow). Next: heal, Mahogany Gym.
 - 182 min: healed. Goal (from LANCE): Mahogany Gym. Team for it: Typhlosion (Fire) lead, Ampharos, Kingler.
+- 185-188 min: hesitation on the ice floor (~2 min to stop next to PRYCE; he sits where slides pass by). Beat PRYCE (Dewgong 42 took Ampharos; Typhlosion L50 swept Piloswine 45, Cloyster, Sneasel, Delibird). Exciting. 7th badge. Next: listen for the new goal.
+- 189 min: radio broadcast outside the Gym: TEAM ROCKET took the RADIO TOWER in GOLDENROD CITY. Very clear new goal. Next: heal, head west via Route 42 -> Ecruteak -> south.

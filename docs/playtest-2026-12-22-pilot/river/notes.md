@@ -205,3 +205,13 @@ Next idea: from the forest entrance, explore methodically to the far right/top p
 
 ## Part 16
 224m: Friend's hint: from pond, back down one step and left, all the way down through trees, west along bottom, round water, up left edge. Following it.
+227-228m: Hint worked (~3 min). Trees hid which columns go down; some trial and error. Found Lostelle, beat Hypno Lv30 (one Drill Peck), she/dad: home on Two Island, Meteorite given to the game corner man (dad), got a thank-you (and a Moon Stone by the look of the bag, x1 -> x2). Opening FAQ: unsure what is next.
+229-230m: Flew to One Island (Fly works on Sevii). Bill: finished the job, sailed back to Cinnabar. FAQ: need 60 Kanto species for the Sevii quest, 80 for Johto. Dex shows 15 owned. Saved at Cinnabar (outdoors, by the Center).
+231m: Visited Oak in Pallet: rating only, then the old FLASH-aide line. I heard no number or goal from him. STOPPED: 45 more species (65 for Johto) is a grind I would not do for fun.
+
+### Handover (end of Part 16)
+- Saved on Cinnabar Island at 230m; now standing in Oak's lab (walking/flying since the save is not saved). No losses.
+- Party: Zapdos 65, Fearow 28, Snorlax 45, Diglett 21, Alakazam 46, Blastoise 59. Dex: 124 seen, 15 owned.
+- Next if continuing: catch species (buy balls) to 60, talk to Oak, Celio's Ruby + Sapphire, E4 again, 80 species -> Johto. Evolution (Moon Stones, levelling) also counts.
+
+(Supervisor: from Part 17 on the route-finder controls are back, for the long hunt.)
