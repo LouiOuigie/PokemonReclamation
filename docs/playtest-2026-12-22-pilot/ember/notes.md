@@ -11,3 +11,4 @@ Slip: before writing this I ran one `ls` of my own folder (only the play script 
 - 14-16 min: ledge puzzle. Got FULL HEAL. Went back down a ladder by mistake once. One-way leaps confused me until I tried LEFT from a narrow pocket. Climbed at ~16 min.
 - ~17 min: took the arrival ladder back down again (ladder hides under my sprite). Several wild RATICATE (~lv55), ran each time.
 - ~21 min: deep in the ledge floors; picked up FULL HEAL, ESCAPE ROPE, one more item. No clue needed to know "go up", but floors look identical and I can't tell which one I'm on.
+- 24 min: PAUSED, out of ideas. Looping in the ledge floors; a ladder is visible upper-left but I can't find a way to it. No save made by me, session left as is.
