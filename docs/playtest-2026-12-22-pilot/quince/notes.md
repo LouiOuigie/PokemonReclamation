@@ -4,3 +4,8 @@ Prior knowledge of this game's story: only what the assignment said (former KANT
 ## Log
 - Gatehouse -> Ilex Forest. Path north through grass; north blocked once, went right.
 - [~1 min] Apprentice: boss's FARFETCH'D (cuts trees for charcoal) took off, he's scared to look. Think: I should find the Farfetch'd; reward probably Cut, to remove the small tree just above him. Clue: his dialogue + lone small tree.
+- [~8 min] Farfetch'd chase: it flees each time I talk (~7 so far). Lost it after it fled south from mid-west corridor; no on-screen cue or cry for where it went. Searching again. Clue wanted: a hint of direction / footprints / a squawk.
+- [12 min] Swept: entrance/west, apprentice, lantern man side, item area, ledge/north, south-east. No Farfetch'd on any screen. Next idea: leave forest and come back to see if it reappears.
+- [14 min] FOUND: Farfetch'd was in the bottom corridor near the gatehouse, hidden under tree canopy (only a few pixels show). Screens quince-107383 / 107503 / 107655. ~7 min lost searching. I had walked past it several times.
+- [16 min] Found it again in the same hidden gatehouse-corridor spot. Realised I had gone around a LOOP of spots; guess which side you talk from decides where it runs. This time talked from the right (facing LEFT).
+- [17 min] SOLVED: talking from the right side sent it home; it is now with apprentice + boss near the start.
