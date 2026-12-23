@@ -7085,3 +7085,549 @@ $ press A | text 60 | goto 7 9 | frames 100 | goto 1 7 | frames 100 | goto 4 17 
   connections: down->ROUTE45
 [BlackthornCity (19,13) facing DOWN; free to move]
 
+### 2026-12-23T03:51:13Z took 5.01s
+$ travel 21 29 | walk UP 1 | frames 100 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | teach HM03 LICKITUNG SLAM | save | state
+> travel 21 29
+  went through the door: now in BlackthornCity_PokemonCenter_1F (7,8)
+> walk UP 1
+  at (7,7), moved 1 of 1
+> frames 100
+  frame=215241
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=215306
+> press A
+  frame=215322
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=215710
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> teach HM03 LICKITUNG SLAM
+  chose party member 5: LICKITUNG lv48
+  -> LICKITUNG now knows STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+> save
+  saved
+> state
+  frame 220439  overworld
+  map BlackthornCity_PokemonCenter_1F (43.99)  x 7 y 4  money 23936
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    AMPHAROS     lv 51  hp 168/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 44  hp 229/229   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 48  hp 156/156     STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+[BlackthornCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:51:16Z took 1.58s
+$ goto 7 8 | walk DOWN 1 | frames 100 | travel 20 2 | frames 100 | map
+> goto 7 8
+  went through (walking DOWN): now in BlackthornCity (21,29)
+> walk DOWN 1
+  at (21,30), moved 1 of 1
+> frames 100
+  frame=220776
+> travel 20 2
+  went through a door or stairs: now in DragonsDen_1F (20,2)
+> frames 100
+  frame=221919
+> map
+  DragonsDen_1F (3,5) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +##...#####+
+     3 +##.D..####+
+     4 +##...#####+
+     5 +##.@.#####+
+     6 +##########+
+     7 +##########+
+     8 +##########+
+     9 +##########+
+    10 +##########+
+    11 +##########+
+    12 +####.#.###+
+    13 +###..D.###+
+    14 +##......##+
+    15 +###..D..##+
+    16 +##########+
+    17 +##########+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,5)->BLACKTHORN_CITY; (3,3)->DRAGONS_DEN_1F; (5,15)->DRAGONS_DEN_B1F; (5,13)->DRAGONS_DEN_1F
+[DragonsDen_1F (3,5) facing UP; free to move]
+
+### 2026-12-23T03:51:18Z took 0.66s
+$ goto 3 3 | frames 100 | look | goto 5 15 | frames 100 | map
+> goto 3 3
+  stopped at (5, 13): a script or conversation started (use text): LICKITUNG used SURF!
+> frames 100
+  frame=222204
+> look
+  DragonsDen_1F (5,13) facing UP; free to move
+        0         1
+        01234567890
+     4 +##...#####+
+     5 +##.D.#####+
+     6 +##########+
+     7 +##########+
+     8 +##########+
+     9 +##########+
+    10 +##########+
+    11 +##########+
+    12 +####.#.###+
+    13 +###..@.###+
+    14 +##......##+
+    15 +###..D..##+
+    16 +##########+
+    17 +##########+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,5)->BLACKTHORN_CITY; (3,3)->DRAGONS_DEN_1F; (5,15)->DRAGONS_DEN_B1F; (5,13)->DRAGONS_DEN_1F
+> goto 5 15
+  went through (walking DOWN): now in DragonsDen_B1F (20,4)
+> frames 100
+  frame=222411
+> map
+  DragonsDen_B1F (20,4) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4
+        01234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++
+     0 +########################################+
+     1 +########################################+
+     2 +##########..........#.............######+
+     3 +##########.#########D############.######+
+     4 +######.....#........@.........N.#.######+
+     5 +######...###........N...........#.######+
+     6 +####.....#....~~~~#..#~~~~~~~~###...####+
+     7 +####...###....~~~~#..#~~~~~~~~###...####+
+     8 +####...#N.~~~~~~~~#..#~~~~~~~~#.....####+
+     9 +####...#..~~~~~~~~#..#~~~~~~~~#.....####+
+    10 +####...#..~~~~~~~~~~~~~~~~~~~~#.....####+
+    11 +####.###..~~~~~~~~~~~~~~~~~~~~#.....####+
+    12 +##...#....~~~~~~~~##~~~~~~~~~~#.......##+
+    13 +##...#....~~~~~~~~##~~~~~~~~~~###.....##+
+    14 +##...#~~~~~~~~~~~~~~~~~~~~~~~~###.....##+
+    15 +##.###~~~~~~~~~~~~~~~~~~~~~~~~#S#####.##+
+    16 +##.#..~~~~~~~~~~~~~~##~~~~~~~~~~~~.N#.##+
+    17 +##.#N.~~~~~~~~~~~~~~#S~~~~~~~~~~~~..#.##+
+    18 +##.#N.~~~~~~~~~~~~~~~~~~~~~~~~~~~~..#.##+
+    19 +##.#..~~~~~~~~~~~~~~~~~~~~~~~~~~~~..#.##+
+    20 +##.#.N####~~~~~~~~~~~~~~~~~~~~####..#.##+
+    21 +##.#..####~~~~~~~~~~~~~~~~~~~~####..#.##+
+    22 +##..####~~~~~~~~##....##~~~~~~~~##~~#.##+
+    23 +##.....#~~~~~~~~#......#~~~~~~~~##~~#.##+
+    24 +######.#~~~~##~~#.S....#~~~~~~~~~~~~#.##+
+    25 +######.#~~~~##~~#......#~~~~~~~~~~~~#.##+
+    26 +######.#~~~~#####.####.#~~~~~~~~~~##..##+
+    27 +######.#~~~~#####.####.#~~~~~~~~~~#...##+
+    28 +######..##~~~~###.####.#~~~~......#.####+
+    29 +######...#~~~~#####D####~~~~.....S#.####+
+    30 +######....##~~..........~~########..####+
+    31 +######.....#~~..........~~#.........####+
+    32 +##########.###############....##########+
+    33 +##########.######.............##########+
+    34 +######################....##############+
+    35 +########################################+
+    36 ++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (35, 16) ITEM_BALL
+    (30, 4) ITEM_BALL
+    (5, 20) ITEM_BALL
+    (20, 5) COOLTRAINER_M TRAINER sight 4
+    (8, 8) COOLTRAINER_F TRAINER sight 3
+    (4, 17) LITTLE_GIRL TRAINER sight 1
+    (4, 18) LITTLE_GIRL TRAINER sight 1
+  doors/warps: (20,3)->DRAGONS_DEN_1F; (19,29)->DRAGON_SHRINE
+  signs/hidden: (33,29) (21,17) (31,15) (18,24)
+  text: LICKITUNG used SURF!
+[DragonsDen_B1F (20,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:51:20Z took 0.50s
+$ text 60 | travel 19 29 | look
+> text 60
+  "LICKITUNG used SURF!"
+  "You! How dare you enter uninvited!"
+  -> a menu or scene opened (look at a shot)
+> travel 19 29
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[DragonsDen_B1F (20,4) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:51:23Z took 1.07s
+$ frames 300 | wait battle-menu 1500 | b
+> frames 300
+  frame=222971
+> wait battle-menu 1500
+  battle-menu at frame 223545
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv51 hp 168/168 
+    foe: DRAGONAIR lv52 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 3: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv51 168/168 
+    party 2: GOLBAT lv46 131/131 
+    party 3: TANGELA lv46 121/121 
+    party 4: WOBBUFFET lv44 229/229 
+    party 5: LICKITUNG lv48 156/156 
+    party 6: GLIGAR lv47 129/129 
+    last text: What will AMPHAROS do?
+[DragonsDen_B1F (20,4) facing DOWN; battle]
+
+### 2026-12-23T03:51:27Z took 2.93s
+$ switch LICKITUNG | fight 4 | fight 4 | b
+> switch LICKITUNG
+  DRAGONAIR♂
+  AMPHAROS, that’s enough! Come back!
+  Go! LICKITUNG!
+  LICKITUNG♂
+  Foe DRAGONAIR used DRAGON RAGE!
+  What will LICKITUNG do?
+  -> menu; out now: LICKITUNG 116/156
+> fight 4
+  Foe DRAGONAIR used DRAGON RAGE!
+  LICKITUNG used ICE BEAM!
+  A critical hit!
+  It’s super effective!
+  Foe DRAGONAIR fainted! /
+  AMPHAROS gained 400 EXP. Points! /
+  WOBBUFFET gained 801 EXP. Points! /
+  WOBBUFFET grew to LV. 45! /
+  LICKITUNG gained 400 EXP. Points! /
+  Player defeated COOLTRAINER DARIN! /
+  S-strong!
+  DEBUG got ¥1872 for winning! /
+  -> battle over
+> fight 4
+  -> battle over
+> b
+  not in a battle
+[DragonsDen_B1F (20,4) facing DOWN; free to move]
+
+### 2026-12-23T03:51:29Z took 1.14s
+$ travel 19 29 | look
+> travel 19 29
+  went through a door or stairs: now in DragonShrine (19,29)
+> look
+  DragonShrine (19,29) facing UP; a menu or scene, not the overworld (look at a shot)
+            1         2         3   
+       56789012345678901234567890123
+    20 N####....................####
+    21 .####....................####
+    22 ###........##....##........##
+    23 ..#........#......#........##
+    24 #.#....##..#.#....#..........
+    25 #.#....##..#......#..........
+    26 #.#....#####.####.#..........
+    27 #.#....#####.####.#..........
+    28 #..##....###.####.#..........
+    29 #...#....#####@####..........
+    30 #....##..............########
+    31 #.....#..............#.......
+    32 #####.###############....####
+    33 #####.######.............####
+    34 #################....########
+    35 #############################
+    36 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (35, 16) OLD_MAN_1
+    (30, 4) OLD_MAN_1
+    (5, 20) OLD_MAN_1
+  doors/warps: 
+[DragonShrine (19,29) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:51:31Z took 0.42s
+$ frames 200 | shot | map
+> frames 200
+  frame=228148
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997891345.png
+> map
+  DragonShrine (5,4) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +####.N####+
+     2 +##......##+
+     3 +##......##+
+     4 +##N..@.N##+
+     5 +##......##+
+     6 +##......##+
+     7 +##......##+
+     8 +##......##+
+     9 +....DD....+
+    10 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) OLD_MAN_1
+    (2, 4) OLD_MAN_1
+    (7, 4) OLD_MAN_1
+  doors/warps: (4,9)->DRAGONS_DEN_B1F; (5,9)->DRAGONS_DEN_B1F
+  text: LICKITUNG used SURF!
+[DragonShrine (5,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:32Z took 0.46s
+$ text 100
+> text 100
+  "LICKITUNG used SURF!"
+  "Hm… Good to see you here. / No need to explain why you came. / CLAIR sent you here, didn’t she? / That girl is a handful… / I am sorry, but I must test you. / Not to worry, you are to answer only a few questions. / Ready?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:35Z took 0.93s
+$ press A | text 100 | shot
+> press A
+  frame=228458
+> text 100
+  "Hm… Good to see you here. / No need to explain why you came. / CLAIR sent you here, didn’t she? / That girl is a handful… / I am sorry, but I must test you. / Not to worry, you are to answer only a few questions. / Ready?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997895898.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:38Z took 0.46s
+$ press A | frames 100 | press A | frames 100 | shot
+> press A
+  frame=229276
+> frames 100
+  frame=229376
+> press A
+  frame=229392
+> frames 100
+  frame=229492
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997898646.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:41Z took 0.46s
+$ press A | frames 120 | press A | frames 120 | shot
+> press A
+  frame=229510
+> frames 120
+  frame=229630
+> press A
+  frame=229646
+> frames 120
+  frame=229766
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997901654.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:44Z took 0.47s
+$ press A | frames 120 | press A | frames 120 | shot
+> press A
+  frame=229784
+> frames 120
+  frame=229904
+> press A
+  frame=229920
+> frames 120
+  frame=230040
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997904654.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:47Z took 0.43s
+$ frames 100 | press A | frames 120 | shot
+> frames 100
+  frame=230142
+> press A
+  frame=230158
+> frames 120
+  frame=230278
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997907467.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:50Z took 0.46s
+$ frames 60 | press A | frames 150 | shot
+> frames 60
+  frame=230340
+> press A
+  frame=230356
+> frames 150
+  frame=230506
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997910816.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:53Z took 0.54s
+$ frames 60 | press A | frames 150 | shot
+> frames 60
+  frame=230568
+> press A
+  frame=230584
+> frames 150
+  frame=230734
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997913631.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:56Z took 0.45s
+$ frames 200 | shot
+> frames 200
+  frame=230936
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997916556.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:51:59Z took 0.58s
+$ press DOWN | press DOWN | press A | frames 150 | press A | frames 200 | shot
+> press DOWN
+  frame=230954
+> press DOWN
+  frame=230970
+> press A
+  frame=230986
+> frames 150
+  frame=231136
+> press A
+  frame=231152
+> frames 200
+  frame=231352
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997919658.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:52:02Z took 0.54s
+$ press A | frames 150 | press A | frames 200 | shot
+> press A
+  frame=231370
+> frames 150
+  frame=231520
+> press A
+  frame=231536
+> frames 200
+  frame=231736
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997922624.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:52:05Z took 0.45s
+$ press A | frames 200 | shot
+> press A
+  frame=231754
+> frames 200
+  frame=231954
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997925520.png
+[DragonShrine (5,3) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:52:08Z took 1.12s
+$ press DOWN | press A | frames 150 | text 150 | shot | state
+> press DOWN
+  frame=231972
+> press A
+  frame=231988
+> frames 150
+  frame=232138
+> text 150
+  "Hm… I see… / You care deeply for POKéMON. / Very commendable. / That conviction is what is important! / DEBUG, don’t lose that belief. / It will see you through at the POKéMON LEAGUE."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997928842.png
+> state
+  frame 232940  overworld
+  map DragonShrine (44.76)  x 5 y 3  money 25808
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (6):
+    AMPHAROS     lv 51  hp 168/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 45  hp 234/234   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 48  hp 76/156      STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+[DragonShrine (5,3) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T03:52:11Z took 1.22s
+$ frames 300 | text 150 | shot
+> frames 300
+  frame=233240
+> text 150
+  "So how did it go? / I guess there’s no point in asking. / You did fail? / ……………………………… / …What? You passed?"
+  "That can’t be!"
+  "You’re lying! / Even I haven’t been approved!"
+  "CLAIR! / This child is impeccable, in skill and spirit! / Admit defeat and confer the RISINGBADGE! / …Or must I inform LANCE of this?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997931844.png
+[DragonShrine (5,3) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T03:52:16Z took 2.18s
+$ frames 100 | press A | frames 100 | text 150 | state | shot
+> frames 100
+  frame=234314
+> press A
+  frame=234330
+> frames 100
+  frame=234430
+> text 150
+  "CLAIR! / This child is impeccable, in skill and spirit! / Admit defeat and confer the RISINGBADGE! / …Or must I inform LANCE of this?"
+  "I-I understand…"
+  "Here, this is the RISINGBADGE… / Hurry up! Take it!"
+  "DEBUG received RISINGBADGE."
+  "RISINGBADGE will enable your POKéMON to use the move for climbing waterfalls. / Also, all POKéMON will recognize you as a trainer and obey your every command without question."
+  "CLAIR… / Reflect upon what it is that you lack and this child has."
+  "………………………………"
+  -> free to move
+> state
+  frame 236750  overworld
+  map DragonShrine (44.76)  x 5 y 3  money 25808
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 51  hp 168/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    GOLBAT       lv 46  hp 131/131     WING_ATTACK, CONFUSE_RAY, AIR_CUTTER, MEAN_LOOK
+    TANGELA      lv 46  hp 121/121     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    WOBBUFFET    lv 45  hp 234/234   @EXP_SHARE  COUNTER, MIRROR_COAT, SAFEGUARD, DESTINY_BOND
+    LICKITUNG    lv 48  hp 76/156      STRENGTH (HM04), DISABLE, SURF (HM03), ICE_BEAM
+    GLIGAR       lv 47  hp 129/129     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997936399.png
+[DragonShrine (5,3) facing UP; free to move]
+
+### 2026-12-23T03:52:19Z took 1.03s
+$ save | look | shot
+> save
+  saved
+> look
+  DragonShrine (5,3) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +####..####+
+     2 +##...N..##+
+     3 +##...@..##+
+     4 +##N....N##+
+     5 +##......##+
+     6 +##......##+
+     7 +##......##+
+     8 +##......##+
+     9 +....DD....+
+    10 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 2) OLD_MAN_1
+    (2, 4) OLD_MAN_1
+    (7, 4) OLD_MAN_1
+  doors/warps: (4,9)->DRAGONS_DEN_B1F; (5,9)->DRAGONS_DEN_B1F
+> shot
+  .reclamation/emu/sedge/shots/sedge-1797997939257.png
+[DragonShrine (5,3) facing UP; free to move]
+

@@ -33320,3 +33320,1002 @@ $ press A | frames 40 | press A | frames 120 | shot
   .reclamation/emu/laurel/shots/laurel-1797997869678.png
 [OlivineCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
 
+### 2026-12-23T03:51:12Z took 0.77s
+$ press B | frames 120 | press A | frames 150 | press B | frames 60 | press B | frames 90 | state | look
+> press B
+  frame=1150068
+> frames 120
+  frame=1150188
+> press A
+  frame=1150204
+> frames 150
+  frame=1150354
+> press B
+  frame=1150370
+> frames 60
+  frame=1150430
+> press B
+  frame=1150446
+> frames 90
+  frame=1150536
+> state
+  frame 1150536  overworld
+  map OlivineCity_PokemonCenter_1F (43.58)  x 11 y 2  money 41608
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    PIDGEOTTO    lv 28  hp 67/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GRAVELER     lv 26  hp 67/67       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 80/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    MAGIKARP     lv 30  hp 61/61       SPLASH, TACKLE, FLAIL
+> look
+  OlivineCity_PokemonCenter_1F (11,2) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##@...+
+     3 +....#######....+
+     4 +..N..........N.+
+     5 +...............+
+     6 +#.........N##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 6) OLD_MAN_1
+    (2, 4) FISHER
+    (13, 4) WOMAN_3
+  doors/warps: (7,8)->OLIVINE_CITY
+[OlivineCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T03:51:16Z took 1.51s
+$ lead MAGIKARP | travel 7 4 | press A | text 60 | travel 7 8 | travel 29 27 | look
+> lead MAGIKARP
+  party now: MAGIKARP, GRAVELER, ZUBAT, BAYLEEF, TOGEPI, PIDGEOTTO
+> travel 7 4
+  at (7,4)
+> press A
+  frame=1151393
+> text 60
+  -> free to move
+> travel 7 8
+  went through (walking DOWN): now in OlivineCity (13,21)
+> travel 29 27
+  stopped at (29, 28): a script or conversation started (use text): GOLD: DEBUG! Wait up!
+> look
+  OlivineCity (29,28) facing RIGHT; script or conversation running (use text)
+            2         3         4
+       56789012345678901234567890
+    19 #........~~~~####~~####~~+
+    20 #........~~~~####~~##~~~~+
+    21 #.N......~~~~####~~##~~~~+
+    22 ......N......####~~~#~~~~+
+    23 .............####~~~#~~~~+
+    24 ~##..S.~~~~..####~~~#~~~~+
+    25 ~##....~~~~..####~~~#####+
+    26 ~~~....~~~~..####~~~~~~~#+
+    27 ~~~#..#~~~~..#D##~~~~~~~#+
+    28 ~~~####~~~~N..@S.~~~~~~~#+
+    29 ~~~####~~~~......~~~~~~.#+
+    30 ~~~####~~~~~~~~~~~~~~~###+
+    31 ~~~####~~~~~~~~~~~~~~~#~~+
+    32 ###~~~~################~~+
+    33 ~##~~~~##~~~~~~~~~~~~~~..+
+    34 #########################+
+    35 #########################+
+    36 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 28) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+    (21, 22) GOLD
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+  text: GOLD: DEBUG! Wait up!
+[OlivineCity (29,28) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T03:51:18Z took 0.75s
+$ text 60 | look
+> text 60
+  "GOLD: DEBUG! Wait up!"
+  "GOLD: Phew! I ran all the way from ECRUTEAK. / I heard JASMINE, the GYM LEADER, is up in this LIGHTHOUSE looking after a sick POKéMON. / I got the FOGBADGE too, you know. My team’s way stronger since VIOLET CITY. / Before you go in, let’s see whose team is better!"
+  -> a menu or scene opened (look at a shot)
+> look
+  OlivineCity (29,28) facing LEFT; a menu or scene, not the overworld (look at a shot)
+            2         3         4
+       56789012345678901234567890
+    19 #........~~~~####~~####~~+
+    20 #........~~~~####~~##~~~~+
+    21 #.N......~~~~####~~##~~~~+
+    22 .............####~~~#~~~~+
+    23 .............####~~~#~~~~+
+    24 ~##..S.~~~~..####~~~#~~~~+
+    25 ~##....~~~~..####~~~#####+
+    26 ~~~....~~~~..####~~~~~~~#+
+    27 ~~~#..#~~~~..#D##~~~~~~~#+
+    28 ~~~####~~~~N.N@S.~~~~~~~#+
+    29 ~~~####~~~~......~~~~~~.#+
+    30 ~~~####~~~~~~~~~~~~~~~###+
+    31 ~~~####~~~~~~~~~~~~~~~#~~+
+    32 ###~~~~################~~+
+    33 ~##~~~~##~~~~~~~~~~~~~~..+
+    34 #########################+
+    35 #########################+
+    36 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (26, 28) SAILOR
+    (20, 13) YOUNGSTER
+    (17, 21) SAILOR
+    (28, 28) GOLD
+  doors/warps: (13,21)->OLIVINE_CITY_POKEMON_CENTER_1F; (10,11)->OLIVINE_CITY_GYM; (25,11)->OLIVINE_CITY_TIMS_HOUSE; (29,11)->OLIVINE_CITY_PUNISHMENT_SPEECH_HOUSE; (13,15)->OLIVINE_CITY_GOOD_ROD_HOUSE; (7,21)->OLIVINE_CITY_CAFE; (20,17)->OLIVINE_CITY_MART; (29,27)->OLIVINE_LIGHTHOUSE_1F
+  signs/hidden: (17,11) (20,24) (7,11) (30,28)
+  connections: up->ROUTE39; left->ROUTE40
+  text: GOLD: Phew! I ran all the way from ECRUTEAK. / I heard JASMINE, the GYM LEADER, is up in this LIGHTHOUSE looking after a sick POKéMON. / I got the FOGBADGE too, you know. My team’s way stronger since VIOLET CITY. / Before you go in, let’s see whose team is better!
+[OlivineCity (29,28) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:51:20Z took 0.85s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1153263
+> b
+  TRAINER battle; battle
+    you: MAGIKARP lv30 hp 61/61 
+    foe: PIDGEOTTO lv30 HP bar 48/48 
+      move 1: SPLASH NORMAL pp 40 power - accuracy -  The user just flops and splashes around without having any effect.
+      move 2: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 3: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: What will MAGIKARP do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:23Z took 1.47s
+$ switch GRAVELER | auto 4 | b
+> switch GRAVELER
+  PIDGEOTTO♂
+  MAGIKARP, that’s enough! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  Foe PIDGEOTTO used WHIRLWIND!
+  BAYLEEF♂
+  BAYLEEF was dragged out! /
+  -> menu; out now: BAYLEEF 80/80
+> auto 4
+  BAYLEEF used SYNTHESIS!
+  BAYLEEF’s HP is full!
+  Foe PIDGEOTTO used WHIRLWIND!
+  PIDGEOTTO♂
+  PIDGEOTTO was dragged out! /
+  -> menu; you PIDGEOTTO 67/74 , foe: PIDGEOTTO lv30 HP bar 48/48 
+  -> stopped: a different POKeMON is out
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv28 hp 67/74 
+    foe: PIDGEOTTO lv30 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 28 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: What will PIDGEOTTO do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:25Z took 1.57s
+$ switch GRAVELER | fight 4 | b
+> switch GRAVELER
+  PIDGEOTTO♂
+  PIDGEOTTO, that’s enough! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  Foe PIDGEOTTO used WHIRLWIND!
+  BAYLEEF♂
+  BAYLEEF was dragged out! /
+  -> menu; out now: BAYLEEF 80/80
+> fight 4
+  Foe PIDGEOTTO used WING ATTACK!
+  It’s super effective!
+  BAYLEEF used SYNTHESIS!
+  BAYLEEF regained health!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 80/80 , foe: PIDGEOTTO lv30 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv28 hp 80/80 
+    foe: PIDGEOTTO lv30 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 3 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: What will BAYLEEF do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:28Z took 1.18s
+$ switch GRAVELER | b
+> switch GRAVELER
+  PIDGEOTTO♂
+  BAYLEEF, that’s enough! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  Foe PIDGEOTTO used WHIRLWIND!
+  BAYLEEF♂
+  BAYLEEF was dragged out! /
+  -> menu; out now: BAYLEEF 80/80
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv28 hp 80/80 
+    foe: PIDGEOTTO lv30 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 3 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: What will BAYLEEF do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:30Z took 0.72s
+$ auto 1 | b
+> auto 1
+  BAYLEEF used CUT!
+  Foe PIDGEOTTO used WHIRLWIND!
+  ZUBAT♂
+  ZUBAT was dragged out! /
+  -> menu; you ZUBAT 42/42 , foe: PIDGEOTTO lv30 HP bar 37/48 
+  -> stopped: a different POKeMON is out
+> b
+  TRAINER battle; battle
+    you: ZUBAT lv16 hp 42/42 
+    foe: PIDGEOTTO lv30 HP bar 37/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 67/67 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: What will ZUBAT do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:33Z took 0.79s
+$ auto 4 | b
+> auto 4
+  Foe PIDGEOTTO used WING ATTACK!
+  A critical hit!
+  ZUBAT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZUBAT lv16 hp 0/42 
+    foe: PIDGEOTTO lv30 HP bar 37/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: ZUBAT lv16 0/42 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: BAYLEEF lv28 80/80 
+    party 4: PIDGEOTTO lv28 67/74 
+    party 5: TOGEPI lv5 19/19 
+    party 6: GRAVELER lv26 67/67 
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:51:36Z took 1.63s
+$ switch GRAVELER | auto 4 | b
+> switch GRAVELER
+  PIDGEOTTO♂
+  Go! GRAVELER!
+  GRAVELER♂
+  -> menu; out now: GRAVELER 67/67
+> auto 4
+  Foe PIDGEOTTO used WING ATTACK!
+  It’s not very effective…
+  GRAVELER used ROCK THROW!
+  It’s super effective!
+  What will GRAVELER do?
+  -> menu; you GRAVELER 61/67 , foe: PIDGEOTTO lv30 HP bar 4/48 
+  GRAVELER used ROCK THROW!
+  GRAVELER’s attack missed!
+  Foe PIDGEOTTO used WHIRLWIND!
+  TOGEPI♂
+  TOGEPI was dragged out! /
+  -> menu; you TOGEPI 19/19 , foe: PIDGEOTTO lv30 HP bar 4/48 
+  -> stopped: a different POKeMON is out
+> b
+  TRAINER battle; battle
+    you: TOGEPI lv5 hp 19/19 
+    foe: PIDGEOTTO lv30 HP bar 4/48 
+      move 1: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 2: CHARM NORMAL pp 20 power - accuracy 100  The foe is charmed by the user’s cute appeals, sharply cutting its ATTACK.
+      move 3: METRONOME NORMAL pp 10 power - accuracy -  Waggles a finger and stimulates the brain into using any move at random.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 61/67 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: What will TOGEPI do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:38Z took 0.67s
+$ fight 3 | b
+> fight 3
+  Foe PIDGEOTTO used QUICK ATTACK!
+  TOGEPI fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TOGEPI lv5 hp 0/19 
+    foe: PIDGEOTTO lv30 HP bar 4/48 
+      move 1: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 2: CHARM NORMAL pp 20 power - accuracy 100  The foe is charmed by the user’s cute appeals, sharply cutting its ATTACK.
+      move 3: METRONOME NORMAL pp 10 power - accuracy -  Waggles a finger and stimulates the brain into using any move at random.
+    party 1: TOGEPI lv5 0/19 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: BAYLEEF lv28 80/80 
+    party 4: PIDGEOTTO lv28 67/74 
+    party 5: GRAVELER lv26 61/67 
+    party 6: ZUBAT lv16 0/42 FNT
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:51:40Z took 1.09s
+$ switch PIDGEOTTO | fight 4 | b
+> switch PIDGEOTTO
+  PIDGEOTTO♂
+  Go for it, PIDGEOTTO!
+  PIDGEOTTO♂
+  -> menu; out now: PIDGEOTTO 67/74
+> fight 4
+  PIDGEOTTO used QUICK ATTACK!
+  A critical hit!
+  Foe PIDGEOTTO fainted! /
+  MAGIKARP gained 181 EXP. Points! /
+  GRAVELER gained 181 EXP. Points! /
+  BAYLEEF gained 181 EXP. Points! /
+  PIDGEOTTO gained 181 EXP. Points! /
+  PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv28 hp 67/74 
+    foe: PIDGEOTTO lv30 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 27 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 61/67 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 0/19 FNT
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:44Z took 2.05s
+$ switch GRAVELER | auto 3 | b
+> switch GRAVELER
+  PIDGEOTTO♂
+  PIDGEOTTO, good! Come back!
+  Go! GRAVELER!
+  GRAVELER♂
+  PKMN TRAINER GOLD sent out AIPOM!
+  AIPOM♂
+  -> menu; out now: GRAVELER 61/67
+> auto 3
+  Foe AIPOM used BATON PASS!
+  PKMN TRAINER GOLD sent out POLIWHIRL!
+  POLIWHIRL♂
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 7!
+  A critical hit!
+  -> menu; you GRAVELER 61/67 , foe: POLIWHIRL lv31 HP bar 8/48 
+  Foe POLIWHIRL used WATER GUN!
+  It’s super effective!
+  GRAVELER fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GRAVELER lv26 hp 0/67 
+    foe: POLIWHIRL lv31 HP bar 8/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GRAVELER lv26 0/67 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: BAYLEEF lv28 80/80 
+    party 4: TOGEPI lv5 0/19 FNT
+    party 5: PIDGEOTTO lv28 67/74 
+    party 6: ZUBAT lv16 0/42 FNT
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:51:46Z took 1.31s
+$ switch BAYLEEF | fight 3 | b
+> switch BAYLEEF
+  POLIWHIRL♂
+  Go for it, BAYLEEF!
+  BAYLEEF♂
+  What will BAYLEEF do?
+  -> menu; out now: BAYLEEF 80/80
+> fight 3
+  Foe POLIWHIRL used HYPNOSIS!
+  Foe POLIWHIRL’s attack missed!
+  BAYLEEF used RAZOR LEAF!
+  A critical hit!
+  It’s super effective!
+  Foe POLIWHIRL fainted! /
+  BAYLEEF gained 870 EXP. Points! /
+  PKMN TRAINER GOLD is about to use QUILAVA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv28 hp 80/80 
+    foe: POLIWHIRL lv31 HP bar 0/48 
+      move 1: CUT (HM01) NORMAL pp 29 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 24 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 3 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 0/67 FNT
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 0/19 FNT
+    party 6: PIDGEOTTO lv28 67/74 
+    last text: PKMN TRAINER GOLD is about to use QUILAVA. / Will DEBUG change POKéMON?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:49Z took 2.14s
+$ switch PIDGEOTTO | auto 1 | b
+> switch PIDGEOTTO
+  POLIWHIRL♂
+  BAYLEEF, good! Come back!
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  PKMN TRAINER GOLD sent out QUILAVA!
+  QUILAVA♂
+  -> menu; out now: PIDGEOTTO 67/74
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe QUILAVA used FLAME WHEEL!
+  -> menu; you PIDGEOTTO 35/74 , foe: QUILAVA lv33 HP bar 33/48 
+  PIDGEOTTO used AERIAL ACE!
+  Foe QUILAVA used FLAME WHEEL!
+  PIDGEOTTO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOTTO lv28 hp 0/74 
+    foe: QUILAVA lv33 HP bar 17/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 27 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv28 0/74 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: GRAVELER lv26 0/67 FNT
+    party 4: TOGEPI lv5 0/19 FNT
+    party 5: BAYLEEF lv28 80/80 
+    party 6: ZUBAT lv16 0/42 FNT
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:51:54Z took 1.44s
+$ switch BAYLEEF | fight 1 | b
+> switch BAYLEEF
+  QUILAVA♂
+  Go for it, BAYLEEF!
+  BAYLEEF♂
+  -> menu; out now: BAYLEEF 80/80
+> fight 1
+  Foe QUILAVA used FLAME WHEEL!
+  It’s super effective!
+  BAYLEEF used CUT!
+  -> menu; you BAYLEEF 25/80 , foe: QUILAVA lv33 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv28 hp 25/80 
+    foe: QUILAVA lv33 HP bar 7/48 
+      move 1: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 24 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 3 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 0/67 FNT
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 25/80 
+    party 5: TOGEPI lv5 0/19 FNT
+    party 6: PIDGEOTTO lv28 0/74 FNT
+    last text: What will BAYLEEF do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:51:56Z took 0.75s
+$ fight 1 | b
+> fight 1
+  Foe QUILAVA used EMBER!
+  It’s super effective!
+  BAYLEEF fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BAYLEEF lv28 hp 0/80 
+    foe: QUILAVA lv33 HP bar 7/48 
+      move 1: CUT (HM01) NORMAL pp 28 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 24 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 3 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: BAYLEEF lv28 0/80 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: GRAVELER lv26 0/67 FNT
+    party 4: TOGEPI lv5 0/19 FNT
+    party 5: PIDGEOTTO lv28 0/74 FNT
+    party 6: ZUBAT lv16 0/42 FNT
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:52:00Z took 1.16s
+$ switch MAGIKARP | fight 2 | b
+> switch MAGIKARP
+  QUILAVA♂
+  Go for it, MAGIKARP!
+  MAGIKARP♂
+  -> menu; out now: MAGIKARP 61/61
+> fight 2
+  MAGIKARP used TACKLE!
+  Foe QUILAVA used SMOKESCREEN!
+  MAGIKARP’s accuracy fell!
+  -> menu; you MAGIKARP 61/61 , foe: QUILAVA lv33 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: MAGIKARP lv30 hp 61/61 
+    foe: QUILAVA lv33 HP bar 5/48 
+      move 1: SPLASH NORMAL pp 40 power - accuracy -  The user just flops and splashes around without having any effect.
+      move 2: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 3: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+    party 1: MAGIKARP lv30 61/61 
+    party 2: GRAVELER lv26 0/67 FNT
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 0/80 FNT
+    party 5: TOGEPI lv5 0/19 FNT
+    party 6: PIDGEOTTO lv28 0/74 FNT
+    last text: What will MAGIKARP do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:04Z took 2.04s
+$ auto 2 | b | state
+> auto 2
+  MAGIKARP used TACKLE!
+  Foe QUILAVA used FLAME WHEEL!
+  It’s not very effective…
+  -> menu; you MAGIKARP 18/61 , foe: QUILAVA lv33 HP bar 3/48 
+  MAGIKARP used TACKLE!
+  Foe QUILAVA used FLAME WHEEL!
+  It’s not very effective…
+  MAGIKARP fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against PKMN TRAINER GOLD!
+  DEBUG paid ¥1440 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+> state
+  frame 1172135  overworld
+  map OlivineCity_PokemonCenter_1F (43.58)  x 7 y 4  money 40168
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    MAGIKARP     lv 30  hp 61/61       SPLASH, TACKLE, FLAIL
+    GRAVELER     lv 26  hp 67/67       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 28  hp 80/80       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    PIDGEOTTO    lv 28  hp 74/74       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+[OlivineCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:52:11Z took 2.97s
+$ text 60 | lead GRAVELER | travel 7 8 | travel 29 27 | text 60 | wait battle-menu 1500 | b
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> lead GRAVELER
+  party now: GRAVELER, MAGIKARP, ZUBAT, BAYLEEF, TOGEPI, PIDGEOTTO
+> travel 7 8
+  went through (walking DOWN): now in OlivineCity (13,21)
+> travel 29 27
+  stopped at (29, 28): a script or conversation started (use text): GOLD: DEBUG! Wait up!
+> text 60
+  "GOLD: DEBUG! Wait up!"
+  "GOLD: Phew! I ran all the way from ECRUTEAK. / I heard JASMINE, the GYM LEADER, is up in this LIGHTHOUSE looking after a sick POKéMON. / I got the FOGBADGE too, you know. My team’s way stronger since VIOLET CITY. / Before you go in, let’s see whose team is better!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1175393
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv26 hp 67/67 
+    foe: PIDGEOTTO lv30 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 15 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GRAVELER lv26 67/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: What will GRAVELER do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:13Z took 0.89s
+$ auto 4 | b
+> auto 4
+  GRAVELER used ROCK THROW!
+  It’s super effective!
+  Foe PIDGEOTTO used WHIRLWIND!
+  ZUBAT♂
+  ZUBAT was dragged out! /
+  -> menu; you ZUBAT 42/42 , foe: PIDGEOTTO lv30 HP bar 11/48 
+  -> stopped: a different POKeMON is out
+> b
+  TRAINER battle; battle
+    you: ZUBAT lv16 hp 42/42 
+    foe: PIDGEOTTO lv30 HP bar 11/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: GRAVELER lv26 67/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 42/42 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: What will ZUBAT do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:15Z took 0.70s
+$ fight 4 | b
+> fight 4
+  Foe PIDGEOTTO used WING ATTACK!
+  ZUBAT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZUBAT lv16 hp 0/42 
+    foe: PIDGEOTTO lv30 HP bar 11/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: ZUBAT lv16 0/42 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: GRAVELER lv26 67/67 
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:52:17Z took 1.03s
+$ switch PIDGEOTTO | fight 4 | b
+> switch PIDGEOTTO
+  PIDGEOTTO♂
+  Go for it, PIDGEOTTO!
+  PIDGEOTTO♂
+  -> menu; out now: PIDGEOTTO 74/74
+> fight 4
+  PIDGEOTTO used QUICK ATTACK!
+  Foe PIDGEOTTO used WHIRLWIND!
+  GRAVELER♂
+  GRAVELER was dragged out! /
+  -> menu; you GRAVELER 67/67 , foe: PIDGEOTTO lv30 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv26 hp 67/67 
+    foe: PIDGEOTTO lv30 HP bar 1/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 14 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GRAVELER lv26 67/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: What will GRAVELER do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:19Z took 1.05s
+$ fight 4 | b
+> fight 4
+  Foe PIDGEOTTO used WING ATTACK!
+  It’s not very effective…
+  GRAVELER used ROCK THROW!
+  It’s super effective!
+  Foe PIDGEOTTO fainted! /
+  GRAVELER gained 363 EXP. Points! /
+  PIDGEOTTO gained 363 EXP. Points! /
+  PKMN TRAINER GOLD is about to use POLIWHIRL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv26 hp 61/67 
+    foe: PIDGEOTTO lv30 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GRAVELER lv26 61/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: PKMN TRAINER GOLD is about to use POLIWHIRL. / Will DEBUG change POKéMON?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:23Z took 1.33s
+$ switch MAGIKARP | switch BAYLEEF | b
+> switch MAGIKARP
+  PIDGEOTTO♂
+  GRAVELER, good! Come back!
+  Go! MAGIKARP!
+  MAGIKARP♂
+  PKMN TRAINER GOLD sent out POLIWHIRL!
+  POLIWHIRL♂
+  -> menu; out now: MAGIKARP 61/61
+> switch BAYLEEF
+  POLIWHIRL♂
+  MAGIKARP, that’s enough! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  Foe POLIWHIRL used HYPNOSIS!
+  Foe POLIWHIRL’s attack missed!
+  -> menu; out now: BAYLEEF 80/80
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv28 hp 80/80 
+    foe: POLIWHIRL lv31 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: GRAVELER lv26 61/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 80/80 
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: What will BAYLEEF do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:28Z took 4.02s
+$ auto 3 | b
+> auto 3
+  Foe POLIWHIRL used RAIN DANCE!
+  It started to rain!
+  BAYLEEF used RAZOR LEAF!
+  It’s super effective!
+  Rain continues to fall.
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 80/80 , foe: POLIWHIRL lv31 HP bar 16/48 
+  PKMN TRAINER GOLD withdrew POLIWHIRL!
+  PKMN TRAINER GOLD sent out QUILAVA!
+  QUILAVA♂
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Rain continues to fall.
+  -> menu; you BAYLEEF 80/80 , foe: QUILAVA lv33 HP bar 41/48 
+  Foe QUILAVA used FLAME WHEEL!
+  It’s super effective!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Rain continues to fall.
+  -> menu; you BAYLEEF 51/80 , foe: QUILAVA lv33 HP bar 34/48 
+  Foe QUILAVA used FLAME WHEEL!
+  It’s super effective!
+  BAYLEEF was burned!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Rain continues to fall.
+  BAYLEEF is hurt by its burn!
+  -> menu; you BAYLEEF 16/80 BRN, foe: QUILAVA lv33 HP bar 25/48 
+  -> stopped: BAYLEEF is at 16/80 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv28 hp 16/80 BRN
+    foe: QUILAVA lv33 HP bar 25/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 21 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: GRAVELER lv26 61/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv28 16/80 BRN
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: What will BAYLEEF do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:32Z took 2.40s
+$ switch GRAVELER | auto 3 | b
+> switch GRAVELER
+  QUILAVA♂
+  BAYLEEF, OK! Come back!
+  Do it! GRAVELER!
+  GRAVELER♂
+  Foe QUILAVA used FLAME WHEEL!
+  It’s not very effective…
+  The rain stopped.
+  What will GRAVELER do?
+  -> menu; out now: GRAVELER 49/67
+> auto 3
+  Foe QUILAVA used SMOKESCREEN!
+  GRAVELER’s accuracy fell!
+  GRAVELER used MAGNITUDE!
+  MAGNITUDE 8!
+  It’s super effective!
+  Foe QUILAVA fainted! /
+  GRAVELER gained 501 EXP. Points! /
+  BAYLEEF gained 501 EXP. Points! /
+  BAYLEEF grew to LV. 29! /
+  PKMN TRAINER GOLD is about to use POLIWHIRL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GRAVELER lv26 hp 49/67 
+    foe: QUILAVA lv33 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GRAVELER lv26 49/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv29 18/82 BRN
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 74/74 
+    last text: PKMN TRAINER GOLD is about to use POLIWHIRL. / Will DEBUG change POKéMON?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:37Z took 3.20s
+$ switch PIDGEOTTO | auto 1 | b
+> switch PIDGEOTTO
+  QUILAVA♂
+  GRAVELER, good! Come back!
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  PKMN TRAINER GOLD sent out POLIWHIRL!
+  POLIWHIRL♂
+  -> menu; out now: PIDGEOTTO 74/74
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe POLIWHIRL used HYPNOSIS!
+  PIDGEOTTO fell asleep!
+  -> menu; you PIDGEOTTO 74/74 SLP, foe: POLIWHIRL lv31 HP bar 1/48 
+  PIDGEOTTO is fast asleep.
+  Foe POLIWHIRL used WATER GUN!
+  -> menu; you PIDGEOTTO 59/74 SLP, foe: POLIWHIRL lv31 HP bar 1/48 
+  PIDGEOTTO is fast asleep.
+  Foe POLIWHIRL used WATER GUN!
+  -> menu; you PIDGEOTTO 43/74 SLP, foe: POLIWHIRL lv31 HP bar 1/48 
+  PIDGEOTTO is fast asleep.
+  Foe POLIWHIRL used WATER GUN!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 29/74 SLP, foe: POLIWHIRL lv31 HP bar 1/48 
+  PIDGEOTTO is fast asleep.
+  Foe POLIWHIRL used WATER GUN!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 15/74 SLP, foe: POLIWHIRL lv31 HP bar 1/48 
+  -> stopped: PIDGEOTTO is at 15/74 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv28 hp 15/74 SLP
+    foe: POLIWHIRL lv31 HP bar 1/48 
+      move 1: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: GRAVELER lv26 49/67 
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv29 18/82 BRN
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 15/74 SLP
+    last text: What will PIDGEOTTO do?
+[OlivineCity (29,28) facing LEFT; battle]
+
+### 2026-12-23T03:52:39Z took 1.26s
+$ switch GRAVELER | b
+> switch GRAVELER
+  POLIWHIRL♂
+  PIDGEOTTO, good! Come back!
+  Your foe’s weak! Get ’em, GRAVELER!
+  GRAVELER♂
+  Foe POLIWHIRL used WATER GUN!
+  It’s super effective!
+  GRAVELER fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: GRAVELER 0/67
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GRAVELER lv26 hp 0/67 
+    foe: POLIWHIRL lv31 HP bar 1/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 13 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: GRAVELER lv26 0/67 FNT
+    party 2: BAYLEEF lv29 18/82 BRN
+    party 3: PIDGEOTTO lv28 15/74 SLP
+    party 4: MAGIKARP lv30 61/61 
+    party 5: TOGEPI lv5 19/19 
+    party 6: ZUBAT lv16 0/42 FNT
+    last text: 
+[OlivineCity (29,28) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:52:41Z took 1.01s
+$ switch MAGIKARP | fight 2 | b
+> switch MAGIKARP
+  POLIWHIRL♂
+  Your foe’s weak! Get ’em, MAGIKARP!
+  MAGIKARP♂
+  What will MAGIKARP do?
+  -> menu; out now: MAGIKARP 61/61
+> fight 2
+  MAGIKARP used TACKLE!
+  Foe POLIWHIRL fainted! /
+  MAGIKARP gained 435 EXP. Points! /
+  PIDGEOTTO gained 435 EXP. Points! /
+  PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: MAGIKARP lv30 hp 61/61 
+    foe: POLIWHIRL lv31 HP bar 0/48 
+      move 1: SPLASH NORMAL pp 40 power - accuracy -  The user just flops and splashes around without having any effect.
+      move 2: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 3: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+    party 1: GRAVELER lv26 0/67 FNT
+    party 2: MAGIKARP lv30 61/61 
+    party 3: ZUBAT lv16 0/42 FNT
+    party 4: BAYLEEF lv29 18/82 BRN
+    party 5: TOGEPI lv5 19/19 
+    party 6: PIDGEOTTO lv28 15/74 SLP
+    last text: PKMN TRAINER GOLD is about to use AIPOM. / Will DEBUG change POKéMON?
+[OlivineCity (29,28) facing LEFT; battle]
+

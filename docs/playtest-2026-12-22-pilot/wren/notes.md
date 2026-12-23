@@ -135,3 +135,18 @@ Prior knowledge of this game's story: nothing
 - Party: HARIYAMA "MUSCLE" 35 (Surf), QUILAVA 33 (Aerial Ace/Flame Wheel), SUDOWOODO 28 (Hard Stone, Strength), HYPNO 26 (holds Exp. Share), WEEPINBELL 23 (Cut, Sleep Powder), TOGEPI 5. Why: unchanged team; Hypno now worth training.
 - Bag: 8 Super Potions, 4 Awakenings, 1 Revive, 7 Poke Balls, 8 Great Balls, TM01/30/45/47, HM01/03/04.
 - Would do next: Olivine Lighthouse (Jasmine is there with a sick Pokemon); the Cianwood pharmacy at (15,47) may have medicine (FireRed/Gold memory). Then Jasmine's Gym, Route 42 / Lake of Rage (people mentioned a Gyarados swarm). Catch a real Water type (Muscle is covering Surf). Train Quilava to 36.
+
+## Part 10 (from 119 min; stop at 159, next badge, 3 losses to one foe, or red flag)
+- [119m] Cianwood pharmacy is a shop: Hyper Potion 1200, Revive 1500 (bought 6 + 4). Surfed to Olivine; Tentacool/Tentacruel often block running.
+- [121m] GOLD at the Lighthouse door ("JASMINE ... up in this LIGHTHOUSE"): won. Weepinbell learned ACID over Growth.
+- [121-123m] Climbed the Lighthouse. JASMINE at the top asks for medicine from the CIANWOOD PHARMACY for AMPHY. Declined Meditate on Hypno.
+- Lighthouse layout: (10,3) on 4F is a floor hole (not listed by `look`) that drops into a side pocket on 3F; from there ladder (9,5) up, walk to (9,7), 5F, (9,15) to 6F. To come down fast: hole at 6F (16,5) -> 5F east, then 5F (3,5) ladder.
+- [123-126m] Surfed to Cianwood again, got SECRETPOTION (bought 3 more Hyper), surfed back. Lost several Pokemon to wilds while fleeing but no wipe.
+- [127m] Gave it to Jasmine -> she returns to her GYM. Healed, saved, went to the Gym.
+- [130m] BEAT JASMINE first try, very close -> MINERALBADGE (6th Johto) + TM23 IRON TAIL. Her team: Magneton 39, Skarmory 39, Steelix 42, Omastar 40, Scizor 41 (Swords Dance x2). Only Quilava was left at the end. Used all Hyper Potions, 1 Super Potion, 3 Revives.
+
+### Handoff (end of Part 10)
+- State: Olivine Pokemon Center, party healed, SAVED after the badge. 6 Johto badges. Money 29484.
+- Party: QUILAVA 35 (starter; Flame Wheel/Aerial Ace, won the Jasmine fight), HARIYAMA "MUSCLE" 37 (Surf), HYPNO 32 (holds Exp. Share; Hypnosis mattered), SUDOWOODO 29 (Hard Stone, Strength), WEEPINBELL 24 (Cut, Sleep Powder, Acid), TOGEPI 5 (item-turn fodder only). Same team, no catches or drops.
+- Bag: 7 Super Potions, 4 Awakenings, 2 Revives, 1 Ether, 7 Poke Balls, 8 Great Balls, TM01/23/30/45/47, HM01/03/04.
+- Would do next: no next-Gym clue collected yet. Ask around Olivine; Route 42 / Lake of Rage (people mentioned a Gyarados swarm) is the likely way. Restock Hyper Potions at the Cianwood pharmacy if passing. Catch a Water type; train Quilava to 36 and Weepinbell.
