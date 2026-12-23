@@ -16,3 +16,6 @@ Bag: Super Potion x15, Hyper x8, Full Restore x1, Revive x3, Poke Ball x9, Ultra
 Next: heal; level Swinub once (should become Piloswine); teach HM07 Waterfall if wanted; New Bark / Tohjo Falls toward Indigo League (memory of GSC, not told in game except "It will see you through at the POKeMON LEAGUE"). No Fly in party (Pidgeot in box).
 
 - Tool quirk: `auto N` on a Disabled move loops 60 turns (Route 44 Kadabra).
+
+## Part 2
+- 14 min: took over at Dragon Shrine. Direction: Route 45 -> 46 -> 29 -> New Bark -> east by water (memory of GSC).

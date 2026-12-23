@@ -15495,3 +15495,192 @@ $ fight 4 | b
     last text: What will MUSCLE do?
 [GoldenrodCity_Gym (8,4) facing UP; battle]
 
+### 2026-12-23T03:02:11Z took 1.08s
+$ switch TOGEPI | b
+> switch TOGEPI
+  MILTANK♀
+  MUSCLE, OK! Come back!
+  Do it! TOGEPI!
+  TOGEPI♂
+  Foe MILTANK used ROLLOUT!
+  TOGEPI fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: TOGEPI 0/19
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TOGEPI lv5 hp 0/19 
+    foe: MILTANK lv24 HP bar 23/48 
+      move 1: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 2: CHARM NORMAL pp 20 power - accuracy 100  The foe is charmed by the user’s cute appeals, sharply cutting its ATTACK.
+      move 3: METRONOME NORMAL pp 10 power - accuracy -  Waggles a finger and stimulates the brain into using any move at random.
+    party 1: TOGEPI lv5 0/19 FNT
+    party 2: MAKUHITA lv18 11/56 
+    party 3: QUILAVA lv26 16/68 
+    party 4: DROWZEE lv19 52/52 
+    party 5: WEEPINBELL lv22 0/63 FNT
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:13Z took 0.84s
+$ switch DROWZEE | use SUPER_POTION MAKUHITA | shot | b
+> switch DROWZEE
+  MILTANK♀
+  Do it! DROWZEE!
+  DROWZEE♂
+  What will DROWZEE do?
+  -> menu; out now: DROWZEE 52/52
+> use SUPER_POTION MAKUHITA
+  SUPER_POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1797994933728.png
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv19 hp 52/52 
+    foe: MILTANK lv24 HP bar 23/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv26 16/68 
+    party 2: TOGEPI lv5 0/19 FNT
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 52/52 
+    party 5: MAKUHITA lv18 11/56 
+    last text: What will DROWZEE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:15Z took 0.42s
+$ press A | frames 150 | shot
+> press A
+  frame=1108997
+> frames 150
+  frame=1109147
+> shot
+  .reclamation/emu/wren/shots/wren-1797994935373.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:18Z took 0.32s
+$ press DOWN | frames 15 | shot
+> press DOWN
+  frame=1109165
+> frames 15
+  frame=1109180
+> shot
+  .reclamation/emu/wren/shots/wren-1797994938544.png
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:22Z took 1.00s
+$ press A | frames 150 | press A | frames 150 | press A | frames 300 | press B | frames 300 | shot | b
+> press A
+  frame=1109198
+> frames 150
+  frame=1109348
+> press A
+  frame=1109364
+> frames 150
+  frame=1109514
+> press A
+  frame=1109530
+> frames 300
+  frame=1109830
+> press B
+  frame=1109846
+> frames 300
+  frame=1110146
+> shot
+  .reclamation/emu/wren/shots/wren-1797994942032.png
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv19 hp 0/52 
+    foe: MILTANK lv24 HP bar 23/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv19 0/52 FNT
+    party 2: MAKUHITA lv18 56/56 
+    party 3: QUILAVA lv26 16/68 
+    party 4: TOGEPI lv5 0/19 FNT
+    party 5: WEEPINBELL lv22 0/63 FNT
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:25Z took 0.98s
+$ switch QUILAVA | fight 1 | b
+> switch QUILAVA
+  MILTANK♀
+  Do it! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 16/68
+> fight 1
+  QUILAVA used QUICK ATTACK!
+  Foe MILTANK used STOMP!
+  QUILAVA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv26 hp 0/68 
+    foe: MILTANK lv24 HP bar 18/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: EMBER FIRE pp 20 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+    party 1: QUILAVA lv26 0/68 FNT
+    party 2: MAKUHITA lv18 56/56 
+    party 3: DROWZEE lv19 0/52 FNT
+    party 4: TOGEPI lv5 0/19 FNT
+    party 5: WEEPINBELL lv22 0/63 FNT
+    last text: 
+[GoldenrodCity_Gym (8,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:02:41Z took 1.07s
+$ switch MAKUHITA | fight 4 | b
+> switch MAKUHITA
+  MILTANK♀
+  Go for it, MUSCLE!
+  MUSCLE♂
+  -> menu; out now: MAKUHITA 56/56
+> fight 4
+  LEADER WHITNEY used SUPER POTION!
+  Foe MILTANK’s SUPER POTION restored health!
+  MUSCLE used VITAL THROW!
+  It’s super effective!
+  What will MUSCLE do?
+  -> menu; you MAKUHITA 56/56 , foe: MILTANK lv24 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 56/56 
+    foe: MILTANK lv24 HP bar 35/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv26 0/68 FNT
+    party 2: TOGEPI lv5 0/19 FNT
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: MAKUHITA lv18 56/56 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+
+### 2026-12-23T03:02:46Z took 0.59s
+$ fight 4 | b
+> fight 4
+  Foe MILTANK used STOMP!
+  MUSCLE flinched!
+  -> menu; you MAKUHITA 2/56 , foe: MILTANK lv24 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 2/56 
+    foe: MILTANK lv24 HP bar 35/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv26 0/68 FNT
+    party 2: TOGEPI lv5 0/19 FNT
+    party 3: WEEPINBELL lv22 0/63 FNT
+    party 4: DROWZEE lv19 0/52 FNT
+    party 5: MAKUHITA lv18 2/56 
+    last text: What will MUSCLE do?
+[GoldenrodCity_Gym (8,4) facing UP; battle]
+

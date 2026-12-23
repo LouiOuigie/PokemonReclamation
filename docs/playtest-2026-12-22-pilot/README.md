@@ -113,11 +113,15 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | Session | Start -> goal | Result so far |
 |---|---|---|
 | `juniper` | `icepath`, blind, same words as `sorrel` -> next new town | Out of ideas in Ice Path 1F after 13 min, 0 losses |
+| `spruce` | Same | Out of ideas in Ice Path 1F after 14 min, 0 losses |
+| `tide` | `blackthorn`, route-finder, must build its own six -> eighth badge | Rising Badge in 14 min, 1 loss to Clair, won the rematch: Ampharos 52, Poliwrath 50 (supplied), Golbat 49, Gligar 47, Swinub 47, Tangela 46 (caught). `tide/end/` |
 | `aspen` | Summons, collector | Stopped after 2 min: the play tool chose Cyndaquil for it (`tool-faults/text-first-question/`). Replaced by `laurel` |
 
-- **Two of two blind players have stopped on Ice Path's first floor.** The supervisor's route-finder reached the B1F ladder from both players' last positions, so neither was trapped. A rough model of the floor needs about 12 slides from `juniper`'s spot.
-- Both wanted someone in Mahogany to say where to go next. `juniper` was also misled by "Are you off to see the GYARADOS rampage at the LAKE?", which is said there although this start has the lake done.
+- **Three of three blind players have stopped on Ice Path's first floor**, after 12, 13 and 14 minutes. The supervisor's route-finder reached the B1F ladder from where `sorrel` and `juniper` stopped, so they were not trapped (`spruce` not tested). A rough model of the floor needs about 12 slides from `juniper`'s spot.
+- `juniper` and `spruce` both say part of the trouble was their own play: several tiles per move, from still screenshots.
+- All three wanted someone in Mahogany to say where to go next. `juniper` was also misled by "Are you off to see the GYARADOS rampage at the LAKE?", which is said at any point in the story: `MahoganyTown_EventScript_Gramps` checks nothing.
 - Elm offers to heal and does not: `game-faults/elm-does-not-heal/`, found by `laurel`.
+- Follow-ups, running: `poplar` repeats Ice Path with one line of advice about the route; `alder` starts on its second floor.
 
 ---
 

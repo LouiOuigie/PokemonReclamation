@@ -6905,3 +6905,98 @@ $ look
   doors/warps: (4,9)->DRAGONS_DEN_B1F; (5,9)->DRAGONS_DEN_B1F
 [DragonShrine (5,3) facing UP; free to move]
 
+### 2026-12-23T03:02:39Z took 0.35s
+$ look | state | map | bag
+> look
+  DragonShrine (5,3) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +####..####+
+     2 +##...N..##+
+     3 +##...@..##+
+     4 +##N....N##+
+     5 +##......##+
+     6 +##......##+
+     7 +##......##+
+     8 +##......##+
+     9 +....DD....+
+    10 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 2) OLD_MAN_1
+    (2, 4) OLD_MAN_1
+    (7, 4) OLD_MAN_1
+  doors/warps: (4,9)->DRAGONS_DEN_B1F; (5,9)->DRAGONS_DEN_B1F
+> state
+  frame 251785  overworld
+  map DragonShrine (44.76)  x 5 y 3  money 34032
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 52  hp 171/171     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    POLIWRATH    lv 50  hp 165/165     ICE_BEAM, WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    GLIGAR       lv 47  hp 121/121     QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    TANGELA      lv 46  hp 122/122     MEGA_DRAIN, STUN_SPORE, SLAM, TICKLE
+    SWINUB       lv 47  hp 117/117     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GOLBAT       lv 49  hp 146/146   @EXP_SHARE  AIR_CUTTER, MEAN_LOOK, POISON_FANG, HAZE
+> map
+  DragonShrine (5,3) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +####..####+
+     2 +##...N..##+
+     3 +##...@..##+
+     4 +##N....N##+
+     5 +##......##+
+     6 +##......##+
+     7 +##......##+
+     8 +##......##+
+     9 +....DD....+
+    10 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 2) OLD_MAN_1
+    (2, 4) OLD_MAN_1
+    (7, 4) OLD_MAN_1
+  doors/warps: (4,9)->DRAGONS_DEN_B1F; (5,9)->DRAGONS_DEN_B1F
+> bag
+  ITEMS: POTION x5, SUPER_POTION x15, AWAKENING x3, HYPER_POTION x8, FULL_HEAL x3, FULL_RESTORE x1, REVIVE x3
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x9, ULTRA_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+[DragonShrine (5,3) facing UP; free to move]
+
+### 2026-12-23T03:02:45Z took 0.43s
+$ walk down 6 | text 40 | map
+> walk down 6
+  at (5,9), moved 6 of 6
+> text 40
+  -> free to move
+> map
+  DragonShrine (5,9) facing DOWN; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +####..####+
+     2 +##...N..##+
+     3 +##......##+
+     4 +##N....N##+
+     5 +##......##+
+     6 +##......##+
+     7 +##......##+
+     8 +##......##+
+     9 +....D@....+
+    10 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 2) OLD_MAN_1
+    (2, 4) OLD_MAN_1
+    (7, 4) OLD_MAN_1
+  doors/warps: (4,9)->DRAGONS_DEN_B1F; (5,9)->DRAGONS_DEN_B1F
+[DragonShrine (5,9) facing DOWN; free to move]
+
