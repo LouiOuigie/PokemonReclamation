@@ -80,3 +80,20 @@ Saved in Indigo Plateau Pokemon Center, party healed. No further attempts allowe
 Party: Poliwrath 68 (main tank: Waterfall/Surf), Typhlosion 63 (Flamethrower), Piloswine 62 (Earthquake/Ice Beam), Ampharos 60 (Thunder, Light Screen), Pidgeot 57 (Fly, immune to EQ/ghost), Ursaring 56 (Slash/Thrash).
 Money ¥16180. Bag: 1 Full Heal, 2 Awakening.
 If play were allowed: buy ~4 Full Restores + 4 Revives; carry Revives to SILVER; Ice Beam/EQ on Piloswine for him; SILVER seen: Sneasel 59, Swampert 63, Crobat 60, Magneton 61, Gengar 61, probably one more.
+
+## Part 7
+- 155-171 prep: grinding wild POKeMON in VictoryRoad_Johto (cave just south of Indigo; pace 15 11 -> 19 12) is very cheap on the clock. Poli 68->75, Typhlosion 63->68, Ampharos 60->66, Piloswine 62->66.
+- 172: bought 3 Full Restore, 4 Revive; saved; started the League.
+- 172-176: beat Will, Dori (poison/grass), Andrew (normal), Karen (dark) and CHAMPION SILVER first try. Hall of Fame.
+- 176: LANCE (Indigo center): MAX is in Giovanni's old office, hideout under MAHOGANY's shop. Restocked first, saved, said yes to the Dragonite ride.
+- Hideout: Mart stairs -> B1F (3,14) -> B2F (27,14) -> B3F -> (27,2) -> B2F (3,2) -> B3F -> MAX at (8,3).
+- 178-180: BEAT MAX first try (Lapras 70, Nidoking 68, Jolteon 68, Snorlax 69, Dragonite 66, Charizard "BLAZE" 74, who refused to attack). Giovanni orders the old team returned (to the PC).
+- 181: went home to PALLET with OAK and LANCE; credits; title screen -> CONTINUE puts you free in Pallet, healed.
+- 182: MOM: "PROF. OAK has something for you... go see him at his LAB" (NOT done). GOLD outside: announcement for the whole nation at INDIGO PLATEAU, waiting for the CHAMPION (NOT done).
+- Stopped, saved in VIRIDIAN CITY Pokemon Center.
+
+### Where the game stands (current; replaces the Part 6 ending)
+Viridian City Pokemon Center, saved, party healed.
+Party: Poliwrath 76 (main attacker: Surf/Waterfall/Strength), Typhlosion 72 (Flamethrower, holds Exp. Share), Ampharos 66 (Thunder/Thunder Punch), Piloswine 66 (Earthquake/Ice Beam), Pidgeot 57 (Fly), Ursaring 56 (Thrash). Kept because they won the League and MAX.
+Money 57816. Bag: 3 Full Restore, 6 Revive, 5 Full Heal, 2 Awakening, 1 Oran Berry. Old team should be in the PC (not looked at).
+Next: see OAK at Pallet lab, look at the old team in the PC, then fly to Indigo Plateau for the announcement.

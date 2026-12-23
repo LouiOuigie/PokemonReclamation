@@ -24861,3 +24861,1123 @@ $ fight 1 | b
     last text: TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
 [TeamRocketBase_B3F (8,5) facing UP; battle]
 
+### 2026-12-23T14:45:07Z took 2.68s
+$ press B | frames 500 | use FULL_RESTORE PILOSWINE | b
+> press B
+  frame=3573249
+> frames 500
+  frame=3573749
+> use FULL_RESTORE PILOSWINE
+  chose party member 1: PILOSWINE lv66
+  TEAM ROCKET MAX used REVIVE!
+  LAPRAS is back on its feet!
+  What will PILOSWINE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 229/229 
+    foe: DRAGONITE lv66 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 5 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:11Z took 2.30s
+$ fight 3 | b
+> fight 3
+  Foe DRAGONITE used OUTRAGE!
+  PILOSWINE used ICE BEAM!
+  It’s super effective!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 138/229 , foe: DRAGONITE lv66 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 138/229 
+    foe: DRAGONITE lv66 HP bar 1/48 
+      move 1: EARTHQUAKE GROUND pp 5 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 138/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv71 145/215 PAR
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:16Z took 3.06s
+$ fight 3 | b
+> fight 3
+  Foe DRAGONITE used OUTRAGE!
+  PILOSWINE used ICE BEAM!
+  It’s super effective!
+  Foe DRAGONITE fainted! /
+  PILOSWINE gained 1540 EXP. Points! /
+  TYPHLOSION gained 1540 EXP. Points! /
+  TYPHLOSION grew to LV. 72! /
+  TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv66 hp 35/229 
+    foe: DRAGONITE lv66 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 5 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: ICE_BEAM ICE pp 8 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 4: ROCK_SMASH (HM06) FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 59/216 
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv72 148/218 PAR
+    last text: TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:22Z took 3.74s
+$ switch AMPHAROS | fight 3 | b
+> switch AMPHAROS
+  DRAGONITE♂
+  PILOSWINE, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  TEAM ROCKET MAX sent out LAPRAS!
+  LAPRAS♂
+  -> menu; out now: AMPHAROS 59/216
+> fight 3
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe LAPRAS used ICE BEAM!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv66 hp 0/216 
+    foe: LAPRAS lv70 HP bar 1/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+      move 3: THUNDER_PUNCH ELECTR pp 12 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv66 0/216 FNT
+    party 2: PILOSWINE lv66 35/229 
+    party 3: URSARING lv56 0/174 FNT
+    party 4: TYPHLOSION lv72 148/218 PAR
+    party 5: PIDGEOT lv57 179/179 
+    party 6: POLIWRATH lv76 106/247 PAR
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:45:27Z took 2.64s
+$ switch TYPHLOSION | fight 2 | b
+> switch TYPHLOSION
+  LAPRAS♂
+  Your foe’s weak! Get ’em, TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 148/218
+> fight 2
+  Foe LAPRAS used SURF!
+  It’s super effective!
+  TYPHLOSION used STRENGTH!
+  Foe LAPRAS fainted! /
+  TEAM ROCKET MAX is about to use BLAZE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv72 hp 18/218 PAR
+    foe: LAPRAS lv70 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv76 106/247 PAR
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv72 18/218 PAR
+    last text: TEAM ROCKET MAX is about to use BLAZE. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:31Z took 2.27s
+$ press B | frames 500 | use FULL_RESTORE POLIWRATH | b
+> press B
+  frame=3581641
+> frames 500
+  frame=3582141
+> use FULL_RESTORE POLIWRATH
+  chose party member 6: POLIWRATH lv76
+  BLAZE remembers who it fights for!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv72 hp 18/218 PAR
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv76 247/247 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv72 18/218 PAR
+    last text: What will TYPHLOSION do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:34Z took 0.88s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:36Z took 0.44s
+$ shot
+> shot
+  .reclamation/emu/clover/shots/clover-1798037136055.png
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:40Z took 1.55s
+$ press LEFT | frames 30 | switch POLIWRATH
+> press LEFT
+  frame=3583347
+> frames 30
+  frame=3583377
+> switch POLIWRATH
+  BLAZE♂
+  TYPHLOSION, that’s enough! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  BLAZE remembers who it fights for!
+  -> menu; out now: POLIWRATH 247/247
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:44Z took 1.89s
+$ fight 3 | b
+> fight 3
+  BLAZE remembers who it fights for!
+  POLIWRATH used SURF!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 247/247 , foe: CHARIZARD lv74 HP bar 18/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv76 hp 247/247 
+    foe: CHARIZARD lv74 HP bar 18/48 
+      move 1: WATERFALL (HM07) WATER pp 12 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv76 247/247 
+    party 2: AMPHAROS lv66 0/216 FNT
+    party 3: PILOSWINE lv66 35/229 
+    party 4: URSARING lv56 0/174 FNT
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv72 18/218 PAR
+    last text: What will POLIWRATH do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T14:45:47Z took 2.68s
+$ fight 1 | b
+> fight 1
+  BLAZE remembers who it fights for!
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  Foe BLAZE fainted! /
+  POLIWRATH gained 828 EXP. Points! /
+  TYPHLOSION gained 2484 EXP. Points! /
+  Player defeated TEAM ROCKET MAX! /
+  No… They held back. For you.
+  DEBUG got ¥2048 for winning! /
+  -> battle over; a script is running (use text): MAX: So they held back. So you won. It changes nothing. / They are in my POKé BALLS, CHAMPION. TEAM ROCKET keeps what it takes. / Now get out of the B
+> b
+  not in a battle
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:45:52Z took 3.06s
+$ text 100 | look
+> text 100
+  "MAX: So they held back. So you won. It changes nothing. / They are in my POKé BALLS, CHAMPION. TEAM ROCKET keeps what it takes. / Now get out of the BOSS’s office!"
+  "???: It is my office, MAX. / I will say who leaves it."
+  "MAX: B-BOSS! GIOVANNI, sir! / You heard us! The RADIO TOWER, the broadcast: it was all to bring you back!"
+  "GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  TeamRocketBase_B3F (8,5) facing RIGHT; script or conversation running (use text)
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#.##.....#.N.....
+     3 +#.....#....###.#.......
+     4 +#.....#.NN.###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#....
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#......###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 4) EXECUTIVE_MAX
+    (9, 4) GIOVANNI
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+  text: GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions.
+[TeamRocketBase_B3F (8,5) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T14:45:56Z took 2.77s
+$ text 100
+> text 100
+  "GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions."
+  "MAX: But BOSS! With this team we could rule all of…"
+  "GIOVANNI: They refused you because they were never yours. / Strength that is stolen obeys no one. / Return them. The POKéMON, the items, the money. Everything. / That is an order."
+  "MAX: … / …Yes, sir."
+  "DEBUG’s POKéMON came home!"
+  "They were sent to the PC. The sealed BOXES are open again, and the BAG and money are back."
+  "MAX: …They never stopped being yours, did they?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:45:58Z took 0.42s
+$ shot
+> shot
+  .reclamation/emu/clover/shots/clover-1798037157966.png
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:46:02Z took 1.38s
+$ press A | text 100 | look
+> press A
+  frame=3591275
+> text 100
+  "MAX: …They never stopped being yours, did they?"
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> look
+  TeamRocketBase_B3F (8,5) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#.##.....#.N.....
+     3 +#.....#....###.#.......
+     4 +#.....#....###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#....
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#......###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (8,5) facing RIGHT; free to move]
+
+### 2026-12-23T14:46:05Z took 0.94s
+$ state | bag | travel 3 2 | frames 120 | text 5 | travel 27 14 | frames 120 | text 5 | travel 3 14 | look
+> state
+  frame 3592155  overworld
+  map TeamRocketBase_B3F (43.85)  x 8 y 5  money 57816
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 0/216       THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 35/229      EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 0/174       REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 72  hp 18/218    @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+> bag
+  ITEMS: AWAKENING x2, FULL_HEAL x5, FULL_RESTORE x3, REVIVE x6
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM02 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B2F (3,2)
+> frames 120
+  frame=3592520
+> text 5
+  -> free to move
+> travel 27 14
+  no way found from (3, 2) to (27,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T14:46:10Z took 2.65s
+$ travel 27 2 | frames 120 | text 5 | travel 27 14 | frames 120 | text 5 | travel 3 14 | frames 120 | text 5 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B3F (27,2)
+> frames 120
+  frame=3592925
+> text 5
+  -> free to move
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B2F (27,14)
+> frames 120
+  frame=3593379
+> text 5
+  -> free to move
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B1F (3,14)
+> frames 120
+  frame=3593800
+> text 5
+  -> free to move
+> look
+  TeamRocketBase_B1F (3,14) facing LEFT; free to move
+        0         1       
+        012345678901234567
+     5 +###...#...........
+     6 +#.....#.######....
+     7 +#.....#.######....
+     8 +#.....############
+     9 +#.....#...........
+    10 +#.....#..#########
+    11 +#..S..#...........
+    12 +#.....#......##...
+    13 +#.....#......##...
+    14 +#..@..############
+    15 +#....D..S.....N...
+    16 +#.................
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T14:46:20Z took 7.63s
+$ travel 27 2 | frames 120 | text 5 | travel 4 7 | walk down 1 | frames 120 | text 5 | travel 15 13 | frames 120 | text 5 | look
+> travel 27 2
+  ran from CHARIZARD lv74: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  ran from GEODUDE lv36: -> battle over
+  went through a door or stairs: now in MahoganyTown_Mart (27,2)
+> frames 120
+  frame=3598572
+> text 5
+  -> free to move
+> travel 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> walk down 1
+  at (11,8), moved 1 of 1
+> frames 120
+  frame=3598967
+> text 5
+  "OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step."
+  -> still talking after 5 presses; `text` again
+> travel 15 13
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:46:25Z took 2.52s
+$ text 100 | text 100 | look | state
+> text 100
+  "OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> text 100
+  "OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step."
+  "LANCE: TEAM ROCKET is finished in JOHTO. That is your doing, CHAMPION."
+  "OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> look
+  MahoganyTown (11,8) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##.........N........+
+    10  ##.#######N.N####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+    (11, 9) PROF_OAK
+    (10, 10) LANCE
+    (12, 10) DRAGONITE
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+  text: OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?
+> state
+  frame 3600761  overworld
+  map MahoganyTown (43.79)  x 11 y 8  money 57816
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 0/216       THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 35/229      EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 0/174       REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 72  hp 18/218    @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:46:29Z took 0.77s
+$ press A | text 100 | look
+> press A
+  frame=3600777
+> text 100
+  "OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> look
+  MahoganyTown (11,8) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##.........N........+
+    10  ##.#######N.N####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+    (11, 9) PROF_OAK
+    (10, 10) LANCE
+    (12, 10) DRAGONITE
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+  text: OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T14:46:34Z took 3.58s
+$ press A | frames 120 | press A | text 100 | look
+> press A
+  frame=3601005
+> frames 120
+  frame=3601125
+> press A
+  frame=3601141
+> text 100
+  "LANCE: Then hold on tight!"
+  "OAK: PALLET TOWN. Nothing here has changed, has it? / …Except you. / You left a CHAMPION with nothing left to prove. You come back one who did it all again, from nothing."
+  "LANCE: I must get back to the LEAGUE. It has grown restless without its CHAMPION. / Until we meet there, DEBUG."
+  "OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  PalletTown (6,8) facing RIGHT; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##.......N...........
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+    (9, 9) PROF_OAK
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG.
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T14:46:37Z took 1.19s
+$ text 100 | text 100 | look
+> text 100
+  "OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG."
+  -> a menu or scene opened (look at a shot)
+> text 100
+  -> a menu or scene opened (look at a shot)
+> look
+  PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG.
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:46:38Z took 0.43s
+$ shot
+> shot
+  .reclamation/emu/clover/shots/clover-1798037198725.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:46:53Z took 11.59s
+$ frames 3000 | shot | frames 6000 | shot
+> frames 3000
+  frame=3607263
+> shot
+  .reclamation/emu/clover/shots/clover-1798037205585.png
+> frames 6000
+  frame=3613265
+> shot
+  .reclamation/emu/clover/shots/clover-1798037213140.png
+[Route17 (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:47:07Z took 12.03s
+$ frames 9000 | shot
+> frames 9000
+  frame=3622267
+> shot
+  .reclamation/emu/clover/shots/clover-1798037227617.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:47:12Z took 0.64s
+$ press START | frames 200 | shot
+> press START
+  frame=3622285
+> frames 200
+  frame=3622485
+> shot
+  .reclamation/emu/clover/shots/clover-1798037232184.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T14:47:15Z took 0.78s
+$ press A | frames 300 | shot | state
+> press A
+  frame=3622503
+> frames 300
+  frame=3622803
+> shot
+  .reclamation/emu/clover/shots/clover-1798037235382.png
+> state
+  frame 3622805  overworld
+  map TeamRocketBase_B3F (43.85)  x 8 y 5  money 57816
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 72  hp 218/218   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[TeamRocketBase_B3F (8,5) facing UP; free to move]
+
+### 2026-12-23T14:47:22Z took 1.86s
+$ press B | frames 600 | press B | frames 600 | shot | look | state
+> press B
+  frame=3622821
+> frames 600
+  frame=3623421
+> press B
+  frame=3623437
+> frames 600
+  frame=3624037
+> shot
+  .reclamation/emu/clover/shots/clover-1798037242257.png
+> look
+  PalletTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N.........N.....
+    16 +##...........###S##..
+    17 +##.....~~~~..........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (15, 15) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> state
+  frame 3624039  overworld
+  map PalletTown (3.0)  x 6 y 8  money 57816
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 72  hp 218/218   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T14:47:25Z took 0.78s
+$ goto 6 7 | frames 120 | map
+> goto 6 7
+  went through the door: now in PalletTown_PlayersHouse_1F (4,8)
+> frames 120
+  frame=3624299
+> map
+  PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->PALLET_TOWN; (10,2)->PALLET_TOWN_PLAYERS_HOUSE_2F
+  signs/hidden: (6,1)
+  text: MOM: DEBUG! You’re home! / PROF. OAK told me everything. The ship, TEAM ROCKET, all of it. / And you went and became CHAMPION of JOHTO anyway. Of course you did. / Now sit down. Nobody leaves this house until they’ve eaten.
+[PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:47:28Z took 1.58s
+$ text 100 | look
+> text 100
+  "MOM: DEBUG! You’re home! / PROF. OAK told me everything. The ship, TEAM ROCKET, all of it. / And you went and became CHAMPION of JOHTO anyway. Of course you did. / Now sit down. Nobody leaves this house until they’ve eaten."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->PALLET_TOWN; (10,2)->PALLET_TOWN_PLAYERS_HOUSE_2F
+  signs/hidden: (6,1)
+  text: MOM: DEBUG! You’re home! / PROF. OAK told me everything. The ship, TEAM ROCKET, all of it. / And you went and became CHAMPION of JOHTO anyway. Of course you did. / Now sit down. Nobody leaves this house until they’ve eaten.
+[PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:47:31Z took 1.20s
+$ frames 600 | shot
+> frames 600
+  frame=3625699
+> shot
+  .reclamation/emu/clover/shots/clover-1798037250985.png
+[PalletTown_PlayersHouse_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:47:34Z took 1.42s
+$ press A | frames 300 | text 100 | look | state
+> press A
+  frame=3625717
+> frames 300
+  frame=3626017
+> text 100
+  "MOM: There. That’s better. / Your room is just as you left it. Welcome home, dear."
+  "MOM: Oh, and PROF. OAK has something for you. He wouldn’t say what! / Go and see him at his LAB once you’ve rested."
+  -> free to move
+> look
+  PalletTown_PlayersHouse_1F (4,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->PALLET_TOWN; (10,2)->PALLET_TOWN_PLAYERS_HOUSE_2F
+  signs/hidden: (6,1)
+> state
+  frame 3626457  overworld
+  map PalletTown_PlayersHouse_1F (4.0)  x 4 y 8  money 57816
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 72  hp 218/218   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[PalletTown_PlayersHouse_1F (4,8) facing UP; free to move]
+
+### 2026-12-23T14:47:37Z took 0.90s
+$ goto 4 8 | walk down 1 | frames 120 | goto 16 13 | frames 120 | map
+> goto 4 8
+  went through (walking DOWN): now in PalletTown (6,7)
+> walk down 1
+  at (6,8), moved 1 of 1
+> frames 120
+  frame=3626716
+> goto 16 13
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T14:47:40Z took 1.30s
+$ text 100 | goto 16 13 | frames 120 | text 100 | map
+> text 100
+  "GOLD: DEBUG! I found you! / So this is PALLET TOWN. I wanted to see where you come from. / It’s just like NEW BARK TOWN. Quiet, and you can smell the sea. / I was going to make you show me around. But on the way here, nobody talked of anything but the LEAGUE! / It’s on every radio. They have an announcement for the whole nation, up at the INDIGO PLATEAU! / And they’re all waiting for a certain CHAMPION, DEBUG. / I’m going! I’ll see you there!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> goto 16 13
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T14:47:43Z took 1.60s
+$ frames 600 | text 100 | look
+> frames 600
+  frame=3628320
+> text 100
+  "GOLD: DEBUG! I found you! / So this is PALLET TOWN. I wanted to see where you come from. / It’s just like NEW BARK TOWN. Quiet, and you can smell the sea. / I was going to make you show me around. But on the way here, nobody talked of anything but the LEAGUE! / It’s on every radio. They have an announcement for the whole nation, up at the INDIGO PLATEAU! / And they’re all waiting for a certain CHAMPION, DEBUG. / I’m going! I’ll see you there!"
+  -> free to move
+> look
+  PalletTown (6,8) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+[PalletTown (6,8) facing RIGHT; free to move]
+
+### 2026-12-23T14:47:48Z took 0.96s
+$ travel 12 0 | walk up 1 | frames 120 | map
+> travel 12 0
+  at (12,0)
+> walk up 1
+  went through a warp to Route1 (12,39)
+> frames 120
+  frame=3629162
+> map
+  Route1 (12,39) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1            ++++           
+     0 +##########....##########+
+     1 +##########....##########+
+     2 +##....................##+
+     3 +##....................##+
+     4 +##......##............##+
+     5 +##vvvvvv##vvvvvv......##+
+     6 +##......##,,,,,,,,,,,,##+
+     7 +##......##,,,,,,,,,,,,##+
+     8 +##......##,,,,,,,,,,,,##+
+     9 +##......##,,,,,,,,,,,,##+
+    10 +##vvvvvv##,,,,,,,,,,,,##+
+    11 +##......##............##+
+    12 +##....................##+
+    13 +##..............,,,,,,##+
+    14 +##..............,,,,,,##+
+    15 +####vvvvvv######,,,,,,##+
+    16 +####......######,,,N,,##+
+    17 +##..............,,,,,,##+
+    18 +##....................##+
+    19 +##....................##+
+    20 +##vv.vvvv..vvvvvvvvvvv##+
+    21 +##....................##+
+    22 +##....................##+
+    23 +##....................##+
+    24 +##..........,,,,,,....##+
+    25 +############,,,,,,....##+
+    26 +############,,,,,,vvvv##+
+    27 +##..........,,,,,,....##+
+    28 +##....N.....,,,,,,....##+
+    29 +##....................##+
+    30 +##....................##+
+    31 +##vvvv...Svvvvvvvvvvvv##+
+    32 +##..,,,,,,,......,,,,,##+
+    33 +##..,,,,,,,......,,,,,##+
+    34 +##,,,,,,,......,,,,,..##+
+    35 +##,,,,,,,...,,.,,,,,..##+
+    36 +############,,##########+
+    37 +##.........#,,#.......##+
+    38 +############,,##########+
+    39 +############@,##########+
+    40 +            ++          +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 28) CLERK
+    (19, 16) BOY
+  signs/hidden: (9,31)
+  connections: up->VIRIDIAN_CITY; down->PALLET_TOWN
+[Route1 (12,39) facing UP; free to move]
+
+### 2026-12-23T14:47:53Z took 3.91s
+$ travel 12 0 | walk up 2 | frames 120 | text 10 | map
+> travel 12 0
+  ran from RATTATA lv3: -> battle over
+  ran from PIDGEY lv3: -> battle over
+  at (12,0)
+> walk up 2
+  went through a warp to ViridianCity (24,39)
+> frames 120
+  frame=3631287
+> text 10
+  -> free to move
+> map
+  ViridianCity (24,39) facing UP; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++       +++++            +++++++++++++
+     0 +###################.....########################+
+     1 +###################....S########################+
+     2 +###################.....########################+
+     3 +###################.....########################+
+     4 +###################.....####..............######+
+     5 +########.........NN.......................######+
+     6 +########.##########..N....................######+
+     7 +########.###########.............######...######+
+     8 +########.##########..............######...######+
+     9 +########.###########...######....######...######+
+    10 +########.##########.....#####...S..#D#....######+
+    11 +########.###########...##D###.....N.......######+
+    12 +########.##########.N......##vvvvvvvvvvvvv######+
+    13  ########.###########......................######+
+    14 +########.##########.......................######+
+    15  ######...###########.........###################+
+    16 +.........##########.S..######.............######+
+    17 +........................#####.....####....######+
+    18 +.......................##D###.....####....######+
+    19 +..................................##D#....######+
+    20  #######...................................######+
+    21  #######...................................######+
+    22  #######.........N.........................######+
+    23  ###########.............#####.............######+
+    24  ###########N##..........#####.............######+
+    25  #######.....##..........#####.............######+
+    26  #######.N..~~~~~~.......##D##....N........######+
+    27  #######....~~~~~~.........................######+
+    28  #######....~~~~~~.........................######+
+    29  #######....~~~~~~.........................######+
+    30  #######vvvv~~~~~~vvv...vvvvvvvvvvvvvvvvvvv######+
+    31  #######.............S.....................######+
+    32  #######...................................######+
+    33  #######...................................######+
+    34 +##############............................######+
+    35 +##############............................######+
+    36 +######################....######################+
+    37 +######################....######################+
+    38 +######################....######################+
+    39 +######################..@.######################+
+    40 +++++++++++++          ++++          +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 26) FAT_MAN
+    (11, 24) CUT_TREE
+    (34, 11) OLD_MAN_1
+    (21, 6) VAR_0
+    (20, 12) WOMAN_3
+    (33, 26) YOUNGSTER
+    (16, 22) BOY
+    (18, 5) CUT_TREE
+    (17, 5) ITEM_BALL
+  doors/warps: (26,26)->VIRIDIAN_CITY_POKEMON_CENTER_1F; (25,11)->VIRIDIAN_CITY_HOUSE; (36,10)->VIRIDIAN_CITY_GYM; (25,18)->VIRIDIAN_CITY_SCHOOL; (36,19)->VIRIDIAN_CITY_MART
+  signs/hidden: (23,1) (32,10) (20,31) (20,16) (36,10)
+  connections: up->ROUTE2; down->ROUTE1; left->ROUTE22
+[ViridianCity (24,39) facing UP; free to move]
+
+### 2026-12-23T14:47:55Z took 0.92s
+$ travel 26 26 | frames 120 | text 20 | look
+> travel 26 26
+  went through the door: now in ViridianCity_PokemonCenter_1F (7,8)
+> frames 120
+  frame=3631694
+> text 20
+  -> free to move
+> look
+  ViridianCity_PokemonCenter_1F (7,8) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +..N.###N.##....+
+     3 +....#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +....N......##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) BOY
+    (2, 2) YOUNGSTER
+  doors/warps: (7,8)->VIRIDIAN_CITY; (1,6)->VIRIDIAN_CITY_POKEMON_CENTER_2F
+[ViridianCity_PokemonCenter_1F (7,8) facing UP; free to move]
+
+### 2026-12-23T14:47:59Z took 1.75s
+$ save | state | bag | shot
+> save
+  saved
+> state
+  frame 3632814  overworld
+  map ViridianCity_PokemonCenter_1F (5.4)  x 7 y 8  money 57816
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 76  hp 247/247     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 72  hp 218/218   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+> bag
+  ITEMS: AWAKENING x2, FULL_HEAL x5, FULL_RESTORE x3, REVIVE x6
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM02 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+> shot
+  .reclamation/emu/clover/shots/clover-1798037279831.png
+[ViridianCity_PokemonCenter_1F (7,8) facing UP; free to move]
+
