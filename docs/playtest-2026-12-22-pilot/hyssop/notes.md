@@ -76,3 +76,12 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 
 ## Part 6
 - 143m: Start in Goldenrod Gym, right side. Hint: thin brick lip over a pit is not floor; from the two statues: up left side, along top, down right, into middle from right. Goal (clue: assignment + gym sign): beat WHITNEY. Stop at 178m.
+- 145m: Hint worked: maze solved in ~3 min (+2 more unfought Lasses in the middle). Geodude fainted because I mashed A into SELFDESTRUCT (my error).
+- 150m: LOSS 1 to Whitney (went in with Geodude down, to scout): Clefairy 22, Teddiursa 23, Miltank 24. Bayleef L20 got to Miltank. Attract hit. Plan: heal, buy potions, find a Fighting type (gym guide clue), train Geodude.
+- 152m: Goldenrod Dept Store (clue: a man said 'basement of the DEPT. STORE'). Bought 8 Super Potions (money 13404). Egg hatched: TOGEPI. No trader/Fighting type seen on 1F-3F. Geodude is female (Attract-proof) and resists Miltank. Plan: rematch with Geodude lead + potions, no grind.
+- 156m: BEAT WHITNEY (2nd try). Geodude alone (Clefairy, Teddiursa, Miltank), Defense Curl + Magnitude/Rock Throw, ~5 Super Potions. Miltank kept healing. PlainBadge only after talking to her a second time (a Lass hinted). TM45. Strength usable outside battle.
+- 157-163m: HESITATION, BIG: getting OUT of the gym after winning; no shortcut, same pit maze. Looped between same spots. No one named the next goal (Whitney: 'that was a good cry').
+- 163m: STOPPED as stuck, inside Goldenrod Gym beside Whitney (top middle). Geodude22 (10/55), Pidgeotto20, Poliwag8, Bayleef20, Togepi5. ~4 Super Potions. No manual save.
+- Next idea: go to the top-right corner, along the top edge left to the top-left trainer, down the left side to the statues. Then ask around Goldenrod (Radio Tower man) for the next goal.
+
+(Supervisor: I walked you out of WHITNEY's GYM by the way you came in. You stand in the street in GOLDENROD CITY.)

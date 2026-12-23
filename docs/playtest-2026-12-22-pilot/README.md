@@ -231,6 +231,14 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Whitney, blind, with a hint about the maze: `hyssop` won the Plain Badge on the second try** (sixth part, 20 min, clock 143 -> 163; 7:15 on the game's clock since the Summons; `33b3d6085`). Geodude 22, Pidgeotto 20, Bayleef 20, Poliwag 8, Togepi 5: all its own.
+  - Geodude beat Clefairy 22, Teddiursa 23 and Miltank 24 alone: it resists Miltank's attacks and is female, so Attract fails. Defense Curl, Magnitude, Rock Throw and about five Super Potions; no training. First try lost with Geodude already down (Selfdestruct chosen by pressing A too fast).
+  - **Whitney: five of five players have won,** on tries 7, 2, 2, 3 and 2.
+  - With the hint the maze took 3 min instead of more than 8.
+  - **Then it could not get out: two of two blind players were stuck in this Gym after winning.** The supervisor walked its game out by the way in (intervention); the way is open. The FAQ now has the way, and says to go back the same way. A way out after the badge would be an idea for after the release.
+  - Nobody it met named the next goal; it had not asked in the city yet.
+  - Small, harmless, confirmed in the code: the Department Store's banner says "GOLDENROD CITY 1F". Celadon's store has its own name for this ("CELADON DEPT."), Goldenrod's does not.
+  - `hyssop/end-6/`. **Goes on with the FAQ at hand** (as on main at `5c9d96c64`), as `tansy` did.
 - **Goldenrod's Gym, blind: `hyssop` never reached Whitney** (fifth part, 18 min, clock 125 -> 143; 6:27 on the game's clock since the Summons; `33b3d6085`). Geodude 21, Bayleef 19, Pidgeotto 18, Poliwag 8, Egg. No losses.
   - With the hint it was out of Ilex Forest in 2 min. Route 34's three Trainers were fun.
   - Then 8 min in the Gym's maze, "the worst of the game", seeing Whitney several times across a gap.
