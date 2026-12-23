@@ -26,3 +26,11 @@ Known: briefing + Part 1 log. Supervisor hint: no Surf needed; in the inner cave
 - South-east exit of that area -> back on Route 42 (20 min), "Waterfall Cave" sign. Beat Pokemaniac Shane (Nidorina, Nidorino); Quilava 35, poisoned. No antidote.
 - Choice: could try east toward Mahogany now, but Kiyo not found yet. Will heal with potion and go back in.
 - Black Belt Hank by the boulder ("Then only I stand in your way"): LOSS (1st) at 24 min. Onix: Pidgeotto resisted, Ampharos can't damage it, Quilava already down.
+- Blacked out to Ecruteak center (25 min). Going back: Hank blocks something, guess it is Kiyo.
+- Rematch won (27 min): Pidgeotto for Machoke, Quilava Flame Wheel for Onix. Hank moved the boulder: "The KARATE KING waits in the far hall." Going past the boulder.
+- Beat Crush Girl Rena ("Take the long way round, like the rest of us"). Rock ridges beyond: could see people up north but no way up from here (29 min). Trying the long way from the west side of the inner cave.
+- West ladder -> closed upper floor with a wall-hitting trainer (31 min). Area east of Hank loops to Rena and Miller's ladder. Lost in look-alike ledges; next: floor continuing WEST of the inner entrance.
+- West floor just loops to the ladder (36 min). Kiyo's far hall not found. Giving up on it for the time budget; leaving for Mahogany via the middle cave mouth on Route 42.
+- Route 42: Hiker Benjamin, LOSS at 37 min (Geodude nearly dead, Ampharos cannot damage ground types). Will go through the cave again.
+- (Correction: Ampharos outlasted that Geodude; the loss came to Dugtrio, 38 min. 2nd loss overall.) Walked back through the cave; the hiker did not re-challenge as I passed.
+- REACHED MAHOGANY TOWN at 39 min (sign confirms). Stopping. Kiyo not found.
