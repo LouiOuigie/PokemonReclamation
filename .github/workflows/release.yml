@@ -27,12 +27,41 @@ env:
   FLIPS_COMMIT: 359d414cff73b3e0400871d3c288a59b36564834
 
 jobs:
+  revisions:
+    runs-on: ubuntu-latest
+    outputs:
+      commits: ${{ steps.list.outputs.commits }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          fetch-depth: 0
+          sparse-checkout: .github
+      - id: list
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Follow main itself, excluding side branches brought in by a merge.
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/heads/main ]] &&
+              git merge-base --is-ancestor "$BEFORE" "$GITHUB_SHA"; then
+            git rev-list --first-parent "$BEFORE..$GITHUB_SHA" > revisions.txt
+          else
+            echo "$GITHUB_SHA" > revisions.txt
+          fi
+          echo "commits=$(jq -Rsc 'split("\n")[:-1]' revisions.txt)" >> "$GITHUB_OUTPUT"
+
   patch:
+    needs: revisions
+    strategy:
+      fail-fast: false
+      matrix:
+        commit: ${{ fromJSON(needs.revisions.outputs.commits) }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: ${{ matrix.commit }}
           fetch-depth: 0   # BASE_COMMIT is far back in history
 
       - name: The tag is the version the game shows
@@ -95,7 +124,7 @@ jobs:
           fi
           {
             echo "Pokémon Reclamation $version"
-            echo "Source revision: $GITHUB_SHA"
+            echo "Source revision: $(git rev-parse HEAD)"
             echo
             echo "Apply to: Pokémon FireRed (USA) 1.0"
             echo "  SHA-1 before patching: $BASE_SHA1"
@@ -109,7 +138,7 @@ jobs:
       - name: Keep the verified patch
         uses: actions/upload-artifact@v4
         with:
-          name: patch
+          name: ${{ matrix.commit == github.sha && 'patch' || format('patch-{0}', matrix.commit) }}
           path: |
             PokemonReclamation-*.bps
             checksums.txt
