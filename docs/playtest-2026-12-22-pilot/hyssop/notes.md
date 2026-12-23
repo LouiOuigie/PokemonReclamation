@@ -73,3 +73,6 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 136-143m: HESITATION, BIG (worst of the game): walkway/pit maze. Saw Whitney many times, even 2 tiles away with a gap between; pits, ledges and floor read alike. Wanted: clearer edges, or some floor/pit contrast, or an NPC hint about the route.
 - 143m: STOPPED as stuck / out of ideas in Goldenrod Gym, never reached Whitney. No losses this part. Party healthy: Geodude21, Pidgeotto18, Poliwag8, Bayleef19, Egg. 1 Super Potion left. No save, no reset.
 - Untried: the unfought brown-haired trainer near the guide (I never got next to them); Bicycle is in Key Items (never used).
+
+## Part 6
+- 143m: Start in Goldenrod Gym, right side. Hint: thin brick lip over a pit is not floor; from the two statues: up left side, along top, down right, into middle from right. Goal (clue: assignment + gym sign): beat WHITNEY. Stop at 178m.

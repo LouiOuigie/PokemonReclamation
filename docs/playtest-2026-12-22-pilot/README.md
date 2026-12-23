@@ -234,7 +234,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - **Goldenrod's Gym, blind: `hyssop` never reached Whitney** (fifth part, 18 min, clock 125 -> 143; 6:27 on the game's clock since the Summons; `33b3d6085`). Geodude 21, Bayleef 19, Pidgeotto 18, Poliwag 8, Egg. No losses.
   - With the hint it was out of Ilex Forest in 2 min. Route 34's three Trainers were fun.
   - Then 8 min in the Gym's maze, "the worst of the game", seeing Whitney several times across a gap.
-  - **Two of two blind players had trouble with this maze:** `dill` needed about 18 min to reach her and could not find the way out afterwards. The others (`wren`, `laurel`, `briar`) used the route-finder.
+  - **Two of two blind players had trouble with this maze:** `dill` wandered for more than 5 min before it reached her (at 18 min on its clock, shopping included), needed about 2 min on a later visit, and could not find the way out after winning. The others (`wren`, `laurel`, `briar`) used the route-finder.
   - **Checked, no fault.** The picture matches the walls: the thin brick lip along the top of each pit is where one cannot step. The supervisor walked the way from the entrance to Whitney, 73 steps around the outside (`hyssop/goldenrod-gym-way.png`). These players read such edges worse than a person would, so this does not show that people will get lost.
   - The play tool's route-finder again chose the east side and stopped behind a beaten Trainer; walking it in steps works (known fault, for LouiOuigie/PokemonTBD#88).
   - Nobody named Whitney or Goldenrod as the next goal: the road leads there and the Gym's sign has the name.
