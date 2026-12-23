@@ -52,3 +52,7 @@ Route35_GoldenrodGate_Text_Fisher::
     .string "POKéMON there are in the world.\p"
     .string "Three years ago, PROF. OAK said\n"
     .string "there were 150 different kinds.$"
+
+Route35_GoldenrodGate_Text_PokefanFAfter::
+    .string "I like the POKéMON Lullaby they\n"
+    .string "play on the radio.$"

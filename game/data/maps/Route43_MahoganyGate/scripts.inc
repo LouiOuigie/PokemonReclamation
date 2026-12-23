@@ -2,5 +2,10 @@ Route43_MahoganyGate_MapScripts::
 	.byte 0
 
 Route43_MahoganyGate_EventScript_Officer::
+	goto_if_set FLAG_CLEARED_ROCKET_HIDEOUT, Route43_MahoganyGate_EventScript_OfficerAfter
 	msgbox Route43_MahoganyGate_Text_Officer, MSGBOX_NPC
+	end
+
+Route43_MahoganyGate_EventScript_OfficerAfter::
+	msgbox Route43_MahoganyGate_Text_OfficerAfter, MSGBOX_NPC
 	end

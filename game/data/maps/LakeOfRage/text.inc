@@ -131,3 +131,6 @@ LakeOfRage_Text_WesleyWednesday::
 LakeOfRage_Text_WesleyNoRoom::
     .string "WESLEY: Oh, your BAG is full. Make\n"
     .string "some room and come back!$"
+
+LakeOfRage_Text_GrampsAfter::
+    .string "Hahah! The MAGIKARP are biting!$"

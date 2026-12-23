@@ -9,3 +9,10 @@ LakeOfRage_MagikarpHouse_Text_FishingGuru::
     .string "lively MAGIKARP there, but…\p"
     .string "I don't understand what's\n"
     .string "happening.$"
+
+LakeOfRage_MagikarpHouse_Text_FishingGuruAfter::
+    .string "LAKE OF RAGE is back to normal.\p"
+    .string "The MAGIKARP have returned.\p"
+    .string "I may yet realize my dream of\n"
+    .string "seeing the world's largest\l"
+    .string "MAGIKARP.$"

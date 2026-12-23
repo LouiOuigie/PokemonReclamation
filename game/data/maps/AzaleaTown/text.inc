@@ -101,3 +101,8 @@ AzaleaTown_Text_KurtGoSeeForest::
     .string "FOREST is so restless?\p"
     .string "Take the GS BALL to the SHRINE.\n"
     .string "It shakes harder facing that way.$"
+
+AzaleaTown_Text_SlowpokeReturned::
+    .string "The SLOWPOKE have returned.\p"
+    .string "Knowing them, they could've just\n"
+    .string "been goofing off somewhere.$"

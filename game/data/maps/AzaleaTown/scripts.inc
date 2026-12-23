@@ -50,7 +50,12 @@ AzaleaTown_EventScript_GymRocket::
 	end
 
 AzaleaTown_EventScript_Gramps::
+	goto_if_ge VAR_MAP_SCENE_AZALEA_TOWN, 3, AzaleaTown_EventScript_GrampsAfter
 	msgbox AzaleaTown_Text_SlowpokeDisappeared, MSGBOX_NPC
+	end
+
+AzaleaTown_EventScript_GrampsAfter::
+	msgbox AzaleaTown_Text_SlowpokeReturned, MSGBOX_NPC
 	end
 
 AzaleaTown_EventScript_Teacher::

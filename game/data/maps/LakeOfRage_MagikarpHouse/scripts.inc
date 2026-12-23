@@ -2,5 +2,10 @@ LakeOfRage_MagikarpHouse_MapScripts::
 	.byte 0
 
 LakeOfRage_MagikarpHouse_EventScript_FishingGuru::
+	goto_if_set FLAG_CLEARED_ROCKET_HIDEOUT, LakeOfRage_MagikarpHouse_EventScript_FishingGuruAfter
 	msgbox LakeOfRage_MagikarpHouse_Text_FishingGuru, MSGBOX_NPC
+	end
+
+LakeOfRage_MagikarpHouse_EventScript_FishingGuruAfter::
+	msgbox LakeOfRage_MagikarpHouse_Text_FishingGuruAfter, MSGBOX_NPC
 	end

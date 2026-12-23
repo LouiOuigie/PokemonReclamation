@@ -64,7 +64,12 @@ LakeOfRage_EventScript_LoisRematch::
 	end
 
 LakeOfRage_EventScript_Gramps::
+	goto_if_set FLAG_CLEARED_ROCKET_HIDEOUT, LakeOfRage_EventScript_GrampsAfter
 	msgbox LakeOfRage_Text_Gramps, MSGBOX_NPC
+	end
+
+LakeOfRage_EventScript_GrampsAfter::
+	msgbox LakeOfRage_Text_GrampsAfter, MSGBOX_NPC
 	end
 
 LakeOfRage_EventScript_SuperNerd::

@@ -54,7 +54,12 @@ Route35_GoldenrodGate_EventScript_RandyNoRoom::
 	end
 
 Route35_GoldenrodGate_EventScript_PokefanF::
+	goto_if_set FLAG_FOUGHT_SUDOWOODO, Route35_GoldenrodGate_EventScript_PokefanFAfter
 	msgbox Route35_GoldenrodGate_Text_PokefanF, MSGBOX_NPC
+	end
+
+Route35_GoldenrodGate_EventScript_PokefanFAfter::
+	msgbox Route35_GoldenrodGate_Text_PokefanFAfter, MSGBOX_NPC
 	end
 
 Route35_GoldenrodGate_EventScript_Fisher::
