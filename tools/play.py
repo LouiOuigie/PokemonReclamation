@@ -34,7 +34,7 @@ Added for play, reading the game's memory instead of screenshots where that is q
   bag                  the bag's contents
 
 The session's state is saved after the commands (as `reclamation.py emu run SESSION`)."""
-import collections, fcntl, json, os, re, struct, sys
+import collections, fcntl, functools, json, os, re, struct, sys
 
 import reclamation
 from reclamation import (MAIN_CALLBACK2, MAP_OFFSET, OBJECT_EVENT_COORDS, OBJECT_EVENT_SIZE, PLAYER_AVATAR_OBJECT_ID, SB2_ENCRYPTION_KEY,
@@ -98,6 +98,18 @@ class Play:
         self.menu = {x | 1 for x in emu.addrs('HandleInputChooseAction')}
         self.move_menu = {x | 1 for x in emu.addrs('HandleInputChooseMove')}
         self.text_wait = {x | 1 for x in emu.addrs('CompleteOnInactiveTextPrinter2')}
+
+    @functools.cached_property
+    def hms(self):
+        """Read the same TM/HM table as IsMoveHm. Dive is deliberately forgettable."""
+        items = reclamation.defines('include/constants/items.h')
+        count = items['NUM_HIDDEN_MACHINES']
+        start = self.emu.addr('sTMHMMoves') + 2 * items['NUM_TECHNICAL_MACHINES']
+        moves = struct.unpack(f'<{count}H', self.emu.read(start, 2 * count))
+        return {self.moves[m]: f'HM{i:02}' for i, m in enumerate(moves, 1) if self.moves[m] != 'DIVE'}
+
+    def move_label(self, name):
+        return f'{name} ({self.hms[name]})' if name in self.hms else name
 
     # --- what the game is doing
     def battle(self):
@@ -538,7 +550,7 @@ class Play:
                 continue
             _, power, kind, accuracy = e.read(e.addr('gBattleMoves') + move * 12, 4)
             description = decode(e.read(e.r32(e.addr('gMoveDescriptionPointers') + (move - 1) * 4), 160))
-            out.append(f"    move {slot + 1}: {self.moves[move]} {TYPES[kind]} pp {me['pp'][slot]} "
+            out.append(f"    move {slot + 1}: {self.move_label(self.moves[move])} {TYPES[kind]} pp {me['pp'][slot]} "
                        f"power {power if power > 1 else '-'} accuracy {accuracy or '-'}  {description}")
         for i, m in enumerate(e.party()):
             status = e.r32(e.addr('gPlayerParty') + i * reclamation.MON_SIZE + 80)
@@ -767,7 +779,10 @@ class Play:
             return f'no {who} in the party: ' + ', '.join(names)
         known = [str(self.moves.get(v, v)) for v in mon['moves']]
         if len(known) == 4 and (not forget or forget.upper() not in known):
-            return f'{who} knows four moves ({", ".join(known)}): name the one to forget, as `teach {tm} {who} MOVE`'
+            return f'{who} knows four moves ({", ".join(map(self.move_label, known))}): name the one to forget, as `teach {tm} {who} MOVE`'
+        if len(known) == 4 and forget.upper() in self.hms:
+            reason = decode(e.read('gText_PokeSum_HmMovesCantBeForgotten', 80))
+            return f'error: {self.move_label(forget.upper())}: {reason} Choose another move or visit the Move Deleter.'
         self.start_menu(STARTMENU_BAG)
         if not self.wait_cb2('CB2_BagMenuRun'):
             return 'the bag did not open (look at a shot)'
@@ -796,6 +811,8 @@ class Play:
         before = [m['moves'] for m in e.party()]
         r = self.pick(who)
         out = [r]
+        # The party menu expands its rejection into gStringVar4 before closing.
+        message = self.field_text()
         for _ in range(80):                     # "Booted up a TM", "Teach X to Y?", the forget question
             e.raw('frames 15')
             cb = e.r32(e.addr('gMain') + MAIN_CALLBACK2) | 1
@@ -822,9 +839,10 @@ class Play:
         changed = [i for i in range(len(after)) if after[i] != before[i]]
         if changed:
             m = e.party()[changed[0]]
-            out.append(f"-> {self.species.get(m['species'])} now knows " + ', '.join(str(self.moves.get(v, v)) for v in m['moves']))
+            out.append(f"-> {self.species.get(m['species'])} now knows " + ', '.join(self.move_label(self.moves[v]) for v in m['moves']))
         else:
-            out.append('-> no move changed (it cannot learn it, or teaching was cancelled)')
+            reason = message if 'not compatible' in message or 'already knows' in message else 'Check the game screen.'
+            out.append(f'error: no move changed. {reason}')
         return '\n'.join(out)
 
     def use(self, name, target=None, move=None):
@@ -1042,6 +1060,8 @@ class Play:
         pocket, idx = self.find_item(name)
         took = ''
         if pocket is None:
+            if name.endswith('_BERRY') and self.bag_count(name):
+                return f'error: hold cannot open the Berry Pouch. Use Bag → Key Items → Berry Pouch → {name} → Give.'
             holders = [m for m in e.party() if self.items.get(m['item']) == name]
             if not holders:
                 return f'no {name} in the bag (`bag` lists it)'
@@ -1347,6 +1367,11 @@ class Play:
             if not a:                               # a name of its own, so no viewer shows an older picture
                 import time
                 line = 'shot ' + os.path.join(self.emu.shot_dir, f'{self.label}-{time.time_ns() // 1000000}.png')
+        if c == 'state':
+            state = reclamation.game_state(self.emu)
+            for mon in state['party']:
+                mon['moves'] = [self.move_label(name) for name in mon['moves']]
+            return reclamation.format_state(state)
         if c == 'look':
             return self.look()
         if c == 'map':
