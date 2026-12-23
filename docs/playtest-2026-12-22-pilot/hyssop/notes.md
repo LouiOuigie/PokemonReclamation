@@ -108,3 +108,9 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 218-223m: LOSS 3 to MORTY. Beat Haunter, Stantler, Misdreavus; saw his 4th, GENGAR L29, for the first time; fell with it at about half health or less earlier. Hypnosis/confusion, Morty healing, Dream Eater (inferred) decided it.
 - 223m: STOPPED (three losses to the same opponent). Healed, standing in Ecruteak Pokemon Center. Pidgeotto30, Bayleef23, Geodude24, Poliwag9, Togepi5. No save, no reset.
 - Next idea: something with a Bite/Dark or Normal-immune answer, a few levels on Pidgeotto/Bayleef, carry Awakenings and use them when asleep vs Gengar, X Attack on Pidgeotto.
+
+## Part 9
+- 223m: Start in Ecruteak Center. Read the FAQ (route after Ecruteak: Surf from Dance Theater). Plan: new area west (Route 38) for prize money and XP, a Dark-move counter (Snubbull from memory of Gen 2/3), Geodude to Graveler at 25.
+- 225m: Found Route 38 through the gatehouse (sign). Trainers there are L25-29 and pay well (648, 2088): fun. Exp. Share moved to Geodude.
+- 229m: Grass gave only Raticate/Magnemite L26.
+- 231m: LOSS to a Route 38 trainer with Mr. Mime L29 (went in hurt, used my only Revive: greedy). Woke in Ecruteak Center.

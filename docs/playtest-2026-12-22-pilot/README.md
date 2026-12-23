@@ -231,6 +231,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Mahogany's hideout and Pryce, blind with the FAQ at hand: `tansy` won its seventh badge without a loss** (sixth part, 36 min, clock 158 -> 194; 9:51 on the game's clock since Route 34; ROM of `5c9d96c64`). Typhlosion 50, Gyarados 42, Ampharos 34, Kingler 31, Pidgeotto 26.
+  - **The FAQ's way to the boss's door "worked at once"**, after 3 min among the walls. The player before it had stopped there.
+  - Best scenes: Lance stepping in; the Electrode that blew up everyone but Krabby, whose Mud Shot finished them; Krabby evolving on the way out; Lance's "you'll bring them home" about the stolen team; the radio takeover, "very clear new goal".
+  - Dull: about 6 min to walk out after the story was over, with the floor traps still on and floors that look alike. It wishes that Lance led the way out, or that the traps stopped.
+  - Pryce: Dewgong 42 beat Ampharos, Typhlosion beat all five. About 2 min to come to a stop beside him on the ice. `tansy/end-6/`. A fresh player goes on to the Radio Tower.
 - **From New Game, the road to Johto now asks for 45 catches: `river` found Lostelle, then stopped by choice** (16th part, 7 min, clock 224 -> 231; 19:56 on the game's clock from New Game; from the screen alone, with a hint about the forest). It owns 15 species and has seen 124; Oak wants 60 for the National Pokedex and 80 for Johto. "I'm curious about Johto, but not enough to fill a Pokedex for it."
   - It heard no number in the game; it knew 60 and 80 only from the FAQ. Oak's lab gave a rating and an old line about the aide with FLASH.
   - It skipped through some of the thanks and Bill's words, so it may have missed a pointer. It wishes that Oak or Celio named the numbers and showed how far along it is, or that the numbers were lower.
