@@ -51,6 +51,16 @@ return function(mod, ctx)
     return (get(script, "VAR_MASTERS_LEAGUE") == 2 and kantoLevel(script.trainerBattleOpponentA) ~= 0) and 1 or 0
   end)
 
+  -- The explaining itself is in data/scripts/trainer_battle.inc, which the
+  -- engine inlines: its hook is where the first powered-up trainer says it.
+  mod.hooks:wrap("trainer.intro_lead", function(nextFn, trainerId)
+    if ctx.var("VAR_MASTERS_LEAGUE") == 2 and kantoLevel(trainerId) ~= 0 then
+      ctx.setVar("VAR_MASTERS_LEAGUE", 3)
+      return assert(Space.vm:getText("Text_KantoHasBeenTraining"), "no Text_KantoHasBeenTraining")
+    end
+    return nextFn(trainerId)
+  end)
+
   ctx.special("CountBeatenMastersLeaders", function()
     local n = 0
     for _, id in ipairs(LEADERS) do if beaten(id) then n = n + 1 end end
@@ -75,4 +85,51 @@ return function(mod, ctx)
   end)
 
   ctx.exports.kantoLevel = kantoLevel
+
+  ---------------------------------------------------------------- Kanto's League, GOLD Champion
+
+  local Natives = require("src.core.game3.scripting.natives")
+  local HallOfFame = require("src.ui.game3.hall_of_fame")
+  local Field = require("src.core.game3.field")
+  local gold = C.trainers.TRAINER_CHAMPION_GOLD
+
+  local function endsAtPlateau()
+    return not ctx.flag("FLAG_TEMP_6") and ctx.var("VAR_MASTERS_LEAGUE") >= 2
+  end
+
+  -- CONTINUE starts in front of the Plateau's door, not in Pallet Town.
+  local enterState = Natives.enterHallOfFameState
+  function Natives.enterHallOfFameState(session, setFlag)
+    enterState(session, setFlag)
+    if endsAtPlateau() then
+      session.continueGameWarp = { map = "FR_INDIGO_PLATEAU_EXTERIOR", x = 11, y = 7 }
+    end
+  end
+
+  -- No credits: the player comes to in the Plateau's Pokemon Center.
+  local rollCredits = HallOfFame.setWarpsToRollCredits
+  function HallOfFame.setWarpsToRollCredits()
+    if not endsAtPlateau() then return rollCredits() end
+    local Map = require("src.core.game3.map")
+    local Fade = require("src.ui.game3.fade")
+    Map.load(nil, ctx.game(), "FR_INDIGO_PLATEAU_POKEMON_CENTER_1F", { x = 4, y = 4, facing = "down" })
+    if Player.setVisible then Player.setVisible(true) end
+    Fade.begin(Fade.MODE.FROM_BLACK, 1, function() end)
+    return true
+  end
+
+  -- EventScript_ResetEliteFour clears GOLD the Champion too.
+  local resetEliteFour = Field.resetEliteFour
+  function Field.resetEliteFour()
+    resetEliteFour()
+    if Space.store then Flags.setTrainerDefeated(Space.store, gold, false) end
+  end
+
+  -- battle_message.c: only a Champion with FireRed's rival portrait takes the rival's name.
+  local info = Trainers.info
+  function Trainers.info(trainerId, opts)
+    local out = info(trainerId, opts)
+    if out and tonumber(trainerId) == gold then out.name = Trainers.get(gold).name end
+    return out
+  end
 end

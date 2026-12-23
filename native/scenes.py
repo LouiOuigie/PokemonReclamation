@@ -67,4 +67,13 @@ SCENES = [
     dict(name='side-scene', what='A side scene in Celadon (docs/surprise-spoilers.md)', driver='scene_side',
          start='scenario magnettrain', status='passes',
          notes='a loss and a win'),
+    dict(name='whirlpool', what='WHIRLPOOL on Route 41, from the party menu and by A', driver='scene_whirlpool',
+         start='scenario whirlislands', status='passes', notes='both refusals, NO, surfing through'),
+    dict(name='masters-gyms', what="The Masters League: Gold's visit, the summit, Kanto's Leaders with Hoenn's before them",
+         driver='scene_masters', start='scenario masters', status='passes',
+         notes='five Leaders, Flannery, Wattson and Wallace are not battled; Brock is fought through with HP kept up, the others shortened'),
+    dict(name='masters-league', what="Kanto's Elite Four, Champion Gold, the Hall of Fame", driver='scene_masters_league',
+         start='scenario masterselite', status='passes', notes='all five battles shortened; CONTINUE'),
+    dict(name='leaf', what='Leaf in Mt. Moon and the Dark Cave', driver='scene_leaf',
+         start='scenario masters, VAR_MASTERS_LEAGUE set to 2', status='passes', notes='NO, a loss, a win, the gifts'),
 ]

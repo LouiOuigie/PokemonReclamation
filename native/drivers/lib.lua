@@ -691,5 +691,109 @@ return function(game, name)
     return L.lines(), pages
   end
 
+  ---------------------------------------------------------------- against the ROM hack's source
+  local function sourceFile(path)
+    local f = assert(io.open(os.getenv("TBD_ROOT") .. "/game/" .. path), path)
+    local s = f:read("*a")
+    f:close()
+    return s
+  end
+  -- A trainer as game/src/data has them: party, their class's money value, a double battle or not.
+  function L.sourceTeam(name)
+    local C = L.tbd().ctx.C
+    local trainersH, partiesH = sourceFile("src/data/trainers.h"), sourceFile("src/data/trainer_parties.h")
+    local from = assert(trainersH:find("[" .. name .. "] =", 1, true), name)
+    local block = trainersH:sub(from, assert(trainersH:find("\n    },", from)))
+    local partyName = assert(block:match("%.party = [%u_]+%((sParty_%w+)%)"), name .. " party")
+    local start = assert(partiesH:find(partyName .. "[] =", 1, true), partyName)
+    local party = partiesH:sub(start, assert(partiesH:find("\n};", start)))
+    local mons = {}
+    for body in party:gmatch("\n    (%b{})") do
+      local mon = { iv = tonumber(body:match("%.iv = (%d+)")), level = tonumber(body:match("%.lvl = (%d+)")),
+        species = body:match("%.species = (SPECIES_[%w_]+)"), item = body:match("%.heldItem = (ITEM_[%w_]+)") }
+      local moves = body:match("%.moves = (%b{})")
+      if moves then
+        mon.moves = {}
+        for m in moves:gmatch("MOVE_[%w_]+") do mon.moves[#mon.moves + 1] = C.moves[m] end
+      end
+      mons[#mons + 1] = mon
+    end
+    local class = assert(block:match("%.trainerClass = (TRAINER_CLASS_[%w_]+)"))
+    local value = tonumber(sourceFile("src/battle_main.c"):match("{" .. class .. ",%s*(%d+)}")) or 5
+    return mons, value, block:find(".doubleBattle = TRUE", 1, true) ~= nil
+  end
+
+  -- The team in the battle against what the source says it should be (IVs, the Masters
+  -- League's EVs, moves, held item, level, and the HP that follows). `powered`: the grown-up
+  -- species of an ordinary Kanto trainer. Returns the prize the ROM hack pays.
+  function L.checkTeam(name, powered, tag)
+    local C = L.tbd().ctx.C
+    local Pokemon = require("src.core.game3.pokemon")
+    local mons, value, double = L.sourceTeam(name)
+    local fullEv = assert(sourceFile("src/masters_league.c"):match("sFullEvTrainers%[%] = (%b{})"), "sFullEvTrainers")
+    local foes = require("src.core.game3.battle").getState().foeParty
+    local wrong = {}
+    local function fact(ok, what) if not ok then wrong[#wrong + 1] = what end end
+    fact(#foes == #mons, ("%d Pokemon, not %d"):format(#foes, #mons))
+    local top, level = 0, tonumber(sourceFile("src/data/masters_league_levels.h"):match("%[" .. name .. "%] = (%d+)"))
+    for _, m in ipairs(mons) do top = math.max(top, m.level) end
+    local last
+    for i, m in ipairs(mons) do
+      local foe = foes[i]
+      if not foe then break end
+      local species = C.species[powered and powered[i] or m.species]
+      local lvl = powered and (level - math.min(top - m.level, 3)) or m.level
+      local iv = powered and 10 or math.floor(m.iv * 31 / 255)
+      local ev = fullEv:find(name .. ",", 1, true) and 85 or 0
+      local at = "#" .. i .. " " .. tostring(Pokemon.name(foe.species))
+      last = lvl
+      fact(foe.species == species, at .. " is not species " .. tostring(powered and powered[i] or m.species))
+      fact(foe.level == lvl, at .. " level " .. tostring(foe.level) .. " not " .. lvl)
+      for _, k in ipairs({ "hp", "atk", "def", "spe", "spa", "spd" }) do
+        fact(foe.ivs[k] == iv, at .. " IV " .. k .. " " .. tostring(foe.ivs[k]) .. " not " .. iv)
+        fact((foe.evs and foe.evs[k] or 0) == ev, at .. " EV " .. k .. " " .. tostring(foe.evs and foe.evs[k]) .. " not " .. ev)
+      end
+      local function ids(list)
+        local out = {}
+        for _, mv in ipairs(list) do
+          local id = tonumber(type(mv) == "table" and mv.id or mv) or 0
+          if id ~= 0 then out[#out + 1] = id end
+        end
+        return table.concat(out, ",")
+      end
+      local moves = (not powered) and m.moves or (Pokemon.movesAtLevel(species, lvl))
+      fact(ids(foe.moves) == ids(moves), at .. " moves " .. ids(foe.moves) .. " not " .. ids(moves))
+      local item = tonumber(foe.item or foe.heldItem) or 0
+      local wantItem = (not powered) and m.item and C.items[m.item] or 0
+      if item ~= wantItem then L.note(("%s item=%s heldItem=%s"):format(at, tostring(foe.item), tostring(foe.heldItem))) end
+      fact(item == wantItem, at .. " holds " .. item .. " not " .. wantItem)
+      local base = Pokemon.stats(foe.species)
+      local hp = math.floor((2 * base.hp + iv + math.floor(ev / 4)) * lvl / 100) + lvl + 10
+      fact(foe.maxHp == hp, at .. " max HP " .. tostring(foe.maxHp) .. " not " .. hp)
+    end
+    L.check(#wrong == 0, tag .. ": " .. name .. "'s team as in game/src/data" .. (#wrong > 0 and ": " .. table.concat(wrong, "; ") or ""))
+    return 4 * (last or 0) * value * (double and 2 or 1)
+  end
+
+  -- The first line of each page of a text in the ROM hack's source (pages with another
+  -- placeholder than {PLAYER} are left out).
+  function L.sourcePages(file, label)
+    local s = sourceFile(file)
+    local from = assert(s:find("\n" .. label .. "::", 1, true), label)
+    local text = ""
+    for line in s:sub(from + 1):gmatch("[^\n]*") do
+      local part = line:match('^%s*%.string%s+"(.*)"%s*$')
+      if part then text = text .. part; if part:sub(-1) == "$" then break end end
+    end
+    local out = {}
+    text = text:gsub("%$$", ""):gsub("\\p", "\1")
+    for page in text:gmatch("[^\1]+") do
+      local first = page:match("^(.-)\\[nl]") or page
+      first = first:gsub("{PLAYER}", L.session().name)
+      if not first:find("{", 1, true) then out[#out + 1] = first end
+    end
+    return out
+  end
+
   return L
 end
