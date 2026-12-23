@@ -157,6 +157,23 @@ You don't need WATERFALL to leave. The ladder at the bottom leads back out throu
 
 </details>
 
+### I'm stuck in the Tin Tower.
+
+You can leap a gap only from the side with the **golden edge**, so many paths go one way. If you get stuck, take a ladder back down and come up again. You can always get back to the door.
+
+<details>
+<summary>Show me the way up</summary>
+
+- **2F:** go down to the ladder at the bottom.
+- **3F:** go right and up, then left across the middle to the west side. Go up, but not to the topmost row, which only leads back west. Leap right along the row **just below it** to the ladder in the top right.
+- **4F:** take the ladder in the **top left**. From where you arrive, go down and leap left twice, then leap down. Go round the pillar to its left side and leap left twice more. The other two ladders up lead to dead ends.
+- **5F:** go up and leap right twice along the top row, then leap down. Leap left twice, then keep leaping down the west side. At the bottom, leap right twice and down once to the ladder.
+- **6F:** there is only one path. Follow it round to the ladder.
+- **7F:** go up, walk round the blue panel there without stepping on it, and leap right along the lower of the two rows. Leap down the east side, then go left to the blue panel at the bottom.
+- **8F and 9F:** each blue panel takes you between these two floors. Follow the only path from each to the next panel, until you come to a ladder on 9F. It leads to the roof.
+
+</details>
+
 ### I'm lost in the Ice Path.
 
 On ice you slide until something stops you, so look for the rock that will stop you where you want to go. Look for ladders, not doors. Below the first floor you need **STRENGTH**.
