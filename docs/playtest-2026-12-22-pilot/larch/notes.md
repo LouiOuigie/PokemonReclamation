@@ -35,3 +35,10 @@ How it felt: the battle was the good part. BLAZE coming out last, by name, lande
 ### Which six, and why
 BLAZE, LAPRAS, SNORLAX, DRAGONITE (the old team, after what just happened), TYPHLOSION (carried JOHTO), AMPHAROS (won the LAPRAS matchup).
 Left out: JOLTEON (AMPHAROS covers Electric) and NIDOKING, plus GYARADOS, PILOSWINE, SUDOWOODO, NOCTOWL. May change if I need a field move.
+
+### Part 2 log
+(Written at the pause, not move by move.)
+- Looked for the exit: warp pads from the start floor lead to the ELECTRODE rooms and back; office left column links to the same rooms. No stairs seen.
+- Walked the start floor and office floor again. A paper on a wall to the right of the start area: could not reach it.
+- Checked Key Items: BERRY POUCH, TM CASE, BICYCLE. No ESCAPE ROPE.
+- Paused at 14 min: out of ideas for the way out. Game not saved, menus closed.

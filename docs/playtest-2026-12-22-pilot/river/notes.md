@@ -28,3 +28,5 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 29m: Route 4 man: the tunnel leads to CERULEAN. Healed and saved at the Center outside. Entered Mt. Moon.
 30m: In Mt. Moon I head north-west for the ladder FROM MEMORY of FireRed, not from a clue here.
 33m: Wartortle Lv19 (Bite replaced Bubble). Wandered 1F a while, then ladder down; beat a Team Rocket man. Hesitated: no signposting to the ladder.
+36-38m: The lower floor I reached looked like a dead end (Rocket man, one item). Back on 1F I saw a second ladder to the west but rocks/columns blocked every approach I tried (east, south, west corridor).
+39m: Out of ideas -> saved in Mt. Moon and paused. Wartortle Lv19, Spearow Lv6. No losses.
