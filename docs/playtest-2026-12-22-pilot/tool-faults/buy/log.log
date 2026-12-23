@@ -1,0 +1,35 @@
+build 6d1c11cab
+$ play.py SESSION buy FULL_RESTORE 1 (from the saved state)
+> buy FULL_RESTORE 1
+  bought FULL_RESTORE x1: spent 3000, money now 14488
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+$ play.py SESSION buy REVIVE 1 (from the saved state)
+> buy REVIVE 1
+  bought REVIVE x1: spent 1500, money now 15988
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+$ play.py SESSION press A|frames 60|text 60|shot (from the saved state)
+> press A
+  frame=470244
+> frames 60
+  frame=470304
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/fault-buy/shots/fault-buy-1797990783642.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+$ play.py SESSION press A|frames 60|text 60|buy FULL_RESTORE 1 (from the saved state)
+> buy FULL_RESTORE 1
+  error: shop cursor did not reach FULL_RESTORE, purchase cancelled
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+$ play.py SESSION press A|frames 60|text 60|press A|frames 200|buy FULL_RESTORE 1 (from the saved state)
+> buy FULL_RESTORE 1
+  error: shop cursor did not reach FULL_RESTORE, purchase cancelled
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+$ play.py SESSION press A|frames 60|text 60|press B|frames 60|buy FULL_RESTORE 1 (from the saved state)
+  frame=470520
+> buy FULL_RESTORE 1
+  bought FULL_RESTORE x1: spent 3000, money now 14488
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]

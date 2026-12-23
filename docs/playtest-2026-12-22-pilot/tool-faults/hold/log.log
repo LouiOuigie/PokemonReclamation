@@ -1,0 +1,14 @@
+build 6d1c11cab
+$ play.py SESSION bag
+> bag
+  ITEMS: AWAKENING x1
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x9
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM02 x1, TM13 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+$ play.py SESSION hold ORAN_BERRY AMPHAROS
+> hold ORAN_BERRY AMPHAROS
+  no ORAN_BERRY in the bag (`bag` lists it)
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]

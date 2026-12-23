@@ -4836,3 +4836,498 @@ $ auto 2 | b
     last text: RIVAL GARY is about to use BULBASAUR. / Will RIVER change POKéMON?
 [CeruleanCity (22,6) facing UP; battle]
 
+### 2026-12-23T01:52:37Z took 1.04s
+$ press A | frames 200 | press B | frames 400 | auto 3 | b
+> press A
+  frame=634305
+> frames 200
+  frame=634505
+> press B
+  frame=634521
+> frames 400
+  frame=634921
+> auto 3
+  RIVAL GARY is about to use BULBASAUR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: PIDGEOTTO lv17 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use BULBASAUR. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:39Z took 0.44s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797990759426.png
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:42Z took 0.98s
+$ press B | frames 500 | b
+> press B
+  frame=634939
+> frames 500
+  frame=635439
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: BULBASAUR lv18 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: What will WARTORTLE do?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:45Z took 1.94s
+$ auto 3 | b
+> auto 3
+  WARTORTLE used BITE!
+  Foe BULBASAUR used SLEEP POWDER!
+  Foe BULBASAUR’s attack missed!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 58/64 , foe: BULBASAUR lv18 HP bar 28/48 
+  WARTORTLE used BITE!
+  Foe BULBASAUR flinched!
+  -> menu; you WARTORTLE 58/64 , foe: BULBASAUR lv18 HP bar 8/48 
+  WARTORTLE used BITE!
+  Foe BULBASAUR fainted! /
+  WARTORTLE gained 246 EXP. Points! /
+  RIVAL GARY is about to use ABRA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: BULBASAUR lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use ABRA. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:48Z took 0.95s
+$ press B | frames 500 | auto 3 | b
+> press B
+  frame=636973
+> frames 500
+  frame=637473
+> auto 3
+  RIVAL GARY is about to use ABRA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: BULBASAUR lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use ABRA. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:50Z took 0.90s
+$ press B | frames 500 | b
+> press B
+  frame=637489
+> frames 500
+  frame=637989
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: BULBASAUR lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use ABRA. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:52Z took 1.21s
+$ press A | frames 200 | press B | frames 500 | b
+> press A
+  frame=638005
+> frames 200
+  frame=638205
+> press B
+  frame=638221
+> frames 500
+  frame=638721
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: ABRA lv16 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 22 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: What will WARTORTLE do?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:55Z took 1.50s
+$ auto 3 | b
+> auto 3
+  Foe ABRA used TELEPORT!
+  But it failed!
+  WARTORTLE used BITE!
+  It’s super effective!
+  Foe ABRA fainted! /
+  WARTORTLE gained 249 EXP. Points! /
+  RIVAL GARY is about to use RATTATA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: ABRA lv16 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use RATTATA. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:52:58Z took 1.22s
+$ press A | frames 200 | press B | frames 500 | auto 3 | b
+> press A
+  frame=639665
+> frames 200
+  frame=639865
+> press B
+  frame=639881
+> frames 500
+  frame=640381
+> auto 3
+  RIVAL GARY is about to use RATTATA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: ABRA lv16 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: RIVAL GARY is about to use RATTATA. / Will RIVER change POKéMON?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:53:00Z took 1.22s
+$ press B | frames 500 | b
+> press B
+  frame=640397
+> frames 500
+  frame=640897
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: RATTATA lv15 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: What will WARTORTLE do?
+[CeruleanCity (22,6) facing UP; battle]
+
+### 2026-12-23T01:53:04Z took 2.59s
+$ auto 2 | text 60 | look
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe RATTATA fainted! /
+  WARTORTLE gained 183 EXP. Points! /
+  Player defeated RIVAL GARY! /
+  Hey! Take it easy! You won already!
+  RIVER got ¥288 for winning! /
+  -> battle over; a script is running (use text): GARY: Hey, guess what? / I went to BILL’s and got him to show me his rare POKéMON. / That added a lot of pages to my POKéDEX! / After all, BILL’s worl
+> text 60
+  "GARY: Hey, guess what? / I went to BILL’s and got him to show me his rare POKéMON. / That added a lot of pages to my POKéDEX! / After all, BILL’s world famous as a POKéMANIAC. / He invented the POKéMON Storage System on PC, too. / Since you’re using his system, you should go thank him. / Well, I better get rolling! Smell ya later!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  CeruleanCity (22,6) facing UP; script or conversation running (use text)
+         1         2         3      
+       89012345678901234567890123456
+    -1 ++++    +++++ +++ +++ +++++++
+     0 ########~~~~~#...#...#~~~~~~~
+     1 ########~~~~~#...#vvv#~~~~~~~
+     2 ~~~~~~~~~~~~~#...#...#~~~~~~~
+     3 ~~~~~~~~~~~~~#...#...#~~~~~~~
+     4 ~~~~~~~~~~~~~#...#...########
+     5 ##############N..#...#.......
+     6 .............#@..#...#...N...
+     7 ..........S..#...#...#.......
+     8 #.D.##########.......#.D.##..
+     9 ##############......#######..
+    10 ##############......#######..
+    11 ##D######D####......##D####..
+    12 ......................N...#..
+    13 ..........................#..
+    14 ..........................#..
+    15 .....#######..............#..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (30, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (26, 31) SLOWBRO
+    (27, 31) LASS
+    (34, 22) YOUNGSTER
+    (22, 5) BLUE
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+  text: GARY: Hey, guess what? / I went to BILL’s and got him to show me his rare POKéMON. / That added a lot of pages to my POKéDEX! / After all, BILL’s world famous as a POKéMANIAC. / He invented the POKéMON Storage System on PC, too. / Since you’re using his system, you should go thank him. / Well, I better get rolling! Smell ya later!
+[CeruleanCity (22,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T01:53:08Z took 3.13s
+$ press A | frames 300 | text 60 | look
+> press A
+  frame=642889
+> frames 300
+  frame=643189
+> text 60
+  "GARY: Hey, guess what? / I went to BILL’s and got him to show me his rare POKéMON. / That added a lot of pages to my POKéDEX! / After all, BILL’s world famous as a POKéMANIAC. / He invented the POKéMON Storage System on PC, too. / Since you’re using his system, you should go thank him. / Well, I better get rolling! Smell ya later!"
+  "Oh, yeah, right. / I feel sorry for you. No, really. You’re always plodding behind me. / So here, I’ll give you a little present as a favor."
+  "Obtained the FAME CHECKER!"
+  "RIVER put the FAME CHECKER in the KEY ITEMS POCKET."
+  "A chatty gossip like you… That thing’s perfect. / I don’t need it because I don’t give a hoot about others. / All right, this time I really am gone. Smell ya!"
+  -> free to move
+> look
+  CeruleanCity (22,6) facing DOWN; free to move
+         1         2         3      
+       89012345678901234567890123456
+    -1 ++++    +++++ +++ +++ +++++++
+     0 ########~~~~~#...#...#~~~~~~~
+     1 ########~~~~~#...#vvv#~~~~~~~
+     2 ~~~~~~~~~~~~~#...#...#~~~~~~~
+     3 ~~~~~~~~~~~~~#...#...#~~~~~~~
+     4 ~~~~~~~~~~~~~#...#...########
+     5 ##############...#...#.......
+     6 .............#@..#...#...N...
+     7 ..........S..#...#...#.......
+     8 #.D.##########.......#.D.##..
+     9 ##############......#######..
+    10 ##############......#######..
+    11 ##D######D####......##D####..
+    12 ......................N...#..
+    13 ..........................#..
+    14 ..........................#..
+    15 .....#######..............#..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (30, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (26, 31) SLOWBRO
+    (27, 31) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (22,6) facing DOWN; free to move]
+
+### 2026-12-23T01:53:11Z took 0.69s
+$ travel 23 0 | walk UP 1 | frames 60 | map
+> travel 23 0
+  at (23,0)
+> walk UP 1
+  went through a warp to Route24 (11,39)
+> frames 60
+  frame=645414
+> map
+  Route24 (11,39) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +######################## 
+     1 +######################## 
+     2 +######################## 
+     3 +####.........>...<......+
+     4 +####.......N.>...<.S....+
+     5 +####.........>...<......+
+     6 +###vvvv..vvvv#...#vvvvvv 
+     7 +###.....................+
+     8 +###.....................+
+     9 +###.....................+
+    10 +###..........########### 
+    11 +###..........#..........+
+    12 +###..........#...####### 
+    13 +###..........#...####### 
+    14 +###..........#...####### 
+    15 +###.........N#...####### 
+    16 +###...~~~#...#...####### 
+    17 +###...~~~#...#...####### 
+    18 +###...~~~#...#...####### 
+    19 +###,,,~~~#...#...####### 
+    20 +###,,,~~~#...#...#######+
+    21 +###,,N~~~#...#...#######+
+    22 +###,,,~~~#N..#...#######+
+    23 +###,,,~~~#...#...#######+
+    24 +###,,,~~~#...#...#######+
+    25 +###,,,~~~#..N#...#######+
+    26 +###,,,~~~#...#...#######+
+    27 +###,,,~~~#...#...#~~~~~~+
+    28 +###,,,~~~#N..#...#~~~~~~+
+    29 +###,,,~~~#...#...#~~~~~~+
+    30 +###,,,~~~#...#...#~~~~~~+
+    31 +###,,,~~~#..N#...#~~~~~~+
+    32 +####~~~~~#...#...#~~~~~~+
+    33 +####~~~~~#...#...#~~~~~~+
+    34 +####~~~~~#...#...#~~~~~~+
+    35 +####~~~~~#...#...#~~~~~~+
+    36 +####~~~~~#...#...#~~~~~~+
+    37 +####~~~~~#...#...#~~~~~~+
+    38 +####~~~~~#...#...#~~~~~~+
+    39 +####~~~~~#.@.#...#~~~~~~+
+    40      +++++ +++ +++ +++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 15) MAN
+    (21, 46) CAMPER TRAINER sight 2
+    (10, 22) LASS TRAINER sight 2
+    (12, 25) YOUNGSTER TRAINER sight 2
+    (10, 28) LASS TRAINER sight 2
+    (12, 31) BUG_CATCHER TRAINER sight 2
+    (5, 21) CAMPER TRAINER sight 5
+    (11, 4) ITEM_BALL
+  signs/hidden: (19,4)
+  connections: down->CERULEAN_CITY; right->ROUTE25
+[Route24 (11,39) facing UP; free to move]
+
+### 2026-12-23T01:53:14Z took 1.30s
+$ travel 11 15 | text 60 | look
+> travel 11 15
+  stopped at (11, 31): a script or conversation started (use text): People call this the NUGGET BRIDGE! / Beat us five TRAINERS and win a fabulous prize! / Think you got what it takes?
+> text 60
+  "People call this the NUGGET BRIDGE! / Beat us five TRAINERS and win a fabulous prize! / Think you got what it takes?"
+  -> a menu or scene opened (look at a shot)
+> look
+  Route24 (11,31) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2    
+        0123456789012345678901234
+    22 +###,,,~~~#N..#...#######+
+    23 +###,,,~~~#...#...#######+
+    24 +###,,,~~~#...#...#######+
+    25 +###,,,~~~#..N#...#######+
+    26 +###,,,~~~#...#...#######+
+    27 +###,,,~~~#...#...#~~~~~~+
+    28 +###,,,~~~#N..#...#~~~~~~+
+    29 +###,,,~~~#...#...#~~~~~~+
+    30 +###,,,~~~#...#...#~~~~~~+
+    31 +###,,,~~~#.@N#...#~~~~~~+
+    32 +####~~~~~#...#...#~~~~~~+
+    33 +####~~~~~#...#...#~~~~~~+
+    34 +####~~~~~#...#...#~~~~~~+
+    35 +####~~~~~#...#...#~~~~~~+
+    36 +####~~~~~#...#...#~~~~~~+
+    37 +####~~~~~#...#...#~~~~~~+
+    38 +####~~~~~#...#...#~~~~~~+
+    39 +####~~~~~#...#...#~~~~~~+
+    40      +++++ +++ +++ +++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 15) MAN
+    (12, 19) CAMPER TRAINER sight 2
+    (10, 22) LASS TRAINER sight 2
+    (12, 25) YOUNGSTER TRAINER sight 2
+    (10, 28) LASS TRAINER sight 2
+    (12, 31) BUG_CATCHER TRAINER sight 2
+    (5, 21) CAMPER TRAINER sight 5
+    (11, 4) ITEM_BALL
+  signs/hidden: (19,4)
+  connections: down->CERULEAN_CITY; right->ROUTE25
+  text: People call this the NUGGET BRIDGE! / Beat us five TRAINERS and win a fabulous prize! / Think you got what it takes?
+[Route24 (11,31) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T01:53:19Z took 1.36s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 647003
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: CATERPIE lv10 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: What will WARTORTLE do?
+[Route24 (11,31) facing UP; battle]
+
+### 2026-12-23T01:53:21Z took 0.97s
+$ auto 1 | b
+> auto 1
+  WARTORTLE used TACKLE!
+  Foe CATERPIE fainted! /
+  WARTORTLE gained 112 EXP. Points! /
+  BUG CATCHER CALE is about to use WEEDLE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: CATERPIE lv10 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: BUG CATCHER CALE is about to use WEEDLE. / Will RIVER change POKéMON?
+[Route24 (11,31) facing UP; battle]
+
+### 2026-12-23T01:53:24Z took 1.40s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | b
+> press A
+  frame=647597
+> frames 200
+  frame=647797
+> press B
+  frame=647813
+> frames 500
+  frame=648313
+> press B
+  frame=648329
+> frames 300
+  frame=648629
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: WEEDLE lv10 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: WEEDLE♂
+[Route24 (11,31) facing UP; battle]
+

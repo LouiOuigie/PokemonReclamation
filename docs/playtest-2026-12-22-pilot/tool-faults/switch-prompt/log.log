@@ -1,0 +1,49 @@
+build b429df5f4
+$ play.py SESSION b
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv64 hp 48/207 PAR
+    foe: DROWZEE lv32 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv64 48/207 PAR
+    party 2: AMPHAROS lv61 138/212 
+    party 3: GYARADOS lv60 0/215 FNT
+    party 4: PILOSWINE lv59 0/217 FNT
+    party 5: SUDOWOODO lv58 89/179 
+    party 6: NOCTOWL lv57 210/210 
+    last text: TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+[TeamRocketBase_B1F (6,2) facing LEFT; battle]
+$ play.py SESSION auto 1
+> auto 1
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[TeamRocketBase_B1F (6,2) facing LEFT; battle]
+$ play.py SESSION press B
+> press B
+  frame=139999
+[TeamRocketBase_B1F (6,2) facing LEFT; battle]
+$ play.py SESSION b
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv64 hp 48/207 PAR
+    foe: DROWZEE lv32 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 3: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv64 48/207 PAR
+    party 2: AMPHAROS lv61 138/212 
+    party 3: GYARADOS lv60 0/215 FNT
+    party 4: PILOSWINE lv59 0/217 FNT
+    party 5: SUDOWOODO lv58 89/179 
+    party 6: NOCTOWL lv57 210/210 
+    last text: TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+[TeamRocketBase_B1F (6,2) facing LEFT; battle]
+$ play.py SESSION auto 1
+> auto 1
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[TeamRocketBase_B1F (6,2) facing LEFT; battle]
