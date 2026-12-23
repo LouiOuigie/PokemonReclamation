@@ -229,3 +229,11 @@
 - Route back: fly New Bark, surf east, Tohjo Falls (Waterfall at (8,12) facing up), Route 27, Route 26, gate, Victory Road (~1 min of clock). Heal house Route 26 (15,57): face the woman before pressing A.
 
 (Supervisor: the game was saved where it stood and moved to a newer build. Parts are numbered by the headings here; the next one is Part 13.)
+
+## Part 13
+- 230: sold spare TMs (not TM30) to Indigo clerk for 6000. Taught GYARADOS STRENGTH over Ice Beam (physical, Dragon Dance boosts it).
+- 232: CAUGHT URSARING lv50 in Victory Road (physical, for Will's Psychics); boxed PIDGEOT (BOX2). Surprise: TM30 Shadow Ball is NOT compatible with Ursaring (I relied on memory). Also HP UP item ball in VR (8,39) sold 4900.
+- 233-236: Route 34 VS Seeker on POKEFAN BRANDON (Y1600 each, ~8 rematches; pace row 37 for 100 steps). Bought 8 MAX POTION (10 total). A bit of VR training.
+- 239: saved, entered League (try 1 of 3 allowed). 241: BEAT WILL (Xatu uses Calm Mind too; Gyarados Strength and Ursaring Thrash did it). Used 2 revives at first, 2 Max Potions+.
+- 243: LOSS 1 (of 3) to DORI (2nd member, Grass/Poison: Victreebel55, Venomoth55, Vileplume57, Jumpluff56 (Giga Drain, Stun Spore), +1). Arrived with 2 alive and 0 revives. Gyarados DD x2 + Strength swept 3 of hers. Plan: Gyarados leads vs both, DD on the first foe.
+- 243-245: flew to Goldenrod (swapped Meganium<->Pidgeot at PC for Fly), 7 Brandon rematches, bought 7 REVIVE. 246: BEAT WILL again (DD x2 sweep, 1 Max Potion). 249: BEAT DORI (5th mon VENUSAUR58: Sleep Powder, Sludge Bomb, Full Restores; Jumpluff: Aurora Beam). No Max Potions left, 4 Revives.

@@ -118,3 +118,12 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 237-242m: BEAT MORTY (4th try overall, 1st this part). FOGBADGE. Pidgeotto32 did most of it; Gengar's Hypnosis/Dream Eater still nearly ran it out. Morty names no next goal.
 - Next idea (FAQ): Surf at the Dance Theater in Ecruteak, then west to Olivine.
 - 242-246m: HESITATION: looked for the Dance Theater (signs, NPCs, house doors) and did not find it. One NPC mentioned the LAKE OF RAGE. STOPPED (main goal done, stuck on the next one). Standing by the pond in north-east Ecruteak. Pidgeotto32, Bayleef23, Graveler26, Poliwag9, Togepi5; party healthy. No save, no reset.
+
+## Part 10
+- 246m: Start by the pond in Ecruteak. Friend's hint: Dance Theater is above the Pokemon Center, left of the MART. Goal (FAQ, Part 9): SURF, then west to Olivine. Stop at ~296m.
+- 247m: Found the Theater with the hint in ~1 min.
+- 248-251m: Beat 5 Kimono Girls (Flareon, Espeon, Umbreon, Vaporeon, Jolteon). Pidgeotto fainted to Umbreon. Good money (5000 each) and type puzzle: fun. Man gave HM03 SURF. Poliwag learned it.
+- 252-261m: HESITATION, BIG: Route 38 westward. Sign says Olivine-Ecruteak but the hedges/trees dead-end or loop back to the gatehouse; round bushes vs gaps unreadable. Wanted: clearer path or an NPC pointer. Opened FAQ.
+- 261m: Reached ROUTE 39 (path leaves south-west of the grass field, past the lower youngster). About 9 minutes lost.
+- 263m: OLIVINE. Silver outside a house by the Gym taunted me ("sick POKEMON"), no fight. Healed 264m. Next (FAQ): Lighthouse, then Surf to Cianwood, medicine, CHUCK.
+- 264-265m: RED FLAG, STOPPED. At the Lighthouse door GOLD called "DEBUG! Wait up!"; the box "Before you go in, let's see whose team is better!" never closes and no battle starts. Tried A, B, START, SELECT, DOWN, walk LEFT, waits up to ~30s; water still animates. Last screenshot .reclamation/emu/hyssop/hyssop-1809481.png. No reset, no save. Party: Pidgeotto33, Bayleef24+, Graveler28, Poliwag9 (Surf), Togepi5.

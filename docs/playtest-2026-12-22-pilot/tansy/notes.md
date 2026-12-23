@@ -105,3 +105,7 @@ Known about this story: only the assignment text and Parts 1-6 above (seven badg
 - 194 min: taking over on Route 36 (limit 50 more min, ~244). Goal (from radio): Goldenrod Radio Tower.
 - 195-204 min: dull, long hesitation in Route 36's hedge maze. Opened faq.md (only says Goldenrod is south). Rock Smash man met. Went through a path into Route 35's east lane = dead end (no sign saying so). Real way: gatehouse west of Route 36 -> National Park -> Route 35.
 - 208 min: reached GOLDENROD. Next: heal, Radio Tower.
+- 209-214 min: healed. Hesitation: no visible Rocket grunts or tower pointer in town; signs found: Game Corner, Flower Shop, Underground, Dept Store. Trying west side. Would like a townsperson to say which building is the tower.
+- 214 min: man outside west tower: "RADIO TOWER's closed, TEAM ROCKET's running it". Inside 1F/2F grunts (L37-42); Typhlosion handles them. Exciting to finally be here.
+- 221 min: 5F fake Director (Weezing 45, Gyarados 46, Victreebel 44). Ampharos for Gyarados; Flame Wheel ran out of PP. Goal (from the impostor): real Director at far end of the UNDERGROUND. Next: heal, Underground.
+- 222-230 min: Radio Tower stairs fiddly. Healed, Underground, BASEMENT KEY opened the orange door. Beat rival SILVER (Sneasel 44, Golbat 45, Meganium 47, Magneton, Haunter 45, Kadabra); only Ampharos fainted. Great fight.

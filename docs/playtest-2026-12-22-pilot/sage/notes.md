@@ -15,3 +15,11 @@ Prior knowledge of this game's story: nothing (only the brief: Champion of Kanto
 - [18 min] HESITATED ~3 min in Cherrygrove: exit to Route 30 is a narrow 1-tile gap in the tree wall (north-west); I swept the north edge and missed it. Wanted: a signpost/visible path at the gap. Townsman only said 'to the north'. FAQ read, didn't cover it.
 - [28 min] Found MR. POKEMON's house on ROUTE 30. Took ~5 min: east branch is hard to see among identical tree clumps, walked past to ROUTE 31; night tint (in-game clock) made it worse - set TIME to day in OPTION. Youngster 'a bit farther ahead' was only hint.
 - [29 min] MR. POKEMON gave an EGG for ELM and healed me. ELM phoned: 'a disaster, get back here now'. Suspect the red-haired boy at the lab window stole a pokemon. Next: back to New Bark.
+- [32 min] Police at lab: red-haired boy stole a pokemon. ELM: take the GYM challenge; nearest GYM is VIOLET CITY, north of ROUTE 30/31 (Gym leaders hear everything - lead to Rocket). Very clear goal. Falkner presumably flying.
+- [36 min] Weedle PSN: no antidote, Totodile fainted walking on Route 31 (field poison). Pidgey 4 / Sentret 3 left. Heading to Violet PC (west).
+- [38 min] Violet City reached, healed. Gym next (Falkner, flying?). Totodile 12.
+- [39 min] LOSS 1: Violet Gym 2nd trainer (Bird Keeper Rod, Pidgey 10s). I walked in at 20 HP after 1st trainer. Plan: heal, grind Totodile a bit, retry; gym difficulty felt fair but punishing with 1 real mon.
+- [42 min] LOSS 2 (LOSS 1 vs Falkner): Pidgey12 downed after ~heal-less fight w/ Water Gun; Noctowl14 with Totodile at 14HP; Pidgey4/Sentret3 useless. Totodile 14 now. With full HP from the Center and the two trainers already beaten, retry should win.
+- [44 min] LOSS 3 overall (2nd to FALKNER). Bought 8 Potions at Violet Mart (₽4044 - never needed money before, forgot the shop). Retry.
+- [47 min] WON vs FALKNER (3rd try): Totodile 15, used all 8 Potions, ended 5 HP. Got badge (FLASH) + TM40 Aerial Ace, ₽1400. STOP: first gym leader in new region beaten.
+- [48 min] Stopped in Violet Gym after badge. Party: Totodile 15 (5/41 HP), Pidgey 4, Sentret 3. Did not save; emulator session left running.

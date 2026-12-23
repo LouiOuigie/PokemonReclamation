@@ -215,3 +215,19 @@ Next idea: from the forest entrance, explore methodically to the far right/top p
 - Next if continuing: catch species (buy balls) to 60, talk to Oak, Celio's Ruby + Sapphire, E4 again, 80 species -> Johto. Evolution (Moon Stones, levelling) also counts.
 
 (Supervisor: from Part 17 on the route-finder controls are back, for the long hunt.)
+
+## Part 17
+231m: 15 owned. Plan: stones + gifts, Safari, then route-by-route catching.
+Counts (clock): 20 at 236 | 25 at 240 | 30 at 244 | 35 at 246 | 40 at 250 | 45 at 253 | 50 at 257 | 55 at 259 | 60 at 262.
+Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones on box mons; gifts (Eevee, Kabuto, Hitmonlee, Lapras); Saffron Dojo trainers (5 level-up evolutions in 2 min via lead-and-switch to Zapdos); Good Rod (Fuchsia house) + Route/Seafoam/Mansion grass. Sold 6 Revives for ball money.
+262m: showed Oak -> National Dex upgraded; Gary mentioned ONE ISLAND, Celio asked for a gem.
+263-270m: HM06 from Ember Spa old man; Mt. Ember: beat 2 Rocket grunts (overheard password "GOLDEEN need log"), Ruby Path (strength boulders), got RUBY on B5F, gave to Celio -> RAINBOW PASS, map page. Celio now wants the SAPPHIRE.
+271-274m: taught CUT to Nidoqueen, ferry to SIX ISLAND (memory: Dotted Hole in Ruin Valley). Water Path -> bottom-left exit -> Ruin Valley. Could not find the way through its terraces to the sign at (24,24) with `travel` (stairs/ledges). STOPPED here. No losses in Part 17.
+
+### Handover (end of Part 17)
+- Saved OUTDOORS in Six Island's Ruin Valley at (15,33), 274m. Fly out to heal (Zapdos 122/202, Blastoise 90/182).
+- Dex: 60 owned. National Dex obtained. 80 needed for Johto. Money 11610. 5 Great Balls, 1 Poke Ball.
+- Party: Zapdos 67 (all the fighting), Blastoise 60 (Surf), Nidoqueen 25 (Strength, Cut, Rock Smash; caught as Nidoran F in Safari), Fearow 28 (Fly), Ninetales 30. One free slot. Snorlax, Alakazam, Diglett, Tangela and all catches are in Box 1/2.
+- Next (FireRed memory): get into the Dotted Hole (use `shot` for stairs; Cut on the braille door), the Sapphire is taken -> Five Island Rocket Warehouse (second password) -> Celio. Then Elite Four again, then 80 species.
+- Cheap species left (20 needed): level box mons (Magikarp, Zubat, Oddish, Bellsprout, Paras, Doduo, Psyduck, Slowpoke, Koffing, Grimer, Krabby, Horsea...; only Oddish/Bellsprout/Paras are 1-2 levels away), Thunder Stone needs a Pikachu; Onix, Ekans, Jigglypuff, Clefairy, Goldeen, Poliwag, Ditto, Seel, Golbat, Ponyta, Growlithe were not caught; Aerodactyl (Pewter amber), Magikarp done. Sevii wild Johto species also count.
+- Tool notes: `use STONE WHO` prints "list.index(x): x not in list" but DOES work. Safari: `ball` not used; press B to advance "appeared", A on BALL, DOWN+RIGHT for RUN. `goto` handles strength-puzzle rooms once you push with `walk`.
