@@ -7,3 +7,4 @@ Found by `mallow`, playing blind on `ecab1ebb8`; reproduced by the supervisor. S
 - **How it compares:** FireRed has the same thing behind a roof in Vermilion City, (11,14) to (15,14) (`compared.png`). In Blackthorn it lies beside the water every player crosses to and from the Den, so it is likelier to be met.
 - **Smallest change:** make those six cells solid.
 - Searched every map for small patches of land that only a surfer can reach (`supervisor-tools/hidden-land.py`). The rest of those looked at (Olivine, Cianwood, Route 27) are open grass where the player is in plain sight. Not every one on the list was looked at.
+- **Fixed by the development session in `d666c51dc`, rechecked by the supervisor:** the row is solid; DOWN stops at the roof and the player surfs round it.

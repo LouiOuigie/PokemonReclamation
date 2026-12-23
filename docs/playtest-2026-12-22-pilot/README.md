@@ -230,6 +230,17 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **The floor numbers work: `tansy` climbed the lighthouse from 3F to the top in about 8 min and delivered the medicine** (fourth part, clock 96 -> 125; 6:19 on the game's clock; `7f6b459b1`, moved there by an in-game save). The player before it had given up on the same climb, on the build without numbers, after about 7 min. This one was not told about them.
+  - "LIGHTHOUSE 2F/3F/4F" was "the most useful clue in the building. It fades quickly." Two players are not a proof, but this is the result the change was made for.
+  - What it still guessed: that dropping through a hole beside a Trainer on 4F is the way on, and which ladders go up.
+  - **Jasmine fell on the third try**, "the best part of the session, because planning and team order decided it": a Rare Candy made Flaaffy an Ampharos for Omastar, and Typhlosion was kept for Scizor. Typhlosion 45, Ampharos 30, Krabby 30, Pidgeotto 26.
+  - It then looked about 7 min for the next place and found none named; its best guess, the Lake of Rage, is right. Louie has decided that no hint is added in Olivine. `tansy/end-4/`.
+  - **Next, something new:** the same save with the FAQ and "Getting started" to open whenever it wants help, as a real player could.
+- **The Summons to Falkner with Chikorita, blind: `hyssop` lost to Falkner twice and paused** (49 min; 2:27 on the game's clock; `c5bd8d742`). Chikorita 13, Poliwag 6, Pidgey 3. His Pidgey 12 alone beat all three, both times.
+  - The Grass starter is the hard one here, as in the original: Falkner's birds resist it. It trained only the starter. `aster` (Cyndaquil 16) had won on the first try.
+  - The goals were "clear throughout. Someone always named the next place." Best: losing everything on the ship, "a real gut punch".
+  - Dull: Route 29, about 11 min among the ledges the first time, then back and forth. That makes at least six players who lost time there.
+  - Paused with the party healed in Violet City; next would be training. `hyssop/end/`.
 - **Out of Goldenrod's Gym, blind: `dill` beat Whitney and then could not find the way out** (second part, clock 40 -> 50; `7f6b459b1`). It had walked in by trial and error; losses had always put it back at the Pokemon Center, so nobody had walked out before.
   - **Not a fault: the way is open.** The supervisor's route-finder walked from Whitney, and from where `dill` stopped, straight out of the door, with every Trainer where the battles had left them. `dill`'s complaint: "floor art doesn't show which edges block".
   - Its suggestion, not made: a short way out once the badge is won.
@@ -239,7 +250,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - "The withheld badge was the best surprise": Clair's refusal, the shrine quiz, the elder's threat to tell Lance.
   - Dull: finding the Gym (which gap in the ledges leads up), and the Den's lake with nothing to show where the shrine is.
   - It went to Professor Elm by its own guess; he gave the whole way to the League.
-  - **Small fault of the game, reproduced:** a surfer can land behind the Gym's roof, unseen, and seem frozen (`game-faults/blackthorn-gym-roof/`). `mallow/end/`.
+  - **Small fault of the game, reproduced:** a surfer could land behind the Gym's roof, unseen, and seem frozen (`game-faults/blackthorn-gym-roof/`). Fixed in `d666c51dc`; rechecked. `mallow/end/`.
 - **`heath` goes on in the Masters League on `7f6b459b1`,** its save moved over, as a planned experiment: its own preparation, then Misty again, at most three more losses.
 - **The Reclamation with only those four, settled: `teasel` lost its last two tries too** (second part, clock 13 -> 26; 0:46 on the game's clock in all; `9d16f6282`). Four tries by two players, four losses, and Max's Lapras was never beaten; best, about a third of its HP left. `teasel/end-2/`.
   - **What this shows:** the starter is not needed, but a team needs an answer to Lapras 70. Won: with Typhlosion, without Typhlosion but with Ampharos. Lost: without both. Not tested: a Grass or strong Fighting attack in Ampharos's place.
