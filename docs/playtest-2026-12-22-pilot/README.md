@@ -301,7 +301,11 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - ADR 0009 expects a team to reach the League at 56-58. At those levels `wren` gets to the third member, so this supports keeping the levels. One player.
   - Fun: the first levels, a found Earthquake TM, Typhlosion sweeping Dori, its weakest Pokemon finishing Venusaur. Dull: the same wild Pokemon after that, and beating Will again each time to reach the later members.
   - A League loss took 6,960, not everything, and left enough for three Revives.
-  - It continues with its own plan (another member for Weepinbell, a few levels, Revives), up to 35 min of preparation; planned experiment.
+  - **`wren` then won the Johto League: the first team built up naturally from the Summons to do so** (planned experiment, player clock 280 -> 334; one Trainer's journey on one save, `6d1c11cab`). Typhlosion 71, Gyarados 71, Hariyama 70, Ursaring 62, Hypno 59, Lugia 58. Silver fell on the third try. `wren/end-18/`.
+  - What changed: Ursaring, caught in Victory Road, in place of Weepinbell; Flamethrower at 60; about 27 min of training on the player clock, in four rounds; six Revives for the last run. In its own words, "levels plus a stock of Revives mattered more than any single team change".
+  - **The price: 21 runs, 20 losses** (Will 9, Andrew 5, Dori 3, Silver 2, Karen 1), and about 15 of the 32 hours on the game's clock (first Will battle at about 16.5 h, victory at 31:58). The League took nearly as long as all of Johto before it.
+  - It arrived at 41-51 and won at 58-71. ADR 0009 expects 56-58. `tide`, the other winner, had 59-86 on its sixth run, with two supplied Pokemon. `laurel` arrived at 37-62. **No player has yet won at the planned levels.** Louie decided on 23 December to keep the levels; this is reported, not acted on.
+  - It goes straight on to the Reclamation on the same save (#82: a naturally assembled team).
 - **Decided by Louie, 23 December: the Johto Elite Four keep their levels.** The test of lower levels is not run. The question for the players is now how much preparation it takes: `wren` trains to about 55 and tries again (planned experiment, up to 40 min of training).
 - **Interruption:** `river` and `laurel` stopped at 07:08 UTC at the usage limit, not because of the game. Both were resumed in the same games after 08:19 UTC; their clocks were shifted by the pause.
 - `tide` met the League with a team of levels 47-57 against Will's 54-57.

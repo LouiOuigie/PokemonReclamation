@@ -274,3 +274,13 @@ Prior knowledge of this game's story: nothing
 - [318-321m] Another run: all four ELITE FOUR beaten (KAREN with a Full Restore on Gyarados at the end). Entering CHAMPION SILVER, 2nd try.
 - [323m] LOSS 2 in a row vs CHAMPION SILVER (very close: Swampert at 17/48). His order: Sneasel 59, Alakazam 61, Gengar 61, Crobat 60, Swampert 63, a 6th not yet seen. One more try allowed. Training first (Exp. Share to TYPHLOSION).
 - [328m] Trained ~4 min: Gyarados 71, Typhlosion 69, Muscle 70. Bought 6 Revive + 2 Full Restore, saved.
+- [328-333m] WON THE LEAGUE: WILL, DORI, ANDREW, KAREN, CHAMPION SILVER all beaten in one run. STOPPED (goal reached).
+  Silver (order varies): Sneasel 59, Swampert 63, Gengar 61, Crobat 60, Magneton 61, Alakazam 61. He uses Full Restores.
+  Keys: Typhlosion Flamethrower/Earthquake, Muscle Fake Out as a free finisher, 6 Revives.
+
+### Handoff (end of Part 17)
+- State: after the Hall of Fame, in Indigo Plateau Pokemon Center (4,4). LANCE is asking "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?" (NOT answered). All healed. Clock 334. Money 30280.
+- Save: last manual save was just before the winning run. I did not save after winning (from memory of FireRed, the Hall of Fame saves by itself; not checked).
+- Story lead (LANCE): MAX is back at the hideout under the MAHOGANY shop, in GIOVANNI's old office, with the player's original POKeMON.
+- Party: TYPHLOSION 71 (Exp. Share; EQ/Aerial Ace/Smokescreen/Flamethrower), GYARADOS 71 (Ice Beam/Surf/Waterfall/Whirlpool), HARIYAMA "MUSCLE" 70 (Fake Out/Seismic Toss/Surf/Vital Throw), URSARING 62 (new; Rest/Slash/Snore/Thrash, hit hard), HYPNO 59 (Shadow Ball/Psychic), LUGIA 58. WEEPINBELL, SUDOWOODO, TOGEPI in BOX2.
+- Would do next: answer YES to LANCE, stock up first if possible (Indigo clerk sells Full Restore/Revive), then take on MAX in Mahogany.

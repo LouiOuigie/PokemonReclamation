@@ -130467,3 +130467,1015 @@ $ switch HARIYAMA | fight 1 | fight 4 | b
     last text: What will MUSCLE do?
 [JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
 
+### 2026-12-23T09:57:21Z took 1.31s
+$ use REVIVE TYPHLOSION | b
+> use REVIVE TYPHLOSION
+  chose party member 3: TYPHLOSION lv71
+  CHAMPION SILVER withdrew SWAMPERT!
+  CHAMPION SILVER sent out GENGAR!
+  GENGAR♂
+  What will MUSCLE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 47/294 
+    foe: GENGAR lv61 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 5 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 2 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 102/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 94/176 
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will MUSCLE do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:57:28Z took 2.57s
+$ switch HYPNO | fight 3 | b
+> switch HYPNO
+  GENGAR♂
+  MUSCLE, that’s enough! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  Foe GENGAR used THUNDERBOLT!
+  -> menu; out now: HYPNO 42/176
+> fight 3
+  Foe GENGAR used THUNDERBOLT!
+  HYPNO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HYPNO lv59 hp 0/176 
+    foe: GENGAR lv61 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 10 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv59 0/176 FNT
+    party 2: LUGIA lv58 0/196 FNT
+    party 3: TYPHLOSION lv71 102/205 
+    party 4: GYARADOS lv71 12/236 
+    party 5: HARIYAMA lv70 47/294 
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:57:33Z took 2.23s
+$ switch TYPHLOSION | fight 4 | b
+> switch TYPHLOSION
+  GENGAR♂
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 102/205
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe GENGAR used THUNDERBOLT!
+  TYPHLOSION is paralyzed! It may be unable to move!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 36/205 PAR, foe: GENGAR lv61 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 36/205 PAR
+    foe: GENGAR lv61 HP bar 7/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 1 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 36/205 PAR
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:57:40Z took 1.54s
+$ use FULL_RESTORE TYPHLOSION | b
+> use FULL_RESTORE TYPHLOSION
+  chose party member 1: TYPHLOSION lv71
+  CHAMPION SILVER used FULL RESTORE!
+  Foe GENGAR’s FULL RESTORE restored health!
+  What will TYPHLOSION do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 205/205 
+    foe: GENGAR lv61 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 1 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 205/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:57:44Z took 1.59s
+$ fight 4 | b
+> fight 4
+  TYPHLOSION used FLAMETHROWER!
+  Foe GENGAR used THUNDERBOLT!
+  -> menu; you TYPHLOSION 147/205 , foe: GENGAR lv61 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 147/205 
+    foe: GENGAR lv61 HP bar 8/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 147/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:57:46Z took 1.11s
+$ fight 2 | b
+> fight 2
+  TYPHLOSION used AERIAL ACE!
+  Foe GENGAR fainted! /
+  MUSCLE gained a boosted 928 EXP. Points! /
+  TYPHLOSION gained 1860 EXP. Points! /
+  CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 147/205 
+    foe: GENGAR lv61 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 147/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:57:51Z took 2.30s
+$ fight 1 | b
+> fight 1
+  TYPHLOSION used EARTHQUAKE!
+  Foe SWAMPERT fainted! /
+  TYPHLOSION gained 2835 EXP. Points! /
+  CHAMPION SILVER is about to use CROBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 147/205 
+    foe: SWAMPERT lv63 HP bar 0/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 147/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: CHAMPION SILVER is about to use CROBAT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:01Z took 2.07s
+$ fight 2 | b
+> fight 2
+  Foe CROBAT used CONFUSE RAY!
+  TYPHLOSION became confused!
+  TYPHLOSION is confused!
+  TYPHLOSION used AERIAL ACE!
+  -> menu; you TYPHLOSION 147/205 , foe: CROBAT lv60 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 147/205 
+    foe: CROBAT lv60 HP bar 35/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 147/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:04Z took 1.16s
+$ fight 2 | b
+> fight 2
+  Foe CROBAT used SLUDGE BOMB!
+  TYPHLOSION is confused!
+  TYPHLOSION used AERIAL ACE!
+  -> menu; you TYPHLOSION 103/205 , foe: CROBAT lv60 HP bar 23/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 103/205 
+    foe: CROBAT lv60 HP bar 23/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 103/205 
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:07Z took 1.45s
+$ fight 2 | b
+> fight 2
+  Foe CROBAT used SLUDGE BOMB!
+  TYPHLOSION was poisoned!
+  TYPHLOSION snapped out of confusion!
+  TYPHLOSION used AERIAL ACE!
+  TYPHLOSION is hurt by poison!
+  -> menu; you TYPHLOSION 31/205 PSN, foe: CROBAT lv60 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 31/205 PSN
+    foe: CROBAT lv60 HP bar 11/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 47/294 
+    party 2: TYPHLOSION lv71 31/205 PSN
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:12Z took 1.05s
+$ fight 2 | b
+> fight 2
+  Foe CROBAT used SLUDGE BOMB!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv71 hp 0/205 
+    foe: CROBAT lv60 HP bar 11/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: TYPHLOSION lv71 0/205 FNT
+    party 2: LUGIA lv58 0/196 FNT
+    party 3: HYPNO lv59 0/176 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: HARIYAMA lv70 47/294 
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:58:15Z took 1.85s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  CROBAT♂
+  Go for it, MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 47/294
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe CROBAT’s INNER FOCUS prevents flinching!
+  Foe CROBAT used AERIAL ACE!
+  It’s super effective!
+  MUSCLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: HARIYAMA lv70 hp 0/294 
+    foe: CROBAT lv60 HP bar 1/48 
+      move 1: FAKE_OUT NORMAL pp 4 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 2 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 0/294 FNT
+    party 2: LUGIA lv58 0/196 FNT
+    party 3: HYPNO lv59 0/176 FNT
+    party 4: GYARADOS lv71 12/236 
+    party 5: TYPHLOSION lv71 0/205 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:58:21Z took 2.31s
+$ switch GYARADOS | use REVIVE TYPHLOSION | b
+> switch GYARADOS
+  CROBAT♂
+  Your foe’s weak! Get ’em, GYARADOS!
+  GYARADOS♀
+  GYARADOS’s INTIMIDATE cuts Foe CROBAT’s ATTACK!
+  -> menu; out now: GYARADOS 12/236
+> use REVIVE TYPHLOSION
+  chose party member 5: TYPHLOSION lv71
+  Foe CROBAT used SLUDGE BOMB!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv71 hp 0/236 
+    foe: CROBAT lv60 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 4: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+    party 1: GYARADOS lv71 0/236 FNT
+    party 2: LUGIA lv58 0/196 FNT
+    party 3: HYPNO lv59 0/176 FNT
+    party 4: HARIYAMA lv70 0/294 FNT
+    party 5: TYPHLOSION lv71 102/205 
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:58:25Z took 2.37s
+$ switch TYPHLOSION | fight 2 | b
+> switch TYPHLOSION
+  CROBAT♂
+  Your foe’s weak! Get ’em, TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 102/205
+> fight 2
+  Foe CROBAT used SLUDGE BOMB!
+  TYPHLOSION was poisoned!
+  TYPHLOSION used AERIAL ACE!
+  Foe CROBAT fainted! /
+  TYPHLOSION gained 2622 EXP. Points! /
+  CHAMPION SILVER sent out MAGNETON!
+  MAGNETON
+  TYPHLOSION is hurt by poison!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 45/205 PSN, foe: MAGNETON lv61 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 45/205 PSN
+    foe: MAGNETON lv61 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 8 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 0/294 FNT
+    party 2: TYPHLOSION lv71 45/205 PSN
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 0/236 FNT
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:29Z took 1.75s
+$ fight 1 | b
+> fight 1
+  TYPHLOSION used EARTHQUAKE!
+  It’s super effective!
+  Foe MAGNETON fainted! /
+  TYPHLOSION gained 2103 EXP. Points! /
+  CHAMPION SILVER sent out ALAKAZAM!
+  ALAKAZAM♂
+  TYPHLOSION is hurt by poison!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 20/205 PSN, foe: ALAKAZAM lv61 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv71 hp 20/205 PSN
+    foe: ALAKAZAM lv61 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 7 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: HARIYAMA lv70 0/294 FNT
+    party 2: TYPHLOSION lv71 20/205 PSN
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 0/236 FNT
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:35Z took 1.41s
+$ use REVIVE HARIYAMA | b
+> use REVIVE HARIYAMA
+  chose party member 4: HARIYAMA lv70
+  Foe ALAKAZAM used PSYCHIC!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv71 hp 0/205 
+    foe: ALAKAZAM lv61 HP bar 48/48 
+      move 1: EARTHQUAKE GROUND pp 7 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAMETHROWER FIRE pp 0 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+    party 1: TYPHLOSION lv71 0/205 FNT
+    party 2: LUGIA lv58 0/196 FNT
+    party 3: HYPNO lv59 0/176 FNT
+    party 4: HARIYAMA lv70 147/294 
+    party 5: GYARADOS lv71 0/236 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:58:44Z took 1.26s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  ALAKAZAM♂
+  Go! MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 147/294
+> fight 1
+  MUSCLE used FAKE OUT!
+  A critical hit!
+  Foe ALAKAZAM flinched!
+  -> menu; you HARIYAMA 147/294 , foe: ALAKAZAM lv61 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 147/294 
+    foe: ALAKAZAM lv61 HP bar 8/48 
+      move 1: FAKE_OUT NORMAL pp 3 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 2 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 147/294 
+    party 2: TYPHLOSION lv71 0/205 FNT
+    party 3: LUGIA lv58 0/196 FNT
+    party 4: GYARADOS lv71 0/236 FNT
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will MUSCLE do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:49Z took 1.24s
+$ use REVIVE LUGIA | b
+> use REVIVE LUGIA
+  chose party member 2: LUGIA lv58
+  CHAMPION SILVER used FULL RESTORE!
+  Foe ALAKAZAM’s FULL RESTORE restored health!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv70 hp 147/294 
+    foe: ALAKAZAM lv61 HP bar 48/48 
+      move 1: FAKE_OUT NORMAL pp 3 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: SEISMIC_TOSS FIGHT pp 18 power - accuracy 100  A gravity-fed throw that causes damage matching the user’s level.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 2 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: HARIYAMA lv70 147/294 
+    party 2: TYPHLOSION lv71 0/205 FNT
+    party 3: LUGIA lv58 98/196 
+    party 4: GYARADOS lv71 0/236 FNT
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will MUSCLE do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:58:59Z took 1.37s
+$ switch LUGIA | b
+> switch LUGIA
+  ALAKAZAM♂
+  MUSCLE, that’s enough! Come back!
+  Go! LUGIA!
+  LUGIA
+  Foe ALAKAZAM used PSYCHIC!
+  It’s not very effective…
+  -> menu; out now: LUGIA 66/196
+> b
+  TRAINER battle; battle
+    you: LUGIA lv58 hp 66/196 
+    foe: ALAKAZAM lv61 HP bar 48/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 24 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv70 147/294 
+    party 2: TYPHLOSION lv71 0/205 FNT
+    party 3: LUGIA lv58 66/196 
+    party 4: GYARADOS lv71 0/236 FNT
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:59:04Z took 1.45s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe ALAKAZAM used PSYCHIC!
+  It’s not very effective…
+  LUGIA’s SP. DEF fell!
+  What will LUGIA do?
+  -> menu; you LUGIA 36/196 , foe: ALAKAZAM lv61 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: LUGIA lv58 hp 36/196 
+    foe: ALAKAZAM lv61 HP bar 30/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 23 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: HARIYAMA lv70 147/294 
+    party 2: TYPHLOSION lv71 0/205 FNT
+    party 3: LUGIA lv58 36/196 
+    party 4: GYARADOS lv71 0/236 FNT
+    party 5: HYPNO lv59 0/176 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: What will LUGIA do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T09:59:08Z took 1.52s
+$ fight 2 | b
+> fight 2
+  LUGIA used STEEL WING!
+  Foe ALAKAZAM used PSYCHIC!
+  It’s not very effective…
+  LUGIA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: LUGIA lv58 hp 0/196 
+    foe: ALAKAZAM lv61 HP bar 12/48 
+      move 1: SAFEGUARD NORMAL pp 25 power - accuracy -  It protects the user’s party from all status problems for five turns.
+      move 2: STEEL_WING STEEL pp 22 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+    party 1: LUGIA lv58 0/196 FNT
+    party 2: HARIYAMA lv70 147/294 
+    party 3: HYPNO lv59 0/176 FNT
+    party 4: TYPHLOSION lv71 0/205 FNT
+    party 5: GYARADOS lv71 0/236 FNT
+    party 6: URSARING lv62 0/194 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:59:12Z took 1.56s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  ALAKAZAM♂
+  Go for it, MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 147/294
+> fight 1
+  MUSCLE used FAKE OUT!
+  A critical hit!
+  Foe ALAKAZAM fainted! /
+  MUSCLE gained a boosted 3645 EXP. Points! /
+  Player defeated CHAMPION SILVER! /
+  …With all of this, I still lost…
+  DEBUG got ¥6300 for winning! /
+  -> battle over; a script is running (use text): SILVER: …Hmph. / The strongest POKéMON I could find, and you beat them with ones you raised from nothing. / …Maybe that’s the difference. / Maybe that
+> b
+  not in a battle
+[JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:59:16Z took 2.77s
+$ text 60 | shot | state
+> text 60
+  "SILVER: …Hmph. / The strongest POKéMON I could find, and you beat them with ones you raised from nothing. / …Maybe that’s the difference. / Maybe that’s what I still don’t have."
+  "OAK: DEBUG!"
+  "OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!"
+  "OAK: And you are SILVER. PROF. ELM told me about you. / You took a POKéMON that wasn’t yours. Then you trained hard enough to sit in this room. / Both of those are true. Don’t forget either of them."
+  "SILVER: …I know. / DEBUG. I’ll keep training. Next time, this seat stays mine."
+  "OAK: DEBUG! Come with me!"
+  "OAK: Er-hem! Congratulations, DEBUG! / You know this floor. The POKéMON HALL OF FAME. / Your first team is recorded here. Whoever holds those POKéMON now cannot take that away. / Today your new team joins them. / DEBUG! You have worked hard to become the CHAMPION a second time! / Your POKéMON will be recorded in the HALL OF FAME!"
+  -> still talking after 60 presses; `text` again
+> shot
+  .reclamation/emu/wren/shots/wren-1798019956850.png
+> state
+  frame 7121870  overworld
+  map JohtoLeague_HallOfFame (44.91)  x 5 y 4  money 30280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 70  hp 147/294     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 71  hp 0/205     @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 0/196       SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 71  hp 0/236       ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 59  hp 0/176       HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 0/194       REST, SLASH, SNORE, THRASH
+[JohtoLeague_HallOfFame (5,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:59:19Z took 0.72s
+$ text 60 | text 60 | shot
+> text 60
+  "OAK: Er-hem! Congratulations, DEBUG! / You know this floor. The POKéMON HALL OF FAME. / Your first team is recorded here. Whoever holds those POKéMON now cannot take that away. / Today your new team joins them. / DEBUG! You have worked hard to become the CHAMPION a second time! / Your POKéMON will be recorded in the HALL OF FAME!"
+  -> a menu or scene opened (look at a shot)
+> text 60
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1798019959469.png
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:59:22Z took 1.41s
+$ frames 900 | shot
+> frames 900
+  frame=7123212
+> shot
+  .reclamation/emu/wren/shots/wren-1798019962193.png
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:59:28Z took 2.46s
+$ frames 1200 | press A | frames 1200 | shot
+> frames 1200
+  frame=7124414
+> press A
+  frame=7124430
+> frames 1200
+  frame=7125630
+> shot
+  .reclamation/emu/wren/shots/wren-1798019967977.png
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T09:59:30Z took 0.99s
+$ text 60 | text 60 | state | shot
+> text 60
+  "LANCE: DEBUG! The CHAMPION of JOHTO! / Forgive me. I should have been here to see it. / I was hunting. Since the RADIO TOWER I have followed MAX, and now I have found him. / He went back to the hideout under MAHOGANY’s shop. He sits in GIOVANNI’s old office with your POKéMON. / I could go in myself. But they are your team. I think only you can bring them home."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> text 60
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> state
+  frame 7126206  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 4 y 4  money 30280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 70  hp 294/294     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 71  hp 205/205   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 71  hp 236/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 59  hp 176/176     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 194/194     REST, SLASH, SNORE, THRASH
+> shot
+  .reclamation/emu/wren/shots/wren-1798019970603.png
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T10:00:19Z took 0.33s
+$ look | state | bag
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+  text: My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?
+> state
+  frame 7126208  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 4 y 4  money 30280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 70  hp 294/294     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 71  hp 205/205   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 71  hp 236/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 59  hp 176/176     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 194/194     REST, SLASH, SNORE, THRASH
+> bag
+  ITEMS: ANTIDOTE x1, MOON_STONE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, BERRY_POUCH x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: ORAN_BERRY x1
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T10:00:21Z took 0.44s
+$ press B | frames 90 | text 60 | look
+> press B
+  frame=7126224
+> frames 90
+  frame=7126314
+> text 60
+  "LANCE: Then heal your team and find me here. Remember, you will face a CHAMPION’s POKéMON."
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move]
+
+### 2026-12-23T10:00:24Z took 0.64s
+$ goto 1 7 | walk left 1 | press A | frames 90 | press A | frames 90 | shot
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> walk left 1
+  at (2,7), moved 0 of 1 (blocked or turned)
+> press A
+  frame=7126579
+> frames 90
+  frame=7126669
+> press A
+  frame=7126685
+> frames 90
+  frame=7126775
+> shot
+  .reclamation/emu/wren/shots/wren-1798020024736.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T10:00:29Z took 1.94s
+$ press B | frames 60 | press B | frames 60 | text 30 | buy FULL_RESTORE 6 | frames 60 | bag | state
+> press B
+  frame=7126793
+> frames 60
+  frame=7126853
+> press B
+  frame=7126869
+> frames 60
+  frame=7126929
+> text 30
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> buy FULL_RESTORE 6
+  bought FULL_RESTORE x6: spent 18000, money now 12280
+> frames 60
+  frame=7128595
+> bag
+  ITEMS: ANTIDOTE x1, MOON_STONE x1, FULL_RESTORE x6
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, BERRY_POUCH x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: ORAN_BERRY x1
+> state
+  frame 7128595  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 12280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 70  hp 294/294     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 71  hp 205/205   @EXP_SHARE  EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAMETHROWER
+    LUGIA        lv 58  hp 196/196     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 71  hp 236/236     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 59  hp 176/176     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    URSARING     lv 62  hp 194/194     REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T10:00:32Z took 1.57s
+$ buy REVIVE 8 | frames 90 | goto 4 4 | walk down 0 | bag | look
+> buy REVIVE 8
+  bought REVIVE x8: spent 12000, money now 280
+> frames 90
+  frame=7129981
+> goto 4 4
+  at (4,4)
+> walk down 0
+  at (4,4), moved 0 of 0
+> bag
+  ITEMS: ANTIDOTE x1, MOON_STONE x1, FULL_RESTORE x6, REVIVE x8
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, BERRY_POUCH x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: ORAN_BERRY x1
+> look
+  IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +####D##############
+     2 +..#...#..##########
+     3 +...N.N...##########
+     4 +....@...###########
+     5 +##..N....##########
+     6 +.#......###########
+     7 +N#.......##########
+     8 +##......###########
+     9 +..........#######P#
+    10 +.##.......###N.##..
+    11 +.##.......#######..
+    12 +...................
+    13 +..................#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 5) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move]
+
+### 2026-12-23T10:00:35Z took 1.14s
+$ save | walk down 1 | press A | text 60
+> save
+  saved
+> walk down 1
+  at (4,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=7130913
+> text 60
+  "LANCE: MAX is in GIOVANNI’s old office, in the hideout under MAHOGANY’s shop."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T10:00:37Z took 0.76s
+$ press A | text 60 | frames 300 | text 60 | look
+> press A
+  frame=7131131
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> frames 300
+  frame=7131671
+> text 60
+  -> free to move
+> look
+  MahoganyTown (11,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##..................+
+    10  ##.#######...####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+[MahoganyTown (11,8) facing DOWN; free to move]
+
+### 2026-12-23T10:00:39Z took 0.43s
+$ goto 11 7 | text 60 | look
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> text 60
+  -> free to move
+> look
+  MahoganyTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######D###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+[MahoganyTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T10:00:40Z took 0.66s
+$ travel 7 1 | text 60 | look
+> travel 7 1
+  went through (walking RIGHT): now in TeamRocketBase_B1F (27,2)
+> text 60
+  -> free to move
+> look
+  TeamRocketBase_B1F (27,2) facing DOWN; free to move
+              2         3
+       345678901234567890
+    -1 ++++++++++++++++++
+     0 #################+
+     1 ...........S....#+
+     2 ..............@.#+
+     3 ................#+
+     4 #################+
+     5 ...........S....#+
+     6 #.............N.#+
+     7 #...............#+
+     8 ######.######.###+
+     9 ..........#.....#+
+    10 ###########..##.#+
+    11 .....#SSS.#..##.#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (27,2) facing DOWN; free to move]
+
+### 2026-12-23T10:00:43Z took 0.89s
+$ travel 3 14 | text 60 | look
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B2F (3,14)
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> look
+  TeamRocketBase_B2F (3,14) facing LEFT; free to move
+        0         1       
+        012345678901234567
+     5 +#.....#.....S####S
+     6 +#..D..####..S####S
+     7 +#.....#.....S####S
+     8 +#.########..S####S
+     9 +#.....#.....SSSSSS
+    10 +#..N..####........
+    11 +#.....#...........
+    12 +##############SS##
+    13 +#.................
+    14 +#..@..............
+    15 +#.....###########.
+    16 +#.....#...........
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T10:00:45Z took 0.35s
+$ travel 3 2 | text 60 | map
+> travel 3 2
+  no way found from (3, 14) to (3,2): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
