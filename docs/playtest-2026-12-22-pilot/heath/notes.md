@@ -52,3 +52,10 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - Gold team seen: Umbreon67 (Leftovers), Pidgeot68, Sudowoodo69, Heracross70, Politoed71 (Feraligatr72 last time at min 77). Would try next: buy/earn Revives, open Low Kick on Umbreon, Noctowl Aerial Ace on Heracross, keep Ampharos healthy for Politoed/Pidgeot.
 
 (Supervisor: after the loss to GOLD you woke up in the POKeMON CENTER at INDIGO PLATEAU, healed, with no money.)
+
+## Part 5
+- Start (min 109), budget to 134. Assignment: look in on BLAINE at Cinnabar, follow something interesting to its end. Plan: walk out of the Center, Noctowl FLY to Cinnabar.
+- min 110-113: outdoor man: Blaine "quite the odd fellow", on the island since way before the LA... Gym maze + one leftover trainer (Erik, P1464, first money). Blaine: "Found that small pink thing in my old mansion yet? Try the basement!" -> hooked (pink thing = Mew?). Next: Pokemon Mansion basement (fly map listed MANSION at Cinnabar).
+- min 115: in Mansion (no Repel; running from wilds). Looking for basement: 1F right stairs -> 2F. Old memory says these mansions reach B1F by a roundabout way (3F, drop down) -> trying upward.
+- min 116: 3F diary "Feb. 6 MEW gave birth" -> pink thing = MEW. Max Potion. East side of 3F shuttered; pressed statue switch on 2F (min 117) -> check what opened.
+- min 119: statue opened 3F shutter but 3F east not reachable from my stair. Found another stair on 2F north, behind a fence; hunting its entrance. Hesitation: which floor/switch affects what (no clue shown).

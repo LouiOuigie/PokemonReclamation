@@ -24,3 +24,18 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 49m: LOSS 2 vs FALKNER (3rd gym-building loss overall: 1 to Bird Keeper, 2 to Falkner). His Pidgey L12 alone beat Chikorita L13 + Poliwag L6 + Pidgey L3; never saw his 2nd mon. STOPPED before a long grind. Session intact, standing in Violet Pokemon Center, party healed. Did not save deliberately.
 
 (Supervisor: the game was saved and moved to a newer build of the game. You stand in the POKeMON CENTER of VIOLET CITY, healed.)
+
+## Part 2
+- 50m: Start. Team Chikorita13, Pidgey3, Poliwag6, 5 balls, no potions. Plan: find a counter to Flying (rock or electric), remembered type matchups.
+- 50m: HESITATION: way out east of Violet; gatehouse side door hard to see among fences/trees.
+- 51m: Route 31 -> DARK CAVE (sign). Caught GEODUDE first ball.
+- 53m: Bug Catcher Wade took Geodude 6->9. Mart: only P220, couldn't buy a Potion.
+- 58m: LOSS vs Falkner (1 this session): Geodude L9 with only Tackle fell short against Pidgey L12.
+- 59-62m: Trained on Route 31 to L11 (Rock Throw). Poisoned once, Geodude fainted walking back.
+- 63m: BEAT FALKNER: Geodude alone, Rock Throw (Pidgey L12, Noctowl L14). Got Zephyr Badge, TM40 Aerial Ace.
+- 64m: Elm's aide gave an EGG outside the gym. Falkner: more gyms ahead.
+- 65m: Sign "Route 32 ahead, Union Cave - Azalea Town". Gold battle (won); Gold said people in black uniforms were seen south near Azalea -> Team Rocket, go there.
+- 67m: HESITATION: Route 32 tree rows, gap hard to see.
+- 69m: Healed at Route 32 Center, beat Bird Keeper Peter, entered Union Cave.
+- 70-74m: HESITATION: Union Cave exit. Found X Attack; Geodude learned Magnitude, Chikorita PoisonPowder. West side looked like a dead end.
+- 74m: STOPPED inside Union Cave (lost the way, time nearly up). Geodude16 (33 HP or so), Pidgey3, Poliwag6, Chikorita15, Egg. Did not save.

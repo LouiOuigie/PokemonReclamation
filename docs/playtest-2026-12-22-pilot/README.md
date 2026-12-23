@@ -231,6 +231,12 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **The Grass starter, blind: `hyssop` found its own answer to Falkner and won** (second part, 25 min, clock 49 -> 74; 3:42 on the game's clock since the Summons; `126e74a45`). Geodude 16, Chikorita 15, Poliwag 6, Pidgey 3, Egg: all its own, from the Summons.
+  - It looked for something birds cannot hurt, found Dark Cave, and caught Geodude with the first ball. One loss with Tackle only (Geodude 9); then a little training to 11 for Rock Throw, and Geodude beat Falkner alone.
+  - "What made the difference: Geodude, and especially Rock Throw." 13 min of preparation, "mostly fun", because it felt like its own plan working. The idea came from knowing the types; nothing in the game pointed to it.
+  - So Chikorita is hard at Falkner but not stuck: three losses to him in all, 220 of money at the lowest.
+  - Slow places: the way out of Violet City to the east, Route 32's rows of trees, and Union Cave, where it ran out of time looking for the exit.
+  - Checked: the spot on Route 32 where it "couldn't step down" has a bush right below; the gap is one step to the right. No fault. `hyssop/end-2/`. **Goes on** on the next build.
 - **Masters League, blind: `heath` took a break from Misty, met Gold in Vermilion and lost to them twice** (fourth part, 12 min, clock 97 -> 109; 6:23 on the game's clock in all; `126e74a45`). With an earlier loss that makes three in a row, the second very close: only Politoed 71 left, low on health.
   - "The best thing I found": Gold's cap past a fence made it curious; the tree that can be CUT was the way in.
   - Talking to Gold starts the battle without a question, also after a loss. That is how the script is written. The player would have liked a "Ready?" and to know what winning leads to. No fault.
