@@ -14,7 +14,12 @@
 - Beat Clair first try (no faints). Wobbuffet's Mirror Coat one-shot Kingdra. She refused the badge: "go to the shrine in Dragon's Den, behind this gym".
 - Taught LICKITUNG Surf. Shrine quiz answers that passed: PAL, STRATEGY, ANYBODY, LOVE, BOTH. Got RISINGBADGE (8/8).
 
-## Where the game stands
+## Part 2
+- 14 min: Blackthorn townsfolk: League is at INDIGO PLATEAU. Swapped Tangela to box for Poliwrath (travel: taught HM07 Waterfall over Water Gun).
+- Route: Blackthorn south (Route 45, 46, 29) -> New Bark -> Route 27 -> Tohjo Falls -> Route 26 -> Victory Road gate. (Picked from memory of GSC.)
+- 19 min: Route 26 Psychic Richard's ESPEON 55 (Morning Sun) fainted 3; won. Ampharos Light Screen + Thunder Punch beat it. Free full heal in the house at Route26 (15,57).
+
+## Where part 1 left the game
 - Saved inside DRAGON SHRINE with all 8 Johto badges. $25808. 14 min on the tool clock. No losses.
 - Party: Ampharos 51 (kept; paralysis, Light Screen), Golbat 46 (confuse, trap), Tangela 46 (stun, drain), Wobbuffet 45 (counter/trap, holds Exp Share), Lickitung 48 (Disable, Ice Beam, Surf, Strength), Gligar 47 (Screech, defence).
 - Box 1: Typhlosion, Pidgeot (Fly), Poliwrath (Whirlpool), Piloswine.

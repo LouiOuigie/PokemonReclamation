@@ -20,4 +20,12 @@ In the Rocket hideout, MAX radioed GIOVANNI from MAHOGANY, told me they had the 
 ### What I noticed about the Pokemon I faced
 Only Lapras appeared. It was level 70, used Surf, Ice Beam and Confuse Ray. At one point it "looked over..." (I only read the start of the line) and did not attack that turn. Its Surf damage varied a lot and seemed softer later. I suspect it recognises me and holds back, but I did not confirm it.
 
-## Attempt 2 log
+## Attempt 2 log (written up at the stop)
+- Order set: Noctowl, Typhlosion, Sudowoodo. Lapras hit Noctowl with Ice Beam before Hypnosis and froze it.
+- A critical Surf knocked out Typhlosion. Thawed Noctowl with a Full Restore; later it fell to Ice Beam.
+- Stalled with Hyper Potions / Full Restores to empty Surf. Counted its uses by eye and thought it was at 15.
+- "LAPRAS looked over at DEBUG..." and it skips its attack. Seen several times. It knows me.
+- Got Lapras into the red; MAX used a Full Restore.
+- Surf came again (my count was wrong or it has more PP). Typhlosion fainted. LOSS 2. Stopped.
+- Left: 1 Full Restore, no Hyper Potions, no Revives.
+- Slip: during the healing loop I advanced several messages without opening the screenshots.
