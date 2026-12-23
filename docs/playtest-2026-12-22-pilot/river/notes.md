@@ -196,3 +196,9 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 211m: Bikers gone; townsperson thanks me. Looking for Lostelle: walking west past a sign/stairs.
 212m: BOND BRIDGE sign west of town; maze of cliffs, wild battles, double battle with twins (won). Heading west for Lostelle (route choice is mine; the man only said Three Island).
 215m: Finally crossed BOND BRIDGE (approach maze cost ~3m, dead end with a rock; dull). MAX REPEL helped.
+216m: Sign 'BERRY FOREST AHEAD', now inside the forest searching for Lostelle.
+218m: HESITATED: forest corridors look identical, dark, one-way ledge, repeated loops. Wanted: any sign of which way Lostelle went.
+219m: The small saplings were CUT trees (didn't recognise them for a while); Diglett cut one.
+222m: Still wandering Berry Forest (~6 min). Got MAX ETHER. Wild battles keep interrupting. Losing some interest; no in-game direction cue toward Lostelle.
+224m: PAUSED (stuck in Berry Forest, ~8 game min looping). Not saved. No losses. Standing in the forest west of a pond with an item ball I could not reach. Zapdos 65 (173/195), Snorlax 45, Alakazam 46, Blastoise 59, Fearow 28, Diglett 21.
+Next idea: from the forest entrance, explore methodically to the far right/top past the pond; look for a lone girl; heal/buy Repels first.

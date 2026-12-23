@@ -91,3 +91,6 @@ Known about this story: only the assignment text and Parts 1-5 above (six badges
 - 164 min: beat Rocket Executive (Weezing 40, Gyarados 42 -> Ampharos, Victreebel 40 -> Typhlosion, slept). Murkrow: password HAIL GIOVANNI (from FAQ + Murkrow). Next: locked door on the floor above.
 - 164-167 min: dull/confusing: the diamond tiles on B2/B3 lead into closed pockets; spent minutes hunting the way back to the corridor with the locked door. Wanted: a hint where the locked door is (or LANCE to lead).
 - 168-170 min: opened the password door; LANCE joined; beat the second executive (Arbok 40, Wobbuffet 40 took Typhlosion with it, Lickitung 42 -> red Gyarados Hydro Pump). LANCE: make the ELECTRODE faint to stop the radio machine. (Slip: more stray empty shell commands.)
+- 170-173 min: ELECTRODE (L38, self-destruct) wiped all but Krabby; Krabby's Mud Shot finished the last ones. Very tense and fun. No blackout. LANCE thanked me: hideout done. Next: listen for the new goal (Gym).
+- 174 min: LANCE gave HM09, says it needs MAHOGANY GYM badge; old team "is out there". Next: leave, heal, Gym. Surprise: floor traps (Koffing, Geodude); Krabby -> KINGLER.
+- 180 min: out of the hideout (the walk out took ~6 min: traps, identical floors, no exit arrow). Next: heal, Mahogany Gym.

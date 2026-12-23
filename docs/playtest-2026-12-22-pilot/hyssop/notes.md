@@ -100,3 +100,8 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 
 ## Part 8
 - 196m: Start in Burned Tower 1F. Friend's hint: posts are walls, bricks are floor; rival in middle just below, gap in the posts. Stop at ~241m.
+- 196-199m: Hint worked, reached rival in ~1 min. Beat SILVER first try (Haunter/Magnemite/Croconaw/Zubat: Gust, Magnitude, Razor Leaf, Rock Throw). Fun. Fell into B1F; legendary beasts ran off; Eusine gave a speech.
+- 200-202m: No one said "go back to Gym"; assumed Morty was back. Found Ecruteak Center and Gym by wandering.
+- 202-207m: Ghost Gym invisible floor. HESITATION but fun: fall = back to start, route found by trial and error. From entrance: up4, right2, up4, left3, up2, right3, up2, left1, up1. Pidgeotto learned Wing Attack.
+- 208-211m: LOSS 1 to MORTY (Haunter25, Misdreavus26, Stantler27), Stantler almost down. Bought Super Potions, Revives, Awakenings.
+- 212-217m: LOSS 2 to MORTY: Stantler down, Misdreavus on a sliver; revived too few/too late. Hypnosis + confusion slow and tense.
