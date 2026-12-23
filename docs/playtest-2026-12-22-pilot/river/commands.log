@@ -111386,3 +111386,2347 @@ $ goto 4 3 | press LEFT | frames 20 | press A | text 30 | press A | frames 60 | 
   .reclamation/emu/river/shots/river-1798052407235.png
 [SixIsland_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
 
+### 2026-12-23T19:00:13Z took 2.53s
+$ press B | frames 40 | press B | frames 40 | press B | text 30 | buy ULTRA_BALL 7 | press B | frames 30 | press B | text 30 | bag | look
+> press B
+  frame=992712
+> frames 40
+  frame=992752
+> press B
+  frame=992768
+> frames 40
+  frame=992808
+> press B
+  frame=992824
+> text 30
+  -> a menu or scene opened (look at a shot)
+> buy ULTRA_BALL 7
+  bought ULTRA_BALL x7: spent 8400, money now 7914
+> press B
+  frame=994668
+> frames 30
+  frame=994698
+> press B
+  frame=994714
+> text 30
+  -> free to move
+> bag
+  ITEMS: AWAKENING x2, REVIVE x1, FULL_RESTORE x1, MAX_ETHER x1, THUNDER_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+> look
+  SixIsland_Mart (4,3) facing LEFT; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#....N.#+
+     3 +..N#@......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....D...N..+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (8, 2) OLD_WOMAN
+    (8, 7) PICNICKER
+  doors/warps: (4,7)->SIX_ISLAND
+[SixIsland_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T19:00:15Z took 1.06s
+$ goto 4 7 | walk DOWN 1 | travel 11 23 | look
+> goto 4 7
+  went through (walking DOWN): now in SixIsland (20,11)
+> walk DOWN 1
+  at (20,12), moved 1 of 1
+> travel 11 23
+  went through (walking DOWN): now in SixIsland_Harbor (8,3)
+> look
+  SixIsland_Harbor (8,3) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +........@........+
+     4 +#######...#######+
+     5 +#######...#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->SIX_ISLAND
+  text: Please come again!
+[SixIsland_Harbor (8,3) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:00:17Z took 0.59s
+$ text 30 | goto 8 5 | press A | text 40 | shot
+> text 30
+  "Please come again!"
+  -> free to move
+> goto 8 5
+  at (8,5)
+> press A
+  frame=995286
+> text 40
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798052417709.png
+[SixIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:00:21Z took 0.57s
+$ press DOWN | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press A | frames 60 | shot
+> press DOWN
+  frame=995476
+> frames 10
+  frame=995486
+> press DOWN
+  frame=995502
+> frames 10
+  frame=995512
+> press DOWN
+  frame=995528
+> frames 10
+  frame=995538
+> press DOWN
+  frame=995554
+> frames 10
+  frame=995564
+> press A
+  frame=995580
+> frames 60
+  frame=995640
+> shot
+  .reclamation/emu/river/shots/river-1798052421311.png
+[SixIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:00:25Z took 1.52s
+$ press A | frames 600 | text 60 | look
+> press A
+  frame=995658
+> frames 600
+  frame=996258
+> text 60
+  "All right! All aboard SEAGALLOP HI-SPEED 6!"
+  -> a menu or scene opened (look at a shot)
+> look
+  SixIsland_Harbor (8,5) facing DOWN; a menu or scene, not the overworld (look at a shot)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +.................+
+     4 +#######...#######+
+     5 +#######.@.#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+    13 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->SIX_ISLAND
+  text: All right! All aboard SEAGALLOP HI-SPEED 6!
+[SixIsland_Harbor (8,5) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:27Z took 1.45s
+$ frames 900 | text 30 | look
+> frames 900
+  frame=997298
+> text 30
+  -> free to move
+> look
+  FourIsland_Harbor (8,5) facing DOWN; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +.................+
+     4 +#######...#######+
+     5 +#######.@.#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+    13 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->FOUR_ISLAND
+[FourIsland_Harbor (8,5) facing DOWN; free to move]
+
+### 2026-12-23T19:00:29Z took 0.68s
+$ goto 8 2 | walk UP 1 | map
+> goto 8 2
+  went through a door or stairs: now in FourIsland (10,28)
+> walk UP 1
+  at (10,27), moved 1 of 1
+> map
+  FourIsland (10,27) facing UP; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +################################################+
+     1 +################################################+
+     2 +################################################+
+     3 +################################################+
+     4 +################################################+
+     5 +################################################+
+     6 +#####N######....,,.#############################+
+     7 +#####.######.NN..,.#############################+
+     8 +#####.####.....,.......#########################+
+     9 +#####.####.,N,,,.N.....#########################+
+    10 +#####.####,............#########################+
+    11 +#####N####.####..###############################+
+    12 +#####...##.####..#......##############D#########+
+    13 +#####...####D###N#.####.########~~~~N....#######+
+    14 +#####...#..........####.#D######~~~~.....#######+
+    15 +#####...#....................###~~~~~~~~~#######+
+    16 +#####...#....................###~~~~~~~~~#######+
+    17 +#####...#.......#####~~~~~...###~~~~~~~~~#######+
+    18 +#####...#.....#######~~~~~...###~~~~~~~~~#######+
+    19 +#####...#....S#######~~~~~N..###N.....~~~#######+
+    20 +#####...#.......##D##~~~~~...#########~~~#######+
+    21 +#####.S.#....................##N######~~~#######+
+    22 +#####...#.......................######~~~#######+
+    23 +#####...#...#####..............S#D####...#######+
+    24 +#####...........#...#########........#...#######+
+    25 +#####...........#...#########........#...#######+
+    26 +#####...........#...##D##D###........#...#######+
+    27 +#########.@.###.#..............##..###...#######+
+    28 +#########.D.###.#..............#.........#######+
+    29 +###############.#..............#.........#######+
+    30 +###############.#############..#.........#######+
+    31 +###############.....############################+
+    32 +##################..############################+
+    33 +##################......########################+
+    34 +##################....S.########################+
+    35 +#####################...########################+
+    36 +################################################+
+    37 +################################################+
+    38 +################################################+
+    39 +################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 13) OLD_MAN_1
+    (12, 9) DODUO
+    (13, 7) NIDORAN_F
+    (14, 7) NIDORAN_M
+    (17, 9) PSYDUCK
+    (26, 19) OLD_WOMAN
+    (5, 11) ROCK_SMASH_ROCK
+    (5, 6) ITEM_BALL
+    (32, 19) ITEM_BALL
+    (36, 13) FAT_MAN
+    (31, 21) LITTLE_GIRL
+  doors/warps: (18,20)->FOUR_ISLAND_POKEMON_CENTER_1F; (12,13)->FOUR_ISLAND_POKEMON_DAY_CARE; (25,14)->FOUR_ISLAND_HOUSE1; (38,12)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (33,23)->FOUR_ISLAND_LORELEIS_HOUSE; (25,26)->FOUR_ISLAND_HOUSE2; (10,28)->FOUR_ISLAND_HARBOR; (22,26)->FOUR_ISLAND_MART
+  signs/hidden: (13,19) (22,34) (6,21) (31,23)
+[FourIsland (10,27) facing UP; free to move]
+
+### 2026-12-23T19:00:34Z took 2.43s
+$ travel 38 12 | look
+> travel 38 12
+  went through a door or stairs: now in FourIsland_IcefallCave_Entrance (38,12)
+> look
+  FourIsland_IcefallCave_Entrance (38,12) facing UP; a menu or scene, not the overworld (look at a shot)
+             3         4        
+       4567890123456789012345678
+     3 ########################+
+     4 ########################+
+     5 ########################+
+     6 ########################+
+     7 ########################+
+     8 ########################+
+     9 ########################+
+    10 ########################+
+    11 vvvv####################+
+    12 ##############@#########+
+    13 ########~~~~N....#######+
+    14 ########~~~~.....#######+
+    15 .....###~~~~~~~~~#######+
+    16 .....###~~~~~~~~~#######+
+    17 ~~...###~~~~~~~~~#######+
+    18 ~~...###~~~~~~~~~#######+
+    19 ~~...###N.....~~~#######+
+    20 ~~...#########~~~#######+
+    21 .....##N######~~~#######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: 
+[FourIsland_IcefallCave_Entrance (38,12) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:36Z took 0.55s
+$ frames 100 | text 30 | map
+> frames 100
+  frame=998619
+> text 30
+  -> a menu or scene opened (look at a shot)
+> map
+  FourIsland_IcefallCave_Entrance (38,12) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +################################################+
+     1 +################################################+
+     2 +################################################+
+     3 +################################################+
+     4 +################################################+
+     5 +##########vv#######vvvv#########################+
+     6 +#####.######....,,.#############################+
+     7 +#####.######.....,.#############################+
+     8 +#####.####.....,.......#########################+
+     9 +#####.####.,.,,,.......#########################+
+    10 +#####.####,............#########################+
+    11 +#####.####.<>##..#######vvvv####################+
+    12 +#####...##.####..#......##############@#########+
+    13 +#####...########.#.####.########~~~~N....#######+
+    14 +#####...#..........####.########~~~~.....#######+
+    15 +#####...#....................###~~~~~~~~~#######+
+    16 +#####...#....................###~~~~~~~~~#######+
+    17 +#####...#.......#####~~~~~...###~~~~~~~~~#######+
+    18 +#####...#.....#######~~~~~...###~~~~~~~~~#######+
+    19 +#####...#....########~~~~~...###N.....~~~#######+
+    20 +#####...#.......#####~~~~~...#########~~~#######+
+    21 +#####...#....................##N######~~~#######+
+    22 +#####...#.......................######~~~#######+
+    23 +#####...#...#####..............#######...#######+
+    24 +#####...........#...#########........#...#######+
+    25 +#####...........#...#########........#...#######+
+    26 +#####...........#...#########........#...#######+
+    27 +#########...###.#..............##..###...#######+
+    28 +#########...###.#..............#.........#######+
+    29 +###############.#..............#.........#######+
+    30 +###############.#############..#.........#######+
+    31 +###############.....############################+
+    32 +##################..############################+
+    33 +##################......########################+
+    34 +##################......########################+
+    35 +#####################...########################+
+    36 +################################################+
+    37 +################################################+
+    38 +################################################+
+    39 +################################################+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: 
+[FourIsland_IcefallCave_Entrance (38,12) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:38Z took 0.65s
+$ frames 200 | shot | state
+> frames 200
+  frame=998879
+> shot
+  .reclamation/emu/river/shots/river-1798052438145.png
+> state
+  frame 998881  overworld
+  map FourIsland_IcefallCave_Entrance (1.110)  x 17 y 30  money 7914
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    ZAPDOS       lv 67  hp 202/202     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+[FourIsland_IcefallCave_Entrance (17,30) facing UP; free to move]
+
+### 2026-12-23T19:00:39Z took 0.40s
+$ look
+> look
+  FourIsland_IcefallCave_Entrance (17,30) facing UP; free to move
+              1         2         3
+       3456789012345678901234567890
+    21 #######D###~~~~~~~#########+
+    22 ######....~~~~~~~~#########+
+    23 ######....~~~~~~~~#########+
+    24 ######....~~~~~~~~#########+
+    25 ######~~~~~~~~~~~~#########+
+    26 ######~~~~~~~~~~~~#########+
+    27 ######~~~~~~~~~~~~#########+
+    28 ######~~~~~~......#########+
+    29 ######~~~~~~......#########+
+    30 ######~~~~~~..@...#########+
+    31 #####.############.########+
+    32 ####.##############.#######+
+    33 ###.################.######+
+    34 ###########################+
+    35 #########################.#+
+    36 ++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (17,30)->FOUR_ISLAND; (10,21)->FOUR_ISLAND_ICEFALL_CAVE_1F; (9,7)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_Entrance (17,30) facing UP; free to move]
+
+### 2026-12-23T19:00:42Z took 1.36s
+$ travel 10 21 | look
+> travel 10 21
+  went through a door or stairs: now in FourIsland_IcefallCave_1F (3,17)
+> look
+  FourIsland_IcefallCave_1F (3,17) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1       
+        012345678901234567
+     8 +##D..#.#.#..###...
+     9 +##...#..==..###.=.
+    10 +##...###==########
+    11 +##...###..<..#####
+    12 +##...###..<.D#####
+    13 +##vvv###..<..#####
+    14 +##...###=#########
+    15 +##........<.....##
+    16 +##........<.N..D##
+    17 +##.@......<.....##
+    18 +##################
+    19 +##################
+    20 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (3,17) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:44Z took 0.55s
+$ frames 200 | map
+> frames 200
+  frame=999823
+> map
+  FourIsland_IcefallCave_1F (3,17) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#############..#####+
+     3 +#######.=###D...####+
+     4 +#######...###...####+
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.D#######+
+    13 +##vvv###..<..#######+
+    14 +##...###=###########+
+    15 +##........<.....####+
+    16 +##........<.N..D####+
+    17 +##.@......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (3,17) facing UP; free to move]
+
+### 2026-12-23T19:00:46Z took 0.43s
+$ travel 15 16 | map
+> travel 15 16
+  no way found from (3, 17) to (15,16): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_1F (3,17) facing UP; free to move]
+
+### 2026-12-23T19:00:51Z took 0.44s
+$ travel 3 6 | look
+> travel 3 6
+  no way found from (3, 17) to (3,6): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_1F (3,17) facing UP; free to move]
+
+### 2026-12-23T19:00:53Z took 0.41s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798052453286.png
+[FourIsland_IcefallCave_1F (3,17) facing UP; free to move]
+
+### 2026-12-23T19:01:04Z took 0.52s
+$ travel 8 11 | map
+> travel 8 11
+  at (8,11)
+> map
+  FourIsland_IcefallCave_1F (8,11) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#############..#####+
+     3 +#######.=###D...####+
+     4 +#######...###...####+
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###@.<..#######+
+    12 +##...###..<.D#######+
+    13 +##vvv###..<..#######+
+    14 +##...###=###########+
+    15 +##........<.....####+
+    16 +##........<.N..D####+
+    17 +##.D......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (8,11) facing UP; free to move]
+
+### 2026-12-23T19:01:06Z took 0.36s
+$ travel 12 12 | look
+> travel 12 12
+  no way found from (8, 11) to (12,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_1F (8,11) facing UP; free to move]
+
+### 2026-12-23T19:01:07Z took 0.46s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798052467646.png
+[FourIsland_IcefallCave_1F (8,11) facing UP; free to move]
+
+### 2026-12-23T19:01:29Z took 0.91s
+$ walk DOWN 3 | look | walk DOWN 1 | walk UP 1 | frames 200 | look
+> walk DOWN 3
+  at (8,14), moved 3 of 3
+> look
+  FourIsland_IcefallCave_1F (8,14) facing DOWN; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.D#######+
+    13 +##vvv###..<..#######+
+    14 +##...###@###########+
+    15 +##........<.....####+
+    16 +##........<.N..D####+
+    17 +##.D......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+  text: BLASTOISE used SURF!
+> walk DOWN 1
+  at (8,14), moved 0 of 1 (blocked or turned)
+> walk UP 1
+  went through a warp to FourIsland_IcefallCave_B1F (8,14)
+> frames 200
+  frame=1000351
+> look
+  FourIsland_IcefallCave_B1F (8,14) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+     5 +##########.#.#======###
+     6 +##########..##======###
+     7 +########.....#======.N#
+     8 +########.....#======###
+     9 +########.....#======..#
+    10 +########.....#======#.#
+    11 +########....##======#.#
+    12 +########....D#======#.#
+    13 +########..####======..#
+    14 +########@#N..####..####
+    15 +############...#.....##
+    16 +##############.D...####
+    17 +##############...######
+    18 +#######################
+    19 +#######################
+    20 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (8,14) facing DOWN; free to move]
+
+### 2026-12-23T19:01:32Z took 0.36s
+$ travel 11 14 | map
+> travel 11 14
+  no way found from (8, 14) to (11,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_B1F (8,14) facing DOWN; free to move]
+
+### 2026-12-23T19:01:33Z took 0.64s
+$ travel 12 12 | map | shot
+> travel 12 12
+  went through a door or stairs: now in FourIsland_IcefallCave_1F (12,12)
+> map
+  FourIsland_IcefallCave_1F (12,12) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#############..#####+
+     3 +#######.=###D...####+
+     4 +#######...###...####+
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.@#######+
+    13 +##vvv###..<..#######+
+    14 +##...###=###########+
+    15 +##........<.....####+
+    16 +##........<.N..D####+
+    17 +##.D......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+> shot
+  .reclamation/emu/river/shots/river-1798052493608.png
+[FourIsland_IcefallCave_1F (12,12) facing RIGHT; free to move]
+
+### 2026-12-23T19:01:45Z took 0.68s
+$ travel 12 11 | walk DOWN 1 | frames 100 | look
+> travel 12 11
+  at (12,11)
+> walk DOWN 1
+  at (12,12), moved 1 of 1
+> frames 100
+  frame=1000652
+> look
+  FourIsland_IcefallCave_B1F (12,12) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+     3 +########....D.======####+
+     4 +###########...======####+
+     5 +##########.#.#======####+
+     6 +##########..##======####+
+     7 +########.....#======.N##+
+     8 +########.....#======####+
+     9 +########.....#======..##+
+    10 +########.....#======#.##+
+    11 +########....##======#.##+
+    12 +########....@#======#.##+
+    13 +########..####======..##+
+    14 +########.#N..####..#####+
+    15 +############...#.....###+
+    16 +##############.D...#####+
+    17 +##############...#######+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (12,12) facing DOWN; free to move]
+
+### 2026-12-23T19:01:46Z took 0.36s
+$ travel 12 3 | map
+> travel 12 3
+  no way found from (12, 12) to (12,3): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_B1F (12,12) facing DOWN; free to move]
+
+### 2026-12-23T19:02:02Z took 1.02s
+$ walk LEFT 1 | walk RIGHT 1 | frames 100 | walk LEFT 2 | travel 7 3 | map
+> walk LEFT 1
+  at (11,12), moved 1 of 1
+> walk RIGHT 1
+  at (12,12), moved 1 of 1
+> frames 100
+  frame=1000850
+> walk LEFT 2
+  at (9,12), moved 3 of 2
+> travel 7 3
+  at (7,3)
+> map
+  FourIsland_IcefallCave_1F (7,3) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#############..#####+
+     3 +#######@=###D...####+
+     4 +#######...###...####+
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.D#######+
+    13 +##vvv###..<..#######+
+    14 +##...###=###########+
+    15 +##........<.....####+
+    16 +##........<.N..D####+
+    17 +##.D......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (7,3) facing UP; free to move]
+
+### 2026-12-23T19:02:04Z took 0.57s
+$ walk RIGHT 1 | frames 60 | look
+> walk RIGHT 1
+  at (8,3), moved 1 of 1
+> frames 60
+  frame=1001145
+> look
+  FourIsland_IcefallCave_1F (8,3) facing RIGHT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#############..#####+
+     3 +#######.@###D...####+
+     4 +#######...###...####+
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.D#######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (8,3) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:06Z took 0.76s
+$ walk LEFT 1 | walk RIGHT 1 | frames 200 | map
+> walk LEFT 1
+  at (7,3), moved 1 of 1
+> walk RIGHT 1
+  at (8,3), moved 1 of 1
+> frames 200
+  frame=1001443
+> map
+  FourIsland_IcefallCave_B1F (8,3) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +################====####+
+     3 +########@...D.======####+
+     4 +###########...======####+
+     5 +##########.#.#======####+
+     6 +##########..##======####+
+     7 +########.....#======.N##+
+     8 +########.....#======####+
+     9 +########.....#======..##+
+    10 +########.....#======#.##+
+    11 +########....##======#.##+
+    12 +########....D#======#.##+
+    13 +########..####======..##+
+    14 +########.#N..####..#####+
+    15 +############...#.....###+
+    16 +##############.D...#####+
+    17 +##############...#######+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (8,3) facing DOWN; free to move]
+
+### 2026-12-23T19:02:08Z took 0.31s
+$ travel 11 14 | press LEFT | frames 20 | press A | text 30 | bag
+> travel 11 14
+  no way found from (8, 3) to (11,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_B1F (8,3) facing DOWN; free to move]
+
+### 2026-12-23T19:02:10Z took 0.48s
+$ travel 13 4 | travel 20 9 | look
+> travel 13 4
+  at (13,4)
+> travel 20 9
+  no way found from (13, 4) to (20,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_B1F (13,4) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:20Z took 0.58s
+$ walk RIGHT 1 | frames 100 | shot | look
+> walk RIGHT 1
+  at (14,4), moved 1 of 1
+> frames 100
+  frame=1001649
+> shot
+  .reclamation/emu/river/shots/river-1798052540066.png
+> look
+  FourIsland_IcefallCave_B1F (14,4) facing RIGHT; free to move
+       0         1         2    
+       0123456789012345678901234
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 ################====####+
+     3 ########....D.======####+
+     4 ###########...@=====####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+    13 ########..####======..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (14,4) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:24Z took 0.36s
+$ travel 17 13 | look
+> travel 17 13
+  no way found from (14, 4) to (17,13): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[FourIsland_IcefallCave_B1F (14,4) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:27Z took 0.83s
+$ walk DOWN 9 | look | walk RIGHT 3 | walk DOWN 2 | look
+> walk DOWN 9
+  at (14,13), moved 9 of 9
+> look
+  FourIsland_IcefallCave_B1F (14,13) facing DOWN; free to move
+       0         1         2    
+       0123456789012345678901234
+     4 ###########...======####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+    13 ########..####@=====..##+
+    14 ########.#N..####..#####+
+    15 ############...#.....###+
+    16 ##############.D...#####+
+    17 ##############...#######+
+    18 ########################+
+    19 ########################+
+    20 +++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> walk RIGHT 3
+  at (14,13), moved 0 of 3 (blocked or turned)
+> walk DOWN 2
+  at (14,13), moved 0 of 2 (blocked or turned)
+> look
+  FourIsland_IcefallCave_B1F (14,13) facing DOWN; free to move
+       0         1         2    
+       0123456789012345678901234
+     4 ###########...======####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+    13 ########..####@=====..##+
+    14 ########.#N..####..#####+
+    15 ############...#.....###+
+    16 ##############.D...#####+
+    17 ##############...#######+
+    18 ########################+
+    19 ########################+
+    20 +++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (14,13) facing DOWN; free to move]
+
+### 2026-12-23T19:02:28Z took 0.40s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798052548461.png
+[FourIsland_IcefallCave_B1F (14,13) facing DOWN; free to move]
+
+### 2026-12-23T19:02:34Z took 0.69s
+$ walk UP 1 | walk RIGHT 3 | walk DOWN 2 | look
+> walk UP 1
+  at (14,7), moved 6 of 1
+> walk RIGHT 3
+  at (14,3), moved 4 of 3
+> walk DOWN 2
+  at (14,10), moved 7 of 2
+> look
+  FourIsland_IcefallCave_B1F (14,10) facing DOWN; free to move
+       0         1         2    
+       0123456789012345678901234
+     1 ########################+
+     2 ################====####+
+     3 ########....D.======####+
+     4 ###########...======####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#@=====#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+    13 ########..####======..##+
+    14 ########.#N..####..#####+
+    15 ############...#.....###+
+    16 ##############.D...#####+
+    17 ##############...#######+
+    18 ########################+
+    19 ########################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (14,10) facing DOWN; free to move]
+
+### 2026-12-23T19:02:39Z took 0.60s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798052559049.png
+[FourIsland_IcefallCave_B1F (14,10) facing DOWN; free to move]
+
+### 2026-12-23T19:02:46Z took 0.96s
+$ walk UP 1 | frames 100 | look | walk RIGHT 1 | frames 100 | look | shot
+> walk UP 1
+  at (14,7), moved 3 of 1
+> frames 100
+  frame=1002414
+> look
+  FourIsland_IcefallCave_B1F (14,3) facing UP; free to move
+       0         1         2    
+       0123456789012345678901234
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 ################====####+
+     3 ########....D.@=====####+
+     4 ###########...======####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> walk RIGHT 1
+  at (14,3), moved 0 of 1 (blocked or turned)
+> frames 100
+  frame=1002594
+> look
+  FourIsland_IcefallCave_B1F (14,3) facing RIGHT; free to move
+       0         1         2    
+       0123456789012345678901234
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 ################====####+
+     3 ########....D.@=====####+
+     4 ###########...======####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052566442.png
+[FourIsland_IcefallCave_B1F (14,3) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:55Z took 0.55s
+$ walk DOWN 1 | frames 100 | shot
+> walk DOWN 1
+  at (14,9), moved 6 of 1
+> frames 100
+  frame=1002745
+> shot
+  .reclamation/emu/river/shots/river-1798052575046.png
+[FourIsland_IcefallCave_B1F (14,13) facing DOWN; free to move]
+
+### 2026-12-23T19:03:00Z took 0.91s
+$ walk UP 1 | frames 200 | walk RIGHT 1 | frames 200 | look | shot
+> walk UP 1
+  at (14,7), moved 6 of 1
+> frames 200
+  frame=1002996
+> walk RIGHT 1
+  at (14,3), moved 0 of 1 (blocked or turned)
+> frames 200
+  frame=1003276
+> look
+  FourIsland_IcefallCave_B1F (14,3) facing RIGHT; free to move
+       0         1         2    
+       0123456789012345678901234
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 ################====####+
+     3 ########....D.@=====####+
+     4 ###########...======####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052580617.png
+[FourIsland_IcefallCave_B1F (14,3) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:08Z took 1.01s
+$ walk LEFT 1 | walk DOWN 1 | walk RIGHT 1 | frames 100 | walk RIGHT 1 | frames 200 | look | shot
+> walk LEFT 1
+  at (13,3), moved 1 of 1
+> walk DOWN 1
+  at (13,4), moved 1 of 1
+> walk RIGHT 1
+  at (14,4), moved 1 of 1
+> frames 100
+  frame=1003525
+> walk RIGHT 1
+  at (14,4), moved 0 of 1 (blocked or turned)
+> frames 200
+  frame=1003805
+> look
+  FourIsland_IcefallCave_B1F (14,4) facing RIGHT; free to move
+       0         1         2    
+       0123456789012345678901234
+    -1 +++++++++++++++++++++++++
+     0 ########################+
+     1 ########################+
+     2 ################====####+
+     3 ########....D.======####+
+     4 ###########...@=====####+
+     5 ##########.#.#======####+
+     6 ##########..##======####+
+     7 ########.....#======.N##+
+     8 ########.....#======####+
+     9 ########.....#======..##+
+    10 ########.....#======#.##+
+    11 ########....##======#.##+
+    12 ########....D#======#.##+
+    13 ########..####======..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052588119.png
+[FourIsland_IcefallCave_B1F (14,4) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:16Z took 0.85s
+$ walk LEFT 1 | walk UP 1 | walk LEFT 1 | frames 200 | map
+> walk LEFT 1
+  at (13,4), moved 1 of 1
+> walk UP 1
+  at (13,3), moved 1 of 1
+> walk LEFT 1
+  at (12,3), moved 1 of 1
+> frames 200
+  frame=1004154
+> map
+  FourIsland_IcefallCave_1F (12,3) facing LEFT; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#############..#####+
+     3 +#######.=###@...####+
+     4 +#######...###...####+
+     5 +#######...=###.=####+
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.D#######+
+    13 +##vvv###..<..#######+
+    14 +##...###=###########+
+    15 +##........<.....####+
+    16 +##........<.N..D####+
+    17 +##.D......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+    (12, 16) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (12,3) facing LEFT; free to move]
+
+### 2026-12-23T19:03:21Z took 0.92s
+$ travel 16 8 | walk DOWN 1 | walk UP 1 | walk DOWN 1 | frames 200 | look | shot
+> travel 16 8
+  at (16,8)
+> walk DOWN 1
+  at (16,9), moved 1 of 1
+> walk UP 1
+  at (16,8), moved 1 of 1
+> walk DOWN 1
+  at (16,9), moved 1 of 1
+> frames 200
+  frame=1004590
+> look
+  FourIsland_IcefallCave_B1F (16,9) facing DOWN; free to move
+               1         2    
+       23456789012345678901234
+     0 ######################+
+     1 ######################+
+     2 ##############====####+
+     3 ######....D.======####+
+     4 #########...======####+
+     5 ########.#.#======####+
+     6 ########..##======####+
+     7 ######.....#======.N##+
+     8 ######.....#======####+
+     9 ######.....#==@===..##+
+    10 ######.....#======#.##+
+    11 ######....##======#.##+
+    12 ######....D#======#.##+
+    13 ######..####======..##+
+    14 ######.#N..####..#####+
+    15 ##########...#.....###+
+    16 ############.D...#####+
+    17 ############...#######+
+    18 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052601224.png
+[FourIsland_IcefallCave_B1F (16,9) facing DOWN; free to move]
+
+### 2026-12-23T19:03:26Z took 0.81s
+$ walk RIGHT 1 | frames 200 | look | shot
+> walk RIGHT 1
+  at (16,9), moved 0 of 1 (blocked or turned)
+> frames 200
+  frame=1004872
+> look
+  FourIsland_IcefallCave_B1F (16,9) facing RIGHT; free to move
+               1         2    
+       23456789012345678901234
+     0 ######################+
+     1 ######################+
+     2 ##############====####+
+     3 ######....D.======####+
+     4 #########...======####+
+     5 ########.#.#======####+
+     6 ########..##======####+
+     7 ######.....#======.N##+
+     8 ######.....#======####+
+     9 ######.....#==@===..##+
+    10 ######.....#======#.##+
+    11 ######....##======#.##+
+    12 ######....D#======#.##+
+    13 ######..####======..##+
+    14 ######.#N..####..#####+
+    15 ##########...#.....###+
+    16 ############.D...#####+
+    17 ############...#######+
+    18 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052606680.png
+[FourIsland_IcefallCave_B1F (16,9) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:28Z took 0.87s
+$ walk DOWN 1 | frames 200 | look | shot
+> walk DOWN 1
+  at (16,9), moved 0 of 1 (blocked or turned)
+> frames 200
+  frame=1005154
+> look
+  FourIsland_IcefallCave_B1F (16,9) facing DOWN; free to move
+               1         2    
+       23456789012345678901234
+     0 ######################+
+     1 ######################+
+     2 ##############====####+
+     3 ######....D.======####+
+     4 #########...======####+
+     5 ########.#.#======####+
+     6 ########..##======####+
+     7 ######.....#======.N##+
+     8 ######.....#======####+
+     9 ######.....#==@===..##+
+    10 ######.....#======#.##+
+    11 ######....##======#.##+
+    12 ######....D#======#.##+
+    13 ######..####======..##+
+    14 ######.#N..####..#####+
+    15 ##########...#.....###+
+    16 ############.D...#####+
+    17 ############...#######+
+    18 ######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052608771.png
+[FourIsland_IcefallCave_B1F (16,9) facing DOWN; free to move]
+
+### 2026-12-23T19:03:32Z took 0.73s
+$ walk UP 1 | frames 200 | look | shot
+> walk UP 1
+  at (16,6), moved 3 of 1
+> frames 200
+  frame=1005405
+> look
+  FourIsland_IcefallCave_B1F (16,6) facing UP; free to move
+               1         2    
+       23456789012345678901234
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 ##############====####+
+     3 ######....D.======####+
+     4 #########...======####+
+     5 ########.#.#======####+
+     6 ########..##==@===####+
+     7 ######.....#======.N##+
+     8 ######.....#======####+
+     9 ######.....#======..##+
+    10 ######.....#======#.##+
+    11 ######....##======#.##+
+    12 ######....D#======#.##+
+    13 ######..####======..##+
+    14 ######.#N..####..#####+
+    15 ##########...#.....###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052612247.png
+[FourIsland_IcefallCave_B1F (16,6) facing UP; free to move]
+
+### 2026-12-23T19:03:37Z took 0.85s
+$ walk RIGHT 1 | frames 250 | look | shot
+> walk RIGHT 1
+  at (19,6), moved 3 of 1
+> frames 250
+  frame=1005706
+> look
+  FourIsland_IcefallCave_B1F (19,6) facing RIGHT; free to move
+            1         2    
+       56789012345678901234
+    -1 ++++++++++++++++++++
+     0 ###################+
+     1 ###################+
+     2 ###########====####+
+     3 ###....D.======####+
+     4 ######...======####+
+     5 #####.#.#======####+
+     6 #####..##=====@####+
+     7 ###.....#======.N##+
+     8 ###.....#======####+
+     9 ###.....#======..##+
+    10 ###.....#======#.##+
+    11 ###....##======#.##+
+    12 ###....D#======#.##+
+    13 ###..####======..##+
+    14 ###.#N..####..#####+
+    15 #######...#.....###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052617259.png
+[FourIsland_IcefallCave_B1F (19,6) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:39Z took 0.64s
+$ walk DOWN 1 | frames 250 | look | shot
+> walk DOWN 1
+  at (19,12), moved 6 of 1
+> frames 250
+  frame=1006007
+> look
+  FourIsland_IcefallCave_B1F (19,13) facing DOWN; free to move
+            1         2    
+       56789012345678901234
+     4 ######...======####+
+     5 #####.#.#======####+
+     6 #####..##======####+
+     7 ###.....#======.N##+
+     8 ###.....#======####+
+     9 ###.....#======..##+
+    10 ###.....#======#.##+
+    11 ###....##======#.##+
+    12 ###....D#======#.##+
+    13 ###..####=====@..##+
+    14 ###.#N..####..#####+
+    15 #######...#.....###+
+    16 #########.D...#####+
+    17 #########...#######+
+    18 ###################+
+    19 ###################+
+    20 ++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052619279.png
+[FourIsland_IcefallCave_B1F (19,13) facing DOWN; free to move]
+
+### 2026-12-23T19:03:42Z took 0.66s
+$ walk LEFT 1 | frames 250 | look | shot
+> walk LEFT 1
+  at (17,13), moved 2 of 1
+> frames 250
+  frame=1006308
+> look
+  FourIsland_IcefallCave_B1F (17,13) facing LEFT; free to move
+              1         2    
+       3456789012345678901234
+     4 ########...======####+
+     5 #######.#.#======####+
+     6 #######..##======####+
+     7 #####.....#======.N##+
+     8 #####.....#======####+
+     9 #####.....#======..##+
+    10 #####.....#======#.##+
+    11 #####....##======#.##+
+    12 #####....D#======#.##+
+    13 #####..####===@==..##+
+    14 #####.#N..####..#####+
+    15 #########...#.....###+
+    16 ###########.D...#####+
+    17 ###########...#######+
+    18 #####################+
+    19 #####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) ITEM_BALL
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+> shot
+  .reclamation/emu/river/shots/river-1798052622418.png
+[FourIsland_IcefallCave_B1F (17,13) facing LEFT; free to move]
+
+### 2026-12-23T19:03:45Z took 1.64s
+$ walk DOWN 1 | frames 100 | travel 11 14 | press LEFT | frames 20 | press A | text 30 | bag | look
+> walk DOWN 1
+  at (17,14), moved 1 of 1
+> frames 100
+  frame=1006459
+> travel 11 14
+  ran from ZUBAT lv40: -> battle over
+  at (11,14)
+> press LEFT
+  frame=1007317
+> frames 20
+  frame=1007337
+> press A
+  frame=1007353
+> text 30
+  "RIVER found one FULL RESTORE!"
+  "RIVER put the FULL RESTORE in the ITEMS POCKET."
+  -> free to move
+> bag
+  ITEMS: AWAKENING x2, REVIVE x1, FULL_RESTORE x2, MAX_ETHER x1, THUNDER_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+> look
+  FourIsland_IcefallCave_B1F (11,14) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+     5 +##########.#.#======####+
+     6 +##########..##======####+
+     7 +########.....#======.N##+
+     8 +########.....#======####+
+     9 +########.....#======..##+
+    10 +########.....#======#.##+
+    11 +########....##======#.##+
+    12 +########....D#======#.##+
+    13 +########..####======..##+
+    14 +########.#.@.####..#####+
+    15 +############...#.....###+
+    16 +##############.D...#####+
+    17 +##############...#######+
+    18 +########################+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (21, 7) ITEM_BALL
+  doors/warps: (12,12)->FOUR_ISLAND_ICEFALL_CAVE_1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_B1F (11,14) facing LEFT; free to move]
+
+### 2026-12-23T19:03:49Z took 1.21s
+$ travel 15 16 | frames 100 | travel 12 15 | press DOWN | frames 20 | press A | text 30 | bag | look
+> travel 15 16
+  went through a door or stairs: now in FourIsland_IcefallCave_1F (15,16)
+> frames 100
+  frame=1007898
+> travel 12 15
+  at (12,15)
+> press DOWN
+  frame=1007963
+> frames 20
+  frame=1007983
+> press A
+  frame=1007999
+> text 30
+  "RIVER found a HM07! It contains WATERFALL."
+  "RIVER put the HM07 in the TM CASE."
+  -> free to move
+> bag
+  ITEMS: AWAKENING x2, REVIVE x1, FULL_RESTORE x2, MAX_ETHER x1, THUNDER_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, TM04 x1, HM07 x1
+  BERRIES: IAPAPA_BERRY x1
+> look
+  FourIsland_IcefallCave_1F (12,15) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     6 +###D##..######..####+
+     7 +###..#.#...N##...###+
+     8 +##D..#.#.#..###...##+
+     9 +##...#..==..###.=.##+
+    10 +##...###==##########+
+    11 +##...###..<..#######+
+    12 +##...###..<.D#######+
+    13 +##vvv###..<..#######+
+    14 +##...###=###########+
+    15 +##........<.@...####+
+    16 +##........<....D####+
+    17 +##.D......<.....####+
+    18 +####################+
+    19 +####################+
+    20 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (12,15) facing DOWN; free to move]
+
+### 2026-12-23T19:03:54Z took 2.74s
+$ teach HM07 BLASTOISE SKULL_BASH | state
+> teach HM07 BLASTOISE SKULL_BASH
+  chose party member 2: BLASTOISE lv60
+  -> BLASTOISE now knows WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+> state
+  frame 1011121  overworld
+  map FourIsland_IcefallCave_1F (1.111)  x 12 y 15  money 7914
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (5):
+    ZAPDOS       lv 67  hp 202/202     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+[FourIsland_IcefallCave_1F (12,15) facing DOWN; free to move]
+
+### 2026-12-23T19:03:56Z took 0.79s
+$ travel 11 15 | walk LEFT 1 | travel 3 17 | walk DOWN 1 | frames 100 | look
+> travel 11 15
+  at (11,15)
+> walk LEFT 1
+  at (9,15), moved 2 of 1
+> travel 3 17
+  went through (walking DOWN): now in FourIsland_IcefallCave_Entrance (10,22)
+> walk DOWN 1
+  at (10,23), moved 1 of 1
+> frames 100
+  frame=1011487
+> look
+  FourIsland_IcefallCave_Entrance (10,23) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    14 +###############~~~~~#####
+    15 +###############~~~~~#####
+    16 +###############~~~~~#####
+    17 +###############~~~~~#####
+    18 +###############~~~~~#####
+    19 +###############~~~~~#####
+    20 +###############~~~~~#####
+    21 +##########D###~~~~~~~####
+    22 +#########....~~~~~~~~####
+    23 +#########.@..~~~~~~~~####
+    24 +#########....~~~~~~~~####
+    25 +#########~~~~~~~~~~~~####
+    26 +#########~~~~~~~~~~~~####
+    27 +#########~~~~~~~~~~~~####
+    28 +#########~~~~~~......####
+    29 +#########~~~~~~......####
+    30 +#########~~~~~~..D...####
+    31 +########.############.###
+    32 +#######.##############.##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (17,30)->FOUR_ISLAND; (10,21)->FOUR_ISLAND_ICEFALL_CAVE_1F; (9,7)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_Entrance (10,23) facing DOWN; free to move]
+
+### 2026-12-23T19:04:01Z took 2.72s
+$ travel 9 7 | look
+> travel 9 7
+  ran from DEWGONG lv51: -> battle over
+  went through a door or stairs: now in FourIsland_IcefallCave_1F (2,8)
+> look
+  FourIsland_IcefallCave_1F (2,8) facing LEFT; free to move
+        0         1      
+        01234567890123456
+    -1 ++++++++++++++++++
+     0 +#################
+     1 +#################
+     2 +#############..##
+     3 +#######.=###D...#
+     4 +#######...###...#
+     5 +#######...=###.=#
+     6 +###D##..######..#
+     7 +###..#.#...N##...
+     8 +##@..#.#.#..###..
+     9 +##...#..==..###.=
+    10 +##...###==#######
+    11 +##...###..<..####
+    12 +##...###..<.D####
+    13 +##vvv###..<..####
+    14 +##...###=########
+    15 +##........<.....#
+    16 +##........<....D#
+    17 +##.D......<.....#
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 7) ITEM_BALL
+  doors/warps: (3,17)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (2,8)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (12,12)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (12,3)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (15,16)->FOUR_ISLAND_ICEFALL_CAVE_B1F; (3,6)->FOUR_ISLAND_ICEFALL_CAVE_BACK
+[FourIsland_IcefallCave_1F (2,8) facing LEFT; free to move]
+
+### 2026-12-23T19:04:03Z took 0.52s
+$ travel 3 6 | look
+> travel 3 6
+  went through a door or stairs: now in FourIsland_IcefallCave_Back (12,23)
+> look
+  FourIsland_IcefallCave_Back (12,23) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+    14 +#########..N.N..#########+
+    15 +#########.N.....#########+
+    16 +##########..N...#########+
+    17 +#########......##########+
+    18 +############..###########+
+    19 +###########..############+
+    20 +###########...###########+
+    21 +###########...###########+
+    22 +###########...###########+
+    23 +############@.###########+
+    24 +#########################+
+    25 +#########################+
+    26 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 14) ROCKET_M
+    (13, 14) ROCKET_M
+    (12, 16) LORELEI
+    (10, 15) ROCKET_M
+  doors/warps: (12,23)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_Back (12,23) facing UP; free to move]
+
+### 2026-12-23T19:04:06Z took 1.80s
+$ travel 12 17 | press A | text 80 | look
+> travel 12 17
+  stopped at (12, 18): a script or conversation started (use text): LORELEI: Keep your filthy hands off the POKéMON in the cave! / Do as I say, or you’ll have me to answer to!
+> press A
+  frame=1014207
+> text 80
+  "LORELEI: Keep your filthy hands off the POKéMON in the cave! / Do as I say, or you’ll have me to answer to!"
+  "Aww, shut it, lady, and leave us be. / Don’t let your glasses get all steamed up!"
+  "LORELEI: RIVER?! What are you doing here? / No, we can catch up later. Right now, I need your help. / Help me kick these poachers out before they do anything else. / They’ve been catching POKéMON here, then selling them off! / Are you ready? You take that one, please!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  FourIsland_IcefallCave_Back (12,18) facing UP; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+     9 +####.##~~~~~~~~~~~##.####+
+    10 +#######~~~~~~~~~~~#######+
+    11 +#######~~~~~~~~~~~#######+
+    12 +#######~~~~~~~~~~~#######+
+    13 +#########~~~~~~~#########+
+    14 +#########..N.N..#########+
+    15 +#########.N.....#########+
+    16 +##########..N...#########+
+    17 +#########......##########+
+    18 +############@.###########+
+    19 +###########..############+
+    20 +###########...###########+
+    21 +###########...###########+
+    22 +###########...###########+
+    23 +############D.###########+
+    24 +#########################+
+    25 +#########################+
+    26 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 14) ROCKET_M
+    (13, 14) ROCKET_M
+    (12, 16) LORELEI
+    (10, 15) ROCKET_M
+  doors/warps: (12,23)->FOUR_ISLAND_ICEFALL_CAVE_1F
+  text: LORELEI: RIVER?! What are you doing here? / No, we can catch up later. Right now, I need your help. / Help me kick these poachers out before they do anything else. / They’ve been catching POKéMON here, then selling them off! / Are you ready? You take that one, please!
+[FourIsland_IcefallCave_Back (12,18) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:04:10Z took 2.96s
+$ press A | text 40 | wait battle-menu 1500 | b
+> press A
+  frame=1015623
+> text 40
+  "LORELEI: RIVER?! What are you doing here? / No, we can catch up later. Right now, I need your help. / Help me kick these poachers out before they do anything else. / They’ve been catching POKéMON here, then selling them off! / Are you ready? You take that one, please!"
+  "W-what?! / Who says we can’t do what we want with the POKéMON we catch?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> wait battle-menu 1500
+  battle-menu at frame 1017449
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv67 hp 202/202 
+    foe: ZUBAT lv38 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv67 202/202 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    last text: What will ZAPDOS do?
+[FourIsland_IcefallCave_Back (13,15) facing UP; battle]
+
+### 2026-12-23T19:04:13Z took 1.53s
+$ auto 3 | b
+> auto 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  ZAPDOS gained 439 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv67 hp 202/202 
+    foe: ZUBAT lv38 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 19 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv67 202/202 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    last text: TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+[FourIsland_IcefallCave_Back (13,15) facing UP; battle]
+
+### 2026-12-23T19:04:19Z took 4.63s
+$ auto 3 | auto 3 | b
+> auto 3
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out ZUBAT!
+  ZUBAT♂
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe ZUBAT fainted! /
+  ZAPDOS gained 439 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use GOLBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET GRUNT is about to use GOLBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT is about to use GOLBAT. / Will RIVER change POKéMON?
+  TEAM ROCKET GRUNT sent out GOLBAT!
+  GOLBAT♂
+  What will ZAPDOS do?
+  ZAPDOS used SHOCK WAVE!
+  A critical hit!
+  It’s super effective!
+  Foe GOLBAT fainted! /
+  ZAPDOS gained 1392 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  We didn’t plan on this!
+  RIVER got ¥1216 for winning! /
+  -> battle over; a script is running (use text): We didn’t plan on this!
+> b
+  not in a battle
+[FourIsland_IcefallCave_Back (13,15) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:04:23Z took 2.69s
+$ text 100 | look
+> text 100
+  "We didn’t plan on this!"
+  "LORELEI: Humph. So despicably weak. / You! Tell me! / Where have you taken the captured POKéMON? / I’m smashing your ring once and for all!"
+  "N-no way! I’m not telling you that!"
+  "LORELEI: If you won’t confess, we’ll deep-freeze you. / My LAPRAS is furious for what you’ve done to its friends. / Go, LAPRAS! ICE BEAM…"
+  "Wawaah! Okay! I’ll talk! / The POKéMON are in the ROCKET WAREHOUSE on FIVE ISLAND. / There! I said it! We’ll be going now! / …But I doubt you’ll ever make it into the ROCKET WAREHOUSE! / Heheheheh!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  FourIsland_IcefallCave_Back (13,15) facing DOWN; script or conversation running (use text)
+        0         1         2     
+        01234567890123456789012345
+     6 +####.####~~~~~~~~##~#####+
+     7 +#######~~~~~~~~~~~##.####+
+     8 +###.###~~~~~~~~~~~###.###+
+     9 +####.##~~~~~~~~~~~##.####+
+    10 +#######~~~~~~~~~~~#######+
+    11 +#######~~~~~~~~~~~#######+
+    12 +#######~~~~~~~~~~~#######+
+    13 +#########~~~~~~~#########+
+    14 +#########.......#########+
+    15 +#########..N.@..#########+
+    16 +##########......#########+
+    17 +#########......##########+
+    18 +############..###########+
+    19 +###########..############+
+    20 +###########...###########+
+    21 +###########...###########+
+    22 +###########...###########+
+    23 +############D.###########+
+    24 +#########################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 15) LORELEI
+  doors/warps: (12,23)->FOUR_ISLAND_ICEFALL_CAVE_1F
+  text: Wawaah! Okay! I’ll talk! / The POKéMON are in the ROCKET WAREHOUSE on FIVE ISLAND. / There! I said it! We’ll be going now! / …But I doubt you’ll ever make it into the ROCKET WAREHOUSE! / Heheheheh!
+[FourIsland_IcefallCave_Back (13,15) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:04:26Z took 1.63s
+$ press A | frames 300 | text 100 | press A | frames 100 | text 100 | look
+> press A
+  frame=1024011
+> frames 300
+  frame=1024311
+> text 100
+  "RIVER, thank you. But this is awful… / I was born and raised here on these islands. / I had no idea that those horrible criminals were loose here…"
+  -> free to move
+> press A
+  frame=1024767
+> frames 100
+  frame=1024867
+> text 100
+  "RIVER, thank you. But this is awful… / I was born and raised here on these islands. / I had no idea that those horrible criminals were loose here…"
+  -> free to move
+> look
+  FourIsland_IcefallCave_Back (13,15) facing LEFT; free to move
+        0         1         2     
+        01234567890123456789012345
+     6 +####.####~~~~~~~~##~#####+
+     7 +#######~~~~~~~~~~~##.####+
+     8 +###.###~~~~~~~~~~~###.###+
+     9 +####.##~~~~~~~~~~~##.####+
+    10 +#######~~~~~~~~~~~#######+
+    11 +#######~~~~~~~~~~~#######+
+    12 +#######~~~~~~~~~~~#######+
+    13 +#########~~~~~~~#########+
+    14 +#########.......#########+
+    15 +#########...N@..#########+
+    16 +##########......#########+
+    17 +#########......##########+
+    18 +############..###########+
+    19 +###########..############+
+    20 +###########...###########+
+    21 +###########...###########+
+    22 +###########...###########+
+    23 +############D.###########+
+    24 +#########################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 15) LORELEI
+  doors/warps: (12,23)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_Back (13,15) facing LEFT; free to move]
+
+### 2026-12-23T19:04:31Z took 1.00s
+$ travel 12 23 | frames 100 | travel 2 8 | frames 100 | look
+> travel 12 23
+  went through (walking DOWN): now in FourIsland_IcefallCave_1F (3,7)
+> frames 100
+  frame=1025570
+> travel 2 8
+  went through a door or stairs: now in FourIsland_IcefallCave_Entrance (9,7)
+> frames 100
+  frame=1025755
+> look
+  FourIsland_IcefallCave_Entrance (9,7) facing LEFT; free to move
+        0         1         2   
+        012345678901234567890123
+    -1 +++++++++++++++++++++++++
+     0 +########################
+     1 +########################
+     2 +########################
+     3 +########################
+     4 +########################
+     5 +########################
+     6 +########...............#
+     7 +########.@.............#
+     8 +########...~~~~~~~~~~..#
+     9 +########..~~~~~~~~~~~..#
+    10 +########..~~~~~~~~~~~..#
+    11 +########..~~~~~~~~~~~..#
+    12 +########.......~~~~~...#
+    13 +########.......~~~~~...#
+    14 +###############~~~~~####
+    15 +###############~~~~~####
+    16 +###############~~~~~####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (17,30)->FOUR_ISLAND; (10,21)->FOUR_ISLAND_ICEFALL_CAVE_1F; (9,7)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_Entrance (9,7) facing LEFT; free to move]
+
+### 2026-12-23T19:04:34Z took 1.44s
+$ goto 17 24 | look
+> goto 17 24
+  at (17,24)
+> look
+  FourIsland_IcefallCave_Entrance (17,24) facing RIGHT SURFING; free to move
+              1         2         3
+       3456789012345678901234567890
+    15 ############~~~~~##########+
+    16 ############~~~~~##########+
+    17 ############~~~~~##########+
+    18 ############~~~~~##########+
+    19 ############~~~~~##########+
+    20 ############~~~~~##########+
+    21 #######D###~~~~~~~#########+
+    22 ######....~~~~~~~~#########+
+    23 ######....~~~~~~~~#########+
+    24 ######....~~~~@~~~#########+
+    25 ######~~~~~~~~~~~~#########+
+    26 ######~~~~~~~~~~~~#########+
+    27 ######~~~~~~~~~~~~#########+
+    28 ######~~~~~~......#########+
+    29 ######~~~~~~......#########+
+    30 ######~~~~~~..D...#########+
+    31 #####.############.########+
+    32 ####.##############.#######+
+    33 ###.################.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (17,30)->FOUR_ISLAND; (10,21)->FOUR_ISLAND_ICEFALL_CAVE_1F; (9,7)->FOUR_ISLAND_ICEFALL_CAVE_1F
+[FourIsland_IcefallCave_Entrance (17,24) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:37Z took 1.13s
+$ walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+[FourIsland_IcefallCave_Entrance (17,24) facing UP; free to move]
+
+### 2026-12-23T19:04:41Z took 1.63s
+$ walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | b
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  at (17,24), moved 3 of 3
+> walk DOWN 3
+  at (17,27), moved 3 of 3
+> walk UP 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk DOWN 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk DOWN 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk DOWN 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk DOWN 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk DOWN 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: ZAPDOS lv67 hp 202/202 
+    foe: PSYDUCK lv5 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv67 202/202 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    last text: PSYDUCK♀
+[FourIsland_IcefallCave_Entrance (17,26) facing UP; battle]
+
+### 2026-12-23T19:04:45Z took 2.18s
+$ ball ULTRA_BALL | shot | state
+> ball ULTRA_BALL
+  PSYDUCK♀
+  RIVER used ULTRA BALL!
+  Gotcha! PSYDUCK was caught! /
+  Give a nickname to the captured PSYDUCK?
+  -> battle over; CAUGHT (now in the party)
+> shot
+  .reclamation/emu/river/shots/river-1798052685191.png
+> state
+  frame 1029630  overworld
+  map FourIsland_IcefallCave_Entrance (1.110)  x 17 y 26  money 9130
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 67  hp 202/202     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FourIsland_IcefallCave_Entrance (17,26) facing UP; free to move]
+
+### 2026-12-23T19:04:52Z took 5.03s
+$ press B | text 20 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | walk DOWN 3 | walk UP 3 | b
+> press B
+  frame=1029646
+> text 20
+  -> free to move
+> walk DOWN 3
+  at (17,29), moved 3 of 3
+> walk UP 3
+  at (17,28), moved 1 of 3 (blocked or turned)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> walk DOWN 3
+  went through a warp to FourIsland (38,13)
+> walk UP 3
+  went through a warp to FourIsland_IcefallCave_Entrance (17,30)
+  (you stand on a door mat: `goto 17 30` goes through it, walking DOWN)
+> b
+  not in a battle
+[FourIsland_IcefallCave_Entrance (17,30) facing UP; free to move]
+
+### 2026-12-23T19:04:56Z took 1.59s
+$ goto 12 26 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | b
+> goto 12 26
+  at (12,26)
+> walk RIGHT 4
+  at (16,26), moved 4 of 4
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: ZAPDOS lv67 hp 202/202 
+    foe: PSYDUCK lv12 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv67 202/202 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: PSYDUCK♀
+[FourIsland_IcefallCave_Entrance (12,26) facing LEFT; battle]
+
+### 2026-12-23T19:04:59Z took 1.21s
+$ run | walk RIGHT 4 | walk LEFT 4 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk RIGHT 4
+  at (16,26), moved 4 of 4
+> walk LEFT 4
+  at (12,26), moved 4 of 4
+> b
+  not in a battle
+[FourIsland_IcefallCave_Entrance (12,26) facing LEFT; free to move]
+
+### 2026-12-23T19:05:02Z took 1.14s
+$ walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | walk RIGHT 4 | walk LEFT 4 | b
+> walk RIGHT 4
+  at (16,26), moved 4 of 4
+> walk LEFT 4
+  at (12,26), moved 4 of 4
+> walk RIGHT 4
+  at (16,26), moved 4 of 4
+> walk LEFT 4
+  at (12,26), moved 4 of 4
+> walk RIGHT 4
+  at (16,26), moved 4 of 4
+> walk LEFT 4
+  at (12,26), moved 4 of 4
+> walk RIGHT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk LEFT 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: ZAPDOS lv67 hp 202/202 
+    foe: PSYDUCK lv12 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv67 202/202 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: SEEL♂
+[FourIsland_IcefallCave_Entrance (15,26) facing RIGHT; battle]
+
+### 2026-12-23T19:05:04Z took 1.10s
+$ ball ULTRA_BALL | press B | text 20 | state
+> ball ULTRA_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> press B
+  frame=1036315
+> text 20
+  -> a battle started (b shows it)
+> state
+  frame 1036315  not in the overworld (menu, battle or script screen)
+  map FourIsland_IcefallCave_Entrance (1.110)  x 15 y 26  money 9130
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 67  hp 202/202     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FourIsland_IcefallCave_Entrance (15,26) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:05:06Z took 0.39s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798052706396.png
+[FourIsland_IcefallCave_Entrance (15,26) facing RIGHT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:05:10Z took 1.10s
+$ press A | frames 60 | press A | frames 600 | text 40 | state
+> press A
+  frame=1036333
+> frames 60
+  frame=1036393
+> press A
+  frame=1036409
+> frames 600
+  frame=1037009
+> text 40
+  -> a battle started (b shows it)
+> state
+  frame 1037009  not in the overworld (menu, battle or script screen)
+  map FourIsland_IcefallCave_Entrance (1.110)  x 15 y 26  money 9130
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 67  hp 202/202     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FourIsland_IcefallCave_Entrance (15,26) facing RIGHT; battle]
+
+### 2026-12-23T19:05:11Z took 0.38s
+$ b | shot
+> b
+  WILD battle; battle
+    you: ZAPDOS lv67 hp 202/202 
+    foe: SEEL lv12 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 17 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv67 202/202 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: RIVER used ULTRA BALL!
+> shot
+  .reclamation/emu/river/shots/river-1798052711472.png
+[FourIsland_IcefallCave_Entrance (15,26) facing RIGHT; battle]
+
+### 2026-12-23T19:05:14Z took 1.48s
+$ text 20 | frames 100 | ball ULTRA_BALL | frames 100 | shot
+> text 20
+  -> a battle started (b shows it)
+> frames 100
+  frame=1037111
+> ball ULTRA_BALL
+  Gotcha! SEEL was caught! /
+  SEEL’s data was added to the POKéDEX. /
+  Give a nickname to the captured SEEL?
+  SEEL was transferred to BILL’S PC. / It was placed in BOX “BOX2.”
+  -> battle over
+> frames 100
+  frame=1038133
+> shot
+  .reclamation/emu/river/shots/river-1798052714456.png
+[FourIsland_IcefallCave_Entrance (15,26) facing RIGHT; free to move]
+
+### 2026-12-23T19:05:18Z took 1.01s
+$ travel 17 30 | walk DOWN 2 | look | press START | frames 40 | shot
+> travel 17 30
+  went through (walking DOWN): now in FourIsland (38,13)
+> walk DOWN 2
+  at (38,14), moved 1 of 2 (blocked or turned)
+> look
+  FourIsland (38,14) facing DOWN; free to move
+             3         4        
+       4567890123456789012345678
+     5 ########################+
+     6 ########################+
+     7 ########################+
+     8 ########################+
+     9 ########################+
+    10 ########################+
+    11 ########################+
+    12 ##############D#########+
+    13 ########~~~~N....#######+
+    14 #D######~~~~..@..#######+
+    15 .....###~~~~~~~~~#######+
+    16 .....###~~~~~~~~~#######+
+    17 ~~...###~~~~~~~~~#######+
+    18 ~~...###~~~~~~~~~#######+
+    19 ~~N..###N.....~~~#######+
+    20 ~~...#########~~~#######+
+    21 .....##N######~~~#######+
+    22 ........######~~~#######+
+    23 .......S#D####...#######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 13) OLD_MAN_1
+    (12, 9) DODUO
+    (13, 7) NIDORAN_F
+    (14, 7) NIDORAN_M
+    (17, 9) PSYDUCK
+    (26, 19) OLD_WOMAN
+    (5, 11) ROCK_SMASH_ROCK
+    (5, 6) ITEM_BALL
+    (32, 19) ITEM_BALL
+    (36, 13) FAT_MAN
+    (31, 21) LITTLE_GIRL
+  doors/warps: (18,20)->FOUR_ISLAND_POKEMON_CENTER_1F; (12,13)->FOUR_ISLAND_POKEMON_DAY_CARE; (25,14)->FOUR_ISLAND_HOUSE1; (38,12)->FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE; (33,23)->FOUR_ISLAND_LORELEIS_HOUSE; (25,26)->FOUR_ISLAND_HOUSE2; (10,28)->FOUR_ISLAND_HARBOR; (22,26)->FOUR_ISLAND_MART
+  signs/hidden: (13,19) (22,34) (6,21) (31,23)
+> press START
+  frame=1038489
+> frames 40
+  frame=1038529
+> shot
+  .reclamation/emu/river/shots/river-1798052718296.png
+[FourIsland (38,14) facing DOWN; script or conversation running (use text)]
+

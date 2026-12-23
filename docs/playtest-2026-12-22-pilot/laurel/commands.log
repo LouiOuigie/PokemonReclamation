@@ -126889,3 +126889,1988 @@ $ text 60 | save | state | bag | shot
   .reclamation/emu/laurel/shots/laurel-1798052343487.png
 [IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
 
+### 2026-12-23T19:00:30Z took 0.53s
+$ look | state | bag
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +...N.N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 530665  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 10600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 170/170   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    SUICUNE      lv 64  hp 205/205     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    AMPHAROS     lv 58  hp 178/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 224/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 165/165     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+> bag
+  ITEMS: X_ATTACK x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM30 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T19:00:37Z took 0.84s
+$ goto 17 10 | walk UP 1 | press A | text 20 | shot
+> goto 17 10
+  at (17,10)
+> walk UP 1
+  at (17,10), moved 0 of 1 (blocked or turned)
+> press A
+  frame=530866
+> text 20
+  "DEBUG booted up the PC."
+  "DEBUG’s PC"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052437080.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:00:40Z took 0.74s
+$ press A | frames 90 | press A | frames 90 | shot
+> press A
+  frame=530976
+> frames 90
+  frame=531066
+> press A
+  frame=531082
+> frames 90
+  frame=531172
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052440406.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:00:43Z took 0.56s
+$ press A | frames 90 | shot
+> press A
+  frame=531190
+> frames 90
+  frame=531280
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052443863.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:00:47Z took 0.81s
+$ press DOWN | frames 20 | press A | frames 180 | shot
+> press DOWN
+  frame=531298
+> frames 20
+  frame=531318
+> press A
+  frame=531334
+> frames 180
+  frame=531514
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052447665.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:51Z took 0.59s
+$ press DOWN | frames 20 | press DOWN | frames 30 | press A | frames 40 | shot
+> press DOWN
+  frame=531532
+> frames 20
+  frame=531552
+> press DOWN
+  frame=531568
+> frames 30
+  frame=531598
+> press A
+  frame=531614
+> frames 40
+  frame=531654
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052451463.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:54Z took 0.57s
+$ press A | frames 90 | shot
+> press A
+  frame=531672
+> frames 90
+  frame=531762
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052454890.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:00:58Z took 0.63s
+$ press A | frames 120 | press B | frames 40 | shot
+> press A
+  frame=531780
+> frames 120
+  frame=531900
+> press B
+  frame=531916
+> frames 40
+  frame=531956
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052458400.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:01:02Z took 0.61s
+$ press A | frames 180 | shot
+> press A
+  frame=531974
+> frames 180
+  frame=532154
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052462932.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:01:06Z took 0.74s
+$ press UP | frames 30 | press A | frames 180 | shot
+> press UP
+  frame=532172
+> frames 30
+  frame=532202
+> press A
+  frame=532218
+> frames 180
+  frame=532398
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052466690.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:01:10Z took 0.63s
+$ press DOWN | frames 20 | press DOWN | frames 20 | press RIGHT | frames 30 | shot
+> press DOWN
+  frame=532416
+> frames 20
+  frame=532436
+> press DOWN
+  frame=532452
+> frames 20
+  frame=532472
+> press RIGHT
+  frame=532488
+> frames 30
+  frame=532518
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052470814.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:01:14Z took 1.29s
+$ press A | frames 40 | press A | frames 120 | press B | frames 60 | press A | frames 120 | press B | frames 60 | press B | frames 90 | press B | frames 60 | look | state
+> press A
+  frame=532536
+> frames 40
+  frame=532576
+> press A
+  frame=532592
+> frames 120
+  frame=532712
+> press B
+  frame=532728
+> frames 60
+  frame=532788
+> press A
+  frame=532804
+> frames 120
+  frame=532924
+> press B
+  frame=532940
+> frames 60
+  frame=533000
+> press B
+  frame=533016
+> frames 90
+  frame=533106
+> press B
+  frame=533122
+> frames 60
+  frame=533182
+> look
+  IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move
+              1         2     
+       34567890123456789012345
+     1 #D####################+
+     2 ...#..################+
+     3 N.N...################+
+     4 .....#################+
+     5 ......################+
+     6 .....#################+
+     7 ......################+
+     8 .....#################+
+     9 .......#######P#######+
+    10 .......###N.##@.......+
+    11 .......#######........+
+    12 ......................+
+    13 ...............##.##..+
+    14 ....N..........##.##..+
+    15 ......................+
+    16 ........D.............+
+    17 ######################+
+    18 +++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 533182  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 10600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 170/170   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    AMPHAROS     lv 58  hp 178/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 224/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 165/165     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T19:01:17Z took 0.91s
+$ goto 11 15 | walk DOWN 1 | frames 120 | look
+> goto 11 15
+  at (11,15)
+> walk DOWN 1
+  at (11,16), moved 1 of 1
+> frames 120
+  frame=533536
+> look
+  IndigoPlateau_PokemonCenter_1F (11,16) facing DOWN; free to move
+        0         1         2     
+        01234567890123456789012345
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (11,16) facing DOWN; free to move]
+
+### 2026-12-23T19:01:19Z took 0.62s
+$ press DOWN | frames 150 | look
+> press DOWN
+  frame=533552
+> frames 150
+  frame=533702
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+  text: DEBUG’s PC
+[IndigoPlateau_Exterior (11,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:01:21Z took 0.51s
+$ text 10 | press START | frames 40 | shot
+> text 10
+  "DEBUG’s PC"
+  -> free to move
+> press START
+  frame=533758
+> frames 40
+  frame=533798
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052481124.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:01:25Z took 0.66s
+$ press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press A | frames 120 | press UP | frames 15 | press UP | frames 15 | press A | frames 40 | shot
+> press UP
+  frame=533816
+> frames 10
+  frame=533826
+> press UP
+  frame=533842
+> frames 10
+  frame=533852
+> press UP
+  frame=533868
+> frames 10
+  frame=533878
+> press A
+  frame=533894
+> frames 120
+  frame=534014
+> press UP
+  frame=534030
+> frames 15
+  frame=534045
+> press UP
+  frame=534061
+> frames 15
+  frame=534076
+> press A
+  frame=534092
+> frames 40
+  frame=534132
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052485825.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:01:29Z took 0.58s
+$ press DOWN | frames 15 | press A | frames 200 | shot
+> press DOWN
+  frame=534150
+> frames 15
+  frame=534165
+> press A
+  frame=534181
+> frames 200
+  frame=534381
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052489258.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:01:31Z took 0.65s
+$ press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press LEFT | frames 10 | press UP | frames 30 | shot
+> press LEFT
+  frame=534399
+> frames 10
+  frame=534409
+> press LEFT
+  frame=534425
+> frames 10
+  frame=534435
+> press LEFT
+  frame=534451
+> frames 10
+  frame=534461
+> press LEFT
+  frame=534477
+> frames 10
+  frame=534487
+> press LEFT
+  frame=534503
+> frames 10
+  frame=534513
+> press LEFT
+  frame=534529
+> frames 10
+  frame=534539
+> press LEFT
+  frame=534555
+> frames 10
+  frame=534565
+> press LEFT
+  frame=534581
+> frames 10
+  frame=534591
+> press LEFT
+  frame=534607
+> frames 10
+  frame=534617
+> press LEFT
+  frame=534633
+> frames 10
+  frame=534643
+> press LEFT
+  frame=534659
+> frames 10
+  frame=534669
+> press LEFT
+  frame=534685
+> frames 10
+  frame=534695
+> press LEFT
+  frame=534711
+> frames 10
+  frame=534721
+> press UP
+  frame=534737
+> frames 30
+  frame=534767
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798052491908.png
+[IndigoPlateau_Exterior (11,7) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:01:35Z took 0.91s
+$ press A | frames 400 | look
+> press A
+  frame=534785
+> frames 400
+  frame=535185
+> look
+  GoldenrodCity (15,31) facing LEFT; script or conversation running (use text)
+                1         2         
+       12345678901234567890123456789
+    22 #.####...#######.......######
+    23 #.####...#######.......######
+    24 #.#D##...###D###.......######
+    25 #..............S.......######
+    26 #...................N..######
+    27 #.####....#.#####......######
+    28 #.####.####.#####......######
+    29 #.####.####.#####......######
+    30 #.####.#D##S##D##S.....##D###
+    31 #.............@.......S......
+    32 #............................
+    33 #........N..............N....
+    34 ###################..########
+    35 ###################..########
+    36 ###################..########
+    37 ###################..########
+    38 ###################..########
+    39 ###################..########
+    40 +++++++++          ++        
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 26) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+  text: Do what with this PKMN?
+[GoldenrodCity (15,31) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T19:01:38Z took 0.83s
+$ text 10 | travel 20 35 | walk DOWN 6 | look
+> text 10
+  "Do what with this PKMN?"
+  -> free to move
+> travel 20 35
+  at (20,35)
+> walk DOWN 6
+  went through a warp to Route34 (10,0)
+> look
+  Route34 (10,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1            ++             
+     0 +##########@.############+
+     1 +##########..############+
+     2 +##########..############+
+     3 +##########..############+
+     4 +########..............##+
+     5 +########..............##+
+     6 +##~~~~~~,,....S.......##+
+     7 +##~~~~~~,,............##+
+     8 +##~~~~~~,,.....N......##+
+     9 +##~~~~~~,,............##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (16, -7) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (10,0) facing DOWN; free to move]
+
+### 2026-12-23T19:01:42Z took 1.69s
+$ lead URSARING | travel 18 29 | look
+> lead URSARING
+  party now: URSARING, PILOSWINE, AMPHAROS, GYARADOS, MEGANIUM, PIDGEOT
+> travel 18 29
+  at (18,29)
+> look
+  Route34 (18,29) facing RIGHT; free to move
+             1         2    
+       456789012345678901234
+    20 ~~~~~~.N..#......###+
+    21 ~~~~~~....#......###+
+    22 ~~~~~~....#......###+
+    23 ~~~~~~....##########+
+    24 ~~~~~~....,,,,,,..##+
+    25 ~~~~~~....,,,,,,..##+
+    26 ~~~~~~....,,,,,,..##+
+    27 ~~~~~~N...,,,,,,..##+
+    28 ~~~~..............##+
+    29 ~~~~..........@N..##+
+    30 ~~~~,,,,....,,,,..##+
+    31 ~~~~,,,,....,,,,..##+
+    32 ~~~~,,,,....,,,,..##+
+    33 ~~~~,,,,....,,,,..##+
+    34 ~~~~..............##+
+    35 ~~~~N.......N.....##+
+    36 ~~~~..............##+
+    37 ~~~~..............##+
+    38 ~~~~.S............##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 8) CAMPER TRAINER sight 4
+    (10, 11) POLICEMAN TRAINER sight 0
+    (11, 20) YOUNGSTER TRAINER sight 3
+    (10, 27) PICNICKER TRAINER sight 3
+    (19, 29) FAT_MAN TRAINER sight 3
+    (16, 35) YOUNGSTER TRAINER sight 3
+    (8, 35) ITEM_BALL
+    (6, 45) COOLTRAINER_F TRAINER sight 3
+    (3, 45) COOLTRAINER_F TRAINER sight 2
+    (4, 47) COOLTRAINER_F TRAINER sight 2
+  doors/warps: (14,42)->ROUTE34_ILEX_FOREST_GATE; (15,42)->ROUTE34_ILEX_FOREST_GATE; (16,15)->ROUTE34_DAY_CARE
+  signs/hidden: (14,6) (11,15) (13,39) (9,38) (12,19)
+  connections: up->GOLDENROD_CITY
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:01:46Z took 2.36s
+$ use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | b
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=536980
+> press A
+  frame=536996
+> frames 100
+  frame=537096
+> press A
+  frame=537112
+> frames 100
+  frame=537212
+> press RIGHT
+  frame=537228
+> press A
+  frame=537244
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 538272
+> b
+  TRAINER battle; battle
+    you: URSARING lv53 hp 161/161 
+    foe: GRANBULL lv49 HP bar 48/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 20 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: URSARING lv53 161/161 
+    party 2: PILOSWINE lv50 170/170 
+    party 3: AMPHAROS lv58 178/178 
+    party 4: GYARADOS lv66 224/224 
+    party 5: MEGANIUM lv53 165/165 
+    party 6: PIDGEOT lv37 110/110 
+    last text: What will URSARING do?
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:01:48Z took 1.01s
+$ auto 2
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  MEGANIUM♂
+  MEGANIUM was dragged out! /
+  -> menu; you MEGANIUM 165/165 , foe: GRANBULL lv49 HP bar 28/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:01:52Z took 2.16s
+$ auto 2
+> auto 2
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL used RAGE!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 153/165 , foe: GRANBULL lv49 HP bar 13/48 
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL fainted! /
+  URSARING gained 934 EXP. Points! /
+  MEGANIUM gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:02Z took 5.55s
+$ lead PILOSWINE | travel 14 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | b
+> lead PILOSWINE
+  party now: PILOSWINE, URSARING, AMPHAROS, GYARADOS, MEGANIUM, PIDGEOT
+> travel 14 37
+  at (14,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=542563
+> press A
+  frame=542579
+> frames 100
+  frame=542679
+> press A
+  frame=542695
+> frames 100
+  frame=542795
+> press RIGHT
+  frame=542811
+> press A
+  frame=542827
+> text 60
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:08Z took 3.84s
+$ travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | b
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=545816
+> press A
+  frame=545832
+> frames 100
+  frame=545932
+> press A
+  frame=545948
+> frames 100
+  frame=546048
+> press RIGHT
+  frame=546064
+> press A
+  frame=546080
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 547062
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv50 hp 170/170 
+    foe: GRANBULL lv49 HP bar 48/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: PILOSWINE lv50 170/170 
+    party 2: URSARING lv53 161/161 
+    party 3: AMPHAROS lv58 178/178 
+    party 4: GYARADOS lv66 224/224 
+    party 5: MEGANIUM lv53 153/165 
+    party 6: PIDGEOT lv37 110/110 
+    last text: What will PILOSWINE do?
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:02:12Z took 2.17s
+$ auto 2
+> auto 2
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  Foe GRANBULL used LICK!
+  -> menu; you PILOSWINE 149/170 , foe: GRANBULL lv49 HP bar 35/48 
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  Foe GRANBULL used ROAR!
+  GYARADOS♂
+  GYARADOS was dragged out! /
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 224/224 , foe: GRANBULL lv49 HP bar 24/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:02:15Z took 1.32s
+$ auto 2
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  PILOSWINE gained 934 EXP. Points! /
+  GYARADOS gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:24Z took 5.49s
+$ lead MEGANIUM | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead MEGANIUM
+  party now: MEGANIUM, URSARING, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=552190
+> press A
+  frame=552206
+> frames 100
+  frame=552306
+> press A
+  frame=552322
+> frames 100
+  frame=552422
+> press RIGHT
+  frame=552438
+> press A
+  frame=552454
+> text 60
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:34Z took 7.12s
+$ travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=555928
+> press A
+  frame=555944
+> frames 100
+  frame=556044
+> press A
+  frame=556060
+> frames 100
+  frame=556160
+> press RIGHT
+  frame=556176
+> press A
+  frame=556192
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 557184
+> auto 2
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL used LICK!
+  -> menu; you MEGANIUM 145/165 , foe: GRANBULL lv49 HP bar 33/48 
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL is paralyzed! It may be unable to move!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you MEGANIUM 101/165 , foe: GRANBULL lv49 HP bar 21/48 PAR
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL used LICK!
+  -> menu; you MEGANIUM 94/165 , foe: GRANBULL lv49 HP bar 8/48 PAR
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL fainted! /
+  MEGANIUM gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:43Z took 5.91s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  party now: URSARING, MEGANIUM, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=562513
+> press A
+  frame=562529
+> frames 100
+  frame=562629
+> press A
+  frame=562645
+> frames 100
+  frame=562745
+> press RIGHT
+  frame=562761
+> press A
+  frame=562777
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 563805
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  AMPHAROS♀
+  AMPHAROS was dragged out! /
+  -> menu; you AMPHAROS 178/178 , foe: GRANBULL lv49 HP bar 25/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:02:43Z took 0.33s
+$ lead PILOSWINE | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2 | state
+> lead PILOSWINE
+  lead works from the overworld only: battle
+> travel 8 37
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:02:47Z took 2.10s
+$ auto 2 | state
+> auto 2
+  AMPHAROS used THUNDERSHOCK!
+  Foe GRANBULL is paralyzed! It may be unable to move!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  Foe GRANBULL fainted! /
+  URSARING gained 934 EXP. Points! /
+  AMPHAROS gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> state
+  frame 566043  overworld
+  map Route34 (44.34)  x 18 y 29  money 17000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    MEGANIUM     lv 53  hp 94/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 224/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 50  hp 139/170   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:02:58Z took 7.98s
+$ lead PILOSWINE | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead PILOSWINE
+  party now: PILOSWINE, MEGANIUM, AMPHAROS, GYARADOS, URSARING, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=568569
+> press A
+  frame=568585
+> frames 100
+  frame=568685
+> press A
+  frame=568701
+> frames 100
+  frame=568801
+> press RIGHT
+  frame=568817
+> press A
+  frame=568833
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 569815
+> auto 2
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  Foe GRANBULL used LICK!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 117/170 , foe: GRANBULL lv49 HP bar 33/48 
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  Foe GRANBULL used LICK!
+  PILOSWINE is paralyzed! It may be unable to move!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you PILOSWINE 94/170 PAR, foe: GRANBULL lv49 HP bar 24/48 
+  PILOSWINE is paralyzed! It can’t move!
+  Foe GRANBULL used ROAR!
+  PIDGEOT♂
+  PIDGEOT was dragged out! /
+  -> menu; you PIDGEOT 110/110 , foe: GRANBULL lv49 HP bar 24/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:03:01Z took 0.96s
+$ auto 1 | state
+> auto 1
+  PIDGEOT used AERIAL ACE!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  -> menu; you PIDGEOT 5/110 , foe: GRANBULL lv49 HP bar 6/48 
+  -> stopped: PIDGEOT is at 5/110 (at or below 25%)
+> state
+  frame 572731  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 18 y 29  money 17000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 94/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    MEGANIUM     lv 53  hp 94/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 224/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 37  hp 5/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:03:03Z took 0.45s
+$ auto 1 | state
+> auto 1
+  -> stopped: PIDGEOT is at 5/110 (at or below 25%)
+> state
+  frame 572731  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 18 y 29  money 17000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 94/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    MEGANIUM     lv 53  hp 94/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 224/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 37  hp 5/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:03:05Z took 1.21s
+$ fight 1 | state
+> fight 1
+  PIDGEOT used AERIAL ACE!
+  A critical hit!
+  Foe GRANBULL fainted! /
+  PILOSWINE gained 934 EXP. Points! /
+  PIDGEOT gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> state
+  frame 573605  overworld
+  map Route34 (44.34)  x 18 y 29  money 18600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 94/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    MEGANIUM     lv 53  hp 94/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 224/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 37  hp 5/110       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:14Z took 6.15s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  party now: URSARING, MEGANIUM, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=576131
+> press A
+  frame=576147
+> frames 100
+  frame=576247
+> press A
+  frame=576263
+> frames 100
+  frame=576363
+> press RIGHT
+  frame=576379
+> press A
+  frame=576395
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 577423
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  PIDGEOT♂
+  PIDGEOT was dragged out! /
+  -> menu; you PIDGEOT 5/110 , foe: GRANBULL lv49 HP bar 27/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:03:18Z took 2.27s
+$ switch GYARADOS | auto 2
+> switch GYARADOS
+  GRANBULL♀
+  PIDGEOT, that’s enough! Come back!
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used ROAR!
+  But it failed!
+  -> menu; out now: GYARADOS 224/224
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  URSARING gained 622 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  PIDGEOT gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:28Z took 7.80s
+$ lead MEGANIUM | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead MEGANIUM
+  party now: MEGANIUM, URSARING, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=582359
+> press A
+  frame=582375
+> frames 100
+  frame=582475
+> press A
+  frame=582491
+> frames 100
+  frame=582591
+> press RIGHT
+  frame=582607
+> press A
+  frame=582623
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 583615
+> auto 2
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL used LICK!
+  MEGANIUM is paralyzed! It may be unable to move!
+  -> menu; you MEGANIUM 86/165 PAR, foe: GRANBULL lv49 HP bar 35/48 
+  Foe GRANBULL used LICK!
+  MEGANIUM used BODY SLAM!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 79/165 PAR, foe: GRANBULL lv49 HP bar 26/48 
+  MEGANIUM is paralyzed! It can’t move!
+  Foe GRANBULL used ROAR!
+  PIDGEOT♂
+  PIDGEOT was dragged out! /
+  -> menu; you PIDGEOT 5/110 , foe: GRANBULL lv49 HP bar 26/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:03:33Z took 2.86s
+$ switch GYARADOS | auto 2 | state
+> switch GYARADOS
+  GRANBULL♀
+  PIDGEOT, that’s enough! Come back!
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 193/224
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  MEGANIUM gained 622 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  PIDGEOT gained 622 EXP. Points! /
+  PIDGEOT grew to LV. 38! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> state
+  frame 588017  overworld
+  map Route34 (44.34)  x 18 y 29  money 21800
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    MEGANIUM     lv 53  hp 79/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    URSARING     lv 53  hp 161/161     REST, SLASH, SNORE, THRASH
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 193/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    PILOSWINE    lv 50  hp 94/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 38  hp 8/113       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:42Z took 6.01s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  party now: URSARING, MEGANIUM, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=590447
+> press A
+  frame=590463
+> frames 100
+  frame=590563
+> press A
+  frame=590579
+> frames 100
+  frame=590679
+> press RIGHT
+  frame=590695
+> press A
+  frame=590711
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 591739
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  PILOSWINE♂
+  PILOSWINE was dragged out! /
+  -> menu; you PILOSWINE 94/170 PAR, foe: GRANBULL lv49 HP bar 29/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:03:45Z took 2.04s
+$ switch GYARADOS | auto 2
+> switch GYARADOS
+  GRANBULL♀
+  PILOSWINE, that’s enough! Come back!
+  Do it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL’s attack missed!
+  -> menu; out now: GYARADOS 193/224
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  URSARING gained 622 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  PILOSWINE gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:03:57Z took 6.76s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | switch GYARADOS | auto 2
+> lead URSARING
+  URSARING is already first
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=596081
+> press A
+  frame=596097
+> frames 100
+  frame=596197
+> press A
+  frame=596213
+> frames 100
+  frame=596313
+> press RIGHT
+  frame=596329
+> press A
+  frame=596345
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 597373
+> switch GYARADOS
+  GRANBULL♀
+  URSARING, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used RAGE!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 185/224
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you GYARADOS 153/224 , foe: GRANBULL lv49 HP bar 15/48 
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  URSARING gained 934 EXP. Points! /
+  URSARING grew to LV. 54! /
+  GYARADOS gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:02Z took 5.57s
+$ lead MEGANIUM | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | switch GYARADOS | auto 2
+> lead MEGANIUM
+  party now: MEGANIUM, URSARING, AMPHAROS, GYARADOS, PILOSWINE, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=602973
+> press A
+  frame=602989
+> frames 100
+  frame=603089
+> press A
+  frame=603105
+> frames 100
+  frame=603205
+> press RIGHT
+  frame=603221
+> press A
+  frame=603237
+> text 60
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:08Z took 6.14s
+$ lead PILOSWINE | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | switch GYARADOS | auto 2 | state
+> lead PILOSWINE
+  party now: PILOSWINE, URSARING, AMPHAROS, GYARADOS, MEGANIUM, PIDGEOT
+> travel 8 37
+  ran from RATTATA lv19: -> battle over
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=608047
+> press A
+  frame=608063
+> frames 100
+  frame=608163
+> press A
+  frame=608179
+> frames 100
+  frame=608279
+> press RIGHT
+  frame=608295
+> press A
+  frame=608311
+> text 60
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:20Z took 8.54s
+$ travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | switch GYARADOS | auto 2 | state
+> travel 8 37
+  ran from PIDGEY lv20: -> battle over
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  ran from ABRA lv18: -> battle over
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=613109
+> press A
+  frame=613125
+> frames 100
+  frame=613225
+> press A
+  frame=613241
+> frames 100
+  frame=613341
+> press RIGHT
+  frame=613357
+> press A
+  frame=613373
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 614355
+> switch GYARADOS
+  GRANBULL♀
+  PILOSWINE, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used RAGE!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 146/224
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL used ROAR!
+  PIDGEOT♂
+  PIDGEOT was dragged out! /
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 8/113 , foe: GRANBULL lv49 HP bar 15/48 
+  -> stopped: a different POKeMON is out
+> state
+  frame 616371  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 18 y 29  money 25000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 94/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    URSARING     lv 54  hp 163/163     REST, SLASH, SNORE, THRASH
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 146/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 79/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PIDGEOT      lv 38  hp 8/113       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:04:24Z took 2.72s
+$ switch GYARADOS | auto 2 | state
+> switch GYARADOS
+  GRANBULL♀
+  PIDGEOT, that’s enough! Come back!
+  Go for it, GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  -> menu; out now: GYARADOS 121/224
+> auto 2
+  GYARADOS used STRENGTH!
+  A critical hit!
+  Foe GRANBULL fainted! /
+  PILOSWINE gained 622 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  PIDGEOT gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+> state
+  frame 618473  overworld
+  map Route34 (44.34)  x 18 y 29  money 26600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    PILOSWINE    lv 50  hp 94/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    URSARING     lv 54  hp 163/163     REST, SLASH, SNORE, THRASH
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 121/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 79/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PIDGEOT      lv 38  hp 8/113       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:33Z took 6.29s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  party now: URSARING, PILOSWINE, AMPHAROS, GYARADOS, MEGANIUM, PIDGEOT
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=620904
+> press A
+  frame=620920
+> frames 100
+  frame=621020
+> press A
+  frame=621036
+> frames 100
+  frame=621136
+> press RIGHT
+  frame=621152
+> press A
+  frame=621168
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 622196
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  PILOSWINE♂
+  PILOSWINE was dragged out! /
+  -> menu; you PILOSWINE 94/170 PAR, foe: GRANBULL lv49 HP bar 27/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:04:38Z took 3.64s
+$ switch GYARADOS | auto 2 | state
+> switch GYARADOS
+  GRANBULL♀
+  PILOSWINE, that’s enough! Come back!
+  Do it! GYARADOS!
+  it! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  Foe GRANBULL used ROAR!
+  PILOSWINE♂
+  PILOSWINE was dragged out! /
+  -> menu; out now: PILOSWINE 94/170
+> auto 2
+  Foe GRANBULL used TAKE DOWN!
+  Foe GRANBULL is hit with recoil!
+  PILOSWINE is paralyzed! It can’t move!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you PILOSWINE 46/170 PAR, foe: GRANBULL lv49 HP bar 26/48 
+  Foe GRANBULL used LICK!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  -> menu; you PILOSWINE 21/170 PAR, foe: GRANBULL lv49 HP bar 4/48 
+  -> stopped: PILOSWINE is at 21/170 (at or below 25%)
+> state
+  frame 625446  not in the overworld (menu, battle or script screen)
+  map Route34 (44.34)  x 18 y 29  money 26600
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    URSARING     lv 54  hp 163/163     REST, SLASH, SNORE, THRASH
+    PILOSWINE    lv 50  hp 21/170    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 58  hp 112/178     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    GYARADOS     lv 66  hp 121/224     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 53  hp 79/165      CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PIDGEOT      lv 38  hp 8/113       AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:04:41Z took 2.17s
+$ switch URSARING | auto 2
+> switch URSARING
+  GRANBULL♀
+  PILOSWINE, good! Come back!
+  Go for it, URSARING!
+  URSARING♀
+  Foe GRANBULL used RAGE!
+  What will URSARING do?
+  -> menu; out now: URSARING 150/163
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL fainted! /
+  URSARING gained 622 EXP. Points! /
+  PILOSWINE gained 622 EXP. Points! /
+  GYARADOS gained 622 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:51Z took 5.96s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  URSARING is already first
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=628820
+> press A
+  frame=628836
+> frames 100
+  frame=628936
+> press A
+  frame=628952
+> frames 100
+  frame=629052
+> press RIGHT
+  frame=629068
+> press A
+  frame=629084
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 630112
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  But it failed!
+  What will URSARING do?
+  -> menu; you URSARING 150/163 , foe: GRANBULL lv49 HP bar 26/48 
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  AMPHAROS♀
+  AMPHAROS was dragged out! /
+  Foe GRANBULL’s ORAN BERRY restored health!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 112/178 , foe: GRANBULL lv49 HP bar 8/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:04:54Z took 1.34s
+$ auto 2
+> auto 2
+  AMPHAROS used THUNDERSHOCK!
+  Foe GRANBULL fainted! /
+  URSARING gained 934 EXP. Points! /
+  AMPHAROS gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:04:59Z took 5.30s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  URSARING is already first
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=634240
+> press A
+  frame=634256
+> frames 100
+  frame=634356
+> press A
+  frame=634372
+> frames 100
+  frame=634472
+> press RIGHT
+  frame=634488
+> press A
+  frame=634504
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 635532
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  GYARADOS♂
+  GYARADOS was dragged out! /
+  GYARADOS’s INTIMIDATE cuts Foe GRANBULL’s ATTACK!
+  -> menu; you GYARADOS 121/224 , foe: GRANBULL lv49 HP bar 26/48 
+  -> stopped: a different POKeMON is out
+[Route34 (18,29) facing RIGHT; battle]
+
+### 2026-12-23T19:05:02Z took 1.26s
+$ auto 2
+> auto 2
+  GYARADOS used STRENGTH!
+  Foe GRANBULL fainted! /
+  URSARING gained 934 EXP. Points! /
+  GYARADOS gained 934 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:05:08Z took 6.56s
+$ lead URSARING | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2
+> lead URSARING
+  URSARING is already first
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=639168
+> press A
+  frame=639184
+> frames 100
+  frame=639284
+> press A
+  frame=639300
+> frames 100
+  frame=639400
+> press RIGHT
+  frame=639416
+> press A
+  frame=639432
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 640460
+> auto 2
+  URSARING used SLASH!
+  Foe GRANBULL used RAGE!
+  -> menu; you URSARING 133/163 , foe: GRANBULL lv49 HP bar 27/48 
+  URSARING used SLASH!
+  Foe GRANBULL used ROAR!
+  But it failed!
+  Foe GRANBULL’s ORAN BERRY restored health!
+  -> menu; you URSARING 133/163 , foe: GRANBULL lv49 HP bar 8/48 
+  URSARING used SLASH!
+  Foe GRANBULL fainted! /
+  URSARING gained 1869 EXP. Points! /
+  Player defeated POKéFAN BRANDON! /
+  Why does it end this way?
+  DEBUG got ¥1600 for winning! /
+  -> battle over
+[Route34 (18,29) facing RIGHT; free to move]
+
+### 2026-12-23T19:05:16Z took 5.49s
+$ travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 8 37 | travel 21 37 | travel 18 29 | walk RIGHT 1 | use VS_SEEKER | frames 200 | press A | frames 100 | press A | frames 100 | press RIGHT | press A | text 60 | wait battle-menu 1500 | auto 2 | state
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 8 37
+  at (8,37)
+> travel 21 37
+  at (21,37)
+> travel 18 29
+  at (18,29)
+> walk RIGHT 1
+  at (18,29), moved 0 of 1 (blocked or turned)
+> use VS_SEEKER
+  VS_SEEKER: no party screen opened (this item may not need a target; look at a shot)
+> frames 200
+  frame=644264
+> press A
+  frame=644280
+> frames 100
+  frame=644380
+> press A
+  frame=644396
+> frames 100
+  frame=644496
+> press RIGHT
+  frame=644512
+> press A
+  frame=644528
+> text 60
+  "My POKéMON knew moves I didn’t know it had. / That confounded me to no end!"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route34 (18,29) facing RIGHT; free to move]
+

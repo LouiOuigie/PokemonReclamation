@@ -130,3 +130,5 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 
 ## Part 11
 - 265m: Start outside Olivine Lighthouse (game fixed, put back before the hang). Stop at ~315m. Next (FAQ, Part 10): Lighthouse, Cianwood medicine, CHUCK. Save first.
+- 266-268m: GOLD fight now starts fine; BEAT Gold first try (Pidgeotto30, Poliwhirl31, Quilava33, Aipom30). Graveler Rock Throw + Bayleef Razor Leaf. Whirlwind kept dragging switches out; Smokescreen made it tense. Fun. Graveler: Rollout replaced Selfdestruct. Healed after.
+- 270-277m: Lighthouse climb: ladders up/down, I re-took the same ladder several times (mild HESITATION). Trainers Lv25-31. A trainer said JASMINE is the Gym Leader. Pidgeotto fainted to a Sailor's Poliwhirl (Hypnosis again).

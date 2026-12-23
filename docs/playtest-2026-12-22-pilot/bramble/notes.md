@@ -69,3 +69,18 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges; ROCKET holds G
 - 171-176: MAHOGANY -> ROUTE 44 (open), beat PHIL, EDGAR, CYBIL, VANCE (no losses). GYARADOS declined RAIN DANCE. 175: entered ICE PATH 1F. Followed FAQ's first steps (ice strip: down, right, down), then could not find the way onto the big sheet; circled around rock rows.
 - 176: STOPPED (stuck on ICE PATH 1F; 8th badge not realistic in time left). Not saved, session intact. Party: AMPHAROS 51, PIDGEOT 40, TYPHLOSION 47, POLIWHIRL 39, GYARADOS 45 or so (asleep). Screenshot bramble-672344.png.
 - Next: ICE PATH 1F big sheet (step on going left, then slide up - FAQ). Also open: TIN TOWER (Director's CLEAR BELL), WHIRL ISLANDS (silver feather).
+
+## Part 6
+Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: next is CLAIR in BLACKTHORN, then DRAGON'S DEN. The hack may differ.)
+(Written at the end of the session, not line by line.)
+- Start (177): ICE PATH 1F. Followed the friend's hint (up, then left). The floor steps diagonally and blocked presses look like nothing happened, so it took ~2 min, then reached the big sheet (179). The hint was right.
+- 180: FAQ step 2 (across the sheet) worked exactly as written. Step 3 gap worked. Skipped HM07 WATERFALL (not needed for the badge).
+- 180-183: hesitated on FAQ step 4: the white area above the wall looked like a corridor I had to climb to; I was already in the corridor. Wild battles kept interrupting; GOLBAT's MEAN LOOK forced one fight. No REPEL in bag.
+- 183: B1F. POLIWHIRL already knows STRENGTH (surprise, good).
+- 183-188: B1F boulders. Pushed one beside a hole but rocks blocked the last push; pushed another the wrong way while squeezing past. Could not tell floor from rock reliably, or get behind a boulder. FAQ says why, not how.
+- 188: STOPPED, stuck on B1F (believed). Not saved. Party: AMPHAROS 51, PIDGEOT 40, GYARADOS (asleep), POLIWHIRL 39, TYPHLOSION 47. Opened the CHEATS menu once by mistake (cursor), closed it with B, changed nothing. Screenshot bramble-717166.png.
+- Next: walk well away / use the ladder back up to reset boulders, then solve one boulder at a time (FAQ: any boulder, any hole; all four before the next ladder).
+
+## Part 7
+Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: CLAIR in BLACKTHORN, then DRAGON'S DEN. Hack may differ.)
+- Start (188): ICE PATH B1F among the boulders. Goal: friend's note (go up the ladder and back to reset, then push in order), then BLACKTHORN badge.
