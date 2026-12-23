@@ -231,3 +231,14 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 - Next (FireRed memory): get into the Dotted Hole (use `shot` for stairs; Cut on the braille door), the Sapphire is taken -> Five Island Rocket Warehouse (second password) -> Celio. Then Elite Four again, then 80 species.
 - Cheap species left (20 needed): level box mons (Magikarp, Zubat, Oddish, Bellsprout, Paras, Doduo, Psyduck, Slowpoke, Koffing, Grimer, Krabby, Horsea...; only Oddish/Bellsprout/Paras are 1-2 levels away), Thunder Stone needs a Pikachu; Onix, Ekans, Jigglypuff, Clefairy, Goldeen, Poliwag, Ditto, Seel, Golbat, Ponyta, Growlithe were not caught; Aerodactyl (Pewter amber), Magikarp done. Sevii wild Johto species also count.
 - Tool notes: `use STONE WHO` prints "list.index(x): x not in list" but DOES work. Safari: `ball` not used; press B to advance "appeared", A on BALL, DOWN+RIGHT for RUN. `goto` handles strength-puzzle rooms once you push with `walk`.
+
+## Part 18
+274-276m: REACHED (24,26) below the Dotted Hole. Route from (15,33): goto 16 32, goto 16 30, walk up 2 (stairs), travel 29 16 (beat Hiker), travel 27 31, walk left 3, walk up 6.
+276-279m: STUCK. SCIENTIST stays on (24,25), the only tile to CUT the door from. CUT from (24,26) and from (25,25): "There's nothing to CUT." Talking from below, left, right only repeats 2 lines; waiting and leaving/re-entering the map do not move him. Sapphire NOT obtained. Species 60.
+278m: Wild Yanma (new) broke free; used my last 4 Great + 1 Poke Ball.
+
+### Handover (end of Part 18)
+- Saved in Six Island Ruin Valley at (25,25), 279m. Fly out to heal (Zapdos 60/202 PAR, Blastoise 65/182).
+- Party: Zapdos 67, Blastoise 60, Nidoqueen 25, Fearow 28, Ninetales 30 (unchanged; one free slot). Money 16314. NO balls left. Dex 60 owned.
+- Elite Four rematch not attempted: it follows the Sevii quest.
+- Next: a supervisor needs to look at the Scientist blocking (24,25). If he is moved: stand at (24,25) facing up and CUT. Meanwhile the 20 species for Johto can be worked on (buy balls first).
