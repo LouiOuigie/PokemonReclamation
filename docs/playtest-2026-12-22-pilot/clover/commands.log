@@ -21510,3 +21510,1014 @@ $ auto 1 | travel 14 6 | frames 120 | text 5 | travel 12 0 | walk up 1 | frames 
   (that failed: the rest of this call is skipped)
 [VictoryRoad_Johto (16,12) facing RIGHT; battle]
 
+### 2026-12-23T14:34:31Z took 41.03s
+$ auto 4 | travel 14 6 | frames 120 | text 5 | travel 12 0 | walk up 1 | frames 90 | travel 11 6 | frames 90 | goto 13 12 | press UP | frames 20 | press A | frames 60 | text 60 | press A | text 60 | hold EXP_SHARE PILOSWINE | goto 11 16 | walk down 1 | frames 90 | travel 12 19 | walk down 3 | frames 60 | travel 15 0 | frames 90 | text 5 | travel 16 11 | grind 15 11 19 12 move 3 15 40 | grind 15 11 19 12 move 1 15 40 | grind 15 11 19 12 move 2 15 40 | state
+> auto 4
+  POLIWRATH snapped out of confusion!
+  POLIWRATH used STRENGTH!
+  Wild GOLBAT fainted! /
+  POLIWRATH gained 598 EXP. Points! /
+  AMPHAROS gained 598 EXP. Points! /
+  -> battle over
+> travel 14 6
+  at (14,6)
+> frames 120
+  frame=3221117
+> text 5
+  -> free to move
+> travel 12 0
+  at (12,0)
+> walk up 1
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=3221305
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=3221651
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=3221764
+> frames 20
+  frame=3221784
+> press A
+  frame=3221800
+> frames 60
+  frame=3221860
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3222208
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> hold EXP_SHARE PILOSWINE
+  took EXP_SHARE from AMPHAROS into the bag
+  chose party member 3: PILOSWINE lv65
+  -> PILOSWINE holds EXP_SHARE
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 90
+  frame=3224950
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 60
+  frame=3225181
+> travel 15 0
+  at (15,0)
+> frames 90
+  frame=3225376
+> text 5
+  -> free to move
+> travel 16 11
+  at (16,11)
+> grind 15 11 19 12 move 3 15 40
+  1. GOLBAT lv50: -> battle over  (lead lv73 237/237)
+  2. GOLBAT lv51: -> battle over  (lead lv73 210/237)
+  -> stopped at (15, 11): a script or conversation started (use text): EXIT
+> grind 15 11 19 12 move 1 15 40
+  1. ONIX lv52: -> battle over  (lead lv73 208/237)
+  2. URSARING lv50: -> battle over  (lead lv73 164/237)
+  3. GRAVELER lv54: -> battle over  (lead lv73 162/237)
+  4. ONIX lv53: -> battle over  (lead lv73 161/237)
+  5. GRAVELER lv53: -> battle over  (lead lv73 159/237)
+  6. RHYHORN lv50: -> battle over  (lead lv73 158/237)
+  7. GRAVELER lv50: -> battle over  (lead lv73 156/237)
+  8. GRAVELER lv51: -> battle over  (lead lv73 154/237)
+  9. ONIX lv49: -> battle over  (lead lv73 152/237)
+  10. RHYHORN lv51: -> battle over  (lead lv73 151/237)
+  11. ONIX lv51: -> battle over  (lead lv73 150/237)
+  12. ONIX lv53: -> battle over  (lead lv73 149/237)
+  13. GRAVELER lv49: -> battle over  (lead lv73 147/237)
+  14. ONIX lv51: -> battle over  (lead lv73 146/237)
+  15. GRAVELER lv53: -> stopped: no move with PP in slot 1  (lead lv73 145/237)
+  -> stopped: no move with PP in slot 1
+> grind 15 11 19 12 move 2 15 40
+  1. GRAVELER lv53: -> battle over  (lead lv73 145/237)
+  2. URSARING lv50: -> stopped: POLIWRATH is at 80/237 (at or below 40%)  (lead lv73 80/237)
+  POLIWRATH used WHIRLPOOL!
+  Wild URSARING was trapped in the vortex!
+  Wild URSARING used REST!
+  Wild URSARING went to sleep!
+  Wild URSARING regained health!
+  POLIWRATH is hurt by poison!
+  Wild URSARING is hurt by WHIRLPOOL!
+  -> menu; you POLIWRATH 130/237 TOX, foe: URSARING lv50 HP bar 45/48 SLP
+  POLIWRATH used WHIRLPOOL!
+  Wild URSARING is fast asleep.
+  Wild URSARING used SNORE!
+  POLIWRATH is hurt by poison!
+  Wild URSARING is hurt by WHIRLPOOL!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 80/237 TOX, foe: URSARING lv50 HP bar 36/48 SLP
+  -> stopped: POLIWRATH is at 80/237 (at or below 40%)
+> state
+  frame 3260406  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 11  money 16180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 73  hp 80/237      WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 65  hp 225/225   @EXP_SHARE  EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 68  hp 207/207     FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[VictoryRoad_Johto (16,11) facing LEFT; battle]
+
+### 2026-12-23T14:34:36Z took 2.07s
+$ auto 4 | travel 14 6 | frames 120 | text 5 | travel 12 0 | walk up 1 | frames 90 | travel 11 6 | frames 90 | goto 13 12 | press UP | frames 20 | press A | frames 60 | text 60 | press A | text 60 | goto 11 16 | walk down 1 | frames 90 | travel 12 19 | walk down 3 | frames 60 | travel 15 0 | frames 90 | text 5 | travel 16 11 | grind 15 11 19 12 move 3 15 40 | grind 15 11 19 12 move 1 15 40 | grind 15 11 19 12 move 2 15 40 | state
+> auto 4
+  POLIWRATH used STRENGTH!
+  Wild URSARING is fast asleep.
+  POLIWRATH is hurt by poison!
+  Wild URSARING’s ORAN BERRY restored health!
+  Wild URSARING was freed from WHIRLPOOL!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 38/237 TOX, foe: URSARING lv50 HP bar 10/48 SLP
+  -> stopped: POLIWRATH is at 38/237 (at or below 25%)
+> travel 14 6
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (16,11) facing LEFT; battle]
+
+### 2026-12-23T14:35:46Z took 67.41s
+$ run | frames 60 | travel 14 6 | frames 120 | text 5 | travel 12 0 | walk up 1 | frames 90 | travel 11 6 | frames 90 | goto 13 12 | press UP | frames 20 | press A | frames 60 | text 60 | press A | text 60 | goto 11 16 | walk down 1 | frames 90 | travel 12 19 | walk down 3 | frames 60 | travel 15 0 | frames 90 | text 5 | travel 16 11 | grind 15 11 19 12 move 3 15 40 | grind 15 11 19 12 move 1 15 40 | grind 15 11 19 12 move 2 15 40 | state
+> run
+  Got away safely! /
+  -> battle over
+> frames 60
+  frame=3262306
+> travel 14 6
+  at (14,6)
+> frames 120
+  frame=3262531
+> text 5
+  -> free to move
+> travel 12 0
+  at (12,0)
+> walk up 1
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=3262719
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=3263065
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=3263179
+> frames 20
+  frame=3263199
+> press A
+  frame=3263215
+> frames 60
+  frame=3263275
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3263623
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 90
+  frame=3264879
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 60
+  frame=3265110
+> travel 15 0
+  at (15,0)
+> frames 90
+  frame=3265305
+> text 5
+  -> free to move
+> travel 16 11
+  at (16,11)
+> grind 15 11 19 12 move 3 15 40
+  1. URSARING lv50: -> battle over  (lead lv74 213/240)
+  2. GOLBAT lv50: -> battle over  (lead lv74 213/240)
+  3. ONIX lv51: -> battle over  (lead lv74 213/240)
+  4. GRAVELER lv49: -> battle over  (lead lv74 213/240)
+  5. ONIX lv51: -> battle over  (lead lv74 213/240)
+  6. ONIX lv50: -> battle over  (lead lv74 213/240)
+  7. RHYHORN lv50: -> battle over  (lead lv74 213/240)
+  8. GOLBAT lv49: -> battle over  (lead lv74 213/240)
+  9. ONIX lv52: -> battle over  (lead lv74 213/240)
+  10. URSARING lv50: -> battle over  (lead lv74 213/240)
+  11. GOLBAT lv51: -> stopped: no move with PP in slot 3  (lead lv74 213/240)
+  POLIWRATH used SURF!
+  Wild GOLBAT used CONFUSE RAY!
+  POLIWRATH became confused!
+  -> menu; you POLIWRATH 213/240 , foe: GOLBAT lv51 HP bar 5/48 
+  -> stopped: no move with PP in slot 3
+> grind 15 11 19 12 move 1 15 40
+  1. GOLBAT lv51: -> battle over  (lead lv74 173/240)
+  2. URSARING lv50: -> battle over  (lead lv74 173/240)
+  3. GRAVELER lv50: -> battle over  (lead lv74 173/240)
+  4. DONPHAN lv50: -> battle over  (lead lv74 173/240)
+  5. GRAVELER lv51: -> battle over  (lead lv74 173/240)
+  6. ONIX lv49: -> battle over  (lead lv74 173/240)
+  7. URSARING lv50: -> battle over  (lead lv74 173/240)
+  8. ONIX lv52: -> battle over  (lead lv74 173/240)
+  9. GOLBAT lv49: -> battle over  (lead lv74 173/240)
+  10. RHYHORN lv49: -> battle over  (lead lv74 173/240)
+  11. GRAVELER lv49: -> battle over  (lead lv74 173/240)
+  12. GOLBAT lv50: -> battle over  (lead lv74 145/240)
+  13. RHYHORN lv49: -> battle over  (lead lv74 142/240)
+  14. ONIX lv52: -> stopped: no move with PP in slot 1  (lead lv74 141/240)
+  -> stopped: no move with PP in slot 1
+> grind 15 11 19 12 move 2 15 40
+  1. ONIX lv52: -> battle over  (lead lv74 141/240)
+  2. GRAVELER lv51: -> battle over  (lead lv74 138/240)
+  3. DONPHAN lv50: -> stopped: POLIWRATH is at 88/240 (at or below 40%)  (lead lv74 88/240)
+  POLIWRATH used WHIRLPOOL!
+  POLIWRATH’s attack missed!
+  Wild DONPHAN used ROLLOUT!
+  It’s not very effective…
+  POLIWRATH is hurt by poison!
+  -> menu; you POLIWRATH 118/240 TOX, foe: DONPHAN lv50 HP bar 48/48 
+  POLIWRATH used WHIRLPOOL!
+  It’s super effective!
+  Wild DONPHAN was trapped in the vortex!
+  Wild DONPHAN used ROLLOUT!
+  Wild DONPHAN’s attack missed!
+  POLIWRATH is hurt by poison!
+  Wild DONPHAN is hurt by WHIRLPOOL!
+  -> menu; you POLIWRATH 88/240 TOX, foe: DONPHAN lv50 HP bar 27/48 
+  -> stopped: POLIWRATH is at 88/240 (at or below 40%)
+> state
+  frame 3320520  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 11  money 16180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 74  hp 88/240      WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229   @EXP_SHARE  EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 68  hp 207/207     FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[VictoryRoad_Johto (15,11) facing DOWN; battle]
+
+### 2026-12-23T14:36:56Z took 66.84s
+$ run | frames 60 | travel 14 6 | frames 120 | text 5 | travel 12 0 | walk up 1 | frames 90 | travel 11 6 | frames 90 | goto 13 12 | press UP | frames 20 | press A | frames 60 | text 60 | press A | text 60 | hold EXP_SHARE TYPHLOSION | goto 11 16 | walk down 1 | frames 90 | travel 12 19 | walk down 3 | frames 60 | travel 15 0 | frames 90 | text 5 | travel 16 11 | grind 15 11 19 12 move 3 15 40 | grind 15 11 19 12 move 1 15 40 | grind 15 11 19 12 move 2 15 40 | state
+> run
+  Got away safely! /
+  -> battle over
+> frames 60
+  frame=3320808
+> travel 14 6
+  at (14,6)
+> frames 120
+  frame=3321033
+> text 5
+  -> free to move
+> travel 12 0
+  at (12,0)
+> walk up 1
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=3321221
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=3321568
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=3321681
+> frames 20
+  frame=3321701
+> press A
+  frame=3321717
+> frames 60
+  frame=3321777
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3322125
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> hold EXP_SHARE TYPHLOSION
+  took EXP_SHARE from PILOSWINE into the bag
+  chose party member 6: TYPHLOSION lv68
+  -> TYPHLOSION holds EXP_SHARE
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 90
+  frame=3324961
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 60
+  frame=3325192
+> travel 15 0
+  at (15,0)
+> frames 90
+  frame=3325387
+> text 5
+  -> free to move
+> travel 16 11
+  at (16,11)
+> grind 15 11 19 12 move 3 15 40
+  1. DONPHAN lv50: -> battle over  (lead lv74 240/240)
+  2. ONIX lv50: -> battle over  (lead lv74 240/240)
+  3. ONIX lv52: -> battle over  (lead lv74 240/240)
+  4. GOLBAT lv49: -> battle over  (lead lv74 240/240)
+  5. GRAVELER lv49: -> battle over  (lead lv74 240/240)
+  6. RHYHORN lv52: -> battle over  (lead lv74 240/240)
+  7. GRAVELER lv50: -> battle over  (lead lv74 240/240)
+  8. GRAVELER lv57: -> battle over  (lead lv74 240/240)
+  9. ONIX lv49: -> battle over  (lead lv74 240/240)
+  10. ONIX lv51: -> battle over  (lead lv74 240/240)
+  11. GRAVELER lv57: -> battle over  (lead lv75 244/244)
+  12. URSARING lv50: -> battle over  (lead lv75 244/244)
+  13. ONIX lv49: -> battle over  (lead lv75 244/244)
+  14. ONIX lv51: -> battle over  (lead lv75 244/244)
+  15. GOLBAT lv50: -> stopped: no move with PP in slot 3  (lead lv75 244/244)
+  -> stopped: no move with PP in slot 3
+> grind 15 11 19 12 move 1 15 40
+  1. GOLBAT lv50: -> battle over  (lead lv75 210/244)
+  2. RHYHORN lv49: -> battle over  (lead lv75 210/244)
+  3. GRAVELER lv49: -> battle over  (lead lv75 210/244)
+  4. RHYHORN lv51: -> battle over  (lead lv75 210/244)
+  5. ONIX lv53: -> battle over  (lead lv75 210/244)
+  6. GOLBAT lv50: -> battle over  (lead lv75 210/244)
+  7. ONIX lv53: -> battle over  (lead lv75 210/244)
+  8. GOLBAT lv49: -> battle over  (lead lv75 210/244)
+  9. RHYHORN lv51: -> battle over  (lead lv75 210/244)
+  10. GOLBAT lv51: -> battle over  (lead lv75 210/244)
+  11. GOLBAT lv51: -> battle over  (lead lv75 183/244)
+  12. GOLBAT lv51: -> stopped: no move with PP in slot 1  (lead lv75 183/244)
+  POLIWRATH used WATERFALL!
+  Wild GOLBAT used CONFUSE RAY!
+  POLIWRATH became confused!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 183/244 , foe: GOLBAT lv51 HP bar 3/48 
+  -> stopped: no move with PP in slot 1
+> grind 15 11 19 12 move 2 15 40
+  1. GOLBAT lv51: -> battle over  (lead lv75 118/244)
+  2. GOLBAT lv50: -> stopped: POLIWRATH is at 88/244 (at or below 40%)  (lead lv75 88/244)
+  POLIWRATH used WHIRLPOOL!
+  POLIWRATH’s attack missed!
+  Wild GOLBAT used POISON FANG!
+  POLIWRATH is hurt by poison!
+  -> menu; you POLIWRATH 88/244 TOX, foe: GOLBAT lv50 HP bar 48/48 
+  -> stopped: POLIWRATH is at 88/244 (at or below 40%)
+> state
+  frame 3377324  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 12  money 16180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 75  hp 88/244      WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 68  hp 207/207   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+[VictoryRoad_Johto (15,12) facing DOWN; battle]
+
+### 2026-12-23T14:37:09Z took 7.70s
+$ run | frames 60 | travel 14 6 | frames 120 | text 5 | travel 12 0 | walk up 1 | frames 90 | travel 11 6 | frames 90 | goto 13 12 | press UP | frames 20 | press A | frames 60 | text 60 | press A | text 60 | goto 2 7 | press LEFT | frames 20 | buy FULL_RESTORE 3 | buy REVIVE 4 | buy FULL_HEAL 1 | state | bag | look
+> run
+  Got away safely! /
+  -> battle over
+> frames 60
+  frame=3377612
+> travel 14 6
+  at (14,6)
+> frames 120
+  frame=3377845
+> text 5
+  -> free to move
+> travel 12 0
+  at (12,0)
+> walk up 1
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=3378033
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=3378379
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=3378492
+> frames 20
+  frame=3378512
+> press A
+  frame=3378528
+> frames 60
+  frame=3378588
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=3378936
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 2 7
+  at (2,7)
+> press LEFT
+  frame=3380097
+> frames 20
+  frame=3380117
+> buy FULL_RESTORE 3
+  bought FULL_RESTORE x3: spent 9000, money now 7180
+> buy REVIVE 4
+  bought REVIVE x4: spent 6000, money now 1180
+> buy FULL_HEAL 1
+  bought FULL_HEAL x1: spent 600, money now 580
+> state
+  frame 3384281  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 580
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 75  hp 244/244     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    TYPHLOSION   lv 68  hp 207/207   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+> bag
+  ITEMS: AWAKENING x2, FULL_HEAL x2, FULL_RESTORE x3, REVIVE x4
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM02 x1, TM23 x1, TM30 x1
+  BERRIES: ORAN_BERRY x1
+> look
+  IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move
+        0         1      
+        01234567890123456
+    -1 ++++++++++++++++++
+     0 +#################
+     1 +####D############
+     2 +..#...#..########
+     3 +...N.N...########
+     4 +........#########
+     5 +##.......########
+     6 +.#......#########
+     7 +N#@......########
+     8 +##......#########
+     9 +..........#######
+    10 +.##.......###N.##
+    11 +.##.......#######
+    12 +.................
+    13 +.................
+    14 +#D.....N.........
+    15 +.................
+    16 +...........D.....
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T14:37:12Z took 0.34s
+$ hold ORAN_BERRY PILOSWINE | lead TYPHLOSION | save | goto 4 1 | frames 90 | look
+> hold ORAN_BERRY PILOSWINE
+  error: hold cannot open the Berry Pouch. Use Bag → Key Items → Berry Pouch → ORAN_BERRY → Give.
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T14:37:16Z took 2.42s
+$ lead TYPHLOSION | save | goto 4 1 | frames 90 | look
+> lead TYPHLOSION
+  party now: TYPHLOSION, AMPHAROS, PILOSWINE, URSARING, PIDGEOT, POLIWRATH
+> save
+  saved
+> goto 4 1
+  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
+> frames 90
+  frame=3386488
+> look
+  JohtoLeague_WillsRoom (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#####.@.#####+
+    11 +#####...#####+
+    12 +#####...#####+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) COOLTRAINER_M
+  doors/warps: 
+[JohtoLeague_WillsRoom (6,10) facing UP; free to move]
+
+### 2026-12-23T14:37:21Z took 3.08s
+$ goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> press A
+  frame=3386569
+> text 60
+  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3388639
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv68 hp 207/207 
+    foe: XATU lv54 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv68 207/207 
+    party 2: AMPHAROS lv66 216/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: POLIWRATH lv75 244/244 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:37:27Z took 5.49s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe XATU was burned!
+  Foe XATU’s SYNCHRONIZE had no effect on TYPHLOSION!
+  Foe XATU’s LUM BERRY cured its burn problem!
+  Foe XATU used PSYCHIC!
+  TYPHLOSION’s SP. DEF fell!
+  -> menu; you TYPHLOSION 162/207 , foe: XATU lv54 HP bar 1/48 
+  ELITE FOUR WILL used FULL RESTORE!
+  Foe XATU’s FULL RESTORE restored health!
+  TYPHLOSION used FLAMETHROWER!
+  Foe XATU fainted! /
+  TYPHLOSION gained 1977 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 69! /
+  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:37:32Z took 2.83s
+$ switch AMPHAROS | auto 2
+> switch AMPHAROS
+  XATU♂
+  TYPHLOSION, good! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  ELITE FOUR WILL sent out SLOWKING!
+  SLOWKING♂
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 216/216
+> auto 2
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe SLOWKING fainted! /
+  TYPHLOSION gained 966 EXP. Points! /
+  AMPHAROS gained 966 EXP. Points! /
+  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:37:36Z took 2.98s
+$ switch TYPHLOSION | auto 1
+> switch TYPHLOSION
+  SLOWKING♂
+  AMPHAROS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR WILL sent out JYNX!
+  JYNX♀
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 165/210
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe JYNX fainted! /
+  TYPHLOSION gained 1614 EXP. Points! /
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:37:40Z took 2.62s
+$ auto 1
+> auto 1
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
+  ELITE FOUR WILL sent out GIRAFARIG!
+  GIRAFARIG♂
+  What will TYPHLOSION do?
+  Foe GIRAFARIG used PSYCHIC!
+  TYPHLOSION used FLAMETHROWER!
+  Foe GIRAFARIG fainted! /
+  TYPHLOSION gained 1788 EXP. Points! /
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_WillsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:37:45Z took 3.56s
+$ auto 1 | auto 1 | state
+> auto 1
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
+  ELITE FOUR WILL sent out ESPEON!
+  ESPEON♂
+  TYPHLOSION used FLAMETHROWER!
+  A critical hit!
+  Foe ESPEON fainted! /
+  TYPHLOSION gained 2406 EXP. Points! /
+  Player defeated ELITE FOUR WILL! /
+  I… I can’t believe it…
+  DEBUG got ¥5700 for winning! /
+  -> battle over; a script is running (use text): I… I can’t believe it…
+> auto 1
+  not in a battle
+> state
+  frame 3400925  overworld
+  map JohtoLeague_WillsRoom (44.86)  x 6 y 6  money 6280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 69  hp 123/210   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    POLIWRATH    lv 75  hp 244/244     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:37:48Z took 0.73s
+$ text 60 | map
+> text 60
+  "I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead."
+  -> free to move
+> map
+  JohtoLeague_WillsRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#####...#####+
+    11 +#####...#####+
+    12 +#####...#####+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) COOLTRAINER_M
+  doors/warps: (6,2)->JOHTO_LEAGUE_DORIS_ROOM
+[JohtoLeague_WillsRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T14:37:52Z took 0.93s
+$ goto 6 2 | frames 90 | look
+> goto 6 2
+  went through a door or stairs: now in JohtoLeague_DorisRoom (6,10)
+> frames 90
+  frame=3401670
+> look
+  JohtoLeague_DorisRoom (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#############+
+     3 +#...........#+
+     4 +##.........##+
+     5 +#.....N.....#+
+     6 +#...........#+
+     7 +#...........#+
+     8 +##.........##+
+     9 +#...........#+
+    10 +#.....@.....#+
+    11 +#..#.....#..#+
+    12 +#...........#+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) DORI
+  doors/warps: 
+[JohtoLeague_DorisRoom (6,10) facing UP; free to move]
+
+### 2026-12-23T14:37:57Z took 3.38s
+$ goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> press A
+  frame=3401751
+> text 60
+  "Oh, a challenger. Mind the flowers. / I am DORI of the ELITE FOUR. This garden is my pride. / Every bloom here is lovely, and every one of them is poison. / Sleep, paralysis, a slow sap of your strength… / A garden wins by patience. Let us see how long you last!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3403975
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv69 hp 123/210 
+    foe: VICTREEBEL lv55 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv69 123/210 
+    party 2: AMPHAROS lv66 216/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: POLIWRATH lv75 244/244 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:00Z took 1.63s
+$ auto 1
+> auto 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  TYPHLOSION gained 2250 EXP. Points! /
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:04Z took 2.54s
+$ auto 1 | state
+> auto 1
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI sent out VENOMOTH!
+  VENOMOTH♀
+  What will TYPHLOSION do?
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  TYPHLOSION gained 1626 EXP. Points! /
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 3406691  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 6  money 6280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 69  hp 123/210   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    POLIWRATH    lv 75  hp 244/244     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:07Z took 2.34s
+$ auto 1
+> auto 1
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI sent out VILEPLUME!
+  VILEPLUME♀
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VILEPLUME fainted! /
+  TYPHLOSION gained 2247 EXP. Points! /
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:08Z took 0.48s
+$ state
+> state
+  frame 3408267  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 6  money 6280
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 69  hp 123/210   @EXP_SHARE  FLAMETHROWER, STRENGTH (HM04), FLAME_WHEEL, CUT (HM01)
+    AMPHAROS     lv 66  hp 216/216     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    PILOSWINE    lv 66  hp 229/229     EARTHQUAKE, TAKE_DOWN, ICE_BEAM, ROCK_SMASH (HM06)
+    URSARING     lv 56  hp 174/174     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    POLIWRATH    lv 75  hp 244/244     WATERFALL (HM07), WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:11Z took 2.52s
+$ auto 1
+> auto 1
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI sent out VENUSAUR!
+  VENUSAUR♂
+  What will TYPHLOSION do?
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  TYPHLOSION gained 2583 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 70! /
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:16Z took 3.14s
+$ auto 1 | auto 1
+> auto 1
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  ELITE FOUR DORI sent out JUMPLUFF!
+  JUMPLUFF♀
+  What will TYPHLOSION do?
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe JUMPLUFF fainted! /
+  TYPHLOSION gained 2112 EXP. Points! /
+  Player defeated ELITE FOUR DORI! /
+  Oh… You pulled me up by the roots.
+  DEBUG got ¥5800 for winning! /
+  -> battle over; a script is running (use text): Oh… You pulled me up by the roots.
+> auto 1
+  not in a battle
+[JohtoLeague_DorisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T14:38:23Z took 4.54s
+$ text 60 | goto 6 2 | frames 90 | lead POLIWRATH | goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> text 60
+  "You did not wilt. I respect that. / What you lost was taken in a day. What you grew took a whole region. / The next room has no tricks in it. Only strength. Go on."
+  -> free to move
+> goto 6 2
+  went through (walking UP): now in JohtoLeague_AndrewsRoom (6,9)
+> frames 90
+  frame=3413518
+> lead POLIWRATH
+  party now: POLIWRATH, AMPHAROS, PILOSWINE, URSARING, PIDGEOT, TYPHLOSION
+> goto 6 6
+  at (6,6)
+> press A
+  frame=3414335
+> text 60
+  "I am ANDREW of the ELITE FOUR. / No fire, no ice, no ghosts. My POKéMON are plain ones. / People call them ordinary. I call them honest. They simply hit hard. / I hear you once held the highest seat in KANTO. Good. / Then you know what real strength feels like. Have some more!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3416469
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv75 hp 244/244 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL (HM09) WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv75 244/244 
+    party 2: AMPHAROS lv66 216/216 
+    party 3: PILOSWINE lv66 229/229 
+    party 4: URSARING lv56 174/174 
+    party 5: PIDGEOT lv57 179/179 
+    party 6: TYPHLOSION lv70 126/213 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:29Z took 3.52s
+$ auto 3
+> auto 3
+  POLIWRATH used SURF!
+  Foe FEAROW used AGILITY!
+  Foe FEAROW’s SPEED sharply rose!
+  -> menu; you POLIWRATH 244/244 , foe: FEAROW lv56 HP bar 4/48 
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe FEAROW’s FULL RESTORE restored health!
+  POLIWRATH used SURF!
+  Foe FEAROW fainted! /
+  POLIWRATH gained 972 EXP. Points! /
+  TYPHLOSION gained 972 EXP. Points! /
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:39Z took 9.55s
+$ auto 3 | auto 3
+> auto 3
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW sent out TAUROS!
+  TAUROS♂
+  Foe TAUROS’s INTIMIDATE cuts POLIWRATH’s ATTACK!
+  POLIWRATH used SURF!
+  Foe TAUROS used SCARY FACE!
+  POLIWRATH’s SPEED harshly fell!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 244/244 , foe: TAUROS lv56 HP bar 11/48 
+  Foe TAUROS used DOUBLE-EDGE!
+  Foe TAUROS is hit with recoil!
+  POLIWRATH used SURF!
+  Foe TAUROS fainted! /
+  POLIWRATH gained 1266 EXP. Points! /
+  TYPHLOSION gained 1266 EXP. Points! /
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW sent out KANGASKHAN!
+  KANGASKHAN♀
+  Foe KANGASKHAN used FAKE OUT!
+  POLIWRATH flinched!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 187/244 , foe: KANGASKHAN lv57 HP bar 48/48 
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  POLIWRATH used SURF!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 143/244 , foe: KANGASKHAN lv57 HP bar 16/48 
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  POLIWRATH used SURF!
+  Foe KANGASKHAN fainted! /
+  POLIWRATH gained 1068 EXP. Points! /
+  TYPHLOSION gained 1068 EXP. Points! /
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T14:38:43Z took 2.54s
+$ auto 3 | auto 3
+> auto 3
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  ELITE FOUR ANDREW sent out GRANBULL!
+  GRANBULL♀
+  Foe GRANBULL’s INTIMIDATE cuts POLIWRATH’s ATTACK!
+  POLIWRATH used SURF!
+  Foe GRANBULL used BODY SLAM!
+  A critical hit!
+  POLIWRATH fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> auto 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T14:38:48Z took 3.48s
+$ switch PILOSWINE | auto 1
+> switch PILOSWINE
+  GRANBULL♀
+  Go for it, PILOSWINE!
+  PILOSWINE♂
+  -> menu; out now: PILOSWINE 229/229
+> auto 1
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe GRANBULL’s FULL RESTORE restored health!
+  PILOSWINE used EARTHQUAKE!
+  -> menu; you PILOSWINE 229/229 , foe: GRANBULL lv58 HP bar 13/48 
+  PILOSWINE used EARTHQUAKE!
+  Foe GRANBULL fainted! /
+  PILOSWINE gained 1105 EXP. Points! /
+  TYPHLOSION gained 1105 EXP. Points! /
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+

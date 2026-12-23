@@ -76,3 +76,5 @@ Known about this story: only the assignment text and Parts 1-4 above (Rocket too
 - 140 min: LANCE at the shore: help investigate; a radio broadcast from MAHOGANY forces Magikarp to evolve; "I'll be waiting for you". Goal: back to Mahogany, heal, find him.
 - 142 min: found Lance in the Mahogany shop (Dragonite Hyper Beam, "the stairs are right here"). Loved it. Next: go down into the Rocket hideout. (Healed just before.)
 - 147 min: lost on hideout floor 1 (looked for stairs; diamond pad seemed to bounce me back). OPENED faq.md (looking for: how to go down). Found it: diamond tiles move between floors (hint line was enough; the raw file also shows the collapsed answers, B2 route seen). Next: try the other (left) diamond at bottom-left.
+- 150 min: left diamond -> floor 2, Lance healed me. Next: FAQ route (right along corridor, gap down, right, up to diamond).
+- 151 min: lowest floor (FAQ route was right). Lance: two passwords needed. Next: beat Rockets down here and talk to them again.

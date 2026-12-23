@@ -37,3 +37,6 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 78-81: walkway in Cerulean gym took me ~2 min of wrong turns (hard to read which tiles are floor).
 - min 84: LOSS vs MISTY (1st of this attempt run). Beat all 5 known (Thunderbolt Ampharos/Gyarados), then KYOGRE71 (6th, rain, Surf/Thunder/Calm Mind). Hypnosis by Noctowl landed and nearly turned it. Ran out of Full Restores.
 - Retry plan: buy Full Restores; Thunder Wave/Light Screen/Hypnosis on Kyogre, hit it with Piloswine EQ.
+- min 95: LOSS #2 in a row vs Misty, Kyogre at about 1/4. Only ₽1860, no Full Restores. Retry: keep Ampharos full for Kyogre.
+- min 97: LOSS #3 in a row vs Misty (rushed; Gyarados used Waterfall into Poliwrath by cursor mistake; never got past Poliwrath). STOPPED (assignment rule). Screen left on "DEBUG is out of usable POKeMON!", not advanced; I did not save.
+- Standing: 3/8 (Brock, Blaine, Surge). Would try next: Erika/Koga/Sabrina first for money and levels, buy 10 Full Restores, teach nothing new, come back to Misty.

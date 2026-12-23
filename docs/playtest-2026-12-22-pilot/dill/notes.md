@@ -40,3 +40,4 @@ Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, t
 - 77-81 min: BURNED TOWER north-west. Eusine is chasing SUICUNE (no word on Morty). Red-haired figure visible across a maze of fallen posts; many wild Rattata/Koffing; posts block in unclear ways. Trying to reach them.
 - 83 min: reached them after ~4 min of maze trial and error: rival SILVER. Beat him (Haunter, Zubat, Bayleef, Magnemite) with Quilava alone.
 - 84 min: beasts fled, Eusine spoke, ladder led back to the entrance. Next: check Morty at the Gym.
+- 86-89 min: Gym is open. Invisible floor: wrong step = back to start. Safe so far: from 1st trainer's spot go RIGHT 3 (of him), then straight UP. Beat 2 trainers; 3 of 4 fainted to the second one (Curse + confusion). Heal.

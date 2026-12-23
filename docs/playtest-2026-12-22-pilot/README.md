@@ -230,6 +230,13 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Masters League, blind: `heath` beat Lt. Surge on the second try, then lost three more in a row to Misty** (third part, a planned experiment, clock 56 -> 97; 5:26 on the game's clock in all; `7f6b459b1`). Three of eight Leaders done. Ampharos 67, Typhlosion 65, Piloswine 63, Gyarados 62, Sudowoodo 58, Noctowl 57; money 0.
+  - **Misty has a sixth Pokemon, Kyogre 71,** seen for the first time here. So the losses of the second part, "down to her last Pokemon", were further from a win than that player thought. Best now: Kyogre at about a quarter.
+  - Kyogre's entrance was "the best moment of the session": it paid off Misty's line about something down in the sea. Zapdos, at Surge's, was a good surprise too.
+  - It prepared by shopping (10 Full Restores, 10 Revives at Indigo Plateau) and by winning Thunderbolt from Surge. It did not train or change the team, though it was told it could.
+  - Money is the brake: 53,992 at the start, 0 at the end; one Full Restore is 3,000. A lost battle with Gold outside Surge's Gym took 7,800.
+  - "I would play on, but not straight back into Misty": five known Pokemon before a new idea can be tried on the sixth.
+  - Paused. `heath/end-3/`.
 - **Pryce and the Radio Tower, blind: `bramble` won the Glacier Badge on the first try and stopped inside the takeover, still without a lost battle** (third part, clock 54 -> 107; 5:41 on the game's clock since Olivine; `7f6b459b1`). Ampharos 48, Typhlosion 45, Gyarados 43, Pidgeot 39, Poliwhirl 39.
   - **The Mahogany base was not finished:** three Electrodes were left. The player before it had stopped sure that all was settled, and this one says of Lance's "Leave this side to me": "nothing said to beat them". Checked in the script: Lance does say so, just before ("We have to make all the ELECTRODE faint… let's split the job"). The player before it had that scene and pressed past it. No fault.
   - The radio broadcast outside the Gym: "excellent, the best moment". Silver underground: "the best fight".
