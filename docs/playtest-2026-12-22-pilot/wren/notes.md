@@ -165,3 +165,20 @@ Prior knowledge of this game's story: nothing
 - Party: TYPHLOSION 37, HARIYAMA "MUSCLE" 40 (Surf), GYARADOS 42 (female; Surf, Hydro Pump, Dragon Rage), HYPNO 37 (holds Exp. Share; Psychic), SUDOWOODO 29 (Hard Stone, Strength, Rock Slide), WEEPINBELL 25 (Cut, Sleep Powder). Why: Gyarados replaced Togepi as the Water type.
 - Bag: 8 Hyper Potions, 4 Revives, 4 Awakenings, 1 Ether, 7 Poke Balls, 1 Great Ball, TM01/13/23/30/45/47, HM01/03/04/09.
 - Would do next: the radio says TEAM ROCKET has taken over the RADIO TOWER in GOLDENROD CITY -> go there. Consider TM13 Ice Beam on Gyarados (over Dragon Rage). Train Sudowoodo and Weepinbell.
+
+## Part 12 (from 142 min; stop at 192, next badge, 3 losses to one foe, or red flag)
+- [142-143m] Mahogany -> Goldenrod on foot (radio clue). TM13 Ice Beam on Gyarados over Dragon Rage; Exp. Share to Weepinbell.
+- [144m] Radio Tower: fake DIRECTOR on 5F (executive) -> real one is in the UNDERGROUND WAREHOUSE at the far end of the Underground; got BASEMENT KEY. Locked door is at (13,9) in the Underground.
+- [146m] LOSS to SILVER (switch rooms), Kadabra swept. Taught HYPNO Shadow Ball (TM30, over Disable); won the rematch.
+- [147m] Switch puzzle: SWITCH 3, then 2, then 1 (from memory of Gold/Silver). Warehouse door (22,10).
+- [149m] DIRECTOR gave KEYCARD -> slot on 3F at (14,6). Warehouse (17,2) is a lift to Dept Store 1F, next to the Pokemon Center.
+- [151m] Beat the 5F executive near (17,4) (Arbok, Wobbuffet, Lickitung). Shadow Tag blocks switching vs Wobbuffet.
+- [153-157m] LOSSES 1, 2, 3 in a row to the next 5F executive (starts at (15,7)) -> STOPPED per rule.
+  Team seen: Golbat 45, Nidoking 46 (Earthquake, Thunderbolt, Megahorn, Sludge Bomb), Muk 45, Mightyena 46, Houndoom 48 (last seen). He/they use Hyper Potions.
+  Try 3 got to Houndoom. Golbat: Sudowoodo Rock Slide x2 worked. Nidoking: Muscle Fake Out + Surf works if Muscle is at full HP. Muk: Hypno Psychic. Mightyena: Muscle / Typhlosion.
+
+### Handoff (end of Part 12)
+- State: Goldenrod Pokemon Center, on the white-out text ("DEBUG scurried..."), party healed, no reset. 7 Johto badges; 8th Gym clue not reached. Money 39104. Not saved after the last loss. Last save: Radio Tower 5F (10,2) just BEFORE the third try (money 43404, 18 Super Potions there). KEYCARD shutter is open.
+- Party: HARIYAMA "MUSCLE" 43, GYARADOS 43 (Ice Beam/Surf/Hydro Pump), HYPNO 40 (Psychic/Shadow Ball/Hypnosis), TYPHLOSION 38, WEEPINBELL 36 (Exp. Share; Cut, Sleep Powder), SUDOWOODO 30 (lead; Rock Slide, Strength). Same six, no catches or drops.
+- Bag: 14 Super Potions, 4 Awakenings, 1 Ether, 3 Antidotes, 7 Poke Balls, 1 Great Ball. No Revives.
+- Would do next (if the supervisor allows more tries): don't walk straight back in. Level Typhlosion/Hypno to ~45 and buy Revives + Hyper Potions at the Cianwood pharmacy. In the fight keep Muscle and one healthy attacker (not Fire-weak, not Dark-weak: Hypno can't use Psychic on Houndoom) for Houndoom; Surf with Muscle or Gyarados is the answer to it.

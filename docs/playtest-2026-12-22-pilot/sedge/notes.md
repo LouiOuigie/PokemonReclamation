@@ -26,6 +26,13 @@
 - 30 min: Lost to WILL once (JYNX 55: Lovely Kiss + Ice Beam). XATU54 -> Thunder Punch. Wobbuffet Mirror Coat one-shots Ice Beam users.
 - 30-33 min: trained on the remaining Victory Road trainers (all beaten now); free heal at Plateau Center. Bought 4 Full Restores. Plateau shop sells Full Restore/Max Potion/Revive/Full Heal.
 
+- 35 min: beat WILL (Xatu54 Jynx55 Girafarig56 Slowking55 Espeon57): Wobbuffet Mirror Coat on Jynx, Thunder Punch Slowking. Door to DORI (E4 #2, grass/poison: Victreebel55, Venomoth55 w/ Sleep Powder). 36 min lost to Dori once (out of punch PP and healthy mons).
+
+- 38 and 40 min: two straight losses to WILL (third = stop). Last one reached final ESPEON 57: it stacks Calm Mind vs Wobbuffet, so hit it at once (don't wait with Mirror Coat). Money 0, 1 Revive left. Training on VR wild before retrying.
+
+- 43 min: trained on Route 26 Fisher and Route 27 (64,7)/(49,7) trainers. 46 min: beat WILL again (Wobbuffet MVP), then forfeited to DORI (2nd Dori loss in a row; third = stop). Money 0.
+- 46 min: taught Lickitung TM30 Shadow Ball over Disable for one more attempt.
+
 ## Where part 1 left the game
 - Saved inside DRAGON SHRINE with all 8 Johto badges. $25808. 14 min on the tool clock. No losses.
 - Party: Ampharos 51 (kept; paralysis, Light Screen), Golbat 46 (confuse, trap), Tangela 46 (stun, drain), Wobbuffet 45 (counter/trap, holds Exp Share), Lickitung 48 (Disable, Ice Beam, Surf, Strength), Gligar 47 (Screech, defence).

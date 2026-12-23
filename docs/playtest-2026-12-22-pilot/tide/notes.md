@@ -50,3 +50,4 @@ Next would do (only if supervisor allows another try): train to ~56+ across team
 - 66-67 min (run 2): beat WILL, DORI; LOSS #1 to ANDREW (no heals left after Dori).
 - 68-76 min: grind with Surf+Waterfall: Poliwrath79, Golbat63, Ampharos62, Ursaring61, Piloswine60. Run 3 started.
 - 76-79 min (run 3): beat WILL, DORI, ANDREW. LOSS #2 in a row to KAREN (items exhausted; Umbreon Moonlight/Toxic). One more = stop.
+- 84-89 min (run 4): BEAT WILL, DORI, ANDREW and KAREN (Tyranitar in her team this time; finished Gengar with sandstorm + Surf). LOSS #1 to CHAMPION SILVER (Sneasel59, Magneton61, Alakazam61, ...). Poliwrath85ish.
