@@ -57,3 +57,5 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - 81 min: following supervisor's route from the lower floor.
 - 82 min: route worked. Before GOLD: found Ice Beam in TM Case (team moves were weak), taught Piloswine over Fury Attack. First Full Heal on paralyzed Typhlosion said "no effect" (odd), second worked.
 - 90 min: BEAT GOLD first try (Umbreon, Feraligatr 57, Sudowoodo, Pidgeot, Heracross, Politoed 56). Flame Wheel burn broke Umbreon's stall. Only Ampharos fainted. Next: exit, heal at Indigo Plateau, shop.
+- 92 min: at Indigo Plateau, healed, bought 1 Full Restore, PC box empty. Challenged E4 (guards say a door opens if you win).
+- 96 min: LOSS to WILL (1st E4 loss). Beat Xatu, Slowking, Jynx, Girafarig 56; lost to Espeon 57 at ~25% HP with Typhlosion 58 last. Mistake: didn't heal Typhlosion mid-fight. Changes: teach Typhlosion Iron Tail; vs Espeon use Ampharos Light Screen + Thunder Wave, then physical hits; heal before <50%.

@@ -42,3 +42,5 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 68 min: Cianwood Gym (fighting). Black Belt Yoshi Hitmonlee Lv39 - steep; won with Typhlosion, Flaaffy fainted. Will heal before going on.
 - 69-70 min: second Black Belt (Hitmonchan Lv39): three fainted, Typhlosion won (L38). Healed. Boulders in front of the leader -> cafe sailor's "move boulders aside" = HM04 Strength. Satisfying click. Teach Typhlosion.
 - 71 min: beat third trainer; Strength prompt appears at boulders. Heal before the leader (walk back is dull, Gym is far from door to Center).
+- 72-73 min: 3 trainers beaten, but I pushed the middle boulder into a dead end. Puzzle moment (good). Leaving gym to reset. Plan: right boulder up, left boulder up, middle boulder right.
+- 74-75 min: puzzle solved second try. LOSS vs Chuck (1st): went in with Flaaffy fainted; Poliwrath L40 finished Typhlosion. Retry healed: Typhlosion lead, Flaaffy for Poliwrath.
