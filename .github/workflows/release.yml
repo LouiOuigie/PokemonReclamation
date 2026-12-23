@@ -155,6 +155,12 @@ jobs:
       GH_REPO: ${{ github.repository }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      - uses: actions/checkout@v4
+        if: github.ref_type == 'tag'
+        with:
+          sparse-checkout: docs/player
+          persist-credentials: false
+
       - uses: actions/download-artifact@v4
         with:
           name: patch
@@ -190,5 +196,9 @@ jobs:
       - name: Open a draft release
         if: github.ref_type == 'tag'
         run: |
+          sha1=$(awk '/SHA-1 after patching/ {print $NF}' checksums.txt)
+          [[ "$sha1" =~ ^[0-9a-f]{40}$ ]]
+          sed "s/{{PATCHED_SHA1}}/$sha1/g" "docs/player/release-notes-$GITHUB_REF_NAME.md" > notes.md
+          grep --fixed-strings --quiet "$sha1" notes.md
           gh release create "$GITHUB_REF_NAME" "PokemonReclamation-$GITHUB_REF_NAME.bps" checksums.txt \
-            --draft --verify-tag --title "Pokémon Reclamation $GITHUB_REF_NAME" --notes-file checksums.txt
+            --draft --verify-tag --title "Pokémon Reclamation $GITHUB_REF_NAME" --notes-file notes.md

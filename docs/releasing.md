@@ -4,9 +4,18 @@ The steps for v1.0.0 and for every later version. Louie does the ones in **bold*
 
 A release is a small **patch** file, never a ROM. GitHub builds it from the source, so nobody has to upload anything by hand.
 
+## Testing builds
+
+Every push to `main` runs **Release patch**. For a batch of commits, Actions follows the first parent of each merge so it builds each revision on `main` once. Download `patch` for the tip or `patch-<commit>` for an earlier revision. Each contains the BPS patch and `checksums.txt` with the source revision.
+
+Once the batch passes, the workflow updates the [playtest prerelease](../../../releases/tag/playtest) if the tip is still current. Keep a copy of the checksums with each download because the files and the `playtest` tag change. Running the workflow by hand only creates an Actions artifact.
+
+Once we choose hosting (#94), a separate workflow could deploy the website on every push to `main` independently of patch publication.
+
 ## 1. Before the day
 
 - [ ] The candidate is frozen: its revision and the patched game's SHA-1 are in the release issue (v1.0.0: #99).
+- [ ] Prepare `docs/player/release-notes-<version>.md` with `{{PATCHED_SHA1}}` where the verified game hash belongs. The tag workflow fills it in on the draft.
 - [ ] No TODO is left in the player docs: `grep -rn TODO docs/player` prints nothing.
 - [ ] The version in `game/src/strings.c` (`gText_ReclamationVersion`) is the one about to be released.
 
@@ -19,12 +28,7 @@ A release is a small **patch** file, never a ROM. GitHub builds it from the sour
   ```
 
 - [ ] In the draft's `checksums.txt`, "SHA-1 after patching" is the frozen candidate's. If it differs, stop: the game changed after the tests.
-- [ ] Copy that SHA-1 into `docs/player/release-notes-v1.0.0.md`, commit and push, then put the notes on the draft:
-
-  ```bash
-  gh release edit v1.0.0 --notes-file docs/player/release-notes-v1.0.0.md
-  ```
-
+- [ ] Review the draft's notes. Check the version, links and patched SHA-1 against the frozen candidate.
 - [ ] Download the draft's patch, apply it by the [getting-started guide](player/getting-started.md), and start the game.
 
 ## 3. Go public
