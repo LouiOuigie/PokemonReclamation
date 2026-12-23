@@ -183,3 +183,5 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 - Money 30270. Bag: Revive x7, Full Heal x1, Awakening x2, no Full Restore.
 - What worked: fight the unfought trainers on Routes 12-20 (Route 15 first). Heal at Centers, fly between them. Alakazam is the answer to Agatha.
 - Next if continuing: nothing required. Sevii Islands (Bill in Cinnabar) were never visited.
+
+(Supervisor: the game was saved where it stood and moved to a newer build of the game.)

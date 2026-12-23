@@ -80,3 +80,5 @@ Known about this story: only the assignment text and Parts 1-4 above (Rocket too
 - 151 min: lowest floor (FAQ route was right). Lance: two passwords needed. Next: beat Rockets down here and talk to them again.
 - 154 min: got both passwords (SLOWPOKETAIL, RATICATE TAIL) by beating Rockets and re-talking. Satisfying. Next: boss's room door.
 - 154-157 min: STOPPED, stuck on my own navigation (no crash): could see the boss door on the lowest floor but could not find the way to it between the low walls. FAQ covers passwords, not the route to the door. Not saved. Standing on the lowest floor south of the door, menus closed. Party Typhlosion 48, Ampharos 31, Gyarados 42, Krabby 30, Pidgeotto 26. No trainer losses this part (Ampharos fainted while catching Gyarados). Next: try the diamond tile at the top-right of the lowest floor, or go round the top from the upper-right corridor.
+
+(Supervisor: the game was saved where it stood and moved to a newer build of the game.)

@@ -85,3 +85,15 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - Next idea: go to the top-right corner, along the top edge left to the top-left trainer, down the left side to the statues. Then ask around Goldenrod (Radio Tower man) for the next goal.
 
 (Supervisor: I walked you out of WHITNEY's GYM by the way you came in. You stand in the street in GOLDENROD CITY.)
+
+## Part 7
+- 163m: Start outside Goldenrod Gym. Goal unnamed; general "gyms" goal. Asked townspeople: nothing about what's next.
+- 165m: HESITATION: no next goal. Walked through a north gate to Route 35, several trainers (Juggler, Burglar, Ranger, Campers).
+- 171m: Read the two player pages (neither names the next goal; FAQ mentions an "odd tree" on Route 36). Healed.
+- 176m: CLUE: flower house east of Gym, woman asks about "wiggly tree on ROUTE 36". First person to point onward.
+- 181m: Route 36 trainer: water made the tree jump. Flower girl: beat Whitney, sis lends water bottle. 184m: got SQUIRTBOTTLE.
+- 186m: Watered tree: SUDOWOODO L28, Bayleef Razor Leaf x3. 187m: SURPRISE: went east = back to Violet City. North road is further west.
+- 189m: Route 37 -> Ecruteak (190m). Gym: "MORTY, the GYM LEADER, is absent." Nobody there said where.
+- 192m: BURNED TOWER (town sign) -> Morty and Eusine inside. My rival stands further in.
+- 195m: STOPPED as stuck in Burned Tower ground floor: walls/floor hard to tell apart, never reached the rival. Bayleef23 (47/64), Pidgeotto25, Geodude22, Poliwag9, Togepi5. SquirtBottle. No save, no reset.
+- Next idea: from the tower entrance, find the way up to the rival at the top of the room, then go back to the Ecruteak Gym.

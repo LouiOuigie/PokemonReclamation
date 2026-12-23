@@ -42,3 +42,5 @@ Known story: ex-KANTO Champion, lost team to TEAM ROCKET, restarted in JOHTO, si
 - 97-101 min: WAREHOUSE shutter puzzle (SWITCH 1/2/3). No rule given, only grunt hints ("open one, another closes", "change the order"). Confusing and dull; I tried blind, then used order 3-2-1 from my memory of the original game.
 - 102-105 min: past the shutters, beat more grunts and Rocket trainers (AMPHAROS, PIDGEOT, GYARADOS fainted; no whiteout). A warp panel led to the GOLDENROD DEPT STORE 1F.
 - 107 min: healed at GOLDENROD CENTER and STOPPED (7 min before the time limit). Not saved. Not yet done: finding the real DIRECTOR / finishing the Rocket takeover.
+
+(Supervisor: the game was saved where it stood and moved to a newer build of the game.)
