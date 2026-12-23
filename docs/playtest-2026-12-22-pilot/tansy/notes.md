@@ -44,3 +44,4 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 71 min: beat third trainer; Strength prompt appears at boulders. Heal before the leader (walk back is dull, Gym is far from door to Center).
 - 72-73 min: 3 trainers beaten, but I pushed the middle boulder into a dead end. Puzzle moment (good). Leaving gym to reset. Plan: right boulder up, left boulder up, middle boulder right.
 - 74-75 min: puzzle solved second try. LOSS vs Chuck (1st): went in with Flaaffy fainted; Poliwrath L40 finished Typhlosion. Retry healed: Typhlosion lead, Flaaffy for Poliwrath.
+- 76-78 min: BEAT Chuck (retry). Hyper Potions on Poliwrath made it long. STORMBADGE, TM01. Next: sail back to Olivine, lighthouse.
