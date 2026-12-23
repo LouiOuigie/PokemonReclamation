@@ -58,3 +58,14 @@ Prior knowledge of this game's story: nothing
 - [53m] Union Cave: beat HIKER DANIEL's Onix with Bellsprout (L10, 9/31). Feeling way south through cave; no signs inside.
 - [54m] Disclosure: while checking the bag around 46m I opened the START-menu "DEBUG" entry by mistake (menu cursor memory). It showed the TRAINER CARD (DEBUG is the player name). Nothing changed. Also once opened the SAVE prompt and cancelled with B; nothing saved.
 - [54m] Union Cave: beat HIKER RUSSELL (3 Geodude) with Bellsprout, now L12. A hiker said "headed to AZALEA".
+- [59m] Hesitation (major): Union Cave maze, ~6 min. Light patch (exit-like) at east edge; can't see how to reach it. Also Rocket crate with person below (west), unreachable so far. Clue wanted: a sign/person giving direction to exit.
+- [59m] Out of Union Cave (south side). Heading for AZALEA.
+- [60m] Reached AZALEA (healed). Hesitation: a man stands in front of the Gym door and only talks about SLOWPOKETAIL. Looking around town for what moves him (GOLD mentioned black uniforms).
+- [61m] Gym sign: LEADER BUGSY. A Rocket grunt guards SLOWPOKE WELL ("Now scram!"). Looking for someone in town who can help (houses).
+- [62m] KURT (green house): Team Rocket at SLOWPOKE WELL cutting tails; he is going there. Follow him.
+
+## Part 5 (after harness restart; stop by 82 min on the clock)
+- [62m] In SLOWPOKE WELL. GOLD is here too, KURT ahead.
+- [64m] Well: beat Rocket grunts, Quilava L20. Healed to 52/54 (1 Potion left). About to face the Rocket in charge (GOLD warned they wiped their team).
+- [65m] MAX at Slowpoke Well fought me with my stolen BLAZE L74. Both of mine fainted; story continued with no blackout (scripted loss). Surprise, and a good one.
+- [67m] GOAL: beat BUGSY first try, HIVEBADGE. Quilava L22 (18/59), Bellsprout L13. No Potion used in the fight. Stopped in post-badge dialogue, not saved.
