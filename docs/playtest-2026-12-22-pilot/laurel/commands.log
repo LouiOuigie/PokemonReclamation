@@ -151099,3 +151099,241 @@ $ auto 1 | auto 1 | b
   not in a battle
 [FuchsiaCity_Gym (14,11) facing UP; free to move]
 
+### 2026-12-23T19:54:58Z took 0.75s
+$ walk up 9 | map
+> walk up 9
+  at (14,4), moved 7 of 9 (blocked or turned)
+> map
+  FuchsiaCity_Gym (14,4) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +...............+
+     3 +...####....#...+
+     4 +.......##..#.N@+
+     5 +###....#...#...+
+     6 +....N..#...#...+
+     7 +.......#...#...+
+     8 +.......#..#....+
+     9 +#.N####...#....+
+    10 +#.........#....+
+    11 +...########..N.+
+    12 +..........#....+
+    13 +...#...N...#...+
+    14 +####.......#...+
+    15 +...#.......#...+
+    16 +..N#########...+
+    17 +............N..+
+    18 +...............+
+    19 +....S.....SN...+
+    20 +...............+
+    21 +.......D.......+
+    22 +###############+
+    23 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 17) ROCKER TRAINER sight 4
+    (2, 9) ROCKER TRAINER sight 1
+    (13, 11) ROCKER TRAINER sight 3
+    (13, 4) MAN TRAINER sight 2
+    (4, 6) MAN TRAINER sight 2
+    (2, 16) ROCKER TRAINER sight 4
+    (7, 13) KOGA
+    (11, 19) GYM_GUY
+  doors/warps: (7,21)->FUCHSIA_CITY
+  signs/hidden: (4,19) (10,19)
+  text: I also study the way of the ninja with Master KOGA! / Ninja have a long history of using animals!
+[FuchsiaCity_Gym (14,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:55:05Z took 5.71s
+$ text 60 | wait battle-menu 1500 | auto 1 | auto 1 | auto 1 | auto 1 | b
+> text 60
+  "I also study the way of the ninja with Master KOGA! / Ninja have a long history of using animals!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 625281
+> auto 1
+  BLAZE used FLAMETHROWER!
+  Foe ARBOK fainted! /
+  BLAZE gained 1890 EXP. Points! /
+  TAMER EDGAR is about to use SANDSLASH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  TAMER EDGAR is about to use SANDSLASH. / Will DEBUG change POKéMON?
+  TAMER EDGAR is about to use SANDSLASH. / Will DEBUG change POKéMON?
+  TAMER EDGAR sent out SANDSLASH!
+  SANDSLASH♂
+  BLAZE used FLAMETHROWER!
+  Foe SANDSLASH fainted! /
+  BLAZE gained 2095 EXP. Points! /
+  TAMER EDGAR is about to use ARBOK. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  TAMER EDGAR is about to use ARBOK. / Will DEBUG change POKéMON?
+  TAMER EDGAR is about to use ARBOK. / Will DEBUG change POKéMON?
+  TAMER EDGAR sent out ARBOK!
+  ARBOK♂
+  Foe ARBOK’s INTIMIDATE cuts BLAZE’s ATTACK!
+  What will BLAZE do?
+  BLAZE used FLAMETHROWER!
+  Foe ARBOK fainted! /
+  BLAZE gained 1890 EXP. Points! /
+  Player defeated TAMER EDGAR! /
+  Awoo!
+  DEBUG got ¥2400 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> b
+  not in a battle
+[FuchsiaCity_Gym (14,4) facing UP; free to move]
+
+### 2026-12-23T19:55:08Z took 1.12s
+$ walk up 2 | walk left 5 | walk down 10 | walk left 2 | look
+> walk up 2
+  at (14,2), moved 2 of 2
+> walk left 5
+  at (9,2), moved 5 of 5
+> walk down 10
+  at (9,10), moved 8 of 10 (blocked or turned)
+> walk left 2
+  at (7,10), moved 2 of 2
+> look
+  FuchsiaCity_Gym (7,10) facing LEFT; free to move
+        0         1     
+        0123456789012345
+     1 +###############+
+     2 +...............+
+     3 +...####....#...+
+     4 +.......##..#.N.+
+     5 +###....#...#...+
+     6 +....N..#...#...+
+     7 +.......#...#...+
+     8 +.......#..#....+
+     9 +#.N####...#....+
+    10 +#......@..#....+
+    11 +...########..N.+
+    12 +..........#....+
+    13 +...#...N...#...+
+    14 +####.......#...+
+    15 +...#.......#...+
+    16 +..N#########...+
+    17 +............N..+
+    18 +...............+
+    19 +....S.....SN...+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 17) ROCKER TRAINER sight 4
+    (2, 9) ROCKER TRAINER sight 1
+    (13, 11) ROCKER TRAINER sight 3
+    (13, 4) MAN TRAINER sight 2
+    (4, 6) MAN TRAINER sight 2
+    (2, 16) ROCKER TRAINER sight 4
+    (7, 13) KOGA
+    (11, 19) GYM_GUY
+  doors/warps: (7,21)->FUCHSIA_CITY
+  signs/hidden: (4,19) (10,19)
+[FuchsiaCity_Gym (7,10) facing LEFT; free to move]
+
+### 2026-12-23T19:55:11Z took 0.64s
+$ walk down 2 | press DOWN | press A | text 80 | look
+> walk down 2
+  at (7,10), moved 0 of 2 (blocked or turned)
+> press DOWN
+  frame=630022
+> press A
+  frame=630038
+> text 80
+  -> free to move
+> look
+  FuchsiaCity_Gym (7,10) facing DOWN; free to move
+        0         1     
+        0123456789012345
+     1 +###############+
+     2 +...............+
+     3 +...####....#...+
+     4 +.......##..#.N.+
+     5 +###....#...#...+
+     6 +....N..#...#...+
+     7 +.......#...#...+
+     8 +.......#..#....+
+     9 +#.N####...#....+
+    10 +#......@..#....+
+    11 +...########..N.+
+    12 +..........#....+
+    13 +...#...N...#...+
+    14 +####.......#...+
+    15 +...#.......#...+
+    16 +..N#########...+
+    17 +............N..+
+    18 +...............+
+    19 +....S.....SN...+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 17) ROCKER TRAINER sight 4
+    (2, 9) ROCKER TRAINER sight 1
+    (13, 11) ROCKER TRAINER sight 3
+    (13, 4) MAN TRAINER sight 2
+    (4, 6) MAN TRAINER sight 2
+    (2, 16) ROCKER TRAINER sight 4
+    (7, 13) KOGA
+    (11, 19) GYM_GUY
+  doors/warps: (7,21)->FUCHSIA_CITY
+  signs/hidden: (4,19) (10,19)
+[FuchsiaCity_Gym (7,10) facing DOWN; free to move]
+
+### 2026-12-23T19:55:14Z took 1.42s
+$ walk left 5 | walk down 2 | walk right 5 | press DOWN | press A | text 80 | look
+> walk left 5
+  at (2,10), moved 5 of 5
+> walk down 2
+  at (2,12), moved 2 of 2
+> walk right 5
+  at (7,12), moved 5 of 5
+> press DOWN
+  frame=630337
+> press A
+  frame=630353
+> text 80
+  "KOGA: Fwahahaha! So you have found your way through the walls again. / A ninja learns more from one defeat than from a hundred victories. / I have had a long time to study mine. Every poison you shook off, I have brewed again, and stronger. / Despair, DEBUG, as you wither in my shadow!"
+  -> a menu or scene opened (look at a shot)
+> look
+  FuchsiaCity_Gym (7,12) facing DOWN; a menu or scene, not the overworld (look at a shot)
+        0         1     
+        0123456789012345
+     3 +...####....#...+
+     4 +.......##..#.N.+
+     5 +###....#...#...+
+     6 +....N..#...#...+
+     7 +.......#...#...+
+     8 +.......#..#....+
+     9 +#.N####...#....+
+    10 +#.........#....+
+    11 +...########..N.+
+    12 +.......@..#....+
+    13 +...#...N...#...+
+    14 +####.......#...+
+    15 +...#.......#...+
+    16 +..N#########...+
+    17 +............N..+
+    18 +...............+
+    19 +....S.....SN...+
+    20 +...............+
+    21 +.......D.......+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 17) ROCKER TRAINER sight 4
+    (2, 9) ROCKER TRAINER sight 1
+    (13, 11) ROCKER TRAINER sight 3
+    (13, 4) MAN TRAINER sight 2
+    (4, 6) MAN TRAINER sight 2
+    (2, 16) ROCKER TRAINER sight 4
+    (7, 13) KOGA
+    (11, 19) GYM_GUY
+  doors/warps: (7,21)->FUCHSIA_CITY
+  signs/hidden: (4,19) (10,19)
+  text: KOGA: Fwahahaha! So you have found your way through the walls again. / A ninja learns more from one defeat than from a hundred victories. / I have had a long time to study mine. Every poison you shook off, I have brewed again, and stronger. / Despair, DEBUG, as you wither in my shadow!
+[FuchsiaCity_Gym (7,12) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+

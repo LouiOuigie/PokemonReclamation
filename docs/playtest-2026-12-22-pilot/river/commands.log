@@ -135731,3 +135731,153 @@ $ press A | frames 600 | text 90 | shot | look
   doors/warps: (6,5)->POKEMON_LEAGUE_CHAMPIONS_ROOM
 [PokemonLeague_LancesRoom (6,9) facing UP; free to move]
 
+### 2026-12-23T19:54:57Z took 4.52s
+$ use REVIVE BLASTOISE | use REVIVE SNORLAX | use REVIVE ALAKAZAM | state | bag
+> use REVIVE BLASTOISE
+  chose party member 2: BLASTOISE lv65
+  -> now BLASTOISE 99/198
+> use REVIVE SNORLAX
+  chose party member 5: SNORLAX lv46
+  -> now SNORLAX 104/209
+> use REVIVE ALAKAZAM
+  chose party member 6: ALAKAZAM lv51
+  -> now ALAKAZAM 67/134
+> state
+  frame 2040607  overworld
+  map PokemonLeague_LancesRoom (1.78)  x 6 y 9  money 27856
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 77  hp 149/235     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 65  hp 99/198      WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 104/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 51  hp 67/134      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> bag
+  ITEMS: REVIVE x2, THUNDER_STONE x1, UP_GRADE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x5
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+[PokemonLeague_LancesRoom (6,9) facing UP; free to move]
+
+### 2026-12-23T19:55:03Z took 1.66s
+$ goto 6 6 | walk up 1 | text 90 | look
+> goto 6 6
+  at (6,6)
+> walk up 1
+  at (6,5), moved 1 of 1
+> text 90
+  "EXIT"
+  "GARY: Hey, RIVER! / You came back, RIVER! Hahah, that is so great! / My rival should be strong to keep me sharp. / While working on my POKéDEX, I looked all over for POKéMON. / Not only that, I assembled teams that would beat any POKéMON type. / And now… / I’m the POKéMON LEAGUE CHAMPION! / RIVER! Do you know what that means? / I’ll tell you. / I am the most powerful TRAINER in the world!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  PokemonLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+     0 +#############+
+     1 +######.######+
+     2 +######D######+
+     3 +.............+
+     4 +.............+
+     5 +.............+
+     6 +.............+
+     7 +.............+
+     8 +......N......+
+     9 +......@......+
+    10 +.............+
+    11 +.............+
+    12 +.............+
+    13 +#...........#+
+    14 +#####...#####+
+    15 +#####...#####+
+    16 +#####...#####+
+    17 +#####...#####+
+    18 +#####...#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) VAR_0
+  doors/warps: (6,19)->POKEMON_LEAGUE_LANCES_ROOM; (6,2)->POKEMON_LEAGUE_HALL_OF_FAME
+  text: GARY: Hey, RIVER! / You came back, RIVER! Hahah, that is so great! / My rival should be strong to keep me sharp. / While working on my POKéDEX, I looked all over for POKéMON. / Not only that, I assembled teams that would beat any POKéMON type. / And now… / I’m the POKéMON LEAGUE CHAMPION! / RIVER! Do you know what that means? / I’ll tell you. / I am the most powerful TRAINER in the world!
+[PokemonLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:55:08Z took 3.19s
+$ press A | frames 600 | text 90 | press A | frames 800 | b
+> press A
+  frame=2041821
+> frames 600
+  frame=2042421
+> text 90
+  "GARY: Hey, RIVER! / You came back, RIVER! Hahah, that is so great! / My rival should be strong to keep me sharp. / While working on my POKéDEX, I looked all over for POKéMON. / Not only that, I assembled teams that would beat any POKéMON type. / And now… / I’m the POKéMON LEAGUE CHAMPION! / RIVER! Do you know what that means? / I’ll tell you. / I am the most powerful TRAINER in the world!"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=2043017
+> frames 800
+  frame=2043817
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 149/235 
+    foe: HERACROSS lv72 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 10 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 149/235 
+    party 2: BLASTOISE lv65 99/198 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: CHAMPION GARY would like to battle! /
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:55:12Z took 2.54s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  ZAPDOS gained 3085 EXP. Points! /
+  CHAMPION GARY is about to use ALAKAZAM. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 149/235 
+    foe: HERACROSS lv72 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 9 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 149/235 
+    party 2: BLASTOISE lv65 99/198 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: CHAMPION GARY is about to use ALAKAZAM. / Will RIVER change POKéMON?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T19:55:15Z took 1.87s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe ALAKAZAM used PSYCHIC!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 57/235 , foe: ALAKAZAM lv73 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv77 hp 57/235 
+    foe: ALAKAZAM lv73 HP bar 12/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 6 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 8 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv77 57/235 
+    party 2: BLASTOISE lv65 99/198 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 104/209 
+    party 6: ALAKAZAM lv51 67/134 
+    last text: What will ZAPDOS do?
+[PokemonLeague_ChampionsRoom (6,9) facing UP; battle]
+
