@@ -5331,3 +5331,4835 @@ $ press A | frames 200 | press B | frames 500 | press B | frames 300 | b
     last text: WEEDLE♂
 [Route24 (11,31) facing UP; battle]
 
+### 2026-12-23T01:53:27Z took 1.00s
+$ auto 1 | text 60 | state
+> auto 1
+  WEEDLE♂
+  WARTORTLE used TACKLE!
+  Foe WEEDLE fainted! /
+  WARTORTLE gained 111 EXP. Points! /
+  BUG CATCHER CALE is about to use METAPOD. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 649217  not in the overworld (menu, battle or script screen)
+  map Route24 (3.43)  x 11 y 31  money 5200
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 23  hp 58/64       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv  9  hp 26/26       PECK, GROWL, LEER
+[Route24 (11,31) facing UP; battle]
+
+### 2026-12-23T01:53:33Z took 4.41s
+$ switch SPEAROW | auto 1 | text 60 | b
+> switch SPEAROW
+  WEEDLE♂
+  WARTORTLE, good! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  BUG CATCHER CALE sent out METAPOD!
+  METAPOD♂
+  -> menu; out now: SPEAROW 26/26
+> auto 1
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe METAPOD used HARDEN!
+  Foe METAPOD’s DEFENSE rose!
+  What will SPEAROW do?
+  -> menu; you SPEAROW 26/26 , foe: METAPOD lv10 HP bar 27/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe METAPOD used HARDEN!
+  Foe METAPOD’s DEFENSE rose!
+  -> menu; you SPEAROW 26/26 , foe: METAPOD lv10 HP bar 11/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe METAPOD used HARDEN!
+  Foe METAPOD’s DEFENSE rose!
+  -> menu; you SPEAROW 26/26 , foe: METAPOD lv10 HP bar 1/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe METAPOD fainted! /
+  SPEAROW gained 153 EXP. Points! /
+  BUG CATCHER CALE is about to use KAKUNA. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv9 hp 26/26 
+    foe: METAPOD lv10 HP bar 0/48 
+      move 1: PECK FLYING pp 31 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv9 26/26 
+    last text: BUG CATCHER CALE is about to use KAKUNA. / Will RIVER change POKéMON?
+[Route24 (11,31) facing UP; battle]
+
+### 2026-12-23T01:53:39Z took 4.56s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 1 | text 60 | state
+> press A
+  frame=653403
+> frames 200
+  frame=653603
+> press B
+  frame=653619
+> frames 500
+  frame=654119
+> press B
+  frame=654135
+> frames 300
+  frame=654435
+> auto 1
+  KAKUNA♂
+  What will SPEAROW do?
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe KAKUNA used HARDEN!
+  Foe KAKUNA’s DEFENSE rose!
+  -> menu; you SPEAROW 26/26 , foe: KAKUNA lv10 HP bar 21/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe KAKUNA used HARDEN!
+  Foe KAKUNA’s DEFENSE rose!
+  -> menu; you SPEAROW 26/26 , foe: KAKUNA lv10 HP bar 4/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe KAKUNA fainted! /
+  SPEAROW gained 151 EXP. Points! /
+  SPEAROW♀
+  SPEAROW grew to LV. 10! /
+  Player defeated BUG CATCHER CALE! /
+  Whoo! Good stuff!
+  RIVER got ¥120 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 657529  overworld
+  map Route24 (3.43)  x 11 y 31  money 5320
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 23  hp 58/64       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+[Route24 (11,31) facing UP; free to move]
+
+### 2026-12-23T01:53:42Z took 1.53s
+$ travel 11 15 | text 60 | wait battle-menu 1500 | b
+> travel 11 15
+  stopped at (11, 28): a script or conversation started (use text): I’m second! Now it’s serious!
+> text 60
+  "I’m second! Now it’s serious!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 658688
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 58/64 
+    foe: PIDGEY lv12 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv10 28/28 
+    last text: What will WARTORTLE do?
+[Route24 (11,28) facing UP; battle]
+
+### 2026-12-23T01:53:45Z took 1.24s
+$ switch SPEAROW | b
+> switch SPEAROW
+  PIDGEY♀
+  WARTORTLE, that’s enough! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  Foe PIDGEY used GUST!
+  What will SPEAROW do?
+  -> menu; out now: SPEAROW 16/28
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv10 hp 16/28 
+    foe: PIDGEY lv12 HP bar 48/48 
+      move 1: PECK FLYING pp 28 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: WARTORTLE lv23 58/64 
+    party 2: SPEAROW lv10 16/28 
+    last text: What will SPEAROW do?
+[Route24 (11,28) facing UP; battle]
+
+### 2026-12-23T01:53:48Z took 1.69s
+$ switch WARTORTLE | auto 2 | b
+> switch WARTORTLE
+  PIDGEY♀
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe PIDGEY used TACKLE!
+  -> menu; out now: WARTORTLE 55/64
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe PIDGEY fainted! /
+  WARTORTLE gained 70 EXP. Points! /
+  SPEAROW gained 70 EXP. Points! /
+  LASS ALI is about to use ODDISH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv23 hp 55/64 
+    foe: PIDGEY lv12 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 16 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv23 55/64 
+    party 2: SPEAROW lv10 16/28 
+    last text: LASS ALI is about to use ODDISH. / Will RIVER change POKéMON?
+[Route24 (11,28) facing UP; battle]
+
+### 2026-12-23T01:53:52Z took 2.53s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | fight 3 | auto 3 | text 60 | state
+> press A
+  frame=661070
+> frames 200
+  frame=661270
+> press B
+  frame=661286
+> frames 500
+  frame=661786
+> press B
+  frame=661802
+> frames 300
+  frame=662102
+> fight 3
+  WARTORTLE used BITE!
+  Foe ODDISH used SWEET SCENT!
+  WARTORTLE’s evasiveness fell!
+  -> menu; you WARTORTLE 55/64 , foe: ODDISH lv12 HP bar 12/48 
+> auto 3
+  WARTORTLE used BITE!
+  Foe ODDISH fainted! /
+  WARTORTLE gained 199 EXP. Points! /
+  LASS ALI is about to use BELLSPROUT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 663430  not in the overworld (menu, battle or script screen)
+  map Route24 (3.43)  x 11 y 28  money 5320
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 23  hp 55/64       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+[Route24 (11,28) facing UP; battle]
+
+### 2026-12-23T01:53:56Z took 3.07s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | fight 3 | auto 3 | text 60 | state
+> press A
+  frame=663446
+> frames 200
+  frame=663646
+> press B
+  frame=663662
+> frames 500
+  frame=664162
+> press B
+  frame=664178
+> frames 300
+  frame=664478
+> fight 3
+  WARTORTLE used BITE!
+  Foe BELLSPROUT fainted! /
+  WARTORTLE gained 216 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 24! /
+  Player defeated LASS ALI! /
+  How could I lose?
+  RIVER got ¥192 for winning! /
+  -> battle over
+> auto 3
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 666482  overworld
+  map Route24 (3.43)  x 11 y 28  money 5512
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 24  hp 57/66       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+[Route24 (11,28) facing UP; free to move]
+
+### 2026-12-23T01:53:59Z took 1.73s
+$ travel 11 15 | text 60 | wait battle-menu 1500 | b
+> travel 11 15
+  stopped at (11, 25): a script or conversation started (use text): Here’s No. 3! I won’t be easy!
+> text 60
+  "Here’s No. 3! I won’t be easy!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 667671
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv24 hp 57/66 
+    foe: SANDSHREW lv14 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 16 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv24 57/66 
+    party 2: SPEAROW lv10 16/28 
+    last text: What will WARTORTLE do?
+[Route24 (11,25) facing UP; battle]
+
+### 2026-12-23T01:54:02Z took 1.24s
+$ auto 2 | text 60 | state
+> auto 2
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe SANDSHREW fainted! /
+  WARTORTLE gained 279 EXP. Points! /
+  YOUNGSTER TIMMY is about to use EKANS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 668489  not in the overworld (menu, battle or script screen)
+  map Route24 (3.43)  x 11 y 25  money 5512
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 24  hp 57/66       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+[Route24 (11,25) facing UP; battle]
+
+### 2026-12-23T01:54:06Z took 2.55s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | b
+> press A
+  frame=668505
+> frames 200
+  frame=668705
+> press B
+  frame=668721
+> frames 500
+  frame=669221
+> press B
+  frame=669237
+> frames 300
+  frame=669537
+> auto 2
+  EKANS♂
+  Foe EKANS’s INTIMIDATE cuts WARTORTLE’s ATTACK!
+  WARTORTLE used WATER PULSE!
+  Foe EKANS fainted! /
+  WARTORTLE gained 186 EXP. Points! /
+  Player defeated YOUNGSTER TIMMY! /
+  Ow! Stomped flat!
+  RIVER got ¥224 for winning! /
+  -> battle over
+> b
+  not in a battle
+[Route24 (11,25) facing UP; free to move]
+
+### 2026-12-23T01:54:09Z took 1.58s
+$ travel 11 15 | text 60 | wait battle-menu 1500 | b
+> travel 11 15
+  stopped at (11, 22): a script or conversation started (use text): I’m No. 4! Getting tired?
+> text 60
+  "I’m No. 4! Getting tired?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 672128
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv24 hp 57/66 
+    foe: NIDORAN_M lv16 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 14 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv24 57/66 
+    party 2: SPEAROW lv10 16/28 
+    last text: What will WARTORTLE do?
+[Route24 (11,22) facing UP; battle]
+
+### 2026-12-23T01:54:11Z took 1.04s
+$ auto 2 | b
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe NIDORAN♂ fainted! /
+  WARTORTLE gained 205 EXP. Points! /
+  LASS RELI is about to use NIDORAN♀. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv24 hp 57/66 
+    foe: NIDORAN_M lv16 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv24 57/66 
+    party 2: SPEAROW lv10 16/28 
+    last text: LASS RELI is about to use NIDORAN♀. / Will RIVER change POKéMON?
+[Route24 (11,22) facing UP; battle]
+
+### 2026-12-23T01:54:15Z took 3.24s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | travel 11 15 | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=672846
+> frames 200
+  frame=673046
+> press B
+  frame=673062
+> frames 500
+  frame=673562
+> press B
+  frame=673578
+> frames 300
+  frame=673878
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe NIDORAN♀ fainted! /
+  WARTORTLE gained 201 EXP. Points! /
+  Player defeated LASS RELI! /
+  I lost, too!
+  RIVER got ¥256 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> travel 11 15
+  stopped at (11, 19): a script or conversation started (use text): Okay! I’m No. 5! I’ll stomp you!
+> text 60
+  "Okay! I’m No. 5! I’ll stomp you!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 676203
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv24 hp 57/66 
+    foe: MANKEY lv18 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 12 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv24 57/66 
+    party 2: SPEAROW lv10 16/28 
+    last text: What will WARTORTLE do?
+[Route24 (11,19) facing UP; battle]
+
+### 2026-12-23T01:54:18Z took 1.28s
+$ auto 2 | text 60 | state
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe MANKEY fainted! /
+  WARTORTLE gained 285 EXP. Points! /
+  Player defeated CAMPER ETHAN! /
+  Whoa! Too much!
+  RIVER got ¥360 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 677333  overworld
+  map Route24 (3.43)  x 11 y 19  money 6352
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 24  hp 57/66       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+[Route24 (11,19) facing UP; free to move]
+
+### 2026-12-23T01:54:21Z took 1.90s
+$ travel 11 14 | text 60 | look
+> travel 11 14
+  stopped at (11, 15): a script or conversation started (use text): Congratulations! You beat our five contest TRAINERS! / You just earned a fabulous prize!
+> text 60
+  "Congratulations! You beat our five contest TRAINERS! / You just earned a fabulous prize!"
+  "RIVER received a NUGGET from the mystery TRAINER!"
+  "RIVER put the NUGGET in the ITEMS POCKET."
+  "By the way, how would you like to join TEAM ROCKET? / We’re a group of professional criminals specializing in POKéMON! / Want to join? / Are you sure? / Come on, join us! / I’m telling you to join! / …Okay, you need convincing! / I’ll make you an offer you can’t refuse!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  Route24 (11,15) facing RIGHT; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+     6 +###vvvv..vvvv#...#vvvvvv 
+     7 +###.....................+
+     8 +###.....................+
+     9 +###.....................+
+    10 +###..........########### 
+    11 +###..........#..........+
+    12 +###..........#...####### 
+    13 +###..........#...####### 
+    14 +###..........#...####### 
+    15 +###........@N#...####### 
+    16 +###...~~~#...#...####### 
+    17 +###...~~~#...#...####### 
+    18 +###...~~~#...#...####### 
+    19 +###,,,~~~#..N#...####### 
+    20 +###,,,~~~#...#...#######+
+    21 +###,,N~~~#...#...#######+
+    22 +###,,,~~~#N..#...#######+
+    23 +###,,,~~~#...#...#######+
+    24 +###,,,~~~#...#...#######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 15) MAN
+    (12, 19) CAMPER TRAINER sight 2
+    (10, 22) LASS TRAINER sight 2
+    (12, 25) YOUNGSTER TRAINER sight 2
+    (10, 28) LASS TRAINER sight 2
+    (12, 31) BUG_CATCHER TRAINER sight 2
+    (5, 21) CAMPER TRAINER sight 5
+    (11, 4) ITEM_BALL
+  signs/hidden: (19,4)
+  connections: down->CERULEAN_CITY; right->ROUTE25
+  text: By the way, how would you like to join TEAM ROCKET? / We’re a group of professional criminals specializing in POKéMON! / Want to join? / Are you sure? / Come on, join us! / I’m telling you to join! / …Okay, you need convincing! / I’ll make you an offer you can’t refuse!
+[Route24 (11,15) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T01:54:24Z took 1.85s
+$ press A | frames 300 | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=678937
+> frames 300
+  frame=679237
+> text 60
+  "By the way, how would you like to join TEAM ROCKET? / We’re a group of professional criminals specializing in POKéMON! / Want to join? / Are you sure? / Come on, join us! / I’m telling you to join! / …Okay, you need convincing! / I’ll make you an offer you can’t refuse!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 680681
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv24 hp 57/66 
+    foe: EKANS lv15 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 11 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv24 57/66 
+    party 2: SPEAROW lv10 16/28 
+    last text: What will WARTORTLE do?
+[Route24 (11,15) facing RIGHT; battle]
+
+### 2026-12-23T01:54:27Z took 0.92s
+$ auto 2 | b
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe EKANS fainted! /
+  WARTORTLE gained 198 EXP. Points! /
+  TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv24 hp 57/66 
+    foe: EKANS lv15 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 10 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv24 57/66 
+    party 2: SPEAROW lv10 16/28 
+    last text: TEAM ROCKET GRUNT is about to use ZUBAT. / Will RIVER change POKéMON?
+[Route24 (11,15) facing RIGHT; battle]
+
+### 2026-12-23T01:54:30Z took 2.25s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | look
+> press A
+  frame=681385
+> frames 200
+  frame=681585
+> press B
+  frame=681601
+> frames 500
+  frame=682101
+> press B
+  frame=682117
+> frames 300
+  frame=682417
+> auto 2
+  ZUBAT♂
+  WARTORTLE used WATER PULSE!
+  Foe ZUBAT fainted! /
+  WARTORTLE gained 172 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 25! /
+  WARTORTLE is trying to learn RAPID SPIN. /
+  But, WARTORTLE can’t learn more than four moves. /
+  Delete a move to make room for RAPID SPIN?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 60
+  -> a battle started (b shows it)
+> look
+  Route24 (11,15) facing RIGHT; battle
+        0         1         2    
+        0123456789012345678901234
+     6 +###vvvv..vvvv#...#vvvvvv 
+     7 +###.....................+
+     8 +###.....................+
+     9 +###.....................+
+    10 +###..........########### 
+    11 +###..........#..........+
+    12 +###..........#...####### 
+    13 +###..........#...####### 
+    14 +###..........#...####### 
+    15 +###........@N#...####### 
+    16 +###...~~~#...#...####### 
+    17 +###...~~~#...#...####### 
+    18 +###...~~~#...#...####### 
+    19 +###,,,~~~#..N#...####### 
+    20 +###,,,~~~#...#...#######+
+    21 +###,,N~~~#...#...#######+
+    22 +###,,,~~~#N..#...#######+
+    23 +###,,,~~~#...#...#######+
+    24 +###,,,~~~#...#...#######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 15) MAN
+    (12, 19) CAMPER TRAINER sight 2
+    (10, 22) LASS TRAINER sight 2
+    (12, 25) YOUNGSTER TRAINER sight 2
+    (10, 28) LASS TRAINER sight 2
+    (12, 31) BUG_CATCHER TRAINER sight 2
+    (5, 21) CAMPER TRAINER sight 5
+    (11, 4) ITEM_BALL
+  signs/hidden: (19,4)
+  connections: down->CERULEAN_CITY; right->ROUTE25
+  text: By the way, how would you like to join TEAM ROCKET? / We’re a group of professional criminals specializing in POKéMON! / Want to join? / Are you sure? / Come on, join us! / I’m telling you to join! / …Okay, you need convincing! / I’ll make you an offer you can’t refuse!
+[Route24 (11,15) facing RIGHT; battle]
+
+### 2026-12-23T01:54:34Z took 1.90s
+$ learn no | frames 300 | text 60 | state | shot
+> learn no
+  WARTORTLE did not learn RAPID SPIN. /
+  Player defeated TEAM ROCKET GRUNT! /
+  Arrgh! You are good!
+  RIVER got ¥480 for winning! /
+  -> battle over; a script is running (use text): With your ability, you’d become a top leader in TEAM ROCKET. / Come on, think of the opportunity! Don’t let this chance go to waste.
+> frames 300
+  frame=685105
+> text 60
+  "With your ability, you’d become a top leader in TEAM ROCKET. / Come on, think of the opportunity! Don’t let this chance go to waste."
+  -> free to move
+> state
+  frame 685425  overworld
+  map Route24 (3.43)  x 11 y 15  money 6832
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 25  hp 60/69       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+> shot
+  .reclamation/emu/river/shots/river-1797990874121.png
+[Route24 (11,15) facing RIGHT; free to move]
+
+### 2026-12-23T01:54:37Z took 0.69s
+$ goto 5 20 | look
+> goto 5 20
+  stopped at (5, 16): a script or conversation started (use text): I saw your feat from the grass!
+> look
+  Route24 (5,16) facing DOWN; script or conversation running (use text)
+        0         1         
+        01234567890123456789
+     7 +###.................
+     8 +###.................
+     9 +###.................
+    10 +###..........#######
+    11 +###..........#......
+    12 +###..........#...###
+    13 +###..........#...###
+    14 +###..........#...###
+    15 +###.........N#...###
+    16 +###..@~~~#...#...###
+    17 +###..N~~~#...#...###
+    18 +###...~~~#...#...###
+    19 +###,,,~~~#..N#...###
+    20 +###,,,~~~#...#...###
+    21 +###,,,~~~#...#...###
+    22 +###,,,~~~#N..#...###
+    23 +###,,,~~~#...#...###
+    24 +###,,,~~~#...#...###
+    25 +###,,,~~~#..N#...###
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 15) MAN
+    (12, 19) CAMPER TRAINER sight 2
+    (10, 22) LASS TRAINER sight 2
+    (12, 25) YOUNGSTER TRAINER sight 2
+    (10, 28) LASS TRAINER sight 2
+    (12, 31) BUG_CATCHER TRAINER sight 2
+    (5, 17) CAMPER TRAINER sight 5
+    (11, 4) ITEM_BALL
+  signs/hidden: (19,4)
+  connections: down->CERULEAN_CITY; right->ROUTE25
+  text: I saw your feat from the grass!
+[Route24 (5,16) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T01:54:40Z took 1.38s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I saw your feat from the grass!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 686716
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 60/69 
+    foe: RATTATA lv14 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 9 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 18 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv25 60/69 
+    party 2: SPEAROW lv10 16/28 
+    last text: What will WARTORTLE do?
+[Route24 (5,16) facing DOWN; battle]
+
+### 2026-12-23T01:54:42Z took 1.19s
+$ auto 3 | b
+> auto 3
+  Foe RATTATA used QUICK ATTACK!
+  WARTORTLE used BITE!
+  Foe RATTATA fainted! /
+  WARTORTLE gained 171 EXP. Points! /
+  CAMPER SHANE is about to use EKANS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 55/69 
+    foe: RATTATA lv14 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 9 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 17 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv25 55/69 
+    party 2: SPEAROW lv10 16/28 
+    last text: CAMPER SHANE is about to use EKANS. / Will RIVER change POKéMON?
+[Route24 (5,16) facing DOWN; battle]
+
+### 2026-12-23T01:54:47Z took 3.10s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 3 | text 60 | state
+> press A
+  frame=687514
+> frames 200
+  frame=687714
+> press B
+  frame=687730
+> frames 500
+  frame=688230
+> press B
+  frame=688246
+> frames 300
+  frame=688546
+> auto 3
+  EKANS♂
+  Foe EKANS’s INTIMIDATE cuts WARTORTLE’s ATTACK!
+  WARTORTLE used BITE!
+  Foe EKANS used POISON STING!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 52/69 , foe: EKANS lv14 HP bar 2/48 
+  WARTORTLE used BITE!
+  Foe EKANS fainted! /
+  WARTORTLE gained 186 EXP. Points! /
+  Player defeated CAMPER SHANE! /
+  I thought not!
+  RIVER got ¥280 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 690330  overworld
+  map Route24 (3.43)  x 5 y 16  money 7112
+  badges: Kanto [1, 2]  Johto none
+  party (2):
+    WARTORTLE    lv 25  hp 52/69       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+[Route24 (5,16) facing DOWN; free to move]
+
+### 2026-12-23T01:54:49Z took 0.75s
+$ goto 5 22 | walk DOWN 4 | walk UP 4 | b
+> goto 5 22
+  at (5,22)
+> walk DOWN 4
+  at (5,26), moved 4 of 4
+> walk UP 4
+  at (5,22), moved 4 of 4
+> b
+  not in a battle
+[Route24 (5,22) facing UP; free to move]
+
+### 2026-12-23T01:54:51Z took 0.58s
+$ walk DOWN 6 | walk UP 6 | walk DOWN 6 | walk UP 6 | b
+> walk DOWN 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk DOWN 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk UP 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: WARTORTLE lv25 hp 52/69 
+    foe: CATERPIE lv7 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 9 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 15 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv25 52/69 
+    party 2: SPEAROW lv10 16/28 
+    last text: CATERPIE♀
+[Route24 (5,25) facing DOWN; battle]
+
+### 2026-12-23T01:54:54Z took 1.44s
+$ run | walk UP 6 | walk DOWN 6 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk UP 6
+  at (5,19), moved 6 of 6
+> walk DOWN 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: WARTORTLE lv25 hp 52/69 
+    foe: CATERPIE lv7 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 9 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 15 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv25 52/69 
+    party 2: SPEAROW lv10 16/28 
+    last text: ABRA♀
+[Route24 (5,22) facing DOWN; battle]
+
+### 2026-12-23T01:54:55Z took 0.37s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797990895963.png
+[Route24 (5,22) facing DOWN; battle]
+
+### 2026-12-23T01:54:59Z took 1.07s
+$ frames 600 | b
+> frames 600
+  frame=692321
+> b
+  WILD battle; battle
+    you: WARTORTLE lv25 hp 52/69 
+    foe: ABRA lv10 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 9 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 15 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: WARTORTLE lv25 52/69 
+    party 2: SPEAROW lv10 16/28 
+    last text: Wild ABRA appeared! /
+[Route24 (5,22) facing DOWN; battle]
+
+### 2026-12-23T01:55:03Z took 2.03s
+$ ball POKE_BALL | b | state
+> ball POKE_BALL
+  ABRA♀
+  RIVER used POKé BALL!
+  Gotcha! ABRA was caught! /
+  ABRA’s data was added to the POKéDEX. /
+  Give a nickname to the captured ABRA?
+  -> battle over; CAUGHT (now in the party)
+> b
+  not in a battle
+> state
+  frame 694045  overworld
+  map Route24 (3.43)  x 5 y 22  money 7112
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    WARTORTLE    lv 25  hp 52/69       TACKLE, WATER_PULSE, BITE, WITHDRAW
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+    ABRA         lv 10  hp 28/28       TELEPORT
+[Route24 (5,22) facing DOWN; free to move]
+
+### 2026-12-23T01:55:07Z took 1.64s
+$ lead ABRA | travel 23 8 | walk RIGHT 1 | frames 60 | map | state
+> lead ABRA
+  party now: ABRA, SPEAROW, WARTORTLE
+> travel 23 8
+  at (23,8)
+> walk RIGHT 1
+  went through a warp to Route25 (0,8)
+> frames 60
+  frame=695075
+> map
+  Route25 (0,8) facing RIGHT; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0  ########################################################################+
+     1  ########################################################################+
+     2  ############..S#..N#.....#N....#..........##############################+
+     3 +.,,,,,,,,......#...#.....#....N#........S.####################~~~~######+
+     4 +.,,,,,,,,..N..........N..###N#......N.....######S##D##########~~~~######+
+     5 +................#.#.#....#...#.....#......N..................#~~~~######+
+     6  vvvvvvvvvv##..##....#.##.#.........#......................S..#~~~~~#####+
+     7 +................#N..#....#......##...........................#~~~~~~~###+
+     8 +@............#..##..#.N.........#S...........................#~~~~~~~~~~+
+     9 +.............#......#.#....N....#..........~~~~~~.....~~~~~~.#~~~~~~~~~~+
+    10  ###########################################~~~~~~N....~~~~~~.#~~~~~~~~~~+
+    11 +...........................................~~~~~~N....~~~~~~.#~~~~~~~~~~+
+    12  #########################################....................#~~~~~~~~~~+
+    13  ##############################################################~~~~~~~~~~+
+    14  #########################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    15  #########################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    16  #########################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    17  #########################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    18  #########################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    19  #########################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    20  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 4) HIKER TRAINER sight 4
+    (18, 2) YOUNGSTER TRAINER sight 2
+    (17, 7) HIKER TRAINER sight 2
+    (22, 4) YOUNGSTER TRAINER sight 2
+    (22, 8) PICNICKER TRAINER sight 2
+    (27, 9) HIKER TRAINER sight 3
+    (28, 4) CAMPER TRAINER sight 3
+    (36, 4) YOUNGSTER TRAINER sight 2
+    (42, 5) LASS TRAINER sight 3
+    (26, 2) ITEM_BALL
+    (30, 3) CUT_TREE
+    (49, 10) BEAUTY
+    (49, 11) MAN
+  doors/warps: (51,4)->ROUTE25_SEA_COTTAGE
+  signs/hidden: (48,4) (14,2) (58,6) (33,8) (40,3)
+  connections: left->ROUTE24
+> state
+  frame 695075  overworld
+  map Route25 (3.44)  x 0 y 8  money 7112
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 10  hp 28/28       TELEPORT
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+    WARTORTLE    lv 25  hp 52/69       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[Route25 (0,8) facing RIGHT; free to move]
+
+### 2026-12-23T01:55:12Z took 1.94s
+$ travel 50 5 | text 60 | wait battle-menu 1500 | b
+> travel 50 5
+  stopped at (12, 4): a script or conversation started (use text): I just got down from MT. MOON, but I’ve still got gas in the tank!
+> text 60
+  "I just got down from MT. MOON, but I’ve still got gas in the tank!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 696532
+> b
+  TRAINER battle; battle
+    you: ABRA lv10 hp 28/28 
+    foe: MACHOP lv15 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv10 28/28 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 52/69 
+    last text: What will ABRA do?
+[Route25 (12,4) facing UP; battle]
+
+### 2026-12-23T01:55:14Z took 1.77s
+$ switch WARTORTLE | auto 2 | b
+> switch WARTORTLE
+  MACHOP♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe MACHOP used LOW KICK!
+  -> menu; out now: WARTORTLE 46/69
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe MACHOP fainted! /
+  ABRA gained 141 EXP. Points! /
+  WARTORTLE gained 141 EXP. Points! /
+  HIKER FRANKLIN is about to use GEODUDE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 46/69 
+    foe: MACHOP lv15 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 8 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 15 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv10 28/28 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 46/69 
+    last text: HIKER FRANKLIN is about to use GEODUDE. / Will RIVER change POKéMON?
+[Route25 (12,4) facing UP; battle]
+
+### 2026-12-23T01:55:19Z took 2.73s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | state
+> press A
+  frame=698080
+> frames 200
+  frame=698280
+> press B
+  frame=698296
+> frames 500
+  frame=698796
+> press B
+  frame=698812
+> frames 300
+  frame=699112
+> auto 2
+  GEODUDE♂
+  What will WARTORTLE do?
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe GEODUDE fainted! /
+  WARTORTLE gained 276 EXP. Points! /
+  Player defeated HIKER FRANKLIN! /
+  You worked hard!
+  RIVER got ¥540 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 700378  overworld
+  map Route25 (3.44)  x 12 y 4  money 7652
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 10  hp 28/28       TELEPORT
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+    WARTORTLE    lv 25  hp 46/69       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[Route25 (12,4) facing UP; free to move]
+
+### 2026-12-23T01:55:23Z took 2.54s
+$ travel 50 5 | text 60 | wait battle-menu 1500 | switch WARTORTLE | b
+> travel 50 5
+  stopped at (18, 4): a script or conversation started (use text): Local TRAINERS come here to practice.
+> text 60
+  "Local TRAINERS come here to practice."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 701635
+> switch WARTORTLE
+  RATTATA♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe RATTATA used TAIL WHIP!
+  WARTORTLE’s DEFENSE fell!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 46/69
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 46/69 
+    foe: RATTATA lv15 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 7 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 15 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv10 28/28 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 46/69 
+    last text: What will WARTORTLE do?
+[Route25 (18,4) facing RIGHT; battle]
+
+### 2026-12-23T01:55:26Z took 1.37s
+$ auto 3 | b
+> auto 3
+  WARTORTLE used BITE!
+  A critical hit!
+  Foe RATTATA fainted! /
+  ABRA gained 91 EXP. Points! /
+  ABRA grew to LV. 11! /
+  WARTORTLE gained 91 EXP. Points! /
+  YOUNGSTER JOEY is about to use SPEAROW. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 46/69 
+    foe: RATTATA lv15 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 7 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 14 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv11 29/29 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 46/69 
+    last text: YOUNGSTER JOEY is about to use SPEAROW. / Will RIVER change POKéMON?
+[Route25 (18,4) facing RIGHT; battle]
+
+### 2026-12-23T01:55:30Z took 2.35s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 3 | text 60 | state
+> press A
+  frame=703723
+> frames 200
+  frame=703923
+> press B
+  frame=703939
+> frames 500
+  frame=704439
+> press B
+  frame=704455
+> frames 300
+  frame=704755
+> auto 3
+  SPEAROW♂
+  WARTORTLE used BITE!
+  Foe SPEAROW fainted! /
+  WARTORTLE gained 186 EXP. Points! /
+  Player defeated YOUNGSTER JOEY! /
+  You’re decent.
+  RIVER got ¥240 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 705729  overworld
+  map Route25 (3.44)  x 18 y 4  money 7892
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 11  hp 29/29       TELEPORT
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+    WARTORTLE    lv 25  hp 46/69       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[Route25 (18,4) facing RIGHT; free to move]
+
+### 2026-12-23T01:55:33Z took 2.31s
+$ travel 50 5 | text 60 | wait battle-menu 1500 | switch WARTORTLE | b
+> travel 50 5
+  stopped at (20, 4): a script or conversation started (use text): Dad took me to a great party on the S.S. ANNE at VERMILION CITY.
+> text 60
+  "Dad took me to a great party on the S.S. ANNE at VERMILION CITY."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 707066
+> switch WARTORTLE
+  SLOWPOKE♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe SLOWPOKE used TACKLE!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 43/69
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 43/69 
+    foe: SLOWPOKE lv17 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 7 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 13 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv11 29/29 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 43/69 
+    last text: What will WARTORTLE do?
+[Route25 (20,4) facing RIGHT; battle]
+
+### 2026-12-23T01:55:36Z took 1.41s
+$ auto 3 | b
+> auto 3
+  WARTORTLE used BITE!
+  It’s super effective!
+  Foe SLOWPOKE fainted! /
+  ABRA gained 180 EXP. Points! /
+  WARTORTLE gained 180 EXP. Points! /
+  Player defeated YOUNGSTER DAN! /
+  I’m not mad!
+  RIVER got ¥272 for winning! /
+  -> battle over
+> b
+  not in a battle
+[Route25 (20,4) facing RIGHT; free to move]
+
+### 2026-12-23T01:55:42Z took 4.10s
+$ travel 50 5 | text 60 | wait battle-menu 1500 | switch WARTORTLE | auto 3 | b
+> travel 50 5
+  stopped at (24, 8): a script or conversation started (use text): Hi! My boyfriend is cool!
+> text 60
+  "Hi! My boyfriend is cool!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 710269
+> switch WARTORTLE
+  NIDORAN♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe NIDORAN♂ used LEER!
+  WARTORTLE’s DEFENSE fell!
+  -> menu; out now: WARTORTLE 43/69
+> auto 3
+  WARTORTLE used BITE!
+  Foe NIDORAN♂ used DOUBLE KICK!
+  Hit 2 time(s)!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 34/69 , foe: NIDORAN_M lv15 HP bar 1/48 
+  WARTORTLE used BITE!
+  Foe NIDORAN♂ fainted! /
+  ABRA gained 96 EXP. Points! /
+  ABRA grew to LV. 12! /
+  WARTORTLE gained 96 EXP. Points! /
+  PICNICKER KELSEY is about to use NIDORAN♀. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 34/69 
+    foe: NIDORAN_M lv15 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 7 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv12 31/31 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 34/69 
+    last text: PICNICKER KELSEY is about to use NIDORAN♀. / Will RIVER change POKéMON?
+[Route25 (24,8) facing DOWN; battle]
+
+### 2026-12-23T01:55:51Z took 6.96s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 1 | text 60 | use SUPER_POTION WARTORTLE | travel 50 5 | text 60 | wait battle-menu 1500 | switch WARTORTLE | b
+> press A
+  frame=712939
+> frames 200
+  frame=713139
+> press B
+  frame=713155
+> frames 500
+  frame=713655
+> press B
+  frame=713671
+> frames 300
+  frame=713971
+> auto 1
+  NIDORAN♀
+  WARTORTLE used TACKLE!
+  Foe NIDORAN♀ used SCRATCH!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 30/69 , foe: NIDORAN_F lv15 HP bar 29/48 
+  WARTORTLE used TACKLE!
+  Foe NIDORAN♀’s POISON POINT poisoned WARTORTLE!
+  Foe NIDORAN♀ used TAIL WHIP!
+  WARTORTLE’s DEFENSE fell!
+  WARTORTLE is hurt by poison!
+  -> menu; you WARTORTLE 22/69 PSN, foe: NIDORAN_F lv15 HP bar 10/48 
+  WARTORTLE used TACKLE!
+  Foe NIDORAN♀ fainted! /
+  WARTORTLE gained 189 EXP. Points! /
+  Player defeated PICNICKER KELSEY! /
+  My conditioning isn’t the best…
+  RIVER got ¥300 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv25
+  -> now WARTORTLE 69/69
+> travel 50 5
+  stopped at (27, 6): a script or conversation started (use text): I’m off to see a POKéMANIAC’s collection at the cape.
+> text 60
+  "I’m off to see a POKéMANIAC’s collection at the cape."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 719356
+> switch WARTORTLE
+  GEODUDE♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe GEODUDE used TACKLE!
+  WARTORTLE is hurt by poison!
+  -> menu; out now: WARTORTLE 58/69
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv25 hp 58/69 PSN
+    foe: GEODUDE lv13 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 7 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv12 31/31 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv25 58/69 PSN
+    last text: What will WARTORTLE do?
+[Route25 (27,6) facing RIGHT; battle]
+
+### 2026-12-23T01:55:53Z took 1.61s
+$ auto 2 | b
+> auto 2
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe GEODUDE fainted! /
+  ABRA gained 118 EXP. Points! /
+  WARTORTLE gained 118 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 26! /
+  HIKER NOB is about to use GEODUDE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv26 hp 60/71 PSN
+    foe: GEODUDE lv13 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 6 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv12 31/31 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv26 60/71 PSN
+    last text: HIKER NOB is about to use GEODUDE. / Will RIVER change POKéMON?
+[Route25 (27,6) facing RIGHT; battle]
+
+### 2026-12-23T01:55:57Z took 2.22s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | b
+> press A
+  frame=721666
+> frames 200
+  frame=721866
+> press B
+  frame=721882
+> frames 500
+  frame=722382
+> press B
+  frame=722398
+> frames 300
+  frame=722698
+> auto 2
+  WARTORTLE is hurt by poison!
+  What will WARTORTLE do?
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe GEODUDE fainted! /
+  WARTORTLE gained 238 EXP. Points! /
+  HIKER NOB is about to use GEODUDE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv26 hp 52/71 PSN
+    foe: GEODUDE lv13 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 5 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 10 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv12 31/31 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv26 52/71 PSN
+    last text: HIKER NOB is about to use GEODUDE. / Will RIVER change POKéMON?
+[Route25 (27,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:01Z took 2.36s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | use ANTIDOTE WARTORTLE | state
+> press A
+  frame=723762
+> frames 200
+  frame=723962
+> press B
+  frame=723978
+> frames 500
+  frame=724478
+> press B
+  frame=724494
+> frames 300
+  frame=724794
+> auto 2
+  WARTORTLE is hurt by poison!
+  What will WARTORTLE do?
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe GEODUDE fainted! /
+  WARTORTLE gained 238 EXP. Points! /
+  HIKER NOB is about to use MACHOP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> use ANTIDOTE WARTORTLE
+  HIKER NOB is about to use MACHOP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 725842  not in the overworld (menu, battle or script screen)
+  map Route25 (3.44)  x 27 y 6  money 8464
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 12  hp 31/31       TELEPORT
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+    WARTORTLE    lv 26  hp 44/71       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[Route25 (27,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:07Z took 4.53s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | use ANTIDOTE WARTORTLE | use SUPER_POTION WARTORTLE | state
+> press A
+  frame=725858
+> frames 200
+  frame=726058
+> press B
+  frame=726074
+> frames 500
+  frame=726574
+> press B
+  frame=726590
+> frames 300
+  frame=726890
+> auto 2
+  WARTORTLE is hurt by poison!
+  WARTORTLE used WATER PULSE!
+  Foe MACHOP fainted! /
+  WARTORTLE gained 244 EXP. Points! /
+  Player defeated HIKER NOB! /
+  You done got me, and real good, too!
+  RIVER got ¥468 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> use ANTIDOTE WARTORTLE
+  chose party member 3: WARTORTLE lv26
+  -> now WARTORTLE 36/71
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv26
+  -> now WARTORTLE 71/71
+> state
+  frame 730696  overworld
+  map Route25 (3.44)  x 27 y 6  money 8932
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 12  hp 31/31       TELEPORT
+    SPEAROW      lv 10  hp 16/28       PECK, GROWL, LEER
+    WARTORTLE    lv 26  hp 71/71       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[Route25 (27,6) facing RIGHT; free to move]
+
+### 2026-12-23T01:56:09Z took 0.86s
+$ travel 50 5 | text 60 | look
+> travel 50 5
+  stopped at (28, 6): a script or conversation started (use text): I’m a cool guy. I’ve got a girlfriend!
+> text 60
+  "I’m a cool guy. I’ve got a girlfriend!"
+  -> a menu or scene opened (look at a shot)
+> look
+  Route25 (28,6) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+             2         3         4  
+       45678901234567890123456789012
+    -1 +++++++++++++++++++++++++++++
+     0 #############################
+     1 #############################
+     2 S#...#.....#N....#..........#
+     3 .#..N#.....#....N#........S.#
+     4 .......N...###.#............#
+     5 ..#.#.#....#..N#.....#......N
+     6 ##....#.##.#..@......#N......
+     7 ..#N..#....#.N....##.........
+     8 ..##..#..N........#S.........
+     9 ......#.#.........#..........
+    10 #############################
+    11 .............................
+    12 ###########################..
+    13 #############################
+    14 ###########################~~
+    15 ###########################~~
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 4) HIKER TRAINER sight 4
+    (18, 3) YOUNGSTER TRAINER sight 2
+    (17, 7) HIKER TRAINER sight 2
+    (21, 4) YOUNGSTER TRAINER sight 2
+    (23, 8) PICNICKER TRAINER sight 2
+    (27, 7) HIKER TRAINER sight 3
+    (28, 5) CAMPER TRAINER sight 3
+    (36, 6) YOUNGSTER TRAINER sight 2
+    (42, 5) LASS TRAINER sight 3
+    (26, 2) ITEM_BALL
+    (30, 3) CUT_TREE
+    (49, 10) BEAUTY
+    (49, 11) MAN
+  doors/warps: (51,4)->ROUTE25_SEA_COTTAGE
+  signs/hidden: (48,4) (14,2) (58,6) (33,8) (40,3)
+  connections: left->ROUTE24
+  text: I’m a cool guy. I’ve got a girlfriend!
+[Route25 (28,6) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T01:56:13Z took 2.76s
+$ wait battle-menu 1500 | switch WARTORTLE | auto 3 | b
+> wait battle-menu 1500
+  battle-menu at frame 731935
+> switch WARTORTLE
+  RATTATA♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe RATTATA used HYPER FANG!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 65/71
+> auto 3
+  WARTORTLE used BITE!
+  Foe RATTATA fainted! /
+  ABRA gained 85 EXP. Points! /
+  ABRA grew to LV. 13! /
+  WARTORTLE gained 85 EXP. Points! /
+  CAMPER FLINT is about to use EKANS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv26 hp 65/71 
+    foe: RATTATA lv14 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 3 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 9 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv26 65/71 
+    last text: CAMPER FLINT is about to use EKANS. / Will RIVER change POKéMON?
+[Route25 (28,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:19Z took 4.63s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 3 | text 60 | travel 50 5 | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=733767
+> frames 200
+  frame=733967
+> press B
+  frame=733983
+> frames 500
+  frame=734483
+> press B
+  frame=734499
+> frames 300
+  frame=734799
+> auto 3
+  EKANS♂
+  Foe EKANS’s INTIMIDATE cuts WARTORTLE’s ATTACK!
+  WARTORTLE used BITE!
+  Foe EKANS used BITE!
+  -> menu; you WARTORTLE 62/71 , foe: EKANS lv14 HP bar 1/48 
+  WARTORTLE used BITE!
+  Foe EKANS fainted! /
+  WARTORTLE gained 186 EXP. Points! /
+  Player defeated CAMPER FLINT! /
+  Aww, darn…
+  RIVER got ¥280 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> travel 50 5
+  stopped at (36, 7): a script or conversation started (use text): I had this feeling… I knew I had to battle you!
+> text 60
+  "I had this feeling… I knew I had to battle you!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 738090
+> b
+  TRAINER battle; battle
+    you: ABRA lv13 hp 33/33 
+    foe: EKANS lv14 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv26 62/71 
+    last text: What will ABRA do?
+[Route25 (36,7) facing RIGHT; battle]
+
+### 2026-12-23T01:56:22Z took 2.23s
+$ switch WARTORTLE | auto 3 | b
+> switch WARTORTLE
+  EKANS♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe EKANS used LEER!
+  WARTORTLE’s DEFENSE fell!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 62/71
+> auto 3
+  WARTORTLE used BITE!
+  Foe EKANS flinched!
+  -> menu; you WARTORTLE 62/71 , foe: EKANS lv14 HP bar 2/48 
+  WARTORTLE used BITE!
+  Foe EKANS fainted! /
+  ABRA gained 93 EXP. Points! /
+  WARTORTLE gained 93 EXP. Points! /
+  YOUNGSTER CHAD is about to use SANDSHREW. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv26 hp 62/71 
+    foe: EKANS lv14 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 3 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 5 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv26 62/71 
+    last text: YOUNGSTER CHAD is about to use SANDSHREW. / Will RIVER change POKéMON?
+[Route25 (36,7) facing RIGHT; battle]
+
+### 2026-12-23T01:56:28Z took 3.61s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | travel 50 5 | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=740080
+> frames 200
+  frame=740280
+> press B
+  frame=740296
+> frames 500
+  frame=740796
+> press B
+  frame=740812
+> frames 300
+  frame=741112
+> auto 2
+  What will WARTORTLE do?
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe SANDSHREW fainted! /
+  WARTORTLE gained 279 EXP. Points! /
+  Player defeated YOUNGSTER CHAD! /
+  I knew I’d lose, too!
+  RIVER got ¥224 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> travel 50 5
+  stopped at (42, 6): a script or conversation started (use text): My friend has many cute POKéMON. I’m so jealous!
+> text 60
+  "My friend has many cute POKéMON. I’m so jealous!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 743645
+> b
+  TRAINER battle; battle
+    you: ABRA lv13 hp 33/33 
+    foe: ODDISH lv13 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 16/28 
+    party 3: WARTORTLE lv26 62/71 
+    last text: What will ABRA do?
+[Route25 (42,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:33Z took 3.66s
+$ switch SPEAROW | auto 1 | b
+> switch SPEAROW
+  ODDISH♀
+  ABRA, that’s enough! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  Foe ODDISH used ABSORB!
+  It’s not very effective…
+  SPEAROW had its energy drained!
+  -> menu; out now: SPEAROW 12/28
+> auto 1
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH used ABSORB!
+  It’s not very effective…
+  SPEAROW had its energy drained!
+  -> menu; you SPEAROW 8/28 , foe: ODDISH lv13 HP bar 29/48 
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH used ABSORB!
+  It’s not very effective…
+  SPEAROW had its energy drained!
+  -> menu; you SPEAROW 4/28 , foe: ODDISH lv13 HP bar 8/48 
+  -> stopped: SPEAROW is at 4/28 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv10 hp 4/28 
+    foe: ODDISH lv13 HP bar 8/48 
+      move 1: PECK FLYING pp 26 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 4/28 
+    party 3: WARTORTLE lv26 62/71 
+    last text: What will SPEAROW do?
+[Route25 (42,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:35Z took 0.90s
+$ fight 1 | b
+> fight 1
+  SPEAROW used PECK!
+  It’s super effective!
+  Foe ODDISH fainted! /
+  ABRA gained 108 EXP. Points! /
+  SPEAROW gained 108 EXP. Points! /
+  LASS HALEY is about to use PIDGEY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SPEAROW lv10 hp 4/28 
+    foe: ODDISH lv13 HP bar 0/48 
+      move 1: PECK FLYING pp 25 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 4/28 
+    party 3: WARTORTLE lv26 62/71 
+    last text: LASS HALEY is about to use PIDGEY. / Will RIVER change POKéMON?
+[Route25 (42,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:38Z took 1.57s
+$ switch WARTORTLE | auto 3 | b
+> switch WARTORTLE
+  ODDISH♀
+  SPEAROW, good! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  LASS HALEY sent out PIDGEY!
+  PIDGEY♀
+  -> menu; out now: WARTORTLE 62/71
+> auto 3
+  WARTORTLE used BITE!
+  Foe PIDGEY fainted! /
+  WARTORTLE gained 153 EXP. Points! /
+  LASS HALEY is about to use ODDISH. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv26 hp 62/71 
+    foe: PIDGEY lv13 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 30 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 2 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 4 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 4/28 
+    party 3: WARTORTLE lv26 62/71 
+    last text: LASS HALEY is about to use ODDISH. / Will RIVER change POKéMON?
+[Route25 (42,6) facing RIGHT; battle]
+
+### 2026-12-23T01:56:42Z took 2.29s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 3 | text 60 | b | state
+> press A
+  frame=749367
+> frames 200
+  frame=749567
+> press B
+  frame=749583
+> frames 500
+  frame=750083
+> press B
+  frame=750099
+> frames 300
+  frame=750399
+> auto 3
+  WARTORTLE used BITE!
+  A critical hit!
+  Foe ODDISH fainted! /
+  WARTORTLE gained 216 EXP. Points! /
+  Player defeated LASS HALEY! /
+  I’m not so jealous!
+  RIVER got ¥208 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 751483  overworld
+  map Route25 (3.44)  x 42 y 6  money 9644
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 13  hp 33/33       TELEPORT
+    SPEAROW      lv 10  hp 4/28        PECK, GROWL, LEER
+    WARTORTLE    lv 26  hp 62/71       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[Route25 (42,6) facing RIGHT; free to move]
+
+### 2026-12-23T01:56:45Z took 1.56s
+$ use SUPER_POTION SPEAROW | travel 51 4 | text 60 | frames 60 | look
+> use SUPER_POTION SPEAROW
+  chose party member 2: SPEAROW lv10
+  -> now SPEAROW 28/28
+> travel 51 4
+  went through the door: now in Route25_SeaCottage (7,9)
+> text 60
+  -> free to move
+> frames 60
+  frame=752934
+> look
+  Route25_SeaCottage (7,9) facing UP; free to move
+        0         1     
+        0123456789012345
+     0 +###############+
+     1 +###############+
+     2 +#.##########..#+
+     3 +############.##+
+     4 +..............#+
+     5 +....S#........#+
+     6 +..........N...#+
+     7 +#.............#+
+     8 +#..............+
+     9 +###....@.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 6) CLEFAIRY
+  doors/warps: (7,9)->ROUTE25
+  signs/hidden: (4,5)
+[Route25_SeaCottage (7,9) facing UP; free to move]
+
+### 2026-12-23T01:56:47Z took 1.14s
+$ goto 10 7 | press UP | press A | text 80 | look | shot
+> goto 10 7
+  at (10,7)
+> press UP
+  frame=753031
+> press A
+  frame=753047
+> text 80
+  "Hiya! I’m a POKéMON… …No I’m not! / Call me BILL! I’m a true-blue POKéMANIAC! / Hey! What’s with that skeptical look? / I’m not joshing you, pal. / I screwed up an experiment and got combined with a POKéMON! / So, how about it? Help me out here!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  Route25_SeaCottage (10,7) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +#.##########..#+
+     3 +############.##+
+     4 +..............#+
+     5 +....S#........#+
+     6 +..........N...#+
+     7 +#.........@...#+
+     8 +#..............+
+     9 +###....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 6) CLEFAIRY
+  doors/warps: (7,9)->ROUTE25
+  signs/hidden: (4,5)
+  text: Hiya! I’m a POKéMON… …No I’m not! / Call me BILL! I’m a true-blue POKéMANIAC! / Hey! What’s with that skeptical look? / I’m not joshing you, pal. / I screwed up an experiment and got combined with a POKéMON! / So, how about it? Help me out here!
+> shot
+  .reclamation/emu/river/shots/river-1797991007706.png
+[Route25_SeaCottage (10,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T01:56:49Z took 0.91s
+$ press A | frames 200 | text 80 | look
+> press A
+  frame=753865
+> frames 200
+  frame=754065
+> text 80
+  "Hiya! I’m a POKéMON… …No I’m not! / Call me BILL! I’m a true-blue POKéMANIAC! / Hey! What’s with that skeptical look? / I’m not joshing you, pal. / I screwed up an experiment and got combined with a POKéMON! / So, how about it? Help me out here!"
+  "Wait till I get inside the TELEPORTER. / When I do, go to my PC and run the Cell Separation System."
+  -> free to move
+> look
+  Route25_SeaCottage (10,7) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +#.##########..#+
+     3 +############.##+
+     4 +..............#+
+     5 +....S#........#+
+     6 +..............#+
+     7 +#.........@...#+
+     8 +#..............+
+     9 +###....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (7,9)->ROUTE25
+  signs/hidden: (4,5)
+[Route25_SeaCottage (10,7) facing UP; free to move]
+
+### 2026-12-23T01:56:53Z took 1.54s
+$ goto 4 6 | press UP | press A | text 80 | frames 600 | text 80 | look
+> goto 4 6
+  at (4,6)
+> press UP
+  frame=754674
+> press A
+  frame=754690
+> text 80
+  "Wait till I get inside the TELEPORTER. / When I do, go to my PC and run the Cell Separation System."
+  "RIVER initiated the TELEPORTER’s Cell Separator."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> frames 600
+  frame=756170
+> text 80
+  -> free to move
+> look
+  Route25_SeaCottage (4,6) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +#.##########..#+
+     3 +############.##+
+     4 +..............#+
+     5 +....S#........#+
+     6 +....@..N......#+
+     7 +#.............#+
+     8 +#..............+
+     9 +###....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 6) BILL
+  doors/warps: (7,9)->ROUTE25
+  signs/hidden: (4,5)
+[Route25_SeaCottage (4,6) facing UP; free to move]
+
+### 2026-12-23T01:56:56Z took 2.09s
+$ goto 7 7 | press UP | press A | text 80 | look
+> goto 7 7
+  at (7,7)
+> press UP
+  frame=756259
+> press A
+  frame=756275
+> text 80
+  "BILL: Yeehah! Thanks, bud! I owe you one! / So, did you come to see my POKéMON collection? / You didn’t? That’s a bummer. / I’ve got to thank you… Oh, here, maybe this’ll do."
+  "RIVER received an S.S. TICKET from BILL."
+  "RIVER put the S.S. TICKET in the KEY ITEMS POCKET."
+  "That cruise ship S.S. ANNE is in VERMILION CITY. / I hear there are lots of TRAINERS on board, too. / They invited me to their party, but I can’t stand fancy do’s. / Why don’t you go instead of me? Go on and have a good time."
+  -> free to move
+> look
+  Route25_SeaCottage (7,7) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +#.##########..#+
+     3 +############.##+
+     4 +..............#+
+     5 +....S#........#+
+     6 +.......N......#+
+     7 +#......@......#+
+     8 +#..............+
+     9 +###....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 6) BILL
+  doors/warps: (7,9)->ROUTE25
+  signs/hidden: (4,5)
+[Route25_SeaCottage (7,7) facing UP; free to move]
+
+### 2026-12-23T01:57:02Z took 2.96s
+$ travel 7 9 | walk DOWN 1 | frames 60 | travel 0 8 | walk LEFT 1 | frames 60 | travel 11 39 | walk DOWN 1 | frames 60 | travel 22 19 | frames 60 | look
+> travel 7 9
+  went through (walking DOWN): now in Route25 (51,4)
+> walk DOWN 1
+  at (51,5), moved 1 of 1
+> frames 60
+  frame=758340
+> travel 0 8
+  at (0,7)
+> walk LEFT 1
+  went through a warp to Route24 (23,7)
+> frames 60
+  frame=758971
+> travel 11 39
+  at (11,39)
+> walk DOWN 1
+  went through a warp to CeruleanCity (23,0)
+> frames 60
+  frame=759444
+> travel 22 19
+  went through the door: now in CeruleanCity_PokemonCenter_1F (7,8)
+> frames 60
+  frame=759918
+> look
+  CeruleanCity_PokemonCenter_1F (7,8) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +...N#######....+
+     4 +......N........+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +....N..@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (6, 4) ROCKER
+    (4, 8) YOUNGSTER
+    (3, 3) LASS
+  doors/warps: (7,8)->CERULEAN_CITY; (1,6)->CERULEAN_CITY_POKEMON_CENTER_2F
+[CeruleanCity_PokemonCenter_1F (7,8) facing UP; free to move]
+
+### 2026-12-23T01:57:06Z took 2.45s
+$ goto 7 4 | press UP | press A | text 80 | save | look
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=759999
+> press A
+  frame=760015
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> look
+  CeruleanCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +...N#######....+
+     4 +......N@.......+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +.....N.D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (6, 4) ROCKER
+    (5, 8) YOUNGSTER
+    (3, 3) LASS
+  doors/warps: (7,8)->CERULEAN_CITY; (1,6)->CERULEAN_CITY_POKEMON_CENTER_2F
+[CeruleanCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T01:57:10Z took 1.14s
+$ goto 7 8 | walk DOWN 1 | frames 60 | travel 29 28 | frames 60 | map
+> goto 7 8
+  went through (walking DOWN): now in CeruleanCity (22,19)
+> walk DOWN 1
+  at (22,20), moved 1 of 1
+> frames 60
+  frame=762620
+> travel 29 28
+  went through the door: now in CeruleanCity_Mart (4,7)
+> frames 60
+  frame=762999
+> map
+  CeruleanCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#.....N#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +.N..@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (9, 2) WOMAN_1
+    (1, 7) YOUNGSTER
+  doors/warps: (4,7)->CERULEAN_CITY
+[CeruleanCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T01:57:13Z took 1.70s
+$ goto 4 3 | press LEFT | buy SUPER_POTION 6 | state
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=763080
+> buy SUPER_POTION 6
+  bought SUPER_POTION x6: spent 4200, money now 5444
+> state
+  frame 764472  overworld
+  map CeruleanCity_Mart (7.7)  x 4 y 3  money 5444
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 13  hp 33/33       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 26  hp 71/71       TACKLE, WATER_PULSE, BITE, WITHDRAW
+[CeruleanCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T01:57:16Z took 0.64s
+$ press B | goto 4 7 | walk DOWN 1 | frames 60 | travel 19 39 | text 60 | look
+> press B
+  frame=764488
+> goto 4 7
+  went through (walking DOWN): now in CeruleanCity (29,28)
+> walk DOWN 1
+  at (29,29), moved 1 of 1
+> frames 60
+  frame=764785
+> travel 19 39
+  no way found from (29, 29) to (19,39): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeruleanCity (29,29) facing DOWN; free to move]
+
+### 2026-12-23T01:57:18Z took 1.30s
+$ travel 30 11 | frames 60 | map
+> travel 30 11
+  went through the door: now in CeruleanCity_House2 (3,7)
+> frames 60
+  frame=765435
+> map
+  CeruleanCity_House2 (3,7) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +####D#####+
+     2 +.N......##+
+     3 +.........#+
+     4 +...##.....+
+     5 +...##.....+
+     6 +......N...+
+     7 +#..@....##+
+     8 +##########+
+     9 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 2) HIKER
+    (6, 6) LASS
+  doors/warps: (3,7)->CERULEAN_CITY; (4,1)->CERULEAN_CITY
+  signs/hidden: (4,1)
+[CeruleanCity_House2 (3,7) facing UP; free to move]
+
+### 2026-12-23T01:57:20Z took 0.66s
+$ goto 4 1 | text 60 | frames 60 | look
+> goto 4 1
+  went through a door or stairs: now in CeruleanCity (31,8)
+> text 60
+  -> free to move
+> frames 60
+  frame=765700
+> look
+  CeruleanCity (31,8) facing UP; free to move
+          2         3         4     
+       78901234567890123456789012345
+    -1 ++++ +++ +++ ++++++++++++++++
+     0 ~~~~#...#...#~~~~~~~~~~~~~~~~
+     1 ~~~~#...#vvv#~~~~~~~~~~~~~~~~
+     2 ~~~~#...#...#~~~~~~~~~~~~~~~~
+     3 ~~~~#...#...#~~~~~~~~~~~~~~~~
+     4 ~~~~#...#...#################
+     5 #####...#...#.........#######
+     6 ....#...#...#...N.....#######
+     7 .S..#...#...#.........#######
+     8 #####.......#.@.##...########
+     9 #####......#######...########
+    10 #####......#######...########
+    11 D####......##D####......#####
+    12 ..............N..#......#####
+    13 .................#......#####
+    14 .................#......#####
+    15 ###..............#......#####
+    16 ########.........#......#....
+    17 ########.........#......#####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (31,8) facing UP; free to move]
+
+### 2026-12-23T01:57:22Z took 0.90s
+$ travel 33 7 | press UP | press A | text 80 | look
+> travel 33 7
+  stopped at (33, 7): a script or conversation started (use text): Hey! Stay out! It’s not your yard! / …Huh? Me? / I’m an innocent bystander! Don’t you believe me?
+> press UP
+  frame=765909
+> press A
+  frame=765925
+> text 80
+  "Hey! Stay out! It’s not your yard! / …Huh? Me? / I’m an innocent bystander! Don’t you believe me?"
+  -> a menu or scene opened (look at a shot)
+> look
+  CeruleanCity (33,7) facing UP; a menu or scene, not the overworld (look at a shot)
+        2         3         4       
+       90123456789012345678901234567
+    -1 ++ +++ +++ ++++++++++++++++++
+     0 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     1 ~~#...#vvv#~~~~~~~~~~~~~~~~~~
+     2 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     3 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     4 ~~#...#...###################
+     5 ###...#...#.........#########
+     6 ..#...#...#...N.....#########
+     7 ..#...#...#...@.....#########
+     8 ###.......#.D.##...##########
+     9 ###......#######...##########
+    10 ###......#######...##########
+    11 ###......##D####......#######
+    12 ............N..#......#######
+    13 ...............#......#######
+    14 ...............#......#######
+    15 #..............#......#######
+    16 ######.........#......#......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+  text: Hey! Stay out! It’s not your yard! / …Huh? Me? / I’m an innocent bystander! Don’t you believe me?
+[CeruleanCity (33,7) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T01:57:25Z took 1.91s
+$ wait battle-menu 1500 | switch WARTORTLE | b
+> wait battle-menu 1500
+  battle-menu at frame 767143
+> switch WARTORTLE
+  MACHOP♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe MACHOP used LEER!
+  WARTORTLE’s DEFENSE fell!
+  -> menu; out now: WARTORTLE 71/71
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv26 hp 71/71 
+    foe: MACHOP lv17 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv13 33/33 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv26 71/71 
+    last text: What will WARTORTLE do?
+[CeruleanCity (33,7) facing UP; battle]
+
+### 2026-12-23T01:57:28Z took 1.68s
+$ auto 2 | text 80 | state | look
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe MACHOP fainted! /
+  ABRA gained 159 EXP. Points! /
+  ABRA grew to LV. 14! /
+  WARTORTLE gained 159 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 27! /
+  TEAM ROCKET GRUNT is about to use DROWZEE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 769643  not in the overworld (menu, battle or script screen)
+  map CeruleanCity (3.3)  x 33 y 7  money 5444
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 14  hp 35/35       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 73/73       TACKLE, WATER_PULSE, BITE, WITHDRAW
+> look
+  CeruleanCity (33,7) facing UP; battle
+        2         3         4       
+       90123456789012345678901234567
+    -1 ++ +++ +++ ++++++++++++++++++
+     0 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     1 ~~#...#vvv#~~~~~~~~~~~~~~~~~~
+     2 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     3 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     4 ~~#...#...###################
+     5 ###...#...#.........#########
+     6 ..#...#...#...N.....#########
+     7 ..#...#...#...@.....#########
+     8 ###.......#.D.##...##########
+     9 ###......#######...##########
+    10 ###......#######...##########
+    11 ###......##D####......#######
+    12 ............N..#......#######
+    13 ...............#......#######
+    14 ...............#......#######
+    15 #..............#......#######
+    16 ######.........#......#......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (33, 6) ROCKET_M
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+  text: ?È 14 ♀
+[CeruleanCity (33,7) facing UP; battle]
+
+### 2026-12-23T01:57:33Z took 3.81s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 3 | b
+> press A
+  frame=769659
+> frames 200
+  frame=769859
+> press B
+  frame=769875
+> frames 500
+  frame=770375
+> press B
+  frame=770391
+> frames 300
+  frame=770691
+> auto 3
+  DROWZEE♂
+  WARTORTLE used BITE!
+  It’s super effective!
+  Foe DROWZEE used HYPNOSIS!
+  WARTORTLE fell asleep!
+  -> menu; you WARTORTLE 73/73 SLP, foe: DROWZEE lv17 HP bar 9/48 
+  WARTORTLE is fast asleep.
+  Foe DROWZEE used DISABLE!
+  But it failed!
+  -> menu; you WARTORTLE 73/73 SLP, foe: DROWZEE lv17 HP bar 9/48 
+  WARTORTLE is fast asleep.
+  Foe DROWZEE used DISABLE!
+  Foe DROWZEE’s attack missed!
+  -> menu; you WARTORTLE 73/73 SLP, foe: DROWZEE lv17 HP bar 9/48 
+  WARTORTLE woke up!
+  WARTORTLE used BITE!
+  It’s super effective!
+  Foe DROWZEE fainted! /
+  WARTORTLE gained 370 EXP. Points! /
+  Player defeated TEAM ROCKET GRUNT! /
+  GRUNT: Stop! I give up! I’ll leave quietly!
+  RIVER got ¥544 for winning! /
+  -> battle over; a script is running (use text): …Okay. I’ll return the TM I stole.
+> b
+  not in a battle
+[CeruleanCity (33,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T01:57:36Z took 2.01s
+$ text 80 | bag | travel 33 14 | look
+> text 80
+  "…Okay. I’ll return the TM I stole."
+  "RIVER recovered TM28 from the TEAM ROCKET GRUNT."
+  "RIVER put the TM28 in the TM CASE."
+  "I better get moving! Bye!"
+  -> free to move
+> bag
+  ITEMS: ANTIDOTE x1, PARALYZE_HEAL x1, STAR_PIECE x1, SUPER_POTION x7, NUGGET x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1
+  POKE BALLS: POKE_BALL x5
+  TMs: TM09 x1, TM39 x1, TM28 x1
+  BERRIES: -
+> travel 33 14
+  at (33,14)
+> look
+  CeruleanCity (33,14) facing RIGHT; free to move
+        2         3         4       
+       90123456789012345678901234567
+     5 ###...#...#.........#########
+     6 ..#...#...#.........#########
+     7 ..#...#...#.........#########
+     8 ###.......#.D.##...##########
+     9 ###......#######...##########
+    10 ###......#######...##########
+    11 ###......##D####......#######
+    12 ............N..#......#######
+    13 ...............#......#######
+    14 ..............@#......#######
+    15 #..............#......#######
+    16 ######.........#......#......
+    17 ######.........#......#######
+    18 .#####vvv#######.............
+    19 .##D##...#######.............
+    20 .........#######vvv#..#######
+    21 ........S..#D#.....#..#......
+    22 ...............N...#..#######
+    23 ...................#..#######
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (33,14) facing RIGHT; free to move]
+
+### 2026-12-23T01:57:41Z took 2.44s
+$ teach TM28 WARTORTLE TACKLE | state | travel 19 39 | look
+> teach TM28 WARTORTLE TACKLE
+  chose party member 3: WARTORTLE lv27
+  -> WARTORTLE now knows DIG, WATER_PULSE, BITE, WITHDRAW
+> state
+  frame 778034  overworld
+  map CeruleanCity (3.3)  x 33 y 14  money 5988
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 14  hp 35/35       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 73/73       DIG, WATER_PULSE, BITE, WITHDRAW
+> travel 19 39
+  no way found from (33, 14) to (19,39): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeruleanCity (33,14) facing RIGHT; free to move]
+
+### 2026-12-23T01:57:42Z took 0.40s
+$ map
+> map
+  CeruleanCity (33,14) facing RIGHT; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++    +++++ +++ +++ +++++++++++++++++++
+     0 +################~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     1 +################~~~~~#...#vvv#~~~~~~~~~~~~~~~~~~+
+     2 +####~~~~~~~~~~~~~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     3 +####~~~~~~~~~~~~~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     4 +####~~~~~~~~~~~~~~~~~#...#...###################+
+     5 +####~~~###############...#...#.........#########+
+     6 +####~~~#.............#...#...#.........#########+
+     7 +####~~~#..........S..#...#...#.........#########+
+     8 +####~~~##.D.##########.......#.D.##...##########+
+     9 +####~~~###############......#######...##########+
+    10  ####~~~###############......#######...########## 
+    11  ####~~~###D######D####......##D####......#######+
+    12  #D##~~~#.......................N..#......####### 
+    13 +.N..~~~#..........................#......####### 
+    14 +....~~~#.........................@#......####### 
+    15  ....~~~#.....#######..............#......####### 
+    16 +~~~~~~~#...vv############.........#......#......+
+    17 +~~~~~~~#.....##D#########.........#......####### 
+    18 +~~~~~~~#............#####vvv#######.............+
+    19  ########............##D##...#######.............+
+    20 +............................#######vvv#..####### 
+    21 +................N..........S..#D#.....#..#......+
+    22 +..................................N...#..####### 
+    23  #######..N............................#..####### 
+    24  #######.....####......................#..####### 
+    25  #######....S####....S.................#..####### 
+    26  #######....S####.....###############..#..####### 
+    27  #######....S####.....###############..#..####### 
+    28  #######....S#DD#.....##D#####D######..#..####### 
+    29  #######.........................NN....#..####### 
+    30 +#######.....N.........................#..#######+
+    31 +#######...............................#..#######+
+    32 +###################S######N############..#######+
+    33 +#######..................................#######+
+    34 +#######..................................#######+
+    35 +###############....#........#....###############+
+    36 +###############....#vvvvvvvv#....###############+
+    37 +###############....#........#....###############+
+    38 +###############....#........#....###############+
+    39 +###############....#........#....###############+
+    40 +               ++++ ++++++++ ++++               +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (33,14) facing RIGHT; free to move]
+
+### 2026-12-23T01:57:55Z took 0.32s
+$ travel 36 17 | look
+> travel 36 17
+  no way found from (33, 14) to (36,17): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeruleanCity (33,14) facing RIGHT; free to move]
+
+### 2026-12-23T01:58:00Z took 0.37s
+$ travel 33 7 | look | travel 36 14 | travel 40 30 | look
+> travel 33 7
+  no way found from (33, 14) to (33,7): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[CeruleanCity (33,14) facing RIGHT; free to move]
+
+### 2026-12-23T01:58:04Z took 0.64s
+$ walk UP 8 | look
+> walk UP 8
+  at (33,12), moved 2 of 8 (blocked or turned)
+> look
+  CeruleanCity (33,12) facing UP; free to move
+        2         3         4       
+       90123456789012345678901234567
+     3 ~~#...#...#~~~~~~~~~~~~~~~~~~
+     4 ~~#...#...###################
+     5 ###...#...#.........#########
+     6 ..#...#...#.........#########
+     7 ..#...#...#.........#########
+     8 ###.......#.D.##...##########
+     9 ###......#######...##########
+    10 ###......#######...##########
+    11 ###......##D####......#######
+    12 ............N.@#......#######
+    13 ...............#......#######
+    14 ...............#......#######
+    15 #..............#......#######
+    16 ######.........#......#......
+    17 ######.........#......#######
+    18 .#####vvv#######.............
+    19 .##D##...#######.............
+    20 .........#######vvv#..#######
+    21 ........S..#D#.....#..#......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (33,12) facing UP; free to move]
+
+### 2026-12-23T01:58:10Z took 1.11s
+$ travel 30 11 | frames 60 | goto 4 1 | frames 90 | travel 36 14 | look
+> travel 30 11
+  went through the door: now in CeruleanCity_House2 (3,7)
+> frames 60
+  frame=778523
+> goto 4 1
+  went through a door or stairs: now in CeruleanCity (31,8)
+> frames 90
+  frame=778818
+> travel 36 14
+  at (36,14)
+> look
+  CeruleanCity (36,14) facing RIGHT; free to move
+               3         4        
+       234567890123456789012345678
+     5 ...#...#.........#########+
+     6 ...#...#.........#########+
+     7 ...#...#.........#########+
+     8 .......#.D.##...##########+
+     9 ......#######...##########+
+    10 ......#######...########## 
+    11 ......##D####......#######+
+    12 .........N..#......####### 
+    13 ............#......####### 
+    14 ............#.@....####### 
+    15 ............#......####### 
+    16 ###.........#......#......+
+    17 ###.........#......####### 
+    18 ###vvv#######.............+
+    19 D##...#######.............+
+    20 ......#######vvv#..####### 
+    21 .....S..#D#.....#..#......+
+    22 ............N...#..####### 
+    23 ................#..####### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (36,14) facing RIGHT; free to move]
+
+### 2026-12-23T01:58:12Z took 1.03s
+$ travel 19 39 | walk DOWN 1 | frames 60 | map
+> travel 19 39
+  at (20,38), as near as the way goes
+> walk DOWN 1
+  at (20,39), moved 1 of 1
+> frames 60
+  frame=779441
+> map
+  CeruleanCity (20,39) facing DOWN; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +++++++++++++    +++++ +++ +++ +++++++++++++++++++
+     0 +################~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     1 +################~~~~~#...#vvv#~~~~~~~~~~~~~~~~~~+
+     2 +####~~~~~~~~~~~~~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     3 +####~~~~~~~~~~~~~~~~~#...#...#~~~~~~~~~~~~~~~~~~+
+     4 +####~~~~~~~~~~~~~~~~~#...#...###################+
+     5 +####~~~###############...#...#.........#########+
+     6 +####~~~#.............#...#...#.........#########+
+     7 +####~~~#..........S..#...#...#.........#########+
+     8 +####~~~##.D.##########.......#.D.##...##########+
+     9 +####~~~###############......#######...##########+
+    10  ####~~~###############......#######...########## 
+    11  ####~~~###D######D####......##D####......#######+
+    12  #D##~~~#.......................N..#......####### 
+    13 +.N..~~~#..........................#......####### 
+    14 +....~~~#..........................#......####### 
+    15  ....~~~#.....#######..............#......####### 
+    16 +~~~~~~~#...vv############.........#......#......+
+    17 +~~~~~~~#.....##D#########.........#......####### 
+    18 +~~~~~~~#............#####vvv#######.............+
+    19  ########............##D##...#######.............+
+    20 +............................#######vvv#..####### 
+    21 +................N..........S..#D#.....#..#......+
+    22 +..................................N...#..####### 
+    23  #######..N............................#..####### 
+    24  #######.....####......................#..####### 
+    25  #######....S####....S.................#..####### 
+    26  #######....S####.....###############..#..####### 
+    27  #######....S####.....###############..#..####### 
+    28  #######....S#DD#.....##D#####D######..#..####### 
+    29  #######.........................NN....#..####### 
+    30 +#######.....N.........................#..#######+
+    31 +#######...............................#..#######+
+    32 +###################S######N############..#######+
+    33 +#######..................................#######+
+    34 +#######..................................#######+
+    35 +###############....#........#....###############+
+    36 +###############....#vvvvvvvv#....###############+
+    37 +###############....#........#....###############+
+    38 +###############....#........#....###############+
+    39 +###############....#@.......#....###############+
+    40 +               ++++ ++++++++ ++++               +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (31, 12) POLICEMAN
+    (16, 21) LITTLE_BOY
+    (9, 23) BALDING_MAN
+    (32, 29) SLOWBRO
+    (33, 29) LASS
+    (34, 22) YOUNGSTER
+    (26, 32) CUT_TREE
+    (12, 30) WOMAN_1
+    (1, 13) COOLTRAINER_M
+  doors/warps: (10,11)->CERULEAN_CITY_HOUSE1; (30,11)->CERULEAN_CITY_HOUSE2; (15,17)->CERULEAN_CITY_HOUSE3; (22,19)->CERULEAN_CITY_POKEMON_CENTER_1F; (31,21)->CERULEAN_CITY_GYM; (13,28)->CERULEAN_CITY_BIKE_SHOP; (29,28)->CERULEAN_CITY_MART; (1,12)->CERULEAN_CAVE_1F; (10,8)->CERULEAN_CITY_HOUSE1; (31,8)->CERULEAN_CITY_HOUSE2; (14,28)->CERULEAN_CITY_BIKE_SHOP; (23,28)->CERULEAN_CITY_HOUSE4; (17,11)->CERULEAN_CITY_HOUSE5
+  signs/hidden: (20,25) (27,21) (11,28) (19,32) (18,7) (11,25) (11,27) (11,26)
+  connections: up->ROUTE24; down->ROUTE5; left->ROUTE4; right->ROUTE9
+[CeruleanCity (20,39) facing DOWN; free to move]
+
+### 2026-12-23T01:58:13Z took 0.43s
+$ walk DOWN 1 | frames 90 | map
+> walk DOWN 1
+  went through a warp to Route5 (20,0)
+> frames 90
+  frame=779572
+> map
+  Route5 (20,0) facing DOWN; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 +               ++++ ++++++++ ++++               +
+     0 +###############....#@.......#....###############+
+     1 +###############....#........#....###############+
+     2 +###############....#........#....###############+
+     3 +###############....#........#....###############+
+     4 +###############....#vvvvvvvv#....###############+
+     5 +###############....#,,,,,,,,#....###############+
+     6 +###############....#,,,,,,,,#....###############+
+     7 +###############....#........#....###############+
+     8 +###############....#........#....###############+
+     9 +###############....#vvvvvvvv#....###############+
+    10 +###############....#,,,,,,,,#....###############+
+    11 +###############....#,,,,,,,,#....###############+
+    12 +###############....#........#....###############+
+    13 +###############....#........#....###############+
+    14 +###############....#vvvvvvvv#....###############+
+    15 +###############....#,,,,,,,,#....###############+
+    16 +###############....#,,,,,,,,#....###############+
+    17 +###############....#........#....###############+
+    18 +###############....#........#....###############+
+    19 +###############....#vvvvvvvv#....###############+
+    20 +###############....#........#....###############+
+    21 +###############....#........#....###############+
+    22 +###############....#.#####..#....###############+
+    23 +###############....#.#####..#....###############+
+    24 +###############....#.#####..#....###############+
+    25 +###############....#.##D##..#....###############+
+    26 +###############....#........#....###############+
+    27 +###############....vvvvvvvvvv....###############+
+    28 +###############..................###############+
+    29 +###############...............##################+
+    30 +###############...............##################+
+    31 +###############...............#D################+
+    32 +###############.......#.DD.#....S###############+
+    33 +###############.......######.....###############+
+    34 +################################################+
+    35 +##############........######......##############+
+    36 +################################################+
+    37 +################################################+
+    38 +########################..######################+
+    39 +#######################....#####################+
+    40 +                       ++++                     +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (31,31)->UNDERGROUND_PATH_NORTH_ENTRANCE; (23,25)->ROUTE5_POKEMON_DAY_CARE; (24,32)->ROUTE5_SOUTH_ENTRANCE; (25,32)->ROUTE5_SOUTH_ENTRANCE
+  signs/hidden: (32,32)
+  connections: up->CERULEAN_CITY; down->SAFFRON_CITY_CONNECTION
+[Route5 (20,0) facing DOWN; free to move]
+
+### 2026-12-23T01:58:16Z took 1.30s
+$ travel 31 31 | frames 60 | map
+> travel 31 31
+  went through the door: now in UndergroundPath_NorthEntrance (6,8)
+> frames 60
+  frame=780305
+> map
+  UndergroundPath_NorthEntrance (6,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#...........#+
+     3 +..##.##..##..+
+     4 +..#..##D..#..+
+     5 +..#..##...#..+
+     6 +..##.N...##..+
+     7 +.............+
+     8 +#.....@.....#+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 6) LITTLE_GIRL
+  doors/warps: (6,8)->ROUTE5; (7,4)->UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL
+[UndergroundPath_NorthEntrance (6,8) facing UP; free to move]
+
+### 2026-12-23T01:58:18Z took 0.55s
+$ travel 7 4 | frames 90 | map
+> travel 7 4
+  went through (walking LEFT): now in UndergroundPath_NorthSouthTunnel (4,3)
+> frames 90
+  frame=780528
+> map
+  UndergroundPath_NorthSouthTunnel (4,3) facing LEFT; free to move
+        0        
+        012345678
+    -1 ++++++++++
+     0 +########+
+     1 +########+
+     2 +#....###+
+     3 +#...@###+
+     4 +#....###+
+     5 +#......#+
+     6 +#....S.#+
+     7 +#......#+
+     8 +#......#+
+     9 +#......#+
+    10 +#......#+
+    11 +#......#+
+    12 +#......#+
+    13 +#......#+
+    14 +#......#+
+    15 +#..S...#+
+    16 +#......#+
+    17 +#......#+
+    18 +#......#+
+    19 +#......#+
+    20 +#......#+
+    21 +#......#+
+    22 +#......#+
+    23 +#......#+
+    24 +#S.....#+
+    25 +#......#+
+    26 +#......#+
+    27 +#......#+
+    28 +#......#+
+    29 +#......#+
+    30 +#....S.#+
+    31 +#......#+
+    32 +#......#+
+    33 +#......#+
+    34 +#......#+
+    35 +#......#+
+    36 +#......#+
+    37 +#......#+
+    38 +#......#+
+    39 +#..S...#+
+    40 +#......#+
+    41 +#......#+
+    42 +#......#+
+    43 +#......#+
+    44 +#......#+
+    45 +#......#+
+    46 +#......#+
+    47 +#......#+
+    48 +#......#+
+    49 +#......#+
+    50 +#......#+
+    51 +#......#+
+    52 +#......#+
+    53 +#.....S#+
+    54 +#......#+
+    55 +#......#+
+    56 +#......#+
+    57 +#.S....#+
+    58 +#......#+
+    59 +###....#+
+    60 +###D...#+
+    61 +###....#+
+    62 +########+
+    63 ++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (4,3)->UNDERGROUND_PATH_NORTH_ENTRANCE; (3,60)->UNDERGROUND_PATH_SOUTH_ENTRANCE
+  signs/hidden: (5,30) (5,6) (2,57) (1,24) (6,53) (3,15) (3,39)
+[UndergroundPath_NorthSouthTunnel (4,3) facing LEFT; free to move]
+
+### 2026-12-23T01:58:21Z took 1.71s
+$ travel 3 60 | frames 90 | goto 6 8 | frames 90 | map
+> travel 3 60
+  went through (walking LEFT): now in UndergroundPath_SouthEntrance (7,4)
+> frames 90
+  frame=781184
+> goto 6 8
+  went through (walking DOWN): now in Route6 (19,13)
+> frames 90
+  frame=781445
+> map
+  Route6 (19,14) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +                       ++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +##...S...###DD###..S..##+
+     6 +##.......#......#.....##+
+     7 +##vvv.vvvv......vvv.vv##+
+     8 +##....................##+
+     9 +##....................##+
+    10 +##....................##+
+    11 +##vvvvvvv.vvvvvvvv######+
+    12 +##................######+
+    13 +##................#D####+
+    14 +##.................@..##+
+    15 +##,,,,...,,,,,,......S##+
+    16 +##,N,,...,,,,,,,,,,,,,##+
+    17 +##,,,,...,,,,,,,,,,,,,##+
+    18 +##,,,,...,,,,,,,,,,,,,##+
+    19 +##,,,,..............,,##+
+    20 +##,,,,..............,,##+
+    21 +##,,,,......NN......,,##+
+    22 +##,,,,,,,,,,,,,,,...,,##+
+    23 +##~~~~~~~~~~~~~,,...,,##+
+    24 +##~~~~~~~~~~~~~,,...,,##+
+    25 +##~~~~~~~~~~~~~,,...N,##+
+    26 +##~~~~~~~~~~~~~,,...,,##+
+    27 +##..................,,##+
+    28 +##..................,,##+
+    29 +##..................,,##+
+    30 +#######......,,,,#######+
+    31 +##....#......,,,,#....##+
+    32 +#######......N,,,#######+
+    33 +#######......N,,,#######+
+    34 +##########...###########+
+    35 +######...#...#....######+
+    36 +########.#...###########+
+    37 +########.#...###########+
+    38 +~~~~~~~~~#...###########+
+    39 +~~~~~~~~~#...###########+
+    40 ++++++++++ +++            
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 16) BUG_CATCHER TRAINER sight 5
+    (12, 21) CAMPER TRAINER sight 0
+    (13, 21) PICNICKER TRAINER sight 0
+    (20, 25) BUG_CATCHER TRAINER sight 3
+    (13, 32) PICNICKER TRAINER sight 3
+    (13, 33) CAMPER TRAINER sight 3
+  doors/warps: (19,13)->UNDERGROUND_PATH_SOUTH_ENTRANCE; (12,5)->ROUTE6_NORTH_ENTRANCE; (13,5)->ROUTE6_NORTH_ENTRANCE
+  signs/hidden: (21,15) (5,5) (19,5)
+  connections: up->SAFFRON_CITY_CONNECTION; down->VERMILION_CITY
+[Route6 (19,14) facing DOWN; free to move]
+
+### 2026-12-23T01:58:24Z took 1.52s
+$ travel 11 39 | look
+> travel 11 39
+  ran from ODDISH lv13: -> battle over
+  stopped at (19, 25): a script or conversation started (use text): I’ve never seen you around. Are you good?
+> look
+  Route6 (19,25) facing DOWN; script or conversation running (use text)
+            1         2    
+       56789012345678901234
+    16 ,...,,,,,,,,,,,,,##+
+    17 ,...,,,,,,,,,,,,,##+
+    18 ,...,,,,,,,,,,,,,##+
+    19 ,..............,,##+
+    20 ,..............,,##+
+    21 ,......NN......,,##+
+    22 ,,,,,,,,,,,,...,,##+
+    23 ~~~~~~~~~~,,...,,##+
+    24 ~~~~~~~~~~,,...,,##+
+    25 ~~~~~~~~~~,,..@N,##+
+    26 ~~~~~~~~~~,,...,,##+
+    27 ...............,,##+
+    28 ...............,,##+
+    29 ...............,,##+
+    30 ##......,,,,#######+
+    31 .#......,,,,#....##+
+    32 ##......N,,,#######+
+    33 ##......N,,,#######+
+    34 #####...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 16) BUG_CATCHER TRAINER sight 5
+    (12, 21) CAMPER TRAINER sight 0
+    (13, 21) PICNICKER TRAINER sight 0
+    (20, 25) BUG_CATCHER TRAINER sight 3
+    (13, 32) PICNICKER TRAINER sight 3
+    (13, 33) CAMPER TRAINER sight 3
+  doors/warps: (19,13)->UNDERGROUND_PATH_SOUTH_ENTRANCE; (12,5)->ROUTE6_NORTH_ENTRANCE; (13,5)->ROUTE6_NORTH_ENTRANCE
+  signs/hidden: (21,15) (5,5) (19,5)
+  connections: up->SAFFRON_CITY_CONNECTION; down->VERMILION_CITY
+  text: I’ve never seen you around. Are you good?
+[Route6 (19,25) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T01:58:26Z took 1.32s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "I’ve never seen you around. Are you good?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 783557
+> b
+  TRAINER battle; battle
+    you: ABRA lv14 hp 35/35 
+    foe: BUTTERFREE lv20 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv14 35/35 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv27 73/73 
+    last text: What will ABRA do?
+[Route6 (19,25) facing DOWN; battle]
+
+### 2026-12-23T01:58:38Z took 9.87s
+$ switch WARTORTLE | auto 2 | text 60 | state
+> switch WARTORTLE
+  BUTTERFREE♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe BUTTERFREE used STUN SPORE!
+  WARTORTLE is paralyzed! It may be unable to move!
+  -> menu; out now: WARTORTLE 73/73
+> auto 2
+  Foe BUTTERFREE used SUPERSONIC!
+  Foe BUTTERFREE’s attack missed!
+  WARTORTLE is paralyzed! It can’t move!
+  -> menu; you WARTORTLE 73/73 PAR, foe: BUTTERFREE lv20 HP bar 48/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE became confused!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 64/73 PAR, foe: BUTTERFREE lv20 HP bar 48/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE is already confused!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 57/73 PAR, foe: BUTTERFREE lv20 HP bar 48/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE is already confused!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 49/73 PAR, foe: BUTTERFREE lv20 HP bar 48/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE is already confused!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 41/73 PAR, foe: BUTTERFREE lv20 HP bar 48/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE is already confused!
+  WARTORTLE snapped out of confusion!
+  WARTORTLE used WATER PULSE!
+  Foe BUTTERFREE became confused!
+  -> menu; you WARTORTLE 41/73 PAR, foe: BUTTERFREE lv20 HP bar 23/48 
+  Foe BUTTERFREE is confused!
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE became confused!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 34/73 PAR, foe: BUTTERFREE lv20 HP bar 23/48 
+  Foe BUTTERFREE is confused!
+  It hurt itself in its confusion!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 26/73 PAR, foe: BUTTERFREE lv20 HP bar 16/48 
+  Foe BUTTERFREE snapped out of confusion!
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE is already confused!
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  -> menu; you WARTORTLE 19/73 PAR, foe: BUTTERFREE lv20 HP bar 16/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  WARTORTLE is already confused!
+  WARTORTLE is confused!
+  WARTORTLE used WATER PULSE!
+  Foe BUTTERFREE fainted! /
+  ABRA gained 342 EXP. Points! /
+  WARTORTLE gained 342 EXP. Points! /
+  Player defeated BUG CATCHER ELIJAH! /
+  You’re too good!
+  RIVER got ¥240 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 795063  overworld
+  map Route6 (3.24)  x 19 y 25  money 6228
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 14  hp 35/35       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 19/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route6 (19,25) facing DOWN; free to move]
+
+### 2026-12-23T01:58:42Z took 2.79s
+$ use SUPER_POTION WARTORTLE | use PARALYZE_HEAL WARTORTLE | travel 11 39 | text 60 | state
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv27
+  -> now WARTORTLE 69/73
+> use PARALYZE_HEAL WARTORTLE
+  chose party member 3: WARTORTLE lv27
+  -> now WARTORTLE 69/73
+> travel 11 39
+  stopped at (12, 32): a script or conversation started (use text): Me? Well, okay. I’ll play!
+> text 60
+  "Me? Well, okay. I’ll play!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 797908  not in the overworld (menu, battle or script screen)
+  map Route6 (3.24)  x 12 y 32  money 6228
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 14  hp 35/35       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 69/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route6 (12,32) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T01:58:44Z took 1.04s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 798786
+> b
+  TRAINER battle; battle
+    you: ABRA lv14 hp 35/35 
+    foe: PIDGEY lv16 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv14 35/35 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv27 69/73 
+    last text: What will ABRA do?
+[Route6 (12,32) facing DOWN; battle]
+
+### 2026-12-23T01:58:47Z took 2.17s
+$ switch WARTORTLE | auto 2 | text 60 | state
+> switch WARTORTLE
+  PIDGEY♀
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe PIDGEY used GUST!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 66/73
+> auto 2
+  Foe PIDGEY used QUICK ATTACK!
+  WARTORTLE used WATER PULSE!
+  Foe PIDGEY fainted! /
+  ABRA gained 93 EXP. Points! /
+  ABRA grew to LV. 15! /
+  WARTORTLE gained 93 EXP. Points! /
+  PICNICKER ISABELLE is about to use PIDGEY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 800942  not in the overworld (menu, battle or script screen)
+  map Route6 (3.24)  x 12 y 32  money 6228
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 37/37       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 63/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route6 (12,32) facing DOWN; battle]
+
+### 2026-12-23T01:58:50Z took 1.88s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | travel 11 39 | text 60 | wait battle-menu 1500 | b | state
+> press A
+  frame=800958
+> frames 200
+  frame=801158
+> press B
+  frame=801174
+> frames 500
+  frame=801674
+> press B
+  frame=801690
+> frames 300
+  frame=801990
+> auto 2
+  PIDGEY♀
+  Foe PIDGEY used QUICK ATTACK!
+  WARTORTLE used WATER PULSE!
+  Foe PIDGEY fainted! /
+  WARTORTLE gained 187 EXP. Points! /
+  PICNICKER ISABELLE is about to use PIDGEY. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> travel 11 39
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route6 (12,32) facing DOWN; battle]
+
+### 2026-12-23T01:58:54Z took 2.02s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | state
+> press A
+  frame=802916
+> frames 200
+  frame=803116
+> press B
+  frame=803132
+> frames 500
+  frame=803632
+> press B
+  frame=803648
+> frames 300
+  frame=803948
+> auto 2
+  PIDGEY♀
+  WARTORTLE used WATER PULSE!
+  Foe PIDGEY fainted! /
+  WARTORTLE gained 187 EXP. Points! /
+  Player defeated PICNICKER ISABELLE! /
+  Things just didn’t work…
+  RIVER got ¥320 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 805120  overworld
+  map Route6 (3.24)  x 12 y 32  money 6548
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 37/37       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 60/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route6 (12,32) facing DOWN; free to move]
+
+### 2026-12-23T01:58:55Z took 0.51s
+$ travel 11 39 | look
+> travel 11 39
+  stopped at (12, 33): a script or conversation started (use text): Huh? You want to talk to me?
+> look
+  Route6 (12,33) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    24 +##~~~~~~~~~~~~~,,...,,##+
+    25 +##~~~~~~~~~~~~~,,...N,##+
+    26 +##~~~~~~~~~~~~~,,...,,##+
+    27 +##..................,,##+
+    28 +##..................,,##+
+    29 +##..................,,##+
+    30 +#######......,,,,#######+
+    31 +##....#......,,,,#....##+
+    32 +#######......N,,,#######+
+    33 +#######.....@N,,,#######+
+    34 +##########...###########+
+    35 +######...#...#....######+
+    36 +########.#...###########+
+    37 +########.#...###########+
+    38 +~~~~~~~~~#...###########+
+    39 +~~~~~~~~~#...###########+
+    40 ++++++++++ +++            
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 16) BUG_CATCHER TRAINER sight 5
+    (12, 21) CAMPER TRAINER sight 0
+    (13, 21) PICNICKER TRAINER sight 0
+    (20, 25) BUG_CATCHER TRAINER sight 3
+    (13, 32) PICNICKER TRAINER sight 3
+    (13, 33) CAMPER TRAINER sight 3
+  doors/warps: (19,13)->UNDERGROUND_PATH_SOUTH_ENTRANCE; (12,5)->ROUTE6_NORTH_ENTRANCE; (13,5)->ROUTE6_NORTH_ENTRANCE
+  signs/hidden: (21,15) (5,5) (19,5)
+  connections: up->SAFFRON_CITY_CONNECTION; down->VERMILION_CITY
+  text: Huh? You want to talk to me?
+[Route6 (12,33) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T01:58:59Z took 2.67s
+$ text 60 | wait battle-menu 1500 | switch WARTORTLE | auto 2 | b
+> text 60
+  "Huh? You want to talk to me?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 806299
+> switch WARTORTLE
+  SPEAROW♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe SPEAROW used GROWL!
+  WARTORTLE’s ATTACK fell!
+  -> menu; out now: WARTORTLE 60/73
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe SPEAROW fainted! /
+  ABRA gained 99 EXP. Points! /
+  WARTORTLE gained 99 EXP. Points! /
+  CAMPER JEFF is about to use RATICATE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 60/73 
+    foe: SPEAROW lv16 HP bar 0/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 23 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv27 60/73 
+    last text: CAMPER JEFF is about to use RATICATE. / Will RIVER change POKéMON?
+[Route6 (12,33) facing DOWN; battle]
+
+### 2026-12-23T01:59:03Z took 2.77s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | state
+> press A
+  frame=808071
+> frames 200
+  frame=808271
+> press B
+  frame=808287
+> frames 500
+  frame=808787
+> press B
+  frame=808803
+> frames 300
+  frame=809103
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe RATICATE used TAIL WHIP!
+  WARTORTLE’s DEFENSE fell!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 60/73 , foe: RATICATE lv16 HP bar 11/48 
+  WARTORTLE used WATER PULSE!
+  Foe RATICATE fainted! /
+  WARTORTLE gained 397 EXP. Points! /
+  Player defeated CAMPER JEFF! /
+  This stinks… I couldn’t beat your challenge…
+  RIVER got ¥320 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 811101  overworld
+  map Route6 (3.24)  x 12 y 33  money 6868
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 37/37       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 60/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route6 (12,33) facing DOWN; free to move]
+
+### 2026-12-23T01:59:05Z took 0.53s
+$ travel 11 39 | walk DOWN 1 | frames 90 | map
+> travel 11 39
+  at (11,39)
+> walk DOWN 1
+  went through a warp to VermilionCity (23,0)
+> frames 90
+  frame=811305
+> map
+  VermilionCity (23,0) facing DOWN; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++ +++           +++++++++++++
+     0 +~~~~~~~~~~~~~~~~~~~~~#.@.#######################+
+     1 +~~~~~~~~~~~~~~~~~~~~~#...#######################+
+     2 +~~~~~~####~~~~~~~~~~~#...#######################+
+     3 +~~~~######~~~#####~~~#...#######################+
+     4 +~~~~##~~##############...#######################+
+     5 +~~~##~~~##############...#######################+
+     6 +~~~##~~~#D#####D######...########S##############+
+     7 +~~##~~~~.................................#######+
+     8 +~~##~~~~.................................#######+
+     9 +~##~~~~~.........N.......................#######+
+    10 +~##~~~~~~~~~~~......................N....####### 
+    11 +~##~~~~~~~~~~~S.......N............N.....####### 
+    12 +~##~~~~~~~~~~~~~~~~~.....................####### 
+    13 +~##~~~~~~~~~~~~~~~~~.....................####### 
+    14 +~##~~~~~~~~.....~~~~.....................####### 
+    15 +~~##~~~~...#####..####.....####..........####### 
+    16 +~~##~~~~...#####..####.....####..........##.....+
+    17 +~~~##~~~..S#D###..#D##.....##D###############S## 
+    18 +~~~##~~~..........................S.............+
+    19 +~~##~~~~........................................+
+    20 +~~##~~~~........................................+
+    21 +~~##~~~~.......................~~~.....~~~~~~~~~+
+    22 +~~##~~~~...#######.........####~~~.....~~~~~~~~~+
+    23 +~~~##~~~...#######..~~~~...####~~~.....~~~~~~~~~+
+    24 +~~~##~~~##S########N~~~~...#D##~~~.....~~####### 
+    25 +~~~##~~~.....#D#....~~~~.......~~~~...~~~####### 
+    26 +~~~##~~~............~~~~~~~~~~~~~~~...~~~####### 
+    27 +~~##~~~~............~~~~~~~~~~~~~~~...~~~####### 
+    28 +~~##~~~~............~~................~~~####### 
+    29 +~~##~~~~~~~~~~~~~~~~~~................~~~##~~~~~ 
+    30 +~~##~~~~~~~~~~~~~~~~~~.........N......~~~##~~~~~+
+    31 +~~~##~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~##~~~~~+
+    32 +~~~##~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~##~~~~~+
+    33 +~~~~~##~~~~~~~~~~~~~##...####~~~~~~~~~~~##~~~~~~+
+    34 +~~~~~##~~~~~~~~~######DDD########~~~~##~##~~~~~~+
+    35 +~~~~~~##~~~~~~######~~###~~~~####~~~~##~##~~~~~~+
+    36 +~~~~~~####~~~~##~~~~~~###~~~~~~~~##~~~~~##~~~~~~+
+    37 +~~~~~~~~######~~~~~~~~.#.~~~~~~~~########~~~~~~~+
+    38 +~~~~~~~~~~####~~~~~~~~.#.~~~~~~~~~~######~~~~~~~+
+    39 +~~~~~~~~~~~~~~~~~~~~~~.#.~~~~~~~~~~~~~~~~~~~~~~~+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (25, -7) SAILOR
+    (19, 24) CUT_TREE
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (23,0) facing DOWN; free to move]
+
+### 2026-12-23T01:59:10Z took 3.28s
+$ travel 15 6 | frames 60 | goto 7 4 | press UP | press A | text 80 | save | goto 7 8 | walk DOWN 1 | frames 60 | look
+> travel 15 6
+  went through the door: now in VermilionCity_PokemonCenter_1F (7,8)
+> frames 60
+  frame=811628
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=811709
+> press A
+  frame=811725
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in VermilionCity (15,6)
+> walk DOWN 1
+  at (15,7), moved 1 of 1
+> frames 60
+  frame=814330
+> look
+  VermilionCity (15,7) facing DOWN; free to move
+                1         2         
+       12345678901234567890123456789
+    -1 ++++++++++++++++++++ +++     
+     0 ~~~~~~~~~~~~~~~~~~~~#...#####
+     1 ~~~~~~~~~~~~~~~~~~~~#...#####
+     2 ~~~~~####~~~~~~~~~~~#...#####
+     3 ~~~######~~~#####~~~#...#####
+     4 ~~~##~~##############...#####
+     5 ~~##~~~##############...#####
+     6 ~~##~~~#D#####D######...#####
+     7 ~##~~~~.......@..............
+     8 ~##~~~~......................
+     9 ##~~~~~.........N............
+    10 ##~~~~~~~~~~~................
+    11 ##~~~~~~~~~~~S........N......
+    12 ##~~~~~~~~~~~~~~~~~..........
+    13 ##~~~~~~~~~~~~~~~~~..........
+    14 ##~~~~~~~~.....~~~~..........
+    15 ~##~~~~...#####..####.....###
+    16 ~##~~~~...#####..####.....###
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (15,7) facing DOWN; free to move]
+
+### 2026-12-23T01:59:13Z took 1.85s
+$ travel 23 33 | walk DOWN 1 | text 60 | walk DOWN 1 | frames 90 | look
+> travel 23 33
+  stopped at (23, 33): a script or conversation started (use text): Welcome to the S.S. ANNE! / Excuse me, do you have a ticket?
+> walk DOWN 1
+  at (23,33), moved 0 of 1 (blocked or turned)
+> text 60
+  "Welcome to the S.S. ANNE! / Excuse me, do you have a ticket?"
+  "RIVER flashed the S.S. TICKET! / Great! Welcome to the S.S. ANNE!"
+  -> free to move
+> walk DOWN 1
+  at (23,34), moved 1 of 1
+> frames 90
+  frame=815626
+> look
+  VermilionCity (23,34) facing DOWN; free to move
+        1         2         3       
+       90123456789012345678901234567
+    25 ....#D#....~~~~.......~~~~...
+    26 ...........~~~~~~~~~~~~~~~...
+    27 ...........~~~~~~~~~~~~~~~...
+    28 ...........~~................
+    29 ~~~~~~~~~~~~~................
+    30 ~~~~~~~~~~~~~...........N....
+    31 ~~~~~~~~~~~~~...~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~~~...~~~~~~~~~~~~~
+    33 ~~~~~~~~~~~##..N####~~~~~~~~~
+    34 ~~~~~~~######D@D########~~~~#
+    35 ~~~~~######~~###~~~~####~~~~#
+    36 #~~~~##~~~~~~###~~~~~~~~##~~~
+    37 #####~~~~~~~~.#.~~~~~~~~#####
+    38 ~####~~~~~~~~.#.~~~~~~~~~~###
+    39 ~~~~~~~~~~~~~.#.~~~~~~~~~~~~~
+    40 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (33, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (23,34) facing DOWN; free to move]
+
+### 2026-12-23T01:59:15Z took 0.59s
+$ walk DOWN 1 | frames 90 | map
+> walk DOWN 1
+  went through a warp to SSAnne_Exterior (32,5)
+  (you stand on a door mat: `goto 32 5` goes through it, walking UP)
+> frames 90
+  frame=815801
+> map
+  SSAnne_Exterior (32,5) facing DOWN; free to move
+        0         1         2         3         4         5         6         7
+        01234567890123456789012345678901234567890123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +~~~~~~~~~~##~~~~~~~~~~~~~~~~~~#####~~~~~~~~~~#########################+
+     1 +~~~~~~~~~~##~~~~~~~~~~~~~~~~~~#####~~~~~~~~~~#########################+
+     2 +~~~~##~~~~~~~~~~~~~~~~~~~~~~~~#####~~~~~~~~~~##........###.###########+
+     3 +~~~~##~~~~~~~~~~~~~~####~~~~~~#####~~~~~~~~~###........###.###########+
+     4 +##~~~~~~~~##~~##~~######~~~##~#####~##~~~~#####............###########+
+     5 +##~~~~~##~##########~~~#########@#######~~##~~~~~~~~~~~~~..###########+
+     6 +~~~~##~####~##~~##~~~~~####~~##...##~~####~~~~~~~~~~~~~~~..###########+
+     7 +~~~~####~##~~~~~~~~~~~~~~~~~~~~...~~~~~~##~~~~~~~~~~~~~~~..###########+
+     8 +~~~##~##~~~~~~~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~~~~~~~~..###########+
+     9 +~####~~~~~~~~~~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~~~~~~~~..###########+
+    10 +~##~~~~~~~~~~~~~~~~~~~~##~~~~~~#.#~~~~~~##~~~~~~~~~~~~~~~..###########+
+    11 +~~##~~~~~~~~~~~~~~~~~####~~#####.###~~######~~~~~~~~~~~~~..###########+
+    12 +~~##~~~~~~~~~~~~~~~~~##~~#######.#######~~##~~~~~~~~~~~~~..###########+
+    13 +##~~~~~~~~~~~~~~~~~~##~~~##~~~##.##~##~~~~~~##~~~~~~~~~~~..###########+
+    14 +##~~~~~~~~~~~~~~~~####~~~~~~~~##D##~~~~~~~~~##~~~~~~~~~~~..###########+
+    15 +~##~~~~~~~~~~~~~~~##~~~~~~~~~~###D##~~~~~~~~~##~~~~~~~~~~..###########+
+    16 +~##~~~~~~~~~~~~~~##~~~~~~~~~~~N~~~~~~~~~~~~~~##~~##~~~~~~..###########+
+    17 +~~##~~~~~~~~~~##~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~####~~~~~~..###########+
+    18 +~~##~##~~~~~######~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~##~~~~~..###########+
+    19 +~~~####~##~~##~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~~..###########+
+    20 +~~~##~######~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~..###########+
+    21 +~~~~~~##~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~..###########+
+    22 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~..###########+
+    23 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~####~~..###########+
+    24 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~..###########+
+    25 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~..###########+
+    26 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~..###########+
+    27 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~..###########+
+    28 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~####.S###########+
+    29 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#################+
+    30 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~###############+
+    31 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~################+
+    32 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (30, 16) SS_ANNE
+  doors/warps: (32,5)->VERMILION_CITY; (32,14)->SSANNE_1F_CORRIDOR; (33,15)->SSANNE_1F_CORRIDOR
+  signs/hidden: (58,28)
+[SSAnne_Exterior (32,5) facing DOWN; free to move]
+
+### 2026-12-23T01:59:17Z took 0.56s
+$ travel 32 14 | frames 90 | map
+> travel 32 14
+  went through (walking DOWN): now in SSAnne_1F_Corridor (19,1)
+> frames 90
+  frame=816046
+> map
+  SSAnne_1F_Corridor (19,2) facing DOWN; free to move
+        0         1         2         3 
+        01234567890123456789012345678901
+    -1 +++++++++++++++++++++++++++++++++
+     0 +.................#####.........+
+     1 +.................##D##.........+
+     2 +.................#.@.#.........+
+     3 +.................#...#.........+
+     4 +.................#...#.........+
+     5 +.................#...#.........+
+     6 +#.################...##########+
+     7 +##################...##########+
+     8 +###D..............N...........#+
+     9 +###.........N.................#+
+    10 +#....D..D..D..D..D..D..D......#+
+    11 +#...######################....#+
+    12 +#...######################....#+
+    13 +#...######################....#+
+    14 +#...######################....#+
+    15 +#...######################....#+
+    16 +#...########################..#+
+    17 +#...########################D.#+
+    18 +#.D.########################..#+
+    19 +.###.##########################+
+    20 +###############################+
+    21 +++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 8) SAILOR
+    (12, 9) WORKER_M
+  doors/warps: (3,8)->SSANNE_2F_CORRIDOR; (2,18)->SSANNE_KITCHEN; (19,1)->SSANNE_EXTERIOR; (28,17)->SSANNE_B1F_CORRIDOR; (5,10)->SSANNE_1F_ROOM1; (8,10)->SSANNE_1F_ROOM2; (11,10)->SSANNE_1F_ROOM3; (14,10)->SSANNE_1F_ROOM4; (17,10)->SSANNE_1F_ROOM5; (23,10)->SSANNE_1F_ROOM7; (20,10)->SSANNE_1F_ROOM6
+[SSAnne_1F_Corridor (19,2) facing DOWN; free to move]
+
+### 2026-12-23T01:59:20Z took 0.82s
+$ travel 3 8 | frames 90 | map
+> travel 3 8
+  went through (walking LEFT): now in SSAnne_2F_Corridor (2,2)
+> frames 90
+  frame=816421
+> map
+  SSAnne_2F_Corridor (2,2) facing LEFT; free to move
+        0         1         2         3    
+        01234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++
+     0 +##################################+
+     1 +##################################+
+     2 +#.@###########################D###+
+     3 +#..###########################.###+
+     4 +#....#########################...#+
+     5 +#....#########################...#+
+     6 +#....#########################...#+
+     7 +#.N..#########################...#+
+     8 +#....#######################.....#+
+     9 +#....#######################.....#+
+    10 +#....#D###D###D###D###D###D#.....#+
+    11 +###..............................#+
+    12 +###D.............................#+
+    13 +###..............................#+
+    14 +#................................#+
+    15 +##################################+
+    16 ++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 7) SAILOR
+  doors/warps: (2,2)->SSANNE_1F_CORRIDOR; (3,12)->SSANNE_3F_CORRIDOR; (30,2)->SSANNE_CAPTAINS_OFFICE; (6,10)->SSANNE_2F_ROOM1; (10,10)->SSANNE_2F_ROOM2; (14,10)->SSANNE_2F_ROOM3; (18,10)->SSANNE_2F_ROOM4; (22,10)->SSANNE_2F_ROOM5; (26,10)->SSANNE_2F_ROOM6
+[SSAnne_2F_Corridor (2,2) facing LEFT; free to move]
+
+### 2026-12-23T01:59:24Z took 2.54s
+$ travel 30 3 | text 80 | wait battle-menu 1500 | b
+> travel 30 3
+  stopped at (30, 6): a script or conversation started (use text): GARY: Bonjour! RIVER! / Imagine seeing you here! RIVER, were you really invited? / So how’s your POKéDEX coming? / I already caught 40 kinds, pal. Different kinds are everywhere. / Crawl around in gra
+> text 80
+  "GARY: Bonjour! RIVER! / Imagine seeing you here! RIVER, were you really invited? / So how’s your POKéDEX coming? / I already caught 40 kinds, pal. Different kinds are everywhere. / Crawl around in grassy areas, and look hard for them."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 818760
+> b
+  TRAINER battle; battle
+    you: ABRA lv15 hp 37/37 
+    foe: PIDGEOTTO lv19 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv27 73/73 
+    last text: What will ABRA do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:30Z took 4.87s
+$ switch WARTORTLE | auto 2 | b
+> switch WARTORTLE
+  PIDGEOTTO♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe PIDGEOTTO used SAND-ATTACK!
+  WARTORTLE’s accuracy fell!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 73/73
+> auto 2
+  WARTORTLE used WATER PULSE!
+  WARTORTLE’s attack missed!
+  Foe PIDGEOTTO used SAND-ATTACK!
+  WARTORTLE’s accuracy fell!
+  -> menu; you WARTORTLE 73/73 , foe: PIDGEOTTO lv19 HP bar 48/48 
+  WARTORTLE used WATER PULSE!
+  WARTORTLE’s attack missed!
+  Foe PIDGEOTTO used TACKLE!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 68/73 , foe: PIDGEOTTO lv19 HP bar 48/48 
+  WARTORTLE used WATER PULSE!
+  WARTORTLE’s attack missed!
+  Foe PIDGEOTTO used SAND-ATTACK!
+  WARTORTLE’s accuracy fell!
+  -> menu; you WARTORTLE 68/73 , foe: PIDGEOTTO lv19 HP bar 48/48 
+  Foe PIDGEOTTO used QUICK ATTACK!
+  WARTORTLE used WATER PULSE!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 62/73 , foe: PIDGEOTTO lv19 HP bar 14/48 
+  WARTORTLE used WATER PULSE!
+  WARTORTLE’s attack missed!
+  Foe PIDGEOTTO used TACKLE!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 56/73 , foe: PIDGEOTTO lv19 HP bar 14/48 
+  WARTORTLE used WATER PULSE!
+  WARTORTLE’s attack missed!
+  Foe PIDGEOTTO used TACKLE!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 50/73 , foe: PIDGEOTTO lv19 HP bar 14/48 
+  WARTORTLE used WATER PULSE!
+  A critical hit!
+  Foe PIDGEOTTO fainted! /
+  ABRA gained 229 EXP. Points! /
+  WARTORTLE gained 229 EXP. Points! /
+  RIVAL GARY is about to use IVYSAUR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 50/73 
+    foe: PIDGEOTTO lv19 HP bar 0/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv27 50/73 
+    last text: RIVAL GARY is about to use IVYSAUR. / Will RIVER change POKéMON?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:37Z took 3.41s
+$ switch SPEAROW | auto 1 | b
+> switch SPEAROW
+  PIDGEOTTO♂
+  WARTORTLE, good! Come back!
+  Go! SPEAROW!
+  SPEAROW♀
+  RIVAL GARY sent out IVYSAUR!
+  IVYSAUR♂
+  -> menu; out now: SPEAROW 28/28
+> auto 1
+  Foe IVYSAUR used SLEEP POWDER!
+  SPEAROW fell asleep!
+  SPEAROW is fast asleep.
+  What will SPEAROW do?
+  -> menu; you SPEAROW 28/28 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  Foe IVYSAUR used LEECH SEED!
+  SPEAROW was seeded!
+  SPEAROW is fast asleep.
+  SPEAROW’s health is sapped by LEECH SEED!
+  -> menu; you SPEAROW 25/28 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  Foe IVYSAUR used VINE WHIP!
+  A critical hit!
+  It’s not very effective…
+  SPEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SPEAROW lv10 hp 0/28 
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: SPEAROW lv10 0/28 FNT
+    party 2: WARTORTLE lv27 50/73 
+    party 3: ABRA lv15 37/37 
+    last text: 
+[SSAnne_2F_Corridor (30,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T01:59:39Z took 1.49s
+$ switch WARTORTLE | use SUPER_POTION WARTORTLE | b
+> switch WARTORTLE
+  IVYSAUR♂
+  Go! WARTORTLE!
+  WARTORTLE♂
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 50/73
+> use SUPER_POTION WARTORTLE
+  chose party member 1: WARTORTLE lv27
+  Foe IVYSAUR used SLEEP POWDER!
+  WARTORTLE fell asleep!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 73/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 73/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:44Z took 3.07s
+$ auto 3 | b
+> auto 3
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used LEECH SEED!
+  WARTORTLE was seeded!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 64/73 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  -> menu; you WARTORTLE 36/73 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  -> menu; you WARTORTLE 8/73 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  -> stopped: WARTORTLE is at 8/73 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 8/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 8/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:48Z took 1.38s
+$ use SUPER_POTION WARTORTLE | b
+> use SUPER_POTION WARTORTLE
+  chose party member 1: WARTORTLE lv27
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 32/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 32/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:50Z took 1.31s
+$ use SUPER_POTION WARTORTLE | b
+> use SUPER_POTION WARTORTLE
+  chose party member 1: WARTORTLE lv27
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 47/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 47/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:54Z took 1.34s
+$ fight 3 | b
+> fight 3
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 18/73 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 18/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 18/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T01:59:58Z took 2.29s
+$ use SUPER_POTION WARTORTLE | fight 3 | b
+> use SUPER_POTION WARTORTLE
+  chose party member 1: WARTORTLE lv27
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu
+> fight 3
+  WARTORTLE woke up!
+  WARTORTLE used BITE!
+  Foe IVYSAUR flinched!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 32/73 , foe: IVYSAUR lv20 HP bar 39/48 
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 32/73 
+    foe: IVYSAUR lv20 HP bar 39/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 32/73 
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T02:00:10Z took 2.69s
+$ use SUPER_POTION WARTORTLE | fight 3 | b
+> use SUPER_POTION WARTORTLE
+  chose party member 1: WARTORTLE lv27
+  Foe IVYSAUR used SLEEP POWDER!
+  WARTORTLE fell asleep!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  -> menu
+> fight 3
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 36/73 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 36/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 36/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T02:00:13Z took 1.21s
+$ auto 3 | b
+> auto 3
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE’s health is sapped by LEECH SEED!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 7/73 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  -> stopped: WARTORTLE is at 7/73 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv27 hp 7/73 SLP
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 13 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 7/73 SLP
+    last text: What will WARTORTLE do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T02:00:16Z took 1.37s
+$ fight 3 | switch ABRA | b
+> fight 3
+  WARTORTLE is fast asleep.
+  Foe IVYSAUR used VINE WHIP!
+  It’s super effective!
+  WARTORTLE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> switch ABRA
+  IVYSAUR♂
+  Go! ABRA!
+  ABRA♀
+  -> menu; out now: ABRA 37/37
+> b
+  TRAINER battle; battle
+    you: ABRA lv15 hp 37/37 
+    foe: IVYSAUR lv20 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 0/28 FNT
+    party 3: WARTORTLE lv27 0/73 FNT
+    last text: What will ABRA do?
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T02:00:21Z took 2.92s
+$ auto 1 | auto 1 | text 80 | frames 200 | text 80 | state
+> auto 1
+  ABRA used TELEPORT!
+  But it failed!
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA fell asleep!
+  -> menu; you ABRA 37/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  -> stopped: observed immunity or failed move
+> auto 1
+  ABRA is fast asleep.
+  Foe IVYSAUR used LEECH SEED!
+  ABRA evaded the attack!
+  -> menu; you ABRA 37/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  Foe IVYSAUR used LEECH SEED!
+  ABRA was seeded!
+  ABRA woke up!
+  ABRA used TELEPORT!
+  But it failed!
+  ABRA’s health is sapped by LEECH SEED!
+  -> menu; you ABRA 33/37 , foe: IVYSAUR lv20 HP bar 48/48 
+  -> stopped: observed immunity or failed move
+> text 80
+  -> a battle started (b shows it)
+> frames 200
+  frame=846478
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 846478  not in the overworld (menu, battle or script screen)
+  map SSAnne_2F_Corridor (1.6)  x 30 y 6  money 6868
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 33/37       TELEPORT
+    SPEAROW      lv 10  hp 0/28        PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 0/73        DIG, WATER_PULSE, BITE, WITHDRAW
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T02:00:28Z took 5.95s
+$ auto 1 | auto 1 | auto 1 | auto 1 | auto 1 | auto 1 | auto 1 | auto 1 | state
+> auto 1
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA fell asleep!
+  ABRA is fast asleep.
+  ABRA’s health is sapped by LEECH SEED!
+  What will ABRA do?
+  -> menu; you ABRA 29/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  ABRA is fast asleep.
+  Foe IVYSAUR used POISONPOWDER!
+  But it failed!
+  ABRA’s health is sapped by LEECH SEED!
+  -> menu; you ABRA 25/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA is already asleep!
+  ABRA is fast asleep.
+  ABRA’s health is sapped by LEECH SEED!
+  What will ABRA do?
+  -> menu; you ABRA 21/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA is already asleep!
+  ABRA is fast asleep.
+  ABRA’s health is sapped by LEECH SEED!
+  What will ABRA do?
+  -> menu; you ABRA 17/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  ABRA woke up!
+  ABRA used TELEPORT!
+  But it failed!
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA fell asleep!
+  ABRA’s health is sapped by LEECH SEED!
+  -> menu; you ABRA 13/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  -> stopped: observed immunity or failed move
+> auto 1
+  ABRA is fast asleep.
+  Foe IVYSAUR used LEECH SEED!
+  ABRA evaded the attack!
+  ABRA’s health is sapped by LEECH SEED!
+  What will ABRA do?
+  -> menu; you ABRA 9/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> auto 1
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> auto 1
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> auto 1
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> auto 1
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> auto 1
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> auto 1
+  -> stopped: ABRA is at 9/37 (at or below 25%)
+> state
+  frame 853006  not in the overworld (menu, battle or script screen)
+  map SSAnne_2F_Corridor (1.6)  x 30 y 6  money 6868
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 9/37        TELEPORT
+    SPEAROW      lv 10  hp 0/28        PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 0/73        DIG, WATER_PULSE, BITE, WITHDRAW
+[SSAnne_2F_Corridor (30,6) facing UP; battle]
+
+### 2026-12-23T02:00:33Z took 4.10s
+$ fight 1 | fight 1 | fight 1 | b
+> fight 1
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA is already asleep!
+  ABRA woke up!
+  ABRA used TELEPORT!
+  But it failed!
+  ABRA’s health is sapped by LEECH SEED!
+  -> menu; you ABRA 5/37 , foe: IVYSAUR lv20 HP bar 48/48 
+> fight 1
+  Foe IVYSAUR used SLEEP POWDER!
+  ABRA fell asleep!
+  ABRA is fast asleep.
+  ABRA’s health is sapped by LEECH SEED!
+  What will ABRA do?
+  -> menu; you ABRA 1/37 SLP, foe: IVYSAUR lv20 HP bar 48/48 
+> fight 1
+  ABRA woke up!
+  ABRA used TELEPORT!
+  But it failed!
+  Foe IVYSAUR used LEECH SEED!
+  ABRA evaded the attack!
+  ABRA’s health is sapped by LEECH SEED!
+  ABRA fainted! /
+  RIVER is out of usable POKéMON! / Player lost against RIVAL GARY!
+  RIVER paid ¥648 as the prize money… / … … … … / RIVER whited out!
+  -> battle over; a script is running (use text): RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[VermilionCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:00:38Z took 1.14s
+$ text 80 | state
+> text 80
+  "RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 858650  overworld
+  map VermilionCity_PokemonCenter_1F (9.1)  x 7 y 4  money 6220
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 37/37       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 73/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[VermilionCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T02:00:41Z took 1.30s
+$ goto 7 8 | walk DOWN 1 | frames 60 | travel 29 17 | frames 60 | map
+> goto 7 8
+  went through (walking DOWN): now in VermilionCity (15,6)
+> walk DOWN 1
+  at (15,7), moved 1 of 1
+> frames 60
+  frame=858963
+> travel 29 17
+  went through the door: now in VermilionCity_Mart (4,7)
+> frames 60
+  frame=859436
+> map
+  VermilionCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#N.....#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (4, 2) COOLTRAINER_F
+    (9, 5) BALDING_MAN
+  doors/warps: (4,7)->VERMILION_CITY
+[VermilionCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T02:00:46Z took 2.98s
+$ goto 4 3 | press LEFT | buy SUPER_POTION 3 | buy AWAKENING 3 | bag | state
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=859517
+> buy SUPER_POTION 3
+  bought SUPER_POTION x3: spent 2100, money now 4120
+> buy AWAKENING 3
+  bought AWAKENING x3: spent 750, money now 3370
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, SUPER_POTION x4, NUGGET x1, AWAKENING x3
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1
+  POKE BALLS: POKE_BALL x5
+  TMs: TM09 x1, TM39 x1
+  BERRIES: -
+> state
+  frame 862265  overworld
+  map VermilionCity_Mart (9.5)  x 4 y 3  money 3370
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 37/37       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 27  hp 73/73       DIG, WATER_PULSE, BITE, WITHDRAW
+[VermilionCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T02:00:49Z took 1.24s
+$ press B | press B | goto 4 7 | walk DOWN 1 | frames 60 | travel 47 20 | walk RIGHT 1 | frames 90 | map
+> press B
+  frame=862281
+> press B
+  frame=862297
+> goto 4 7
+  went through (walking DOWN): now in VermilionCity (29,17)
+> walk DOWN 1
+  at (29,18), moved 1 of 1
+> frames 60
+  frame=862594
+> travel 47 20
+  at (47,20)
+> walk RIGHT 1
+  went through a warp to Route11 (0,10)
+> frames 90
+  frame=862894
+> map
+  Route11 (0,10) facing RIGHT; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0  ######################################################################## 
+     1  ######################################################################## 
+     2  ############.....................,,,,...............,,,.....############ 
+     3  ############.N...................,,,,...............,,,.....############ 
+     4  ######..####.....................,,,,.............N.,,,.....############ 
+     5  ######..####......,,,,,,,,,,,,...,,,,...,,,,,,,,,...,,,...S.############ 
+     6 +....########......,,,,,,,,,,,,...,,,,...,,,,,,,,,,,,,,,.....############ 
+     7  ###S##D#####......,,,,...........,,,,...........,,,,,,,.################ 
+     8 +..................,N,,.........N.,,,,.....N.....,,,,,,,....############# 
+     9 +..................,,,,...........,,,,...........,,,,.......######.......+
+    10 +@........................,,,N,..........,,,,,...,,,,......D######D......+
+    11 +~~~~~~~~~~~~~............,,,,,..........,,,,,...,,,,.......######.......+
+    12 +~~~~~~~~~~~~~............,,,,,..........,,N,,...,,,,....################ 
+    13 +~~~~~~~~~~~~~..,,,,,,,,,,,,,,,,,,,,,,...,,,,,...,,,,...........N....#### 
+    14  ##############.,,,,,,,,,,,,,,,,,,,,,,...........,,N,........############ 
+    15  ############...,,,,,,,,,,,,,,,,,,,,,,.N.........,,,,........############ 
+    16  ##############....,,,,,,,,,,,,,,,,,,,...........,,,,.....N..############ 
+    17  ##############..N.......................,,,,,...............############ 
+    18  ##############..................N.......,,,,,...............############ 
+    19 +##############..........................,,,,,...............############ 
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) YOUNGSTER TRAINER sight 4
+    (16, 17) OLD_MAN_1 TRAINER sight 1
+    (31, 8) YOUNGSTER TRAINER sight 4
+    (28, 10) YOUNGSTER TRAINER sight 1
+    (38, 15) OLD_MAN_1 TRAINER sight 1
+    (50, 4) OLD_MAN_1 TRAINER sight 1
+    (42, 8) BALDING_MAN TRAINER sight 4
+    (50, 14) YOUNGSTER TRAINER sight 1
+    (57, 16) OLD_MAN_1 TRAINER sight 1
+    (32, 18) BALDING_MAN TRAINER sight 6
+    (42, 12) ITEM_BALL
+    (63, 13) ITEM_BALL
+    (13, 3) ITEM_BALL
+  doors/warps: (6,7)->DIGLETTS_CAVE_SOUTH_ENTRANCE; (58,10)->ROUTE11_EAST_ENTRANCE_1F; (65,10)->ROUTE11_EAST_ENTRANCE_1F
+  signs/hidden: (3,7) (58,5)
+  connections: left->VERMILION_CITY; right->ROUTE12
+[Route11 (0,10) facing RIGHT; free to move]
+
+### 2026-12-23T02:00:53Z took 1.84s
+$ travel 19 10 | text 60 | wait battle-menu 1500 | b
+> travel 19 10
+  stopped at (19, 10): a script or conversation started (use text): Please come again!
+> text 60
+  "Let’s go, but don’t cheat!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 864521
+> b
+  TRAINER battle; battle
+    you: ABRA lv15 hp 37/37 
+    foe: EKANS lv21 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+    party 1: ABRA lv15 37/37 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv27 73/73 
+    last text: What will ABRA do?
+[Route11 (19,10) facing RIGHT; battle]
+
+### 2026-12-23T02:00:57Z took 2.78s
+$ switch WARTORTLE | auto 2 | text 60 | state
+> switch WARTORTLE
+  EKANS♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe EKANS used LEER!
+  WARTORTLE’s DEFENSE fell!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 73/73
+> auto 2
+  WARTORTLE used WATER PULSE!
+  Foe EKANS used BITE!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 67/73 , foe: EKANS lv21 HP bar 4/48 
+  WARTORTLE used WATER PULSE!
+  Foe EKANS fainted! /
+  ABRA gained 139 EXP. Points! /
+  WARTORTLE gained 139 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 28! /
+  Player defeated YOUNGSTER EDDIE! /
+  Huh? That’s not right!
+  RIVER got ¥336 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 867665  overworld
+  map Route11 (3.29)  x 19 y 10  money 3706
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 15  hp 37/37       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 28  hp 70/76       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route11 (19,10) facing RIGHT; free to move]
+
+### 2026-12-23T02:01:00Z took 1.86s
+$ travel 31 9 | text 60 | wait battle-menu 1500 | switch WARTORTLE | auto 2 | b | state
+> travel 31 9
+  at (31,9)
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[Route11 (31,9) facing RIGHT; free to move]
+
+### 2026-12-23T02:01:02Z took 0.39s
+$ travel 31 10 | travel 31 12 | text 60 | look
+> travel 31 10
+  at (31,10)
+> travel 31 12
+  at (31,12)
+> text 60
+  -> free to move
+> look
+  Route11 (31,12) facing DOWN; free to move
+          2         3         4     
+       78901234567890123456789012345
+     3 ................,,,,.........
+     4 ................,,,,.........
+     5 .,,,,,,,,,,,,...,,,,...,,,,,,
+     6 .,,,,,,,,,,,,...,,,,...,,,,,,
+     7 .,,,,...........,,,,.........
+     8 .,,,,.........N.,,,,.....N...
+     9 .,N,,...........,,,,.........
+    10 ........,,,,,..........,,,,,.
+    11 ........,,,,,..........,,,,,.
+    12 ........,,,,,.@........,,N,,.
+    13 ,,,,,,,,,,,,,,,,,,,,...,,,,,.
+    14 ,,,,,,,,,,,,,,,,,,N,.........
+    15 ,,,,,,,,,,,,,,,,,,,,.N.......
+    16 .,,,,,,,,,,,,,,,,,,,.........
+    17 .......................,,,,,.
+    18 ...............N.......,,,,,.
+    19 .......................,,,,,.
+    20 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 9) YOUNGSTER TRAINER sight 4
+    (16, 17) OLD_MAN_1 TRAINER sight 1
+    (31, 8) YOUNGSTER TRAINER sight 4
+    (35, 14) YOUNGSTER TRAINER sight 1
+    (38, 15) OLD_MAN_1 TRAINER sight 1
+    (50, 4) OLD_MAN_1 TRAINER sight 1
+    (42, 8) BALDING_MAN TRAINER sight 4
+    (50, 14) YOUNGSTER TRAINER sight 1
+    (57, 16) OLD_MAN_1 TRAINER sight 1
+    (32, 18) BALDING_MAN TRAINER sight 6
+    (42, 12) ITEM_BALL
+    (63, 13) ITEM_BALL
+    (13, 3) ITEM_BALL
+  doors/warps: (6,7)->DIGLETTS_CAVE_SOUTH_ENTRANCE; (58,10)->ROUTE11_EAST_ENTRANCE_1F; (65,10)->ROUTE11_EAST_ENTRANCE_1F
+  signs/hidden: (3,7) (58,5)
+  connections: left->VERMILION_CITY; right->ROUTE12
+[Route11 (31,12) facing DOWN; free to move]
+
+### 2026-12-23T02:01:07Z took 3.57s
+$ goto 31 9 | press UP | press A | text 60 | wait battle-menu 1500 | switch WARTORTLE | auto 2 | b | state
+> goto 31 9
+  at (31,9)
+> press UP
+  frame=869387
+> press A
+  frame=869403
+> text 60
+  "I just became a TRAINER. But, I think I can win."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 870591
+> switch WARTORTLE
+  SANDSHREW♂
+  ABRA, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Foe SANDSHREW used SAND-ATTACK!
+  WARTORTLE’s accuracy fell!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 70/76
+> auto 2
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Foe SANDSHREW fainted! /
+  ABRA gained 189 EXP. Points! /
+  ABRA grew to LV. 16! /
+  WARTORTLE gained 189 EXP. Points! /
+  YOUNGSTER DILLON is about to use ZUBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: WARTORTLE lv28 hp 70/76 
+    foe: SANDSHREW lv19 HP bar 0/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: ABRA lv16 38/38 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv28 70/76 
+    last text: YOUNGSTER DILLON is about to use ZUBAT. / Will RIVER change POKéMON?
+> state
+  frame 872825  not in the overworld (menu, battle or script screen)
+  map Route11 (3.29)  x 31 y 9  money 3706
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 16  hp 38/38       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 28  hp 70/76       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route11 (31,9) facing UP; battle]
+
+### 2026-12-23T02:01:13Z took 5.20s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 3 | text 60 | frames 600 | shot | state
+> press A
+  frame=872841
+> frames 200
+  frame=873041
+> press B
+  frame=873057
+> frames 500
+  frame=873557
+> press B
+  frame=873573
+> frames 300
+  frame=873873
+> auto 3
+  ZUBAT♂
+  What will WARTORTLE do?
+  WARTORTLE used BITE!
+  Foe ZUBAT used SUPERSONIC!
+  WARTORTLE became confused!
+  -> menu; you WARTORTLE 70/76 , foe: ZUBAT lv19 HP bar 3/48 
+  WARTORTLE is confused!
+  It hurt itself in its confusion!
+  Foe ZUBAT used BITE!
+  -> menu; you WARTORTLE 57/76 , foe: ZUBAT lv19 HP bar 3/48 
+  WARTORTLE is confused!
+  WARTORTLE used BITE!
+  WARTORTLE’s attack missed!
+  Foe ZUBAT used LEECH LIFE!
+  WARTORTLE had its energy drained!
+  -> menu; you WARTORTLE 55/76 , foe: ZUBAT lv19 HP bar 4/48 
+  WARTORTLE is confused!
+  WARTORTLE used BITE!
+  WARTORTLE’s attack missed!
+  Foe ZUBAT used BITE!
+  -> menu; you WARTORTLE 51/76 , foe: ZUBAT lv19 HP bar 4/48 
+  WARTORTLE snapped out of confusion!
+  WARTORTLE used BITE!
+  Foe ZUBAT fainted! /
+  WARTORTLE gained 219 EXP. Points! /
+  Player defeated YOUNGSTER DILLON! /
+  My POKéMON couldn’t win… Haven’t they grown enough?
+  RIVER got ¥304 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 60
+  -> a battle started (b shows it)
+> frames 600
+  frame=878917
+> shot
+  .reclamation/emu/river/shots/river-1797991273799.png
+> state
+  frame 878919  not in the overworld (menu, battle or script screen)
+  map Route11 (3.29)  x 31 y 9  money 4010
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    ABRA         lv 16  hp 38/38       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 28  hp 51/76       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route11 (31,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:01:17Z took 1.34s
+$ frames 900 | text 60 | frames 300 | text 60 | state
+> frames 900
+  frame=879819
+> text 60
+  -> a battle started (b shows it)
+> frames 300
+  frame=880119
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 880119  not in the overworld (menu, battle or script screen)
+  map Route11 (3.29)  x 31 y 9  money 4010
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    KADABRA      lv 16  hp 43/43       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 28  hp 51/76       DIG, WATER_PULSE, BITE, WITHDRAW
+[Route11 (31,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:01:19Z took 0.80s
+$ frames 600 | shot
+> frames 600
+  frame=880719
+> shot
+  .reclamation/emu/river/shots/river-1797991279375.png
+[Route11 (31,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:36:40Z took 0.37s
+$ text 60 | state | shot
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 880721  not in the overworld (menu, battle or script screen)
+  map Route11 (3.29)  x 31 y 9  money 4010
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    KADABRA      lv 16  hp 43/43       TELEPORT
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 28  hp 51/76       DIG, WATER_PULSE, BITE, WITHDRAW
+> shot
+  .reclamation/emu/river/shots/river-1797993400721.png
+[Route11 (31,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:36:43Z took 0.57s
+$ press A | frames 300 | shot
+> press A
+  frame=880739
+> frames 300
+  frame=881039
+> shot
+  .reclamation/emu/river/shots/river-1797993403679.png
+[Route11 (31,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:36:47Z took 0.77s
+$ press A | frames 600 | text 60 | look
+> press A
+  frame=881057
+> frames 600
+  frame=881657
+> text 60
+  -> free to move
+> look
+  Route11 (31,9) facing UP; free to move
+          2         3         4     
+       78901234567890123456789012345
+     0 #############################
+     1 #############################
+     2 ................,,,,.........
+     3 ................,,,,.........
+     4 ................,,,,.........
+     5 .,,,,,,,,,,,,...,,,,...,,,,,,
+     6 .,,,,,,,,,,,,...,,,,...,,,,,,
+     7 .,,,,...........,,,,.........
+     8 .,,,,.........N.,,,,.....N...
+     9 .,N,,.........@.,,,,.........
+    10 ........,,,,,..........,,,,,.
+    11 ........,,,,,..........,,,,,.
+    12 ........,,,,,..........,,N,,.
+    13 ,,,,,,,,,,,,,,,,,,,,...,,,,,.
+    14 ,,,,,,,,,,,N,,,,,,,,.........
+    15 ,,,,,,,,,,,,,,,,,,,,.N.......
+    16 .,,,,,,,,,,,,,,,,,,,.........
+    17 .......................,,,,,.
+    18 ...............N.......,,,,,.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 9) YOUNGSTER TRAINER sight 4
+    (16, 17) OLD_MAN_1 TRAINER sight 1
+    (31, 8) YOUNGSTER TRAINER sight 4
+    (28, 14) YOUNGSTER TRAINER sight 1
+    (38, 15) OLD_MAN_1 TRAINER sight 1
+    (50, 4) OLD_MAN_1 TRAINER sight 1
+    (42, 8) BALDING_MAN TRAINER sight 4
+    (50, 14) YOUNGSTER TRAINER sight 1
+    (57, 16) OLD_MAN_1 TRAINER sight 1
+    (32, 18) BALDING_MAN TRAINER sight 6
+    (42, 12) ITEM_BALL
+    (63, 13) ITEM_BALL
+    (13, 3) ITEM_BALL
+  doors/warps: (6,7)->DIGLETTS_CAVE_SOUTH_ENTRANCE; (58,10)->ROUTE11_EAST_ENTRANCE_1F; (65,10)->ROUTE11_EAST_ENTRANCE_1F
+  signs/hidden: (3,7) (58,5)
+  connections: left->VERMILION_CITY; right->ROUTE12
+[Route11 (31,9) facing UP; free to move]
+
+### 2026-12-23T02:36:50Z took 0.88s
+$ travel 0 10 | walk LEFT 1 | frames 60 | travel 15 6 | frames 60 | goto 7 4 | press UP | press A | text 80 | save | state
+> travel 0 10
+  stopped at (28, 10): a script or conversation started (use text): I raised my POKéMON carefully. They should be ready by now!
+> walk LEFT 1
+  at (28,10), moved 0 of 1 (blocked or turned)
+> frames 60
+  frame=882030
+> travel 15 6
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route11 (28,10) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:36:52Z took 1.09s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 883026
+> b
+  TRAINER battle; battle
+    you: KADABRA lv16 hp 43/43 
+    foe: NIDORAN_M lv18 HP bar 48/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+      move 2: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: KADABRA lv16 43/43 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv28 51/76 
+    last text: What will KADABRA do?
+[Route11 (28,10) facing LEFT; battle]
+
+### 2026-12-23T02:36:55Z took 1.11s
+$ auto 2 | b
+> auto 2
+  KADABRA used CONFUSION!
+  A critical hit!
+  It’s super effective!
+  Foe NIDORAN♂ fainted! /
+  KADABRA gained 231 EXP. Points! /
+  YOUNGSTER DAVE is about to use NIDORINO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: KADABRA lv16 hp 43/43 
+    foe: NIDORAN_M lv18 HP bar 0/48 
+      move 1: TELEPORT PSYCHC pp 20 power - accuracy -  Use it to flee from any wild POKéMON. Also warps to the last POKé CENTER.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: KADABRA lv16 43/43 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv28 51/76 
+    last text: YOUNGSTER DAVE is about to use NIDORINO. / Will RIVER change POKéMON?
+[Route11 (28,10) facing LEFT; battle]
+
+### 2026-12-23T02:37:00Z took 3.72s
+$ press A | frames 200 | press B | frames 500 | press B | frames 300 | auto 2 | text 60 | look
+> press A
+  frame=883944
+> frames 200
+  frame=884144
+> press B
+  frame=884160
+> frames 500
+  frame=884660
+> press B
+  frame=884676
+> frames 300
+  frame=884976
+> auto 2
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe NIDORINO used POISON STING!
+  -> menu; you KADABRA 35/43 , foe: NIDORINO lv18 HP bar 5/48 
+  KADABRA used CONFUSION!
+  It’s super effective!
+  Foe NIDORINO fainted! /
+  KADABRA gained 454 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 17! /
+  Player defeated YOUNGSTER DAVE! /
+  Bye-bye! Thank you, and good-bye!
+  RIVER got ¥288 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> look
+  Route11 (28,10) facing LEFT; free to move
+             2         3         4  
+       45678901234567890123456789012
+     1 #############################
+     2 ...................,,,,......
+     3 ...................,,,,......
+     4 ...................,,,,......
+     5 ....,,,,,,,,,,,,...,,,,...,,,
+     6 ....,,,,,,,,,,,,...,,,,...,,,
+     7 ....,,,,...........,,,,......
+     8 ....,,,,.........N.,,,,.....N
+     9 ....,N,,...........,,,,......
+    10 ...........,,,@,..........,,,
+    11 ...........,,,N,..........,,,
+    12 ...........,,,,,..........,,N
+    13 .,,,,,,,,,,,,,,,,,,,,,,...,,,
+    14 .,,,,,,,,,,,,,,,,,,,,,,......
+    15 .,,,,,,,,,,,,,,,,,,,,,,.N....
+    16 ....,,,,,,,,,,,,,,,,,,,......
+    17 ..N.......................,,,
+    18 ..................N.......,,,
+    19 ..........................,,,
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 9) YOUNGSTER TRAINER sight 4
+    (16, 17) OLD_MAN_1 TRAINER sight 1
+    (31, 8) YOUNGSTER TRAINER sight 4
+    (28, 11) YOUNGSTER TRAINER sight 1
+    (38, 15) OLD_MAN_1 TRAINER sight 1
+    (50, 4) OLD_MAN_1 TRAINER sight 1
+    (42, 8) BALDING_MAN TRAINER sight 4
+    (50, 14) YOUNGSTER TRAINER sight 1
+    (57, 16) OLD_MAN_1 TRAINER sight 1
+    (32, 18) BALDING_MAN TRAINER sight 6
+    (42, 12) ITEM_BALL
+    (63, 13) ITEM_BALL
+    (13, 3) ITEM_BALL
+  doors/warps: (6,7)->DIGLETTS_CAVE_SOUTH_ENTRANCE; (58,10)->ROUTE11_EAST_ENTRANCE_1F; (65,10)->ROUTE11_EAST_ENTRANCE_1F
+  signs/hidden: (3,7) (58,5)
+  connections: left->VERMILION_CITY; right->ROUTE12
+[Route11 (28,10) facing LEFT; free to move]
+
+### 2026-12-23T02:37:02Z took 0.96s
+$ travel 0 10 | walk LEFT 1 | frames 60 | look
+> travel 0 10
+  at (0,10)
+> walk LEFT 1
+  went through a warp to VermilionCity (47,20)
+> frames 60
+  frame=887766
+> look
+  VermilionCity (47,20) facing LEFT; free to move
+              4        
+       3456789012345678
+    11 ..N.....####### 
+    12 ........####### 
+    13 ........####### 
+    14 ........####### 
+    15 ........####### 
+    16 ........##.....+
+    17 ############S## 
+    18 .S.............+
+    19 ...............+
+    20 ..............@+
+    21 ~.....~~~~~~~~~+
+    22 ~.....~~~~~~~~~+
+    23 ~.....~~~~~~~~~+
+    24 ~.....~~####### 
+    25 ~~...~~~####### 
+    26 ~~...~~~####### 
+    27 ~~...~~~####### 
+    28 .....~~~####### 
+    29 .....~~~##~~~~~ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (47,20) facing LEFT; free to move]
+
+### 2026-12-23T02:37:06Z took 3.37s
+$ travel 15 6 | frames 60 | goto 7 4 | press UP | press A | text 80 | save | state
+> travel 15 6
+  went through the door: now in VermilionCity_PokemonCenter_1F (7,8)
+> frames 60
+  frame=888337
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=888418
+> press A
+  frame=888434
+> text 80
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 890698  overworld
+  map VermilionCity_PokemonCenter_1F (9.1)  x 7 y 4  money 4298
+  badges: Kanto [1, 2]  Johto none
+  party (3):
+    KADABRA      lv 17  hp 45/45       TELEPORT, CONFUSION
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 28  hp 76/76       DIG, WATER_PULSE, BITE, WITHDRAW
+[VermilionCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T02:37:10Z took 1.76s
+$ goto 7 8 | walk DOWN 1 | frames 60 | travel 23 33 | walk DOWN 1 | frames 60 | look
+> goto 7 8
+  went through (walking DOWN): now in VermilionCity (15,6)
+> walk DOWN 1
+  at (15,7), moved 1 of 1
+> frames 60
+  frame=891011
+> travel 23 33
+  stopped at (23, 33): a script or conversation started (use text): Welcome to the S.S. ANNE! / Excuse me, do you have a ticket?
+> walk DOWN 1
+  at (23,33), moved 0 of 1 (blocked or turned)
+> frames 60
+  frame=891787
+> look
+  VermilionCity (23,33) facing RIGHT; script or conversation running (use text)
+        1         2         3       
+       90123456789012345678901234567
+    24 #S########N~~~~...#D##~~~....
+    25 ....#D#....~~~~.......~~~~...
+    26 ...........~~~~~~~~~~~~~~~...
+    27 ...........~~~~~~~~~~~~~~~...
+    28 ...........~~................
+    29 ~~~~~~~~~~~~~................
+    30 ~~~~~~~~~~~~~.........N......
+    31 ~~~~~~~~~~~~~...~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~~~...~~~~~~~~~~~~~
+    33 ~~~~~~~~~~~##.@N####~~~~~~~~~
+    34 ~~~~~~~######DDD########~~~~#
+    35 ~~~~~######~~###~~~~####~~~~#
+    36 #~~~~##~~~~~~###~~~~~~~~##~~~
+    37 #####~~~~~~~~.#.~~~~~~~~#####
+    38 ~####~~~~~~~~.#.~~~~~~~~~~###
+    39 ~~~~~~~~~~~~~.#.~~~~~~~~~~~~~
+    40 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+  text: Welcome to the S.S. ANNE! / Excuse me, do you have a ticket?
+[VermilionCity (23,33) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:37:13Z took 1.89s
+$ text 60 | walk DOWN 1 | walk DOWN 1 | frames 90 | travel 32 14 | frames 90 | travel 3 8 | frames 90 | look
+> text 60
+  "Welcome to the S.S. ANNE! / Excuse me, do you have a ticket?"
+  "RIVER flashed the S.S. TICKET! / Great! Welcome to the S.S. ANNE!"
+  -> free to move
+> walk DOWN 1
+  at (23,34), moved 1 of 1
+> walk DOWN 1
+  went through a warp to SSAnne_Exterior (32,5)
+  (you stand on a door mat: `goto 32 5` goes through it, walking UP)
+> frames 90
+  frame=892451
+> travel 32 14
+  went through (walking DOWN): now in SSAnne_1F_Corridor (19,1)
+> frames 90
+  frame=892696
+> travel 3 8
+  went through (walking LEFT): now in SSAnne_2F_Corridor (2,2)
+> frames 90
+  frame=893072
+> look
+  SSAnne_2F_Corridor (2,2) facing LEFT; free to move
+        0         1      
+        01234567890123456
+    -1 ++++++++++++++++++
+     0 +#################
+     1 +#################
+     2 +#.@##############
+     3 +#..##############
+     4 +#....############
+     5 +#....############
+     6 +#....############
+     7 +#....############
+     8 +#.N..############
+     9 +#....############
+    10 +#....#D###D###D##
+    11 +###..............
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 8) SAILOR
+  doors/warps: (2,2)->SSANNE_1F_CORRIDOR; (3,12)->SSANNE_3F_CORRIDOR; (30,2)->SSANNE_CAPTAINS_OFFICE; (6,10)->SSANNE_2F_ROOM1; (10,10)->SSANNE_2F_ROOM2; (14,10)->SSANNE_2F_ROOM3; (18,10)->SSANNE_2F_ROOM4; (22,10)->SSANNE_2F_ROOM5; (26,10)->SSANNE_2F_ROOM6
+[SSAnne_2F_Corridor (2,2) facing LEFT; free to move]
+

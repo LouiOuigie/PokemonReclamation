@@ -97,6 +97,7 @@ One save on `6d1c11ca`, from a new game. Blind until Mt. Moon; from there with t
 | 1, blind | Boulder Badge | Squirtle 14 | 17 | 0 | `river/end/` |
 | 2, blind | Out of ideas in Mt. Moon | Wartortle 19, Spearow 6 | 21 | 0 | `river/end-2/` |
 | 3, route-finder | Cascade Badge, Misty first try | Wartortle 22, Spearow 9 | 4 | 0 | `river/end-3/` |
+| 4, so far | Cut off by the account's usage limit at 02:01 UTC, resumed 02:36; S.S. Anne reached, still playing | Wartortle 28, Kadabra 16, Spearow 10 | 9 | 1 (Gary, S.S. Anne) | `river/cut-4/` |
 
 The three Mt. Moon map layouts are identical to stock FireRed.
 

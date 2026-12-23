@@ -45,3 +45,11 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 - Tool quirks: at "Will RIVER change POKeMON?" use `press A`, `frames 200`, `press B`, `frames 400`, then `fight N`. `buy` failed in the Cerulean Mart ("cursor did not reach"); buy with presses and `shot`.
 
 ## Part 4
+44m: North to Route 24 (Cerulean's north exit). Rival Gary beaten: says go thank BILL.
+45m: Beat Nugget Bridge (5 trainers + Rocket), Nugget. Wartortle Lv25 (declined Rapid Spin).
+46m: Caught ABRA Lv10 (Route 24 grass, 1 ball) as third member; lead+switch out to train to Kadabra.
+48m: Route 25 -> Bill, got S.S. TICKET; Bill + a kid on Route 25 both point to S.S. ANNE at VERMILION. Healed+saved Cerulean. Next: south to Vermilion (badge 3).
+49m: Bought 6 Super Potions. Rocket behind burgled house gave back TM28 (Dig) -> taught over Tackle (answer to electric gym). South route: through burgled house (30,11), yard, east side of fence, Route 5 Underground Path.
+50m: Reached Vermilion, healed+saved. Gym blocked by cut tree; S.S. Anne next.
+52m: LOSS #1 to Gary on S.S. Anne 2F (his Ivysaur Lv20: Sleep Powder, Leech Seed, Vine Whip). Plan: train Abra to 16 (Kadabra, Confusion vs Poison) on other trainers, then rematch.
+52m: Bought 3 Super Potions + 3 Awakenings. Route 11 trainers: Abra -> KADABRA Lv16. (Break for a supervisor-side limit; clock not counted.)
