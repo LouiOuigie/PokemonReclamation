@@ -87,3 +87,21 @@ Next would do: check PC at a Pokemon Center (Viridian), visit OAK's LAB, then go
 - 111 min: beat MISTY (try 2): Nidoking Thunderbolt on Gyarados, Dragonite Fly on Poliwrath, Snorlax Body Slam/Shadow Ball, Poliwrath Strength on Kyogre.
 - 112 min: GOLD ambush outside Cerulean gym (he heals you first), beat him. He hints he'll wait "somewhere you'll have to pass".
 - 115 min: beat WATTSON + LT. SURGE (ends with Zapdos) -> TM24 Thunderbolt. Vermilion trash-can switches needed (memory of FireRed); Nidoking + Blaze EQ lead.
+- 115-118 min: Celadon gym behind a cut tree: taught HM01 CUT to Dragonite (over Thunder Wave). Surprise fight with BRENDAN inside (he heals you after). Beat ERIKA (Celebi etc.) with BLAZE mostly -> TM19 Giga Drain.
+- 120 min: beat KOGA (maze with invisible walls) -> TM36 Sludge Bomb. 5/8 Kanto. Next: Sabrina (Saffron), Blaine (Cinnabar).
+- 121 min: MAY ambush outside Saffron gym (she heals you after).
+- 126 min: beat TATE&LIZA (double) + SABRINA (ends with Lugia) -> TM29 Psychic. 6/8 Kanto. Sabrina pads: (18,20),(28,20),(28,15),(0,15),(8,4),(12,4),(20,12),(20,7),(0,7).
+- 126-130 min: Cinnabar gym locked; no clue in town named a key (I used FireRed memory: Pokemon Mansion). Statue switches + 3F drop -> SECRET KEY in B1F (4,7)/(5,7).
+- 132 min: beat FLANNERY + BLAINE (ends with Moltres) -> TM35 Flamethrower. 7/8 Kanto. Next: GIOVANNI (Viridian).
+- 132 min: BUG? Viridian old man ("This is private property!") still blocks (22,11) from the south even after he says he's had coffee. Way round: fly Pewter -> Route 2 (cut trees at (11,13),(18,26),(15,69)) -> enter Viridian from north.
+- 136 min: BEAT GIOVANNI (Groudon; Blaze finished it and Swampert) -> TM26. 8/8 Kanto. Next: LANCE/Elite Four at Indigo (full strength).
+- 137-140 min: KANTO Elite Four (desk asks JOHTO/KANTO; chose KANTO). Beat LORELEI (lv82-86, Articuno). LOSS #1 to BRUNO (Machamp lv88 last; Steelix, Medicham, Heracross, Poliwrath, Hitmonlee).
+- 141-144 min: beat LORELEI again; LOSS #2 to BRUNO at Machamp. Taught TM13 Ice Beam to Snorlax (over Hyper Beam). Stopped by choice. NOTE: `text` auto-picked JOHTO at the E4 desk once; use `press A` + `shot` there.
+
+## Where the game stands (end of Part 5)
+Saved in Indigo Plateau Pokemon Center (13,12), healed. 144 min. All 8 Masters League (Kanto) leaders beaten; KANTO Elite Four 1/4 reached (Lorelei beaten twice, lost to Bruno twice), Agatha and Lance not seen. One more loss to Bruno = stop.
+Party: Poliwrath93, Charizard "BLAZE"80, Snorlax72, Nidoking69, Ampharos67, Dragonite67 (Fly, Cut). Reasons: old team that was taken and came back (Blaze, Snorlax, Dragonite, Nidoking) + the two who carried the Johto journey (Poliwrath, Ampharos).
+BOX1: Typhlosion53, Piloswine50, Pidgeot51, Tangela47, Lapras70, Jolteon68, Golbat66, Ursaring64, Piloswine62, Gligar60 (holds Exp.Share).
+Money 8356. Bag: Full Restore x20, Revive x14, Hyper x6, Full Heal x1, Awakening x1, Poke Ball x7.
+Open clues: HO-OH atop Tin Tower (Rainbow Wing; Magnet Train from Saffron, or Fly); BLUE at the top of MT. SILVER; GOLD "somewhere you'll have to pass"; JOHTO Elite Four rematch at the same desk; BRENDAN and MAY still collecting badges.
+Next I would: try Bruno once more (lead Poliwrath; keep Blaze/Dragonite healthy for Machamp, whose Rock Slide one-shots a half-health Blaze), or earn money/levels first and then Tin Tower.
