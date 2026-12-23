@@ -99286,3 +99286,85 @@ $ save | state
     LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
 [IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
 
+### 2026-12-23T08:19:58Z took 0.44s
+$ state | bag | look
+> state
+  frame 4180953  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 50  hp 151/151   @EXP_SHARE  HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 48  hp 163/163     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+> bag
+  ITEMS: AWAKENING x1, ETHER x1, SUPER_POTION x1, ANTIDOTE x2, MOON_STONE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1, TM45 x1
+  BERRIES: -
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +...N.N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T08:20:07Z took 0.98s
+$ travel 11 16 | walk down 1 | look
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+

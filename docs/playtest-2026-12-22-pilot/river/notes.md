@@ -169,3 +169,7 @@ Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blast
 - Party: Zapdos Lv63 (main; Thunder Wave, Agility, Shock Wave, Drill Peck), Blastoise Lv58 (second carrier; Skull Bash replaced Dig), Kadabra Lv39 (Psychic is useful vs Agatha, very frail), Snorlax Lv32 (bulk), Fearow Lv28 (Fly), Diglett Lv21 (Cut). Unchanged members: no catch this part.
 - Bag: Awakening x2, Full Heal x1, Moon Stone, TM04; no Revive, no Full Restore (Full Restore 3000, Revive 1500 at the Plateau mart).
 - Next: needs a new go-ahead. Buy 2 Revives (3000). Lorelei: Zapdos, but Blastoise on Jynx. Bruno: Blastoise on Onix, Zapdos on the rest. Keep both healthy for Agatha, lead Zapdos there, Kadabra Psychic as backup. Lance still needs Full Restores, which a clean run can't buy midway, so shop first.
+
+## Part 12
+175m: Plan: VS Seeker rematches on routes near Fuchsia (XP + money), raising Kadabra and Snorlax.
+178-184m: Surprise: Routes 13/14/15 trainers were never fought (no VS Seeker needed). Kadabra evolved into ALAKAZAM Lv42 on Route 15; Snorlax 32->38, Body Slam replaced Yawn. Money 4470->25458. Next: Route 12 and Cycling Road trainers.

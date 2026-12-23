@@ -1,0 +1,1 @@
+You were interrupted by a usage limit, not by anything in the game. Your game is exactly where you left it, and the clock did not run meanwhile. Start with `look`, then carry on with your assignment under the same rules and limits. Finish with the notes and the report as asked.

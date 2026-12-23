@@ -186,4 +186,15 @@
 - Money now 3508; NO Hyper Potions, 6 Revives. (The last save, made just before fight 3, holds 8208, 23 Hyper Potions, 11 Revives. I did not reload.)
 - Next: do NOT walk straight back to Clair. Train first (Swinub -> Piloswine, others toward 45+; possibly unfought gym trainers at 1F (6,6), (9,2), the (1,14) one is beaten; wild Ice Path lv46-49), earn money (sell NUGGET, VS Seeker), buy 20+ Hyper Potions. A stronger move for Ampharos would help (Thunder Shock is its only attack).
 
->>> NEWEST STATE is in "Part 10" above (filed above Part 5): CLAIR beaten, 8th badge, saved in Blackthorn Center at clock 153.
+>>> NEWEST STATE is in "Part 11" below.
+
+## Part 11
+- 154: ELM (New Bark lab) gave MASTER BALL and the route: surf east, Route 27 -> Tohjo Falls -> Route 26 -> gate -> Victory Road -> Indigo Plateau.
+- 155-158: Tohjo Falls needs Waterfall: HM07 was the item ball at Ice Path 1F (32,8). Taught GYARADOS (forgot Twister).
+- 159: Route 27 trainers; PIDGEOTTO -> PIDGEOT at 36.
+- 161: LOSS to PSYCHIC RICHARD (Route 26, Espeon lv55, special hits). Money fell to 2324. Route 26 has a heal house at (15,57).
+- 162-164: beat Richard (Light Screen + Body Slam) and Route 26 trainers. Victory Road reached; saved at its entrance.
+- 165: LOSS to COOLTRAINER MARCUS (Skarmory, Lanturn, Houndoom). Plan: Ampharos vs Skarmory, Gyarados vs Houndoom, Meganium vs Lanturn.
+- 166: beat MARCUS. 168: LOSS to GOLD near the top of Victory Road (full lv54+ team; Umbreon first). Money 3376. Plan: get the TIN TOWER legendary (Master Ball), buy potions, fight GOLD again.
+- Victory Road route: (10,68) -> (2,50) -> (2,36) -> (14,32) -> (14,18) -> (14,6). The (18,20)/(18,34) stairs are a detour.
+- 170: CAUGHT SUICUNE lv50 (Master Ball) at Tin Tower after beating the WISE TRIO (Ecruteak Tin Tower entrance -> Wise Trio room). Raikou/Entei were not catchable there.
