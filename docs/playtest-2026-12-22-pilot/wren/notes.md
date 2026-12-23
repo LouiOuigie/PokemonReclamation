@@ -69,3 +69,7 @@ Prior knowledge of this game's story: nothing
 - [64m] Well: beat Rocket grunts, Quilava L20. Healed to 52/54 (1 Potion left). About to face the Rocket in charge (GOLD warned they wiped their team).
 - [65m] MAX at Slowpoke Well fought me with my stolen BLAZE L74. Both of mine fainted; story continued with no blackout (scripted loss). Surprise, and a good one.
 - [67m] GOAL: beat BUGSY first try, HIVEBADGE. Quilava L22 (18/59), Bellsprout L13. No Potion used in the fight. Stopped in post-badge dialogue, not saved.
+
+## Part 6 (start 67 min; stop at 107, next badge, or red flag)
+- [68m] Got TM47 (Bugsy) and EXP. SHARE (Elm's aide in Azalea PC). Beat rival SILVER at Azalea west exit (Ember). Healed, saved, bought 6 balls + 6 Potions.
+- "TOGEPI lv5" in `state` is really the EGG (shot shows EGG). `hold EXP_SHARE TOGEPI` reports "holds NONE"; gave it to Bellsprout via bag menu. Next: Ilex Forest (west), catch teammates.

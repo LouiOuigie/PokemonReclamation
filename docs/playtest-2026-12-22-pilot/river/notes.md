@@ -66,3 +66,6 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 - Losses in Part 4: 1 to Gary (S.S. Anne), 1 to Surge; both won on the next try.
 - Next (no clue heard yet; FireRed memory): talk to people in Vermilion (Pokemon Fan Club for Bike Voucher), HM05 Flash from Oak's aide via Diglett's Cave north side (Route 2), then east from Cerulean (Route 9) to Rock Tunnel. Train Spearow (Lv20 Fearow) or replace it.
 - Tool quirks: at "Will RIVER change POKeMON?" the `press A, frames 200, press B, frames 500, press B, frames 300` sequence works. `ball` once stopped on the bag USE/CANCEL screen: `press A`. `use`/`teach` worked.
+
+## Part 5
+59m: Start in Vermilion Center. Plan: ask people here for the next clue.

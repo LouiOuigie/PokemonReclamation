@@ -13137,3 +13137,2689 @@ $ bag
   BERRIES: -
 [VermilionCity_PokemonCenter_1F (7,4) facing UP; free to move]
 
+### 2026-12-23T02:43:41Z took 0.55s
+$ look | state | bag | map | shot
+> look
+  VermilionCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +##NN#######P###+
+     2 +....###N.##....+
+     3 +....#######...N+
+     4 +......N@.......+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +...N...D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (3, 8) MAN
+    (12, 5) HIKER
+    (14, 3) YOUNGSTER
+    (6, 4) COOLTRAINER_F
+    (2, 1) 0
+    (3, 1) 0
+  doors/warps: (7,8)->VERMILION_CITY; (1,6)->VERMILION_CITY_POKEMON_CENTER_2F
+> state
+  frame 1028958  overworld
+  map VermilionCity_PokemonCenter_1F (9.1)  x 7 y 4  money 5858
+  badges: Kanto [1, 2, 3]  Johto none
+  party (4):
+    DIGLETT      lv 19  hp 34/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 10  hp 28/28       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, NUGGET x1, AWAKENING x3, SUPER_POTION x4
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1
+  POKE BALLS: POKE_BALL x3
+  TMs: HM01 x1, TM09 x1, TM39 x1, TM34 x1
+  BERRIES: -
+> map
+  VermilionCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +##NN#######P###+
+     2 +....###N.##....+
+     3 +....#######...N+
+     4 +......N@.......+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +...N...D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (3, 8) MAN
+    (12, 5) HIKER
+    (14, 3) YOUNGSTER
+    (6, 4) COOLTRAINER_F
+    (2, 1) 0
+    (3, 1) 0
+  doors/warps: (7,8)->VERMILION_CITY; (1,6)->VERMILION_CITY_POKEMON_CENTER_2F
+> shot
+  .reclamation/emu/river/shots/river-1797993821213.png
+[VermilionCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T02:43:46Z took 1.53s
+$ goto 6 5 | press UP | press A | text 60 | goto 12 6 | press UP | press A | text 60 | goto 3 7 | press DOWN | press A | text 60 | goto 14 4 | press UP | press A | text 60
+> goto 6 5
+  at (6,5)
+> press UP
+  frame=1029017
+> press A
+  frame=1029033
+> text 60
+  "The urge to battle with someone you’ve tangled with before… / Have you ever had that urge? I’m sure you have. / I wanted to battle certain people again over and over, too. / So, I’ve been giving these away. Please, take one!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> goto 12 6
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VermilionCity_PokemonCenter_1F (6,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:43:48Z took 0.50s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797993828514.png
+[VermilionCity_PokemonCenter_1F (6,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:43:52Z took 1.09s
+$ text 60 | look
+> text 60
+  "RIVER put the VS SEEKER in the KEY ITEMS POCKET."
+  "Use that device and you’ll find TRAINERS looking for a rematch. / You have to charge its battery to use it, though."
+  -> free to move
+> look
+  VermilionCity_PokemonCenter_1F (6,5) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +##NN#######P###+
+     2 +....###N.##....+
+     3 +....#######...N+
+     4 +......N........+
+     5 +......@.....N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +...N...D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (3, 8) MAN
+    (12, 5) HIKER
+    (14, 3) YOUNGSTER
+    (6, 4) COOLTRAINER_F
+    (2, 1) 0
+    (3, 1) 0
+  doors/warps: (7,8)->VERMILION_CITY; (1,6)->VERMILION_CITY_POKEMON_CENTER_2F
+[VermilionCity_PokemonCenter_1F (6,5) facing UP; free to move]
+
+### 2026-12-23T02:43:56Z took 3.07s
+$ goto 12 6 | press UP | press A | text 60 | goto 4 8 | press LEFT | press A | text 60 | goto 14 4 | press UP | press A | text 60
+> goto 12 6
+  at (13,6), facing LEFT toward (12,6) (press A to talk or read)
+> press UP
+  frame=1030738
+> press A
+  frame=1030754
+> text 60
+  -> free to move
+> goto 4 8
+  at (5,8), facing LEFT toward (4,8) (press A to talk or read)
+> press LEFT
+  frame=1031031
+> press A
+  frame=1031047
+> text 60
+  "My POKéMON was poisoned! It fainted while we were walking!"
+  -> free to move
+> goto 14 4
+  at (14,4)
+> press UP
+  frame=1031560
+> press A
+  frame=1031576
+> text 60
+  "It is true that a higher-level POKéMON will be more powerful… / But, all POKéMON will have weak points against specific types. / So, there appears to be no universally strong POKéMON."
+  -> free to move
+[VermilionCity_PokemonCenter_1F (14,4) facing UP; free to move]
+
+### 2026-12-23T02:43:59Z took 1.09s
+$ goto 7 8 | walk down 1 | map
+> goto 7 8
+  went through (walking DOWN): now in VermilionCity (15,6)
+> walk down 1
+  at (15,7), moved 1 of 1
+> map
+  VermilionCity (15,7) facing DOWN; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++ +++           +++++++++++++
+     0 +~~~~~~~~~~~~~~~~~~~~~#...#######################+
+     1 +~~~~~~~~~~~~~~~~~~~~~#...#######################+
+     2 +~~~~~~####~~~~~~~~~~~#...#######################+
+     3 +~~~~######~~~#####~~~#...#######################+
+     4 +~~~~##~~##############...#######################+
+     5 +~~~##~~~##############...#######################+
+     6 +~~~##~~~#D#####D######...########S##############+
+     7 +~~##~~~~.......@.........N...............#######+
+     8 +~~##~~~~.................................#######+
+     9 +~##~~~~~.........N.......................#######+
+    10 +~##~~~~~~~~~~~......................N....####### 
+    11 +~##~~~~~~~~~~~S.......N............N.....####### 
+    12 +~##~~~~~~~~~~~~~~~~~.....................####### 
+    13 +~##~~~~~~~~~~~~~~~~~.....................####### 
+    14 +~##~~~~~~~~.....~~~~.....................####### 
+    15 +~~##~~~~...#####..####.....####..........####### 
+    16 +~~##~~~~...#####..####.....####..........##.....+
+    17 +~~~##~~~..S#D###..#D##.....##D###############S## 
+    18 +~~~##~~~..........................S.............+
+    19 +~~##~~~~........................................+
+    20 +~~##~~~~........................................+
+    21 +~~##~~~~.......................~~~.....~~~~~~~~~+
+    22 +~~##~~~~...#######.........####~~~.....~~~~~~~~~+
+    23 +~~~##~~~...#######..~~~~...####~~~.....~~~~~~~~~+
+    24 +~~~##~~~##S########N~~~~...#D##~~~.....~~####### 
+    25 +~~~##~~~.....#D#....~~~~.......~~~~...~~~####### 
+    26 +~~~##~~~............~~~~~~~~~~~~~~~...~~~####### 
+    27 +~~##~~~~............~~~~~~~~~~~~~~~...~~~####### 
+    28 +~~##~~~~............~~................~~~####### 
+    29 +~~##~~~~~~~~~~~~~~~~~~................~~~##~~~~~ 
+    30 +~~##~~~~~~~~~~~~~~~~~~.........N......~~~##~~~~~+
+    31 +~~~##~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~##~~~~~+
+    32 +~~~##~~~~~~~~~~~~~~~~~...~~~~~~~~~~~~~~~~##~~~~~+
+    33 +~~~~~##~~~~~~~~~~~~~##..N####~~~~~~~~~~~##~~~~~~+
+    34 +~~~~~##~~~~~~~~~######DDD########~~~~##~##~~~~~~+
+    35 +~~~~~~##~~~~~~######~~###~~~~####~~~~##~##~~~~~~+
+    36 +~~~~~~####~~~~##~~~~~~###~~~~~~~~##~~~~~##~~~~~~+
+    37 +~~~~~~~~######~~~~~~~~.#.~~~~~~~~########~~~~~~~+
+    38 +~~~~~~~~~~####~~~~~~~~.#.~~~~~~~~~~######~~~~~~~+
+    39 +~~~~~~~~~~~~~~~~~~~~~~.#.~~~~~~~~~~~~~~~~~~~~~~~+
+    40 ++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 7) SCIENTIST
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (15,7) facing DOWN; free to move]
+
+### 2026-12-23T02:44:01Z took 1.19s
+$ travel 12 17 | look
+> travel 12 17
+  went through the door: now in VermilionCity_PokemonFanClub (5,10)
+> look
+  VermilionCity_PokemonFanClub (5,10) facing UP; free to move
+        0         1  
+        0123456789012
+     1 +##S######S##+
+     2 +............+
+     3 +............+
+     4 +#....NN....#+
+     5 +#...N##N...#+
+     6 +#...N##N...#+
+     7 +#..........#+
+     8 +#..........#+
+     9 +............+
+    10 +#....@.....#+
+    11 +############+
+    12 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) GENTLEMAN
+    (6, 4) WORKER_F
+    (7, 6) PIKACHU
+    (4, 6) SEEL
+    (4, 5) WOMAN_1
+    (7, 5) FAT_MAN
+  doors/warps: (5,10)->VERMILION_CITY
+  signs/hidden: (2,1) (9,1)
+[VermilionCity_PokemonFanClub (5,10) facing UP; free to move]
+
+### 2026-12-23T02:44:03Z took 0.52s
+$ goto 5 5 | press UP | press A | text 90
+> goto 5 5
+  no way found from (5, 10) to (5,5): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VermilionCity_PokemonFanClub (5,10) facing UP; free to move]
+
+### 2026-12-23T02:44:05Z took 0.79s
+$ goto 5 3 | press DOWN | press A | text 90
+> goto 5 3
+  at (5,3)
+> press DOWN
+  frame=1033173
+> press A
+  frame=1033189
+> text 90
+  -> free to move
+[VermilionCity_PokemonFanClub (5,3) facing DOWN; free to move]
+
+### 2026-12-23T02:44:07Z took 0.57s
+$ shot | press A | frames 100 | shot | text 90
+> shot
+  .reclamation/emu/river/shots/river-1797993847400.png
+> press A
+  frame=1033207
+> frames 100
+  frame=1033307
+> shot
+  .reclamation/emu/river/shots/river-1797993847554.png
+> text 90
+  -> free to move
+[VermilionCity_PokemonFanClub (5,3) facing DOWN; free to move]
+
+### 2026-12-23T02:44:09Z took 0.47s
+$ look
+> look
+  VermilionCity_PokemonFanClub (5,3) facing DOWN; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +##S######S##+
+     2 +............+
+     3 +.....@......+
+     4 +#....NN....#+
+     5 +#...N##N...#+
+     6 +#...N##N...#+
+     7 +#..........#+
+     8 +#..........#+
+     9 +............+
+    10 +#....D.....#+
+    11 +############+
+    12 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) GENTLEMAN
+    (6, 4) WORKER_F
+    (7, 6) PIKACHU
+    (4, 6) SEEL
+    (4, 5) WOMAN_1
+    (7, 5) FAT_MAN
+  doors/warps: (5,10)->VERMILION_CITY
+  signs/hidden: (2,1) (9,1)
+[VermilionCity_PokemonFanClub (5,3) facing DOWN; free to move]
+
+### 2026-12-23T02:44:14Z took 2.33s
+$ goto 4 4 | press RIGHT | press A | text 90
+> goto 4 4
+  at (4,4)
+> press RIGHT
+  frame=1033366
+> press A
+  frame=1033382
+> text 90
+  "I chair the POKéMON Fan Club! / I raise more than a hundred POKéMON! / I’m very fussy when it comes to POKéMON! I surely am! / So… / Did you come visit to hear about my POKéMON?"
+  "Good! Then listen up! / My favorite RAPIDASH… / It’s…cute…lovely…smart… plus…amazing…you think so?… oh yes…it’s…stunning… kindly…love it! / Hug it…when…sleeping…warm and cuddly…spectacular… ravishing… …Oops! Look at the time! I kept you too long! / Thanks for hearing me out! I want you to have this!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+[VermilionCity_PokemonFanClub (4,4) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T02:44:18Z took 2.41s
+$ text 90 | text 90 | look
+> text 90
+  "Good! Then listen up! / My favorite RAPIDASH… / It’s…cute…lovely…smart… plus…amazing…you think so?… oh yes…it’s…stunning… kindly…love it! / Hug it…when…sleeping…warm and cuddly…spectacular… ravishing… …Oops! Look at the time! I kept you too long! / Thanks for hearing me out! I want you to have this!"
+  "RIVER received a BIKE VOUCHER from the CHAIRMAN."
+  "RIVER put the BIKE VOUCHER in the KEY ITEMS POCKET."
+  "Take that BIKE VOUCHER to the BIKE SHOP in CERULEAN CITY. / Exchange that for a BICYCLE free of charge! / Don’t worry, my favorite FEAROW will FLY me anywhere I need to go. / So, I have no need for a BICYCLE. / I hope you like cycling!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> text 90
+  "Take that BIKE VOUCHER to the BIKE SHOP in CERULEAN CITY. / Exchange that for a BICYCLE free of charge! / Don’t worry, my favorite FEAROW will FLY me anywhere I need to go. / So, I have no need for a BICYCLE. / I hope you like cycling!"
+  -> free to move
+> look
+  VermilionCity_PokemonFanClub (4,4) facing RIGHT; free to move
+        0         1  
+        0123456789012
+    -1 ++++++++++++++
+     0 +############+
+     1 +##S######S##+
+     2 +............+
+     3 +............+
+     4 +#...@NN....#+
+     5 +#...N##N...#+
+     6 +#...N##N...#+
+     7 +#..........#+
+     8 +#..........#+
+     9 +............+
+    10 +#....D.....#+
+    11 +############+
+    12 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) GENTLEMAN
+    (6, 4) WORKER_F
+    (7, 6) PIKACHU
+    (4, 6) SEEL
+    (4, 5) WOMAN_1
+    (7, 5) FAT_MAN
+  doors/warps: (5,10)->VERMILION_CITY
+  signs/hidden: (2,1) (9,1)
+[VermilionCity_PokemonFanClub (4,4) facing RIGHT; free to move]
+
+### 2026-12-23T02:44:22Z took 1.23s
+$ goto 5 10 | travel 19 17 | look
+> goto 5 10
+  went through (walking DOWN): now in VermilionCity (12,17)
+> travel 19 17
+  went through the door: now in VermilionCity_House2 (4,7)
+> look
+  VermilionCity_House2 (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +...........+
+     4 +....N##....+
+     5 +.....##....+
+     6 +...........+
+     7 +#...@.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 4) LITTLE_GIRL
+  doors/warps: (4,7)->VERMILION_CITY
+[VermilionCity_House2 (4,7) facing UP; free to move]
+
+### 2026-12-23T02:44:24Z took 0.96s
+$ goto 3 4 | press RIGHT | press A | text 90 | goto 4 7 | walk down 1 | travel 9 6 | look
+> goto 3 4
+  at (3,4)
+> press RIGHT
+  frame=1037115
+> press A
+  frame=1037131
+> text 90
+  "Hi! Do you have a SPEAROW? / Want to trade it for my FARFETCH’D?"
+  -> a menu or scene opened (look at a shot)
+> goto 4 7
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[VermilionCity_House2 (3,4) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:44:27Z took 1.50s
+$ press B | text 60 | goto 4 7 | walk down 1 | travel 9 6 | look
+> press B
+  frame=1037447
+> text 60
+  "That’s too bad."
+  -> free to move
+> goto 4 7
+  went through (walking DOWN): now in VermilionCity (19,17)
+> walk down 1
+  at (19,18), moved 1 of 1
+> travel 9 6
+  went through the door: now in VermilionCity_House1 (4,7)
+> look
+  VermilionCity_House1 (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +...........+
+     4 +.....##....+
+     5 +....N##....+
+     6 +...........+
+     7 +#...@.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 5) FISHER
+  doors/warps: (4,7)->VERMILION_CITY
+[VermilionCity_House1 (4,7) facing UP; free to move]
+
+### 2026-12-23T02:44:31Z took 2.04s
+$ goto 3 5 | press RIGHT | press A | text 90
+> goto 3 5
+  at (3,5)
+> press RIGHT
+  frame=1038255
+> press A
+  frame=1038271
+> text 90
+  "I’m the FISHING GURU! / I simply looove fishing! I can’t bear to go without. / Tell me, do you like to fish?"
+  "Grand! I like your style. I think we can be friends. / Take this and fish, young friend!"
+  "RIVER received an OLD ROD from the FISHING GURU."
+  "RIVER put the OLD ROD in the KEY ITEMS POCKET."
+  "Fishing is a way of life! It is like the finest poetry. / From the seas to rivers, go out and land the big one, my friend."
+  -> free to move
+[VermilionCity_House1 (3,5) facing RIGHT; free to move]
+
+### 2026-12-23T02:44:36Z took 2.54s
+$ goto 4 7 | walk down 1 | travel 17 10 | press UP | press A | text 90 | travel 22 12 | press UP | press A | text 90 | travel 25 8 | press UP | press A | text 90
+> goto 4 7
+  went through (walking DOWN): now in VermilionCity (9,6)
+> walk down 1
+  at (9,7), moved 1 of 1
+> travel 17 10
+  at (17,10)
+> press UP
+  frame=1040206
+> press A
+  frame=1040222
+> text 90
+  "So, the S.S. ANNE has departed? / She’ll be back in VERMILION about this time next year."
+  -> free to move
+> travel 22 12
+  at (22,12)
+> press UP
+  frame=1040711
+> press A
+  frame=1040727
+> text 90
+  -> free to move
+> travel 25 8
+  at (25,8)
+> press UP
+  frame=1040808
+> press A
+  frame=1040824
+> text 90
+  "Oh, hello, RIVER! How are you doing? / It’s me, one of PROF. OAK’s AIDES. / Did you meet the other AIDE? / He had a package from PROF. OAK for you, RIVER. / He said he’d look for you around ROUTE 2, RIVER. / If you’re in the ROUTE 2 area, please look for him."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+[VermilionCity (25,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:44:38Z took 0.61s
+$ text 90 | look
+> text 90
+  "Oh, hello, RIVER! How are you doing? / It’s me, one of PROF. OAK’s AIDES. / Did you meet the other AIDE? / He had a package from PROF. OAK for you, RIVER. / He said he’d look for you around ROUTE 2, RIVER. / If you’re in the ROUTE 2 area, please look for him."
+  -> free to move
+> look
+  VermilionCity (25,8) facing UP; free to move
+                2         3         
+       12345678901234567890123456789
+    -1 ++++++++++ +++           ++++
+     0 ~~~~~~~~~~#...###############
+     1 ~~~~~~~~~~#...###############
+     2 ~~~~~~~~~~#...###############
+     3 ~~#####~~~#...###############
+     4 ###########...###############
+     5 ###########...###############
+     6 ####D######...########S######
+     7 ..............N..............
+     8 ..............@..............
+     9 ......N......................
+    10 ~~~......................N...
+    11 ~~~S.........N..........N....
+    12 ~~~~~~~~~....................
+    13 ~~~~~~~~~....................
+    14 .....~~~~....................
+    15 #####..####.....####.........
+    16 #####..####.....####.........
+    17 #D###..#D##.....##D##########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (24, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 7) SCIENTIST
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (25,8) facing UP; free to move]
+
+### 2026-12-23T02:44:42Z took 0.73s
+$ travel 29 17 | look
+> travel 29 17
+  went through the door: now in VermilionCity_Mart (4,7)
+> look
+  VermilionCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#N.....#+
+     3 +..N#.......+
+     4 +####...##N#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (4, 2) COOLTRAINER_F
+    (9, 4) BALDING_MAN
+  doors/warps: (4,7)->VERMILION_CITY
+[VermilionCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T02:44:44Z took 0.73s
+$ goto 4 3 | press LEFT | press A | text 60 | shot
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1042128
+> press A
+  frame=1042144
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/river/shots/river-1797993884918.png
+[VermilionCity_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:44:51Z took 4.00s
+$ buy POKE_BALL 6 | buy SUPER_POTION 3 | bag | shot
+> buy POKE_BALL 6
+  bought POKE_BALL x6: spent 1200, money now 4658
+> buy SUPER_POTION 3
+  bought SUPER_POTION x3: spent 2100, money now 2558
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, NUGGET x1, AWAKENING x3, SUPER_POTION x7
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, BIKE_VOUCHER x1, OLD_ROD x1
+  POKE BALLS: POKE_BALL x9
+  TMs: HM01 x1, TM09 x1, TM39 x1, TM34 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/river/shots/river-1797993890968.png
+[VermilionCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T02:44:55Z took 1.29s
+$ goto 4 7 | walk down 1 | travel 48 18 | walk right 2 | map
+> goto 4 7
+  went through (walking DOWN): now in VermilionCity (29,17)
+> walk down 1
+  at (29,18), moved 1 of 1
+> travel 48 18
+  went through a door or map edge: now in Route11 (0,8)
+> walk right 2
+  at (2,8), moved 2 of 2
+> map
+  Route11 (2,8) facing RIGHT; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0  ######################################################################## 
+     1  ######################################################################## 
+     2  ############.....................,,,,...............,,,.....############ 
+     3  ############.N...................,,,,...............,,,.....############ 
+     4  ######..####.....................,,,,.............N.,,,.....############ 
+     5  ######..####......,,,,,,,,,,,,...,,,,...,,,,,,,,,...,,,...S.############ 
+     6 +....########......,,,,,,,,,,,,...,,,,...,,,,,,,,,,,,,,,.....############ 
+     7  ###S##D#####......,,,,...........,,,,...........,,,,,,,.################ 
+     8 +..@...............,N,,.........N.,,,,.....N.....,,,,,,,....############# 
+     9 +..................,,,,...........,,,,...........,,,,.......######.......+
+    10 +.........................,,,N,..........,,,,,...,,,,......D######D......+
+    11 +~~~~~~~~~~~~~............,,,,,..........,,,,,...,,,,.......######.......+
+    12 +~~~~~~~~~~~~~............,,,,,..........,,N,,...,,,,....################ 
+    13 +~~~~~~~~~~~~~..,,,,,,,,,,,,,,,,,,,,,,...,,,,,...,,,,...........N....#### 
+    14  ##############.,,,,,,,,,,,,,,,,,,,,,,...........,,N,........############ 
+    15  ############...,,,,,,,,,,,,,,,,,,,,,,.N.........,,,,........############ 
+    16  ##############....,,,,,,,,,,,,,,,,,,,...........,,,,.....N..############ 
+    17  ##############..N.......................,,,,,...............############ 
+    18  ##############..................N.......,,,,,...............############ 
+    19 +##############..........................,,,,,...............############ 
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) YOUNGSTER TRAINER sight 4
+    (16, 17) OLD_MAN_1 TRAINER sight 1
+    (31, 8) YOUNGSTER TRAINER sight 4
+    (28, 10) YOUNGSTER TRAINER sight 1
+    (38, 15) OLD_MAN_1 TRAINER sight 1
+    (50, 4) OLD_MAN_1 TRAINER sight 1
+    (42, 8) BALDING_MAN TRAINER sight 4
+    (50, 14) YOUNGSTER TRAINER sight 1
+    (57, 16) OLD_MAN_1 TRAINER sight 1
+    (32, 18) BALDING_MAN TRAINER sight 6
+    (42, 12) ITEM_BALL
+    (63, 13) ITEM_BALL
+    (13, 3) ITEM_BALL
+  doors/warps: (6,7)->DIGLETTS_CAVE_SOUTH_ENTRANCE; (58,10)->ROUTE11_EAST_ENTRANCE_1F; (65,10)->ROUTE11_EAST_ENTRANCE_1F
+  signs/hidden: (3,7) (58,5)
+  connections: left->VERMILION_CITY; right->ROUTE12
+[Route11 (2,8) facing RIGHT; free to move]
+
+### 2026-12-23T02:44:56Z took 0.61s
+$ travel 6 7 | map
+> travel 6 7
+  went through a door or stairs: now in DiglettsCave_SouthEntrance (6,7)
+> map
+  DiglettsCave_SouthEntrance (6,7) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0  ######################################################################## 
+     1  ######################################################################## 
+     2  ############.....................,,,,...............,,,.....############ 
+     3  ############.N...................,,,,...............,,,.....############ 
+     4  ######..####.....................,,,,...............,,,.....############ 
+     5  ######..####......,,,,,,,,,,,,...,,,,...,,,,,,,,,...,,,...#.############ 
+     6 +....########......,,,,,,,,,,,,...,,,,...,,,,,,,,,,,,,,,.....############ 
+     7  ######@#####......,,,,...........,,,,...........,,,,,,,.################ 
+     8 +..................,N,,...........,,,,...........,,,,,,,....############# 
+     9 +..................,,,,...........,,,,...........,,,,.......######.......+
+    10 +.........................,,,,,..........,,,,,...,,,,.......######.......+
+    11 +~~~~~~~~~~~~~............,,,,,..........,,,,,...,,,,.......######.......+
+    12 +~~~~~~~~~~~~~............,,,,,..........,,,,,...,,,,....################ 
+    13 +~~~~~~~~~~~~~..,,,,,,,,,,,,,,,,,,,,,,...,,,,,...,,,,................#### 
+    14  ##############.,,,,,,,,,,,,,,,,,,,,,,...........,,,,........############ 
+    15  ############...,,,,,,,,,,,,,,,,,,,,,,...........,,,,........############ 
+    16  ##############....,,,,,,,,,,,,,,,,,,,...........,,,,........############ 
+    17  ##############..........................,,,,,...............############ 
+    18  ##############..........................,,,,,...............############ 
+    19 +##############..........................,,,,,...............############ 
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) OLD_MAN_1
+  doors/warps: 
+[DiglettsCave_SouthEntrance (6,7) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:44:58Z took 0.77s
+$ frames 300 | look
+> frames 300
+  frame=1046376
+> look
+  DiglettsCave_SouthEntrance (4,6) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +##......##+
+     3 +##......##+
+     4 +##..N.D.##+
+     5 +##......##+
+     6 +##..@...##+
+     7 +##########+
+     8 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 4) OLD_MAN_1
+  doors/warps: (4,6)->ROUTE11; (6,4)->DIGLETTS_CAVE_B1F
+[DiglettsCave_SouthEntrance (4,6) facing UP; free to move]
+
+### 2026-12-23T02:45:00Z took 0.65s
+$ travel 6 4 | map
+> travel 6 4
+  went through a door or stairs: now in DiglettsCave_B1F (82,71)
+> map
+  DiglettsCave_B1F (82,71) facing RIGHT; free to move
+        0         1         2         3         4         5         6         7         8     
+        01234567890123456789012345678901234567890123456789012345678901234567890123456789012345
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +#####################################################################################+
+     1 +#####################################################################################+
+     2 +#####################################################################################+
+     3 +##.D#################################################################################+
+     4 +##..#################################################################################+
+     5 +##..#################################################################################+
+     6 +##..#################################################################################+
+     7 +##.....#.############################################################################+
+     8 +##......#############################################################################+
+     9 +##.......############################################################################+
+    10 +##.......############################################################################+
+    11 +#######.....#########################################################################+
+    12 +#######......########################################################################+
+    13 +#######......########################################################################+
+    14 +#########....########################################################################+
+    15 +###########..########################################################################+
+    16 +###########..########################################################################+
+    17 +###########..########################################################################+
+    18 +###########..........################################################################+
+    19 +###########............##############################################################+
+    20 +###########............##############################################################+
+    21 +#############..#.#............#######################################################+
+    22 +####################...........######################################################+
+    23 +####################...........######################################################+
+    24 +##########################.......####################################################+
+    25 +#############################........################################################+
+    26 +#############################..........##############################################+
+    27 +################################........#############################################+
+    28 +#################################......##############################################+
+    29 +#################################.......#############################################+
+    30 +####################################....#############################################+
+    31 +####################################....#############################################+
+    32 +####################################....#############################################+
+    33 +####################################....#############################################+
+    34 +####################################....#############################################+
+    35 +####################################......###########################################+
+    36 +####################################......###########################################+
+    37 +#####################################.........#######################################+
+    38 +######################################...........####################################+
+    39 +######################################...........####################################+
+    40 +#######################################..........####################################+
+    41 +##########################################..........#.###############################+
+    42 +##############################################.........##############################+
+    43 +##############################################..........#############################+
+    44 +###############################################.........#############################+
+    45 +################################################........#############################+
+    46 +###################################################......############################+
+    47 +#####################################################....############################+
+    48 +######################################################......#########################+
+    49 +######################################################......#########################+
+    50 +######################################################..............#################+
+    51 +######################################################..............#################+
+    52 +#######################################################.#............################+
+    53 +#############################################################...........#############+
+    54 +##################################################################.......############+
+    55 +####################################################################.....############+
+    56 +####################################################################......###########+
+    57 +####################################################################......###########+
+    58 +####################################################################......###########+
+    59 +#####################################################################.....###########+
+    60 +#####################################################################.....###########+
+    61 +#####################################################################.....###########+
+    62 +######################################################################....###########+
+    63 +######################################################################....###########+
+    64 +######################################################################....###########+
+    65 +######################################################################....###########+
+    66 +######################################################################......#########+
+    67 +#######################################################################.......#######+
+    68 +#######################################################################........######+
+    69 +#########################################################################.......#####+
+    70 +##########################################################################......#####+
+    71 +#############################################################################.....@##+
+    72 +##############################################################################.....##+
+    73 +#####################################################################################+
+    74 +#####################################################################################+
+    75 +#####################################################################################+
+    76 +#####################################################################################+
+    77 +#####################################################################################+
+    78 +#####################################################################################+
+    79 +#####################################################################################+
+    80 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+[DiglettsCave_B1F (82,71) facing RIGHT; free to move]
+
+### 2026-12-23T02:45:04Z took 2.93s
+$ travel 3 3 | look
+> travel 3 3
+  ran from DIGLETT lv17: -> battle over
+  ran from DIGLETT lv19: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  DiglettsCave_B1F (67,52) facing LEFT; battle
+              6         7         8 
+       34567890123456789012345678901
+    43 ...##########################
+    44 ...##########################
+    45 ...##########################
+    46 ....#########################
+    47 ....#########################
+    48 #......######################
+    49 #......######################
+    50 #..............##############
+    51 #..............##############
+    52 ##.#..........@.#############
+    53 ########...........##########
+    54 #############.......#########
+    55 ###############.....#########
+    56 ###############......########
+    57 ###############......########
+    58 ###############......########
+    59 ################.....########
+    60 ################.....########
+    61 ################.....########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+  text: DIGLETT’S CAVE
+[DiglettsCave_B1F (67,52) facing LEFT; battle]
+
+### 2026-12-23T02:45:06Z took 0.42s
+$ b
+> b
+  WILD battle; battle
+    you: DIGLETT lv19 hp 34/34 
+    foe: DIGLETT lv19 HP bar 48/48 
+      move 1: SCRATCH NORMAL pp 35 power 40 accuracy 100  Hard, pointed, and sharp claws rake the foe.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv19 34/34 
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv29 78/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will DIGLETT do?
+[DiglettsCave_B1F (67,52) facing LEFT; battle]
+
+### 2026-12-23T02:45:09Z took 2.01s
+$ auto 2 8 | look
+> auto 2 8
+  DIGLETT used CUT!
+  DIGLETT’s attack missed!
+  Wild DIGLETT used DIG!
+  -> menu; you DIGLETT 12/34 , foe: DIGLETT lv19 HP bar 48/48 
+  DIGLETT used CUT!
+  Wild DIGLETT used MAGNITUDE!
+  MAGNITUDE 7!
+  DIGLETT fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> look
+  DiglettsCave_B1F (67,52) facing LEFT; battle
+              6         7         8 
+       34567890123456789012345678901
+    43 ...##########################
+    44 ...##########################
+    45 ...##########################
+    46 ....#########################
+    47 ....#########################
+    48 #......######################
+    49 #......######################
+    50 #..............##############
+    51 #..............##############
+    52 ##.#..........@.#############
+    53 ########...........##########
+    54 #############.......#########
+    55 ###############.....#########
+    56 ###############......########
+    57 ###############......########
+    58 ###############......########
+    59 ################.....########
+    60 ################.....########
+    61 ################.....########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+  text: DIGLETT’S CAVE
+[DiglettsCave_B1F (67,52) facing LEFT; battle]
+
+### 2026-12-23T02:45:11Z took 0.86s
+$ switch WARTORTLE | b
+> switch WARTORTLE
+  DIGLETT♀
+  Do it! WARTORTLE!
+  WARTORTLE♂
+  -> menu; out now: WARTORTLE 78/78
+> b
+  WILD battle; battle
+    you: WARTORTLE lv29 hp 78/78 
+    foe: DIGLETT lv19 HP bar 24/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv29 78/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will WARTORTLE do?
+[DiglettsCave_B1F (67,52) facing LEFT; battle]
+
+### 2026-12-23T02:45:16Z took 3.22s
+$ fight 2 | look | travel 3 3 | look
+> fight 2
+  Wild DIGLETT used SCRATCH!
+  WARTORTLE used WATER PULSE!
+  A critical hit!
+  It’s super effective!
+  Wild DIGLETT fainted! /
+  WARTORTLE gained 219 EXP. Points! /
+  -> battle over
+> look
+  DiglettsCave_B1F (67,52) facing LEFT; free to move
+              6         7         8 
+       34567890123456789012345678901
+    43 ...##########################
+    44 ...##########################
+    45 ...##########################
+    46 ....#########################
+    47 ....#########################
+    48 #......######################
+    49 #......######################
+    50 #..............##############
+    51 #..............##############
+    52 ##.#..........@.#############
+    53 ########...........##########
+    54 #############.......#########
+    55 ###############.....#########
+    56 ###############......########
+    57 ###############......########
+    58 ###############......########
+    59 ################.....########
+    60 ################.....########
+    61 ################.....########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+> travel 3 3
+  ran from DUGTRIO lv29: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  DiglettsCave_B1F (53,42) facing LEFT; battle
+        4         5         6       
+       90123456789012345678901234567
+    33 .############################
+    34 .############################
+    35 ...##########################
+    36 ...##########################
+    37 .......######################
+    38 ..........###################
+    39 ..........###################
+    40 ..........###################
+    41 ###..........#.##############
+    42 #######.......@.#############
+    43 #######..........############
+    44 ########.........############
+    45 #########........############
+    46 ############......###########
+    47 ##############....###########
+    48 ###############......########
+    49 ###############......########
+    50 ###############..............
+    51 ###############..............
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+  text: Do what with this PKMN?
+[DiglettsCave_B1F (53,42) facing LEFT; battle]
+
+### 2026-12-23T02:45:17Z took 0.46s
+$ b | shot
+> b
+  WILD battle; battle
+    you: SPEAROW lv10 hp 28/28 
+    foe: DUGTRIO lv29 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv29 74/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will SPEAROW do?
+> shot
+  .reclamation/emu/river/shots/river-1797993917833.png
+[DiglettsCave_B1F (53,42) facing LEFT; battle]
+
+### 2026-12-23T02:45:22Z took 3.20s
+$ switch WARTORTLE | fight 2 | b
+> switch WARTORTLE
+  DUGTRIO♀
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Wild DUGTRIO used SAND TOMB!
+  WARTORTLE was trapped by SAND TOMB!
+  WARTORTLE is hurt by SAND TOMB!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 65/78
+> fight 2
+  Wild DUGTRIO used MUD-SLAP!
+  WARTORTLE’s accuracy fell!
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  WARTORTLE is hurt by SAND TOMB!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 52/78 , foe: DUGTRIO lv29 HP bar 13/48 
+> b
+  WILD battle; battle
+    you: WARTORTLE lv29 hp 52/78 
+    foe: DUGTRIO lv29 HP bar 13/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv10 28/28 
+    party 3: WARTORTLE lv29 52/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will WARTORTLE do?
+[DiglettsCave_B1F (53,42) facing LEFT; battle]
+
+### 2026-12-23T02:45:26Z took 3.34s
+$ fight 3 | travel 3 3 | look
+> fight 3
+  Wild DUGTRIO used SAND TOMB!
+  Wild DUGTRIO’s attack missed!
+  WARTORTLE used BITE!
+  A critical hit!
+  Wild DUGTRIO fainted! /
+  SPEAROW gained 316 EXP. Points! /
+  SPEAROW grew to LV. 11! /
+  WARTORTLE gained 316 EXP. Points! /
+  -> battle over
+> travel 3 3
+  ran from DUGTRIO lv29: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  DiglettsCave_B1F (48,38) facing UP; battle
+             4         5         6  
+       45678901234567890123456789012
+    29 ......#######################
+    30 ##....#######################
+    31 ##....#######################
+    32 ##....#######################
+    33 ##....#######################
+    34 ##....#######################
+    35 ##......#####################
+    36 ##......#####################
+    37 ###.........#################
+    38 ####..........@##############
+    39 ####...........##############
+    40 #####..........##############
+    41 ########..........#.#########
+    42 ############.........########
+    43 ############..........#######
+    44 #############.........#######
+    45 ##############........#######
+    46 #################......######
+    47 ###################....######
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+  text: ?È 11 ♀
+[DiglettsCave_B1F (48,38) facing UP; battle]
+
+### 2026-12-23T02:45:31Z took 2.21s
+$ switch WARTORTLE | fight 2 | b
+> switch WARTORTLE
+  DUGTRIO♂
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Wild DUGTRIO used DIG!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 31/78
+> fight 2
+  Wild DUGTRIO dug a hole!
+  WARTORTLE used WATER PULSE!
+  WARTORTLE’s attack missed!
+  -> menu; you WARTORTLE 31/78 , foe: DUGTRIO lv29 HP bar 48/48 
+> b
+  WILD battle; battle
+    you: WARTORTLE lv29 hp 31/78 
+    foe: DUGTRIO lv29 HP bar 48/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv11 30/30 
+    party 3: WARTORTLE lv29 31/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will WARTORTLE do?
+[DiglettsCave_B1F (48,38) facing UP; battle]
+
+### 2026-12-23T02:45:34Z took 1.91s
+$ fight 2 | b
+> fight 2
+  Wild DUGTRIO used DIG!
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Wild DUGTRIO fainted! /
+  SPEAROW gained 316 EXP. Points! /
+  SPEAROW grew to LV. 12! /
+  WARTORTLE gained 316 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[DiglettsCave_B1F (48,38) facing UP; free to move]
+
+### 2026-12-23T02:45:38Z took 3.01s
+$ use SUPER_POTION WARTORTLE | travel 3 3 | look
+> use SUPER_POTION WARTORTLE
+  chose party member 3: WARTORTLE lv29
+  -> now WARTORTLE 60/78
+> travel 3 3
+  ran from DIGLETT lv18: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  DiglettsCave_B1F (41,35) facing UP; battle
+          3         4         5     
+       78901234567890123456789012345
+    26 ##..........#################
+    27 #####........################
+    28 ######......#################
+    29 ######.......################
+    30 #########....################
+    31 #########....################
+    32 #########....################
+    33 #########....################
+    34 #########....################
+    35 #########.....@##############
+    36 #########......##############
+    37 ##########.........##########
+    38 ###########...........#######
+    39 ###########...........#######
+    40 ############..........#######
+    41 ###############..........#.##
+    42 ###################.........#
+    43 ###################..........
+    44 ####################.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+  text: EXIT
+[DiglettsCave_B1F (41,35) facing UP; battle]
+
+### 2026-12-23T02:45:43Z took 4.24s
+$ switch WARTORTLE | auto 2 4 | travel 3 3 | look
+> switch WARTORTLE
+  DIGLETT♀
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Wild DIGLETT used GROWL!
+  WARTORTLE’s ATTACK fell!
+  -> menu; out now: WARTORTLE 60/78
+> auto 2 4
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Wild DIGLETT fainted! /
+  SPEAROW gained 104 EXP. Points! /
+  WARTORTLE gained 104 EXP. Points! /
+  -> battle over
+> travel 3 3
+  ran from DIGLETT lv17: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  DiglettsCave_B1F (18,18) facing LEFT; battle
+             1         2         3  
+       45678901234567890123456789012
+     9 .....########################
+    10 .....########################
+    11 ###.....#####################
+    12 ###......####################
+    13 ###......####################
+    14 #####....####################
+    15 #######..####################
+    16 #######..####################
+    17 #######..####################
+    18 #######.......@..############
+    19 #######............##########
+    20 #######............##########
+    21 #########..#.#............###
+    22 ################...........##
+    23 ################...........##
+    24 ######################.......
+    25 #########################....
+    26 #########################....
+    27 ############################.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (3,3)->DIGLETTS_CAVE_NORTH_ENTRANCE; (82,71)->DIGLETTS_CAVE_SOUTH_ENTRANCE
+  text: Do what with this PKMN?
+[DiglettsCave_B1F (18,18) facing LEFT; battle]
+
+### 2026-12-23T02:45:48Z took 3.13s
+$ switch WARTORTLE | auto 2 4 | travel 3 3 | look
+> switch WARTORTLE
+  DIGLETT♀
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Wild DIGLETT used MAGNITUDE!
+  MAGNITUDE 7!
+  What will WARTORTLE do?
+  -> menu; out now: WARTORTLE 51/78
+> auto 2 4
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Wild DIGLETT fainted! /
+  SPEAROW gained 98 EXP. Points! /
+  WARTORTLE gained 98 EXP. Points! /
+  -> battle over
+> travel 3 3
+  went through a door or stairs: now in DiglettsCave_NorthEntrance (6,4)
+> look
+  DiglettsCave_NorthEntrance (6,4) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +##......##+
+     3 +##......##+
+     4 +##..N.@.##+
+     5 +##......##+
+     6 +##..D...##+
+     7 +##########+
+     8 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 4) HIKER
+  doors/warps: (6,4)->DIGLETTS_CAVE_B1F; (4,6)->ROUTE2
+[DiglettsCave_NorthEntrance (6,4) facing UP; free to move]
+
+### 2026-12-23T02:45:49Z took 0.71s
+$ travel 4 6 | map | state
+> travel 4 6
+  went through (walking DOWN): now in Route2 (17,12)
+> map
+  Route2 (17,12) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1          ++++             
+     0 +########....############+
+     1 +########....############+
+     2 +##,,,,,,,...############+
+     3 +##,,,,,,,...#.........##+
+     4 +##,,,,,,,...#.........##+
+     5 +##,,,,,,,...#.........##+
+     6 +##,,,,,,,...#########.##+
+     7 +##,,,,,,,...#########.##+
+     8 +##,,,,,,,...#########.##+
+     9 +##..........#########.##+
+    10 +##..........#########.##+
+    11 +##..........#####D###.##+
+    12 +##..........#.S..@....##+
+    13 +####.DD.###N#.........##+
+    14 +###########...........##+
+    15 +##########............##+
+    16 +##############........##+
+    17 +##############........##+
+    18 +##############........##+
+    19 +##############........##+
+    20 +##############........##+
+    21 +###################...##+
+    22 +#################D#...##+
+    23 +##############........##+
+    24 +################......##+
+    25 +################......##+
+    26 +##################N#####+
+    27 +################......##+
+    28 +################......##+
+    29 +################......##+
+    30 +################......##+
+    31 +################......##+
+    32 +################vvv.vv##+
+    33 +################......##+
+    34 +################......##+
+    35 +################......##+
+    36 +################......##+
+    37 +################vvv.vv##+
+    38 +################......##+
+    39 +################......##+
+    40 +################......##+
+    41 +#################.DD.###+
+    42 +########################+
+    43 +########################+
+    44 +########################+
+    45 +##........##############+
+    46 +##################DD####+
+    47 +#################....###+
+    48 +################......##+
+    49 +################......##+
+    50 +###.####.#######......##+
+    51 +#####DD#########vvv.vv##+
+    52 +####....########......##+
+    53 +##............##......##+
+    54 +##............##.N....##+
+    55 +##vvvvvvvvv...##......##+
+    56 +##....,,,,,,,.##......##+
+    57 +##....,,,,,,,.##vv.vvv##+
+    58 +##....,,,,,,,.##......##+
+    59 +##....,,,,,,,.##......##+
+    60 +##....,,,,,,,.##......##+
+    61 +##............##......##+
+    62 +##..............N.....##+
+    63 +##....##########......##+
+    64 +##....##########.N....##+
+    65 +##....##########......##+
+    66 +##....##########......##+
+    67 +##............##......##+
+    68 +##............##......##+
+    69 +##.............N......##+
+    70 +##vvvvvvv..vvv..vv.vvv##+
+    71 +##............##......##+
+    72 +####..........##......##+
+    73 +####...S......##......##+
+    74 +####..........##......##+
+    75 +####..........##......##+
+    76 +####..........##......##+
+    77 +####..........##......##+
+    78 +#######.......##########+
+    79 +#######.....############+
+    80         +++++             
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (11, 13) CUT_TREE
+    (18, 26) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+  text: Do what with this PKMN?
+> state
+  frame 1069816  overworld
+  map Route2 (3.20)  x 17 y 12  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (4):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+[Route2 (17,12) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:45:51Z took 0.46s
+$ text 90 | shot
+> text 90
+  "Do what with this PKMN?"
+  -> free to move
+> shot
+  .reclamation/emu/river/shots/river-1797993951677.png
+[Route2 (17,12) facing DOWN; free to move]
+
+### 2026-12-23T02:45:57Z took 0.72s
+$ travel 17 22 | look
+> travel 17 22
+  went through the door: now in Route2_House (4,7)
+> look
+  Route2_House (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +.......N...+
+     3 +...........+
+     4 +.....##....+
+     5 +....N##....+
+     6 +...........+
+     7 +#...@.....#+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 5) SCIENTIST
+    (7, 2) GBA_KID
+  doors/warps: (4,7)->ROUTE2
+[Route2_House (4,7) facing UP; free to move]
+
+### 2026-12-23T02:45:59Z took 0.92s
+$ goto 3 5 | press RIGHT | press A | text 90
+> goto 3 5
+  at (3,5)
+> press RIGHT
+  frame=1070186
+> press A
+  frame=1070202
+> text 90
+  "A fainted POKéMON just has no energy left to battle. / It can still use moves like CUT outside of battle."
+  -> free to move
+[Route2_House (3,5) facing RIGHT; free to move]
+
+### 2026-12-23T02:46:01Z took 0.73s
+$ goto 4 7 | walk down 1 | travel 18 41 | map
+> goto 4 7
+  went through (walking DOWN): now in Route2 (17,22)
+> walk down 1
+  at (17,23), moved 1 of 1
+> travel 18 41
+  no way found from (17, 23) to (18,41): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route2 (17,23) facing DOWN; free to move]
+
+### 2026-12-23T02:46:04Z took 1.23s
+$ travel 18 25 | press DOWN | press A | text 60 | press A | text 60 | frames 200 | look
+> travel 18 25
+  at (18,25)
+> press DOWN
+  frame=1070913
+> press A
+  frame=1070929
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> press A
+  frame=1071505
+> text 60
+  -> free to move
+> frames 200
+  frame=1071705
+> look
+  Route2 (18,25) facing DOWN; free to move
+             1         2    
+       456789012345678901234
+    16 ##########........##+
+    17 ##########........##+
+    18 ##########........##+
+    19 ##########........##+
+    20 ##########........##+
+    21 ###############...##+
+    22 #############D#...##+
+    23 ##########........##+
+    24 ############......##+
+    25 ############..@...##+
+    26 ##############.#####+
+    27 ############......##+
+    28 ############......##+
+    29 ############......##+
+    30 ############......##+
+    31 ############......##+
+    32 ############vvv.vv##+
+    33 ############......##+
+    34 ############......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (11, 13) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+[Route2 (18,25) facing DOWN; free to move]
+
+### 2026-12-23T02:46:06Z took 0.68s
+$ travel 18 41 | look
+> travel 18 41
+  at (18,39)
+> look
+  Route2 (18,39) facing DOWN; free to move
+             1         2    
+       456789012345678901234
+    30 ############......##+
+    31 ############......##+
+    32 ############vvv.vv##+
+    33 ############......##+
+    34 ############......##+
+    35 ############......##+
+    36 ############......##+
+    37 ############vvv.vv##+
+    38 ############......##+
+    39 ############..@...##+
+    40 ############......##+
+    41 #############.DD.###+
+    42 ####################+
+    43 ####################+
+    44 ####################+
+    45 ......##############+
+    46 ##############DD####+
+    47 #############....###+
+    48 ############......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (11, 13) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+[Route2 (18,39) facing DOWN; free to move]
+
+### 2026-12-23T02:46:08Z took 0.52s
+$ walk down 3 | look
+> walk down 3
+  went through a warp to Route2_EastBuilding (7,2)
+> look
+  Route2_EastBuilding (7,2) facing DOWN; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#######D#######+
+     2 +##...#.@.#...##+
+     3 +#.........N...#+
+     4 +#..........##.#+
+     5 +###........##.#+
+     6 +#...N.........#+
+     7 +#..........##.#+
+     8 +###........##.#+
+     9 +#.............#+
+    10 +#......D......#+
+    11 +###############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) SCIENTIST
+    (10, 3) ROCKER
+  doors/warps: (7,10)->ROUTE2; (7,1)->ROUTE2
+[Route2_EastBuilding (7,2) facing DOWN; free to move]
+
+### 2026-12-23T02:46:11Z took 1.34s
+$ goto 4 7 | press UP | press A | text 90
+> goto 4 7
+  at (4,7)
+> press UP
+  frame=1072064
+> press A
+  frame=1072080
+> text 90
+  "Hi! Remember me? I’m one of PROF. OAK’s AIDES. / If your POKéDEX has complete data on ten species, I’m supposed to give you a reward. / PROF. OAK entrusted me with HM05 for you. / So, RIVER, let me ask you. / Have you gathered data on at least ten kinds of POKéMON?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+[Route2_EastBuilding (4,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:46:13Z took 1.07s
+$ press A | text 90 | shot
+> press A
+  frame=1072896
+> text 90
+  "Hi! Remember me? I’m one of PROF. OAK’s AIDES. / If your POKéDEX has complete data on ten species, I’m supposed to give you a reward. / PROF. OAK entrusted me with HM05 for you. / So, RIVER, let me ask you. / Have you gathered data on at least ten kinds of POKéMON?"
+  "Let’s see… Uh-oh! You have caught only 6 kinds of POKéMON! / You need 10 kinds if you want the HM05."
+  -> free to move
+> shot
+  .reclamation/emu/river/shots/river-1797993973333.png
+[Route2_EastBuilding (4,7) facing UP; free to move]
+
+### 2026-12-23T02:46:25Z took 0.69s
+$ goto 7 1 | walk up 1 | look
+> goto 7 1
+  went through a door or stairs: now in Route2 (7,1)
+> walk up 1
+  went through a warp to Route2 (18,41)
+  (you stand on a door mat: `goto 18 41` goes through it, walking DOWN)
+> look
+  Route2 (18,41) facing UP; free to move
+             1         2    
+       456789012345678901234
+    32 ############vvv.vv##+
+    33 ############......##+
+    34 ############......##+
+    35 ############......##+
+    36 ############......##+
+    37 ############vvv.vv##+
+    38 ############......##+
+    39 ############......##+
+    40 ############......##+
+    41 #############.@D.###+
+    42 ####################+
+    43 ####################+
+    44 ####################+
+    45 ......##############+
+    46 ##############DD####+
+    47 #############....###+
+    48 ############......##+
+    49 ############......##+
+    50 ####.#######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (11, 13) CUT_TREE
+    (18, 26) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+[Route2 (18,41) facing UP; free to move]
+
+### 2026-12-23T02:46:32Z took 3.44s
+$ travel 18 27 | press UP | press A | text 60 | frames 200 | travel 11 14 | press UP | press A | text 60 | frames 200 | travel 5 7 | look
+> travel 18 27
+  at (18,27)
+> press UP
+  frame=1073811
+> press A
+  frame=1073827
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1074587
+> travel 11 14
+  at (11,14)
+> press UP
+  frame=1074789
+> press A
+  frame=1074805
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1075565
+> travel 5 7
+  at (5,7)
+> look
+  Route2 (5,7) facing LEFT; free to move
+        0         1         
+        01234567890123456789
+    -1          ++++        
+     0 +########....########
+     1 +########....########
+     2 +##,,,,,,,...########
+     3 +##,,,,,,,...#.......
+     4 +##,,,,,,,...#.......
+     5 +##,,,,,,,...#.......
+     6 +##,,,,,,,...########
+     7 +##,,,@,,,...########
+     8 +##,,,,,,,...########
+     9 +##..........########
+    10 +##..........########
+    11 +##..........#####D##
+    12 +##..........#.S.....
+    13 +####.DD.###.#.......
+    14 +###########.........
+    15 +##########..........
+    16 +##############......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+[Route2 (5,7) facing LEFT; free to move]
+
+### 2026-12-23T02:46:35Z took 0.85s
+$ walk left 2 | walk right 2 | walk left 2 | b
+> walk left 2
+  at (3,7), moved 2 of 2
+> walk right 2
+  at (5,7), moved 2 of 2
+> walk left 2
+  at (3,7), moved 2 of 2
+> b
+  not in a battle
+[Route2 (3,7) facing LEFT; free to move]
+
+### 2026-12-23T02:46:37Z took 1.16s
+$ walk up 4 | walk down 4 | walk up 4 | b
+> walk up 4
+  at (3,3), moved 4 of 4
+> walk down 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: WARTORTLE lv29 hp 51/78 
+    foe: DIGLETT lv17 HP bar 0/48 
+      move 1: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 14 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 24 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    last text: RATTATA♂
+[Route2 (3,5) facing DOWN; battle]
+
+### 2026-12-23T02:46:40Z took 0.72s
+$ frames 300 | b
+> frames 300
+  frame=1076416
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 31/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    last text: Wild RATTATA appeared! /
+[Route2 (3,5) facing DOWN; battle]
+
+### 2026-12-23T02:46:44Z took 2.99s
+$ ball POKE_BALL | frames 600 | b | shot
+> ball POKE_BALL
+  RATTATA♂
+  RIVER used POKé BALL!
+  Aww! It appeared to be caught!
+  Wild RATTATA used TAIL WHIP!
+  SPEAROW’s DEFENSE fell!
+  -> menu
+> frames 600
+  frame=1078410
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 31/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will SPEAROW do?
+> shot
+  .reclamation/emu/river/shots/river-1797994004077.png
+[Route2 (3,5) facing DOWN; battle]
+
+### 2026-12-23T02:46:47Z took 2.31s
+$ ball POKE_BALL | frames 600 | b
+> ball POKE_BALL
+  RATTATA♂
+  RIVER used POKé BALL!
+  Aargh! Almost had it!
+  Wild RATTATA used TAIL WHIP!
+  SPEAROW’s DEFENSE fell!
+  What will SPEAROW do?
+  -> menu
+> frames 600
+  frame=1080158
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 31/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will SPEAROW do?
+[Route2 (3,5) facing DOWN; battle]
+
+### 2026-12-23T02:46:50Z took 2.18s
+$ ball POKE_BALL | frames 600 | text 30 | look
+> ball POKE_BALL
+  RATTATA♂
+  RIVER used POKé BALL!
+  Shoot! It was so close, too!
+  Wild RATTATA used TACKLE!
+  -> menu
+> frames 600
+  frame=1081744
+> text 30
+  -> a battle started (b shows it)
+> look
+  Route2 (3,5) facing DOWN; battle
+        0         1       
+        012345678901234567
+    -1          ++++      
+     0 +########....######
+     1 +########....######
+     2 +##,,,,,,,...######
+     3 +##,,,,,,,...#.....
+     4 +##,,,,,,,...#.....
+     5 +##,@,,,,,...#.....
+     6 +##,,,,,,,...######
+     7 +##,,,,,,,...######
+     8 +##,,,,,,,...######
+     9 +##..........######
+    10 +##..........######
+    11 +##..........#####D
+    12 +##..........#.S...
+    13 +####.DD.###.#.....
+    14 +###########.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+  text: POKé BALL is selected.
+[Route2 (3,5) facing DOWN; battle]
+
+### 2026-12-23T02:46:55Z took 2.48s
+$ ball POKE_BALL | frames 900 | b | state
+> ball POKE_BALL
+  RATTATA♂
+  RIVER used POKé BALL!
+  Aargh! Almost had it!
+  Wild RATTATA used TAIL WHIP!
+  SPEAROW’s DEFENSE fell!
+  What will SPEAROW do?
+  -> menu
+> frames 900
+  frame=1083790
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    last text: What will SPEAROW do?
+> state
+  frame 1083790  not in the overworld (menu, battle or script screen)
+  map Route2 (3.20)  x 3 y 5  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (4):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 26/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+[Route2 (3,5) facing DOWN; battle]
+
+### 2026-12-23T02:47:00Z took 2.81s
+$ ball POKE_BALL | frames 900 | state
+> ball POKE_BALL
+  RATTATA♂
+  RIVER used POKé BALL!
+  Gotcha! RATTATA was caught! /
+  RATTATA’s data was added to the POKéDEX. /
+  Give a nickname to the captured RATTATA?
+  -> battle over; CAUGHT (now in the party)
+> frames 900
+  frame=1086188
+> state
+  frame 1086188  overworld
+  map Route2 (3.20)  x 3 y 5  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (5):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 26/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+[Route2 (3,5) facing DOWN; free to move]
+
+### 2026-12-23T02:47:03Z took 0.74s
+$ walk right 3 | walk up 2 | walk down 2 | walk left 3 | walk up 2 | walk right 3 | walk down 2 | walk left 3 | b
+> walk right 3
+  at (6,5), moved 3 of 3
+> walk up 2
+  at (6,3), moved 2 of 2
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: RATTATA♂
+[Route2 (6,3) facing DOWN; battle]
+
+### 2026-12-23T02:47:05Z took 1.01s
+$ run | state
+> run
+  Got away safely! /
+  -> battle over
+> state
+  frame 1087080  overworld
+  map Route2 (3.20)  x 6 y 3  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (5):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 26/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+[Route2 (6,3) facing DOWN; free to move]
+
+### 2026-12-23T02:47:06Z took 0.44s
+$ walk left 1 | walk left 2 | b
+> walk left 1
+  at (5,3), moved 1 of 1
+> walk left 2
+  at (3,3), moved 2 of 2
+> b
+  not in a battle
+[Route2 (3,3) facing LEFT; free to move]
+
+### 2026-12-23T02:47:07Z took 0.63s
+$ walk down 3 | walk up 3 | b
+> walk down 3
+  at (3,6), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: RATTATA♀
+[Route2 (3,5) facing UP; battle]
+
+### 2026-12-23T02:47:10Z took 1.32s
+$ run | walk down 3 | walk up 3 | walk down 3 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk down 3
+  at (3,8), moved 3 of 3
+> walk up 3
+  at (3,5), moved 3 of 3
+> walk down 3
+  at (3,8), moved 3 of 3
+> b
+  not in a battle
+[Route2 (3,8) facing DOWN; free to move]
+
+### 2026-12-23T02:47:11Z took 0.58s
+$ walk up 4 | walk right 2 | walk up 2 | walk left 2 | b
+> walk up 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: RATTATA♀
+[Route2 (3,5) facing UP; battle]
+
+### 2026-12-23T02:47:14Z took 1.26s
+$ run | travel 7 8 | walk down 3 | b
+> run
+  Got away safely! /
+  -> battle over
+> travel 7 8
+  at (7,8)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: RATTATA♀
+[Route2 (7,8) facing DOWN; battle]
+
+### 2026-12-23T02:47:17Z took 0.83s
+$ frames 300 | b
+> frames 300
+  frame=1089573
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv4 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: Wild RATTATA appeared! /
+[Route2 (7,8) facing DOWN; battle]
+
+### 2026-12-23T02:47:19Z took 1.54s
+$ run | walk up 4 | walk down 4 | walk up 4 | frames 400 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 4
+  at (7,4), moved 4 of 4
+> walk down 4
+  at (7,8), moved 4 of 4
+> walk up 4
+  at (7,4), moved 4 of 4
+> frames 400
+  frame=1090688
+> b
+  not in a battle
+[Route2 (7,4) facing UP; free to move]
+
+### 2026-12-23T02:47:22Z took 1.19s
+$ walk left 3 | walk right 3 | walk left 3 | frames 400 | b
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1091211
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: RATTATA lv4 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: Wild RATTATA appeared! /
+[Route2 (7,4) facing LEFT; battle]
+
+### 2026-12-23T02:47:25Z took 1.68s
+$ run | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 400 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk down 3
+  at (7,7), moved 3 of 3
+> walk up 3
+  at (7,4), moved 3 of 3
+> walk down 3
+  at (7,7), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1092449
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 26/31 
+    foe: PIDGEY lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 26/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: Wild PIDGEY appeared! /
+[Route2 (7,4) facing UP; battle]
+
+### 2026-12-23T02:47:29Z took 2.49s
+$ ball POKE_BALL | frames 900 | state
+> ball POKE_BALL
+  PIDGEY♂
+  RIVER used POKé BALL!
+  Aww! It appeared to be caught!
+  Wild PIDGEY used TACKLE!
+  What will SPEAROW do?
+  -> menu
+> frames 900
+  frame=1094417
+> state
+  frame 1094417  not in the overworld (menu, battle or script screen)
+  map Route2 (3.20)  x 7 y 4  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (5):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 23/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+[Route2 (7,4) facing UP; battle]
+
+### 2026-12-23T02:47:31Z took 1.34s
+$ ball POKE_BALL | frames 900 | state
+> ball POKE_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> frames 900
+  frame=1095511
+> state
+  frame 1095511  not in the overworld (menu, battle or script screen)
+  map Route2 (3.20)  x 7 y 4  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (5):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 23/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+[Route2 (7,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:47:33Z took 0.37s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797994053008.png
+[Route2 (7,4) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T02:47:36Z took 1.42s
+$ press A | frames 900 | state
+> press A
+  frame=1095529
+> frames 900
+  frame=1096429
+> state
+  frame 1096429  not in the overworld (menu, battle or script screen)
+  map Route2 (3.20)  x 7 y 4  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (5):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 23/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+[Route2 (7,4) facing UP; battle]
+
+### 2026-12-23T02:47:38Z took 0.41s
+$ b | shot
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 23/31 
+    foe: PIDGEY lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 23/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    last text: Gotcha! PIDGEY was caught! /
+> shot
+  .reclamation/emu/river/shots/river-1797994058081.png
+[Route2 (7,4) facing UP; battle]
+
+### 2026-12-23T02:47:40Z took 1.52s
+$ press B | frames 300 | press B | frames 300 | press B | frames 300 | state
+> press B
+  frame=1096447
+> frames 300
+  frame=1096747
+> press B
+  frame=1096763
+> frames 300
+  frame=1097063
+> press B
+  frame=1097079
+> frames 300
+  frame=1097379
+> state
+  frame 1097379  not in the overworld (menu, battle or script screen)
+  map Route2 (3.20)  x 7 y 4  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (5):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 23/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+[Route2 (7,4) facing UP; battle]
+
+### 2026-12-23T02:47:42Z took 0.43s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1797994062237.png
+[Route2 (7,4) facing UP; battle]
+
+### 2026-12-23T02:47:45Z took 0.88s
+$ press DOWN | press A | frames 600 | state
+> press DOWN
+  frame=1097397
+> press A
+  frame=1097413
+> frames 600
+  frame=1098013
+> state
+  frame 1098013  overworld
+  map Route2 (3.20)  x 7 y 4  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 23/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route2 (7,4) facing UP; free to move]
+
+### 2026-12-23T02:47:48Z took 0.33s
+$ grind 3 3 7 8 move SPEAROW 0
+> grind 3 3 7 8 move SPEAROW 0
+  error: choose a move: grind X1 Y1 X2 Y2 move MOVE [N] [HP%] (MOVE = 1-4)
+  (that failed: the rest of this call is skipped)
+[Route2 (7,4) facing UP; free to move]
+
+### 2026-12-23T02:47:51Z took 0.91s
+$ walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 400 | b
+> walk down 3
+  at (7,7), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1098650
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 23/31 
+    foe: PIDGEY lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 23/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild PIDGEY appeared! /
+[Route2 (7,5) facing UP; battle]
+
+### 2026-12-23T02:47:53Z took 1.36s
+$ run | walk left 3 | walk right 3 | walk left 3 | walk right 3 | frames 400 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk left 3
+  at (4,5), moved 3 of 3
+> walk right 3
+  at (7,5), moved 3 of 3
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1099758
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 23/31 
+    foe: RATTATA lv3 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 23/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild RATTATA appeared! /
+[Route2 (7,5) facing LEFT; battle]
+
+### 2026-12-23T02:47:57Z took 1.02s
+$ run | travel 5 13 | look
+> run
+  Got away safely! /
+  -> battle over
+> travel 5 13
+  went through (walking DOWN): now in Route2_ViridianForest_NorthEntrance (7,2)
+> look
+  Route2_ViridianForest_NorthEntrance (7,2) facing DOWN; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#######D#######+
+     2 +##...#.@.#...##+
+     3 +#.............#+
+     4 +#....N.....##.#+
+     5 +###.......N##.#+
+     6 +#.............#+
+     7 +#...N......##.#+
+     8 +###........##.#+
+     9 +#.............#+
+    10 +#......D......#+
+    11 +###############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) YOUNGSTER
+    (4, 7) OLD_MAN_1
+    (10, 5) COOLTRAINER_F
+  doors/warps: (7,10)->VIRIDIAN_FOREST; (7,1)->ROUTE2
+  text: POKé BALL is selected.
+[Route2_ViridianForest_NorthEntrance (7,2) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:47:57Z took 0.43s
+$ map
+> map
+  Route2_ViridianForest_NorthEntrance (7,2) facing DOWN; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#######D#######+
+     2 +##...#.@.#...##+
+     3 +#.............#+
+     4 +#....N.....##.#+
+     5 +###.......N##.#+
+     6 +#.............#+
+     7 +#...N......##.#+
+     8 +###........##.#+
+     9 +#.............#+
+    10 +#......D......#+
+    11 +###############+
+    12 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 4) YOUNGSTER
+    (4, 7) OLD_MAN_1
+    (10, 5) COOLTRAINER_F
+  doors/warps: (7,10)->VIRIDIAN_FOREST; (7,1)->ROUTE2
+  text: POKé BALL is selected.
+[Route2_ViridianForest_NorthEntrance (7,2) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:47:59Z took 0.77s
+$ text 30 | travel 7 10 | map
+> text 30
+  "POKé BALL is selected."
+  -> free to move
+> travel 7 10
+  went through (walking DOWN): now in ViridianForest (5,9)
+> map
+  ViridianForest (5,9) facing DOWN; script or conversation running (use text)
+        0         1         2         3         4         5    
+        0123456789012345678901234567890123456789012345678901234
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +######################################################+
+     1 +######################################################+
+     2 +######################################################+
+     3 +######################################################+
+     4 +######################################################+
+     5 +###########.....N.......###........................###+
+     6 +###########.............###................N.......###+
+     7 +###########.............###........................###+
+     8 +#..#####..#.............###.....###############....###+
+     9 +####D@D####.............###.....###############....###+
+    10 +####...####.............###.....###############....###+
+    11 +####...####.....###.....###.....###############....###+
+    12 +####..S####,,,,,###,,,,,###,,,,,###############....###+
+    13 +###,,,,,###,,,,,###,,,,,###,,,,,###############....###+
+    14 +###,,,,,###,,,,,###,,,,,###,,,,,###############....###+
+    15 +###,,,,,###,,,,,###,,,,,###,,,,,,,,,,,.............###+
+    16 +###,,,,,###,,,,,###,,,,,###,,,,,,,,,,,.............###+
+    17 +###,,,,,###,,,,,###,,,,,###,,,,,,,,,,,.............###+
+    18 +###,,,,,###,,,,,###,,,,,###,,,,,,,,,,,.......#########+
+    19 +###,,,,,###,,,,,###,,,,,###,,,,,,,,,,........#########+
+    20 +###,,,,,###,,,,,###,,,,,###,,,,,,######......#########+
+    21 +###,,,,,###,,,,,###,,,,,###...,,,######.N....#########+
+    22 +###S,,,N###,,,,,###.....###......######......#########+
+    23 +###,,,,,###,,,,,###..............######......#########+
+    24 +###,,,,,###,,,,,#####............######......#########+
+    25 +###,,,,,###,,,,,#####............######............###+
+    26 +###,,,,,###,,,,,,,#####################....S.......###+
+    27 +###,,,,,...,,,,,,,#####################............###+
+    28 +###...............#####################............###+
+    29 +###......S........#####################,,,,....N...###+
+    30 +###...............#####################,,,,,###....###+
+    31 +###.....................###############,,,,,###....###+
+    32 +###.....................###############,,,,,###....###+
+    33 +###.....................###############,,,,,###....###+
+    34 +##################...N..###############,,,,,###....###+
+    35 +##################......###############,,,,,###....###+
+    36 +#######################################,,,,,###....###+
+    37 +#######################################,,,,,###....###+
+    38 +#######################################,,,,,###....###+
+    39 +###,,,,,,,,,,,,,,,#####################,,,,,###....###+
+    40 +###,,,,,,,,,,,,,,,#####################,,,,,###....###+
+    41 +###,,N,,,,,,,,,,,,#####################,,,,,###....###+
+    42 +###,,,,,,,,,,,,,,,#####################,,,,,###....###+
+    43 +###,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,######,,,,........###+
+    44 +############,,,,,,,,,,,,,,,,S..,,######,,,.........###+
+    45 +############,,,,,,,,,,,,,,,,...,,######,,,.....N...###+
+    46 +############..,,,#########,,...,,######,,,...#########+
+    47 +############..,,,#########,,...,,######,,,...#########+
+    48 +############..,,,#########,,...,,######,,,...#########+
+    49 +############..,,,#########,,...,,######,,,...#########+
+    50 +############..,,,#########,,...,,######,,,...#########+
+    51 +############..,,,#########,,...,,######,,,...#########+
+    52 +############..,,,#########,,...,,######,,,...#########+
+    53 +############..,,,#########,,...,,######,,,...#########+
+    54 +############..,,,#########,,...,,######,,,...#########+
+    55 +###,,,,,,,,,..,,,,,,,,,,,,,,###,,,,,,,,,,,...,,,,,,###+
+    56 +###,,,,,,,,,..,,,,,,,,,,,,,,###,,,,,,,,,,,...,,,,,,###+
+    57 +###,,,,,,,,,...,,,,,,,,,,,,.S##.,,,,,,,,,...,,,,,,,###+
+    58 +###,,,,,,,,,....,,,,,,,,,,...N...,,,,,,,....,N,,,,,###+
+    59 +###,,,,,,,,............................S....,,,,,,,###+
+    60 +###,,,,,,,,....................S...........,,,,,,N,###+
+    61 +###,,,,,,,,................................,,,,,,,,###+
+    62 +###########################.DDD..#####################+
+    63 +######################################################+
+    64 +######################################################+
+    65 +######################################################+
+    66 +######################################################+
+    67 +######################################################+
+    68 +######################################################+
+    69 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (29, 58) YOUNGSTER
+    (45, 58) BOY
+    (47, 45) BUG_CATCHER TRAINER sight 5
+    (47, 29) BUG_CATCHER TRAINER sight 4
+    (7, 22) BUG_CATCHER TRAINER sight 4
+    (5, 41) ITEM_BALL
+    (40, 21) ITEM_BALL
+    (21, 34) ITEM_BALL
+    (43, 6) BUG_CATCHER TRAINER sight 1
+    (16, 5) BUG_CATCHER TRAINER sight 1
+    (49, 60) ITEM_BALL
+  doors/warps: (29,62)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (28,62)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (5,9)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,9)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (30,62)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (4,9)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE
+  signs/hidden: (39,59) (43,26) (9,29) (6,12) (28,44) (31,60) (3,22) (28,57)
+  text: VIRIDIAN FOREST
+[ViridianForest (5,9) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:48:02Z took 1.30s
+$ text 30 | travel 8 15 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 400 | b
+> text 30
+  "VIRIDIAN FOREST"
+  -> free to move
+> travel 8 15
+  at (7,15), facing RIGHT toward (8,15) (press A to talk or read)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1101350
+> b
+  WILD battle; battle
+    you: SPEAROW lv12 hp 23/31 
+    foe: METAPOD lv5 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: DIGLETT lv19 0/34 FNT
+    party 2: SPEAROW lv12 23/31 
+    party 3: WARTORTLE lv29 51/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild METAPOD appeared! /
+[ViridianForest (7,18) facing DOWN; battle]
+
+### 2026-12-23T02:48:06Z took 2.66s
+$ ball POKE_BALL | frames 900 | state | shot
+> ball POKE_BALL
+  METAPOD♀
+  RIVER used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  What will SPEAROW do?
+  -> menu
+> frames 900
+  frame=1103526
+> state
+  frame 1103526  not in the overworld (menu, battle or script screen)
+  map ViridianForest (1.0)  x 7 y 18  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 0/34        SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 23/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 51/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> shot
+  .reclamation/emu/river/shots/river-1797994086241.png
+[ViridianForest (7,18) facing DOWN; battle]
+
+### 2026-12-23T02:48:08Z took 1.48s
+$ ball POKE_BALL | shot
+> ball POKE_BALL
+  METAPOD♀
+  RIVER used POKé BALL!
+  Oh, no! The POKéMON broke free!
+  Wild METAPOD used HARDEN!
+  Wild METAPOD’s DEFENSE rose!
+  -> menu
+> shot
+  .reclamation/emu/river/shots/river-1797994088824.png
+[ViridianForest (7,18) facing DOWN; battle]
+
+### 2026-12-23T02:48:10Z took 0.32s
+$ ball POKE_BALL | frames 900 | b | state | shot
+> ball POKE_BALL
+  no POKE_BALL in the ITEMS, KEY ITEMS or POKE BALLS pockets (`bag` lists them)
+  (that failed: the rest of this call is skipped)
+[ViridianForest (7,18) facing DOWN; battle]
+
+### 2026-12-23T02:48:13Z took 0.98s
+$ run | travel 5 9 | travel 7 1 | walk up 1 | look
+> run
+  Got away safely! /
+  -> battle over
+> travel 5 9
+  went through a door or stairs: now in Route2_ViridianForest_NorthEntrance (7,10)
+> travel 7 1
+  went through a door or stairs: now in Route2 (7,1)
+> walk up 1
+  went through a warp to Route2 (5,13)
+  (you stand on a door mat: `goto 5 13` goes through it, walking DOWN)
+> look
+  Route2 (5,13) facing UP; free to move
+        0         1         
+        01234567890123456789
+     4 +##,,,,,,,...#.......
+     5 +##,,,,,,,...#.......
+     6 +##,,,,,,,...########
+     7 +##,,,,,,,...########
+     8 +##,,,,,,,...########
+     9 +##..........########
+    10 +##..........########
+    11 +##..........#####D##
+    12 +##..........#.S.....
+    13 +####.@D.###N#.......
+    14 +###########.........
+    15 +##########..........
+    16 +##############......
+    17 +##############......
+    18 +##############......
+    19 +##############......
+    20 +##############......
+    21 +###################.
+    22 +#################D#.
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (11, 13) CUT_TREE
+    (18, 26) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+[Route2 (5,13) facing UP; free to move]
+
+### 2026-12-23T02:48:15Z took 0.72s
+$ travel 9 0 | walk up 1 | map
+> travel 9 0
+  at (9,0)
+> walk up 1
+  went through a warp to PewterCity (21,39)
+> map
+  PewterCity (21,39) facing UP; free to move
+        0         1         2         3         4        
+        0123456789012345678901234567890123456789012345678
+    -1 ++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +################################################+
+     1 +#######################....#####################+
+     2 +####........#################.........##########+
+     3 +####..S.....#################.........##########+
+     4 +####........#############D######......##########+
+     5 +####........###########.......N.......##########+
+     6 +#######.....#####D#####..#######........########+
+     7 +####vvv..vvvvvvv...Svvvvvvvvvvvvvvvvv...########+
+     8 +####....................................########+
+     9 +####............................#####...########+
+    10 +######..........................#####...######## 
+    11 +######..........................#D###...######## 
+    12 +######..................................######## 
+    13 +######...##.#######.##..................######## 
+    14 +######...#############..................######## 
+    15 +######N..##.#######.##..................######## 
+    16 +######...##S..#D#...##....####..........######## 
+    17 +######...............#....######.N......######## 
+    18 +######...............#....##D###........######## 
+    19 +######...............#.................S########+
+    20 +######################..........................+
+    21 +######..........................................+
+    22 +######.......#########..........................+
+    23 +######.......#########....##########............ 
+    24 +######.......#########....##########....######## 
+    25 +######.......####D####....#####S#####...######## 
+    26 +######....................#.........#...######## 
+    27 +######....................#......N..#...######## 
+    28 +######..#####........N....#.........#...######## 
+    29 +######..#####.............#.........#...######## 
+    30 +######..#D###.......S.....#vvvv.vvvv#...########+
+    31 +######..................................########+
+    32 +######..................................########+
+    33 +######..................................########+
+    34 +######..................................########+
+    35 +######..................................########+
+    36 +####################....########################+
+    37 +####################....########################+
+    38 +####################....########################+
+    39 +####################.@..########################+
+    40 +++++++++++++        ++++            +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 15) LASS
+    (33, 17) MAN
+    (21, 28) FAT_MAN
+    (33, 27) BUG_CATCHER
+    (30, 5) CUT_TREE
+  doors/warps: (17,6)->PEWTER_CITY_MUSEUM_1F; (25,4)->PEWTER_CITY_MUSEUM_1F; (15,16)->PEWTER_CITY_GYM; (28,18)->PEWTER_CITY_MART; (33,11)->PEWTER_CITY_HOUSE1; (17,25)->PEWTER_CITY_POKEMON_CENTER_1F; (9,30)->PEWTER_CITY_HOUSE2
+  signs/hidden: (19,7) (39,19) (11,16) (20,30) (31,25) (6,3)
+  connections: down->ROUTE2; right->ROUTE3
+[PewterCity (21,39) facing UP; free to move]
+

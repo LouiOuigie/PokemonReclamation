@@ -1,0 +1,909 @@
+### 2026-12-23T02:46:36Z took 0.58s
+$ look
+> look
+  PalletTown (6,8) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S.......N.......
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+    (13, 14) PROF_OAK
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: 
+[PalletTown (6,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:46:36Z took 0.60s
+$ state
+> state
+  frame 490  overworld
+  map PalletTown (3.0)  x 6 y 8  money 50000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    CHARIZARD    lv 74  hp 237/237     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, AERIAL_ACE  "BLAZE"
+    LAPRAS       lv 70  hp 298/298     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    JOLTEON      lv 68  hp 201/201     THUNDERBOLT, PIN_MISSILE, DOUBLE_KICK, QUICK_ATTACK
+    NIDOKING     lv 68  hp 223/223     MEGAHORN, ICE_BEAM, THUNDERBOLT, DOUBLE_KICK
+    DRAGONITE    lv 66  hp 230/230     OUTRAGE, FLY (HM02), ICE_BEAM, THUNDER_WAVE
+[PalletTown (6,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:46:40Z took 2.34s
+$ text 60 | look
+> text 60
+  "OAK: Ah, DEBUG! You’re back, are you? / How much have you filled in your POKéDEX? / May I see it? / Let’s see…"
+  "You’ve caught… 80!? Now, this is impressive! / There’s something I wanted to ask of you, DEBUG. / Come. Follow me."
+  "OAK: DEBUG! Champion twice over, and a POKéDEX this full… / There is nothing left in KANTO that can test you. / West of here lies JOHTO. New POKéMON, eight GYMS, and a friend of mine, PROF. ELM. / A ship to JOHTO leaves from VERMILION HARBOR. / Bring your very best team. I will meet you at the dock."
+  -> free to move
+> look
+  PalletTown_ProfessorOaksLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +##SS##SS#####+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +..N........N.+
+    11 +...N.........+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) SCIENTIST
+    (2, 10) WORKER_F
+    (11, 10) SCIENTIST
+    (6, 3) PROF_OAK
+  doors/warps: (6,12)->PALLET_TOWN
+  signs/hidden: (2,1) (3,1) (6,1) (7,1)
+[PalletTown_ProfessorOaksLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:46:46Z took 0.59s
+$ walk down 6 | press START | frames 30 | shot
+> walk down 6
+  at (6,10), moved 6 of 6
+> press START
+  frame=2375
+> frames 30
+  frame=2405
+> shot
+  .reclamation/emu/aspen/shots/aspen-1797994006189.png
+[PalletTown_ProfessorOaksLab (6,10) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:46:49Z took 0.63s
+$ press B | frames 20 | walk down 8 | look
+> press B
+  frame=2423
+> frames 20
+  frame=2443
+> walk down 8
+  went through a warp to PalletTown (16,13)
+> look
+  PalletTown (16,13) facing DOWN; script or conversation running (use text)
+               1         2    
+       23456789012345678901234
+     4 ...#####....#####...##+
+     5 ...#####....#####...##+
+     6 ...#####....#####...##+
+     7 ..S#D###...S#D###...##+
+     8 ....................##+
+     9 ....................##+
+    10 ...........#######..##+
+    11 ...####S...#######..##+
+    12 ...........#######..##+
+    13 ...........###@###..##+
+    14 ...S................##+
+    15 ...N................##+
+    16 ...........###S##...##+
+    17 .....~~~~..N........##+
+    18 .....~~~~...........##+
+    19 .....~~~~...........##+
+    20      ++++             +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: EXIT
+[PalletTown (16,13) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:46:51Z took 0.66s
+$ text 60 | press START | frames 30 | press DOWN | press A | frames 90 | shot
+> text 60
+  "EXIT"
+  -> free to move
+> press START
+  frame=2688
+> frames 30
+  frame=2718
+> press DOWN
+  frame=2734
+> press A
+  frame=2750
+> frames 90
+  frame=2840
+> shot
+  .reclamation/emu/aspen/shots/aspen-1797994011585.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:46:55Z took 0.54s
+$ press UP | frames 10 | press UP | frames 10 | press A | frames 40 | shot
+> press UP
+  frame=2858
+> frames 10
+  frame=2868
+> press UP
+  frame=2884
+> frames 10
+  frame=2894
+> press A
+  frame=2910
+> frames 40
+  frame=2950
+> shot
+  .reclamation/emu/aspen/shots/aspen-1797994015384.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:46:58Z took 0.55s
+$ press DOWN | frames 10 | press A | frames 120 | shot
+> press DOWN
+  frame=2968
+> frames 10
+  frame=2978
+> press A
+  frame=2994
+> frames 120
+  frame=3114
+> shot
+  .reclamation/emu/aspen/shots/aspen-1797994018242.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:47:03Z took 0.63s
+$ press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press UP | frames 12 | press UP | frames 12 | shot
+> press RIGHT
+  frame=3132
+> frames 12
+  frame=3144
+> press RIGHT
+  frame=3160
+> frames 12
+  frame=3172
+> press RIGHT
+  frame=3188
+> frames 12
+  frame=3200
+> press RIGHT
+  frame=3216
+> frames 12
+  frame=3228
+> press RIGHT
+  frame=3244
+> frames 12
+  frame=3256
+> press RIGHT
+  frame=3272
+> frames 12
+  frame=3284
+> press RIGHT
+  frame=3300
+> frames 12
+  frame=3312
+> press RIGHT
+  frame=3328
+> frames 12
+  frame=3340
+> press RIGHT
+  frame=3356
+> frames 12
+  frame=3368
+> press RIGHT
+  frame=3384
+> frames 12
+  frame=3396
+> press UP
+  frame=3412
+> frames 12
+  frame=3424
+> press UP
+  frame=3440
+> frames 12
+  frame=3452
+> shot
+  .reclamation/emu/aspen/shots/aspen-1797994023084.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:47:06Z took 0.74s
+$ press A | frames 300 | text 60 | look
+> press A
+  frame=3470
+> frames 300
+  frame=3770
+> text 60
+  "Do what with this PKMN?"
+  -> free to move
+> look
+  VermilionCity (15,7) facing DOWN; free to move
+                1         2         
+       12345678901234567890123456789
+    -1 ++++++++++++++++++++ +++     
+     0 ~~~~~~~~~~~~~~~~~~~~#...#####
+     1 ~~~~~~~~~~~~~~~~~~~~#...#####
+     2 ~~~~~####~~~~~~~~~~~#...#####
+     3 ~~~######~~~#####~~~#...#####
+     4 ~~~##~~##############...#####
+     5 ~~##~~~##############...#####
+     6 ~~##~~~#D#####D######...#####
+     7 ~##~~~~.......@..............
+     8 ~##~~~~......................
+     9 ##~~~~~.........N............
+    10 ##~~~~~~~~~~~................
+    11 ##~~~~~~~~~~~S.......N.......
+    12 ##~~~~~~~~~~~~~~~~~..........
+    13 ##~~~~~~~~~~~~~~~~~..........
+    14 ##~~~~~~~~.....~~~~..........
+    15 ~##~~~~...#####..####.....###
+    16 ~##~~~~...#####..####.....###
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 30) PROF_OAK
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (15,7) facing DOWN; free to move]
+
+### 2026-12-23T02:47:10Z took 2.18s
+$ goto 25 29 | walk down 1 | look
+> goto 25 29
+  at (25,29)
+> walk down 1
+  at (25,29), moved 0 of 1 (blocked or turned)
+> look
+  VermilionCity (25,29) facing DOWN; free to move
+                2         3         
+       12345678901234567890123456789
+    20 .............................
+    21 ....................~~~.....~
+    22 #######.........####~~~.....~
+    23 #######..~~~~...####~~~.....~
+    24 ########N~~~~...#D##~~~.....~
+    25 ..#D#....~~~~.......~~~~...~~
+    26 .........~~~~~~~~~~~~~~~...~~
+    27 .........~~~~~~~~~~~~~~~...~~
+    28 .........~~................~~
+    29 ~~~~~~~~~~~...@............~~
+    30 ~~~~~~~~~~~...N......N.....~~
+    31 ~~~~~~~~~~~...~~~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~...~~~~~~~~~~~~~~~
+    33 ~~~~~~~~~##..N####~~~~~~~~~~~
+    34 ~~~~~######DDD########~~~~##~
+    35 ~~~######~~###~~~~####~~~~##~
+    36 ~~~##~~~~~~###~~~~~~~~##~~~~~
+    37 ###~~~~~~~~.#.~~~~~~~~#######
+    38 ###~~~~~~~~.#.~~~~~~~~~~#####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (32, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 30) PROF_OAK
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (25,29) facing DOWN; free to move]
+
+### 2026-12-23T02:47:12Z took 1.06s
+$ press A | text 60 | look
+> press A
+  frame=5041
+> text 60
+  "OAK: Ah, DEBUG! The ship to JOHTO sails within the hour. / Before you board, I want to see the team you are taking with you. / Once we battle, there is no going back for other POKéMON. / Are you ready?"
+  "OAK: It has been a long time since I battled in earnest. / Show me what a CHAMPION can do!"
+  -> a menu or scene opened (look at a shot)
+> look
+  VermilionCity (25,29) facing DOWN; a menu or scene, not the overworld (look at a shot)
+                2         3         
+       12345678901234567890123456789
+    20 .............................
+    21 ....................~~~.....~
+    22 #######.........####~~~.....~
+    23 #######..~~~~...####~~~.....~
+    24 ########N~~~~...#D##~~~.....~
+    25 ..#D#....~~~~.......~~~~...~~
+    26 .........~~~~~~~~~~~~~~~...~~
+    27 .........~~~~~~~~~~~~~~~...~~
+    28 .........~~................~~
+    29 ~~~~~~~~~~~...@............~~
+    30 ~~~~~~~~~~~...N......N.....~~
+    31 ~~~~~~~~~~~...~~~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~...~~~~~~~~~~~~~~~
+    33 ~~~~~~~~~##..N####~~~~~~~~~~~
+    34 ~~~~~######DDD########~~~~##~
+    35 ~~~######~~###~~~~####~~~~##~
+    36 ~~~##~~~~~~###~~~~~~~~##~~~~~
+    37 ###~~~~~~~~.#.~~~~~~~~#######
+    38 ###~~~~~~~~.#.~~~~~~~~~~#####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (32, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 30) PROF_OAK
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+  text: OAK: It has been a long time since I battled in earnest. / Show me what a CHAMPION can do!
+[VermilionCity (25,29) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:47:15Z took 1.25s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 6463
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv74 hp 237/237 
+    foe: TAUROS lv70 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 15 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: CHARIZARD lv74 237/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: What will BLAZE do?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:18Z took 1.02s
+$ fight 1
+> fight 1
+  BLAZE used FLAMETHROWER!
+  Foe TAUROS used RETURN!
+  -> menu; you CHARIZARD 213/237 , foe: TAUROS lv70 HP bar 15/48 
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:20Z took 1.12s
+$ fight 1 | b
+> fight 1
+  BLAZE used FLAMETHROWER!
+  Foe TAUROS fainted! /
+  BLAZE gained 3165 EXP. Points! /
+  PKMN PROF. OAK is about to use GYARADOS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv74 hp 213/237 
+    foe: TAUROS lv70 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 13 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: CHARIZARD lv74 213/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: PKMN PROF. OAK is about to use GYARADOS. / Will DEBUG change POKéMON?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:23Z took 1.77s
+$ switch JOLTEON | b
+> switch JOLTEON
+  TAUROS♂
+  BLAZE, good! Come back!
+  Go! JOLTEON!
+  JOLTEON♂
+  PKMN PROF. OAK sent out GYARADOS!
+  GYARADOS♂
+  Foe GYARADOS’s INTIMIDATE cuts JOLTEON’s ATTACK!
+  -> menu; out now: JOLTEON 201/201
+> b
+  TRAINER battle; battle
+    you: JOLTEON lv68 hp 201/201 
+    foe: GYARADOS lv73 HP bar 48/48 
+      move 1: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: PIN_MISSILE BUG pp 20 power 14 accuracy 85  Sharp pins are shot at the foe and hit two to five times at once.
+      move 3: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: CHARIZARD lv74 213/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: What will JOLTEON do?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:25Z took 1.17s
+$ fight 1 | b
+> fight 1
+  JOLTEON used THUNDERBOLT!
+  It’s super effective!
+  Foe GYARADOS fainted! /
+  JOLTEON gained 3346 EXP. Points! /
+  PKMN PROF. OAK is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: JOLTEON lv68 hp 201/201 
+    foe: GYARADOS lv73 HP bar 0/48 
+      move 1: THUNDERBOLT ELECTR pp 14 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 2: PIN_MISSILE BUG pp 20 power 14 accuracy 85  Sharp pins are shot at the foe and hit two to five times at once.
+      move 3: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: CHARIZARD lv74 213/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: PKMN PROF. OAK is about to use VENUSAUR. / Will DEBUG change POKéMON?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:28Z took 2.34s
+$ switch CHARIZARD | fight 1 | b
+> switch CHARIZARD
+  GYARADOS♂
+  JOLTEON, good! Come back!
+  Go! BLAZE!
+  BLAZE♂
+  PKMN PROF. OAK sent out VENUSAUR!
+  VENUSAUR♂
+  -> menu; out now: CHARIZARD 213/237
+> fight 1
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe VENUSAUR used SLEEP POWDER!
+  BLAZE fell asleep!
+  Foe VENUSAUR’s SITRUS BERRY restored health!
+  -> menu; you CHARIZARD 213/237 SLP, foe: VENUSAUR lv75 HP bar 13/48 
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv74 hp 213/237 SLP
+    foe: VENUSAUR lv75 HP bar 13/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: CHARIZARD lv74 213/237 SLP
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: What will BLAZE do?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:31Z took 1.78s
+$ auto 1 | b
+> auto 1
+  BLAZE is fast asleep.
+  Foe VENUSAUR used SLUDGE BOMB!
+  -> menu; you CHARIZARD 139/237 SLP, foe: VENUSAUR lv75 HP bar 13/48 
+  BLAZE woke up!
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  BLAZE gained 3342 EXP. Points! /
+  PKMN PROF. OAK is about to use DRAGONITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv74 hp 139/237 
+    foe: VENUSAUR lv75 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 11 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: CHARIZARD lv74 139/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: PKMN PROF. OAK is about to use DRAGONITE. / Will DEBUG change POKéMON?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:35Z took 2.31s
+$ switch LAPRAS | fight 2 | b
+> switch LAPRAS
+  VENUSAUR♂
+  BLAZE, good! Come back!
+  Go! LAPRAS!
+  LAPRAS♂
+  PKMN PROF. OAK sent out DRAGONITE!
+  DRAGONITE♂
+  -> menu; out now: LAPRAS 298/298
+> fight 2
+  Foe DRAGONITE used DRAGON DANCE!
+  Foe DRAGONITE’s ATTACK rose!
+  Foe DRAGONITE’s SPEED rose!
+  LAPRAS used ICE BEAM!
+  It’s super effective!
+  Foe DRAGONITE fainted! /
+  LAPRAS gained 3456 EXP. Points! /
+  PKMN PROF. OAK is about to use EXEGGUTOR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: LAPRAS lv70 hp 298/298 
+    foe: DRAGONITE lv74 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: ICE_BEAM ICE pp 9 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: THUNDERBOLT ELECTR pp 15 power 95 accuracy 100  A strong electrical attack that may also leave the foe paralyzed.
+      move 4: CONFUSE_RAY GHOST pp 10 power - accuracy 100  The foe is exposed to a sinister ray that triggers confusion.
+    party 1: CHARIZARD lv74 139/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: PKMN PROF. OAK is about to use EXEGGUTOR. / Will DEBUG change POKéMON?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:38Z took 1.96s
+$ switch CHARIZARD | auto 1 | b
+> switch CHARIZARD
+  DRAGONITE♂
+  LAPRAS, good! Come back!
+  Go! BLAZE!
+  BLAZE♂
+  PKMN PROF. OAK sent out EXEGGUTOR!
+  EXEGGUTOR♂
+  What will BLAZE do?
+  -> menu; out now: CHARIZARD 139/237
+> auto 1
+  BLAZE used FLAMETHROWER!
+  It’s super effective!
+  Foe EXEGGUTOR fainted! /
+  BLAZE gained 3225 EXP. Points! /
+  PKMN PROF. OAK is about to use ARCANINE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: CHARIZARD lv74 hp 139/237 
+    foe: EXEGGUTOR lv71 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: DRAGON_CLAW DRAGON pp 15 power 80 accuracy 100  Sharp, huge claws hook and slash the foe quickly and with great power.
+      move 3: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+      move 4: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+    party 1: CHARIZARD lv74 139/237 
+    party 2: LAPRAS lv70 298/298 
+    party 3: SNORLAX lv69 335/335 
+    party 4: JOLTEON lv68 201/201 
+    party 5: NIDOKING lv68 223/223 
+    party 6: DRAGONITE lv66 230/230 
+    last text: PKMN PROF. OAK is about to use ARCANINE. / Will DEBUG change POKéMON?
+[VermilionCity (25,29) facing DOWN; battle]
+
+### 2026-12-23T02:47:43Z took 3.38s
+$ switch LAPRAS | auto 1 | b
+> switch LAPRAS
+  EXEGGUTOR♂
+  BLAZE, good! Come back!
+  Go! LAPRAS!
+  LAPRAS♂
+  PKMN PROF. OAK sent out ARCANINE!
+  ARCANINE♂
+  Foe ARCANINE’s INTIMIDATE cuts LAPRAS’s ATTACK!
+  -> menu; out now: LAPRAS 298/298
+> auto 1
+  Foe ARCANINE used FLAMETHROWER!
+  LAPRAS used SURF!
+  A critical hit!
+  It’s super effective!
+  Foe ARCANINE fainted! /
+  LAPRAS gained 3285 EXP. Points! /
+  Player defeated PKMN PROF. OAK! /
+  Splendid! Simply splendid!
+  DEBUG got ¥7500 for winning! /
+  -> battle over; a script is running (use text): OAK: You have grown far beyond anything I could teach you. / Let me see to your POKéMON… / There. Fighting fit, all of them. / Give my regards to PROF
+> b
+  not in a battle
+[VermilionCity (25,29) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:47:46Z took 2.50s
+$ text 60 | look
+> text 60
+  "OAK: You have grown far beyond anything I could teach you. / Let me see to your POKéMON… / There. Fighting fit, all of them. / Give my regards to PROF. ELM. Now, off you go!"
+  "The ship left VERMILION HARBOR and sailed west through the night. / DEBUG was resting in the cabin when the engines went quiet…"
+  "So this is the CHAMPION of KANTO. / I am MAX, an EXECUTIVE of TEAM ROCKET. / This ship is ours now. And so, I think, is everything you carry. / Don’t reach for those POKé BALLS. There are far more of us aboard than there are of you. / We already have your Trainer ID. Your PC BOXES are locked. Every POKéMON you ever caught is ours. / Take it. All of it."
+  "The GRUNTS took DEBUG’s POKéMON, items and money!"
+  "MAX: A CHAMPION with no POKéMON is just a kid on a boat. / Put this one over the side. We are close enough to shore."
+  "………… …………………… / DEBUG came to on a cot in an unfamiliar laboratory."
+  "ELM: Oh! You’re awake! Easy, now. / A fisherman found you washed up on the shore east of town. / I am PROF. ELM. This is NEW BARK TOWN, in the JOHTO region. / PROF. OAK called ahead to say his CHAMPION was on the way. / …TEAM ROCKET took the ship? And every one of your POKéMON? / I thought they had recently disbanded… / Rest a moment. Then come and talk to me. A TRAINER should not be without a POKéMON."
+  -> still talking after 60 presses; `text` again
+> look
+  NewBarkTown_ElmsLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.NNN..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (8, 4) ITEM_BALL
+    (9, 4) ITEM_BALL
+    (10, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:47:48Z took 0.71s
+$ press A | text 60 | state
+> press A
+  frame=22307
+> text 60
+  "ELM: Those three POKéMON on the table were raised here in the lab. / I meant them for new TRAINERS, but you need one more than anyone. / Go on. Choose one."
+  -> free to move
+> state
+  frame 22547  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 6 y 4  money 3000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (0):
+[NewBarkTown_ElmsLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:47:50Z took 0.71s
+$ goto 8 5 | press UP | press A | text 60
+> goto 8 5
+  at (8,5)
+> press UP
+  frame=22620
+> press A
+  frame=22636
+> text 60
+  "ELM: You’ll take CYNDAQUIL, the FIRE POKéMON?"
+  "DEBUG received the CYNDAQUIL from PROF. ELM!"
+  "Do you want to give a nickname to this CYNDAQUIL?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[NewBarkTown_ElmsLab (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:56Z took 0.62s
+$ press B | text 60 | state | shot
+> press B
+  frame=22972
+> text 60
+  "Do you want to give a nickname to this CYNDAQUIL?"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 23112  not in the overworld (menu, battle or script screen)
+  map NewBarkTown_ElmsLab (43.1)  x 8 y 5  money 3000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (1):
+    CYNDAQUIL    lv  5  hp 20/20       TACKLE, LEER
+> shot
+  .reclamation/emu/aspen/shots/aspen-1797994076302.png
+[NewBarkTown_ElmsLab (8,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:48:01Z took 2.00s
+$ press START | frames 20 | press A | frames 120 | text 60 | look
+> press START
+  frame=23130
+> frames 20
+  frame=23150
+> press A
+  frame=23166
+> frames 120
+  frame=23286
+> text 60
+  "ELM: A CHAMPION starting over at Level 5. I am sorry it came to this. / Take these as well. It is not much, but it is what the lab can spare."
+  "Obtained the POKé BALLS!"
+  "DEBUG put the POKé BALLS in the POKé BALLS POCKET."
+  "Obtained the POTION!"
+  "DEBUG put the POTION in the ITEMS POCKET."
+  "GOLD: PROF. ELM! I’m here! Today’s the day, right? My first POKéMON! / …Whoa. You’re the one they found on the beach! / ELM says you’re the CHAMPION of KANTO. For real? / And you’re starting over with one of these? Then so am I!"
+  "GOLD: I’ll take this one!"
+  "GOLD received the TOTODILE from PROF. ELM!"
+  "GOLD: Hey, DEBUG! We both just got our POKéMON. / When am I ever going to get to battle a CHAMPION on even terms again? Let’s go!"
+  -> a menu or scene opened (look at a shot)
+> look
+  NewBarkTown_ElmsLab (8,5) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +.............+
+     3 +#.....N......+
+     4 +###.....##N..+
+     5 +.##.....@N...+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....D.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (10, 4) ITEM_BALL
+    (9, 5) GOLD
+  doors/warps: (6,12)->NEW_BARK_TOWN
+  text: GOLD: Hey, DEBUG! We both just got our POKéMON. / When am I ever going to get to battle a CHAMPION on even terms again? Let’s go!
+[NewBarkTown_ElmsLab (8,5) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:48:03Z took 0.95s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 25512
+> b
+  TRAINER battle; battle
+    you: CYNDAQUIL lv5 hp 20/20 
+    foe: TOTODILE lv5 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: LEER NORMAL pp 30 power - accuracy 100  The foe is given an intimidating look that lowers its DEFENSE stat.
+    party 1: CYNDAQUIL lv5 20/20 
+    last text: What will CYNDAQUIL do?
+[NewBarkTown_ElmsLab (8,5) facing LEFT; battle]
+
+### 2026-12-23T02:48:09Z took 4.09s
+$ auto 1 | text 60 | b | state
+> auto 1
+  CYNDAQUIL used TACKLE!
+  A critical hit!
+  Foe TOTODILE used SCRATCH!
+  -> menu; you CYNDAQUIL 15/20 , foe: TOTODILE lv5 HP bar 33/48 
+  CYNDAQUIL used TACKLE!
+  A critical hit!
+  Foe TOTODILE used LEER!
+  CYNDAQUIL’s DEFENSE fell!
+  -> menu; you CYNDAQUIL 15/20 , foe: TOTODILE lv5 HP bar 14/48 
+  CYNDAQUIL used TACKLE!
+  Foe TOTODILE used LEER!
+  CYNDAQUIL’s DEFENSE fell!
+  -> menu; you CYNDAQUIL 15/20 , foe: TOTODILE lv5 HP bar 7/48 
+  CYNDAQUIL used TACKLE!
+  Foe TOTODILE fainted! /
+  CYNDAQUIL gained 70 EXP. Points! /
+  CYNDAQUIL♂
+  CYNDAQUIL grew to LV. 6! /
+  CYNDAQUIL learned SMOKESCREEN! /
+  Player defeated PKMN TRAINER GOLD! /
+  Aw, man! So that’s a CHAMPION…
+  DEBUG got ¥300 for winning! /
+  -> battle over; a script is running (use text): GOLD: That was the best! My heart is still pounding! / I’m going to get stronger, and next time it’ll be even better. / I’ve got to show Mom, and then
+> text 60
+  "GOLD: That was the best! My heart is still pounding! / I’m going to get stronger, and next time it’ll be even better. / I’ve got to show Mom, and then I’m off! See you out there, DEBUG!"
+  "ELM: Ha ha! That boy has been counting the days. / DEBUG, may I ask a favor while you find your feet? / An acquaintance of mine, a man called MR. POKéMON, says he has made a discovery. He always does. / I can’t leave the lab, and you could use the practice. / His house is on ROUTE 30, north of CHERRYGROVE CITY. Head west on ROUTE 29 to get there. / And if you hear anything of TEAM ROCKET on the road, tell me. / If your POKéMON are hurt, come back here and I will see to them."
+  -> free to move
+> b
+  not in a battle
+> state
+  frame 29356  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 8 y 5  money 3300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (1):
+    CYNDAQUIL    lv  6  hp 17/22       TACKLE, LEER, SMOKESCREEN
+[NewBarkTown_ElmsLab (8,5) facing LEFT; free to move]
+
+### 2026-12-23T02:48:13Z took 0.63s
+$ goto 6 11 | walk down 1 | text 30 | look
+> goto 6 11
+  at (6,11)
+> walk down 1
+  at (6,12), moved 1 of 1
+> text 30
+  -> free to move
+> look
+  NewBarkTown_ElmsLab (6,12) facing DOWN; free to move
+        0         1   
+        01234567890123
+     3 +#.....N......+
+     4 +###.....##N..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +.............+
+    11 +.............+
+    12 +#.....@.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 3) PROF_ELM
+    (10, 4) ITEM_BALL
+  doors/warps: (6,12)->NEW_BARK_TOWN
+[NewBarkTown_ElmsLab (6,12) facing DOWN; free to move]
+
+### 2026-12-23T02:48:14Z took 0.58s
+$ walk down 1 | frames 60 | look
+> walk down 1
+  went through a warp to NewBarkTown (6,7)
+> frames 60
+  frame=29722
+> look
+  NewBarkTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1  +++++++++++++++++++++
+     0  #####################
+     1  #####################
+     2  ##..................#
+     3  ##..................#
+     4  ##.#######...#####..#
+     5  ##.#######...#####..#
+     6  ##N#######...#####..#
+     7  ##.###D###..S#D###..#
+     8 +......@.............~
+     9 +........N........N..~
+    10  ##..S.....S.........~
+    11  ##..................~
+    12  ##...#####...#####..~
+    13  ##...#####...#####..~
+    14  ##...#####...#####..~
+    15  ##..S#D###..S#D###..~
+    16  ##...................
+    17  ##...................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) WOMAN_1
+    (17, 9) FISHER
+    (2, 6) SILVER
+  doors/warps: (6,7)->NEW_BARK_TOWN_ELMS_LAB; (14,7)->NEW_BARK_TOWN_GOLDS_HOUSE_1F; (6,15)->NEW_BARK_TOWN_NEIGHBORS_HOUSE; (14,15)->NEW_BARK_TOWN_ELMS_HOUSE
+  signs/hidden: (10,10) (4,10) (12,7) (12,15) (4,15)
+  connections: left->ROUTE29; right->ROUTE27
+[NewBarkTown (6,8) facing DOWN; free to move]
+

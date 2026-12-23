@@ -1,1042 +1,315 @@
-### 2026-12-22T23:40:17Z took .271495936s
-$ tools/reclamation.py py tools/play.py tide look
+### 2026-12-23T02:47:24Z took 0.37s
+$ look
 > look
-  IndigoPlateau_PokemonCenter_1F (4,4) facing UP; script or conversation running (use text)
-        0         1        
-        0123456789012345678
-    -1 ++++++++++++++++++++
-     0 +###################
-     1 +####D##############
-     2 +..#...#..##########
-     3 +...N.N...##########
-     4 +....@...###########
-     5 +##.......##########
-     6 +.#......###########
-     7 +N#.......##########
-     8 +##......###########
-     9 +..........#######P#
-    10 +.##.......###N.##..
-    11 +.##.......#######..
-    12 +...................
-    13 +..................#
+  BlackthornCity (21,30) facing UP; free to move
+          1         2         3     
+       78901234567890123456789012345
+    21 vv.vv#D##vvv.##vvvv#######.vv
+    22 ...................######....
+    23 vvvvvv.vvvvvvvvvvvv###D##....
+    24 ...........................S.
+    25 ..N..........................
+    26 ............#####..##......##
+    27 .......####.#####..##......##
+    28 #......####.#####......######
+    29 #####..##D#.##D##......######
+    30 .####.........@......########
+    31 S#D##............N...########
+    32 ...........##################
+    33 ...........##################
+    34 #......######################
+    35 #......######################
+    36  ++++++      ++++++++++++++++
   legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
   people/objects:
-    (0, 7) CLERK
-    (13, 10) NURSE
-    (7, 14) GYM_GUY
-    (5, 3) COOLTRAINER_F
-    (3, 3) GOLD
-  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
-  text: 
-[IndigoPlateau_PokemonCenter_1F (4,4) facing UP; script or conversation running (use text)]
+    (18, 13) BOY
+    (20, 3) OLD_MAN_1
+    (24, 31) BLACK_BELT
+    (9, 25) COOLTRAINER_F
+    (13, 15) YOUNGSTER
+    (35, 19) COOLTRAINER_F
+    (22, 20) YOUNGSTER
+  doors/warps: (19,12)->BLACKTHORN_GYM_1F; (13,21)->BLACKTHORN_CITY_DRAGON_SPEECH_HOUSE; (29,23)->BLACKTHORN_CITY_EMYS_HOUSE; (16,29)->BLACKTHORN_CITY_MART; (21,29)->BLACKTHORN_CITY_POKEMON_CENTER_1F; (9,31)->BLACKTHORN_CITY_MOVE_DELETERS_HOUSE; (36,9)->ICE_PATH_1F; (20,2)->DRAGONS_DEN_1F
+  signs/hidden: (34,24) (17,13) (7,31) (21,3) (5,25)
+  connections: down->ROUTE45
+[BlackthornCity (21,30) facing UP; free to move]
 
-### 2026-12-22T23:40:20Z took .327699055s
-$ tools/reclamation.py py tools/play.py tide text\ 40 bag b
-> text 40
-  -> free to move
+### 2026-12-23T02:47:24Z took 0.39s
+$ state
+> state
+  frame 510  overworld
+  map BlackthornCity (43.98)  x 21 y 30  money 20000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7]
+  party (5):
+    TYPHLOSION   lv 53  hp 162/162     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT (HM01)
+    PIDGEOT      lv 51  hp 161/161     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY (HM02)
+    AMPHAROS     lv 51  hp 168/168     THUNDER_WAVE, COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN
+    POLIWRATH    lv 50  hp 165/165     WATER_GUN, WHIRLPOOL (HM09), SURF (HM03), STRENGTH (HM04)
+    PILOSWINE    lv 50  hp 175/175     ENDURE, TAKE_DOWN, FURY_ATTACK, ROCK_SMASH (HM06)
+[BlackthornCity (21,30) facing UP; free to move]
+
+### 2026-12-23T02:47:29Z took 1.06s
+$ bag | goto 19 12 | walk up 1 | look
 > bag
-  ITEMS: POTION x5, SUPER_POTION x15, EXP_SHARE x1, AWAKENING x3, HYPER_POTION x10, FULL_HEAL x3, FULL_RESTORE x13, REVIVE x8
+  ITEMS: POTION x5, SUPER_POTION x15, EXP_SHARE x1, AWAKENING x3, HYPER_POTION x10, FULL_HEAL x3, FULL_RESTORE x3, REVIVE x3
   KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
   POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
-  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1
   BERRIES: ORAN_BERRY x1
-> b
-  not in a battle
-[IndigoPlateau_PokemonCenter_1F (4,4) facing UP; free to move]
-
-### 2026-12-22T23:40:23Z took .289482221s
-$ tools/reclamation.py py tools/play.py tide state
-> state
-  frame 570  overworld
-  map IndigoPlateau_PokemonCenter_1F (13.0)  x 4 y 4  money 20000
-  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
-  party (5):
-    TYPHLOSION   lv 59  hp 179/179     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT
-    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
-    AMPHAROS     lv 57  hp 187/187     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
-    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
-    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
-[IndigoPlateau_PokemonCenter_1F (4,4) facing UP; free to move]
-
-### 2026-12-22T23:40:24Z took .470987924s
-$ tools/reclamation.py py tools/play.py tide goto\ 4\ 1 text\ 40 look
-> goto 4 1
-  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
-> text 40
-  -> free to move
+> goto 19 12
+  went through the door: now in BlackthornGym_1F (4,17)
+> walk up 1
+  at (4,16), moved 1 of 1
 > look
-  JohtoLeague_WillsRoom (6,10) facing UP; free to move
-        0         1   
-        01234567890123
-     1 +#############+
-     2 +#############+
-     3 +#.#.......#.#+
-     4 +#...........#+
-     5 +#.#...N...#.#+
-     6 +#.#.......#.#+
-     7 +#...........#+
-     8 +#.#.......#.#+
-     9 +#.#.......#.#+
-    10 +#####.@.#####+
-    11 +#####...#####+
-    12 +#####...#####+
-    13 +#...........#+
-    14 +#############+
-    15 +#############+
-    16 +++++++++++++++
+  BlackthornGym_1F (4,16) facing UP; free to move
+        0         1
+        01234567890
+     7 +.D..##..#.+
+     8 +....#...#.+
+     9 +..###..D##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+    13 +..##......+
+    14 +.N.#..#...+
+    15 +...S..SN..+
+    16 +....@.....+
+    17 +....DD....+
+    18 ++++++++++++
   legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
   people/objects:
-    (6, 5) COOLTRAINER_M
-  doors/warps: 
-[JohtoLeague_WillsRoom (6,10) facing UP; free to move]
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+[BlackthornGym_1F (4,16) facing UP; free to move]
 
-### 2026-12-22T23:40:27Z took .330128014s
-$ tools/reclamation.py py tools/play.py tide walk\ up\ 3 text\ 60 b
-> walk up 3
-  at (6,7), moved 3 of 3
-> text 60
-  -> free to move
-> b
-  not in a battle
-[JohtoLeague_WillsRoom (6,7) facing UP; free to move]
-
-### 2026-12-22T23:40:29Z took .324795552s
-$ tools/reclamation.py py tools/play.py tide walk\ up\ 1 text\ 60 b
+### 2026-12-23T02:47:31Z took 1.20s
+$ goto 7 16 | walk up 1 | press A | text 60
+> goto 7 16
+  at (7,16)
 > walk up 1
-  at (6,6), moved 1 of 1
-> text 60
-  -> free to move
-> b
-  not in a battle
-[JohtoLeague_WillsRoom (6,6) facing UP; free to move]
-
-### 2026-12-22T23:40:33Z took .831183503s
-$ tools/reclamation.py py tools/play.py tide press\ A text\ 60 b
+  at (7,16), moved 0 of 1 (blocked or turned)
 > press A
-  frame=944
+  frame=1167
 > text 60
-  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
+  "Yo! CHAMP in making! / It’s been a long journey, but we are almost done! Count on me! / CLAIR uses the mythical and sacred dragon-type POKéMON. / You can’t damage them very easily. / But you know, they’re supposed to be weak against ice-type moves."
   -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
-> b
-  not in a battle
-[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
+[BlackthornGym_1F (7,16) facing UP; script or conversation running (use text)]
 
-### 2026-12-22T23:40:35Z took .421504508s
-$ tools/reclamation.py py tools/play.py tide press\ A text\ 60 b
-> press A
-  frame=1760
-> text 60
-  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
-  -> a menu or scene opened (look at a shot)
-> b
-  not in a battle
-[JohtoLeague_WillsRoom (6,6) facing UP; a menu or scene, not the overworld (look at a shot)]
-
-### 2026-12-22T23:40:42Z took 3.034958751s
-$ tools/reclamation.py py tools/play.py tide mash\ A\ 120 b
-> mash A 120
-  frame 4820
-> b
-  TRAINER battle; battle
-    you: TYPHLOSION lv59 hp 110/179 
-    foe: XATU lv54 HP bar 33/48 
-      move 1: EMBER FIRE pp 24 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
-      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
-      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
-      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
-    party 1: TYPHLOSION lv59 110/179 
-    party 2: PIDGEOT lv57 179/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: TYPHLOSION is confused!
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:40:47Z took 2.191028015s
-$ tools/reclamation.py py tools/play.py tide switch\ 3 b
-> switch 3
-  XATU♂
-  TYPHLOSION, good! Come back!
-  Your foe’s weak! Get ’em, AMPHAROS!
-  AMPHAROS♀
-  ELITE FOUR WILL used FULL RESTORE!
-  Foe XATU’s FULL RESTORE restored health!
-  -> menu; out now: AMPHAROS 187/187
-> b
-  TRAINER battle; battle
-    you: AMPHAROS lv57 hp 187/187 
-    foe: XATU lv54 HP bar 48/48 
-      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
-      move 2: THUNDER_PUNCH ELECTR pp 15 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
-      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
-      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 179/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will AMPHAROS do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:40:54Z took 4.414573470s
-$ tools/reclamation.py py tools/play.py tide auto\ 2 b
-> auto 2
-  Foe XATU used CALM MIND!
-  Foe XATU’s SP. ATK rose!
-  Foe XATU’s SP. DEF rose!
-  AMPHAROS used THUNDERPUNCH!
-  It’s super effective!
-  What will AMPHAROS do?
-  -> menu; you AMPHAROS 187/187 , foe: XATU lv54 HP bar 12/48 
-  Foe XATU used CONFUSE RAY!
-  AMPHAROS became confused!
-  AMPHAROS is confused!
-  It hurt itself in its confusion!
-  What will AMPHAROS do?
-  -> menu; you AMPHAROS 166/187 , foe: XATU lv54 HP bar 12/48 
-  Foe XATU used PSYCHIC!
-  AMPHAROS is confused!
-  It hurt itself in its confusion!
-  What will AMPHAROS do?
-  -> menu; you AMPHAROS 64/187 , foe: XATU lv54 HP bar 12/48 
-  Foe XATU used PSYCHIC!
-  AMPHAROS fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-> b
-  TRAINER battle; battle (another screen: party, bag, summary)
-    you: AMPHAROS lv57 hp 0/187 
-    foe: XATU lv54 HP bar 12/48 
-      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
-      move 2: THUNDER_PUNCH ELECTR pp 14 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
-      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
-      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
-    party 1: AMPHAROS lv57 0/187 FNT
-    party 2: PIDGEOT lv57 179/179 
-    party 3: TYPHLOSION lv59 59/179 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:40:58Z took 1.230986225s
-$ tools/reclamation.py py tools/play.py tide switch\ 2 fight\ 2 b
-> switch 2
-  XATU♂
-  Go for it, PIDGEOT!
-  PIDGEOT♂
-  What will PIDGEOT do?
-  -> menu; out now: PIDGEOT 179/179
-> fight 2
-  PIDGEOT used WING ATTACK!
-  Foe XATU fainted! /
-  TYPHLOSION gained 988 EXP. Points! /
-  PIDGEOT gained 988 EXP. Points! /
-  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 179/179 
-    foe: XATU lv54 HP bar 0/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 34 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 179/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:02Z took .347800513s
-$ tools/reclamation.py py tools/play.py tide fight fight\ 2 b
-> fight
-  error: choose a move: fight N (N = 1-4)
-  (that failed: the rest of this call is skipped)
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:05Z took 1.298151482s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  PIDGEOT used WING ATTACK!
-  A critical hit!
-  Foe JYNX fainted! /
-  PIDGEOT gained 1614 EXP. Points! /
-  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 179/179 
-    foe: JYNX lv55 HP bar 0/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 33 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 179/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:08Z took 1.315991244s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  PIDGEOT used WING ATTACK!
-  Foe GIRAFARIG used AGILITY!
-  Foe GIRAFARIG’s SPEED sharply rose!
-  What will PIDGEOT do?
-  -> menu; you PIDGEOT 179/179 , foe: GIRAFARIG lv56 HP bar 28/48 
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 179/179 
-    foe: GIRAFARIG lv56 HP bar 28/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 32 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 179/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will PIDGEOT do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:12Z took 1.034918629s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  Foe GIRAFARIG used THUNDERBOLT!
-  It’s super effective!
-  PIDGEOT used WING ATTACK!
-  What will PIDGEOT do?
-  -> menu; you PIDGEOT 97/179 , foe: GIRAFARIG lv56 HP bar 9/48 
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 97/179 
-    foe: GIRAFARIG lv56 HP bar 9/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 31 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 97/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will PIDGEOT do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:16Z took 1.352139287s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  Foe GIRAFARIG used THUNDERBOLT!
-  It’s super effective!
-  PIDGEOT used WING ATTACK!
-  Foe GIRAFARIG fainted! /
-  PIDGEOT gained 1788 EXP. Points! /
-  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 17/179 
-    foe: GIRAFARIG lv56 HP bar 0/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 30 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 17/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:21Z took 1.144974976s
-$ tools/reclamation.py py tools/play.py tide switch\ PILOSWINE b
-> switch PILOSWINE
-  GIRAFARIG♂
-  PIDGEOT, good! Come back!
-  Go! PILOSWINE!
-  PILOSWINE♀
-  ELITE FOUR WILL sent out SLOWKING!
-  SLOWKING♂
-  What will PILOSWINE do?
-  -> menu; out now: PILOSWINE 195/195
-> b
-  TRAINER battle; battle
-    you: PILOSWINE lv56 hp 195/195 
-    foe: SLOWKING lv55 HP bar 48/48 
-      move 1: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
-      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
-      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
-      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 17/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will PILOSWINE do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:25Z took 1.324602517s
-$ tools/reclamation.py py tools/play.py tide fight\ 1 b
-> fight 1
-  PILOSWINE used TAKE DOWN!
-  PILOSWINE is hit with recoil!
-  Foe SLOWKING used SURF!
-  It’s super effective!
-  PILOSWINE fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-> b
-  TRAINER battle; battle (another screen: party, bag, summary)
-    you: PILOSWINE lv56 hp 0/195 
-    foe: SLOWKING lv55 HP bar 33/48 
-      move 1: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
-      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
-      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
-      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
-    party 1: PILOSWINE lv56 0/195 FNT
-    party 2: AMPHAROS lv57 0/187 FNT
-    party 3: TYPHLOSION lv59 59/179 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PIDGEOT lv57 17/179 
-    last text: 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:41:31Z took 2.200277861s
-$ tools/reclamation.py py tools/play.py tide switch\ POLIWRATH fight\ 4 b
-> switch POLIWRATH
-  SLOWKING♂
-  Do it! POLIWRATH!
-  POLIWRATH♀
-  Foe SLOWKING’s LEFTOVERS restored its HP a little!
-  -> menu; out now: POLIWRATH 184/184
-> fight 4
-  POLIWRATH used STRENGTH!
-  Foe SLOWKING used THUNDER WAVE!
-  POLIWRATH is paralyzed! It may be unable to move!
-  Foe SLOWKING’s LEFTOVERS restored its HP a little!
-  What will POLIWRATH do?
-  -> menu; you POLIWRATH 184/184 PAR, foe: SLOWKING lv55 HP bar 27/48 
-> b
-  TRAINER battle; battle
-    you: POLIWRATH lv56 hp 184/184 PAR
-    foe: SLOWKING lv55 HP bar 27/48 
-      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
-      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
-      move 3: SURF WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
-      move 4: STRENGTH NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 17/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 184/184 PAR
-    party 5: PILOSWINE lv56 0/195 FNT
-    last text: What will POLIWRATH do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:34Z took 1.257146860s
-$ tools/reclamation.py py tools/play.py tide fight\ 4 b
-> fight 4
-  Foe SLOWKING used PSYCHIC!
-  It’s super effective!
-  POLIWRATH is paralyzed! It can’t move!
-  Foe SLOWKING’s LEFTOVERS restored its HP a little!
-  -> menu; you POLIWRATH 67/184 PAR, foe: SLOWKING lv55 HP bar 30/48 
-> b
-  TRAINER battle; battle
-    you: POLIWRATH lv56 hp 67/184 PAR
-    foe: SLOWKING lv55 HP bar 30/48 
-      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
-      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
-      move 3: SURF WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
-      move 4: STRENGTH NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
-    party 1: TYPHLOSION lv59 59/179 
-    party 2: PIDGEOT lv57 17/179 
-    party 3: AMPHAROS lv57 0/187 FNT
-    party 4: POLIWRATH lv56 67/184 PAR
-    party 5: PILOSWINE lv56 0/195 FNT
-    last text: What will POLIWRATH do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:41:38Z took .899448945s
-$ tools/reclamation.py py tools/play.py tide fight\ 4 b
-> fight 4
-  Foe SLOWKING used PSYCHIC!
-  It’s super effective!
-  POLIWRATH fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-> b
-  TRAINER battle; battle (another screen: party, bag, summary)
-    you: POLIWRATH lv56 hp 0/184 
-    foe: SLOWKING lv55 HP bar 30/48 
-      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
-      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
-      move 3: SURF WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
-      move 4: STRENGTH NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
-    party 1: POLIWRATH lv56 0/184 FNT
-    party 2: AMPHAROS lv57 0/187 FNT
-    party 3: TYPHLOSION lv59 59/179 
-    party 4: PILOSWINE lv56 0/195 FNT
-    party 5: PIDGEOT lv57 17/179 
-    last text: 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:41:44Z took 2.307475904s
-$ tools/reclamation.py py tools/play.py tide switch\ TYPHLOSION fight\ 4 b
-> switch TYPHLOSION
-  SLOWKING♂
-  Do it! TYPHLOSION!
-  TYPHLOSION♂
-  Foe SLOWKING’s LEFTOVERS restored its HP a little!
-  What will TYPHLOSION do?
-  -> menu; out now: TYPHLOSION 59/179
-> fight 4
-  TYPHLOSION used CUT!
-  A critical hit!
-  Foe SLOWKING used SURF!
-  It’s super effective!
-  TYPHLOSION fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-> b
-  TRAINER battle; battle (another screen: party, bag, summary)
-    you: TYPHLOSION lv59 hp 0/179 
-    foe: SLOWKING lv55 HP bar 16/48 
-      move 1: EMBER FIRE pp 23 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
-      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
-      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
-      move 4: CUT NORMAL pp 29 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
-    party 1: TYPHLOSION lv59 0/179 FNT
-    party 2: AMPHAROS lv57 0/187 FNT
-    party 3: POLIWRATH lv56 0/184 FNT
-    party 4: PILOSWINE lv56 0/195 FNT
-    party 5: PIDGEOT lv57 17/179 
-    last text: 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:41:49Z took 2.387256001s
-$ tools/reclamation.py py tools/play.py tide switch\ PIDGEOT fight\ 2 b
-> switch PIDGEOT
-  SLOWKING♂
-  Go for it, PIDGEOT!
-  PIDGEOT♂
-  Foe SLOWKING’s LEFTOVERS restored its HP a little!
-  -> menu; out now: PIDGEOT 17/179
-> fight 2
-  PIDGEOT used WING ATTACK!
-  Foe SLOWKING used SURF!
-  PIDGEOT fainted! /
-  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
-  DEBUG paid ¥7080 as the prize money… / … … … … / DEBUG whited out!
-  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
-> b
-  not in a battle
-[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
-
-### 2026-12-22T23:41:55Z took .848879376s
-$ tools/reclamation.py py tools/play.py tide text\ 40 state
-> text 40
-  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
-  "First, you should restore your POKéMON to full health."
-  "Your POKéMON have been healed to perfect health. / We hope you excel!"
-  -> free to move
-> state
-  frame 30110  overworld
-  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 12920
-  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
-  party (5):
-    TYPHLOSION   lv 59  hp 179/179     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT
-    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
-    AMPHAROS     lv 57  hp 187/187     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
-    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
-    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
-[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
-
-### 2026-12-22T23:42:00Z took 1.751340212s
-$ tools/reclamation.py py tools/play.py tide lead\ PIDGEOT goto\ 4\ 1 text\ 5 walk\ up\ 4 press\ A text\ 30
-> lead PIDGEOT
-  party now: PIDGEOT, TYPHLOSION, AMPHAROS, POLIWRATH, PILOSWINE
-> goto 4 1
-  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
-> text 5
-  "EXIT"
-  -> free to move
-> walk up 4
-  at (6,6), moved 4 of 4
-> press A
-  frame=31363
-> text 30
-  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
-  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
-[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
-
-### 2026-12-22T23:42:03Z took .382657056s
-$ tools/reclamation.py py tools/play.py tide press\ A text\ 30 b
-> press A
-  frame=32179
-> text 30
-  "Welcome to the POKéMON LEAGUE, DEBUG. / I am WILL, of the ELITE FOUR. / I have trained all around the world to hone my psychic POKéMON. / They say you were KANTO’s CHAMPION before your team was taken. / A title is only a memory. Show me what you have built since!"
-  -> a menu or scene opened (look at a shot)
-> b
-  not in a battle
-[JohtoLeague_WillsRoom (6,6) facing UP; a menu or scene, not the overworld (look at a shot)]
-
-### 2026-12-22T23:42:07Z took .999750786s
-$ tools/reclamation.py py tools/play.py tide mash\ A\ 40 b
-> mash A 40
-  frame 33319
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 179/179 
-    foe: XATU lv54 HP bar 48/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: PIDGEOT lv57 179/179 
-    party 2: TYPHLOSION lv59 179/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: Foe XATU used PSYCHIC!
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:10Z took 1.539606857s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  Foe ESPEON used CALM MIND!
-  Foe ESPEON’s SP. ATK rose!
-  Foe ESPEON’s SP. DEF rose!
-  PIDGEOT used WING ATTACK!
-  -> menu; you PIDGEOT 117/179 , foe: ESPEON lv57 HP bar 30/48 
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 117/179 
-    foe: ESPEON lv57 HP bar 30/48 
-      move 1: WHIRLWIND NORMAL pp 19 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 34 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: PIDGEOT lv57 117/179 
-    party 2: TYPHLOSION lv59 179/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will PIDGEOT do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:14Z took 1.007610870s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  Foe ESPEON used PSYCHIC!
-  PIDGEOT fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-> b
-  TRAINER battle; battle (another screen: party, bag, summary)
-    you: PIDGEOT lv57 hp 0/179 
-    foe: ESPEON lv57 HP bar 30/48 
-      move 1: WHIRLWIND NORMAL pp 19 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 34 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: PIDGEOT lv57 0/179 FNT
-    party 2: TYPHLOSION lv59 179/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:42:18Z took 1.518270884s
-$ tools/reclamation.py py tools/play.py tide switch\ TYPHLOSION fight\ 3 b
-> switch TYPHLOSION
-  ESPEON♂
-  Do it! TYPHLOSION!
-  TYPHLOSION♂
-  -> menu; out now: TYPHLOSION 179/179
-> fight 3
-  Foe ESPEON used PSYCHIC!
-  TYPHLOSION used FLAME WHEEL!
-  What will TYPHLOSION do?
-  -> menu; you TYPHLOSION 69/179 , foe: ESPEON lv57 HP bar 18/48 
-> b
-  TRAINER battle; battle
-    you: TYPHLOSION lv59 hp 69/179 
-    foe: ESPEON lv57 HP bar 18/48 
-      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
-      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
-      move 3: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
-      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
-    party 1: PIDGEOT lv57 0/179 FNT
-    party 2: TYPHLOSION lv59 69/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will TYPHLOSION do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:23Z took 1.021369551s
-$ tools/reclamation.py py tools/play.py tide fight\ 3 b
-> fight 3
-  Foe ESPEON used PSYCHIC!
-  TYPHLOSION fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-> b
-  TRAINER battle; battle (another screen: party, bag, summary)
-    you: TYPHLOSION lv59 hp 0/179 
-    foe: ESPEON lv57 HP bar 18/48 
-      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
-      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
-      move 3: FLAME_WHEEL FIRE pp 24 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
-      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
-    party 1: TYPHLOSION lv59 0/179 FNT
-    party 2: PIDGEOT lv57 0/179 FNT
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:42:27Z took 1.372938789s
-$ tools/reclamation.py py tools/play.py tide switch\ AMPHAROS fight\ 2 b
-> switch AMPHAROS
-  ESPEON♂
-  Go for it, AMPHAROS!
-  AMPHAROS♀
-  What will AMPHAROS do?
-  -> menu; out now: AMPHAROS 187/187
-> fight 2
-  Foe ESPEON used PSYCHIC!
-  AMPHAROS used THUNDERPUNCH!
-  -> menu; you AMPHAROS 66/187 , foe: ESPEON lv57 HP bar 3/48 
-> b
-  TRAINER battle; battle
-    you: AMPHAROS lv57 hp 66/187 
-    foe: ESPEON lv57 HP bar 3/48 
-      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
-      move 2: THUNDER_PUNCH ELECTR pp 14 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
-      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
-      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
-    party 1: PIDGEOT lv57 0/179 FNT
-    party 2: TYPHLOSION lv59 0/179 FNT
-    party 3: AMPHAROS lv57 66/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will AMPHAROS do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:31Z took 1.045201705s
-$ tools/reclamation.py py tools/play.py tide fight\ 2 b
-> fight 2
-  ELITE FOUR WILL used FULL RESTORE!
-  Foe ESPEON’s FULL RESTORE restored health!
-  AMPHAROS used THUNDERPUNCH!
-  -> menu; you AMPHAROS 66/187 , foe: ESPEON lv57 HP bar 32/48 
-> b
-  TRAINER battle; battle
-    you: AMPHAROS lv57 hp 66/187 
-    foe: ESPEON lv57 HP bar 32/48 
-      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
-      move 2: THUNDER_PUNCH ELECTR pp 13 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
-      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
-      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
-    party 1: PIDGEOT lv57 0/179 FNT
-    party 2: TYPHLOSION lv59 0/179 FNT
-    party 3: AMPHAROS lv57 66/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: What will AMPHAROS do?
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:34Z took 1.211380115s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  Foe ESPEON used PSYCHIC!
-  AMPHAROS fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:42:39Z took 1.440906990s
-$ tools/reclamation.py py tools/play.py tide switch\ POLIWRATH fight\ 4
-> switch POLIWRATH
-  ESPEON♂
-  Do it! POLIWRATH!
-  POLIWRATH♀
-  What will POLIWRATH do?
-  -> menu; out now: POLIWRATH 184/184
-> fight 4
-  Foe ESPEON used PSYCHIC!
-  It’s super effective!
-  POLIWRATH fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:42:44Z took 1.891128617s
-$ tools/reclamation.py py tools/play.py tide switch\ PILOSWINE fight\ 1
-> switch PILOSWINE
-  ESPEON♂
-  Do it! PILOSWINE!
-  PILOSWINE♀
-  What will PILOSWINE do?
-  -> menu; out now: PILOSWINE 195/195
-> fight 1
-  Foe ESPEON used CALM MIND!
-  Foe ESPEON’s SP. ATK rose!
-  Foe ESPEON’s SP. DEF rose!
-  PILOSWINE used TAKE DOWN!
-  A critical hit!
-  PILOSWINE is hit with recoil!
-  Foe ESPEON fainted! /
-  PILOSWINE gained 2406 EXP. Points! /
-  ELITE FOUR WILL sent out SLOWKING!
-  SLOWKING♂
-  What will PILOSWINE do?
-  -> menu; you PILOSWINE 168/195 , foe: SLOWKING lv55 HP bar 48/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:46Z took 2.152700989s
-$ tools/reclamation.py py tools/play.py tide fight\ 1 b
-> fight 1
-  PILOSWINE used TAKE DOWN!
-  PILOSWINE is hit with recoil!
-  Foe SLOWKING used SURF!
-  It’s super effective!
-  PILOSWINE fainted! /
-  DEBUG is out of usable POKéMON! / Player lost against ELITE FOUR WILL!
-  DEBUG paid ¥7080 as the prize money… / … … … … / DEBUG whited out!
-  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
-> b
-  not in a battle
-[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
-
-### 2026-12-22T23:42:53Z took 2.738954850s
-$ tools/reclamation.py py tools/play.py tide text\ 40 lead\ PIDGEOT goto\ 4\ 1 text\ 5 walk\ up\ 4 press\ A mash\ A\ 60 b
-> text 40
-  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
-  "First, you should restore your POKéMON to full health."
-  "Your POKéMON have been healed to perfect health. / We hope you excel!"
-  -> free to move
-> lead PIDGEOT
-  PIDGEOT is already first
-> goto 4 1
-  went through (walking UP): now in JohtoLeague_WillsRoom (6,12)
-> text 5
-  "Your POKéMON have been healed to perfect health. / We hope you excel!"
-  -> free to move
-> walk up 4
-  at (6,6), moved 4 of 4
-> press A
-  frame=48434
-> mash A 60
-  frame 49874
-> b
-  TRAINER battle; battle
-    you: PIDGEOT lv57 hp 179/179 
-    foe: XATU lv54 HP bar 48/48 
-      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
-      move 2: WING_ATTACK FLYING pp 35 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
-      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
-      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
-    party 1: PIDGEOT lv57 179/179 
-    party 2: TYPHLOSION lv59 179/179 
-    party 3: AMPHAROS lv57 187/187 
-    party 4: POLIWRATH lv56 184/184 
-    party 5: PILOSWINE lv56 195/195 
-    last text: ELITE FOUR WILL sent out XATU!
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:42:57Z took 1.779947850s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  PIDGEOT used WING ATTACK!
-  Foe XATU used CONFUSE RAY!
-  PIDGEOT became confused!
-  -> menu; you PIDGEOT 179/179 , foe: XATU lv54 HP bar 27/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:00Z took .926533268s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  PIDGEOT is confused!
-  It hurt itself in its confusion!
-  Foe XATU used PSYCHIC!
-  -> menu; you PIDGEOT 93/179 , foe: XATU lv54 HP bar 27/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:04Z took 1.180490030s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  PIDGEOT is confused!
-  PIDGEOT used WING ATTACK!
-  Foe XATU used CALM MIND!
-  Foe XATU’s SP. ATK rose!
-  Foe XATU’s SP. DEF rose!
-  -> menu; you PIDGEOT 93/179 , foe: XATU lv54 HP bar 9/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:07Z took 1.136748699s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  ELITE FOUR WILL used FULL RESTORE!
-  Foe XATU’s FULL RESTORE restored health!
-  PIDGEOT snapped out of confusion!
-  PIDGEOT used WING ATTACK!
-  What will PIDGEOT do?
-  -> menu; you PIDGEOT 93/179 , foe: XATU lv54 HP bar 27/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:11Z took .798761030s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  PIDGEOT used WING ATTACK!
-  A critical hit!
-  Foe XATU fainted! /
-  PIDGEOT gained 1978 EXP. Points! /
-  ELITE FOUR WILL is about to use JYNX. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:15Z took 1.665308808s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  PIDGEOT used WING ATTACK!
-  Foe JYNX used ICE BEAM!
-  It’s super effective!
-  PIDGEOT fainted! /
-  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
-[JohtoLeague_WillsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
-
-### 2026-12-22T23:43:19Z took 1.167826508s
-$ tools/reclamation.py py tools/play.py tide switch\ TYPHLOSION fight\ 3
-> switch TYPHLOSION
-  JYNX♀
-  Do it! TYPHLOSION!
-  TYPHLOSION♂
-  -> menu; out now: TYPHLOSION 179/179
-> fight 3
-  TYPHLOSION used FLAME WHEEL!
-  It’s super effective!
-  Foe JYNX fainted! /
-  TYPHLOSION gained 1614 EXP. Points! /
-  ELITE FOUR WILL is about to use SLOWKING. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:25Z took 2.542198041s
-$ tools/reclamation.py py tools/play.py tide switch\ AMPHAROS fight\ 2
-> switch AMPHAROS
-  JYNX♀
-  TYPHLOSION, good! Come back!
-  Go! AMPHAROS!
-  AMPHAROS♀
-  ELITE FOUR WILL sent out SLOWKING!
-  SLOWKING♂
-  -> menu; out now: AMPHAROS 187/187
-> fight 2
-  AMPHAROS used THUNDERPUNCH!
-  It’s super effective!
-  Foe SLOWKING used THUNDER WAVE!
-  AMPHAROS is paralyzed! It may be unable to move!
-  Foe SLOWKING’s LEFTOVERS restored its HP a little!
-  -> menu; you AMPHAROS 187/187 PAR, foe: SLOWKING lv55 HP bar 19/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:29Z took 1.238444746s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  Foe SLOWKING used SURF!
-  AMPHAROS used THUNDERPUNCH!
-  It’s super effective!
-  Foe SLOWKING fainted! /
-  AMPHAROS gained 1932 EXP. Points! /
-  ELITE FOUR WILL is about to use GIRAFARIG. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:33Z took 1.279275033s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  Foe GIRAFARIG used PSYCHIC!
-  AMPHAROS used THUNDERPUNCH!
-  -> menu; you AMPHAROS 78/187 PAR, foe: GIRAFARIG lv56 HP bar 20/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:37Z took 1.038736430s
-$ tools/reclamation.py py tools/play.py tide use\ FULL_RESTORE\ AMPHAROS
-> use FULL_RESTORE AMPHAROS
-  chose party member 1: AMPHAROS lv57
-  Foe GIRAFARIG used PSYCHIC!
-  What will AMPHAROS do?
-  -> menu
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:40Z took 1.165945251s
-$ tools/reclamation.py py tools/play.py tide fight\ 2
-> fight 2
-  Foe GIRAFARIG used PSYCHIC!
-  AMPHAROS used THUNDERPUNCH!
-  Foe GIRAFARIG fainted! /
-  AMPHAROS gained 1788 EXP. Points! /
-  ELITE FOUR WILL is about to use ESPEON. / Will DEBUG change POKéMON?
-  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:43Z took .276389950s
-$ tools/reclamation.py py tools/play.py tide state
-> state
-  frame 65962  not in the overworld (menu, battle or script screen)
-  map JohtoLeague_WillsRoom (44.86)  x 6 y 6  money 5840
-  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
-  party (5):
-    PIDGEOT      lv 57  hp 0/179       WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
-    TYPHLOSION   lv 59  hp 179/179     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT
-    AMPHAROS     lv 57  hp 74/187      COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
-    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
-    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:50Z took 1.698627849s
-$ tools/reclamation.py py tools/play.py tide switch\ TYPHLOSION fight\ 3
-> switch TYPHLOSION
-  GIRAFARIG♂
-  AMPHAROS, good! Come back!
-  Go! TYPHLOSION!
-  TYPHLOSION♂
-  ELITE FOUR WILL sent out ESPEON!
-  ESPEON♂
-  What will TYPHLOSION do?
-  -> menu; out now: TYPHLOSION 179/179
-> fight 3
-  Foe ESPEON used PSYCHIC!
-  TYPHLOSION used FLAME WHEEL!
-  -> menu; you TYPHLOSION 106/179 , foe: ESPEON lv57 HP bar 32/48 
-[JohtoLeague_WillsRoom (6,6) facing UP; battle]
-
-### 2026-12-22T23:43:56Z took 1.937345492s
-$ tools/reclamation.py py tools/play.py tide fight\ 3
-> fight 3
-  Foe ESPEON used PSYCHIC!
-  TYPHLOSION’s SP. DEF fell!
-  TYPHLOSION used FLAME WHEEL!
-  A critical hit!
-  Foe ESPEON fainted! /
-  TYPHLOSION gained 2406 EXP. Points! /
-  Player defeated ELITE FOUR WILL! /
-  I… I can’t believe it…
-  DEBUG got ¥5700 for winning! /
-  -> battle over; a script is running (use text): I… I can’t believe it…
-[JohtoLeague_WillsRoom (6,6) facing UP; script or conversation running (use text)]
-
-### 2026-12-22T23:43:59Z took .536709083s
-$ tools/reclamation.py py tools/play.py tide text\ 40 shot
-> text 40
-  "I… I can’t believe it…"
-  "I do not begrudge a loss like that. / You climbed back from nothing. / Go on. The ELITE FOUR’s true power waits ahead."
-  -> free to move
+### 2026-12-23T02:47:33Z took 0.31s
+$ shot
 > shot
-  .reclamation/emu/tide/shots/tide-1797983039467.png
-[JohtoLeague_WillsRoom (6,6) facing UP; free to move]
+  .reclamation/emu/tide/shots/tide-1797994053241.png
+[BlackthornGym_1F (7,16) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:36Z took 0.45s
+$ text 60 | look
+> text 60
+  "Yo! CHAMP in making! / It’s been a long journey, but we are almost done! Count on me! / CLAIR uses the mythical and sacred dragon-type POKéMON. / You can’t damage them very easily. / But you know, they’re supposed to be weak against ice-type moves."
+  -> free to move
+> look
+  BlackthornGym_1F (7,16) facing UP; free to move
+        0         1
+        01234567890
+     7 +.D..##..#.+
+     8 +....#...#.+
+     9 +..###..D##+
+    10 +..###...##+
+    11 +..########+
+    12 +..##......+
+    13 +..##......+
+    14 +.N.#..#...+
+    15 +...S..SN..+
+    16 +.......@..+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) CLAIR
+    (6, 6) COOLTRAINER_M TRAINER sight 3
+    (1, 14) COOLTRAINER_M TRAINER sight 3
+    (9, 2) COOLTRAINER_F TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->BLACKTHORN_CITY; (5,17)->BLACKTHORN_CITY; (1,7)->BLACKTHORN_GYM_2F; (7,9)->BLACKTHORN_GYM_2F
+  signs/hidden: (3,15) (6,15)
+[BlackthornGym_1F (7,16) facing UP; free to move]
+
+### 2026-12-23T02:47:40Z took 1.32s
+$ goto 4 17 | walk down 1 | goto 21 29 | walk up 1 | map
+> goto 4 17
+  went through (walking DOWN): now in BlackthornCity (19,12)
+> walk down 1
+  at (19,13), moved 1 of 1
+> goto 21 29
+  went through the door: now in BlackthornCity_PokemonCenter_1F (7,8)
+> walk up 1
+  at (7,7), moved 1 of 1
+> map
+  BlackthornCity_PokemonCenter_1F (7,7) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######....+
+     4 +..N.........N..+
+     5 +..........N....+
+     6 +#..........##..+
+     7 +.......@...##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (10, 5) GENTLEMAN
+    (2, 4) LITTLE_GIRL
+    (12, 4) COOLTRAINER_M
+  doors/warps: (7,8)->BLACKTHORN_CITY
+[BlackthornCity_PokemonCenter_1F (7,7) facing UP; free to move]
+
+### 2026-12-23T02:47:44Z took 2.92s
+$ goto 7 4 | walk up 1 | press A | text 60 | goto 11 2 | walk up 1 | press A | text 3 | shot
+> goto 7 4
+  at (7,4)
+> walk up 1
+  at (7,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=2989
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 2
+  at (11,2)
+> walk up 1
+  at (11,2), moved 0 of 1 (blocked or turned)
+> press A
+  frame=4662
+> text 3
+  "DEBUG booted up the PC."
+  -> still talking after 3 presses; `text` again
+> shot
+  .reclamation/emu/tide/shots/tide-1797994064546.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:46Z took 0.41s
+$ text 2 | shot
+> text 2
+  "DEBUG booted up the PC."
+  "Which PC should be accessed?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/tide/shots/tide-1797994066001.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:49Z took 0.54s
+$ text 2 | frames 60 | shot
+> text 2
+  "Which PC should be accessed?"
+  -> still talking after 2 presses; `text` again
+> frames 60
+  frame=4966
+> shot
+  .reclamation/emu/tide/shots/tide-1797994069554.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:52Z took 0.52s
+$ press A | text 4 | shot
+> press A
+  frame=4984
+> text 4
+  "Accessed Someone’s PC."
+  "POKéMON Storage System opened."
+  -> still talking after 4 presses; `text` again
+> shot
+  .reclamation/emu/tide/shots/tide-1797994072512.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:54Z took 0.46s
+$ press A | frames 90 | shot
+> press A
+  frame=5162
+> frames 90
+  frame=5252
+> shot
+  .reclamation/emu/tide/shots/tide-1797994074046.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:56Z took 0.52s
+$ press A | frames 90 | shot
+> press A
+  frame=5270
+> frames 90
+  frame=5360
+> shot
+  .reclamation/emu/tide/shots/tide-1797994076724.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:47:59Z took 0.57s
+$ press A | frames 180 | shot
+> press A
+  frame=5378
+> frames 180
+  frame=5558
+> shot
+  .reclamation/emu/tide/shots/tide-1797994079804.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:48:03Z took 0.53s
+$ press RIGHT | frames 90 | shot
+> press RIGHT
+  frame=5576
+> frames 90
+  frame=5666
+> shot
+  .reclamation/emu/tide/shots/tide-1797994083269.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:48:06Z took 0.65s
+$ press RIGHT | frames 120 | press RIGHT | frames 120 | shot
+> press RIGHT
+  frame=5684
+> frames 120
+  frame=5804
+> press RIGHT
+  frame=5820
+> frames 120
+  frame=5940
+> shot
+  .reclamation/emu/tide/shots/tide-1797994086612.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:48:10Z took 0.83s
+$ press B | frames 60 | press A | frames 90 | press B | frames 60 | press B | frames 60 | press B | frames 60 | shot
+> press B
+  frame=5958
+> frames 60
+  frame=6018
+> press A
+  frame=6034
+> frames 90
+  frame=6124
+> press B
+  frame=6140
+> frames 60
+  frame=6200
+> press B
+  frame=6216
+> frames 60
+  frame=6276
+> press B
+  frame=6292
+> frames 60
+  frame=6352
+> shot
+  .reclamation/emu/tide/shots/tide-1797994090345.png
+[BlackthornCity_PokemonCenter_1F (11,2) facing UP; free to move]
 
