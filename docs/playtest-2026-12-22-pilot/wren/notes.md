@@ -126,3 +126,12 @@ Prior knowledge of this game's story: nothing
 - [111m] Olivine: Jasmine is at the LIGHTHOUSE with a sick POKeMON (gym guy). HM04 STRENGTH from sailor in the cafe (Sudowoodo, over Mimic). PC person mentioned CIANWOOD across the sea. Saved in Olivine PC. Heading to Cianwood (FireRed/Gold memory: its Gym is Fighting).
 - Harness: `auto 1` looped 60 turns again on a Disabled Vine Whip.
 - [112-113m] Surfed Route 40/41 to CIANWOOD (wild Tentacool/Tentacruel L34 often block running). Healed, saved. Clue (man in PC): Gym is Fighting, use Psychic; move the boulders right, go outside if stuck.
+- [113-115m] Beat the 4 Gym black belts (L35-39). Boulders: push (5,7) up, push (3,7) up, then from (3,7) push (4,7) right.
+- [116-117m] Trained on Route 41. WIPE (not the leader): wild Tentacruel/Tentacool kept Wrapping / blocking escape; whole party fainted, lost 1680, woke in Cianwood PC.
+- [118-119m] BEAT CHUCK, 1st try -> STORMBADGE + TM01 Focus Punch. Quilava Aerial Ace (Primeape, most of Machoke, finished Hitmontop), Weepinbell Sleep Powder vs Poliwrath, Muscle finished it. 1 Revive used. Drowzee -> HYPNO (L26).
+
+### Handoff (end of Part 9)
+- State: Cianwood Pokemon Center, party healed, SAVED after the badge. 5 Johto badges. Money 29480.
+- Party: HARIYAMA "MUSCLE" 35 (Surf), QUILAVA 33 (Aerial Ace/Flame Wheel), SUDOWOODO 28 (Hard Stone, Strength), HYPNO 26 (holds Exp. Share), WEEPINBELL 23 (Cut, Sleep Powder), TOGEPI 5. Why: unchanged team; Hypno now worth training.
+- Bag: 8 Super Potions, 4 Awakenings, 1 Revive, 7 Poke Balls, 8 Great Balls, TM01/30/45/47, HM01/03/04.
+- Would do next: Olivine Lighthouse (Jasmine is there with a sick Pokemon); the Cianwood pharmacy at (15,47) may have medicine (FireRed/Gold memory). Then Jasmine's Gym, Route 42 / Lake of Rage (people mentioned a Gyarados swarm). Catch a real Water type (Muscle is covering Surf). Train Quilava to 36.

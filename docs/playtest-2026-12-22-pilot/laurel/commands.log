@@ -28687,3 +28687,426 @@ $ walk down 2 | walk left 3 | walk down 2 | walk right 3 | walk down 4 | walk le
   text: I, I, I lost!
 [EcruteakCity (7,27) facing DOWN; script or conversation running (use text)]
 
+### 2026-12-23T03:40:17Z took 1.90s
+$ text 60 | travel 23 27 | goto 7 4 | press UP | press A | text 60 | save | state
+> text 60
+  "I, I, I lost!"
+  -> free to move
+> travel 23 27
+  went through the door: now in EcruteakCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1014012
+> press A
+  frame=1014028
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1015504  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 17256
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    PIDGEOTTO    lv 25  hp 67/67       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 23  hp 53/53       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 42/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 75/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:40:21Z took 0.81s
+$ travel 7 8 | walk down 1 | frames 60 | travel 30 21 | map
+> travel 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> walk down 1
+  at (23,28), moved 1 of 1
+> frames 60
+  frame=1015801
+> travel 30 21
+  went through the door: now in EcruteakCity_Mart (4,7)
+> map
+  EcruteakCity_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N...#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) POKE_MANIAC
+    (9, 5) OLD_WOMAN
+  doors/warps: (4,7)->ECRUTEAK_CITY
+[EcruteakCity_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T03:40:22Z took 0.48s
+$ goto 4 3 | press LEFT | press A | text 60 | shot
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1016137
+> press A
+  frame=1016153
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997222677.png
+[EcruteakCity_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:40:27Z took 2.49s
+$ buy SUPER_POTION 8 | press B | text 60 | buy REVIVE 3 | bag | shot
+> buy SUPER_POTION 8
+  bought SUPER_POTION x8: spent 5600, money now 11656
+> press B
+  frame=1017753
+> text 60
+  -> free to move
+> buy REVIVE 3
+  bought REVIVE x3: spent 4500, money now 7156
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x14, REVIVE x3
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1
+  POKE BALLS: POKE_BALL x6
+  TMs: HM01 x1, HM05 x1, TM45 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997227481.png
+[EcruteakCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T03:40:30Z took 0.92s
+$ goto 4 7 | walk down 1 | frames 60 | travel 7 27 | goto 4 14 | look
+> goto 4 7
+  went through (walking DOWN): now in EcruteakCity (30,21)
+> walk down 1
+  at (30,22), moved 1 of 1
+> frames 60
+  frame=1019304
+> travel 7 27
+  went through the door: now in EcruteakCity_Gym (4,17)
+> goto 4 14
+  at (4,14)
+> look
+  EcruteakCity_Gym (4,14) facing UP; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing UP; free to move]
+
+### 2026-12-23T03:40:32Z took 1.04s
+$ walk up 1 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | walk up 1 | frames 40 | walk up 1 | frames 40 | walk up 1 | frames 40
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> walk up 1
+  at (6,4), moved 1 of 1
+> frames 40
+  frame=1020322
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1020429
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1020518
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:40:36Z took 0.95s
+$ walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 3 | walk left 1 | frames 40 | walk left 1 | frames 40 | walk up 1 | frames 40 | look
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 3
+  at (6,4), moved 3 of 3
+> walk left 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1021128
+> walk left 1
+  at (4,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=1021248
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1021337
+> look
+  EcruteakCity_Gym (4,13) facing UP; free to move
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N@...##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,13) facing UP; free to move]
+
+### 2026-12-23T03:40:39Z took 0.91s
+$ walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | walk left 1 | frames 40 | walk left 1 | frames 40 | walk left 1 | frames 40 | look
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> walk left 1
+  at (5,5), moved 1 of 1
+> frames 40
+  frame=1021880
+> walk left 1
+  at (4,5), moved 1 of 1
+> frames 40
+  frame=1021961
+> walk left 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1022068
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:40:42Z took 1.01s
+$ walk up 1 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 2 | walk left 2 | walk up 1 | frames 40 | walk up 1 | frames 40 | walk up 1 | frames 40 | look
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 3
+  at (6,7), moved 3 of 3
+> walk up 2
+  at (6,5), moved 2 of 2
+> walk left 2
+  at (4,5), moved 2 of 2
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=1022776
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=1022865
+> walk up 1
+  at (4,12), moved 1 of 1
+> frames 40
+  frame=1022946
+> look
+  EcruteakCity_Gym (4,12) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##..@...##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Please come again!
+[EcruteakCity_Gym (4,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:40:54Z took 1.05s
+$ walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 3 | walk up 3 | walk right 1 | frames 40 | walk up 1 | frames 40 | walk up 1 | frames 40 | look
+> walk right 2
+  went through a warp to EcruteakCity_Gym (4,14)
+> walk up 4
+  went through a warp to EcruteakCity_Gym (4,14)
+> walk left 3
+  at (4,14), moved 0 of 3 (blocked or turned)
+> walk up 2
+  at (4,12), moved 2 of 2
+> walk right 3
+  went through a warp to EcruteakCity_Gym (4,14)
+> walk up 3
+  went through a warp to EcruteakCity_Gym (4,14)
+> walk right 1
+  at (5,14), moved 1 of 1
+> frames 40
+  frame=1023742
+> walk up 1
+  at (5,13), moved 1 of 1
+> frames 40
+  frame=1023831
+> walk up 1
+  at (5,12), moved 1 of 1
+> frames 40
+  frame=1023912
+> look
+  EcruteakCity_Gym (5,12) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##...@..##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Please come again!
+[EcruteakCity_Gym (5,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:40:58Z took 0.72s
+$ walk down 1 | walk left 1 | walk right 2 | walk up 4 | walk left 3
+> walk down 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> walk left 1
+  at (4,14), moved 0 of 1 (blocked or turned)
+> walk right 2
+  at (5,14), moved 1 of 2 (blocked or turned)
+> walk up 4
+  went through a warp to EcruteakCity_Gym (4,14)
+> walk left 3
+  at (4,14), moved 0 of 3 (blocked or turned)
+[EcruteakCity_Gym (4,14) facing LEFT; free to move]
+

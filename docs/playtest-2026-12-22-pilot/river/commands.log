@@ -35161,3 +35161,505 @@ $ fight 1 | text 90 | b
     last text: What will SNORLAX do?
 [FuchsiaCity_Gym (7,12) facing DOWN; battle]
 
+### 2026-12-23T03:40:15Z took 0.84s
+$ fight 1 | text 90 | b
+> fight 1
+  LEADER KOGA used HYPER POTION!
+  Foe MUK’s HYPER POTION restored health!
+  SNORLAX used HEADBUTT!
+  SNORLAX’s attack missed!
+  -> menu; you SNORLAX 89/139 , foe: MUK lv39 HP bar 48/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 89/139 
+    foe: MUK lv39 HP bar 48/48 
+      move 1: HEADBUTT NORMAL pp 12 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 10 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:18Z took 1.14s
+$ fight 2 | text 90 | b
+> fight 2
+  Foe MUK used MINIMIZE!
+  Foe MUK’s evasiveness rose!
+  SNORLAX used YAWN!
+  SNORLAX made Foe MUK drowsy!
+  -> menu; you SNORLAX 89/139 , foe: MUK lv39 HP bar 48/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 89/139 
+    foe: MUK lv39 HP bar 48/48 
+      move 1: HEADBUTT NORMAL pp 12 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:21Z took 1.36s
+$ use REVIVE KADABRA | text 60 | b
+> use REVIVE KADABRA
+  chose party member 6: KADABRA lv32
+  Foe MUK used MINIMIZE!
+  Foe MUK’s evasiveness rose!
+  Foe MUK fell asleep!
+  -> menu
+> text 60
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 89/139 
+    foe: MUK lv39 HP bar 48/48 SLP
+      move 1: HEADBUTT NORMAL pp 12 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv32 38/77 
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:25Z took 1.57s
+$ switch KADABRA | text 60 | fight 1 | text 90 | b
+> switch KADABRA
+  MUK♂
+  SNORLAX, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe MUK is fast asleep.
+  What will KADABRA do?
+  -> menu; out now: KADABRA 38/77
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MUK is fast asleep.
+  What will KADABRA do?
+  -> menu; you KADABRA 38/77 , foe: MUK lv39 HP bar 28/48 SLP
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv32 hp 38/77 
+    foe: MUK lv39 HP bar 28/48 SLP
+      move 1: PSYBEAM PSYCHC pp 16 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv32 38/77 
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: What will KADABRA do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:27Z took 1.15s
+$ fight 1 | text 90 | b
+> fight 1
+  KADABRA used PSYBEAM!
+  KADABRA’s attack missed!
+  Foe MUK woke up!
+  Foe MUK used SLUDGE!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: KADABRA lv32 hp 0/77 
+    foe: MUK lv39 HP bar 28/48 
+      move 1: PSYBEAM PSYCHC pp 15 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 113/113 
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: 
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:40:32Z took 2.14s
+$ switch BLASTOISE | text 60 | fight 1 | text 90 | b
+> switch BLASTOISE
+  MUK♂
+  Do it! BLASTOISE!
+  BLASTOISE♂
+  -> menu; out now: BLASTOISE 113/113
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  BLASTOISE dug a hole!
+  Foe MUK used ACID ARMOR!
+  Foe MUK’s DEFENSE sharply rose!
+  BLASTOISE used DIG!
+  It’s super effective!
+  Foe MUK used TOXIC!
+  BLASTOISE is badly poisoned!
+  BLASTOISE is hurt by poison!
+  -> menu; you BLASTOISE 106/113 TOX, foe: MUK lv39 HP bar 20/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv37 hp 106/113 TOX
+    foe: MUK lv39 HP bar 20/48 
+      move 1: DIG GROUND pp 9 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 17 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 106/113 TOX
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: What will BLASTOISE do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:36Z took 1.62s
+$ fight 2 | text 90 | fight 2 | text 90 | b
+> fight 2
+  BLASTOISE used WATER PULSE!
+  Foe MUK used SLUDGE!
+  BLASTOISE is hurt by poison!
+  -> menu; you BLASTOISE 65/113 TOX, foe: MUK lv39 HP bar 9/48 
+> text 90
+  -> a battle started (b shows it)
+> fight 2
+  BLASTOISE used WATER PULSE!
+  BLASTOISE’s attack missed!
+  Foe MUK used SLUDGE!
+  BLASTOISE is hurt by poison!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 17/113 TOX, foe: MUK lv39 HP bar 9/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv37 hp 17/113 TOX
+    foe: MUK lv39 HP bar 9/48 
+      move 1: DIG GROUND pp 9 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 15 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 17/113 TOX
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: What will BLASTOISE do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:38Z took 0.87s
+$ fight 2 | text 90 | b
+> fight 2
+  BLASTOISE used WATER PULSE!
+  BLASTOISE’s attack missed!
+  Foe MUK used SLUDGE!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv37 hp 0/113 
+    foe: MUK lv39 HP bar 9/48 
+      move 1: DIG GROUND pp 9 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+      move 2: WATER_PULSE WATER pp 14 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 20 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: WITHDRAW WATER pp 40 power - accuracy -  The user withdraws its body in its hard shell, raising its DEFENSE stat.
+    party 1: BLASTOISE lv37 0/113 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: KADABRA lv32 0/77 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 89/139 
+    last text: 
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:40:41Z took 1.02s
+$ switch SNORLAX | text 60 | fight 1 | text 90 | b
+> switch SNORLAX
+  MUK♂
+  Go for it, SNORLAX!
+  SNORLAX♂
+  -> menu; out now: SNORLAX 89/139
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  Foe MUK used SLUDGE!
+  SNORLAX used HEADBUTT!
+  SNORLAX’s attack missed!
+  -> menu; you SNORLAX 39/139 , foe: MUK lv39 HP bar 9/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv30 hp 39/139 
+    foe: MUK lv39 HP bar 9/48 
+      move 1: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: BLASTOISE lv37 0/113 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 39/139 
+    last text: What will SNORLAX do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:45Z took 0.75s
+$ fight 1 | text 90 | b
+> fight 1
+  Foe MUK used SLUDGE!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv30 hp 0/139 
+    foe: MUK lv39 HP bar 9/48 
+      move 1: HEADBUTT NORMAL pp 11 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+    party 1: SNORLAX lv30 0/139 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: KADABRA lv32 0/77 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: RATTATA lv4 16/16 
+    party 6: BLASTOISE lv37 0/113 FNT
+    last text: 
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:40:48Z took 1.42s
+$ switch DIGLETT | text 60 | fight 3 | text 90 | b
+> switch DIGLETT
+  MUK♂
+  Go for it, DIGLETT!
+  DIGLETT♀
+  -> menu; out now: DIGLETT 36/36
+> text 60
+  -> a battle started (b shows it)
+> fight 3
+  DIGLETT used MAGNITUDE!
+  MAGNITUDE 6!
+  DIGLETT’s attack missed!
+  Foe MUK used SLUDGE!
+  It’s not very effective…
+  DIGLETT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DIGLETT lv21 hp 0/36 
+    foe: MUK lv39 HP bar 9/48 
+      move 1: FURY_SWIPES NORMAL pp 15 power 18 accuracy 80  The foe is raked with sharp claws or scythes two to five times.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 29 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv21 0/36 FNT
+    party 2: FEAROW lv26 70/70 
+    party 3: KADABRA lv32 0/77 FNT
+    party 4: SNORLAX lv30 0/139 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: BLASTOISE lv37 0/113 FNT
+    last text: 
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:40:52Z took 1.27s
+$ switch FEAROW | text 60 | fight 1 | text 90 | b
+> switch FEAROW
+  MUK♂
+  Go for it, FEAROW!
+  FEAROW♀
+  -> menu; out now: FEAROW 70/70
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  FEAROW used PECK!
+  Foe MUK used SLUDGE!
+  FEAROW was poisoned!
+  FEAROW is hurt by poison!
+  -> menu; you FEAROW 11/70 PSN, foe: MUK lv39 HP bar 6/48 
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: FEAROW lv26 hp 11/70 PSN
+    foe: MUK lv39 HP bar 6/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: KADABRA lv32 0/77 FNT
+    party 2: FEAROW lv26 11/70 PSN
+    party 3: BLASTOISE lv37 0/113 FNT
+    party 4: DIGLETT lv21 0/36 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 0/139 FNT
+    last text: What will FEAROW do?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:40:57Z took 1.23s
+$ use REVIVE KADABRA | text 90 | b | bag
+> use REVIVE KADABRA
+  chose party member 3: KADABRA lv32
+  Foe MUK used SLUDGE!
+  FEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: FEAROW lv26 hp 0/70 
+    foe: MUK lv39 HP bar 6/48 
+      move 1: PECK FLYING pp 34 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: GROWL NORMAL pp 40 power - accuracy 100  The user growls in a cute way, making the foe lower its ATTACK stat.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv26 0/70 FNT
+    party 2: DIGLETT lv21 0/36 FNT
+    party 3: KADABRA lv32 38/77 
+    party 4: SNORLAX lv30 0/139 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: BLASTOISE lv37 0/113 FNT
+    last text: 
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x3, MOON_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+[FuchsiaCity_Gym (7,12) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:41:00Z took 1.54s
+$ switch KADABRA | text 60 | fight 1 | text 90 | b
+> switch KADABRA
+  MUK♂
+  Go for it, KADABRA!
+  KADABRA♀
+  -> menu; out now: KADABRA 38/77
+> text 60
+  -> a battle started (b shows it)
+> fight 1
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe MUK fainted! /
+  KADABRA gained 1311 EXP. Points! /
+  KADABRA♀
+  KADABRA grew to LV. 33! /
+  KADABRA is trying to learn ROLE PLAY. /
+  But, KADABRA can’t learn more than four moves. /
+  Delete a move to make room for ROLE PLAY?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv33 hp 40/79 
+    foe: MUK lv39 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 14 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 40/79 
+    party 2: FEAROW lv26 0/70 FNT
+    party 3: BLASTOISE lv37 0/113 FNT
+    party 4: DIGLETT lv21 0/36 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 0/139 FNT
+    last text: Delete a move to make room for ROLE PLAY?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:41:03Z took 0.83s
+$ learn no | text 90 | b
+> learn no
+  KADABRA did not learn ROLE PLAY. /
+  LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv33 hp 40/79 
+    foe: MUK lv39 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 14 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 40/79 
+    party 2: FEAROW lv26 0/70 FNT
+    party 3: BLASTOISE lv37 0/113 FNT
+    party 4: DIGLETT lv21 0/36 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 0/139 FNT
+    last text: LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
+### 2026-12-23T03:41:06Z took 1.34s
+$ auto 1 | text 90 | b
+> auto 1
+  LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+  LEADER KOGA is about to use KOFFING. / Will RIVER change POKéMON?
+  LEADER KOGA sent out KOFFING!
+  KOFFING♂
+  KADABRA used PSYBEAM!
+  It’s super effective!
+  Foe KOFFING fainted! /
+  KADABRA gained 903 EXP. Points! /
+  LEADER KOGA is about to use WEEZING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 90
+  -> a battle started (b shows it)
+> b
+  TRAINER battle; battle
+    you: KADABRA lv33 hp 40/79 
+    foe: KOFFING lv37 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 13 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv33 40/79 
+    party 2: FEAROW lv26 0/70 FNT
+    party 3: BLASTOISE lv37 0/113 FNT
+    party 4: DIGLETT lv21 0/36 FNT
+    party 5: RATTATA lv4 16/16 
+    party 6: SNORLAX lv30 0/139 FNT
+    last text: LEADER KOGA is about to use WEEZING. / Will RIVER change POKéMON?
+[FuchsiaCity_Gym (7,12) facing DOWN; battle]
+
