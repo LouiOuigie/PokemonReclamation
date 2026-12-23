@@ -69,6 +69,24 @@ Kanto opens again at the end of the main story.
 - A new badge often lets you use a new move outside battle.
 - After an event in one town, go back to people who had a problem earlier.
 
+<details>
+<summary>Show me where to go after each Johto badge</summary>
+
+| Badge you just won | Where to go next |
+|---|---|
+| Violet City | South along Route 32, then through Union Cave to Azalea Town. |
+| Azalea Town | West through Ilex Forest to Goldenrod City. |
+| Goldenrod City | Talk to the girl by the odd tree on Route 36, north of Goldenrod. Then go to Goldenrod's flower shop and talk to her, then to her sister. Take what you're given back to the tree. Ecruteak City is beyond it, up Route 37. If the Gym Leader there is away, go to the Burned Tower. |
+| Ecruteak City | Get Surf at the Dance Theater. Go west to Olivine City and climb the Lighthouse. Then cross the sea to Cianwood City for the medicine. |
+| Cianwood City | Get the medicine from the pharmacy, if you haven't yet, and take it to the top of Olivine's Lighthouse. Then go to Olivine's Gym. |
+| Olivine City | Back to Ecruteak, then east along Route 42 to Mahogany Town. Go north to the Lake of Rage before you try the Gym. After the lake, look in Mahogany's shop. |
+| Mahogany Town | The Radio Tower in Goldenrod City. After that, go east from Mahogany along Route 44 and through the Ice Path to Blackthorn City. |
+| Blackthorn City | New Bark Town, then east across the water to the League. You need Waterfall. |
+
+The Leader in Blackthorn doesn't hand over the badge at once. Go to the Dragon's Den, north of the Gym.
+
+</details>
+
 Still stuck? It may be a bug. [Tell us where you are](../../../../issues/new/choose).
 
 ### I can't get past water, a tree, a boulder or a waterfall.
