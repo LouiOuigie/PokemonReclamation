@@ -27,3 +27,8 @@ Prior knowledge of this game's story: nothing
 ## Part 2 (new 30 minutes)
 - HINT GIVEN by supervisor: at the "MR. POKEMON'S HOUSE STRAIGHT AHEAD!" sign on Route 30, take the path that goes up right beside the sign (right-hand fork); I had taken the left one.
 - Start: 22 min on the clock, Route 30 by the berry tree, Cyndaquil L11 3/30. Plan: heal first (Cherrygrove), then the right fork.
+- [25m] Healed at Cherrygrove, bought Potions. Took the right fork; reached the house (Mr. Pokemon) after about a minute of tree columns.
+- [25m] Got MYSTERY EGG from Mr. Pokemon; he rested my Pokemon. Clue: take it to PROF. ELM (New Bark). Next: Route 30 south, Cherrygrove, Route 29 east.
+- [27m] Elm phoned in a panic, line went dead -> hurry to New Bark. At Cherrygrove east exit, red-haired rival (???) battled me (Chikorita L5). Won.
+- [29m] Elm: police matter (rival SILVER stole a Pokemon). CLUE: nearest GYM is in VIOLET CITY, north of ROUTE 30 and ROUTE 31. Next: Violet City.
+- [31m] Cyndaquil L13, healed at Cherrygrove. Heading Route 30 -> Route 31 -> Violet City.

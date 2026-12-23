@@ -52,10 +52,15 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 | Session | Result | Losses | Play time | Calls |
 |---|---|---|---|---|
 | `wren` | Stopped, out of ideas, on Route 30 before Mr. Pokemon's house: Cyndaquil Lv11 | 2 (Gold in the lab; a wild Pidgey) | 22 min | 452 (241 s in the emulator) |
+| `moss` | Same start, told to play as a collector. Stopped, out of ideas, on Route 30: Cyndaquil Lv9 and five catches | 0 | 23 min | 670 (271 s) |
+| `pine` | From `moss`'s save in Cherrygrove, told only what Elm asks. Reached Mr. Pokemon's house | 0 | 2 min | 44 (16 s) |
+| `cove` | Same start as `pine`. Did not find the house in its 10 minutes | 1 (a youngster's Rattata) | 9 min | 173 (84 s) |
 
 - Seen: at the sign "MR. POKeMON'S HOUSE STRAIGHT AHEAD!" `wren` took the left-hand fork, which leads behind a line of trees and on to Route 31. The supervisor walked a copy up the right-hand path to the door, so the way is open (`wren/supervisor-check/`).
 - Seen in its notes: it also lost time finding the Vermilion pier entrance, on Route 29's one-way ledges, and at Cherrygrove's exit to Route 30.
-- Concluded: a signposting problem for this player, not a blocked map.
+- Seen: without help, `wren`, `moss` and `cove` all missed the house and ended up near Route 31 or Dark Cave; `pine` found it. All three who missed it describe a mailbox in a clearing behind a line of trees. `wren` and `cove` read the sign and still went left; `moss` does not mention it.
+- Seen in their notes: `wren`, `pine` and `cove` each checked the berry house first, because nothing outside says whose it is. `wren` and `moss` lost minutes on Route 29's ledges.
+- Concluded: a signposting problem, not a blocked map. `pine` and `cove` share `moss`'s save, so these are four players but only two separate journeys to Route 30.
 - **Hint given:** after it stopped, `wren` was told to take the right-hand path at that sign. `wren/end/` is its save from before the hint. Everything later is assisted.
 
 ## First set, notes
