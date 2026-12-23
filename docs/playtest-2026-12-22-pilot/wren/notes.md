@@ -36,3 +36,25 @@ Prior knowledge of this game's story: nothing
 - [36m] Violet Gym: two trainers beaten (Spearow, Pidgeys), used 1 Potion at 2 HP. Cyndaquil L14 knows EMBER. Next: heal, then FALKNER.
 - [38m] LOSS 3 overall (1st vs FALKNER): Noctowl L14 beat Quilava L14 after all Potions; its HP seemed to come back mid-fight. Next: buy Potions, retry.
 - [39m] GOAL: ZEPHYRBADGE from FALKNER (2nd try; Ember burn, 1 Potion; Falkner heals Noctowl with a Potion). Quilava L15 18/43. Stopped in post-badge dialogue. Not saved. wren-452574.png
+
+## Part 3 (new 30 minutes, no hints)
+- Start at 39 min on the clock, Violet Gym after ZEPHYRBADGE. Plan: finish dialogue, heal, follow clues to the next Gym.
+- [65m] Falkner gave TM40; Elm's aide gave an EGG to carry. No next-Gym place named yet. Next: heal, look for signs/people.
+- Surprise (harness, not game): play-time counter read 65-66 at the start of part 3, then 41 (wren-464849.png). No game progress lost. Will stop around 69 on the new reading.
+- Violet City sign says only "City of Nostalgic Scents". Exploring the city for the way onward.
+- [41m] Sign at south exit: "ROUTE 32 AHEAD - UNION CAVE - AZALEA TOWN". Going south (hoping next Gym is Azalea).
+- [42m] LOSS (part 3 #1): GOLD at Violet south exit (Pidgey L12, Totodile L15). Water beat Quilava L16; I did not use a Potion at 17 HP. No warning before the battle.
+- [43m] LOSS (part 3 #2): GOLD again, Totodile L15, after 3 Potions. Counting the lab loss, that is 3 losses in a row to GOLD -> PAUSED per rule. Game left on the faint message (wren-502725.png). Not saved. 3 Potions should remain.
+- Correction: 4 Potions were used in that fight, so 2 should remain (not 3; not checked in the bag).
+
+## Part 4 (new 30 minutes; max 3 more tries at GOLD)
+- Supervisor: the clock jump was their correction (break counted as play).
+- Plan: buy POKE BALLS + POTIONS in Violet, catch BELLSPROUT (Grass) on Route 31, train it a little if cheap, then face GOLD.
+- [46m] PREP: caught BELLSPROUT L7 (Vine Whip) on Route 31; taught Quilava TM40 AERIAL ACE over Leer (power 60, never misses). About 2 min of play. Next: heal, check Potions, face GOLD.
+- [47m] BEAT GOLD (attempt 1 of 3). Aerial Ace took Totodile to about half in one hit (Tackle needed many); Quilava fell from 30 HP; Bellsprout finished with 2 Vine Whips (3/24 left). Prep was ~2-3 min, no grinding. No Potions used.
+- [48m] GOLD after battle: people in black uniforms seen south near AZALEA TOWN -> go south (Route 32, Union Cave). Heal first.
+- [49m] Hesitation: Route 32 tree row near the top; spent about half a minute finding the real gap (west).
+- [52m] Route 32: beat camper, two fishermen, bird keeper. Quilava L18. Entering UNION CAVE (sign). 
+- [53m] Union Cave: beat HIKER DANIEL's Onix with Bellsprout (L10, 9/31). Feeling way south through cave; no signs inside.
+- [54m] Disclosure: while checking the bag around 46m I opened the START-menu "DEBUG" entry by mistake (menu cursor memory). It showed the TRAINER CARD (DEBUG is the player name). Nothing changed. Also once opened the SAVE prompt and cancelled with B; nothing saved.
+- [54m] Union Cave: beat HIKER RUSSELL (3 Geodude) with Bellsprout, now L12. A hiker said "headed to AZALEA".

@@ -87,3 +87,20 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 ## Files
 
 Each player has `commands.log` (every command, its output and seconds), `notes.md` (their own words, with the line naming their model left out) and one folder per checkpoint holding `session.json` and `state.ss`. The ROM is not included: rebuild it at `6d1c11ca` with `tools/reclamation.py rebuild-all summons league --no-release`, copy a checkpoint folder to `.reclamation/emu/NAME`, and run commands from the project root.
+
+# Second wave, 2026-12-23
+
+Louie started this wave after the first-hour report. `river`, `flint` and `wren` play the build above, `6d1c11ca` (`river` uses its normal game ROM). `hazel`, `birch` and `rowan` play `b429df5f`, where Route 30's sign reads "MR. POKeMON'S HOUSE / UP THE PATH TO THE RIGHT!".
+
+| Session | Start -> goal | Result so far |
+|---|---|---|
+| `rowan` | Summons, blind -> Mr. Pokemon's house, new sign | Read the sign, took the right-hand path, inside after 12 min, 0 losses |
+| `hazel` | Same | Read the sign, took the right-hand path, inside after 14 min, 1 loss (Gold in the lab) |
+| `birch` | Same | Still playing when this was written |
+| `flint` | League save, plus one caught Weepinbell -> Silver | Attempt 1 lost to Will, 2 to Karen, 3 to Silver |
+| `wren` | Its badge save -> next badge (assisted since Route 30) | Lost twice to Gold at Violet's south exit, paused, went on with its own plan |
+| `river` | New game in Kanto, blind -> first badge | Still playing when this was written |
+
+- The sign readings are checked against the players' screenshots (`rowan/sign/`, `hazel/sign/`).
+- These players' assignment names Mr. Pokemon's house as the stopping point, which `wren` and `moss` were not told. The test covers the fork, not whether players know to look for the house.
+- `flint`: Weepinbell (level 52) entered against Swampert twice at full HP and was knocked out both times before it moved, by Ice Beam and by Earthquake. The supervisor told `flint` about Swampert and where to catch a Grass-type.
