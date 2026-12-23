@@ -24,3 +24,6 @@ Next: heal; level Swinub once (should become Piloswine); teach HM07 Waterfall if
 - 18 min: LOSS to Psychic Richard (Route 26, Espeon L55), whited out to Blackthorn (-6240). Bought Hyper/Revive. Beat him on retry (Ampharos: Light Screen, Thunder Wave, Thunder Punch).
 - 20 min: Swinub evolved -> Piloswine (L48). Route 26 heal house woman (face her from the side) heals.
 - 22 min: in Victory Road (trainers hard: L54-56). Computer restarted; game intact. Route: ladder (2,50) then (14,32)...
+- 22-25 min: LOSS #1 to rival GOLD (Victory Road exit), team was already worn (-6360, back to Blackthorn).
+- 27 min: BEAT GOLD (try 2). His team: Umbreon54 (Screech + physical / Toxic), Sudowoodo55, Pidgeot54, Feraligatr57 (Thunder Punch), Politoed56 (Hypnosis), Heracross55 (Air Cutter).
+- 28 min: at Indigo Plateau Center (healed, saved). TM30 Shadow Ball -> Golbat (over Mean Look). Bought Full Restore/Revive.

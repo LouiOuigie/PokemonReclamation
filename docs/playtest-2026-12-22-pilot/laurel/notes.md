@@ -27,3 +27,5 @@
 - (A computer restart interrupted at 20 min; clock excludes the break.)
 - CORRECTION: "TOGEPI" in `state` is still an unhatched EGG (party screen/summary shows EGG; "should hatch soon"). The tool lists it as TOGEPI lv5.
 - 20-22: Azalea. Bought balls/Super Potions. Rockets at Slowpoke Well (Kurt, Rocket at gym door "GYM's closed"). Cleared grunts; MAX used my old CHARIZARD "BLAZE" lv74: SCRIPTED loss (whole team fainted, woke at Center healed, no money lost). Rockets left; Kurt is asking for me. Butterfree forgot Harden for PoisonPowder.
+- 23: Kurt gave NET BALL ("BUGS... this town's GYM LEADER knows them"). Gym Guy: bugs dislike fire; FLYING is super-effective. Taught PIDGEY Aerial Ace (forgot Tackle).
+- 25: LOSS to BUGSY (Butterfree18, Pineco18, Scyther21 w/ Steel Wing, Quick Attack, Oran + Super Potion), Scyther nearly down to poison. Plan: keep GEODUDE for Scyther (Rock 4x), Super Potions, beat other gym trainers for XP (Pidgey evolves ~18, FireRed memory).

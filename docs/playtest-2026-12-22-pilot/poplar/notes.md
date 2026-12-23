@@ -11,3 +11,5 @@ Note: I ran one "frames 1" (wait only, no button) before creating this file.
 - 5-7 min: HESITATED in Ice Path: inside the entrance, darker floor vs. light raised ground hard to tell apart; rock wall blocks the ice seen to the north. Spent ~2 min sliding before finding that the floor continues below the first ice strip (slide down, slide right, walk down). Wanted: which way to the "northwest" sheet from the entrance.
 - 7-8 min: second chamber is a rock-ball maze; HESITATED, several blocked "UP" tries (rock tiles hard to judge under the player sprite). Saw ice sheet to the east and a ladder (dark hole with yellow) further east. Heading for ladder (Hiker: "keep heading east to the ladder"), though I have not crossed an obvious northwest sheet.
 - Break here (computer restart); resumed at 8 min.
+- 9-10 min: the rock column in front of the "ladder" blocked every row; went back west and found the big NW sheet (matches Hiker).
+- 11-12 min: HESITATED on the sheet: sliding puzzle, east side looks walled by a rock column; mapping stops one slide at a time. Wanted: where on the east side the sheet's exit is.

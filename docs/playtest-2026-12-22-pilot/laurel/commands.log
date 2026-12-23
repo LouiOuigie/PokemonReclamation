@@ -14102,3 +14102,837 @@ $ switch GEODUDE | auto 4 | b
     last text: 
 [AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T03:15:50Z took 1.08s
+$ switch PIDGEY | fight 1 | b
+> switch PIDGEY
+  BUTTERFREE♂
+  Do it! PIDGEY!
+  PIDGEY♂
+  -> menu; out now: PIDGEY 8/37
+> fight 1
+  Foe BUTTERFREE used CONFUSION!
+  PIDGEY fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEY lv15 hp 0/37 
+    foe: BUTTERFREE lv18 HP bar 24/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv17 52/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:15:54Z took 1.28s
+$ switch BAYLEEF | fight 1 | b
+> switch BAYLEEF
+  BUTTERFREE♂
+  Do it! BAYLEEF!
+  BAYLEEF♂
+  -> menu; out now: BAYLEEF 52/52
+> fight 1
+  Foe BUTTERFREE used CONFUSION!
+  BAYLEEF used TACKLE!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 42/52 , foe: BUTTERFREE lv18 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 42/52 
+    foe: BUTTERFREE lv18 HP bar 16/48 
+      move 1: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv17 42/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:15:57Z took 2.65s
+$ auto 1 | b
+> auto 1
+  Foe BUTTERFREE used CONFUSION!
+  BAYLEEF used TACKLE!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 33/52 , foe: BUTTERFREE lv18 HP bar 10/48 
+  LEADER BUGSY used SUPER POTION!
+  Foe BUTTERFREE’s SUPER POTION restored health!
+  BAYLEEF used TACKLE!
+  -> menu; you BAYLEEF 33/52 , foe: BUTTERFREE lv18 HP bar 41/48 
+  Foe BUTTERFREE used SUPERSONIC!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  -> menu; you BAYLEEF 27/52 , foe: BUTTERFREE lv18 HP bar 41/48 
+  Foe BUTTERFREE used CONFUSION!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  -> menu; you BAYLEEF 11/52 , foe: BUTTERFREE lv18 HP bar 41/48 
+  -> stopped: BAYLEEF is at 11/52 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 11/52 
+    foe: BUTTERFREE lv18 HP bar 41/48 
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv17 11/52 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:02Z took 1.17s
+$ use SUPER_POTION BAYLEEF | b
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv17
+  Foe BUTTERFREE used STUN SPORE!
+  BAYLEEF is paralyzed! It may be unable to move!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 52/52 PAR
+    foe: BUTTERFREE lv18 HP bar 41/48 
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv17 52/52 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:04Z took 1.30s
+$ fight 2 | b
+> fight 2
+  Foe BUTTERFREE used CONFUSION!
+  BAYLEEF snapped out of confusion!
+  BAYLEEF used POISONPOWDER!
+  Foe BUTTERFREE was poisoned!
+  Foe BUTTERFREE is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 43/52 PAR, foe: BUTTERFREE lv18 HP bar 35/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv17 hp 43/52 PAR
+    foe: BUTTERFREE lv18 HP bar 35/48 PSN
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv17 43/52 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:10Z took 4.71s
+$ auto 1 | b
+> auto 1
+  Foe BUTTERFREE used SUPERSONIC!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  BAYLEEF used TACKLE!
+  Foe BUTTERFREE is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 43/52 PAR, foe: BUTTERFREE lv18 HP bar 22/48 PSN
+  Foe BUTTERFREE used CONFUSION!
+  BAYLEEF snapped out of confusion!
+  BAYLEEF used TACKLE!
+  Foe BUTTERFREE is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 34/52 PAR, foe: BUTTERFREE lv18 HP bar 10/48 PSN
+  Foe BUTTERFREE used CONFUSION!
+  BAYLEEF used TACKLE!
+  Foe BUTTERFREE is hurt by poison!
+  Foe BUTTERFREE fainted! /
+  BAYLEEF gained 616 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 18! /
+  LEADER BUGSY is about to use PINECO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 26/54 PAR
+    foe: BUTTERFREE lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 29 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 26/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER BUGSY is about to use PINECO. / Will DEBUG change POKéMON?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:14Z took 0.96s
+$ press B | wait battle-menu 1500 | use SUPER_POTION BAYLEEF | b
+> press B
+  frame=524905
+> wait battle-menu 1500
+  battle-menu at frame 525103
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  Foe PINECO used PROTECT!
+  But it failed!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 PAR
+    foe: PINECO lv18 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 29 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 54/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:17Z took 0.93s
+$ fight 2 | b
+> fight 2
+  Foe PINECO used PROTECT!
+  Foe PINECO protected itself!
+  BAYLEEF is paralyzed! It can’t move!
+  -> menu; you BAYLEEF 54/54 PAR, foe: PINECO lv18 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 PAR
+    foe: PINECO lv18 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 29 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 54/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:19Z took 0.63s
+$ fight 2 | b
+> fight 2
+  Foe PINECO used TAKE DOWN!
+  Foe PINECO’s attack missed!
+  BAYLEEF used POISONPOWDER!
+  BAYLEEF’s attack missed!
+  -> menu; you BAYLEEF 54/54 PAR, foe: PINECO lv18 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 PAR
+    foe: PINECO lv18 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 29 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 33 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 54/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:21Z took 1.03s
+$ fight 2 | b
+> fight 2
+  Foe PINECO used TAKE DOWN!
+  Foe PINECO’s attack missed!
+  BAYLEEF used POISONPOWDER!
+  Foe PINECO was poisoned!
+  Foe PINECO is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 54/54 PAR, foe: PINECO lv18 HP bar 42/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 PAR
+    foe: PINECO lv18 HP bar 42/48 PSN
+      move 1: TACKLE NORMAL pp 29 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 54/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:24Z took 1.70s
+$ auto 1 | b
+> auto 1
+  Foe PINECO used PROTECT!
+  Foe PINECO protected itself!
+  BAYLEEF used TACKLE!
+  Foe PINECO protected itself!
+  Foe PINECO is hurt by poison!
+  -> menu; you BAYLEEF 54/54 PAR, foe: PINECO lv18 HP bar 36/48 PSN
+  Foe PINECO used SELFDESTRUCT!
+  Foe PINECO fainted! /
+  BAYLEEF gained 231 EXP. Points! /
+  LEADER BUGSY is about to use SCYTHER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 10/54 PAR
+    foe: PINECO lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 28 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 10/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER BUGSY is about to use SCYTHER. / Will DEBUG change POKéMON?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:30Z took 1.67s
+$ switch BUTTERFREE | b
+> switch BUTTERFREE
+  PINECO♂
+  BAYLEEF, good! Come back!
+  Go! BUTTERFREE!
+  BUTTERFREE♀
+  LEADER BUGSY sent out SCYTHER!
+  SCYTHER♂
+  -> menu; out now: BUTTERFREE 40/40
+> b
+  TRAINER battle; battle
+    you: BUTTERFREE lv13 hp 40/40 
+    foe: SCYTHER lv21 HP bar 48/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 10/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BUTTERFREE do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:32Z took 1.29s
+$ fight 3 | b
+> fight 3
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s attack missed!
+  BUTTERFREE used POISONPOWDER!
+  Foe SCYTHER was poisoned!
+  Foe SCYTHER is hurt by poison!
+  What will BUTTERFREE do?
+  -> menu; you BUTTERFREE 40/40 , foe: SCYTHER lv21 HP bar 42/48 PSN
+> b
+  TRAINER battle; battle
+    you: BUTTERFREE lv13 hp 40/40 
+    foe: SCYTHER lv21 HP bar 42/48 PSN
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 10/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BUTTERFREE do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:35Z took 1.10s
+$ fight 4 | b
+> fight 4
+  Foe SCYTHER used LEER!
+  BUTTERFREE’s DEFENSE fell!
+  BUTTERFREE used CONFUSION!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BUTTERFREE 40/40 , foe: SCYTHER lv21 HP bar 31/48 PSN
+> b
+  TRAINER battle; battle
+    you: BUTTERFREE lv13 hp 40/40 
+    foe: SCYTHER lv21 HP bar 31/48 PSN
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 10/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BUTTERFREE do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:37Z took 0.91s
+$ auto 4 | state
+> auto 4
+  Foe SCYTHER used STEEL WING!
+  BUTTERFREE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 531671  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 8664
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    BUTTERFREE   lv 13  hp 0/40        TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    GEODUDE      lv 15  hp 0/38        TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    PIDGEY       lv 15  hp 0/37        AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BAYLEEF      lv 18  hp 10/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:16:41Z took 0.89s
+$ switch ZUBAT | b
+> switch ZUBAT
+  SCYTHER♂
+  Do it! ZUBAT!
+  ZUBAT♂
+  Foe SCYTHER is hurt by poison!
+  What will ZUBAT do?
+  -> menu; out now: ZUBAT 28/28
+> b
+  TRAINER battle; battle
+    you: ZUBAT lv9 hp 28/28 
+    foe: SCYTHER lv21 HP bar 25/48 PSN
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 10/54 PAR
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will ZUBAT do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:43Z took 1.25s
+$ fight 2 | b
+> fight 2
+  Foe SCYTHER used QUICK ATTACK!
+  ZUBAT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZUBAT lv9 hp 0/28 
+    foe: SCYTHER lv21 HP bar 25/48 PSN
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+    party 1: ZUBAT lv9 0/28 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: PIDGEY lv15 0/37 FNT
+    party 4: BUTTERFREE lv13 0/40 FNT
+    party 5: BAYLEEF lv18 10/54 PAR
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:16:46Z took 0.83s
+$ switch BAYLEEF | b
+> switch BAYLEEF
+  SCYTHER♂
+  Do it! BAYLEEF!
+  BAYLEEF♂
+  Foe SCYTHER is hurt by poison!
+  -> menu; out now: BAYLEEF 10/54
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 10/54 PAR
+    foe: SCYTHER lv21 HP bar 19/48 PSN
+      move 1: TACKLE NORMAL pp 28 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 10/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:49Z took 1.55s
+$ use SUPER_POTION BAYLEEF | b
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s ORAN BERRY restored health!
+  Foe SCYTHER is hurt by poison!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 36/54 PAR
+    foe: SCYTHER lv21 HP bar 21/48 PSN
+      move 1: TACKLE NORMAL pp 28 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 36/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:52Z took 1.19s
+$ fight 4 | b
+> fight 4
+  Foe SCYTHER used STEEL WING!
+  BAYLEEF used REFLECT!
+  Ally’s REFLECT raised DEFENSE!
+  Foe SCYTHER is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 17/54 PAR, foe: SCYTHER lv21 HP bar 15/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 17/54 PAR
+    foe: SCYTHER lv21 HP bar 15/48 PSN
+      move 1: TACKLE NORMAL pp 28 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 17/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:16:57Z took 1.12s
+$ use POTION BAYLEEF | b
+> use POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER is hurt by poison!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 27/54 PAR
+    foe: SCYTHER lv21 HP bar 9/48 PSN
+      move 1: TACKLE NORMAL pp 28 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 27/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:17:00Z took 1.66s
+$ fight 1 | b | state
+> fight 1
+  LEADER BUGSY used SUPER POTION!
+  Foe SCYTHER’s SUPER POTION restored health!
+  BAYLEEF used TACKLE!
+  A critical hit!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 27/54 PAR, foe: SCYTHER lv21 HP bar 31/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 27/54 PAR
+    foe: SCYTHER lv21 HP bar 31/48 PSN
+      move 1: TACKLE NORMAL pp 27 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 27/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+> state
+  frame 536857  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 8664
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 0/37        AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 0/38        TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 27/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 0/28        LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 0/40        TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:17:05Z took 1.37s
+$ fight 1 | b
+> fight 1
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s DEFENSE rose!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 18/54 PAR, foe: SCYTHER lv21 HP bar 22/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 18/54 PAR
+    foe: SCYTHER lv21 HP bar 22/48 PSN
+      move 1: TACKLE NORMAL pp 26 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 18/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:17:08Z took 1.16s
+$ use POTION BAYLEEF | b
+> use POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  Foe SCYTHER used STEEL WING!
+  Ally’s REFLECT wore off!
+  Foe SCYTHER is hurt by poison!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 30/54 PAR
+    foe: SCYTHER lv21 HP bar 16/48 PSN
+      move 1: TACKLE NORMAL pp 26 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 30/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:17:11Z took 1.16s
+$ fight 1 | b
+> fight 1
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s DEFENSE rose!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 12/54 PAR, foe: SCYTHER lv21 HP bar 8/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 12/54 PAR
+    foe: SCYTHER lv21 HP bar 8/48 PSN
+      move 1: TACKLE NORMAL pp 25 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 12/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:17:14Z took 0.87s
+$ use POTION BAYLEEF | b
+> use POTION BAYLEEF
+  POTION: no party screen opened (this item may not need a target; look at a shot)
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BAYLEEF lv18 hp 12/54 PAR
+    foe: SCYTHER lv21 HP bar 8/48 PSN
+      move 1: TACKLE NORMAL pp 25 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 12/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:17:15Z took 0.33s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995835707.png
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:17:18Z took 0.51s
+$ press A | frames 60 | shot
+> press A
+  frame=539907
+> frames 60
+  frame=539967
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995838488.png
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:17:22Z took 1.14s
+$ press A | frames 600 | press B | frames 300 | b
+> press A
+  frame=539985
+> frames 600
+  frame=540585
+> press B
+  frame=540601
+> frames 300
+  frame=540901
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 32/54 PAR
+    foe: SCYTHER lv21 HP bar 8/48 PSN
+      move 1: TACKLE NORMAL pp 25 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 32 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEY lv15 0/37 FNT
+    party 2: GEODUDE lv15 0/38 FNT
+    party 3: BAYLEEF lv18 32/54 PAR
+    party 4: ZUBAT lv9 0/28 FNT
+    party 5: BUTTERFREE lv13 0/40 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: Foe SCYTHER used STEEL WING!
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:17:25Z took 2.00s
+$ fight 1 | shot | state
+> fight 1
+  Foe SCYTHER used STEEL WING!
+  BAYLEEF fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against LEADER BUGSY!
+  DEBUG paid ¥288 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995845676.png
+> state
+  frame 542555  overworld
+  map AzaleaTown_PokemonCenter_1F (43.24)  x 7 y 4  money 8376
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 15  hp 37/37       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:17:35Z took 2.93s
+$ text 60 | travel 7 8 | travel 22 7 | goto 4 3 | walk left 1 | buy SUPER_POTION 4 | bag
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> travel 7 8
+  went through (walking DOWN): now in AzaleaTown (18,18)
+> travel 22 7
+  went through the door: now in AzaleaTown_Mart (4,7)
+> goto 4 3
+  at (4,3)
+> walk left 1
+  at (4,3), moved 0 of 1 (blocked or turned)
+> buy SUPER_POTION 4
+  bought SUPER_POTION x4: spent 2800, money now 5576
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x4
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM05 x1
+  BERRIES: -
+[AzaleaTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T03:17:38Z took 1.53s
+$ travel 4 7 | lead PIDGEY | travel 9 20 | goto 7 8 | look
+> travel 4 7
+  went through (walking DOWN): now in AzaleaTown (22,7)
+> lead PIDGEY
+  PIDGEY is already first
+> travel 9 20
+  went through the door: now in AzaleaTown_Gym (5,15)
+> goto 7 8
+  stopped at (0, 5): a script or conversation started (use text): You saved all the SLOWPOKE? Whew, you’re mighty! / But my grown-up POKéMON are pretty tough too!
+> look
+  AzaleaTown_Gym (0,5) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +..........+
+     3 +.....N....+
+     4 +N.##..##..+
+     5 +@.#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#....#N.+
+     9 +..##..##..+
+    10 +....NN....+
+    11 +..........+
+    12 +##.#..#.##+
+    13 +##.S..S.##+
+    14 +###....N##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 4) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+  text: You saved all the SLOWPOKE? Whew, you’re mighty! / But my grown-up POKéMON are pretty tough too!
+[AzaleaTown_Gym (0,5) facing UP; script or conversation running (use text)]
+

@@ -1,0 +1,23 @@
+build a12f8a3dd, summons
+$ play.py SESSION b "use POTION PIDGEY" shot
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv13 hp 8/33 
+    foe: PIDGEY lv12 HP bar 26/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 28 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: BUTTERFREE lv10 5/33 
+    party 2: CHIKORITA lv9 29/29 
+    party 3: SPINARAK lv5 19/19 
+    party 4: PIDGEY lv13 8/33 
+    party 5: ZUBAT lv6 22/22 
+    party 6: GEODUDE lv7 4/23 
+    last text: What will PIDGEY do?
+> use POTION PIDGEY
+  POTION: no party screen opened (this item may not need a target; look at a shot)
+> shot
+  .reclamation/emu/fault-use2/shots/fault-use2-1797995851221.png
+[VioletCity_Gym (5,2) facing UP; battle (another screen: party, bag, summary)]
+--- the newest tool, 0964d4d12, from the same save: the same message
