@@ -26,6 +26,8 @@ BLACKTHORN_MOUNTAIN = [(x, 8) for x in range(32, 40)] + [(20, 1), (36, 9)]
 def blackthorn_buildings() -> dict:
     h = house4()
     gym = [r[:] for r in part(viridian(), 33, 6, 6, 5)]      # door (3, 4)
+    # The pond lies right behind the Gym: a surfer could step ashore behind its roof, out of sight.
+    gym[0] = [b & ~(3 << 10) | SOLID for b in gym[0]]
     mart = part(viridian(), 34, 16, 4, 4)                     # door (2, 3)
     center = [[0x17B | WALK, 0x17C | WALK, 0x17D | WALK, 0x17E | WALK, 0x17F | WALK]] + \
         part(viridian(), 24, 23, 5, 4)              # door (2, 4)
