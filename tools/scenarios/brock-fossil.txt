@@ -1,0 +1,27 @@
+# BROCK's Masters League prize: the MT. MOON fossil the player did not take (#109). The battle is set as won;
+# tools/tests/check_masters.py wins it, tools/tests/check_other_fossil.py takes the fossil to CINNABAR's lab.
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/brock-fossil.txt --no-save --video
+# Expect: "received the DOME FOSSIL from BROCK", into the KEY ITEMS POCKET, then where to have it revived.
+frames 300
+setvar VAR_MASTERS_LEAGUE 3
+setflag TRAINER_LEADER_ROXANNE_MASTERS
+setflag TRAINER_LEADER_BROCK_MASTERS
+setflag FLAG_GOT_HELIX_FOSSIL
+warp PewterCity_Gym 6 6
+frames 40
+clip
+press UP 4 10
+press A 4 200
+shot
+press A 4 200
+shot
+press A 4 200
+shot
+press A 4 200
+shot
+press A 4 200
+shot
+press A 4 200
+clip end
+flag FLAG_GOT_FOSSIL_FROM_BROCK

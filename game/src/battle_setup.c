@@ -370,6 +370,7 @@ void StartLegendaryBattle(void)
     case SPECIES_LUGIA:
     case SPECIES_SUICUNE:   // Pokémon Reclamation: the Tin Tower
     case SPECIES_CELEBI:    // Pokémon Reclamation: the Ilex Forest shrine
+    case SPECIES_MEW:       // Pokémon Reclamation: the Cinnabar mansion
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_VS_LEGEND);
         break;
     default:

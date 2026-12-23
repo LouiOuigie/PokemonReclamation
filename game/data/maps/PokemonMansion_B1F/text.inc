@@ -26,3 +26,16 @@ PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
     .string "We have failed to curb its vicious\n"
     .string "tendencies…$"
 
+PokemonMansion_B1F_Text_LastDiary::
+    .string "A diary, open at a new page. It\n"
+    .string "wasn't here before…\p"
+    .string "Diary: Sept. 2\n"
+    .string "MEW came back last night.\p"
+    .string "We found it among the plants, as\n"
+    .string "if it were looking for its child.\p"
+    .string "By morning it was gone.\n"
+    .string "I believe it will come again.$"
+
+PokemonMansion_B1F_Text_Mew::
+    .string "Mew!$"
+

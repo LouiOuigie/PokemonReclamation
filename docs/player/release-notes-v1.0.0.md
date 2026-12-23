@@ -29,7 +29,7 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 ## Known limitations
 
 - **No day and night.** Espeon and Umbreon can't be obtained.
-- **Pokédex:** by our count, 246 of the first 251 can be obtained in one save. Also missing are Mew and the Mt. Moon fossil you didn't choose, with its evolution.
+- **Pokédex:** by our count, 249 of the first 251 can be obtained in one save: all but Espeon and Umbreon.
 - **Post-game:** its battles and dialogue haven't been tuned from a full play-through by a person.
 - **Portraits:** most Johto Trainers use FireRed's portraits. This is on purpose.
 - **PKHeX** may call Pokémon caught in Johto illegal, because it doesn't know where they were met.

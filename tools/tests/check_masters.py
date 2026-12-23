@@ -4,7 +4,8 @@ Run (the MASTERS scenario): tools/reclamation.py build-playtest masters, then
   tools/reclamation.py py tools/tests/check_masters.py
 Before the summit a Kanto trainer has his old team. After it: beaten trainers want another battle, the first
 one explains, every team is grown up at the table's level; the Sevii Islands' and Team Rocket's do not change.
-ROXANNE stands before BROCK (who waits for her to be beaten). BROCK has the project owner's team with IV 17 and EV 85, gives TM37 once, and battles again when asked.
+ROXANNE stands before BROCK (who waits for her to be beaten). BROCK has the project owner's team with IV 17 and EV 85, gives the
+MT. MOON fossil the player did not take once (check_other_fossil.py takes it from there), and battles again when asked.
 """
 import re, sys
 from reclamation import GAME, defines, emu_run_line, flag_address, open_target, read
@@ -63,13 +64,14 @@ with emu:
     check("ROXANNE spots the player and has her team", team == [('RELICANTH', 58), ('RHYDON', 59), ('ARMALDO', 60), ('KABUTOPS', 61), ('AGGRON', 62), ('NOSEPASS', 63)], team)
     run('shot', 'win 60000 move 2', 'mash B 30 40')  # EARTHQUAKE: FLAMETHROWER's PP is for BROCK
     check('ROXANNE is beaten', beaten('LEADER_ROXANNE_MASTERS'))
+    run('setflag FLAG_GOT_HELIX_FOSSIL')
     talk('PewterCity_Gym 6 6', 'UP', 14)
     team = foes(6)
     check("BROCK's team", team == [('TYRANITAR', 69), ('GOLEM', 65), ('CRADILY', 66), ('AERODACTYL', 67), ('OMASTAR', 68), ('REGIROCK', 70)], team)
     run('shot')
     print('      BROCK, as the game stores him:', emu.party('gEnemyParty', 6)[0])
     run('win 60000', 'mash B 60 40', 'shot')
-    check('BROCK gave TM37', bool(emu.flag(CONST['FLAG_GOT_TM37_FROM_BROCK'])))
+    check('BROCK gave the fossil', bool(emu.flag(CONST['FLAG_GOT_FOSSIL_FROM_BROCK'])))
     heal = ('warp CeruleanCity_PokemonCenter_1F 7 4', 'frames 60', 'press UP', 'press A 4 60', 'mash A 20 40', 'mash B 12 40')
     run(*heal)
     talk('PewterCity_Gym 6 6', 'UP', 8)

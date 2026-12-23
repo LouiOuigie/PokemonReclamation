@@ -531,7 +531,7 @@
 #define FLAG_HIDE_SILPH_CO_4F_TM41                              0x1FE
 
 // Unused?
-#define FLAG_0x1FF               0x1FF
+#define FLAG_CAUGHT_MEW          0x1FF // Pokémon Reclamation: until it is set, MEW comes back to the CINNABAR mansion
 #define FLAG_ITEM_DARKCAVE_POTION 0x200 // Pokémon Reclamation
 #define FLAG_ITEM_DARKCAVE_FULL_HEAL 0x201 // Pokémon Reclamation
 #define FLAG_ITEM_DARKCAVE_HYPER_POTION 0x202 // Pokémon Reclamation
@@ -554,7 +554,7 @@
 #define FLAG_CAUGHT_CELEBI 0x213 // Pokémon Reclamation
 #define FLAG_CELEBI_FLEW_AWAY 0x214 // Pokémon Reclamation: knocked out; a win at either LEAGUE clears it
 #define FLAG_MET_ERIKA_IN_ILEX_FOREST 0x215 // Pokémon Reclamation
-#define FLAG_GOT_TM37_FROM_BROCK 0x216 // Pokémon Reclamation: his Masters League prize
+#define FLAG_GOT_FOSSIL_FROM_BROCK 0x216 // Pokémon Reclamation: his Masters League prize
 #define FLAG_GOT_TM13_FROM_MISTY 0x217 // Pokémon Reclamation: her Masters League prize
 #define FLAG_GOT_TM24_FROM_SURGE 0x218 // Pokémon Reclamation: his Masters League prize
 #define FLAG_GOT_MASTERS_TM19_FROM_ERIKA 0x219 // Pokémon Reclamation: her Masters League prize, a second GIGA DRAIN

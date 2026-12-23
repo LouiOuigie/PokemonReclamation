@@ -1,0 +1,43 @@
+# MEW in the CINNABAR mansion's basement (#109), after BLAINE falls in the Masters League (set here as won).
+# tools/tests/check_mew.py plays BLAINE's battle and every ending of MEW's.
+# tools/reclamation.py build-playtest masters, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/mew.txt --no-save --video
+# Expect: BLAINE asks about the small pink thing; the last diary page on the table; MEW among the plants, level 70.
+frames 300
+setvar VAR_MASTERS_LEAGUE 3
+setflag TRAINER_LEADER_FLANNERY_MASTERS
+setflag TRAINER_LEADER_BLAINE_MASTERS
+setflag FLAG_GOT_TM35_FROM_BLAINE
+setflag FLAG_POKEMON_MANSION_SWITCH_STATE
+setflag FLAG_CHEAT_REPEL
+warp CinnabarIsland_Gym 5 5
+frames 40
+clip
+press UP 4 10
+press A 4 150
+shot
+press A 4 150
+mash B 12 60
+warp PokemonMansion_B1F 6 6
+frames 40
+press DOWN 4 20
+shot
+press A 4 120
+press A 4 120
+shot
+press A 4 120
+shot
+press A 4 120
+shot
+mash B 14 60
+walk left 2
+walk down 6
+walk right 2
+walk down 6
+shot
+press A 4 100
+shot
+press A 4 200
+wait battle-menu 3000
+shot
+clip end

@@ -93,7 +93,7 @@ PewterCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 @ Pokémon Reclamation, the Masters League: BROCK's real team, as often as the player likes. The first win gives
-@ TM37 (SANDSTORM), what his TYRANITAR opens with.
+@ the MT. MOON fossil the player left behind (#109); the lab on CINNABAR revives it.
 PewterCity_Gym_EventScript_BrockMasters::
 	lock
 	faceplayer
@@ -104,19 +104,26 @@ PewterCity_Gym_EventScript_BrockMasters::
 	setvar VAR_0x8004, MASTERS_PLACE_PEWTER
 	call MastersLeague_EventScript_LeaderFell
 	msgbox PewterCity_Gym_Text_BrockMastersAfter
-	goto PewterCity_Gym_EventScript_GiveTM37
+	goto PewterCity_Gym_EventScript_GiveOtherFossil
 
-PewterCity_Gym_EventScript_GiveTM37::
-	checkitemspace ITEM_TM37
+PewterCity_Gym_EventScript_GiveOtherFossil::
+	@ Nobody gets past MT. MOON without a fossil, so one of the two flags is always set. Neither changes here:
+	@ FLAG_GOT_DOME_FOSSIL also picks which fossil POKéMON FUCHSIA's zoo shows.
+	setvar VAR_TEMP_1, ITEM_HELIX_FOSSIL
+	goto_if_unset FLAG_GOT_HELIX_FOSSIL, PewterCity_Gym_EventScript_GiveFossil
+	setvar VAR_TEMP_1, ITEM_DOME_FOSSIL
+PewterCity_Gym_EventScript_GiveFossil::
+	checkitemspace VAR_TEMP_1
 	goto_if_eq VAR_RESULT, FALSE, PewterCity_Gym_EventScript_NoRoomForTM39
-	giveitem_msg PewterCity_Gym_Text_ReceivedTM37FromBrock, ITEM_TM37
-	setflag FLAG_GOT_TM37_FROM_BROCK
-	msgbox PewterCity_Gym_Text_ExplainTM37
+	bufferitemname STR_VAR_1, VAR_TEMP_1
+	giveitem_msg PewterCity_Gym_Text_ReceivedFossilFromBrock, VAR_TEMP_1, 1, MUS_OBTAIN_KEY_ITEM
+	setflag FLAG_GOT_FOSSIL_FROM_BROCK
+	msgbox PewterCity_Gym_Text_ExplainFossil
 	release
 	end
 
 PewterCity_Gym_EventScript_BrockMastersAgain::
-	goto_if_unset FLAG_GOT_TM37_FROM_BROCK, PewterCity_Gym_EventScript_GiveTM37
+	goto_if_unset FLAG_GOT_FOSSIL_FROM_BROCK, PewterCity_Gym_EventScript_GiveOtherFossil
 	msgbox PewterCity_Gym_Text_BrockMastersAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_BrockMastersNotNow
 	msgbox PewterCity_Gym_Text_BrockMastersReady

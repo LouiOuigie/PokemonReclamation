@@ -739,11 +739,13 @@ CinnabarIsland_Gym_EventScript_GiveMastersTM::
 	giveitem_msg CinnabarIsland_Gym_Text_ReceivedMastersTM, ITEM_TM35
 	setflag FLAG_GOT_TM35_FROM_BLAINE
 	msgbox CinnabarIsland_Gym_Text_ExplainMastersTM
+	msgbox CinnabarIsland_Gym_Text_BlaineSawMew
 	release
 	end
 
 CinnabarIsland_Gym_EventScript_BlaineMastersAgain::
 	goto_if_unset FLAG_GOT_TM35_FROM_BLAINE, CinnabarIsland_Gym_EventScript_GiveMastersTM
+	call_if_unset FLAG_CAUGHT_MEW, CinnabarIsland_Gym_EventScript_BlaineAsksAboutMew
 	msgbox CinnabarIsland_Gym_Text_BlaineMastersAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_BlaineMastersNotNow
 	msgbox CinnabarIsland_Gym_Text_BlaineMastersReady
@@ -751,6 +753,10 @@ CinnabarIsland_Gym_EventScript_BlaineMastersAgain::
 	msgbox CinnabarIsland_Gym_Text_BlaineMastersAfterAgain
 	release
 	end
+
+CinnabarIsland_Gym_EventScript_BlaineAsksAboutMew::
+	msgbox CinnabarIsland_Gym_Text_BlaineAsksAboutMew
+	return
 
 CinnabarIsland_Gym_EventScript_BlaineMastersNotNow::
 	msgbox CinnabarIsland_Gym_Text_BlaineMastersNotNow

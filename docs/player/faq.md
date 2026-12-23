@@ -265,12 +265,34 @@ The Sevii Islands have at least one of each of these items to find.
 
 ### Can I catch all 251?
 
-Not yet. By our count of the game's data, 246 can be obtained in one save.
+Not yet. By our count of the game's data, 249 can be obtained in one save.
 
 <details>
 <summary>Show me what is missing</summary>
 
-Mew, Espeon, Umbreon, and the fossil you didn't choose at Mt. Moon with its evolution.
+Espeon and Umbreon.
+
+</details>
+
+### Can I get Mew?
+
+Yes, late in the game.
+
+<details>
+<summary>Show me how</summary>
+
+Beat Blaine in the Masters League, then look in the basement of the Cinnabar Mansion. If Mew faints, you run or you lose, leave and come back: it returns until you catch it.
+
+</details>
+
+### Can I get the other Mt. Moon fossil?
+
+Yes, late in the game.
+
+<details>
+<summary>Show me how</summary>
+
+Beat Brock in the Masters League, and he gives you the fossil you didn't choose. Take it to the lab on Cinnabar Island, as you did the first.
 
 </details>
 

@@ -223,6 +223,18 @@ CinnabarIsland_Gym_Text_ExplainMastersTM::
     .string "never misses, and it never lets\l"
     .string "you down!$"
 
+CinnabarIsland_Gym_Text_BlaineSawMew::
+    .string "BLAINE: One more quiz! What's small\n"
+    .string "and pink, and floats?\p"
+    .string "Hah! I don't know either! But I saw\n"
+    .string "it in the basement of my old\l"
+    .string "mansion!$"
+
+CinnabarIsland_Gym_Text_BlaineAsksAboutMew::
+    .string "BLAINE: Found that small pink thing\n"
+    .string "in my old mansion yet? Try the\l"
+    .string "basement!$"
+
 CinnabarIsland_Gym_Text_BlaineMastersAgain::
     .string "BLAINE: Hah! The embers are still\n"
     .string "glowing!\p"

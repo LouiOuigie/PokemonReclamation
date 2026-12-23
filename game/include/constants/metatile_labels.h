@@ -156,6 +156,7 @@
 #define METATILE_PokemonMansion_Floor_ShadeFull                          0x285
 #define METATILE_PokemonMansion_Statue_BlackEyes                         0x314
 #define METATILE_PokemonMansion_Statue_BlackEyes_Basement                0x316
+#define METATILE_PokemonMansion_TableWithDiary_Basement                   0x376
 #define METATILE_PokemonMansion_Statue_BlackEyes_Shade                   0x315
 #define METATILE_PokemonMansion_Statue_RedEyes                           0x34D
 #define METATILE_PokemonMansion_Statue_RedEyes_Basement                  0x34F

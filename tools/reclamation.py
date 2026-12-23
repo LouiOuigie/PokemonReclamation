@@ -923,6 +923,7 @@ LINT_INTENDED = [
     ('SaffronCity', r'cut tree at|no other exit can be reached', "FireRed's own map (ours is only the station's door): its tree border, and its roads leave through gatehouses"),
     ('CeruleanCity', r'from warp 8 no other exit', "FireRed's own map: the fenced garden behind the BADGE man's house, entered only through it"),
     ('CinnabarIsland_Gym', r'cannot be reached from any exit', "FireRed's own quiz doors, opened by a right answer or a battle; BLAINE's room is behind the last"),
+    ('PokemonMansion_B1F', r'cannot be reached from any exit', "FireRed's own barrier, opened by the statue's switch (check_mew.py walks it)"),
     ('SaffronCity_Gym', r'from warp 20 no other exit', "FireRed's own teleport pads: SABRINA's room is entered and left by its one pad"),
     ('PokemonLeague_(Lorelei|Bruno)sRoom', r'the row under the floor', "FireRed's own rooms: their scene walks the player in from the entry"),
     ('SeafoamIslands_B4F', r"floor at the map's edge", "FireRed's own map"),
