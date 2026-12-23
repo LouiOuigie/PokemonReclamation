@@ -47,4 +47,7 @@ Story known going in: ex-Kanto Champion, lost team to Team Rocket, restarted in 
 - 59-64 min: GOLD's first POKeMON, Umbreon 54 (Leftovers, Moonlight, Faint Attack), is a long stall; my mons get poisoned. Lost Piloswine, Pidgeot so far. No strong anti-Dark move on team.
 - 66 min: LOSS #1 to GOLD (Umbreon 54, Sudowoodo 55, Pidgeot 54 seen; at least 5 mons). Whited out to a Pokemon Center, healed. Lesson: need more healing items, Revives, status cures; lead against Umbreon with a hard hitter and keep Poliwrath healthy for Sudowoodo.
 - 66-70 min: in Blackthorn after whiteout; bought 20 Hyper Potion, 8 Revive, Full Heals, 8 Max Repel. Indigo Plateau not flyable (not visited), so: Fly New Bark, surf east, Route 27, Tohjo Falls, Route 26, Victory Road again.
+- 70-76 min: got back overland with Max Repels (New Bark, surf east, Tohjo Falls, Route 26, gate). Beat Cooltrainer Joyce (Raichu 55, Blastoise 51).
+- 77-81 min: Victory Road lower floor: couldn't find the way up. Ladder visible top left of a middle section (screen clover-726458.png), separated from me by rock columns/ledge.
+- STOPPED at 81 min: out of reliable ideas. No save, no reset, game left on the lower floor. Next: from the entrance, explore the west side / find the gap into the ladder's corridor, or ask supervisor for the lower-floor route.
 - Mistake: blind A presses used my Elixir from the bag (cursor was left on BAG). Check the screen before confirming.

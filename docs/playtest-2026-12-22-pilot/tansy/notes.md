@@ -34,3 +34,4 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 56-57 min: down from the top in under a minute by dropping through floor holes (surprise, pleasant). Item ball walled off, skipped.
 - 58 min: healed. PC Box 1 empty. 10 Poke Balls. Center NPC: someone in Cianwood brags of rare Pokemon (no how-to). Old man outside lighthouse: sea dangerous at night, ships need beacon (so no ship?).
 - 59 min: Olivine Cafe sailor gave HM04 Strength (not what I need). Next: look for a fishing rod / shore west of town.
+- 60-62 min: Route 40 west of town. LOSS vs Youngster Owen (Lv33-35 Raticate, Sandslash, Graveler, Hitmonlee) - much tougher than a "youngster" looks. Healed. Next: fishing rod in Olivine houses, or catch something on Routes 38/39.
