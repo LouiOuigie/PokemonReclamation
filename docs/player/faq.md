@@ -142,6 +142,21 @@ Start with all three off. Turn on **3**, then **2**, then **1**.
 
 </details>
 
+### I'm lost in the Whirl Islands.
+
+Only one of the four islands leads all the way down. Bring REPELs, and an ESCAPE ROPE for the way back.
+
+<details>
+<summary>Show me the way</summary>
+
+1. Start from the **north-east** island. Inside, take the ladder near the top.
+2. Cross the first floor down to the ladder further south and west.
+3. SURF to the waterfall. It carries you down by itself, to the cave at the bottom.
+
+You don't need WATERFALL to leave. The ladder at the bottom leads back out through the south-west island, or use the ESCAPE ROPE.
+
+</details>
+
 ### I'm lost in the Ice Path.
 
 On ice you slide until something stops you, so look for the rock that will stop you where you want to go. Look for ladders, not doors. Below the first floor you need **STRENGTH**.
