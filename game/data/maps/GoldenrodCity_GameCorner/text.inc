@@ -1,3 +1,8 @@
+GoldenrodCity_GameCorner_Text_CoinsClerk::
+    .string "Welcome to the GAME CORNER!\p"
+    .string "Do you need some game COINS?\n"
+    .string "Would you like to buy some?$"
+
 GoldenrodCity_GameCorner_Text_Pharmacist::
     .string "This machine looks the same as the\n"
     .string "others.$"

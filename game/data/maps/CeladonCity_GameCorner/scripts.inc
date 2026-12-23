@@ -25,6 +25,7 @@ CeladonCity_GameCorner_EventScript_CoinsClerk::
 	showmoneybox 0, 0
 	showcoinsbox 0, 5
 	message CeladonCity_GameCorner_Text_WelcomeBuySomeCoins
+CeladonCity_GameCorner_EventScript_SellCoins::		@ GOLDENROD's clerk joins here
 	waitmessage
 	multichoice 13, 0, MULTICHOICE_GAME_CORNER_COIN_PURCHASE_COUNTER, FALSE
 	copyvar VAR_0x8009, VAR_RESULT

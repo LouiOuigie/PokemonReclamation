@@ -1,6 +1,16 @@
 GoldenrodCity_GameCorner_MapScripts::
 	.byte 0
 
+GoldenrodCity_GameCorner_EventScript_CoinsClerk::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	showmoneybox 0, 0
+	showcoinsbox 0, 5
+	message GoldenrodCity_GameCorner_Text_CoinsClerk
+	goto CeladonCity_GameCorner_EventScript_SellCoins
+	end
+
 GoldenrodCity_GameCorner_EventScript_Pharmacist::
 	msgbox GoldenrodCity_GameCorner_Text_Pharmacist, MSGBOX_NPC
 	end
