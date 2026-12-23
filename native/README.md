@@ -11,6 +11,8 @@ record; its capture code (`recomp/clip.py`, `recomp/mix.py`, `recomp/drivers/rec
                                     log and screenshots in .tbd/native/DRIVER/
     tools/native.py scenes [NAME]   the scene checklist (native/scenes.py), or replay scenes
     tools/native.py sheet DIR       a driver's numbered screenshots in one picture
+    tools/native.py film OUT ITEM.. clips with sound; an item is a frames folder, a part of one
+                                    (`FOLDER@120-600`, 30 pictures a second) or `card:TEXT`
 
 ## How the mod is laid out
 
@@ -49,7 +51,7 @@ Rules learned the hard way:
 - The ROM hack (`game/`) is the source of truth for dialogue, teams, tuning and progression:
   port, do not redesign. Do not edit `game/`.
 - Engine changes: in `gen1recomp/` on branch `pokemontbd`, small commits with a message that says
-  why, ending `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`. Anything specific to an
+  why, ending with the attribution line the session gives. Anything specific to an
   imported ROM hack must be inert unless `TBD_ROM_SYMBOLS` is set. Push to the remote `tbd`
   (`git -C gen1recomp push tbd pokemontbd`) before the parent commit that pins it.
 - Parent commits: stage named paths only (several workers share this worktree).
@@ -67,10 +69,15 @@ it is now, and expect lines, flags or trainers to differ from what an older driv
 
 - `parts/theft.lua` + `theft_rules.lua`: the Theft's three script functions, Max's battle with the
   Stolen Party; exports `Theft`, `forceRefusal`, `lastRefusal`, `theftTake`, `theftReturn`.
-- `parts/scenarios.lua`: the ROM hack's 25 debug starts. In a driver:
+- `parts/scenarios.lua`: the ROM hack's debug starts (34 on 2026-12-22). In a driver:
   `local tbd = game.mods.exports.pokemontbd; tbd.freshGame(); tbd.scenario("reclamation")`
   (see `native/drivers/scenarios.lua`). Several new games in one process: always `tbd.freshGame()`.
 - `parts/trainer_flags.lua`, `parts/new_game_flags.lua`: engine rules corrected for the hack.
+- `parts/history.lua`: the team's history, a native-only experiment. `mon.life` travels with each
+  Pokemon (foes beaten, which Leaders and Champions, days away); a stolen Pokemon remembers once
+  when it refuses Max, and comes home at the Reclamation. The test team has a sample life;
+  `exports.history.enabled = false` gives the ROM's scene.
+- `parts/masters.lua`, `masters_teams.lua`, `whirlpool.lua`, `scene_*.lua`: the scenes' own C code.
 - `parts/daynight.lua`, `portraits.lua`, `music.lua`, `camera.lua`: the experience features.
   A driver that needs daylight sets the test clock (see `native/drivers/experience_daynight.lua`).
 - `tools/native.py sheet DIR` wants screenshots named `NN-name.png`.
