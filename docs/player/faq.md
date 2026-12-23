@@ -91,9 +91,10 @@ On ice you slide until something stops you, so look for the rock that will stop 
 <details>
 <summary>Show me the first floor</summary>
 
-1. Cross the big sheet of ice in the northwest and get off on its **east** side.
-2. Go up through the gap in the rocks to the long corridor along the **top** of the cave. Don't go straight east: that leads onto a second patch of ice.
-3. Follow it east almost to the end, then come down through the gap. The ladder is on the right.
+1. **To the big sheet of ice.** From the entrance, go right onto the first strip of ice. Slide **down, right, down**, and step off to the right. Walk right, then up as far as you can, then follow the floor back to the left. It ends at the big sheet in the northwest.
+2. **Across it.** Step on going left, then slide **up**. Work your way to the **top left** corner. From there, slide **down, right, down, right**. You stop on a short strip of floor on the east side.
+3. **The gap.** The strip is six tiles wide. Go up through the gap above its fourth tile from the left. Don't go straight east: that leads onto a second patch of ice.
+4. **To the ladder.** Go up to the long corridor along the top of the cave. Follow it east almost to the end, come down through the gap there, and the ladder is on the right.
 
 </details>
 
