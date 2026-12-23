@@ -231,6 +231,18 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **A home-made team gets one opponent further on each try at the Johto League: `laurel` beat Will, Dori and Andrew and lost to Karen** (15th part, 29 min, clock 229 -> 258; 24:31 on the game's clock since the Summons; ROM of `5c9d96c64`; with the route-finder). Six Pokemon caught or raised in Johto: Gyarados 66, Suicune 64, Ampharos 58, Ursaring 53, Meganium 53, Piloswine 50. A planned retry with a limit of three losses, all used:
+
+  | Try | At minute | Beat | Lost to |
+  |---|---|---|---|
+  | 1 | 239 | Will | Dori |
+  | 2 | 245 | Will, Dori | Andrew |
+  | 3 | 253 | Will, Dori, Andrew | Karen |
+
+  - Before this part the same team had lost to Will three times. Ten minutes of preparation changed that: Strength on Gyarados in place of Ice Beam (Dragon Dance makes it stronger), an Ursaring caught in Victory Road, and healing items. The levels hardly moved.
+  - "The fights are close and interesting"; best was Andrew. Dull: money. It fought Poke Fan Brandon on Route 34 about 24 times for 1,600 each with the VS Seeker.
+  - It writes that a loss takes all the money. Not quite: from `game/src/overworld.c` a loss costs at most the highest level x 120 (here 7,920), and each of the Elite Four pays about 5,900. The third run ended with 10,600 left. Losing early is what empties the purse.
+  - A fresh player tries again with the same limit. `laurel/end-15/`.
 - **Not a fault, but it looked like one: the Scientist before the Dotted Hole** (`river`, 18th part, 6 min, clock 274 -> 279; 22:58 on the game's clock from New Game; ROM of `5c9d96c64`). He stands on the only tile from which CUT opens the door, and he says nothing about why. He leaves after the player has helped Lorelei against Team Rocket in Four Island's Icefall Cave (`FLAG_HIDE_RUIN_VALLEY_SCIENTIST`, set only there; `FourIsland_IcefallCave_Back/scripts.inc`). FireRed's own order; the supervisor had pointed the player to the wrong place first.
   - The Sevii Islands quest is now on the road to Johto, so its order belongs in the FAQ. Suggested. `river/end-18/`. A fresh player goes on with that hint.
 - **To the Radio Tower's Director, almost: `tansy` beat Silver and ran out of time in the warehouse** (seventh part, 45 min, clock 194 -> 239; 12:24 on the game's clock since Route 34; ROM of `5c9d96c64`). Typhlosion 56, Gyarados 42, Ampharos 35, Kingler 31, Pidgeotto 26; money 120,952. No battle lost; it stopped in one that it would probably lose. Paused for now: fewer players while the account's usage window fills.
