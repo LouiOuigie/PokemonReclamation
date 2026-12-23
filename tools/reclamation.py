@@ -8,7 +8,7 @@
     tools/reclamation.py -h                 list every subcommand
     tools/reclamation.py <command> -h       help for one
 
-Needs uv (see README.md). The script header pins Python 3.15 and Pillow 13.0.0; uv fetches both.
+Needs uv (see README.md). The script requires Python 3.15 or newer and pins Pillow 13.0.0. uv fetches both.
 
 Files: this one holds the commands and everything they share. Two parts load only when used:
 tools/gen/AREA.py (one file of generators per map area, deleted when the area is finished, ADR

@@ -54,6 +54,8 @@ The game, generators and tests share one history from [the merge](docs/adr/0012-
 
 Clone with full history so map lint can compare against the original FireRed revision. Install [uv](https://docs.astral.sh/uv/) and the platform dependencies in [game/INSTALL.md](game/INSTALL.md).
 
+The project tool uses Python 3.15 or newer. With a current version of uv, run `uv python install --upgrade 3.15` to get the latest 3.15 patch release. The script installs its own Python dependencies.
+
 On Debian or Ubuntu, this installs everything besides uv for both the game and headless playtesting.
 
 ```sh
