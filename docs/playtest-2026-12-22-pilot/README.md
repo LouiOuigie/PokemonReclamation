@@ -231,6 +231,12 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Ilex Forest, blind: `hyssop` beat Silver, brought the Farfetch'd home and then lost its way 35 steps from the exit** (fourth part, 14 min, clock 111 -> 125; 5:50 on the game's clock since the Summons; `33b3d6085`). Geodude 20, Bayleef 18, Pidgey 17, Poliwag 6, Egg. No losses.
+  - Good: Silver's ambush in Azalea ("the best fight of the session"), the "fun little hunt" for the bird, Erika at the shrine.
+  - After the shrine nobody and no sign gives a direction. **Two of two blind players lost time here:** `quince` about 7 min, `hyssop` gave up after about 5.
+  - **Checked: the way is open.** The route-finder walked from where it stopped to the north gate: up to the top edge, left along it, down and left to (3,7); 86 steps from the shrine. The FAQ covers the bird, not the way out; sent to the development session.
+  - About 3 min to get out of Azalea's Gym after the badge: the girls stand in the middle entrance.
+  - **Intervention:** the next player starts with that way as a friend's hint. `hyssop/end-4/`.
 - **A team of its own to the second badge, blind: `hyssop` got the Hive Badge** (third part, 37 min, clock 74 -> 111; 5:25 on the game's clock since the Summons; `33b3d6085`). Geodude 20, Bayleef 17, Pidgey 16, Poliwag 6, Egg.
   - Bugsy on the second try: four Super Potions, Rock Throw for Butterfree and Scyther, Bayleef's poison for Pineco.
   - "The best moment of the session": Max in the Slowpoke Well sends out its own stolen Charizard, level 74. It understood that the battle cannot be won and that the Rockets leave all the same.

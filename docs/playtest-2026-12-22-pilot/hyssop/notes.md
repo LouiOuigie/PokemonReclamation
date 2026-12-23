@@ -53,3 +53,13 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 101-103m: LOSS 1 to Bugsy (Scyther L21).
 - 104m: bought 4 Super Potions. 105-108m: HESITATION: Gym walkways and dark pits; two girls I had beaten stood in the way; took several minutes to reach Bugsy again.
 - 111m: BEAT BUGSY (Butterfree 18, Scyther 21, Pineco 18). HIVE BADGE, TM47 Steel Wing. STOPPED (assignment complete). Party: Geodude20 (PAR, low HP), Pidgey16 (fainted), Poliwag6, Bayleef17, Egg. Did not save.
+
+## Part 4
+- 111m: Start in Azalea Gym after Bugsy. Think next: heal, then talk to Kurt and look for the way west (Ilex Forest?) toward Goldenrod. Clue so far: only general "more gyms ahead".
+- 111-114m: DULL/HESITATION: ~3 min getting out of Azalea Gym. Pits/walkways unreadable; beaten twins plug the bottom gap; had to walk round the top and left edge. Wanted: twins step aside or a shortcut after the badge.
+- 115m: Rival SILVER ambushed me at Azalea's west side (Gastly16, Croconaw20, Zubat18). Won first try: Rock Throw / Razor Leaf. Fun. Bayleef18, Geodude20, Pidgey17.
+- 116m: Sign: ILEX FOREST, enter through the gate (building west). Silver + sign = go west. No one told me the next GYM town by name yet.
+- 117-120m: Charcoal apprentice in Ilex Forest lost the boss's FARFETCH'D; chased it around the trees (fun little hunt, bird always just visible). Boss gave CUT HM01: "clear small trees". Teaching Bayleef. Geodude poisoned by Weedle (no antidote).
+- 120m: Taught CUT to Bayleef (over Tackle). Geodude fainted to poison. Cut tree -> shrine; ERIKA of Celadon met me there (nice surprise).
+- 121-125m: HESITATION, big: Ilex Forest maze past the shrine. Round bushes/trees/ledges block in ways I can't read; looped pond area and eastern branches. No sign or NPC gave the exit direction. Ran from several wild fights.
+- 125m: STOPPED as stuck in Ilex Forest (east/upper branch, by a ledge and an item ball). Did not reach next GYM city or learn its name. Bayleef18 47/52, Pidgey17, Poliwag6, Geodude20 (FNT), Egg. Antidote, X Attack, 3 Super Potions. No save.
