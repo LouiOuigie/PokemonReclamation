@@ -231,6 +231,14 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Goldenrod's Gym, blind: `hyssop` never reached Whitney** (fifth part, 18 min, clock 125 -> 143; 6:27 on the game's clock since the Summons; `33b3d6085`). Geodude 21, Bayleef 19, Pidgeotto 18, Poliwag 8, Egg. No losses.
+  - With the hint it was out of Ilex Forest in 2 min. Route 34's three Trainers were fun.
+  - Then 8 min in the Gym's maze, "the worst of the game", seeing Whitney several times across a gap.
+  - **Two of two blind players had trouble with this maze:** `dill` needed about 18 min to reach her and could not find the way out afterwards. The others (`wren`, `laurel`, `briar`) used the route-finder.
+  - **Checked, no fault.** The picture matches the walls: the thin brick lip along the top of each pit is where one cannot step. The supervisor walked the way from the entrance to Whitney, 73 steps around the outside (`hyssop/goldenrod-gym-way.png`). These players read such edges worse than a person would, so this does not show that people will get lost.
+  - The play tool's route-finder again chose the east side and stopped behind a beaten Trainer; walking it in steps works (known fault, for LouiOuigie/PokemonTBD#88).
+  - Nobody named Whitney or Goldenrod as the next goal: the road leads there and the Gym's sign has the name.
+  - **Intervention:** the next player starts with the way as a friend's hint. `hyssop/end-5/`.
 - **Ilex Forest, blind: `hyssop` beat Silver, brought the Farfetch'd home and then lost its way 35 steps from the exit** (fourth part, 14 min, clock 111 -> 125; 5:50 on the game's clock since the Summons; `33b3d6085`). Geodude 20, Bayleef 18, Pidgey 17, Poliwag 6, Egg. No losses.
   - Good: Silver's ambush in Azalea ("the best fight of the session"), the "fun little hunt" for the bird, Erika at the shrine.
   - After the shrine nobody and no sign gives a direction. **Two of two blind players lost time here:** `quince` about 7 min, `hyssop` gave up after about 5.

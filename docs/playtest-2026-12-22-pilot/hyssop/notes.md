@@ -63,3 +63,13 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 120m: Taught CUT to Bayleef (over Tackle). Geodude fainted to poison. Cut tree -> shrine; ERIKA of Celadon met me there (nice surprise).
 - 121-125m: HESITATION, big: Ilex Forest maze past the shrine. Round bushes/trees/ledges block in ways I can't read; looped pond area and eastern branches. No sign or NPC gave the exit direction. Ran from several wild fights.
 - 125m: STOPPED as stuck in Ilex Forest (east/upper branch, by a ledge and an item ball). Did not reach next GYM city or learn its name. Bayleef18 47/52, Pidgey17, Poliwag6, Geodude20 (FNT), Egg. Antidote, X Attack, 3 Super Potions. No save.
+
+## Part 5
+- 126m: Start in Ilex Forest (menu was open). Friend's hint: go to the top edge of the forest, left along it, then down-left to a gate in the top left corner. Stop at ~155m.
+- 128m: OUT of Ilex Forest at the top-left gate, ~2 min with the friend's hint. A Bug Catcher (Wayne) nook on the way; beat him with Pidgey Gust.
+- 131m: Reached GOLDENROD CITY via Route 34 (no one named it as goal; the road just leads there). Won 3 trainers. Gap in tree wall easy to miss. Pidgey+Geodude fainted -> find Center.
+- 132m: Found Gym (sign: LEADER WHITNEY). Man at street only spoke of Radio Tower; no one told me to challenge her, the earlier Elm/Falkner 'gyms' goal carries. Plan: try her now with Geodude (resists Normal).
+- 133-135m: Whitney's Gym: guide says use Fighting types (I have none). Beat 2 gym trainers with Geodude (Magnitude) on the way; Pidgey -> Pidgeotto (Exp. Share), Geodude 21 learned Selfdestruct.
+- 136-143m: HESITATION, BIG (worst of the game): walkway/pit maze. Saw Whitney many times, even 2 tiles away with a gap between; pits, ledges and floor read alike. Wanted: clearer edges, or some floor/pit contrast, or an NPC hint about the route.
+- 143m: STOPPED as stuck / out of ideas in Goldenrod Gym, never reached Whitney. No losses this part. Party healthy: Geodude21, Pidgeotto18, Poliwag8, Bayleef19, Egg. 1 Super Potion left. No save, no reset.
+- Untried: the unfought brown-haired trainer near the guide (I never got next to them); Bicycle is in Key Items (never used).
