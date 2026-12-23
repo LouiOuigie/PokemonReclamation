@@ -14936,3 +14936,1034 @@ $ travel 4 7 | lead PIDGEY | travel 9 20 | goto 7 8 | look
   text: You saved all the SLOWPOKE? Whew, you’re mighty! / But my grown-up POKéMON are pretty tough too!
 [AzaleaTown_Gym (0,5) facing UP; script or conversation running (use text)]
 
+### 2026-12-23T03:17:40Z took 1.24s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "You saved all the SLOWPOKE? Whew, you’re mighty! / But my grown-up POKéMON are pretty tough too!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 546983
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv15 hp 37/37 
+    foe: PARAS lv18 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv15 37/37 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (0,5) facing UP; battle]
+
+### 2026-12-23T03:17:43Z took 1.68s
+$ auto 1 | state
+> auto 1
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  Foe PARAS fainted! /
+  PIDGEY gained 270 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 16! /
+  Player defeated BUG CATCHER JOSH! /
+  Urrgggh!
+  DEBUG got ¥216 for winning! /
+  -> battle over
+> state
+  frame 548253  overworld
+  map AzaleaTown_Gym (43.28)  x 0 y 5  money 5792
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 16  hp 39/39       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (0,5) facing UP; free to move]
+
+### 2026-12-23T03:17:46Z took 1.70s
+$ goto 5 4 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 5 4
+  at (5,4)
+> walk up 1
+  at (5,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=548486
+> text 60
+  "Bug POKéMON evolve young. So they get stronger that much faster."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 549292
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv16 hp 39/39 
+    foe: WEEDLE lv14 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv16 39/39 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (5,4) facing UP; battle]
+
+### 2026-12-23T03:17:48Z took 1.02s
+$ auto 1
+> auto 1
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  Foe WEEDLE fainted! /
+  PIDGEY gained 156 EXP. Points! /
+  BUG CATCHER BENNY is about to use KAKUNA. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[AzaleaTown_Gym (5,4) facing UP; battle]
+
+### 2026-12-23T03:17:50Z took 1.86s
+$ auto 1 | state
+> auto 1
+  BUG CATCHER BENNY is about to use KAKUNA. / Will DEBUG change POKéMON?
+  BUG CATCHER BENNY is about to use KAKUNA. / Will DEBUG change POKéMON?
+  BUG CATCHER BENNY sent out KAKUNA!
+  KAKUNA♂
+  What will PIDGEY do?
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  Foe KAKUNA fainted! /
+  PIDGEY gained 228 EXP. Points! /
+  BUG CATCHER BENNY is about to use BEEDRILL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 550896  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 4  money 5792
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 16  hp 39/39       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,4) facing UP; battle]
+
+### 2026-12-23T03:17:54Z took 2.50s
+$ auto 1
+> auto 1
+  BUG CATCHER BENNY is about to use BEEDRILL. / Will DEBUG change POKéMON?
+  BUG CATCHER BENNY is about to use BEEDRILL. / Will DEBUG change POKéMON?
+  BUG CATCHER BENNY sent out BEEDRILL!
+  BEEDRILL♂
+  Foe BEEDRILL used FOCUS ENERGY!
+  Foe BEEDRILL is getting pumped!
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  -> menu; you PIDGEY 39/39 , foe: BEEDRILL lv17 HP bar 10/48 
+  Foe BEEDRILL used FURY ATTACK!
+  Foe BEEDRILL’s attack missed!
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  Foe BEEDRILL fainted! /
+  PIDGEY gained 579 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 17! /
+  Player defeated BUG CATCHER BENNY! /
+  Just evolving isn’t enough!
+  DEBUG got ¥204 for winning! /
+  -> battle over
+[AzaleaTown_Gym (5,4) facing UP; free to move]
+
+### 2026-12-23T03:17:55Z took 1.17s
+$ auto 1 | state
+> auto 1
+  not in a battle
+> state
+  frame 553886  overworld
+  map AzaleaTown_Gym (43.28)  x 5 y 4  money 5996
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 17  hp 41/41       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,4) facing UP; free to move]
+
+### 2026-12-23T03:17:59Z took 2.51s
+$ goto 7 8 | walk right 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 7 8
+  at (6,8), facing RIGHT toward (7,8) (press A to talk or read)
+> walk right 1
+  at (6,8), moved 0 of 1 (blocked or turned)
+> press A
+  frame=554087
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[AzaleaTown_Gym (6,8) facing RIGHT; free to move]
+
+### 2026-12-23T03:18:01Z took 0.29s
+$ look
+> look
+  AzaleaTown_Gym (6,8) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +..........+
+     3 +.....N....+
+     4 +N.##..##..+
+     5 +..#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#...@#N.+
+     9 +..##..##..+
+    10 +....NN....+
+    11 +..........+
+    12 +##.#..#.##+
+    13 +##.S..S.##+
+    14 +###....N##+
+    15 +###.DD..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 4) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+[AzaleaTown_Gym (6,8) facing RIGHT; free to move]
+
+### 2026-12-23T03:18:05Z took 1.75s
+$ goto 8 9 | walk up 1 | press A | text 60 | wait battle-menu 1500 | b
+> goto 8 9
+  stopped at (8, 9): a script or conversation started (use text): Just evolving isn’t enough!
+> walk up 1
+  at (8,9), moved 0 of 1 (blocked or turned)
+> press A
+  frame=556190
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 556886
+> b
+  TRAINER battle; battle
+    you: PIDGEY lv17 hp 41/41 
+    foe: CATERPIE lv17 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEY lv17 41/41 
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEY do?
+[AzaleaTown_Gym (8,9) facing LEFT; battle]
+
+### 2026-12-23T03:18:07Z took 1.29s
+$ auto 1
+> auto 1
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  Foe CATERPIE fainted! /
+  PIDGEY gained 192 EXP. Points! /
+  PIDGEY♂
+  PIDGEY grew to LV. 18! /
+  BUG CATCHER AL is about to use WEEDLE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[AzaleaTown_Gym (8,9) facing LEFT; battle]
+
+### 2026-12-23T03:18:09Z took 1.45s
+$ auto 1
+> auto 1
+  BUG CATCHER AL is about to use WEEDLE. / Will DEBUG change POKéMON?
+  BUG CATCHER AL is about to use WEEDLE. / Will DEBUG change POKéMON?
+  BUG CATCHER AL sent out WEEDLE!
+  WEEDLE♂
+  PIDGEY used AERIAL ACE!
+  It’s super effective!
+  Foe WEEDLE fainted! /
+  PIDGEY gained 189 EXP. Points! /
+  Player defeated BUG CATCHER AL! /
+  You proved how tough you are…
+  DEBUG got ¥204 for winning! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[AzaleaTown_Gym (8,9) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:18:09Z took 0.42s
+$ auto 1 | state | shot
+> auto 1
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 559136  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 8 y 9  money 6200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEY       lv 18  hp 43/43       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995889787.png
+[AzaleaTown_Gym (8,9) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:18:12Z took 1.62s
+$ frames 1500 | shot
+> frames 1500
+  frame=560638
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995892507.png
+[AzaleaTown_Gym (8,9) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:18:18Z took 2.17s
+$ press A | frames 600 | press A | frames 300 | save | goto 5 8 | walk up 1 | look | state
+> press A
+  frame=560656
+> frames 600
+  frame=561256
+> press A
+  frame=561272
+> frames 300
+  frame=561572
+> save
+  saved
+> goto 5 8
+  at (5,8)
+> walk up 1
+  at (5,8), moved 0 of 1 (blocked or turned)
+> look
+  AzaleaTown_Gym (5,8) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +..........+
+     3 +.....N....+
+     4 +N.##..##..+
+     5 +..#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#..@.#N.+
+     9 +..##..##..+
+    10 +....NN....+
+    11 +..........+
+    12 +##.#..#.##+
+    13 +##.S..S.##+
+    14 +###....N##+
+    15 +###.DD..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 4) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+> state
+  frame 562682  overworld
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 6200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEOTTO    lv 18  hp 51/51       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 15  hp 38/38       TACKLE, DEFENSE_CURL, MUD_SPORT, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,8) facing UP; free to move]
+
+### 2026-12-23T03:18:21Z took 1.81s
+$ press A | text 60 | wait battle-menu 1500 | fight 1 | b
+> press A
+  frame=562698
+> text 60
+  "I’m BUGSY! I never lose when it comes to BUG POKéMON. / My research is going to make me the authority on BUG POKéMON! / Let me show you what I’ve learned from my studies."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 563684
+> fight 1
+  PIDGEOTTO used AERIAL ACE!
+  It’s super effective!
+  Foe BUTTERFREE used STUN SPORE!
+  PIDGEOTTO is paralyzed! It may be unable to move!
+  What will PIDGEOTTO do?
+  -> menu; you PIDGEOTTO 51/51 PAR, foe: BUTTERFREE lv18 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv18 hp 51/51 PAR
+    foe: BUTTERFREE lv18 HP bar 11/48 
+      move 1: AERIAL_ACE FLYING pp 12 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv18 51/51 PAR
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:24Z took 1.53s
+$ fight 1 | b
+> fight 1
+  Foe BUTTERFREE used CONFUSION!
+  PIDGEOTTO used AERIAL ACE!
+  It’s super effective!
+  Foe BUTTERFREE fainted! /
+  PIDGEOTTO gained 616 EXP. Points! /
+  PIDGEOTTO♂
+  PIDGEOTTO grew to LV. 19! /
+  LEADER BUGSY is about to use PINECO. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv19 hp 41/53 PAR
+    foe: BUTTERFREE lv18 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 11 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv19 41/53 PAR
+    party 2: GEODUDE lv15 38/38 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER BUGSY is about to use PINECO. / Will DEBUG change POKéMON?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:31Z took 4.29s
+$ switch GEODUDE | auto 4
+> switch GEODUDE
+  BUTTERFREE♂
+  PIDGEOTTO, good! Come back!
+  Go! GEODUDE!
+  GEODUDE♂
+  LEADER BUGSY sent out PINECO!
+  PINECO♂
+  -> menu; out now: GEODUDE 38/38
+> auto 4
+  Foe PINECO used PROTECT!
+  Foe PINECO protected itself!
+  GEODUDE used ROCK THROW!
+  Foe PINECO protected itself!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 38/38 , foe: PINECO lv18 HP bar 48/48 
+  Foe PINECO used PROTECT!
+  But it failed!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 38/38 , foe: PINECO lv18 HP bar 30/48 
+  Foe PINECO used PROTECT!
+  Foe PINECO protected itself!
+  GEODUDE used ROCK THROW!
+  Foe PINECO protected itself!
+  What will GEODUDE do?
+  -> menu; you GEODUDE 38/38 , foe: PINECO lv18 HP bar 30/48 
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe PINECO used TAKE DOWN!
+  It’s not very effective…
+  Foe PINECO is hit with recoil!
+  -> menu; you GEODUDE 33/38 , foe: PINECO lv18 HP bar 12/48 
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe PINECO fainted! /
+  GEODUDE gained 231 EXP. Points! /
+  GEODUDE♂
+  GEODUDE grew to LV. 16! /
+  GEODUDE is trying to learn MAGNITUDE. /
+  But, GEODUDE can’t learn more than four moves. /
+  Delete a move to make room for MAGNITUDE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:34Z took 1.19s
+$ learn MUD_SPORT | b
+> learn MUD_SPORT
+  PINECO♂
+  1, 2, and… … … Poof! /
+  GEODUDE forgot MUD SPORT. /
+  And… /
+  GEODUDE learned MAGNITUDE! /
+  LEADER BUGSY is about to use SCYTHER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv16 hp 35/40 
+    foe: PINECO lv18 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 10 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv19 41/53 PAR
+    party 2: GEODUDE lv16 35/40 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: LEADER BUGSY is about to use SCYTHER. / Will DEBUG change POKéMON?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:36Z took 1.64s
+$ fight 4 | b
+> fight 4
+  Foe SCYTHER used LEER!
+  GEODUDE’s DEFENSE fell!
+  GEODUDE used ROCK THROW!
+  It’s super effective!
+  Foe SCYTHER’s ORAN BERRY restored health!
+  -> menu; you GEODUDE 35/40 , foe: SCYTHER lv21 HP bar 24/48 
+> b
+  TRAINER battle; battle
+    you: GEODUDE lv16 hp 35/40 
+    foe: SCYTHER lv21 HP bar 24/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: DEFENSE_CURL NORMAL pp 40 power - accuracy -  The user curls up to conceal weak spots and raise its DEFENSE stat.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: ROCK_THROW ROCK pp 9 power 50 accuracy 90  The foe is attacked with a shower of small, easily thrown rocks.
+    party 1: PIDGEOTTO lv19 41/53 PAR
+    party 2: GEODUDE lv16 35/40 
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will GEODUDE do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:39Z took 1.15s
+$ fight 4 | state
+> fight 4
+  Foe SCYTHER used STEEL WING!
+  It’s super effective!
+  GEODUDE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 572432  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 6200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    GEODUDE      lv 16  hp 0/40        TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    PIDGEOTTO    lv 19  hp 41/53       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 40/40       TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:18:42Z took 1.30s
+$ switch PIDGEOTTO | fight 1 | b
+> switch PIDGEOTTO
+  SCYTHER♂
+  Do it! PIDGEOTTO!
+  PIDGEOTTO♂
+  -> menu; out now: PIDGEOTTO 41/53
+> fight 1
+  Foe SCYTHER used STEEL WING!
+  A critical hit!
+  PIDGEOTTO fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOTTO lv19 hp 0/53 
+    foe: SCYTHER lv21 HP bar 24/48 
+      move 1: AERIAL_ACE FLYING pp 11 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 40/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[AzaleaTown_Gym (5,8) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:18:45Z took 1.97s
+$ switch BUTTERFREE | fight 3 | b
+> switch BUTTERFREE
+  SCYTHER♂
+  Do it! BUTTERFREE!
+  BUTTERFREE♀
+  -> menu; out now: BUTTERFREE 40/40
+> fight 3
+  Foe SCYTHER used STEEL WING!
+  BUTTERFREE used POISONPOWDER!
+  Foe SCYTHER was poisoned!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BUTTERFREE 5/40 , foe: SCYTHER lv21 HP bar 18/48 PSN
+> b
+  TRAINER battle; battle
+    you: BUTTERFREE lv13 hp 5/40 
+    foe: SCYTHER lv21 HP bar 18/48 PSN
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STRING_SHOT BUG pp 40 power - accuracy 95  The foe is bound with strings shot from the mouth to reduce its SPEED.
+      move 3: POISON_POWDER POISON pp 34 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BUTTERFREE do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:49Z took 1.17s
+$ switch BAYLEEF | b
+> switch BAYLEEF
+  SCYTHER♂
+  BUTTERFREE, come back!
+  Go for it, BAYLEEF!
+  BAYLEEF♂
+  Foe SCYTHER used QUICK ATTACK!
+  Foe SCYTHER is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; out now: BAYLEEF 44/54
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 44/54 
+    foe: SCYTHER lv21 HP bar 12/48 PSN
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 44/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:51Z took 0.94s
+$ fight 1 | b
+> fight 1
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s attack missed!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 44/54 , foe: SCYTHER lv21 HP bar 1/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 44/54 
+    foe: SCYTHER lv21 HP bar 1/48 PSN
+      move 1: TACKLE NORMAL pp 34 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 20 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 44/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:53Z took 0.95s
+$ fight 1 | state | shot
+> fight 1
+  LEADER BUGSY used SUPER POTION!
+  Foe SCYTHER’s SUPER POTION restored health!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 44/54 , foe: SCYTHER lv21 HP bar 28/48 PSN
+> state
+  frame 577042  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 6200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEOTTO    lv 19  hp 0/53        AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 16  hp 0/40        TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 18  hp 44/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 5/40        TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995933807.png
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:18:57Z took 1.16s
+$ fight 4 | b
+> fight 4
+  Foe SCYTHER used STEEL WING!
+  BAYLEEF used REFLECT!
+  Ally’s REFLECT raised DEFENSE!
+  Foe SCYTHER is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 25/54 , foe: SCYTHER lv21 HP bar 22/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 25/54 
+    foe: SCYTHER lv21 HP bar 22/48 PSN
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 25/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:01Z took 1.26s
+$ use SUPER_POTION BAYLEEF | b
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  Foe SCYTHER used STEEL WING!
+  A critical hit!
+  Foe SCYTHER is hurt by poison!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 20/54 
+    foe: SCYTHER lv21 HP bar 16/48 PSN
+      move 1: TACKLE NORMAL pp 33 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 20/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:04Z took 0.98s
+$ fight 1 | b
+> fight 1
+  Foe SCYTHER used STEEL WING!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 10/54 , foe: SCYTHER lv21 HP bar 6/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 10/54 
+    foe: SCYTHER lv21 HP bar 6/48 PSN
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 10/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:08Z took 1.19s
+$ use SUPER_POTION BAYLEEF | state | shot
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  LEADER BUGSY used SUPER POTION!
+  Foe SCYTHER’s SUPER POTION restored health!
+  Foe SCYTHER is hurt by poison!
+  What will BAYLEEF do?
+  -> menu
+> state
+  frame 580402  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 6200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEOTTO    lv 19  hp 0/53        AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 16  hp 0/40        TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 18  hp 54/54       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 13  hp 5/40        TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995948154.png
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:09Z took 0.29s
+$ b | bag
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 
+    foe: SCYTHER lv21 HP bar 37/48 PSN
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 19 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x2
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM05 x1
+  BERRIES: -
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:14Z took 0.92s
+$ fight 4 | b
+> fight 4
+  Foe SCYTHER used LEER!
+  BAYLEEF’s DEFENSE fell!
+  BAYLEEF used REFLECT!
+  But it failed!
+  Ally’s REFLECT wore off!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 54/54 , foe: SCYTHER lv21 HP bar 31/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 
+    foe: SCYTHER lv21 HP bar 31/48 PSN
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 18 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:16Z took 1.35s
+$ fight 4 | b
+> fight 4
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s DEFENSE rose!
+  BAYLEEF used REFLECT!
+  Ally’s REFLECT raised DEFENSE!
+  Foe SCYTHER is hurt by poison!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 28/54 , foe: SCYTHER lv21 HP bar 25/48 PSN
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 28/54 
+    foe: SCYTHER lv21 HP bar 25/48 PSN
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 17 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 28/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:20Z took 0.99s
+$ use SUPER_POTION BAYLEEF | b
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv18
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s attack missed!
+  Foe SCYTHER is hurt by poison!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv18 hp 54/54 
+    foe: SCYTHER lv21 HP bar 19/48 PSN
+      move 1: TACKLE NORMAL pp 32 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: REFLECT PSYCHC pp 17 power - accuracy -  A wall of light cuts damage from physical attacks for five turns.
+    party 1: PIDGEOTTO lv19 0/53 FNT
+    party 2: GEODUDE lv16 0/40 FNT
+    party 3: BAYLEEF lv18 54/54 
+    party 4: ZUBAT lv9 28/28 
+    party 5: BUTTERFREE lv13 5/40 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:25Z took 3.63s
+$ auto 1 | state | shot
+> auto 1
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s DEFENSE rose!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 41/54 , foe: SCYTHER lv21 HP bar 11/48 PSN
+  Foe SCYTHER used STEEL WING!
+  BAYLEEF used TACKLE!
+  Foe SCYTHER is hurt by poison!
+  -> menu; you BAYLEEF 28/54 , foe: SCYTHER lv21 HP bar 3/48 PSN
+  Foe SCYTHER used STEEL WING!
+  Foe SCYTHER’s DEFENSE rose!
+  BAYLEEF used TACKLE!
+  Ally’s REFLECT wore off!
+  Foe SCYTHER is hurt by poison!
+  Foe SCYTHER fainted! /
+  BAYLEEF gained 420 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 19! /
+  BUTTERFREE gained 420 EXP. Points! /
+  BUTTERFREE grew to LV. 14! /
+  BUTTERFREE is trying to learn STUN SPORE. /
+  But, BUTTERFREE can’t learn more than four moves. /
+  Delete a move to make room for STUN SPORE?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> state
+  frame 586726  not in the overworld (menu, battle or script screen)
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 6200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1]
+  party (6):
+    PIDGEOTTO    lv 19  hp 0/53        AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 16  hp 0/40        TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 19  hp 16/57       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 14  hp 7/42        TACKLE, STRING_SHOT, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995965060.png
+[AzaleaTown_Gym (5,8) facing UP; battle]
+
+### 2026-12-23T03:19:29Z took 2.28s
+$ learn STRING_SHOT | text 60 | state | look
+> learn STRING_SHOT
+  SCYTHER♂
+  1, 2, and… … … Poof! /
+  BUTTERFREE forgot STRING SHOT. /
+  And… /
+  BUTTERFREE learned STUN SPORE! /
+  Player defeated LEADER BUGSY! /
+  Whoa, amazing! You’re an expert on POKéMON! / My research isn’t complete yet. OK, you win. Take this BADGE.
+  DEBUG got ¥2100 for winning! /
+  -> battle over; a script is running (use text): DEBUG received the HIVEBADGE from BUGSY!
+> text 60
+  "DEBUG received the HIVEBADGE from BUGSY!"
+  "Do you know the benefits of the HIVEBADGE? / With it, POKéMON up to level 30 will obey you, even traded ones. / POKéMON that know CUT will be able to use it outside of battle too."
+  "Here, I also want you to have this."
+  "DEBUG received TM47 from BUGSY."
+  "DEBUG put the TM47 in the TM CASE."
+  "TM47 contains STEEL WING. / My SCYTHER hits with wings as hard as steel. It’s great against ROCK types, and it can even toughen up the user. / Isn’t it great? I discovered that myself!"
+  -> free to move
+> state
+  frame 589240  overworld
+  map AzaleaTown_Gym (43.28)  x 5 y 8  money 8300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    PIDGEOTTO    lv 19  hp 0/53        AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 16  hp 0/40        TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 19  hp 16/57       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 14  hp 7/42        TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> look
+  AzaleaTown_Gym (5,8) facing UP; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +##########+
+     2 +..........+
+     3 +.....N....+
+     4 +N.##..##..+
+     5 +..#....#..+
+     6 +.#..##..#.+
+     7 +.#...N..#.+
+     8 +..#..@.#N.+
+     9 +..##..##..+
+    10 +....NN....+
+    11 +..........+
+    12 +##.#..#.##+
+    13 +##.S..S.##+
+    14 +###....N##+
+    15 +###.DD..##+
+    16 +##########+
+    17 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 7) BUGSY
+    (4, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 10) LITTLE_GIRL TRAINER sight 3
+    (5, 3) BUG_CATCHER TRAINER sight 3
+    (8, 8) BUG_CATCHER TRAINER sight 3
+    (0, 4) BUG_CATCHER TRAINER sight 3
+    (7, 14) GYM_GUY
+  doors/warps: (4,15)->AZALEA_TOWN; (5,15)->AZALEA_TOWN
+  signs/hidden: (3,13) (6,13)
+[AzaleaTown_Gym (5,8) facing UP; free to move]
+
+### 2026-12-23T03:19:34Z took 2.72s
+$ travel 4 15 | travel 18 18 | goto 7 4 | press A | text 60 | save | state | bag | shot
+> travel 4 15
+  went through (walking DOWN): now in AzaleaTown (9,20)
+> travel 18 18
+  went through the door: now in AzaleaTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press A
+  frame=590233
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 591681  overworld
+  map AzaleaTown_PokemonCenter_1F (43.24)  x 7 y 4  money 8300
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2]
+  party (6):
+    PIDGEOTTO    lv 19  hp 53/53       AERIAL_ACE, SAND_ATTACK, GUST, QUICK_ATTACK
+    GEODUDE      lv 16  hp 40/40       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    BAYLEEF      lv 19  hp 57/57       TACKLE, POISON_POWDER, RAZOR_LEAF, REFLECT
+    ZUBAT        lv  9  hp 28/28       LEECH_LIFE, ASTONISH
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM05 x1, TM47 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797995974482.png
+[AzaleaTown_PokemonCenter_1F (7,4) facing UP; free to move]
+

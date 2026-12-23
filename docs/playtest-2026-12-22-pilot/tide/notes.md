@@ -27,3 +27,4 @@ Next: heal; level Swinub once (should become Piloswine); teach HM07 Waterfall if
 - 22-25 min: LOSS #1 to rival GOLD (Victory Road exit), team was already worn (-6360, back to Blackthorn).
 - 27 min: BEAT GOLD (try 2). His team: Umbreon54 (Screech + physical / Toxic), Sudowoodo55, Pidgeot54, Feraligatr57 (Thunder Punch), Politoed56 (Hypnosis), Heracross55 (Air Cutter).
 - 28 min: at Indigo Plateau Center (healed, saved). TM30 Shadow Ball -> Golbat (over Mean Look). Bought Full Restore/Revive.
+- 29 min: LOSS #1 to Elite Four WILL (Xatu, Jynx, Slowking, Girafarig, Espeon57). Money 0. Back at Indigo Center. Plan: brief training in Victory Road, try catching Ursaring.

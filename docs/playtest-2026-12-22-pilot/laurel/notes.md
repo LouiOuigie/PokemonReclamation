@@ -29,3 +29,11 @@
 - 20-22: Azalea. Bought balls/Super Potions. Rockets at Slowpoke Well (Kurt, Rocket at gym door "GYM's closed"). Cleared grunts; MAX used my old CHARIZARD "BLAZE" lv74: SCRIPTED loss (whole team fainted, woke at Center healed, no money lost). Rockets left; Kurt is asking for me. Butterfree forgot Harden for PoisonPowder.
 - 23: Kurt gave NET BALL ("BUGS... this town's GYM LEADER knows them"). Gym Guy: bugs dislike fire; FLYING is super-effective. Taught PIDGEY Aerial Ace (forgot Tackle).
 - 25: LOSS to BUGSY (Butterfree18, Pineco18, Scyther21 w/ Steel Wing, Quick Attack, Oran + Super Potion), Scyther nearly down to poison. Plan: keep GEODUDE for Scyther (Rock 4x), Super Potions, beat other gym trainers for XP (Pidgey evolves ~18, FireRed memory).
+- 26: beat 3 gym Bug Catchers; PIDGEY -> PIDGEOTTO at 18. Geodude 16 took MAGNITUDE (forgot Mud Sport).
+- 27: REMATCH WON -> HIVEBADGE + TM47 Steel Wing. Poison on SCYTHER won it. Butterfree took STUN SPORE (forgot String Shot). Healed and saved at Azalea Center. STOPPED (assignment met).
+
+## Where things stand (end of Part 2, clock 27 min, saved in Azalea Center)
+- Party: PIDGEOTTO19 (best attacker), BAYLEEF19 (starter; Reflect/PoisonPowder, finished both gym tries), GEODUDE16 (rock/ground cover), BUTTERFREE14 (powders), ZUBAT9 (in training: lead it, then switch), EGG (shows as TOGEPI in `state`; should hatch soon; Elm wants to see it).
+- Boxed: SPINARAK, BELLSPROUT, EKANS, SANDSHREW (CATERPIE's line is in the party as Butterfree).
+- Money 8300. Potion x1, Super Potion x1, X Attack, Awakening, Poke Ball x9, Net Ball x1, TM47, HM05 Flash.
+- Next: west out of Azalea to ILEX FOREST (gate door at 2,13); third gym probably Goldenrod beyond it (MEMORY of Johto games, no NPC said so yet). HIVEBADGE allows CUT outside battle; CUT not yet obtained. Walk with the Egg. No MAREEP seen so far.
