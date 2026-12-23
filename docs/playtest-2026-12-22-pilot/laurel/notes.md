@@ -273,6 +273,17 @@
 - 300: GOLD ambushed outside the gym (heals you first) -> BEAT first try (Umbreon67, Sudowoodo69, Politoed71, Pidgeot68, Heracross70, Typhlosion72). Charizard carried.
 - 301: CAUGHT MEW lv70 (BOX1) at B1F (6,19): Thunder Wave + Snorlax Shadow Ball + 1 Ultra Ball. Same switches again. MEW's SYNCHRONIZE paralyzed Ampharos.
 - 302-303: BEAT WALLACE and MISTY (last: KYOGRE71). AMPHAROS one-shot Wailord/Tentacruel with Thunder; Snorlax Body Slam finished Kyogre. 3 of 8 Masters leaders done: BROCK, BLAINE, MISTY (each with a HOENN partner fought first).
+- 304-310: Vermilion trash cans (first switch (7,11) pressed from below, second (9,11)). BEAT WATTSON + SURGE (Zapdos72). Celadon: Cut tree (40,35) to reach gym. BEAT BRENDAN (ambush, heals after), ERIKA (Celebi73).
+- 310-314: BEAT KOGA (invisible walls: walk by hand, `goto` fails; path via x=0 row 18 -> x=13 up -> row 2 -> x=9 down -> x=2 -> row 12 -> (7,12)). BEAT MAY (ambush at Saffron gym, Metagross76; heals after).
+- 314-320: Sabrina gym pad chain from door: (18,20) (28,20) (28,15) (0,15) (8,4) (16,7) (0,20) (20,7) (0,7) -> her room. BEAT TATE&LIZA (double; `fight` did not handle doubles, used presses). LOSS 1 of 3 to SABRINA (Lugia75 at ~20%; -9720).
+- 320-321: REMATCH WON vs SABRINA (Jynx, Gardevoir, Metagross, Slowbro, Alakazam, Lugia). Ampharos Thunder Wave, then Snorlax Shadow Ball. 7/8 done.
+
+### END OF PART 16 (clock 321, saved in SAFFRON CITY Center, healed) <- CURRENT
+- Game stands: MASTERS LEAGUE 7 of 8 leaders beaten; only GIOVANNI (VIRIDIAN) left, then ELITE FOUR; BLUE on MT. SILVER. HO-OH, MEW, OMANYTE caught this part (all BOX1).
+- Party: CHARIZARD82 (BLAZE; carried Grass/Electric/Poison gyms), LAPRAS74, SNORLAX70 (finisher: Body Slam/Shadow Ball), GYARADOS69, AMPHAROS62 (Thunder one-shots Water; paralysis), MEGANIUM54 (starter; lagging ~15 levels, faints first).
+- Why unchanged: these six are the team I like; legends stay boxed as trophies.
+- Money 132964. Revive x4, Hyper Potion x4, Potion x4, no Full Restore, Max Repel x2, Ultra Ball x28, TMs incl. TM13 Ice Beam, TM24 Thunderbolt, TM19 Giga Drain, TM29 Psychic (none taught yet).
+- Next: teach AMPHAROS TM24 Thunderbolt (accurate, and Lugia's Pressure drained Thunder) and MEGANIUM TM19 Giga Drain; buy Full Restores (Indigo clerk) and Revives (Cinnabar mart); train MEGANIUM; then GIOVANNI (Ground: Surf, Ice Beam, Razor Leaf; memory of FireRed). Also uncaught: LUGIA (Whirl Islands), RAIKOU (roaming).
 
 ## Part 13
 - 230: sold spare TMs (not TM30) to Indigo clerk for 6000. Taught GYARADOS STRENGTH over Ice Beam (physical, Dragon Dance boosts it).
