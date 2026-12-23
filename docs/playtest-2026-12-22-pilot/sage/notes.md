@@ -78,3 +78,7 @@ Prior knowledge of this game's story: only the brief and Parts 1-4 notes (ex-Cha
 - [132] Met ERIKA (Celadon leader) at the shrine - nice surprise. TOGEPI hatched near the pond [136] - best moment.
 - [132-138] STOP (stuck): could not find Ilex Forest's NW exit. FAQ directions (shrine left, up to pond, right of pond into tall grass, right across until path turns up, top, left) - I could not find where "the path turns up". Rocks/bush area above the two rock ledges is a dead end. Saved in the forest near the trainer east of the pond [138]. Party: Croconaw 26 (Cut), Metapod 8, Togepi 5, Pidgey 9, Hoppip 7, Zubat 14; Box2: Ledyba, Paras.
 - Next idea: from the pond's right side, map one tile at a time east and test UP at every column; bring Repels.
+
+## Part 6
+Prior knowledge of this game's story: only the brief and Parts 1-5 notes (ex-Champion of Kanto, Team Rocket took the team, exec MAX uses my Charizard, Totodile from Elm, beat Falkner/Gold/Bugsy/Silver, Kurt helped, got CUT, Ilex exit not found). General Johto memory: Goldenrod leader is probably Whitney.
+- [138] Start in Ilex Forest east of the pond. Opened both player pages right away (previous player was stuck). Goal: NW gate -> Goldenrod.
