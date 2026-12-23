@@ -26904,3 +26904,1786 @@ $ switch 4 | auto 1 | b
     last text: PKMN TRAINER SILVER is about to use HAUNTER. / Will DEBUG change POKéMON?
 [BurnedTower_1F (10,9) facing LEFT; battle]
 
+### 2026-12-23T03:37:43Z took 3.09s
+$ switch BUTTERFREE | auto 4 | b
+> switch BUTTERFREE
+  ZUBAT♂
+  BAYLEEF, good! Come back!
+  Go! BUTTERFREE!
+  BUTTERFREE♀
+  PKMN TRAINER SILVER sent out HAUNTER!
+  HAUNTER♂
+  -> menu; out now: BUTTERFREE 42/42
+> auto 4
+  Foe HAUNTER used MEAN LOOK!
+  BUTTERFREE can’t escape now!
+  BUTTERFREE used CONFUSION!
+  It’s super effective!
+  What will BUTTERFREE do?
+  -> menu; you BUTTERFREE 42/42 , foe: HAUNTER lv24 HP bar 16/48 
+  Foe HAUNTER used SPITE!
+  Reduced BUTTERFREE’s CONFUSION by 3!
+  BUTTERFREE used CONFUSION!
+  It’s super effective!
+  -> menu; you BUTTERFREE 42/42 , foe: HAUNTER lv24 HP bar 4/48 
+  Foe HAUNTER used LICK!
+  BUTTERFREE used CONFUSION!
+  It’s super effective!
+  Foe HAUNTER fainted! /
+  BUTTERFREE gained 648 EXP. Points! /
+  BUTTERFREE♀
+  BUTTERFREE grew to LV. 15! /
+  BUTTERFREE is trying to learn SLEEP POWDER. /
+  But, BUTTERFREE can’t learn more than four moves. /
+  Delete a move to make room for SLEEP POWDER?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: BUTTERFREE lv15 hp 34/45 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: TACKLE NORMAL pp 35 power 35 accuracy 95  A physical attack in which the user charges, full body, into the foe.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 19 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: PIDGEOTTO lv22 0/60 FNT
+    party 2: GEODUDE lv23 0/53 FNT
+    party 3: ZUBAT lv15 40/40 
+    party 4: BAYLEEF lv25 25/72 
+    party 5: BUTTERFREE lv15 34/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: Delete a move to make room for SLEEP POWDER?
+[BurnedTower_1F (10,9) facing LEFT; battle]
+
+### 2026-12-23T03:37:46Z took 1.74s
+$ learn TACKLE | text 60 | look
+> learn TACKLE
+  HAUNTER♂
+  1, 2, and… … … Poof! /
+  BUTTERFREE forgot TACKLE. /
+  And… /
+  BUTTERFREE learned SLEEP POWDER! /
+  Player defeated PKMN TRAINER SILVER! /
+  …Humph! / This is why I hate battling wimps. / There’s no challenge in it.
+  DEBUG got ¥1560 for winning! /
+  -> battle over; a script is running (use text): …Aw, whatever. / You would never be able to catch a legendary POKéMON anyway.
+> text 60
+  "…Aw, whatever. / You would never be able to catch a legendary POKéMON anyway."
+  "Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!"
+  -> free to move
+> look
+  BurnedTower_B1F (10,9) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#N....N#.#####+
+     4 +#####.#...N..#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...@..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########...##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (7, 3) RAIKOU
+    (12, 3) ENTEI
+    (10, 4) SUICUNE
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,9) facing DOWN; free to move]
+
+### 2026-12-23T03:37:49Z took 0.86s
+$ goto 10 6 | text 60 | look
+> goto 10 6
+  stopped at (10, 6): a script or conversation started (use text): Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!
+> text 60
+  "Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!"
+  -> free to move
+> look
+  BurnedTower_B1F (10,6) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    -1 ++++++++++++++++++++++
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#...@..#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########..N##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+    (10, 12) EUSINE
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,6) facing UP; free to move]
+
+### 2026-12-23T03:37:51Z took 0.77s
+$ goto 10 9 | b | look
+> goto 10 9
+  at (10, 11): stepped off the warp at (10,9) without going through
+> b
+  not in a battle
+> look
+  BurnedTower_B1F (10,11) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########@#####.###+
+    12 +########..N##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+    (10, 12) EUSINE
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,11) facing DOWN; free to move]
+
+### 2026-12-23T03:37:53Z took 0.45s
+$ goto 7 15 | frames 60 | look
+> goto 7 15
+  no way found from (10, 11) to (7,15): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[BurnedTower_B1F (10,11) facing DOWN; free to move]
+
+### 2026-12-23T03:37:55Z took 0.56s
+$ walk up 2 | frames 90 | look
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 90
+  frame=959173
+> look
+  BurnedTower_B1F (10,11) facing UP; battle
+        0         1         2
+        012345678901234567890
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########@#####.###+
+    12 +########..N##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+    (10, 12) EUSINE
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+  text: Humph! / What are you doing falling into a hole? Some genius you are! / Serves you right!
+[BurnedTower_B1F (10,11) facing UP; battle]
+
+### 2026-12-23T03:37:57Z took 0.43s
+$ b
+> b
+  WILD battle; battle
+    you: ZUBAT lv15 hp 40/40 
+    foe: KOFFING lv24 HP bar 48/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+    party 1: PIDGEOTTO lv22 0/60 FNT
+    party 2: GEODUDE lv23 0/53 FNT
+    party 3: ZUBAT lv15 40/40 
+    party 4: BAYLEEF lv25 25/72 
+    party 5: BUTTERFREE lv15 34/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: KOFFING♀
+[BurnedTower_B1F (10,11) facing UP; battle]
+
+### 2026-12-23T03:38:01Z took 2.05s
+$ switch BUTTERFREE | fight 1 | b
+> switch BUTTERFREE
+  KOFFING♀
+  ZUBAT, that’s enough! Come back!
+  Go! BUTTERFREE!
+  BUTTERFREE♀
+  Wild KOFFING used SLUDGE!
+  A critical hit!
+  BUTTERFREE fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO; out now: BUTTERFREE 0/45
+> fight 1
+  Use next POKéMON?
+  Use next POKéMON?
+  Got away safely! /
+  -> battle over
+> b
+  not in a battle
+[BurnedTower_B1F (10,11) facing UP; free to move]
+
+### 2026-12-23T03:38:02Z took 0.45s
+$ walk up 2 | frames 90 | look | b
+> walk up 2
+  at (10,9), moved 2 of 2
+> frames 90
+  frame=961020
+> look
+  BurnedTower_B1F (10,9) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...@..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########..N##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+    (10, 12) EUSINE
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+> b
+  not in a battle
+[BurnedTower_B1F (10,9) facing UP; free to move]
+
+### 2026-12-23T03:38:04Z took 0.53s
+$ walk down 1 | walk up 1 | frames 90 | look | b
+> walk down 1
+  at (10,10), moved 1 of 1
+> walk up 1
+  at (10,9), moved 1 of 1
+> frames 90
+  frame=961208
+> look
+  BurnedTower_B1F (10,9) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     0 +####################+
+     1 +####################+
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...@..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########..N##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+    (10, 12) EUSINE
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+> b
+  not in a battle
+[BurnedTower_B1F (10,9) facing UP; free to move]
+
+### 2026-12-23T03:38:08Z took 0.87s
+$ goto 10 11 | press DOWN | press A | text 60 | look
+> goto 10 11
+  at (10,11)
+> press DOWN
+  frame=961257
+> press A
+  frame=961273
+> text 60
+  "EUSINE: I dug a hole here, too… / I was shocked! / SUICUNE raced by like a blur, right in front of my eyes! / For ten years I chased SUICUNE, and I finally got to see it. / I’m all choked up! / DEBUG, I owe this all to you! / Thank you! / I heard that the legendary POKéMON of ECRUTEAK test chosen humans by allowing them to get close. / I’m going to track SUICUNE. / DEBUG, let’s meet again! / Farewell!"
+  -> free to move
+> look
+  BurnedTower_B1F (10,11) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     2 +#####.#......#.#####+
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########@#####.###+
+    12 +########...##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+[BurnedTower_B1F (10,11) facing DOWN; free to move]
+
+### 2026-12-23T03:38:10Z took 1.04s
+$ travel 7 15 | frames 60 | look
+> travel 7 15
+  ran from RATTATA lv22: -> menu
+  -> could not run; the battle is yours (b shows it)
+> frames 60
+  frame=962889
+> look
+  BurnedTower_B1F (10,12) facing DOWN; battle
+        0         1         2
+        012345678901234567890
+     3 +#####.#......#.#####+
+     4 +#####.#......#.#N.##+
+     5 +#####.#......#.#..##+
+     6 +#####.#......#.##.##+
+     7 +#####.####.###.##.##+
+     8 +#####..........##N##+
+     9 +#######...D..###..##+
+    10 +#######......###..##+
+    11 +##########.#####.###+
+    12 +########..@##.....##+
+    13 +######..........####+
+    14 +######......########+
+    15 +######.D##.#########+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 8) PUSHABLE_BOULDER
+    (16, 4) ITEM_BALL
+  doors/warps: (10,9)->BURNED_TOWER_1F; (7,15)->BURNED_TOWER_1F
+  text: EUSINE: I dug a hole here, too… / I was shocked! / SUICUNE raced by like a blur, right in front of my eyes! / For ten years I chased SUICUNE, and I finally got to see it. / I’m all choked up! / DEBUG, I owe this all to you! / Thank you! / I heard that the legendary POKéMON of ECRUTEAK test chosen humans by allowing them to get close. / I’m going to track SUICUNE. / DEBUG, let’s meet again! / Farew
+[BurnedTower_B1F (10,12) facing DOWN; battle]
+
+### 2026-12-23T03:38:12Z took 0.73s
+$ run | b
+> run
+  Can’t escape! /
+  Wild RATTATA used HYPER FANG!
+  ZUBAT fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: ZUBAT lv15 hp 0/40 
+    foe: RATTATA lv22 HP bar 48/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 15 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+    party 1: PIDGEOTTO lv22 0/60 FNT
+    party 2: GEODUDE lv23 0/53 FNT
+    party 3: ZUBAT lv15 0/40 FNT
+    party 4: BAYLEEF lv25 25/72 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: Use next POKéMON?
+[BurnedTower_B1F (10,12) facing DOWN; battle]
+
+### 2026-12-23T03:38:15Z took 0.58s
+$ switch 4 | b
+> switch 4
+  RATTATA♂
+  Go! BAYLEEF!
+  BAYLEEF♂
+  -> menu; out now: BAYLEEF 25/72
+> b
+  WILD battle; battle
+    you: BAYLEEF lv25 hp 25/72 
+    foe: RATTATA lv22 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 26 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 23 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv22 0/60 FNT
+    party 2: GEODUDE lv23 0/53 FNT
+    party 3: ZUBAT lv15 0/40 FNT
+    party 4: BAYLEEF lv25 25/72 
+    party 5: BUTTERFREE lv15 0/45 FNT
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[BurnedTower_B1F (10,12) facing DOWN; battle]
+
+### 2026-12-23T03:38:18Z took 1.88s
+$ use SUPER_POTION BAYLEEF | auto 3 | b
+> use SUPER_POTION BAYLEEF
+  chose party member 1: BAYLEEF lv25
+  Wild RATTATA used QUICK ATTACK!
+  What will BAYLEEF do?
+  -> menu
+> auto 3
+  Wild RATTATA used QUICK ATTACK!
+  BAYLEEF used RAZOR LEAF!
+  What will BAYLEEF do?
+  -> menu; you BAYLEEF 56/72 , foe: RATTATA lv22 HP bar 9/48 
+  Wild RATTATA used QUICK ATTACK!
+  BAYLEEF used RAZOR LEAF!
+  Wild RATTATA fainted! /
+  BAYLEEF gained 179 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[BurnedTower_B1F (10,12) facing DOWN; free to move]
+
+### 2026-12-23T03:38:20Z took 0.45s
+$ travel 7 15 | frames 60 | look | b
+> travel 7 15
+  went through a door or stairs: now in BurnedTower_1F (7,15)
+> frames 60
+  frame=965874
+> look
+  BurnedTower_1F (7,15) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     6 +###...#.####.###..##+
+     7 +###..##.S#...#.#..##+
+     8 +##...##.####.#....##+
+     9 +##...##......#....##+
+    10 +###.###.....###..###+
+    11 +###..########S#..###+
+    12 +####..####....##..##+
+    13 +##.....#.......#..##+
+    14 +####.............###+
+    15 +###....@.DD......###+
+    16 +####################+
+    17 +####################+
+    18 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 4) ROCK_SMASH_ROCK
+    (14, 2) ITEM_BALL
+  doors/warps: (9,15)->ECRUTEAK_CITY; (10,15)->ECRUTEAK_CITY; (7,15)->BURNED_TOWER_B1F
+  signs/hidden: (8,7) (13,11)
+> b
+  not in a battle
+[BurnedTower_1F (7,15) facing DOWN; free to move]
+
+### 2026-12-23T03:38:24Z took 2.93s
+$ travel 9 15 | text 60 | travel 23 27 | goto 7 4 | press UP | press A | text 60 | save | state
+> travel 9 15
+  went through (walking DOWN): now in EcruteakCity (5,5)
+> text 60
+  "BAYLEEF’s HP was restored by 47 point(s)."
+  -> free to move
+> travel 23 27
+  went through the door: now in EcruteakCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=966788
+> press A
+  frame=966804
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 968294  overworld
+  map EcruteakCity_PokemonCenter_1F (43.47)  x 7 y 4  money 13880
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    PIDGEOTTO    lv 22  hp 60/60       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 23  hp 53/53       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 15  hp 40/40       LEECH_LIFE, ASTONISH, SUPERSONIC
+    BAYLEEF      lv 25  hp 72/72       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:38:28Z took 0.93s
+$ travel 7 8 | walk down 1 | frames 60 | travel 7 27 | look
+> travel 7 8
+  went through (walking DOWN): now in EcruteakCity (23,27)
+> walk down 1
+  at (23,28), moved 1 of 1
+> frames 60
+  frame=968591
+> travel 7 27
+  went through the door: now in EcruteakCity_Gym (4,17)
+> look
+  EcruteakCity_Gym (4,17) facing UP; free to move
+        0         1
+        01234567890
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....@D....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,17) facing UP; free to move]
+
+### 2026-12-23T03:38:30Z took 0.54s
+$ goto 7 16 | press UP | press A | text 60 | look
+> goto 7 16
+  at (7,16)
+> press UP
+  frame=968968
+> press A
+  frame=968984
+> text 60
+  "The trainers here have secret motives. / If you win, they may tell you some deep secrets about ECRUTEAK."
+  -> free to move
+> look
+  EcruteakCity_Gym (7,16) facing UP; free to move
+        0         1
+        01234567890
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +.......@..+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (7,16) facing UP; free to move]
+
+### 2026-12-23T03:38:33Z took 0.54s
+$ goto 5 2 | look
+> goto 5 2
+  stopped at (5, 13): a script or conversation started (use text): Can you inflict any damage on our POKéMON?
+> look
+  EcruteakCity_Gym (5,13) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##..N@..##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (4, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Can you inflict any damage on our POKéMON?
+[EcruteakCity_Gym (5,13) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:38:35Z took 0.98s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "Can you inflict any damage on our POKéMON?"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 970173
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv22 hp 60/60 
+    foe: GASTLY lv20 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv22 60/60 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv15 40/40 
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:38:40Z took 3.37s
+$ switch ZUBAT | auto 2 | b
+> switch ZUBAT
+  GASTLY♂
+  PIDGEOTTO, that’s enough! Come back!
+  Go! ZUBAT!
+  ZUBAT♂
+  Foe GASTLY used SPITE!
+  But it failed!
+  -> menu; out now: ZUBAT 40/40
+> auto 2
+  Foe GASTLY used SPITE!
+  But it failed!
+  ZUBAT used ASTONISH!
+  It’s super effective!
+  What will ZUBAT do?
+  -> menu; you ZUBAT 40/40 , foe: GASTLY lv20 HP bar 27/48 
+  Foe GASTLY used LICK!
+  ZUBAT is paralyzed! It may be unable to move!
+  ZUBAT used ASTONISH!
+  It’s super effective!
+  -> menu; you ZUBAT 32/40 PAR, foe: GASTLY lv20 HP bar 5/48 
+  Foe GASTLY used NIGHT SHADE!
+  ZUBAT is paralyzed! It can’t move!
+  What will ZUBAT do?
+  -> menu; you ZUBAT 12/40 PAR, foe: GASTLY lv20 HP bar 5/48 
+  Foe GASTLY used SPITE!
+  But it failed!
+  ZUBAT used ASTONISH!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 202 EXP. Points! /
+  ZUBAT gained 202 EXP. Points! /
+  ZUBAT♂
+  ZUBAT grew to LV. 16! /
+  ZUBAT learned BITE! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZUBAT lv16 hp 14/42 PAR
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 12 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: PIDGEOTTO lv22 60/60 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:38:43Z took 1.92s
+$ switch BUTTERFREE | auto 4 | b
+> switch BUTTERFREE
+  GASTLY♂
+  ZUBAT, good! Come back!
+  Go! BUTTERFREE!
+  BUTTERFREE♀
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  -> menu; out now: BUTTERFREE 45/45
+> auto 4
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on BUTTERFREE!
+  BUTTERFREE used CONFUSION!
+  It’s super effective!
+  Foe GASTLY fainted! /
+  BUTTERFREE gained 406 EXP. Points! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BUTTERFREE lv15 hp 45/45 
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 2: STUN_SPORE GRASS pp 30 power - accuracy 75  Paralyzing dust is scattered wildly. It may paralyze the foe.
+      move 3: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 4: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+    party 1: PIDGEOTTO lv22 60/60 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:38:46Z took 1.63s
+$ switch PIDGEOTTO | auto 1 | b
+> switch PIDGEOTTO
+  GASTLY♂
+  BUTTERFREE, good! Come back!
+  Go! PIDGEOTTO!
+  PIDGEOTTO♂
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  -> menu; out now: PIDGEOTTO 60/60
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  A critical hit!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 406 EXP. Points! /
+  PIDGEOTTO♂
+  PIDGEOTTO grew to LV. 23! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv23 hp 63/63 
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 19 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv23 63/63 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:38:48Z took 0.95s
+$ auto 1 | b
+> auto 1
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  PIDGEOTTO used AERIAL ACE!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 406 EXP. Points! /
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv23 hp 63/63 
+    foe: GASTLY lv20 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv23 63/63 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (5,13) facing UP; battle]
+
+### 2026-12-23T03:38:50Z took 1.28s
+$ auto 1 | b
+> auto 1
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING is about to use GASTLY. / Will DEBUG change POKéMON?
+  EXPERT PING sent out GASTLY!
+  GASTLY♂
+  PIDGEOTTO used AERIAL ACE!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 406 EXP. Points! /
+  Player defeated EXPERT PING! /
+  Ah! Well done!
+  DEBUG got ¥800 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (5,13) facing UP; free to move]
+
+### 2026-12-23T03:38:53Z took 1.55s
+$ goto 5 2 | text 60 | wait battle-menu 1500 | b | look
+> goto 5 2
+  stopped at (4, 14): something took control for a moment; look
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:38:55Z took 0.44s
+$ goto 5 2 | look
+> goto 5 2
+  stopped at (4, 14): something took control for a moment; look
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:38:57Z took 0.26s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797997137860.png
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:39:03Z took 0.49s
+$ walk up 1 | frames 40 | walk right 1 | frames 40 | walk up 1 | frames 40 | look
+> walk up 1
+  at (4,13), moved 1 of 1
+> frames 40
+  frame=981626
+> walk right 1
+  at (5,13), moved 1 of 1
+> frames 40
+  frame=981715
+> walk up 1
+  at (5,12), moved 1 of 1
+> frames 40
+  frame=981804
+> look
+  EcruteakCity_Gym (5,12) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##...@..##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Ah! Well done!
+[EcruteakCity_Gym (5,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:39:04Z took 0.49s
+$ text 60 | walk up 3 | frames 40 | look
+> text 60
+  "Ah! Well done!"
+  -> free to move
+> walk up 3
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=982092
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:39:08Z took 0.48s
+$ walk up 1 | walk right 1 | walk right 1 | walk up 1 | walk up 1
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 1
+  at (5,13), moved 1 of 1
+> walk right 1
+  at (6,13), moved 1 of 1
+> walk up 1
+  at (6,12), moved 1 of 1
+> walk up 1
+  at (6,11), moved 1 of 1
+[EcruteakCity_Gym (6,11) facing UP; free to move]
+
+### 2026-12-23T03:39:10Z took 0.38s
+$ walk up 1 | walk up 1 | frames 40 | look
+> walk up 1
+  at (6,10), moved 1 of 1
+> walk up 1
+  at (6,9), moved 1 of 1
+> frames 40
+  frame=982443
+> look
+  EcruteakCity_Gym (6,9) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##....@N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Ah! Well done!
+[EcruteakCity_Gym (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:39:12Z took 1.15s
+$ text 60 | wait battle-menu 900 | b
+> text 60
+  "Ah! Well done!"
+  "Stumped by our invisible floor? / Defeat me if you want a hint!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 900
+  battle-menu at frame 983289
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv23 hp 63/63 
+    foe: HAUNTER lv24 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv23 63/63 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (6,9) facing UP; battle]
+
+### 2026-12-23T03:39:16Z took 2.44s
+$ auto 1 | b
+> auto 1
+  Foe HAUNTER used SPITE!
+  But it failed!
+  PIDGEOTTO used AERIAL ACE!
+  -> menu; you PIDGEOTTO 63/63 , foe: HAUNTER lv24 HP bar 21/48 
+  Foe HAUNTER used CONFUSE RAY!
+  PIDGEOTTO became confused!
+  PIDGEOTTO is confused!
+  It hurt itself in its confusion!
+  -> menu; you PIDGEOTTO 53/63 , foe: HAUNTER lv24 HP bar 21/48 
+  Foe HAUNTER used CURSE!
+  Foe HAUNTER cut its own HP and laid a CURSE on PIDGEOTTO!
+  Foe HAUNTER fainted! /
+  PIDGEOTTO gained 648 EXP. Points! /
+  PIDGEOTTO♂
+  PIDGEOTTO grew to LV. 24! /
+  CHANNELER GRACE is about to use HAUNTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv24 hp 55/65 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv24 55/65 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: CHANNELER GRACE is about to use HAUNTER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (6,9) facing UP; battle]
+
+### 2026-12-23T03:39:18Z took 0.85s
+$ switch BAYLEEF | b
+> switch BAYLEEF
+  HAUNTER♀
+  PIDGEOTTO, good! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  CHANNELER GRACE sent out HAUNTER!
+  HAUNTER♀
+  -> menu; out now: BAYLEEF 72/72
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv25 hp 72/72 
+    foe: HAUNTER lv24 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv24 55/65 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 14/42 PAR
+    party 4: BAYLEEF lv25 72/72 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will BAYLEEF do?
+[EcruteakCity_Gym (6,9) facing UP; battle]
+
+### 2026-12-23T03:39:24Z took 4.58s
+$ auto 3 | b
+> auto 3
+  Foe HAUNTER used CONFUSE RAY!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you BAYLEEF 72/72 , foe: HAUNTER lv24 HP bar 35/48 
+  Foe HAUNTER used CURSE!
+  Foe HAUNTER cut its own HP and laid a CURSE on BAYLEEF!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  BAYLEEF is afflicted by the CURSE!
+  -> menu; you BAYLEEF 45/72 , foe: HAUNTER lv24 HP bar 12/48 
+  Foe HAUNTER used SPITE!
+  But it failed!
+  BAYLEEF snapped out of confusion!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  BAYLEEF is afflicted by the CURSE!
+  -> menu; you BAYLEEF 27/72 , foe: HAUNTER lv24 HP bar 1/48 
+  Foe HAUNTER used CONFUSE RAY!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe HAUNTER fainted! /
+  BAYLEEF gained 648 EXP. Points! /
+  BAYLEEF♂
+  BAYLEEF grew to LV. 26! /
+  Player defeated CHANNELER GRACE! /
+  Wha-what?
+  DEBUG got ¥768 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (6,9) facing UP; free to move]
+
+### 2026-12-23T03:39:26Z took 0.47s
+$ press RIGHT | press A | text 60 | state
+> press RIGHT
+  frame=991953
+> press A
+  frame=991969
+> text 60
+  "Fine. I shall tell you the secret of the invisible floor. / The path is right before our eyes!"
+  -> free to move
+> state
+  frame 992129  overworld
+  map EcruteakCity_Gym (43.52)  x 6 y 9  money 15448
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    PIDGEOTTO    lv 24  hp 55/65       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    GEODUDE      lv 23  hp 53/53       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 16  hp 14/42       LEECH_LIFE, ASTONISH, SUPERSONIC, BITE
+    BAYLEEF      lv 26  hp 30/75       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    BUTTERFREE   lv 15  hp 45/45       SLEEP_POWDER, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+[EcruteakCity_Gym (6,9) facing RIGHT; free to move]
+
+### 2026-12-23T03:39:32Z took 2.01s
+$ use SUPER_POTION BAYLEEF | use SUPER_POTION ZUBAT | walk up 1 | walk up 1 | frames 40 | look
+> use SUPER_POTION BAYLEEF
+  chose party member 4: BAYLEEF lv26
+  -> now BAYLEEF 75/75
+> use SUPER_POTION ZUBAT
+  chose party member 3: ZUBAT lv16
+  -> now ZUBAT 42/42
+> walk up 1
+  at (6,8), moved 1 of 1
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=994410
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:39:34Z took 0.62s
+$ walk up 1 | walk right 2 | walk up 4 | walk up 1 | walk left 1 | frames 40 | look
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk up 1
+  at (6,8), moved 1 of 1
+> walk left 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=994802
+> look
+  EcruteakCity_Gym (4,14) facing DOWN; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#@.#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (4,14) facing DOWN; free to move]
+
+### 2026-12-23T03:39:37Z took 0.60s
+$ walk up 1 | walk right 2 | walk up 4 | walk left 1 | walk left 1 | walk left 1 | frames 40 | look
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 1
+  at (5,9), moved 1 of 1
+> walk left 1
+  at (4,9), moved 1 of 1
+> walk left 1
+  at (3,9), moved 1 of 1
+> frames 40
+  frame=995184
+> look
+  EcruteakCity_Gym (3,9) facing LEFT; free to move
+        0         1
+        01234567890
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.@...N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (3,9) facing LEFT; free to move]
+
+### 2026-12-23T03:39:39Z took 0.57s
+$ walk up 1 | walk up 1 | frames 40 | look
+> walk up 1
+  at (3,8), moved 1 of 1
+> walk up 1
+  at (3,7), moved 1 of 1
+> frames 40
+  frame=995314
+> look
+  EcruteakCity_Gym (3,7) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N@....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+    15 +...S..SN..+
+    16 +..........+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: EXIT
+[EcruteakCity_Gym (3,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:39:41Z took 1.13s
+$ text 60 | wait battle-menu 900 | b
+> text 60
+  "EXIT"
+  "I spent the spring with my POKéMON. / Then summer, fall and winter… / Then spring came again. We have lived together for a long time."
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 900
+  battle-menu at frame 996240
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv24 hp 55/65 
+    foe: HAUNTER lv26 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 16 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv24 55/65 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 PAR
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (3,7) facing UP; battle]
+
+### 2026-12-23T03:39:44Z took 1.71s
+$ auto 1 | b
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe HAUNTER used CURSE!
+  Foe HAUNTER cut its own HP and laid a CURSE on PIDGEOTTO!
+  PIDGEOTTO is afflicted by the CURSE!
+  -> menu; you PIDGEOTTO 39/65 , foe: HAUNTER lv26 HP bar 2/48 
+  PIDGEOTTO used AERIAL ACE!
+  Foe HAUNTER fainted! /
+  PIDGEOTTO gained 702 EXP. Points! /
+  Player defeated EXPERT JEFFREY! /
+  Wins and losses, I experienced both.
+  DEBUG got ¥1040 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (3,7) facing UP; free to move]
+
+### 2026-12-23T03:39:46Z took 0.63s
+$ walk up 1 | walk up 1 | frames 40 | walk right 1 | walk right 1 | walk right 1 | frames 40 | look
+> walk up 1
+  at (3,6), moved 1 of 1
+> walk up 1
+  went through a warp to EcruteakCity_Gym (4,14)
+> frames 40
+  frame=998193
+> walk right 1
+  at (5,14), moved 1 of 1
+> walk right 1
+  at (5,14), moved 0 of 1 (blocked or turned)
+> walk right 1
+  at (5,14), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=998442
+> look
+  EcruteakCity_Gym (5,14) facing RIGHT; free to move
+        0         1
+        01234567890
+     5 +##.....N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#.@#...+
+    15 +...S..SN..+
+    16 +..........+
+    17 +....DD....+
+    18 ++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+[EcruteakCity_Gym (5,14) facing RIGHT; free to move]
+
+### 2026-12-23T03:39:49Z took 0.79s
+$ goto 4 14 | walk up 1 | walk right 2 | walk up 4 | walk left 3 | walk up 2 | walk right 1 | frames 40 | walk right 1 | frames 40 | walk right 1 | frames 40
+> goto 4 14
+  at (4,14)
+> walk up 1
+  at (4,13), moved 1 of 1
+> walk right 2
+  at (6,13), moved 2 of 2
+> walk up 4
+  at (6,9), moved 4 of 4
+> walk left 3
+  at (3,9), moved 3 of 3
+> walk up 2
+  at (3,7), moved 2 of 2
+> walk right 1
+  at (4,7), moved 1 of 1
+> frames 40
+  frame=998913
+> walk right 1
+  at (5,7), moved 1 of 1
+> frames 40
+  frame=998994
+> walk right 1
+  at (6,7), moved 1 of 1
+> frames 40
+  frame=999075
+[EcruteakCity_Gym (6,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:39:52Z took 0.52s
+$ walk up 1 | frames 40 | walk up 1 | frames 40 | look
+> walk up 1
+  at (6,6), moved 1 of 1
+> frames 40
+  frame=999164
+> walk up 1
+  at (6,5), moved 1 of 1
+> frames 40
+  frame=999245
+> look
+  EcruteakCity_Gym (6,5) facing UP; script or conversation running (use text)
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#.N#..#+
+     2 +#........#+
+     3 +#........#+
+     4 +##......##+
+     5 +##....@N##+
+     6 +##......##+
+     7 +##N.....##+
+     8 +##......##+
+     9 +##.....N##+
+    10 +##......##+
+    11 +##......##+
+    12 +##......##+
+    13 +##.N....##+
+    14 +...#..#...+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) MORTY
+    (2, 7) OLD_MAN_1 TRAINER sight 1
+    (3, 13) OLD_MAN_1 TRAINER sight 3
+    (7, 5) CHANNELER TRAINER sight 1
+    (7, 9) CHANNELER TRAINER sight 1
+    (7, 15) GYM_GUY
+  doors/warps: (4,17)->ECRUTEAK_CITY; (5,17)->ECRUTEAK_CITY
+  signs/hidden: (3,15) (6,15)
+  text: Wins and losses, I experienced both.
+[EcruteakCity_Gym (6,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:39:54Z took 0.95s
+$ text 60 | wait battle-menu 900 | b
+> text 60
+  "Wins and losses, I experienced both."
+  "I shall win!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 900
+  battle-menu at frame 1000051
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv24 hp 39/65 
+    foe: GASTLY lv22 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 14 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv24 39/65 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 PAR
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: What will PIDGEOTTO do?
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:39:56Z took 1.17s
+$ auto 1 | b
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on PIDGEOTTO!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 447 EXP. Points! /
+  CHANNELER MARTHA is about to use HAUNTER. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOTTO lv24 hp 39/65 
+    foe: GASTLY lv22 HP bar 0/48 
+      move 1: AERIAL_ACE FLYING pp 13 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+    party 1: PIDGEOTTO lv24 39/65 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 PAR
+    party 4: BAYLEEF lv26 75/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: CHANNELER MARTHA is about to use HAUNTER. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:40:02Z took 4.77s
+$ switch BAYLEEF | auto 3 | b
+> switch BAYLEEF
+  GASTLY♀
+  PIDGEOTTO, good! Come back!
+  Go! BAYLEEF!
+  BAYLEEF♂
+  CHANNELER MARTHA sent out HAUNTER!
+  HAUNTER♀
+  -> menu; out now: BAYLEEF 75/75
+> auto 3
+  Foe HAUNTER used CONFUSE RAY!
+  BAYLEEF became confused!
+  BAYLEEF is confused!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  -> menu; you BAYLEEF 75/75 , foe: HAUNTER lv24 HP bar 35/48 
+  Foe HAUNTER used SPITE!
+  Reduced BAYLEEF’s RAZOR LEAF by 3!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  -> menu; you BAYLEEF 67/75 , foe: HAUNTER lv24 HP bar 35/48 
+  Foe HAUNTER used SPITE!
+  But it failed!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  -> menu; you BAYLEEF 59/75 , foe: HAUNTER lv24 HP bar 35/48 
+  Foe HAUNTER used CURSE!
+  Foe HAUNTER cut its own HP and laid a CURSE on BAYLEEF!
+  BAYLEEF is confused!
+  It hurt itself in its confusion!
+  BAYLEEF is afflicted by the CURSE!
+  -> menu; you BAYLEEF 33/75 , foe: HAUNTER lv24 HP bar 12/48 
+  Foe HAUNTER used NIGHT SHADE!
+  BAYLEEF snapped out of confusion!
+  BAYLEEF used RAZOR LEAF!
+  It’s not very effective…
+  Foe HAUNTER fainted! /
+  BAYLEEF gained 648 EXP. Points! /
+  CHANNELER MARTHA is about to use GASTLY. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BAYLEEF lv26 hp 9/75 
+    foe: HAUNTER lv24 HP bar 0/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: POISON_POWDER POISON pp 35 power - accuracy 75  A cloud of toxic dust is scattered. It may poison the foe.
+      move 3: RAZOR_LEAF GRASS pp 17 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: SYNTHESIS GRASS pp 5 power - accuracy -  Restores the user’s HP. The amount of HP regained varies with the weather.
+    party 1: PIDGEOTTO lv24 39/65 
+    party 2: GEODUDE lv23 53/53 
+    party 3: ZUBAT lv16 42/42 PAR
+    party 4: BAYLEEF lv26 9/75 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: CHANNELER MARTHA is about to use GASTLY. / Will DEBUG change POKéMON?
+[EcruteakCity_Gym (6,5) facing UP; battle]
+
+### 2026-12-23T03:40:07Z took 4.03s
+$ switch ZUBAT | auto 4 | b
+> switch ZUBAT
+  HAUNTER♀
+  BAYLEEF, good! Come back!
+  Go! ZUBAT!
+  ZUBAT♂
+  CHANNELER MARTHA sent out GASTLY!
+  GASTLY♀
+  -> menu; out now: ZUBAT 42/42
+> auto 4
+  Foe GASTLY used CONFUSE RAY!
+  ZUBAT became confused!
+  ZUBAT is confused!
+  ZUBAT is paralyzed! It can’t move!
+  -> menu; you ZUBAT 42/42 PAR, foe: GASTLY lv24 HP bar 48/48 
+  Foe GASTLY used CURSE!
+  Foe GASTLY cut its own HP and laid a CURSE on ZUBAT!
+  ZUBAT is confused!
+  It hurt itself in its confusion!
+  ZUBAT is afflicted by the CURSE!
+  What will ZUBAT do?
+  -> menu; you ZUBAT 22/42 PAR, foe: GASTLY lv24 HP bar 24/48 
+  Foe GASTLY used CURSE!
+  But it failed!
+  ZUBAT snapped out of confusion!
+  ZUBAT is paralyzed! It can’t move!
+  ZUBAT is afflicted by the CURSE!
+  What will ZUBAT do?
+  -> menu; you ZUBAT 12/42 PAR, foe: GASTLY lv24 HP bar 24/48 
+  Foe GASTLY used CONFUSE RAY!
+  ZUBAT became confused!
+  ZUBAT is confused!
+  It hurt itself in its confusion!
+  ZUBAT is afflicted by the CURSE!
+  ZUBAT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZUBAT lv16 hp 0/42 
+    foe: GASTLY lv24 HP bar 24/48 
+      move 1: LEECH_LIFE BUG pp 15 power 20 accuracy 100  An attack that absorbs half the damage it inflicted to restore HP.
+      move 2: ASTONISH GHOST pp 12 power 30 accuracy 100  An attack using a startling shout. It also may make the foe flinch.
+      move 3: SUPERSONIC NORMAL pp 20 power - accuracy 55  The user generates odd sound waves. It may confuse the foe.
+      move 4: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+    party 1: ZUBAT lv16 0/42 FNT
+    party 2: GEODUDE lv23 53/53 
+    party 3: BAYLEEF lv26 9/75 
+    party 4: PIDGEOTTO lv24 39/65 
+    party 5: BUTTERFREE lv15 45/45 
+    party 6: TOGEPI lv5 19/19 
+    last text: 
+[EcruteakCity_Gym (6,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:40:10Z took 1.43s
+$ switch 4 | auto 1 | b
+> switch 4
+  GASTLY♀
+  Do it! PIDGEOTTO!
+  PIDGEOTTO♂
+  -> menu; out now: PIDGEOTTO 39/65
+> auto 1
+  PIDGEOTTO used AERIAL ACE!
+  Foe GASTLY fainted! /
+  PIDGEOTTO gained 487 EXP. Points! /
+  PIDGEOTTO♂
+  PIDGEOTTO grew to LV. 25! /
+  Player defeated CHANNELER MARTHA! /
+  I, I, I lost!
+  DEBUG got ¥768 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_Gym (6,5) facing UP; free to move]
+
+### 2026-12-23T03:40:14Z took 0.82s
+$ walk down 2 | walk left 3 | walk down 2 | walk right 3 | walk down 4 | walk left 2 | walk down 1 | travel 4 17 | look
+> walk down 2
+  at (6,7), moved 2 of 2
+> walk left 3
+  at (3,7), moved 3 of 3
+> walk down 2
+  at (3,9), moved 2 of 2
+> walk right 3
+  at (6,9), moved 3 of 3
+> walk down 4
+  at (6,13), moved 4 of 4
+> walk left 2
+  at (4,13), moved 2 of 2
+> walk down 1
+  at (4,14), moved 1 of 1
+> travel 4 17
+  went through (walking DOWN): now in EcruteakCity (7,27)
+> look
+  EcruteakCity (7,27) facing DOWN; script or conversation running (use text)
+        0         1         2 
+        0123456789012345678901
+    18 +......................
+    19 +....####..............
+    20  ##..####..............
+    21  ##..#D##.......S....NS
+    22  ##.......N............
+    23  ##....................
+    24  ##..######...........#
+    25  ##..######..####.....#
+    26  ##..######..####.....#
+    27  ##....#@#...#D##.....#
+    28 +##......S.............
+    29 +##...................N
+    30 +#################..###
+    31 +#################..###
+    32 +#################..###
+    33 +#################..###
+    34 +#################..###
+    35 +#################..###
+    36 +++++++++++       +++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) OLD_MAN_1
+    (20, 21) OLD_MAN_2
+    (21, 29) LASS
+    (3, 9) LASS
+    (9, 22) FISHER
+    (10, 14) YOUNGSTER
+    (3, 7) OLD_MAN_1
+  doors/warps: (23,27)->ECRUTEAK_CITY_POKEMON_CENTER_1F; (5,21)->ECRUTEAK_CITY_LUGIA_SPEECH_HOUSE; (23,21)->ECRUTEAK_CITY_DANCE_THEATER; (30,21)->ECRUTEAK_CITY_MART; (7,27)->ECRUTEAK_CITY_GYM; (13,27)->ECRUTEAK_CITY_ITEMFINDER_HOUSE; (5,5)->BURNED_TOWER_1F; (18,11)->ECRUTEAK_CITY_TIN_TOWER_ENTRANCE; (20,2)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (20,3)->ECRUTEAK_CITY_WISE_TRIOS_ROOM; (36,6)->TIN_TOWER_1F
+  signs/hidden: (15,21) (38,10) (8,28) (21,21) (2,10) (23,14)
+  connections: down->ROUTE37; left->ROUTE38; right->ROUTE42
+  text: I, I, I lost!
+[EcruteakCity (7,27) facing DOWN; script or conversation running (use text)]
+

@@ -124,6 +124,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `laurel`, third part | A fresh player, not told of `wren`'s losses -> next badge | Plain Badge in 10 min, second try against Whitney: Bayleef 23, Geodude 21, Pidgeotto 20, Butterfree 14, Zubat 11, Egg. `laurel/end-4/`. Continues |
 | `alder` | Ice Path from its second floor (`juniper`'s save, walked down by the route-finder), blind | Out of ideas on the boulder floors after 18 min, 0 losses. `alder/end/` |
 | `poplar` | `icepath`, blind, same words plus one line of route advice | Out of ideas on Ice Path 1F after 21 min, 0 losses. Followed the advice across the big sheet by about 14 min, then stuck on a second patch of ice. `poplar/end/` |
+| `sedge` | `blackthorn` on `23c45f4f`, route-finder, must build its own six around status moves and defence, at most one of the five supplied -> eighth badge, then the League | Running |
 | `osier` | `icepath` on `23c45f4f`, blind, given the new Ice Path entry from `docs/player/faq.md` | Running |
 | `cedar` | `radiotower`, blind -> settle the trouble in Goldenrod | Found the false Director, the Basement Key and the warehouse, beat Silver; out of ideas at the shutter switches after 24 min, 0 losses. `cedar/end/` |
 | `briar` | Branch of `wren` in Goldenrod Gym before any battle there (rebuilt by replaying its inputs, `briar/start/`), route-finder, not told of `wren`'s losses -> beat the leader | Plain Badge in 12 min, second try. Traded an Abra for Makuhita (21), hatched the Egg; Quilava 25, Weepinbell 22, Drowzee 19, Togepi 15. One other loss, to Juggler Irwin on Route 35. `briar/end/` |
@@ -141,6 +142,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - `laurel` and `briar` also met a beaten Gym trainer standing in the one-tile corridor there. Both left the Gym and came back, which resets it, and did not find the west side. It cost them little.
 - The machine restarted at 03:11 UTC with six players running. Nothing was lost (`*/cut-*`); all six resumed from the same frame about a minute later.
 - The route-finder also reached the B1F ladder from `poplar`'s last position. **Ice Path so far: five blind players, 78 active minutes, none through.** Four tried the first floor (one with advice), one the second.
+- **Decided: Ice Path stays as it is.** Louie, sent a playtest ROM of `23c45f4f` that opens in Mahogany, wrote: "Ice path looks fine to me". No more players will be sent there for this question; `osier`, already running, finishes its check of the FAQ hint.
 
 ---
 

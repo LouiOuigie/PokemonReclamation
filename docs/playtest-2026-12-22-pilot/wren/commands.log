@@ -34925,3 +34925,1421 @@ $ switch HARIYAMA | auto 4 | b
     last text: SWIMMER♀ KAYLEE is about to use GOLDEEN. / Will DEBUG change POKéMON?
 [Route41 (17,5) facing UP; battle]
 
+### 2026-12-23T03:37:48Z took 3.89s
+$ fight 4 | auto 4 | auto 4 | b
+> fight 4
+  Foe GOLDEEN used FLAIL!
+  MUSCLE used VITAL THROW!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 108/147 , foe: GOLDEEN lv34 HP bar 9/48 
+> auto 4
+  Foe GOLDEEN used HORN ATTACK!
+  MUSCLE used VITAL THROW!
+  Foe GOLDEEN fainted! /
+  QUILAVA gained 403 EXP. Points! /
+  MUSCLE gained a boosted 604 EXP. Points! /
+  MUSCLE♂
+  MUSCLE grew to LV. 35! /
+  SWIMMER♀ KAYLEE is about to use SEAKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  SWIMMER♀ KAYLEE is about to use SEAKING. / Will DEBUG change POKéMON?
+  SWIMMER♀ KAYLEE is about to use SEAKING. / Will DEBUG change POKéMON?
+  SWIMMER♀ KAYLEE sent out SEAKING!
+  SEAKING♀
+  Foe SEAKING used HORN ATTACK!
+  MUSCLE used VITAL THROW!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 74/151 , foe: SEAKING lv34 HP bar 11/48 
+  -> stopped: no move with PP in slot 4
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 74/151 
+    foe: SEAKING lv34 HP bar 11/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 0 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: DROWZEE lv25 38/65 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 74/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will MUSCLE do?
+[Route41 (17,5) facing UP; battle]
+
+### 2026-12-23T03:37:51Z took 2.14s
+$ fight 3 | fight 2 | text 60 | state
+> fight 3
+  Foe SEAKING used FURY ATTACK!
+  Hit 5 time(s)!
+  MUSCLE used SURF!
+  It’s not very effective…
+  -> menu; you HARIYAMA 43/151 , foe: SEAKING lv34 HP bar 6/48 
+> fight 2
+  Foe SEAKING used HORN ATTACK!
+  MUSCLE used KNOCK OFF!
+  A critical hit!
+  -> menu; you HARIYAMA 21/151 , foe: SEAKING lv34 HP bar 1/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 1729795  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 17 y 5  money 27024
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 38/65       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 21/151      FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+[Route41 (17,5) facing UP; battle]
+
+### 2026-12-23T03:37:54Z took 1.64s
+$ fight 2 | state | b
+> fight 2
+  Foe SEAKING used FURY ATTACK!
+  Hit 2 time(s)!
+  MUSCLE used KNOCK OFF!
+  Foe SEAKING fainted! /
+  QUILAVA gained 618 EXP. Points! /
+  MUSCLE gained a boosted 927 EXP. Points! /
+  Player defeated SWIMMER♀ KAYLEE! /
+  Is that how you do it?
+  DEBUG got ¥136 for winning! /
+  -> battle over
+> state
+  frame 1730947  overworld
+  map Route41 (44.51)  x 17 y 5  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 38/65       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+> b
+  not in a battle
+[Route41 (17,5) facing UP; free to move]
+
+### 2026-12-23T03:38:00Z took 1.66s
+$ travel 0 10 | state
+> travel 0 10
+  ran from TENTACRUEL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> state
+  frame 1732062  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 10 y 5  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 26/65       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:02Z took 0.46s
+$ run | run | travel 0 10 | state
+> run
+  Can’t escape! /
+  -> menu
+> run
+  Can’t escape! /
+  -> menu
+> travel 0 10
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:03Z took 0.35s
+$ run | b
+> run
+  Can’t escape! /
+  -> menu
+> b
+  WILD battle; battle
+    you: DROWZEE lv25 hp 26/65 
+    foe: TENTACRUEL lv34 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv25 26/65 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will DROWZEE do?
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:06Z took 0.63s
+$ switch QUILAVA | run | state
+> switch QUILAVA
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: DROWZEE 26/65
+> run
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> state
+  frame 1732554  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 10 y 5  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 26/65       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+[Route41 (10,5) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:38:09Z took 1.21s
+$ press B | frames 60 | press B | frames 120 | fight 3 | b
+> press B
+  frame=1732570
+> frames 60
+  frame=1732630
+> press B
+  frame=1732646
+> frames 120
+  frame=1732766
+> fight 3
+  Wild TENTACRUEL used CONSTRICT!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  DROWZEE is hurt by WRAP!
+  What will DROWZEE do?
+  -> menu; you DROWZEE 17/65 , foe: TENTACRUEL lv34 HP bar 40/48 
+> b
+  WILD battle; battle
+    you: DROWZEE lv25 hp 17/65 
+    foe: TENTACRUEL lv34 HP bar 40/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv25 17/65 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will DROWZEE do?
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:10Z took 0.61s
+$ switch SUDOWOODO | run | b
+> switch SUDOWOODO
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: DROWZEE 17/65
+> run
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv25 hp 17/65 
+    foe: TENTACRUEL lv34 HP bar 40/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv25 17/65 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will DROWZEE do?
+[Route41 (10,5) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:38:13Z took 1.17s
+$ press B | frames 60 | press B | frames 120 | fight 3 | b
+> press B
+  frame=1733914
+> frames 60
+  frame=1733974
+> press B
+  frame=1733990
+> frames 120
+  frame=1734110
+> fight 3
+  Wild TENTACRUEL used WRAP!
+  Wild TENTACRUEL’s attack missed!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  DROWZEE is hurt by WRAP!
+  -> menu; you DROWZEE 13/65 , foe: TENTACRUEL lv34 HP bar 33/48 
+> b
+  WILD battle; battle
+    you: DROWZEE lv25 hp 13/65 
+    foe: TENTACRUEL lv34 HP bar 33/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 23 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv25 13/65 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will DROWZEE do?
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:14Z took 0.58s
+$ switch SUDOWOODO | b
+> switch SUDOWOODO
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: DROWZEE 13/65
+> b
+  WILD battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv25 hp 13/65 
+    foe: TENTACRUEL lv34 HP bar 33/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 23 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv25 13/65 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will DROWZEE do?
+[Route41 (10,5) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:38:17Z took 1.02s
+$ press B | frames 60 | press B | frames 120 | fight 3 | b | state
+> press B
+  frame=1735212
+> frames 60
+  frame=1735272
+> press B
+  frame=1735288
+> frames 120
+  frame=1735408
+> fight 3
+  Wild TENTACRUEL used ACID!
+  DROWZEE fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  WILD battle; battle
+    you: DROWZEE lv25 hp 0/65 
+    foe: TENTACRUEL lv34 HP bar 33/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 23 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv25 0/65 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: Use next POKéMON?
+> state
+  frame 1735926  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 10 y 5  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:18Z took 0.72s
+$ switch SUDOWOODO | b
+> switch SUDOWOODO
+  TENTACRUEL♀
+  Do it! SUDOWOODO!
+  SUDOWOODO♀
+  -> menu; out now: SUDOWOODO 85/85
+> b
+  WILD battle; battle
+    you: SUDOWOODO lv28 hp 85/85 
+    foe: TENTACRUEL lv34 HP bar 33/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: FLAIL NORMAL pp 15 power - accuracy 100  A desperate attack that becomes more powerful the less HP the user has.
+      move 3: LOW_KICK FIGHT pp 20 power - accuracy 100  A low, tripping kick that inflicts more damage on heavier foes.
+      move 4: ROCK_SLIDE ROCK pp 10 power 75 accuracy 90  Large boulders are hurled at the foe. It may make the foe flinch.
+    party 1: DROWZEE lv25 0/65 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: QUILAVA lv32 61/83 
+    party 5: HARIYAMA lv35 9/151 
+    party 6: SUDOWOODO lv28 85/85 
+    last text: What will SUDOWOODO do?
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:20Z took 0.85s
+$ run | state
+> run
+  Can’t escape! /
+  Wild TENTACRUEL used ACID!
+  A critical hit!
+  It’s not very effective…
+  -> menu
+> state
+  frame 1736910  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 10 y 5  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 71/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+[Route41 (10,5) facing LEFT; battle]
+
+### 2026-12-23T03:38:23Z took 2.12s
+$ auto 4 | state
+> auto 4
+  Wild TENTACRUEL used CONSTRICT!
+  It’s not very effective…
+  SUDOWOODO used ROCK SLIDE!
+  What will SUDOWOODO do?
+  -> menu; you SUDOWOODO 70/85 , foe: TENTACRUEL lv34 HP bar 14/48 
+  Wild TENTACRUEL used WRAP!
+  It’s not very effective…
+  SUDOWOODO was WRAPPED by Wild TENTACRUEL!
+  SUDOWOODO used ROCK SLIDE!
+  Wild TENTACRUEL fainted! /
+  QUILAVA gained 497 EXP. Points! /
+  SUDOWOODO gained 497 EXP. Points! /
+  -> battle over
+> state
+  frame 1738530  overworld
+  map Route41 (44.51)  x 10 y 5  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 69/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+[Route41 (10,5) facing LEFT; free to move]
+
+### 2026-12-23T03:38:27Z took 2.17s
+$ lead SUDOWOODO | travel 0 10 | state
+> lead SUDOWOODO
+  party now: SUDOWOODO, TOGEPI, WEEPINBELL, QUILAVA, HARIYAMA, DROWZEE
+> travel 0 10
+  ran from TENTACRUEL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> state
+  frame 1740422  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 2 y 7  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    SUDOWOODO    lv 28  hp 63/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[Route41 (2,7) facing LEFT; battle]
+
+### 2026-12-23T03:38:29Z took 1.08s
+$ auto 4 | state | travel 0 10 | state
+> auto 4
+  Wild TENTACRUEL used BUBBLEBEAM!
+  It’s super effective!
+  SUDOWOODO fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 1741178  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 2 y 7  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    SUDOWOODO    lv 28  hp 0/85      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+> travel 0 10
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route41 (2,7) facing LEFT; battle]
+
+### 2026-12-23T03:38:32Z took 1.00s
+$ switch QUILAVA | run | state
+> switch QUILAVA
+  TENTACRUEL♂
+  Go! QUILAVA!
+  QUILAVA♂
+  What will QUILAVA do?
+  -> menu; out now: QUILAVA 61/83
+> run
+  Can’t escape! /
+  Wild TENTACRUEL used WRAP!
+  Wild TENTACRUEL’s attack missed!
+  -> menu
+> state
+  frame 1741876  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 2 y 7  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    SUDOWOODO    lv 28  hp 0/85      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 61/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 9/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[Route41 (2,7) facing LEFT; battle]
+
+### 2026-12-23T03:38:34Z took 1.31s
+$ run | run | travel 0 10 | state
+> run
+  Can’t escape! /
+  Wild TENTACRUEL used BUBBLEBEAM!
+  It’s super effective!
+  QUILAVA fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> run
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> travel 0 10
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route41 (2,7) facing LEFT; battle]
+
+### 2026-12-23T03:38:37Z took 1.35s
+$ switch HARIYAMA | run | state
+> switch HARIYAMA
+  TENTACRUEL♂
+  Go! MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 9/151
+> run
+  Can’t escape! /
+  Wild TENTACRUEL used ACID!
+  MUSCLE fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 1743694  not in the overworld (menu, battle or script screen)
+  map Route41 (44.51)  x 2 y 7  money 27160
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    SUDOWOODO    lv 28  hp 0/85      @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 0/83      @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 0/151       FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    DROWZEE      lv 25  hp 0/65        HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[Route41 (2,7) facing LEFT; battle]
+
+### 2026-12-23T03:38:39Z took 0.88s
+$ switch WEEPINBELL | run | b
+> switch WEEPINBELL
+  TENTACRUEL♂
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 66/66
+> run
+  Got away safely! /
+  -> battle over
+> b
+  not in a battle
+[Route41 (2,7) facing LEFT; free to move]
+
+### 2026-12-23T03:38:42Z took 1.78s
+$ travel 0 10 | walk LEFT 1 | frames 90 | travel 23 43 | frames 90 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | save | state
+> travel 0 10
+  at (0,10)
+> walk LEFT 1
+  went through a warp to CianwoodCity (29,10)
+> frames 90
+  frame=1744474
+> travel 23 43
+  ran from TENTACOOL lv34: -> menu
+  -> could not run; the battle is yours (b shows it)
+> frames 90
+  frame=1745558
+> goto 7 4
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[CianwoodCity (29,22) facing DOWN; battle]
+
+### 2026-12-23T03:38:44Z took 0.91s
+$ run | travel 23 43 | frames 90 | state
+> run
+  Can’t escape! /
+  Wild TENTACOOL used CONSTRICT!
+  TOGEPI fainted! /
+  Use next POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> travel 23 43
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[CianwoodCity (29,22) facing DOWN; battle]
+
+### 2026-12-23T03:38:46Z took 1.27s
+$ switch WEEPINBELL | run | travel 23 43 | frames 90 | state
+> switch WEEPINBELL
+  TENTACOOL♀
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  -> menu; out now: WEEPINBELL 66/66
+> run
+  Can’t escape! /
+  Wild TENTACOOL used BUBBLEBEAM!
+  It’s not very effective…
+  -> menu
+> travel 23 43
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[CianwoodCity (29,22) facing DOWN; battle]
+
+### 2026-12-23T03:38:50Z took 2.54s
+$ auto 1 | b
+> auto 1
+  Wild TENTACOOL used CONSTRICT!
+  WEEPINBELL used VINE WHIP!
+  -> menu; you WEEPINBELL 49/66 , foe: TENTACOOL lv34 HP bar 42/48 
+  Wild TENTACOOL used CONSTRICT!
+  WEEPINBELL used VINE WHIP!
+  A critical hit!
+  -> menu; you WEEPINBELL 45/66 , foe: TENTACOOL lv34 HP bar 31/48 
+  Wild TENTACOOL used BUBBLEBEAM!
+  It’s not very effective…
+  WEEPINBELL’s SPEED fell!
+  WEEPINBELL used VINE WHIP!
+  -> menu; you WEEPINBELL 33/66 , foe: TENTACOOL lv34 HP bar 26/48 
+  Wild TENTACOOL used ACID!
+  WEEPINBELL used VINE WHIP!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 13/66 , foe: TENTACOOL lv34 HP bar 20/48 
+  -> stopped: WEEPINBELL is at 13/66 (at or below 25%)
+> b
+  WILD battle; battle
+    you: WEEPINBELL lv23 hp 13/66 
+    foe: TENTACOOL lv34 HP bar 20/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: SUDOWOODO lv28 0/85 FNT
+    party 2: TOGEPI lv5 0/19 FNT
+    party 3: WEEPINBELL lv23 13/66 
+    party 4: QUILAVA lv32 0/83 FNT
+    party 5: HARIYAMA lv35 0/151 FNT
+    party 6: DROWZEE lv25 0/65 FNT
+    last text: What will WEEPINBELL do?
+[CianwoodCity (29,22) facing DOWN; battle]
+
+### 2026-12-23T03:38:54Z took 1.31s
+$ fight 3 | b
+> fight 3
+  Wild TENTACOOL used ACID!
+  WEEPINBELL fainted! /
+  DEBUG is out of usable POKéMON! /
+  DEBUG panicked and lost ¥1680… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[CianwoodCity_PokemonCenter_1F (7,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:39:07Z took 4.45s
+$ text 60 | state | lead QUILAVA | hold EXP_SHARE DROWZEE | save | goto 7 8 | walk DOWN 1 | frames 90 | goto 8 43 | frames 90 | goto 5 8 | press UP | press A | text 60 | press A | text 60 | walk UP 1 | goto 3 8 | walk UP 1 | goto 3 7 | walk RIGHT 1 | look
+> text 60
+  "DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 1751046  overworld
+  map CianwoodCity_PokemonCenter_1F (43.72)  x 7 y 4  money 25480
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    QUILAVA      lv 32  hp 83/83     @EXP_SHARE  QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 35  hp 151/151     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    DROWZEE      lv 25  hp 65/65       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+> lead QUILAVA
+  party now: QUILAVA, TOGEPI, WEEPINBELL, SUDOWOODO, HARIYAMA, DROWZEE
+> hold EXP_SHARE DROWZEE
+  took EXP_SHARE from QUILAVA into the bag
+  chose party member 6: DROWZEE lv25
+  -> DROWZEE holds EXP_SHARE
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in CianwoodCity (23,43)
+> walk DOWN 1
+  at (23,44), moved 1 of 1
+> frames 90
+  frame=1754131
+> goto 8 43
+  went through the door: now in CianwoodCity_Gym (4,17)
+> frames 90
+  frame=1754492
+> goto 5 8
+  at (5,8)
+> press UP
+  frame=1754669
+> press A
+  frame=1754685
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1754833
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  "SUDOWOODO used STRENGTH! / SUDOWOODO’s STRENGTH made it possible to move boulders around!"
+  -> free to move
+> walk UP 1
+  at (5,7), moved 1 of 1
+> goto 3 8
+  at (3,8)
+> walk UP 1
+  at (3,8), moved 0 of 1 (blocked or turned)
+> goto 3 7
+  at (3,7)
+> walk RIGHT 1
+  at (3,7), moved 0 of 1 (blocked or turned)
+> look
+  CianwoodCity_Gym (3,7) facing RIGHT; free to move
+        0         1
+        01234567890
+    -1 ++++++++++++
+     0 +##########+
+     1 +#..#NN#..#+
+     2 +#........#+
+     3 +#...##...#+
+     4 +#........#+
+     5 +####.N####+
+     6 +###N.N#..#+
+     7 +###@.N#..#+
+     8 +##......##+
+     9 +#..N.....#+
+    10 +####..####+
+    11 +#........#+
+    12 +#.N....N.#+
+    13 +####..####+
+    14 +#..#..#..#+
+    15 +#..S..S..#+
+    16 +##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 1) PUSHABLE_BOULDER
+    (3, 6) PUSHABLE_BOULDER
+    (5, 7) PUSHABLE_BOULDER
+    (5, 6) PUSHABLE_BOULDER
+    (2, 12) BLACK_BELT TRAINER sight 3
+    (7, 12) BLACK_BELT TRAINER sight 3
+    (3, 9) BLACK_BELT TRAINER sight 2
+    (5, 5) BLACK_BELT TRAINER sight 1
+    (4, 1) BLACK_BELT
+  doors/warps: (4,17)->CIANWOOD_CITY; (5,17)->CIANWOOD_CITY
+  signs/hidden: (3,15) (6,15)
+[CianwoodCity_Gym (3,7) facing RIGHT; free to move]
+
+### 2026-12-23T03:39:09Z took 1.11s
+$ goto 4 2 | press UP | press A | text 60 | state
+> goto 4 2
+  at (4,2)
+> press UP
+  frame=1755566
+> press A
+  frame=1755582
+> text 60
+  "WAHAHAH! / So you’ve come this far! / Let me tell you, I’m tough! / My POKéMON will crush stones and shatter bones! / Watch this!"
+  "CHUCK: Urggh! … / Oooarrgh!"
+  "There! Scared now, are you? / What? It has nothing to do with POKéMON? That’s true! / Come on. We shall do battle!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1756242  not in the overworld (menu, battle or script screen)
+  map CianwoodCity_Gym (43.78)  x 4 y 2  money 25480
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    QUILAVA      lv 32  hp 83/83       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 23  hp 66/66       VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    SUDOWOODO    lv 28  hp 85/85     @HARD_STONE  STRENGTH (HM04), FLAIL, LOW_KICK, ROCK_SLIDE
+    HARIYAMA     lv 35  hp 151/151     FAKE_OUT, KNOCK_OFF, SURF (HM03), VITAL_THROW  "MUSCLE"
+    DROWZEE      lv 25  hp 65/65     @EXP_SHARE  HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+[CianwoodCity_Gym (4,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T03:39:11Z took 0.84s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1756898
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv32 hp 83/83 
+    foe: PRIMEAPE lv37 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 20 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 83/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv25 65/65 
+    last text: What will QUILAVA do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:15Z took 2.02s
+$ auto 2 | b
+> auto 2
+  Foe PRIMEAPE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe PRIMEAPE lost its focus and couldn’t move!
+  -> menu; you QUILAVA 83/83 , foe: PRIMEAPE lv37 HP bar 29/48 
+  Foe PRIMEAPE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe PRIMEAPE lost its focus and couldn’t move!
+  -> menu; you QUILAVA 83/83 , foe: PRIMEAPE lv37 HP bar 12/48 
+  Foe PRIMEAPE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe PRIMEAPE fainted! /
+  QUILAVA gained 589 EXP. Points! /
+  DROWZEE gained 589 EXP. Points! /
+  LEADER CHUCK is about to use MACHOKE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv32 hp 83/83 
+    foe: PRIMEAPE lv37 HP bar 0/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 17 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 83/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv25 65/65 
+    last text: LEADER CHUCK is about to use MACHOKE. / Will DEBUG change POKéMON?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:20Z took 3.74s
+$ fight 2 | auto 2 | b
+> fight 2
+  Foe MACHOKE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe MACHOKE lost its focus and couldn’t move!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 83/83 , foe: MACHOKE lv38 HP bar 34/48 
+> auto 2
+  Foe MACHOKE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe MACHOKE lost its focus and couldn’t move!
+  -> menu; you QUILAVA 83/83 , foe: MACHOKE lv38 HP bar 20/48 
+  Foe MACHOKE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe MACHOKE lost its focus and couldn’t move!
+  -> menu; you QUILAVA 83/83 , foe: MACHOKE lv38 HP bar 6/48 
+  LEADER CHUCK used HYPER POTION!
+  Foe MACHOKE’s HYPER POTION restored health!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  What will QUILAVA do?
+  -> menu; you QUILAVA 83/83 , foe: MACHOKE lv38 HP bar 33/48 
+  Foe MACHOKE is tightening its focus!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe MACHOKE lost its focus and couldn’t move!
+  -> menu; you QUILAVA 83/83 , foe: MACHOKE lv38 HP bar 19/48 
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  Foe MACHOKE used ROCK SLIDE!
+  It’s super effective!
+  -> menu; you QUILAVA 6/83 , foe: MACHOKE lv38 HP bar 5/48 
+  -> stopped: QUILAVA is at 6/83 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv32 hp 6/83 
+    foe: MACHOKE lv38 HP bar 5/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 11 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 6/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv25 65/65 
+    last text: What will QUILAVA do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:23Z took 0.90s
+$ fight 1 | b
+> fight 1
+  QUILAVA used QUICK ATTACK!
+  Foe MACHOKE used ROCK SLIDE!
+  It’s super effective!
+  QUILAVA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: QUILAVA lv32 hp 0/83 
+    foe: MACHOKE lv38 HP bar 1/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 11 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv25 65/65 
+    last text: 
+[CianwoodCity_Gym (4,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:39:25Z took 1.49s
+$ switch HARIYAMA | auto 4 | b
+> switch HARIYAMA
+  MACHOKE♂
+  Your foe’s weak! Get ’em, MUSCLE!
+  MUSCLE♂
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 151/151
+> auto 4
+  Foe MACHOKE is tightening its focus!
+  MUSCLE used VITAL THROW!
+  Foe MACHOKE fainted! /
+  MUSCLE gained a boosted 891 EXP. Points! /
+  DROWZEE gained 594 EXP. Points! /
+  DROWZEE grew to LV. 26! /
+  LEADER CHUCK is about to use POLIWRATH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 151/151 
+    foe: MACHOKE lv38 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 10 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: LEADER CHUCK is about to use POLIWRATH. / Will DEBUG change POKéMON?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:29Z took 0.81s
+$ switch WEEPINBELL | b
+> switch WEEPINBELL
+  MACHOKE♂
+  MUSCLE, good! Come back!
+  Go! WEEPINBELL!
+  WEEPINBELL♀
+  LEADER CHUCK sent out POLIWRATH!
+  POLIWRATH♂
+  -> menu; out now: WEEPINBELL 66/66
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv23 hp 66/66 
+    foe: POLIWRATH lv40 HP bar 48/48 
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 15 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will WEEPINBELL do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:31Z took 0.94s
+$ fight 3 | b
+> fight 3
+  Foe POLIWRATH used MIND READER!
+  Foe POLIWRATH took aim at WEEPINBELL!
+  WEEPINBELL used SLEEP POWDER!
+  Foe POLIWRATH fell asleep!
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWRATH lv40 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv23 hp 66/66 
+    foe: POLIWRATH lv40 HP bar 48/48 SLP
+      move 1: VINE_WHIP GRASS pp 10 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will WEEPINBELL do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:33Z took 1.03s
+$ fight 1 | fight 1 | b
+> fight 1
+  Foe POLIWRATH is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWRATH lv40 HP bar 41/48 SLP
+> fight 1
+  Foe POLIWRATH is fast asleep.
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWRATH lv40 HP bar 35/48 SLP
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv23 hp 66/66 
+    foe: POLIWRATH lv40 HP bar 35/48 SLP
+      move 1: VINE_WHIP GRASS pp 8 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 40 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will WEEPINBELL do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:37Z took 1.30s
+$ fight 2 | fight 1 | b
+> fight 2
+  Foe POLIWRATH woke up!
+  Foe POLIWRATH used MIND READER!
+  Foe POLIWRATH took aim at WEEPINBELL!
+  WEEPINBELL used GROWTH!
+  WEEPINBELL’s SP. ATK rose!
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWRATH lv40 HP bar 35/48 
+> fight 1
+  Foe POLIWRATH used MIND READER!
+  Foe POLIWRATH took aim at WEEPINBELL!
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  What will WEEPINBELL do?
+  -> menu; you WEEPINBELL 66/66 , foe: POLIWRATH lv40 HP bar 25/48 
+> b
+  TRAINER battle; battle
+    you: WEEPINBELL lv23 hp 66/66 
+    foe: POLIWRATH lv40 HP bar 25/48 
+      move 1: VINE_WHIP GRASS pp 7 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 39 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 66/66 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will WEEPINBELL do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:40Z took 1.83s
+$ fight 1 | fight 1 | b
+> fight 1
+  Foe POLIWRATH used DYNAMICPUNCH!
+  It’s not very effective…
+  WEEPINBELL became confused!
+  WEEPINBELL is confused!
+  WEEPINBELL used VINE WHIP!
+  It’s super effective!
+  Foe POLIWRATH’s SITRUS BERRY restored health!
+  -> menu; you WEEPINBELL 15/66 , foe: POLIWRATH lv40 HP bar 27/48 
+> fight 1
+  Foe POLIWRATH used DYNAMICPUNCH!
+  It’s not very effective…
+  WEEPINBELL fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: WEEPINBELL lv23 hp 0/66 
+    foe: POLIWRATH lv40 HP bar 27/48 
+      move 1: VINE_WHIP GRASS pp 6 power 35 accuracy 100  The foe is struck with slender, whip- like vines.
+      move 2: GROWTH NORMAL pp 39 power - accuracy -  The user’s body is forced to grow, raising the SP. ATK stat.
+      move 3: SLEEP_POWDER GRASS pp 14 power - accuracy 75  A sleep-inducing dust is scattered in high volume around a foe.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: WEEPINBELL lv23 0/66 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: HARIYAMA lv35 151/151 
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv32 0/83 FNT
+    party 6: DROWZEE lv26 67/67 
+    last text: 
+[CianwoodCity_Gym (4,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:39:42Z took 0.83s
+$ switch HARIYAMA | fight 1 | b
+> switch HARIYAMA
+  POLIWRATH♂
+  Do it! MUSCLE!
+  MUSCLE♂
+  -> menu; out now: HARIYAMA 151/151
+> fight 1
+  MUSCLE used FAKE OUT!
+  Foe POLIWRATH flinched!
+  -> menu; you HARIYAMA 151/151 , foe: POLIWRATH lv40 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 151/151 
+    foe: POLIWRATH lv40 HP bar 22/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will MUSCLE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:44Z took 0.76s
+$ fight 4 | b
+> fight 4
+  Foe POLIWRATH used MIND READER!
+  Foe POLIWRATH took aim at MUSCLE!
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 151/151 , foe: POLIWRATH lv40 HP bar 8/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 151/151 
+    foe: POLIWRATH lv40 HP bar 8/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 8 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will MUSCLE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:46Z took 0.80s
+$ fight 4 | b
+> fight 4
+  LEADER CHUCK used HYPER POTION!
+  Foe POLIWRATH’s HYPER POTION restored health!
+  MUSCLE used VITAL THROW!
+  What will MUSCLE do?
+  -> menu; you HARIYAMA 151/151 , foe: POLIWRATH lv40 HP bar 33/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 151/151 
+    foe: POLIWRATH lv40 HP bar 33/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 7 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will MUSCLE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:49Z took 1.26s
+$ fight 4 | fight 4 | b
+> fight 4
+  Foe POLIWRATH used MIND READER!
+  Foe POLIWRATH took aim at MUSCLE!
+  MUSCLE used VITAL THROW!
+  -> menu; you HARIYAMA 151/151 , foe: POLIWRATH lv40 HP bar 19/48 
+> fight 4
+  Foe POLIWRATH used HYPNOSIS!
+  MUSCLE fell asleep!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 151/151 SLP, foe: POLIWRATH lv40 HP bar 19/48 
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 151/151 SLP
+    foe: POLIWRATH lv40 HP bar 19/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 6 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 151/151 SLP
+    party 6: DROWZEE lv26 67/67 
+    last text: What will MUSCLE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:52Z took 2.26s
+$ fight 4 | fight 4 | fight 4 | b
+> fight 4
+  Foe POLIWRATH used DYNAMICPUNCH!
+  Foe POLIWRATH’s attack missed!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 151/151 SLP, foe: POLIWRATH lv40 HP bar 19/48 
+> fight 4
+  Foe POLIWRATH used DYNAMICPUNCH!
+  MUSCLE became confused!
+  MUSCLE is fast asleep.
+  -> menu; you HARIYAMA 79/151 SLP, foe: POLIWRATH lv40 HP bar 19/48 
+> fight 4
+  Foe POLIWRATH used DYNAMICPUNCH!
+  MUSCLE woke up!
+  MUSCLE is confused!
+  MUSCLE used VITAL THROW!
+  A critical hit!
+  Foe POLIWRATH fainted! /
+  MUSCLE gained a boosted 1188 EXP. Points! /
+  DROWZEE gained 792 EXP. Points! /
+  LEADER CHUCK is about to use HITMONTOP. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: HARIYAMA lv35 hp 4/151 
+    foe: POLIWRATH lv40 HP bar 0/48 
+      move 1: FAKE_OUT NORMAL pp 9 power 40 accuracy 100  An attack that hits first and causes flinching. Usable only on 1st turn.
+      move 2: KNOCK_OFF DARK pp 20 power 20 accuracy 100  Knocks down the foe’s held item to prevent its use during the battle.
+      move 3: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: VITAL_THROW FIGHT pp 5 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: LEADER CHUCK is about to use HITMONTOP. / Will DEBUG change POKéMON?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:55Z took 1.05s
+$ switch DROWZEE | b
+> switch DROWZEE
+  POLIWRATH♂
+  MUSCLE, good! Come back!
+  Go! DROWZEE!
+  DROWZEE♂
+  LEADER CHUCK sent out HITMONTOP!
+  HITMONTOP♂
+  Foe HITMONTOP’s INTIMIDATE cuts DROWZEE’s ATTACK!
+  -> menu; out now: DROWZEE 67/67
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv26 hp 67/67 
+    foe: HITMONTOP lv38 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 25 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 67/67 
+    last text: What will DROWZEE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:39:57Z took 0.91s
+$ fight 3 | b
+> fight 3
+  Foe HITMONTOP used PURSUIT!
+  It’s super effective!
+  DROWZEE used CONFUSION!
+  It’s super effective!
+  -> menu; you DROWZEE 51/67 , foe: HITMONTOP lv38 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv26 hp 51/67 
+    foe: HITMONTOP lv38 HP bar 41/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 51/67 
+    last text: What will DROWZEE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:40:03Z took 0.64s
+$ fight 1 | b
+> fight 1
+  Foe HITMONTOP used PURSUIT!
+  It’s super effective!
+  DROWZEE used HYPNOSIS!
+  DROWZEE’s attack missed!
+  -> menu; you DROWZEE 33/67 , foe: HITMONTOP lv38 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv26 hp 33/67 
+    foe: HITMONTOP lv38 HP bar 41/48 
+      move 1: HYPNOSIS PSYCHC pp 19 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv32 0/83 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 33/67 
+    last text: What will DROWZEE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:40:06Z took 0.96s
+$ use REVIVE QUILAVA | b
+> use REVIVE QUILAVA
+  chose party member 5: QUILAVA lv32
+  Foe HITMONTOP used PURSUIT!
+  It’s super effective!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: DROWZEE lv26 hp 17/67 
+    foe: HITMONTOP lv38 HP bar 41/48 
+      move 1: HYPNOSIS PSYCHC pp 19 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: QUILAVA lv32 41/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 17/67 
+    last text: What will DROWZEE do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:40:08Z took 0.74s
+$ fight 3 | b
+> fight 3
+  Foe HITMONTOP used PURSUIT!
+  It’s super effective!
+  DROWZEE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DROWZEE lv26 hp 0/67 
+    foe: HITMONTOP lv38 HP bar 41/48 
+      move 1: HYPNOSIS PSYCHC pp 19 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: DISABLE NORMAL pp 20 power - accuracy 55  For a few turns, it prevents the foe from using the move it last used.
+      move 3: CONFUSION PSYCHC pp 24 power 50 accuracy 100  A weak telekinetic attack that may also leave the foe confused.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: DROWZEE lv26 0/67 FNT
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: QUILAVA lv32 41/83 
+    party 6: HARIYAMA lv35 4/151 
+    last text: 
+[CianwoodCity_Gym (4,2) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T03:40:10Z took 0.89s
+$ switch QUILAVA | fight 2 | b
+> switch QUILAVA
+  HITMONTOP♂
+  Go! QUILAVA!
+  QUILAVA♂
+  -> menu; out now: QUILAVA 41/83
+> fight 2
+  Foe HITMONTOP used DETECT!
+  Foe HITMONTOP protected itself!
+  QUILAVA used AERIAL ACE!
+  Foe HITMONTOP protected itself!
+  -> menu; you QUILAVA 41/83 , foe: HITMONTOP lv38 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv32 hp 41/83 
+    foe: HITMONTOP lv38 HP bar 41/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 10 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 41/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 0/67 FNT
+    last text: What will QUILAVA do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:40:12Z took 0.70s
+$ fight 2 | b
+> fight 2
+  Foe HITMONTOP used RAPID SPIN!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  -> menu; you QUILAVA 32/83 , foe: HITMONTOP lv38 HP bar 27/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv32 hp 32/83 
+    foe: HITMONTOP lv38 HP bar 27/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 9 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 32/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 0/67 FNT
+    last text: What will QUILAVA do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
+### 2026-12-23T03:40:14Z took 0.69s
+$ fight 2 | b
+> fight 2
+  Foe HITMONTOP used RAPID SPIN!
+  QUILAVA used AERIAL ACE!
+  It’s super effective!
+  -> menu; you QUILAVA 22/83 , foe: HITMONTOP lv38 HP bar 13/48 
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv32 hp 22/83 
+    foe: HITMONTOP lv38 HP bar 13/48 
+      move 1: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 8 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv32 22/83 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv23 0/66 FNT
+    party 4: SUDOWOODO lv28 85/85 
+    party 5: HARIYAMA lv35 4/151 
+    party 6: DROWZEE lv26 0/67 FNT
+    last text: What will QUILAVA do?
+[CianwoodCity_Gym (4,2) facing UP; battle]
+
