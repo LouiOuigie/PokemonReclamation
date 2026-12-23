@@ -28754,3 +28754,125 @@ $ fight 3 | text 60 | b
     last text: What will WARTORTLE do?
 [RocketHideout_B4F (19,5) facing UP; battle]
 
+### 2026-12-23T03:30:42Z took 3.59s
+$ auto 2 | text 90 | state
+> auto 2
+  Foe KANGASKHAN used BITE!
+  WARTORTLE used WATER PULSE!
+  -> menu; you WARTORTLE 68/91 , foe: KANGASKHAN lv29 HP bar 20/48 
+  Foe KANGASKHAN used MEGA PUNCH!
+  WARTORTLE used WATER PULSE!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 42/91 , foe: KANGASKHAN lv29 HP bar 8/48 
+  Foe KANGASKHAN used TAIL WHIP!
+  WARTORTLE’s DEFENSE fell!
+  WARTORTLE used WATER PULSE!
+  Foe KANGASKHAN fainted! /
+  WARTORTLE gained 1087 EXP. Points! /
+  WARTORTLE♂
+  WARTORTLE grew to LV. 35! /
+  Player defeated BOSS GIOVANNI! /
+  WHAT! This can’t be!
+  RIVER got ¥2900 for winning! /
+  -> battle over; a script is running (use text): I see that you raise POKéMON with utmost care. / A child like you would never understand what I hope to achieve. / I shall step aside this time! / I h
+> text 90
+  "I see that you raise POKéMON with utmost care. / A child like you would never understand what I hope to achieve. / I shall step aside this time! / I hope we meet again…"
+  -> free to move
+> state
+  frame 1591469  overworld
+  map RocketHideout_B4F (1.45)  x 19 y 5  money 21418
+  badges: Kanto [1, 2, 3, 4]  Johto none
+  party (6):
+    FEAROW       lv 23  hp 63/63       PECK, GROWL, PURSUIT, FURY_ATTACK
+    KADABRA      lv 26  hp 64/64       PSYBEAM, CONFUSION, RECOVER, FLASH (HM05)
+    WARTORTLE    lv 35  hp 45/94       DIG, WATER_PULSE, BITE, WITHDRAW
+    DIGLETT      lv 20  hp 35/35       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[RocketHideout_B4F (19,5) facing UP; free to move]
+
+### 2026-12-23T03:30:43Z took 0.29s
+$ look
+> look
+  RocketHideout_B4F (19,5) facing UP; free to move
+            1         2    
+       56789012345678901234
+    -1 ++++++++++++++++++++
+     0 ###################+
+     1 ###################+
+     2 ..#########.##.##.#+
+     3 ..#########..###..#+
+     4 ..#########.#...#.#+
+     5 .........###..@N.##+
+     6 .........##S.###.S#+
+     7 .........###.....##+
+     8 ..##.....##.......#+
+     9 ####.....##.......#+
+    10 ####.....##.......#+
+    11 ..##.....##.......#+
+    12 ..##.....###..#####+
+    13 #.##.....###..#####+
+    14 #......####N..N.###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 5) ITEM_BALL
+    (4, 2) ROCKET_M TRAINER sight 1
+    (19, 14) ROCKET_M TRAINER sight 0
+    (16, 14) ROCKET_M TRAINER sight 0
+    (1, 6) ITEM_BALL
+    (4, 14) ITEM_BALL
+    (6, 23) ITEM_BALL
+  doors/warps: (11,15)->ROCKET_HIDEOUT_B3F; (20,23)->ROCKET_HIDEOUT_ELEVATOR
+  signs/hidden: (22,6) (16,6)
+[RocketHideout_B4F (19,5) facing UP; free to move]
+
+### 2026-12-23T03:30:45Z took 0.82s
+$ press RIGHT | press A | text 30 | bag
+> press RIGHT
+  frame=1591485
+> press A
+  frame=1591501
+> text 30
+  "Obtained the SILPH SCOPE!"
+  "RIVER put the SILPH SCOPE in the KEY ITEMS POCKET."
+  -> free to move
+> bag
+  ITEMS: AWAKENING x3, SUPER_POTION x10, REVIVE x2, MOON_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, HM05 x1, TM09 x1, TM34 x1, TM39 x1, TM19 x1
+  BERRIES: -
+[RocketHideout_B4F (19,5) facing RIGHT; free to move]
+
+### 2026-12-23T03:30:49Z took 0.82s
+$ press START | frames 60 | press A | frames 120 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press DOWN | press A | frames 200 | shot
+> press START
+  frame=1591797
+> frames 60
+  frame=1591857
+> press A
+  frame=1591873
+> frames 120
+  frame=1591993
+> press DOWN
+  frame=1592009
+> press DOWN
+  frame=1592025
+> press DOWN
+  frame=1592041
+> press A
+  frame=1592057
+> frames 60
+  frame=1592117
+> press DOWN
+  frame=1592133
+> press DOWN
+  frame=1592149
+> press A
+  frame=1592165
+> frames 200
+  frame=1592365
+> shot
+  .reclamation/emu/river/shots/river-1797996649717.png
+[RocketHideout_B4F (19,5) facing RIGHT; script or conversation running (use text)]
+

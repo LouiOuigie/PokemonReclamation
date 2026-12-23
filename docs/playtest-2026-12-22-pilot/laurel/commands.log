@@ -22217,3 +22217,244 @@ $ goto 2 17 | walk down 1 | goto 15 30 | goto 7 4 | press A | text 60 | save | s
   .reclamation/emu/laurel/shots/laurel-1797996562404.png
 [GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
 
+### 2026-12-23T03:30:41Z took 0.35s
+$ state | bag | map | look
+> state
+  frame 797160  overworld
+  map GoldenrodCity_PokemonCenter_1F (43.31)  x 7 y 4  money 4276
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3]
+  party (6):
+    GEODUDE      lv 21  hp 50/50       TACKLE, DEFENSE_CURL, MAGNITUDE, ROCK_THROW
+    ZUBAT        lv 11  hp 32/32       LEECH_LIFE, ASTONISH, SUPERSONIC
+    BAYLEEF      lv 23  hp 67/67       CUT (HM01), POISON_POWDER, RAZOR_LEAF, SYNTHESIS
+    PIDGEOTTO    lv 20  hp 56/56       AERIAL_ACE, SAND_ATTACK, STEEL_WING, QUICK_ATTACK
+    BUTTERFREE   lv 14  hp 42/42       TACKLE, STUN_SPORE, POISON_POWDER, CONFUSION
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME  "???"
+> bag
+  ITEMS: POTION x1, X_ATTACK x1, AWAKENING x1, SUPER_POTION x12
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1
+  POKE BALLS: POKE_BALL x9, NET_BALL x1
+  TMs: HM01 x1, HM05 x1, TM45 x1
+  BERRIES: -
+> map
+  GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##...N+
+     3 +....#######....+
+     4 +......N@.......+
+     5 +.N.............+
+     6 +#..........##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (6, 4) COOLTRAINER_F
+    (14, 2) GBA_KID
+    (1, 5) LASS
+  doors/warps: (7,8)->GOLDENROD_CITY
+> look
+  GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##...N+
+     3 +....#######....+
+     4 +......N@.......+
+     5 +.N.............+
+     6 +#..........##..+
+     7 +...........##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (6, 4) COOLTRAINER_F
+    (14, 2) GBA_KID
+    (1, 5) LASS
+  doors/warps: (7,8)->GOLDENROD_CITY
+[GoldenrodCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T03:30:44Z took 0.53s
+$ travel 7 8 | walk down 1 | frames 60 | map
+> travel 7 8
+  went through (walking DOWN): now in GoldenrodCity (15,30)
+> walk down 1
+  at (15,31), moved 1 of 1
+> frames 60
+  frame=797457
+> map
+  GoldenrodCity (15,31) facing DOWN; free to move
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++                        ++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##................######................##+
+     3 +#########.........######................##+
+     4 +#########...#####.######.########.########+
+     5 +#################.##DD##.########..###..##+
+     6 +#################........########..###..##+
+     7 +##########D###D##..........#D#....S#D#..##+
+     8 +#########S...S..........S...............##+
+     9 +#########...............................##+
+    10 +#########.......N.......................##+
+    11 +#########...............................##+
+    12 +#########.########.......########.####..##+
+    13 +#########.########.......########.####..##+
+    14 +#########.########.......########.####..##+
+    15 +#####D###.#D######.......########.#D##..##+
+    16 +##..S.......S...........................##+
+    17 +##......................................##+
+    18 +##.....N.......................N........##+
+    19 +##.....................S................##+
+    20 +##......###########.....................##+
+    21 +##.####...#######..................####.##+
+    22 +##.####...#######.......#########..####.##+
+    23 +##.####...#######.......#########..####.##+
+    24 +##.#D##...###D###.......#########..#D##.##+
+    25 +##..............S....N..#########.......##+
+    26 +##......................#########.......##+
+    27 +##.####....#.#####......#########..####.##+
+    28 +##.####.####.#####......#########..####.##+
+    29 +##.####.####.#####......#########..####.##+
+    30 +##.####.#D##S##D##S.....##D###D##.S#D##.##+
+    31 +##.............@.......S................##+
+    32 +##......................................##+
+    33 +##........N..............N..............##+
+    34 +####################..####################+
+    35 +####################..####################+
+    36 +####################..####################+
+    37 +####################..####################+
+    38 +####################..####################+
+    39 +####################..####################+
+    40 +++++++++++          ++            +++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) FAT_MAN
+    (31, 18) YOUNGSTER
+    (21, 25) COOLTRAINER_F
+    (25, 33) BOY
+    (16, 10) LASS
+    (10, 33) OLD_MAN_1
+  doors/warps: (28,7)->GOLDENROD_CITY_GYM; (36,30)->GOLDENROD_CITY_BIKE_SHOP; (36,24)->GOLDENROD_CITY_HAPPINESS_RATERS_HOUSE; (4,24)->GOLDENROD_CITY_BILLS_FAMILYS_HOUSE; (36,7)->GOLDENROD_CITY_FLOWER_SHOP; (35,15)->GOLDENROD_CITY_PP_SPEECH_HOUSE; (14,7)->GOLDENROD_CITY_NAME_RATERS_HOUSE; (26,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (30,30)->GOLDENROD_CITY_DEPARTMENT_STORE_1F; (13,24)->GOLDENROD_CITY_GAME_CORNER; (20,5)->ROUTE35_GOLDENROD_GATE; (15,30)->GOLDENROD_CITY_POKEMON_CENTER_1F; (21,5)->ROUTE35_GOLDENROD_GATE; (5,15)->RADIO_TOWER_1F; (10,7)->GOLDENROD_CITY_UNDERGROUND_NORTH_ENTRANCE; (9,30)->GOLDENROD_CITY_UNDERGROUND_SOUTH_ENTRANCE; (11,15)->GOLDENROD_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (12,16) (4,16) (23,31) (24,8) (23,19) (34,30) (16,25) (13,8) (9,8) (12,30) (18,30) (34,7)
+  connections: down->ROUTE34; up->ROUTE35
+[GoldenrodCity (15,31) facing DOWN; free to move]
+
+### 2026-12-23T03:30:45Z took 0.56s
+$ travel 4 24 | map
+> travel 4 24
+  went through the door: now in GoldenrodCity_BillsFamilysHouse (3,7)
+> map
+  GoldenrodCity_BillsFamilysHouse (3,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +...........+
+     3 +.....N.....+
+     4 +.....##....+
+     5 +#...N##....+
+     6 +...........+
+     7 +#..@.......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) WOMAN_2
+    (4, 5) LITTLE_GIRL
+  doors/warps: (3,7)->GOLDENROD_CITY
+[GoldenrodCity_BillsFamilysHouse (3,7) facing UP; free to move]
+
+### 2026-12-23T03:30:47Z took 0.66s
+$ goto 5 4 | press UP | press A | text 60 | goto 4 6 | press UP | press A | text 60
+> goto 5 4
+  at (4,4), facing RIGHT toward (5,4) (press A to talk or read)
+> press UP
+  frame=797816
+> press A
+  frame=797832
+> text 60
+  -> free to move
+> goto 4 6
+  at (4,6)
+> press UP
+  frame=797921
+> press A
+  frame=797937
+> text 60
+  "My big brother BILL made the PC POKéMON storage system."
+  -> free to move
+[GoldenrodCity_BillsFamilysHouse (4,6) facing UP; free to move]
+
+### 2026-12-23T03:30:49Z took 0.53s
+$ goto 5 4 | press UP | frames 20 | press A | text 60
+> goto 5 4
+  at (4,4), facing RIGHT toward (5,4) (press A to talk or read)
+> press UP
+  frame=798215
+> frames 20
+  frame=798235
+> press A
+  frame=798251
+> text 60
+  -> free to move
+[GoldenrodCity_BillsFamilysHouse (4,4) facing UP; free to move]
+
+### 2026-12-23T03:30:52Z took 1.24s
+$ goto 4 3 | press RIGHT | frames 20 | press A | text 60 | goto 3 7 | walk down 1 | frames 60 | travel 5 15 | look
+> goto 4 3
+  at (4,3)
+> press RIGHT
+  frame=798284
+> frames 20
+  frame=798304
+> press A
+  frame=798320
+> text 60
+  "Oh, you collect POKéMON? My son BILL is an expert. / He just got called to the POKéMON CENTER in ECRUTEAK CITY. / My husband went off to the GAME CORNER without being called…"
+  -> free to move
+> goto 3 7
+  went through (walking DOWN): now in GoldenrodCity (4,24)
+> walk down 1
+  at (4,25), moved 1 of 1
+> frames 60
+  frame=798832
+> travel 5 15
+  went through the door: now in RadioTower_1F (2,9)
+> look
+  RadioTower_1F (2,9) facing UP; free to move
+        0         1      
+        01234567890123456
+     0 +#################
+     1 +###S#############
+     2 +.....###.###...D#
+     3 +................#
+     4 +.................
+     5 +...............NN
+     6 +.................
+     7 +....##########.##
+     8 +....#N.#.#.#.####
+     9 +..@D#........####
+    10 +#################
+    11 ++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 8) CABLE_CLUB_RECEPTIONIST
+    (16, 5) LASS
+    (15, 5) YOUNGSTER
+  doors/warps: (2,9)->GOLDENROD_CITY; (3,9)->GOLDENROD_CITY; (15,2)->RADIO_TOWER_2F
+  signs/hidden: (3,1)
+[RadioTower_1F (2,9) facing UP; free to move]
+

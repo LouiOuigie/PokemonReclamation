@@ -3991,3 +3991,191 @@ $ hold EXP_SHARE TOGEPI | lead MAKUHITA | save | state
     DROWZEE      lv 19  hp 52/52       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
 [GoldenrodCity_DepartmentStore_2F (3,8) facing LEFT; free to move]
 
+### 2026-12-23T03:30:39Z took 1.46s
+$ goto 3 2 | goto 2 14 | goto 28 7 | look
+> goto 3 2
+  went through (walking LEFT): now in GoldenrodCity_DepartmentStore_1F (4,2)
+> goto 2 14
+  went through (walking DOWN): now in GoldenrodCity (26,30)
+> goto 28 7
+  went through the door: now in GoldenrodCity_Gym (2,17)
+> look
+  GoldenrodCity_Gym (2,17) facing UP; free to move
+        0         1      
+        01234567890123456
+     8 +.####..#..#...#..
+     9 +..#...........##.
+    10 +...##.#.##..#...#
+    11 +.#..#..........##
+    12 +..#.##........#..
+    13 +#....#...N......#
+    14 +##..#.#.####..###
+    15 +#S..SN###..##.#..
+    16 +#......##....##.#
+    17 +..@D......##.....
+    18 +#################
+    19 ++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+[GoldenrodCity_Gym (2,17) facing UP; free to move]
+
+### 2026-12-23T03:30:41Z took 0.55s
+$ goto 5 16 | press UP | press A | text 60
+> goto 5 16
+  at (5,16)
+> press UP
+  frame=1019162
+> press A
+  frame=1019178
+> text 60
+  "Yo! CHAMP in the making! / This GYM is home to normal-type POKéMON TRAINERS. / I recommend you use fighting-type POKéMON."
+  -> free to move
+[GoldenrodCity_Gym (5,16) facing UP; free to move]
+
+### 2026-12-23T03:30:43Z took 0.44s
+$ goto 9 14 | look
+> goto 9 14
+  at (9,15), facing UP toward (9,14) (press A to talk or read)
+> look
+  GoldenrodCity_Gym (9,15) facing UP; free to move
+        0         1         2
+        012345678901234567890
+     6 +.#..#....N....#.....+
+     7 +....#..#..#...#.##..+
+     8 +.####..#..#...#..##.+
+     9 +..#...........##..#.+
+    10 +...##.#.##..#...#.#.+
+    11 +.#..#..........##.#.+
+    12 +..#.##........#...#.+
+    13 +#....#...N......##..+
+    14 +##..#.#.####..###.#.+
+    15 +#S..SN###@.##.#.....+
+    16 +#......##....##.#...+
+    17 +..DD......##......##+
+    18 +####################+
+    19 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 5) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+[GoldenrodCity_Gym (9,15) facing UP; free to move]
+
+### 2026-12-23T03:30:45Z took 0.73s
+$ walk up 1 | text 60 | frames 400 | b
+> walk up 1
+  at (9,15), moved 0 of 1 (blocked or turned)
+> text 60
+  -> free to move
+> frames 400
+  frame=1020019
+> b
+  not in a battle
+[GoldenrodCity_Gym (9,15) facing UP; free to move]
+
+### 2026-12-23T03:30:48Z took 0.94s
+$ goto 9 12 | look
+> goto 9 12
+  stopped at (19, 8): a script or conversation started (use text): Give it your best shot, or I’ll take you down!
+> look
+  GoldenrodCity_Gym (19,8) facing UP; script or conversation running (use text)
+            1         2
+       5678901234567890
+    -1 ++++++++++++++++
+     0 ###############+
+     1 .............##+
+     2 ..#####........+
+     3 ###N...######..+
+     4 #.#..###.###..#+
+     5 ....##....#....+
+     6 ....N....#.....+
+     7 ..#..#...#.##.N+
+     8 ..#..#...#..##@+
+     9 .........##..#.+
+    10 .#.##..#...#.#.+
+    11 ..........##.#.+
+    12 #........#...#.+
+    13 #...N......##..+
+    14 .#.####..###.#.+
+    15 N###..##.#.....+
+    16 ..##....##.#...+
+    17 .....##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 3) WHITNEY
+    (9, 13) LASS TRAINER sight 4
+    (9, 6) LASS TRAINER sight 1
+    (0, 2) BEAUTY TRAINER sight 3
+    (19, 7) BEAUTY TRAINER sight 3
+    (5, 15) GYM_GUY
+  doors/warps: (2,17)->GOLDENROD_CITY; (3,17)->GOLDENROD_CITY
+  signs/hidden: (1,15) (4,15)
+  text: Give it your best shot, or I’ll take you down!
+[GoldenrodCity_Gym (19,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T03:30:50Z took 0.72s
+$ text 60 | frames 400 | b
+> text 60
+  "Give it your best shot, or I’ll take you down!"
+  -> a menu or scene opened (look at a shot)
+> frames 400
+  frame=1021048
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 56/56 
+    foe: MEOWTH lv20 HP bar 48/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 10 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv18 56/56 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: QUILAVA lv24 63/63 
+    party 5: DROWZEE lv19 52/52 
+    last text: BEAUTY SAMANTHA would like to battle! /
+[GoldenrodCity_Gym (19,8) facing UP; battle]
+
+### 2026-12-23T03:30:53Z took 1.67s
+$ fight 4 | b
+> fight 4
+  Foe MEOWTH used BITE!
+  It’s not very effective…
+  MUSCLE used VITAL THROW!
+  A critical hit!
+  It’s super effective!
+  Foe MEOWTH fainted! /
+  MUSCLE gained a boosted 220 EXP. Points! /
+  TOGEPI gained 147 EXP. Points! /
+  TOGEPI grew to LV. 6! /
+  BEAUTY SAMANTHA is about to use MEOWTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: MAKUHITA lv18 hp 50/56 
+    foe: MEOWTH lv20 HP bar 0/48 
+      move 1: FOCUS_ENERGY NORMAL pp 30 power - accuracy -  The user takes a deep breath and focuses to raise its critical-hit ratio.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: ARM_THRUST FIGHT pp 20 power 15 accuracy 100  A quick flurry of straight-arm punches that hit two to five times.
+      move 4: VITAL_THROW FIGHT pp 9 power 70 accuracy 100  Makes the user attack after the foe. In return, it will not miss.
+    party 1: MAKUHITA lv18 50/56 
+    party 2: TOGEPI lv6 20/20 
+    party 3: WEEPINBELL lv22 63/63 
+    party 4: QUILAVA lv24 63/63 
+    party 5: DROWZEE lv19 52/52 
+    last text: BEAUTY SAMANTHA is about to use MEOWTH. / Will DEBUG change POKéMON?
+[GoldenrodCity_Gym (19,8) facing UP; battle]
+

@@ -30450,3 +30450,98 @@ $ learn EMBER | text 60 | look
   signs/hidden: (5,6) (6,6)
 [EcruteakCity_DanceTheater (9,2) facing RIGHT; free to move]
 
+### 2026-12-23T03:30:41Z took 1.13s
+$ goto 11 3 | press UP | press A | text 60 | press A | text 60 | wait battle-menu 1500 | b
+> goto 11 3
+  at (11,3)
+> press UP
+  frame=1559252
+> press A
+  frame=1559268
+> text 60
+  "Do you like my dancing? I’m good at POKéMON too."
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=1559464
+> text 60
+  -> a battle started (b shows it)
+> wait battle-menu 1500
+  battle-menu at frame 1560070
+> b
+  TRAINER battle; battle
+    you: QUILAVA lv31 hp 58/81 
+    foe: JOLTEON lv25 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: AERIAL_ACE FLYING pp 15 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 3: SMOKESCREEN NORMAL pp 20 power - accuracy 100  An obscuring cloud of smoke or ink reduces the foe’s accuracy.
+      move 4: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+    party 1: QUILAVA lv31 58/81 
+    party 2: TOGEPI lv5 19/19 
+    party 3: WEEPINBELL lv22 6/63 
+    party 4: DROWZEE lv20 54/54 
+    party 5: HARIYAMA lv32 139/139 
+    party 6: SUDOWOODO lv28 14/85 
+    last text: What will QUILAVA do?
+[EcruteakCity_DanceTheater (11,3) facing UP; battle]
+
+### 2026-12-23T03:30:44Z took 2.09s
+$ switch HARIYAMA | auto 4 | b
+> switch HARIYAMA
+  JOLTEON♂
+  QUILAVA, that’s enough! Come back!
+  Go! MUSCLE!
+  MUSCLE♂
+  Foe JOLTEON used SAND-ATTACK!
+  MUSCLE’s accuracy fell!
+  What will MUSCLE do?
+  -> menu; out now: HARIYAMA 139/139
+> auto 4
+  Foe JOLTEON used THUNDERSHOCK!
+  MUSCLE is paralyzed! It may be unable to move!
+  MUSCLE used VITAL THROW!
+  Foe JOLTEON fainted! /
+  QUILAVA gained 262 EXP. Points! /
+  MUSCLE gained a boosted 1183 EXP. Points! /
+  Player defeated LADY MIKI! /
+  Ooh, you’re good at POKéMON too.
+  DEBUG got ¥5000 for winning! /
+  -> battle over
+> b
+  not in a battle
+[EcruteakCity_DanceTheater (11,3) facing UP; free to move]
+
+### 2026-12-23T03:30:47Z took 1.21s
+$ goto 7 11 | press UP | press A | text 60 | state
+> goto 7 11
+  at (7,11)
+> press UP
+  frame=1562459
+> press A
+  frame=1562475
+> text 60
+  "Not only are the KIMONO GIRLS great dancers, they’re also skilled at POKéMON. / I always challenge them, but I’ve never even left a scratch…"
+  "The way you battled, it was like watching a dance. / It was a rare treat to see! / I want you to have this. Don’t worry --take it!"
+  "Obtained the HM03!"
+  "DEBUG put the HM03 in the TM CASE."
+  "That’s SURF. / It’s a move that lets POKéMON swim across water."
+  -> free to move
+> state
+  frame 1563195  overworld
+  map EcruteakCity_DanceTheater (43.51)  x 7 y 11  money 28860
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4]
+  party (6):
+    QUILAVA      lv 31  hp 58/81       QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    TOGEPI       lv  5  hp 19/19       GROWL, CHARM, METRONOME
+    WEEPINBELL   lv 22  hp 6/63        VINE_WHIP, GROWTH, SLEEP_POWDER, CUT (HM01)
+    DROWZEE      lv 20  hp 54/54       HYPNOSIS, DISABLE, CONFUSION, HEADBUTT
+    HARIYAMA     lv 32  hp 121/139   @EXP_SHARE  FAKE_OUT, KNOCK_OFF, ARM_THRUST, VITAL_THROW  "MUSCLE"
+    SUDOWOODO    lv 28  hp 14/85     @HARD_STONE  MIMIC, FLAIL, LOW_KICK, ROCK_SLIDE
+[EcruteakCity_DanceTheater (7,11) facing UP; free to move]
+
+### 2026-12-23T03:30:53Z took 0.30s
+$ teach HM03 MUSCLE | look
+> teach HM03 MUSCLE
+  no MUSCLE in the party: QUILAVA, TOGEPI, WEEPINBELL, DROWZEE, HARIYAMA, SUDOWOODO
+  (that failed: the rest of this call is skipped)
+[EcruteakCity_DanceTheater (7,11) facing UP; free to move]
+
