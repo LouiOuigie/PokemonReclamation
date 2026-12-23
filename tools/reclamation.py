@@ -2704,12 +2704,12 @@ def wild_table(kind: str, count: int, path: str, defines: set[str], gsc_map: str
 
 
 def water_mons(table: tuple[int, list[tuple[int, str]]], bonus: int) -> Json:
-    """Crystal's 60/30/10 water slots onto FireRed's 60/30/5/4/1."""
+    """Crystal's 60/30/10 water slots onto FireRed's 60/30/5/4/1, at Crystal's own rate (percent a step)."""
     percent, mons = table
     slots = [mons[0], mons[1], mons[2], mons[2], mons[2]]
     out = [{"min_level": lvl + bonus, "max_level": lvl + bonus,
              "species": "SPECIES_" + SPECIES_FIXES.get(sp, sp)} for lvl, sp in slots]
-    return {"encounter_rate": round(percent * 2.1), "mons": out}
+    return {"encounter_rate": percent, "mons": out}
 
 
 FR_ROD_RATES = {"Old": [70, 30], "Good": [60, 20, 20], "Super": [40, 40, 15, 4, 1]}
