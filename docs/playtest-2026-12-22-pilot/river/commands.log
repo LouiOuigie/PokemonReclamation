@@ -96765,3 +96765,1620 @@ $ press UP | frames 20 | press A | frames 400 | press B | frames 30 | look
   connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
 [LavenderTown (6,6) facing DOWN; free to move]
 
+### 2026-12-23T18:26:00Z took 1.77s
+$ goto 6 5 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | state
+> goto 6 5
+  went through the door: now in LavenderTown_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=576979
+> press A
+  frame=576995
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=577383
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 578263  overworld
+  map LavenderTown_PokemonCenter_1F (8.0)  x 7 y 4  money 3498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 65  hp 195/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[LavenderTown_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T18:26:03Z took 1.14s
+$ goto 7 8 | goto 20 15 | look
+> goto 7 8
+  went through (walking DOWN): now in LavenderTown (6,5)
+> goto 20 15
+  went through the door: now in LavenderTown_Mart (4,7)
+> look
+  LavenderTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N..N#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##N#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) BALDING_MAN
+    (9, 2) ROCKER
+    (9, 5) YOUNGSTER
+  doors/warps: (4,7)->LAVENDER_TOWN
+[LavenderTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T18:26:06Z took 0.89s
+$ goto 4 3 | press LEFT | press A | frames 60 | press A | frames 60 | press DOWN | press A | frames 150 | shot
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=578945
+> press A
+  frame=578961
+> frames 60
+  frame=579021
+> press A
+  frame=579037
+> frames 60
+  frame=579097
+> press DOWN
+  frame=579113
+> press A
+  frame=579129
+> frames 150
+  frame=579279
+> shot
+  .reclamation/emu/river/shots/river-1798050366549.png
+[LavenderTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:26:10Z took 0.47s
+$ press LEFT | frames 20 | press LEFT | frames 20 | shot
+> press LEFT
+  frame=579297
+> frames 20
+  frame=579317
+> press LEFT
+  frame=579333
+> frames 20
+  frame=579353
+> shot
+  .reclamation/emu/river/shots/river-1798050370139.png
+[LavenderTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:26:14Z took 0.91s
+$ press A | frames 60 | press DOWN | frames 10 | press DOWN | frames 10 | press A | frames 90 | press A | frames 90 | press A | frames 90 | shot | state
+> press A
+  frame=579371
+> frames 60
+  frame=579431
+> press DOWN
+  frame=579447
+> frames 10
+  frame=579457
+> press DOWN
+  frame=579473
+> frames 10
+  frame=579483
+> press A
+  frame=579499
+> frames 90
+  frame=579589
+> press A
+  frame=579605
+> frames 90
+  frame=579695
+> press A
+  frame=579711
+> frames 90
+  frame=579801
+> shot
+  .reclamation/emu/river/shots/river-1798050374717.png
+> state
+  frame 579803  not in the overworld (menu, battle or script screen)
+  map LavenderTown_Mart (8.5)  x 4 y 3  money 3498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 65  hp 195/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[LavenderTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:26:19Z took 0.71s
+$ press B | frames 90 | press A | frames 150 | press DOWN | frames 30 | shot
+> press B
+  frame=579819
+> frames 90
+  frame=579909
+> press A
+  frame=579925
+> frames 150
+  frame=580075
+> press DOWN
+  frame=580091
+> frames 30
+  frame=580121
+> shot
+  .reclamation/emu/river/shots/river-1798050379407.png
+[LavenderTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:26:23Z took 0.94s
+$ press DOWN | frames 30 | press A | frames 150 | press A | frames 200 | press A | frames 100 | shot | state
+> press DOWN
+  frame=580139
+> frames 30
+  frame=580169
+> press A
+  frame=580185
+> frames 150
+  frame=580335
+> press A
+  frame=580351
+> frames 200
+  frame=580551
+> press A
+  frame=580567
+> frames 100
+  frame=580667
+> shot
+  .reclamation/emu/river/shots/river-1798050383201.png
+> state
+  frame 580669  not in the overworld (menu, battle or script screen)
+  map LavenderTown_Mart (8.5)  x 4 y 3  money 7998
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 65  hp 195/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[LavenderTown_Mart (4,3) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:26:27Z took 2.41s
+$ press B | frames 90 | press B | frames 90 | press B | frames 90 | press B | frames 90 | buy GREAT_BALL 13
+> press B
+  frame=580685
+> frames 90
+  frame=580775
+> press B
+  frame=580791
+> frames 90
+  frame=580881
+> press B
+  frame=580897
+> frames 90
+  frame=580987
+> press B
+  frame=581003
+> frames 90
+  frame=581093
+> buy GREAT_BALL 13
+  bought GREAT_BALL x13: spent 7800, money now 198
+[LavenderTown_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T18:26:30Z took 1.06s
+$ goto 4 7 | goto 18 6 | look
+> goto 4 7
+  went through (walking DOWN): now in LavenderTown (20,15)
+> goto 18 6
+  at (18,6)
+> look
+  PokemonTower_1F (18,6) facing UP; a menu or scene, not the overworld (look at a shot)
+             1         2    
+       456789012345678901234
+    -1     +++++           +
+     0 ####.....###########+
+     1 ####.....###########+
+     2 #####....###########+
+     3 #####....###########+
+     4 #####...############+
+     5 ##P##N...###########+
+     6 .........#N###@#####+
+     7 ......N..........###+
+     8 ..................##+
+     9 ....#####.........##+
+    10 ....#####.........##+
+    11 ...######..#....N.##+
+    12 ........N.........##+
+    13 ..............######+
+    14 #########.....######+
+    15 #########.....##PP##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (20, 11) WORKER_F
+    (12, 12) CHANNELER
+    (10, 7) WOMAN_2
+    (9, 5) WOMAN_3
+    (14, 6) BALDING_MAN
+  doors/warps: 
+[PokemonTower_1F (18,6) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:26:33Z took 0.46s
+$ frames 120 | look
+> frames 120
+  frame=583111
+> look
+  PokemonTower_1F (11,18) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+     9 +##................D#####+
+    10 +##.................#####+
+    11 +##...................###+
+    12 +##......N......#########+
+    13 +###............#..N.####+
+    14 +###............#....####+
+    15 +####...........#...#####+
+    16 +######.........#.#######+
+    17 +#########.....##########+
+    18 +##########.@.###########+
+    19 +########################+
+    20 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 13) WORKER_F
+    (18, 7) CHANNELER
+    (15, 6) WOMAN_2
+    (7, 8) WOMAN_3
+    (8, 12) BALDING_MAN
+  doors/warps: (11,18)->LAVENDER_TOWN; (18,9)->POKEMON_TOWER_2F
+[PokemonTower_1F (11,18) facing UP; free to move]
+
+### 2026-12-23T18:26:35Z took 0.99s
+$ goto 18 9 | look
+> goto 18 9
+  went through (walking RIGHT): now in PokemonTower_2F (18,10)
+> look
+  PokemonTower_2F (18,10) facing LEFT; free to move
+             1         2    
+       456789012345678901234
+     1 ####################+
+     2 ####################+
+     3 #####.......########+
+     4 #####.........######+
+     5 ####...........#####+
+     6 ................####+
+     7 ...#########....####+
+     8 ...###.........#####+
+     9 .#####...#####.#####+
+    10 D#####...#####@#####+
+    11 ...###.........#####+
+    12 ...###...........###+
+    13 #########.......####+
+    14 #########..####.####+
+    15 ...............#####+
+    16 ##...........#######+
+    17 ####################+
+    18 ####################+
+    19 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 7) CHANNELER
+  doors/warps: (4,10)->POKEMON_TOWER_3F; (18,10)->POKEMON_TOWER_1F
+[PokemonTower_2F (18,10) facing LEFT; free to move]
+
+### 2026-12-23T18:26:37Z took 1.03s
+$ goto 4 10 | look
+> goto 4 10
+  went through (walking LEFT): now in PokemonTower_3F (4,10)
+> look
+  PokemonTower_3F (4,10) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+     1 +###################
+     2 +#########....N#####
+     3 +#########.......###
+     4 +#########...N.....#
+     5 +####...............
+     6 +###...#############
+     7 +###...#............
+     8 +##....#..........#.
+     9 +####..#..N###...#..
+    10 +####@.#...###...#.D
+    11 +####..#.........#..
+    12 +##....#.........#..
+    13 +###...#...#######.#
+    14 +###.......N........
+    15 +#######..........##
+    16 +#######..........##
+    17 +###################
+    18 +###################
+    19 +###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 14) CHANNELER TRAINER sight 3
+    (9, 9) CHANNELER TRAINER sight 3
+    (12, 4) CHANNELER TRAINER sight 2
+    (13, 2) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_2F; (18,10)->POKEMON_TOWER_4F
+[PokemonTower_3F (4,10) facing RIGHT; free to move]
+
+### 2026-12-23T18:26:42Z took 2.37s
+$ walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 500 | b
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> frames 500
+  frame=585207
+> b
+  not in a battle
+[PokemonTower_3F (4,10) facing UP; free to move]
+
+### 2026-12-23T18:26:46Z took 2.13s
+$ walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 500 | b
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  at (4,10), moved 3 of 3
+> walk down 3
+  at (4,13), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=586421
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 102/102 
+    foe: GASTLY lv13 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 102/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 195/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild GASTLY appeared! /
+[PokemonTower_3F (4,12) facing UP; battle]
+
+### 2026-12-23T18:26:50Z took 2.95s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  GASTLY♀
+  RIVER used GREAT BALL!
+  Gotcha! GASTLY was caught! /
+  GASTLY’s data was added to the POKéDEX. /
+  Give a nickname to the captured GASTLY?
+  BOX “BOX1” on BILL’S PC was full. / GASTLY was transferred to BOX “BOX2.”
+  -> battle over
+[PokemonTower_3F (4,12) facing UP; free to move]
+
+### 2026-12-23T18:26:54Z took 1.82s
+$ walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 500 | b
+> walk down 3
+  at (4,14), moved 2 of 3 (blocked or turned)
+> walk up 3
+  at (4,11), moved 3 of 3
+> walk down 3
+  at (4,14), moved 3 of 3
+> walk up 3
+  at (4,11), moved 3 of 3
+> walk down 3
+  at (4,14), moved 3 of 3
+> walk up 3
+  at (4,11), moved 3 of 3
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=589656
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 102/102 
+    foe: GASTLY lv13 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 102/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 195/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild GASTLY appeared! /
+[PokemonTower_3F (4,13) facing DOWN; battle]
+
+### 2026-12-23T18:26:58Z took 2.52s
+$ run | travel 18 10 | look
+> run
+  Got away safely! /
+  -> battle over
+> travel 18 10
+  ran from GASTLY lv15: -> battle over
+  went through (walking RIGHT): now in PokemonTower_4F (18,10)
+> look
+  PokemonTower_4F (18,10) facing LEFT; free to move
+             1         2    
+       456789012345678901234
+     1 ####################+
+     2 #####.....##########+
+     3 ###.........########+
+     4 #.....#...##########+
+     5 ..###.#.##....######+
+     6 ......#.....##..####+
+     7 ..###..####..N..####+
+     8 ......#........#####+
+     9 ......#........#####+
+    10 D..###..###...@#####+
+    11 ...#N..#N......#####+
+    12 N..###..###..#######+
+    13 .#.........N....####+
+    14 ..#.##...####...####+
+    15 .......#.......#####+
+    16 #####..N##...#######+
+    17 #######...##########+
+    18 ####################+
+    19 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (17, 7) CHANNELER TRAINER sight 3
+    (15, 13) CHANNELER TRAINER sight 5
+    (4, 12) CHANNELER TRAINER sight 2
+    (12, 11) ITEM_BALL
+    (8, 11) ITEM_BALL
+    (11, 16) ITEM_BALL
+  doors/warps: (4,10)->POKEMON_TOWER_5F; (18,10)->POKEMON_TOWER_3F
+[PokemonTower_4F (18,10) facing LEFT; free to move]
+
+### 2026-12-23T18:27:03Z took 2.84s
+$ walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 500 | b
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> walk up 3
+  at (18,7), moved 3 of 3
+> walk down 3
+  at (18,10), moved 3 of 3
+> frames 500
+  frame=593252
+> b
+  not in a battle
+[PokemonTower_4F (18,10) facing DOWN; free to move]
+
+### 2026-12-23T18:27:06Z took 1.44s
+$ travel 14 8 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | frames 500 | b
+> travel 14 8
+  at (14,8)
+> walk left 3
+  at (11,8), moved 3 of 3
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=594093
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 102/102 
+    foe: CUBONE lv15 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 102/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 195/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild CUBONE appeared! /
+[PokemonTower_4F (13,8) facing RIGHT; battle]
+
+### 2026-12-23T18:27:10Z took 2.27s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  CUBONE♂
+  RIVER used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild CUBONE used GROWL!
+  NIDOKING’s ATTACK fell!
+  -> menu
+[PokemonTower_4F (13,8) facing RIGHT; battle]
+
+### 2026-12-23T18:27:13Z took 1.71s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  CUBONE♂
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild CUBONE used GROWL!
+  NIDOKING’s ATTACK fell!
+  What will NIDOKING do?
+  -> menu
+[PokemonTower_4F (13,8) facing RIGHT; battle]
+
+### 2026-12-23T18:27:16Z took 1.64s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  CUBONE♂
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild CUBONE used GROWL!
+  NIDOKING’s ATTACK fell!
+  What will NIDOKING do?
+  -> menu
+[PokemonTower_4F (13,8) facing RIGHT; battle]
+
+### 2026-12-23T18:27:20Z took 2.79s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  CUBONE♂
+  RIVER used GREAT BALL!
+  Gotcha! CUBONE was caught! /
+  CUBONE’s data was added to the POKéDEX. /
+  Give a nickname to the captured CUBONE?
+  CUBONE was transferred to BILL’S PC. / It was placed in BOX “BOX2.”
+  -> battle over
+[PokemonTower_4F (13,8) facing RIGHT; free to move]
+
+### 2026-12-23T18:27:26Z took 2.86s
+$ walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | frames 500 | b
+> walk left 3
+  at (11,8), moved 2 of 3 (blocked or turned)
+> walk right 3
+  at (14,8), moved 3 of 3
+> walk left 3
+  at (11,8), moved 3 of 3
+> walk right 3
+  at (14,8), moved 3 of 3
+> walk left 3
+  at (11,8), moved 3 of 3
+> walk right 3
+  at (14,8), moved 3 of 3
+> walk left 3
+  at (11,8), moved 3 of 3
+> walk right 3
+  at (14,8), moved 3 of 3
+> walk left 3
+  at (11,8), moved 3 of 3
+> walk right 3
+  at (14,8), moved 3 of 3
+> walk left 3
+  at (11,8), moved 3 of 3
+> walk right 3
+  at (14,8), moved 3 of 3
+> frames 500
+  frame=600947
+> b
+  not in a battle
+[PokemonTower_4F (14,8) facing RIGHT; free to move]
+
+### 2026-12-23T18:27:29Z took 0.47s
+$ press START | frames 30 | shot
+> press START
+  frame=600963
+> frames 30
+  frame=600993
+> shot
+  .reclamation/emu/river/shots/river-1798050449669.png
+[PokemonTower_4F (14,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T18:27:35Z took 1.80s
+$ press A | frames 90 | press RIGHT | press DOWN | press A | frames 30 | press DOWN | press DOWN | press A | frames 100 | press A | frames 100 | press A | frames 500 | state
+> press A
+  frame=601011
+> frames 90
+  frame=601101
+> press RIGHT
+  frame=601117
+> press DOWN
+  frame=601133
+> press A
+  frame=601149
+> frames 30
+  frame=601179
+> press DOWN
+  frame=601195
+> press DOWN
+  frame=601211
+> press A
+  frame=601227
+> frames 100
+  frame=601327
+> press A
+  frame=601343
+> frames 100
+  frame=601443
+> press A
+  frame=601459
+> frames 500
+  frame=601959
+> state
+  frame 601959  overworld
+  map LavenderTown (3.4)  x 18 y 7  money 198
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 65  hp 195/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[LavenderTown (18,7) facing DOWN; free to move]
+
+### 2026-12-23T18:27:38Z took 0.66s
+$ travel 0 8 | walk left 1 | look
+> travel 0 8
+  at (1,8), facing LEFT toward (0,8) (press A to talk or read)
+> walk left 1
+  at (1,8), moved 0 of 1 (blocked or turned)
+> look
+  LavenderTown (1,8) facing LEFT; free to move
+        0         1     
+        0123456789012345
+    -1 +        +++++   
+     0  ########.....###
+     1  ########.....###
+     2  #########....###
+     3  #########....###
+     4  #########...S###
+     5  #...##D##....###
+     6  #............###
+     7  #.........N.....
+     8  #@..............
+     9 +........#####...
+    10 +........#####...
+    11 +.......S##D##..S
+    12  #...........N...
+    13  #...............
+    14  #..##########...
+    15  #..##########...
+    16  #..##D####D##...
+    17  #...............
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) LITTLE_GIRL
+    (12, 12) WORKER_M
+    (10, 7) BOY
+  doors/warps: (18,6)->POKEMON_TOWER_1F; (6,5)->LAVENDER_TOWN_POKEMON_CENTER_1F; (10,11)->LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE; (5,16)->LAVENDER_TOWN_HOUSE1; (10,16)->LAVENDER_TOWN_HOUSE2; (20,15)->LAVENDER_TOWN_MART
+  signs/hidden: (12,4) (15,11) (21,7) (7,11)
+  connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
+[LavenderTown (1,8) facing LEFT; free to move]
+
+### 2026-12-23T18:27:40Z took 0.55s
+$ goto 0 10 | walk left 3 | look
+> goto 0 10
+  at (0,10)
+> walk left 3
+  went through a warp to Route8 (71,10)
+> look
+  Route8 (71,10) facing LEFT; free to move
+          6         7  
+       7890123456789012
+     1 ############### 
+     2 ############### 
+     3 ############### 
+     4 ############### 
+     5 ############### 
+     6 #####......#### 
+     7 #####......#### 
+     8 #####......#### 
+     9 #####..........+
+    10 #####.........@+
+    11 #####..........+
+    12 #####......#### 
+    13 #####......#### 
+    14 .....N.....#### 
+    15 ...........#### 
+    16 ...........#### 
+    17 ...........#### 
+    18 ...........#### 
+    19 ############### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (62, 14) LASS TRAINER sight 6
+    (55, 15) OLD_MAN_1 TRAINER sight 3
+    (51, 6) SCIENTIST TRAINER sight 4
+    (29, 3) LASS TRAINER sight 3
+    (29, 4) SCIENTIST TRAINER sight 6
+    (29, 5) LASS TRAINER sight 3
+    (29, 6) LASS TRAINER sight 6
+    (21, 3) OLD_MAN_1 TRAINER sight 1
+    (9, 6) SCIENTIST TRAINER sight 4
+    (33, 15) CUT_TREE
+    (47, 12) CUT_TREE
+    (40, 3) LITTLE_GIRL TRAINER sight 1
+    (41, 3) LITTLE_GIRL TRAINER sight 1
+    (14, 16) BIKER TRAINER sight 1
+    (24, 17) BIKER TRAINER sight 1
+  doors/warps: (13,4)->UNDERGROUND_PATH_EAST_ENTRANCE; (7,10)->ROUTE8_WEST_ENTRANCE
+  signs/hidden: (16,5) (42,10) (38,11) (42,15)
+  connections: left->SAFFRON_CITY_CONNECTION; right->LAVENDER_TOWN
+[Route8 (71,10) facing LEFT; free to move]
+
+### 2026-12-23T18:27:41Z took 0.35s
+$ map
+> map
+  Route8 (71,10) facing LEFT; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0  ######################################################################## 
+     1  ############....######################################################## 
+     2  ################.........#..............................################ 
+     3  ################.....N...#...N..........NN..............################ 
+     4  #############D##.........#...N..........................################ 
+     5  ########........S..#vvvvv#...N..........................################ 
+     6 +....####.N.........#.....#...N.....................N....######......#### 
+     7  ##########.........#.....#..............................######......#### 
+     8 +.######............#.....#........#############.........######......#### 
+     9 +.######............#vvvvv#.......##.,,.,,.,,..##........######..........+
+    10 +.######D...........#.....#.......#...,,,,,S,,..#........######.........@+
+    11 +.######............#.............#..,,S,.,,.,..#........######..........+
+    12  ########...........#.............#..,,,,,,,,,,.N........######......#### 
+    13 +....########.......#######.......#.,.,.,.,.,,,.#........######......#### 
+    14  ############.....................#.,,,,,,,,.,..#..............N.....#### 
+    15  ############.....................N..,.,.,,S,.,.#.......N............#### 
+    16  ############..N..................#.,.,,,.,,,,,.#....................#### 
+    17  ############............N........#....,.,,..,..#....................#### 
+    18  ############.....................#.....,.......#....................#### 
+    19  ######################################################################## 
+    20  +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (62, 14) LASS TRAINER sight 6
+    (55, 15) OLD_MAN_1 TRAINER sight 3
+    (51, 6) SCIENTIST TRAINER sight 4
+    (29, 3) LASS TRAINER sight 3
+    (29, 4) SCIENTIST TRAINER sight 6
+    (29, 5) LASS TRAINER sight 3
+    (29, 6) LASS TRAINER sight 6
+    (21, 3) OLD_MAN_1 TRAINER sight 1
+    (9, 6) SCIENTIST TRAINER sight 4
+    (33, 15) CUT_TREE
+    (47, 12) CUT_TREE
+    (40, 3) LITTLE_GIRL TRAINER sight 1
+    (41, 3) LITTLE_GIRL TRAINER sight 1
+    (14, 16) BIKER TRAINER sight 1
+    (24, 17) BIKER TRAINER sight 1
+  doors/warps: (13,4)->UNDERGROUND_PATH_EAST_ENTRANCE; (7,10)->ROUTE8_WEST_ENTRANCE
+  signs/hidden: (16,5) (42,10) (38,11) (42,15)
+  connections: left->SAFFRON_CITY_CONNECTION; right->LAVENDER_TOWN
+[Route8 (71,10) facing LEFT; free to move]
+
+### 2026-12-23T18:27:44Z took 0.47s
+$ travel 40 14 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 500 | b
+> travel 40 14
+  no way found from (71, 10) to (40,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route8 (71,10) facing LEFT; free to move]
+
+### 2026-12-23T18:27:47Z took 1.21s
+$ travel 48 15 | travel 40 14
+> travel 48 15
+  stopped at (55, 16): a script or conversation started (use text): I’m a rambling, gaming dude!
+> travel 40 14
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route8 (55,16) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:27:50Z took 2.01s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 603939
+> b
+  TRAINER battle; battle
+    you: NIDOKING lv33 hp 102/102 
+    foe: GROWLITHE lv24 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 102/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 195/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: What will NIDOKING do?
+[Route8 (55,16) facing LEFT; battle]
+
+### 2026-12-23T18:27:54Z took 2.07s
+$ auto 3
+> auto 3
+  NIDOKING used HORN ATTACK!
+  Foe GROWLITHE used LEER!
+  NIDOKING’s DEFENSE fell!
+  -> menu; you NIDOKING 102/102 , foe: GROWLITHE lv24 HP bar 16/48 
+  NIDOKING used HORN ATTACK!
+  Foe GROWLITHE fainted! /
+  NIDOKING gained 468 EXP. Points! /
+  GAMER RICH is about to use VULPIX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[Route8 (55,16) facing LEFT; battle]
+
+### 2026-12-23T18:27:58Z took 3.43s
+$ auto 3 | text 60 | state
+> auto 3
+  GAMER RICH is about to use VULPIX. / Will RIVER change POKéMON?
+  GAMER RICH is about to use VULPIX. / Will RIVER change POKéMON?
+  GAMER RICH sent out VULPIX!
+  VULPIX♀
+  NIDOKING used HORN ATTACK!
+  Foe VULPIX used WILL-O-WISP!
+  NIDOKING was burned!
+  NIDOKING is hurt by its burn!
+  -> menu; you NIDOKING 90/102 BRN, foe: VULPIX lv24 HP bar 9/48 
+  NIDOKING used HORN ATTACK!
+  Foe VULPIX fainted! /
+  NIDOKING gained 324 EXP. Points! /
+  Player defeated GAMER RICH! /
+  Missed the big chance!
+  RIVER got ¥1728 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 607783  overworld
+  map Route8 (3.26)  x 55 y 16  money 1926
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    NIDOKING     lv 33  hp 90/102      DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 65  hp 195/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[Route8 (55,16) facing LEFT; free to move]
+
+### 2026-12-23T18:28:01Z took 0.47s
+$ travel 45 15 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 500 | b
+> travel 45 15
+  no way found from (55, 16) to (45,15): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route8 (55,16) facing LEFT; free to move]
+
+### 2026-12-23T18:28:04Z took 1.29s
+$ travel 48 12 | press LEFT | press A | frames 60 | press A | frames 60 | press A | frames 200 | travel 45 15 | state
+> travel 48 12
+  at (48,12)
+> press LEFT
+  frame=607896
+> press A
+  frame=607912
+> frames 60
+  frame=607972
+> press A
+  frame=607988
+> frames 60
+  frame=608048
+> press A
+  frame=608064
+> frames 200
+  frame=608264
+> travel 45 15
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[Route8 (48,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T18:28:06Z took 0.47s
+$ text 40 | travel 45 15 | state
+> text 40
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> travel 45 15
+  no way found from (48, 12) to (45,15): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route8 (48,12) facing LEFT; free to move]
+
+### 2026-12-23T18:28:09Z took 1.17s
+$ press A | frames 30 | press A | text 40 | press A | frames 200 | shot
+> press A
+  frame=608428
+> frames 30
+  frame=608458
+> press A
+  frame=608474
+> text 40
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=608702
+> frames 200
+  frame=608902
+> shot
+  .reclamation/emu/river/shots/river-1798050488994.png
+[Route8 (48,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T18:28:12Z took 0.93s
+$ press A | frames 200 | travel 45 15 | state
+> press A
+  frame=608920
+> frames 200
+  frame=609120
+> travel 45 15
+  at (45,15)
+> state
+  frame 609177  overworld
+  map Route8 (3.26)  x 45 y 15  money 1926
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    NIDOKING     lv 33  hp 90/102      DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    ZAPDOS       lv 65  hp 195/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[Route8 (45,15) facing LEFT; free to move]
+
+### 2026-12-23T18:28:16Z took 1.40s
+$ walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 500 | b
+> walk up 3
+  at (45,12), moved 3 of 3
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=609939
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 90/102 BRN
+    foe: MEOWTH lv20 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 21 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 90/102 BRN
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 195/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild MEOWTH appeared! /
+[Route8 (45,15) facing DOWN; battle]
+
+### 2026-12-23T18:28:19Z took 2.26s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MEOWTH♀
+  RIVER used GREAT BALL!
+  Aargh! Almost had it!
+  Wild MEOWTH used BITE!
+  NIDOKING is hurt by its burn!
+  What will NIDOKING do?
+  -> menu
+[Route8 (45,15) facing DOWN; battle]
+
+### 2026-12-23T18:28:23Z took 2.17s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MEOWTH♀
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild MEOWTH used GROWL!
+  NIDOKING’s ATTACK fell!
+  NIDOKING is hurt by its burn!
+  What will NIDOKING do?
+  -> menu
+[Route8 (45,15) facing DOWN; battle]
+
+### 2026-12-23T18:28:26Z took 2.15s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MEOWTH♀
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild MEOWTH used PAY DAY!
+  Coins scattered everywhere!
+  NIDOKING is hurt by its burn!
+  -> menu
+[Route8 (45,15) facing DOWN; battle]
+
+### 2026-12-23T18:28:29Z took 1.76s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MEOWTH♀
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild MEOWTH used BITE!
+  NIDOKING is hurt by its burn!
+  What will NIDOKING do?
+  -> menu
+[Route8 (45,15) facing DOWN; battle]
+
+### 2026-12-23T18:28:33Z took 1.96s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MEOWTH♀
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild MEOWTH used PAY DAY!
+  Coins scattered everywhere!
+  NIDOKING is hurt by its burn!
+  What will NIDOKING do?
+  -> menu
+[Route8 (45,15) facing DOWN; battle]
+
+### 2026-12-23T18:28:39Z took 4.58s
+$ switch ZAPDOS | fight 1 | ball GREAT_BALL
+> switch ZAPDOS
+  MEOWTH♀
+  NIDOKING, that’s enough! Come back!
+  Go! ZAPDOS!
+  ZAPDOS
+  Wild MEOWTH used PAY DAY!
+  Coins scattered everywhere!
+  -> menu; out now: ZAPDOS 192/195
+> fight 1
+  ZAPDOS used THUNDER WAVE!
+  Wild MEOWTH is paralyzed! It may be unable to move!
+  Wild MEOWTH used GROWL!
+  ZAPDOS’s ATTACK fell!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 192/195 , foe: MEOWTH lv20 HP bar 48/48 PAR
+> ball GREAT_BALL
+  MEOWTH♀
+  RIVER used GREAT BALL!
+  Gotcha! MEOWTH was caught! /
+  MEOWTH’s data was added to the POKéDEX. /
+  Give a nickname to the captured MEOWTH?
+  MEOWTH was transferred to BILL’S PC. / It was placed in BOX “BOX2.”
+  -> battle over
+[Route8 (45,15) facing DOWN; free to move]
+
+### 2026-12-23T18:28:54Z took 2.19s
+$ lead FEAROW | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 500 | b
+> lead FEAROW
+  party now: FEAROW, NIDOKING, DIGLETT, BLASTOISE, ZAPDOS, EXEGGUTOR
+> walk up 3
+  at (45,12), moved 3 of 3
+> walk down 3
+  at (45,15), moved 3 of 3
+> walk up 3
+  at (45,12), moved 3 of 3
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=621256
+> b
+  WILD battle; battle
+    you: FEAROW lv28 hp 76/76 
+    foe: PIDGEY lv18 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 76/76 
+    party 2: NIDOKING lv33 10/102 BRN
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 192/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild PIDGEY appeared! /
+[Route8 (45,13) facing DOWN; battle]
+
+### 2026-12-23T18:28:58Z took 2.43s
+$ run | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 3
+  at (45,10), moved 3 of 3
+> walk down 3
+  at (45,13), moved 3 of 3
+> walk up 3
+  at (45,10), moved 3 of 3
+> walk down 3
+  at (45,13), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=622633
+> b
+  WILD battle; battle
+    you: FEAROW lv28 hp 76/76 
+    foe: PIDGEY lv18 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 76/76 
+    party 2: NIDOKING lv33 10/102 BRN
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 192/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild PIDGEY appeared! /
+[Route8 (45,13) facing UP; battle]
+
+### 2026-12-23T18:29:03Z took 2.87s
+$ run | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 3
+  at (45,10), moved 3 of 3
+> walk down 3
+  at (45,13), moved 3 of 3
+> walk up 3
+  at (45,10), moved 3 of 3
+> walk down 3
+  at (45,13), moved 3 of 3
+> walk up 3
+  at (45,10), moved 3 of 3
+> walk down 3
+  at (45,13), moved 3 of 3
+> walk up 3
+  at (45,10), moved 3 of 3
+> walk down 3
+  at (45,13), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=624338
+> b
+  WILD battle; battle
+    you: FEAROW lv28 hp 76/76 
+    foe: PIDGEY lv18 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 76/76 
+    party 2: NIDOKING lv33 10/102 BRN
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 192/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild PIDGEY appeared! /
+[Route8 (45,12) facing UP; battle]
+
+### 2026-12-23T18:29:07Z took 1.06s
+$ run | press START | frames 30 | shot
+> run
+  Got away safely! /
+  -> battle over
+> press START
+  frame=624778
+> frames 30
+  frame=624808
+> shot
+  .reclamation/emu/river/shots/river-1798050547508.png
+[Route8 (45,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:29:10Z took 0.77s
+$ press A | frames 90 | press A | frames 30 | press DOWN | press A | frames 200 | shot
+> press A
+  frame=624826
+> frames 90
+  frame=624916
+> press A
+  frame=624932
+> frames 30
+  frame=624962
+> press DOWN
+  frame=624978
+> press A
+  frame=624994
+> frames 200
+  frame=625194
+> shot
+  .reclamation/emu/river/shots/river-1798050550875.png
+[Route8 (45,12) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:29:14Z took 0.48s
+$ press LEFT | frames 6 | press LEFT | frames 30 | shot
+> press LEFT
+  frame=625212
+> frames 6
+  frame=625218
+> press LEFT
+  frame=625234
+> frames 30
+  frame=625264
+> shot
+  .reclamation/emu/river/shots/river-1798050554286.png
+[Route8 (45,12) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:29:18Z took 1.17s
+$ press A | frames 400 | press B | frames 30 | look
+> press A
+  frame=625282
+> frames 400
+  frame=625682
+> press B
+  frame=625698
+> frames 30
+  frame=625728
+> look
+  SaffronCity (24,39) facing DOWN; free to move
+       1         2         3        
+       01234567890123456789012345678
+    30 ...##...S##############D#####
+    31 #####....##########S........#
+    32 #####......................N.
+    33 #####........................
+    34 #####........................
+    35 #####...#########....########
+    36 #####...#####################
+    37 #####...#####################
+    38 #####...######D##############
+    39 #####.........@.......N......
+    40 #####........................
+    41 #####........................
+    42 #####....############........
+    43 #####################........
+    44 ####.....############........
+    45 #######################....##
+    46 #######################.DD.##
+    47 #############################
+    48 #############################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (37, 32) YOUNGSTER
+    (21, 23) WORKER_M
+    (39, 16) MAN
+    (44, 22) BOY
+    (45, 22) PIDGEOT
+    (32, 39) LASS
+    (47, 24) CRUSH_GIRL
+  doors/warps: (33,30)->SILPH_CO_1F; (22,14)->SAFFRON_CITY_COPYCATS_HOUSE_1F; (40,12)->SAFFRON_CITY_DOJO; (46,12)->SAFFRON_CITY_GYM; (27,21)->SAFFRON_CITY_HOUSE; (40,21)->SAFFRON_CITY_MART; (24,38)->SAFFRON_CITY_POKEMON_CENTER_1F; (43,38)->SAFFRON_CITY_MR_PSYCHICS_HOUSE; (8,27)->ROUTE7_EAST_ENTRANCE; (34,5)->ROUTE5_SOUTH_ENTRANCE; (58,27)->ROUTE8_WEST_ENTRANCE; (34,46)->ROUTE6_NORTH_ENTRANCE; (35,46)->ROUTE6_NORTH_ENTRANCE; (35,5)->ROUTE5_SOUTH_ENTRANCE; (47,21)->SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB; (18,14)->SAFFRON_CITY_MAGNET_TRAIN_STATION
+  signs/hidden: (29,14) (42,14) (13,25) (18,30) (29,31) (54,25) (50,14) (40,38) (49,22) (16,14)
+  connections: up->ROUTE5; down->ROUTE6; left->ROUTE7; right->ROUTE8
+[SaffronCity (24,39) facing DOWN; free to move]
+
+### 2026-12-23T18:29:23Z took 3.48s
+$ goto 24 38 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | goto 7 8 | goto 40 12 | look
+> goto 24 38
+  went through the door: now in SaffronCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=625993
+> press A
+  frame=626009
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=626397
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 7 8
+  went through (walking DOWN): now in SaffronCity (24,38)
+> goto 40 12
+  went through a door or stairs: now in SaffronCity_Dojo (6,14)
+> look
+  SaffronCity_Dojo (6,14) facing UP; free to move
+        0         1   
+        01234567890123
+     5 +#...#.N.#...#+
+     6 +#...#...#...#+
+     7 +#...........#+
+     8 +#N.........N#+
+     9 +#...........#+
+    10 +#N.........N#+
+    11 +#...........#+
+    12 +#...........#+
+    13 +#..S.....S..#+
+    14 +#.....@.....#+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 10) BLACK_BELT TRAINER sight 7
+    (1, 10) BLACK_BELT TRAINER sight 7
+    (11, 8) BLACK_BELT TRAINER sight 7
+    (1, 8) BLACK_BELT TRAINER sight 7
+    (6, 5) BLACK_BELT TRAINER sight 2
+    (5, 3) ITEM_BALL
+    (7, 3) ITEM_BALL
+  doors/warps: (6,14)->SAFFRON_CITY
+  signs/hidden: (3,13) (9,13) (5,2) (7,2)
+[SaffronCity_Dojo (6,14) facing UP; free to move]
+
+### 2026-12-23T18:29:31Z took 2.83s
+$ goto 6 14 | walk down 1 | goto 24 38 | goto 11 2 | press UP | press A | frames 90 | press A | frames 90 | press A | frames 90 | press A | frames 120 | press A | frames 120 | press A | frames 90 | press A | frames 90 | press A | frames 120 | shot
+> goto 6 14
+  went through (walking DOWN): now in SaffronCity (40,13)
+> walk down 1
+  at (40,13), moved 0 of 1 (blocked or turned)
+> goto 24 38
+  went through the door: now in SaffronCity_PokemonCenter_1F (7,8)
+> goto 11 2
+  at (11,2)
+> press UP
+  frame=629056
+> press A
+  frame=629072
+> frames 90
+  frame=629162
+> press A
+  frame=629178
+> frames 90
+  frame=629268
+> press A
+  frame=629284
+> frames 90
+  frame=629374
+> press A
+  frame=629390
+> frames 120
+  frame=629510
+> press A
+  frame=629526
+> frames 120
+  frame=629646
+> press A
+  frame=629662
+> frames 90
+  frame=629752
+> press A
+  frame=629768
+> frames 90
+  frame=629858
+> press A
+  frame=629874
+> frames 120
+  frame=629994
+> shot
+  .reclamation/emu/river/shots/river-1798050571199.png
+[SaffronCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:29:36Z took 0.97s
+$ press DOWN | press A | frames 180 | press RIGHT | frames 10 | press A | frames 30 | press A | frames 90 | shot
+> press DOWN
+  frame=630012
+> press A
+  frame=630028
+> frames 180
+  frame=630208
+> press RIGHT
+  frame=630224
+> frames 10
+  frame=630234
+> press A
+  frame=630250
+> frames 30
+  frame=630280
+> press A
+  frame=630296
+> frames 90
+  frame=630386
+> shot
+  .reclamation/emu/river/shots/river-1798050576589.png
+[SaffronCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:29:40Z took 1.16s
+$ press RIGHT | frames 30 | press A | frames 120 | press A | frames 30 | press A | frames 90 | press RIGHT | frames 30 | press A | frames 120 | shot
+> press RIGHT
+  frame=630404
+> frames 30
+  frame=630434
+> press A
+  frame=630450
+> frames 120
+  frame=630570
+> press A
+  frame=630586
+> frames 30
+  frame=630616
+> press A
+  frame=630632
+> frames 90
+  frame=630722
+> press RIGHT
+  frame=630738
+> frames 30
+  frame=630768
+> press A
+  frame=630784
+> frames 120
+  frame=630904
+> shot
+  .reclamation/emu/river/shots/river-1798050580625.png
+[SaffronCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:29:45Z took 0.82s
+$ press DOWN | frames 10 | press DOWN | frames 30 | press A | frames 30 | press A | frames 90 | press A | frames 120 | shot
+> press DOWN
+  frame=630922
+> frames 10
+  frame=630932
+> press DOWN
+  frame=630948
+> frames 30
+  frame=630978
+> press A
+  frame=630994
+> frames 30
+  frame=631024
+> press A
+  frame=631040
+> frames 90
+  frame=631130
+> press A
+  frame=631146
+> frames 120
+  frame=631266
+> shot
+  .reclamation/emu/river/shots/river-1798050585140.png
+[SaffronCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+

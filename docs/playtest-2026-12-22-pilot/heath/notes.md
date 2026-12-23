@@ -87,3 +87,6 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 164-165: walked all round CELADON, never found a way to the Gym's front/door (dead ends at tree rows and buildings). Flew to SAFFRON for SABRINA.
 - min 166-171: MAY waits between Saffron's gyms, forced battle. LOST (her Swampert 75 nearly dead). Breloom71, Metagross76, Milotic73, Salamence74, Magneton72, Swampert75. She used Full Restore once. No Grass answer to Swampert.
 - min 171-175: MAY still there (forced). 2nd LOSS, Swampert again. Idea: teach MEW TM22 SOLARBEAM (4x on Swampert). One more try; a 3rd loss means stop.
+- min 176-179: taught MEW SOLARBEAM (over Mega Punch); it one-hit SWAMPERT. Still LOST (3rd in a row to MAY): Milotic healed/recovered, team ran out. STOPPED (three-loss rule). Screen left on "DEBUG whited out!", not advanced. Screenshot: .reclamation/emu/heath/heath-540597.png
+- Standing: 3/8 still. Party: Typhlosion68, Gyarados62, Piloswine63, Ampharos67, Noctowl57, Mew70 (Sudowoodo60 in PC). 3 Revives, 0 Full Restores. Last save: Fuchsia Center ~min 159 (after MEW swap; not re-checked), so SolarBeam and later events are unsaved.
+- Would try next: heal, buy Full Restores, lead order for MAY: keep Piloswine (Salamence) and Mew (Swampert) fresh; or KOGA / ERIKA with a map.

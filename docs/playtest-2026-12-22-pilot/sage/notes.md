@@ -13,3 +13,5 @@ Prior knowledge of this game's story: nothing (only the brief: Champion of Kanto
 - [14 min] Route 29 navigation was the fiddliest part: one-way ledges made me loop; went far east then north to get onto upper path. Caught Pidgey and Sentret.
 - [15 min] Healed at Cherrygrove PC. Team: Totodile 7, Pidgey, Sentret. Next: Mr. Pokemon, Route 30 north (Elm).
 - [18 min] HESITATED ~3 min in Cherrygrove: exit to Route 30 is a narrow 1-tile gap in the tree wall (north-west); I swept the north edge and missed it. Wanted: a signpost/visible path at the gap. Townsman only said 'to the north'. FAQ read, didn't cover it.
+- [28 min] Found MR. POKEMON's house on ROUTE 30. Took ~5 min: east branch is hard to see among identical tree clumps, walked past to ROUTE 31; night tint (in-game clock) made it worse - set TIME to day in OPTION. Youngster 'a bit farther ahead' was only hint.
+- [29 min] MR. POKEMON gave an EGG for ELM and healed me. ELM phoned: 'a disaster, get back here now'. Suspect the red-haired boy at the lab window stole a pokemon. Next: back to New Bark.
