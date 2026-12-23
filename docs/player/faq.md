@@ -152,7 +152,7 @@ The black areas are holes, and you walk around them. The thin brick strip along 
 
 1. From the two statues at the entrance, go up along the **left** side to the very top.
 2. Go right along the top edge to the far side.
-3. Go down the right side until you are about level with the statues.
+3. Go down the right side, about two thirds of the way to the bottom.
 4. Go left to the middle of the room, then up and left to Whitney.
 
 To leave, go back the same way.
