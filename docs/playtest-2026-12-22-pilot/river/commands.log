@@ -120592,3 +120592,4367 @@ $ goto 24 16 | state
     PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
 [FiveIsland_RocketWarehouse (23,21) facing DOWN; free to move]
 
+### 2026-12-23T19:17:55Z took 1.17s
+$ look | walk up 8 | frames 300 | state | shot
+> look
+  FiveIsland_RocketWarehouse (23,21) facing DOWN; free to move
+        1         2         
+       901234567890123456789
+    12 ...........##......#+
+    13 ...##.....###......#+
+    14 ........#..####..###+
+    15 .##.....N.#####..###+
+    16 .###....#..##.....N#+
+    17 .###....#..........#+
+    18 ...#....#####......#+
+    19 ..........###......#+
+    20 ..........###..##..#+
+    21 ......#....##.@##..#+
+    22 ...................#+
+    23 ......#............#+
+    24 #######....##......#+
+    25 .........####..D...#+
+    26 ####################+
+    27 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 11) ROCKET_M TRAINER sight 1
+    (17, 15) ROCKET_M TRAINER sight 1
+    (27, 16) ROCKET_F TRAINER sight 3
+    (25, 11) ROCKET_M TRAINER sight 3
+    (6, 6) ROCKET_F TRAINER sight 3
+    (27, 4) SCIENTIST TRAINER sight 0
+    (8, 25) ITEM_BALL
+    (17, 3) ITEM_BALL
+    (1, 16) ITEM_BALL
+  doors/warps: (24,25)->FIVE_ISLAND_MEADOW
+  signs/hidden: (11,2) (26,11) (27,2) (7,16) (12,2) (10,2) (9,2) (8,2) (7,2) (11,5) (10,5) (11,4) (10,4) (8,4) (7,4) (8,5) (7,5) (5,3) (4,3) (5,4) (4,4) (3,4) (2,4) (2,5) (3,5)
+> walk up 8
+  at (23,21), moved 0 of 8 (blocked or turned)
+> frames 300
+  frame=1194159
+> state
+  frame 1194159  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 23 y 21  money 20170
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+> shot
+  .reclamation/emu/river/shots/river-1798053475177.png
+[FiveIsland_RocketWarehouse (23,21) facing DOWN; free to move]
+
+### 2026-12-23T19:18:01Z took 1.19s
+$ walk down 2 | walk right 1 | walk up 7 | frames 300 | state
+> walk down 2
+  at (23,23), moved 2 of 2
+> walk right 1
+  at (24,23), moved 1 of 1
+> walk up 7
+  at (24,22), moved 1 of 7 (blocked or turned)
+> frames 300
+  frame=1194791
+> state
+  frame 1194791  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 24 y 22  money 20170
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_RocketWarehouse (24,22) facing UP; free to move]
+
+### 2026-12-23T19:18:06Z took 1.13s
+$ walk right 3 | walk up 6 | frames 300 | state | shot
+> walk right 3
+  at (27,22), moved 3 of 3
+> walk up 6
+  at (27,17), moved 5 of 6 (blocked or turned)
+> frames 300
+  frame=1195372
+> state
+  frame 1195372  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 27 y 17  money 20170
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+> shot
+  .reclamation/emu/river/shots/river-1798053486689.png
+[FiveIsland_RocketWarehouse (27,17) facing UP; free to move]
+
+### 2026-12-23T19:18:09Z took 0.61s
+$ walk left 1 | walk up 1 | walk left 2 | state
+> walk left 1
+  at (26,17), moved 1 of 1
+> walk up 1
+  at (26,16), moved 1 of 1
+> walk left 2
+  at (24,16), moved 2 of 2
+> state
+  frame 1195537  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 24 y 16  money 20170
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_RocketWarehouse (24,16) facing LEFT; free to move]
+
+### 2026-12-23T19:18:12Z took 1.23s
+$ walk up 3 | walk left 2 | walk up 7 | frames 400 | state
+> walk up 3
+  at (24,13), moved 3 of 3
+> walk left 2
+  at (22,13), moved 2 of 2
+> walk up 7
+  at (22,11), moved 2 of 7 (blocked or turned)
+> frames 400
+  frame=1196307
+> state
+  frame 1196307  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 22 y 11  money 20170
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 182/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_RocketWarehouse (22,11) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:18:15Z took 2.19s
+$ text 60 | wait battle-menu 1500 | b
+> text 60
+  "That’s quite enough of you playing the hero, kid. / Spreading lies about how TEAM ROCKET has disbanded… / It’s such an obvious attempt to cause confusion in our ranks. / Fortunately, we’re not so ignorant to fall for the lies of a child! / And now, I’ll show you how scary an angry adult can be!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1198199
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 210/210 
+    foe: GOLBAT lv53 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 20 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 210/210 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: What will ZAPDOS do?
+[FiveIsland_RocketWarehouse (22,11) facing UP; battle]
+
+### 2026-12-23T19:18:20Z took 3.70s
+$ auto 3 | auto 3 | auto 3 | b
+> auto 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe GOLBAT fainted! /
+  ZAPDOS gained 1941 EXP. Points! /
+  TEAM ROCKET ADMIN is about to use WEEZING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET ADMIN is about to use WEEZING. / Will RIVER change POKéMON?
+  TEAM ROCKET ADMIN is about to use WEEZING. / Will RIVER change POKéMON?
+  TEAM ROCKET ADMIN sent out WEEZING!
+  WEEZING♂
+  What will ZAPDOS do?
+  ZAPDOS used SHOCK WAVE!
+  Foe WEEZING used EXPLOSION!
+  Foe WEEZING fainted! /
+  ZAPDOS gained 2001 EXP. Points! /
+  TEAM ROCKET ADMIN is about to use HOUNDOOM. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  TEAM ROCKET ADMIN is about to use HOUNDOOM. / Will RIVER change POKéMON?
+  TEAM ROCKET ADMIN is about to use HOUNDOOM. / Will RIVER change POKéMON?
+  TEAM ROCKET ADMIN sent out HOUNDOOM!
+  HOUNDOOM♂
+  -> stopped: ZAPDOS is at 50/210 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 50/210 
+    foe: HOUNDOOM lv55 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 18 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 50/210 
+    party 2: BLASTOISE lv60 182/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: What will ZAPDOS do?
+[FiveIsland_RocketWarehouse (22,11) facing UP; battle]
+
+### 2026-12-23T19:18:23Z took 1.25s
+$ switch BLASTOISE | b
+> switch BLASTOISE
+  HOUNDOOM♂
+  ZAPDOS, that’s enough! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  Foe HOUNDOOM used CRUNCH!
+  -> menu; out now: BLASTOISE 131/182
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv60 hp 131/182 
+    foe: HOUNDOOM lv55 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv69 50/210 
+    party 2: BLASTOISE lv60 131/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: What will BLASTOISE do?
+[FiveIsland_RocketWarehouse (22,11) facing UP; battle]
+
+### 2026-12-23T19:18:27Z took 2.56s
+$ auto 4 | b
+> auto 4
+  BLASTOISE used SURF!
+  It’s super effective!
+  Foe HOUNDOOM fainted! /
+  ZAPDOS gained 1201 EXP. Points! /
+  BLASTOISE gained 1201 EXP. Points! /
+  Player defeated TEAM ROCKET ADMIN! /
+  Urgh… You were too strong… / … Th-that’s GIOVANNI’s BADGE! / So it’s true? TEAM ROCKET really has disbanded?
+  RIVER got ¥1760 for winning! /
+  -> battle over; a script is running (use text): We will abandon this WAREHOUSE… / But don’t think this is over. I won’t let this be the end. / I will find GIOVANNI. And I will resurrect TEAM ROCKET!
+> b
+  not in a battle
+[FiveIsland_RocketWarehouse (22,11) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:18:29Z took 1.23s
+$ text 90 | look
+> text 90
+  "We will abandon this WAREHOUSE… / But don’t think this is over. I won’t let this be the end. / I will find GIOVANNI. And I will resurrect TEAM ROCKET! I will… / Until then, farewell!"
+  -> free to move
+> look
+  FiveIsland_RocketWarehouse (22,11) facing RIGHT; free to move
+         1         2         
+       8901234567890123456789
+     2 SSSSS##.....##.....S#+
+     3 .....##.#N..##...##.#+
+     4 S.SS.##.##..##...##N#+
+     5 S.SS.##.....##......#+
+     6 .....##.....##......#+
+     7 ##..####...###.######+
+     8 ##..####...###.######+
+     9 .#.........###......#+
+    10 ##.....#...###....###+
+    11 ............##@...S##+
+    12 ............##......#+
+    13 ....##.....###......#+
+    14 .........#..####..###+
+    15 ..##.......#####..###+
+    16 ..###....#..##......#+
+    17 ..###....#..........#+
+    18 ....#....#####......#+
+    19 ...........###......#+
+    20 ...........###..##..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 4) SCIENTIST TRAINER sight 0
+    (8, 25) ITEM_BALL
+    (17, 3) ITEM_BALL
+    (1, 16) ITEM_BALL
+  doors/warps: (24,25)->FIVE_ISLAND_MEADOW
+  signs/hidden: (11,2) (26,11) (27,2) (7,16) (12,2) (10,2) (9,2) (8,2) (7,2) (11,5) (10,5) (11,4) (10,4) (8,4) (7,4) (8,5) (7,5) (5,3) (4,3) (5,4) (4,4) (3,4) (2,4) (2,5) (3,5)
+[FiveIsland_RocketWarehouse (22,11) facing RIGHT; free to move]
+
+### 2026-12-23T19:18:33Z took 1.51s
+$ walk up 5 | frames 300 | walk right 5 | frames 300 | walk up 1 | state
+> walk up 5
+  at (22,6), moved 5 of 5
+> frames 300
+  frame=1205900
+> walk right 5
+  at (27,6), moved 5 of 5
+> frames 300
+  frame=1206313
+> walk up 1
+  at (27,5), moved 1 of 1
+> state
+  frame 1206362  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 27 y 5  money 21930
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 50/210      THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 131/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_RocketWarehouse (27,5) facing UP; free to move]
+
+### 2026-12-23T19:18:36Z took 1.82s
+$ press A | text 60 | wait battle-menu 1500 | b | state
+> press A
+  frame=1206378
+> text 60
+  "I almost managed to sell the SAPPHIRE for huge money… / Then, you just had to come along and blow the whole deal apart! / Fufu… Fufufufu… There’s no forgiveness for you!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1207966
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv69 hp 50/210 
+    foe: VOLTORB lv46 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 18 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv69 50/210 
+    party 2: BLASTOISE lv60 131/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: What will ZAPDOS do?
+> state
+  frame 1207966  not in the overworld (menu, battle or script screen)
+  map FiveIsland_RocketWarehouse (1.114)  x 27 y 5  money 21930
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 50/210      THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 60  hp 131/182     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_RocketWarehouse (27,5) facing UP; battle]
+
+### 2026-12-23T19:18:41Z took 2.23s
+$ switch BLASTOISE | auto 4 | b
+> switch BLASTOISE
+  VOLTORB
+  ZAPDOS, that’s enough! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  Foe VOLTORB used SCREECH!
+  BLASTOISE’s DEFENSE harshly fell!
+  -> menu; out now: BLASTOISE 131/182
+> auto 4
+  BLASTOISE used SURF!
+  Foe VOLTORB fainted! /
+  ZAPDOS gained 507 EXP. Points! /
+  BLASTOISE gained 507 EXP. Points! /
+  SCIENTIST GIDEON is about to use ELECTRODE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv60 hp 131/182 
+    foe: VOLTORB lv46 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv69 50/210 
+    party 2: BLASTOISE lv60 131/182 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: SCIENTIST GIDEON is about to use ELECTRODE. / Will RIVER change POKéMON?
+[FiveIsland_RocketWarehouse (27,5) facing UP; battle]
+
+### 2026-12-23T19:18:47Z took 4.93s
+$ auto 4 | auto 4 | auto 4 | b
+> auto 4
+  SCIENTIST GIDEON is about to use ELECTRODE. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON is about to use ELECTRODE. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON sent out ELECTRODE!
+  ELECTRODE
+  Foe ELECTRODE used SCREECH!
+  BLASTOISE’s DEFENSE harshly fell!
+  BLASTOISE used SURF!
+  Foe ELECTRODE fainted! /
+  BLASTOISE gained 1477 EXP. Points! /
+  SCIENTIST GIDEON is about to use MAGNEMITE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  SCIENTIST GIDEON is about to use MAGNEMITE. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON is about to use MAGNEMITE. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON sent out MAGNEMITE!
+  MAGNEMITE
+  BLASTOISE used SURF!
+  Foe MAGNEMITE fainted! /
+  BLASTOISE gained 876 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 61! /
+  SCIENTIST GIDEON is about to use MAGNETON. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  SCIENTIST GIDEON is about to use MAGNETON. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON is about to use MAGNETON. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON sent out MAGNETON!
+  MAGNETON
+  BLASTOISE used SURF!
+  Foe MAGNETON fainted! /
+  BLASTOISE gained 1587 EXP. Points! /
+  SCIENTIST GIDEON is about to use PORYGON. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv61 hp 134/185 
+    foe: MAGNETON lv46 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv69 50/210 
+    party 2: BLASTOISE lv61 134/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: NINETALES lv30 89/89 
+    party 6: PSYDUCK lv5 21/21 
+    last text: SCIENTIST GIDEON is about to use PORYGON. / Will RIVER change POKéMON?
+[FiveIsland_RocketWarehouse (27,5) facing UP; battle]
+
+### 2026-12-23T19:18:51Z took 3.51s
+$ auto 4 | auto 4 | auto 4 | text 90 | state
+> auto 4
+  SCIENTIST GIDEON is about to use PORYGON. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON is about to use PORYGON. / Will RIVER change POKéMON?
+  SCIENTIST GIDEON sent out PORYGON!
+  PORYGON
+  Foe PORYGON TRACED BLASTOISE’s TORRENT!
+  BLASTOISE used SURF!
+  A critical hit!
+  Foe PORYGON fainted! /
+  BLASTOISE gained 1281 EXP. Points! /
+  Player defeated SCIENTIST GIDEON! /
+  Gah! Darn! Darn! Darn!
+  RIVER got ¥2208 for winning! /
+  -> battle over; a script is running (use text): If I can’t sell it, it’s worthless! Go ahead, take it!
+> auto 4
+  not in a battle
+> auto 4
+  not in a battle
+> text 90
+  "If I can’t sell it, it’s worthless! Go ahead, take it!"
+  "Obtained the SAPPHIRE!"
+  "RIVER put the SAPPHIRE in the KEY ITEMS POCKET."
+  -> free to move
+> state
+  frame 1218056  overworld
+  map FiveIsland_RocketWarehouse (1.114)  x 27 y 5  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 50/210      THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 134/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_RocketWarehouse (27,5) facing UP; free to move]
+
+### 2026-12-23T19:18:55Z took 1.25s
+$ goto 24 25 | state
+> goto 24 25
+  went through (walking DOWN): now in FiveIsland_Meadow (12,21)
+> state
+  frame 1218635  overworld
+  map FiveIsland_Meadow (3.56)  x 12 y 21  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 50/210      THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 134/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[FiveIsland_Meadow (12,21) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:19:02Z took 3.42s
+$ text 60 | walk down 1 | travel 0 12 | walk left 2 | travel 12 14 | look
+> text 60
+  "RIVER put the SAPPHIRE in the KEY ITEMS POCKET."
+  -> free to move
+> walk down 1
+  at (12,23), moved 1 of 1
+> travel 0 12
+  ran from SENTRET lv10: -> battle over
+  at (0,12)
+> walk left 2
+  went through a warp to FiveIsland (23,12)
+> travel 12 14
+  went through (walking DOWN): now in FiveIsland_Harbor (8,3)
+> look
+  FiveIsland_Harbor (8,3) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +........@........+
+     4 +#######...#######+
+     5 +#######...#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->FIVE_ISLAND
+  text: BLASTOISE used SURF!
+[FiveIsland_Harbor (8,3) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:19:03Z took 0.60s
+$ text 30 | walk down 2 | press A | text 90 | shot
+> text 30
+  "BLASTOISE used SURF!"
+  -> free to move
+> walk down 2
+  at (8,5), moved 2 of 2
+> press A
+  frame=1221003
+> text 90
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798053543849.png
+[FiveIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:19:07Z took 1.03s
+$ press DOWN | press A | frames 600 | text 90 | look
+> press DOWN
+  frame=1221193
+> press A
+  frame=1221209
+> frames 600
+  frame=1221809
+> text 90
+  "All right! All aboard SEAGALLOP HI-SPEED 6!"
+  -> a menu or scene opened (look at a shot)
+> look
+  FiveIsland_Harbor (8,5) facing DOWN; a menu or scene, not the overworld (look at a shot)
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +.................+
+     4 +#######...#######+
+     5 +#######.@.#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+    13 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->FIVE_ISLAND
+  text: All right! All aboard SEAGALLOP HI-SPEED 6!
+[FiveIsland_Harbor (8,5) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:19:09Z took 1.10s
+$ frames 900 | look
+> frames 900
+  frame=1222849
+> look
+  OneIsland_Harbor (8,5) facing DOWN; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +.................+
+     4 +#######...#######+
+     5 +#######.@.#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+    13 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->ONE_ISLAND
+[OneIsland_Harbor (8,5) facing DOWN; free to move]
+
+### 2026-12-23T19:19:11Z took 0.54s
+$ goto 8 2 | frames 100 | look
+> goto 8 2
+  went through a door or stairs: now in OneIsland (12,18)
+> frames 100
+  frame=1223066
+> look
+  OneIsland (12,18) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+     9 +############.N....#D####+
+    10 +############...........#+
+    11 +########D###.....#...###+
+    12 +#######........N.#......+
+    13 +#######.......S..#......+
+    14 +#######..........####### 
+    15 +###########...########## 
+    16 +####~~##~~~...~##~###### 
+    17 +###~~~##~~~...~##~###### 
+    18 +~~~~~##~~~~.@.~~##~~~~~# 
+    19 +~~##~##~~~.###.~####~~~# 
+    20 +++  +  ++       ++  +++ +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 12) OLD_MAN_1
+    (13, 9) BALDING_MAN
+  doors/warps: (14,5)->ONE_ISLAND_POKEMON_CENTER_1F; (19,9)->ONE_ISLAND_HOUSE1; (8,11)->ONE_ISLAND_HOUSE2; (12,18)->ONE_ISLAND_HARBOR
+  signs/hidden: (14,13) (15,6)
+  connections: down->ONE_ISLAND_TREASURE_BEACH; right->ONE_ISLAND_KINDLE_ROAD
+[OneIsland (12,18) facing UP; free to move]
+
+### 2026-12-23T19:19:14Z took 0.81s
+$ goto 14 6 | walk up 1 | frames 120 | look
+> goto 14 6
+  at (14,6)
+> walk up 1
+  at (14,5), moved 1 of 1
+> frames 120
+  frame=1223375
+> look
+  OneIsland_PokemonCenter_1F (9,9) facing UP; free to move
+        0         1         
+        01234567890123456789
+     0 +###################+
+     1 +#########P#########+
+     2 +..###N.##...S######+
+     3 +..#######...S######+
+     4 +.......N....S######+
+     5 +#D..........SSSSSS.+
+     6 +...............N...+
+     7 +...N...............+
+     8 +..##..N............+
+     9 +..##.....@.........+
+    10 +###################+
+    11 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 2) NURSE
+    (15, 6) CELIO
+    (6, 8) LITTLE_BOY
+    (3, 7) HIKER
+    (7, 4) CRUSH_GIRL
+  doors/warps: (9,9)->ONE_ISLAND; (1,5)->ONE_ISLAND_POKEMON_CENTER_2F
+  signs/hidden: (12,2) (12,3) (12,4) (12,5) (13,5) (15,5) (14,5) (16,5) (17,5)
+[OneIsland_PokemonCenter_1F (9,9) facing UP; free to move]
+
+### 2026-12-23T19:19:16Z took 1.73s
+$ goto 15 7 | walk up 1 | press A | text 120 | look
+> goto 15 7
+  at (15,7)
+> walk up 1
+  at (15,7), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1223600
+> text 120
+  "RIVER handed the SAPPHIRE to CELIO."
+  "CELIO: So this is the gem that forms a pair with the RUBY… / RIVER, you’ve gone through a lot to get this, didn’t you? / You don’t have to tell me. I know it wasn’t easy. / Thank you so much! / Now it’s my turn to work for you! Please give me a little time."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  OneIsland_PokemonCenter_1F (15,7) facing UP; script or conversation running (use text)
+                1         
+       1234567890123456789
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 ########P#########+
+     2 .###N.##...S######+
+     3 .#######...S######+
+     4 ......N....S######+
+     5 D..........SSSSSS.+
+     6 ..............N...+
+     7 ..N...........@...+
+     8 .##.N.............+
+     9 .##.....D.........+
+    10 ##################+
+    11 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 2) NURSE
+    (15, 6) CELIO
+    (5, 8) LITTLE_BOY
+    (3, 7) HIKER
+    (7, 4) CRUSH_GIRL
+  doors/warps: (9,9)->ONE_ISLAND; (1,5)->ONE_ISLAND_POKEMON_CENTER_2F
+  signs/hidden: (12,2) (12,3) (12,4) (12,5) (13,5) (15,5) (14,5) (16,5) (17,5)
+  text: CELIO: So this is the gem that forms a pair with the RUBY… / RIVER, you’ve gone through a lot to get this, didn’t you? / You don’t have to tell me. I know it wasn’t easy. / Thank you so much! / Now it’s my turn to work for you! Please give me a little time.
+[OneIsland_PokemonCenter_1F (15,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:20Z took 2.43s
+$ frames 600 | text 120 | shot
+> frames 600
+  frame=1225240
+> text 120
+  "CELIO: So this is the gem that forms a pair with the RUBY… / RIVER, you’ve gone through a lot to get this, didn’t you? / You don’t have to tell me. I know it wasn’t easy. / Thank you so much! / Now it’s my turn to work for you! Please give me a little time."
+  "Okay, this is good…"
+  "I did it! I linked up with LANETTE!"
+  "RIVER… RIVER, I did it! / I’ve managed to link up with TRAINERS in the HOENN region! / Finally, the Network Machine is fully operational! / RIVER, I owe it all to you! / Thanks to you, my dream came true…"
+  -> free to move
+> shot
+  .reclamation/emu/river/shots/river-1798053560388.png
+[OneIsland_PokemonCenter_1F (15,7) facing UP; free to move]
+
+### 2026-12-23T19:19:32Z took 3.04s
+$ goto 5 4 | walk up 1 | press A | text 90 | press A | text 90 | save | bag | state
+> goto 5 4
+  at (5,4)
+> walk up 1
+  at (5,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1226835
+> text 90
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1227223
+> text 90
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> bag
+  ITEMS: AWAKENING x2, REVIVE x1, FULL_RESTORE x2, MAX_ETHER x1, THUNDER_STONE x1, UP_GRADE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, RAINBOW_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: ULTRA_BALL x5
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+> state
+  frame 1229167  overworld
+  map OneIsland_PokemonCenter_1F (32.0)  x 5 y 4  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    NINETALES    lv 30  hp 89/89     @RAWST_BERRY  WILL_O_WISP, CONFUSE_RAY, IMPRISON, FLAMETHROWER
+    PSYDUCK      lv  5  hp 21/21       WATER_SPORT, SCRATCH, TAIL_WHIP
+[OneIsland_PokemonCenter_1F (5,4) facing UP; free to move]
+
+### 2026-12-23T19:19:37Z took 0.93s
+$ goto 9 2 | walk up 1 | press A | text 60 | shot
+> goto 9 2
+  at (9,2)
+> walk up 1
+  at (9,2), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1229400
+> text 60
+  "RIVER booted up the PC."
+  "Which PC should be accessed?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798053576998.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:41Z took 2.23s
+$ press A | text 60 | press A | text 60 | shot
+> press A
+  frame=1229680
+> text 60
+  "Accessed BILL’s PC."
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=1230616
+> text 60
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/river/shots/river-1798053581143.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:44Z took 0.83s
+$ press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=1231434
+> press A
+  frame=1231450
+> frames 200
+  frame=1231650
+> shot
+  .reclamation/emu/river/shots/river-1798053584901.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:19:48Z took 0.70s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press DOWN | frames 30 | press A | frames 60 | shot
+> press DOWN
+  frame=1231668
+> press DOWN
+  frame=1231684
+> press DOWN
+  frame=1231700
+> press DOWN
+  frame=1231716
+> press DOWN
+  frame=1231732
+> frames 30
+  frame=1231762
+> press A
+  frame=1231778
+> frames 60
+  frame=1231838
+> shot
+  .reclamation/emu/river/shots/river-1798053588759.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:19:51Z took 0.78s
+$ press A | frames 100 | press A | frames 200 | shot
+> press A
+  frame=1231856
+> frames 100
+  frame=1231956
+> press A
+  frame=1231972
+> frames 200
+  frame=1232172
+> shot
+  .reclamation/emu/river/shots/river-1798053591926.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:19:55Z took 0.57s
+$ press UP | frames 30 | press A | frames 60 | shot
+> press UP
+  frame=1232190
+> frames 30
+  frame=1232220
+> press A
+  frame=1232236
+> frames 60
+  frame=1232296
+> shot
+  .reclamation/emu/river/shots/river-1798053595881.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:19:59Z took 1.00s
+$ press A | frames 100 | press A | frames 200 | press B | frames 100 | shot
+> press A
+  frame=1232314
+> frames 100
+  frame=1232414
+> press A
+  frame=1232430
+> frames 200
+  frame=1232630
+> press B
+  frame=1232646
+> frames 100
+  frame=1232746
+> shot
+  .reclamation/emu/river/shots/river-1798053599193.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:03Z took 0.73s
+$ press A | frames 200 | shot
+> press A
+  frame=1232764
+> frames 200
+  frame=1232964
+> shot
+  .reclamation/emu/river/shots/river-1798053603060.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:20:06Z took 0.63s
+$ press UP | press A | frames 200 | shot
+> press UP
+  frame=1232982
+> press A
+  frame=1232998
+> frames 200
+  frame=1233198
+> shot
+  .reclamation/emu/river/shots/river-1798053606151.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:09Z took 0.65s
+$ press UP | frames 30 | press LEFT | frames 100 | shot
+> press UP
+  frame=1233216
+> frames 30
+  frame=1233246
+> press LEFT
+  frame=1233262
+> frames 100
+  frame=1233362
+> shot
+  .reclamation/emu/river/shots/river-1798053609665.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:14Z took 0.57s
+$ press DOWN | press RIGHT | press RIGHT | press RIGHT | press RIGHT | frames 60 | shot
+> press DOWN
+  frame=1233380
+> press RIGHT
+  frame=1233396
+> press RIGHT
+  frame=1233412
+> press RIGHT
+  frame=1233428
+> press RIGHT
+  frame=1233444
+> frames 60
+  frame=1233504
+> shot
+  .reclamation/emu/river/shots/river-1798053614813.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:18Z took 0.65s
+$ press RIGHT | frames 40 | shot | press DOWN | press RIGHT | frames 40 | shot
+> press RIGHT
+  frame=1233522
+> frames 40
+  frame=1233562
+> shot
+  .reclamation/emu/river/shots/river-1798053618342.png
+> press DOWN
+  frame=1233580
+> press RIGHT
+  frame=1233596
+> frames 40
+  frame=1233636
+> shot
+  .reclamation/emu/river/shots/river-1798053618463.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:26Z took 0.64s
+$ press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot
+> press RIGHT
+  frame=1233654
+> frames 30
+  frame=1233684
+> shot
+  .reclamation/emu/river/shots/river-1798053626062.png
+> press RIGHT
+  frame=1233702
+> frames 30
+  frame=1233732
+> shot
+  .reclamation/emu/river/shots/river-1798053626142.png
+> press RIGHT
+  frame=1233750
+> frames 30
+  frame=1233780
+> shot
+  .reclamation/emu/river/shots/river-1798053626219.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:31Z took 0.66s
+$ press DOWN | frames 30 | shot | press LEFT | frames 30 | shot | press LEFT | frames 30 | shot
+> press DOWN
+  frame=1233798
+> frames 30
+  frame=1233828
+> shot
+  .reclamation/emu/river/shots/river-1798053630880.png
+> press LEFT
+  frame=1233846
+> frames 30
+  frame=1233876
+> shot
+  .reclamation/emu/river/shots/river-1798053630977.png
+> press LEFT
+  frame=1233894
+> frames 30
+  frame=1233924
+> shot
+  .reclamation/emu/river/shots/river-1798053631068.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:36Z took 0.61s
+$ press UP | frames 30 | shot | press LEFT | frames 30 | shot | press LEFT | frames 30 | shot | press LEFT | frames 30 | shot
+> press UP
+  frame=1233942
+> frames 30
+  frame=1233972
+> shot
+  .reclamation/emu/river/shots/river-1798053636240.png
+> press LEFT
+  frame=1233990
+> frames 30
+  frame=1234020
+> shot
+  .reclamation/emu/river/shots/river-1798053636294.png
+> press LEFT
+  frame=1234038
+> frames 30
+  frame=1234068
+> shot
+  .reclamation/emu/river/shots/river-1798053636361.png
+> press LEFT
+  frame=1234086
+> frames 30
+  frame=1234116
+> shot
+  .reclamation/emu/river/shots/river-1798053636420.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:40Z took 1.02s
+$ press A | frames 60 | press A | frames 200 | shot | state
+> press A
+  frame=1234134
+> frames 60
+  frame=1234194
+> press A
+  frame=1234210
+> frames 200
+  frame=1234410
+> shot
+  .reclamation/emu/river/shots/river-1798053640286.png
+> state
+  frame 1234412  not in the overworld (menu, battle or script screen)
+  map OneIsland_PokemonCenter_1F (32.0)  x 9 y 2  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:44Z took 0.86s
+$ frames 200 | state | shot
+> frames 200
+  frame=1234612
+> state
+  frame 1234612  not in the overworld (menu, battle or script screen)
+  map OneIsland_PokemonCenter_1F (32.0)  x 9 y 2  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (4):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+> shot
+  .reclamation/emu/river/shots/river-1798053644842.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:49Z took 0.49s
+$ press UP | press LEFT | frames 40 | shot
+> press UP
+  frame=1234630
+> press LEFT
+  frame=1234646
+> frames 40
+  frame=1234686
+> shot
+  .reclamation/emu/river/shots/river-1798053649464.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:52Z took 0.89s
+$ press A | frames 60 | press A | frames 250 | press B | frames 100 | shot
+> press A
+  frame=1234704
+> frames 60
+  frame=1234764
+> press A
+  frame=1234780
+> frames 250
+  frame=1235030
+> press B
+  frame=1235046
+> frames 100
+  frame=1235146
+> shot
+  .reclamation/emu/river/shots/river-1798053652691.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:20:56Z took 1.02s
+$ press A | frames 200 | press B | frames 100 | press B | frames 150 | state | shot
+> press A
+  frame=1235164
+> frames 200
+  frame=1235364
+> press B
+  frame=1235380
+> frames 100
+  frame=1235480
+> press B
+  frame=1235496
+> frames 150
+  frame=1235646
+> state
+  frame 1235646  overworld
+  map OneIsland_PokemonCenter_1F (32.0)  x 9 y 2  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ALAKAZAM     lv 46  hp 122/122     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> shot
+  .reclamation/emu/river/shots/river-1798053656052.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:21:01Z took 1.47s
+$ press B | frames 100 | press B | frames 100 | lead ALAKAZAM | shot
+> press B
+  frame=1235664
+> frames 100
+  frame=1235764
+> press B
+  frame=1235780
+> frames 100
+  frame=1235880
+> lead ALAKAZAM
+  party now: ALAKAZAM, BLASTOISE, NIDOQUEEN, FEAROW, SNORLAX, ZAPDOS
+> shot
+  .reclamation/emu/river/shots/river-1798053661580.png
+[OneIsland_PokemonCenter_1F (9,2) facing UP; free to move]
+
+### 2026-12-23T19:21:04Z took 1.27s
+$ goto 9 9 | walk down 1 | frames 100 | travel 23 8 | walk right 3 | map
+> goto 9 9
+  went through (walking DOWN): now in OneIsland (14,5)
+> walk down 1
+  at (14,6), moved 1 of 1
+> frames 100
+  frame=1237063
+> travel 23 8
+  went through a door or map edge: now in OneIsland_KindleRoad (0,132)
+> walk right 3
+  at (3,132), moved 3 of 3
+> map
+  OneIsland_KindleRoad (3,132) facing RIGHT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +###########DD###########+
+     7 +#########......#########+
+     8 +##########.....#########+
+     9 +#########......#########+
+    10 +##########...###########+
+    11 +###########...##########+
+    12 +###########..###########+
+    13 +~~#########..##########~+
+    14 +~~#########..##########~+
+    15 +~~######..#....#.######~+
+    16 +~~#######.......#######~+
+    17 +~~######........#######~+
+    18 +~~##.............~~~##~~+
+    19 +~~##.............~~~####+
+    20 +~~##~~~~~~~~~~~~~~~~~~##+
+    21 +####~~~~~~~~~~~~~~~~~~##+
+    22 +##~~~~##~~~~~~~~~~~~####+
+    23 +##~##~##~~~~~~~~..~~####+
+    24 +##~##~~~~~~~~~~....~~~##+
+    25 +~##~~~~~~~~~~~~N...~~##~+
+    26 +~##~~~~~~~~~~~~.....~##~+
+    27 +##~~##~~~~~~~~~~....~~##+
+    28 +##~~##~~~~~~~~~~~..~~~##+
+    29 +~##~~~~~~~~~~~~~~~~~~##~+
+    30 +~##~~~~~~~~~~~~~~~~~~##~+
+    31 +~~##~~~~~~~~~~~~~##~~##~+
+    32 +~~##~~~~~~~N~~~~~######~+
+    33 +##~~##~~~~~~~~~~~~~##~~~+
+    34 +##~~####~~~~~~~~~~~##~~~+
+    35 +~##~~~##~~~~~~~~~####~~~+
+    36 +~##~~~~~~~~~~~~~~##~~~~~+
+    37 +##~~~~~~~~~~~~~~~##~##~~+
+    38 +##~~~~~~~~~~~~~~~##~##~~+
+    39 +~##~~~~N~~~~~~~~~~~##~~~+
+    40 +~##~##~~~~~~~~~~~####~~~+
+    41 +~##~##~~~~~~~~~~~##~~~~~+
+    42 +~##~~~~~~~~~~~~##~~~~~~~+
+    43 +##~~~~~~~~~~~####~~~~~~~+
+    44 +##~~~~~~~~~####~##~~~~~~+
+    45 +##~##~~~~~~##~~~##~~~~~~+
+    46 +##~##~~~~~~~~~~#######~~+
+    47 +##~~~~~~~~~~~~~#########+
+    48 +####~~~~~~~~~~~#########+
+    49 +~~##~~~~~~~~~~~#########+
+    50 +~##~~~~~~~~~~~~#########+
+    51 +~##~##~~~~~~~..#########+
+    52 +~~####~~~~....##########+
+    53 +~~##~~~~~N...###########+
+    54 +~~~##~~~~....###########+
+    55 +~~~##~~~~....###########+
+    56 +##~~##~~~....###########+
+    57 +##~~##~~~...############+
+    58 +~~##~##~~....##D########+
+    59 +~~##~##~.....S..########+
+    60 +~~~~~##~........########+
+    61 +~~~~~##~.##......#######+
+    62 +#######~.##....#########+
+    63 +###########....#########+
+    64 +###########N....N#######+
+    65 +############.....#######+
+    66 +###########......#######+
+    67 +##########....##.#######+
+    68 +########NN...###.#######+
+    69 +########....####.#######+
+    70 +########....##.N#.######+
+    71 +########..####...####~~~+
+    72 +########..####...####~~~+
+    73 +########..#####N#####~~~+
+    74 +########..#####N#######~+
+    75 +########....###N#######~+
+    76 +########...........#.~##+
+    77 +########.............~##+
+    78 +#######.............~~##+
+    79 +#######......###...N~~##+
+    80 +#######......##.....~~##+
+    81 +#######...#......#.~~~##+
+    82 +#######,..#......#.~~~##+
+    83 +#######,,.#......#.~~~##+
+    84 +#######,,N#......#.~~##~+
+    85 +#######,,,##..#..#.~~##~+
+    86 +#######,,,N...#..#.~~##~+
+    87 +#######,,,....#..#.~~##~+
+    88 +########,.....#..#.~~##~+
+    89 +########...N..#..#.~~##~+
+    90 +########......#..#.~~##~+
+    91 +########.,....#..#.~~##~+
+    92 +########,,,...#..#.~~~##+
+    93 +########,,,,.#...#.~~~##+
+    94 +#######,,,,,,#...#.~~~##+
+    95 +#######,,,NN,#..##.~~~##+
+    96 +#######,,,,,N#..#..~~##~+
+    97 +#######,,,,..#..#~~~~##~+
+    98 +########,,...#..#~~~##~~+
+    99 +########.....#..#~~~##~~+
+   100 +########.....#..#~~~##~~+
+   101 +########..,,.#..#~~~##~~+
+   102 +########.,,,#...#..~~##~+
+   103 +########,,,,#...#N.~~##~+
+   104 +#######,N,,,#......#~~##+
+   105 +#######..N,,#.....N#~~##+
+   106 +#######..,,,#......#~~##+
+   107 +#######...,,##..#..#~~##+
+   108 +########.N,,,<..#..#~~##+
+   109 +########..,,,<..#..#~~##+
+   110 +########,N,,,#vv#..#~~##+
+   111 +########,,,,,...#.N#~~##+
+   112 +########,,,,....##N#~~##+
+   113 +########,,,,.....#.#~~##+
+   114 +########,.,......#N#~~##+
+   115 +########S........###~~##+
+   116 +########..........~~~~##+
+   117 +########..........~~~~##+
+   118 +#######...........~~~~##+
+   119 +~######...........~~~~##+
+   120 +~######..........~~~~##~+
+   121  ~#######.........~~~~##~+
+   122  ~########.......~~~~~~##+
+   123 +~########..~~~~~~~~~~~##+
+   124 +~~~######~~~~~~~~~~~~~##+
+   125 +##~~##~~~~~~~~~~~~##~~##+
+   126  ######~~~~~~~~~~~~##~##~+
+   127  .~##~~~~~~~~~~~~~~~~~##~+
+   128  .~~~~~~~~~~~~~~~~~~~##~~+
+   129  .~~~~~~~~~~~~~~~~~~~##~~+
+   130  ...~~~~~~~~~##~~~~~~~~##+
+   131  ....~~~~~~~~##~~....~~##+
+   132 +...@~~~~~~~~~~~..N..~~##+
+   133 +....~~~~~~~~~~~.....~~##+
+   134  ###.~~~##~~##~~~...~~##~+
+   135  ###############~~~~~~##~+
+   136  #######~~##~~####~~~~##~+
+   137  #######~~~~~~~~##~~####~+
+   138  #######~~~~~~~~~~####~~~+
+   139  #######~~~~~~~~~~##~~~~~+
+   140 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 32) SWIMMER_F_WATER TRAINER sight 4
+    (17, 132) SWIMMER_F_LAND TRAINER sight 2
+    (7, 39) SWIMMER_M_WATER TRAINER sight 1
+    (19, 79) SWIMMER_M_LAND TRAINER sight 1
+    (15, 25) FISHER TRAINER sight 0
+    (9, 53) CRUSH_GIRL TRAINER sight 1
+    (18, 105) CRUSH_GIRL TRAINER sight 1
+    (16, 64) BLACK_BELT TRAINER sight 1
+    (11, 64) BLACK_BELT TRAINER sight 1
+    (11, 89) CAMPER TRAINER sight 3
+    (9, 108) PICNICKER TRAINER sight 1
+    (8, 68) BLACK_BELT TRAINER sight 1
+    (9, 68) CRUSH_GIRL TRAINER sight 1
+    (8, 104) ROCK_SMASH_ROCK
+    (11, 95) ROCK_SMASH_ROCK
+    (12, 96) ROCK_SMASH_ROCK
+    (10, 95) ROCK_SMASH_ROCK
+    (9, 105) ROCK_SMASH_ROCK
+    (15, 75) ROCK_SMASH_ROCK
+    (9, 84) ROCK_SMASH_ROCK
+    (15, 74) ROCK_SMASH_ROCK
+    (15, 73) ROCK_SMASH_ROCK
+    (18, 111) ROCK_SMASH_ROCK
+    (10, 86) ROCK_SMASH_ROCK
+    (9, 110) ROCK_SMASH_ROCK
+    (18, 112) ROCK_SMASH_ROCK
+    (15, 70) ITEM_BALL
+    (17, 103) ITEM_BALL
+    (18, 114) ITEM_BALL
+  doors/warps: (11,6)->MT_EMBER_EXTERIOR; (12,6)->MT_EMBER_EXTERIOR; (15,58)->ONE_ISLAND_KINDLE_ROAD_EMBER_SPA
+  signs/hidden: (13,59) (8,115)
+  connections: left->ONE_ISLAND
+[OneIsland_KindleRoad (3,132) facing RIGHT; free to move]
+
+### 2026-12-23T19:21:07Z took 1.67s
+$ travel 17 133 | state
+> travel 17 133
+  stopped at (17, 133): a script or conversation started (use text): BLASTOISE used SURF!
+> state
+  frame 1238244  overworld
+  map OneIsland_KindleRoad (3.45)  x 17 y 133  money 24138
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 46  hp 122/122     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[OneIsland_KindleRoad (17,133) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:21:09Z took 0.59s
+$ text 90 | look
+> text 90
+  "I’m beginning to get a sunburn…"
+  -> a menu or scene opened (look at a shot)
+> look
+  OneIsland_KindleRoad (17,133) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+              1         2    
+       3456789012345678901234
+   124 ######~~~~~~~~~~~~~##+
+   125 ~##~~~~~~~~~~~~##~~##+
+   126 ###~~~~~~~~~~~~##~##~+
+   127 #~~~~~~~~~~~~~~~~~##~+
+   128 ~~~~~~~~~~~~~~~~~##~~+
+   129 ~~~~~~~~~~~~~~~~~##~~+
+   130 ~~~~~~~~~##~~~~~~~~##+
+   131 .~~~~~~~~##~~....~~##+
+   132 .~~~~~~~~~~~..N..~~##+
+   133 .~~~~~~~~~~~..@..~~##+
+   134 .~~~##~~##~~~...~~##~+
+   135 ############~~~~~~##~+
+   136 ####~~##~~####~~~~##~+
+   137 ####~~~~~~~~##~~####~+
+   138 ####~~~~~~~~~~####~~~+
+   139 ####~~~~~~~~~~##~~~~~+
+   140 ++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 32) SWIMMER_F_WATER TRAINER sight 4
+    (17, 132) SWIMMER_F_LAND TRAINER sight 2
+    (7, 39) SWIMMER_M_WATER TRAINER sight 1
+    (19, 79) SWIMMER_M_LAND TRAINER sight 1
+    (15, 25) FISHER TRAINER sight 0
+    (9, 53) CRUSH_GIRL TRAINER sight 1
+    (18, 105) CRUSH_GIRL TRAINER sight 1
+    (16, 64) BLACK_BELT TRAINER sight 1
+    (11, 64) BLACK_BELT TRAINER sight 1
+    (11, 89) CAMPER TRAINER sight 3
+    (9, 108) PICNICKER TRAINER sight 1
+    (8, 68) BLACK_BELT TRAINER sight 1
+    (9, 68) CRUSH_GIRL TRAINER sight 1
+    (8, 104) ROCK_SMASH_ROCK
+    (11, 95) ROCK_SMASH_ROCK
+    (12, 96) ROCK_SMASH_ROCK
+    (10, 95) ROCK_SMASH_ROCK
+    (9, 105) ROCK_SMASH_ROCK
+    (15, 75) ROCK_SMASH_ROCK
+    (9, 84) ROCK_SMASH_ROCK
+    (15, 74) ROCK_SMASH_ROCK
+    (15, 73) ROCK_SMASH_ROCK
+    (18, 111) ROCK_SMASH_ROCK
+    (10, 86) ROCK_SMASH_ROCK
+    (9, 110) ROCK_SMASH_ROCK
+    (18, 112) ROCK_SMASH_ROCK
+    (15, 70) ITEM_BALL
+    (17, 103) ITEM_BALL
+    (18, 114) ITEM_BALL
+  doors/warps: (11,6)->MT_EMBER_EXTERIOR; (12,6)->MT_EMBER_EXTERIOR; (15,58)->ONE_ISLAND_KINDLE_ROAD_EMBER_SPA
+  signs/hidden: (13,59) (8,115)
+  connections: left->ONE_ISLAND
+  text: I’m beginning to get a sunburn…
+[OneIsland_KindleRoad (17,133) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:21:12Z took 1.45s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1239306
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv46 hp 122/122 
+    foe: PSYDUCK lv35 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv46 122/122 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv45 205/205 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[OneIsland_KindleRoad (17,133) facing RIGHT; battle]
+
+### 2026-12-23T19:21:19Z took 5.94s
+$ auto 1 | auto 1 | auto 1 | text 60 | state
+> auto 1
+  ALAKAZAM used PSYBEAM!
+  Foe PSYDUCK fainted! /
+  ALAKAZAM gained 600 EXP. Points! /
+  SWIMMER♀ ABIGAIL is about to use PSYDUCK. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  SWIMMER♀ ABIGAIL is about to use PSYDUCK. / Will RIVER change POKéMON?
+  SWIMMER♀ ABIGAIL is about to use PSYDUCK. / Will RIVER change POKéMON?
+  SWIMMER♀ ABIGAIL sent out PSYDUCK!
+  PSYDUCK♀
+  What will ALAKAZAM do?
+  ALAKAZAM used PSYBEAM!
+  Foe PSYDUCK fainted! /
+  ALAKAZAM gained 616 EXP. Points! /
+  SWIMMER♀ ABIGAIL is about to use GOLDUCK. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  SWIMMER♀ ABIGAIL is about to use GOLDUCK. / Will RIVER change POKéMON?
+  SWIMMER♀ ABIGAIL is about to use GOLDUCK. / Will RIVER change POKéMON?
+  SWIMMER♀ ABIGAIL sent out GOLDUCK!
+  GOLDUCK♀
+  What will ALAKAZAM do?
+  ALAKAZAM used PSYBEAM!
+  Foe GOLDUCK used SCREECH!
+  ALAKAZAM’s DEFENSE harshly fell!
+  What will ALAKAZAM do?
+  -> menu; you ALAKAZAM 122/122 , foe: GOLDUCK lv37 HP bar 12/48 
+  ALAKAZAM used PSYBEAM!
+  Foe GOLDUCK fainted! /
+  ALAKAZAM gained 1378 EXP. Points! /
+  ALAKAZAM♀
+  ALAKAZAM grew to LV. 47! /
+  Player defeated SWIMMER♀ ABIGAIL! /
+  Oh, you’re so awful.
+  RIVER got ¥148 for winning! /
+  -> battle over
+> text 60
+  -> free to move
+> state
+  frame 1244268  overworld
+  map OneIsland_KindleRoad (3.45)  x 17 y 133  money 24286
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 47  hp 125/125     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[OneIsland_KindleRoad (17,133) facing RIGHT; free to move]
+
+### 2026-12-23T19:21:28Z took 6.93s
+$ travel 16 64 | state
+> travel 16 64
+  ran from SPEAROW lv32: -> battle over
+  ran from MEOWTH lv31: -> battle over
+  ran from PONYTA lv34: -> battle over
+  ran from GEODUDE lv31: -> battle over
+  at (16,64)
+> state
+  frame 1248737  overworld
+  map OneIsland_KindleRoad (3.45)  x 16 y 64  money 24286
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 47  hp 125/125     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[OneIsland_KindleRoad (16,64) facing UP; free to move]
+
+### 2026-12-23T19:21:31Z took 0.46s
+$ look
+> look
+  OneIsland_KindleRoad (16,64) facing UP; free to move
+               1         2    
+       23456789012345678901234
+    55 ~##~~~~....###########+
+    56 ~~##~~~....###########+
+    57 ~~##~~~...############+
+    58 ##~##~~....##D########+
+    59 ##~##~.....S..########+
+    60 ~~~##~........########+
+    61 ~~~##~.##......#######+
+    62 #####~.##....#########+
+    63 #########....#########+
+    64 #########N...N@#######+
+    65 ##########.....#######+
+    66 #########......#######+
+    67 ########....##.#######+
+    68 ######NN...###.#######+
+    69 ######....####.#######+
+    70 ######....##.N#.######+
+    71 ######..####...####~~~+
+    72 ######..####...####~~~+
+    73 ######..#####N#####~~~+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 32) SWIMMER_F_WATER TRAINER sight 4
+    (17, 132) SWIMMER_F_LAND TRAINER sight 2
+    (7, 39) SWIMMER_M_WATER TRAINER sight 1
+    (19, 79) SWIMMER_M_LAND TRAINER sight 1
+    (15, 25) FISHER TRAINER sight 0
+    (9, 53) CRUSH_GIRL TRAINER sight 1
+    (18, 105) CRUSH_GIRL TRAINER sight 1
+    (15, 64) BLACK_BELT TRAINER sight 1
+    (11, 64) BLACK_BELT TRAINER sight 1
+    (11, 89) CAMPER TRAINER sight 3
+    (9, 108) PICNICKER TRAINER sight 1
+    (8, 68) BLACK_BELT TRAINER sight 1
+    (9, 68) CRUSH_GIRL TRAINER sight 1
+    (8, 104) ROCK_SMASH_ROCK
+    (11, 95) ROCK_SMASH_ROCK
+    (12, 96) ROCK_SMASH_ROCK
+    (10, 95) ROCK_SMASH_ROCK
+    (9, 105) ROCK_SMASH_ROCK
+    (15, 75) ROCK_SMASH_ROCK
+    (9, 84) ROCK_SMASH_ROCK
+    (15, 74) ROCK_SMASH_ROCK
+    (15, 73) ROCK_SMASH_ROCK
+    (18, 111) ROCK_SMASH_ROCK
+    (10, 86) ROCK_SMASH_ROCK
+    (9, 110) ROCK_SMASH_ROCK
+    (18, 112) ROCK_SMASH_ROCK
+    (15, 70) ITEM_BALL
+    (17, 103) ITEM_BALL
+    (18, 114) ITEM_BALL
+  doors/warps: (11,6)->MT_EMBER_EXTERIOR; (12,6)->MT_EMBER_EXTERIOR; (15,58)->ONE_ISLAND_KINDLE_ROAD_EMBER_SPA
+  signs/hidden: (13,59) (8,115)
+  connections: left->ONE_ISLAND
+[OneIsland_KindleRoad (16,64) facing UP; free to move]
+
+### 2026-12-23T19:21:34Z took 2.47s
+$ walk left 1 | press A | text 90 | wait battle-menu 1500 | b
+> walk left 1
+  at (16,64), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1248833
+> text 90
+  "I lost because I’m pooped from all the running I did…"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[OneIsland_KindleRoad (16,64) facing LEFT; free to move]
+
+### 2026-12-23T19:21:44Z took 5.74s
+$ travel 0 132 | walk left 2 | travel 12 18 | frames 100 | look
+> travel 0 132
+  ran from PONYTA lv31: -> battle over
+  ran from GEODUDE lv31: -> battle over
+  ran from GEODUDE lv31: -> battle over
+  at (0,132)
+> walk left 2
+  went through a warp to OneIsland (23,12)
+> travel 12 18
+  went through (walking DOWN): now in OneIsland_Harbor (8,3)
+> frames 100
+  frame=1254666
+> look
+  OneIsland_Harbor (8,3) facing DOWN; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +........@........+
+     4 +#######...#######+
+     5 +#######...#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->ONE_ISLAND
+[OneIsland_Harbor (8,3) facing DOWN; free to move]
+
+### 2026-12-23T19:21:46Z took 0.71s
+$ walk down 2 | press A | text 90 | shot
+> walk down 2
+  at (8,5), moved 2 of 2
+> press A
+  frame=1254739
+> text 90
+  "Ahoy, there! Where do you want to sail?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/river/shots/river-1798053706874.png
+[OneIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:21:50Z took 0.62s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press A | frames 100 | shot
+> press DOWN
+  frame=1254929
+> press DOWN
+  frame=1254945
+> press DOWN
+  frame=1254961
+> press DOWN
+  frame=1254977
+> press A
+  frame=1254993
+> frames 100
+  frame=1255093
+> shot
+  .reclamation/emu/river/shots/river-1798053710461.png
+[OneIsland_Harbor (8,5) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:21:54Z took 1.89s
+$ press DOWN | press DOWN | press A | frames 600 | text 90 | frames 900 | look
+> press DOWN
+  frame=1255111
+> press DOWN
+  frame=1255127
+> press A
+  frame=1255143
+> frames 600
+  frame=1255743
+> text 90
+  "All right! All aboard SEAGALLOP HI-SPEED 6!"
+  -> a menu or scene opened (look at a shot)
+> frames 900
+  frame=1256783
+> look
+  SevenIsland_Harbor (8,5) facing DOWN; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +#################+
+     1 +#################+
+     2 +########D########+
+     3 +.................+
+     4 +#######...#######+
+     5 +#######.@.#######+
+     6 +########N########+
+     7 +#################+
+     8 +#################+
+     9 +########N########+
+    10 +#################+
+    11 +#################+
+    12 +#################+
+    13 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 9) SEAGALLOP
+    (8, 6) SAILOR
+  doors/warps: (8,2)->SEVEN_ISLAND
+[SevenIsland_Harbor (8,5) facing DOWN; free to move]
+
+### 2026-12-23T19:21:56Z took 0.62s
+$ goto 8 2 | frames 100 | map
+> goto 8 2
+  went through a door or stairs: now in SevenIsland (16,13)
+> frames 100
+  frame=1257000
+> map
+  SevenIsland (16,13) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1         +++++             
+     0 +#######...##############+
+     1 +#######...##############+
+     2 +#######...##############+
+     3 +#######...##D##..#######+
+     4 +#######..........#######+
+     5 +#######........N.#######+
+     6 +#######..........#######+
+     7 +#######..N#####..#######+
+     8 +#######...#####..#######+
+     9 +#####D#...#D###..S######+
+    10 +###...............######+
+    11 +###...............######+
+    12 +#######...#####...######+
+    13 +#######...#####.@.######+
+    14 +#######...###~#####~####+
+    15 +#######...##############+
+    16 +#######...##############+
+    17 +#######...##############+
+    18 +#######N..##############+
+    19 +#######...##############+
+    20 +       +++              +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) COOLTRAINER_M
+    (9, 7) OLD_WOMAN
+    (15, 5) SCIENTIST
+  doors/warps: (11,9)->SEVEN_ISLAND_HOUSE_ROOM1; (5,9)->SEVEN_ISLAND_MART; (12,3)->SEVEN_ISLAND_POKEMON_CENTER_1F; (16,13)->SEVEN_ISLAND_HARBOR
+  signs/hidden: (17,9)
+  connections: up->SEVEN_ISLAND_TRAINER_TOWER; down->SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE
+[SevenIsland (16,13) facing UP; free to move]
+
+### 2026-12-23T19:22:03Z took 4.95s
+$ goto 12 4 | walk up 1 | frames 100 | goto 7 4 | walk up 1 | press A | text 90 | press A | text 90 | save | goto 7 8 | walk down 1 | frames 100 | lead ALAKAZAM | travel 8 19 | walk down 2 | map
+> goto 12 4
+  at (12,4)
+> walk up 1
+  at (12,3), moved 1 of 1
+> frames 100
+  frame=1257278
+> goto 7 4
+  at (7,4)
+> walk up 1
+  at (7,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1257439
+> text 90
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1257827
+> text 90
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> goto 7 8
+  went through (walking DOWN): now in SevenIsland (12,3)
+> walk down 1
+  at (12,4), moved 1 of 1
+> frames 100
+  frame=1260166
+> lead ALAKAZAM
+  ALAKAZAM is already first
+> travel 8 19
+  at (8,19)
+> walk down 2
+  went through a warp to SevenIsland_SevaultCanyon_Entrance (8,0)
+> map
+  SevenIsland_SevaultCanyon_Entrance (8,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +       +++              +
+     0 +#######.@.##############+
+     1 +#######...##############+
+     2 +#######...##############+
+     3 +#######...##############+
+     4 +#######...##############+
+     5 +#####........###########+
+     6 +#####.......N###########+
+     7 +#####......#############+
+     8 +#####.,,,,##############+
+     9 +#####,,,,,##############+
+    10 +#####,,,,,#......#######+
+    11 +#####,,,,,#.....,#######+
+    12 +#####,,,,,#....,,#######+
+    13 +#####,,,,,#..#,,,#######+
+    14 +#####,,,,....#,,,#######+
+    15 +#####........#,,,#######+
+    16 +######........,,,#######+
+    17 +##########.N..,,.#######+
+    18 +##########.......#######+
+    19 +####..#########..#######+
+    20 +####,.#####,,....####### 
+    21 +####,,....#,,,...####### 
+    22 +####,,,...#,,,,..####### 
+    23 +####,,,#..#,,,,..####### 
+    24 +####,,,#,,,,,,,..####### 
+    25 +####,,,#,,,,,#....###### 
+    26 +####,,,#,,NN,#S..,###### 
+    27 +####,,,#.,,,,#..,,,,#### 
+    28 +####,,,#..,,,#..,,,,#...+
+    29 +####,,..S#.,,#..#,,,#...+
+    30 +####,....#......#,,.#..#+
+    31 +####.....#......#......#+
+    32 +######..##########.....# 
+    33 +###.....################ 
+    34 +###NN..################# 
+    35 +######################## 
+    36 +######################## 
+    37 +######################## 
+    38 +######################## 
+    39 +######################## 
+    40 +++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, -2) WOMAN_2 TRAINER sight 5
+    (3, 34) BEAUTY TRAINER sight 1
+    (4, 34) MAN TRAINER sight 1
+    (11, 26) CAMPER TRAINER sight 2
+    (10, 26) PICNICKER TRAINER sight 2
+    (11, 17) ROCKER TRAINER sight 1
+  signs/hidden: (8,29) (14,26)
+  connections: up->SEVEN_ISLAND; right->SEVEN_ISLAND_SEVAULT_CANYON
+[SevenIsland_SevaultCanyon_Entrance (8,0) facing DOWN; free to move]
+
+### 2026-12-23T19:22:05Z took 0.35s
+$ travel 11 18 | press UP | press A | text 90 | wait battle-menu 1500 | b
+> travel 11 18
+  no way found from (8, 0) to (11,18): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (8,0) facing DOWN; free to move]
+
+### 2026-12-23T19:22:13Z took 0.75s
+$ travel 8 8 | travel 9 16 | travel 11 18
+> travel 8 8
+  stopped at (8, 6): a script or conversation started (use text): Kyahaha! I’ll flick you away effortlessly!
+> travel 9 16
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (8,6) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:22:16Z took 1.91s
+$ text 90 | wait battle-menu 1500 | b
+> text 90
+  "Kyahaha! I’ll flick you away effortlessly!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1261746
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv47 hp 125/125 
+    foe: BELLOSSOM lv50 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv47 125/125 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv45 205/205 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[SevenIsland_SevaultCanyon_Entrance (8,6) facing DOWN; battle]
+
+### 2026-12-23T19:22:22Z took 4.42s
+$ auto 2 | auto 2 | b
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  Foe BELLOSSOM used MAGICAL LEAF!
+  -> menu; you ALAKAZAM 92/125 , foe: BELLOSSOM lv50 HP bar 23/48 
+  ALAKAZAM used PSYCHIC!
+  Foe BELLOSSOM fainted! /
+  ALAKAZAM gained 1971 EXP. Points! /
+  AROMA LADY MIAH is about to use BELLOSSOM. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  AROMA LADY MIAH is about to use BELLOSSOM. / Will RIVER change POKéMON?
+  AROMA LADY MIAH is about to use BELLOSSOM. / Will RIVER change POKéMON?
+  AROMA LADY MIAH sent out BELLOSSOM!
+  BELLOSSOM♀
+  ALAKAZAM used PSYCHIC!
+  Foe BELLOSSOM used STUN SPORE!
+  Foe BELLOSSOM’s attack missed!
+  What will ALAKAZAM do?
+  -> menu; you ALAKAZAM 92/125 , foe: BELLOSSOM lv50 HP bar 20/48 
+  ALAKAZAM used PSYCHIC!
+  Foe BELLOSSOM fainted! /
+  ALAKAZAM gained 1971 EXP. Points! /
+  Player defeated AROMA LADY MIAH! /
+  Tch! Too strong for me!
+  RIVER got ¥1400 for winning! /
+  -> battle over
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon_Entrance (8,6) facing DOWN; free to move]
+
+### 2026-12-23T19:22:24Z took 0.57s
+$ text 30 | travel 9 16 | travel 11 18 | press UP | press A | text 90 | wait battle-menu 1500 | b
+> text 30
+  -> free to move
+> travel 9 16
+  at (9,15), facing DOWN toward (9,16) (press A to talk or read)
+> travel 11 18
+  no way found from (9, 15) to (11,18): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (9,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:25Z took 0.40s
+$ map
+> map
+  SevenIsland_SevaultCanyon_Entrance (9,15) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +       +++              +
+     0 +#######...##############+
+     1 +#######...##############+
+     2 +#######...##############+
+     3 +#######...##############+
+     4 +#######...##############+
+     5 +#####........###########+
+     6 +#####....N...###########+
+     7 +#####......#############+
+     8 +#####.,,,,##############+
+     9 +#####,,,,,##############+
+    10 +#####,,,,,#......#######+
+    11 +#####,,,,,#.....,#######+
+    12 +#####,,,,,#....,,#######+
+    13 +#####,,,,,#..#,,,#######+
+    14 +#####,,,,....#,,,#######+
+    15 +#####....@...#,,,#######+
+    16 +######........,,,#######+
+    17 +##########.N..,,.#######+
+    18 +##########.......#######+
+    19 +####..#########..#######+
+    20 +####,.#####,,....####### 
+    21 +####,,....#,,,...####### 
+    22 +####,,,...#,,,,..####### 
+    23 +####,,,#..#,,,,..####### 
+    24 +####,,,#,,,,,,,..####### 
+    25 +####,,,#,,,,,#....###### 
+    26 +####,,,#,,NN,#S..,###### 
+    27 +####,,,#.,,,,#..,,,,#### 
+    28 +####,,,#..,,,#..,,,,#...+
+    29 +####,,..S#.,,#..#,,,#...+
+    30 +####,....#......#,,.#..#+
+    31 +####.....#......#......#+
+    32 +######..##########.....# 
+    33 +###.....################ 
+    34 +###NN..################# 
+    35 +######################## 
+    36 +######################## 
+    37 +######################## 
+    38 +######################## 
+    39 +######################## 
+    40 +++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 6) WOMAN_2 TRAINER sight 5
+    (3, 34) BEAUTY TRAINER sight 1
+    (4, 34) MAN TRAINER sight 1
+    (11, 26) CAMPER TRAINER sight 2
+    (10, 26) PICNICKER TRAINER sight 2
+    (11, 17) ROCKER TRAINER sight 1
+  signs/hidden: (8,29) (14,26)
+  connections: up->SEVEN_ISLAND; right->SEVEN_ISLAND_SEVAULT_CANYON
+[SevenIsland_SevaultCanyon_Entrance (9,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:28Z took 0.36s
+$ travel 12 17 | shot
+> travel 12 17
+  no way found from (9, 15) to (12,17): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (9,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:30Z took 0.34s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798053749978.png
+[SevenIsland_SevaultCanyon_Entrance (9,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:34Z took 0.62s
+$ walk right 3 | walk down 3 | shot
+> walk right 3
+  at (12,15), moved 3 of 3
+> walk down 3
+  at (12,15), moved 0 of 3 (blocked or turned)
+> shot
+  .reclamation/emu/river/shots/river-1798053754891.png
+[SevenIsland_SevaultCanyon_Entrance (12,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:43Z took 0.37s
+$ travel 15 14 | walk down 4 | shot
+> travel 15 14
+  no way found from (12, 15) to (15,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (12,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:52Z took 0.44s
+$ travel 16 11 | walk down 8 | shot
+> travel 16 11
+  no way found from (12, 15) to (16,11): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (12,15) facing DOWN; free to move]
+
+### 2026-12-23T19:22:54Z took 0.66s
+$ walk up 2 | shot | walk up 2 | walk right 4 | shot | look
+> walk up 2
+  at (12,13), moved 2 of 2
+> shot
+  .reclamation/emu/river/shots/river-1798053774253.png
+> walk up 2
+  at (12,11), moved 2 of 2
+> walk right 4
+  at (16,11), moved 4 of 4
+> shot
+  .reclamation/emu/river/shots/river-1798053774463.png
+> look
+  SevenIsland_SevaultCanyon_Entrance (16,11) facing RIGHT; free to move
+               1         2    
+       23456789012345678901234
+     2 #####...##############+
+     3 #####...##############+
+     4 #####...##############+
+     5 ###........###########+
+     6 ###....N...###########+
+     7 ###......#############+
+     8 ###.,,,,##############+
+     9 ###,,,,,##############+
+    10 ###,,,,,#......#######+
+    11 ###,,,,,#.....@#######+
+    12 ###,,,,,#....,,#######+
+    13 ###,,,,,#..#,,,#######+
+    14 ###,,,,....#,,,#######+
+    15 ###........#,,,#######+
+    16 ####........,,,#######+
+    17 ########.N..,,.#######+
+    18 ########.......#######+
+    19 ##..#########..#######+
+    20 ##,.#####,,....####### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 6) WOMAN_2 TRAINER sight 5
+    (3, 34) BEAUTY TRAINER sight 1
+    (4, 34) MAN TRAINER sight 1
+    (11, 26) CAMPER TRAINER sight 2
+    (10, 26) PICNICKER TRAINER sight 2
+    (11, 17) ROCKER TRAINER sight 1
+  signs/hidden: (8,29) (14,26)
+  connections: up->SEVEN_ISLAND; right->SEVEN_ISLAND_SEVAULT_CANYON
+[SevenIsland_SevaultCanyon_Entrance (16,11) facing RIGHT; free to move]
+
+### 2026-12-23T19:23:03Z took 2.04s
+$ travel 7 15 | walk down 2 | travel 5 15 | shot | walk down 2
+> travel 7 15
+  ran from SENTRET lv10: -> battle over
+  stopped at (11, 16): a script or conversation started (use text): Howdy! Are you a member of my fan club?
+> walk down 2
+  at (11,16), moved 0 of 2 (blocked or turned)
+> travel 5 15
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (11,16) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:23:09Z took 4.98s
+$ text 90 | wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | b
+> text 90
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1268470
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  Foe VOLTORB fainted! /
+  ALAKAZAM gained 1036 EXP. Points! /
+  JUGGLER MASON is about to use VOLTORB. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  JUGGLER MASON is about to use VOLTORB. / Will RIVER change POKéMON?
+  JUGGLER MASON is about to use VOLTORB. / Will RIVER change POKéMON?
+  JUGGLER MASON sent out VOLTORB!
+  VOLTORB
+  What will ALAKAZAM do?
+  ALAKAZAM used PSYCHIC!
+  Foe VOLTORB fainted! /
+  ALAKAZAM gained 1036 EXP. Points! /
+  JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+  JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+  JUGGLER MASON sent out PINECO!
+  PINECO♂
+  ALAKAZAM used PSYCHIC!
+  Foe PINECO fainted! /
+  ALAKAZAM gained 603 EXP. Points! /
+  ALAKAZAM♀
+  ALAKAZAM grew to LV. 48! /
+  JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv48 hp 94/127 
+    foe: PINECO lv47 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 3 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv48 94/127 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv45 205/205 
+    party 6: ZAPDOS lv69 210/210 
+    last text: JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+[SevenIsland_SevaultCanyon_Entrance (11,16) facing LEFT; battle]
+
+### 2026-12-23T19:23:14Z took 3.68s
+$ auto 1 | auto 1 | auto 1 | text 60 | state
+> auto 1
+  JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+  JUGGLER MASON is about to use PINECO. / Will RIVER change POKéMON?
+  JUGGLER MASON sent out PINECO!
+  PINECO♂
+  ALAKAZAM used PSYBEAM!
+  Foe PINECO fainted! /
+  ALAKAZAM gained 603 EXP. Points! /
+  Player defeated JUGGLER MASON! /
+  Oh, so you’re not a fan… / Well, I can change that. Let me sing for you!
+  RIVER got ¥1880 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> auto 1
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1275132  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 11 y 16  money 27566
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 48  hp 94/127      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon_Entrance (11,16) facing LEFT; free to move]
+
+### 2026-12-23T19:23:17Z took 0.46s
+$ travel 11 25 | press DOWN | press A | text 90 | wait battle-menu 1500 | b
+> travel 11 25
+  no way found from (11, 16) to (11,25): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (11,16) facing LEFT; free to move]
+
+### 2026-12-23T19:23:18Z took 0.34s
+$ travel 14 25 | shot | look
+> travel 14 25
+  no way found from (11, 16) to (14,25): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (11,16) facing LEFT; free to move]
+
+### 2026-12-23T19:23:20Z took 0.47s
+$ shot | travel 13 19 | travel 6 19 | travel 23 29
+> shot
+  .reclamation/emu/river/shots/river-1798053800155.png
+> travel 13 19
+  at (13,18), facing DOWN toward (13,19) (press A to talk or read)
+> travel 6 19
+  no way found from (13, 18) to (6,19): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (13,18) facing DOWN; free to move]
+
+### 2026-12-23T19:23:22Z took 0.38s
+$ travel 16 24 | shot
+> travel 16 24
+  no way found from (13, 18) to (16,24): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (13,18) facing DOWN; free to move]
+
+### 2026-12-23T19:23:24Z took 0.57s
+$ travel 15 18 | walk down 4 | look | shot
+> travel 15 18
+  at (15,18)
+> walk down 4
+  at (15,22), moved 4 of 4
+> look
+  SevenIsland_SevaultCanyon_Entrance (15,22) facing DOWN; free to move
+                1         2    
+       123456789012345678901234
+    13 ####,,,,,#..#,,,#######+
+    14 ####,,,,....#,,,#######+
+    15 ####........#,,,#######+
+    16 #####........,,,#######+
+    17 #########.N..,,.#######+
+    18 #########.......#######+
+    19 ###..#########..#######+
+    20 ###,.#####,,....####### 
+    21 ###,,....#,,,...####### 
+    22 ###,,,...#,,,,@.####### 
+    23 ###,,,#..#,,,,..####### 
+    24 ###,,,#,,,,,,,..####### 
+    25 ###,,,#,,,,,#....###### 
+    26 ###,,,#,,NN,#S..,###### 
+    27 ###,,,#.,,,,#..,,,,#### 
+    28 ###,,,#..,,,#..,,,,#...+
+    29 ###,,..S#.,,#..#,,,#...+
+    30 ###,....#......#,,.#..#+
+    31 ###.....#......#......#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 6) WOMAN_2 TRAINER sight 5
+    (3, 34) BEAUTY TRAINER sight 1
+    (4, 34) MAN TRAINER sight 1
+    (11, 26) CAMPER TRAINER sight 2
+    (10, 26) PICNICKER TRAINER sight 2
+    (11, 17) ROCKER TRAINER sight 1
+  signs/hidden: (8,29) (14,26)
+  connections: up->SEVEN_ISLAND; right->SEVEN_ISLAND_SEVAULT_CANYON
+> shot
+  .reclamation/emu/river/shots/river-1798053804911.png
+[SevenIsland_SevaultCanyon_Entrance (15,22) facing DOWN; free to move]
+
+### 2026-12-23T19:23:27Z took 0.98s
+$ travel 12 26 | travel 23 29
+> travel 12 26
+  stopped at (12, 26): a script or conversation started (use text): Oh, so you’re not a fan… / Well, I can change that. Let me sing for you!
+> travel 23 29
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (12,26) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:23:28Z took 0.55s
+$ text 90 | travel 23 29 | look
+> text 90
+  "This island is too spread out… It’s not easy patrolling the place."
+  -> a menu or scene opened (look at a shot)
+> travel 23 29
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (12,26) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:23:31Z took 1.10s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 1276757
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv48 hp 94/127 
+    foe: WEEPINBELL lv51 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 19 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 3 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv48 94/127 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv45 205/205 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[SevenIsland_SevaultCanyon_Entrance (12,26) facing DOWN; battle]
+
+### 2026-12-23T19:23:36Z took 4.44s
+$ fight 2 | auto 1 | auto 1 | auto 1 | b
+> fight 2
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Foe WEEPINBELL fainted! /
+  ALAKAZAM gained 1650 EXP. Points! /
+  PKMN RANGER NICOLAS is about to use VICTREEBEL. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 1
+  PKMN RANGER NICOLAS is about to use VICTREEBEL. / Will RIVER change POKéMON?
+  PKMN RANGER NICOLAS is about to use VICTREEBEL. / Will RIVER change POKéMON?
+  PKMN RANGER NICOLAS sent out VICTREEBEL!
+  VICTREEBEL♂
+  ALAKAZAM used PSYBEAM!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  ALAKAZAM gained 2086 EXP. Points! /
+  Player defeated PKMN RANGER NICOLAS! /
+  Uh-huh…
+  RIVER got ¥1836 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> auto 1
+  not in a battle
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon_Entrance (12,26) facing DOWN; free to move]
+
+### 2026-12-23T19:23:40Z took 2.25s
+$ text 30 | walk left 1 | press A | text 90 | wait battle-menu 1500 | b
+> text 30
+  -> free to move
+> walk left 1
+  at (12,26), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1280837
+> text 90
+  "TRAINERS like you from cities, they sure are tough. / You’ll be headed for the TOWER, won’t you?"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (12,26) facing LEFT; free to move]
+
+### 2026-12-23T19:23:44Z took 1.68s
+$ travel 10 25 | walk down 1 | press A | text 90 | wait battle-menu 1500 | b
+> travel 10 25
+  stopped at (10, 25): a script or conversation started (use text): TRAINERS like you from cities, they sure are tough. / You’ll be headed for the TOWER, won’t you?
+> walk down 1
+  at (10,25), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1282996
+> text 90
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1284008
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv48 hp 94/127 
+    foe: GLOOM lv51 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 18 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 2 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv48 94/127 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv45 205/205 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[SevenIsland_SevaultCanyon_Entrance (10,25) facing LEFT; battle]
+
+### 2026-12-23T19:23:46Z took 1.38s
+$ auto 1 | b
+> auto 1
+  ALAKAZAM used PSYBEAM!
+  It’s super effective!
+  Foe GLOOM fainted! /
+  ALAKAZAM gained 1441 EXP. Points! /
+  PKMN RANGER MADELINE is about to use VILEPLUME. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv48 hp 94/127 
+    foe: GLOOM lv51 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 17 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 2 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv48 94/127 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv45 205/205 
+    party 6: ZAPDOS lv69 210/210 
+    last text: PKMN RANGER MADELINE is about to use VILEPLUME. / Will RIVER change POKéMON?
+[SevenIsland_SevaultCanyon_Entrance (10,25) facing LEFT; battle]
+
+### 2026-12-23T19:23:55Z took 7.31s
+$ auto 1 | auto 1 | auto 1 | text 60 | state
+> auto 1
+  PKMN RANGER MADELINE is about to use VILEPLUME. / Will RIVER change POKéMON?
+  PKMN RANGER MADELINE is about to use VILEPLUME. / Will RIVER change POKéMON?
+  PKMN RANGER MADELINE sent out VILEPLUME!
+  VILEPLUME♀
+  ALAKAZAM used PSYBEAM!
+  It’s super effective!
+  Foe VILEPLUME became confused!
+  Foe VILEPLUME is confused!
+  Foe VILEPLUME used STUN SPORE!
+  ALAKAZAM is paralyzed! It may be unable to move!
+  ALAKAZAM’s SYNCHRONIZE paralyzed Foe VILEPLUME! It may be unable to move!
+  -> menu; you ALAKAZAM 94/127 PAR, foe: VILEPLUME lv51 HP bar 9/48 PAR
+  PKMN RANGER MADELINE used FULL RESTORE!
+  Foe VILEPLUME’s FULL RESTORE restored health!
+  ALAKAZAM used PSYBEAM!
+  It’s super effective!
+  -> menu; you ALAKAZAM 94/127 PAR, foe: VILEPLUME lv51 HP bar 6/48 
+  Foe VILEPLUME used PETAL DANCE!
+  ALAKAZAM used PSYBEAM!
+  It’s super effective!
+  Foe VILEPLUME fainted! /
+  ALAKAZAM gained 2010 EXP. Points! /
+  ALAKAZAM♀
+  ALAKAZAM grew to LV. 49! /
+  Player defeated PKMN RANGER MADELINE! /
+  You don’t seem to be a problem TRAINER.
+  RIVER got ¥1836 for winning! /
+  -> battle over
+> auto 1
+  not in a battle
+> auto 1
+  not in a battle
+> text 60
+  -> free to move
+> state
+  frame 1292268  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 10 y 25  money 31238
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon_Entrance (10,25) facing LEFT; free to move]
+
+### 2026-12-23T19:23:58Z took 1.06s
+$ lead SNORLAX | travel 23 29 | walk right 2 | map
+> lead SNORLAX
+  party now: SNORLAX, BLASTOISE, NIDOQUEEN, FEAROW, ALAKAZAM, ZAPDOS
+> travel 23 29
+  no way found from (10, 25) to (23,29): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (10,25) facing LEFT; free to move]
+
+### 2026-12-23T19:24:00Z took 0.41s
+$ map | shot
+> map
+  SevenIsland_SevaultCanyon_Entrance (10,25) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +       +++              +
+     0 +#######...##############+
+     1 +#######...##############+
+     2 +#######...##############+
+     3 +#######...##############+
+     4 +#######...##############+
+     5 +#####........###########+
+     6 +#####....N...###########+
+     7 +#####......#############+
+     8 +#####.,,,,##############+
+     9 +#####,,,,,##############+
+    10 +#####,,,,,#......#######+
+    11 +#####,,,,,#.....,#######+
+    12 +#####,,,,,#....,,#######+
+    13 +#####,,,,,#..#,,,#######+
+    14 +#####,,,,....#,,,#######+
+    15 +#####........#,,,#######+
+    16 +######........,,,#######+
+    17 +##########.N..,,.#######+
+    18 +##########.......#######+
+    19 +####..#########..#######+
+    20 +####,.#####,,....####### 
+    21 +####,,....#,,,...####### 
+    22 +####,,,...#,,,,..####### 
+    23 +####,,,#..#,,,,..####### 
+    24 +####,,,#,,,,,,,..####### 
+    25 +####,,,#,,@,,#....###### 
+    26 +####,,,#,,NN,#S..,###### 
+    27 +####,,,#.,,,,#..,,,,#### 
+    28 +####,,,#..,,,#..,,,,#...+
+    29 +####,,..S#.,,#..#,,,#...+
+    30 +####,....#......#,,.#..#+
+    31 +####.....#......#......#+
+    32 +######..##########.....# 
+    33 +###.....################ 
+    34 +###NN..################# 
+    35 +######################## 
+    36 +######################## 
+    37 +######################## 
+    38 +######################## 
+    39 +######################## 
+    40 +++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 6) WOMAN_2 TRAINER sight 5
+    (3, 34) BEAUTY TRAINER sight 1
+    (4, 34) MAN TRAINER sight 1
+    (11, 26) CAMPER TRAINER sight 2
+    (10, 26) PICNICKER TRAINER sight 2
+    (11, 17) ROCKER TRAINER sight 1
+  signs/hidden: (8,29) (14,26)
+  connections: up->SEVEN_ISLAND; right->SEVEN_ISLAND_SEVAULT_CANYON
+> shot
+  .reclamation/emu/river/shots/river-1798053840339.png
+[SevenIsland_SevaultCanyon_Entrance (10,25) facing LEFT; free to move]
+
+### 2026-12-23T19:24:06Z took 0.55s
+$ travel 14 29 | travel 17 25 | shot
+> travel 14 29
+  at (14,29)
+> travel 17 25
+  at (17,25)
+> shot
+  .reclamation/emu/river/shots/river-1798053846215.png
+[SevenIsland_SevaultCanyon_Entrance (17,25) facing RIGHT; free to move]
+
+### 2026-12-23T19:24:11Z took 2.02s
+$ travel 19 27 | travel 19 31 | travel 22 31 | travel 23 29 | shot
+> travel 19 27
+  ran from SPEAROW lv44: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 19 31
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (17,27) facing DOWN; battle]
+
+### 2026-12-23T19:24:13Z took 1.11s
+$ b | run | b
+> b
+  WILD battle; battle
+    you: SNORLAX lv45 hp 205/205 
+    foe: SPEAROW lv44 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv45 205/205 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will SNORLAX do?
+> run
+  Can’t escape! /
+  Wild SPEAROW used MIRROR MOVE!
+  The MIRROR MOVE failed!
+  -> menu
+> b
+  WILD battle; battle
+    you: SNORLAX lv45 hp 205/205 
+    foe: SPEAROW lv44 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv45 205/205 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will SNORLAX do?
+[SevenIsland_SevaultCanyon_Entrance (17,27) facing DOWN; battle]
+
+### 2026-12-23T19:24:16Z took 1.65s
+$ fight 2 | state
+> fight 2
+  Wild SPEAROW used MIRROR MOVE!
+  The MIRROR MOVE failed!
+  SNORLAX used BODY SLAM!
+  Wild SPEAROW fainted! /
+  SNORLAX gained 364 EXP. Points! /
+  -> battle over
+> state
+  frame 1295933  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 17 y 27  money 31238
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon_Entrance (17,27) facing DOWN; free to move]
+
+### 2026-12-23T19:24:17Z took 0.49s
+$ travel 22 31 | travel 23 29
+> travel 22 31
+  at (22,31)
+> travel 23 29
+  no way found from (22, 31) to (23,29): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (22,31) facing RIGHT; free to move]
+
+### 2026-12-23T19:24:18Z took 0.51s
+$ shot | travel 16 30 | shot
+> shot
+  .reclamation/emu/river/shots/river-1798053858756.png
+> travel 16 30
+  at (17,30), facing LEFT toward (16,30) (press A to talk or read)
+> shot
+  .reclamation/emu/river/shots/river-1798053858885.png
+[SevenIsland_SevaultCanyon_Entrance (17,30) facing LEFT; free to move]
+
+### 2026-12-23T19:24:22Z took 0.76s
+$ travel 22 31 | walk up 4 | shot | state
+> travel 22 31
+  at (22,31)
+> walk up 4
+  at (22,28), moved 3 of 4 (blocked or turned)
+> shot
+  .reclamation/emu/river/shots/river-1798053862384.png
+> state
+  frame 1296302  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 22 y 28  money 31238
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon_Entrance (22,28) facing UP; free to move]
+
+### 2026-12-23T19:24:24Z took 0.51s
+$ walk up 1 | walk right 4 | look
+> walk up 1
+  at (22,28), moved 0 of 1 (blocked or turned)
+> walk right 4
+  went through a warp to SevenIsland_SevaultCanyon (0,8)
+> look
+  SevenIsland_SevaultCanyon (0,8) facing RIGHT; free to move
+        0         1    
+        012345678901234
+    -1  +++++++++++++++
+     0  ###############
+     1  ###############
+     2  ###############
+     3  ###############
+     4  #########.....,
+     5  #########......
+     6  #########..####
+     7  #########......
+     8 +@.#...,,#####..
+     9 +..#....,,,,,,..
+    10  ..##..#,,,,,,..
+    11  ......######...
+    12  ###############
+    13  ##############N
+    14  ##############N
+    15  ###############
+    16  ###############
+    17  #######D#######
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 43) CRUSH_GIRL TRAINER sight 2
+    (13, 36) MAN TRAINER sight 2
+    (3, 35) CAMPER TRAINER sight 3
+    (3, 36) PICNICKER TRAINER sight 3
+    (7, 56) COOLTRAINER_M TRAINER sight 1
+    (11, 63) COOLTRAINER_F TRAINER sight 1
+    (14, 13) COOLTRAINER_M TRAINER sight 1
+    (14, 14) COOLTRAINER_F TRAINER sight 1
+    (3, 41) ROCK_SMASH_ROCK
+    (13, 47) PUSHABLE_BOULDER
+    (7, 44) ROCK_SMASH_ROCK
+    (12, 47) ROCK_SMASH_ROCK
+    (15, 46) ROCK_SMASH_ROCK
+    (16, 47) ROCK_SMASH_ROCK
+    (17, 47) PUSHABLE_BOULDER
+    (11, 31) ROCK_SMASH_ROCK
+    (18, 45) ITEM_BALL
+    (7, 38) ITEM_BALL
+    (17, 23) ITEM_BALL
+    (8, 26) BLACK_BELT
+  doors/warps: (7,17)->SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY; (14,61)->SEVEN_ISLAND_SEVAULT_CANYON_HOUSE
+  signs/hidden: (15,66) (16,71)
+  connections: down->SEVEN_ISLAND_TANOBY_RUINS; left->SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE
+[SevenIsland_SevaultCanyon (0,8) facing RIGHT; free to move]
+
+### 2026-12-23T19:24:27Z took 1.66s
+$ travel 14 12 | state
+> travel 14 12
+  ran from GEODUDE lv46: -> battle over
+  at (14,11), facing DOWN toward (14,12) (press A to talk or read)
+> state
+  frame 1297409  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 14 y 11  money 31238
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 45  hp 205/205     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon (14,11) facing DOWN; free to move]
+
+### 2026-12-23T19:24:30Z took 1.64s
+$ press A | text 90 | wait battle-menu 1500 | b
+> press A
+  frame=1297425
+> text 90
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon (14,11) facing DOWN; free to move]
+
+### 2026-12-23T19:24:34Z took 1.59s
+$ travel 4 35 | map
+> travel 4 35
+  stopped at (15, 36): a script or conversation started (use text): It doesn’t matter if you happen to have the strongest POKéMON… / It doesn’t mean a thing if you don’t know how to use them properly!
+> map
+  SevenIsland_SevaultCanyon (15,36) facing DOWN; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+    -1  +++++++++++++++++++++++++
+     0  ########################+
+     1  ########################+
+     2  ########################+
+     3  ########################+
+     4  #########.....,,,,,#####+
+     5  #########......,,,,#####+
+     6  #########..######,,#####+
+     7  #########.......#,,#####+
+     8 +..#...,,#####..##,,#####+
+     9 +..#....,,,,,,..##,.#####+
+    10  ..##..#,,,,,,..##..#####+
+    11  ......######...##..#####+
+    12  #################..#####+
+    13  ##############N....#####+
+    14  ##############N....#####+
+    15  ###############..#######+
+    16  ###############..#######+
+    17  #######D#######..#######+
+    18  #######.,,###....#######+
+    19  #######,,,,,#....#######+
+    20 +#######,,,,,#.#..#######+
+    21 +#######,,,,,,,#..#######+
+    22 +#######,,,,,,,#...######+
+    23 +#######,,,,,,,#..N######+
+    24 +########,,#......#######+
+    25 +#############,,,.#######+
+    26 +####....N..##,,,.#######+
+    27 +###........##,,,########+
+    28 +###........##,,,########+
+    29 +##...##..####,,,########+
+    30 +##...##..####,,,########+
+    31 +##...##....N....########+
+    32 +##...##,..####..########+
+    33 +##...##,,,####..########+
+    34 +##...##,,,####..########+
+    35 +##.N.##,,,####..########+
+    36 +##.N.##,,,###,N@########+
+    37 +##...##,,,,,,,,,########+
+    38 +##...##N,,,,,,,,########+
+    39 +##...###################+
+    40 +###....########....#####+
+    41 +###N...............#####+
+    42 +####...............#####+
+    43 +#######....##N##.#######+
+    44 +#######N...##.##.#######+
+    45 +#######....###..##N#####+
+    46 +#######....###.N##.#####+
+    47 +#######.....NN..NN..####+
+    48 +##########..###.########+
+    49 +##########..############+
+    50 +#########...############+
+    51 +#########...############+
+    52 +########.....###########+
+    53 +########..,,,###########+
+    54 +########..,,,###########+
+    55 +#######..,,,,###########+
+    56 +#######N.,,,,###########+
+    57 +#######..,,,,###########+
+    58 +########,,,,,###########+
+    59 +########,,,..###########+
+    60 +#########,,..###########+
+    61 +#########,,..#D#########+
+    62 +#########,,......#######+
+    63 +#########,.N.....#######+
+    64 +###########......#######+
+    65 +############.....#######+
+    66 +############...S.#######+
+    67 +############.....#######+
+    68 +#############..#########+
+    69 +~############...########+
+    70 +~############.,,########+
+    71 +~~~~#########,,,S#######+
+    72 +~~~~#########,,..#######+
+    73 +~~~~##########...######~+
+    74 +~~~~###########..######~+
+    75 +##~~~~#########..#####~~+
+    76 +##~~~~#########,,####~~~+
+    77 +~~~~~~~~#######,,####~~~+
+    78 +~~~##~~~~######,,####~##+
+    79 +~~~##~~~~######,.###~~##+
+    80 +++  +++        ++     +++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 43) CRUSH_GIRL TRAINER sight 2
+    (14, 36) MAN TRAINER sight 2
+    (3, 35) CAMPER TRAINER sight 3
+    (3, 36) PICNICKER TRAINER sight 3
+    (7, 56) COOLTRAINER_M TRAINER sight 1
+    (11, 63) COOLTRAINER_F TRAINER sight 1
+    (14, 13) COOLTRAINER_M TRAINER sight 1
+    (14, 14) COOLTRAINER_F TRAINER sight 1
+    (3, 41) ROCK_SMASH_ROCK
+    (13, 47) PUSHABLE_BOULDER
+    (7, 44) ROCK_SMASH_ROCK
+    (12, 47) ROCK_SMASH_ROCK
+    (15, 46) ROCK_SMASH_ROCK
+    (16, 47) ROCK_SMASH_ROCK
+    (17, 47) PUSHABLE_BOULDER
+    (11, 31) ROCK_SMASH_ROCK
+    (18, 45) ITEM_BALL
+    (7, 38) ITEM_BALL
+    (17, 23) ITEM_BALL
+    (8, 26) BLACK_BELT
+  doors/warps: (7,17)->SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY; (14,61)->SEVEN_ISLAND_SEVAULT_CANYON_HOUSE
+  signs/hidden: (15,66) (16,71)
+  connections: down->SEVEN_ISLAND_TANOBY_RUINS; left->SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE
+  text: It doesn’t matter if you happen to have the strongest POKéMON… / It doesn’t mean a thing if you don’t know how to use them properly!
+[SevenIsland_SevaultCanyon (15,36) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:24:37Z took 1.67s
+$ text 90 | wait battle-menu 1500 | b
+> text 90
+  "It doesn’t matter if you happen to have the strongest POKéMON… / It doesn’t mean a thing if you don’t know how to use them properly!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1300864
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv45 hp 205/205 
+    foe: SANDSLASH lv48 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv45 205/205 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will SNORLAX do?
+[SevenIsland_SevaultCanyon (15,36) facing DOWN; battle]
+
+### 2026-12-23T19:24:43Z took 4.76s
+$ auto 2 | auto 2 | b
+> auto 2
+  Foe SANDSLASH used SWIFT!
+  SNORLAX used BODY SLAM!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 168/205 , foe: SANDSLASH lv48 HP bar 26/48 
+  Foe SANDSLASH used SLASH!
+  SNORLAX used BODY SLAM!
+  -> menu; you SNORLAX 125/205 , foe: SANDSLASH lv48 HP bar 3/48 
+  Foe SANDSLASH used FURY SWIPES!
+  Hit 2 time(s)!
+  SNORLAX used BODY SLAM!
+  Foe SANDSLASH fainted! /
+  SNORLAX gained 1675 EXP. Points! /
+  SNORLAX♂
+  SNORLAX grew to LV. 46! /
+  TAMER EVAN is about to use LICKITUNG. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  TAMER EVAN is about to use LICKITUNG. / Will RIVER change POKéMON?
+  TAMER EVAN is about to use LICKITUNG. / Will RIVER change POKéMON?
+  TAMER EVAN sent out LICKITUNG!
+  LICKITUNG♂
+  SNORLAX used BODY SLAM!
+  Foe LICKITUNG used SLAM!
+  -> menu; you SNORLAX 73/209 , foe: LICKITUNG lv48 HP bar 21/48 
+  SNORLAX used BODY SLAM!
+  Foe LICKITUNG fainted! /
+  SNORLAX gained 1305 EXP. Points! /
+  TAMER EVAN is about to use URSARING. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv46 hp 73/209 
+    foe: LICKITUNG lv48 HP bar 0/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv46 73/209 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 210/210 
+    last text: TAMER EVAN is about to use URSARING. / Will RIVER change POKéMON?
+[SevenIsland_SevaultCanyon (15,36) facing DOWN; battle]
+
+### 2026-12-23T19:24:48Z took 3.04s
+$ switch ZAPDOS | auto 4 | auto 4 | b
+> switch ZAPDOS
+  LICKITUNG♂
+  SNORLAX, good! Come back!
+  Go! ZAPDOS!
+  ZAPDOS
+  TAMER EVAN sent out URSARING!
+  URSARING♂
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 210/210
+> auto 4
+  ZAPDOS used DRILL PECK!
+  Foe URSARING used SLASH!
+  -> menu; you ZAPDOS 174/210 , foe: URSARING lv49 HP bar 2/48 
+  ZAPDOS used DRILL PECK!
+  Foe URSARING fainted! /
+  ZAPDOS gained 1984 EXP. Points! /
+  Player defeated TAMER EVAN! /
+  You’re a master at this.
+  RIVER got ¥1960 for winning! /
+  -> battle over
+> auto 4
+  not in a battle
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon (15,36) facing DOWN; free to move]
+
+### 2026-12-23T19:24:51Z took 1.65s
+$ text 30 | travel 13 41 | state
+> text 30
+  -> free to move
+> travel 13 41
+  ran from FEAROW lv50: -> menu
+  -> could not run; the battle is yours (b shows it)
+> state
+  frame 1309778  not in the overworld (menu, battle or script screen)
+  map SevenIsland_SevaultCanyon (3.64)  x 9 y 37  money 33198
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 4/209       STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 174/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon (9,37) facing LEFT; battle]
+
+### 2026-12-23T19:24:52Z took 0.33s
+$ b
+> b
+  WILD battle; battle
+    you: SNORLAX lv46 hp 4/209 
+    foe: FEAROW lv50 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv46 4/209 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 174/210 
+    last text: What will SNORLAX do?
+[SevenIsland_SevaultCanyon (9,37) facing LEFT; battle]
+
+### 2026-12-23T19:24:58Z took 3.71s
+$ switch ZAPDOS | auto 3 | auto 3 | b
+> switch ZAPDOS
+  FEAROW♂
+  SNORLAX, that’s enough! Come back!
+  Wild FEAROW used PURSUIT!
+  SNORLAX fainted! /
+  Go! ZAPDOS!
+  ZAPDOS
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 174/210
+> auto 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Wild FEAROW fainted! /
+  ZAPDOS gained 1157 EXP. Points! /
+  -> battle over
+> auto 3
+  not in a battle
+> b
+  not in a battle
+[SevenIsland_SevaultCanyon (9,37) facing LEFT; free to move]
+
+### 2026-12-23T19:25:03Z took 2.33s
+$ travel 0 8 | walk left 2 | travel 8 0
+> travel 0 8
+  ran from MAROWAK lv52: -> battle over
+  stopped at (15, 14): a script or conversation started (use text): NYA: I’ll do my best so I won’t drag down my mentor, LEX!
+> walk left 2
+  at (15,14), moved 0 of 2 (blocked or turned)
+> travel 8 0
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:07Z took 1.97s
+$ text 90 | wait battle-menu 1500 | b | shot
+> text 90
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:09Z took 0.38s
+$ b | shot
+> b
+  TRAINER battle (double); battle
+    you: BLASTOISE lv61 hp 185/185 
+    foe: MILTANK lv52 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: SNORLAX lv46 0/209 FNT
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 174/210 
+    last text: Foe TAUROS’s INTIMIDATE cuts NIDOQUEEN’s ATTACK!
+> shot
+  .reclamation/emu/river/shots/river-1798053909015.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:11Z took 0.64s
+$ frames 300 | shot
+> frames 300
+  frame=1315746
+> shot
+  .reclamation/emu/river/shots/river-1798053911959.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:15Z took 0.56s
+$ fight 4 | shot
+> fight 4
+  What will NIDOQUEEN do?
+  -> menu; you BLASTOISE 185/185 , foe: MILTANK lv52 HP bar 48/48 
+> shot
+  .reclamation/emu/river/shots/river-1798053915651.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:17Z took 0.93s
+$ switch ZAPDOS | shot
+> switch ZAPDOS
+  TAUROS♂
+  What will NIDOQUEEN do?
+  -> menu; out now: BLASTOISE 185/185
+> shot
+  .reclamation/emu/river/shots/river-1798053917638.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:21Z took 0.50s
+$ press UP | press A | frames 30 | press RIGHT | press DOWN | frames 30 | shot
+> press UP
+  frame=1316400
+> press A
+  frame=1316416
+> frames 30
+  frame=1316446
+> press RIGHT
+  frame=1316462
+> press DOWN
+  frame=1316478
+> frames 30
+  frame=1316508
+> shot
+  .reclamation/emu/river/shots/river-1798053921936.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:25Z took 0.68s
+$ press A | frames 60 | press DOWN | press A | frames 150 | shot
+> press A
+  frame=1316526
+> frames 60
+  frame=1316586
+> press DOWN
+  frame=1316602
+> press A
+  frame=1316618
+> frames 150
+  frame=1316768
+> shot
+  .reclamation/emu/river/shots/river-1798053925471.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:25:29Z took 0.48s
+$ press UP | press UP | frames 30 | press A | frames 60 | shot
+> press UP
+  frame=1316786
+> press UP
+  frame=1316802
+> frames 30
+  frame=1316832
+> press A
+  frame=1316848
+> frames 60
+  frame=1316908
+> shot
+  .reclamation/emu/river/shots/river-1798053929230.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:25:32Z took 1.26s
+$ press A | frames 600 | shot | b
+> press A
+  frame=1316926
+> frames 600
+  frame=1317526
+> shot
+  .reclamation/emu/river/shots/river-1798053932831.png
+> b
+  TRAINER battle (double); battle
+    you: BLASTOISE lv61 hp 185/185 
+    foe: MILTANK lv52 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: SNORLAX lv46 0/209 FNT
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv25 85/85 
+    party 4: FEAROW lv28 76/76 
+    party 5: ALAKAZAM lv49 46/130 PAR
+    party 6: ZAPDOS lv69 174/210 
+    last text: BLASTOISE used SURF!
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:36Z took 1.41s
+$ frames 600 | frames 300 | shot
+> frames 600
+  frame=1318128
+> frames 300
+  frame=1318428
+> shot
+  .reclamation/emu/river/shots/river-1798053936553.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:39Z took 1.05s
+$ frames 900 | shot
+> frames 900
+  frame=1319330
+> shot
+  .reclamation/emu/river/shots/river-1798053939710.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:42Z took 0.46s
+$ press A | frames 30 | press A | frames 60 | shot
+> press A
+  frame=1319348
+> frames 30
+  frame=1319378
+> press A
+  frame=1319394
+> frames 60
+  frame=1319454
+> shot
+  .reclamation/emu/river/shots/river-1798053942933.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:48Z took 2.68s
+$ press A | frames 30 | press DOWN | press A | frames 30 | press A | frames 900 | frames 600 | shot
+> press A
+  frame=1319472
+> frames 30
+  frame=1319502
+> press DOWN
+  frame=1319518
+> press A
+  frame=1319534
+> frames 30
+  frame=1319564
+> press A
+  frame=1319580
+> frames 900
+  frame=1320480
+> frames 600
+  frame=1321080
+> shot
+  .reclamation/emu/river/shots/river-1798053947958.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:52Z took 1.16s
+$ press A | frames 400 | press A | frames 200 | shot
+> press A
+  frame=1321098
+> frames 400
+  frame=1321498
+> press A
+  frame=1321514
+> frames 200
+  frame=1321714
+> shot
+  .reclamation/emu/river/shots/river-1798053952495.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:25:57Z took 2.40s
+$ press A | frames 200 | press A | frames 200 | press A | frames 60 | press A | frames 60 | press A | frames 60 | press A | frames 900 | shot
+> press A
+  frame=1321732
+> frames 200
+  frame=1321932
+> press A
+  frame=1321948
+> frames 200
+  frame=1322148
+> press A
+  frame=1322164
+> frames 60
+  frame=1322224
+> press A
+  frame=1322240
+> frames 60
+  frame=1322300
+> press A
+  frame=1322316
+> frames 60
+  frame=1322376
+> press A
+  frame=1322392
+> frames 900
+  frame=1323292
+> shot
+  .reclamation/emu/river/shots/river-1798053957583.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:26:00Z took 0.44s
+$ text 90 | state
+> text 90
+  -> a battle started (b shows it)
+> state
+  frame 1323294  not in the overworld (menu, battle or script screen)
+  map SevenIsland_SevaultCanyon (3.64)  x 15 y 14  money 33198
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 0/209       STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 154/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 25  hp 85/85       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 140/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:26:02Z took 1.01s
+$ frames 600 | shot
+> frames 600
+  frame=1323894
+> shot
+  .reclamation/emu/river/shots/river-1798053962315.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:26:07Z took 2.50s
+$ press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 300 | shot
+> press A
+  frame=1323912
+> frames 300
+  frame=1324212
+> press A
+  frame=1324228
+> frames 300
+  frame=1324528
+> press A
+  frame=1324544
+> frames 300
+  frame=1324844
+> press A
+  frame=1324860
+> frames 300
+  frame=1325160
+> press A
+  frame=1325176
+> frames 300
+  frame=1325476
+> press A
+  frame=1325492
+> frames 300
+  frame=1325792
+> shot
+  .reclamation/emu/river/shots/river-1798053967167.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; battle]
+
+### 2026-12-23T19:26:11Z took 1.75s
+$ text 90 | press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 600 | shot
+> text 90
+  -> a battle started (b shows it)
+> press A
+  frame=1325810
+> frames 300
+  frame=1326110
+> press A
+  frame=1326126
+> frames 300
+  frame=1326426
+> press A
+  frame=1326442
+> frames 300
+  frame=1326742
+> press A
+  frame=1326758
+> frames 600
+  frame=1327358
+> shot
+  .reclamation/emu/river/shots/river-1798053971379.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; free to move]
+
+### 2026-12-23T19:26:12Z took 0.40s
+$ state
+> state
+  frame 1327360  overworld
+  map SevenIsland_SevaultCanyon (3.64)  x 15 y 14  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 0/209       STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 154/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 46/130      PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 140/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon (15,14) facing UP; free to move]
+
+### 2026-12-23T19:26:16Z took 0.37s
+$ press START | frames 30 | shot
+> press START
+  frame=1327376
+> frames 30
+  frame=1327406
+> shot
+  .reclamation/emu/river/shots/river-1798053976921.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:26:19Z took 0.60s
+$ press A | frames 150 | press UP | press UP | frames 30 | shot
+> press A
+  frame=1327424
+> frames 150
+  frame=1327574
+> press UP
+  frame=1327590
+> press UP
+  frame=1327606
+> frames 30
+  frame=1327636
+> shot
+  .reclamation/emu/river/shots/river-1798053979851.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:23Z took 0.54s
+$ press RIGHT | press DOWN | press DOWN | press A | frames 60 | shot
+> press RIGHT
+  frame=1327654
+> press DOWN
+  frame=1327670
+> press DOWN
+  frame=1327686
+> press A
+  frame=1327702
+> frames 60
+  frame=1327762
+> shot
+  .reclamation/emu/river/shots/river-1798053983066.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:28Z took 0.69s
+$ press B | frames 30 | press DOWN | press DOWN | press DOWN | press A | frames 60 | shot
+> press B
+  frame=1327780
+> frames 30
+  frame=1327810
+> press DOWN
+  frame=1327826
+> press DOWN
+  frame=1327842
+> press DOWN
+  frame=1327858
+> press A
+  frame=1327874
+> frames 60
+  frame=1327934
+> shot
+  .reclamation/emu/river/shots/river-1798053988039.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:31Z took 0.63s
+$ press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=1327952
+> press A
+  frame=1327968
+> frames 200
+  frame=1328168
+> shot
+  .reclamation/emu/river/shots/river-1798053991081.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:34Z took 0.49s
+$ press UP | frames 30 | shot
+> press UP
+  frame=1328186
+> frames 30
+  frame=1328216
+> shot
+  .reclamation/emu/river/shots/river-1798053994419.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:38Z took 0.41s
+$ press LEFT | frames 30 | shot
+> press LEFT
+  frame=1328234
+> frames 30
+  frame=1328264
+> shot
+  .reclamation/emu/river/shots/river-1798053998105.png
+[SevenIsland_SevaultCanyon (15,14) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:41Z took 1.14s
+$ press A | frames 600 | look
+> press A
+  frame=1328282
+> frames 600
+  frame=1328882
+> look
+  SevenIsland (12,4) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1         +++++             
+     0 +#######...##############+
+     1 +#######...##############+
+     2 +#######...##############+
+     3 +#######...##D##..#######+
+     4 +#######.....@..N.#######+
+     5 +#######..........#######+
+     6 +#######..........#######+
+     7 +#######..N#####..#######+
+     8 +#######...#####..#######+
+     9 +#####D#...#D###..S######+
+    10 +###...............######+
+    11 +###...............######+
+    12 +#######...#####...######+
+    13 +#######...#####.D.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 18) COOLTRAINER_M
+    (9, 7) OLD_WOMAN
+    (15, 4) SCIENTIST
+  doors/warps: (11,9)->SEVEN_ISLAND_HOUSE_ROOM1; (5,9)->SEVEN_ISLAND_MART; (12,3)->SEVEN_ISLAND_POKEMON_CENTER_1F; (16,13)->SEVEN_ISLAND_HARBOR
+  signs/hidden: (17,9)
+  connections: up->SEVEN_ISLAND_TRAINER_TOWER; down->SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE
+[SevenIsland (12,4) facing DOWN; free to move]
+
+### 2026-12-23T19:26:46Z took 3.08s
+$ walk up 1 | frames 100 | goto 7 4 | walk up 1 | press A | text 90 | press A | text 90 | save | state
+> walk up 1
+  at (12,3), moved 1 of 1
+> frames 100
+  frame=1329044
+> goto 7 4
+  at (7,4)
+> walk up 1
+  at (7,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=1329205
+> text 90
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=1329593
+> text 90
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> save
+  saved
+> state
+  frame 1331579  overworld
+  map SevenIsland_PokemonCenter_1F (31.3)  x 7 y 4  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T19:26:49Z took 1.71s
+$ goto 7 8 | walk down 1 | frames 100 | lead ALAKAZAM | travel 8 19 | walk down 2 | travel 7 15
+> goto 7 8
+  went through (walking DOWN): now in SevenIsland (12,3)
+> walk down 1
+  at (12,4), moved 1 of 1
+> frames 100
+  frame=1331932
+> lead ALAKAZAM
+  party now: ALAKAZAM, BLASTOISE, NIDOQUEEN, FEAROW, SNORLAX, ZAPDOS
+> travel 8 19
+  at (8,19)
+> walk down 2
+  went through a warp to SevenIsland_SevaultCanyon_Entrance (8,0)
+> travel 7 15
+  at (7,15)
+[SevenIsland_SevaultCanyon_Entrance (7,15) facing LEFT; free to move]
+
+### 2026-12-23T19:26:52Z took 0.36s
+$ travel 13 18 | travel 15 18 | walk down 4 | travel 14 29 | travel 22 31 | walk up 3 | walk right 4 | look
+> travel 13 18
+  no way found from (7, 15) to (13,18): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (7,15) facing LEFT; free to move]
+
+### 2026-12-23T19:26:54Z took 0.47s
+$ travel 12 15 | travel 7 15 | travel 11 18 | state
+> travel 12 15
+  at (12,15)
+> travel 7 15
+  at (7,15)
+> travel 11 18
+  no way found from (7, 15) to (11,18): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (7,15) facing LEFT; free to move]
+
+### 2026-12-23T19:26:58Z took 0.43s
+$ travel 10 16 | state | travel 12 17 | state
+> travel 10 16
+  at (10,15), facing DOWN toward (10,16) (press A to talk or read)
+> state
+  frame 1333149  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 10 y 15  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+> travel 12 17
+  no way found from (10, 15) to (12,17): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SevenIsland_SevaultCanyon_Entrance (10,15) facing DOWN; free to move]
+
+### 2026-12-23T19:27:00Z took 0.58s
+$ walk down 3 | state | shot
+> walk down 3
+  at (10,15), moved 0 of 3 (blocked or turned)
+> state
+  frame 1333277  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 10 y 15  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+> shot
+  .reclamation/emu/river/shots/river-1798054020662.png
+[SevenIsland_SevaultCanyon_Entrance (10,15) facing DOWN; free to move]
+
+### 2026-12-23T19:27:07Z took 0.62s
+$ travel 6 15 | walk down 1 | walk right 5 | state
+> travel 6 15
+  at (6,15)
+> walk down 1
+  at (6,15), moved 0 of 1 (blocked or turned)
+> walk right 5
+  at (11,15), moved 5 of 5
+> state
+  frame 1333521  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 11 y 15  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon_Entrance (11,15) facing RIGHT; free to move]
+
+### 2026-12-23T19:27:10Z took 0.63s
+$ travel 12 15 | travel 7 15 | travel 12 15 | state
+> travel 12 15
+  at (12,15)
+> travel 7 15
+  at (7,15)
+> travel 12 15
+  at (12,15)
+> state
+  frame 1333652  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 12 y 15  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SevenIsland_SevaultCanyon_Entrance (12,15) facing RIGHT; free to move]
+
+### 2026-12-23T19:27:11Z took 0.70s
+$ walk left 1 | walk down 1 | state | walk down 1 | state | shot
+> walk left 1
+  at (11,15), moved 1 of 1
+> walk down 1
+  at (11,15), moved 0 of 1 (blocked or turned)
+> state
+  frame 1333781  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 11 y 15  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+> walk down 1
+  at (11,15), moved 0 of 1 (blocked or turned)
+> state
+  frame 1333861  overworld
+  map SevenIsland_SevaultCanyon_Entrance (3.63)  x 11 y 15  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+> shot
+  .reclamation/emu/river/shots/river-1798054031516.png
+[SevenIsland_SevaultCanyon_Entrance (11,15) facing DOWN; free to move]
+
+### 2026-12-23T19:27:18Z took 0.81s
+$ press START | frames 30 | press A | frames 150 | press DOWN | press DOWN | press DOWN | press A | frames 60 | press DOWN | press A | frames 200 | shot
+> press START
+  frame=1333879
+> frames 30
+  frame=1333909
+> press A
+  frame=1333925
+> frames 150
+  frame=1334075
+> press DOWN
+  frame=1334091
+> press DOWN
+  frame=1334107
+> press DOWN
+  frame=1334123
+> press A
+  frame=1334139
+> frames 60
+  frame=1334199
+> press DOWN
+  frame=1334215
+> press A
+  frame=1334231
+> frames 200
+  frame=1334431
+> shot
+  .reclamation/emu/river/shots/river-1798054038775.png
+[SevenIsland_SevaultCanyon_Entrance (11,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:22Z took 0.51s
+$ press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press RIGHT | press UP | press UP | press UP | press UP | frames 30 | shot
+> press RIGHT
+  frame=1334449
+> press RIGHT
+  frame=1334465
+> press RIGHT
+  frame=1334481
+> press RIGHT
+  frame=1334497
+> press RIGHT
+  frame=1334513
+> press RIGHT
+  frame=1334529
+> press RIGHT
+  frame=1334545
+> press RIGHT
+  frame=1334561
+> press RIGHT
+  frame=1334577
+> press RIGHT
+  frame=1334593
+> press RIGHT
+  frame=1334609
+> press RIGHT
+  frame=1334625
+> press UP
+  frame=1334641
+> press UP
+  frame=1334657
+> press UP
+  frame=1334673
+> press UP
+  frame=1334689
+> frames 30
+  frame=1334719
+> shot
+  .reclamation/emu/river/shots/river-1798054042837.png
+[SevenIsland_SevaultCanyon_Entrance (11,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:26Z took 0.46s
+$ press UP | press UP | press UP | press UP | press LEFT | press LEFT | frames 30 | shot
+> press UP
+  frame=1334737
+> press UP
+  frame=1334753
+> press UP
+  frame=1334769
+> press UP
+  frame=1334785
+> press LEFT
+  frame=1334801
+> press LEFT
+  frame=1334817
+> frames 30
+  frame=1334847
+> shot
+  .reclamation/emu/river/shots/river-1798054046033.png
+[SevenIsland_SevaultCanyon_Entrance (11,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:31Z took 1.07s
+$ press DOWN | press DOWN | press DOWN | press DOWN | press RIGHT | press RIGHT | frames 30 | press A | frames 600 | map
+> press DOWN
+  frame=1334865
+> press DOWN
+  frame=1334881
+> press DOWN
+  frame=1334897
+> press DOWN
+  frame=1334913
+> press RIGHT
+  frame=1334929
+> press RIGHT
+  frame=1334945
+> frames 30
+  frame=1334975
+> press A
+  frame=1334991
+> frames 600
+  frame=1335591
+> map
+  SixIsland (11,12) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +++++++++++++++++++++++++ 
+     0 +######################## 
+     1 +######################## 
+     2 +######################## 
+     3 +######################## 
+     4 +######################## 
+     5 +######################## 
+     6 +######################## 
+     7 +#########S.........##### 
+     8 +##################......+
+     9 +######################## 
+    10 +#######vv#####vvvv###### 
+    11 +#######..##D##....##D#vv 
+    12 +#######....@............+
+    13 +#######.##.....N........+
+    14 +#######.##.............. 
+    15 +#######.##N..#######.... 
+    16 +#######.##...#######.... 
+    17 +#######..S.....#D###.... 
+    18 +#######................. 
+    19 +#######................. 
+    20 +##########...####......# 
+    21 +########........######## 
+    22 +##########...########### 
+    23 +##########.D.########### 
+    24 +########~#####~######### 
+    25 +######################## 
+    26 +######################## 
+    27 +######################## 
+    28 +######################## 
+    29 +######################## 
+    30 +++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 15) BOY
+    (15, 13) HIKER
+  doors/warps: (11,23)->SIX_ISLAND_HARBOR; (11,11)->SIX_ISLAND_POKEMON_CENTER_1F; (16,17)->SIX_ISLAND_HOUSE; (20,11)->SIX_ISLAND_MART
+  signs/hidden: (9,17) (9,7)
+  connections: right->SIX_ISLAND_WATER_PATH
+[SixIsland (11,12) facing DOWN; free to move]
+
+### 2026-12-23T19:27:33Z took 0.65s
+$ travel 23 13 | walk right 2 | map
+> travel 23 13
+  at (23,13)
+> walk right 2
+  went through a warp to SixIsland_WaterPath (0,53)
+> map
+  SixIsland_WaterPath (0,53) facing RIGHT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +~~~~~~~~~~~~~~##~~~~~~~~+
+     1 +~##~~~##~~~~~~##~~~~~##~+
+     2  ~##~~~##~~~~~~~~~~~~~##~+
+     3  ~~~~~##############~~~~~+
+     4  ########......#######~~~+
+     5 +...##.###.....#~~~~##~~~+
+     6 +..###......#..#.~~~~~##~+
+     7 +...........#....~~~~~##~+
+     8 +...S..##...#....##~~~##~+
+     9 +.....###...#....##~~~##~+
+    10 +.##..............#~~##~~+
+    11 +.########........#~~##~~+
+    12 +....#####....##..#~~##~~+
+    13 +....#D####..N###.#~~##~~+
+    14 +........S.....#..#~~##~~+
+    15  #................#~~##~~+
+    16  ##...............#~~~##~+
+    17  #####.....#####.##~~~##~+
+    18 +~~~~#.##..#####.#..~~##~+
+    19 +~~~~####..#D###.#N.####~+
+    20 +##~~#.##....##..#..##~~~+
+    21 +##~~#.NN............#~~~+
+    22 +~~~~#.........##....#~~~+
+    23 +~~~~#.........###...#~~~+
+    24 +~~~~####..###..#....#~~~+
+    25 +~~~~##~.....#....####~~~+
+    26 +~~~~##~.....######~~~~~~+
+    27 +~~~##~~~~~~~~##~~~~~~~##+
+    28 +~~~####~~~~~~####~~~~~##+
+    29 +~~~~~##~~~~~~~~##~~~##~~+
+    30 +~~~~~~##~~~~~~##~~~~##~~+
+    31 +~~~~~~##~~~~~~####~~~~~~+
+    32 +~~~~~~~##~~~~~~~##~~~##~+
+    33 +###~~~~##~~~~~~~~##~~##~+
+    34 +#######~##~~~~~~~##~~~~~+
+    35 +#######~##~~~N~~##~~~~~~+
+    36 +#########~~~~~~~##~~~~~~+
+    37 +#########~~~~~~##~~~~~##+
+    38 +#######~~~~~~~~##~~~~~##+
+    39 +#########~~~~~~~~##~~~~~+
+    40  #########~~~~~~~~##~~~~~+
+    41  #######~~##~~~~~~~##~~~~+
+    42  #######~~##~~~~~~~##~~~~+
+    43  #######~~~##~~~~~##~~~~~+
+    44  #########~##~~~~~##~~~~~+
+    45  #########~~##~~N~~~##~~~+
+    46  #######~~~~##~~~~~~##~~~+
+    47  #######~~~##~~~~~~##~~~~+
+    48 +...####~~~##~~~~####~~~~+
+    49  ##.##########~~~##~~~~~~+
+    50  ##........###~~~~##~~~~~+
+    51  vvv.......#..~~~~##~~~~~+
+    52 +..........#..~~~~~##~~~~+
+    53 +@.........#..~~~~~##~##~+
+    54 +########..#.S~~~~~##~##~+
+    55 +#######......~~~####~~~~+
+    56 +#######......~~~##~~~~~~+
+    57 +#######.,.,.,~~~~~##~~~~+
+    58 +#######,..,,,~~~~~##~~~~+
+    59 +########,,,,,~~~~~~##~~~+
+    60  ########.,,,,~~~~~~##~~~+
+    61  ########,,,,,....~~##~##+
+    62  ########,,,,,,.,,~~##~##+
+    63  #########,,.,S,,,~~~##~~+
+    64  #########,,,,,,,,~~~##~~+
+    65  #########.,.,.,,,~~~##~~+
+    66  #########..,,,,,,.~~##~~+
+    67  #########.,...,.,,~~~##~+
+    68  ###############,,,~~~##~+
+    69  ################,,~~~##~+
+    70 +################,.~~~##~+
+    71 +################,,~~~##~+
+    72 +#########......#,,~~~##~+
+    73 +#########...#..#.,~~##~~+
+    74 +#########...#...,,~~##~~+
+    75 +#######.....#.,,,,~~~##~+
+    76 +#######....N#.,S,,~~~##~+
+    77 +#######....##,,,,~~~##~~+
+    78 +#######....#~~~~~~####~~+
+    79 +#######....#~~~~~~##~##~+
+    80  #######..#####~##~~~~##~+
+    81  #######..########~~~~##~+
+    82  #######..######~~~~~~##~+
+    83  #######..######~~~~~##~~+
+    84  #######..########~~~##~~+
+    85  #######..########.~##~~~+
+    86  #######..########.~##~~~+
+    87  #######..########N~~##~~+
+    88  #######..#########~~##~~+
+    89 +.........#########~##~##+
+    90 +.........#########~##~##+
+    91 +.........###########~~~~+
+    92 +####################~~~~+
+    93  ##################~~~~~~+
+    94  ##################~~~~~~+
+    95  ##################~~~~~~+
+    96  ##################~~~~##+
+    97  ##################~~~~##+
+    98  ##################~~##~~+
+    99  ##################~~##~~+
+   100  +++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (12, 13) WOMAN_2 TRAINER sight 3
+    (-9, 53) ROCKER TRAINER sight 3
+    (13, 35) SWIMMER_M_WATER TRAINER sight 4
+    (15, 45) SWIMMER_F_WATER TRAINER sight 1
+    (6, 21) LITTLE_GIRL TRAINER sight 1
+    (7, 21) LITTLE_GIRL TRAINER sight 1
+    (11, 76) HIKER TRAINER sight 4
+    (17, 19) ITEM_BALL
+    (17, 87) ITEM_BALL
+  doors/warps: (5,13)->SIX_ISLAND_WATER_PATH_HOUSE1; (11,19)->SIX_ISLAND_WATER_PATH_HOUSE2
+  signs/hidden: (8,14) (15,76) (3,8) (13,63) (12,54)
+  connections: left->SIX_ISLAND_GREEN_PATH; left->SIX_ISLAND; left->SIX_ISLAND_RUIN_VALLEY
+[SixIsland_WaterPath (0,53) facing RIGHT; free to move]
+
+### 2026-12-23T19:27:37Z took 2.03s
+$ travel 12 14 | state
+> travel 12 14
+  at (12,14)
+> state
+  frame 1336978  overworld
+  map SixIsland_WaterPath (3.60)  x 12 y 14  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_WaterPath (12,14) facing RIGHT; free to move]
+
+### 2026-12-23T19:27:39Z took 1.39s
+$ press UP | press A | text 90 | travel 6 22 | press UP | press A | text 90 | state
+> press UP
+  frame=1336994
+> press A
+  frame=1337010
+> text 90
+  "I want to go to the woods over there, but… / There are lots of BUG POKéMON. They scare me a little."
+  -> free to move
+> travel 6 22
+  stopped at (7, 22): a script or conversation started (use text): MIA: Hello, POKéMON! It’s time to battle!
+> press UP
+  frame=1337731
+> press A
+  frame=1337747
+> text 90
+  "MIA: Hello, POKéMON! It’s time to battle!"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1337887  not in the overworld (menu, battle or script screen)
+  map SixIsland_WaterPath (3.60)  x 7 y 22  money 35694
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_WaterPath (7,22) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:42Z took 1.37s
+$ wait battle-menu 1500 | shot | b
+> wait battle-menu 1500
+  battle-menu at frame 1338951
+> shot
+  .reclamation/emu/river/shots/river-1798054062352.png
+> b
+  TRAINER battle (double); battle
+    you: ALAKAZAM lv49 hp 130/130 
+    foe: PIKACHU lv50 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv49 130/130 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[SixIsland_WaterPath (7,22) facing LEFT; battle]
+
+### 2026-12-23T19:27:44Z took 0.53s
+$ press A | frames 30 | press RIGHT | press A | frames 30 | press A | frames 60 | press A | frames 30 | shot
+> press A
+  frame=1338969
+> frames 30
+  frame=1338999
+> press RIGHT
+  frame=1339015
+> press A
+  frame=1339031
+> frames 30
+  frame=1339061
+> press A
+  frame=1339077
+> frames 60
+  frame=1339137
+> press A
+  frame=1339153
+> frames 30
+  frame=1339183
+> shot
+  .reclamation/emu/river/shots/river-1798054064938.png
+[SixIsland_WaterPath (7,22) facing LEFT; battle]
+
+### 2026-12-23T19:27:49Z took 1.62s
+$ press RIGHT | press DOWN | press A | frames 900 | frames 600 | shot
+> press RIGHT
+  frame=1339201
+> press DOWN
+  frame=1339217
+> press A
+  frame=1339233
+> frames 900
+  frame=1340133
+> frames 600
+  frame=1340733
+> shot
+  .reclamation/emu/river/shots/river-1798054069018.png
+[SixIsland_WaterPath (7,22) facing LEFT; battle]
+
+### 2026-12-23T19:27:53Z took 1.96s
+$ press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 600 | shot
+> press A
+  frame=1340751
+> frames 300
+  frame=1341051
+> press A
+  frame=1341067
+> frames 300
+  frame=1341367
+> press A
+  frame=1341383
+> frames 300
+  frame=1341683
+> press A
+  frame=1341699
+> frames 300
+  frame=1341999
+> press A
+  frame=1342015
+> frames 300
+  frame=1342315
+> press A
+  frame=1342331
+> frames 600
+  frame=1342931
+> shot
+  .reclamation/emu/river/shots/river-1798054073743.png
+[SixIsland_WaterPath (7,22) facing LEFT; battle]
+
+### 2026-12-23T19:27:58Z took 2.01s
+$ press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 300 | press A | frames 600 | text 90 | shot
+> press A
+  frame=1342949
+> frames 300
+  frame=1343249
+> press A
+  frame=1343265
+> frames 300
+  frame=1343565
+> press A
+  frame=1343581
+> frames 300
+  frame=1343881
+> press A
+  frame=1343897
+> frames 300
+  frame=1344197
+> press A
+  frame=1344213
+> frames 600
+  frame=1344813
+> text 90
+  -> free to move
+> shot
+  .reclamation/emu/river/shots/river-1798054078407.png
+[SixIsland_WaterPath (7,22) facing LEFT; free to move]
+
+### 2026-12-23T19:28:00Z took 0.41s
+$ state | travel 11 80 | look
+> state
+  frame 1344815  overworld
+  map SixIsland_WaterPath (3.60)  x 7 y 22  money 36894
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+> travel 11 80
+  no way found from (7, 22) to (11,80): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SixIsland_WaterPath (7,22) facing LEFT; free to move]
+
+### 2026-12-23T19:28:02Z took 1.19s
+$ travel 13 36 | state
+> travel 13 36
+  at (13,36)
+> state
+  frame 1345497  overworld
+  map SixIsland_WaterPath (3.60)  x 13 y 36  money 36894
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_WaterPath (13,36) facing RIGHT; free to move]
+
+### 2026-12-23T19:28:06Z took 2.26s
+$ press UP | press A | text 90 | wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | b
+> press UP
+  frame=1345513
+> press A
+  frame=1345529
+> text 90
+  "I couldn’t lift the stigma of being a SWIMMER…"
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SixIsland_WaterPath (13,36) facing UP; free to move]
+
+### 2026-12-23T19:28:09Z took 1.19s
+$ travel 0 9 | walk left 2 | map
+> travel 0 9
+  at (0,9)
+> walk left 2
+  went through a warp to SixIsland_GreenPath (71,9)
+> map
+  SixIsland_GreenPath (71,9) facing LEFT; free to move
+        0         1         2         3         4         5         6         7  
+        0123456789012345678901234567890123456789012345678901234567890123456789012
+    -1 +  +++++  +++    ++  +++++++++++++++++++++++++++++++++++++++++++++++++++++
+     0 +##~~~~~##~~~##~##~~~~~##~~~~~~~~~~~##~~~~~##~~##~~~~~~~~~~~##~~~~~~~~~~~+
+     1 +~~~~~####~~~~~~##~~~~~##~~~~~~~~~~~##~##~~##~~##~~~~~~~~~~~##~~~~~~~~~~~+
+     2 +~~~~~##~##~~~~##~~~~~~~~~~~##~~~~~~~~~##~~######~~~~~~~~~~~~~~~~~~~~~~##+
+     3 +~~~~##~~##~~~~####~~~~~~~########~~~~~~~~~###########################~##+
+     4 +~~####~~~~~~~~~~##~~~~##~##~~####~~~~################################### 
+     5 +~~##~~~~~~~~~~~~~~######~##~~~~~~##~~##############################.....+
+     6 +~##~~~~~~~~.....~~####~####~##~~~##~~##################################.+
+     7 +~##~~~~~~##.....~~~~~~~##~~~####~~~####################################.+
+     8 +##~~~##~~##N.##.~~~~~~~~~~~~~~##~~~#####..############################..+
+     9 +##~~~##~~~..S##.~~~~~~~~~~~~##~~~~##~###..############################.@+
+    10 +~##~~~~~~~......~~~~~~~~~~~~##~~~~##~#..S####DD################DD####S..+
+    11 +~##~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#.........################.........+
+    12 +~~####~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~#.........################.........+
+    13 +~~##~##~~~~~~~~~~~~##~~##~~~~~~~~~~~~#..#############################...+
+    14 +~~~~~####~~~##~~##~~~~~####~~~~~~~~~~....###########################....+
+    15 +~~~~~~~##~####~~####~~##~######~~~~~~....###########################...# 
+    16 +##~~~~~~####~~##~~######~~~####~~~~~~....###########################..## 
+    17 +##~~~~~~##~~####~~~~##~~~~~~~~~####~~####~############################## 
+    18 +~~~~~##~~~~~##~~~~~##~~##~##~~~##########~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    19 +~~~~~##~~~~~~~~~~~~##~~##~##~~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    20 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) WOMAN_1 TRAINER sight 2
+  doors/warps: (63,10)->SIX_ISLAND_PATTERN_BUSH; (64,10)->SIX_ISLAND_PATTERN_BUSH; (45,10)->SIX_ISLAND_PATTERN_BUSH; (46,10)->SIX_ISLAND_PATTERN_BUSH
+  signs/hidden: (40,10) (69,10) (12,9)
+  connections: up->SIX_ISLAND_OUTCAST_ISLAND; right->SIX_ISLAND_WATER_PATH
+[SixIsland_GreenPath (71,9) facing LEFT; free to move]
+
+### 2026-12-23T19:28:12Z took 0.75s
+$ goto 64 10 | frames 60 | look
+> goto 64 10
+  went through (walking UP): now in SixIsland_PatternBush (55,26)
+> frames 60
+  frame=1347917
+> look
+  SixIsland_PatternBush (55,26) facing UP; script or conversation running (use text)
+                5         6
+       12345678901234567890
+    17 ,.,,,.,.,,.,,...###+
+    18 ,.,,,.,.,,,,,...###+
+    19 ........,,,,,...###+
+    20 ,,,,.,,,,,,N,...###+
+    21 ,,,,.,,,,,,,,...###+
+    22 ,,,,....,,,,,...###+
+    23 ,,,,,,,,,,,,,...###+
+    24 ,,,,,,,,,,,,,...###+
+    25 #############...###+
+    26 #############D@D###+
+    27 ###################+
+    28 ###################+
+    29 ###################+
+    30 ###################+
+    31 ###################+
+    32 ++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (48, 15) WOMAN_2 TRAINER sight 3
+    (10, 5) WOMAN_2 TRAINER sight 2
+    (51, 6) BUG_CATCHER TRAINER sight 2
+    (12, 13) BUG_CATCHER TRAINER sight 2
+    (37, 23) BUG_CATCHER TRAINER sight 1
+    (32, 5) YOUNGSTER TRAINER sight 2
+    (52, 20) YOUNGSTER TRAINER sight 4
+    (8, 21) LASS TRAINER sight 5
+    (39, 6) LASS TRAINER sight 3
+    (3, 9) CAMPER TRAINER sight 3
+    (19, 24) PICNICKER TRAINER sight 1
+    (30, 19) HIKER TRAINER sight 3
+  doors/warps: (54,26)->SIX_ISLAND_GREEN_PATH; (55,26)->SIX_ISLAND_GREEN_PATH; (56,26)->SIX_ISLAND_GREEN_PATH; (3,26)->SIX_ISLAND_GREEN_PATH; (4,26)->SIX_ISLAND_GREEN_PATH; (5,26)->SIX_ISLAND_GREEN_PATH
+  text: PATTERN BUSH
+[SixIsland_PatternBush (55,26) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:28:16Z took 2.11s
+$ text 30 | travel 52 21 | text 60 | wait battle-menu 1500 | b
+> text 30
+  "PATTERN BUSH"
+  -> free to move
+> travel 52 21
+  at (52,21)
+> text 60
+  -> free to move
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[SixIsland_PatternBush (52,21) facing LEFT; free to move]
+
+### 2026-12-23T19:28:18Z took 0.89s
+$ travel 52 19 | press DOWN | press A | text 60 | state | shot
+> travel 52 19
+  at (52,19)
+> press DOWN
+  frame=1349669
+> press A
+  frame=1349685
+> text 60
+  "I bet you think I’m just some guy, don’t you, eh?"
+  -> a menu or scene opened (look at a shot)
+> state
+  frame 1349985  not in the overworld (menu, battle or script screen)
+  map SixIsland_PatternBush (1.121)  x 52 y 19  money 36894
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+> shot
+  .reclamation/emu/river/shots/river-1798054098820.png
+[SixIsland_PatternBush (52,19) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:24Z took 4.61s
+$ wait battle-menu 1500 | auto 2 | auto 2 | auto 2 | b
+> wait battle-menu 1500
+  battle-menu at frame 1350919
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  Foe FARFETCH’D fainted! /
+  ALAKAZAM gained 966 EXP. Points! /
+  YOUNGSTER CORDELL is about to use FARFETCH’D. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 2
+  YOUNGSTER CORDELL is about to use FARFETCH’D. / Will RIVER change POKéMON?
+  YOUNGSTER CORDELL is about to use FARFETCH’D. / Will RIVER change POKéMON?
+  YOUNGSTER CORDELL sent out FARFETCH’D!
+  FARFETCH’D♂
+  ALAKAZAM used PSYCHIC!
+  A critical hit!
+  Foe FARFETCH’D fainted! /
+  ALAKAZAM gained 966 EXP. Points! /
+  Player defeated YOUNGSTER CORDELL! /
+  I bet you think I’m weak, don’t you, eh?
+  RIVER got ¥768 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> b
+  not in a battle
+[SixIsland_PatternBush (52,19) facing DOWN; free to move]
+
+### 2026-12-23T19:28:28Z took 1.70s
+$ travel 51 8 | travel 49 15 | state
+> travel 51 8
+  ran from HERACROSS lv15: -> battle over
+  stopped at (51, 8): a script or conversation started (use text): I bet you think I’m weak, don’t you, eh?
+> travel 49 15
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[SixIsland_PatternBush (51,8) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T19:28:30Z took 1.32s
+$ text 90 | wait battle-menu 1500 | b
+> text 90
+  "I caught a BUG POKéMON that lives only around here!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 1356320
+> b
+  TRAINER battle; battle
+    you: ALAKAZAM lv49 hp 130/130 
+    foe: HERACROSS lv49 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 7 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ALAKAZAM lv49 130/130 
+    party 2: BLASTOISE lv61 185/185 
+    party 3: NIDOQUEEN lv26 88/88 
+    party 4: FEAROW lv28 76/76 
+    party 5: SNORLAX lv46 209/209 
+    party 6: ZAPDOS lv69 210/210 
+    last text: What will ALAKAZAM do?
+[SixIsland_PatternBush (51,8) facing LEFT; battle]
+
+### 2026-12-23T19:28:35Z took 3.23s
+$ auto 2 | auto 2 | auto 2 | text 90 | state
+> auto 2
+  ALAKAZAM used PSYCHIC!
+  It’s super effective!
+  Foe HERACROSS fainted! /
+  ALAKAZAM gained 2100 EXP. Points! /
+  Player defeated BUG CATCHER GARRET! /
+  Heheh… Isn’t my POKéMON awesome?
+  RIVER got ¥588 for winning! /
+  -> battle over
+> auto 2
+  not in a battle
+> auto 2
+  not in a battle
+> text 90
+  -> free to move
+> state
+  frame 1358868  overworld
+  map SixIsland_PatternBush (1.121)  x 51 y 8  money 38250
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ALAKAZAM     lv 49  hp 130/130     PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+    BLASTOISE    lv 61  hp 185/185     WATERFALL (HM07), WATER_PULSE, BITE, SURF (HM03)
+    NIDOQUEEN    lv 26  hp 88/88       DOUBLE_KICK, STRENGTH (HM04), CUT (HM01), ROCK_SMASH (HM06)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    SNORLAX      lv 46  hp 209/209     STRENGTH (HM04), BODY_SLAM, REST, EARTHQUAKE
+    ZAPDOS       lv 69  hp 210/210     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+[SixIsland_PatternBush (51,8) facing LEFT; free to move]
+

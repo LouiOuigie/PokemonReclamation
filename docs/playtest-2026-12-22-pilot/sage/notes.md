@@ -38,3 +38,10 @@ Prior knowledge: only the brief and Parts 1-2 notes (ex-Champion of Kanto, Team 
 - [63] Route 31: finding the gatehouse door from Violet took ~1 min (door hidden on building's side). Beat Bug Catcher Wade; he said you can catch mons even with 6. Switch-training (lead weak mon, swap to Totodile) is quick.
 - [66] Caught LEDYBA (new, Bug/Flying, resists Chikorita) with last ball. Totodile 17, Pidgey 6. Fun moment.
 - [66-72] POSSIBLE BUG (Violet PC): after catching LEDYBA it went to BOX2. In Withdraw AND Move mode the cursor sits on it but the data panel stays blank and A does nothing (same on Sentret next to it). Box-title scrolling also very confusing. Lost ~5 min; couldn't withdraw LEDYBA. Screens sage-699136.png.
+- [73] Prep took ~13 min (5 of them fighting the PC). Levels going back: Totodile 17, Pidgey 6, Caterpie 7, Hoppip 7. Only Y60 at Mart, couldn't buy anything.
+- [75] LOSS (1st of this session) vs GOLD: Chikorita 15 ended with ~15% HP. Very close and tense. Next: Totodile 18 (evolve) on Route 31, then retry.
+- [77] TOTODILE -> CROCONAW 18 on Route 31. Great moment.
+- [80] LOSS 2 (this session) vs GOLD: Chikorita ended at ~2 HP! Plan: train Pidgey to 9 (GUST) with switch-training, then retry (last try before the 3-loss stop).
+- [82] PIDGEY 9 learned GUST; free switch from Croconaw when Chikorita came out. 
+- [83] WON vs GOLD! Gust did the big chunk, Croconaw (never hit) finished. Most satisfying fight so far.
+- [83] GOLD: "people in black uniforms down south, near AZALEA TOWN... the guys who robbed you". Goal giver: Gold. Next: Route 32 -> Union Cave -> Azalea. Heal first, buy antidotes/potions with Y900.

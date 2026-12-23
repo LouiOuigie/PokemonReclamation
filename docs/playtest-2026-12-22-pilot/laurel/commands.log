@@ -133366,3 +133366,3922 @@ $ save | state | shot
   .reclamation/emu/laurel/shots/laurel-1798053400971.png
 [IndigoPlateau_PokemonCenter_1F (4,4) facing DOWN; free to move]
 
+### 2026-12-23T19:18:24Z took 0.44s
+$ look | state | bag
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+> state
+  frame 1142  overworld
+  map IndigoPlateau_Exterior (3.9)  x 11 y 7  money 32100
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 64  hp 205/205     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 173/173   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 59  hp 181/181     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+> bag
+  ITEMS: X_ATTACK x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x4
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM30 x1
+  BERRIES: -
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+
+### 2026-12-23T19:18:27Z took 0.75s
+$ goto 11 6 | frames 120 | look
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 120
+  frame=1412
+> look
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     7 +N#..N....################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 7) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (11,16) facing UP; free to move]
+
+### 2026-12-23T19:18:31Z took 1.22s
+$ goto 3 4 | press LEFT | press A | text 60 | goto 2 7 | press LEFT | press A | frames 90 | shot
+> goto 3 4
+  at (3,4)
+> press LEFT
+  frame=1749
+> press A
+  frame=1765
+> text 60
+  -> free to move
+> goto 2 7
+  at (2,7)
+> press LEFT
+  frame=1838
+> press A
+  frame=1854
+> frames 90
+  frame=1944
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053511262.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T19:18:34Z took 0.45s
+$ press A | frames 90 | shot
+> press A
+  frame=1962
+> frames 90
+  frame=2052
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053514764.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:18:42Z took 4.32s
+$ press B | frames 60 | press B | text 60 | buy FULL_RESTORE 6 | buy REVIVE 7 | buy MAX_POTION 1 | bag | state
+> press B
+  frame=2070
+> frames 60
+  frame=2130
+> press B
+  frame=2146
+> text 60
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> buy FULL_RESTORE 6
+  bought FULL_RESTORE x6: spent 18000, money now 14100
+> buy REVIVE 7
+  bought REVIVE x7: spent 10500, money now 3600
+> buy MAX_POTION 1
+  bought MAX_POTION x1: spent 2500, money now 1100
+> bag
+  ITEMS: X_ATTACK x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x11, FULL_RESTORE x6, MAX_POTION x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM30 x1
+  BERRIES: -
+> state
+  frame 6256  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 1100
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 64  hp 205/205     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 173/173   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 59  hp 181/181     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T19:18:46Z took 0.63s
+$ goto 3 4 | press UP | frames 20 | press A | frames 60 | shot
+> goto 3 4
+  at (3,4)
+> press UP
+  frame=6345
+> frames 20
+  frame=6365
+> press A
+  frame=6381
+> frames 60
+  frame=6441
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053526222.png
+[IndigoPlateau_PokemonCenter_1F (3,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:18:49Z took 0.58s
+$ text 60 | look
+> text 60
+  "GOLD: This is it, DEBUG. / Everything since NEW BARK TOWN comes down to what’s past that door. / Good luck. I mean it!"
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (3,4) facing UP; free to move
+        0         1       
+        012345678901234567
+    -1 +++++++++++++++++++
+     0 +##################
+     1 +####D#############
+     2 +..#...#..#########
+     3 +...N.N...#########
+     4 +...@....##########
+     5 +##.......#########
+     6 +.#......##########
+     7 +N#..N....#########
+     8 +##......##########
+     9 +..........#######P
+    10 +.##.......###N.##.
+    11 +.##.......#######.
+    12 +..................
+    13 +..................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+    (4, 7) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (3,4) facing UP; free to move]
+
+### 2026-12-23T19:18:52Z took 0.71s
+$ goto 4 8 | press UP | frames 20 | press A | frames 90 | shot
+> goto 4 8
+  at (4,8)
+> press UP
+  frame=6748
+> frames 20
+  frame=6768
+> press A
+  frame=6784
+> frames 90
+  frame=6874
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053532058.png
+[IndigoPlateau_PokemonCenter_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:18:55Z took 0.55s
+$ text 60 | shot
+> text 60
+  "LANCE: MAX is in GIOVANNI’s old office, in the hideout under MAHOGANY’s shop."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053535403.png
+[IndigoPlateau_PokemonCenter_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:00Z took 1.16s
+$ press B | text 60 | goto 13 12 | press UP | press A | text 60
+> press B
+  frame=7016
+> text 60
+  "LANCE: Then heal your team and find me here. Remember, you will face a CHAMPION’s POKéMON."
+  -> free to move
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=7409
+> press A
+  frame=7425
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:03Z took 2.22s
+$ press A | frames 200 | text 60 | lead GYARADOS | save | state
+> press A
+  frame=7573
+> frames 200
+  frame=7773
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> lead GYARADOS
+  party now: GYARADOS, SUICUNE, MEGANIUM, PILOSWINE, AMPHAROS, URSARING
+> save
+  saved
+> state
+  frame 9539  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 1100
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 64  hp 205/205     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 173/173   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 59  hp 181/181     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T19:19:06Z took 0.89s
+$ goto 4 8 | press UP | frames 20 | press A | frames 90 | text 60
+> goto 4 8
+  at (4,8)
+> press UP
+  frame=9773
+> frames 20
+  frame=9793
+> press A
+  frame=9809
+> frames 90
+  frame=9899
+> text 60
+  "LANCE: MAX is in GIOVANNI’s old office, in the hideout under MAHOGANY’s shop."
+  "My DRAGONITE can carry you to MAHOGANY TOWN. Shall we go?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[IndigoPlateau_PokemonCenter_1F (4,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:09Z took 1.03s
+$ press A | frames 300 | text 60 | look
+> press A
+  frame=10037
+> frames 300
+  frame=10337
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> look
+  MahoganyTown (11,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        ++++        +
+     0  #########..######### 
+     1  #########..######### 
+     2  ########......###### 
+     3  ########.......##### 
+     4 +....#..........#.... 
+     5 +.S..#vv.vv####..#### 
+     6 +..........####..#### 
+     7 +.........S#D##vv#D## 
+     8  ##....N....@N......N+
+     9  ##..................+
+    10  ##.#######...####### 
+    11  ###########.######## 
+    12  ##.#######...####### 
+    13  ##...#D#.S...##D#### 
+    14  ##................## 
+    15  ##................## 
+    16  #################### 
+    17  #################### 
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 8) FAT_MAN
+    (6, 8) OLD_MAN_1
+    (12, 8) LASS
+  doors/warps: (11,7)->MAHOGANY_TOWN_MART; (17,7)->MAHOGANY_TOWN_RED_GYARADOS_SPEECH_HOUSE; (15,13)->MAHOGANY_TOWN_POKEMON_CENTER_1F; (6,13)->MAHOGANY_GYM
+  signs/hidden: (1,5) (9,7) (9,13)
+  connections: left->ROUTE42; up->ROUTE43; right->ROUTE44
+[MahoganyTown (11,8) facing DOWN; free to move]
+
+### 2026-12-23T19:19:11Z took 0.62s
+$ goto 11 7 | frames 60 | text 60 | look
+> goto 11 7
+  went through the door: now in MahoganyTown_Mart (4,7)
+> frames 60
+  frame=10737
+> text 60
+  -> free to move
+> look
+  MahoganyTown_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######D###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+[MahoganyTown_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T19:19:14Z took 0.81s
+$ goto 7 1 | frames 90 | text 60 | look
+> goto 7 1
+  went through (walking RIGHT): now in TeamRocketBase_B1F (27,2)
+> frames 90
+  frame=11116
+> text 60
+  -> free to move
+> look
+  TeamRocketBase_B1F (27,2) facing DOWN; free to move
+              2         3
+       345678901234567890
+    -1 ++++++++++++++++++
+     0 #################+
+     1 ...........S....#+
+     2 ..............@.#+
+     3 ................#+
+     4 #################+
+     5 ...........S....#+
+     6 #.............N.#+
+     7 #...............#+
+     8 ######.######.###+
+     9 ..........#.....#+
+    10 ###########..##.#+
+    11 .....#SSS.#..##.#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+[TeamRocketBase_B1F (27,2) facing DOWN; free to move]
+
+### 2026-12-23T19:19:16Z took 1.04s
+$ travel 3 14 | frames 60 | text 60 | map
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B2F (3,14)
+> frames 60
+  frame=11539
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> map
+  TeamRocketBase_B2F (3,14) facing LEFT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#............................#+
+     2 +#..D..##################...D.#+
+     3 +#.....#................#.....#+
+     4 +##########..SSSSSS..####.....#+
+     5 +#.....#.....S####S.....#.....#+
+     6 +#..D..####..S####S..########.#+
+     7 +#.....#.....S####S.....###S#.#+
+     8 +#.########..S####S..######...#+
+     9 +#.....#.....SSSSSS.....#.....#+
+    10 +#..N..####..........##########+
+    11 +#.....#................#.....#+
+    12 +##############SS########.....#+
+    13 +#......................#.....#+
+    14 +#..@...................#...D.#+
+    15 +#.....###########....###.....#+
+    16 +#.....#......................#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 10) ITEM_BALL
+  doors/warps: (3,14)->TEAM_ROCKET_BASE_B1F; (3,2)->TEAM_ROCKET_BASE_B3F; (27,2)->TEAM_ROCKET_BASE_B3F; (3,6)->TEAM_ROCKET_BASE_B3F; (27,14)->TEAM_ROCKET_BASE_B3F
+  signs/hidden: (14,12) (15,12) (12,9) (13,9) (14,9) (15,9) (16,9) (17,9) (12,4) (12,5) (12,6) (12,7) (12,8) (13,4) (14,4) (15,4) (16,4) (17,4) (17,5) (17,6) (17,7) (17,8) (26,7)
+[TeamRocketBase_B2F (3,14) facing LEFT; free to move]
+
+### 2026-12-23T19:19:20Z took 0.97s
+$ travel 27 14 | frames 60 | map
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B3F (27,14)
+> frames 60
+  frame=11940
+> map
+  TeamRocketBase_B3F (27,14) facing UP; script or conversation running (use text)
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..D..#.##.....#.N.........D.#+
+     3 +#.....#.N..###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#........#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#........#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#......###...#...........@.#+
+    15 +#.#............#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+  text: LANCE: Then hold on tight!
+[TeamRocketBase_B3F (27,14) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:24Z took 0.45s
+$ text 60 | travel 8 4
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> travel 8 4
+  no way found from (27, 14) to (8,4): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B3F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T19:19:27Z took 1.59s
+$ travel 27 2 | frames 60 | text 60 | travel 3 2 | frames 60 | text 60 | map
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B2F (27,2)
+> frames 60
+  frame=12373
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B3F (3,2)
+> frames 60
+  frame=12758
+> text 60
+  "LANCE: Then hold on tight!"
+  -> free to move
+> map
+  TeamRocketBase_B3F (3,2) facing LEFT; free to move
+        0         1         2         3
+        0123456789012345678901234567890
+    -1 ++++++++++++++++++++++++++++++++
+     0 +##############################+
+     1 +#.....#.##SSSS.#.............#+
+     2 +#..@..#.##.....#.N.........D.#+
+     3 +#.....#.N..###.#.............#+
+     4 +#.....#....###.#..##########.#+
+     5 +#.....#........#..#........#.#+
+     6 +#..D..#.#....#.#..#.######.#.#+
+     7 +#.....#.#....#.#..#........#.#+
+     8 +#.....#........#..#........#.#+
+     9 +#.....####SS####..#........#N#+
+    10 +#.............N#..#.#N####.#.#+
+    11 +################..#........#.#+
+    12 +#N#N####..........#........#.#+
+    13 +#.#.SSSS.###......###..#####.#+
+    14 +#.#......###...#...........D.#+
+    15 +#.#............#.............#+
+    16 +#..............#.............#+
+    17 +##############################+
+    18 ++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+[TeamRocketBase_B3F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T19:19:31Z took 0.97s
+$ travel 8 4 | press UP | frames 30 | press A | frames 90 | shot
+> travel 8 4
+  stopped at (8, 5): a script or conversation started (use text): MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…
+> press UP
+  frame=13226
+> frames 30
+  frame=13256
+> press A
+  frame=13272
+> frames 90
+  frame=13362
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053571484.png
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:19:33Z took 0.60s
+$ text 80 | shot
+> text 80
+  "MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…"
+  "MAX: So you came all this way. / Look at them, CHAMPION. Your old team. They answer to me now. / Let’s see you beat the POKéMON that made you!"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053573363.png
+[TeamRocketBase_B3F (8,5) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:19:37Z took 1.39s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 14608
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 231/231 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 231/231 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 181/181 
+    party 6: URSARING lv55 166/166 
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:19:40Z took 1.25s
+$ switch AMPHAROS | b
+> switch AMPHAROS
+  LAPRAS♂
+  GYARADOS, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  LAPRAS looked over at DEBUG…
+  -> menu; out now: AMPHAROS 181/181
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 181/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: GYARADOS lv68 231/231 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 181/181 
+    party 6: URSARING lv55 166/166 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:19:44Z took 1.83s
+$ fight 4 | b
+> fight 4
+  Foe LAPRAS used SURF!
+  A critical hit!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv59 hp 0/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv59 0/181 FNT
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:19:49Z took 1.39s
+$ switch 5 | b
+> switch 5
+  LAPRAS♂
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe LAPRAS’s ATTACK!
+  -> menu; out now: GYARADOS 231/231
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 231/231 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 231/231 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: URSARING lv55 166/166 
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:19:52Z took 2.14s
+$ fight 3 | b
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe LAPRAS used CONFUSE RAY!
+  GYARADOS became confused!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 231/231 , foe: LAPRAS lv70 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 231/231 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 231/231 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: URSARING lv55 166/166 
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:19:56Z took 2.15s
+$ fight 2 | b
+> fight 2
+  GYARADOS is confused!
+  It hurt itself in its confusion!
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv68 hp 0/231 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 0/231 FNT
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: URSARING lv55 166/166 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:19:59Z took 0.83s
+$ switch 3 | b
+> switch 3
+  LAPRAS♂
+  Go! MEGANIUM!
+  MEGANIUM♂
+  -> menu; out now: MEGANIUM 168/168
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 168/168 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: GYARADOS lv68 0/231 FNT
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: URSARING lv55 166/166 
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:02Z took 1.64s
+$ fight 4 | b
+> fight 4
+  Foe LAPRAS used ICE BEAM!
+  It’s super effective!
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv54 hp 0/168 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv54 0/168 FNT
+    party 2: SUICUNE lv64 205/205 
+    party 3: GYARADOS lv68 0/231 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: URSARING lv55 166/166 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:20:07Z took 2.18s
+$ switch 6 | fight 4 | b
+> switch 6
+  LAPRAS♂
+  Go! URSARING!
+  URSARING♀
+  -> menu; out now: URSARING 166/166
+> fight 4
+  Foe LAPRAS used SURF!
+  A critical hit!
+  URSARING fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: URSARING lv55 hp 0/166 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 20 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: URSARING lv55 0/166 FNT
+    party 2: SUICUNE lv64 205/205 
+    party 3: GYARADOS lv68 0/231 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: MEGANIUM lv54 0/168 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:20:16Z took 1.54s
+$ switch 2 | use REVIVE AMPHAROS | b | shot
+> switch 2
+  LAPRAS♂
+  Go! SUICUNE!
+  SUICUNE
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 205/205
+> use REVIVE AMPHAROS
+  chose party member 5: AMPHAROS lv59
+  LAPRAS looked over at DEBUG…
+  -> menu
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv64 hp 205/205 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv68 0/231 FNT
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 90/181 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will SUICUNE do?
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053616284.png
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:20Z took 2.34s
+$ use FULL_RESTORE AMPHAROS | b
+> use FULL_RESTORE AMPHAROS
+  chose party member 5: AMPHAROS lv59
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  SUICUNE is paralyzed! It may be unable to move!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv64 hp 101/205 PAR
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: GYARADOS lv68 0/231 FNT
+    party 2: SUICUNE lv64 101/205 PAR
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 181/181 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will SUICUNE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:24Z took 1.84s
+$ use REVIVE GYARADOS | b
+> use REVIVE GYARADOS
+  chose party member 3: GYARADOS lv68
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  SUICUNE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUICUNE lv64 hp 0/205 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv64 0/205 FNT
+    party 2: URSARING lv55 0/166 FNT
+    party 3: GYARADOS lv68 115/231 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 181/181 
+    party 6: MEGANIUM lv54 0/168 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:20:29Z took 2.74s
+$ switch 5 | fight 4 | b
+> switch 5
+  LAPRAS♂
+  Go! AMPHAROS!
+  AMPHAROS♀
+  -> menu; out now: AMPHAROS 181/181
+> fight 4
+  Foe LAPRAS used CONFUSE RAY!
+  AMPHAROS became confused!
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 160/181 , foe: LAPRAS lv70 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 160/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: GYARADOS lv68 115/231 
+    party 2: SUICUNE lv64 0/205 FNT
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 160/181 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:32Z took 1.54s
+$ fight 4 | b
+> fight 4
+  Foe LAPRAS used ICE BEAM!
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  -> menu; you AMPHAROS 54/181 , foe: LAPRAS lv70 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 54/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: GYARADOS lv68 115/231 
+    party 2: SUICUNE lv64 0/205 FNT
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 54/181 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:37Z took 1.97s
+$ use FULL_RESTORE AMPHAROS | b
+> use FULL_RESTORE AMPHAROS
+  chose party member 1: AMPHAROS lv59
+  Foe LAPRAS used SURF!
+  What will AMPHAROS do?
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 86/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: GYARADOS lv68 115/231 
+    party 2: SUICUNE lv64 0/205 FNT
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 86/181 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:42Z took 1.27s
+$ fight 1 | b
+> fight 1
+  Foe LAPRAS used SURF!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv59 hp 0/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv59 0/181 FNT
+    party 2: URSARING lv55 0/166 FNT
+    party 3: GYARADOS lv68 115/231 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: SUICUNE lv64 0/205 FNT
+    party 6: MEGANIUM lv54 0/168 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:20:48Z took 1.48s
+$ switch 3 | fight 2 | b
+> switch 3
+  LAPRAS♂
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe LAPRAS’s ATTACK!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 115/231
+> fight 2
+  GYARADOS used STRENGTH!
+  LAPRAS looked over at DEBUG…
+  -> menu; you GYARADOS 115/231 , foe: LAPRAS lv70 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 115/231 
+    foe: LAPRAS lv70 HP bar 38/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 115/231 
+    party 2: SUICUNE lv64 0/205 FNT
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: AMPHAROS lv59 0/181 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:20:52Z took 1.73s
+$ fight 2 | b
+> fight 2
+  GYARADOS used STRENGTH!
+  Foe LAPRAS used THUNDERBOLT!
+  It’s super effective!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv68 hp 0/231 
+    foe: LAPRAS lv70 HP bar 29/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 0/231 FNT
+    party 2: URSARING lv55 0/166 FNT
+    party 3: AMPHAROS lv59 0/181 FNT
+    party 4: PILOSWINE lv51 173/173 
+    party 5: SUICUNE lv64 0/205 FNT
+    party 6: MEGANIUM lv54 0/168 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:20:55Z took 2.27s
+$ switch 4 | fight 3 | b
+> switch 4
+  LAPRAS♂
+  Do it! PILOSWINE!
+  PILOSWINE♂
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 173/173
+> fight 3
+  Foe LAPRAS used SURF!
+  It’s super effective!
+  PILOSWINE fainted! /
+  MAX: LAPRAS, come back!
+  Still not enough!
+  -> battle over; a script is running (use text): MAX: Come back when you’re ready to lose again.
+> b
+  not in a battle
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:20:57Z took 0.51s
+$ text 80 | look | state | bag
+> text 80
+  "MAX: Come back when you’re ready to lose again."
+  -> free to move
+> look
+  TeamRocketBase_B3F (10,10) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+     1 +#.....#.##SSSS.#.........
+     2 +#..D..#.##.....#.N.......
+     3 +#.....#.N..###.#.........
+     4 +#.....#....###.#..#######
+     5 +#.....#........#..#......
+     6 +#..D..#.#....#.#..#.#####
+     7 +#.....#.#....#.#..#......
+     8 +#.....#........#..#......
+     9 +#.....####SS####..#......
+    10 +#.........@...N#..#.#N###
+    11 +################..#......
+    12 +#N#N####..........#......
+    13 +#.#.SSSS.###......###..##
+    14 +#.#......###...#.........
+    15 +#.#............#.........
+    16 +#..............#.........
+    17 +#########################
+    18 ++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (8, 3) EXECUTIVE_MAX
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+> state
+  frame 33141  overworld
+  map TeamRocketBase_B3F (43.85)  x 10 y 10  money 1100
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 64  hp 205/205     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 173/173   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 59  hp 181/181     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+> bag
+  ITEMS: X_ATTACK x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x9, FULL_RESTORE x4, MAX_POTION x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM30 x1
+  BERRIES: -
+[TeamRocketBase_B3F (10,10) facing DOWN; free to move]
+
+### 2026-12-23T19:21:03Z took 2.88s
+$ lead AMPHAROS | travel 8 4 | press UP | frames 30 | press A | text 80 | wait battle-menu 2000 | b
+> lead AMPHAROS
+  party now: AMPHAROS, SUICUNE, MEGANIUM, PILOSWINE, GYARADOS, URSARING
+> travel 8 4
+  stopped at (8, 5): a script or conversation started (use text): MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…
+> press UP
+  frame=34136
+> frames 30
+  frame=34166
+> press A
+  frame=34182
+> text 80
+  "MAX: …This is MAHOGANY. Calling GIOVANNI. BOSS, please answer. / We have the CHAMPION’s POKéMON. TEAM ROCKET is ready for you…"
+  "MAX: So you came all this way. / Look at them, CHAMPION. Your old team. They answer to me now. / Let’s see you beat the POKéMON that made you!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 2000
+  battle-menu at frame 35268
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 181/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv59 181/181 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:05Z took 1.22s
+$ fight 1 | b
+> fight 1
+  Foe LAPRAS used SURF!
+  AMPHAROS used LIGHT SCREEN!
+  Ally’s LIGHT SCREEN raised SP. DEF!
+  -> menu; you AMPHAROS 89/181 , foe: LAPRAS lv70 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 89/181 
+    foe: LAPRAS lv70 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 10 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv59 89/181 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:08Z took 1.54s
+$ fight 4 | b
+> fight 4
+  LAPRAS looked over at DEBUG…
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  -> menu; you AMPHAROS 89/181 , foe: LAPRAS lv70 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv59 hp 89/181 
+    foe: LAPRAS lv70 HP bar 20/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv59 89/181 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:12Z took 2.19s
+$ fight 4 | b
+> fight 4
+  LAPRAS looked over at DEBUG…
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  AMPHAROS gained 3285 EXP. Points! /
+  AMPHAROS♀
+  AMPHAROS grew to LV. 60! /
+  TEAM ROCKET MAX is about to use NIDOKING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv60 hp 92/184 
+    foe: LAPRAS lv70 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: TEAM ROCKET MAX is about to use NIDOKING. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:15Z took 1.36s
+$ switch SUICUNE | b
+> switch SUICUNE
+  LAPRAS♂
+  AMPHAROS, good! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  TEAM ROCKET MAX sent out NIDOKING!
+  NIDOKING♂
+  -> menu; out now: SUICUNE 205/205
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv64 hp 205/205 
+    foe: NIDOKING lv68 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv64 205/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will SUICUNE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:18Z took 1.83s
+$ fight 1 | b
+> fight 1
+  Foe NIDOKING used MEGAHORN!
+  SUICUNE used SURF!
+  It’s super effective!
+  -> menu; you SUICUNE 150/205 , foe: NIDOKING lv68 HP bar 15/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv64 hp 150/205 
+    foe: NIDOKING lv68 HP bar 15/48 
+      move 1: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv64 150/205 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will SUICUNE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:21Z took 1.70s
+$ fight 1 | b
+> fight 1
+  Foe NIDOKING used MEGAHORN!
+  Foe NIDOKING’s attack missed!
+  SUICUNE used SURF!
+  It’s super effective!
+  Foe NIDOKING fainted! /
+  SUICUNE gained 2841 EXP. Points! /
+  SUICUNE
+  SUICUNE grew to LV. 65! /
+  TEAM ROCKET MAX is about to use JOLTEON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv65 hp 153/208 
+    foe: NIDOKING lv68 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: TEAM ROCKET MAX is about to use JOLTEON. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:24Z took 1.28s
+$ switch PILOSWINE | b
+> switch PILOSWINE
+  NIDOKING♂
+  SUICUNE, good! Come back!
+  Go! PILOSWINE!
+  PILOSWINE♂
+  TEAM ROCKET MAX sent out JOLTEON!
+  JOLTEON♂
+  Ally’s LIGHT SCREEN wore off!
+  -> menu; out now: PILOSWINE 173/173
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv51 hp 173/173 
+    foe: JOLTEON lv68 HP bar 48/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 20 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 173/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:27Z took 1.50s
+$ fight 2 | b
+> fight 2
+  Foe JOLTEON used DOUBLE KICK!
+  It’s super effective!
+  Hit 2 time(s)!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE’s attack missed!
+  -> menu; you PILOSWINE 78/173 , foe: JOLTEON lv68 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv51 hp 78/173 
+    foe: JOLTEON lv68 HP bar 48/48 
+      move 1: ENDURE NORMAL pp 10 power - accuracy -  The user endures any hit with 1 HP left. It may fail if used in succession.
+      move 2: TAKE_DOWN NORMAL pp 19 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: BLIZZARD ICE pp 5 power 120 accuracy 70  The foe is blasted with a blizzard. It may freeze the foe solid.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 168/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will PILOSWINE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:30Z took 1.36s
+$ switch MEGANIUM | b
+> switch MEGANIUM
+  JOLTEON♂
+  PILOSWINE, that’s enough! Come back!
+  Go! MEGANIUM!
+  MEGANIUM♂
+  Foe JOLTEON used DOUBLE KICK!
+  Hit 2 time(s)!
+  What will MEGANIUM do?
+  -> menu; out now: MEGANIUM 142/168
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 142/168 
+    foe: JOLTEON lv68 HP bar 48/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 15 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 142/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:33Z took 1.34s
+$ fight 2 | b
+> fight 2
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 98/168 , foe: JOLTEON lv68 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 98/168 
+    foe: JOLTEON lv68 HP bar 38/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 14 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 98/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:38Z took 1.07s
+$ switch URSARING | b
+> switch URSARING
+  JOLTEON♂
+  MEGANIUM, come back!
+  Go! URSARING!
+  URSARING♀
+  JOLTEON hesitated. It won’t attack DEBUG!
+  -> menu; out now: URSARING 166/166
+> b
+  TRAINER battle; battle
+    you: URSARING lv55 hp 166/166 
+    foe: JOLTEON lv68 HP bar 38/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 20 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 98/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 166/166 
+    last text: What will URSARING do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:41Z took 2.10s
+$ fight 4 | b
+> fight 4
+  Foe JOLTEON used THUNDERBOLT!
+  URSARING used THRASH!
+  Foe JOLTEON used THUNDERBOLT!
+  URSARING fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: URSARING lv55 hp 0/166 
+    foe: JOLTEON lv68 HP bar 17/48 
+      move 1: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 2: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 3: SNORE NORMAL pp 15 power 40 accuracy 100  An attack that can be used only while asleep. It may cause flinching.
+      move 4: THRASH NORMAL pp 19 power 90 accuracy 100  The user rampages about for two to three turns, then becomes confused.
+    party 1: URSARING lv55 0/166 FNT
+    party 2: AMPHAROS lv60 92/184 
+    party 3: PILOSWINE lv51 78/173 
+    party 4: SUICUNE lv65 153/208 
+    party 5: GYARADOS lv68 231/231 
+    party 6: MEGANIUM lv54 98/168 
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:21:51Z took 1.58s
+$ switch 6 | fight 2 | b
+> switch 6
+  JOLTEON♂
+  Go for it, MEGANIUM!
+  MEGANIUM♂
+  What will MEGANIUM do?
+  -> menu; out now: MEGANIUM 98/168
+> fight 2
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  MEGANIUM used BODY SLAM!
+  Foe JOLTEON is paralyzed! It may be unable to move!
+  -> menu; you MEGANIUM 54/168 , foe: JOLTEON lv68 HP bar 8/48 PAR
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 54/168 
+    foe: JOLTEON lv68 HP bar 8/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 13 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 54/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:53Z took 1.00s
+$ fight 2 | b
+> fight 2
+  TEAM ROCKET MAX used FULL RESTORE!
+  Foe JOLTEON’s FULL RESTORE restored health!
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 54/168 , foe: JOLTEON lv68 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 54/168 
+    foe: JOLTEON lv68 HP bar 38/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 54/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:21:58Z took 1.51s
+$ use MAX_POTION MEGANIUM | b
+> use MAX_POTION MEGANIUM
+  chose party member 1: MEGANIUM lv54
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  -> menu
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 122/168 
+    foe: JOLTEON lv68 HP bar 38/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 122/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:02Z took 1.86s
+$ fight 4 | fight 2 | b
+> fight 4
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  MEGANIUM used LIGHT SCREEN!
+  Ally’s LIGHT SCREEN raised SP. DEF!
+  -> menu; you MEGANIUM 76/168 , foe: JOLTEON lv68 HP bar 38/48 
+> fight 2
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 54/168 , foe: JOLTEON lv68 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 54/168 
+    foe: JOLTEON lv68 HP bar 30/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 11 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 54/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:13Z took 1.14s
+$ fight 2 | b
+> fight 2
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  MEGANIUM used BODY SLAM!
+  -> menu; you MEGANIUM 29/168 , foe: JOLTEON lv68 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 29/168 
+    foe: JOLTEON lv68 HP bar 21/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 10 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 29/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:16Z took 1.06s
+$ fight 2 | b
+> fight 2
+  Foe JOLTEON used THUNDERBOLT!
+  It’s not very effective…
+  MEGANIUM used BODY SLAM!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 3/168 , foe: JOLTEON lv68 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv54 hp 3/168 
+    foe: JOLTEON lv68 HP bar 11/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 3/168 
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will MEGANIUM do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:19Z took 0.85s
+$ fight 2 | b
+> fight 2
+  Foe JOLTEON used QUICK ATTACK!
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv54 hp 0/168 
+    foe: JOLTEON lv68 HP bar 11/48 
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 9 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv54 0/168 FNT
+    party 2: AMPHAROS lv60 92/184 
+    party 3: PILOSWINE lv51 78/173 
+    party 4: SUICUNE lv65 153/208 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:22:22Z took 1.85s
+$ switch 5 | fight 2 | b
+> switch 5
+  JOLTEON♂
+  Go for it, GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe JOLTEON’s ATTACK!
+  Ally’s LIGHT SCREEN wore off!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 231/231
+> fight 2
+  JOLTEON hesitated. It won’t attack DEBUG!
+  GYARADOS used STRENGTH!
+  A critical hit!
+  Foe JOLTEON fainted! /
+  PILOSWINE gained 1434 EXP. Points! /
+  GYARADOS gained 1434 EXP. Points! /
+  TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 231/231 
+    foe: JOLTEON lv68 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: TEAM ROCKET MAX is about to use DRAGONITE. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:26Z took 1.24s
+$ switch SUICUNE | b
+> switch SUICUNE
+  JOLTEON♂
+  GYARADOS, good! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  TEAM ROCKET MAX sent out DRAGONITE!
+  DRAGONITE♂
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 153/208
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv65 hp 153/208 
+    foe: DRAGONITE lv66 HP bar 48/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 153/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will SUICUNE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:28Z took 1.31s
+$ fight 4 | b
+> fight 4
+  Foe DRAGONITE used OUTRAGE!
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  -> menu; you SUICUNE 82/208 , foe: DRAGONITE lv66 HP bar 21/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv65 hp 82/208 
+    foe: DRAGONITE lv66 HP bar 21/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 19 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 82/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will SUICUNE do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:31Z took 1.77s
+$ fight 4 | b
+> fight 4
+  Foe DRAGONITE used OUTRAGE!
+  SUICUNE used AURORA BEAM!
+  It’s super effective!
+  Foe DRAGONITE fainted! /
+  SUICUNE gained 3082 EXP. Points! /
+  TEAM ROCKET MAX is about to use SNORLAX. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv65 hp 20/208 
+    foe: DRAGONITE lv66 HP bar 0/48 
+      move 1: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 5 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 18 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: TEAM ROCKET MAX is about to use SNORLAX. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:35Z took 1.20s
+$ switch GYARADOS | b
+> switch GYARADOS
+  DRAGONITE♂
+  SUICUNE, good! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  TEAM ROCKET MAX sent out SNORLAX!
+  SNORLAX♂
+  GYARADOS’s INTIMIDATE cuts Foe SNORLAX’s ATTACK!
+  -> menu; out now: GYARADOS 231/231
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 231/231 
+    foe: SNORLAX lv69 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 20 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:37Z took 0.99s
+$ fight 3 | b
+> fight 3
+  TEAM ROCKET MAX used REVIVE!
+  LAPRAS is back on its feet!
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  -> menu; you GYARADOS 231/231 , foe: SNORLAX lv69 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 231/231 
+    foe: SNORLAX lv69 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 19 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 231/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:40Z took 1.03s
+$ fight 3 | b
+> fight 3
+  GYARADOS used DRAGON DANCE!
+  GYARADOS’s ATTACK rose!
+  GYARADOS’s SPEED rose!
+  Foe SNORLAX used BODY SLAM!
+  -> menu; you GYARADOS 172/231 , foe: SNORLAX lv69 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 172/231 
+    foe: SNORLAX lv69 HP bar 48/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 172/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:42Z took 0.90s
+$ fight 2 | b
+> fight 2
+  GYARADOS used STRENGTH!
+  SNORLAX hesitated. It won’t attack DEBUG!
+  -> menu; you GYARADOS 172/231 , foe: SNORLAX lv69 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 172/231 
+    foe: SNORLAX lv69 HP bar 28/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 172/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:44Z took 0.86s
+$ fight 2 | b
+> fight 2
+  GYARADOS used STRENGTH!
+  SNORLAX hesitated. It won’t attack DEBUG!
+  -> menu; you GYARADOS 172/231 , foe: SNORLAX lv69 HP bar 7/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 172/231 
+    foe: SNORLAX lv69 HP bar 7/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 12 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 172/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:46Z took 1.33s
+$ fight 2 | b
+> fight 2
+  TEAM ROCKET MAX used FULL RESTORE!
+  Foe SNORLAX’s FULL RESTORE restored health!
+  GYARADOS used STRENGTH!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 172/231 , foe: SNORLAX lv69 HP bar 29/48 
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 172/231 
+    foe: SNORLAX lv69 HP bar 29/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 11 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 172/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:49Z took 1.51s
+$ fight 2 | fight 2 | b
+> fight 2
+  GYARADOS used STRENGTH!
+  SNORLAX hesitated. It won’t attack DEBUG!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 172/231 , foe: SNORLAX lv69 HP bar 11/48 
+> fight 2
+  GYARADOS used STRENGTH!
+  Foe SNORLAX fainted! /
+  GYARADOS gained 2277 EXP. Points! /
+  TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 172/231 
+    foe: SNORLAX lv69 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 172/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:22:56Z took 0.62s
+$ switch GYARADOS | b
+> switch GYARADOS
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses; out now: GYARADOS 172/231
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv68 hp 172/231 
+    foe: SNORLAX lv69 HP bar 0/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 172/231 
+    party 2: AMPHAROS lv60 92/184 
+    party 3: PILOSWINE lv51 78/173 
+    party 4: SUICUNE lv65 20/208 
+    party 5: MEGANIUM lv54 0/168 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: TEAM ROCKET MAX is about to use LAPRAS. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:22:59Z took 0.89s
+$ press B | frames 90 | wait battle-menu 900 | b
+> press B
+  frame=64095
+> frames 90
+  frame=64185
+> wait battle-menu 900
+  battle-menu at frame 64577
+> b
+  TRAINER battle; battle
+    you: GYARADOS lv68 hp 172/231 
+    foe: LAPRAS lv70 HP bar 24/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 9 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: AMPHAROS lv60 92/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 172/231 
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will GYARADOS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:23:03Z took 1.75s
+$ fight 2 | b
+> fight 2
+  GYARADOS used STRENGTH!
+  Foe LAPRAS used THUNDERBOLT!
+  A critical hit!
+  It’s super effective!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv68 hp 0/231 
+    foe: LAPRAS lv70 HP bar 4/48 
+      move 1: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: STRENGTH (HM04) NORMAL pp 8 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 3: DRAGON_DANCE DRAGON pp 18 power - accuracy -  A mystic, powerful dance that boosts the user’s ATTACK and SPEED stats.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv68 0/231 FNT
+    party 2: AMPHAROS lv60 92/184 
+    party 3: PILOSWINE lv51 78/173 
+    party 4: SUICUNE lv65 20/208 
+    party 5: MEGANIUM lv54 0/168 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:23:08Z took 1.72s
+$ switch 2 | fight 2 | b
+> switch 2
+  LAPRAS♂
+  Go for it, AMPHAROS!
+  AMPHAROSHAROS!
+  AMPHAROS♀
+  -> menu; out now: AMPHAROS 92/184
+> fight 2
+  Foe LAPRAS used ICE BEAM!
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  TEAM ROCKET MAX is about to use BLAZE. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv60 hp 1/184 
+    foe: LAPRAS lv70 HP bar 0/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 1/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 0/231 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: TEAM ROCKET MAX is about to use BLAZE. / Will DEBUG change POKéMON?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:23:15Z took 0.64s
+$ press B | frames 90 | wait battle-menu 900 | b
+> press B
+  frame=67185
+> frames 90
+  frame=67275
+> wait battle-menu 900
+  battle-menu at frame 67403
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv60 hp 1/184 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 1/184 
+    party 2: SUICUNE lv65 20/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 0/231 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:23:17Z took 1.18s
+$ use FULL_RESTORE SUICUNE | b
+> use FULL_RESTORE SUICUNE
+  chose party member 4: SUICUNE lv65
+  BLAZE remembers who it fights for!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv60 hp 1/184 
+    foe: CHARIZARD lv74 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 8 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 1/184 
+    party 2: SUICUNE lv65 208/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 0/231 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:23:22Z took 1.36s
+$ fight 4 | b
+> fight 4
+  BLAZE remembers who it fights for!
+  AMPHAROS used THUNDER!
+  It’s super effective!
+  -> menu; you AMPHAROS 1/184 , foe: CHARIZARD lv74 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv60 hp 1/184 
+    foe: CHARIZARD lv74 HP bar 14/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 7 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 1/184 
+    party 2: SUICUNE lv65 208/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 0/231 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:23:25Z took 1.06s
+$ fight 4 | b
+> fight 4
+  BLAZE remembers who it fights for!
+  AMPHAROS used THUNDER!
+  AMPHAROS’s attack missed!
+  -> menu; you AMPHAROS 1/184 , foe: CHARIZARD lv74 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv60 hp 1/184 
+    foe: CHARIZARD lv74 HP bar 14/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 6 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 1/184 
+    party 2: SUICUNE lv65 208/208 
+    party 3: MEGANIUM lv54 0/168 FNT
+    party 4: PILOSWINE lv51 78/173 
+    party 5: GYARADOS lv68 0/231 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: What will AMPHAROS do?
+[TeamRocketBase_B3F (8,5) facing UP; battle]
+
+### 2026-12-23T19:23:27Z took 1.16s
+$ fight 4 | b
+> fight 4
+  Foe BLAZE used EARTHQUAKE!
+  It’s super effective!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv60 hp 0/184 
+    foe: CHARIZARD lv74 HP bar 14/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 29 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 29 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: THUNDER ELECTR pp 6 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv60 0/184 FNT
+    party 2: GYARADOS lv68 0/231 FNT
+    party 3: PILOSWINE lv51 78/173 
+    party 4: SUICUNE lv65 208/208 
+    party 5: MEGANIUM lv54 0/168 FNT
+    party 6: URSARING lv55 0/166 FNT
+    last text: 
+[TeamRocketBase_B3F (8,5) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T19:23:30Z took 2.11s
+$ switch 4 | fight 1 | b
+> switch 4
+  BLAZE♂
+  Go for it, SUICUNE!
+  SUICUNE
+  -> menu; out now: SUICUNE 208/208
+> fight 1
+  BLAZE remembers who it fights for!
+  SUICUNE used SURF!
+  It’s super effective!
+  Foe BLAZE fainted! /
+  SUICUNE gained 3313 EXP. Points! /
+  Player defeated TEAM ROCKET MAX! /
+  No… They held back. For you.
+  DEBUG got ¥2048 for winning! /
+  -> battle over; a script is running (use text): MAX: So they held back. So you won. It changes nothing. / They are in my POKé BALLS, CHAMPION. TEAM ROCKET keeps what it takes. / Now get out of the B
+> b
+  not in a battle
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:23:34Z took 2.38s
+$ text 120 | shot
+> text 120
+  "MAX: So they held back. So you won. It changes nothing. / They are in my POKé BALLS, CHAMPION. TEAM ROCKET keeps what it takes. / Now get out of the BOSS’s office!"
+  "???: It is my office, MAX. / I will say who leaves it."
+  "MAX: B-BOSS! GIOVANNI, sir! / You heard us! The RADIO TOWER, the broadcast: it was all to bring you back!"
+  "GIOVANNI: I heard. All of JOHTO heard. / So I came to see what had become of my TEAM ROCKET. / I find a man who stole a CHAMPION’s POKéMON and cannot make them fight for him. / I battled this trainer, MAX. In my own GYM, with all I had. I lost. / I gave my word that TEAM ROCKET was finished. You have made a liar of me in two regions."
+  "MAX: But BOSS! With this team we could rule all of…"
+  "GIOVANNI: They refused you because they were never yours. / Strength that is stolen obeys no one. / Return them. The POKéMON, the items, the money. Everything. / That is an order."
+  "MAX: … / …Yes, sir."
+  "DEBUG’s POKéMON came home!"
+  "They were sent to the PC. The sealed BOXES are open again, and the BAG and money are back."
+  "MAX: …They never stopped being yours, did they?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053814629.png
+[TeamRocketBase_B3F (8,5) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:23:38Z took 0.98s
+$ press A | frames 90 | text 150 | look | state
+> press A
+  frame=73709
+> frames 90
+  frame=73799
+> text 150
+  "MAX: …They never stopped being yours, did they?"
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> look
+  TeamRocketBase_B3F (8,5) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +#######################
+     1 +#.....#.##SSSS.#.......
+     2 +#..D..#.##.....#.N.....
+     3 +#.....#....###.#.......
+     4 +#.....#....###.#..#####
+     5 +#.....#.@......#..#....
+     6 +#..D..#.#....#.#..#.###
+     7 +#.....#.#....#.#..#....
+     8 +#.....#........#..#....
+     9 +#.....####SS####..#....
+    10 +#.............N#..#.#N#
+    11 +################..#....
+    12 +#N#N####..........#....
+    13 +#.#.SSSS.###......###..
+    14 +#.#......###...#.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (1, 12) ITEM_BALL
+    (3, 12) ITEM_BALL
+    (28, 9) ITEM_BALL
+    (17, 2) ITEM_BALL
+    (14, 10) ITEM_BALL
+    (21, 10) CLIPBOARD
+  doors/warps: (3,2)->TEAM_ROCKET_BASE_B2F; (27,2)->TEAM_ROCKET_BASE_B2F; (3,6)->TEAM_ROCKET_BASE_B2F; (27,14)->TEAM_ROCKET_BASE_B2F
+  signs/hidden: (10,9) (11,9) (10,1) (11,1) (12,1) (13,1) (4,13) (5,13) (6,13) (7,13)
+> state
+  frame 74239  overworld
+  map TeamRocketBase_B3F (43.85)  x 8 y 5  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 0/184       LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 0/168       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 78/173    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GYARADOS     lv 68  hp 0/231       WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 0/166       REST, SLASH, SNORE, THRASH
+[TeamRocketBase_B3F (8,5) facing RIGHT; free to move]
+
+### 2026-12-23T19:23:41Z took 0.83s
+$ travel 3 2 | frames 60 | travel 3 14 | frames 60 | travel 27 2 | frames 60 | text 60 | look | bag
+> travel 3 2
+  went through a door or stairs: now in TeamRocketBase_B2F (3,2)
+> frames 60
+  frame=74544
+> travel 3 14
+  no way found from (3, 2) to (3,14): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (3,2) facing LEFT; free to move]
+
+### 2026-12-23T19:23:44Z took 1.57s
+$ travel 27 2 | frames 60 | travel 27 14 | frames 60 | travel 27 2 | frames 60 | look
+> travel 27 2
+  went through a door or stairs: now in TeamRocketBase_B3F (27,2)
+> frames 60
+  frame=74923
+> travel 27 14
+  went through a door or stairs: now in TeamRocketBase_B2F (-7,-7)
+> frames 60
+  frame=75350
+> travel 27 2
+  no way found from (27, 14) to (27,2): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[TeamRocketBase_B2F (27,14) facing RIGHT; free to move]
+
+### 2026-12-23T19:23:47Z took 0.69s
+$ travel 3 14 | frames 60 | look
+> travel 3 14
+  went through a door or stairs: now in TeamRocketBase_B1F (3,14)
+> frames 60
+  frame=75745
+> look
+  TeamRocketBase_B1F (3,14) facing DOWN; script or conversation running (use text)
+        0         1       
+        012345678901234567
+     5 +###...#...........
+     6 +#.....#.######....
+     7 +#.....#.######....
+     8 +#.....############
+     9 +#.....#...........
+    10 +#.....#..#########
+    11 +#..S..#...........
+    12 +#.....#......##...
+    13 +#.....#......##...
+    14 +#..@..############
+    15 +#....D..S.....N...
+    16 +#.................
+    17 +##################
+    18 +++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (27, 6) ITEM_BALL
+    (14, 15) ITEM_BALL
+    (21, 12) ITEM_BALL
+  doors/warps: (27,2)->MAHOGANY_TOWN_MART; (3,14)->TEAM_ROCKET_BASE_B2F; (5,15)->TEAM_ROCKET_BASE_B1F
+  signs/hidden: (19,11) (24,1) (6,1) (8,15) (22,15) (24,5) (20,11) (21,11) (3,11)
+  text: GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I.
+[TeamRocketBase_B1F (3,14) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:23:49Z took 0.82s
+$ text 60 | travel 27 2 | frames 60 | look
+> text 60
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> travel 27 2
+  went through a door or stairs: now in MahoganyTown_Mart (27,2)
+> frames 60
+  frame=76218
+> look
+  MahoganyTown_Mart (7,1) facing UP; script or conversation running (use text)
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +#######@###+
+     2 +##.#....###+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) OLD_WOMAN
+  doors/warps: (4,7)->MAHOGANY_TOWN; (7,1)->TEAM_ROCKET_BASE_B1F
+  text: GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I.
+[MahoganyTown_Mart (7,1) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:23:53Z took 1.98s
+$ text 60 | travel 4 7 | frames 90 | text 60 | travel 15 13 | frames 90 | text 60 | look
+> text 60
+  "GIOVANNI: DEBUG. / Do not mistake this for kindness. I pay my debts. Nothing more. / Go home, CHAMPION. KANTO has not stood still while you were away. / …Neither have I."
+  -> free to move
+> travel 4 7
+  went through (walking DOWN): now in MahoganyTown (11,7)
+> frames 90
+  frame=76575
+> text 60
+  "OAK: DEBUG! There you are! / LANCE called me the moment he found where MAX was hiding. / …You have them back. I can see it in your face. / I sent you to JOHTO to see what a CHAMPION could still learn. I never meant it to cost you everything. I am sorry. / But look what you did with nothing! Eight BADGES. A LEAGUE. A whole team raised from its first step."
+  "LANCE: TEAM ROCKET is finished in JOHTO. That is your doing, CHAMPION."
+  "OAK: Your mother asks after you every day. LANCE’s DRAGONITE can carry us all to PALLET TOWN. / Shall we go home?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> travel 15 13
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[MahoganyTown (11,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:23:56Z took 0.95s
+$ press A | frames 400 | text 200 | look | state
+> press A
+  frame=77585
+> frames 400
+  frame=77985
+> text 200
+  "LANCE: Then hold on tight!"
+  -> free to move
+> look
+  PalletTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##...N@N.............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+    (7, 8) PROF_OAK
+    (5, 8) LANCE
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> state
+  frame 78145  overworld
+  map PalletTown (3.0)  x 6 y 8  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 0/184       LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 0/168       CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 78/173    @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GYARADOS     lv 68  hp 0/231       WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 0/166       REST, SLASH, SNORE, THRASH
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T19:24:00Z took 1.87s
+$ goto 7 9 | press UP | frames 20 | press A | text 80 | goto 6 7 | frames 90 | text 60 | look
+> goto 7 9
+  stopped at (6, 8): a script or conversation started (use text): OAK: PALLET TOWN. Nothing here has changed, has it? / …Except you. / You left a CHAMPION with nothing left to prove. You come back one who did it all again, from nothing.
+> press UP
+  frame=78361
+> frames 20
+  frame=78381
+> press A
+  frame=78397
+> text 80
+  "OAK: PALLET TOWN. Nothing here has changed, has it? / …Except you. / You left a CHAMPION with nothing left to prove. You come back one who did it all again, from nothing."
+  "LANCE: I must get back to the LEAGUE. It has grown restless without its CHAMPION. / Until we meet there, DEBUG."
+  "OAK: He is right, you know. / KANTO has been busy while you were away. The GYM LEADERS have been training, and the LEAGUE is not what it was. / But that is for another day. Go in. Your mother is waiting. / Welcome home, DEBUG."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> goto 6 7
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[PalletTown (6,8) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:24:02Z took 0.57s
+$ frames 200 | text 80 | shot
+> frames 200
+  frame=80019
+> text 80
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053842471.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:24:13Z took 8.49s
+$ frames 3000 | frames 3000 | frames 3000 | shot
+> frames 3000
+  frame=83081
+> frames 3000
+  frame=86081
+> frames 3000
+  frame=89081
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053853895.png
+[Route17 (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:24:22Z took 6.09s
+$ frames 3000 | frames 3000 | press A | frames 600 | shot
+> frames 3000
+  frame=92083
+> frames 3000
+  frame=95083
+> press A
+  frame=95099
+> frames 600
+  frame=95699
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053862481.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:24:26Z took 0.56s
+$ press START | frames 200 | shot
+> press START
+  frame=95717
+> frames 200
+  frame=95917
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053865986.png
+[PalletTown (6,8) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:24:29Z took 0.58s
+$ press A | frames 200 | shot
+> press A
+  frame=95935
+> frames 200
+  frame=96135
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053869051.png
+[TeamRocketBase_B3F (10,10) facing DOWN; free to move]
+
+### 2026-12-23T19:24:31Z took 0.37s
+$ state
+> state
+  frame 96137  overworld
+  map TeamRocketBase_B3F (43.85)  x 10 y 10  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 173/173   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+[TeamRocketBase_B3F (10,10) facing DOWN; free to move]
+
+### 2026-12-23T19:24:34Z took 0.87s
+$ press B | frames 300 | press B | frames 200 | shot | state
+> press B
+  frame=96153
+> frames 300
+  frame=96453
+> press B
+  frame=96469
+> frames 200
+  frame=96669
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053874457.png
+> state
+  frame 96671  overworld
+  map PalletTown (3.0)  x 6 y 8  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 51  hp 173/173   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T19:24:38Z took 1.44s
+$ goto 6 7 | frames 90 | text 60 | look
+> goto 6 7
+  went through the door: now in PalletTown_PlayersHouse_1F (4,8)
+> frames 90
+  frame=96901
+> text 60
+  "MOM: DEBUG! You’re home! / PROF. OAK told me everything. The ship, TEAM ROCKET, all of it. / And you went and became CHAMPION of JOHTO anyway. Of course you did. / Now sit down. Nobody leaves this house until they’ve eaten."
+  "MOM: There. That’s better. / Your room is just as you left it. Welcome home, dear."
+  "MOM: Oh, and PROF. OAK has something for you. He wouldn’t say what! / Go and see him at his LAB once you’ve rested."
+  -> free to move
+> look
+  PalletTown_PlayersHouse_1F (4,8) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +######S######+
+     2 +#.........D##+
+     3 +#............+
+     4 +#.....##N....+
+     5 +#.....##.....+
+     6 +#............+
+     7 +##..........#+
+     8 +#...@........+
+     9 +#############+
+    10 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 4) MOM
+  doors/warps: (4,8)->PALLET_TOWN; (10,2)->PALLET_TOWN_PLAYERS_HOUSE_2F
+  signs/hidden: (6,1)
+[PalletTown_PlayersHouse_1F (4,8) facing UP; free to move]
+
+### 2026-12-23T19:24:40Z took 0.64s
+$ goto 4 8 | frames 90 | goto 16 13 | frames 90 | text 60 | look
+> goto 4 8
+  went through (walking DOWN): now in PalletTown (6,7)
+> frames 90
+  frame=97881
+> goto 16 13
+  cannot walk now: script or conversation running (use text) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[PalletTown (6,8) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:24:43Z took 1.52s
+$ text 60 | goto 16 13 | frames 90 | text 60 | look
+> text 60
+  "GOLD: DEBUG! I found you! / So this is PALLET TOWN. I wanted to see where you come from. / It’s just like NEW BARK TOWN. Quiet, and you can smell the sea. / I was going to make you show me around. But on the way here, nobody talked of anything but the LEAGUE! / It’s on every radio. They have an announcement for the whole nation, up at the INDIGO PLATEAU! / And they’re all waiting for a certain CHAMPION, DEBUG. / I’m going! I’ll see you there!"
+  -> free to move
+> goto 16 13
+  went through the door: now in PalletTown_ProfessorOaksLab (6,12)
+> frames 90
+  frame=98952
+> text 60
+  -> free to move
+> look
+  PalletTown_ProfessorOaksLab (6,12) facing UP; free to move
+        0         1   
+        01234567890123
+     3 +#.....N......+
+     4 +###.....###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +..N........N.+
+    11 +...N.........+
+    12 +#.....@.....#+
+    13 +#############+
+    14 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) SCIENTIST
+    (2, 10) WORKER_F
+    (11, 10) SCIENTIST
+    (6, 3) PROF_OAK
+  doors/warps: (6,12)->PALLET_TOWN
+  signs/hidden: (2,1) (3,1) (6,1) (7,1)
+[PalletTown_ProfessorOaksLab (6,12) facing UP; free to move]
+
+### 2026-12-23T19:24:46Z took 1.50s
+$ goto 6 4 | press UP | frames 20 | press A | text 100 | look | bag
+> goto 6 4
+  at (6,4)
+> press UP
+  frame=99097
+> frames 20
+  frame=99117
+> press A
+  frame=99133
+> text 100
+  "OAK: Ah, DEBUG! Come in, come in. / An old man in PEWTER kept this for most of his life. He asked me to find a TRAINER for it: one whom POKéMON truly trust. / You lost every POKéMON you had, and a new team followed you all the way to the top. / I need look no further."
+  "DEBUG received the RAINBOW WING from PROF. OAK."
+  "DEBUG put the RAINBOW WING in the KEY ITEMS POCKET."
+  "OAK: They say it fell from HO-OH, the POKéMON that once perched on the TIN TOWER in ECRUTEAK. / The tower’s upper floors have been sealed ever since it left. That feather should open the way. / The MAGNET TRAIN in SAFFRON will take you back to JOHTO. / When I was a boy, I would have given anything to make that climb. Go and see it for both of us!"
+  -> free to move
+> look
+  PalletTown_ProfessorOaksLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +##SS##SS#####+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +..N..........+
+    10 +...........N.+
+    11 +...N.........+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) SCIENTIST
+    (2, 9) WORKER_F
+    (11, 10) SCIENTIST
+    (6, 3) PROF_OAK
+  doors/warps: (6,12)->PALLET_TOWN
+  signs/hidden: (2,1) (3,1) (6,1) (7,1)
+> bag
+  ITEMS: X_ATTACK x1, MOON_STONE x1, SOFT_SAND x1, REVIVE x9, FULL_RESTORE x3, POTION x5
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, VS_SEEKER x1, SQUIRTBOTTLE x1, GOOD_ROD x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1, RAINBOW_WING x1
+  POKE BALLS: POKE_BALL x3, GREAT_BALL x2, ULTRA_BALL x10
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM07 x1, HM09 x1, TM30 x1
+  BERRIES: -
+[PalletTown_ProfessorOaksLab (6,4) facing UP; free to move]
+
+### 2026-12-23T19:24:50Z took 1.10s
+$ goto 6 12 | frames 90 | text 60 | travel 12 0 | frames 90 | text 60 | look
+> goto 6 12
+  went through (walking DOWN): now in PalletTown (16,13)
+> frames 90
+  frame=100554
+> text 60
+  -> free to move
+> travel 12 0
+  at (12,0)
+> frames 90
+  frame=100805
+> text 60
+  -> free to move
+> look
+  PalletTown (12,0) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +            ++          +
+     0 +############@.##########+
+     1 +############..##########+
+     2 +##....................##+
+     3 +##....................##+
+     4 +##...#####....#####...##+
+     5 +##...#####....#####...##+
+     6 +##...#####....#####...##+
+     7 +##..S#D###...S#D###...##+
+     8 +##....................##+
+     9 +##....................##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+[PalletTown (12,0) facing UP; free to move]
+
+### 2026-12-23T19:24:54Z took 3.18s
+$ walk UP 1 | frames 60 | travel 12 0 | frames 60 | text 60 | look
+> walk UP 1
+  went through a warp to Route1 (12,39)
+> frames 60
+  frame=100906
+> travel 12 0
+  ran from PIDGEY lv3: -> battle over
+  ran from RATTATA lv3: -> battle over
+  at (12,0)
+> frames 60
+  frame=102802
+> text 60
+  -> free to move
+> look
+  Route1 (12,0) facing LEFT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1            ++++           
+     0 +##########..@.##########+
+     1 +##########....##########+
+     2 +##....................##+
+     3 +##....................##+
+     4 +##......##............##+
+     5 +##vvvvvv##vvvvvv......##+
+     6 +##......##,,,,,,,,,,,,##+
+     7 +##......##,,,,,,,,,,,,##+
+     8 +##......##,,,,,,,,,,,,##+
+     9 +##......##,,,,,,,,,,,,##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 28) CLERK
+    (19, 16) BOY
+  signs/hidden: (9,31)
+  connections: up->VIRIDIAN_CITY; down->PALLET_TOWN
+[Route1 (12,0) facing LEFT; free to move]
+
+### 2026-12-23T19:24:56Z took 0.52s
+$ walk UP 1 | frames 60 | look
+> walk UP 1
+  went through a warp to ViridianCity (24,39)
+> frames 60
+  frame=102911
+> look
+  ViridianCity (24,39) facing UP; free to move
+       1         2         3        
+       01234567890123456789012345678
+    30 v~~~~~~vvv...vvvvvvvvvvvvvvvv
+    31 ..........S..................
+    32 .............................
+    33 .............................
+    34 ####.........................
+    35 ####.........................
+    36 ############....#############
+    37 ############....#############
+    38 ############....#############
+    39 ############..@.#############
+    40 ++          ++++          +++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 26) FAT_MAN
+    (11, 24) CUT_TREE
+    (34, 11) OLD_MAN_1
+    (21, 11) VAR_0
+    (20, 12) WOMAN_3
+    (33, 26) YOUNGSTER
+    (16, 22) BOY
+    (18, 5) CUT_TREE
+    (17, 5) ITEM_BALL
+  doors/warps: (26,26)->VIRIDIAN_CITY_POKEMON_CENTER_1F; (25,11)->VIRIDIAN_CITY_HOUSE; (36,10)->VIRIDIAN_CITY_GYM; (25,18)->VIRIDIAN_CITY_SCHOOL; (36,19)->VIRIDIAN_CITY_MART
+  signs/hidden: (23,1) (32,10) (20,31) (20,16) (36,10)
+  connections: up->ROUTE2; down->ROUTE1; left->ROUTE22
+[ViridianCity (24,39) facing UP; free to move]
+
+### 2026-12-23T19:24:58Z took 1.01s
+$ goto 26 26 | frames 90 | text 60 | look
+> goto 26 26
+  went through the door: now in ViridianCity_PokemonCenter_1F (7,8)
+> frames 90
+  frame=103288
+> text 60
+  -> free to move
+> look
+  ViridianCity_PokemonCenter_1F (7,8) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +..N.#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +....N......##..+
+     8 +.......@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) BOY
+    (2, 3) YOUNGSTER
+  doors/warps: (7,8)->VIRIDIAN_CITY; (1,6)->VIRIDIAN_CITY_POKEMON_CENTER_2F
+[ViridianCity_PokemonCenter_1F (7,8) facing UP; free to move]
+
+### 2026-12-23T19:25:01Z took 1.07s
+$ goto 11 2 | press UP | frames 20 | press A | frames 100 | press A | frames 100 | shot
+> goto 11 2
+  at (11,2)
+> press UP
+  frame=103465
+> frames 20
+  frame=103485
+> press A
+  frame=103501
+> frames 100
+  frame=103601
+> press A
+  frame=103617
+> frames 100
+  frame=103717
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053901427.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:25:04Z took 0.73s
+$ press A | frames 100 | press A | frames 100 | press A | frames 100 | shot
+> press A
+  frame=103735
+> frames 100
+  frame=103835
+> press A
+  frame=103851
+> frames 100
+  frame=103951
+> press A
+  frame=103967
+> frames 100
+  frame=104067
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053904621.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:25:07Z took 0.84s
+$ press DOWN | press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=104085
+> press DOWN
+  frame=104101
+> press A
+  frame=104117
+> frames 200
+  frame=104317
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053907866.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:13Z took 0.82s
+$ press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot
+> press RIGHT
+  frame=104335
+> frames 40
+  frame=104375
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053913309.png
+> press RIGHT
+  frame=104393
+> frames 40
+  frame=104433
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053913388.png
+> press RIGHT
+  frame=104451
+> frames 40
+  frame=104491
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053913472.png
+> press RIGHT
+  frame=104509
+> frames 40
+  frame=104549
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053913544.png
+> press RIGHT
+  frame=104567
+> frames 40
+  frame=104607
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053913625.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:22Z took 1.20s
+$ press LEFT | frames 30 | press LEFT | frames 30 | press A | frames 60 | press DOWN | press A | frames 200 | press RIGHT | frames 60 | press RIGHT | frames 60 | shot
+> press LEFT
+  frame=104625
+> frames 30
+  frame=104655
+> press LEFT
+  frame=104671
+> frames 30
+  frame=104701
+> press A
+  frame=104717
+> frames 60
+  frame=104777
+> press DOWN
+  frame=104793
+> press A
+  frame=104809
+> frames 200
+  frame=105009
+> press RIGHT
+  frame=105025
+> frames 60
+  frame=105085
+> press RIGHT
+  frame=105101
+> frames 60
+  frame=105161
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053922376.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:27Z took 0.63s
+$ press B | frames 100 | press B | frames 100 | shot
+> press B
+  frame=105179
+> frames 100
+  frame=105279
+> press B
+  frame=105295
+> frames 100
+  frame=105395
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053927230.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:30Z took 0.76s
+$ press A | frames 200 | shot
+> press A
+  frame=105413
+> frames 200
+  frame=105613
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053930598.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:25:34Z took 0.56s
+$ press UP | press A | frames 200 | shot
+> press UP
+  frame=105631
+> press A
+  frame=105647
+> frames 200
+  frame=105847
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053934309.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:37Z took 0.52s
+$ press RIGHT | frames 30 | press DOWN | frames 30 | press DOWN | frames 30 | shot
+> press RIGHT
+  frame=105865
+> frames 30
+  frame=105895
+> press DOWN
+  frame=105911
+> frames 30
+  frame=105941
+> press DOWN
+  frame=105957
+> frames 30
+  frame=105987
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053937876.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:41Z took 0.61s
+$ press A | frames 60 | press A | frames 100 | shot
+> press A
+  frame=106005
+> frames 60
+  frame=106065
+> press A
+  frame=106081
+> frames 100
+  frame=106181
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053940970.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:44Z took 0.73s
+$ press A | frames 100 | press B | frames 150 | shot
+> press A
+  frame=106199
+> frames 100
+  frame=106299
+> press B
+  frame=106315
+> frames 150
+  frame=106465
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053944785.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:48Z took 0.91s
+$ press A | frames 200 | press UP | press A | frames 200 | shot
+> press A
+  frame=106483
+> frames 200
+  frame=106683
+> press UP
+  frame=106699
+> press A
+  frame=106715
+> frames 200
+  frame=106915
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053948109.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:51Z took 0.71s
+$ press UP | frames 40 | press RIGHT | frames 100 | shot
+> press UP
+  frame=106933
+> frames 40
+  frame=106973
+> press RIGHT
+  frame=106989
+> frames 100
+  frame=107089
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053951580.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:25:55Z took 0.73s
+$ press DOWN | frames 30 | press DOWN | frames 30 | press RIGHT | frames 30 | press RIGHT | frames 30 | press RIGHT | frames 60 | shot
+> press DOWN
+  frame=107107
+> frames 30
+  frame=107137
+> press DOWN
+  frame=107153
+> frames 30
+  frame=107183
+> press RIGHT
+  frame=107199
+> frames 30
+  frame=107229
+> press RIGHT
+  frame=107245
+> frames 30
+  frame=107275
+> press RIGHT
+  frame=107291
+> frames 60
+  frame=107351
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053955763.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:00Z took 0.54s
+$ press DOWN | frames 60 | shot
+> press DOWN
+  frame=107369
+> frames 60
+  frame=107429
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053960060.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:04Z took 0.57s
+$ press UP | frames 30 | press LEFT | frames 30 | press LEFT | frames 60 | shot
+> press UP
+  frame=107447
+> frames 30
+  frame=107477
+> press LEFT
+  frame=107493
+> frames 30
+  frame=107523
+> press LEFT
+  frame=107539
+> frames 60
+  frame=107599
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053964256.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:08Z took 0.65s
+$ press RIGHT | frames 60 | shot | press RIGHT | frames 60 | shot
+> press RIGHT
+  frame=107617
+> frames 60
+  frame=107677
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053968059.png
+> press RIGHT
+  frame=107695
+> frames 60
+  frame=107755
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053968198.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:14Z took 0.49s
+$ press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot
+> press RIGHT
+  frame=107773
+> frames 40
+  frame=107813
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053974444.png
+> press RIGHT
+  frame=107831
+> frames 40
+  frame=107871
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053974534.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:15Z took 0.48s
+$ press UP | frames 40 | shot
+> press UP
+  frame=107889
+> frames 40
+  frame=107929
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053975061.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:20Z took 0.75s
+$ press DOWN | frames 30 | press RIGHT | frames 30 | press RIGHT | frames 30 | press RIGHT | frames 60 | shot
+> press DOWN
+  frame=107947
+> frames 30
+  frame=107977
+> press RIGHT
+  frame=107993
+> frames 30
+  frame=108023
+> press RIGHT
+  frame=108039
+> frames 30
+  frame=108069
+> press RIGHT
+  frame=108085
+> frames 60
+  frame=108145
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053980437.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:24Z took 0.44s
+$ press LEFT | frames 60 | shot
+> press LEFT
+  frame=108163
+> frames 60
+  frame=108223
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053984773.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:28Z took 0.61s
+$ press RIGHT | frames 30 | press RIGHT | frames 60 | shot
+> press RIGHT
+  frame=108241
+> frames 30
+  frame=108271
+> press RIGHT
+  frame=108287
+> frames 60
+  frame=108347
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053988666.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:34Z took 0.67s
+$ press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot
+> press RIGHT
+  frame=108365
+> frames 40
+  frame=108405
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053994514.png
+> press RIGHT
+  frame=108423
+> frames 40
+  frame=108463
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053994618.png
+> press RIGHT
+  frame=108481
+> frames 40
+  frame=108521
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798053994688.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:40Z took 0.67s
+$ press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot
+> press RIGHT
+  frame=108539
+> frames 40
+  frame=108579
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054000033.png
+> press RIGHT
+  frame=108597
+> frames 40
+  frame=108637
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054000129.png
+> press RIGHT
+  frame=108655
+> frames 40
+  frame=108695
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054000229.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:45Z took 0.73s
+$ press DOWN | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot | press RIGHT | frames 40 | shot
+> press DOWN
+  frame=108713
+> frames 40
+  frame=108753
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054005176.png
+> press RIGHT
+  frame=108771
+> frames 40
+  frame=108811
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054005286.png
+> press RIGHT
+  frame=108829
+> frames 40
+  frame=108869
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054005383.png
+> press RIGHT
+  frame=108887
+> frames 40
+  frame=108927
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054005490.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:50Z took 0.66s
+$ press LEFT | frames 40 | press A | frames 60 | press A | frames 100 | state | shot
+> press LEFT
+  frame=108945
+> frames 40
+  frame=108985
+> press A
+  frame=109001
+> frames 60
+  frame=109061
+> press A
+  frame=109077
+> frames 100
+  frame=109177
+> state
+  frame 109177  not in the overworld (menu, battle or script screen)
+  map ViridianCity_PokemonCenter_1F (5.4)  x 11 y 2  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054010351.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:55Z took 0.68s
+$ frames 300 | state | shot
+> frames 300
+  frame=109479
+> state
+  frame 109479  not in the overworld (menu, battle or script screen)
+  map ViridianCity_PokemonCenter_1F (5.4)  x 11 y 2  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054015091.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:26:59Z took 0.72s
+$ press B | frames 200 | shot | state
+> press B
+  frame=109497
+> frames 200
+  frame=109697
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054019049.png
+> state
+  frame 109699  not in the overworld (menu, battle or script screen)
+  map ViridianCity_PokemonCenter_1F (5.4)  x 11 y 2  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:03Z took 0.53s
+$ press UP | press A | frames 100 | press UP | frames 60 | shot
+> press UP
+  frame=109715
+> press A
+  frame=109731
+> frames 100
+  frame=109831
+> press UP
+  frame=109847
+> frames 60
+  frame=109907
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054023420.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:09Z took 0.72s
+$ press DOWN | frames 40 | press DOWN | frames 40 | shot | press RIGHT | frames 40 | shot | press DOWN | frames 40 | shot
+> press DOWN
+  frame=109925
+> frames 40
+  frame=109965
+> press DOWN
+  frame=109981
+> frames 40
+  frame=110021
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054029026.png
+> press RIGHT
+  frame=110039
+> frames 40
+  frame=110079
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054029098.png
+> press DOWN
+  frame=110097
+> frames 40
+  frame=110137
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054029186.png
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:15Z took 1.06s
+$ press B | frames 100 | press A | frames 200 | press B | frames 100 | press B | frames 100 | text 30 | state | look
+> press B
+  frame=110155
+> frames 100
+  frame=110255
+> press A
+  frame=110271
+> frames 200
+  frame=110471
+> press B
+  frame=110487
+> frames 100
+  frame=110587
+> press B
+  frame=110603
+> frames 100
+  frame=110703
+> text 30
+  -> free to move
+> state
+  frame 110703  overworld
+  map ViridianCity_PokemonCenter_1F (5.4)  x 11 y 2  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    SUICUNE      lv 65  hp 208/208     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    URSARING     lv 55  hp 166/166     REST, SLASH, SNORE, THRASH
+    PIDGEOT      lv 38  hp 113/113     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+> look
+  ViridianCity_PokemonCenter_1F (11,2) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +...N###N.##@...+
+     3 +....#######....+
+     4 +...............+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +....N......##..+
+     8 +.......D.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) GENTLEMAN
+    (4, 7) BOY
+    (3, 2) YOUNGSTER
+  doors/warps: (7,8)->VIRIDIAN_CITY; (1,6)->VIRIDIAN_CITY_POKEMON_CENTER_2F
+[ViridianCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T19:27:19Z took 1.80s
+$ goto 7 8 | frames 90 | text 30 | save | press START | frames 60 | shot
+> goto 7 8
+  went through (walking DOWN): now in ViridianCity (26,26)
+> frames 90
+  frame=111086
+> text 30
+  -> free to move
+> save
+  saved
+> press START
+  frame=111836
+> frames 60
+  frame=111896
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054039725.png
+[ViridianCity (26,27) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:27:22Z took 0.39s
+$ press UP | press UP | press UP | frames 20 | shot
+> press UP
+  frame=111914
+> press UP
+  frame=111930
+> press UP
+  frame=111946
+> frames 20
+  frame=111966
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054042742.png
+[ViridianCity (26,27) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T19:27:26Z took 0.63s
+$ press A | frames 100 | press UP | frames 20 | press UP | frames 20 | press A | frames 40 | shot
+> press A
+  frame=111984
+> frames 100
+  frame=112084
+> press UP
+  frame=112100
+> frames 20
+  frame=112120
+> press UP
+  frame=112136
+> frames 20
+  frame=112156
+> press A
+  frame=112172
+> frames 40
+  frame=112212
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054046268.png
+[ViridianCity (26,27) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:29Z took 0.46s
+$ press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=112230
+> press A
+  frame=112246
+> frames 200
+  frame=112446
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054049233.png
+[ViridianCity (26,27) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:33Z took 0.50s
+$ press LEFT | frames 10 | press LEFT | frames 10 | press UP | frames 10 | press UP | frames 10 | press UP | frames 10 | press UP | frames 30 | shot
+> press LEFT
+  frame=112464
+> frames 10
+  frame=112474
+> press LEFT
+  frame=112490
+> frames 10
+  frame=112500
+> press UP
+  frame=112516
+> frames 10
+  frame=112526
+> press UP
+  frame=112542
+> frames 10
+  frame=112552
+> press UP
+  frame=112568
+> frames 10
+  frame=112578
+> press UP
+  frame=112594
+> frames 30
+  frame=112624
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054053434.png
+[ViridianCity (26,27) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:36Z took 0.38s
+$ press UP | frames 10 | press UP | frames 10 | press UP | frames 30 | shot
+> press UP
+  frame=112642
+> frames 10
+  frame=112652
+> press UP
+  frame=112668
+> frames 10
+  frame=112678
+> press UP
+  frame=112694
+> frames 30
+  frame=112724
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054056171.png
+[ViridianCity (26,27) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:39Z took 0.33s
+$ press DOWN | frames 30 | shot
+> press DOWN
+  frame=112742
+> frames 30
+  frame=112772
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054059038.png
+[ViridianCity (26,27) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:41Z took 0.44s
+$ press DOWN | frames 30 | shot
+> press DOWN
+  frame=112790
+> frames 30
+  frame=112820
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054061870.png
+[ViridianCity (26,27) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:27:47Z took 3.38s
+$ press A | frames 600 | text 60 | look
+> press A
+  frame=112838
+> frames 600
+  frame=113438
+> text 60
+  "GOLD: DEBUG! Over here! / I told you they were waiting!"
+  "LANCE: DEBUG. Good. Now we are nearly all here. / Look around you. The GYM LEADERS of KANTO. SILVER, of the JOHTO LEAGUE. / And from across the sea, two TRAINERS of the HOENN LEAGUE."
+  "MAY: Hi! I’m MAY! They said they’d send HOENN’s two best!"
+  "BRENDAN: Its best, and MAY. / I’m BRENDAN. I hear you’re the one to beat."
+  "SILVER: …Hmph. I’m only here because you are, DEBUG."
+  "LANCE: And LEAF. While you were away in JOHTO, DEBUG, she took the seat of KANTO’s CHAMPION."
+  "LEAF: So you’re DEBUG! I’ve been keeping your seat warm. / Don’t worry. I only spent a little of the prize money. Tee-hee!"
+  "LANCE: One LEADER is missing. He said he would come…"
+  "MISTY: GIOVANNI?!"
+  "GIOVANNI: Put your POKé BALLS away. TEAM ROCKET is finished. / I ran VIRIDIAN GYM once. I ran it badly. / I am here to run it well."
+  "LANCE: He asked me, and I agreed. Today KANTO needs all eight. / DEBUG, the GYM LEADERS have something to confess to you."
+  "BROCK: When you came for my BADGE, you were a beginner. So I used the team I keep for beginners. / All of us did."
+  "MISTY: You’ve never seen our real teams. Nobody has, in a GYM!"
+  "LANCE: No more holding back. / Today the LEAGUE opens the MASTERS LEAGUE! / Beat the eight LEADERS at their full strength, then the ELITE FOUR at theirs. / Whoever stands above us all will be called the POKéMON MASTER."
+  "BLUE: POKéMON MASTER? Heh. That’s me you’re talking about. / You beat me here once, DEBUG. It should have been my seat. / I’ll prove who the real POKéMON MASTER is. I’m going to the top of MT. SILVER to train. / Come and find me, if you ever get that far. Smell you later!"
+  -> still talking after 60 presses; `text` again
+> look
+  IndigoPlateau_Exterior (11,11) facing RIGHT; script or conversation running (use text)
+        0         1         2    
+        0123456789012345678901234
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##.....##.#######+
+     8 +#######..N.N.N..########+
+     9 +#######..N...N.N########+
+    10 +####..#.#N...N#N#..#####+
+    11 +####..#..NN@NN..#..#####+
+    12 +######.#.NN....#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########...###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) LANCE
+    (9, 8) BROCK
+    (9, 9) MISTY
+    (9, 10) LT_SURGE
+    (9, 11) ERIKA
+    (13, 8) KOGA
+    (13, 9) SABRINA
+    (13, 10) BLAINE
+    (10, 11) GOLD
+    (12, 11) BLUE
+    (10, 12) RS_BRENDAN
+    (9, 12) RS_MAY
+    (15, 9) SILVER
+    (15, 10) GREEN_NORMAL
+    (13, 11) GIOVANNI
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+  text: BLUE: POKéMON MASTER? Heh. That’s me you’re talking about. / You beat me here once, DEBUG. It should have been my seat. / I’ll prove who the real POKéMON MASTER is. I’m going to the top of MT. SILVER to train. / Come and find me, if you ever get that far. Smell you later!
+[IndigoPlateau_Exterior (11,11) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T19:27:50Z took 1.12s
+$ text 100 | text 60 | look
+> text 100
+  "BLUE: POKéMON MASTER? Heh. That’s me you’re talking about. / You beat me here once, DEBUG. It should have been my seat. / I’ll prove who the real POKéMON MASTER is. I’m going to the top of MT. SILVER to train. / Come and find me, if you ever get that far. Smell you later!"
+  "LANCE: …Always in a hurry. / Take the first seven GYMS in any order you like. GIOVANNI is last. / Until you have beaten all eight, KANTO’s ELITE FOUR will not receive you. / And be ready. Every TRAINER in KANTO will have heard this by tonight."
+  "LEAF: So my seat belongs to nobody now? Finders keepers, then. / See you around, DEBUG!"
+  "GOLD: I’m taking the challenge too, DEBUG! Race you!"
+  -> free to move
+> text 60
+  -> free to move
+> look
+  IndigoPlateau_Exterior (11,11) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##.....##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#....@....#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########...###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,11) facing UP; free to move]
+
+### 2026-12-23T19:27:59Z took 0.60s
+$ goto 11 6 | frames 90 | text 60 | look
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=116943
+> text 60
+  -> free to move
+> look
+  IndigoPlateau_PokemonCenter_1F (11,16) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     7 +N#..N....################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.........................+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........@.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (4, 7) LANCE
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (11,16) facing UP; free to move]
+
+### 2026-12-23T19:28:02Z took 1.12s
+$ goto 17 10 | press UP | frames 20 | press A | frames 100 | press A | frames 100 | press A | frames 100 | press A | frames 100 | shot
+> goto 17 10
+  at (17,10)
+> press UP
+  frame=117152
+> frames 20
+  frame=117172
+> press A
+  frame=117188
+> frames 100
+  frame=117288
+> press A
+  frame=117304
+> frames 100
+  frame=117404
+> press A
+  frame=117420
+> frames 100
+  frame=117520
+> press A
+  frame=117536
+> frames 100
+  frame=117636
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054082382.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:28:05Z took 0.44s
+$ press A | frames 100 | shot
+> press A
+  frame=117654
+> frames 100
+  frame=117754
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054085118.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T19:28:10Z took 1.21s
+$ press DOWN | press A | frames 200 | press RIGHT | frames 30 | press A | frames 60 | press A | frames 100 | press A | frames 150 | shot
+> press DOWN
+  frame=117772
+> press A
+  frame=117788
+> frames 200
+  frame=117988
+> press RIGHT
+  frame=118004
+> frames 30
+  frame=118034
+> press A
+  frame=118050
+> frames 60
+  frame=118110
+> press A
+  frame=118126
+> frames 100
+  frame=118226
+> press A
+  frame=118242
+> frames 150
+  frame=118392
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054090666.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:15Z took 0.80s
+$ press DOWN | frames 20 | press DOWN | frames 20 | press A | frames 60 | press A | frames 100 | press A | frames 150 | shot
+> press DOWN
+  frame=118410
+> frames 20
+  frame=118430
+> press DOWN
+  frame=118446
+> frames 20
+  frame=118466
+> press A
+  frame=118482
+> frames 60
+  frame=118542
+> press A
+  frame=118558
+> frames 100
+  frame=118658
+> press A
+  frame=118674
+> frames 150
+  frame=118824
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054095034.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:19Z took 1.29s
+$ press A | frames 60 | press A | frames 100 | press A | frames 150 | press B | frames 100 | press A | frames 200 | press UP | press A | frames 200 | shot
+> press A
+  frame=118842
+> frames 60
+  frame=118902
+> press A
+  frame=118918
+> frames 100
+  frame=119018
+> press A
+  frame=119034
+> frames 150
+  frame=119184
+> press B
+  frame=119200
+> frames 100
+  frame=119300
+> press A
+  frame=119316
+> frames 200
+  frame=119516
+> press UP
+  frame=119532
+> press A
+  frame=119548
+> frames 200
+  frame=119748
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054099659.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:23Z took 0.73s
+$ press UP | frames 40 | press LEFT | frames 100 | press DOWN | frames 30 | press RIGHT | frames 30 | press RIGHT | frames 30 | press RIGHT | frames 60 | shot
+> press UP
+  frame=119766
+> frames 40
+  frame=119806
+> press LEFT
+  frame=119822
+> frames 100
+  frame=119922
+> press DOWN
+  frame=119938
+> frames 30
+  frame=119968
+> press RIGHT
+  frame=119984
+> frames 30
+  frame=120014
+> press RIGHT
+  frame=120030
+> frames 30
+  frame=120060
+> press RIGHT
+  frame=120076
+> frames 60
+  frame=120136
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054103358.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:27Z took 0.61s
+$ press A | frames 60 | press A | frames 200 | shot
+> press A
+  frame=120154
+> frames 60
+  frame=120214
+> press A
+  frame=120230
+> frames 200
+  frame=120430
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054107438.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:31Z took 0.88s
+$ press LEFT | frames 40 | press A | frames 60 | press A | frames 200 | press LEFT | frames 60 | shot
+> press LEFT
+  frame=120448
+> frames 40
+  frame=120488
+> press A
+  frame=120504
+> frames 60
+  frame=120564
+> press A
+  frame=120580
+> frames 200
+  frame=120780
+> press LEFT
+  frame=120796
+> frames 60
+  frame=120856
+> shot
+  .reclamation/emu/laurel/shots/laurel-1798054111349.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T19:28:35Z took 1.23s
+$ press A | frames 60 | press A | frames 200 | press B | frames 100 | press A | frames 200 | press B | frames 100 | press B | frames 100 | text 30 | state
+> press A
+  frame=120874
+> frames 60
+  frame=120934
+> press A
+  frame=120950
+> frames 200
+  frame=121150
+> press B
+  frame=121166
+> frames 100
+  frame=121266
+> press A
+  frame=121282
+> frames 200
+  frame=121482
+> press B
+  frame=121498
+> frames 100
+  frame=121598
+> press B
+  frame=121614
+> frames 100
+  frame=121714
+> text 30
+  -> free to move
+> state
+  frame 121714  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 57648
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    AMPHAROS     lv 60  hp 184/184     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, THUNDER
+    MEGANIUM     lv 54  hp 168/168     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    GYARADOS     lv 68  hp 231/231     WATERFALL (HM07), STRENGTH (HM04), DRAGON_DANCE, SURF (HM03)
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    LAPRAS       lv 70  hp 298/298     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    CHARIZARD    lv 74  hp 237/237     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, AERIAL_ACE  "BLAZE"
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+

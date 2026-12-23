@@ -261,3 +261,8 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 - Party: Zapdos 68, Blastoise 60 (Waterfall, Water Pulse, Bite, Surf), Nidoqueen 25 (Strength/Cut/Rock Smash), Fearow 28 (Fly), Ninetales 30, Psyduck 5 (new, no use; swap for Snorlax 45 / Alakazam 46 from the PC before the League).
 - Money 15338. Bag: 4 Ultra Balls, 2 Full Restore, 1 Revive, UP-GRADE, Thunder Stone.
 - Next: get through the warehouse (map the arrows screen by screen), bring the Sapphire to Celio, then buy Revives/Full Restores and do the Elite Four. 18 species still needed for Johto (evolve box mons).
+
+## Part 20
+295-298m: Supervisor's arrow route worked (give slides time with `frames 300-500`; a "walk left 2" press can slide far). Two admins (the first opens a shortcut: from the entrance walk to (27,22), up, then left to (24,16)). Beat Scientist Gideon.
+298m: SAPPHIRE obtained. Species 62.
+299m: SAPPHIRE given to CELIO (One Island). Species 62. Next: E4 prep (bring Alakazam + Snorlax back from PC, buy Revives/Full Restores).

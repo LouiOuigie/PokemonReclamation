@@ -86,3 +86,7 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven 
 - Start (188): ICE PATH B1F among the boulders. Goal: friend's note (go up the ladder and back to reset, then push in order), then BLACKTHORN badge.
 - 188-197: B1F. Friend's note does not say WHICH ladder to go up (I used the north-east one first - that is the exit, and it resets boulders anyway), does not say to use STRENGTH, or how to get behind boulder 1. Rocks and floor look alike; I mapped tiles by bumping. Fell through holes twice (found MAX POTION). Wild GOLBAT/SWINUB every few steps, no REPEL.
 - 199: found the ladder I had come down: SOUTH-WEST one (1F items above). That is the "ladder" in the note.
+- Tile map (my own coordinates, NW hole = 0,0): boulders 1 (3,1), 2 (4,2), 3 (7,0), 4 (13,0); holes (0,0), (7,-5), (1,5), (8,6). All four of the note's push lists end exactly on a hole (counted on paper, not played).
+- Pushing boulder 3 DOWN one from above (7,-1) opens the way south (it resets if you go far away). Could not find a way to stand EAST of boulder 1, at (4,1): (4,0), (5,0), (6,1) seemed solid, and boulder 3 would not move left.
+- 203: STOPPED, stuck (believed). No badge. Not saved, session intact. Screenshot bramble-790653.png. Party: TYPHLOSION 47 (now lead), PIDGEOT 40, GYARADOS (asleep), POLIWHIRL 39, AMPHAROS 51 (35 HP).
+- Next idea: from the SW ladder, look for a route along the bottom rows to boulder 2's side and up to (4,1); or ask the friend which way they walk to get behind boulder 1.
