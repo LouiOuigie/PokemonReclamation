@@ -657,7 +657,7 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - (Done 2026-12-22.) The Mystery Egg: see PROF. ELM's two gifts, near the top.
 - (Done 2026-12-22.) Crystal's rival battle in MT. MOON is LEAF's: `docs/masters-league-plan.md`, "LEAF".
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
-- Day and night: see the clock, below. Wild POKéMON by the hour are its third stage (#56).
+- Day and night: see the clock, below. Wild POKéMON by the hour, its third stage, come in the update after v1.0.0 (the project owner, 2026-12-23, #56).
 - (Done 2026-12-23, overnight before the freeze.)
   - **HM07 WATERFALL** lies on the ICE PATH's second patch of ice, the way to the League needs it, and nobody said where it is. With the RISINGBADGE CLAIR now does (the agent's line), only to a player without it: `tools/tests/check_waterfall_hint.py`. The FAQ lists where every HM is in JOHTO.
   - Four lines were cut off at the right of their box or nearly so (ROUTE 39's TRAINER TIPS, CLAIR's and JASMINE's statues, KYLE): `tools/tests/check_text_width.py` measures all of ours.
