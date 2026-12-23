@@ -71,3 +71,8 @@ Known about this story: only the assignment text and Parts 1-4 above (Rocket too
 - 130 min: back in Ecruteak. Next: east gatehouse -> Mt. Mortar side -> hopefully Mahogany / Lake of Rage.
 - 133 min: MAHOGANY TOWN (surf across Route 42, trainer with Nidorina/Nidorino on the way, Typhlosion 46). Next: townsfolk, heal, then north.
 - 134 min: Mahogany Center NPC: "TEAM ROCKET has come back? I saw men in black at LAKE OF RAGE." Clear goal. Healed. Next: north to the lake.
+- 138 min: reached LAKE OF RAGE (Route 43 took ~3 min; tree columns made me repeat the same spot several times). Next: look for Rocket / the lake.
+- 139 min: caught the red GYARADOS Lv42 (party 5th). Ampharos fainted. Exciting. Next: go ashore, see what happens / find Rocket.
+- 140 min: LANCE at the shore: help investigate; a radio broadcast from MAHOGANY forces Magikarp to evolve; "I'll be waiting for you". Goal: back to Mahogany, heal, find him.
+- 142 min: found Lance in the Mahogany shop (Dragonite Hyper Beam, "the stairs are right here"). Loved it. Next: go down into the Rocket hideout. (Healed just before.)
+- 147 min: lost on hideout floor 1 (looked for stairs; diamond pad seemed to bounce me back). OPENED faq.md (looking for: how to go down). Found it: diamond tiles move between floors (hint line was enough; the raw file also shows the collapsed answers, B2 route seen). Next: try the other (left) diamond at bottom-left.

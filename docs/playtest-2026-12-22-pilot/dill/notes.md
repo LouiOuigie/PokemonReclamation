@@ -33,3 +33,10 @@ Known story: was Kanto Champion, lost team to Team Rocket, restarted in Johto, t
 - 63 min: found wiggly tree (A on it: nothing). Floria (flower shop's little sister): water made it wiggle; "I'll tell my sis and borrow her water bottle". Next: back to Goldenrod flower shop, get the bottle, return.
 - 68 min: flower shop. Floria just repeats "If I beat WHITNEY..." (looked like a dead end); the SISTER then gave SQUIRTBOTTLE ("you're better than WHITNEY"). Back to the tree.
 - 70 min: used SquirtBottle, Sudowoodo Lv28 attacked; Flaaffy Brick Break x2 + Thunder Wave, fainted; Quilava finished. Path open. Next: north, to the next gym town.
+- 73 min: went EAST first and hit Violet City (Falkner; presumably already beaten, being badge 1-3). Healed. Heading back west to find the north road from Route 36.
+- 75 min: found ROUTE 37 (sign). No map and hedges everywhere; hunting for it took ~2 min.
+- 75 min: ECRUTEAK CITY. Next: find the Gym.
+- 76 min: Ecruteak Gym: "MORTY, the GYM LEADER, is absent." Ask where.
+- 77-81 min: BURNED TOWER north-west. Eusine is chasing SUICUNE (no word on Morty). Red-haired figure visible across a maze of fallen posts; many wild Rattata/Koffing; posts block in unclear ways. Trying to reach them.
+- 83 min: reached them after ~4 min of maze trial and error: rival SILVER. Beat him (Haunter, Zubat, Bayleef, Magnemite) with Quilava alone.
+- 84 min: beasts fled, Eusine spoke, ladder led back to the entrance. Next: check Morty at the Gym.

@@ -34,3 +34,6 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 65: LOSS #1 vs LT. SURGE (Magneton67, Ampharos68, Electabuzz70, Lanturn69...). Mistake: didn't check PP; Piloswine's 10 EQ were spent on Wattson. Next: fresh PP, retry now.
 - min 71: BEAT LT. SURGE 2nd try (Magneton, Ampharos, Electabuzz, Lanturn, Zapdos72!, Jolteon71). Zapdos was the surprise; Sudowoodo/Ampharos/Piloswine finished it. 3 of 8. Got TM24 Thunderbolt -> teach Gyarados (over Ice Beam), then Misty.
 - min 72: taught Gyarados Thunderbolt. Surprise outside Vermilion Gym: rival GOLD (Umbreon67, Sudowoodo69, Feraligatr72, Heracross70, Politoed71). LOST to Gold at min 77 (-₽7800), not a LEADER; woke at Indigo. Next: fly to Cerulean, lead Gyarados/Ampharos.
+- min 78-81: walkway in Cerulean gym took me ~2 min of wrong turns (hard to read which tiles are floor).
+- min 84: LOSS vs MISTY (1st of this attempt run). Beat all 5 known (Thunderbolt Ampharos/Gyarados), then KYOGRE71 (6th, rain, Surf/Thunder/Calm Mind). Hypnosis by Noctowl landed and nearly turned it. Ran out of Full Restores.
+- Retry plan: buy Full Restores; Thunder Wave/Light Screen/Hypnosis on Kyogre, hit it with Piloswine EQ.

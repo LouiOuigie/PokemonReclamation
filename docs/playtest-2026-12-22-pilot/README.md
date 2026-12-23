@@ -230,6 +230,13 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - **The lighthouse was where it was most lost:** "I couldn't tell which one I was on after a ladder. A floor number or an arrival banner would fix that." Second player in a row to ask, after `fennel` in the Radio Tower.
   - It saw no hint of where to find a Pokemon that can learn Surf. There are some at hand (from the game's files): a house in Olivine gives the Good Rod, and Krabby bite there.
   - It suspected the HP bars of being drawn wrong. Checked in its picture: the bar shows a red sliver, as it should. `tansy/end-2/`.
+- **Pryce and the Radio Tower, blind: `bramble` won the Glacier Badge on the first try and stopped inside the takeover, still without a lost battle** (third part, clock 54 -> 107; 5:41 on the game's clock since Olivine; `7f6b459b1`). Ampharos 48, Typhlosion 45, Gyarados 43, Pidgeot 39, Poliwhirl 39.
+  - **The Mahogany base was not finished:** three Electrodes were left. The player before it had stopped sure that all was settled, and this one says of Lance's "Leave this side to me": "nothing said to beat them".
+  - The radio broadcast outside the Gym: "excellent, the best moment". Silver underground: "the best fight".
+  - **About 8 min to find the Radio Tower:** a person in Goldenrod calls it "a landmark" without a direction, and Fly lands at the Center. It asked for "north-west of town".
+  - **The shutters, about 4 min:** it opened them partly from memory of the older games, the fourth blind player to lean on that. The FAQ explains them; this player did not have it.
+  - It names Lance and Pryce as places where a next goal was missing, and says that it may have pressed past lines.
+  - Paused healed in Goldenrod's Center, the real Director not yet found. `bramble/end-3/`.
 - **`clover`, sixth part, assisted: a team built in play beat the whole Johto Elite Four twice, and lost twice to Champion Silver** (clock 103 -> 155; 4:51 -> 11:55 on the game's clock). The second loss was very close: Piloswine, the last one standing, took out Swampert, Crobat and Magneton.
   - Levels when it beat Will at last: Typhlosion 60, Ampharos 57, Poliwrath 53, Pidgeot 51, Piloswine 50, after 8 min of its own preparation. At the last run: Poliwrath 68, Typhlosion 63, Piloswine 62, Ampharos 60, Pidgeot 57, Ursaring 56. Silver: 59-63.
   - **Preparation is what changed it:** Flamethrower at level 60, Thunder, Earthquake from an item ball in Victory Road ("the best find of the session"), Revives bought with sold balls. Then seven hours on the game's clock, battles included.
