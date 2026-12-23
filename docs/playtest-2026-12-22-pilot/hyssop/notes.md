@@ -39,3 +39,5 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 69m: Healed at Route 32 Center, beat Bird Keeper Peter, entered Union Cave.
 - 70-74m: HESITATION: Union Cave exit. Found X Attack; Geodude learned Magnitude, Chikorita PoisonPowder. West side looked like a dead end.
 - 74m: STOPPED inside Union Cave (lost the way, time nearly up). Geodude16 (33 HP or so), Pidgey3, Poliwag6, Chikorita15, Egg. Did not save.
+
+(Supervisor: the game was saved where you stood in UNION CAVE and moved to a newer build of the game.)

@@ -59,3 +59,5 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - min 115: in Mansion (no Repel; running from wilds). Looking for basement: 1F right stairs -> 2F. Old memory says these mansions reach B1F by a roundabout way (3F, drop down) -> trying upward.
 - min 116: 3F diary "Feb. 6 MEW gave birth" -> pink thing = MEW. Max Potion. East side of 3F shuttered; pressed statue switch on 2F (min 117) -> check what opened.
 - min 119: statue opened 3F shutter but 3F east not reachable from my stair. Found another stair on 2F north, behind a fence; hunting its entrance. Hesitation: which floor/switch affects what (no clue shown).
+- min 123-124: pressed 2F statue a 2nd time -> the closed shutter in 1F SOUTH-EAST opened (confirmed). Past it: more shutters, a potted-plant wing with a person, and an unexplored staircase below an inner wall.
+- min 126: STOPPED by choice (lost in maze; "as far as you like"). Basement / Mew NOT reached. No save by me. Next: from the 1F east-edge shutter, find the way into the potted-plant wing and its stairs (try the closed/open state of the statue there).
