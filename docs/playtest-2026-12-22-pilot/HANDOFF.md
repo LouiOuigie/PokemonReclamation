@@ -9,7 +9,7 @@
 
 ## Where everything is
 - Evidence: branch `playtest/2026-12-22-pilot`, folder `docs/playtest-2026-12-22-pilot/`. `README.md` has every finding, newest first.
-- **Cartridge saves: `saves/NAME.sav`.** Only 14 hold a game: briar, clover, dill, heath, hyssop, larch, laurel, otter, river, sedge, summit, tansy, tide, wren. The other files are blank because those players never saved, so their record is the state file below. A save can be older than where the player stopped.
+- **Cartridge saves: `saves/NAME.sav`.** Only 14 hold a game: bramble, briar, clover, dill, heath, hyssop, larch, laurel, otter, river, sedge, summit, tansy, tide, wren. The other files are blank because those players never saved, so their record is the state file below. A save can be older than where the player stopped.
 - Exact stopping places: `NAME/end-N/state.ss`, highest N. A state loads only on the ROM it was made on; `session.json` or the README names the commit.
 - Newest build used: main `7993e4c3c`.
 
@@ -28,7 +28,8 @@
 | `otter` | Masters Elite Four, stopped at Agatha 3 times | Another team or preparation |
 | `hyssop` | Five badges; Jasmine beat it 6 times; no money | Train, or try Mahogany |
 | `tansy` | Seven badges, lost in the Ice Path's first floor | Paused |
-| `bramble`, `sage`, `nettle` | **Still running when this was written** | See below |
+| `bramble` | Eight badges, in Johto's Victory Road, team 39-54, saved at its entrance | A full run; not first |
+| `sage`, `nettle` | **Still running when this was written** | See below |
 
 ## Suggested next two players (post-game)
 1. `laurel` (route-finder): beat Giovanni and take on the Masters Elite Four.

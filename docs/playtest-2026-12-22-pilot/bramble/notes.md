@@ -142,3 +142,12 @@ Known story: ex-KANTO Champion, team lost to TEAM ROCKET, restarted in JOHTO wit
 ## Part 12
 Known story: ex-KANTO Champion, team lost to TEAM ROCKET, restarted in JOHTO with ELM's POKeMON, all eight badges, ROCKET driven out of the RADIO TOWER, HM07 WATERFALL in bag. (I also know GSC generally: New Bark -> Tohjo Falls -> Victory Road -> Indigo Plateau. Hack may differ.)
 - Start (271): at ICE PATH door, ROUTE 44, two fainted. Plan: FLY to a CENTER, heal, teach WATERFALL, head for the LEAGUE from NEW BARK (predecessor notes + FAQ).
+(Entries from here were written together at the end, not line by line.)
+- 271-274: walked off the ICE PATH door (FLY refused inside), flew to GOLDENROD, healed, POLIWHIRL learned WATERFALL, EXP SHARE to TYPHLOSION, GYARADOS lead. Flew to NEW BARK (FAQ), surfed east.
+- 275-277: greeted into KANTO, TOHJO FALLS (nice use of WATERFALL), beat MEGAN (starters Lv51).
+- 277-281: LOST ~4 min on ROUTE 27: jumped a ledge by the cave exit and went round in circles; the way on is the water right of the EXIT cave. Had to redo TOHJO FALLS.
+- 283-286: ROUTE 27 trainers (BRIAN, GILBERT, REENA). Saved at 286.
+- 287-291: ROUTE 26; free healer house (FAQ) was great; 3 more cool trainers, all won.
+- 292: VICTORY ROAD. Saved at the entrance. Entrance save is the latest.
+- 292-299: STOPPED, stuck (believed) on VICTORY ROAD 1F: ladder visible top-left, could not find the walk to it among rock rows; wild GOLBAT/ONIX every few steps, no REPEL, GYARADOS fainted. Session intact, not saved since 292. Screenshot bramble-515930.png.
+- Next: FLY/walk to a shop for REPELs, then map 1F; GYARADOS needs a REVIVE; team needs ~55 before the LEAGUE.
