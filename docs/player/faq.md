@@ -128,6 +128,27 @@ Stand on this side of it each time: below, below, above, left, above, right, bel
 
 </details>
 
+### I'm lost in Mt. Mortar.
+
+To get through to Mahogany Town, you need only a small part of the cave. The rest is worth exploring later, with REPELs.
+
+<details>
+<summary>Show me the way to Mahogany Town</summary>
+
+Go in by the west entrance on Route 42 and take the nearest opening into the inner cave. Walk right along its bottom edge to the next opening, then go down to the exit on the right.
+
+</details>
+
+<details>
+<summary>Show me the way to the Karate King</summary>
+
+1. Beat his three followers in the front caves, then Hank, who stands by the boulder in the inner cave. He moves it for you.
+2. Go up past the boulder, then left past the next Trainer, a girl, and on up and left.
+3. Go up the narrow passage at the far left end, then right along the north side of the hall.
+4. At the right end, go down over two ledges. The Karate King is up and to the left from there.
+
+</details>
+
 ### I'm stuck in the hideout under Mahogany Town.
 
 The locked doors need passwords, and the Rockets on the lowest floor know them. Battle them and listen to what they say afterwards. The diamond-shaped tiles on the floor take you between floors.
