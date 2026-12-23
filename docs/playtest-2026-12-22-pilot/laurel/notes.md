@@ -146,3 +146,23 @@
 - Boxed: RED GYARADOS42, EEVEE (new), TOGEPI, BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
 - Money 56736. Hyper Potion x18, Ether, X Attack, Awakening, Nugget (sell), Great Ball x12, Poke Ball x3, Ultra Ball, TM01, TM23, TM30, TM35 Flamethrower, TM45, HM09, Clear Bell, Silver Wing.
 - Next: solve the Ice Path boulder for (5,8) -> Blackthorn gym (dragons; Ice Beam on Gyarados; Clair from MEMORY). Or check TIN TOWER in Ecruteak (Director's clue) first: it may be worth doing for the collector.
+
+## Part 9
+- ICE PATH SOLVED with the FAQ hint (all four boulders). One (13,14) was already in from Part 8 and stayed in.
+  - (9,10): push right once, down to (10,13), then from (10,14) up once, left along row 12 to (5,12), down once, right from (4,13) into (6,13).
+  - (12,8): from (12,9) up twice; from (13,6) left once; from (11,7) up to (11,4); from (10,4) right to (13,4); from (13,5) up once; from (14,3) left into (12,3).
+  - (8,9): left to (6,9); up to (6,6); from (6,5) down once; from (7,7) left once; from (5,6) down into (5,8).
+  - Boulders also reset when you only walk far from them (off screen), not just when you leave the floor.
+  - Then B2F: fall through (6,13), walk up, walk right (FULL HEAL at 9,10), ladder (10,12). B3F -> (16,6) -> (4,16) -> B1F (6,26) -> 1F (37,28) = Blackthorn.
+- Blackthorn gym: 2F boulders (memory of Crystal for which ones): push (8,14) down x3 to open the way; (6,16) up to (6,7) then right into (8,7); push (6,1) right x3, then (8,2) down; push (3,3) up x2, then (2,3) down x2. All three are in and stay in. Clair is then at (5,3), reached from the start floor (talk from 5,4).
+- CAUGHT SWINUB lv47 (Ice Path 1F, Great Ball): immune to Thunderbolt, knows Blizzard, should evolve on its next level. GOLBAT boxed (BOX2) for it.
+- CLAIR: Gyarados50 (Dragon Dance, Earthquake, Double-Edge, Hydro Pump), Dragonair51 (Thunderbolt, Ice Beam), Dragonair50 (Surf, Thunder Wave, Slam), Kingdra53 (Surf, Ice Beam, Smokescreen, DragonBreath), Milotic52 (Ice Beam, Surf, Toxic, Leftovers); Full Restores.
+  - LOSS 1 (fought with no plan). LOSS 2 (reached Kingdra). LOSS 3 (23 Hyper Potions + 11 Revives: beat four, Milotic at about half; ran out of potions).
+  - What worked: lead GYARADOS, heal so her Double-Edge recoil kills her Gyarados; swap Gyarados/Graveler to stack Intimidate. Meganium Body Slam on the Surf Dragonair. Ampharos Light Screen for Dragonairs. Gyarados tanks Kingdra (Twister/Ice Beam). Meganium Razor Leaf or Ampharos for Milotic.
+
+## Where things stand (end of Part 9, clock 127, Blackthorn Center after the third loss; NOT saved since before that fight)
+- Screen still shows the whiteout message ("DEBUG scurried to a POKéMON CENTER..."): `text 10` clears it. DEBUG is the trainer's name.
+- Party (healed): GYARADOS41, PIDGEOTTO33, MEGANIUM39, GRAVELER36, AMPHAROS44, SWINUB47. Kept: all earned a place; Swinub is the Electric-proof Ice attacker.
+- Boxed: GOLBAT26, RED GYARADOS42, EEVEE, TOGEPI, BUTTERFREE, SPINARAK, BELLSPROUT, EKANS, SANDSHREW, NIDORAN male, SUDOWOODO.
+- Money now 3508; NO Hyper Potions, 6 Revives. (The last save, made just before fight 3, holds 8208, 23 Hyper Potions, 11 Revives. I did not reload.)
+- Next: do NOT walk straight back to Clair. Train first (Swinub -> Piloswine, others toward 45+; possibly unfought gym trainers at 1F (6,6), (9,2), the (1,14) one is beaten; wild Ice Path lv46-49), earn money (sell NUGGET, VS Seeker), buy 20+ Hyper Potions. A stronger move for Ampharos would help (Thunder Shock is its only attack).

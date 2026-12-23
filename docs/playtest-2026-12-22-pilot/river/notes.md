@@ -141,3 +141,7 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Party: Blastoise Lv46 (Dig, Water Pulse, Bite, Surf; anchor, carries fights), Kadabra Lv38 (Psybeam, Psychic, Recover, Flash; second attacker, frail), Fearow Lv27 (Peck, Fly, Pursuit, Fury Attack; Fly taxi), Snorlax Lv31 (Headbutt, Yawn, Rest, Snore; bulk), Diglett Lv21 (Fury Swipes, Cut, Magnitude, Dig; Cut user), Rattata Lv4 (filler, swap it).
 - Bag: Hyper Potion x9, Super Potion x2, Max Potion, Full Restore, Elixir, Revive x2, Full Heal x3, Awakening x3, Master Ball, Poke Ball x1, Moon Stone; TM26 Earthquake and HM04 Strength not taught.
 - Next (no clue heard about the route; Giovanni only said the badge lets you challenge the POKeMON LEAGUE; route is FireRed memory): Route 22 west of Viridian (likely rival fight) -> Route 23 -> Victory Road (needs Strength; teach HM04 to Snorlax; TM26 also fits Snorlax) -> League. Train Fearow, Snorlax, Diglett first; they lag far behind.
+
+## Part 10
+127m: Plan (FireRed memory): catch ZAPDOS at Power Plant with the Master Ball (replaces Rattata; answers Water/Flying at the League), then Route 22 -> Victory Road, training on the way.
+130m: CAUGHT ZAPDOS Lv50 (3 min from Viridian: Fly Route 10, surf south). Rattata deposited. Taught Zapdos TM34 Shock Wave; Snorlax TM26 Earthquake + HM04 Strength. Healed + saved.
