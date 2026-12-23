@@ -1,0 +1,18 @@
+# Notes (session dill)
+
+
+Prior knowledge of this game's story: nothing beyond the brief (was Kanto Champion, lost team to Team Rocket, restarted in Johto, two badges, Ilex Forest done, on Route 34 heading north to a big city).
+
+## Log
+- Route 34: took Nugget; caught Drowzee Lv20 (psychic, a different type). Beat a Picnicker with Pidgeotto.
+- Trees near the city looked like a dead end; several columns blocked until one led to Goldenrod. Hesitated ~1 min.
+- Gym guide: Normal-type Gym, "use fighting-type". Plan: hunt for a Fighting type (city buildings/trades/wild).
+- Dept store 5F sells TM31 Brick Break (3000) -> taught Quilava (dropped Leer). That answers the guide's "fighting" hint.
+- Odd: dept store elevator says "Now on: 1F" while I'm on 5F (dill-49020 / dill-61362.png).
+- Gym maze: floor edges are very hard to read; many walks just stop. ~5 min wandering, Leader visible but no clear way in. Beat 3 trainers (Brick Break strong), Quilava Lv23.
+- Gym maze: finally reached Whitney from the left/upper side at ~18 min (no clear visual clue which floor edges block).
+- LOSS 1 (~22 min): Clefairy easy; Miltank Lv24: Stomp, Attract (hit male Quilava), Milk Drink. Ran out of Brick Break (was at 8/15, never healed PP). Next: full heal (PP), keep attract in mind (Pidgeotto/Flaaffy are female, immune), level a bit, Thunder Wave + Sand-Attack.
+- Return trip through the maze took ~2 min of trial and error again. Rematch plan: Clefairy with Quilava; on Miltank switch to Flaaffy (female) for Thunder Wave + Growl; then Pidgeotto Sand-Attack; then Quilava Brick Break.
+- LOSS 2 (~31 min): paralysis+Growl+Sand-Attack worked; lost to Attract freezing male Quilava/Drowzee + Milk Drink, and only 2 Super Potions. Fix: sell Nugget, buy 2nd Brick Break for female Flaaffy, buy Super Potions.
+- WIN (~39 min, 3rd attempt): Quilava on Clefairy/Teddiursa; Flaaffy (female, immune to Attract) Thunder Wave + Growl + 2nd Brick Break + Lemonade; Pidgeotto Sand-Attack x3; Quilava finished Miltank.
+- Whitney cries after losing; badge only after stepping back, the Lass talks to me, then talk to Whitney again. PLAINBADGE received (~40 min). Stopped.

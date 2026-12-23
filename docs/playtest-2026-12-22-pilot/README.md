@@ -218,6 +218,12 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - Exciting: Surf as the Dance Theater's gift, Silver in the maze, the floor giving way and the beasts, then the sage's legend, which "landed better because I'd already seen them". Dull: Flareon's Sand-Attack; about 3 min lost in the tower's maze.
   - Townspeople gave it every goal but one: it met Silver by chance. It could not find the east tower and wanted someone to say where it is or why it is closed.
   - Small: the Kimono Girls battle as "LADY", in a sun hat. `tansy/end/`.
+- **Goldenrod and Whitney, blind, with a team of its own: `dill` won the Plain Badge on the third try** (40 min; 2:03 on the game's clock; `e86f04621`; Quilava 24, Pidgeotto 22, Flaaffy 20, Drowzee 20, caught on Route 34).
+  - "Hard, and the fun kind of hard: each loss pointed to a specific fix." It lost first to running out of Brick Break, then to Attract. It won by selling its Nugget for a second Brick Break, for Flaaffy, which is female and immune to Attract, with paralysis and Sand-Attack.
+  - The Gym guide's "Fighting types" led it to Brick Break (3,000) on the Department Store's 5F: it needed no new Pokemon.
+  - **Whitney: four of four players have won,** on tries 7, 2, 2 and 3. Still no change recommended.
+  - "By far the worst part": the Gym's maze, whose blocking edges it could not tell from floor. After the win it wanted a hint that you must step back before Whitney gives the badge.
+  - **Small fault of the game, confirmed in the code:** the store's elevator says "Now on: 1F" when you walk in from another floor (`game-faults/goldenrod-elevator/`). Harmless. `dill/end/`.
 - **The Reclamation without Typhlosion and Ampharos, blind: `sorbus` lost to Max's first Pokemon alone** (11 min; 0:13 on the game's clock; `e86f04621`; Gyarados 60, Piloswine 59, Sudowoodo 58, Noctowl 57). Lapras 70 still had about half its HP.
   - Lapras's Water Absorb wasted most of Gyarados's moves; Surf, Ice Beam, Thunderbolt and Confuse Ray hit all four; Hypnosis never landed. It used all five Full Restores by mistake, with the bag's cursor on the wrong item.
   - It paused in the battle, at the rule's limit: a real player would have sent out the other two. One try, so not proof that these four cannot win.
