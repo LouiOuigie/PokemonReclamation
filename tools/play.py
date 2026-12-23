@@ -134,6 +134,12 @@ class Play:
     def battle_text(self):
         return decode(self.emu.read('gDisplayedStringBattle', 300))
 
+    def asking(self):
+        """Is "Use next POKeMON?" or "Will you change POKeMON?" waiting for YES or NO? The text alone stays
+        after the answer, until the next message; the battle script then has left its `yesnobox` (0x67)."""
+        t = self.battle_text()
+        return ('Use next' in t or 'change POK' in t) and self.emu.r8(self.emu.r32('gBattlescriptCurrInstr')) == 0x67
+
     # --- the map
     def grid(self):
         e = self.emu
@@ -580,8 +586,8 @@ class Play:
                 last = t
                 if 'make room' in t or 'Delete' in t:
                     return 'a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it', log
-                if ('Use next' in t or 'switch POK' in t or 'change POK' in t) and t != decline:
-                    return 'a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO', log
+            if t != decline and self.asking():
+                return 'a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO', log
             if f != lastf:
                 lastf, still = f, e.frame()
             if f in self.text_wait or e.frame() - still > 90:
@@ -656,6 +662,9 @@ class Play:
         if e.r32('gBattleTypeFlags') & 1:
             return '-> stopped: choose moves and targets by hand in doubles'
         why, log = self.bwait()
+        if why.startswith('a question (use the next'):   # as `fight`: NO, the same POKeMON fights on
+            why, more = self.bwait(decline=self.battle_text())
+            log += more
         if why != 'menu':
             return '\n'.join(log + ['-> ' + why])
         out.extend(log)
@@ -695,8 +704,7 @@ class Play:
             if 1 <= int(n) <= len(before):
                 want = before[int(n) - 1]['personality']
         if self.battle() and self.battle_screen():           # at the action menu: open POKeMON first
-            t = self.battle_text()
-            if 'Use next' in t or 'change POK' in t:         # a question already reported: YES, a free switch
+            if self.asking():                                # a question already reported: YES, a free switch
                 why, log = 'use the next', []
             else:
                 why, log = self.bwait()
@@ -944,6 +952,10 @@ class Play:
         if not 1 <= n <= 99:
             return 'error: buy between 1 and 99 items'
         money = reclamation.game_state(e)['money']
+        for _ in range(20):                     # a shop menu left open: close it, the A presses below start from the clerk
+            if e.in_overworld() and not self.scripted():
+                break
+            e.raw('press B 4 50')
         e.raw('press A 4 30')
         listing = {e.addr(f) | 1 for f in ('CB2_InitBuyMenu', 'CB2_BuyMenu')}
         for _ in range(20):                     # the greeting, then BUY (the menu opens on it)
