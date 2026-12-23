@@ -54,3 +54,11 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges; ROCKET holds G
 - 126-129 min: after the first 5F executive nobody named a next step; went by the man seen in the other 5F room. A second EXECUTIVE ("TEAM ROCKET fortress") blocked 4F; won (TYPHLOSION fainted; FLAME WHEEL got DISABLEd). Going to heal.
 - 133-137 min: DULL/confusing: the RADIO TOWER stairs and split floors. Lost ~8 min going round in circles; no line says which stairs reach which room. Went to the left half of 5F (3F main office top-right stairs): only the fake DIRECTOR. Wanted a sign or a ROCKET line like "the boss is in the other office".
 - 138-140 min: found the lower 5F room by walking down at the far right of 5F (not obvious). Final EXECUTIVE (GIOVANNI broadcast plan). LOSS #1 (first try): GOLBAT, NIDOKING...; ended with only AMPHAROS, which can't hurt NIDOKING (Ground). Next try: save GYARADOS/POLIWHIRL for NIDOKING.
+- 145 min: LOSS #2 to the final EXECUTIVE; HOUNDOOM (last) almost down. Use SUPER POTIONs; one more try.
+- 149 min: LOSS #3 in a row to the final EXECUTIVE on the lower 5F (HOUNDOOM nearly fainted). STOPPED per the rule. Screen left on "TYPHLOSION fainted" (bramble-441601.png). Not saved.
+- Next try ideas: buy REVIVES / HYPER POTIONS at the DEPT. STORE first; train PIDGEOT (40) and POLIWHIRL (39); keep GYARADOS whole for HOUNDOOM; POLIWHIRL SURF for NIDOKING, then PIDGEOT/GYARADOS (EARTHQUAKE can't hit them).
+- Route: tower far west (sign) -> 3F keycard shutter -> 4F right -> 5F -> walk DOWN at the far right of 5F.
+
+## Part 5
+Known story: ex-KANTO Champion, restarted in JOHTO, seven badges; ROCKET holds GOLDENROD RADIO TOWER; 3 losses to the final EXECUTIVE. (I also know GSC generally; hack may differ.)
+- Start (149 min): screen on the loss. Plan: see party/money, shop REVIVE/HYPER POTION at DEPT. STORE, maybe train a bit, retry. (journal)

@@ -10,3 +10,5 @@ Prior knowledge of this game's story: nothing (only the brief: Champion of Kanto
 - [6 min] Aboard the ship TEAM ROCKET (exec MAX) took every pokemon (PC locked too), items, money; threw me overboard. Huge shock - I'd just been told to bring my best. Woke in a lab (Elm's?). Three balls on a table. Feel: angry, want them back.
 - [8 min] New Bark lab: ELM gave TOTODILE (water), 5ish balls + potion. Rival-friend GOLD picked Chikorita and fought me 'on even terms' - won, Lv6. Feel: the humiliation turns into a fun fresh start. Waiting for Elm's next instruction.
 - [8 min] ELM: go to MR. POKEMON on ROUTE 30, north of CHERRYGROVE, via ROUTE 29 (west). Elm heals in lab. Clear directions.
+- [14 min] Route 29 navigation was the fiddliest part: one-way ledges made me loop; went far east then north to get onto upper path. Caught Pidgey and Sentret.
+- [15 min] Healed at Cherrygrove PC. Team: Totodile 7, Pidgey, Sentret. Next: Mr. Pokemon, Route 30 north (Elm).

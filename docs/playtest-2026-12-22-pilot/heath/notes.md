@@ -82,3 +82,5 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 
 ## Part 8
 - Start (min 150, budget to 195). Plan: save, then more leaders.
+- min 151-157: saved; walking out of the mansion took ~6 min (no Escape Rope/Repel, many wilds, statue toggles to reopen shutters).
+- min 158: swapped Sudowoodo for MEW at Fuchsia. min 159-163: KOGA's invisible-wall maze beat me (kept ending in the same dead spots). Switching to ERIKA (CUT tree likely blocks the gym).

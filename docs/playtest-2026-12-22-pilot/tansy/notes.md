@@ -99,3 +99,7 @@ Known about this story: only the assignment text and Parts 1-5 above (six badges
 - 189 min: radio broadcast outside the Gym: TEAM ROCKET took the RADIO TOWER in GOLDENROD CITY. Very clear new goal. Next: heal, head west via Route 42 -> Ecruteak -> south.
 - 193 min: STOPPED (about to run out of the 45 min; Goldenrod too far to finish). Standing outdoors in Ecruteak City, west of the Gym, menus closed, not saved by me. Party Typhlosion 50, Ampharos 34, Gyarados 42, Kingler 31, Pidgeotto 26. 7 badges. No losses this part. Next: find Ecruteak's south exit to Route 37, then 36 -> 35 -> Goldenrod Radio Tower.
 - 195 min: (carried on after the line above, I had stopped early) found the south exit, walked Route 37 to Route 36. STOPPED here by choice, a few minutes before the limit: standing on Route 36, menus closed, not saved by me. Next: find the way through Route 36's hedges to Route 35 / Goldenrod.
+
+## Part 7
+Known about this story: only the assignment text and Parts 1-6 above (seven badges, Rocket holds Goldenrod Radio Tower per radio broadcast, LANCE/hideout done, rival Silver).
+- 194 min: taking over on Route 36 (limit 50 more min, ~244). Goal (from radio): Goldenrod Radio Tower.
