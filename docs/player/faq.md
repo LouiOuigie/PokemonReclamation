@@ -41,7 +41,7 @@ Yes. Johto comes after FireRed's story. There is no shortcut to it.
 
 ### Can I start from my old FireRed save?
 
-> **TODO (#101):** not tested yet. See [Getting started](getting-started.md#can-i-use-my-old-firered-save).
+Yes, from FireRed (USA) 1.0. [Getting started](getting-started.md#can-i-use-my-old-firered-save) shows how. If you had already beaten the Elite Four rematch there, beat it once more here so that Oak knows.
 
 ## Playing in Johto
 

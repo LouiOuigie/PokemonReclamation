@@ -43,8 +43,9 @@ Back up your save before you patch or update. Use the game's own SAVE, not emula
 | Save | Result |
 |---|---|
 | New game in v1.0.0 | **TODO (#103): not yet recorded** |
-| FireRed (USA) 1.0 save, before the Elite Four rematch | **TODO (#101): not yet tested** |
-| FireRed (USA) 1.0 save, after the Elite Four rematch | **TODO (#101): not yet tested** |
+| FireRed (USA) 1.0 save, before the Elite Four rematch | Works. Choose CONTINUE. **TODO: confirm on the release build** |
+| FireRed (USA) 1.0 save, after the Elite Four rematch | Works, but beat the rematch once more so that Oak comes to you. **TODO: confirm on the release build** |
+| LeafGreen, FireRed 1.1 or another language | Not tested |
 
 | Emulator | Version | Result |
 |---|---|---|

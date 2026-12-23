@@ -92,7 +92,20 @@ Once you have saved, the menu with **CONTINUE** shows your version at the top ri
 
 ## Can I use my old FireRed save?
 
-> **TODO (#101):** not tested yet. Until we say otherwise here, don't count on it. If you try, use a copy of your save.
+Yes, if it comes from **FireRed (USA) 1.0**. No conversion is needed. Your team, boxes, bag and progress come with you.
+
+1. In FireRed, save inside the game (**START → SAVE**). A save state won't work.
+2. Make a copy of the `.sav` file, and keep the original safe.
+3. Give Pokémon Reclamation that copy:
+   - **mGBA:** put it next to the patched game, with the same name. For `Pokemon Reclamation.gba` that is `Pokemon Reclamation.sav`.
+   - **Delta:** press and hold the game, then choose **Manage Save File → Import Save File**.
+4. Open the game and choose **CONTINUE**.
+
+**Already beaten the Elite Four rematch in FireRed?** Beat it once more here. FireRed doesn't record that win, so Professor Oak won't call for you until you do.
+
+Don't go back to FireRed with a save you have played here.
+
+<!-- TODO (#102, #106): tested with saves made by FireRed 1.0 in our own emulator tool, not yet with a long-played save or in mGBA and Delta. -->
 
 ## Back up your save
 

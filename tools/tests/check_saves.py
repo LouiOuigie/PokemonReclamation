@@ -6,6 +6,11 @@ Each story starts in its debug ROM, is saved there with START, SAVE, and goes on
 get. A reload is a new emulator given only the cartridge save: CONTINUE from the title. What is compared before
 and after: party, all 420 boxed POKeMON, every pocket, the item PC, money, coins, POKeDEX, the stolen goods,
 every flag and variable (but the temporary ones), and the place on the map.
+  firered:      saves made by the original FireRed (USA) 1.0 (issue 101): one just after the intro, and one of a
+                Champion with 80 species whose rematch was won there. Both go on in the normal ROM: OAK has no
+                Summons for the second until the ELITE FOUR rematch's Champion is beaten again; then the credits,
+                CONTINUE, and he gives it. Needs .reclamation/firered/pokefirered.gba and .sym: commit ce6406d8c built
+                as .github/workflows/release.yml does, with `nm` of its .elf. Left out when they are missing.
   theft:        save before OAK's battle, reload, win, the Theft; save in ELM's lab, reload.
   reclamation:  save before MAX's battle, reload, win, all is returned; save, reload; save and reload again.
 Opponents' HP is held at 1 and the player's team is kept healthy, as the normal ROM has no cheats. The two run
@@ -19,6 +24,7 @@ from reclamation import ROOT, STATE_DIR, Emu, debug_rom, defines, emu_run_line, 
 
 CONST = defines('include/constants/items.h', 'include/constants/flags.h', 'include/constants/vars.h')
 ITEM = {v: k[5:] for k, v in CONST.items() if k.startswith('ITEM_') and v is not None}
+FIRERED = os.path.join(STATE_DIR, 'firered', 'pokefirered.gba')
 NORMAL = os.path.join(ROOT, 'game', 'pokefirered.gba')
 START_MENU_SAVE = 4
 bad = 0
@@ -135,9 +141,10 @@ def fight() -> None:
         if emu.r16(mons + 0x58 + 0x28) > 1:
             run(f'w16 {mons + 0x58 + 0x28:#x} 1')
         if emu.r16(mons + 0x28):
-            run(f'w16 {mons + 0x28:#x} {emu.r16(mons + 0x2C)}')
+            run(f'w16 {mons + 0x28:#x} {emu.r16(mons + 0x2C)}', f'w32 {mons + 0x4C:#x} 0')
         run('press A 4 16')
-    raise SystemExit('the battle did not end')
+    run(f'shot {STATE_DIR}/shots/check-saves-{STORY}.png')
+    raise SystemExit('the battle did not end; picture in .reclamation/shots/')
 
 
 def talk_out(until: str) -> None:
@@ -157,8 +164,8 @@ def give(pocket: int, item: str, count: int) -> None:
     run(f'w16 {slots + 4 * slot:#x} {CONST[item]}', f'w16 {slots + 4 * slot + 2:#x} {count ^ key}')
 
 
-def lockout() -> bool:
-    n = CONST['FLAG_LOCKOUT_ACTIVE']
+def flagged(name: str) -> bool:
+    n = CONST[name]
     return bool(emu.r8(emu.r32('gSaveBlock1Ptr') + 0xEE0 + n // 8) >> n % 8 & 1)
 
 
@@ -172,7 +179,7 @@ def theft() -> None:
     talk_out('NewBarkTown_ElmsLab')
     save_and_reload('after the Theft')
     bag = pockets()
-    seen = (emu.r8('gPlayerPartyCount'), bag[0], bag[2], bag[3], bag[4], bag[1] == kept, lockout(), emu.r8(emu.r32('gSaveBlock2Ptr') + 0xB20 + 661))
+    seen = (emu.r8('gPlayerPartyCount'), bag[0], bag[2], bag[3], bag[4], bag[1] == kept, flagged('FLAG_LOCKOUT_ACTIVE'), emu.r8(emu.r32('gSaveBlock2Ptr') + 0xB20 + 661))
     check('after the Theft: still no team, Key Items only, the Lockout on and one BOX sealed', seen == (0, {}, {}, {}, {}, True, True, 1), seen)
 
 
@@ -186,19 +193,75 @@ def reclamation() -> None:
         save_and_reload(what)
         bag = pockets()
         held = {i: sum(p.get(ITEM[CONST['ITEM_' + i]], 0) for p in bag) for i in ('POTION', 'ULTRA_BALL', 'ORAN_BERRY', 'TM26', 'BICYCLE')}   # TM26 has two names
-        seen = (held, emu.r8('gPlayerPartyCount'), stored(), lockout())
+        seen = (held, emu.r8('gPlayerPartyCount'), stored(), flagged('FLAG_LOCKOUT_ACTIVE'))
         check(f'{what}: each item and each of the six came back once, the Lockout over',
               seen == ({'POTION': 5, 'ULTRA_BALL': 10, 'ORAN_BERRY': 3, 'TM26': 1, 'BICYCLE': 1}, team, boxed + 6, False), seen)
 
 
+def firered() -> None:
+    global emu
+    save_and_reload('a new FireRed game')
+    emu.close()
+
+    # The debug `summons` start is such a Champion: his team, boxes, POKeDEX, bag and story, as numbers, are put into
+    # an original game, which then saves them itself. Only flags FireRed has are copied (0x2E5 and up are ours).
+    donor = Emu(debug_rom('summons'))
+    emu = donor
+    run('boot')
+    sb1, sb2 = emu.r32('gSaveBlock1Ptr'), emu.r32('gSaveBlock2Ptr')
+    team, boxes, dex = emu.read('gPlayerParty', 600), emu.read(emu.r32('gPokemonStoragePtr') + 4, 80 * 420), emu.read(sb2 + 0x18, 0x78)
+    seen = emu.read(sb1 + 0x5F8, 52), emu.read(sb1 + 0x3A18, 52)
+    flags = emu.read(sb1 + 0xEE0, 0x120)
+    values = emu.read(sb1 + 0x1000, 512)
+    emu.close()
+    emu = Emu(FIRERED)
+    run('boot')
+    sb1, sb2 = emu.r32('gSaveBlock1Ptr'), emu.r32('gSaveBlock2Ptr')
+
+    def put(a: int, b: bytes) -> None:
+        for i in range(0, len(b), 4):
+            emu.raw(f'w32 {a + i:#x} {int.from_bytes(b[i:i + 4], "little"):#x}')
+    put(emu.addr('gPlayerParty'), team)
+    run('w8 gPlayerPartyCount 6')
+    put(emu.r32('gPokemonStoragePtr') + 4, boxes)
+    put(sb2 + 0x18, dex)
+    put(sb1 + 0x5F8, seen[0])
+    put(sb1 + 0x3A18, seen[1])
+    for n in (*range(0x20, 0x2E5), *range(0x800, 0x900)):
+        if flags[n // 8] >> n % 8 & 1:
+            a = sb1 + 0xEE0 + n // 8
+            emu.raw(f'w8 {a:#x} {emu.r8(a) | 1 << n % 8}')
+    for i in range(0x10, 256):                                 # every variable FireRed names
+        if values[2 * i:2 * i + 2] != bytes(2):
+            run(f'w16 {sb1 + 0x1000 + 2 * i:#x} {int.from_bytes(values[2 * i:2 * i + 2], "little")}')
+    run(f"w16 {sb1 + 0x1000 + 2 * (CONST['VAR_MAP_SCENE_PALLET_TOWN_OAK'] - 0x4000):#x} 3")
+    run('warp PalletTown_ProfessorOaksLab 6 5', 'frames 60')
+    save_and_reload('a FireRed Champion')
+    check('a FireRed Champion: 80 species are owned', sum(bin(b).count('1') for b in emu.read(emu.r32('gSaveBlock2Ptr') + 0x28, 52)) == 80)
+    run('warp PalletTown_ProfessorOaksLab 6 5', 'frames 60', 'press UP 2 30', 'press A 4 60')
+    talk_out('PalletTown_ProfessorOaksLab')
+    check('a FireRed Champion: OAK has no Summons yet', not flagged('FLAG_RECEIVED_JOHTO_SUMMONS'))
+    run('warp PokemonLeague_ChampionsRoom 6 19', 'frames 60')
+    fight()
+    for i in range(6000):                                      # the Hall of Fame, the credits, the title, CONTINUE
+        if i > 200 and emu.in_overworld() and map_name(*emu.player()[:2]) == 'PalletTown' and not emu.r8('gQuestLogState'):
+            break
+        run('press A 4 40' if i % 3 else 'press START 4 40')
+    check('a FireRed Champion: the rematch won again, he stands outside his house', map_name(*emu.player()[:2]) == 'PalletTown', map_name(*emu.player()[:2]))
+    talk_out('PalletTown_ProfessorOaksLab')
+    check('a FireRed Champion: OAK gives the Summons', flagged('FLAG_RECEIVED_JOHTO_SUMMONS'))
+    save_and_reload('a FireRed Champion, summoned')
+
+
 if len(sys.argv) > 1:
     STORY = sys.argv[1]
-    emu = Emu(debug_rom({'theft': 'sendoff', 'reclamation': 'reclamation'}[STORY]))
+    emu = Emu(FIRERED if STORY == 'firered' else debug_rom({'theft': 'sendoff', 'reclamation': 'reclamation'}[STORY]))
     try:
         run('boot')
-        {'theft': theft, 'reclamation': reclamation}[STORY]()
+        {'theft': theft, 'reclamation': reclamation, 'firered': firered}[STORY]()
     finally:
         emu.close()
     raise SystemExit(bool(bad))
-stories = [subprocess.Popen(['uv', 'run', '--quiet', 'tools/reclamation.py', 'py', 'tools/tests/check_saves.py', s], cwd=ROOT) for s in ('theft', 'reclamation')]
+stories = [subprocess.Popen(['uv', 'run', '--quiet', 'tools/reclamation.py', 'py', 'tools/tests/check_saves.py', s], cwd=ROOT)
+           for s in ('theft', 'reclamation', 'firered') if s != 'firered' or os.path.exists(FIRERED)]
 raise SystemExit(any([s.wait() for s in stories]))

@@ -16,7 +16,7 @@ The first public release is planned for **December 29, 2026**.
 - **[Release notes](docs/player/release-notes-v1.0.0.md)** (draft)
 - **[Report a bug](../../issues/new/choose)**
 
-You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, never the game.
+You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, never the game. You can [bring your FireRed save](docs/player/getting-started.md#can-i-use-my-old-firered-save).
 
 ## What you can play today
 
@@ -29,7 +29,6 @@ You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, n
 - **Ruins of Alph:** one of the four puzzles works. The others and the inner rooms aren't built.
 - **Day and night:** not in the game, so there is no Espeon or Umbreon.
 - **Pokédex:** by our count, 246 of the first 251 Pokémon can be obtained in one save.
-- **Old FireRed saves:** not tested yet.
 
 ## Why we're making it
 
