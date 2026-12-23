@@ -188,6 +188,7 @@ static void DebugSetUpKantoChampion(void)
     for (i = FLAG_BADGE01_GET; i <= FLAG_BADGE08_GET; i++)
         FlagSet(i);
     // what a player with these badges has done: the roads and the two locked Gyms are open
+    FlagSet(FLAG_BEAT_RIVAL_IN_OAKS_LAB);   // or MOM says OAK is looking for the player
     VarSet(VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN, 2);
     FlagSet(FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES);
     FlagSet(FLAG_HIDE_POKEMON_MANSION_B1F_SECRET_KEY);
