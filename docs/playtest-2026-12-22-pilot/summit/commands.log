@@ -5057,3 +5057,205 @@ $ frames 300 | text 80 | shot
   .reclamation/emu/summit/shots/summit-1798016027718.png
 [PokemonLeague_HallOfFame (5,4) facing RIGHT; script or conversation running (use text)]
 
+### 2026-12-23T08:53:50Z took 1.45s
+$ frames 400 | text 80 | shot
+> frames 400
+  frame=364985
+> text 80
+  "LANCE: So it is settled. BLUE sent word ahead of you. / He said only this: “It’s DEBUG. It was always DEBUG.” / Eight BADGES of KANTO and eight of JOHTO. Two LEAGUES. The MASTERS LEAGUE. And MT. SILVER. / There is no higher peak. By the authority of the POKéMON LEAGUE, I name you…"
+  "DEBUG became the POKéMON MASTER!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/summit/shots/summit-1798016030329.png
+[PokemonLeague_HallOfFame (5,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T08:53:53Z took 1.30s
+$ frames 900 | text 80 | shot
+> frames 900
+  frame=366807
+> text 80
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/summit/shots/summit-1798016033093.png
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:53:57Z took 2.45s
+$ frames 1800 | shot
+> frames 1800
+  frame=368669
+> shot
+  .reclamation/emu/summit/shots/summit-1798016037774.png
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:54:03Z took 4.03s
+$ frames 3600 | shot
+> frames 3600
+  frame=372271
+> shot
+  .reclamation/emu/summit/shots/summit-1798016042981.png
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:54:07Z took 2.05s
+$ press A | frames 1200 | shot
+> press A
+  frame=372289
+> frames 1200
+  frame=373489
+> shot
+  .reclamation/emu/summit/shots/summit-1798016047270.png
+[IndigoPlateau_Exterior (11,9) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T08:54:11Z took 1.22s
+$ text 80 | frames 300 | shot | state | bag | look
+> text 80
+  "DEBUG became the POKéMON MASTER!"
+  -> a menu or scene opened (look at a shot)
+> frames 300
+  frame=374211
+> shot
+  .reclamation/emu/summit/shots/summit-1798016051064.png
+> state
+  frame 374213  not in the overworld (menu, battle or script screen)
+  map IndigoPlateau_Exterior (3.9)  x 11 y 15  money 98036
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 96  hp 305/305     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 96  hp 328/328     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 334/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 96  hp 347/347     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 287/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 344/344     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+> bag
+  ITEMS: HYPER_POTION x4, REVIVE x2, POTION x5, PROTEIN x1, ESCAPE_ROPE x1, MAX_ELIXIR x1, MAX_POTION x1, PP_UP x1, CALCIUM x1
+  KEY ITEMS: BERRY_POUCH x1, TM_CASE x1, BICYCLE x1, CLEAR_BELL x1, RAINBOW_WING x1, AURORA_TICKET x1
+  POKE BALLS: ULTRA_BALL x42
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, HM06 x1, HM07 x1, HM08 x1, HM09 x1, TM26 x1
+  BERRIES: ORAN_BERRY x3
+> look
+  IndigoPlateau_Exterior (11,15) facing DOWN; a menu or scene, not the overworld (look at a shot)
+        0         1         2    
+        0123456789012345678901234
+     6 +######.####D####.#######+
+     7 +######.##.....##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########.@.###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########...###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+  text: DEBUG became the POKéMON MASTER!
+[IndigoPlateau_Exterior (11,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:54:24Z took 9.36s
+$ frames 7200 | shot
+> frames 7200
+  frame=381413
+> shot
+  .reclamation/emu/summit/shots/summit-1798016064094.png
+[CeladonCity (11,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:54:34Z took 10.72s
+$ frames 9000 | shot
+> frames 9000
+  frame=390415
+> shot
+  .reclamation/emu/summit/shots/summit-1798016074854.png
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:54:39Z took 0.49s
+$ press START | frames 200 | shot
+> press START
+  frame=390433
+> frames 200
+  frame=390633
+> shot
+  .reclamation/emu/summit/shots/summit-1798016079035.png
+[PokemonLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T08:54:41Z took 0.54s
+$ press A | frames 200 | shot
+> press A
+  frame=390651
+> frames 200
+  frame=390851
+> shot
+  .reclamation/emu/summit/shots/summit-1798016081744.png
+[MtSilver_2F (23,4) facing DOWN; free to move]
+
+### 2026-12-23T08:54:47Z took 1.02s
+$ press B | frames 600 | text 60 | frames 200 | look | shot
+> press B
+  frame=390869
+> frames 600
+  frame=391469
+> text 60
+  -> free to move
+> frames 200
+  frame=391669
+> look
+  PalletTown (6,8) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S...............
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (15, 18) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> shot
+  .reclamation/emu/summit/shots/summit-1798016087229.png
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T08:54:50Z took 0.50s
+$ state | shot
+> state
+  frame 391671  overworld
+  map PalletTown (3.0)  x 6 y 8  money 98036
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 96  hp 305/305     FLAMETHROWER, EARTHQUAKE, QUICK_ATTACK, CUT (HM01)
+    AMPHAROS     lv 96  hp 328/328     THUNDERBOLT, FLASH (HM05), LIGHT_SCREEN, THUNDER_WAVE
+    GYARADOS     lv 95  hp 334/334     WATERFALL (HM07), ICE_BEAM, SURF (HM03), WHIRLPOOL (HM09)
+    PILOSWINE    lv 96  hp 347/347     EARTHQUAKE, ICE_BEAM, TAKE_DOWN, MIST
+    SUDOWOODO    lv 95  hp 287/287     ROCK_SLIDE, STRENGTH (HM04), LOW_KICK, ROCK_SMASH (HM06)
+    NOCTOWL      lv 95  hp 344/344     PSYCHIC, HYPNOSIS, FLY (HM02), AERIAL_ACE
+> shot
+  .reclamation/emu/summit/shots/summit-1798016090466.png
+[PalletTown (6,8) facing DOWN; free to move]
+
+### 2026-12-23T08:54:57Z took 0.53s
+$ shot
+> shot
+  .reclamation/emu/summit/shots/summit-1798016097910.png
+[PalletTown (6,8) facing DOWN; free to move]
+

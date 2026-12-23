@@ -106686,3 +106686,160 @@ $ goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15
   signs/hidden: (4,30) (4,66)
 [VictoryRoad_Johto (14,7) facing DOWN; free to move]
 
+### 2026-12-23T08:54:17Z took 27.72s
+$ grind 13 11 16 12 move 4 15 | state
+> grind 13 11 16 12 move 4 15
+  1. ONIX lv50: -> battle over  (lead lv55 188/188)
+  2. GRAVELER lv50: -> battle over  (lead lv55 188/188)
+  3. ONIX lv53: -> battle over  (lead lv55 188/188)
+  4. ONIX lv50: -> battle over  (lead lv55 188/188)
+  5. GRAVELER lv50: -> battle over  (lead lv55 188/188)
+  6. URSARING lv50: -> battle over  (lead lv56 159/192)
+  7. GRAVELER lv50: -> battle over  (lead lv56 159/192)
+  8. GOLBAT lv50: -> battle over  (lead lv56 159/192)
+  9. GOLBAT lv51: -> battle over  (lead lv56 159/192)
+  10. DONPHAN lv50: -> battle over  (lead lv56 142/192)
+  11. ONIX lv49: -> stopped: no move with PP in slot 4  (lead lv56 142/192)
+  -> stopped: no move with PP in slot 4
+> state
+  frame 4091937  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 12  money 4564
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GYARADOS     lv 56  hp 142/192     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    SUICUNE      lv 57  hp 184/184     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (16,12) facing RIGHT; battle]
+
+### 2026-12-23T08:54:46Z took 27.22s
+$ auto 1 | lead SUICUNE | grind 13 11 16 12 move 1 15 | state
+> auto 1
+  GYARADOS used WATERFALL!
+  It’s super effective!
+  Wild ONIX fainted! /
+  GYARADOS gained 756 EXP. Points! /
+  -> battle over
+> lead SUICUNE
+  party now: SUICUNE, GYARADOS, MEGANIUM, PILOSWINE, PIDGEOT, AMPHAROS
+> grind 13 11 16 12 move 1 15
+  1. RHYHORN lv50: -> battle over  (lead lv57 184/184)
+  2. GRAVELER lv56: -> battle over  (lead lv57 184/184)
+  3. GRAVELER lv56: -> battle over  (lead lv57 184/184)
+  4. GRAVELER lv55: -> battle over  (lead lv57 184/184)
+  5. ONIX lv49: -> battle over  (lead lv57 184/184)
+  6. GOLBAT lv49: -> battle over  (lead lv57 163/184)
+  7. GOLBAT lv50: -> battle over  (lead lv58 166/187)
+  8. GRAVELER lv54: -> battle over  (lead lv58 166/187)
+  9. ONIX lv49: -> battle over  (lead lv58 166/187)
+  10. ONIX lv52: -> battle over  (lead lv58 166/187)
+  11. GRAVELER lv56: -> battle over  (lead lv58 166/187)
+  12. GRAVELER lv54: -> battle over  (lead lv58 166/187)
+  13. ONIX lv52: -> battle over  (lead lv58 166/187)
+  14. ONIX lv52: -> stopped: no move with PP in slot 1  (lead lv58 166/187)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 4114092  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 16 y 11  money 4564
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 58  hp 166/187     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 56  hp 142/192     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (16,11) facing UP; battle]
+
+### 2026-12-23T08:54:50Z took 1.98s
+$ switch GYARADOS | fight 2 | b
+> switch GYARADOS
+  ONIX♂
+  SUICUNE, that’s enough! Come back!
+  Go! GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Wild ONIX’s ATTACK!
+  Wild ONIX used SLAM!
+  What will GYARADOS do?
+  -> menu; out now: GYARADOS 131/192
+> fight 2
+  GYARADOS used ICE BEAM!
+  It’s super effective!
+  Wild ONIX fainted! /
+  SUICUNE gained 401 EXP. Points! /
+  GYARADOS gained 401 EXP. Points! /
+  -> battle over
+> b
+  not in a battle
+[VictoryRoad_Johto (16,11) facing UP; free to move]
+
+### 2026-12-23T08:55:18Z took 26.89s
+$ travel 14 6 | frames 100 | travel 11 0 | walk UP 2 | frames 100 | goto 11 6 | goto 13 12 | press UP | press A | text 30 | goto 11 16 | walk DOWN 1 | travel 11 19 | walk DOWN 2 | frames 100 | travel 15 0 | walk UP 2 | frames 200 | grind 13 11 16 12 move 1 15 | state
+> travel 14 6
+  at (14,6)
+> frames 100
+  frame=4116061
+> travel 11 0
+  at (11,0)
+> walk UP 2
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 100
+  frame=4116275
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> goto 13 12
+  at (13,12)
+> press UP
+  frame=4116670
+> press A
+  frame=4116686
+> text 30
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk DOWN 1
+  at (11,7), moved 1 of 1
+> travel 11 19
+  at (11,19)
+> walk DOWN 2
+  went through a warp to Route23 (11,0)
+> frames 100
+  frame=4117987
+> travel 15 0
+  at (15,0)
+> walk UP 2
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 200
+  frame=4118361
+> grind 13 11 16 12 move 1 15
+  1. GOLBAT lv50: -> battle over  (lead lv58 171/187)
+  2. GOLBAT lv51: -> battle over  (lead lv58 171/187)
+  3. URSARING lv50: -> battle over  (lead lv58 171/187)
+  4. GRAVELER lv56: -> battle over  (lead lv58 171/187)
+  5. GRAVELER lv49: -> battle over  (lead lv58 171/187)
+  6. RHYHORN lv49: -> battle over  (lead lv59 174/190)
+  7. GRAVELER lv57: -> battle over  (lead lv59 174/190)
+  8. URSARING lv50: -> battle over  (lead lv59 174/190)
+  9. GRAVELER lv49: -> battle over  (lead lv59 174/190)
+  10. GOLBAT lv50: -> battle over  (lead lv59 174/190)
+  11. GOLBAT lv50: -> stopped: no move with PP in slot 1  (lead lv59 174/190)
+  -> stopped: no move with PP in slot 1
+> state
+  frame 4135978  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 15 y 12  money 4564
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    SUICUNE      lv 59  hp 174/190     SURF (HM03), RAIN_DANCE, GUST, AURORA_BEAM
+    GYARADOS     lv 56  hp 192/192     WATERFALL (HM07), ICE_BEAM, DRAGON_DANCE, SURF (HM03)
+    MEGANIUM     lv 48  hp 150/150     CUT (HM01), BODY_SLAM, RAZOR_LEAF, LIGHT_SCREEN
+    PILOSWINE    lv 49  hp 166/166   @ASPEAR_BERRY  ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    PIDGEOT      lv 37  hp 110/110     AERIAL_ACE, SAND_ATTACK, STEEL_WING, FLY (HM02)
+    AMPHAROS     lv 50  hp 155/155     LIGHT_SCREEN, THUNDER_SHOCK, THUNDER_WAVE, COTTON_SPORE
+[VictoryRoad_Johto (15,12) facing RIGHT; battle]
+
