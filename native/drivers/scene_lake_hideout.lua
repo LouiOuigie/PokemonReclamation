@@ -1,4 +1,9 @@
--- scene: lake-hideout (draft)
+-- scene: lake-hideout
+-- Starts: lake = `scenario route42` (Route 43's toll gate and the Lake are entered
+-- by warp onto their maps, then walked); hideout = `scenario mahogany`; after = CONTINUE
+-- from the hideout phase's save (gate, Lake and hideout floors reached by warp).
+-- Not covered: losing the Gyarados/executive battles; the walking between floors
+-- beyond what the phases do; trainers' own lines outside the story ones.
 -- phases: lake hideout after
 local root = os.getenv("TBD_ROOT")
 local phase = os.getenv("TBD_PHASE")
@@ -163,7 +168,23 @@ return function(game)
     for _, what in ipairs(L.tbd().scenario(scenario)) do L.note("scenario " .. scenario .. ": not ported: " .. what) end
     L.wait(40)
   end
-  if not L.boot(phase == "after" and "continue" or "new") then return L.finish() end
+  if phase == "after" then
+    -- CONTINUE plays FireRed's "Previously on..." (the quest log) first; B skips it.
+    for _ = 1, 900 do if game.phase == "field" or (game.phase == "boot" and game.boot) then break end L.wait(1) end
+    game:_handleBootAction({ action = "continue" })
+    local recap = 0
+    for i = 1, 4000 do
+      if game.phase == "field" then break end
+      if game.phase == "quest_log" then
+        recap = recap + 1
+        if recap == 60 then shot("quest-log") end
+        if recap % 30 == 0 then L.tap("b") end
+      end
+      L.wait(1)
+    end
+    L.wait(60)
+    if not L.check(game.phase == "field" and game.session ~= nil, "CONTINUE reached the field") then return L.finish() end
+  elseif not L.boot("new") then return L.finish() end
   ctx = L.tbd().ctx
   local C = ctx.C
   if phase == "after" then

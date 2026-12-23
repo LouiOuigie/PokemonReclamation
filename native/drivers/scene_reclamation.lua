@@ -12,7 +12,8 @@
 --             white-out, nothing lost) and the walk back in; the retry with every
 --             refusal line forced once, the ace held back, called back, the REVIVE;
 --             the WIN; GIOVANNI; everything returned once; leaving and coming back;
---             save.
+--             save. The Items pocket is full for the retry, so what was taken from
+--             it goes to the item PC and the script says so (issue 112).
 --   restored  continue: everything is there once; a second TheftReturnEverything
 --             gives nothing; the PC's box 1 on screen.
 --   normal    `scenario reclamation` as the ROM gives it, one whole battle at real
@@ -22,7 +23,9 @@
 -- Not covered here: the Johto campaign between the Theft and the hideout (jumped),
 -- the hideout's own floors above B3F, the walk out to Mahogany (scene_way_home).
 -- Run: tools/native.py run scene_reclamation theft reclaim restored
---      tools/native.py run scene_reclamation normal      (about 15 minutes, real speed)
+--      tools/native.py run scene_reclamation normal --speed 1    (real speed, recorded)
+--      tools/native.py run scene_reclamation normal --variant rehearsal   (fast, no clip)
+--      tools/native.py film .tbd/clips/native-reclamation-battle.mp4 .tbd/native/scene_reclamation/frames-max
 -- Look: tools/native.py sheet .tbd/native/scene_reclamation
 -- phases: theft reclaim restored normal
 local root = os.getenv("TBD_ROOT")
@@ -77,7 +80,7 @@ return function(game)
   local function sig(mon)
     local stats = Pokemon.calcStats(mon.species, mon.level, mon.ivs or {}, mon.evs or {}, mon.personality or 0)
     local list = {}
-    for _, key in ipairs({ "maxHp", "attack", "defense", "speed", "spAttack", "spDefense", "atk", "def", "spe", "spa", "spd" }) do
+    for _, key in ipairs({ "maxHp", "attack", "defense", "speed", "spAtk", "spDef", "atk", "def", "spe", "spa", "spd" }) do
       if stats[key] then list[#list + 1] = key .. "=" .. stats[key] end
     end
     table.sort(list)
@@ -108,6 +111,10 @@ return function(game)
     if L.check(missing == nil, label .. (missing and (": missing or out of order: \"" .. missing .. "\"") or " (" .. #needles .. " fragments)")) then return true end
     for _, line in ipairs(lines) do L.note("said: " .. line:gsub("\n", " / ")) end
     return false
+  end
+  local function inPC(sess, id)
+    for _, entry in ipairs(sess.storage.items) do if entry.id == id then return entry.qty end end
+    return 0
   end
   local function lostPockets(sess)
     local n = 0
@@ -225,7 +232,7 @@ return function(game)
     "I gave my word that TEAM ROCKET", "was finished. You have made a", "liar of me in two regions.", "MAX: But BOSS! With this team", "we could rule all of…",
     "GIOVANNI: They refused you", "because they were never yours.", "Strength that is stolen obeys", "no one.", "Return them. The POKéMON, the",
     "items, the money. Everything.", "That is an order.", "MAX: …", "…Yes, sir.", "LOUIE's POKéMON came home!", "They were sent to the PC.",
-    "The sealed BOXES are open again,", "and the BAG and money are back.", "MAX: …They never stopped being", "yours, did they?", "GIOVANNI: LOUIE.",
+    "The sealed BOXES are open again,", "and the BAG and money are back.", "The BAG had no room for some of the", "items. They are in the PC's", "ITEM STORAGE.", "MAX: …They never stopped being", "yours, did they?", "GIOVANNI: LOUIE.",
     "Do not mistake this for kindness.", "I pay my debts. Nothing more.", "Go home, CHAMPION. KANTO has not", "stood still while you were away.", "…Neither have I." }
 
   -- From below the office door: up onto the trigger, the scene, to the moment
@@ -350,6 +357,16 @@ return function(game)
     shot("loss-outside")
 
     -------------------------------------------------- the retry: every rule once, then the win
+    -- A player who collected 42 kinds of item in Johto: no room in the Items pocket
+    -- for what comes back.
+    local ItemsData = require("src.core.game3.items_data")
+    for id = 1, 374 do
+      if #Bag.listPocket(sess.bag, "ITEMS") >= 42 then break end
+      if id ~= ctx.item("POTION") and id ~= ctx.item("NUGGET") and ItemsData.pocketOf(id) == "ITEMS" then Bag.add(sess.bag, id, 1) end
+    end
+    L.check(#Bag.listPocket(sess.bag, "ITEMS") == 42 and not Bag.canAdd(sess.bag, ctx.item("POTION"), 1), "the Items pocket is full")
+    local pcPotions, pcNuggets = inPC(sess, ctx.item("POTION")), inPC(sess, ctx.item("NUGGET"))
+    ctx.state().testPotions, ctx.state().testNuggets = pcPotions + 5, pcNuggets + 2
     walkIn("win")
     opening("win")
     st = L.battle()
@@ -534,10 +551,13 @@ return function(game)
       for i = 5, #box1 do same = same and sig(box1[i]) == carriedSigs[i - 4] end
       L.check(same, label .. ": each returned Pokemon is the one that was stolen (not Max's healed copy by another id)")
       L.check(sess.storage.boxes[3].mons[3] ~= nil and name(sess.storage.boxes[3].mons[3]) == "NOCTOWL", label .. ": NOCTOWL is behind the sealed box, same slot (3/3)")
-      L.check(Bag.get(sess.bag, ctx.item("POTION")) == 5 and Bag.get(sess.bag, ctx.item("ULTRA_BALL")) == 10
+      L.check(Bag.get(sess.bag, ctx.item("ULTRA_BALL")) == 10
         and Bag.get(sess.bag, ctx.item("TM26")) == 1 and Bag.get(sess.bag, ctx.item("ORAN_BERRY")) == 3
-        and Bag.get(sess.bag, ctx.item("NUGGET")) == 2 and Bag.get(sess.bag, ctx.item("BICYCLE")) == 1,
-        label .. ": 5 POTIONs, 10 ULTRA BALLs, TM26, 3 ORAN BERRIES, 2 NUGGETs, one BICYCLE")
+        and Bag.get(sess.bag, ctx.item("BICYCLE")) == 1,
+        label .. ": 10 ULTRA BALLs, TM26, 3 ORAN BERRIES, one BICYCLE in the bag")
+      L.check(inPC(sess, ctx.item("POTION")) == pcPotions + 5 and inPC(sess, ctx.item("NUGGET")) == pcNuggets + 2
+        and Bag.get(sess.bag, ctx.item("POTION")) == 0 and Bag.get(sess.bag, ctx.item("NUGGET")) == 0,
+        label .. ": the 5 POTIONs and 2 NUGGETs the full pocket could not take are in the item PC, once")
       L.check(#sess.party == 5, label .. ": five Pokemon in hand")
     end
     world("after the win")
@@ -585,15 +605,295 @@ return function(game)
       and tonumber(box1[2].heldItem) == ctx.item("LEFTOVERS"),
       "after the reload: DAWN shiny, NIDOKING with QUICK CLAW and EARTHQUAKE, DRAGONITE with LEFTOVERS")
     L.check(#sess.party == 5, "after the reload: five in hand")
-    L.check(Bag.get(sess.bag, ctx.item("POTION")) == 5 and Bag.get(sess.bag, ctx.item("ULTRA_BALL")) == 10 and Bag.get(sess.bag, ctx.item("NUGGET")) == 2,
-      "after the reload: 5 POTIONs, 10 ULTRA BALLs, 2 NUGGETs, not doubled")
+    local function stored() return inPC(sess, ctx.item("POTION")) == ctx.state().testPotions and inPC(sess, ctx.item("NUGGET")) == ctx.state().testNuggets end
+    L.check(stored() and Bag.get(sess.bag, ctx.item("ULTRA_BALL")) == 10,
+      "after the reload: the POTIONs and NUGGETs still in the item PC, 10 ULTRA BALLs, not doubled")
     L.check(sess.money == ctx.state().testMoney, "after the reload: the same money (" .. sess.money .. ")")
     -- The script's special once more, as an imported script would call it.
     local _, _, known = Natives.special({ stringVars = {} }, ctx.C.specials.TheftReturnEverything, nil)
     L.check(known == true and Storage.countTotalMons(sess.storage) == 11 and sess.money == ctx.state().testMoney
-      and Bag.get(sess.bag, ctx.item("POTION")) == 5, "a second TheftReturnEverything gives nothing")
+      and stored(), "a second TheftReturnEverything gives nothing")
     L.check(sess.map == "FR_TEAM_ROCKET_BASE_B3F" and person(8, 3) == nil, "the office is empty after the reload")
     shot("reloaded")
+    return L.finish()
+  end
+
+  ------------------------------------------------------------------ normal
+  -- `scenario reclamation` as the ROM gives it. One battle at real speed, chosen
+  -- as a person would from what is on screen and what they know of their old
+  -- team: no HP writes, no refusals forced or forbidden, only button presses in
+  -- battle. Loses are retried through the script, as a player would. Recorded as
+  -- the clip "max" (not with `--variant rehearsal`, which is for trying it fast).
+  if phase == "normal" then
+    local Types = require("src.core.game3.battle.types")
+    local PartyMenu = require("src.ui.game3.party_menu")
+    local BagMenu = require("src.ui.game3.bag_menu")
+    if not L.startScenario("reclamation") then return L.finish() end
+    local sess, tbd = L.session(), L.tbd()
+    local ctx = tbd.ctx
+    tbd.forceRefusal = nil
+    local film = os.getenv("TBD_VARIANT") ~= "rehearsal"
+    local started = os.time()
+
+    -- What a move of `by` does to `on`, about (the game's own damage formula
+    -- without the random part), from their types, stats and level.
+    local function damage(by, on, moveId)
+      local move = Pokemon.battleMove(moveId)
+      if not move or (move.power or 0) == 0 then return 0 end
+      -- LOW KICK is as strong as its target is heavy: what a player knows of this team.
+      local power = move.power
+      if moveId == ctx.move("LOW_KICK") then
+        local heavy = { LAPRAS = 120, SNORLAX = 120, DRAGONITE = 120, CHARIZARD = 80, NIDOKING = 80, JOLTEON = 40 }
+        power = heavy[Pokemon.name(on.mon.species)] or 60
+      end
+      local kind = tonumber(move.type) or 0
+      local physical = kind < 9
+      local a = physical and by.mon.attack or by.mon.spAtk
+      local d = physical and on.mon.defense or on.mon.spDef
+      local base = math.floor(math.floor((2 * by.mon.level / 5 + 2) * power * a / d) / 50) + 2
+      local stab = (by.types[1] == kind or by.types[2] == kind) and 1.5 or 1
+      local accuracy = (move.accuracy or 0) == 0 and 1 or move.accuracy / 100
+      return base * stab * Types.effectiveness(kind, on.types[1], on.types[2]) * accuracy
+    end
+    local function fighter(mon, battler)
+      if battler then return { mon = battler.mon, types = { battler.type1, battler.type2 } } end
+      return { mon = mon, types = Pokemon.types(mon.species) }
+    end
+    local function bestMove(by, on)
+      local slot, most = 1, -1
+      for i, id in ipairs(by.mon.moves) do
+        if (tonumber(id) or 0) > 0 and (by.mon.pp[i] or 0) > 0 then
+          local dealt = damage(by, on, id)
+          if dealt > most then slot, most = i, dealt end
+        end
+      end
+      return slot, math.max(most, 0)
+    end
+    -- Turns it takes them to knock me out over the turns I need: above 1 I win.
+    local function matchup(me, foe)
+      local _, mine = bestMove(me, foe)
+      local _, theirs = bestMove(foe, me)
+      if mine <= 0 then return 0 end
+      local toKill = math.ceil(foe.mon.hp / mine)
+      local toDie = theirs > 0 and math.ceil(me.mon.hp / theirs) or 9
+      if me.mon.speed > foe.mon.speed then toDie = toDie + 0.5 end
+      return toDie / toKill
+    end
+
+    local heard, refusals, attempt, turn = {}, {}, 0, 0
+    local function listen()
+      for _, line in ipairs(L.lines()) do
+        -- A line reaches this twice (the battle's log and the text box, the latter with "\p").
+        line = line:gsub("\n", " "):gsub("\\p", "")
+        if line == heard[#heard] then goto continue end
+        heard[#heard + 1] = line
+        for _, mark in ipairs({ "looked over at", "hesitated", "ignored MAX", "remembers who" }) do
+          if line:find(mark, 1, true) then refusals[#refusals + 1] = line end
+        end
+        L.note("    " .. line)
+        ::continue::
+      end
+    end
+
+    local function steerMenu(want)
+      for _ = 1, 6 do
+        local at = Ui._menuIndex
+        if at == want then return end
+        if (at - 1) % 2 ~= (want - 1) % 2 then L.tap((want - 1) % 2 > (at - 1) % 2 and "right" or "left")
+        else L.tap(want > at and "down" or "up") end
+        L.wait(8)
+      end
+    end
+
+    -- One choice at the command menu. Returns what was chosen, for the log, and
+    -- sets `target` when a party menu will follow.
+    local target, lastSwitchFoe, switches, revives = nil, nil, 0, 0
+    local function choose(st)
+      local me, foe = fighter(nil, st.player), fighter(nil, st.enemy)
+      local mine = st.player.mon
+      local slot, dealt = bestMove(me, foe)
+      local _, taken = bestMove(foe, me)
+      local hurt = mine.hp < mine.maxHp * 0.45 and mine.hp <= taken * 1.15
+      local standing, fallen = 0, nil
+      for i, mon in ipairs(st.playerParty) do
+        if mon.hp > 0 then standing = standing + 1
+        elseif not fallen or mon.level > st.playerParty[fallen].level then fallen = i end
+      end
+      -- Heal the one in front when the next hit would finish it and healing buys a turn or more.
+      if hurt and dealt < foe.mon.hp and taken < mine.maxHp * 0.7 then
+        local item = (Bag.get(sess.bag, ctx.item("FULL_RESTORE")) > 0 and "FULL_RESTORE")
+          or (Bag.get(sess.bag, ctx.item("HYPER_POTION")) > 0 and "HYPER_POTION")
+        if item then return { kind = "item", item = item, on = mine.personality }, "BAG: " .. item .. " on " .. name(mine) end
+      end
+      -- Bring a fallen team-mate back while the one in front can take a few hits.
+      if fallen and revives < 5 and taken * 2.5 < mine.hp and standing <= 3 and Bag.get(sess.bag, ctx.item("REVIVE")) > 0 then
+        revives = revives + 1
+        local who = st.playerParty[fallen]
+        return { kind = "item", item = "REVIVE", on = who.personality }, "BAG: REVIVE on " .. name(who)
+      end
+      -- Switch out of a losing matchup, once per Pokemon of his.
+      local now = matchup(me, foe)
+      if now < 1 and lastSwitchFoe ~= st.enemy.mon.personality then
+        local best, score = nil, math.max(now * 1.8, 0.9)
+        for _, mon in ipairs(st.playerParty) do
+          if mon.hp > 0 and mon.personality ~= mine.personality then
+            local other = fighter(mon)
+            local _, hit = bestMove(foe, other)
+            local m = matchup({ mon = setmetatable({ hp = math.max(1, mon.hp - hit) }, { __index = mon }), types = other.types }, foe)
+            if m > score then best, score = mon, m end
+          end
+        end
+        if best then
+          lastSwitchFoe = st.enemy.mon.personality
+          switches = switches + 1
+          return { kind = "switch", on = best.personality }, "SWITCH to " .. name(best)
+        end
+      end
+      -- QUICK ATTACK first when it finishes him off.
+      for i, id in ipairs(mine.moves) do
+        if id == ctx.move("QUICK_ATTACK") and mine.pp[i] > 0 and damage(me, foe, id) * 0.85 >= foe.mon.hp then slot = i end
+      end
+      return { kind = "move", slot = slot }, "FIGHT: " .. Pokemon.moveName(mine.moves[slot])
+    end
+
+    local function carryOut(st, action)
+      if action.kind == "move" then
+        steerMenu(1)
+        L.useMove(action.slot)
+      elseif action.kind == "switch" then
+        target = action.on
+        steerMenu(3); L.tap("a"); L.wait(30)
+      else
+        local id = ctx.item(action.item)
+        steerMenu(2); L.tap("a")
+        for _ = 1, 600 do if BagMenu.isOpen() and not Fade.isActive() then break end L.wait(1) end
+        L.wait(40)
+        for _ = 1, 6 do
+          if BagMenu.currentPocket() == "ITEMS" then break end
+          L.tap("left"); L.wait(40)
+        end
+        local row
+        for i, r in ipairs(BagMenu.list()) do if r.id == id then row = i end end
+        L.check(row ~= nil, "the BAG shows " .. action.item)
+        for _ = 1, 40 do
+          if BagMenu.cursor == row then break end
+          L.tap(BagMenu.cursor < row and "down" or "up"); L.wait(8)
+        end
+        L.wait(30)
+        L.tap("a"); L.wait(30) -- the item: USE / CANCEL
+        target = action.on
+        L.tap("a"); L.wait(60) -- USE: the party
+      end
+    end
+
+    -- The whole battle. True when it was won.
+    local function fight()
+      local lastTap, f, lastShotFoe = 0, 0, nil
+      turn, switches, revives, lastSwitchFoe = 0, 0, 0, nil
+      while Battle.isActive() and f < 200000 do
+        f = f + 1
+        listen()
+        local st = L.battle()
+        if PartyMenu.isOpen() then
+          if f - lastTap >= 40 then
+            lastTap = f
+            if PartyMenu.mode == "message" or PartyMenu.mode == "action" then
+              L.tap("a")
+            elseif PartyMenu.mode == "list" or PartyMenu.mode == "use" or PartyMenu.mode == "battle_switch" or PartyMenu.mode == "battle_faint" then
+              -- A fainted one is to be replaced: the best matchup against his.
+              if not target or (PartyMenu.mode == "battle_faint" and st.player.mon.hp <= 0) then
+                local best, score = nil, -1
+                for _, mon in ipairs(st.playerParty) do
+                  if mon.hp > 0 then
+                    local m = matchup(fighter(mon), fighter(nil, st.enemy)) + mon.level / 1000
+                    if m > score then best, score = mon, m end
+                  end
+                end
+                if best and target ~= best.personality then L.note("  sends out " .. name(best)) end
+                if best then target = best.personality end
+              end
+              local index
+              for i, mon in ipairs(PartyMenu._party or {}) do if mon.personality == target then index = i end end
+              local cursor = PartyMenu.cursor
+              L.tap((not index or cursor == index) and "a" or (cursor == 1 and "right") or (cursor < index and "down") or "up")
+            end
+          else
+            L.wait(1)
+          end
+        elseif L.atCommand() then
+          L.wait(30)
+          target = nil
+          turn = turn + 1
+          local action, what = choose(st)
+          local mine, his = st.player.mon, st.enemy.mon
+          L.note(("turn %2d | %-10s %3d/%3d vs Foe %-10s %3d/%3d | %s (PP %s)"):format(turn, name(mine), mine.hp, mine.maxHp, name(his), his.hp, his.maxHp, what, table.concat(mine.pp, "/")))
+          if lastShotFoe ~= his.personality then lastShotFoe = his.personality; shot(("normal-%d-vs-%s"):format(attempt, name(his))) end
+          carryOut(st, action)
+        elseif BagMenu.isOpen() then
+          if f - lastTap >= 60 then lastTap = f; L.tap("b") end
+          L.wait(1)
+        elseif Ui.choiceActive and Ui.choiceActive() then
+          -- "Will you switch?": no. A move to learn: no.
+          if f - lastTap >= 30 then lastTap = f; L.tap("b") end
+          L.wait(1)
+        elseif Ui.dialogPending and Ui.dialogPending() and f - lastTap >= 30 then
+          lastTap = f
+          L.tap("a")
+        elseif f - lastTap >= 150 then
+          lastTap = f
+          L.tap("a")
+        else
+          L.wait(1)
+        end
+      end
+      listen()
+      local ours, his = 0, 0
+      local st = L.battle()
+      for _, mon in ipairs(sess.party) do if mon.hp > 0 then ours = ours + 1 end end
+      return st, ours
+    end
+
+    local won = false
+    if film then L.clip("max") end
+    for try = 1, 4 do
+      attempt = try
+      refusals = {}
+      walkIn("normal-" .. try)
+      opening("normal-" .. try)
+      local began = os.time()
+      local st = L.battle()
+      local foes = st.foeParty
+      L.note(("ATTEMPT %d. Max: %s. Ours: %s"):format(try, names(foes), names(sess.party)))
+      fight()
+      listen()
+      local left = {}
+      for _, mon in ipairs(foes) do if mon.hp > 0 then left[#left + 1] = name(mon) .. " " .. mon.hp .. "/" .. mon.maxHp end end
+      won = #left == 0
+      L.note(("ATTEMPT %d %s after %d turns, %d s: %d refusals, %d switches, %d REVIVEs; his still standing: %s"):format(
+        try, won and "WON" or "LOST", turn, os.time() - began, #refusals, switches, revives, #left > 0 and table.concat(left, ", ") or "none"))
+      if won then break end
+      L.through(function() return at(10, 10) end, "a", 8000)
+      L.settle()
+      L.lines()
+      shot("normal-" .. try .. "-lost")
+      if not L.check(sess.map == "FR_TEAM_ROCKET_BASE_B3F" and at(10, 10) and ctx.state().stolen ~= nil, "lost: outside the door, nothing lost: " .. L.where()) then break end
+    end
+    if not L.check(won, "the Reclamation was won by playing it, within 4 attempts") then
+      L.clipEnd()
+      return L.finish()
+    end
+    local n = 0
+    L.throughPages(function() return ctx.var("VAR_RECLAMATION_SCENE") == 3 and not L.busy() end, "a", function(page)
+      n = n + 1
+      shot("normal-post-" .. n)
+      L.wait(90) -- time to read it in the clip
+    end, 30000)
+    L.wait(120)
+    L.clipEnd()
+    L.check(ctx.state().stolen == nil and not ctx.flag("FLAG_LOCKOUT_ACTIVE") and ctx.var("VAR_KANTO_OPEN") == 1,
+      "won: everything returned, no Lockout, KANTO open")
+    shot("normal-office")
+    L.note(("normal battle: %d attempt(s), %d s wall clock in all"):format(attempt, os.time() - started))
     return L.finish()
   end
 

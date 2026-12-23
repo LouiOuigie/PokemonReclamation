@@ -89,6 +89,7 @@ return function(mod, ctx)
   -- DebugGiveMon: trained like a team that was played with (85 EVs in each stat),
   -- the four listed moves; a shiny one has the personality whose halves XOR to
   -- the trainer's ids.
+  function OPS.sampleHistory() ctx.exports.history.sample(ctx.session().party) end
   function OPS.debugMon(species, level, moves, nickname, shiny)
     local session = ctx.session()
     local personality = shiny and bit.bxor(session.trainerId, Pokemon.playerSecretId(session)) or nil
@@ -170,6 +171,7 @@ return function(mod, ctx)
     { "debugMon", "SPECIES_JOLTEON", 68, { "MOVE_THUNDERBOLT", "MOVE_PIN_MISSILE", "MOVE_DOUBLE_KICK", "MOVE_QUICK_ATTACK" } },
     { "debugMon", "SPECIES_NIDOKING", 68, { "MOVE_MEGAHORN", "MOVE_ICE_BEAM", "MOVE_THUNDERBOLT", "MOVE_DOUBLE_KICK" } },
     { "debugMon", "SPECIES_DRAGONITE", 66, { "MOVE_OUTRAGE", "MOVE_FLY", "MOVE_ICE_BEAM", "MOVE_THUNDER_WAVE" } },
+    { "sampleHistory" },
   }
 
   ---------------------------------------------------------------- DebugSetUpSummons

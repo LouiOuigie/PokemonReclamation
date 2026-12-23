@@ -7,8 +7,8 @@
 --          the shop) into MAHOGANY TOWN; OAK and LANCE; NO, then DRAGONITE, LANCE,
 --          OAK again and YES; PALLET TOWN; LANCE flies off, OAK walks to his LAB;
 --          the save and the credits to their end (the reset).
---   mom    the title screen, CONTINUE: in front of the house; in to MOM; the world
---          afterwards; save.
+--   mom    the title screen, CONTINUE: in front of the house; in to MOM; out again to
+--          GOLD's visit; the world afterwards; save.
 --   after  continue: the same world.
 -- Not covered: the Magnet Train ride and KANTO's own changes (other scenes).
 -- Run: tools/native.py run scene_way_home      Look: tools/native.py sheet .tbd/native/scene_way_home
@@ -89,7 +89,9 @@ return function(game)
     tbd.forceRefusal = nil
     L.through(function() return ctx.var("VAR_RECLAMATION_SCENE") == 3 end, "a", 12000)
     L.settle()
-    L.lines()
+    local won = L.lines()
+    L.check(L.said(won, "and the BAG and money are back.") and not L.said(won, "The BAG had no room"),
+      "with room in the BAG the script says nothing of the item PC")
     if not L.check(ctx.var("VAR_RECLAMATION_SCENE") == 3 and not ctx.flag("FLAG_LOCKOUT_ACTIVE") and Storage.countTotalMons(sess.storage) == 9,
       "the Reclamation is won: scene 3, no Lockout, 3 sealed + 6 stolen Pokemon in the PC") then return L.finish() end
     shot("office-after")
@@ -251,7 +253,8 @@ return function(game)
     hurt.hp = math.max(1, hurt.hp - 40)
     L.step("up")
     local MOM = { "MOM: LOUIE! You're home!", "PROF. OAK told me everything. The", "ship, TEAM ROCKET, all of it.", "And you went and became CHAMPION", "of JOHTO anyway. Of course you",
-      "did.", "Now sit down. Nobody leaves this", "house until they've eaten.", "MOM: There. That's better.", "Your room is just as you left it.", "Welcome home, dear." }
+      "did.", "Now sit down. Nobody leaves this", "house until they've eaten.", "MOM: There. That's better.", "Your room is just as you left it.", "Welcome home, dear.", "MOM: Oh, and PROF. OAK has something", "for you. He wouldn't say what!",
+      "Go and see him at his LAB once", "you've rested." }
     local n, faded = 0, false
     L.throughPages(function()
       if Fade.isActive() and not Message.isOpen() then faded = true end
@@ -272,7 +275,24 @@ return function(game)
     L.check(ctx.var("VAR_RECLAMATION_SCENE") == 7, "VAR_RECLAMATION_SCENE 7")
     shot("mom-after")
     -- Out and in again: she does not repeat herself.
-    L.goTo(4, 7); L.step("down"); L.step("down"); L.settle()
+    L.goTo(4, 7); L.step("down"); L.step("down")
+    -- Outside, GOLD is waiting (the Masters League's opening): once, then VAR_MASTERS_LEAGUE 1.
+    local GOLD = { "GOLD: LOUIE! I found you!", "So this is PALLET TOWN. I wanted", "to see where you come from.", "It's just like NEW BARK TOWN.",
+      "I was going to make you show me", "It's on every radio. They have an", "up at the INDIGO PLATEAU!", "certain CHAMPION, LOUIE.", "I'm going! I'll see you there!" }
+    local g = 0
+    L.throughPages(function() return ctx.var("VAR_MASTERS_LEAGUE") == 1 and not L.busy() end, "a", function()
+      g = g + 1
+      if g == 1 then
+        local gold = person(7, 8)
+        L.note(("%s; player faces %s; GOLD at 7,8 faces %s"):format(L.where(), tostring(Player.facing), tostring(gold and facing(gold))))
+        L.check(gold ~= nil and facing(gold) == "left" and Player.facing == "right", "GOLD has walked up to the player outside the house")
+      end
+      shot("gold-" .. g)
+    end, 6000)
+    L.settle()
+    inOrder(L.lines(), GOLD, "GOLD's lines, in order")
+    L.check(person(7, 8) == nil and person(9, 8) == nil, "GOLD has run off")
+    shot("gold-gone")
     L.check(sess.map == "FR_PALLET_TOWN", "out of the house: " .. L.where())
     L.step("up"); L.settle()
     L.check(sess.map == "FR_PLAYERS_HOUSE_1F" and not L.event(), "in again: no scene")

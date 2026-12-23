@@ -171,13 +171,23 @@ function Theft.refusal(foeParty, index, forced)
   return "ignores"
 end
 
+-- ReturnItem: back to the bag; what the bag has no room for goes to the player's
+-- item PC. Returns true if it went to the PC.
+local function returnItem(session, id, qty)
+  if Bag.add(session.bag, id, qty) then return false end
+  -- The PC's 30 slots would have to be full as well as the bag's 42: more kinds
+  -- of ordinary item than a player carries through two regions (theft.c).
+  assert(Storage.addPcItem(session, id, qty), "no room in the bag or the item PC")
+  return true
+end
+
 -- TheftReturnEverything: the Stolen Party to the first free PC slots, the sealed
 -- boxes open, the bag and the money back. The Johto party stays in hand.
 -- Returns false when nothing is held (theft.c then adds zeros: a second call
--- gives nothing twice).
+-- gives nothing twice), and then whether some items went to the item PC.
 function Theft.returnEverything(session, state)
   local stolen = state.stolen
-  if not stolen then return false end
+  if not stolen then return false, false end
   local storage = Storage.ensure(session)
 
   -- The sealed boxes come back at the front; what was stored during the Lockout
@@ -208,13 +218,16 @@ function Theft.returnEverything(session, state)
   end
   storage.currentBox = 1 -- the PC opens on the returned team
 
+  local toPC = false
   for _, pocket in ipairs(TAKEN_POCKETS) do
-    for _, slot in ipairs(stolen.bag[pocket] or {}) do Bag.add(session.bag, slot.id, slot.qty) end
+    for _, slot in ipairs(stolen.bag[pocket] or {}) do
+      if returnItem(session, slot.id, slot.qty) then toPC = true end
+    end
   end
   session.money = math.min(Theft.MAX_MONEY, (tonumber(session.money) or 0) + stolen.money)
 
   state.stolen = nil
-  return true
+  return true, toPC
 end
 
 -- BufferStolenPartyLead: the species of the first Pokemon of the Stolen Party

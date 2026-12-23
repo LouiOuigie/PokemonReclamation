@@ -55,7 +55,7 @@ return function(game)
   local item = function(n) return C.items["ITEM_" .. n] end
   -- A special by the ROM hack's own number, as `special NAME` in an imported script.
   local function special(specialName, script)
-    local _, value, known = Natives.special(script or { stringVars = {} }, C.specials[specialName], nil)
+    local _, value, known = Natives.special(script or { stringVars = {}, specialVars = {} }, C.specials[specialName], nil)
     L.check(known == true, "special " .. specialName .. " (" .. C.specials[specialName] .. ") is the mod's")
     return value
   end
@@ -276,12 +276,41 @@ return function(game)
     L.through(function() return true end)
     L.check(tbd.Theft.active(ctx.state()) and ctx.flag("FLAG_LOCKOUT_ACTIVE"), "winning the battle alone returns nothing (the script does)")
 
-    -- TheftReturnEverything.
+    -- What a loss costs during the Lockout: priced by the Johto badges alone.
+    local Bridge3 = require("src.core.game3.battle_bridge")
+    local function loss() return Bridge3.calcMoneyLossFrlg(sess) end
+    local kanto = 0
+    for i = 0, 7 do if ctx.flag(C.flags.FLAG_BADGE01_GET + i) then kanto = kanto + 1 end end
+    local top = 1
+    for _, mon in ipairs(sess.party) do top = math.max(top, mon.level) end
+    L.check(kanto == 8 and loss() == top * 4 * 2, ("Lockout, no Johto badge: a loss costs %d x 4 x 2 whatever the %d Kanto badges: %d"):format(top, kanto, loss()))
+    ctx.setFlag("FLAG_JOHTO_BADGE01_GET", true); ctx.setFlag("FLAG_JOHTO_BADGE02_GET", true)
+    L.check(loss() == top * 4 * 6, ("with two Johto badges: %d x 4 x 6: %d"):format(top, loss()))
+    ctx.setFlag("FLAG_JOHTO_BADGE01_GET", false); ctx.setFlag("FLAG_JOHTO_BADGE02_GET", false)
+
+    -- TheftReturnEverything with a full Items pocket (issue 112): nothing is lost.
+    local ItemsData = require("src.core.game3.items_data")
+    local filler = 0
+    for id = 1, 374 do
+      if #Bag.listPocket(sess.bag, "ITEMS") >= 42 then break end
+      if id ~= item("POTION") and ItemsData.pocketOf(id) == "ITEMS" and Bag.add(sess.bag, id, 1) then filler = filler + 1 end
+    end
+    L.check(#Bag.listPocket(sess.bag, "ITEMS") == 42 and not Bag.canAdd(sess.bag, item("POTION"), 5),
+      "the Items pocket is full (" .. filler .. " other kinds)")
+    local function inPC(id)
+      for _, entry in ipairs(sess.storage.items) do if entry.id == id then return entry.qty end end
+      return 0
+    end
+    local result = { stringVars = {}, specialVars = {} }
+    local function varResult() return Flags.getVar(Space.store, result, C.vars.VAR_RESULT) end
+    local pcBefore = inPC(item("POTION"))
     local moneyBefore = sess.money
-    special("TheftReturnEverything")
+    special("TheftReturnEverything", result)
+    L.check(varResult() == 1, "VAR_RESULT is TRUE: something went to the item PC")
+    L.check(Bag.get(sess.bag, item("POTION")) == 0 and inPC(item("POTION")) == pcBefore + 5, "the 5 POTIONs are in the item PC: " .. inPC(item("POTION")))
     L.check(ctx.state().stolen == nil and not ctx.flag("FLAG_LOCKOUT_ACTIVE"), "the Lockout is over")
     L.check(#sess.party == 2 and sess.party[1].species == C.species.SPECIES_TYPHLOSION, "the Johto party stays in hand")
-    L.check(sess.money == moneyBefore + 47000, "the money is back: " .. moneyBefore .. " + 47000 = " .. sess.money)
+    L.check(moneyBefore + 47000 == sess.money, "the money is back: " .. moneyBefore .. " + 47000 = " .. sess.money)
     L.note("boxes after: " .. boxed(sess))
     L.note("bag after: " .. bag(sess))
     L.check(Storage.countTotalMons(sess.storage) == 3 + 6 + 1, "PC: 3 sealed + 6 stolen + NOCTOWL")
@@ -291,14 +320,15 @@ return function(game)
     L.check(box1[2].pp[1] == box1[2].maxPp[1], "its PP is restored")
     L.check(sess.storage.boxes[3].mons[3] ~= nil, "NOCTOWL moved behind the sealed box, same slot")
     L.check(sess.storage.currentBox == 1, "the PC opens on the returned team")
-    L.check(Bag.get(sess.bag, item("POTION")) == 5 and Bag.get(sess.bag, item("ULTRA_BALL")) == 10
+    L.check(Bag.get(sess.bag, item("ULTRA_BALL")) == 10
       and Bag.get(sess.bag, item("TM26")) == 1 and Bag.get(sess.bag, item("ORAN_BERRY")) == 3
       and Bag.has(sess.bag, item("BICYCLE"), 1), "the bag is back")
 
     -- A second call returns nothing twice.
-    special("TheftReturnEverything")
-    L.check(Storage.countTotalMons(sess.storage) == 10 and sess.money == moneyBefore + 47000
-      and Bag.get(sess.bag, item("POTION")) == 5, "a second TheftReturnEverything gives nothing")
+    special("TheftReturnEverything", result)
+    L.check(Storage.countTotalMons(sess.storage) == 10 and sess.money == moneyBefore + 47000 and varResult() == 0
+      and inPC(item("POTION")) == pcBefore + 5 and Bag.get(sess.bag, item("POTION")) == 0, "a second TheftReturnEverything gives nothing")
+    ctx.state().testPotions = inPC(item("POTION"))
     local stillMax = partyOf("TRAINER_EXECUTIVE_MAX_RECLAMATION")
     L.check(#stillMax == 1, "with nothing stolen Max has the party of trainers.h (the stand-in)")
     L.shot("06-after-return.png")
@@ -310,8 +340,10 @@ return function(game)
   L.check(ctx.state().stolen == nil and not ctx.flag("FLAG_LOCKOUT_ACTIVE"), "after reload: nothing is held any more")
   L.check(Storage.countTotalMons(sess.storage) == 10, "after reload: 10 Pokemon in the PC, none twice: " .. boxed(sess))
   L.check(#sess.party == 2, "after reload: the Johto party of two")
-  L.check(Bag.get(sess.bag, item("POTION")) == 5 and Bag.get(sess.bag, item("ULTRA_BALL")) == 10,
-    "after reload: 5 POTIONs and 10 ULTRA BALLs, not doubled")
+  local potions = 0
+  for _, entry in ipairs(sess.storage.items) do if entry.id == item("POTION") then potions = entry.qty end end
+  L.check(potions == ctx.state().testPotions and Bag.get(sess.bag, item("POTION")) == 0 and Bag.get(sess.bag, item("ULTRA_BALL")) == 10,
+    "after reload: the POTIONs still in the item PC (" .. potions .. "), 10 ULTRA BALLs, not doubled")
   L.note("money after reload: " .. sess.money)
   L.finish()
 end

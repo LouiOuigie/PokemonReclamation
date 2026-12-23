@@ -2,6 +2,7 @@
 -- calls it. theft_rules.lua has the rules and the layout of the saved state; this
 -- file gives the imported scripts their specials and gives Max his battle.
 --   specials            TheftTakeEverything, TheftReturnEverything, BufferStolenPartyLead
+--   overworld.c         what a loss costs during the Lockout
 --   battle_main.c       Max fights with the Stolen Party (CreateNPCTrainerParty)
 --   battle_util.c       the Stolen Party refuses him (IsMonDisobedient)
 --   battle_ai_switch_items.c  he keeps the ace for last; a trainer's REVIVE
@@ -17,6 +18,9 @@ return function(mod, ctx)
   local Engine = require("src.core.game3.battle.engine")
   local AiItems = require("src.core.game3.battle.ai_items")
   local BattleItems = require("src.core.game3.battle.items")
+  local BattleBridge = require("src.core.game3.battle_bridge")
+  local Flags = require("src.core.game3.scripting.flags")
+  local Space = require("src.core.game3.scripting.space")
   local C = ctx.C
   local out = ctx.exports
 
@@ -36,12 +40,21 @@ return function(mod, ctx)
   local function giveBack()
     ctx.setFlag("FLAG_LOCKOUT_ACTIVE", false)
     ctx.setFlag("FLAG_SYS_PC_STORAGE_DISABLED", false)
-    Theft.returnEverything(ctx.session(), ctx.state())
+    local _, toPC = Theft.returnEverything(ctx.session(), ctx.state())
+    return toPC
   end
   out.theftTake, out.theftReturn = take, giveBack
 
-  ctx.special("TheftTakeEverything", function() take() end)
-  ctx.special("TheftReturnEverything", function() giveBack() end)
+  ctx.special("TheftTakeEverything", function()
+    take()
+    out.history.taken(ctx.state().stolen.party)
+  end)
+  -- VAR_RESULT: TRUE if some items had to go to the item PC (the script says so).
+  ctx.special("TheftReturnEverything", function(script)
+    local stolen = ctx.state().stolen
+    if stolen then out.history.homecoming(script, stolen.party) end
+    Flags.setVar(Space.store, script, C.vars.VAR_RESULT, giveBack() and 1 or 0)
+  end)
   -- {STR_VAR_1} becomes the species of the Stolen Party's lead.
   ctx.special("BufferStolenPartyLead", function(script, adapters)
     local name = Pokemon.name(Theft.leadSpecies(ctx.state()) or C.species.SPECIES_DRAGONITE)
@@ -225,6 +238,8 @@ return function(mod, ctx)
       local adapter = require("src.core.game3.battle")._adapter
       local line = REFUSAL_TEXT[kind]
       adapter:say(line[1]:format(name, line[2] == "trainer" and max.name or st.playerName or ctx.session().name))
+      local memory = out.history.refusalLine(battler.mon)
+      if memory then adapter:say(memory) end
       if withdrawn then
         adapter:say(("%s: Useless!\nGet back here, %s!"):format(max.name, name)) -- sText_MaxWithdrawsAce
         withdrawAce(st, adapter, max)
@@ -234,6 +249,24 @@ return function(mod, ctx)
   })
 
   ---------------------------------------------------------------- the Lockout outside scripts
+
+  -- overworld.c, CountBadgesForOverworldWhiteOutLossCalculation: during the
+  -- Lockout a loss is priced by the Johto badges won so far, not the Kanto ones.
+  -- The engine counts FireRed's badge flags, so the Lockout's sum is made here:
+  -- highest level x 4 x sWhiteOutMoneyLossMultipliers[badges].
+  local LOSS_MULTIPLIERS = { [0] = 2, 4, 6, 9, 12, 16, 20, 25, 30 }
+  local moneyLoss = BattleBridge.calcMoneyLossFrlg
+  BattleBridge.calcMoneyLossFrlg = function(session, hostSave)
+    if not ctx.flag("FLAG_LOCKOUT_ACTIVE") then return moneyLoss(session, hostSave) end
+    local top, badges = 1, 0
+    for _, mon in ipairs(session.party) do
+      if not Pokemon.isEgg(mon) then top = math.max(top, tonumber(mon.level) or 1) end
+    end
+    for i = 0, 7 do
+      if ctx.flag(C.flags.FLAG_JOHTO_BADGE01_GET + i) then badges = badges + 1 end
+    end
+    return top * 4 * LOSS_MULTIPLIERS[badges]
+  end
 
   -- overworld.c, SetJohtoTownVisited: the Indigo Plateau, reached from Johto
   -- during the Lockout, becomes a FLY point of Johto's map (ADR 0011).
