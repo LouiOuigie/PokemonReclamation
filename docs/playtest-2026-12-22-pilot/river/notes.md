@@ -279,3 +279,23 @@ Best value: Safari Zone (10 species in ~4 min, free balls after ¥500); stones o
 - Money 35356. Bag: 1 Revive, no Full Restore, 5 Ultra Balls, Thunder Stone, Up-Grade. Species 62 (80 needed for Johto).
 - League losses this part: 1 to Lorelei, 1 to Lance.
 - Next (from the FAQ): watch the credits, choose Continue, Oak comes outside the house. He wants 80 species: 18 to go (evolve box mons, Thunder Stone on a Pikachu, wild Heracross in Pattern Bush, Ponyta on Kindle Road). Buy Poke Balls first.
+
+## Part 21
+337m: OAK outside home counts 61 species (all Kanto), wants 80, then see him at the LAB. Read the POKéDEX list to find the gaps. Bought 28 Ultra Balls on Cinnabar.
+Minutes per count: 61 at 337 | 65 at 345 | 70 at 351 | 75 at 356 | 80 at 359.
+339-343m: Cerulean Cave (surf from Route 24): Primeape, Parasect. DITTO cost ~15 Ultra Balls and 3 fainted mons, never caught. Electrode Selfdestructs.
+343-346m: In-game trade Spearow -> Farfetch'd (Vermilion). Route 11: Sandshrew, Ekans, Drowzee.
+347-352m: Boxed Oddish/Bellsprout/Zubat/Psyduck were past evolution level: one level each on cave wilds (lead them, switch to Zapdos) -> Gloom, Weepinbell, Golbat, Golduck. Machoke caught.
+352-359m: Good Rod at Viridian pond: Poliwag, Goldeen. Abra -> MR. MIME (Route 2 house). Jigglypuff (Route 3). Pikachu (Power Plant) -> Thunder Stone -> Raichu -> traded for Electrode (Cinnabar lab). Growlithe (Pokemon Mansion 1F).
+Fun: the in-game trades and the short targeted hunts (one species per spot, each visit paid off); Electrode's trade finishing a chain. Dull: pacing the cave/grass for repeats, the level-sharing grind (~500 EXP a battle), and PC box navigation (30 icons, hover each to find a level).
+359-360m: OAK in lab: ship to JOHTO at VERMILION HARBOR, bring your best team, he'll meet me at the dock.
+361-366m: OAK battles you on the pier before boarding. LOSS #1 (I entered with Zapdos still asleep from Jigglypuff's Sing), LOSS #2, LOSS #3 (Zapdos fell to Arcanine's critical Flamethrower, Arcanine ~half HP) -> STOPPED by the three-losses rule.
+
+### Handover (end of Part 21)
+- Saved outdoors on the Vermilion pier next to OAK (24,30), 366m. Party healed by OAK.
+- Party: Zapdos 79 (only real carry), Blastoise 66, Alakazam 51, Snorlax 46, Primeape 52 (added for Cross Chop vs Tauros). Everything else boxed; Fearow (Fly) is in the box, so no Fly until withdrawn.
+- Money 6. No healing items (Hyper Potion used; Up-Grade sold to pay for it). 1 Poke Ball.
+- Dex: 80 owned. JOHTO not reached; no Johto Pokemon.
+- OAK seen: Tauros 70 (Intimidate, Swagger, Earthquake, Return), Blastoise 75 (Ice Beam, Surf, EQ, Rain Dance, Sitrus, one Full Restore used on Tauros once), Gyarados 73, Exeggutor 71 (Psychic, Giga Drain, Sleep Powder), Arcanine 72 (Flamethrower). Order after Tauros varies.
+- What I would do next (needs a new go-ahead): earn money (VS SEEKER, Sevault Canyon rangers ~¥4000 a cycle) and buy Revives + Hyper Potions; raise Blastoise/another to ~72. In battle: Zapdos SHOCK WAVE (not Drill Peck) on Tauros, Blastoise, Gyarados (OHKO), Arcanine; Drill Peck only on Exeggutor; keep Blastoise for Arcanine. Don't lead Primeape into Tauros's Swagger. Withdraw Fearow first.
+- Tool notes: `use STONE WHO` errors "x not in list" but works; `use HYPER_POTION WHO` in battle stops on the USE prompt (press A, move, press A); `ball` sometimes the same. After a level-up evolution `text` says a battle started: wait `frames 2000`, press A a few times. Good Rod: `use GOOD_ROD`, `frames 150`, `press A`, `frames 60`, `press A`.

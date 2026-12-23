@@ -130,3 +130,11 @@ Known story: ex-KANTO Champion, restarted in JOHTO, eight badges, ROCKET driven 
 ## Part 11
 Known story: ex-KANTO Champion, team lost to TEAM ROCKET, restarted in JOHTO with ELM's POKeMON, all eight badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: WATERFALL, New Bark -> Tohjo Falls -> Victory Road -> League. Hack may differ.)
 - Start (264): ICE PATH 1F. Goal from the assignment: HM07, then League. Following the friend's exact steps (assignment).
+- 264: wild GOLBAT cut the walk short and blocked running (won with THUNDERPUNCH). Worked out the unfinished steps from the screen.
+- 265-266: GOT HM07 WATERFALL; the friend's steps were right. Not yet taught to anyone.
+- 266: no ESCAPE ROPE in bag. Friend gave no way out. Guess: retrace the slides backwards to ROUTE 44.
+- 267-270: surprise: reversed slides don't return to the same places. Couldn't get back to the column I came down.
+- 270: guess: go on to the north corridor instead (FAQ step 4). Couldn't walk out of the ice pocket round the item either.
+- 271: STOPPED, stuck (believed). Not saved, session intact. Screenshot bramble-92485.png. League not tried. No losses.
+- Party: AMPHAROS 53, TYPHLOSION 47, GYARADOS 46, PIDGEOT 40, POLIWHIRL 39. FAQ says League starts about Lv55.
+- Next idea: ask the friend for the walk OUT from the HM07 spot; then FLY, heal, teach WATERFALL, train.

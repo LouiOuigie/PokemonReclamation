@@ -172,3 +172,11 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 339-342m: LOSS 3. Mashing A picked Rollout by accident on turn 1 (still beat Magneton). Bayleef beat Omastar. Graveler fainted from 84/98 on the first Skarmory turn. Pidgeotto + potions could not outlast Steel Wing (~50 per hit).
 - 342m: STOPPED (three losses in a row). Standing healed in Olivine Pokemon Center. Graveler37, Pidgeotto35, Bayleef29, Poliwag9, Togepi6. About 3 Hyper Potions left. Did not save after loss 3, no reset.
 - Next idea: get a real Skarmory answer (Fire or Electric) or raise Bayleef/another by several levels; buy potions again first.
+
+## Part 15
+- 342m: Start in Olivine Center. Goal: a different badge. FAQ lists STRENGTH (cafe sailor) and Cianwood's CHUCK -> do that.
+- 342-345m: HESITATION: finding the cafe. Green houses look alike, no sign; got blocked by hedges/roofs several times. Got HM04 from the sailor at 345m; taught Graveler (over Rollout).
+- 346-349m: SURF to Cianwood. Pidgeotto -> PIDGEOT on a swimmer. Rock mazes + wild Tentacool: dull. Saved in Cianwood Center 350m.
+- 351-353m: HESITATION: Cianwood Gym boulder puzzle. Pushed the middle one and jammed it, 4-5 resets. Working: stand left, push left boulder up; down, right 2, push right boulder up; up 1, push middle left; go up the middle.
+- 354-356m: BEAT CHUCK first try: STORMBADGE. Pidgeot did almost all; Bayleef fainted chipping Poliwrath. Saved in Gym 356m. STOPPED (assignment complete). Party: Pidgeot37, Bayleef30 (fainted), Graveler37, Poliwag9, Togepi6. 3 Hyper Potions.
+- Next idea: Chuck's wife outside gives FLY (FAQ); then Jasmine again (up to 2 tries) with Pidgeot, or Mahogany route.

@@ -121,3 +121,6 @@ Known about this story: only the assignment text and Parts 1-7 above (seven badg
 - 248 min: DIRECTOR gave KEYCARD: open the shutters on Radio Tower 3F. Saved. Very clear goal.
 - 249-251 min: warehouse exit came out in the Dept Store (surprise). Radio Tower is north-west; two doors looked alike (dull).
 - 252-254 min: keycard opened 3F; grunts on 4F, an EXECUTIVE; one grunt Hypno disabled Flame Wheel. Saved on 5F. Next: boss here.
+- 255-258 min: beat hideout executive (Arbok, Wobbuffet, Lickitung). LOSS 1 vs the Rocket leader on 5F (wants to call GIOVANNI back): fought right after with a worn team (Golbat 45, Nidoking 46, more unseen). No heal between the two fights. Healed at the Center; go back with Ampharos vs Golbat, water vs Nidoking.
+- 261 min: BEAT the leader (MAX) on 2nd try; Rocket is stopped. MAX: someone is looking after my old team, getting stronger. DIRECTOR gave CLEAR BELL + a silvery thing: something is going on at the TIN TOWER in ECRUTEAK (Rocket whispering). Very clear next goal. Next: go there.
+- 263-270 min: walked back to Ecruteak (tower stairs, no floor map; Route 36 hedges hide the Route 37 turn - dull). Healed. Next: find the Tin Tower.

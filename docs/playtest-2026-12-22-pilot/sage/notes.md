@@ -63,3 +63,13 @@ Prior knowledge of this game's story: only the brief and Parts 1-3 notes (ex-Cha
 - [111] LOSS 1 vs BUGSY: Butterfree (Stun Spore) + Pineco (Protect) wore down Croconaw; Scyther Lv21 untouched. My bench is too low (Pidgey 9). Plan: buy potions, lead Croconaw, retry.
 - [112] Bought 6 Super Potions + 2 Paralyz Heals. Gym floor: walking back to BUGSY among defeated trainers and holes took ~1 min of trial and error.
 - [115] WON vs BUGSY (2nd try): Croconaw 25 (25/70 left), Water Gun + 4 Super Potions + 1 Paralyz Heal. HIVE BADGE (CUT usable). STOP: next badge won. Party: Croconaw 25, Metapod 8, Egg, Pidgey 9, Hoppip 7, Zubat 14 (LEDYBA still boxed). Not saved; session left running.
+
+## Part 5
+Prior knowledge of this game's story: only the brief and Parts 1-4 notes (ex-Champion of Kanto, Team Rocket took the team incl. Charizard now used by exec MAX, Totodile from Elm, beat Falkner, Gold, Bugsy; Kurt helped). Nothing else from this game.
+- [115] Start in Azalea Gym after Bugsy. Guess: next is west through ILEX FOREST to GOLDENROD (general JOHTO memory, not yet from any in-game clue). Saving first.
+- [117] Lost ~2 min getting out of Azalea Gym: after winning, the exit path round the floor holes/ledges was hard to read (kept bumping invisible edges).
+- [118] Sign by the west building: "ILEX FOREST - enter through the gate" (clear goal). Rival SILVER ambushed me at the gate (asked about Rocket at the well).
+- [119] WON vs SILVER (Gastly16, Zubat18, Quilava20) with Croconaw alone, 1 try. Easy - Bite/Water Gun one- or two-shot everything. Croconaw 26.
+- [119] Ilex Forest: charcoal apprentice (lost his boss's FARFETCH'D, which CUTS trees) = goal giver. Little tree blocks the north, so find the bird.
+- [121] Caught PARAS with Kurt's Net Ball (fun; went to BOX2).
+- [123] HESITATED: after 3 "Kwaa!" talks the bird vanished each time; forest rows look identical and ground/bush blocking is hard to read. Opening FAQ.
