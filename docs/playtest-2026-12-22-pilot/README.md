@@ -23,6 +23,21 @@ At 23:46 UTC Louie asked for a different player model, so three fresh players st
 - **Tool fault, seen twice:** in battle, `use` with a sleep cure says "would have no effect: nothing used", but the item is spent and the sleep is cured (`cinder/commands.log`, 23:49:39; `reef/commands.log`, 23:49:27).
 - **Hint given to `reef` and `cinder`:** enter the battle with `wait battle-menu 1500` instead of `mash A`.
 
+### On through the League
+
+`reef` and `cinder` carried on from their own saves until their first loss. Both beat all four of the Elite Four and lost to Champion Silver.
+
+| Session | Revives after Will | Money spent | Lost to | Silver's Pokemon beaten | Healing items left |
+|---|---|---|---|---|---|
+| `reef` (never shopped) | 8 | 0 | Silver, first try | 1 (Sneasel) | 2 Full Restores |
+| `cinder` (shopped before Will) | 18 | 19800 | Silver, first try | 4 (Sneasel, Gengar, Swampert, Magneton); Crobat at 12/48 of its bar | 1 Super Potion, 2 Potions |
+
+- Seen: Silver's Swampert (level 63) beat all five of `reef`'s Pokemon. `cinder` needed two long stints with Poliwrath, and Silver healed Swampert once with a Full Restore.
+- Levels at the end: 56 to 60 (`reef`), 56 to 61 (`cinder`). Silver's seen: Sneasel 59, Crobat 60, Gengar 61, Magneton 61, Swampert 63.
+- Concluded: the supplied team has no move that hits Swampert hard. It is a preset team, so this says little about a team a player builds.
+- One run each: the extra Revives went with a deeper run, but this does not prove they caused it.
+- **Tool gaps:** the move-learning prompt suggests `learn MOVE`, which the players' control script did not allow (the supervisor's omission). `use` does nothing while the game asks whether to change POKeMON.
+
 ## First set, notes
 
 **Seen in the logs and saves**

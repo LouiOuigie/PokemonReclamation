@@ -990,3 +990,2927 @@ $ shot
   .reclamation/emu/reef/shots/reef-1797983454391.png
 [JohtoLeague_WillsRoom (6,6) facing UP; free to move]
 
+### 2026-12-22T23:51:49Z took 8.40s
+$ use REVIVE PIDGEOT | use REVIVE TYPHLOSION | use REVIVE PILOSWINE | use SUPER_POTION PIDGEOT | use SUPER_POTION PIDGEOT | use SUPER_POTION TYPHLOSION | use SUPER_POTION TYPHLOSION | use SUPER_POTION PILOSWINE | use SUPER_POTION PILOSWINE | use HYPER_POTION AMPHAROS | state | bag
+> use REVIVE PIDGEOT
+  chose party member 2: PIDGEOT lv57
+  -> now PIDGEOT 89/179
+> use REVIVE TYPHLOSION
+  chose party member 3: TYPHLOSION lv59
+  -> now TYPHLOSION 89/179
+> use REVIVE PILOSWINE
+  chose party member 5: PILOSWINE lv56
+  -> now PILOSWINE 97/195
+> use SUPER_POTION PIDGEOT
+  chose party member 2: PIDGEOT lv57
+  -> now PIDGEOT 139/179
+> use SUPER_POTION PIDGEOT
+  chose party member 2: PIDGEOT lv57
+  -> now PIDGEOT 179/179
+> use SUPER_POTION TYPHLOSION
+  chose party member 3: TYPHLOSION lv59
+  -> now TYPHLOSION 139/179
+> use SUPER_POTION TYPHLOSION
+  chose party member 3: TYPHLOSION lv59
+  -> now TYPHLOSION 179/179
+> use SUPER_POTION PILOSWINE
+  chose party member 5: PILOSWINE lv56
+  -> now PILOSWINE 147/195
+> use SUPER_POTION PILOSWINE
+  chose party member 5: PILOSWINE lv56
+  -> now PILOSWINE 195/195
+> use HYPER_POTION AMPHAROS
+  chose party member 1: AMPHAROS lv57
+  -> now AMPHAROS 187/187
+> state
+  frame 46920  overworld
+  map JohtoLeague_WillsRoom (44.86)  x 6 y 6  money 25700
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    AMPHAROS     lv 57  hp 187/187     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    TYPHLOSION   lv 59  hp 179/179     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> bag
+  ITEMS: POTION x5, SUPER_POTION x9, EXP_SHARE x1, AWAKENING x2, HYPER_POTION x8, FULL_HEAL x3, FULL_RESTORE x11, REVIVE x5
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_WillsRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:51:52Z took 0.45s
+$ goto 6 2 | text 40 | look | shot
+> goto 6 2
+  went through a door or stairs: now in JohtoLeague_DorisRoom (6,10)
+> text 40
+  -> free to move
+> look
+  JohtoLeague_DorisRoom (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#############+
+     3 +#...........#+
+     4 +##.........##+
+     5 +#.....N.....#+
+     6 +#...........#+
+     7 +#...........#+
+     8 +##.........##+
+     9 +#...........#+
+    10 +#.....@.....#+
+    11 +#..#.....#..#+
+    12 +#...........#+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) DORI
+  doors/warps: 
+> shot
+  .reclamation/emu/reef/shots/reef-1797983512000.png
+[JohtoLeague_DorisRoom (6,10) facing UP; free to move]
+
+### 2026-12-22T23:51:56Z took 2.00s
+$ goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> press A
+  frame=47258
+> text 60
+  "Oh, a challenger. Mind the flowers. / I am DORI of the ELITE FOUR. This garden is my pride. / Every bloom here is lovely, and every one of them is poison. / Sleep, paralysis, a slow sap of your strength… / A garden wins by patience. Let us see how long you last!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 49412
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 187/187 
+    foe: VICTREEBEL lv55 HP bar 48/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 10 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will AMPHAROS do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:51:58Z took 1.05s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  VICTREEBEL♀
+  AMPHAROS, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe VICTREEBEL used GROWTH!
+  Foe VICTREEBEL’s SP. ATK rose!
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 179/179
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 179/179 
+    foe: VICTREEBEL lv55 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 20 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:01Z took 1.41s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL used SLUDGE BOMB!
+  Foe VICTREEBEL’s LEFTOVERS restored its HP a little!
+  -> menu; you TYPHLOSION 107/179 , foe: VICTREEBEL lv55 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 107/179 
+    foe: VICTREEBEL lv55 HP bar 3/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 19 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 107/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:03Z took 1.51s
+$ fight 3 | b
+> fight 3
+  ELITE FOUR DORI used FULL RESTORE!
+  Foe VICTREEBEL’s FULL RESTORE restored health!
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL’s LEFTOVERS restored its HP a little!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 107/179 , foe: VICTREEBEL lv55 HP bar 3/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 107/179 
+    foe: VICTREEBEL lv55 HP bar 3/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 18 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 107/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:05Z took 0.90s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VICTREEBEL fainted! /
+  AMPHAROS gained 1125 EXP. Points! /
+  TYPHLOSION gained 1125 EXP. Points! /
+  ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 107/179 
+    foe: VICTREEBEL lv55 HP bar 0/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 17 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 107/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR DORI is about to use VENOMOTH. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:08Z took 1.52s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VENOMOTH used SLUDGE BOMB!
+  A critical hit!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 8/179 , foe: VENOMOTH lv55 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 8/179 
+    foe: VENOMOTH lv55 HP bar 9/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 16 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:12Z took 0.86s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VENOMOTH fainted! /
+  TYPHLOSION gained 1626 EXP. Points! /
+  ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 8/179 
+    foe: VENOMOTH lv55 HP bar 0/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 15 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR DORI is about to use VILEPLUME. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:16Z took 2.51s
+$ switch PIDGEOT | fight 2 | b
+> switch PIDGEOT
+  VENOMOTH♀
+  TYPHLOSION, good! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  ELITE FOUR DORI sent out VILEPLUME!
+  VILEPLUME♀
+  -> menu; out now: PIDGEOT 179/179
+> fight 2
+  PIDGEOT used WING ATTACK!
+  It’s super effective!
+  Foe VILEPLUME used SLUDGE BOMB!
+  PIDGEOT was poisoned!
+  PIDGEOT is hurt by poison!
+  Foe VILEPLUME’s SITRUS BERRY restored health!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 89/179 PSN, foe: VILEPLUME lv57 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 89/179 PSN
+    foe: VILEPLUME lv57 HP bar 30/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 33 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 89/179 PSN
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:22Z took 1.41s
+$ use FULL_RESTORE PIDGEOT | frames 300 | b | bag
+> use FULL_RESTORE PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  Foe VILEPLUME used MOONLIGHT!
+  Foe VILEPLUME regained health!
+  What will PIDGEOT do?
+  -> menu
+> frames 300
+  frame=61986
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 179/179 
+    foe: VILEPLUME lv57 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 33 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 179/179 
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+> bag
+  ITEMS: POTION x5, SUPER_POTION x9, EXP_SHARE x1, AWAKENING x2, HYPER_POTION x8, FULL_HEAL x3, FULL_RESTORE x10, REVIVE x5
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:25Z took 1.19s
+$ fight 2 | b
+> fight 2
+  PIDGEOT used WING ATTACK!
+  It’s super effective!
+  Foe VILEPLUME used POISONPOWDER!
+  PIDGEOT was poisoned!
+  PIDGEOT is hurt by poison!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 157/179 PSN, foe: VILEPLUME lv57 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 157/179 PSN
+    foe: VILEPLUME lv57 HP bar 22/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 32 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 157/179 PSN
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:27Z took 0.81s
+$ fight 2 | b
+> fight 2
+  PIDGEOT used WING ATTACK!
+  It’s super effective!
+  Foe VILEPLUME fainted! /
+  PIDGEOT gained 2247 EXP. Points! /
+  ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 157/179 PSN
+    foe: VILEPLUME lv57 HP bar 0/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 31 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 157/179 PSN
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR DORI is about to use VENUSAUR. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:31Z took 2.10s
+$ fight 2 | b
+> fight 2
+  PIDGEOT used WING ATTACK!
+  It’s super effective!
+  Foe VENUSAUR used LEECH SEED!
+  PIDGEOT was seeded!
+  PIDGEOT’s health is sapped by LEECH SEED!
+  PIDGEOT is hurt by poison!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 91/179 PSN, foe: VENUSAUR lv58 HP bar 33/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 91/179 PSN
+    foe: VENUSAUR lv58 HP bar 33/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 30 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 91/179 PSN
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:37Z took 1.49s
+$ use FULL_RESTORE PIDGEOT | frames 300 | b
+> use FULL_RESTORE PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  Foe VENUSAUR used SLUDGE BOMB!
+  PIDGEOT’s health is sapped by LEECH SEED!
+  -> menu
+> frames 300
+  frame=68178
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 90/179 
+    foe: VENUSAUR lv58 HP bar 39/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 30 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 90/179 
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:45Z took 1.37s
+$ fight 2 | b
+> fight 2
+  PIDGEOT used WING ATTACK!
+  It’s super effective!
+  Foe VENUSAUR used SLEEP POWDER!
+  PIDGEOT fell asleep!
+  PIDGEOT’s health is sapped by LEECH SEED!
+  -> menu; you PIDGEOT 68/179 SLP, foe: VENUSAUR lv58 HP bar 26/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 68/179 SLP
+    foe: VENUSAUR lv58 HP bar 26/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 29 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 68/179 SLP
+    party 3: TYPHLOSION lv59 8/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:48Z took 1.43s
+$ use HYPER_POTION TYPHLOSION | frames 300 | b
+> use HYPER_POTION TYPHLOSION
+  chose party member 2: TYPHLOSION lv59
+  Foe VENUSAUR used SLUDGE BOMB!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> frames 300
+  frame=71308
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOT lv57 hp 0/179 
+    foe: VENUSAUR lv58 HP bar 26/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 29 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: TYPHLOSION lv59 179/179 
+    party 3: AMPHAROS lv57 187/187 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: 
+[JohtoLeague_DorisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:52:51Z took 1.17s
+$ switch TYPHLOSION | fight 3 | b
+> switch TYPHLOSION
+  VENUSAUR♂
+  Do it! TYPHLOSION!
+  TYPHLOSION♂
+  -> menu; out now: TYPHLOSION 179/179
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  Foe VENUSAUR fainted! /
+  TYPHLOSION gained 2584 EXP. Points! /
+  ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 179/179 
+    foe: VENUSAUR lv58 HP bar 0/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 14 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR DORI is about to use JUMPLUFF. / Will DEBUG change POKéMON?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:53Z took 1.34s
+$ fight 3 | b
+> fight 3
+  Foe JUMPLUFF used STUN SPORE!
+  Foe JUMPLUFF’s attack missed!
+  TYPHLOSION used FLAME WHEEL!
+  It’s super effective!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 179/179 , foe: JUMPLUFF lv56 HP bar 9/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 179/179 
+    foe: JUMPLUFF lv56 HP bar 9/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 13 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: AMPHAROS lv57 187/187 
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_DorisRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:52:57Z took 2.19s
+$ fight 3 | text 60 | b
+> fight 3
+  ELITE FOUR DORI used FULL RESTORE!
+  Foe JUMPLUFF’s FULL RESTORE restored health!
+  TYPHLOSION used FLAME WHEEL!
+  A critical hit!
+  It’s super effective!
+  Foe JUMPLUFF fainted! /
+  TYPHLOSION gained 2112 EXP. Points! /
+  Player defeated ELITE FOUR DORI! /
+  Oh… You pulled me up by the roots.
+  DEBUG got ¥5800 for winning! /
+  -> battle over; a script is running (use text): Oh… You pulled me up by the roots.
+> text 60
+  "Oh… You pulled me up by the roots."
+  "You did not wilt. I respect that. / What you lost was taken in a day. What you grew took a whole region. / The next room has no tricks in it. Only strength. Go on."
+  -> free to move
+> b
+  not in a battle
+[JohtoLeague_DorisRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:53:01Z took 2.39s
+$ use REVIVE PIDGEOT | use SUPER_POTION PIDGEOT | use SUPER_POTION PIDGEOT | state | bag | look
+> use REVIVE PIDGEOT
+  chose party member 2: PIDGEOT lv57
+  -> now PIDGEOT 89/179
+> use SUPER_POTION PIDGEOT
+  chose party member 2: PIDGEOT lv57
+  -> now PIDGEOT 139/179
+> use SUPER_POTION PIDGEOT
+  chose party member 2: PIDGEOT lv57
+  -> now PIDGEOT 179/179
+> state
+  frame 80334  overworld
+  map JohtoLeague_DorisRoom (44.87)  x 6 y 6  money 31500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    AMPHAROS     lv 57  hp 187/187     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    TYPHLOSION   lv 59  hp 179/179     EMBER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> bag
+  ITEMS: POTION x5, SUPER_POTION x7, EXP_SHARE x1, AWAKENING x2, HYPER_POTION x7, FULL_HEAL x3, FULL_RESTORE x9, REVIVE x4
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+> look
+  JohtoLeague_DorisRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#...........#+
+     4 +##.........##+
+     5 +#.....N.....#+
+     6 +#.....@.....#+
+     7 +#...........#+
+     8 +##.........##+
+     9 +#...........#+
+    10 +#...........#+
+    11 +#..#.....#..#+
+    12 +#...........#+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) DORI
+  doors/warps: (6,2)->JOHTO_LEAGUE_ANDREWS_ROOM
+[JohtoLeague_DorisRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:53:05Z took 0.45s
+$ goto 6 2 | text 40 | look
+> goto 6 2
+  went through (walking UP): now in JohtoLeague_AndrewsRoom (6,9)
+> text 40
+  "EXIT"
+  -> free to move
+> look
+  JohtoLeague_AndrewsRoom (6,7) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#.......#.#+
+     7 +#.....@.....#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) ANDREW
+  doors/warps: 
+[JohtoLeague_AndrewsRoom (6,7) facing UP; free to move]
+
+### 2026-12-22T23:53:09Z took 2.07s
+$ lead PIDGEOT | goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> lead PIDGEOT
+  party now: PIDGEOT, AMPHAROS, TYPHLOSION, POLIWRATH, PILOSWINE
+> goto 6 6
+  at (6,6)
+> press A
+  frame=81246
+> text 60
+  "I am ANDREW of the ELITE FOUR. / No fire, no ice, no ghosts. My POKéMON are plain ones. / People call them ordinary. I call them honest. They simply hit hard. / I hear you once held the highest seat in KANTO. Good. / Then you know what real strength feels like. Have some more!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 83390
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 179/179 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 29 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 179/179 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:11Z took 1.01s
+$ switch AMPHAROS | b
+> switch AMPHAROS
+  FEAROW♂
+  PIDGEOT, that’s enough! Come back!
+  Go! AMPHAROS!
+  AMPHAROS♀
+  Foe FEAROW used AGILITY!
+  Foe FEAROW’s SPEED sharply rose!
+  -> menu; out now: AMPHAROS 187/187
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 187/187 
+    foe: FEAROW lv56 HP bar 48/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 10 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: PIDGEOT lv57 179/179 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will AMPHAROS do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:14Z took 1.65s
+$ fight 2 | b
+> fight 2
+  Foe FEAROW used DOUBLE-EDGE!
+  Foe FEAROW is hit with recoil!
+  AMPHAROS’s STATIC paralyzed Foe FEAROW! It may be unable to move!
+  AMPHAROS used THUNDERPUNCH!
+  It’s super effective!
+  Foe FEAROW fainted! /
+  PIDGEOT gained 972 EXP. Points! /
+  AMPHAROS gained 972 EXP. Points! /
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv57 hp 77/187 
+    foe: FEAROW lv56 HP bar 0/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 9 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: PIDGEOT lv57 179/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 184/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:19Z took 2.18s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  FEAROW♂
+  AMPHAROS, good! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  ELITE FOUR ANDREW sent out TAUROS!
+  TAUROS♂
+  Foe TAUROS’s INTIMIDATE cuts POLIWRATH’s ATTACK!
+  What will POLIWRATH do?
+  -> menu; out now: POLIWRATH 184/184
+> fight 3
+  Foe TAUROS used DOUBLE-EDGE!
+  Foe TAUROS is hit with recoil!
+  POLIWRATH used SURF!
+  -> menu; you POLIWRATH 103/184 , foe: TAUROS lv56 HP bar 22/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 103/184 
+    foe: TAUROS lv56 HP bar 22/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 179/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 103/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:21Z took 1.21s
+$ fight 3 | b
+> fight 3
+  Foe TAUROS used DOUBLE-EDGE!
+  Foe TAUROS is hit with recoil!
+  POLIWRATH used SURF!
+  Foe TAUROS fainted! /
+  POLIWRATH gained 2532 EXP. Points! /
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 22/184 
+    foe: TAUROS lv56 HP bar 0/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 179/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:24Z took 1.52s
+$ switch PIDGEOT | fight 3 | b
+> switch PIDGEOT
+  TAUROS♂
+  POLIWRATH, good! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  ELITE FOUR ANDREW sent out KANGASKHAN!
+  KANGASKHAN♀
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 179/179
+> fight 3
+  Foe KANGASKHAN used FAKE OUT!
+  PIDGEOT flinched!
+  -> menu; you PIDGEOT 148/179 , foe: KANGASKHAN lv57 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 148/179 
+    foe: KANGASKHAN lv57 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 29 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 15 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 148/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:27Z took 1.47s
+$ fight 3 | b
+> fight 3
+  PIDGEOT used FEATHERDANCE!
+  Foe KANGASKHAN’s ATTACK harshly fell!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 105/179 , foe: KANGASKHAN lv57 HP bar 45/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 105/179 
+    foe: KANGASKHAN lv57 HP bar 45/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 29 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 14 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 105/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:30Z took 2.42s
+$ auto 2 | b
+> auto 2
+  PIDGEOT used WING ATTACK!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you PIDGEOT 63/179 , foe: KANGASKHAN lv57 HP bar 32/48 
+  PIDGEOT used WING ATTACK!
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; you PIDGEOT 17/179 , foe: KANGASKHAN lv57 HP bar 18/48 
+  -> stopped: PIDGEOT is at 17/179 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 17/179 
+    foe: KANGASKHAN lv57 HP bar 18/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 27 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 14 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:35Z took 1.43s
+$ switch PILOSWINE | b
+> switch PILOSWINE
+  KANGASKHAN♀
+  PIDGEOT, OK! Come back!
+  Go for it, PILOSWINE!
+  PILOSWINE♀
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; out now: PILOSWINE 162/195
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 162/195 
+    foe: KANGASKHAN lv57 HP bar 17/48 
+      move 1: TAKE_DOWN NORMAL pp 18 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 162/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:37Z took 1.43s
+$ fight 1 | b
+> fight 1
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  PILOSWINE used TAKE DOWN!
+  PILOSWINE is hit with recoil!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 116/195 , foe: KANGASKHAN lv57 HP bar 4/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 116/195 
+    foe: KANGASKHAN lv57 HP bar 4/48 
+      move 1: TAKE_DOWN NORMAL pp 17 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:39Z took 1.08s
+$ fight 2 | b
+> fight 2
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe KANGASKHAN’s FULL RESTORE restored health!
+  PILOSWINE used FURY ATTACK!
+  Hit 2 time(s)!
+  What will PILOSWINE do?
+  -> menu; you PILOSWINE 116/195 , foe: KANGASKHAN lv57 HP bar 43/48 
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 116/195 
+    foe: KANGASKHAN lv57 HP bar 43/48 
+      move 1: TAKE_DOWN NORMAL pp 17 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 19 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 179/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will PILOSWINE do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:46Z took 3.24s
+$ switch TYPHLOSION | fight 3 | b
+> switch TYPHLOSION
+  KANGASKHAN♀
+  PILOSWINE, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  -> menu; out now: TYPHLOSION 137/179
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe KANGASKHAN used EARTHQUAKE!
+  It’s super effective!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 89/179 , foe: KANGASKHAN lv57 HP bar 27/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 89/179 
+    foe: KANGASKHAN lv57 HP bar 27/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 11 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 89/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:50Z took 1.96s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe KANGASKHAN was burned!
+  Foe KANGASKHAN used EARTHQUAKE!
+  It’s super effective!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  Foe KANGASKHAN is hurt by its burn!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 66/179 , foe: KANGASKHAN lv57 HP bar 7/48 BRN
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 66/179 
+    foe: KANGASKHAN lv57 HP bar 7/48 BRN
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 10 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 66/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:52Z took 0.93s
+$ fight 3 | b
+> fight 3
+  TYPHLOSION used FLAME WHEEL!
+  Foe KANGASKHAN fainted! /
+  PIDGEOT gained 712 EXP. Points! /
+  TYPHLOSION gained 712 EXP. Points! /
+  PILOSWINE gained 712 EXP. Points! /
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 66/179 
+    foe: KANGASKHAN lv57 HP bar 0/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 66/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:53:56Z took 0.36s
+$ press B | frames 150 | shot
+> press B
+  frame=107406
+> frames 150
+  frame=107556
+> shot
+  .reclamation/emu/reef/shots/reef-1797983636227.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:00Z took 2.03s
+$ press A | frames 120 | press B | frames 400 | use HYPER_POTION TYPHLOSION | frames 300 | b
+> press A
+  frame=107574
+> frames 120
+  frame=107694
+> press B
+  frame=107710
+> frames 400
+  frame=108110
+> use HYPER_POTION TYPHLOSION
+  chose party member 1: TYPHLOSION lv59
+  Foe GRANBULL used EARTHQUAKE!
+  It’s super effective!
+  -> menu
+> frames 300
+  frame=109974
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv59 hp 50/179 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:04Z took 1.03s
+$ switch PIDGEOT | b
+> switch PIDGEOT
+  GRANBULL♀
+  TYPHLOSION, that’s enough! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  Foe GRANBULL used SHADOW BALL!
+  It doesn’t affect PIDGEOT…
+  What will PIDGEOT do?
+  -> menu; out now: PIDGEOT 17/179
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 17/179 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 27 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 14 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 17/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:07Z took 1.42s
+$ use FULL_RESTORE PIDGEOT | frames 300 | b
+> use FULL_RESTORE PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  Foe GRANBULL used BODY SLAM!
+  What will PIDGEOT do?
+  -> menu
+> frames 300
+  frame=112236
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 63/179 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 27 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 14 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 63/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:09Z took 1.01s
+$ fight 3 | b
+> fight 3
+  PIDGEOT used FEATHERDANCE!
+  Foe GRANBULL’s ATTACK harshly fell!
+  Foe GRANBULL used BODY SLAM!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 6/179 , foe: GRANBULL lv58 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv57 hp 6/179 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 27 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 13 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 6/179 
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 22/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will PIDGEOT do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:15Z took 1.75s
+$ use HYPER_POTION PIDGEOT | frames 300 | b
+> use HYPER_POTION PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  Foe GRANBULL used BODY SLAM!
+  A critical hit!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> frames 300
+  frame=114926
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOT lv57 hp 0/179 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 27 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 13 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: POLIWRATH lv56 22/184 
+    party 3: PILOSWINE lv56 116/195 
+    party 4: AMPHAROS lv57 77/187 
+    party 5: TYPHLOSION lv59 50/179 
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:54:20Z took 1.49s
+$ switch POLIWRATH | use FULL_RESTORE POLIWRATH | frames 300 | b
+> switch POLIWRATH
+  GRANBULL♀
+  Go! POLIWRATH!
+  POLIWRATH♀
+  -> menu; out now: POLIWRATH 22/184
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  Foe GRANBULL used EARTHQUAKE!
+  What will POLIWRATH do?
+  -> menu
+> frames 300
+  frame=116620
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 154/184 
+    foe: GRANBULL lv58 HP bar 48/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 154/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:22Z took 0.82s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used SURF!
+  Foe GRANBULL used BODY SLAM!
+  -> menu; you POLIWRATH 113/184 , foe: GRANBULL lv58 HP bar 29/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 113/184 
+    foe: GRANBULL lv58 HP bar 29/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 113/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:25Z took 1.37s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used SURF!
+  Foe GRANBULL used BODY SLAM!
+  POLIWRATH is paralyzed! It may be unable to move!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 72/184 PAR, foe: GRANBULL lv58 HP bar 10/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 72/184 PAR
+    foe: GRANBULL lv58 HP bar 10/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 72/184 PAR
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:27Z took 1.33s
+$ fight 3 | b
+> fight 3
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe GRANBULL’s FULL RESTORE restored health!
+  POLIWRATH used SURF!
+  -> menu; you POLIWRATH 72/184 PAR, foe: GRANBULL lv58 HP bar 27/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 72/184 PAR
+    foe: GRANBULL lv58 HP bar 27/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 72/184 PAR
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:31Z took 1.30s
+$ use FULL_RESTORE POLIWRATH | frames 300 | b
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  Foe GRANBULL used BODY SLAM!
+  POLIWRATH is paralyzed! It may be unable to move!
+  What will POLIWRATH do?
+  -> menu
+> frames 300
+  frame=120902
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 141/184 PAR
+    foe: GRANBULL lv58 HP bar 27/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 141/184 PAR
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:34Z took 1.67s
+$ auto 3 | b
+> auto 3
+  Foe GRANBULL used BODY SLAM!
+  POLIWRATH used SURF!
+  -> menu; you POLIWRATH 100/184 PAR, foe: GRANBULL lv58 HP bar 7/48 
+  Foe GRANBULL used BODY SLAM!
+  POLIWRATH used SURF!
+  Foe GRANBULL fainted! /
+  TYPHLOSION gained 1105 EXP. Points! /
+  POLIWRATH gained 1105 EXP. Points! /
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 58/184 PAR
+    foe: GRANBULL lv58 HP bar 0/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 58/184 PAR
+    party 5: PILOSWINE lv56 116/195 
+    last text: ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:39Z took 1.49s
+$ press B | frames 150 | press A | frames 120 | press B | frames 400 | use FULL_RESTORE POLIWRATH | frames 300 | b
+> press B
+  frame=122710
+> frames 150
+  frame=122860
+> press A
+  frame=122876
+> frames 120
+  frame=122996
+> press B
+  frame=123012
+> frames 400
+  frame=123412
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  Foe URSARING used SLASH!
+  What will POLIWRATH do?
+  -> menu
+> frames 300
+  frame=124582
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 117/184 
+    foe: URSARING lv59 HP bar 48/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 117/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:41Z took 0.81s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used SURF!
+  Foe URSARING used FACADE!
+  -> menu; you POLIWRATH 58/184 , foe: URSARING lv59 HP bar 33/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 58/184 
+    foe: URSARING lv59 HP bar 33/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 7 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 58/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:45Z took 1.13s
+$ use FULL_RESTORE POLIWRATH | frames 300 | b
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  Foe URSARING used SLASH!
+  -> menu
+> frames 300
+  frame=126436
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 120/184 
+    foe: URSARING lv59 HP bar 33/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 7 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 120/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:49Z took 0.81s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used SURF!
+  Foe URSARING used FACADE!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 59/184 , foe: URSARING lv59 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 59/184 
+    foe: URSARING lv59 HP bar 17/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 6 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv59 50/179 
+    party 4: POLIWRATH lv56 59/184 
+    party 5: PILOSWINE lv56 116/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:52Z took 0.98s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used SURF!
+  Foe URSARING used FACADE!
+  POLIWRATH fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: POLIWRATH lv56 hp 0/184 
+    foe: URSARING lv59 HP bar 1/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 5 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 0/184 FNT
+    party 2: PIDGEOT lv57 0/179 FNT
+    party 3: PILOSWINE lv56 116/195 
+    party 4: AMPHAROS lv57 77/187 
+    party 5: TYPHLOSION lv59 50/179 
+    last text: 
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:54:54Z took 1.48s
+$ switch TYPHLOSION | fight 2 | b
+> switch TYPHLOSION
+  URSARING♂
+  Your foe’s weak! Get ’em, TYPHLOSION!
+  TYPHLOSION♂
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 50/179
+> fight 2
+  TYPHLOSION used QUICK ATTACK!
+  Foe URSARING fainted! /
+  TYPHLOSION gained 2389 EXP. Points! /
+  TYPHLOSION♂
+  TYPHLOSION grew to LV. 60! /
+  TYPHLOSION is trying to learn FLAMETHROWER. /
+  But, TYPHLOSION can’t learn more than four moves. /
+  Delete a move to make room for FLAMETHROWER?
+  -> a new move, and four known: `learn no` keeps the old moves, `learn MOVE` forgets MOVE for it
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 53/182 
+    foe: URSARING lv59 HP bar 0/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv57 77/187 
+    party 3: TYPHLOSION lv60 53/182 
+    party 4: POLIWRATH lv56 0/184 FNT
+    party 5: PILOSWINE lv56 116/195 
+    last text: Delete a move to make room for FLAMETHROWER?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:54:58Z took 0.25s
+$ shot
+> shot
+  .reclamation/emu/reef/shots/reef-1797983698458.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:01Z took 0.39s
+$ frames 200 | shot
+> frames 200
+  frame=130012
+> shot
+  .reclamation/emu/reef/shots/reef-1797983701016.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:04Z took 0.40s
+$ press A | frames 200 | shot
+> press A
+  frame=130030
+> frames 200
+  frame=130230
+> shot
+  .reclamation/emu/reef/shots/reef-1797983704091.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:55:06Z took 0.47s
+$ press A | frames 300 | text 60 | state | look | shot
+> press A
+  frame=130248
+> frames 300
+  frame=130548
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 130548  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 31500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    PIDGEOT      lv 57  hp 0/179       WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    AMPHAROS     lv 57  hp 77/187      COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 53/182      FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 0/184       WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 116/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> look
+  JohtoLeague_AndrewsRoom (6,6) facing UP; battle
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) ANDREW
+  doors/warps: 
+  text: Do what with this PKMN?
+> shot
+  .reclamation/emu/reef/shots/reef-1797983706833.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:09Z took 0.27s
+$ text 80 | state | look
+> text 80
+  -> a battle started (b shows it)
+> state
+  frame 130550  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 31500
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    PIDGEOT      lv 57  hp 0/179       WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    AMPHAROS     lv 57  hp 77/187      COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 53/182      FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 0/184       WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 116/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> look
+  JohtoLeague_AndrewsRoom (6,6) facing UP; battle
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +#############+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) ANDREW
+  doors/warps: 
+  text: Do what with this PKMN?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:11Z took 0.47s
+$ press A | frames 150 | press A | frames 150 | shot
+> press A
+  frame=130566
+> frames 150
+  frame=130716
+> press A
+  frame=130732
+> frames 150
+  frame=130882
+> shot
+  .reclamation/emu/reef/shots/reef-1797983711012.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:14Z took 1.10s
+$ press A | frames 150 | press A | frames 200 | press A | frames 200 | press A | frames 200 | shot
+> press A
+  frame=130900
+> frames 150
+  frame=131050
+> press A
+  frame=131066
+> frames 200
+  frame=131266
+> press A
+  frame=131282
+> frames 200
+  frame=131482
+> press A
+  frame=131498
+> frames 200
+  frame=131698
+> shot
+  .reclamation/emu/reef/shots/reef-1797983714357.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:17Z took 1.05s
+$ press A | frames 200 | press A | frames 200 | press A | frames 200 | text 60 | look | state | shot
+> press A
+  frame=131716
+> frames 200
+  frame=131916
+> press A
+  frame=131932
+> frames 200
+  frame=132132
+> press A
+  frame=132148
+> frames 200
+  frame=132348
+> text 60
+  "That was a plain, honest win. The best kind there is. / One more stands before the CHAMPION. Her room is dark. / Mind your step."
+  -> free to move
+> look
+  JohtoLeague_AndrewsRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) ANDREW
+  doors/warps: (6,2)->JOHTO_LEAGUE_KARENS_ROOM
+> state
+  frame 132668  overworld
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 37400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    PIDGEOT      lv 57  hp 0/179       WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    AMPHAROS     lv 57  hp 77/187      COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 53/182      FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 0/184       WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 116/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> shot
+  .reclamation/emu/reef/shots/reef-1797983717722.png
+[JohtoLeague_AndrewsRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:55:21Z took 1.78s
+$ use REVIVE PIDGEOT | use REVIVE POLIWRATH | bag | state
+> use REVIVE PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  -> now PIDGEOT 89/179
+> use REVIVE POLIWRATH
+  chose party member 4: POLIWRATH lv56
+  -> now POLIWRATH 92/184
+> bag
+  ITEMS: POTION x5, SUPER_POTION x7, EXP_SHARE x1, AWAKENING x2, HYPER_POTION x5, FULL_HEAL x3, FULL_RESTORE x4, REVIVE x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+> state
+  frame 135114  overworld
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 37400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    PIDGEOT      lv 57  hp 89/179      WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    AMPHAROS     lv 57  hp 77/187      COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 53/182      FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 92/184      WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 116/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+[JohtoLeague_AndrewsRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:55:34Z took 8.82s
+$ use SUPER_POTION PIDGEOT | use SUPER_POTION PIDGEOT | use SUPER_POTION AMPHAROS | use SUPER_POTION AMPHAROS | use SUPER_POTION TYPHLOSION | use SUPER_POTION TYPHLOSION | use SUPER_POTION POLIWRATH | use POTION POLIWRATH | use POTION POLIWRATH | use POTION AMPHAROS | use POTION TYPHLOSION | use POTION PILOSWINE | state | bag
+> use SUPER_POTION PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  -> now PIDGEOT 139/179
+> use SUPER_POTION PIDGEOT
+  chose party member 1: PIDGEOT lv57
+  -> now PIDGEOT 179/179
+> use SUPER_POTION AMPHAROS
+  chose party member 2: AMPHAROS lv57
+  -> now AMPHAROS 127/187
+> use SUPER_POTION AMPHAROS
+  chose party member 2: AMPHAROS lv57
+  -> now AMPHAROS 177/187
+> use SUPER_POTION TYPHLOSION
+  chose party member 3: TYPHLOSION lv60
+  -> now TYPHLOSION 103/182
+> use SUPER_POTION TYPHLOSION
+  chose party member 3: TYPHLOSION lv60
+  -> now TYPHLOSION 153/182
+> use SUPER_POTION POLIWRATH
+  chose party member 4: POLIWRATH lv56
+  -> now POLIWRATH 142/184
+> use POTION POLIWRATH
+  chose party member 4: POLIWRATH lv56
+  -> now POLIWRATH 162/184
+> use POTION POLIWRATH
+  chose party member 4: POLIWRATH lv56
+  -> now POLIWRATH 182/184
+> use POTION AMPHAROS
+  chose party member 2: AMPHAROS lv57
+  -> now AMPHAROS 187/187
+> use POTION TYPHLOSION
+  chose party member 3: TYPHLOSION lv60
+  -> now TYPHLOSION 173/182
+> use POTION PILOSWINE
+  chose party member 5: PILOSWINE lv56
+  -> now PILOSWINE 136/195
+> state
+  frame 148828  overworld
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 37400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    AMPHAROS     lv 57  hp 187/187     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 173/182     FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    POLIWRATH    lv 56  hp 182/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    PILOSWINE    lv 56  hp 136/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x2, HYPER_POTION x5, FULL_HEAL x3, FULL_RESTORE x4, REVIVE x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_AndrewsRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:55:39Z took 0.92s
+$ lead POLIWRATH | goto 6 2 | text 40 | look
+> lead POLIWRATH
+  party now: POLIWRATH, AMPHAROS, TYPHLOSION, PIDGEOT, PILOSWINE
+> goto 6 2
+  went through (walking UP): now in JohtoLeague_KarensRoom (6,12)
+> text 40
+  "EXIT"
+  -> free to move
+> look
+  JohtoLeague_KarensRoom (6,10) facing UP; free to move
+        0         1   
+        01234567890123
+     1 +#############+
+     2 +#############+
+     3 +#...........#+
+     4 +#...........#+
+     5 +##....N....##+
+     6 +##.........##+
+     7 +##.........##+
+     8 +##.........##+
+     9 +##.........##+
+    10 +#####.@.#####+
+    11 +#####...#####+
+    12 +#####...#####+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+    16 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) BEAUTY
+  doors/warps: 
+[JohtoLeague_KarensRoom (6,10) facing UP; free to move]
+
+### 2026-12-22T23:55:42Z took 1.80s
+$ goto 6 6 | press A | text 60 | wait battle-menu 1500 | b
+> goto 6 6
+  at (6,6)
+> press A
+  frame=149900
+> text 60
+  "I am KAREN of the ELITE FOUR. / You’re DEBUG? The CHAMPION who lost everything? / How amusing. / I love dark-type POKéMON. I find their wild, tough image appealing. / And they are so strong. / Think you can take them? Just try to entertain me. Let’s go."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 152024
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 182/184 
+    foe: UMBREON lv57 HP bar 48/48 
+      move 1: WATERFALL WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 5 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 182/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 173/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:46Z took 1.78s
+$ fight 1 | b
+> fight 1
+  POLIWRATH used WATERFALL!
+  Foe UMBREON used CONFUSE RAY!
+  POLIWRATH became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 182/184 , foe: UMBREON lv57 HP bar 41/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 182/184 
+    foe: UMBREON lv57 HP bar 41/48 
+      move 1: WATERFALL WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 5 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 182/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 173/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:51Z took 2.62s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  UMBREON♂
+  POLIWRATH, come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  -> menu; out now: TYPHLOSION 173/182
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe UMBREON used CONFUSE RAY!
+  TYPHLOSION became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you TYPHLOSION 173/182 , foe: UMBREON lv57 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 173/182 
+    foe: UMBREON lv57 HP bar 30/48 
+      move 1: FLAMETHROWER FIRE pp 14 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 182/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 173/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:54Z took 2.29s
+$ auto 1 | b
+> auto 1
+  TYPHLOSION is confused!
+  TYPHLOSION used FLAMETHROWER!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will TYPHLOSION do?
+  -> menu; you TYPHLOSION 146/182 , foe: UMBREON lv57 HP bar 13/48 
+  TYPHLOSION snapped out of confusion!
+  TYPHLOSION used FLAMETHROWER!
+  Foe UMBREON fainted! /
+  POLIWRATH gained 1203 EXP. Points! /
+  TYPHLOSION gained 1203 EXP. Points! /
+  ELITE FOUR KAREN is about to use TYRANITAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 146/182 
+    foe: UMBREON lv57 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 12 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 182/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: ELITE FOUR KAREN is about to use TYRANITAR. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:55:59Z took 3.57s
+$ switch POLIWRATH | fight 3 | b
+> switch POLIWRATH
+  UMBREON♂
+  TYPHLOSION, good! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  ELITE FOUR KAREN sent out TYRANITAR!
+  TYRANITAR♀
+  Foe TYRANITAR’s SAND STREAM whipped up a sandstorm!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu; out now: POLIWRATH 171/184
+> fight 3
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe TYRANITAR used EARTHQUAKE!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  Foe TYRANITAR’s SITRUS BERRY restored health!
+  -> menu; you POLIWRATH 105/184 , foe: TYRANITAR lv59 HP bar 30/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 105/184 
+    foe: TYRANITAR lv59 HP bar 30/48 
+      move 1: WATERFALL WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 105/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:03Z took 1.66s
+$ auto 3 | b
+> auto 3
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe TYRANITAR used EARTHQUAKE!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu; you POLIWRATH 35/184 , foe: TYRANITAR lv59 HP bar 8/48 
+  -> stopped: POLIWRATH is at 35/184 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 35/184 
+    foe: TYRANITAR lv59 HP bar 8/48 
+      move 1: WATERFALL WATER pp 14 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 35/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:06Z took 1.54s
+$ fight 1 | b
+> fight 1
+  ELITE FOUR KAREN used FULL RESTORE!
+  Foe TYRANITAR’s FULL RESTORE restored health!
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 24/184 , foe: TYRANITAR lv59 HP bar 28/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 24/184 
+    foe: TYRANITAR lv59 HP bar 28/48 
+      move 1: WATERFALL WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 24/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:10Z took 1.90s
+$ use FULL_RESTORE POLIWRATH | frames 300 | b
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  Foe TYRANITAR used ICE BEAM!
+  It’s not very effective…
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu
+> frames 300
+  frame=169076
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 150/184 
+    foe: TYRANITAR lv59 HP bar 28/48 
+      move 1: WATERFALL WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 150/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:13Z took 2.27s
+$ auto 1 | b
+> auto 1
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  Foe TYRANITAR used EARTHQUAKE!
+  The sandstorm rages.
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu; you POLIWRATH 86/184 , foe: TYRANITAR lv59 HP bar 9/48 
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  Foe TYRANITAR fainted! /
+  POLIWRATH gained 2755 EXP. Points! /
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 86/184 
+    foe: TYRANITAR lv59 HP bar 0/48 
+      move 1: WATERFALL WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 86/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:18Z took 2.92s
+$ fight 1 | b
+> fight 1
+  Foe HOUNDOOM used FLAMETHROWER!
+  It’s not very effective…
+  POLIWRATH used WATERFALL!
+  It’s super effective!
+  The sandstorm rages.
+  Foe HOUNDOOM is buffeted by the sandstorm!
+  POLIWRATH is buffeted by the sandstorm!
+  -> menu; you POLIWRATH 20/184 , foe: HOUNDOOM lv60 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 20/184 
+    foe: HOUNDOOM lv60 HP bar 14/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv57 187/187 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:24Z took 2.98s
+$ switch AMPHAROS | fight 2 | b
+> switch AMPHAROS
+  HOUNDOOM♀
+  POLIWRATH, OK! Come back!
+  Go for it, AMPHAROS!
+  AMPHAROS♀
+  Foe HOUNDOOM used CRUNCH!
+  The sandstorm rages.
+  Foe HOUNDOOM is buffeted by the sandstorm!
+  AMPHAROS is buffeted by the sandstorm!
+  -> menu; out now: AMPHAROS 108/187
+> fight 2
+  Foe HOUNDOOM used FLAMETHROWER!
+  AMPHAROS used THUNDERPUNCH!
+  Foe HOUNDOOM fainted! /
+  POLIWRATH gained 1311 EXP. Points! /
+  AMPHAROS gained 1311 EXP. Points! /
+  AMPHAROS♀
+  AMPHAROS grew to LV. 58! /
+  ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv58 hp 24/190 
+    foe: HOUNDOOM lv60 HP bar 0/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 8 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 146/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:30Z took 3.14s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  HOUNDOOM♀
+  AMPHAROS, good! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  ELITE FOUR KAREN sent out MURKROW!
+  MURKROW♀
+  The sandstorm rages.
+  TYPHLOSION is buffeted by the sandstorm!
+  Foe MURKROW is buffeted by the sandstorm!
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 135/182
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  Foe MURKROW fainted! /
+  TYPHLOSION gained 1329 EXP. Points! /
+  ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 135/182 
+    foe: MURKROW lv58 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 11 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 135/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:34Z took 2.58s
+$ fight 1 | b
+> fight 1
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  TYPHLOSION used FLAMETHROWER!
+  The sandstorm rages.
+  Foe GENGAR is buffeted by the sandstorm!
+  TYPHLOSION is buffeted by the sandstorm!
+  -> menu; you TYPHLOSION 113/182 , foe: GENGAR lv57 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 113/182 
+    foe: GENGAR lv57 HP bar 6/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 9 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 113/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:38Z took 2.74s
+$ fight 3 | frames 100 | b
+> fight 3
+  ELITE FOUR KAREN used FULL RESTORE!
+  Foe GENGAR’s FULL RESTORE restored health!
+  TYPHLOSION used FLAME WHEEL!
+  Foe GENGAR was burned!
+  Foe GENGAR’s LUM BERRY cured its burn problem!
+  The sandstorm rages.
+  Foe GENGAR is buffeted by the sandstorm!
+  TYPHLOSION is buffeted by the sandstorm!
+  -> menu; you TYPHLOSION 102/182 , foe: GENGAR lv57 HP bar 22/48 
+> frames 100
+  frame=187356
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 102/182 
+    foe: GENGAR lv57 HP bar 22/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 102/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:41Z took 1.81s
+$ fight 1 | b
+> fight 1
+  Foe GENGAR used HYPNOSIS!
+  TYPHLOSION fell asleep!
+  TYPHLOSION is fast asleep.
+  The sandstorm rages.
+  Foe GENGAR is buffeted by the sandstorm!
+  TYPHLOSION is buffeted by the sandstorm!
+  -> menu; you TYPHLOSION 91/182 SLP, foe: GENGAR lv57 HP bar 19/48 
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 91/182 SLP
+    foe: GENGAR lv57 HP bar 19/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 91/182 SLP
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:44Z took 1.18s
+$ use AWAKENING TYPHLOSION | frames 300 | b | bag
+> use AWAKENING TYPHLOSION
+  chose party member 1: TYPHLOSION lv60
+  -> AWAKENING would have no effect: nothing used
+> frames 300
+  frame=189898
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 91/182 
+    foe: GENGAR lv57 HP bar 19/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 91/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: Foe GENGAR used THUNDERBOLT!
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x1, HYPER_POTION x5, FULL_HEAL x3, FULL_RESTORE x3, REVIVE x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:46Z took 0.59s
+$ frames 400 | b
+> frames 400
+  frame=190298
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 38/182 
+    foe: GENGAR lv57 HP bar 19/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 20/184 
+    party 2: AMPHAROS lv58 24/190 
+    party 3: TYPHLOSION lv60 38/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: The sandstorm rages.
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-22T23:56:50Z took 1.79s
+$ fight 1 | b
+> fight 1
+  Foe GENGAR used PSYCHIC!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv60 hp 0/182 
+    foe: GENGAR lv57 HP bar 16/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv60 0/182 FNT
+    party 2: POLIWRATH lv56 20/184 
+    party 3: AMPHAROS lv58 24/190 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 136/195 
+    last text: 
+[JohtoLeague_KarensRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:56:54Z took 2.69s
+$ switch PIDGEOT | fight 2 | b
+> switch PIDGEOT
+  GENGAR♀
+  Go for it, PIDGEOT!
+  PIDGEOT♂
+  The sandstorm rages.
+  Foe GENGAR is buffeted by the sandstorm!
+  PIDGEOT is buffeted by the sandstorm!
+  -> menu; out now: PIDGEOT 168/179
+> fight 2
+  Foe GENGAR used THUNDERBOLT!
+  It’s super effective!
+  PIDGEOT used WING ATTACK!
+  Foe GENGAR fainted! /
+  PIDGEOT gained 2320 EXP. Points! /
+  Player defeated ELITE FOUR KAREN! /
+  Well, aren’t you good. I like that in a TRAINER.
+  DEBUG got ¥6000 for winning! /
+  -> battle over; a script is running (use text): Well, aren’t you good. I like that in a TRAINER.
+> b
+  not in a battle
+[JohtoLeague_KarensRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:56:57Z took 0.85s
+$ text 60 | state | bag | look
+> text 60
+  "Well, aren’t you good. I like that in a TRAINER."
+  "Strong POKéMON. Weak POKéMON. That is only how people see them. / A skilled TRAINER wins with the ones they care for. / You have done it with two teams. Go on. The CHAMPION is waiting."
+  -> free to move
+> state
+  frame 195534  overworld
+  map JohtoLeague_KarensRoom (44.89)  x 6 y 6  money 43400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    POLIWRATH    lv 56  hp 20/184      WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    AMPHAROS     lv 58  hp 24/190      COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 0/182       FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    PIDGEOT      lv 57  hp 42/179      WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    PILOSWINE    lv 56  hp 136/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x1, HYPER_POTION x5, FULL_HEAL x3, FULL_RESTORE x3, REVIVE x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+> look
+  JohtoLeague_KarensRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#...........#+
+     4 +#...........#+
+     5 +##....N....##+
+     6 +##....@....##+
+     7 +##.........##+
+     8 +##.........##+
+     9 +##.........##+
+    10 +#####...#####+
+    11 +#####...#####+
+    12 +#####...#####+
+    13 +#...........#+
+    14 +#############+
+    15 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) BEAUTY
+  doors/warps: (6,2)->JOHTO_LEAGUE_CHAMPIONS_ROOM
+[JohtoLeague_KarensRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:57:05Z took 5.06s
+$ use REVIVE TYPHLOSION | use HYPER_POTION TYPHLOSION | use HYPER_POTION POLIWRATH | use HYPER_POTION AMPHAROS | use HYPER_POTION PIDGEOT | use HYPER_POTION PILOSWINE | state | bag
+> use REVIVE TYPHLOSION
+  chose party member 3: TYPHLOSION lv60
+  -> now TYPHLOSION 91/182
+> use HYPER_POTION TYPHLOSION
+  chose party member 3: TYPHLOSION lv60
+  -> now TYPHLOSION 182/182
+> use HYPER_POTION POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  -> now POLIWRATH 184/184
+> use HYPER_POTION AMPHAROS
+  chose party member 2: AMPHAROS lv58
+  -> now AMPHAROS 190/190
+> use HYPER_POTION PIDGEOT
+  chose party member 4: PIDGEOT lv57
+  -> now PIDGEOT 179/179
+> use HYPER_POTION PILOSWINE
+  chose party member 5: PILOSWINE lv56
+  -> now PILOSWINE 195/195
+> state
+  frame 203054  overworld
+  map JohtoLeague_KarensRoom (44.89)  x 6 y 6  money 43400
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    AMPHAROS     lv 58  hp 190/190     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 182/182     FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x1, FULL_HEAL x3, FULL_RESTORE x3, REVIVE x1
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_KarensRoom (6,6) facing UP; free to move]
+
+### 2026-12-22T23:57:07Z took 1.06s
+$ goto 6 2 | text 60 | look | shot
+> goto 6 2
+  went through a door or stairs: now in JohtoLeague_ChampionsRoom (6,9)
+> text 60
+  "EXIT"
+  "SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the strongest team there is! / As the CHAMPION, I’ll prove it!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> look
+  JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)
+        0         1   
+        01234567890123
+     0 +#############+
+     1 +######.######+
+     2 +######D######+
+     3 +.............+
+     4 +.............+
+     5 +.............+
+     6 +.............+
+     7 +.............+
+     8 +......N......+
+     9 +......@......+
+    10 +.............+
+    11 +.............+
+    12 +.............+
+    13 +#...........#+
+    14 +#####...#####+
+    15 +#####...#####+
+    16 +#####...#####+
+    17 +#####...#####+
+    18 +#####...#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) SILVER
+  doors/warps: (6,19)->JOHTO_LEAGUE_KARENS_ROOM; (6,2)->JOHTO_LEAGUE_HALL_OF_FAME
+  text: SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the stronge
+> shot
+  .reclamation/emu/reef/shots/reef-1797983827630.png
+[JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:57:10Z took 1.60s
+$ press A | text 60 | wait battle-menu 1500 | b
+> press A
+  frame=204257
+> text 60
+  "SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the strongest team there is! / As the CHAMPION, I’ll prove it!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 206093
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 184/184 
+    foe: SNEASEL lv59 HP bar 48/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 184/184 
+    party 2: AMPHAROS lv58 190/190 
+    party 3: TYPHLOSION lv60 182/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:12Z took 0.96s
+$ switch TYPHLOSION | b
+> switch TYPHLOSION
+  SNEASEL♂
+  POLIWRATH, that’s enough! Come back!
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe SNEASEL used SLASH!
+  -> menu; out now: TYPHLOSION 142/182
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 142/182 
+    foe: SNEASEL lv59 HP bar 48/48 
+      move 1: FLAMETHROWER FIRE pp 10 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 184/184 
+    party 2: AMPHAROS lv58 190/190 
+    party 3: TYPHLOSION lv60 142/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will TYPHLOSION do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:15Z took 1.49s
+$ fight 1 | b
+> fight 1
+  Foe SNEASEL used SLASH!
+  A critical hit!
+  TYPHLOSION used FLAMETHROWER!
+  It’s super effective!
+  Foe SNEASEL fainted! /
+  POLIWRATH gained 834 EXP. Points! /
+  TYPHLOSION gained 834 EXP. Points! /
+  CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: TYPHLOSION lv60 hp 63/182 
+    foe: SNEASEL lv59 HP bar 0/48 
+      move 1: FLAMETHROWER FIRE pp 9 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: POLIWRATH lv56 184/184 
+    party 2: AMPHAROS lv58 190/190 
+    party 3: TYPHLOSION lv60 63/182 
+    party 4: PIDGEOT lv57 179/179 
+    party 5: PILOSWINE lv56 195/195 
+    last text: CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:19Z took 2.80s
+$ switch PIDGEOT | fight 2 | b
+> switch PIDGEOT
+  SNEASEL♂
+  TYPHLOSION, good! Come back!
+  Go! PIDGEOT!
+  PIDGEOT♂
+  CHAMPION SILVER sent out SWAMPERT!
+  SWAMPERT♂
+  -> menu; out now: PIDGEOT 179/179
+> fight 2
+  PIDGEOT used WING ATTACK!
+  Foe SWAMPERT used ROCK SLIDE!
+  A critical hit!
+  It’s super effective!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOT lv57 hp 0/179 
+    foe: SWAMPERT lv63 HP bar 38/48 
+      move 1: WHIRLWIND NORMAL pp 20 power - accuracy 100  The foe is made to switch out with an ally. In the wild, the battle ends.
+      move 2: WING_ATTACK FLYING pp 25 power 60 accuracy 100  The foe is struck with large, imposing wings spread wide.
+      move 3: FEATHER_DANCE FLYING pp 13 power - accuracy 100  The foe is covered with a mass of down that sharply cuts the ATTACK stat.
+      move 4: FLY FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv57 0/179 FNT
+    party 2: AMPHAROS lv58 190/190 
+    party 3: POLIWRATH lv56 184/184 
+    party 4: TYPHLOSION lv60 63/182 
+    party 5: PILOSWINE lv56 195/195 
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:57:25Z took 2.02s
+$ switch POLIWRATH | fight 4 | b
+> switch POLIWRATH
+  SWAMPERT♂
+  Go! POLIWRATH!
+  POLIWRATH♀
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; out now: POLIWRATH 184/184
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SWAMPERT used EARTHQUAKE!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 98/184 , foe: SWAMPERT lv63 HP bar 35/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 98/184 
+    foe: SWAMPERT lv63 HP bar 35/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 14 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 98/184 
+    party 2: AMPHAROS lv58 190/190 
+    party 3: TYPHLOSION lv60 63/182 
+    party 4: PIDGEOT lv57 0/179 FNT
+    party 5: PILOSWINE lv56 195/195 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:33Z took 0.44s
+$ switch PILOSWINE | fight 1 | b
+> switch PILOSWINE
+  the party cursor did not reach that slot (look at a shot)
+  (that failed: the rest of this call is skipped)
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:34Z took 0.23s
+$ shot
+> shot
+  .reclamation/emu/reef/shots/reef-1797983854906.png
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:38Z took 1.41s
+$ switch PILOSWINE | b | shot
+> switch PILOSWINE
+  SWAMPERT♂
+  POLIWRATH, come back!
+  Go! PILOSWINE!
+  PILOSWINE♀
+  Foe SWAMPERT used EARTHQUAKE!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will PILOSWINE do?
+  -> menu; out now: PILOSWINE 108/195
+> b
+  TRAINER battle; battle
+    you: PILOSWINE lv56 hp 108/195 
+    foe: SWAMPERT lv63 HP bar 38/48 
+      move 1: TAKE_DOWN NORMAL pp 17 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 19 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: POLIWRATH lv56 98/184 
+    party 2: AMPHAROS lv58 190/190 
+    party 3: TYPHLOSION lv60 63/182 
+    party 4: PIDGEOT lv57 0/179 FNT
+    party 5: PILOSWINE lv56 108/195 
+    last text: What will PILOSWINE do?
+> shot
+  .reclamation/emu/reef/shots/reef-1797983858470.png
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:57:44Z took 0.95s
+$ fight 1 | b
+> fight 1
+  Foe SWAMPERT used SURF!
+  It’s super effective!
+  PILOSWINE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PILOSWINE lv56 hp 0/195 
+    foe: SWAMPERT lv63 HP bar 38/48 
+      move 1: TAKE_DOWN NORMAL pp 17 power 90 accuracy 85  A reckless, full- body charge attack that also hurts the user a little.
+      move 2: FURY_ATTACK NORMAL pp 19 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+      move 3: MIST ICE pp 30 power - accuracy -  The ally party is protected by a mist that prevents stat reductions.
+      move 4: ROCK_SMASH FIGHT pp 15 power 20 accuracy 100  An attack that may also cut DEFENSE. It can also smash cracked boulders.
+    party 1: PILOSWINE lv56 0/195 FNT
+    party 2: AMPHAROS lv58 190/190 
+    party 3: PIDGEOT lv57 0/179 FNT
+    party 4: TYPHLOSION lv60 63/182 
+    party 5: POLIWRATH lv56 98/184 
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:57:51Z took 2.06s
+$ switch TYPHLOSION | fight 1 | b
+> switch TYPHLOSION
+  SWAMPERT♂
+  Go! TYPHLOSION!
+  TYPHLOSION♂
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will TYPHLOSION do?
+  -> menu; out now: TYPHLOSION 63/182
+> fight 1
+  TYPHLOSION used FLAMETHROWER!
+  It’s not very effective…
+  Foe SWAMPERT used EARTHQUAKE!
+  It’s super effective!
+  TYPHLOSION fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: TYPHLOSION lv60 hp 0/182 
+    foe: SWAMPERT lv63 HP bar 33/48 
+      move 1: FLAMETHROWER FIRE pp 8 power 95 accuracy 100  The foe is scorched with intense flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 29 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 8 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv60 0/182 FNT
+    party 2: AMPHAROS lv58 190/190 
+    party 3: PIDGEOT lv57 0/179 FNT
+    party 4: PILOSWINE lv56 0/195 FNT
+    party 5: POLIWRATH lv56 98/184 
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:57:57Z took 1.90s
+$ switch POLIWRATH | fight 4 | b
+> switch POLIWRATH
+  SWAMPERT♂
+  Do it! POLIWRATH!
+  POLIWRATH♀
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; out now: POLIWRATH 98/184
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SWAMPERT used EARTHQUAKE!
+  A critical hit!
+  POLIWRATH fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: POLIWRATH lv56 hp 0/184 
+    foe: SWAMPERT lv63 HP bar 27/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 0/184 FNT
+    party 2: AMPHAROS lv58 190/190 
+    party 3: PIDGEOT lv57 0/179 FNT
+    party 4: PILOSWINE lv56 0/195 FNT
+    party 5: TYPHLOSION lv60 0/182 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:58:05Z took 2.24s
+$ switch AMPHAROS | use REVIVE POLIWRATH | frames 300 | b
+> switch AMPHAROS
+  SWAMPERT♂
+  Do it! AMPHAROS!
+  AMPHAROS♀
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; out now: AMPHAROS 190/190
+> use REVIVE POLIWRATH
+  chose party member 2: POLIWRATH lv56
+  Foe SWAMPERT used EARTHQUAKE!
+  It’s super effective!
+  AMPHAROS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> frames 300
+  frame=223881
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: AMPHAROS lv58 hp 0/190 
+    foe: SWAMPERT lv63 HP bar 30/48 
+      move 1: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+      move 2: THUNDER_PUNCH ELECTR pp 8 power 75 accuracy 100  The foe is punched with an electrified fist. It may leave the foe paralyzed.
+      move 3: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 4: THUNDER ELECTR pp 9 power 120 accuracy 70  A brutal lightning attack that may also leave the foe paralyzed.
+    party 1: AMPHAROS lv58 0/190 FNT
+    party 2: POLIWRATH lv56 92/184 
+    party 3: PIDGEOT lv57 0/179 FNT
+    party 4: PILOSWINE lv56 0/195 FNT
+    party 5: TYPHLOSION lv60 0/182 FNT
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-22T23:58:07Z took 1.19s
+$ switch POLIWRATH | use FULL_RESTORE POLIWRATH | frames 300 | b | bag
+> switch POLIWRATH
+  SWAMPERT♂
+  Do it! POLIWRATH!
+  POLIWRATH♀
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; out now: POLIWRATH 92/184
+> use FULL_RESTORE POLIWRATH
+  the bag did not open (look at a shot)
+> frames 300
+  frame=225327
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 92/184 
+    foe: SWAMPERT lv63 HP bar 33/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 92/184 
+    party 2: AMPHAROS lv58 0/190 FNT
+    party 3: TYPHLOSION lv60 0/182 FNT
+    party 4: PIDGEOT lv57 0/179 FNT
+    party 5: PILOSWINE lv56 0/195 FNT
+    last text: What will POLIWRATH do?
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x1, FULL_HEAL x3, FULL_RESTORE x3
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:58:10Z took 1.65s
+$ use FULL_RESTORE POLIWRATH | frames 300 | b | bag | shot
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv56
+  Foe SWAMPERT used EARTHQUAKE!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu
+> frames 300
+  frame=227165
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 98/184 
+    foe: SWAMPERT lv63 HP bar 36/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 13 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 98/184 
+    party 2: AMPHAROS lv58 0/190 FNT
+    party 3: TYPHLOSION lv60 0/182 FNT
+    party 4: PIDGEOT lv57 0/179 FNT
+    party 5: PILOSWINE lv56 0/195 FNT
+    last text: What will POLIWRATH do?
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x1, FULL_HEAL x3, FULL_RESTORE x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+> shot
+  .reclamation/emu/reef/shots/reef-1797983890431.png
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:58:15Z took 1.35s
+$ fight 4 | frames 200 | b | shot
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SWAMPERT used EARTHQUAKE!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 10/184 , foe: SWAMPERT lv63 HP bar 31/48 
+> frames 200
+  frame=228681
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv56 hp 10/184 
+    foe: SWAMPERT lv63 HP bar 31/48 
+      move 1: WATERFALL WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: WHIRLPOOL WATER pp 15 power 15 accuracy 70  The foe is trapped in a fast, vicious whirlpool for two to five turns.
+      move 3: SURF WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 4: STRENGTH NORMAL pp 12 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+    party 1: POLIWRATH lv56 10/184 
+    party 2: AMPHAROS lv58 0/190 FNT
+    party 3: TYPHLOSION lv60 0/182 FNT
+    party 4: PIDGEOT lv57 0/179 FNT
+    party 5: PILOSWINE lv56 0/195 FNT
+    last text: What will POLIWRATH do?
+> shot
+  .reclamation/emu/reef/shots/reef-1797983895211.png
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-22T23:58:18Z took 1.88s
+$ fight 4 | frames 300 | b | shot
+> fight 4
+  POLIWRATH used STRENGTH!
+  Foe SWAMPERT used EARTHQUAKE!
+  POLIWRATH fainted! /
+  DEBUG is out of usable POKéMON! / Player lost against CHAMPION SILVER!
+  DEBUG paid ¥7200 as the prize money… / … … … … / DEBUG whited out!
+  -> battle over; a script is running (use text): DEBUG scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> frames 300
+  frame=231077
+> b
+  not in a battle
+> shot
+  .reclamation/emu/reef/shots/reef-1797983898130.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-22T23:58:22Z took 0.25s
+$ state | bag | shot
+> state
+  frame 231079  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 36200
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (5):
+    POLIWRATH    lv 56  hp 184/184     WATERFALL, WHIRLPOOL, SURF, STRENGTH
+    AMPHAROS     lv 58  hp 190/190     COTTON_SPORE, THUNDER_PUNCH, LIGHT_SCREEN, THUNDER
+    TYPHLOSION   lv 60  hp 182/182     FLAMETHROWER, QUICK_ATTACK, FLAME_WHEEL, CUT
+    PIDGEOT      lv 57  hp 179/179     WHIRLWIND, WING_ATTACK, FEATHER_DANCE, FLY
+    PILOSWINE    lv 56  hp 195/195     TAKE_DOWN, FURY_ATTACK, MIST, ROCK_SMASH
+> bag
+  ITEMS: EXP_SHARE x1, AWAKENING x1, FULL_HEAL x3, FULL_RESTORE x2
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x10, ULTRA_BALL x10
+  TMs: TM30 x1, HM03 x1, HM04 x1, TM01 x1, HM02 x1, TM23 x1, HM01 x1, HM09 x1, TM13 x1, HM07 x1, TM02 x1
+  BERRIES: ORAN_BERRY x1
+> shot
+  .reclamation/emu/reef/shots/reef-1797983902486.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
