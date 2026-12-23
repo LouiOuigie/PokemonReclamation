@@ -6,6 +6,7 @@
 #include "quest_log.h"
 #include "region_map.h"
 #include "strings.h"
+#include "constants/maps.h"
 
 #define FLOOR_ROOFTOP 127
 
@@ -13,6 +14,8 @@ static void Task_MapNamePopup(u8 taskId);
 static u16 MapNamePopupCreateWindow(bool32 palIntoFadedBuffer);
 static void MapNamePopupPrintMapNameOnWindow(u16 windowId);
 static u8 *MapNamePopupAppendFloorNum(u8 *dest, s8 flags);
+
+static const u8 sText_RadioTower[] = _("RADIO TOWER");
 
 #define tState              data[0]
 #define tTimer              data[1]
@@ -192,6 +195,11 @@ static void MapNamePopupPrintMapNameOnWindow(u16 windowId)
     u32 maxWidth = 112;
     u32 xpos;
     u8 *ptr = GetMapName(mapName, gMapHeader.regionMapSectionId, 0);
+    // The Radio Tower is part of GOLDENROD CITY on the map; without this its sign would say "GOLDENROD CITY 3F".
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RADIO_TOWER_1F)
+     && gSaveBlock1Ptr->location.mapNum >= MAP_NUM(MAP_RADIO_TOWER_1F)
+     && gSaveBlock1Ptr->location.mapNum <= MAP_NUM(MAP_RADIO_TOWER_5F))
+        ptr = StringCopy(mapName, sText_RadioTower);
     if (gMapHeader.floorNum != 0)
     {
         ptr = MapNamePopupAppendFloorNum(ptr, gMapHeader.floorNum);

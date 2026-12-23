@@ -150,7 +150,7 @@ def write_map(floor: str, rows: list[list[int]], border: int, objects: list[dict
     m = {"id": 'MAP_TIN_TOWER_' + floor.upper(), "name": name, "layout": lid, "music": "MUS_BURNED_TOWER",
          "region_map_section": "MAPSEC_TIN_TOWER", "requires_flash": False, "weather": "WEATHER_NONE",
          "map_type": "MAP_TYPE_UNDERGROUND", "allow_cycling": False, "allow_escaping": True, "allow_running": True,
-         "show_map_name": True, "floor_number": 0, "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+         "show_map_name": True, "floor_number": 127 if floor == 'Roof' else int(floor[0]), "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
          "connections": None, "object_events": objects, "warp_events": warps, "coord_events": coords, "bg_events": bgs}
     d = os.path.join(GAME, 'data/maps', name)
     os.makedirs(d, exist_ok=True)
