@@ -138,3 +138,7 @@ Known story: ex-KANTO Champion, team lost to TEAM ROCKET, restarted in JOHTO wit
 - 271: STOPPED, stuck (believed). Not saved, session intact. Screenshot bramble-92485.png. League not tried. No losses.
 - Party: AMPHAROS 53, TYPHLOSION 47, GYARADOS 46, PIDGEOT 40, POLIWHIRL 39. FAQ says League starts about Lv55.
 - Next idea: ask the friend for the walk OUT from the HM07 spot; then FLY, heal, teach WATERFALL, train.
+
+## Part 12
+Known story: ex-KANTO Champion, team lost to TEAM ROCKET, restarted in JOHTO with ELM's POKeMON, all eight badges, ROCKET driven out of the RADIO TOWER, HM07 WATERFALL in bag. (I also know GSC generally: New Bark -> Tohjo Falls -> Victory Road -> Indigo Plateau. Hack may differ.)
+- Start (271): at ICE PATH door, ROUTE 44, two fainted. Plan: FLY to a CENTER, heal, teach WATERFALL, head for the LEAGUE from NEW BARK (predecessor notes + FAQ).
