@@ -103,3 +103,16 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven 
 - 224-227: lower ice field: ledges are one-way. Took the left ladder to a new floor; got PROTEIN.
 - 229: STOPPED, stuck (believed). New floor with two ladders: lower one is where I arrived, the upper one I could not reach (rock wall between). Ice patch top-left not explored. No badge, no losses. Not saved, session intact. Screenshot bramble-154433.png.
 - Next idea: find a way onto the top-left ice patch on this floor and slide toward the upper ladder. A map of the floors below B1F would help.
+
+## Part 9
+Known story: ex-KANTO Champion, restarted in JOHTO, seven badges, ROCKET driven out of the RADIO TOWER. (I also know GSC generally: CLAIR in BLACKTHORN, Dragon types, then DRAGON'S DEN. Hack may differ.)
+(Written at the end of the session, not line by line.)
+- 229-230: friend's directions out of ICE PATH worked exactly. Healed. GYARADOS (ICE BEAM) to lead.
+- 231-234: LOST ~3 min finding the GYM: ledges block north, gap is hard to see. FAQ gives no location.
+- 235-237: gym guide: Dragons weak to Ice (good). Boulder dropped through a hole made stepping stones across lava (only one needed).
+- 238-242: LOSS #1 to CLAIR (KINGDRA finished GYARADOS at the end). Great fight.
+- 243-247: rematch WON. AMPHAROS THUNDERPUNCH (GYARADOS, MILOTIC, KINGDRA after THUNDER WAVE), GYARADOS ICE BEAM (DRAGONAIRs). POLIWHIRL tanked while I potioned.
+- 247: CLAIR: no badge yet, go to DRAGON'S DEN behind the gym. 248: surf north to the cave.
+- 249: one trainer battle inside (DRAGONAIR). 250-252: surfing maze; door needs approaching from below.
+- 252: MASTER's quiz. 253: RISINGBADGE. CLAIR: get HM07 on ICE PATH 1F (needed for waterfalls). STOPPED (goal reached). Not saved, session intact, in DRAGON'S DEN shrine.
+- Next: HM07 WATERFALL (ICE PATH 1F, second ice patch), then New Bark -> east -> League (FAQ). Heal first.
