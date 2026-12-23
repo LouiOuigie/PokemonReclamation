@@ -73090,3 +73090,1939 @@ $ fight 3 | b
     last text: What will ZAPDOS do?
 [PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
 
+### 2026-12-23T06:50:46Z took 2.31s
+$ fight 3
+> fight 3
+  ZAPDOS is confused!
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  ZAPDOS gained 2533 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:49Z took 1.76s
+$ fight 4 | b
+> fight 4
+  ZAPDOS is confused!
+  It hurt itself in its confusion!
+  Foe JYNX used LOVELY KISS!
+  Foe JYNX’s attack missed!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 120/186 , foe: JYNX lv54 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 120/186 
+    foe: JYNX lv54 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 14 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 20 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 120/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv56 170/170 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will ZAPDOS do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:50:55Z took 4.86s
+$ auto 4
+> auto 4
+  ZAPDOS is confused!
+  ZAPDOS used DRILL PECK!
+  Foe JYNX used LOVELY KISS!
+  Foe JYNX’s attack missed!
+  -> menu; you ZAPDOS 120/186 , foe: JYNX lv54 HP bar 4/48 
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe JYNX’s FULL RESTORE restored health!
+  ZAPDOS is confused!
+  It hurt itself in its confusion!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 96/186 , foe: JYNX lv54 HP bar 48/48 
+  ZAPDOS snapped out of confusion!
+  ZAPDOS used DRILL PECK!
+  Foe JYNX used ICE PUNCH!
+  A critical hit!
+  It’s super effective!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:50:57Z took 0.94s
+$ switch BLASTOISE | b
+> switch BLASTOISE
+  JYNX♀
+  Your foe’s weak! Get ’em, BLASTOISE!
+  BLASTOISE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 170/170
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv56 hp 170/170 
+    foe: JYNX lv54 HP bar 4/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 25 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv56 170/170 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will BLASTOISE do?
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:00Z took 1.43s
+$ auto 3 | text 60 | state
+> auto 3
+  BLASTOISE used BITE!
+  It’s super effective!
+  Foe JYNX fainted! /
+  BLASTOISE gained 1584 EXP. Points! /
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 3264218  not in the overworld (menu, battle or script screen)
+  map PokemonLeague_LoreleisRoom (1.75)  x 6 y 6  money 470
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 62  hp 0/186       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 56  hp 170/170     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:06Z took 4.16s
+$ auto 3
+> auto 3
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI sent out CLOYSTER!
+  CLOYSTER♀
+  What will BLASTOISE do?
+  BLASTOISE used BITE!
+  Foe CLOYSTER flinched!
+  -> menu; you BLASTOISE 170/170 , foe: CLOYSTER lv51 HP bar 27/48 
+  BLASTOISE used BITE!
+  Foe CLOYSTER used HAIL!
+  It started to hail!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 160/170 , foe: CLOYSTER lv51 HP bar 9/48 
+  BLASTOISE used BITE!
+  Foe CLOYSTER fainted! /
+  BLASTOISE gained 2218 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  …Things shouldn’t be this way!
+  RIVER got ¥5400 for winning! /
+  -> battle over; a script is running (use text): …Things shouldn’t be this way!
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:51:12Z took 3.21s
+$ text 60 | lead BLASTOISE | goto 6 2 | text 60 | walk up 1 | press A | text 60 | frames 900 | b
+> text 60
+  "…Things shouldn’t be this way!"
+  "You’re better than I thought. Go on ahead. / You only got a taste of the POKéMON LEAGUE’s power."
+  -> free to move
+> lead BLASTOISE
+  party now: BLASTOISE, FEAROW, ZAPDOS, DIGLETT, SNORLAX, KADABRA
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_BrunosRoom (6,9)
+> text 60
+  "EXIT"
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3268650
+> text 60
+  "I am BRUNO of the ELITE FOUR! / Through rigorous training, people and POKéMON can become stronger without limit. / I’ve lived and trained with my fighting POKéMON! And that will never change! / RIVER! / We will grind you down with our superior power! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> frames 900
+  frame=3270350
+> b
+  not in a battle
+[PokemonLeague_BrunosRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:51:14Z took 1.06s
+$ press A | frames 900 | b
+> press A
+  frame=3270366
+> frames 900
+  frame=3271266
+> b
+  not in a battle
+[PokemonLeague_BrunosRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:51:16Z took 0.33s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798008676233.png
+[PokemonLeague_BrunosRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:51:20Z took 1.90s
+$ press A | frames 60 | press A | wait battle-menu 1500 | b
+> press A
+  frame=3271284
+> frames 60
+  frame=3271344
+> press A
+  frame=3271360
+> wait battle-menu 1500
+  battle-menu at frame 3272506
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv56 hp 160/170 
+    foe: ONIX lv51 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 20 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv56 160/170 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will BLASTOISE do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:27Z took 4.92s
+$ fight 2 | auto 4
+> fight 2
+  BLASTOISE used WATER PULSE!
+  A critical hit!
+  It’s super effective!
+  Foe ONIX fainted! /
+  BLASTOISE gained 1179 EXP. Points! /
+  ELITE FOUR BRUNO is about to use HITMONCHAN. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 4
+  ELITE FOUR BRUNO is about to use HITMONCHAN. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO is about to use HITMONCHAN. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO sent out HITMONCHAN!
+  HITMONCHAN♂
+  What will BLASTOISE do?
+  BLASTOISE used SURF!
+  Foe HITMONCHAN used SKY UPPERCUT!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 111/170 , foe: HITMONCHAN lv53 HP bar 22/48 
+  BLASTOISE used SURF!
+  Foe HITMONCHAN fainted! /
+  BLASTOISE gained 1590 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 57! /
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:27Z took 0.38s
+$ b
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv57 hp 114/173 
+    foe: HITMONCHAN lv53 HP bar 0/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv57 114/173 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:31Z took 2.56s
+$ auto 4
+> auto 4
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO sent out HITMONLEE!
+  HITMONLEE♂
+  BLASTOISE used SURF!
+  Foe HITMONLEE used BRICK BREAK!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 70/173 , foe: HITMONLEE lv53 HP bar 23/48 
+  BLASTOISE used SURF!
+  Foe HITMONLEE fainted! /
+  BLASTOISE gained 1578 EXP. Points! /
+  ELITE FOUR BRUNO is about to use MACHAMP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:43Z took 4.93s
+$ press B | frames 400 | use FULL_RESTORE BLASTOISE | auto 4
+> press B
+  frame=3278242
+> frames 400
+  frame=3278642
+> use FULL_RESTORE BLASTOISE
+  chose party member 1: BLASTOISE lv57
+  Foe MACHAMP used CROSS CHOP!
+  -> menu
+> auto 4
+  BLASTOISE used SURF!
+  Foe MACHAMP used SCARY FACE!
+  BLASTOISE’s SPEED harshly fell!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 108/173 , foe: MACHAMP lv56 HP bar 27/48 
+  Foe MACHAMP used CROSS CHOP!
+  BLASTOISE used SURF!
+  Foe MACHAMP fainted! /
+  BLASTOISE gained 2316 EXP. Points! /
+  ELITE FOUR BRUNO is about to use ONIX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:51:47Z took 3.09s
+$ auto 2 | text 60 | state | bag
+> auto 2
+  ELITE FOUR BRUNO is about to use ONIX. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO is about to use ONIX. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO sent out ONIX!
+  ONIX♂
+  What will BLASTOISE do?
+  Foe ONIX used EARTHQUAKE!
+  BLASTOISE used WATER PULSE!
+  It’s super effective!
+  Foe ONIX fainted! /
+  BLASTOISE gained 1249 EXP. Points! /
+  Player defeated ELITE FOUR BRUNO! /
+  Why? How could I lose?
+  RIVER got ¥5600 for winning! /
+  -> battle over; a script is running (use text): Why? How could I lose?
+> text 60
+  "Why? How could I lose?"
+  "My job is done. Go face your next challenge."
+  -> free to move
+> state
+  frame 3284166  overworld
+  map PokemonLeague_BrunosRoom (1.76)  x 6 y 6  money 11470
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 57  hp 19/173      SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 62  hp 0/186       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> bag
+  ITEMS: AWAKENING x3, MOON_STONE x1, FULL_HEAL x1, REVIVE x2
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+[PokemonLeague_BrunosRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T06:52:03Z took 5.38s
+$ use REVIVE ZAPDOS | lead ZAPDOS | goto 6 2 | text 60 | walk up 1 | press A | text 60 | press A | frames 60 | press A | wait battle-menu 1500 | b
+> use REVIVE ZAPDOS
+  chose party member 3: ZAPDOS lv62
+  -> now ZAPDOS 93/186
+> lead ZAPDOS
+  party now: ZAPDOS, FEAROW, BLASTOISE, DIGLETT, SNORLAX, KADABRA
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_AgathasRoom (6,9)
+> text 60
+  "EXIT"
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3286380
+> text 60
+  "I am AGATHA of the ELITE FOUR. / I hear OAK’s taken a lot of interest in you, child. / That old duff was once tough and handsome. / But that was decades ago. He’s a shadow of his former self. / Now he just wants to fiddle with his POKéDEX. / He’s wrong. POKéMON are for battling! / RIVER! I’ll show you how a real TRAINER battles!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=3287196
+> frames 60
+  frame=3287256
+> press A
+  frame=3287272
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:04Z took 0.33s
+$ b
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 93/186 
+    foe: GENGAR lv54 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 14 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 18 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 93/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: Go! ZAPDOS!
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:06Z took 1.34s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe GENGAR used DOUBLE TEAM!
+  Foe GENGAR’s evasiveness rose!
+  -> menu; you ZAPDOS 93/186 , foe: GENGAR lv54 HP bar 17/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 93/186 
+    foe: GENGAR lv54 HP bar 17/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 14 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 17 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 93/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will ZAPDOS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:09Z took 1.48s
+$ fight 3
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  Foe GENGAR fainted! /
+  ZAPDOS gained 2197 EXP. Points! /
+  ELITE FOUR AGATHA is about to use GOLBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:13Z took 2.47s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe GOLBAT fainted! /
+  ZAPDOS gained 1978 EXP. Points! /
+  ELITE FOUR AGATHA is about to use ARBOK. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 93/186 
+    foe: GOLBAT lv54 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 17 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 93/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: ELITE FOUR AGATHA is about to use ARBOK. / Will RIVER change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:17Z took 2.24s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe ARBOK used SLUDGE BOMB!
+  -> menu; you ZAPDOS 36/186 , foe: ARBOK lv56 HP bar 32/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 36/186 
+    foe: ARBOK lv56 HP bar 32/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 16 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 36/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will ZAPDOS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:21Z took 1.69s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe ARBOK used SLUDGE BOMB!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv62 hp 0/186 
+    foe: ARBOK lv56 HP bar 16/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 15 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:52:25Z took 2.11s
+$ switch KADABRA | fight 2 | b
+> switch KADABRA
+  ARBOK♀
+  Go for it, KADABRA!
+  KADABRA♀
+  -> menu; out now: KADABRA 90/90
+> fight 2
+  Foe ARBOK used IRON TAIL!
+  Foe ARBOK’s attack missed!
+  KADABRA used PSYCHIC!
+  It’s super effective!
+  Foe ARBOK fainted! /
+  KADABRA gained 1764 EXP. Points! /
+  ELITE FOUR AGATHA is about to use GENGAR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: KADABRA lv38 hp 90/90 
+    foe: ARBOK lv56 HP bar 0/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: ELITE FOUR AGATHA is about to use GENGAR. / Will RIVER change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:31Z took 2.15s
+$ switch SNORLAX | fight 2 | b
+> switch SNORLAX
+  ARBOK♀
+  KADABRA, good! Come back!
+  Go! SNORLAX!
+  SNORLAX♂
+  ELITE FOUR AGATHA sent out GENGAR!
+  GENGAR♀
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 148/148
+> fight 2
+  Foe GENGAR used HYPNOSIS!
+  Foe GENGAR’s attack missed!
+  SNORLAX used YAWN!
+  SNORLAX made Foe GENGAR drowsy!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 148/148 , foe: GENGAR lv58 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv32 hp 148/148 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:36Z took 1.81s
+$ fight 2 | b
+> fight 2
+  Foe GENGAR used HYPNOSIS!
+  SNORLAX fell asleep!
+  SNORLAX is fast asleep.
+  Foe GENGAR fell asleep!
+  What will SNORLAX do?
+  -> menu; you SNORLAX 148/148 SLP, foe: GENGAR lv58 HP bar 48/48 SLP
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv32 hp 148/148 SLP
+    foe: GENGAR lv58 HP bar 48/48 SLP
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 SLP
+    party 6: KADABRA lv38 90/90 
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:39Z took 2.56s
+$ switch KADABRA | fight 2 | b
+> switch KADABRA
+  GENGAR♀
+  SNORLAX, that’s enough! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  Foe GENGAR is fast asleep.
+  -> menu; out now: KADABRA 90/90
+> fight 2
+  Foe GENGAR woke up!
+  Foe GENGAR used SLUDGE BOMB!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: KADABRA lv38 hp 0/90 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv38 0/90 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 SLP
+    party 6: ZAPDOS lv62 0/186 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:52:47Z took 2.05s
+$ switch SNORLAX | use REVIVE ZAPDOS | b
+> switch SNORLAX
+  GENGAR♀
+  Go! SNORLAX!
+  SNORLAX♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 148/148
+> use REVIVE ZAPDOS
+  chose party member 6: ZAPDOS lv62
+  Foe GENGAR used SLUDGE BOMB!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: SNORLAX lv32 hp 48/148 SLP
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: ZAPDOS lv62 93/186 
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 48/148 SLP
+    party 6: KADABRA lv38 0/90 FNT
+    last text: What will SNORLAX do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:51Z took 1.25s
+$ fight 1 | b
+> fight 1
+  Foe GENGAR used SLUDGE BOMB!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv32 hp 0/148 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 9 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 10 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv32 0/148 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: KADABRA lv38 0/90 FNT
+    party 6: ZAPDOS lv62 93/186 
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:52:54Z took 1.79s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  GENGAR♀
+  Go! ZAPDOS!
+  ZAPDOS
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 93/186
+> fight 4
+  Foe GENGAR used HYPNOSIS!
+  ZAPDOS fell asleep!
+  ZAPDOS is fast asleep.
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 93/186 SLP, foe: GENGAR lv58 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 93/186 SLP
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 15 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 93/186 SLP
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv38 0/90 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:52:59Z took 3.08s
+$ use AWAKENING ZAPDOS | fight 4 | b
+> use AWAKENING ZAPDOS
+  chose party member 1: ZAPDOS lv62
+  GENGAR♀
+  Foe GENGAR used SLUDGE BOMB!
+  ZAPDOS was poisoned!
+  ZAPDOS is hurt by poison!
+  -> menu
+> fight 4
+  Foe GENGAR used SLUDGE BOMB!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv62 hp 0/186 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 15 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 19/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: KADABRA lv38 0/90 FNT
+    party 6: SNORLAX lv32 0/148 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:53:03Z took 1.87s
+$ switch BLASTOISE | fight 3 | b
+> switch BLASTOISE
+  GENGAR♀
+  Go! BLASTOISE!
+  BLASTOISE♂
+  -> menu; out now: BLASTOISE 19/173
+> fight 3
+  Foe GENGAR used SHADOW BALL!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv57 hp 0/173 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 21 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv57 0/173 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: KADABRA lv38 0/90 FNT
+    party 6: SNORLAX lv32 0/148 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:53:06Z took 1.96s
+$ switch DIGLETT | fight 4 | b
+> switch DIGLETT
+  GENGAR♀
+  Go! DIGLETT!
+  DIGLETT♀
+  What will DIGLETT do?
+  -> menu; out now: DIGLETT 36/36
+> fight 4
+  Foe GENGAR used SLUDGE BOMB!
+  It’s not very effective…
+  DIGLETT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: DIGLETT lv21 hp 0/36 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: FURY_SWIPES NORMAL pp 15 power 18 accuracy 80  The foe is raked with sharp claws or scythes two to five times.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv21 0/36 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: BLASTOISE lv57 0/173 FNT
+    party 5: KADABRA lv38 0/90 FNT
+    party 6: SNORLAX lv32 0/148 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:53:11Z took 3.60s
+$ switch FEAROW | fight 3 | b
+> switch FEAROW
+  GENGAR♀
+  Go! FEAROW!
+  FEAROW♀
+  What will FEAROW do?
+  -> menu; out now: FEAROW 76/76
+> fight 3
+  Foe GENGAR used SLUDGE BOMB!
+  FEAROW fainted! /
+  RIVER is out of usable POKéMON! / Player lost against ELITE FOUR AGATHA!
+  RIVER paid ¥7440 as the prize money… / … … … … / RIVER whited out!
+  -> battle over; a script is running (use text): RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> b
+  not in a battle
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:53:24Z took 4.77s
+$ text 60 | goto 1 7 | press LEFT | press A | text 30 | buy REVIVE 2 | bag | state
+> text 60
+  "RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press LEFT
+  frame=3312465
+> press A
+  frame=3312481
+> text 30
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy REVIVE 2
+  bought REVIVE x2: spent 3000, money now 1030
+> bag
+  ITEMS: AWAKENING x2, MOON_STONE x1, FULL_HEAL x1, REVIVE x2
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+> state
+  frame 3314463  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 2 y 7  money 1030
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 62  hp 186/186     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    BLASTOISE    lv 57  hp 173/173     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 38  hp 90/90       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T06:53:35Z took 8.67s
+$ goto 4 2 | walk up 1 | text 60 | walk up 1 | press A | text 60 | wait battle-menu 1500 | auto 3
+> goto 4 2
+  at (4,2)
+> walk up 1
+  at (4,1), moved 1 of 1
+> text 60
+  "Please come again!"
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3314822
+> text 60
+  "Welcome to the POKéMON LEAGUE. / I am LORELEI of the ELITE FOUR. / No one can best me when it comes to icy POKéMON. / Freezing moves are powerful. / Your POKéMON will be at my mercy when they are frozen solid. / Hahaha! Are you ready?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3316976
+> auto 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG used SAFEGUARD!
+  Foe’s party is covered by a veil!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 186/186 , foe: DEWGONG lv52 HP bar 9/48 
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe DEWGONG’s FULL RESTORE restored health!
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 186/186 , foe: DEWGONG lv52 HP bar 8/48 
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe DEWGONG fainted! /
+  ZAPDOS gained 1960 EXP. Points! /
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:53:40Z took 4.36s
+$ auto 3
+> auto 3
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI is about to use SLOWBRO. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI sent out SLOWBRO!
+  SLOWBRO♀
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe SLOWBRO used ICE BEAM!
+  It’s super effective!
+  -> menu; you ZAPDOS 119/186 , foe: SLOWBRO lv52 HP bar 3/48 
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe SLOWBRO fainted! /
+  ZAPDOS gained 1827 EXP. Points! /
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:53:45Z took 3.67s
+$ auto 3
+> auto 3
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI is about to use LAPRAS. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI sent out LAPRAS!
+  LAPRAS♀
+  Foe’s party is no longer protected by SAFEGUARD!
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe LAPRAS used ICE BEAM!
+  It’s super effective!
+  Foe LAPRAS’s SITRUS BERRY restored health!
+  -> menu; you ZAPDOS 26/186 , foe: LAPRAS lv54 HP bar 22/48 
+  -> stopped: ZAPDOS is at 26/186 (at or below 25%)
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:53:50Z took 1.92s
+$ fight 3
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  A critical hit!
+  It’s super effective!
+  Foe LAPRAS fainted! /
+  ZAPDOS gained 2533 EXP. Points! /
+  ELITE FOUR LORELEI is about to use JYNX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:53:53Z took 2.15s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe JYNX used ICE PUNCH!
+  It’s super effective!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv62 hp 0/186 
+    foe: JYNX lv54 HP bar 4/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 13 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 19 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv62 0/186 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv57 173/173 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 90/90 
+    last text: 
+[PokemonLeague_LoreleisRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:54:09Z took 14.41s
+$ switch BLASTOISE | auto 3 | auto 3 | b
+> switch BLASTOISE
+  JYNX♀
+  Go for it, BLASTOISE!
+  BLASTOISE♂
+  What will BLASTOISE do?
+  -> menu; out now: BLASTOISE 173/173
+> auto 3
+  ELITE FOUR LORELEI used FULL RESTORE!
+  Foe JYNX’s FULL RESTORE restored health!
+  BLASTOISE used BITE!
+  It’s super effective!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 173/173 , foe: JYNX lv54 HP bar 29/48 
+  BLASTOISE used BITE!
+  It’s super effective!
+  Foe JYNX used ATTRACT!
+  BLASTOISE fell in love!
+  -> menu; you BLASTOISE 173/173 , foe: JYNX lv54 HP bar 11/48 
+  BLASTOISE is in love with Foe JYNX!
+  BLASTOISE is immobilized by love!
+  Foe JYNX used ICE PUNCH!
+  It’s not very effective…
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 147/173 , foe: JYNX lv54 HP bar 11/48 
+  BLASTOISE is in love with Foe JYNX!
+  BLASTOISE used BITE!
+  It’s super effective!
+  Foe JYNX fainted! /
+  BLASTOISE gained 1584 EXP. Points! /
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> auto 3
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI is about to use CLOYSTER. / Will RIVER change POKéMON?
+  ELITE FOUR LORELEI sent out CLOYSTER!
+  CLOYSTER♀
+  What will BLASTOISE do?
+  BLASTOISE used BITE!
+  Foe CLOYSTER used HAIL!
+  It started to hail!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 137/173 , foe: CLOYSTER lv51 HP bar 28/48 
+  Foe CLOYSTER used PROTECT!
+  Foe CLOYSTER protected itself!
+  BLASTOISE used BITE!
+  Foe CLOYSTER protected itself!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 127/173 , foe: CLOYSTER lv51 HP bar 28/48 
+  BLASTOISE used BITE!
+  Foe CLOYSTER flinched!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 117/173 , foe: CLOYSTER lv51 HP bar 7/48 
+  Foe CLOYSTER used PROTECT!
+  Foe CLOYSTER protected itself!
+  BLASTOISE used BITE!
+  Foe CLOYSTER protected itself!
+  Hail continues to fall.
+  BLASTOISE is pelted by HAIL!
+  -> menu; you BLASTOISE 107/173 , foe: CLOYSTER lv51 HP bar 7/48 
+  Foe CLOYSTER used PROTECT!
+  Foe CLOYSTER protected itself!
+  BLASTOISE used BITE!
+  Foe CLOYSTER protected itself!
+  The hail stopped.
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 107/173 , foe: CLOYSTER lv51 HP bar 7/48 
+  BLASTOISE used BITE!
+  Foe CLOYSTER fainted! /
+  BLASTOISE gained 2218 EXP. Points! /
+  Player defeated ELITE FOUR LORELEI! /
+  …Things shouldn’t be this way!
+  RIVER got ¥5400 for winning! /
+  -> battle over; a script is running (use text): …Things shouldn’t be this way!
+> b
+  not in a battle
+[PokemonLeague_LoreleisRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:54:24Z took 6.05s
+$ text 60 | lead BLASTOISE | goto 6 2 | text 60 | walk up 1 | press A | text 60 | press A | frames 60 | press A | wait battle-menu 1500 | fight 2
+> text 60
+  "…Things shouldn’t be this way!"
+  "You’re better than I thought. Go on ahead. / You only got a taste of the POKéMON LEAGUE’s power."
+  -> free to move
+> lead BLASTOISE
+  party now: BLASTOISE, FEAROW, ZAPDOS, DIGLETT, SNORLAX, KADABRA
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_BrunosRoom (6,9)
+> text 60
+  "EXIT"
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3341920
+> text 60
+  "I am BRUNO of the ELITE FOUR! / Through rigorous training, people and POKéMON can become stronger without limit. / I’ve lived and trained with my fighting POKéMON! And that will never change! / RIVER! / We will grind you down with our superior power! / Hoo hah!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=3342736
+> frames 60
+  frame=3342796
+> press A
+  frame=3342812
+> wait battle-menu 1500
+  battle-menu at frame 3344176
+> fight 2
+  BLASTOISE used WATER PULSE!
+  It’s super effective!
+  Foe ONIX fainted! /
+  BLASTOISE gained 1179 EXP. Points! /
+  BLASTOISE♂
+  BLASTOISE grew to LV. 58! /
+  ELITE FOUR BRUNO is about to use HITMONCHAN. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:54:30Z took 2.73s
+$ switch KADABRA | fight 2 | b
+> switch KADABRA
+  ONIX♂
+  BLASTOISE, good! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  ELITE FOUR BRUNO sent out HITMONCHAN!
+  HITMONCHAN♂
+  What will KADABRA do?
+  -> menu; out now: KADABRA 90/90
+> fight 2
+  Foe HITMONCHAN used SKY UPPERCUT!
+  It’s not very effective…
+  KADABRA used PSYCHIC!
+  It’s super effective!
+  What will KADABRA do?
+  -> menu; you KADABRA 10/90 , foe: HITMONCHAN lv53 HP bar 23/48 
+> b
+  TRAINER battle; battle
+    you: KADABRA lv38 hp 10/90 
+    foe: HITMONCHAN lv53 HP bar 23/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: BLASTOISE lv58 110/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv38 10/90 
+    last text: What will KADABRA do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:54:36Z took 3.29s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  HITMONCHAN♂
+  KADABRA, OK! Come back!
+  Do it! BLASTOISE!
+  BLASTOISE♂
+  Foe HITMONCHAN used MACH PUNCH!
+  -> menu; out now: BLASTOISE 89/176
+> fight 4
+  BLASTOISE used SURF!
+  Foe HITMONCHAN fainted! /
+  BLASTOISE gained 795 EXP. Points! /
+  KADABRA gained 795 EXP. Points! /
+  KADABRA grew to LV. 39! /
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv58 hp 89/176 
+    foe: HITMONCHAN lv53 HP bar 0/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 14 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 89/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv39 13/93 
+    last text: ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:54:39Z took 1.82s
+$ auto 4 | b
+> auto 4
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO is about to use HITMONLEE. / Will RIVER change POKéMON?
+  ELITE FOUR BRUNO sent out HITMONLEE!
+  HITMONLEE♂
+  BLASTOISE used SURF!
+  Foe HITMONLEE used MEGA KICK!
+  -> menu; you BLASTOISE 40/176 , foe: HITMONLEE lv53 HP bar 22/48 
+  -> stopped: BLASTOISE is at 40/176 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv58 hp 40/176 
+    foe: HITMONLEE lv53 HP bar 22/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 13 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 40/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv39 13/93 
+    last text: What will BLASTOISE do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:54:43Z took 1.40s
+$ fight 4 | b
+> fight 4
+  BLASTOISE used SURF!
+  Foe HITMONLEE fainted! /
+  BLASTOISE gained 1578 EXP. Points! /
+  ELITE FOUR BRUNO is about to use MACHAMP. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv58 hp 40/176 
+    foe: HITMONLEE lv53 HP bar 0/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 40/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 0/186 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv39 13/93 
+    last text: ELITE FOUR BRUNO is about to use MACHAMP. / Will RIVER change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:54:47Z took 2.05s
+$ press B | frames 400 | use REVIVE ZAPDOS | b
+> press B
+  frame=3352190
+> frames 400
+  frame=3352590
+> use REVIVE ZAPDOS
+  chose party member 3: ZAPDOS lv62
+  Foe MACHAMP used CROSS CHOP!
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv58 hp 0/176 
+    foe: MACHAMP lv56 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 19 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 93/186 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv39 13/93 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:54:51Z took 2.65s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  MACHAMP♂
+  Go! ZAPDOS!
+  ZAPDOS
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 93/186
+> fight 4
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe MACHAMP used SCARY FACE!
+  ZAPDOS’s SPEED harshly fell!
+  Foe MACHAMP’s SITRUS BERRY restored health!
+  -> menu; you ZAPDOS 93/186 , foe: MACHAMP lv56 HP bar 16/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv62 hp 93/186 
+    foe: MACHAMP lv56 HP bar 16/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 13 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 18 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv62 93/186 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv39 13/93 
+    last text: What will ZAPDOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:54:54Z took 2.69s
+$ fight 4 | b
+> fight 4
+  Foe MACHAMP used CROSS CHOP!
+  It’s not very effective…
+  ZAPDOS used DRILL PECK!
+  It’s super effective!
+  Foe MACHAMP fainted! /
+  ZAPDOS gained 2316 EXP. Points! /
+  ZAPDOS
+  ZAPDOS grew to LV. 63! /
+  ELITE FOUR BRUNO is about to use ONIX. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 57/189 
+    foe: MACHAMP lv56 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 13 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 17 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 57/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: KADABRA lv39 13/93 
+    last text: ELITE FOUR BRUNO is about to use ONIX. / Will RIVER change POKéMON?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:01Z took 3.08s
+$ switch KADABRA | fight 2 | b
+> switch KADABRA
+  MACHAMP♂
+  ZAPDOS, good! Come back!
+  Go! KADABRA!
+  KADABRA♀
+  ELITE FOUR BRUNO sent out ONIX!
+  ONIX♂
+  What will KADABRA do?
+  -> menu; out now: KADABRA 13/93
+> fight 2
+  KADABRA used PSYCHIC!
+  Foe ONIX used IRON TAIL!
+  KADABRA fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: KADABRA lv39 hp 0/93 
+    foe: ONIX lv54 HP bar 24/48 
+      move 1: PSYBEAM PSYCHC pp 20 power 65 accuracy 100  A peculiar ray is shot at the foe. It may leave the foe confused.
+      move 2: PSYCHIC PSYCHC pp 8 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 3: RECOVER NORMAL pp 20 power - accuracy -  A self-healing move that restores HP by up to half of the user’s maximum HP.
+      move 4: FLASH (HM05) NORMAL pp 20 power - accuracy 70  A blast of light that cuts the foe’s accuracy. It also illuminates caves.
+    party 1: KADABRA lv39 0/93 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv58 0/176 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 148/148 
+    party 6: ZAPDOS lv63 57/189 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:55:07Z took 3.06s
+$ switch SNORLAX | fight 4 | fight 4 | b
+> switch SNORLAX
+  ONIX♂
+  Do it! SNORLAX!
+  SNORLAX♂
+  What will SNORLAX do?
+  -> menu; out now: SNORLAX 148/148
+> fight 4
+  Foe ONIX used EARTHQUAKE!
+  SNORLAX used EARTHQUAKE!
+  It’s super effective!
+  -> menu; you SNORLAX 58/148 , foe: ONIX lv54 HP bar 13/48 
+> fight 4
+  Foe ONIX used DOUBLE-EDGE!
+  SNORLAX fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SNORLAX lv32 hp 0/148 
+    foe: ONIX lv54 HP bar 13/48 
+      move 1: STRENGTH (HM04) NORMAL pp 15 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 2: YAWN NORMAL pp 10 power - accuracy 100  A huge yawn lulls the foe into falling asleep on the next turn.
+      move 3: REST PSYCHC pp 10 power - accuracy -  The user sleeps for two turns to fully restore HP and heal any status problem.
+      move 4: EARTHQUAKE GROUND pp 9 power 100 accuracy 100  An earthquake that strikes all POKéMON in battle excluding the user.
+    party 1: SNORLAX lv32 0/148 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: BLASTOISE lv58 0/176 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: KADABRA lv39 0/93 FNT
+    party 6: ZAPDOS lv63 57/189 
+    last text: 
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:55:14Z took 2.03s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  ONIX♂
+  Go for it, ZAPDOS!
+  ZAPDOS
+  -> menu; out now: ZAPDOS 57/189
+> fight 4
+  ZAPDOS used DRILL PECK!
+  It’s not very effective…
+  Foe ONIX used DOUBLE-EDGE!
+  -> menu; you ZAPDOS 30/189 , foe: ONIX lv54 HP bar 5/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 30/189 
+    foe: ONIX lv54 HP bar 5/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 13 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 16 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 30/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:17Z took 1.82s
+$ fight 4 | text 60 | state
+> fight 4
+  ELITE FOUR BRUNO used FULL RESTORE!
+  Foe ONIX’s FULL RESTORE restored health!
+  ZAPDOS used DRILL PECK!
+  It’s not very effective…
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 30/189 , foe: ONIX lv54 HP bar 37/48 
+> text 60
+  -> a battle started (b shows it)
+> state
+  frame 3363658  not in the overworld (menu, battle or script screen)
+  map PokemonLeague_BrunosRoom (1.76)  x 6 y 6  money 6430
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 58  hp 0/176       SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 30/189      THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 0/148       STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 39  hp 0/93        PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:22Z took 1.50s
+$ use REVIVE BLASTOISE | b
+> use REVIVE BLASTOISE
+  chose party member 3: BLASTOISE lv58
+  Foe ONIX used DOUBLE-EDGE!
+  -> menu
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 1/189 
+    foe: ONIX lv54 HP bar 37/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 13 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 15 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 88/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_BrunosRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:27Z took 3.28s
+$ switch BLASTOISE | fight 2 | b
+> switch BLASTOISE
+  ONIX♂
+  ZAPDOS, that’s enough! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  Foe ONIX used DOUBLE-EDGE!
+  -> menu; out now: BLASTOISE 65/176
+> fight 2
+  BLASTOISE used WATER PULSE!
+  It’s super effective!
+  Foe ONIX fainted! /
+  BLASTOISE gained 624 EXP. Points! /
+  ZAPDOS gained 624 EXP. Points! /
+  Player defeated ELITE FOUR BRUNO! /
+  Why? How could I lose?
+  RIVER got ¥5600 for winning! /
+  -> battle over; a script is running (use text): Why? How could I lose?
+> b
+  not in a battle
+[PokemonLeague_BrunosRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:55:43Z took 0.61s
+$ text 60 | state | look
+> text 60
+  "Why? How could I lose?"
+  "My job is done. Go face your next challenge."
+  -> free to move
+> state
+  frame 3367084  overworld
+  map PokemonLeague_BrunosRoom (1.76)  x 6 y 6  money 12030
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 58  hp 65/176      SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 1/189       THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 0/148       STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 39  hp 0/93        PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> look
+  PokemonLeague_BrunosRoom (6,6) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +#############+
+     2 +######D######+
+     3 +#.#.......#.#+
+     4 +#...........#+
+     5 +#.#...N...#.#+
+     6 +#.#...@...#.#+
+     7 +#...........#+
+     8 +#.#.......#.#+
+     9 +#.#.......#.#+
+    10 +#...........#+
+    11 +#############+
+    12 +#############+
+    13 +++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 5) BRUNO
+  doors/warps: (6,2)->POKEMON_LEAGUE_AGATHAS_ROOM
+[PokemonLeague_BrunosRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T06:55:47Z took 2.44s
+$ lead BLASTOISE | goto 6 2 | text 60 | walk up 1 | press A | text 60 | press A | frames 60 | press A | frames 1200 | b
+> lead BLASTOISE
+  BLASTOISE is already first
+> goto 6 2
+  went through (walking UP): now in PokemonLeague_AgathasRoom (6,9)
+> text 60
+  "My job is done. Go face your next challenge."
+  -> free to move
+> walk up 1
+  at (6,6), moved 1 of 1
+> press A
+  frame=3367440
+> text 60
+  "I am AGATHA of the ELITE FOUR. / I hear OAK’s taken a lot of interest in you, child. / That old duff was once tough and handsome. / But that was decades ago. He’s a shadow of his former self. / Now he just wants to fiddle with his POKéDEX. / He’s wrong. POKéMON are for battling! / RIVER! I’ll show you how a real TRAINER battles!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=3368256
+> frames 60
+  frame=3368316
+> press A
+  frame=3368332
+> frames 1200
+  frame=3369532
+> b
+  not in a battle
+[PokemonLeague_AgathasRoom (6,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T06:55:50Z took 1.81s
+$ press A | frames 100 | press A | wait battle-menu 1500 | b
+> press A
+  frame=3369548
+> frames 100
+  frame=3369648
+> press A
+  frame=3369664
+> wait battle-menu 1500
+  battle-menu at frame 3370904
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv58 hp 65/176 
+    foe: GENGAR lv54 HP bar 48/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 65/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:53Z took 1.40s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used DOUBLE TEAM!
+  Foe GENGAR’s evasiveness rose!
+  BLASTOISE used SURF!
+  What will BLASTOISE do?
+  -> menu; you BLASTOISE 65/176 , foe: GENGAR lv54 HP bar 14/48 
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv58 hp 65/176 
+    foe: GENGAR lv54 HP bar 14/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 65/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: What will BLASTOISE do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:56Z took 1.85s
+$ fight 4 | b
+> fight 4
+  Foe GENGAR used SHADOW PUNCH!
+  A critical hit!
+  BLASTOISE used SURF!
+  Foe GENGAR fainted! /
+  BLASTOISE gained 2197 EXP. Points! /
+  ELITE FOUR AGATHA is about to use GOLBAT. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: BLASTOISE lv58 hp 17/176 
+    foe: GENGAR lv54 HP bar 0/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 17/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: ELITE FOUR AGATHA is about to use GOLBAT. / Will RIVER change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:55:59Z took 1.29s
+$ switch ZAPDOS | b
+> switch ZAPDOS
+  GENGAR♀
+  BLASTOISE, good! Come back!
+  Go! ZAPDOS!
+  ZAPDOS
+  ELITE FOUR AGATHA sent out GOLBAT!
+  GOLBAT♀
+  -> menu; out now: ZAPDOS 1/189
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 1/189 
+    foe: GOLBAT lv54 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 13 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 15 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 17/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:56:02Z took 2.06s
+$ fight 3 | b
+> fight 3
+  ZAPDOS used SHOCK WAVE!
+  It’s super effective!
+  Foe GOLBAT fainted! /
+  ZAPDOS gained 1978 EXP. Points! /
+  ELITE FOUR AGATHA is about to use ARBOK. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 1/189 
+    foe: GOLBAT lv54 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 15 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 17/176 
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: ELITE FOUR AGATHA is about to use ARBOK. / Will RIVER change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:56:18Z took 3.39s
+$ switch BLASTOISE | fight 4 | b
+> switch BLASTOISE
+  GOLBAT♀
+  ZAPDOS, good! Come back!
+  Go! BLASTOISE!
+  BLASTOISE♂
+  ELITE FOUR AGATHA sent out ARBOK!
+  ARBOK♀
+  Foe ARBOK’s INTIMIDATE cuts BLASTOISE’s ATTACK!
+  -> menu; out now: BLASTOISE 17/176
+> fight 4
+  BLASTOISE used SURF!
+  Foe ARBOK used IRON TAIL!
+  It’s not very effective…
+  BLASTOISE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: BLASTOISE lv58 hp 0/176 
+    foe: ARBOK lv56 HP bar 8/48 
+      move 1: SKULL_BASH NORMAL pp 15 power 100 accuracy 100  The user raises its DEFENSE in the 1st turn, then attacks in the 2nd turn.
+      move 2: WATER_PULSE WATER pp 18 power 60 accuracy 100  An attack with a pulsing blast of water. It may also confuse the foe.
+      move 3: BITE DARK pp 16 power 60 accuracy 100  The user bites with vicious fangs. It may make the foe flinch.
+      move 4: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:56:24Z took 2.38s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  ARBOK♀
+  Go for it, ZAPDOS!
+  ZAPDOS
+  -> menu; out now: ZAPDOS 1/189
+> fight 4
+  ELITE FOUR AGATHA used FULL RESTORE!
+  Foe ARBOK’s FULL RESTORE restored health!
+  ZAPDOS used DRILL PECK!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 1/189 , foe: ARBOK lv56 HP bar 20/48 
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 1/189 
+    foe: ARBOK lv56 HP bar 20/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 14 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: What will ZAPDOS do?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:56:27Z took 1.57s
+$ fight 4 | b
+> fight 4
+  ZAPDOS used DRILL PECK!
+  Foe ARBOK fainted! /
+  ZAPDOS gained 1764 EXP. Points! /
+  ELITE FOUR AGATHA is about to use GENGAR. / Will RIVER change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: ZAPDOS lv63 hp 1/189 
+    foe: ARBOK lv56 HP bar 0/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: BLASTOISE lv58 0/176 FNT
+    party 2: FEAROW lv28 76/76 
+    party 3: ZAPDOS lv63 1/189 
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: ELITE FOUR AGATHA is about to use GENGAR. / Will RIVER change POKéMON?
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle]
+
+### 2026-12-23T06:56:39Z took 2.71s
+$ switch FEAROW | fight 1 | b
+> switch FEAROW
+  ARBOK♀
+  ZAPDOS, good! Come back!
+  Go! FEAROW!
+  FEAROW♀
+  ELITE FOUR AGATHA sent out GENGAR!
+  GENGAR♀
+  -> menu; out now: FEAROW 76/76
+> fight 1
+  Foe GENGAR used SLUDGE BOMB!
+  FEAROW fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: FEAROW lv28 hp 0/76 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: PECK FLYING pp 35 power 35 accuracy 100  The foe is jabbed with a sharply pointed beak or horn.
+      move 2: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+      move 3: PURSUIT DARK pp 20 power 40 accuracy 100  An attack move that works especially well on a foe that is switching out.
+      move 4: FURY_ATTACK NORMAL pp 20 power 15 accuracy 85  The foe is jabbed repeatedly with a horn or beak two to five times.
+    party 1: FEAROW lv28 0/76 FNT
+    party 2: ZAPDOS lv63 1/189 
+    party 3: BLASTOISE lv58 0/176 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:56:45Z took 1.72s
+$ switch ZAPDOS | fight 4 | b
+> switch ZAPDOS
+  GENGAR♀
+  Go! ZAPDOS!
+  ZAPDOS
+  What will ZAPDOS do?
+  -> menu; out now: ZAPDOS 1/189
+> fight 4
+  Foe GENGAR used SLUDGE BOMB!
+  ZAPDOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: ZAPDOS lv63 hp 0/189 
+    foe: GENGAR lv58 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 12 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv63 0/189 FNT
+    party 2: FEAROW lv28 0/76 FNT
+    party 3: BLASTOISE lv58 0/176 FNT
+    party 4: DIGLETT lv21 36/36 
+    party 5: SNORLAX lv32 0/148 FNT
+    party 6: KADABRA lv39 0/93 FNT
+    last text: 
+[PokemonLeague_AgathasRoom (6,6) facing UP; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T06:56:51Z took 3.84s
+$ switch DIGLETT | fight 2 | text 60 | state | shot
+> switch DIGLETT
+  GENGAR♀
+  Go! DIGLETT!
+  DIGLETT♀
+  -> menu; out now: DIGLETT 36/36
+> fight 2
+  Foe GENGAR used SHADOW BALL!
+  DIGLETT fainted! /
+  RIVER is out of usable POKéMON! / Player lost against ELITE FOUR AGATHA!
+  RIVER paid ¥7560 as the prize money… / … … … … / RIVER whited out!
+  -> battle over; a script is running (use text): RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /
+> text 60
+  "RIVER scurried to a POKéMON CENTER, protecting the exhausted and fainted POKéMON from further harm… /"
+  "First, you should restore your POKéMON to full health."
+  "Your POKéMON have been healed to perfect health. / We hope you excel!"
+  -> free to move
+> state
+  frame 3385206  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4470
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 39  hp 93/93       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> shot
+  .reclamation/emu/river/shots/river-1798009011069.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T06:57:02Z took 1.31s
+$ save | state | shot
+> save
+  saved
+> state
+  frame 3386294  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4470
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 39  hp 93/93       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> shot
+  .reclamation/emu/river/shots/river-1798009022896.png
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T06:57:05Z took 0.33s
+$ look
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T06:57:51Z took 0.47s
+$ look | state | bag
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +.....N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 3386296  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4470
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    BLASTOISE    lv 58  hp 176/176     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    ZAPDOS       lv 63  hp 189/189     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    SNORLAX      lv 32  hp 148/148     STRENGTH (HM04), YAWN, REST, EARTHQUAKE
+    KADABRA      lv 39  hp 93/93       PSYBEAM, PSYCHIC, RECOVER, FLASH (HM05)
+> bag
+  ITEMS: AWAKENING x2, MOON_STONE x1, FULL_HEAL x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1
+  POKE BALLS: POKE_BALL x1
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+

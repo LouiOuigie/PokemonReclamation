@@ -156,3 +156,16 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Bag: Full Heal x2, Awakening x3, Moon Stone, TM04; no Full Restore or Revive (buy at the Plateau mart, left counter). TMs 06/09/19/32/38/39/50 were sold.
 - Why it fails: only two POKeMON are strong enough; items run out by Lance; Zapdos has only 7-ish Shock Wave/Drill Peck left by then and dies to Dragonite's Outrage/Hyper Beam.
 - Next: needs a new go-ahead (stop rule). (Given: see Part 11.) Before retrying, level a third member (Snorlax, or catch another strong one such as Articuno for an Ice move against Lance, from FireRed memory) and/or raise Blastoise; spend money on Revive + Full Restore and save Full Restores for Lance and Gary.
+
+## Part 11
+163-166m: Prep. Looked for hidden Leftovers at Route 16 Snorlax spot (31,13) (FireRed memory): nothing with A (probably needs Itemfinder). Victory Road from the Plateau side (VR 2F exit platform) is a dead end: no training there. Decided the League itself is the best XP/money.
+166-168m: Run 1: beat Lorelei, Bruno; lost to AGATHA (team was spent; I did not try hard, wrongly, since it counts as a strike).
+168-171m: Run 2: beat Lorelei, Bruno; lost to AGATHA (Gengar Lv58; Kadabra dies to Sludge Bomb).
+171-175m: Run 3: beat Lorelei, Bruno (Blastoise Lv58, Zapdos 63); lost to AGATHA with a spent team (Zapdos 1 HP, no Revives). Third Agatha loss in a row -> STOPPED.
+Surprises/lessons: Jynx kills Zapdos (use Blastoise on Jynx). Bruno drains Blastoise (use Zapdos on the Hitmons/Machamp, it resists Fighting). Snorlax is immune to Gengar's Shadow moves but cannot hurt it (Strength no effect, Levitate vs Earthquake). Losing costs about 7300-7600, winning rooms pays about 5400-5600 each.
+
+### Handover (end of Part 11)
+- Saved inside the Indigo Plateau Pokemon Center. Badges 8. Money 4470. League not won this part.
+- Party: Zapdos Lv63 (main; Thunder Wave, Agility, Shock Wave, Drill Peck), Blastoise Lv58 (second carrier; Skull Bash replaced Dig), Kadabra Lv39 (Psychic is useful vs Agatha, very frail), Snorlax Lv32 (bulk), Fearow Lv28 (Fly), Diglett Lv21 (Cut). Unchanged members: no catch this part.
+- Bag: Awakening x2, Full Heal x1, Moon Stone, TM04; no Revive, no Full Restore (Full Restore 3000, Revive 1500 at the Plateau mart).
+- Next: needs a new go-ahead. Buy 2 Revives (3000). Lorelei: Zapdos, but Blastoise on Jynx. Bruno: Blastoise on Onix, Zapdos on the rest. Keep both healthy for Agatha, lead Zapdos there, Kadabra Psychic as backup. Lance still needs Full Restores, which a clean run can't buy midway, so shop first.
