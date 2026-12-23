@@ -130,3 +130,14 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Bag: Hyper Potion x9, Super Potion x4, Max Potion, Full Restore, Elixir, Revive x3, Full Heal x3, Awakening x3, Master Ball, Poke Ball x1, Moon Stone; HM01-05, TMs incl. TM38; Secret Key, Card Key.
 - Next (no clue heard yet; FireRed memory): talk to Bill in the Center (Sevii detour), then 8th gym in Viridian (Giovanni, Ground: Surf is strong). Then Victory Road needs Strength (teach HM04, Snorlax fits). Level Fearow, Diglett, Snorlax first; they lag badly.
 - Tool quirks: `walk`/`travel` stop on Safari/wild battles; `travel` can't plan across Safari or Mansion elevation/gates (go leg by leg). START menu remembers its cursor, so check with a shot. `press START` during a battle message opened the bag once (press B).
+
+## Part 9
+123m: No in-game clue heard pointing to gym 8; flew to Viridian from FireRed memory (skipped Bill's Sevii trip).
+124m: Gym guy: the trainers like GROUND types. Arrow (spin) tiles; `goto` ignores them. Route to leader that worked: entrance -> up via (19,14) arrow area -> beat Cooltrainer at (15,7) -> goto 10 4, up 1, left 3, down 3 to (7,6) -> goto 2 3.
+127m: Beat GIOVANNI (8th, EARTHBADGE, TM26 Earthquake). Blastoise Surf; Kadabra fainted to Nidoqueen's critical Earthquake (Fearow fainted earlier to Vital Throw). No battle losses. Healed + saved. STOPPED: assignment done.
+
+### Handover (end of Part 9)
+- Saved inside Viridian City Pokemon Center. Badges 8 (all Kanto). Money 45214.
+- Party: Blastoise Lv46 (Dig, Water Pulse, Bite, Surf; anchor, carries fights), Kadabra Lv38 (Psybeam, Psychic, Recover, Flash; second attacker, frail), Fearow Lv27 (Peck, Fly, Pursuit, Fury Attack; Fly taxi), Snorlax Lv31 (Headbutt, Yawn, Rest, Snore; bulk), Diglett Lv21 (Fury Swipes, Cut, Magnitude, Dig; Cut user), Rattata Lv4 (filler, swap it).
+- Bag: Hyper Potion x9, Super Potion x2, Max Potion, Full Restore, Elixir, Revive x2, Full Heal x3, Awakening x3, Master Ball, Poke Ball x1, Moon Stone; TM26 Earthquake and HM04 Strength not taught.
+- Next (no clue heard about the route; Giovanni only said the badge lets you challenge the POKeMON LEAGUE; route is FireRed memory): Route 22 west of Viridian (likely rival fight) -> Route 23 -> Victory Road (needs Strength; teach HM04 to Snorlax; TM26 also fits Snorlax) -> League. Train Fearow, Snorlax, Diglett first; they lag far behind.

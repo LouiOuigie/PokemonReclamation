@@ -62333,3 +62333,2216 @@ $ travel 14 18 | walk right 1 | frames 60 | walk down 1 | frames 60 | walk right
   doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
 [IcePath_1F (21,24) facing RIGHT; free to move]
 
+### 2026-12-23T06:03:33Z took 2.49s
+$ travel 16 15 | walk up 1 | frames 60 | walk left 1 | frames 60 | walk up 1 | frames 60 | walk left 1 | frames 60 | walk down 1 | frames 60 | walk left 1 | frames 60 | walk up 1 | frames 60 | walk left 1 | frames 60 | walk down 1 | frames 60 | walk right 1 | frames 60 | walk down 1 | frames 60 | walk right 1 | frames 60 | look
+> travel 16 15
+  ran from SWINUB lv46: -> battle over
+  at (16,15)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191143
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191204
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191265
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191326
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191387
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191448
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191509
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191570
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191631
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191692
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191753
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 60
+  frame=2191814
+> look
+  IcePath_1F (16,15) facing UP; battle
+               1         2         3
+       23456789012345678901234567890
+     6 #==========#===#....#########
+     7 ##============##....#====#===
+     8 #==============###.##========
+     9 #==============......#=======
+    10 #=========#====......==#====#
+    11 #==#===========##############
+    12 #====#========##########.....
+    13 #======#=======####..###.....
+    14 #==============##.....####.#.
+    15 ##############@....#.......#.
+    16 ########....##########..#..#.
+    17 ####.........==########...##.
+    18 ##...........==#############.
+    19 ###..########==#######.......
+    20 ###D.########==#######......#
+    21 #############======###......#
+    22 #############======#####.####
+    23 #################==......####
+    24 #################==......####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+  text: GYARADOS used SURF!
+[IcePath_1F (16,15) facing UP; battle]
+
+### 2026-12-23T06:03:35Z took 1.14s
+$ run | look
+> run
+  Can’t escape! /
+  Wild GOLBAT used WING ATTACK!
+  It’s not very effective…
+  -> menu
+> look
+  IcePath_1F (16,15) facing UP; battle
+               1         2         3
+       23456789012345678901234567890
+     6 #==========#===#....#########
+     7 ##============##....#====#===
+     8 #==============###.##========
+     9 #==============......#=======
+    10 #=========#====......==#====#
+    11 #==#===========##############
+    12 #====#========##########.....
+    13 #======#=======####..###.....
+    14 #==============##.....####.#.
+    15 ##############@....#.......#.
+    16 ########....##########..#..#.
+    17 ####.........==########...##.
+    18 ##...........==#############.
+    19 ###..########==#######.......
+    20 ###D.########==#######......#
+    21 #############======###......#
+    22 #############======#####.####
+    23 #################==......####
+    24 #################==......####
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+  text: GYARADOS used SURF!
+[IcePath_1F (16,15) facing UP; battle]
+
+### 2026-12-23T06:03:37Z took 0.56s
+$ run | b
+> run
+  Got away safely! /
+  -> battle over
+> b
+  not in a battle
+[IcePath_1F (16,15) facing UP; free to move]
+
+### 2026-12-23T06:03:40Z took 0.96s
+$ walk up 1 | frames 60 | walk left 1 | frames 60 | walk up 1 | frames 60 | walk left 1 | frames 60 | walk down 1 | frames 60 | walk left 1 | frames 60 | look
+> walk up 1
+  at (16,13), moved 2 of 1
+> frames 60
+  frame=2192701
+> walk left 1
+  at (10,13), moved 6 of 1
+> frames 60
+  frame=2192810
+> walk up 1
+  at (10,7), moved 6 of 1
+> frames 60
+  frame=2192919
+> walk left 1
+  at (9,3), moved 1 of 1
+> frames 60
+  frame=2193028
+> walk down 1
+  at (9,9), moved 6 of 1
+> frames 60
+  frame=2193137
+> walk left 1
+  at (8,12), moved 1 of 1
+> frames 60
+  frame=2193246
+> look
+  IcePath_1F (8,12) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+     3 +###=====#========###...
+     4 +###==============###...
+     5 +###==============#.....
+     6 +###==========#===#....#
+     7 +####============##....#
+     8 +###==============###.##
+     9 +###==============......
+    10 +###=========#====......
+    11 +###==#===========######
+    12 +###====#@=======#######
+    13 +###======#=======####..
+    14 +###==============##....
+    15 +################.....#.
+    16 +##########....#########
+    17 +######.........==######
+    18 +####...........==######
+    19 +#####..########==######
+    20 +#####D.########==######
+    21 +###############======##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (8,12) facing LEFT; free to move]
+
+### 2026-12-23T06:03:43Z took 0.94s
+$ walk up 1 | frames 60 | walk left 1 | frames 60 | walk down 1 | frames 60 | walk right 1 | frames 60 | walk down 1 | frames 60 | walk right 1 | frames 60 | look
+> walk up 1
+  at (8,6), moved 6 of 1
+> frames 60
+  frame=2193355
+> walk left 1
+  at (3,4), moved 5 of 1
+> frames 60
+  frame=2193464
+> walk down 1
+  at (3,6), moved 2 of 1
+> frames 60
+  frame=2193573
+> walk right 1
+  at (9,6), moved 6 of 1
+> frames 60
+  frame=2193682
+> walk down 1
+  at (12,9), moved 3 of 1
+> frames 60
+  frame=2193791
+> walk right 1
+  at (17,9), moved 5 of 1
+> frames 60
+  frame=2193900
+> look
+  IcePath_1F (17,9) facing RIGHT; free to move
+              1         2         3 
+       34567890123456789012345678901
+     0 #############################
+     1 #############################
+     2 #############################
+     3 =====#========###............
+     4 ==============###............
+     5 ==============#..............
+     6 ==========#===#....##########
+     7 #============##....#====#===#
+     8 ==============###.##========.
+     9 ==============@.....#=======#
+    10 =========#====......==#====##
+    11 ==#===========###############
+    12 ====#========##########......
+    13 ======#=======####..###......
+    14 ==============##.....####.#..
+    15 #############.....#.......#..
+    16 #######....##########..#..#..
+    17 ###.........==########...##..
+    18 #...........==#############..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (17,9) facing RIGHT; free to move]
+
+### 2026-12-23T06:03:47Z took 1.68s
+$ travel 38 6 | look
+> travel 38 6
+  ran from ZUBAT lv46: -> battle over
+  went through a door or stairs: now in IcePath_B1F (4,16)
+> look
+  IcePath_B1F (4,16) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+     7 +##..#...###..####..
+     8 +##..#D.#####N.##...
+     9 +#..###..N..#..##..#
+    10 +#..###...N.##.###..
+    11 +#..#..####.##.####.
+    12 +#..#........#..#...
+    13 +#..#..D#.#..#..#...
+    14 +#..##.......#D....#
+    15 +##..###.#...##.....
+    16 +##..@#.......#####.
+    17 +###..#####.........
+    18 +###################
+    19 +###################
+    20 +###################
+    21 +###################
+    22 +###################
+    23 +####....###########
+    24 +####....###########
+    25 +####..#.##.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (4,16) facing RIGHT; free to move]
+
+### 2026-12-23T06:03:50Z took 0.34s
+$ map
+> map
+  IcePath_B1F (4,16) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###...N.##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..@#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+    22 +######################+
+    23 +####....##############+
+    24 +####....##############+
+    25 +####..#.##..........##+
+    26 +####..D.##..........##+
+    27 +####....##..........##+
+    28 +######.###..D.####.###+
+    29 +#####...##....#=#==#=#+
+    30 +#####....######======#+
+    31 +######.......=====S==#+
+    32 +##############=======#+
+    33 +#############=#======#+
+    34 +##########...====#===#+
+    35 +########===###########+
+    36 +######N===############+
+    37 +######################+
+    38 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (4,16) facing RIGHT; free to move]
+
+### 2026-12-23T06:05:06Z took 1.38s
+$ travel 6 4 | travel 6 7 | walk down 2 | look
+> travel 6 4
+  at (6,4)
+> travel 6 7
+  ran from DELIBIRD lv46: -> battle over
+  at (6,7)
+> walk down 2
+  at (6,9), moved 2 of 2
+> look
+  IcePath_B1F (6,9) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+     0 +#####################
+     1 +###########..########
+     2 +###..##............##
+     3 +###......##.D...#...#
+     4 +###....###....#.#.D.#
+     5 +##..##..##..#..###..#
+     6 +##..#...##.....######
+     7 +##..#...###..####...#
+     8 +##..#D.#####N.##....#
+     9 +#..###@.N..#..##..#.#
+    10 +#..###...N.##.###...#
+    11 +#..#..####.##.####..#
+    12 +#..#........#..#....#
+    13 +#..#..D#.#..#..#.....
+    14 +#..##.......#D....#..
+    15 +##..###.#...##......#
+    16 +##..D#.......#####..#
+    17 +###..#####..........#
+    18 +#####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (6,9) facing DOWN; free to move]
+
+### 2026-12-23T06:05:09Z took 0.80s
+$ walk right 1 | press right | press A | text 60
+> walk right 1
+  at (7,9), moved 1 of 1
+> press right
+  frame=2195879
+> press A
+  frame=2195895
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  "GRAVELER used STRENGTH! / GRAVELER’s STRENGTH made it possible to move boulders around!"
+  -> free to move
+[IcePath_B1F (7,9) facing RIGHT; free to move]
+
+### 2026-12-23T06:05:11Z took 0.55s
+$ walk down 1 | walk right 1 | walk right 1 | frames 40 | look
+> walk down 1
+  at (7,10), moved 1 of 1
+> walk right 1
+  at (8,10), moved 1 of 1
+> walk right 1
+  at (9,10), moved 1 of 1
+> frames 40
+  frame=2196506
+> look
+  IcePath_B1F (9,10) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###...@N##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (10, 10) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (9,10) facing RIGHT; free to move]
+
+### 2026-12-23T06:05:16Z took 0.58s
+$ walk up 1 | walk right 1 | walk down 1 | frames 40 | look
+> walk up 1
+  at (9,9), moved 1 of 1
+> walk right 1
+  at (10,9), moved 1 of 1
+> walk down 1
+  at (10,9), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=2196724
+> look
+  IcePath_B1F (10,9) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N.@#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####N##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (10, 11) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (10,9) facing DOWN; free to move]
+
+### 2026-12-23T06:05:18Z took 0.55s
+$ walk down 1 | walk down 1 | frames 40 | look
+> walk down 1
+  at (10,10), moved 1 of 1
+> walk down 1
+  at (10,11), moved 1 of 1
+> frames 40
+  frame=2196878
+> look
+  IcePath_B1F (10,11) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####@##.####..##+
+    12 +#..#......N.#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (10, 12) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (10,11) facing DOWN; free to move]
+
+### 2026-12-23T06:05:20Z took 0.41s
+$ walk down 1 | frames 40 | look
+> walk down 1
+  at (10,12), moved 1 of 1
+> frames 40
+  frame=2196991
+> look
+  IcePath_B1F (10,12) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#......@.#..#....##+
+    13 +#..#..D#.#N.#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (10, 13) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (10,12) facing DOWN; free to move]
+
+### 2026-12-23T06:05:25Z took 0.72s
+$ walk left 2 | walk down 2 | walk right 2 | walk up 1 | walk up 1 | frames 40 | look
+> walk left 2
+  at (8,12), moved 2 of 2
+> walk down 2
+  at (8,14), moved 2 of 2
+> walk right 2
+  at (10,14), moved 2 of 2
+> walk up 1
+  at (10,14), moved 0 of 1 (blocked or turned)
+> walk up 1
+  at (10,13), moved 1 of 1
+> frames 40
+  frame=2197347
+> look
+  IcePath_B1F (10,13) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#......N.#..#....##+
+    13 +#..#..D#.#@.#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+    22 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (10, 12) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (10,13) facing UP; free to move]
+
+### 2026-12-23T06:05:28Z took 0.83s
+$ walk right 1 | walk up 1 | walk left 1 | walk left 1 | walk left 1 | walk left 1 | walk left 1 | frames 40 | look
+> walk right 1
+  at (11,13), moved 1 of 1
+> walk up 1
+  at (11,12), moved 1 of 1
+> walk left 1
+  at (11,12), moved 0 of 1 (blocked or turned)
+> walk left 1
+  at (10,12), moved 1 of 1
+> walk left 1
+  at (9,12), moved 1 of 1
+> walk left 1
+  at (8,12), moved 1 of 1
+> walk left 1
+  at (7,12), moved 1 of 1
+> frames 40
+  frame=2197825
+> look
+  IcePath_B1F (7,12) facing LEFT; free to move
+        0         1         2 
+        0123456789012345678901
+     3 +###......##.D...#...##
+     4 +###....###....#.#.D.##
+     5 +##..##..##..#..###..##
+     6 +##..#...##.....#######
+     7 +##..#...###..####...##
+     8 +##..#D.#####N.##....##
+     9 +#..###..N..#..##..#.##
+    10 +#..###.....##.###...##
+    11 +#..#..####.##.####..##
+    12 +#..#..N@....#..#....##
+    13 +#..#..D#.#..#..#.....#
+    14 +#..##.......#D....#..#
+    15 +##..###.#...##......##
+    16 +##..D#.......#####..##
+    17 +###..#####..........##
+    18 +######################
+    19 +######################
+    20 +######################
+    21 +######################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (6, 12) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (7,12) facing LEFT; free to move]
+
+### 2026-12-23T06:05:31Z took 0.42s
+$ walk left 1 | frames 40 | look
+> walk left 1
+  at (6,12), moved 1 of 1
+> frames 40
+  frame=2197938
+> look
+  IcePath_B1F (6,12) facing LEFT; free to move
+        0         1         2
+        012345678901234567890
+     3 +###......##.D...#...#
+     4 +###....###....#.#.D.#
+     5 +##..##..##..#..###..#
+     6 +##..#...##.....######
+     7 +##..#...###..####...#
+     8 +##..#D.#####N.##....#
+     9 +#..###..N..#..##..#.#
+    10 +#..###.....##.###...#
+    11 +#..#..####.##.####..#
+    12 +#..#.N@.....#..#....#
+    13 +#..#..D#.#..#..#.....
+    14 +#..##.......#D....#..
+    15 +##..###.#...##......#
+    16 +##..D#.......#####..#
+    17 +###..#####..........#
+    18 +#####################
+    19 +#####################
+    20 +#####################
+    21 +#####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (5, 12) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (6,12) facing LEFT; free to move]
+
+### 2026-12-23T06:05:34Z took 0.57s
+$ walk right 2 | walk down 2 | walk left 3 | walk up 1 | walk left 1 | walk up 2 | walk right 1 | walk down 1 | frames 40 | look
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 40
+  frame=2198160
+> look
+  IcePath_B1F (8,12) facing RIGHT; battle
+        0         1         2  
+        01234567890123456789012
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#.N..@...#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (5, 12) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+  text: GRAVELER used STRENGTH! / GRAVELER’s STRENGTH made it possible to move boulders around!
+[IcePath_B1F (8,12) facing RIGHT; battle]
+
+### 2026-12-23T06:05:36Z took 0.34s
+$ b
+> b
+  WILD battle; battle
+    you: AMPHAROS lv42 hp 110/130 
+    foe: SWINUB lv46 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: AMPHAROS lv42 110/130 
+    party 2: PIDGEOTTO lv33 86/86 
+    party 3: MEGANIUM lv39 123/123 
+    party 4: GOLBAT lv26 82/82 
+    party 5: GRAVELER lv35 88/88 
+    party 6: GYARADOS lv40 138/138 
+    last text: SWINUB♂
+[IcePath_B1F (8,12) facing RIGHT; battle]
+
+### 2026-12-23T06:05:38Z took 0.94s
+$ run | look
+> run
+  Got away safely! /
+  -> battle over
+> look
+  IcePath_B1F (8,12) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#.N..@...#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+    20 +######################+
+    21 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (5, 12) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (8,12) facing RIGHT; free to move]
+
+### 2026-12-23T06:05:41Z took 0.82s
+$ walk down 2 | walk left 3 | walk up 1 | walk left 1 | walk up 2 | walk right 1 | walk down 1 | frames 40 | look
+> walk down 2
+  at (8,14), moved 2 of 2
+> walk left 3
+  at (5,14), moved 3 of 3
+> walk up 1
+  at (5,13), moved 1 of 1
+> walk left 1
+  at (4,13), moved 1 of 1
+> walk up 2
+  at (4,11), moved 2 of 2
+> walk right 1
+  at (5,11), moved 1 of 1
+> walk down 1
+  at (5,11), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=2199148
+> look
+  IcePath_B1F (5,11) facing DOWN; free to move
+        0         1         
+        01234567890123456789
+     2 +###..##............#
+     3 +###......##.D...#...
+     4 +###....###....#.#.D.
+     5 +##..##..##..#..###..
+     6 +##..#...##.....#####
+     7 +##..#...###..####...
+     8 +##..#D.#####N.##....
+     9 +#..###..N..#..##..#.
+    10 +#..###.....##.###...
+    11 +#..#.@####.##.####..
+    12 +#..#........#..#....
+    13 +#..#.ND#.#..#..#....
+    14 +#..##.......#D....#.
+    15 +##..###.#...##......
+    16 +##..D#.......#####..
+    17 +###..#####..........
+    18 +####################
+    19 +####################
+    20 +####################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (5, 13) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (5,11) facing DOWN; free to move]
+
+### 2026-12-23T06:05:43Z took 0.57s
+$ walk left 1 | walk down 2 | walk right 1 | frames 90 | look
+> walk left 1
+  at (4,11), moved 1 of 1
+> walk down 2
+  at (4,13), moved 2 of 2
+> walk right 1
+  at (4,13), moved 0 of 1 (blocked or turned)
+> frames 90
+  frame=2199432
+> look
+  IcePath_B1F (4,13) facing RIGHT; free to move
+        0         1        
+        0123456789012345678
+     4 +###....###....#.#.D
+     5 +##..##..##..#..###.
+     6 +##..#...##.....####
+     7 +##..#...###..####..
+     8 +##..#D.#####N.##...
+     9 +#..###..N..#..##..#
+    10 +#..###.....##.###..
+    11 +#..#..####.##.####.
+    12 +#..#........#..#...
+    13 +#..#@.D#.#..#..#...
+    14 +#..##.......#D....#
+    15 +##..###.#...##.....
+    16 +##..D#.......#####.
+    17 +###..#####.........
+    18 +###################
+    19 +###################
+    20 +###################
+    21 +###################
+    22 +###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (4,13) facing RIGHT; free to move]
+
+### 2026-12-23T06:05:48Z took 1.65s
+$ travel 10 17 | travel 19 16 | travel 14 12 | travel 12 9 | look
+> travel 10 17
+  at (10,17)
+> travel 19 16
+  ran from SWINUB lv47: -> battle over
+  at (19,16)
+> travel 14 12
+  at (14,12)
+> travel 12 9
+  at (12,9)
+> look
+  IcePath_B1F (12,9) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#@.##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (12,9) facing LEFT; free to move]
+
+### 2026-12-23T06:05:51Z took 0.59s
+$ walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 40 | look
+> walk up 1
+  at (12,9), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2200560
+> walk up 1
+  at (12,8), moved 1 of 1
+> frames 30
+  frame=2200631
+> walk up 1
+  at (12,7), moved 1 of 1
+> frames 40
+  frame=2200744
+> look
+  IcePath_B1F (12,7) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##..N..#######+
+     7 +##..#...###.@####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (12,7) facing UP; free to move]
+
+### 2026-12-23T06:05:54Z took 0.68s
+$ walk left 1 | walk up 3 | walk right 2 | walk down 2 | walk left 1 | frames 40 | look
+> walk left 1
+  at (11,7), moved 1 of 1
+> walk up 3
+  at (11,4), moved 3 of 3
+> walk right 2
+  at (13,4), moved 2 of 2
+> walk down 2
+  at (13,6), moved 2 of 2
+> walk left 1
+  at (13,6), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=2201124
+> look
+  IcePath_B1F (13,6) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.N.@.#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (13,6) facing LEFT; free to move]
+
+### 2026-12-23T06:05:58Z took 1.15s
+$ walk left 1 | walk down 1 | walk left 1 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 40 | look
+> walk left 1
+  at (12,6), moved 1 of 1
+> walk down 1
+  at (12,7), moved 1 of 1
+> walk left 1
+  at (11,7), moved 1 of 1
+> walk up 1
+  at (11,7), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2201373
+> walk up 1
+  at (11,6), moved 1 of 1
+> frames 30
+  frame=2201444
+> walk up 1
+  at (11,5), moved 1 of 1
+> frames 30
+  frame=2201547
+> walk up 1
+  at (11,4), moved 1 of 1
+> frames 30
+  frame=2201650
+> walk up 1
+  at (11,3), moved 1 of 1
+> frames 30
+  frame=2201753
+> walk up 1
+  at (11,2), moved 1 of 1
+> frames 30
+  frame=2201856
+> walk up 1
+  at (11,2), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=2201976
+> look
+  IcePath_B1F (11,2) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########N.#########+
+     2 +###..##....@.......###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 1) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (11,2) facing UP; free to move]
+
+### 2026-12-23T06:06:03Z took 1.09s
+$ travel 4 15 | travel 4 14 | travel 4 16 | look
+> travel 4 15
+  ran from DELIBIRD lv46: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 4 14
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (11,2) facing LEFT; battle]
+
+### 2026-12-23T06:06:05Z took 0.27s
+$ b
+> b
+  WILD battle; battle
+    you: AMPHAROS lv42 hp 99/130 
+    foe: DELIBIRD lv46 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 30 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: AMPHAROS lv42 99/130 
+    party 2: PIDGEOTTO lv33 86/86 
+    party 3: MEGANIUM lv39 123/123 
+    party 4: GOLBAT lv26 82/82 
+    party 5: GRAVELER lv35 88/88 
+    party 6: GYARADOS lv40 138/138 
+    last text: What will AMPHAROS do?
+[IcePath_B1F (11,2) facing LEFT; battle]
+
+### 2026-12-23T06:06:06Z took 0.71s
+$ run | look
+> run
+  Can’t escape! /
+  Wild DELIBIRD used PRESENT!
+  -> menu
+> look
+  IcePath_B1F (11,2) facing LEFT; battle
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########N.#########+
+     2 +###..##....@.......###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 1) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+  text: GRAVELER used STRENGTH! / GRAVELER’s STRENGTH made it possible to move boulders around!
+[IcePath_B1F (11,2) facing LEFT; battle]
+
+### 2026-12-23T06:06:08Z took 0.79s
+$ run | travel 4 15 | look
+> run
+  Got away safely! /
+  -> battle over
+> travel 4 15
+  at (3,15), facing RIGHT toward (4,15) (press A to talk or read)
+> look
+  IcePath_B1F (3,15) facing RIGHT; free to move
+        0         1       
+        012345678901234567
+     6 +##..#...##.....###
+     7 +##..#...###..####.
+     8 +##..#D.#####..##..
+     9 +#..###..N..#..##..
+    10 +#..###.....##.###.
+    11 +#..#..####.##.####
+    12 +#..#........#..#..
+    13 +#..#..D#.#..#..#..
+    14 +#..##.......#D....
+    15 +##.@###.#...##....
+    16 +##..D#.......#####
+    17 +###..#####........
+    18 +##################
+    19 +##################
+    20 +##################
+    21 +##################
+    22 +##################
+    23 +####....##########
+    24 +####....##########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 1) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (3,15) facing RIGHT; free to move]
+
+### 2026-12-23T06:06:11Z took 0.55s
+$ walk down 1 | walk right 1 | frames 90 | look
+> walk down 1
+  at (3,16), moved 1 of 1
+> walk right 1
+  at (4,16), moved 1 of 1
+> frames 90
+  frame=2203894
+> look
+  IcePath_1F (38,6) facing RIGHT; free to move
+             3         4  
+       4567890123456789012
+    -1 +++++++++++++++++++
+     0 ##################+
+     1 ##################+
+     2 ##################+
+     3 ............######+
+     4 ............#.####+
+     5 ............#..###+
+     6 ##########.##.@###+
+     7 ===#===##......###+
+     8 =======.N#....####+
+     9 =======###########+
+    10 =#====####..N.####+
+    11 ##########....####+
+    12 ##......####.#####+
+    13 ##......###....###+
+    14 ####.#..##....D###+
+    15 .....#..#......###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (38,6) facing RIGHT; free to move]
+
+### 2026-12-23T06:06:13Z took 0.61s
+$ walk down 1 | walk up 1 | frames 90 | look
+> walk down 1
+  at (38,7), moved 1 of 1
+> walk up 1
+  at (38,6), moved 1 of 1
+> frames 90
+  frame=2204082
+> look
+  IcePath_B1F (4,16) facing UP; free to move
+        0         1        
+        0123456789012345678
+     7 +##..#...###..####..
+     8 +##..#D.#####N.##...
+     9 +#..###..N..#..##..#
+    10 +#..###.....##.###..
+    11 +#..#..####.##.####.
+    12 +#..#........#..#...
+    13 +#..#..D#.#..#..#...
+    14 +#..##.......#D....#
+    15 +##..###.#...##.....
+    16 +##..@#.......#####.
+    17 +###..#####.........
+    18 +###################
+    19 +###################
+    20 +###################
+    21 +###################
+    22 +###################
+    23 +####....###########
+    24 +####....###########
+    25 +####..#.##.........
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (4,16) facing UP; free to move]
+
+### 2026-12-23T06:06:26Z took 1.70s
+$ travel 6 4 | travel 6 7 | travel 7 9 | press right | frames 20 | press A | text 60 | look
+> travel 6 4
+  ran from SWINUB lv47: -> battle over
+  at (6,4)
+> travel 6 7
+  at (6,7)
+> travel 7 9
+  at (7,9)
+> press right
+  frame=2205019
+> frames 20
+  frame=2205039
+> press A
+  frame=2205055
+> text 60
+  "It’s a big boulder, but a POKéMON may be able to push it aside. / Would you like to use STRENGTH?"
+  "GRAVELER used STRENGTH! / GRAVELER’s STRENGTH made it possible to move boulders around!"
+  -> free to move
+> look
+  IcePath_B1F (7,9) facing RIGHT; free to move
+        0         1         2 
+        0123456789012345678901
+     0 +######################
+     1 +###########..#########
+     2 +###..##............###
+     3 +###......##.D...#...##
+     4 +###....###....#.#.D.##
+     5 +##..##..##..#..###..##
+     6 +##..#...##.....#######
+     7 +##..#...###..####...##
+     8 +##..#D.#####N.##....##
+     9 +#..###.@N..#..##..#.##
+    10 +#..###.....##.###...##
+    11 +#..#..####.##.####..##
+    12 +#..#........#..#....##
+    13 +#..#..D#.#..#..#.....#
+    14 +#..##.......#D....#..#
+    15 +##..###.#...##......##
+    16 +##..D#.......#####..##
+    17 +###..#####..........##
+    18 +######################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (7,9) facing RIGHT; free to move]
+
+### 2026-12-23T06:06:30Z took 2.36s
+$ travel 10 12 | travel 10 17 | travel 19 16 | travel 14 12 | travel 12 9 | look
+> travel 10 12
+  ran from SWINUB lv47: -> battle over
+  at (10,12)
+> travel 10 17
+  at (10,17)
+> travel 19 16
+  at (19,16)
+> travel 14 12
+  ran from GOLBAT lv46: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 12 9
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (19,15) facing UP; battle]
+
+### 2026-12-23T06:06:32Z took 0.84s
+$ run | run | travel 14 12 | travel 12 9 | look
+> run
+  Can’t escape! /
+  Wild GOLBAT used CONFUSE RAY!
+  AMPHAROS is already confused!
+  -> menu
+> run
+  Can’t escape! /
+  Wild GOLBAT used CONFUSE RAY!
+  AMPHAROS is already confused!
+  -> menu
+> travel 14 12
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (19,15) facing UP; battle]
+
+### 2026-12-23T06:06:36Z took 3.16s
+$ auto 2 | look
+> auto 2
+  Wild GOLBAT used WING ATTACK!
+  It’s not very effective…
+  AMPHAROS’s STATIC paralyzed Wild GOLBAT! It may be unable to move!
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 59/130 , foe: GOLBAT lv46 HP bar 48/48 PAR
+  AMPHAROS is confused!
+  AMPHAROS used THUNDERSHOCK!
+  It’s super effective!
+  Wild GOLBAT used MEAN LOOK!
+  AMPHAROS can’t escape now!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 59/130 , foe: GOLBAT lv46 HP bar 26/48 PAR
+  AMPHAROS is confused!
+  It hurt itself in its confusion!
+  Wild GOLBAT used MEAN LOOK!
+  But it failed!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 46/130 , foe: GOLBAT lv46 HP bar 26/48 PAR
+  AMPHAROS snapped out of confusion!
+  AMPHAROS used THUNDERSHOCK!
+  A critical hit!
+  It’s super effective!
+  Wild GOLBAT fainted! /
+  AMPHAROS gained 1123 EXP. Points! /
+  -> battle over
+> look
+  IcePath_B1F (19,15) facing UP; free to move
+            1         2  
+       567890123456789012
+     6 ...##.....#######+
+     7 ...###..####...##+
+     8 D.#####N.##....##+
+     9 #..N..#..##..#.##+
+    10 #.....##.###...##+
+    11 .####.##.####..##+
+    12 .......#..#....##+
+    13 .D#.#..#..#.....#+
+    14 .......#D....#..#+
+    15 ##.#...##.....@##+
+    16 #.......#####..##+
+    17 #####..........##+
+    18 #################+
+    19 #################+
+    20 #################+
+    21 #################+
+    22 #################+
+    23 ...##############+
+    24 ...##############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (19,15) facing UP; free to move]
+
+### 2026-12-23T06:06:38Z took 0.51s
+$ travel 14 12 | travel 12 9 | look
+> travel 14 12
+  at (14,12)
+> travel 12 9
+  at (12,9)
+> look
+  IcePath_B1F (12,9) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#@.##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (12,9) facing LEFT; free to move]
+
+### 2026-12-23T06:06:41Z took 0.69s
+$ walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 40 | walk left 1 | walk up 3 | walk right 2 | walk down 2 | walk left 1 | frames 40 | look
+> walk up 1
+  at (12,9), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2211733
+> walk up 1
+  at (12,8), moved 1 of 1
+> frames 30
+  frame=2211804
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 40
+  frame=2212017
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 40
+  frame=2212062
+> look
+  IcePath_B1F (12,7) facing UP; battle
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##..N..#######+
+     7 +##..#...###.@####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+  text: GRAVELER used STRENGTH! / GRAVELER’s STRENGTH made it possible to move boulders around!
+[IcePath_B1F (12,7) facing UP; battle]
+
+### 2026-12-23T06:06:43Z took 0.33s
+$ b
+> b
+  WILD battle; battle
+    you: AMPHAROS lv42 hp 46/130 
+    foe: SWINUB lv45 HP bar 48/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 28 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: AMPHAROS lv42 46/130 
+    party 2: PIDGEOTTO lv33 86/86 
+    party 3: MEGANIUM lv39 123/123 
+    party 4: GOLBAT lv26 82/82 
+    party 5: GRAVELER lv35 88/88 
+    party 6: GYARADOS lv40 138/138 
+    last text: SWINUB♀
+[IcePath_B1F (12,7) facing UP; battle]
+
+### 2026-12-23T06:06:46Z took 1.31s
+$ run | lead GYARADOS | look
+> run
+  Got away safely! /
+  -> battle over
+> lead GYARADOS
+  party now: GYARADOS, PIDGEOTTO, MEGANIUM, GOLBAT, GRAVELER, AMPHAROS
+> look
+  IcePath_B1F (12,7) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##..N..#######+
+     7 +##..#...###.@####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (12,7) facing UP; free to move]
+
+### 2026-12-23T06:06:48Z took 0.69s
+$ walk left 1 | walk up 3 | walk right 2 | walk down 2 | walk left 1 | frames 40 | look
+> walk left 1
+  at (11,7), moved 1 of 1
+> walk up 3
+  at (11,4), moved 3 of 3
+> walk right 2
+  at (13,4), moved 2 of 2
+> walk down 2
+  at (13,6), moved 2 of 2
+> walk left 1
+  at (13,6), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=2213654
+> look
+  IcePath_B1F (13,6) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.N.@.#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (13,6) facing LEFT; free to move]
+
+### 2026-12-23T06:06:51Z took 0.90s
+$ walk left 1 | walk down 1 | walk left 1 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 40 | look
+> walk left 1
+  at (12,6), moved 1 of 1
+> walk down 1
+  at (12,7), moved 1 of 1
+> walk left 1
+  at (11,7), moved 1 of 1
+> walk up 1
+  at (11,7), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2213903
+> walk up 1
+  at (11,6), moved 1 of 1
+> frames 30
+  frame=2213974
+> walk up 1
+  at (11,5), moved 1 of 1
+> frames 30
+  frame=2214077
+> walk up 1
+  at (11,4), moved 1 of 1
+> frames 30
+  frame=2214180
+> walk up 1
+  at (11,3), moved 1 of 1
+> frames 40
+  frame=2214293
+> look
+  IcePath_B1F (11,3) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##....N.......###+
+     3 +###......##@D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 2) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (11,3) facing UP; free to move]
+
+### 2026-12-23T06:06:55Z took 1.76s
+$ travel 13 9 | travel 19 16 | travel 10 17 | travel 10 12 | travel 6 7 | travel 6 4 | travel 10 2 | look
+> travel 13 9
+  at (13,9)
+> travel 19 16
+  at (19,16)
+> travel 10 17
+  ran from GOLBAT lv46: -> menu
+  -> could not run; the battle is yours (b shows it)
+> travel 10 12
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (19,16) facing DOWN; battle]
+
+### 2026-12-23T06:06:57Z took 0.52s
+$ run | b
+> run
+  Got away safely! /
+  -> battle over
+> b
+  not in a battle
+[IcePath_B1F (19,16) facing DOWN; free to move]
+
+### 2026-12-23T06:07:00Z took 1.81s
+$ travel 10 17 | travel 10 12 | travel 6 7 | travel 6 4 | travel 10 2 | look
+> travel 10 17
+  at (10,17)
+> travel 10 12
+  at (10,12)
+> travel 6 7
+  ran from GOLBAT lv49: -> battle over
+  at (6,7)
+> travel 6 4
+  at (6,4)
+> travel 10 2
+  at (10,2)
+> look
+  IcePath_B1F (10,2) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##...@........###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (10,2) facing RIGHT; free to move]
+
+### 2026-12-23T06:07:13Z took 2.57s
+$ travel 6 4 | travel 6 7 | travel 10 12 | travel 10 17 | travel 19 16 | travel 14 12 | travel 12 9 | look
+> travel 6 4
+  ran from DELIBIRD lv47: -> battle over
+  at (6,4)
+> travel 6 7
+  at (6,7)
+> travel 10 12
+  at (10,12)
+> travel 10 17
+  at (10,17)
+> travel 19 16
+  at (19,16)
+> travel 14 12
+  ran from SWINUB lv45: -> battle over
+  at (14,12)
+> travel 12 9
+  at (12,9)
+> look
+  IcePath_B1F (12,9) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####N.##....##+
+     9 +#..###..N..#@.##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (12,9) facing LEFT; free to move]
+
+### 2026-12-23T06:07:20Z took 0.69s
+$ walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 40 | walk left 1 | walk up 3 | walk right 2 | walk down 2 | walk left 1 | frames 40 | look
+> walk up 1
+  at (12,9), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2219495
+> walk up 1
+  at (12,8), moved 1 of 1
+> frames 30
+  frame=2219566
+> walk up 1
+  at (12,7), moved 1 of 1
+> frames 40
+  frame=2219679
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 40
+  frame=2219882
+> look
+  IcePath_B1F (11,7) facing LEFT; battle
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##..N..#######+
+     7 +##..#...###@.####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+  text: EXIT
+[IcePath_B1F (11,7) facing LEFT; battle]
+
+### 2026-12-23T06:07:22Z took 0.95s
+$ run | frames 30 | b
+> run
+  Got away safely! /
+  -> battle over
+> frames 30
+  frame=2220668
+> b
+  not in a battle
+[IcePath_B1F (11,7) facing LEFT; free to move]
+
+### 2026-12-23T06:07:24Z took 0.52s
+$ travel 13 4 | walk down 2 | walk left 1 | frames 40 | look
+> travel 13 4
+  at (13,4)
+> walk down 2
+  at (13,6), moved 2 of 2
+> walk left 1
+  at (13,6), moved 0 of 1 (blocked or turned)
+> frames 40
+  frame=2220910
+> look
+  IcePath_B1F (13,6) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.N.@.#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 6) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (13,6) facing LEFT; free to move]
+
+### 2026-12-23T06:07:27Z took 0.68s
+$ walk left 1 | walk down 1 | walk left 1 | walk up 1 | frames 30 | walk up 1 | frames 30 | walk up 1 | frames 40 | look
+> walk left 1
+  at (12,6), moved 1 of 1
+> walk down 1
+  at (12,7), moved 1 of 1
+> walk left 1
+  at (11,7), moved 1 of 1
+> walk up 1
+  at (11,7), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2221159
+> walk up 1
+  at (11,6), moved 1 of 1
+> frames 30
+  frame=2221230
+> walk up 1
+  at (11,5), moved 1 of 1
+> frames 40
+  frame=2221343
+> look
+  IcePath_B1F (11,5) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###.N..#.#.D.##+
+     5 +##..##..##.@#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (11, 4) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (11,5) facing UP; free to move]
+
+### 2026-12-23T06:07:29Z took 0.62s
+$ walk left 1 | walk up 1 | walk right 1 | frames 30 | walk right 1 | frames 30 | walk right 1 | frames 40 | look
+> walk left 1
+  at (10,5), moved 1 of 1
+> walk up 1
+  at (10,4), moved 1 of 1
+> walk right 1
+  at (10,4), moved 0 of 1 (blocked or turned)
+> frames 30
+  frame=2221551
+> walk right 1
+  at (11,4), moved 1 of 1
+> frames 30
+  frame=2221622
+> walk right 1
+  at (12,4), moved 1 of 1
+> frames 40
+  frame=2221735
+> look
+  IcePath_B1F (12,4) facing RIGHT; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###..@N#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (13, 4) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (12,4) facing RIGHT; free to move]
+
+### 2026-12-23T06:07:32Z took 0.42s
+$ travel 13 6 | walk up 1 | frames 30 | look
+> travel 13 6
+  at (13,6)
+> walk up 1
+  at (13,5), moved 1 of 1
+> frames 30
+  frame=2221871
+> look
+  IcePath_B1F (13,5) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###...N#.#.D.##+
+     5 +##..##..##..#@.###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (13, 4) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (13,5) facing UP; free to move]
+
+### 2026-12-23T06:07:33Z took 0.39s
+$ walk up 1 | frames 40 | look
+> walk up 1
+  at (13,4), moved 1 of 1
+> frames 40
+  frame=2221984
+> look
+  IcePath_B1F (13,4) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.DN..#...##+
+     4 +###....###...@#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (13, 3) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (13,4) facing UP; free to move]
+
+### 2026-12-23T06:07:36Z took 0.48s
+$ walk left 2 | walk up 2 | walk right 3 | walk down 1 | look
+> walk left 2
+  at (11,4), moved 2 of 2
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> look
+  IcePath_B1F (11,3) facing UP; battle
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##@DN..#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (13, 3) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+  text: EXIT
+[IcePath_B1F (11,3) facing UP; battle]
+
+### 2026-12-23T06:07:38Z took 0.99s
+$ run | frames 30 | look
+> run
+  Got away safely! /
+  -> battle over
+> frames 30
+  frame=2223037
+> look
+  IcePath_B1F (11,3) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##@DN..#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##.###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (13, 3) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (11,3) facing UP; free to move]
+
+### 2026-12-23T06:07:39Z took 0.57s
+$ walk up 1 | walk right 3 | walk down 1 | walk left 1 | frames 90 | look
+> walk up 1
+  at (11,2), moved 1 of 1
+> walk right 3
+  at (14,2), moved 3 of 3
+> walk down 1
+  at (14,3), moved 1 of 1
+> walk left 1
+  at (14,3), moved 0 of 1 (blocked or turned)
+> frames 90
+  frame=2223378
+> look
+  IcePath_B1F (14,3) facing LEFT; free to move
+       0         1         2  
+       01234567890123456789012
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ###########..#########+
+     2 ###..##............###+
+     3 ###......##.D.@.#...##+
+     4 ###....###....#.#.D.##+
+     5 ##..##..##..#..###..##+
+     6 ##..#...##.....#######+
+     7 ##..#...###..####...##+
+     8 ##..#D.#####..##....##+
+     9 #..###..N..#..##..#.##+
+    10 #..###.....##.###...##+
+    11 #..#..####.##.####..##+
+    12 #..#........#..#....##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (14,3) facing LEFT; free to move]
+
+### 2026-12-23T06:07:52Z took 1.36s
+$ travel 12 7 | travel 13 9 | travel 17 8 | look
+> travel 12 7
+  at (12,7)
+> travel 13 9
+  at (13,9)
+> travel 17 8
+  ran from GOLBAT lv49: -> menu
+  -> could not run; the battle is yours (b shows it)
+> look
+  IcePath_B1F (13,10) facing DOWN; battle
+        0         1         2  
+        01234567890123456789012
+     1 +###########..#########+
+     2 +###..##............###+
+     3 +###......##.D...#...##+
+     4 +###....###....#.#.D.##+
+     5 +##..##..##..#..###..##+
+     6 +##..#...##.....#######+
+     7 +##..#...###..####...##+
+     8 +##..#D.#####..##....##+
+     9 +#..###..N..#..##..#.##+
+    10 +#..###.....##@###...##+
+    11 +#..#..####.##.####..##+
+    12 +#..#........#..#....##+
+    13 +#..#..D#.#..#..#.....#+
+    14 +#..##.......#D....#..#+
+    15 +##..###.#...##......##+
+    16 +##..D#.......#####..##+
+    17 +###..#####..........##+
+    18 +######################+
+    19 +######################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+  text: EXIT
+[IcePath_B1F (13,10) facing DOWN; battle]
+
