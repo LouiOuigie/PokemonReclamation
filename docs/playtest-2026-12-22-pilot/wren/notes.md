@@ -258,3 +258,5 @@ Prior knowledge of this game's story: nothing
 - DORI: Typhlosion lead Flame Wheel; Gyarados Ice Beam (Jumpluff, Vileplume); Hypno Psychic. (Victreebel, Venomoth, Vileplume, Jumpluff, Venusaur 58.)
 - ANDREW: Fearow 56, Kangaskhan 57 (Shell Bell, Double-Edge, Shadow Ball), Granbull 58 (Bulk Up, Earthquake: use Psychic/Fire, not Steel Wing), Tauros 56 (Earthquake), 5th never seen. Full Restores. Lugia Recover stalls Double-Edge; keep Muscle healthy for him.
 - Harness: under Golbat's Mean Look, `switch` leaves the party screen open (press A, frames 90, press B). After `buy`, `text` presses back into the BUY list; use press B with long waits. `use REVIVE X` works in and out of battle.
+
+## Part 17 (from 280 min; train up to 35 min, then LEAGUE; stop at 350, LEAGUE win, 3 losses to one foe, or red flag)

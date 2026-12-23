@@ -114538,3 +114538,1005 @@ $ text 60 | save | state | bag | shot
   .reclamation/emu/wren/shots/wren-1798016712716.png
 [IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
 
+### 2026-12-23T09:06:09Z took 0.41s
+$ look | state | bag
+> look
+  IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move
+        0         1         2     
+        01234567890123456789012345
+     3 +...N.N...################+
+     4 +........#################+
+     5 +##.......################+
+     6 +.#......#################+
+     7 +N#.......################+
+     8 +##......#################+
+     9 +..........#######P#######+
+    10 +.##.......###N.##........+
+    11 +.##.......#######........+
+    12 +.............@...........+
+    13 +..................##.##..+
+    14 +#D.....N..........##.##..+
+    15 +.........................+
+    16 +...........D.............+
+    17 +#########################+
+    18 +++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (0, 7) CLERK
+    (13, 10) NURSE
+    (7, 14) GYM_GUY
+    (5, 3) COOLTRAINER_F
+    (3, 3) GOLD
+  doors/warps: (11,16)->INDIGO_PLATEAU_EXTERIOR; (4,1)->DYNAMIC; (1,14)->INDIGO_PLATEAU_POKEMON_CENTER_2F
+> state
+  frame 5370546  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 4620
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    TYPHLOSION   lv 58  hp 169/169     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 173/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    HARIYAMA     lv 55  hp 233/233   @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+> bag
+  ITEMS: ANTIDOTE x2, MOON_STONE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T09:06:19Z took 1.25s
+$ goto 1 7 | walk left 1 | press A | text 60 | press A | frames 90 | shot
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> walk left 1
+  at (2,7), moved 0 of 1 (blocked or turned)
+> press A
+  frame=5370907
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5371063
+> frames 90
+  frame=5371153
+> shot
+  .reclamation/emu/wren/shots/wren-1798016779114.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:06:23Z took 0.65s
+$ press B | frames 90 | press B | frames 60 | press B | text 60 | goto 11 16 | frames 60 | look
+> press B
+  frame=5371171
+> frames 90
+  frame=5371261
+> press B
+  frame=5371277
+> frames 60
+  frame=5371337
+> press B
+  frame=5371353
+> text 60
+  "Is there anything else I can do?"
+  -> a menu or scene opened (look at a shot)
+> goto 11 16
+  cannot walk now: a menu or scene, not the overworld (look at a shot) (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:06:26Z took 0.78s
+$ press B | frames 120 | press B | frames 120 | press B | frames 120 | shot
+> press B
+  frame=5371509
+> frames 120
+  frame=5371629
+> press B
+  frame=5371645
+> frames 120
+  frame=5371765
+> press B
+  frame=5371781
+> frames 120
+  frame=5371901
+> shot
+  .reclamation/emu/wren/shots/wren-1798016785981.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T09:06:28Z took 1.01s
+$ goto 11 16 | frames 90 | look
+> goto 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> frames 90
+  frame=5372414
+> look
+  IndigoPlateau_Exterior (11,7) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0 +########################+
+     1 +########################+
+     2 +########################+
+     3 +########################+
+     4 +########################+
+     5 +########################+
+     6 +######.####D####.#######+
+     7 +######.##..@..##.#######+
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,7) facing DOWN; free to move]
+
+### 2026-12-23T09:06:30Z took 0.67s
+$ walk down 10 | frames 90 | look
+> walk down 10
+  at (11,17), moved 10 of 10
+> frames 90
+  frame=5372703
+> look
+  IndigoPlateau_Exterior (11,17) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+     8 +#######.........########+
+     9 +#######.........########+
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########.@.###########+
+    18 +##########...###########+
+    19 +##########...###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,17) facing DOWN; free to move]
+
+### 2026-12-23T09:06:32Z took 0.53s
+$ walk down 30 | frames 90 | look
+> walk down 30
+  went through a warp to Route23 (11,0)
+> frames 90
+  frame=5372873
+> look
+  Route23 (11,0) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 +          +++           +
+     0 +##########.@.##D########+
+     1 +#######..#...#..########+
+     2 +#######.#........#######+
+     3 +#######.##..#.#..#######+
+     4 +######.#.#..#.#.########+
+     5 +#######...#..#..########+
+     6 +#######...#..#...#######+
+     7 +######..#.#.#.....######+
+     8 +######..#S#.#...#.######+
+     9 +#######..#.#.#..#.######+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (15, 149) POLICEMAN
+    (8, 140) POLICEMAN
+    (14, 123) POLICEMAN
+    (16, 112) POLICEMAN
+    (10, 94) POLICEMAN
+    (14, 61) POLICEMAN
+    (6, 35) POLICEMAN
+    (18, 29) POLICEMAN
+  doors/warps: (5,28)->VICTORY_ROAD_1F; (18,28)->VICTORY_ROAD_2F; (8,153)->ROUTE22_NORTH_ENTRANCE; (15,0)->VICTORY_ROAD_JOHTO
+  signs/hidden: (19,42) (20,72) (11,101) (3,18) (2,29) (10,67) (3,128) (9,8) (3,31)
+  connections: up->INDIGO_PLATEAU_EXTERIOR; down->ROUTE22
+[Route23 (11,0) facing DOWN; free to move]
+
+### 2026-12-23T09:06:34Z took 0.60s
+$ goto 15 0 | frames 90 | look
+> goto 15 0
+  at (15,0)
+> frames 90
+  frame=5373076
+> look
+  VictoryRoad_Johto (14,7) facing DOWN; free to move
+       0         1         2  
+       01234567890123456789012
+    -1 +++++++++++++++++++++++
+     0 ######################+
+     1 ######################+
+     2 ######################+
+     3 ######################+
+     4 ######################+
+     5 ######################+
+     6 ##############D#######+
+     7 ############..@.######+
+     8 #############..#######+
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,7) facing DOWN; free to move]
+
+### 2026-12-23T09:06:37Z took 0.55s
+$ goto 12 11 | grind 12 11 19 12 move STEEL_WING 4
+> goto 12 11
+  at (12,11)
+> grind 12 11 19 12 move STEEL_WING 4
+  error: choose a move: grind X1 Y1 X2 Y2 move MOVE [N] [HP%] (MOVE = 1-4)
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (12,11) facing LEFT; free to move]
+
+### 2026-12-23T09:06:45Z took 6.29s
+$ grind 12 11 19 12 move 2 4
+> grind 12 11 19 12 move 2 4
+  1. GOLBAT lv49: -> battle over  (lead lv56 189/189)
+  2. GRAVELER lv54: -> battle over  (lead lv56 22/189)
+  -> stopped: the lead is below 35% HP
+[VictoryRoad_Johto (18,11) facing LEFT; free to move]
+
+### 2026-12-23T09:06:48Z took 0.42s
+$ lead MUSCLE | grind 12 11 19 12 move 3 10
+> lead MUSCLE
+  no MUSCLE in the party: LUGIA, TYPHLOSION, WEEPINBELL, HYPNO, HARIYAMA, GYARADOS
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (18,11) facing LEFT; free to move]
+
+### 2026-12-23T09:06:59Z took 10.01s
+$ lead HARIYAMA | goto 12 11 | grind 12 11 19 12 move 3 8
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, WEEPINBELL, HYPNO, LUGIA, GYARADOS
+> goto 12 11
+  at (12,11)
+> grind 12 11 19 12 move 3 8
+  1. ONIX lv53: -> battle over  (lead lv56 219/237)
+  2. GRAVELER lv50: -> battle over  (lead lv56 219/237)
+  3. GRAVELER lv52: -> battle over  (lead lv56 219/237)
+  4. GOLBAT lv51: -> battle over  (lead lv56 67/237)
+  -> stopped: the lead is below 35% HP
+[VictoryRoad_Johto (14,12) facing RIGHT; free to move]
+
+### 2026-12-23T09:07:10Z took 1.10s
+$ travel 14 6 | frames 90 | goto 11 0 | walk up 40 | frames 90 | look
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=5387489
+> goto 11 0
+  at (11,0)
+> walk up 40
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 90
+  frame=5387693
+> look
+  IndigoPlateau_Exterior (11,19) facing UP; free to move
+        0         1         2    
+        0123456789012345678901234
+    10 +####..#.#.....#.#..#####+
+    11 +####..#.........#..#####+
+    12 +######.#.......#.#######+
+    13 +######..##...##..#######+
+    14 +##########...###########+
+    15 +##########...###########+
+    16 +##########...###########+
+    17 +##########...###########+
+    18 +##########...###########+
+    19 +##########.@.###########+
+    20 +          +++  +        +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  doors/warps: (11,6)->INDIGO_PLATEAU_POKEMON_CENTER_1F
+  connections: down->ROUTE23
+[IndigoPlateau_Exterior (11,19) facing UP; free to move]
+
+### 2026-12-23T09:07:14Z took 1.84s
+$ goto 11 6 | frames 90 | goto 13 11 | press A | text 60 | goto 1 7 | press A | text 60 | press A | frames 120 | shot
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=5388031
+> goto 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=5388160
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> goto 1 7
+  at (2,7), facing LEFT toward (1,7) (press A to talk or read)
+> press A
+  frame=5388641
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> press A
+  frame=5388797
+> frames 120
+  frame=5388917
+> shot
+  .reclamation/emu/wren/shots/wren-1798016834169.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:07:21Z took 2.81s
+$ press B | frames 120 | buy GREAT_BALL 2 | press B | frames 120 | press B | frames 120 | press B | frames 120 | press B | frames 120 | bag | shot
+> press B
+  frame=5388935
+> frames 120
+  frame=5389055
+> buy GREAT_BALL 2
+  bought GREAT_BALL x2: spent 1200, money now 3420
+> press B
+  frame=5390505
+> frames 120
+  frame=5390625
+> press B
+  frame=5390641
+> frames 120
+  frame=5390761
+> press B
+  frame=5390777
+> frames 120
+  frame=5390897
+> press B
+  frame=5390913
+> frames 120
+  frame=5391033
+> bag
+  ITEMS: ANTIDOTE x2, MOON_STONE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: GREAT_BALL x2
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: -
+> shot
+  .reclamation/emu/wren/shots/wren-1798016840990.png
+[IndigoPlateau_PokemonCenter_1F (2,7) facing LEFT; free to move]
+
+### 2026-12-23T09:07:26Z took 2.05s
+$ goto 13 11 | press A | text 60 | press A | text 60 | state
+> goto 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=5391332
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=5391480
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 5392080  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 3420
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 56  hp 237/237   @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 58  hp 169/169     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    HYPNO        lv 58  hp 173/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T09:07:32Z took 4.03s
+$ lead HYPNO | travel 11 16 | walk down 40 | frames 90 | walk down 40 | frames 90 | goto 15 0 | frames 90 | travel 12 11 | look
+> lead HYPNO
+  party now: HYPNO, TYPHLOSION, WEEPINBELL, HARIYAMA, LUGIA, GYARADOS
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 40
+  went through a warp to Route23 (11,0)
+> frames 90
+  frame=5393363
+> walk down 40
+  at (11,8), moved 8 of 40 (blocked or turned)
+> frames 90
+  frame=5394469
+> goto 15 0
+  at (15,0)
+> frames 90
+  frame=5394712
+> travel 12 11
+  at (12,11)
+> look
+  VictoryRoad_Johto (12,11) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+     2 +######################+
+     3 +######################+
+     4 +######################+
+     5 +######################+
+     6 +##############D#######+
+     7 +############....######+
+     8 +#############..#######+
+     9 +#######..####..#######+
+    10 +######....##....######+
+    11 +#...N..##...@.......##+
+    12 +#D....####...........#+
+    13 +#...###############..#+
+    14 +##########........#..#+
+    15 +##......##....N...#..#+
+    16 +##......##..#####.#..#+
+    17 +##......##..#........#+
+    18 +####.#..##..#.D..#####+
+    19 +##...#......#####..###+
+    20 +##...##########...D###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (12,11) facing LEFT; free to move]
+
+### 2026-12-23T09:07:34Z took 0.79s
+$ walk right 6 | walk left 6 | walk right 6 | walk left 6 | b
+> walk right 6
+  at (18,11), moved 6 of 6
+> walk left 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: HYPNO lv58 hp 173/173 
+    foe: GOLBAT lv51 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 173/173 
+    party 2: TYPHLOSION lv58 169/169 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv56 237/237 
+    party 5: LUGIA lv56 189/189 
+    party 6: GYARADOS lv58 195/195 
+    last text: GOLBAT♂
+[VictoryRoad_Johto (14,11) facing LEFT; battle]
+
+### 2026-12-23T09:07:37Z took 1.72s
+$ run | walk right 6 | walk left 6 | walk right 6 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk right 6
+  at (19,11), moved 5 of 6 (blocked or turned)
+> walk left 6
+  at (13,11), moved 6 of 6
+> walk right 6
+  at (19,11), moved 6 of 6
+> b
+  not in a battle
+[VictoryRoad_Johto (19,11) facing RIGHT; free to move]
+
+### 2026-12-23T09:07:39Z took 0.60s
+$ walk left 6 | walk right 6 | walk left 6 | walk right 6 | walk left 6 | b
+> walk left 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> b
+  WILD battle; battle
+    you: HYPNO lv58 hp 173/173 
+    foe: URSARING lv50 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 173/173 
+    party 2: TYPHLOSION lv58 169/169 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv56 237/237 
+    party 5: LUGIA lv56 189/189 
+    party 6: GYARADOS lv58 195/195 
+    last text: URSARING♂
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T09:07:47Z took 1.16s
+$ fight 1 | b
+> fight 1
+  HYPNO used HYPNOSIS!
+  HYPNO’s attack missed!
+  Wild URSARING used REST!
+  Wild URSARING’s HP is full!
+  What will HYPNO do?
+  -> menu; you HYPNO 173/173 , foe: URSARING lv50 HP bar 48/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv58 hp 173/173 
+    foe: URSARING lv50 HP bar 48/48 
+      move 1: HYPNOSIS PSYCHC pp 19 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 173/173 
+    party 2: TYPHLOSION lv58 169/169 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv56 237/237 
+    party 5: LUGIA lv56 189/189 
+    party 6: GYARADOS lv58 195/195 
+    last text: What will HYPNO do?
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T09:07:50Z took 1.04s
+$ fight 3 | b
+> fight 3
+  HYPNO used PSYCHIC!
+  Wild URSARING used THRASH!
+  -> menu; you HYPNO 110/173 , foe: URSARING lv50 HP bar 25/48 
+> b
+  WILD battle; battle
+    you: HYPNO lv58 hp 110/173 
+    foe: URSARING lv50 HP bar 25/48 
+      move 1: HYPNOSIS PSYCHC pp 19 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 110/173 
+    party 2: TYPHLOSION lv58 169/169 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv56 237/237 
+    party 5: LUGIA lv56 189/189 
+    party 6: GYARADOS lv58 195/195 
+    last text: What will HYPNO do?
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T09:07:52Z took 1.08s
+$ fight 1 | b
+> fight 1
+  HYPNO used HYPNOSIS!
+  Wild URSARING fell asleep!
+  Wild URSARING is fast asleep.
+  -> menu; you HYPNO 110/173 , foe: URSARING lv50 HP bar 25/48 SLP
+> b
+  WILD battle; battle
+    you: HYPNO lv58 hp 110/173 
+    foe: URSARING lv50 HP bar 25/48 SLP
+      move 1: HYPNOSIS PSYCHC pp 18 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 15 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 9 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HYPNO lv58 110/173 
+    party 2: TYPHLOSION lv58 169/169 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: HARIYAMA lv56 237/237 
+    party 5: LUGIA lv56 189/189 
+    party 6: GYARADOS lv58 195/195 
+    last text: What will HYPNO do?
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T09:07:56Z took 1.64s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  URSARING♂
+  DEBUG used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild URSARING is fast asleep.
+  -> menu
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T09:07:58Z took 0.55s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+[VictoryRoad_Johto (18,11) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:07:59Z took 0.30s
+$ shot
+> shot
+  .reclamation/emu/wren/shots/wren-1798016879597.png
+[VictoryRoad_Johto (18,11) facing LEFT; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T09:08:03Z took 1.35s
+$ press A | frames 900 | shot
+> press A
+  frame=5399543
+> frames 900
+  frame=5400443
+> shot
+  .reclamation/emu/wren/shots/wren-1798016883636.png
+[VictoryRoad_Johto (18,11) facing LEFT; battle]
+
+### 2026-12-23T09:08:08Z took 1.52s
+$ press A | frames 300 | press B | frames 120 | press B | frames 200 | press B | frames 200 | press B | frames 200 | look | shot
+> press A
+  frame=5400461
+> frames 300
+  frame=5400761
+> press B
+  frame=5400777
+> frames 120
+  frame=5400897
+> press B
+  frame=5400913
+> frames 200
+  frame=5401113
+> press B
+  frame=5401129
+> frames 200
+  frame=5401329
+> press B
+  frame=5401345
+> frames 200
+  frame=5401545
+> look
+  VictoryRoad_Johto (18,11) facing LEFT; free to move
+             1         2  
+       4567890123456789012
+     2 ##################+
+     3 ##################+
+     4 ##################+
+     5 ##################+
+     6 ##########D#######+
+     7 ########....######+
+     8 #########..#######+
+     9 ###..####..#######+
+    10 ##....##....######+
+    11 N..##.........@.##+
+    12 ..####...........#+
+    13 ###############..#+
+    14 ######........#..#+
+    15 ....##....N...#..#+
+    16 ....##..#####.#..#+
+    17 ....##..#........#+
+    18 .#..##..#.D..#####+
+    19 .#......#####..###+
+    20 .##########...D###+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+> shot
+  .reclamation/emu/wren/shots/wren-1798016888171.png
+[VictoryRoad_Johto (18,11) facing LEFT; free to move]
+
+### 2026-12-23T09:08:14Z took 2.81s
+$ travel 14 6 | frames 90 | goto 11 0 | walk up 40 | frames 90 | goto 11 6 | frames 90 | goto 17 10 | walk up 1 | press A | text 60 | press A | text 60 | shot
+> travel 14 6
+  at (14,6)
+> frames 90
+  frame=5401758
+> goto 11 0
+  at (11,0)
+> walk up 40
+  went through a warp to IndigoPlateau_Exterior (11,19)
+> frames 90
+  frame=5401962
+> goto 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> frames 90
+  frame=5402300
+> goto 17 10
+  at (17,10)
+> walk up 1
+  at (17,10), moved 0 of 1 (blocked or turned)
+> press A
+  frame=5402589
+> text 60
+  "DEBUG booted up the PC."
+  "DEBUG’s PC"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=5402697
+> text 60
+  "Accessed Someone’s PC."
+  "POKéMON Storage System opened."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/wren/shots/wren-1798016894347.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:08:17Z took 0.64s
+$ press B | frames 60 | press DOWN | frames 30 | press A | frames 200 | shot
+> press B
+  frame=5403595
+> frames 60
+  frame=5403655
+> press DOWN
+  frame=5403671
+> frames 30
+  frame=5403701
+> press A
+  frame=5403717
+> frames 200
+  frame=5403917
+> shot
+  .reclamation/emu/wren/shots/wren-1798016897854.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:08:21Z took 0.52s
+$ press DOWN | frames 30 | press DOWN | frames 30 | shot
+> press DOWN
+  frame=5403935
+> frames 30
+  frame=5403965
+> press DOWN
+  frame=5403981
+> frames 30
+  frame=5404011
+> shot
+  .reclamation/emu/wren/shots/wren-1798016901731.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:08:25Z took 0.93s
+$ press A | frames 60 | press A | frames 90 | press A | frames 200 | shot
+> press A
+  frame=5404029
+> frames 60
+  frame=5404089
+> press A
+  frame=5404105
+> frames 90
+  frame=5404195
+> press A
+  frame=5404211
+> frames 200
+  frame=5404411
+> shot
+  .reclamation/emu/wren/shots/wren-1798016905793.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:08:29Z took 0.68s
+$ press B | frames 200 | shot
+> press B
+  frame=5404429
+> frames 200
+  frame=5404629
+> shot
+  .reclamation/emu/wren/shots/wren-1798016909347.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:08:33Z took 0.78s
+$ press A | frames 300 | shot
+> press A
+  frame=5404647
+> frames 300
+  frame=5404947
+> shot
+  .reclamation/emu/wren/shots/wren-1798016913527.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:08:36Z took 0.76s
+$ press UP | frames 30 | press A | frames 300 | shot
+> press UP
+  frame=5404965
+> frames 30
+  frame=5404995
+> press A
+  frame=5405011
+> frames 300
+  frame=5405311
+> shot
+  .reclamation/emu/wren/shots/wren-1798016916860.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:08:41Z took 0.92s
+$ press A | frames 60 | press A | frames 200 | press B | frames 200 | shot
+> press A
+  frame=5405329
+> frames 60
+  frame=5405389
+> press A
+  frame=5405405
+> frames 200
+  frame=5405605
+> press B
+  frame=5405621
+> frames 200
+  frame=5405821
+> shot
+  .reclamation/emu/wren/shots/wren-1798016921103.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:08:44Z took 1.15s
+$ press A | frames 300 | press B | frames 200 | press B | frames 200 | press B | text 60 | state
+> press A
+  frame=5405839
+> frames 300
+  frame=5406139
+> press B
+  frame=5406155
+> frames 200
+  frame=5406355
+> press B
+  frame=5406371
+> frames 200
+  frame=5406571
+> press B
+  frame=5406587
+> text 60
+  -> free to move
+> state
+  frame 5406587  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 3420
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 58  hp 110/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 58  hp 169/169     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 56  hp 237/237   @EXP_SHARE  FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    URSARING     lv 50  hp 159/159   @ORAN_BERRY  REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T09:08:52Z took 2.27s
+$ hold EXP_SHARE URSARING | state
+> hold EXP_SHARE URSARING
+  took EXP_SHARE from HARIYAMA into the bag
+  chose party member 6: URSARING lv50
+  -> URSARING holds ORAN_BERRY
+> state
+  frame 5408309  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 3420
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 58  hp 110/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 58  hp 169/169     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 56  hp 237/237     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    URSARING     lv 50  hp 159/159   @ORAN_BERRY  REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T09:08:55Z took 0.37s
+$ shot | bag
+> shot
+  .reclamation/emu/wren/shots/wren-1798016935187.png
+> bag
+  ITEMS: ANTIDOTE x2, MOON_STONE x1, EXP_SHARE x1
+  KEY ITEMS: BICYCLE x1, TM_CASE x1, SQUIRTBOTTLE x1, RED_SCALE x1, BASEMENT_KEY x1, KEYCARD x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: -
+  TMs: HM01 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1
+  BERRIES: -
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T09:08:58Z took 1.28s
+$ hold EXP_SHARE URSARING | shot
+> hold EXP_SHARE URSARING
+  chose party member 6: URSARING lv50
+  -> URSARING holds ORAN_BERRY
+> shot
+  .reclamation/emu/wren/shots/wren-1798016938106.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
+### 2026-12-23T09:09:00Z took 0.50s
+$ press START | frames 40 | shot
+> press START
+  frame=5409303
+> frames 40
+  frame=5409343
+> shot
+  .reclamation/emu/wren/shots/wren-1798016940644.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T09:09:04Z took 0.75s
+$ press UP | frames 20 | press A | frames 100 | press UP | frames 20 | press UP | frames 20 | press A | frames 60 | shot
+> press UP
+  frame=5409361
+> frames 20
+  frame=5409381
+> press A
+  frame=5409397
+> frames 100
+  frame=5409497
+> press UP
+  frame=5409513
+> frames 20
+  frame=5409533
+> press UP
+  frame=5409549
+> frames 20
+  frame=5409569
+> press A
+  frame=5409585
+> frames 60
+  frame=5409645
+> shot
+  .reclamation/emu/wren/shots/wren-1798016944613.png
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T09:09:09Z took 1.90s
+$ press DOWN | frames 20 | press DOWN | frames 20 | press A | frames 40 | press DOWN | frames 20 | press A | frames 60 | press A | frames 60 | press B | frames 60 | press B | frames 90 | press B | frames 60 | hold EXP_SHARE URSARING | state
+> press DOWN
+  frame=5409663
+> frames 20
+  frame=5409683
+> press DOWN
+  frame=5409699
+> frames 20
+  frame=5409719
+> press A
+  frame=5409735
+> frames 40
+  frame=5409775
+> press DOWN
+  frame=5409791
+> frames 20
+  frame=5409811
+> press A
+  frame=5409827
+> frames 60
+  frame=5409887
+> press A
+  frame=5409903
+> frames 60
+  frame=5409963
+> press B
+  frame=5409979
+> frames 60
+  frame=5410039
+> press B
+  frame=5410055
+> frames 90
+  frame=5410145
+> press B
+  frame=5410161
+> frames 60
+  frame=5410221
+> hold EXP_SHARE URSARING
+  chose party member 6: URSARING lv50
+  -> URSARING holds EXP_SHARE
+> state
+  frame 5410965  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 17 y 10  money 3420
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HYPNO        lv 58  hp 110/173     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    TYPHLOSION   lv 58  hp 169/169     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 56  hp 237/237     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    LUGIA        lv 56  hp 189/189     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+    GYARADOS     lv 58  hp 195/195     ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    URSARING     lv 50  hp 159/159   @EXP_SHARE  REST, SLASH, SNORE, THRASH
+[IndigoPlateau_PokemonCenter_1F (17,10) facing UP; free to move]
+
