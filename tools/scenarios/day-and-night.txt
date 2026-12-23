@@ -1,0 +1,46 @@
+# Evening and night colors outdoors (src/field_tint.c, #56), set with OPTION's TIME. tools/tests/check_field_tint.py
+# compares every color.
+# tools/reclamation.py build-playtest reclamation, then:
+# tools/reclamation.py emu run playtest --script tools/scenarios/day-and-night.txt --no-save --video
+# Expect: CERULEAN by day; OPTION moves TIME to evening, then to night; the street changes and windows do not; the
+# POKeMON CENTER is lit as always; a battle on ROUTE 24 starts from the night's colors.
+frames 300
+setflag FLAG_CHEAT_REPEL
+clearflag TRAINER_BUG_CATCHER_CALE
+warp CeruleanCity 22 21
+frames 60
+clip
+walk down 1
+press START 4 40
+mash UP 3 12
+shot
+press A 4 90
+press UP 4 12
+press UP 4 12
+mash RIGHT 8 20
+shot
+press A 4 120
+mash B 2 40
+walk down 1
+shot
+press START 4 40
+press A 4 90
+press UP 4 12
+press UP 4 12
+mash RIGHT 3 20
+shot
+press A 4 120
+mash B 2 40
+walk up 1
+shot
+walk up 3
+frames 120
+shot
+warp Route24 11 32
+frames 60
+walk up 1
+frames 200
+mash A 4 90
+wait battle-menu 3000
+shot
+clip end

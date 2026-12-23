@@ -24,11 +24,12 @@ New to this? Follow the [getting started guide](https://github.com/LouiOuigie/Po
 - All of FireRed's Kanto and the Sevii Islands.
 - A full Johto campaign after it, with eight Gyms and a new League, complete through the story's ending.
 - Trade evolutions without trading.
+- Day, evening and night. A full day takes two hours of play, and TIME in the OPTION menu moves the clock.
 - A post-game beyond the ending. It is included, but less tested and still being polished.
 
 ## Known limitations
 
-- **Day and night** only decide whether Eevee becomes Espeon or Umbreon.
+- **Day and night** change the colors outdoors and whether Eevee becomes Espeon or Umbreon. Wild Pokémon and people are the same at every hour.
 - **Pokédex:** by our count, all of the first 251 can be obtained in one save. We haven't yet done it in one play-through.
 - **Post-game:** its battles and dialogue haven't been tuned from a full play-through by a person.
 - **Portraits:** most Johto Trainers use FireRed's portraits. This is on purpose.

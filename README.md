@@ -26,7 +26,7 @@ You need your own copy of Pokémon FireRed (USA) 1.0. We only share the patch, n
 
 ## What isn't finished
 
-- **Day and night:** the game has a clock, which decides whether Eevee becomes Espeon or Umbreon. Nothing else changes with it yet.
+- **Day and night:** the game has a clock, evening and night colors outdoors, and Eevee becomes Espeon or Umbreon by it. The wild Pokémon are the same at every hour.
 - **Pokédex:** by our count, all of the first 251 Pokémon can be obtained in one save. We haven't yet done it in one play-through.
 
 ## Why we're making it

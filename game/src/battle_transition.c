@@ -11,6 +11,7 @@
 #include "gpu_regs.h"
 #include "battle_transition.h"
 #include "field_effect.h"
+#include "field_tint.h"
 #include "field_weather.h"
 #include "field_camera.h"
 #include "trainer_pokemon_sprites.h"
@@ -2869,7 +2870,7 @@ static void VBlankCB_BattleTransition(void)
 {
     LoadOam();
     ProcessSpriteCopyRequests();
-    TransferPlttBuffer();
+    TransferFieldPlttBuffer();
 }
 
 static void GetBg0TilemapDst(u16 **tilesetPtr)

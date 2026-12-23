@@ -17,6 +17,7 @@
 #include "field_specials.h"
 #include "field_tasks.h"
 #include "field_weather.h"
+#include "field_tint.h"
 #include "fieldmap.h"
 #include "fldeff.h"
 #include "heal_location.h"
@@ -1497,6 +1498,7 @@ static void OverworldBasic(void)
     UpdateCameraPanning();
     BuildOamBuffer();
     UpdatePaletteFade();
+    UpdateFieldTint();
     UpdateTilesetAnimations();
     DoScheduledBgTilemapCopiesToVram();
 }
@@ -1787,7 +1789,7 @@ static void VBlankCB_Field(void)
     ProcessSpriteCopyRequests();
     ScanlineEffect_InitHBlankDmaTransfer();
     FieldUpdateBgTilemapScroll();
-    TransferPlttBuffer();
+    TransferFieldPlttBuffer();
     TransferTilesetAnimsBuffer();
 }
 

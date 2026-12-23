@@ -168,6 +168,15 @@ On the second floor down, follow the corridor to the right, past the locked door
 
 </details>
 
+<details>
+<summary>Show me the way to the boss's room</summary>
+
+1. On the lowest floor, step on the diamond-shaped tile in the **top right** corner. It takes you up.
+2. Follow the wall along the top all the way **left** to the next one. It takes you down again.
+3. The boss's door is below you, to the right.
+
+</details>
+
 ### How do the switches under Goldenrod work?
 
 The **order** matters, not just which switches are on. Most shutters open and close out of sight. The Rockets down there talk about it, so listen to them after you beat them.
@@ -300,6 +309,8 @@ Yes. When it levels up with high friendship, it becomes Espeon by day (4:00 to 2
 ### How does the clock work?
 
 It runs while you play, and a full day takes two hours. It stops when you turn the game off. To see or change the time, open OPTION in the Start menu and press Left or Right on TIME.
+
+Evening and night change the colors outdoors. If you find night too dark, move TIME back to the day. Wild Pokémon are the same at every hour.
 
 ## Something else
 
