@@ -141,7 +141,12 @@ IndigoPlateau_PokemonCenter_1F_EventScript_LanceWaits::
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_Gold::
+	goto_if_set FLAG_BEAT_JOHTO_LEAGUE, IndigoPlateau_PokemonCenter_1F_EventScript_GoldAfterLeague
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_GoldGoodLuck, MSGBOX_NPC
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_GoldAfterLeague::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_GoldAfterLeague, MSGBOX_NPC
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::

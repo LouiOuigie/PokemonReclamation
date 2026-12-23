@@ -49,6 +49,11 @@ IndigoPlateau_PokemonCenter_1F_Text_GoldGoodLuck::
     .string "door.\p"
     .string "Good luck. I mean it!$"
 
+IndigoPlateau_PokemonCenter_1F_Text_GoldAfterLeague::
+    .string "GOLD: You did it, {PLAYER}.\n"
+    .string "CHAMPION of JOHTO!\p"
+    .string "I knew you had it in you.$"
+
 @ Pokémon Reclamation: LANCE's lead to the Reclamation (the agent's words, to be adjusted after play)
 IndigoPlateau_PokemonCenter_1F_Text_LanceFoundMax::
     .string "LANCE: {PLAYER}! The CHAMPION\n"
