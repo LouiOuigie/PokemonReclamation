@@ -1,8 +1,7 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
+  # Release patch builds main and verifies the BPS as well.
   pull_request:
     branches: [main]
 

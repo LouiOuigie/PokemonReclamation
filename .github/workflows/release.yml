@@ -4,16 +4,18 @@ name: Release patch
 # patch reproduces the game byte for byte, and (for a tag) opens a draft GitHub Release holding the
 # patch and its checksums. No ROM is ever uploaded: the patch is the only game file that leaves CI.
 #
+#   push to main                                update the playtest prerelease
 #   git tag v1.0.0 && git push origin v1.0.0     a draft release to review and publish by hand
 #   Actions -> Release patch -> Run workflow     a dry run: the patch is a workflow artifact only
 
 on:
   push:
+    branches: [main]
     tags: ['v*']
   workflow_dispatch:
 
 permissions:
-  contents: write   # to create the draft release
+  contents: read
 
 env:
   # The pret/pokefirered commit this game was started from, in this repository's history with the
@@ -34,7 +36,7 @@ jobs:
           fetch-depth: 0   # BASE_COMMIT is far back in history
 
       - name: The tag is the version the game shows
-        if: github.ref_type == 'tag'
+        if: github.event_name == 'push' && github.ref_type == 'tag'
         run: grep --fixed-strings "gText_ReclamationVersion[] = _(\"$GITHUB_REF_NAME\");" game/src/strings.c
 
       - name: Checkout agbcc
@@ -79,6 +81,7 @@ jobs:
       - name: Make the patch and prove it
         run: |
           version="${GITHUB_REF_NAME//\//-}"
+          if [[ "$GITHUB_REF" == refs/heads/main ]]; then version=playtest; fi
           patch="PokemonReclamation-$version.bps"
           flips/flips --create --bps-delta base/pokefirered.gba game/pokefirered.gba "$patch"
           # Applied to the clean FireRed it gives the game, byte for byte.
@@ -102,21 +105,61 @@ jobs:
             echo "  SHA-256: $(sha256sum "$patch" | cut --delimiter ' ' --fields 1)"
             echo "  Size: $(stat --format %s "$patch") bytes"
           } | tee checksums.txt
-          echo "PATCH=$patch" >> "$GITHUB_ENV"
 
-      - name: Keep the patch (dry run)
-        if: github.ref_type != 'tag'
+      - name: Keep the verified patch
         uses: actions/upload-artifact@v4
         with:
           name: patch
           path: |
-            ${{ env.PATCH }}
+            PokemonReclamation-*.bps
             checksums.txt
+
+  publish:
+    if: github.event_name == 'push'
+    needs: patch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    # Serialize updates to the same release. Builds can still run in parallel.
+    concurrency: release-${{ github.ref }}
+    env:
+      GH_REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: patch
+
+      - name: Update the playtest prerelease
+        if: github.ref == 'refs/heads/main'
+        run: |
+          head=$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)
+          if [[ "$GITHUB_SHA" != "$head" ]]; then
+            echo "A newer push reached main. Keeping this build in Actions only."
+            exit 0
+          fi
+
+          url="$GITHUB_SERVER_URL/$GH_REPO"
+          cat > notes.md <<EOF
+          **Testing build from [${GITHUB_SHA:0:12}]($url/commit/$GITHUB_SHA).** This download changes as we work on the game. Back up your save first. Keep checksums.txt with the patch and include its source revision in bug reports, even if the menu says v1.0.0.
+
+          Apply the BPS patch to your own FireRed (USA) 1.0. [Getting started]($url/blob/$GITHUB_SHA/docs/player/getting-started.md)
+
+          EOF
+          sed 's/^/    /' checksums.txt >> notes.md
+
+          assets=(PokemonReclamation-playtest.bps checksums.txt)
+          options=(--prerelease --latest=false --title "Pokémon Reclamation playtest" --notes-file notes.md)
+          if gh release view playtest >/dev/null; then
+            gh release upload playtest "${assets[@]}" --clobber
+            gh api --method PATCH "repos/$GH_REPO/git/refs/tags/playtest" -f sha="$GITHUB_SHA" -F force=true
+            gh release edit playtest "${options[@]}"
+          else
+            gh release create playtest "${assets[@]}" --target "$GITHUB_SHA" "${options[@]}"
+          fi
 
       - name: Open a draft release
         if: github.ref_type == 'tag'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" "$PATCH" checksums.txt \
+          gh release create "$GITHUB_REF_NAME" "PokemonReclamation-$GITHUB_REF_NAME.bps" checksums.txt \
             --draft --verify-tag --title "Pokémon Reclamation $GITHUB_REF_NAME" --notes-file checksums.txt
