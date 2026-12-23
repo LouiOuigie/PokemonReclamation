@@ -101010,3 +101010,446 @@ $ switch LUGIA | fight 2 | b
     last text: What will LUGIA do?
 [VictoryRoad_Johto (14,37) facing RIGHT; battle]
 
+### 2026-12-23T08:22:07Z took 1.37s
+$ fight 4 | fight 4 | state
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe HYPNO used SWAGGER!
+  Foe HYPNO’s attack missed!
+  What will LUGIA do?
+  -> menu; you LUGIA 161/176 , foe: HYPNO lv54 HP bar 10/48 
+> fight 4
+  LUGIA used HYDRO PUMP!
+  Foe HYPNO fainted! /
+  MUSCLE gained a boosted 715 EXP. Points! /
+  GYARADOS gained 954 EXP. Points! /
+  LUGIA gained 477 EXP. Points! /
+  PSYCHIC OSWIN is about to use XATU. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 4209133  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 37  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 25/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 48  hp 163/163   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 161/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (14,37) facing RIGHT; battle]
+
+### 2026-12-23T08:22:10Z took 1.83s
+$ switch HYPNO | fight 2 | b
+> switch HYPNO
+  HYPNO♂
+  LUGIA, good! Come back!
+  Go! HYPNO!
+  HYPNO♂
+  PSYCHIC OSWIN sent out XATU!
+  XATU♂
+  What will HYPNO do?
+  -> menu; out now: HYPNO 151/151
+> fight 2
+  Foe XATU used WISH!
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  -> menu; you HYPNO 151/151 , foe: XATU lv54 HP bar 11/48 
+> b
+  TRAINER battle; battle
+    you: HYPNO lv50 hp 151/151 
+    foe: XATU lv54 HP bar 11/48 
+      move 1: HYPNOSIS PSYCHC pp 20 power - accuracy 60  Hypnotic suggestion is used to make the foe fall into a deep sleep.
+      move 2: SHADOW_BALL GHOST pp 14 power 80 accuracy 100  A shadowy blob is hurled at the foe. May also lower the foe’s SP. DEF.
+      move 3: PSYCHIC PSYCHC pp 10 power 90 accuracy 100  A strong telekinetic attack. It may also lower the foe’s SP. DEF stat.
+      move 4: HEADBUTT NORMAL pp 15 power 70 accuracy 100  The user sticks its head out and rams. It may make the foe flinch.
+    party 1: HARIYAMA lv51 25/217 
+    party 2: TYPHLOSION lv50 147/147 
+    party 3: WEEPINBELL lv41 111/111 
+    party 4: GYARADOS lv48 163/163 
+    party 5: HYPNO lv50 151/151 
+    party 6: LUGIA lv52 161/176 
+    last text: What will HYPNO do?
+[VictoryRoad_Johto (14,37) facing RIGHT; battle]
+
+### 2026-12-23T08:22:12Z took 1.27s
+$ fight 2 | state
+> fight 2
+  Foe XATU used FUTURE SIGHT!
+  Foe XATU foresaw an attack!
+  HYPNO used SHADOW BALL!
+  A critical hit!
+  It’s super effective!
+  Foe XATU fainted! /
+  GYARADOS gained 988 EXP. Points! /
+  HYPNO gained 988 EXP. Points! /
+  PSYCHIC OSWIN is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> state
+  frame 4211733  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 14 y 37  money 0
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 25/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 48  hp 163/163   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 161/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (14,37) facing RIGHT; battle]
+
+### 2026-12-23T08:22:16Z took 2.30s
+$ fight 2 | fight 2 | state
+> fight 2
+  Foe ALAKAZAM used PSYCHIC!
+  It’s not very effective…
+  HYPNO used SHADOW BALL!
+  It’s super effective!
+  Foe ALAKAZAM fainted! /
+  GYARADOS gained 1116 EXP. Points! /
+  HYPNO gained 1116 EXP. Points! /
+  Player defeated PSYCHIC OSWIN! /
+  …My foresight needs work.
+  DEBUG got ¥1120 for winning! /
+  -> battle over
+> fight 2
+  -> battle over
+> state
+  frame 4213801  overworld
+  map VictoryRoad_Johto (44.85)  x 14 y 37  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 25/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 48  hp 163/163   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 123/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 161/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (14,37) facing RIGHT; free to move]
+
+### 2026-12-23T08:22:21Z took 1.92s
+$ lead TYPHLOSION | use SUPER_POTION HARIYAMA | travel 12 40 | look
+> lead TYPHLOSION
+  party now: TYPHLOSION, HARIYAMA, WEEPINBELL, GYARADOS, HYPNO, LUGIA
+> use SUPER_POTION HARIYAMA
+  chose party member 2: HARIYAMA lv51
+  -> now HARIYAMA 75/217
+> travel 12 40
+  at (13,40), facing LEFT toward (12,40) (press A to talk or read)
+> look
+  VictoryRoad_Johto (13,40) facing LEFT; free to move
+        0         1         2  
+        01234567890123456789012
+    31 +###....#####..#####..#+
+    32 +###vv#######..D###...#+
+    33 +###..########..##.#..#+
+    34 +#....########..##.D..#+
+    35 +#..##########...#....#+
+    36 +#.D#........#...#vvvv#+
+    37 +#..#........#..N.....#+
+    38 +#..###.###..##.......#+
+    39 +#......<.#...######..#+
+    40 +##..#..<.#..N@....#..#+
+    41 +###....<.#........#..#+
+    42 +#####..<.#####.####..#+
+    43 +########.............#+
+    44 +###########........###+
+    45 +######################+
+    46 +######################+
+    47 +######################+
+    48 +######################+
+    49 +#.#..########.##N.####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (13,40) facing LEFT; free to move]
+
+### 2026-12-23T08:22:22Z took 0.43s
+$ press A | text 60
+> press A
+  frame=4215626
+> text 60
+  "There are ladders all over this cave. Mind where you climb."
+  -> free to move
+[VictoryRoad_Johto (13,40) facing LEFT; free to move]
+
+### 2026-12-23T08:22:24Z took 0.29s
+$ travel 16 49 | press A | text 60 | travel 12 54 | look
+> travel 16 49
+  no way found from (13, 40) to (16,49): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (13,40) facing LEFT; free to move]
+
+### 2026-12-23T08:22:26Z took 0.30s
+$ travel 12 54 | look
+> travel 12 54
+  no way found from (13, 40) to (12,54): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (13,40) facing LEFT; free to move]
+
+### 2026-12-23T08:22:31Z took 0.29s
+$ travel 1 28 | frames 90 | travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | state
+> travel 1 28
+  no way found from (13, 40) to (1,28): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[VictoryRoad_Johto (13,40) facing LEFT; free to move]
+
+### 2026-12-23T08:22:34Z took 1.32s
+$ travel 14 37 | map
+> travel 14 37
+  ran from GRAVELER lv50: -> battle over
+  at (14,37)
+> map
+  VictoryRoad_Johto (14,37) facing UP; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 ++++++++++++++++++++++++
+     0 +######################+
+     1 +######################+
+     2 +######################+
+     3 +######################+
+     4 +######################+
+     5 +######################+
+     6 +##############D#######+
+     7 +############....######+
+     8 +#############..#######+
+     9 +#######..####..#######+
+    10 +######....##....######+
+    11 +#...N..##...........##+
+    12 +#D....####...........#+
+    13 +#...###############..#+
+    14 +##########........#..#+
+    15 +##......##....N...#..#+
+    16 +##......##..#####.#..#+
+    17 +##......##..#........#+
+    18 +####.#..##..#.D..#####+
+    19 +##...#......#####..###+
+    20 +##...##########...D###+
+    21 +###.......>.......####+
+    22 +####......>.....######+
+    23 +######################+
+    24 +######################+
+    25 +######################+
+    26 +######################+
+    27 +##...#################+
+    28 +#D......##############+
+    29 +#.........>.N.########+
+    30 +#...S.....>....####N##+
+    31 +###....#####..#####..#+
+    32 +###vv#######..D###...#+
+    33 +###..########..##.#..#+
+    34 +#....########..##.D..#+
+    35 +#..##########...#....#+
+    36 +#.D#........#...#vvvv#+
+    37 +#..#........#.@N.....#+
+    38 +#..###.###..##.......#+
+    39 +#......<.#...######..#+
+    40 +##..#..<.#..N.....#..#+
+    41 +###....<.#........#..#+
+    42 +#####..<.#####.####..#+
+    43 +########.............#+
+    44 +###########........###+
+    45 +######################+
+    46 +######################+
+    47 +######################+
+    48 +######################+
+    49 +#.#..########.##N.####+
+    50 +#.D..########.###..###+
+    51 +##.....####........###+
+    52 +##......#####..#....##+
+    53 +##...##############..#+
+    54 +##...#......N.....#..#+
+    55 +###..#............#..#+
+    56 +###..###.###..##.##..#+
+    57 +###........#..##.....#+
+    58 +###...N....#..##....##+
+    59 +###.########..########+
+    60 +###..#..####..########+
+    61 +###..#........########+
+    62 +###vv#........########+
+    63 +###..#........########+
+    64 +###..###.#############+
+    65 +##....#..##.....######+
+    66 +##..S....#......######+
+    67 +###............#######+
+    68 +#######...D##.########+
+    69 +######################+
+    70 +######################+
+    71 +######################+
+    72 +######################+
+    73 +######################+
+    74 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,37) facing UP; free to move]
+
+### 2026-12-23T08:22:37Z took 1.34s
+$ travel 14 32 | frames 90 | look
+> travel 14 32
+  ran from ONIX lv49: -> battle over
+  stopped at (14, 18): a script or conversation started (use text): There are ladders all over this cave. Mind where you climb.
+> frames 90
+  frame=4217699
+> look
+  VictoryRoad_Johto (14,18) facing UP; free to move
+       0         1         2  
+       01234567890123456789012
+     9 #######..####..#######+
+    10 ######....##....######+
+    11 #...N..##...........##+
+    12 #D....####...........#+
+    13 #...###############..#+
+    14 ##########........#..#+
+    15 ##......##....N...#..#+
+    16 ##......##..#####.#..#+
+    17 ##......##..#........#+
+    18 ####.#..##..#.@..#####+
+    19 ##...#......#####..###+
+    20 ##...##########...D###+
+    21 ###.......>.......####+
+    22 ####......>.....######+
+    23 ######################+
+    24 ######################+
+    25 ######################+
+    26 ######################+
+    27 ##...#################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 30) ITEM_BALL
+    (16, 49) ITEM_BALL
+    (6, 58) COOLTRAINER_M TRAINER sight 1
+    (12, 54) COOLTRAINER_F TRAINER sight 4
+    (12, 29) BLACK_BELT TRAINER sight 2
+    (15, 37) YOUNGSTER TRAINER sight 3
+    (12, 40) COOLTRAINER_M TRAINER sight 3
+    (14, 15) COOLTRAINER_F TRAINER sight 3
+    (4, 11) HIKER TRAINER sight 1
+  doors/warps: (10,68)->VICTORY_ROAD_GATE; (2,50)->VICTORY_ROAD_JOHTO; (2,36)->VICTORY_ROAD_JOHTO; (14,32)->VICTORY_ROAD_JOHTO; (14,18)->VICTORY_ROAD_JOHTO; (18,34)->VICTORY_ROAD_JOHTO; (18,20)->VICTORY_ROAD_JOHTO; (1,12)->VICTORY_ROAD_JOHTO; (1,28)->VICTORY_ROAD_JOHTO; (14,6)->ROUTE23
+  signs/hidden: (4,30) (4,66)
+[VictoryRoad_Johto (14,18) facing UP; free to move]
+
+### 2026-12-23T08:22:43Z took 3.39s
+$ travel 14 6 | frames 90 | travel 12 1 | walk up 2 | frames 90 | travel 11 6 | travel 13 11 | press A | text 60 | press A | text 60 | state
+> travel 14 6
+  ran from ONIX lv53: -> battle over
+  ran from URSARING lv50: -> battle over
+  at (14,6)
+> frames 90
+  frame=4219513
+> travel 12 1
+  at (12,1)
+> walk up 2
+  went through a warp to IndigoPlateau_Exterior (12,19)
+> frames 90
+  frame=4219709
+> travel 11 6
+  went through the door: now in IndigoPlateau_PokemonCenter_1F (11,16)
+> travel 13 11
+  at (13,12), facing UP toward (13,11) (press A to talk or read)
+> press A
+  frame=4220128
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> press A
+  frame=4220276
+> text 60
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 4220876  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    TYPHLOSION   lv 50  hp 147/147     QUICK_ATTACK, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 48  hp 163/163   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T08:22:54Z took 2.73s
+$ teach TM26 TYPHLOSION QUICK_ATTACK | lead HARIYAMA | state
+> teach TM26 TYPHLOSION QUICK_ATTACK
+  chose party member 1: TYPHLOSION lv50
+  -> TYPHLOSION now knows EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+> lead HARIYAMA
+  party now: HARIYAMA, TYPHLOSION, WEEPINBELL, GYARADOS, HYPNO, LUGIA
+> state
+  frame 4223750  overworld
+  map IndigoPlateau_PokemonCenter_1F (13.0)  x 13 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 217/217     FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 48  hp 163/163   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[IndigoPlateau_PokemonCenter_1F (13,12) facing UP; free to move]
+
+### 2026-12-23T08:23:00Z took 3.08s
+$ travel 11 16 | walk down 1 | frames 60 | travel 12 19 | walk down 3 | frames 90 | travel 15 1 | walk up 3 | frames 90 | grind 12 11 19 12 move 3 12 | state
+> travel 11 16
+  went through (walking DOWN): now in IndigoPlateau_Exterior (11,6)
+> walk down 1
+  at (11,7), moved 1 of 1
+> frames 60
+  frame=4224096
+> travel 12 19
+  at (12,19)
+> walk down 3
+  went through a warp to Route23 (12,0)
+> frames 90
+  frame=4224357
+> travel 15 1
+  at (15,1)
+> walk up 3
+  went through a warp to VictoryRoad_Johto (14,7)
+> frames 90
+  frame=4224632
+> grind 12 11 19 12 move 3 12
+  1. GOLBAT lv49: -> stopped: HARIYAMA is at 61/217 (at or below 35%)  (lead lv51 61/217)
+  Wild GOLBAT used AIR CUTTER!
+  A critical hit!
+  It’s super effective!
+  MUSCLE used SURF!
+  -> menu; you HARIYAMA 61/217 , foe: GOLBAT lv49 HP bar 36/48 
+  -> stopped: HARIYAMA is at 61/217 (at or below 35%)
+> state
+  frame 4226077  not in the overworld (menu, battle or script screen)
+  map VictoryRoad_Johto (44.85)  x 19 y 12  money 1120
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    HARIYAMA     lv 51  hp 61/217      FAKE_OUT, SEISMIC_TOSS, SURF (HM03), VITAL_THROW  "MUSCLE"
+    TYPHLOSION   lv 50  hp 147/147     EARTHQUAKE, AERIAL_ACE, SMOKESCREEN, FLAME_WHEEL
+    WEEPINBELL   lv 41  hp 111/111     VINE_WHIP, ACID, SLEEP_POWDER, CUT (HM01)
+    GYARADOS     lv 48  hp 163/163   @EXP_SHARE  ICE_BEAM, SURF (HM03), WATERFALL (HM07), WHIRLPOOL (HM09)
+    HYPNO        lv 50  hp 151/151     HYPNOSIS, SHADOW_BALL, PSYCHIC, HEADBUTT
+    LUGIA        lv 52  hp 176/176     SAFEGUARD, STEEL_WING, RECOVER, HYDRO_PUMP
+[VictoryRoad_Johto (19,12) facing UP; battle]
+

@@ -171,7 +171,7 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 - **Finding the Underground:** `yarrow` found the entrance by trying doors, `cedar` by its sign. Both hesitated at the tower's staircases over which side to step on from.
 - **The sea between Olivine and Cianwood is too busy for both players, and the numbers agree.** `wren` (two stages) and `laurel` each called it dull: wild Tentacool and Tentacruel keep appearing and block running. One wipe.
   - Seen in `game/src/data/wild_encounters.json`: the sea at Olivine, Routes 40 and 41 and Cianwood has rate 13, FireRed's own sea routes (19-21) have 2. By `DoWildEncounterRateTest` that is about 13 fights per 100 tiles against 2, before the small rise the game adds between fights.
-  - **Decided by Louie, 23 December: halve the sea's encounters.** Target: Crystal's own 6 per 100 steps on the ten sea maps now at 13. Asked of the development session; not yet on main. Inland water and land are not part of this.
+  - **Decided by Louie, 23 December: halve the sea's encounters.** Target: Crystal's own 6 per 100 steps on the ten sea maps now at 13. Louie then added Johto's inland water (8 to 4, 4 to 2, Lake of Rage 13 to 6), so all of Johto's surf water uses Crystal's own rate. Asked of the development session; not yet on main. Land and fishing do not change.
   - Why: `water_mons` in `tools/reclamation.py` multiplies Crystal's percentage by 2.1. Crystal's own figure is 6 per 100 tiles. Eleven maps have 13, ten have 8.
   - Also a cause of failed escapes, not checked further: both players' leads were below or near the wild level of 34.
   - Suggested: use Crystal's percentage as it is (13 becomes 6). For Louie to decide.

@@ -94446,3 +94446,395 @@ $ switch PILOSWINE | auto 2 | b
     last text: What will PILOSWINE do?
 [VictoryRoad_Johto (14,9) facing DOWN; battle]
 
+### 2026-12-23T08:22:05Z took 8.77s
+$ switch GYARADOS | auto 1 | b
+> switch GYARADOS
+  UMBREON♂
+  PILOSWINE, OK! Come back!
+  Go for it, GYARADOS!
+  GYARADOS♂
+  GYARADOS’s INTIMIDATE cuts Foe UMBREON’s ATTACK!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: GYARADOS 144/168
+> auto 1
+  GYARADOS used WATERFALL!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you GYARADOS 118/168 , foe: UMBREON lv54 HP bar 14/48 
+  GYARADOS used WATERFALL!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you GYARADOS 118/168 , foe: UMBREON lv54 HP bar 34/48 
+  GYARADOS used WATERFALL!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  -> menu; you GYARADOS 118/168 , foe: UMBREON lv54 HP bar 48/48 
+  GYARADOS used WATERFALL!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 94/168 , foe: UMBREON lv54 HP bar 43/48 
+  GYARADOS used WATERFALL!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you GYARADOS 67/168 , foe: UMBREON lv54 HP bar 39/48 
+  GYARADOS used WATERFALL!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will GYARADOS do?
+  -> menu; you GYARADOS 43/168 , foe: UMBREON lv54 HP bar 34/48 
+  GYARADOS used WATERFALL!
+  Foe UMBREON used FAINT ATTACK!
+  A critical hit!
+  GYARADOS fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GYARADOS lv49 hp 0/168 
+    foe: UMBREON lv54 HP bar 26/48 
+      move 1: WATERFALL (HM07) WATER pp 8 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+      move 2: ICE_BEAM ICE pp 10 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 3: HYDRO_PUMP WATER pp 5 power 120 accuracy 80  A high volume of water is blasted at the foe under great pressure.
+      move 4: SURF (HM03) WATER pp 15 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+    party 1: GYARADOS lv49 0/168 FNT
+    party 2: MEGANIUM lv43 135/135 
+    party 3: SUICUNE lv50 50/163 TOX
+    party 4: PILOSWINE lv49 32/166 TOX
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:22:11Z took 4.89s
+$ switch 2 | auto 2 | b
+> switch 2
+  UMBREON♂
+  Do it! MEGANIUM!
+  MEGANIUM♂
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will MEGANIUM do?
+  -> menu; out now: MEGANIUM 135/135
+> auto 2
+  Foe UMBREON used TOXIC!
+  MEGANIUM is badly poisoned!
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  MEGANIUM is hurt by poison!
+  -> menu; you MEGANIUM 127/135 TOX, foe: UMBREON lv54 HP bar 26/48 
+  Foe UMBREON used CONFUSE RAY!
+  MEGANIUM became confused!
+  MEGANIUM is confused!
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  MEGANIUM is hurt by poison!
+  -> menu; you MEGANIUM 111/135 TOX, foe: UMBREON lv54 HP bar 23/48 
+  Foe UMBREON used FAINT ATTACK!
+  A critical hit!
+  MEGANIUM is confused!
+  MEGANIUM used BODY SLAM!
+  Foe UMBREON is paralyzed! It may be unable to move!
+  MEGANIUM is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will MEGANIUM do?
+  -> menu; you MEGANIUM 28/135 TOX, foe: UMBREON lv54 HP bar 18/48 PAR
+  -> stopped: MEGANIUM is at 28/135 (at or below 25%)
+> b
+  TRAINER battle; battle
+    you: MEGANIUM lv43 hp 28/135 TOX
+    foe: UMBREON lv54 HP bar 18/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: SUICUNE lv50 50/163 TOX
+    party 2: MEGANIUM lv43 28/135 TOX
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 0/168 FNT
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will MEGANIUM do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:22:15Z took 1.43s
+$ use HYPER_POTION SUICUNE | b
+> use HYPER_POTION SUICUNE
+  chose party member 3: SUICUNE lv50
+  Foe UMBREON used FAINT ATTACK!
+  MEGANIUM fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: MEGANIUM lv43 hp 0/135 
+    foe: UMBREON lv54 HP bar 18/48 PAR
+      move 1: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 2: BODY_SLAM NORMAL pp 12 power 85 accuracy 100  The user drops its full body on the foe. It may leave the foe paralyzed.
+      move 3: RAZOR_LEAF GRASS pp 25 power 55 accuracy 95  The foe is hit with a cutting leaf. It has a high critical-hit ratio.
+      move 4: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+    party 1: MEGANIUM lv43 0/135 FNT
+    party 2: GYARADOS lv49 0/168 FNT
+    party 3: SUICUNE lv50 163/163 TOX
+    party 4: PILOSWINE lv49 32/166 TOX
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:22:20Z took 3.50s
+$ switch 5 | fight 2 | fight 2 | b
+> switch 5
+  UMBREON♂
+  Go for it, AMPHAROS!
+  AMPHAROS♀
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: AMPHAROS 149/149
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  Foe UMBREON used CONFUSE RAY!
+  AMPHAROS became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you AMPHAROS 149/149 , foe: UMBREON lv54 HP bar 18/48 PAR
+> fight 2
+  AMPHAROS is confused!
+  AMPHAROS used THUNDERSHOCK!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you AMPHAROS 149/149 , foe: UMBREON lv54 HP bar 38/48 PAR
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv48 hp 149/149 
+    foe: UMBREON lv54 HP bar 38/48 PAR
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 28 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: SUICUNE lv50 163/163 TOX
+    party 2: MEGANIUM lv43 0/135 FNT
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 0/168 FNT
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:22:28Z took 5.31s
+$ switch SUICUNE | fight 2 | fight 1 | fight 1 | b
+> switch SUICUNE
+  UMBREON♂
+  AMPHAROS, that’s enough! Come back!
+  Go! SUICUNE!
+  SUICUNE
+  Foe UMBREON is paralyzed! It can’t move!
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; out now: SUICUNE 153/163
+> fight 2
+  SUICUNE used RAIN DANCE!
+  It started to rain!
+  Foe UMBREON is paralyzed! It can’t move!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you SUICUNE 133/163 TOX, foe: UMBREON lv54 HP bar 44/48 PAR
+> fight 1
+  SUICUNE used SURF!
+  Foe UMBREON used CONFUSE RAY!
+  SUICUNE became confused!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 103/163 TOX, foe: UMBREON lv54 HP bar 25/48 PAR
+> fight 1
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Foe UMBREON is paralyzed! It can’t move!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will SUICUNE do?
+  -> menu; you SUICUNE 63/163 TOX, foe: UMBREON lv54 HP bar 8/48 PAR
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv50 hp 63/163 TOX
+    foe: UMBREON lv54 HP bar 8/48 PAR
+      move 1: SURF (HM03) WATER pp 11 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv50 63/163 TOX
+    party 2: MEGANIUM lv43 0/135 FNT
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 0/168 FNT
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:22:31Z took 1.89s
+$ fight 1 | b
+> fight 1
+  PKMN TRAINER GOLD used FULL RESTORE!
+  Foe UMBREON’s FULL RESTORE restored health!
+  SUICUNE is confused!
+  SUICUNE used SURF!
+  Rain continues to fall.
+  SUICUNE is hurt by poison!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you SUICUNE 13/163 TOX, foe: UMBREON lv54 HP bar 33/48 
+> b
+  TRAINER battle; battle
+    you: SUICUNE lv50 hp 13/163 TOX
+    foe: UMBREON lv54 HP bar 33/48 
+      move 1: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv50 13/163 TOX
+    party 2: MEGANIUM lv43 0/135 FNT
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 0/168 FNT
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will SUICUNE do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:22:39Z took 1.27s
+$ use REVIVE GYARADOS | b
+> use REVIVE GYARADOS
+  chose party member 2: GYARADOS lv49
+  Foe UMBREON used FAINT ATTACK!
+  SUICUNE fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: SUICUNE lv50 hp 0/163 
+    foe: UMBREON lv54 HP bar 33/48 
+      move 1: SURF (HM03) WATER pp 10 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 2: RAIN_DANCE WATER pp 3 power - accuracy -  A heavy rain falls for five turns, powering up WATER- type moves.
+      move 3: GUST FLYING pp 35 power 40 accuracy 100  Strikes the foe with a gust of wind whipped up by wings.
+      move 4: AURORA_BEAM ICE pp 20 power 65 accuracy 100  A rainbow-colored attack beam. It may lower the foe’s ATTACK stat.
+    party 1: SUICUNE lv50 0/163 FNT
+    party 2: GYARADOS lv49 84/168 
+    party 3: AMPHAROS lv48 149/149 
+    party 4: PILOSWINE lv49 32/166 TOX
+    party 5: MEGANIUM lv43 0/135 FNT
+    party 6: PIDGEOT lv36 107/107 
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:22:43Z took 3.08s
+$ switch 6 | fight 1 | fight 1 | b
+> switch 6
+  UMBREON♂
+  Do it! PIDGEOT!
+  PIDGEOT♂
+  The rain stopped.
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; out now: PIDGEOT 107/107
+> fight 1
+  PIDGEOT used AERIAL ACE!
+  A critical hit!
+  Foe UMBREON used CONFUSE RAY!
+  PIDGEOT became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you PIDGEOT 107/107 , foe: UMBREON lv54 HP bar 29/48 
+> fight 1
+  PIDGEOT is confused!
+  PIDGEOT used AERIAL ACE!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  What will PIDGEOT do?
+  -> menu; you PIDGEOT 107/107 , foe: UMBREON lv54 HP bar 48/48 
+> b
+  TRAINER battle; battle
+    you: PIDGEOT lv36 hp 107/107 
+    foe: UMBREON lv54 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: SUICUNE lv50 0/163 FNT
+    party 2: MEGANIUM lv43 0/135 FNT
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 84/168 
+    party 5: AMPHAROS lv48 149/149 
+    party 6: PIDGEOT lv36 107/107 
+    last text: What will PIDGEOT do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
+### 2026-12-23T08:22:50Z took 1.97s
+$ auto 3 | auto 3 | b
+> auto 3
+  PIDGEOT is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used FAINT ATTACK!
+  -> menu; you PIDGEOT 52/107 , foe: UMBREON lv54 HP bar 48/48 
+  PIDGEOT is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used FAINT ATTACK!
+  PIDGEOT fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> auto 3
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: PIDGEOT lv36 hp 0/107 
+    foe: UMBREON lv54 HP bar 48/48 
+      move 1: AERIAL_ACE FLYING pp 18 power 60 accuracy -  An extremely fast attack against one target. It can’t be evaded.
+      move 2: SAND_ATTACK GROUND pp 15 power - accuracy 100  A lot of sand is hurled in the foe’s face, reducing its accuracy.
+      move 3: STEEL_WING STEEL pp 25 power 70 accuracy 90  The foe is hit with wings of steel. It may also raise the user’s DEFENSE.
+      move 4: FLY (HM02) FLYING pp 15 power 70 accuracy 95  A 2-turn move that hits on the 2nd turn. Use it to fly to any known town.
+    party 1: PIDGEOT lv36 0/107 FNT
+    party 2: GYARADOS lv49 84/168 
+    party 3: AMPHAROS lv48 149/149 
+    party 4: PILOSWINE lv49 32/166 TOX
+    party 5: MEGANIUM lv43 0/135 FNT
+    party 6: SUICUNE lv50 0/163 FNT
+    last text: 
+[VictoryRoad_Johto (14,9) facing DOWN; battle (another screen: party, bag, summary)]
+
+### 2026-12-23T08:22:54Z took 3.62s
+$ switch 3 | fight 2 | fight 2 | fight 2 | b
+> switch 3
+  UMBREON♂
+  Go! AMPHAROS!
+  AMPHAROS♀
+  -> menu; out now: AMPHAROS 149/149
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 118/149 , foe: UMBREON lv54 HP bar 44/48 
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will AMPHAROS do?
+  -> menu; you AMPHAROS 87/149 , foe: UMBREON lv54 HP bar 41/48 
+> fight 2
+  AMPHAROS used THUNDERSHOCK!
+  Foe UMBREON used FAINT ATTACK!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you AMPHAROS 59/149 , foe: UMBREON lv54 HP bar 38/48 
+> b
+  TRAINER battle; battle
+    you: AMPHAROS lv48 hp 59/149 
+    foe: UMBREON lv54 HP bar 38/48 
+      move 1: LIGHT_SCREEN PSYCHC pp 30 power - accuracy -  A wall of light cuts damage from SP. ATK attacks for five turns.
+      move 2: THUNDER_SHOCK ELECTR pp 25 power 40 accuracy 100  An electric shock attack that may also leave the foe paralyzed.
+      move 3: THUNDER_WAVE ELECTR pp 20 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 4: COTTON_SPORE GRASS pp 40 power - accuracy 85  Cotton-like spores cling to the foe, sharply reducing its SPEED stat.
+    party 1: SUICUNE lv50 0/163 FNT
+    party 2: MEGANIUM lv43 0/135 FNT
+    party 3: PILOSWINE lv49 32/166 TOX
+    party 4: GYARADOS lv49 84/168 
+    party 5: AMPHAROS lv48 59/149 
+    party 6: PIDGEOT lv36 0/107 FNT
+    last text: What will AMPHAROS do?
+[VictoryRoad_Johto (14,9) facing DOWN; battle]
+
