@@ -264,3 +264,9 @@ Prior knowledge of this game's story: nothing
 - [283-291m] Trained: Victory Road wilds 49-57, Surf from Gyarados/Muscle, Exp. Share on Ursaring. 11 min on the clock. Back at: Gyarados 61, Typhlosion 58, Muscle 58, Hypno 58, Ursaring 56, Lugia 56. Fun: the catch yes; the grind repetitive (Golbat confusion the only tension). Bought 2 REVIVE (420 left), saved.
 - [294m] WILL and DORI both beaten FIRST TRY with URSARING (2 THRASHes did almost all of Espeon). LOSS 1 (this part) vs ANDREW: very close, lost to Andrew's last-seen URSARING 59 (Slash, Rock Slide). Seen: Fearow, Tauros, Kangaskhan, Ursaring (Granbull not seen this run). Kept: LUGIA lead, MUSCLE Fake Out, Gyarados Intimidate + Surf. Paid ¥7320. Next: train more, buy 3 Revives.
 - [300m] Run 2: WILL beaten (costly: Jynx Lovely Kiss on Typhlosion, Psychic crits). LOSS 1 vs DORI (her Venusaur, very close; team entered half-dead). Trained to Gyarados 62, Ursaring 61 before it.
+- [302m] TYPHLOSION learned FLAMETHROWER at 60 (over Flame Wheel): one-shots Jynx and nearly all of DORI's team.
+- [304-305m] WILL and DORI beaten; LOSS vs ANDREW (2nd in a row for ANDREW), entered with a half-dead team and no items.
+- [306-308m] Trained again (Gyarados lead, Exp. Share to MUSCLE): Gyarados 66, Muscle 62. Bought 2 REVIVE, saved.
+- [310m] WILL, DORI and ANDREW ALL BEATEN in one run (ANDREW order: Fearow, Ursaring, Tauros, Kangaskhan, Granbull). Gyarados Ice Beam Fearow; Muscle Fake Out + Vital Throw on Ursaring/Tauros; Gyarados Surf Kangaskhan/Granbull; Typhlosion finished. 1 Revive left. Next room: KAREN (4th).
+- [311m] KAREN beaten first try (Umbreon, Murkrow, Gengar, Tyranitar, Houndoom 60). Revived Gyarados with the last Revive, entering the CHAMPION room.
+- [312m] LOSS 1 vs CHAMPION SILVER (team nearly all fainted on entry). Seen: Sneasel 59 (Ice Beam), Swampert 63 (Surf, Ice Beam; fell to 7/48). Money back to 16300: bought 6 Revive, 2 Full Restore, 2 Full Heal. Saved; running the League again.
