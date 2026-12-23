@@ -15823,3 +15823,771 @@ $ travel 9 0 | walk up 1 | map
   connections: down->ROUTE2; right->ROUTE3
 [PewterCity (21,39) facing UP; free to move]
 
+### 2026-12-23T02:48:19Z took 3.11s
+$ travel 17 25 | goto 7 4 | press UP | press A | text 60 | press A | text 60 | state
+> travel 17 25
+  went through the door: now in PewterCity_PokemonCenter_1F (7,8)
+> goto 7 4
+  at (7,4)
+> press UP
+  frame=1105793
+> press A
+  frame=1105809
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> press A
+  frame=1107105
+> text 60
+  "Welcome to our POKéMON CENTER! / Would you like me to heal your POKéMON back to perfect health?"
+  "Okay, I’ll take your POKéMON for a few seconds."
+  "Thank you for waiting. We’ve restored your POKéMON to full health."
+  "We hope to see you again!"
+  -> free to move
+> state
+  frame 1108385  overworld
+  map PewterCity_PokemonCenter_1F (6.5)  x 7 y 4  money 2558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 34/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[PewterCity_PokemonCenter_1F (7,4) facing UP; free to move]
+
+### 2026-12-23T02:48:24Z took 3.37s
+$ goto 7 8 | walk down 1 | travel 28 18 | goto 4 3 | press LEFT | press A | text 60 | buy POKE_BALL 5 | press B | frames 100 | press B | text 60 | look
+> goto 7 8
+  went through (walking DOWN): now in PewterCity (17,25)
+> walk down 1
+  at (17,26), moved 1 of 1
+> travel 28 18
+  went through the door: now in PewterCity_Mart (4,7)
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1109014
+> press A
+  frame=1109030
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy POKE_BALL 5
+  bought POKE_BALL x5: spent 1000, money now 1558
+> press B
+  frame=1111006
+> frames 100
+  frame=1111106
+> press B
+  frame=1111122
+> text 60
+  -> free to move
+> look
+  PewterCity_Mart (4,3) facing LEFT; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#....N.#+
+     3 +..N#@......+
+     4 +####..N##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 2) YOUNGSTER
+    (6, 4) BOY
+    (2, 3) CLERK
+  doors/warps: (4,7)->PEWTER_CITY
+[PewterCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T02:48:29Z took 2.45s
+$ goto 4 7 | walk down 1 | travel 21 39 | walk down 1 | travel 5 13 | travel 7 10 | travel 8 15 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 400 | b
+> goto 4 7
+  went through (walking DOWN): now in PewterCity (28,18)
+> walk down 1
+  at (28,19), moved 1 of 1
+> travel 21 39
+  at (21,39)
+> walk down 1
+  went through a warp to Route2 (9,0)
+> travel 5 13
+  went through (walking DOWN): now in Route2_ViridianForest_NorthEntrance (7,2)
+> travel 7 10
+  went through (walking DOWN): now in ViridianForest (5,9)
+> travel 8 15
+  at (7,15), facing RIGHT toward (8,15) (press A to talk or read)
+> walk down 3
+  at (7,18), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1112871
+> b
+  WILD battle; battle
+    you: DIGLETT lv19 hp 34/34 
+    foe: CATERPIE lv5 HP bar 48/48 
+      move 1: SCRATCH NORMAL pp 35 power 40 accuracy 100  Hard, pointed, and sharp claws rake the foe.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv19 34/34 
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 78/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild CATERPIE appeared! /
+[ViridianForest (7,17) facing UP; battle]
+
+### 2026-12-23T02:48:33Z took 2.56s
+$ ball POKE_BALL | frames 900 | state | shot
+> ball POKE_BALL
+  CATERPIE♀
+  RIVER used POKé BALL!
+  Aargh! Almost had it!
+  Wild CATERPIE used TACKLE!
+  Wild CATERPIE’s attack missed!
+  What will DIGLETT do?
+  -> menu
+> frames 900
+  frame=1115003
+> state
+  frame 1115003  not in the overworld (menu, battle or script screen)
+  map ViridianForest (1.0)  x 7 y 17  money 1558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 34/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> shot
+  .reclamation/emu/river/shots/river-1797994113230.png
+[ViridianForest (7,17) facing UP; battle]
+
+### 2026-12-23T02:48:36Z took 2.21s
+$ ball POKE_BALL | frames 900 | shot
+> ball POKE_BALL
+  CATERPIE♀
+  RIVER used POKé BALL!
+  Aww! It appeared to be caught!
+  Wild CATERPIE used TACKLE!
+  -> menu
+> frames 900
+  frame=1116777
+> shot
+  .reclamation/emu/river/shots/river-1797994116676.png
+[ViridianForest (7,17) facing UP; battle]
+
+### 2026-12-23T02:48:41Z took 3.35s
+$ ball POKE_BALL | frames 900 | shot | state
+> ball POKE_BALL
+  CATERPIE♀
+  RIVER used POKé BALL!
+  Gotcha! CATERPIE was caught! /
+  CATERPIE’s data was added to the POKéDEX. /
+  Give a nickname to the captured CATERPIE?
+  CATERPIE was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+> frames 900
+  frame=1119405
+> shot
+  .reclamation/emu/river/shots/river-1797994121102.png
+> state
+  frame 1119407  overworld
+  map ViridianForest (1.0)  x 7 y 17  money 1558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 32/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[ViridianForest (7,17) facing UP; free to move]
+
+### 2026-12-23T02:48:44Z took 0.93s
+$ walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 400 | b
+> walk down 3
+  at (7,20), moved 3 of 3
+> walk up 3
+  at (7,17), moved 3 of 3
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1120123
+> b
+  WILD battle; battle
+    you: DIGLETT lv19 hp 32/34 
+    foe: CATERPIE lv4 HP bar 48/48 
+      move 1: SCRATCH NORMAL pp 35 power 40 accuracy 100  Hard, pointed, and sharp claws rake the foe.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv19 32/34 
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 78/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild CATERPIE appeared! /
+[ViridianForest (7,19) facing DOWN; battle]
+
+### 2026-12-23T02:48:47Z took 1.53s
+$ run | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | frames 400 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk down 3
+  at (7,21), moved 2 of 3 (blocked or turned)
+> walk up 3
+  at (7,18), moved 3 of 3
+> walk down 3
+  at (7,21), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1121375
+> b
+  WILD battle; battle
+    you: DIGLETT lv19 hp 32/34 
+    foe: WEEDLE lv4 HP bar 48/48 
+      move 1: SCRATCH NORMAL pp 35 power 40 accuracy 100  Hard, pointed, and sharp claws rake the foe.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv19 32/34 
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 78/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild WEEDLE appeared! /
+[ViridianForest (7,20) facing UP; battle]
+
+### 2026-12-23T02:48:50Z took 2.63s
+$ ball POKE_BALL | frames 900 | state
+> ball POKE_BALL
+  WEEDLE♀
+  RIVER used POKé BALL!
+  Aww! It appeared to be caught!
+  Wild WEEDLE used STRING SHOT!
+  DIGLETT’s SPEED fell!
+  What will DIGLETT do?
+  -> menu
+> frames 900
+  frame=1123735
+> state
+  frame 1123735  not in the overworld (menu, battle or script screen)
+  map ViridianForest (1.0)  x 7 y 20  money 1558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 32/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[ViridianForest (7,20) facing UP; battle]
+
+### 2026-12-23T02:48:54Z took 2.53s
+$ ball POKE_BALL | frames 900 | state
+> ball POKE_BALL
+  WEEDLE♀
+  RIVER used POKé BALL!
+  Shoot! It was so close, too!
+  Wild WEEDLE used STRING SHOT!
+  DIGLETT’s SPEED fell!
+  What will DIGLETT do?
+  -> menu
+> frames 900
+  frame=1126013
+> state
+  frame 1126013  not in the overworld (menu, battle or script screen)
+  map ViridianForest (1.0)  x 7 y 20  money 1558
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 32/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[ViridianForest (7,20) facing UP; battle]
+
+### 2026-12-23T02:48:55Z took 0.38s
+$ ball POKE_BALL | frames 900 | state
+> ball POKE_BALL
+  no POKE_BALL in the ITEMS, KEY ITEMS or POKE BALLS pockets (`bag` lists them)
+  (that failed: the rest of this call is skipped)
+[ViridianForest (7,20) facing UP; battle]
+
+### 2026-12-23T02:49:02Z took 4.47s
+$ run | bag | travel 5 9 | travel 7 1 | walk up 1 | travel 9 0 | walk up 1 | travel 28 18 | goto 4 3 | press LEFT | press A | text 60 | buy POKE_BALL 7 | press B | frames 100 | press B | text 60 | bag
+> run
+  Got away safely! /
+  -> battle over
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, NUGGET x1, AWAKENING x3, SUPER_POTION x6
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, BIKE_VOUCHER x1, OLD_ROD x1
+  POKE BALLS: -
+  TMs: HM01 x1, TM09 x1, TM39 x1, TM34 x1
+  BERRIES: -
+> travel 5 9
+  ran from CATERPIE lv4: -> battle over
+  went through a door or stairs: now in Route2_ViridianForest_NorthEntrance (7,10)
+> travel 7 1
+  went through a door or stairs: now in Route2 (7,1)
+> walk up 1
+  went through a warp to Route2 (5,13)
+  (you stand on a door mat: `goto 5 13` goes through it, walking DOWN)
+> travel 9 0
+  at (9,0)
+> walk up 1
+  went through a warp to PewterCity (21,39)
+> travel 28 18
+  went through the door: now in PewterCity_Mart (4,7)
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=1128003
+> press A
+  frame=1128019
+> text 60
+  "Hi, there! May I help you?"
+  -> a menu or scene opened (look at a shot)
+> buy POKE_BALL 7
+  bought POKE_BALL x7: spent 1400, money now 158
+> press B
+  frame=1130023
+> frames 100
+  frame=1130123
+> press B
+  frame=1130139
+> text 60
+  -> free to move
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, NUGGET x1, AWAKENING x3, SUPER_POTION x6
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, BIKE_VOUCHER x1, OLD_ROD x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, TM09 x1, TM39 x1, TM34 x1
+  BERRIES: -
+[PewterCity_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T02:49:07Z took 2.30s
+$ goto 4 7 | walk down 1 | travel 21 39 | walk down 1 | travel 5 13 | travel 7 10 | travel 8 15 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | walk down 3 | walk up 3 | frames 400 | b
+> goto 4 7
+  went through (walking DOWN): now in PewterCity (28,18)
+> walk down 1
+  at (28,19), moved 1 of 1
+> travel 21 39
+  at (21,39)
+> walk down 1
+  went through a warp to Route2 (9,0)
+> travel 5 13
+  went through (walking DOWN): now in Route2_ViridianForest_NorthEntrance (7,2)
+> travel 7 10
+  went through (walking DOWN): now in ViridianForest (5,9)
+> travel 8 15
+  at (7,15), facing RIGHT toward (8,15) (press A to talk or read)
+> walk down 3
+  at (7,18), moved 3 of 3
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 400
+  frame=1131924
+> b
+  WILD battle; battle
+    you: DIGLETT lv19 hp 32/34 
+    foe: WEEDLE lv3 HP bar 48/48 
+      move 1: SCRATCH NORMAL pp 35 power 40 accuracy 100  Hard, pointed, and sharp claws rake the foe.
+      move 2: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+      move 3: MAGNITUDE GROUND pp 30 power - accuracy 100  A ground-shaking attack against all standing POKéMON. Its power varies.
+      move 4: DIG GROUND pp 10 power 60 accuracy 100  An attack that hits on the 2nd turn. Can also be used to exit dungeons.
+    party 1: DIGLETT lv19 32/34 
+    party 2: SPEAROW lv12 31/31 
+    party 3: WARTORTLE lv29 78/78 
+    party 4: KADABRA lv19 49/49 
+    party 5: RATTATA lv3 14/14 
+    party 6: PIDGEY lv3 15/15 
+    last text: Wild WEEDLE appeared! /
+[ViridianForest (7,15) facing UP; battle]
+
+### 2026-12-23T02:49:14Z took 5.74s
+$ ball POKE_BALL | frames 900 | ball POKE_BALL | frames 900 | ball POKE_BALL | frames 900 | state | shot
+> ball POKE_BALL
+  WEEDLE♂
+  RIVER used POKé BALL!
+  Aargh! Almost had it!
+  Wild WEEDLE used STRING SHOT!
+  DIGLETT’s SPEED fell!
+  What will DIGLETT do?
+  -> menu
+> frames 900
+  frame=1134320
+> ball POKE_BALL
+  WEEDLE♂
+  RIVER used POKé BALL!
+  Gotcha! WEEDLE was caught! /
+  WEEDLE’s data was added to the POKéDEX. /
+  Give a nickname to the captured WEEDLE?
+  WEEDLE was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+> frames 900
+  frame=1136946
+> ball POKE_BALL
+  balls are thrown in wild battles
+> frames 900
+  frame=1137846
+> state
+  frame 1137846  overworld
+  map ViridianForest (1.0)  x 7 y 15  money 158
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 32/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+> shot
+  .reclamation/emu/river/shots/river-1797994154365.png
+[ViridianForest (7,15) facing UP; free to move]
+
+### 2026-12-23T02:49:20Z took 3.38s
+$ travel 5 9 | travel 7 1 | walk up 1 | travel 11 12 | press DOWN | press A | text 60 | frames 200 | travel 18 25 | press DOWN | press A | text 60 | frames 200 | travel 18 39 | walk down 3 | goto 4 7 | press UP | press A | text 90 | press A | text 90 | look | bag
+> travel 5 9
+  went through a door or stairs: now in Route2_ViridianForest_NorthEntrance (7,10)
+> travel 7 1
+  went through a door or stairs: now in Route2 (7,1)
+> walk up 1
+  went through a warp to Route2 (5,13)
+  (you stand on a door mat: `goto 5 13` goes through it, walking DOWN)
+> travel 11 12
+  at (11,12)
+> press DOWN
+  frame=1138264
+> press A
+  frame=1138280
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1139040
+> travel 18 25
+  at (18,25)
+> press DOWN
+  frame=1139241
+> press A
+  frame=1139257
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1140017
+> travel 18 39
+  at (18,38)
+> walk down 3
+  at (18,41), moved 3 of 3
+> goto 4 7
+  at (4,7)
+> press UP
+  frame=1140676
+> press A
+  frame=1140692
+> text 90
+  -> free to move
+> press A
+  frame=1140708
+> text 90
+  -> free to move
+> look
+  Route2 (4,7) facing UP; free to move
+        0         1        
+        0123456789012345678
+    -1          ++++       
+     0 +########....#######
+     1 +########....#######
+     2 +##,,,,,,,...#######
+     3 +##,,,,,,,...#......
+     4 +##,,,,,,,...#......
+     5 +##,,,,,,,...#......
+     6 +##,,,,,,,...#######
+     7 +##,,@,,,,...#######
+     8 +##,,,,,,,...#######
+     9 +##..........#######
+    10 +##..........#######
+    11 +##..........#####D#
+    12 +##..........#.S....
+    13 +####.DD.###.#......
+    14 +###########........
+    15 +##########.........
+    16 +##############.....
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, NUGGET x1, AWAKENING x3, SUPER_POTION x6
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, BIKE_VOUCHER x1, OLD_ROD x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, TM09 x1, TM39 x1, TM34 x1
+  BERRIES: -
+[Route2 (4,7) facing UP; free to move]
+
+### 2026-12-23T02:49:23Z took 0.94s
+$ travel 18 39 | walk down 2 | walk down 1 | look
+> travel 18 39
+  at (18,38)
+> walk down 2
+  at (18,40), moved 2 of 2
+> walk down 1
+  at (18,41), moved 1 of 1
+> look
+  Route2 (18,41) facing DOWN; free to move
+             1         2    
+       456789012345678901234
+    32 ############vvv.vv##+
+    33 ############......##+
+    34 ############......##+
+    35 ############......##+
+    36 ############......##+
+    37 ############vvv.vv##+
+    38 ############......##+
+    39 ############......##+
+    40 ############......##+
+    41 #############.@D.###+
+    42 ####################+
+    43 ####################+
+    44 ####################+
+    45 ......##############+
+    46 ##############DD####+
+    47 #############....###+
+    48 ############......##+
+    49 ############......##+
+    50 ####.#######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) CUT_TREE
+    (15, 69) CUT_TREE
+    (17, 54) ITEM_BALL
+    (17, 64) ITEM_BALL
+  doors/warps: (5,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (6,13)->ROUTE2_VIRIDIAN_FOREST_NORTH_ENTRANCE; (5,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE; (17,11)->DIGLETTS_CAVE_NORTH_ENTRANCE; (17,22)->ROUTE2_HOUSE; (18,46)->ROUTE2_EAST_BUILDING; (18,41)->ROUTE2_EAST_BUILDING; (19,41)->ROUTE2_EAST_BUILDING; (19,46)->ROUTE2_EAST_BUILDING; (6,51)->ROUTE2_VIRIDIAN_FOREST_SOUTH_ENTRANCE
+  signs/hidden: (14,12) (7,73)
+  connections: up->PEWTER_CITY; down->VIRIDIAN_CITY
+[Route2 (18,41) facing DOWN; free to move]
+
+### 2026-12-23T02:49:24Z took 0.45s
+$ goto 18 41 | look
+> goto 18 41
+  went through (walking DOWN): now in Route2_EastBuilding (7,2)
+> look
+  Route2_EastBuilding (7,2) facing DOWN; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#######D#######+
+     2 +##...#.@.#...##+
+     3 +#.........N...#+
+     4 +#..........##.#+
+     5 +###........##.#+
+     6 +#...N.........#+
+     7 +#..........##.#+
+     8 +###........##.#+
+     9 +#.............#+
+    10 +#......D......#+
+    11 +###############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 6) SCIENTIST
+    (10, 3) ROCKER
+  doors/warps: (7,10)->ROUTE2; (7,1)->ROUTE2
+  text: DIGLETT used CUT!
+[Route2_EastBuilding (7,2) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:49:28Z took 2.23s
+$ text 30 | goto 4 7 | press UP | press A | text 90 | press A | text 90 | bag
+> text 30
+  "DIGLETT used CUT!"
+  -> free to move
+> goto 4 7
+  at (4,7)
+> press UP
+  frame=1141451
+> press A
+  frame=1141467
+> text 90
+  "Hi! Remember me? I’m one of PROF. OAK’s AIDES. / If your POKéDEX has complete data on ten species, I’m supposed to give you a reward. / PROF. OAK entrusted me with HM05 for you. / So, RIVER, let me ask you. / Have you gathered data on at least ten kinds of POKéMON?"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> press A
+  frame=1142283
+> text 90
+  "Hi! Remember me? I’m one of PROF. OAK’s AIDES. / If your POKéDEX has complete data on ten species, I’m supposed to give you a reward. / PROF. OAK entrusted me with HM05 for you. / So, RIVER, let me ask you. / Have you gathered data on at least ten kinds of POKéMON?"
+  "Great! You have caught or owned 10 kinds of POKéMON! / Congratulations! Here you go!"
+  "RIVER received HM05 from the AIDE."
+  "RIVER put the HM05 in the TM CASE."
+  "HM05 contains the hidden move FLASH. / FLASH lights up even the darkest of caves and dungeons."
+  -> free to move
+> bag
+  ITEMS: ANTIDOTE x1, STAR_PIECE x1, NUGGET x1, AWAKENING x3, SUPER_POTION x6
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, DOME_FOSSIL x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, BIKE_VOUCHER x1, OLD_ROD x1
+  POKE BALLS: POKE_BALL x5
+  TMs: HM01 x1, TM09 x1, TM39 x1, TM34 x1, HM05 x1
+  BERRIES: -
+[Route2_EastBuilding (4,7) facing UP; free to move]
+
+### 2026-12-23T02:49:34Z took 1.75s
+$ teach HM05 KADABRA TELEPORT | state
+> teach HM05 KADABRA TELEPORT
+  chose party member 4: KADABRA lv19
+  -> KADABRA now knows TELEPORT, CONFUSION, DISABLE, FLASH (HM05)
+> state
+  frame 1144773  overworld
+  map Route2_EastBuilding (15.2)  x 4 y 7  money 158
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    DIGLETT      lv 19  hp 32/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    SPEAROW      lv 12  hp 31/31       PECK, GROWL, LEER
+    WARTORTLE    lv 29  hp 78/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE, FLASH (HM05)
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[Route2_EastBuilding (4,7) facing UP; free to move]
+
+### 2026-12-23T02:49:39Z took 2.25s
+$ lead SPEAROW | goto 7 1 | walk up 1 | travel 18 27 | press UP | press A | text 60 | frames 200 | travel 17 11 | look
+> lead SPEAROW
+  party now: SPEAROW, DIGLETT, WARTORTLE, KADABRA, RATTATA, PIDGEY
+> goto 7 1
+  went through a door or stairs: now in Route2 (7,1)
+> walk up 1
+  went through a warp to Route2 (18,41)
+  (you stand on a door mat: `goto 18 41` goes through it, walking DOWN)
+> travel 18 27
+  at (18,27)
+> press UP
+  frame=1145690
+> press A
+  frame=1145706
+> text 60
+  "This tree looks like it can be CUT down! / Would you like to CUT it?"
+  "DIGLETT used CUT!"
+  -> free to move
+> frames 200
+  frame=1146466
+> travel 17 11
+  went through a door or stairs: now in DiglettsCave_NorthEntrance (17,11)
+> look
+  DiglettsCave_NorthEntrance (17,11) facing UP; a menu or scene, not the overworld (look at a shot)
+              1         2    
+       3456789012345678901234
+     2 ,,,,,,...############+
+     3 ,,,,,,...#.........##+
+     4 ,,,D,,...#.........##+
+     5 ,,,,,,...#.........##+
+     6 ,D,,,,...#########.##+
+     7 ,,,,,,...#########.##+
+     8 ,,,,,,...#########.##+
+     9 .........#########.##+
+    10 .........#########.##+
+    11 .........#####@###.##+
+    12 .........#.#.......##+
+    13 #....###N#.........##+
+    14 ########...........##+
+    15 #######............##+
+    16 ###########........##+
+    17 ###########........##+
+    18 ###########........##+
+    19 ###########........##+
+    20 ###########........##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (16, 62) HIKER
+  doors/warps: (6,4)->DIGLETTS_CAVE_B1F; (4,6)->ROUTE2
+[DiglettsCave_NorthEntrance (17,11) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:49:44Z took 2.69s
+$ frames 300 | travel 6 4 | travel 82 71
+> frames 300
+  frame=1146988
+> travel 6 4
+  went through a door or stairs: now in DiglettsCave_B1F (3,3)
+> travel 82 71
+  ran from DUGTRIO lv29: -> menu
+  -> could not run; the battle is yours (b shows it)
+[DiglettsCave_B1F (18,20) facing RIGHT; battle]
+
+### 2026-12-23T02:49:49Z took 3.75s
+$ switch WARTORTLE | auto 2 4 | state
+> switch WARTORTLE
+  DUGTRIO♂
+  SPEAROW, that’s enough! Come back!
+  Go! WARTORTLE!
+  WARTORTLE♂
+  Wild DUGTRIO dug a hole!
+  -> menu; out now: WARTORTLE 78/78
+> auto 2 4
+  Wild DUGTRIO used DIG!
+  A critical hit!
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  What will WARTORTLE do?
+  -> menu; you WARTORTLE 31/78 , foe: DUGTRIO lv29 HP bar 7/48 
+  Wild DUGTRIO used SAND TOMB!
+  Wild DUGTRIO’s attack missed!
+  WARTORTLE used WATER PULSE!
+  It’s super effective!
+  Wild DUGTRIO fainted! /
+  SPEAROW gained 316 EXP. Points! /
+  SPEAROW grew to LV. 13! /
+  SPEAROW learned FURY ATTACK! /
+  WARTORTLE gained 316 EXP. Points! /
+  -> battle over
+> state
+  frame 1151985  overworld
+  map DiglettsCave_B1F (1.37)  x 18 y 20  money 158
+  badges: Kanto [1, 2, 3]  Johto none
+  party (6):
+    SPEAROW      lv 13  hp 33/33       PECK, GROWL, LEER, FURY_ATTACK
+    DIGLETT      lv 19  hp 32/34       SCRATCH, CUT (HM01), MAGNITUDE, DIG
+    WARTORTLE    lv 29  hp 31/78       DIG, WATER_PULSE, BITE, WITHDRAW
+    KADABRA      lv 19  hp 49/49       TELEPORT, CONFUSION, DISABLE, FLASH (HM05)
+    RATTATA      lv  3  hp 14/14       TACKLE, TAIL_WHIP
+    PIDGEY       lv  3  hp 15/15       TACKLE
+[DiglettsCave_B1F (18,20) facing RIGHT; free to move]
+

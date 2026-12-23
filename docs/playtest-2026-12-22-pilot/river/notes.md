@@ -69,3 +69,5 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 
 ## Part 5
 59m: Start in Vermilion Center. Plan: ask people here for the next clue.
+60m: Fan Club chairman gave BIKE VOUCHER (Cerulean bike shop). House at (9,6): OLD ROD. Scientist (Oak's aide) by the Center: another aide has a package on ROUTE 2 -> went via Diglett's Cave.
+62-64m: Aide in Route 2 east building wants 10 species for HM05 (had 6). Caught Rattata, Pidgey (Route 2 north grass), Caterpie, Weedle (Viridian Forest; boxed). Got HM05 Flash.

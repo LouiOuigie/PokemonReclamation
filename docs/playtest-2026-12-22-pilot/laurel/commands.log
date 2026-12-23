@@ -1,0 +1,329 @@
+### 2026-12-23T02:49:19Z took 0.60s
+$ look | state | bag
+> look
+  PalletTown (6,8) facing UP; script or conversation running (use text)
+        0         1         2
+        012345678901234567890
+    -1 +            ++       
+     0 +############..#######
+     1 +############..#######
+     2 +##...................
+     3 +##...................
+     4 +##...#####....#####..
+     5 +##...#####....#####..
+     6 +##...#####....#####..
+     7 +##..S#D###...S#D###..
+     8 +##....@..............
+     9 +##...................
+    10 +##...........#######.
+    11 +##...####S...#######.
+    12 +##...........#######.
+    13 +##...........###D###.
+    14 +##...S.......N.......
+    15 +##...N...............
+    16 +##...........###S##..
+    17 +##.....~~~~..N.......
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+    (13, 14) PROF_OAK
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+  text: 
+> state
+  frame 490  overworld
+  map PalletTown (3.0)  x 6 y 8  money 50000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    CHARIZARD    lv 74  hp 237/237     FLAMETHROWER, DRAGON_CLAW, EARTHQUAKE, AERIAL_ACE  "BLAZE"
+    LAPRAS       lv 70  hp 298/298     SURF (HM03), ICE_BEAM, THUNDERBOLT, CONFUSE_RAY
+    SNORLAX      lv 69  hp 335/335     BODY_SLAM, HYPER_BEAM, SHADOW_BALL, REST
+    JOLTEON      lv 68  hp 201/201     THUNDERBOLT, PIN_MISSILE, DOUBLE_KICK, QUICK_ATTACK
+    NIDOKING     lv 68  hp 223/223     MEGAHORN, ICE_BEAM, THUNDERBOLT, DOUBLE_KICK
+    DRAGONITE    lv 66  hp 230/230     OUTRAGE, FLY (HM02), ICE_BEAM, THUNDER_WAVE
+> bag
+  ITEMS: POTION x5
+  KEY ITEMS: BICYCLE x1
+  POKE BALLS: ULTRA_BALL x10
+  TMs: -
+  BERRIES: -
+[PalletTown (6,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:49:20Z took 0.45s
+$ shot
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994159964.png
+[PalletTown (6,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T02:49:23Z took 2.30s
+$ text 60 | look
+> text 60
+  "OAK: Ah, DEBUG! You’re back, are you? / How much have you filled in your POKéDEX? / May I see it? / Let’s see…"
+  "You’ve caught… 80!? Now, this is impressive! / There’s something I wanted to ask of you, DEBUG. / Come. Follow me."
+  "OAK: DEBUG! Champion twice over, and a POKéDEX this full… / There is nothing left in KANTO that can test you. / West of here lies JOHTO. New POKéMON, eight GYMS, and a friend of mine, PROF. ELM. / A ship to JOHTO leaves from VERMILION HARBOR. / Bring your very best team. I will meet you at the dock."
+  -> free to move
+> look
+  PalletTown_ProfessorOaksLab (6,4) facing UP; free to move
+        0         1   
+        01234567890123
+    -1 +++++++++++++++
+     0 +#############+
+     1 +##SS##SS#####+
+     2 +.............+
+     3 +#.....N......+
+     4 +###...@.###..+
+     5 +.##..........+
+     6 +.............+
+     7 +.............+
+     8 +#####...#####+
+     9 +.............+
+    10 +...........N.+
+    11 +..NN.........+
+    12 +#.....D.....#+
+    13 +#############+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (3, 11) SCIENTIST
+    (2, 11) WORKER_F
+    (11, 10) SCIENTIST
+    (6, 3) PROF_OAK
+  doors/warps: (6,12)->PALLET_TOWN
+  signs/hidden: (2,1) (3,1) (6,1) (7,1)
+[PalletTown_ProfessorOaksLab (6,4) facing UP; free to move]
+
+### 2026-12-23T02:49:28Z took 0.97s
+$ walk down 1 | goto 6 12 | walk down 1 | look | press START | frames 60 | shot
+> walk down 1
+  at (6,5), moved 1 of 1
+> goto 6 12
+  went through (walking DOWN): now in PalletTown (16,13)
+> walk down 1
+  at (16,14), moved 1 of 1
+> look
+  PalletTown (16,14) facing DOWN; free to move
+               1         2    
+       23456789012345678901234
+     5 ...#####....#####...##+
+     6 ...#####....#####...##+
+     7 ..S#D###...S#D###...##+
+     8 ....................##+
+     9 ....................##+
+    10 ...........#######..##+
+    11 ...####S...#######..##+
+    12 ...........#######..##+
+    13 ...........###D###..##+
+    14 ...S..........@.....##+
+    15 ...N................##+
+    16 ...........###S##...##+
+    17 .....~~~~..N........##+
+    18 .....~~~~...........##+
+    19 .....~~~~...........##+
+    20      ++++             +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 15) WOMAN_1
+    (13, 17) FAT_MAN
+  doors/warps: (6,7)->PALLET_TOWN_PLAYERS_HOUSE_1F; (15,7)->PALLET_TOWN_RIVALS_HOUSE; (16,13)->PALLET_TOWN_PROFESSOR_OAKS_LAB
+  signs/hidden: (16,16) (4,7) (13,7) (9,11) (5,14)
+  connections: up->ROUTE1; down->ROUTE21_NORTH
+> press START
+  frame=2574
+> frames 60
+  frame=2634
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994168106.png
+[PalletTown (16,14) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T02:49:31Z took 0.72s
+$ press DOWN | frames 20 | press A | frames 90 | press UP | frames 15 | press UP | frames 15 | press A | frames 40 | shot
+> press DOWN
+  frame=2652
+> frames 20
+  frame=2672
+> press A
+  frame=2688
+> frames 90
+  frame=2778
+> press UP
+  frame=2794
+> frames 15
+  frame=2809
+> press UP
+  frame=2825
+> frames 15
+  frame=2840
+> press A
+  frame=2856
+> frames 40
+  frame=2896
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994171865.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:49:35Z took 0.61s
+$ press DOWN | frames 15 | press A | frames 180 | shot
+> press DOWN
+  frame=2914
+> frames 15
+  frame=2929
+> press A
+  frame=2945
+> frames 180
+  frame=3125
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994175096.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:49:39Z took 0.63s
+$ press UP | frames 12 | press UP | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | press RIGHT | frames 12 | shot
+> press UP
+  frame=3143
+> frames 12
+  frame=3155
+> press UP
+  frame=3171
+> frames 12
+  frame=3183
+> press RIGHT
+  frame=3199
+> frames 12
+  frame=3211
+> press RIGHT
+  frame=3227
+> frames 12
+  frame=3239
+> press RIGHT
+  frame=3255
+> frames 12
+  frame=3267
+> press RIGHT
+  frame=3283
+> frames 12
+  frame=3295
+> press RIGHT
+  frame=3311
+> frames 12
+  frame=3323
+> press RIGHT
+  frame=3339
+> frames 12
+  frame=3351
+> press RIGHT
+  frame=3367
+> frames 12
+  frame=3379
+> press RIGHT
+  frame=3395
+> frames 12
+  frame=3407
+> press RIGHT
+  frame=3423
+> frames 12
+  frame=3435
+> press RIGHT
+  frame=3451
+> frames 12
+  frame=3463
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994179728.png
+[PalletTown (16,14) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:49:43Z took 1.21s
+$ press A | frames 600 | look
+> press A
+  frame=3481
+> frames 600
+  frame=4081
+> look
+  VermilionCity (15,7) facing DOWN; free to move
+                1         2         
+       12345678901234567890123456789
+    -1 ++++++++++++++++++++ +++     
+     0 ~~~~~~~~~~~~~~~~~~~~#...#####
+     1 ~~~~~~~~~~~~~~~~~~~~#...#####
+     2 ~~~~~####~~~~~~~~~~~#...#####
+     3 ~~~######~~~#####~~~#...#####
+     4 ~~~##~~##############...#####
+     5 ~~##~~~##############...#####
+     6 ~~##~~~#D#####D######...#####
+     7 ~##~~~~.......@..............
+     8 ~##~~~~......................
+     9 ##~~~~~.........N............
+    10 ##~~~~~~~~~~~................
+    11 ##~~~~~~~~~~~S........N......
+    12 ##~~~~~~~~~~~~~~~~~..........
+    13 ##~~~~~~~~~~~~~~~~~..........
+    14 ##~~~~~~~~.....~~~~..........
+    15 ~##~~~~...#####..####.....###
+    16 ~##~~~~...#####..####.....###
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (23, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (31, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 30) PROF_OAK
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (15,7) facing DOWN; free to move]
+
+### 2026-12-23T02:49:46Z took 1.99s
+$ goto 25 31 | look
+> goto 25 31
+  at (25,31)
+> look
+  VermilionCity (25,31) facing RIGHT SURFING; free to move
+                2         3         
+       12345678901234567890123456789
+    22 #######.........####~~~.....~
+    23 #######..~~~~...####~~~.....~
+    24 ########N~~~~...#D##~~~.....~
+    25 ..#D#....~~~~.......~~~~...~~
+    26 .........~~~~~~~~~~~~~~~...~~
+    27 .........~~~~~~~~~~~~~~~...~~
+    28 .........~~................~~
+    29 ~~~~~~~~~~~................~~
+    30 ~~~~~~~~~~~...N....N.......~~
+    31 ~~~~~~~~~~~...@~~~~~~~~~~~~~~
+    32 ~~~~~~~~~~~...~~~~~~~~~~~~~~~
+    33 ~~~~~~~~~##..N####~~~~~~~~~~~
+    34 ~~~~~######DDD########~~~~##~
+    35 ~~~######~~###~~~~####~~~~##~
+    36 ~~~##~~~~~~###~~~~~~~~##~~~~~
+    37 ###~~~~~~~~.#.~~~~~~~~#######
+    38 ###~~~~~~~~.#.~~~~~~~~~~#####
+    39 ~~~~~~~~~~~.#.~~~~~~~~~~~~~~~
+    40 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 11) WOMAN_1
+    (17, 9) OLD_MAN_1
+    (36, 10) OLD_MAN_2
+    (35, 11) MACHOP
+    (30, 30) SAILOR
+    (24, 33) SAILOR
+    (19, 24) CUT_TREE
+    (25, 30) PROF_OAK
+  doors/warps: (22,34)->SSANNE_EXTERIOR; (23,34)->SSANNE_EXTERIOR; (24,34)->SSANNE_EXTERIOR; (9,6)->VERMILION_CITY_HOUSE1; (15,6)->VERMILION_CITY_POKEMON_CENTER_1F; (12,17)->VERMILION_CITY_POKEMON_FAN_CLUB; (19,17)->VERMILION_CITY_HOUSE2; (29,17)->VERMILION_CITY_MART; (28,24)->VERMILION_CITY_HOUSE3; (14,25)->VERMILION_CITY_GYM
+  signs/hidden: (33,6) (10,17) (10,24) (34,18) (45,17) (14,11)
+  connections: up->ROUTE6; right->ROUTE11
+[VermilionCity (25,31) facing RIGHT; free to move]
+
+### 2026-12-23T02:49:48Z took 0.39s
+$ press UP | press A | frames 30 | shot
+> press UP
+  frame=5541
+> press A
+  frame=5557
+> frames 30
+  frame=5587
+> shot
+  .reclamation/emu/laurel/shots/laurel-1797994188466.png
+[VermilionCity (25,31) facing UP; free to move]
+

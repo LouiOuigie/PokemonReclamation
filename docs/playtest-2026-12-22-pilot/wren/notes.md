@@ -73,3 +73,4 @@ Prior knowledge of this game's story: nothing
 ## Part 6 (start 67 min; stop at 107, next badge, or red flag)
 - [68m] Got TM47 (Bugsy) and EXP. SHARE (Elm's aide in Azalea PC). Beat rival SILVER at Azalea west exit (Ember). Healed, saved, bought 6 balls + 6 Potions.
 - "TOGEPI lv5" in `state` is really the EGG (shot shows EGG). `hold EXP_SHARE TOGEPI` reports "holds NONE"; gave it to Bellsprout via bag menu. Next: Ilex Forest (west), catch teammates.
+- [71m] Ilex: herded FARFETCH'D (youngster's clue) back -> HM01 CUT; Bellsprout knows it; cut tree at (10,27). Met ERIKA at shrine. Now Route 34, heading north to Goldenrod.

@@ -1,0 +1,16 @@
+build a12f8a3dd
+$ play.py SESSION "press A" "text 60" state
+> press A
+  frame=22636
+> text 60
+  "ELM: You’ll take CYNDAQUIL, the FIRE POKéMON?"
+  "DEBUG received the CYNDAQUIL from PROF. ELM!"
+  "Do you want to give a nickname to this CYNDAQUIL?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> state
+  frame 22956  overworld
+  map NewBarkTown_ElmsLab (43.1)  x 8 y 5  money 3000
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (1):
+    CYNDAQUIL    lv  5  hp 20/20       TACKLE, LEER
+[NewBarkTown_ElmsLab (8,5) facing UP; script or conversation running (use text)]

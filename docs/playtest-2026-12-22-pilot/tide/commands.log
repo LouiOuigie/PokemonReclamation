@@ -313,3 +313,1107 @@ $ press B | frames 60 | press A | frames 90 | press B | frames 60 | press B | fr
   .reclamation/emu/tide/shots/tide-1797994090345.png
 [BlackthornCity_PokemonCenter_1F (11,2) facing UP; free to move]
 
+### 2026-12-23T02:48:16Z took 1.07s
+$ goto 7 8 | walk down 1 | goto 16 29 | walk up 1 | look
+> goto 7 8
+  went through (walking DOWN): now in BlackthornCity (21,29)
+> walk down 1
+  at (21,30), moved 1 of 1
+> goto 16 29
+  went through the door: now in BlackthornCity_Mart (4,7)
+> walk up 1
+  at (4,6), moved 1 of 1
+> look
+  BlackthornCity_Mart (4,6) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N...#+
+     3 +..N#.....N.+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##.@..##.#+
+     7 +....D......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) COOLTRAINER_M
+    (9, 3) BLACK_BELT
+  doors/warps: (4,7)->BLACKTHORN_CITY
+[BlackthornCity_Mart (4,6) facing UP; free to move]
+
+### 2026-12-23T02:48:19Z took 1.36s
+$ goto 6 3 | walk up 1 | press A | text 60 | goto 9 4 | walk up 1 | press A | text 60
+> goto 6 3
+  at (6,3)
+> walk up 1
+  at (6,2), moved 1 of 1
+> press A
+  frame=7066
+> text 60
+  "All sorts of tools are lined up neatly."
+  -> free to move
+> goto 9 4
+  at (9,4)
+> walk up 1
+  at (9,4), moved 0 of 1 (blocked or turned)
+> press A
+  frame=7547
+> text 60
+  "MAX REPEL keeps weak POKéMON away from you. / It’s the longest lasting of the REPEL sprays."
+  -> free to move
+[BlackthornCity_Mart (9,4) facing UP; free to move]
+
+### 2026-12-23T02:48:22Z took 0.76s
+$ goto 4 7 | walk down 1 | goto 24 32 | walk up 1 | look
+> goto 4 7
+  went through (walking DOWN): now in BlackthornCity (16,29)
+> walk down 1
+  at (16,30), moved 1 of 1
+> goto 24 32
+  no way found from (16, 30) to (24,32): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[BlackthornCity (16,30) facing DOWN; free to move]
+
+### 2026-12-23T02:48:24Z took 1.04s
+$ goto 24 30 | press DOWN | press A | text 60 | goto 9 26 | walk up 1 | press A | text 60 | goto 13 16 | walk up 1 | press A | text 60
+> goto 24 30
+  at (24,30)
+> press DOWN
+  frame=8307
+> press A
+  frame=8323
+> text 60
+  -> free to move
+> goto 9 26
+  at (9,26)
+> walk up 1
+  at (9,25), moved 1 of 1
+> press A
+  frame=8557
+> text 60
+  -> free to move
+> goto 13 16
+  at (13,16)
+> walk up 1
+  at (13,15), moved 1 of 1
+> press A
+  frame=8791
+> text 60
+  -> free to move
+[BlackthornCity (13,15) facing UP; free to move]
+
+### 2026-12-23T02:48:27Z took 0.63s
+$ goto 13 21 | walk up 1 | look
+> goto 13 21
+  at (12,22), as near as the way goes
+> walk up 1
+  at (12,22), moved 0 of 1 (blocked or turned)
+> look
+  BlackthornCity (12,22) facing UP; free to move
+        0         1         2      
+        012345678901234567890123456
+    13 +############~~~~.SN.......#
+    14 +##########............##..#
+    15 +##########..N.........##..#
+    16 +##########......########..#
+    17 +##########vvv.vv########vv#
+    18 +##########........######..#
+    19 +##########..####..######..#
+    20 +######......####....##N...#
+    21 +######vvv.vv#D##vvv.##vvvv#
+    22 +######......@.............#
+    23 +######vvvvvvv.vvvvvvvvvvvv#
+    24 +####.......................
+    25 +####.S.N...................
+    26 +####...............#####..#
+    27 +####..........####.#####..#
+    28 +##....##......####.#####...
+    29 +##....######..##D#.##D##...
+    30 +##......####...............
+    31 +##.....S#D##............N..
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 13) BOY
+    (20, 3) OLD_MAN_1
+    (24, 31) BLACK_BELT
+    (7, 25) COOLTRAINER_F
+    (12, 15) YOUNGSTER
+    (35, 19) COOLTRAINER_F
+    (22, 20) YOUNGSTER
+  doors/warps: (19,12)->BLACKTHORN_GYM_1F; (13,21)->BLACKTHORN_CITY_DRAGON_SPEECH_HOUSE; (29,23)->BLACKTHORN_CITY_EMYS_HOUSE; (16,29)->BLACKTHORN_CITY_MART; (21,29)->BLACKTHORN_CITY_POKEMON_CENTER_1F; (9,31)->BLACKTHORN_CITY_MOVE_DELETERS_HOUSE; (36,9)->ICE_PATH_1F; (20,2)->DRAGONS_DEN_1F
+  signs/hidden: (34,24) (17,13) (7,31) (21,3) (5,25)
+  connections: down->ROUTE45
+[BlackthornCity (12,22) facing UP; free to move]
+
+### 2026-12-23T02:48:32Z took 0.90s
+$ goto 36 10 | goto 36 9 | look
+> goto 36 10
+  at (36,10)
+> goto 36 9
+  went through a door or stairs: now in IcePath_1F (36,9)
+> look
+  IcePath_1F (36,9) facing UP; a menu or scene, not the overworld (look at a shot)
+               3         4
+       2345678901234567890
+     0 ##################+
+     1 ##################+
+     2 ##################+
+     3 ##################+
+     4 ~~################+
+     5 ~~################+
+     6 ~~~~##############+
+     7 ~~~~##############+
+     8 ~~~~##############+
+     9 ~~~~##########@###+
+    10 ~~~~########....##+
+    11 ~~~~#########.vv##+
+    12 ....########....##+
+    13 ....########....##+
+    14 ##..########....##+
+    15 ##..#########.vv##+
+    16 ##..########....##+
+    17 ##vv########....##+
+    18 ##..######......##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 13) ITEM_BALL
+    (20, 3) ITEM_BALL
+    (24, 31) ITEM_BALL
+  doors/warps: 
+[IcePath_1F (36,9) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:48:33Z took 0.53s
+$ frames 200 | map
+> frames 200
+  frame=9743
+> map
+  IcePath_1F (37,28) facing UP; free to move
+        0         1         2         3         4  
+        0123456789012345678901234567890123456789012
+    -1 ++++++++++++++++++++++++++++++++++++++++++++
+     0 +##########################################+
+     1 +##########################################+
+     2 +##########################################+
+     3 +###=====#========###................######+
+     4 +###==============###................#.####+
+     5 +###==============#..................#..###+
+     6 +###==========#===#....############.##.D###+
+     7 +####============##....#====#===##......###+
+     8 +###==============###.##========.N#....####+
+     9 +###==============......#=======###########+
+    10 +###=========#====......==#====####..N.####+
+    11 +###==#===========#################....####+
+    12 +###====#========##########......####.#####+
+    13 +###======#=======####..###......###....###+
+    14 +###==============##.....####.#..##....D###+
+    15 +################.....#.......#..#......###+
+    16 +##########....##########..#..#..#......###+
+    17 +######.........==########...##..#==<...###+
+    18 +####...........==#############..#==#vvv###+
+    19 +#####..########==#######........#======###+
+    20 +#####D.########==#######......###======###+
+    21 +###############======###......###======###+
+    22 +###############======#####.######=#====###+
+    23 +###################==......######.#...####+
+    24 +###################==......######N#....###+
+    25 +#######################...###########..###+
+    26 +#####################################..###+
+    27 +#####################################..###+
+    28 +#####################################@.###+
+    29 +##########################################+
+    30 +##########################################+
+    31 +##########################################+
+    32 +##########################################+
+    33 +##########################################+
+    34 +##########################################+
+    35 +##########################################+
+    36 +##########################################+
+    37 +##########################################+
+    38 ++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (37,28) facing UP; free to move]
+
+### 2026-12-23T02:48:36Z took 0.99s
+$ goto 37 20 | goto 37 26 | goto 37 20 | goto 37 26 | goto 37 20
+> goto 37 20
+  at (37,19), facing DOWN toward (37,20) (press A to talk or read)
+> goto 37 26
+  at (37,26)
+> goto 37 20
+  at (37,19), facing DOWN toward (37,20) (press A to talk or read)
+> goto 37 26
+  at (37,26)
+> goto 37 20
+  at (37,19), facing DOWN toward (37,20) (press A to talk or read)
+[IcePath_1F (37,20) facing DOWN; free to move]
+
+### 2026-12-23T02:48:39Z took 1.25s
+$ goto 36 11 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | goto 36 10 | look
+> goto 36 11
+  at (36,11)
+> walk left 3
+  at (34,11), moved 2 of 3 (blocked or turned)
+> walk right 3
+  at (37,11), moved 3 of 3
+> walk left 3
+  at (34,11), moved 3 of 3
+> walk right 3
+  at (37,11), moved 3 of 3
+> walk left 3
+  at (34,11), moved 3 of 3
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> goto 36 10
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IcePath_1F (36,11) facing RIGHT; battle]
+
+### 2026-12-23T02:48:40Z took 0.31s
+$ b
+> b
+  WILD battle; battle
+    you: NONE lv0 hp 0/0 
+    foe: NONE lv0 HP bar 0/48 
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: SWINUB♀
+[IcePath_1F (36,11) facing RIGHT; battle]
+
+### 2026-12-23T02:48:43Z took 1.35s
+$ wait battle-menu 1500 | run | walk left 3 | walk right 3 | walk left 3 | walk right 3
+> wait battle-menu 1500
+  battle-menu at frame 11579
+> run
+  Got away safely! /
+  -> battle over
+> walk left 3
+  at (34,11), moved 2 of 3 (blocked or turned)
+> walk right 3
+  at (37,11), moved 3 of 3
+> walk left 3
+  at (34,11), moved 3 of 3
+> walk right 3
+  at (37,11), moved 3 of 3
+[IcePath_1F (37,11) facing RIGHT; free to move]
+
+### 2026-12-23T02:48:45Z took 1.01s
+$ walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3
+> walk left 3
+  at (34,11), moved 3 of 3
+> walk right 3
+  at (37,11), moved 3 of 3
+> walk left 3
+  at (34,11), moved 3 of 3
+> walk right 3
+  at (37,11), moved 3 of 3
+> walk left 3
+  at (34,11), moved 3 of 3
+> walk right 3
+  at (37,11), moved 3 of 3
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+[IcePath_1F (34,11) facing LEFT; battle]
+
+### 2026-12-23T02:48:47Z took 0.76s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 13316
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv53 hp 162/162 
+    foe: GOLBAT lv46 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: What will TYPHLOSION do?
+[IcePath_1F (34,11) facing LEFT; battle]
+
+### 2026-12-23T02:48:49Z took 0.79s
+$ run | goto 38 15 | goto 38 14 | look
+> run
+  Got away safely! /
+  -> battle over
+> goto 38 15
+  at (38,15)
+> goto 38 14
+  went through a door or stairs: now in IcePath_B1F (6,26)
+> look
+  IcePath_B1F (6,26) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    17 +###..#####..........#
+    18 +#####################
+    19 +#####################
+    20 +#####################
+    21 +#####################
+    22 +#####################
+    23 +####....#############
+    24 +####....#############
+    25 +####..#.##..........#
+    26 +####..@.##..........#
+    27 +####....##..........#
+    28 +######.###..D.####.##
+    29 +#####...##....#=#==#=
+    30 +#####....######======
+    31 +######.......=====S==
+    32 +##############=======
+    33 +#############=#======
+    34 +##########...====#===
+    35 +########===##########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+    (18, 8) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (6,26) facing UP; free to move]
+
+### 2026-12-23T02:48:52Z took 0.97s
+$ goto 12 28 | look
+> goto 12 28
+  went through a door or stairs: now in IcePath_B2F_BlackthornSide (4,16)
+> look
+  IcePath_B2F_BlackthornSide (4,16) facing LEFT; free to move
+        0         1  
+        0123456789012
+     7 +#==#..#====#+
+     8 +#==#.##====#+
+     9 +#====<.....#+
+    10 +#====#vvvvv#+
+    11 +#==S=======#+
+    12 +#==========#+
+    13 +#==========#+
+    14 +#==========#+
+    15 +#==.#======#+
+    16 +#==.@====#=#+
+    17 +#========N##+
+    18 +#=#===##=###+
+    19 +############+
+    20 ++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (9, 17) ITEM_BALL
+  doors/warps: (4,16)->ICE_PATH_B1F; (4,4)->ICE_PATH_B3F
+  signs/hidden: (3,11)
+[IcePath_B2F_BlackthornSide (4,16) facing LEFT; free to move]
+
+### 2026-12-23T02:48:55Z took 1.06s
+$ walk down 1 | goto 4 16 | goto 6 27 | look
+> walk down 1
+  at (4,18), moved 2 of 1
+> goto 4 16
+  went through a door or map edge: now in IcePath_B1F (12,28)
+> goto 6 27
+  at (6,27)
+> look
+  IcePath_B1F (6,27) facing UP; free to move
+        0         1         2
+        012345678901234567890
+    18 +#####################
+    19 +#####################
+    20 +#####################
+    21 +#####################
+    22 +#####################
+    23 +####....#############
+    24 +####....#############
+    25 +####..#.##..........#
+    26 +####..D.##..........#
+    27 +####..@.##..........#
+    28 +######.###..D.####.##
+    29 +#####...##....#=#==#=
+    30 +#####....######======
+    31 +######.......=====S==
+    32 +##############=======
+    33 +#############=#======
+    34 +##########...====#===
+    35 +########===##########
+    36 +######N===###########
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 36) ITEM_BALL
+    (12, 8) PUSHABLE_BOULDER TRAINER sight 0
+    (8, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (9, 10) PUSHABLE_BOULDER TRAINER sight 0
+    (18, 8) PUSHABLE_BOULDER TRAINER sight 0
+  doors/warps: (4,16)->ICE_PATH_1F; (18,4)->ICE_PATH_B2F_MAHOGANY_SIDE; (12,3)->ICE_PATH_B2F_MAHOGANY_SIDE; (5,8)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,13)->ICE_PATH_B2F_MAHOGANY_SIDE; (13,14)->ICE_PATH_B2F_MAHOGANY_SIDE; (6,26)->ICE_PATH_1F; (12,28)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  signs/hidden: (18,31)
+[IcePath_B1F (6,27) facing UP; free to move]
+
+### 2026-12-23T02:48:58Z took 0.53s
+$ walk right 2 | walk left 2 | walk down 1 | walk up 1 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+[IcePath_B1F (7,27) facing RIGHT; battle]
+
+### 2026-12-23T02:49:00Z took 0.74s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 15298
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv53 hp 162/162 
+    foe: GOLBAT lv46 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: What will TYPHLOSION do?
+[IcePath_B1F (7,27) facing RIGHT; battle]
+
+### 2026-12-23T02:49:04Z took 2.10s
+$ run | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | wait battle-menu 1500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> wait battle-menu 1500
+  error: no battle-menu within 1500 frames
+  (that failed: the rest of this call is skipped)
+[IcePath_B1F (7,27) facing RIGHT; free to move]
+
+### 2026-12-23T02:49:06Z took 0.79s
+$ walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+[IcePath_B1F (7,27) facing RIGHT; free to move]
+
+### 2026-12-23T02:49:09Z took 0.91s
+$ walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  at (5,27), moved 2 of 2
+> walk right 2
+  at (7,27), moved 2 of 2
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+[IcePath_B1F (6,27) facing LEFT; battle]
+
+### 2026-12-23T02:49:10Z took 0.80s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 18940
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv53 hp 162/162 
+    foe: SWINUB lv48 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: What will TYPHLOSION do?
+[IcePath_B1F (6,27) facing LEFT; battle]
+
+### 2026-12-23T02:49:13Z took 1.07s
+$ run | goto 12 28 | goto 4 4 | look
+> run
+  Got away safely! /
+  -> battle over
+> goto 12 28
+  went through a door or stairs: now in IcePath_B2F_BlackthornSide (4,16)
+> goto 4 4
+  went through a door or stairs: now in IcePath_B3F (16,6)
+> look
+  IcePath_B3F (16,6) facing RIGHT; free to move
+               1         2  
+       234567890123456789012
+    -1 +++++++++++++++++++++
+     0 ####################+
+     1 ######.##..#########+
+     2 #####........#######+
+     3 ####...####....#####+
+     4 ##.....#..##....####+
+     5 #.#...##....#.#..###+
+     6 ..D...##.#..#.@..###+
+     7 ...##N##.#..#...####+
+     8 #..#N....##.#..#####+
+     9 ######....>....#####+
+    10 #######.#.>...######+
+    11 ####################+
+    12 ####################+
+    13 ####################+
+    14 ####################+
+    15 ####################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) ITEM_BALL
+    (7, 7) ROCK_SMASH_ROCK
+  doors/warps: (4,6)->ICE_PATH_B2F_MAHOGANY_SIDE; (16,6)->ICE_PATH_B2F_BLACKTHORN_SIDE
+[IcePath_B3F (16,6) facing RIGHT; free to move]
+
+### 2026-12-23T02:49:16Z took 1.40s
+$ walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2
+> walk left 2
+  at (15,6), moved 1 of 2 (blocked or turned)
+> walk right 2
+  went through a warp to IcePath_B2F_BlackthornSide (4,4)
+> walk left 2
+  at (2,4), moved 2 of 2
+> walk right 2
+  at (4,4), moved 2 of 2
+> walk left 2
+  went through a warp to IcePath_B3F (16,6)
+> walk right 2
+  at (18,6), moved 2 of 2
+> walk left 2
+  at (16,6), moved 2 of 2
+> walk right 2
+  went through a warp to IcePath_B2F_BlackthornSide (4,4)
+> walk left 2
+  at (2,4), moved 2 of 2
+> walk right 2
+  at (4,4), moved 2 of 2
+> walk left 2
+  went through a warp to IcePath_B3F (16,6)
+> walk right 2
+  at (18,6), moved 2 of 2
+> walk left 2
+  at (16,6), moved 2 of 2
+> walk right 2
+  went through a warp to IcePath_B2F_BlackthornSide (4,4)
+> walk left 2
+  at (2,4), moved 2 of 2
+> walk right 2
+  at (4,4), moved 2 of 2
+[IcePath_B3F (4,4) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T02:49:18Z took 1.01s
+$ frames 200 | goto 4 4 | walk down 1 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | look
+> frames 200
+  frame=20969
+> goto 4 4
+  at (4,4)
+> walk down 1
+  at (4,4), moved 0 of 1 (blocked or turned)
+> walk left 2
+  at (4,4), moved 0 of 2 (blocked or turned)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> look
+  IcePath_B3F (4,4) facing RIGHT; battle
+        0         1        
+        0123456789012345678
+    -1 ++++++++++++++++++++
+     0 +###################
+     1 +########.##..######
+     2 +#######........####
+     3 +######...####....##
+     4 +####@....#..##....#
+     5 +###.#...##....#.#..
+     6 +##..D...##.#..#.D..
+     7 +##...##N##.#..#...#
+     8 +###..#N....##.#..##
+     9 +########....>....##
+    10 +#########.#.>...###
+    11 +###################
+    12 +###################
+    13 +###################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) ITEM_BALL
+    (7, 7) ROCK_SMASH_ROCK
+  doors/warps: (4,6)->ICE_PATH_B2F_MAHOGANY_SIDE; (16,6)->ICE_PATH_B2F_BLACKTHORN_SIDE
+  text: MAX REPEL keeps weak POKéMON away from you. / It’s the longest lasting of the REPEL sprays.
+[IcePath_B3F (4,4) facing RIGHT; battle]
+
+### 2026-12-23T02:49:20Z took 0.75s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 21912
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv53 hp 162/162 
+    foe: SWINUB lv50 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: What will TYPHLOSION do?
+[IcePath_B3F (4,4) facing RIGHT; battle]
+
+### 2026-12-23T02:49:26Z took 1.48s
+$ run | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | wait battle-menu 600 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk left 2
+  at (4,4), moved 0 of 2 (blocked or turned)
+> walk right 2
+  at (6,4), moved 2 of 2
+> walk left 2
+  at (4,4), moved 2 of 2
+> walk right 2
+  at (6,4), moved 2 of 2
+> walk left 2
+  at (4,4), moved 2 of 2
+> walk right 2
+  at (6,4), moved 2 of 2
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> wait battle-menu 600
+  battle-menu at frame 23189
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv53 hp 162/162 
+    foe: GOLBAT lv49 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: What will TYPHLOSION do?
+[IcePath_B3F (5,4) facing LEFT; battle]
+
+### 2026-12-23T02:49:30Z took 2.01s
+$ run | travel 16 6 | travel 4 16 | travel 6 26 | travel 37 28 | look
+> run
+  Got away safely! /
+  -> battle over
+> travel 16 6
+  went through a door or stairs: now in IcePath_B2F_BlackthornSide (4,4)
+> travel 4 16
+  went through a door or stairs: now in IcePath_B1F (12,28)
+> travel 6 26
+  went through a door or stairs: now in IcePath_1F (38,14)
+> travel 37 28
+  at (37,27)
+> look
+  IcePath_1F (37,27) facing DOWN; free to move
+              3         4  
+       34567890123456789012
+    18 #######..#==#vvv###+
+    19 #........#======###+
+    20 #......###======###+
+    21 #......###======###+
+    22 ###.######=#====###+
+    23 ....######.#...####+
+    24 ....######N#....###+
+    25 ...###########..###+
+    26 ##############..###+
+    27 ##############@.###+
+    28 ##############D.###+
+    29 ###################+
+    30 ###################+
+    31 ###################+
+    32 ###################+
+    33 ###################+
+    34 ###################+
+    35 ###################+
+    36 ###################+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (32, 8) ITEM_BALL
+    (33, 24) ITEM_BALL
+    (36, 10) ITEM_BALL
+  doors/warps: (5,20)->ROUTE44; (37,28)->BLACKTHORN_CITY; (38,6)->ICE_PATH_B1F; (38,14)->ICE_PATH_B1F
+[IcePath_1F (37,27) facing DOWN; free to move]
+
+### 2026-12-23T02:49:32Z took 0.46s
+$ goto 37 28 | walk down 1 | goto 20 3 | goto 20 2 | look
+> goto 37 28
+  stopped at (37, 28): a battle started (b shows it)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> goto 20 3
+  cannot walk now: battle (if a menu is still open, press B until it closes)
+  (that failed: the rest of this call is skipped)
+[IcePath_1F (37,28) facing DOWN; battle]
+
+### 2026-12-23T02:49:34Z took 1.36s
+$ wait battle-menu 1500 | run | walk down 1 | look
+> wait battle-menu 1500
+  battle-menu at frame 25373
+> run
+  Got away safely! /
+  -> battle over
+> walk down 1
+  went through a warp to BlackthornCity (36,10)
+> look
+  BlackthornCity (36,10) facing DOWN; free to move
+               3         4
+       2345678901234567890
+     1 ##################+
+     2 ##################+
+     3 ##################+
+     4 ~~################+
+     5 ~~################+
+     6 ~~~~##############+
+     7 ~~~~##############+
+     8 ~~~~##############+
+     9 ~~~~##########D###+
+    10 ~~~~########..@.##+
+    11 ~~~~#########.vv##+
+    12 ....########....##+
+    13 ....########....##+
+    14 ##..########....##+
+    15 ##..#########.vv##+
+    16 ##..########....##+
+    17 ##vv########....##+
+    18 ##..######......##+
+    19 ##..######...N..##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 13) BOY
+    (20, 3) OLD_MAN_1
+    (24, 31) BLACK_BELT
+    (9, 25) COOLTRAINER_F
+    (13, 15) YOUNGSTER
+    (35, 19) COOLTRAINER_F
+    (22, 20) YOUNGSTER
+  doors/warps: (19,12)->BLACKTHORN_GYM_1F; (13,21)->BLACKTHORN_CITY_DRAGON_SPEECH_HOUSE; (29,23)->BLACKTHORN_CITY_EMYS_HOUSE; (16,29)->BLACKTHORN_CITY_MART; (21,29)->BLACKTHORN_CITY_POKEMON_CENTER_1F; (9,31)->BLACKTHORN_CITY_MOVE_DELETERS_HOUSE; (36,9)->ICE_PATH_1F; (20,2)->DRAGONS_DEN_1F
+  signs/hidden: (34,24) (17,13) (7,31) (21,3) (5,25)
+  connections: down->ROUTE45
+[BlackthornCity (36,10) facing DOWN; free to move]
+
+### 2026-12-23T02:49:38Z took 2.12s
+$ goto 20 3 | goto 20 2 | walk up 1 | look
+> goto 20 3
+  at (20,4), facing UP toward (20,3) (press A to talk or read)
+> goto 20 2
+  no way found from (20, 4) to (20,2): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[BlackthornCity (20,4) facing UP; free to move]
+
+### 2026-12-23T02:49:40Z took 0.51s
+$ press A | text 60
+> press A
+  frame=27029
+> text 60
+  -> free to move
+[BlackthornCity (20,4) facing UP; free to move]
+
+### 2026-12-23T02:49:43Z took 1.72s
+$ shot | goto 12 36 | walk down 3 | look
+> shot
+  .reclamation/emu/tide/shots/tide-1797994181741.png
+> goto 12 36
+  at (12,34)
+> walk down 3
+  went through a warp to Route45 (12,0)
+> look
+  Route45 (12,0) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        ++++++       
+     0 +########....@.######+
+     1 +########......######+
+     2 +########......######+
+     3 +########......######+
+     4 +######....S...######+
+     5 +##D###........######+
+     6 +##..............####+
+     7 +##..............####+
+     8 +####..####......####+
+     9 +####..####vvvvvv####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 16) HIKER TRAINER sight 1
+    (15, 65) HIKER TRAINER sight 2
+    (5, 28) HIKER TRAINER sight 2
+    (9, 65) HIKER TRAINER sight 1
+    (11, 50) BLACK_BELT TRAINER sight 2
+    (17, 18) COOLTRAINER_M TRAINER sight 1
+    (5, 36) COOLTRAINER_F TRAINER sight 3
+    (4, 70) CAMPER TRAINER sight 0
+    (6, 51) ITEM_BALL
+    (5, 66) ITEM_BALL
+    (6, 20) ITEM_BALL
+    (7, 33) ITEM_BALL
+  doors/warps: (2,5)->DARK_CAVE_BLACKTHORN_ENTRANCE
+  signs/hidden: (10,4) (13,80)
+  connections: up->BLACKTHORN_CITY; left->ROUTE46
+[Route45 (12,0) facing DOWN; free to move]
+
+### 2026-12-23T02:49:45Z took 0.48s
+$ map
+> map
+  Route45 (12,0) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        ++++++       
+     0 +########....@.######+
+     1 +########......######+
+     2 +########......######+
+     3 +########......######+
+     4 +######....S...######+
+     5 +##D###........######+
+     6 +##..............####+
+     7 +##..............####+
+     8 +####..####......####+
+     9 +####..####vvvvvv####+
+    10 +####,,####..,,,,,,##+
+    11 +####,,####..,,,,,,##+
+    12 +####,,####..####..##+
+    13 +####,,####vv####vv##+
+    14 +####,,####..####..##+
+    15 +####,,####..####..##+
+    16 +##,,,,####N.####..##+
+    17 +##,,,,####vv####..##+
+    18 +##..,,####,,####.N##+
+    19 +##..,,####,,####vv##+
+    20 +##....N>,,,,####..##+
+    21 +##.....>,,,,####..##+
+    22 +##.....#,,,,,,....##+
+    23 +##vvvvv#,,,,,,....##+
+    24 +##......####..######+
+    25 +##......####vv######+
+    26 +##......####..######+
+    27 +##......####..######+
+    28 +##...N######..######+
+    29 +##vvvv######vv######+
+    30 +##....####,,,,######+
+    31 +##....####,,,,######+
+    32 +##....<.,,,,,,######+
+    33 +##....<N,,,,,,######+
+    34 +####..#.....########+
+    35 +####..#vvvvv########+
+    36 +####.N......########+
+    37 +####........########+
+    38 +####..####..########+
+    39 +####..####..########+
+    40 +####..####..########+
+    41 +####vv####..########+
+    42 +####,,####....######+
+    43 +####,,####....######+
+    44 +####,,####....######+
+    45 +####,,####vvvv######+
+    46 +##,,,,####....######+
+    47 +##,,,,####vvvv######+
+    48 +##,,,,####....######+
+    49 +##,,,,####....######+
+    50 +##,,....<..N..######+
+    51 +##,,..N.<.....######+
+    52 +##......#.......####+
+    53 +##......#vvvvvvv####+
+    54 +##..####..,,,,,,####+
+    55 +##vv####..,,,,,,####+
+    56 +##,,####..,,,,,,,,##+
+    57 +##,,####..,,,,,,,,##+
+    58 +##,,####..######..##+
+    59 +##,,####vv######vv##+
+    60 +##,,####..######..##+
+    61 +##,,####vv######..##+
+    62 +##..####..######..##+
+    63 +##vv####..######..##+
+    64 +##,,,,.>..####....##+
+    65 +##,,,,.>.N####.N..##+
+    66 +##...N.#..####....##+
+    67 +##vvvvv#..####vvvv##+
+    68 +##..........,,,,,,##+
+    69 +##..........,,,,,,##+
+    70 +##..N...####..######+
+    71 +##......####vv######+
+    72  ####..######,,######+
+    73  ####..######,,######+
+    74  ####..######,,######+
+    75  ####..######,,######+
+    76 +..#...####........##+
+    77 +..#vvv####........##+
+    78 +......####..~~~~..##+
+    79 +......####..~~~~..##+
+    80 +......####..~S~~..##+
+    81 +......####..~~~~..##+
+    82  ####..####......#.##+
+    83  ####..####........##+
+    84  ####..####..########+
+    85  ####..####vv########+
+    86  ####........########+
+    87  ####........########+
+    88  ####################+
+    89  ####################+
+    90  +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (10, 16) HIKER TRAINER sight 1
+    (15, 65) HIKER TRAINER sight 2
+    (5, 28) HIKER TRAINER sight 2
+    (9, 65) HIKER TRAINER sight 1
+    (11, 50) BLACK_BELT TRAINER sight 2
+    (17, 18) COOLTRAINER_M TRAINER sight 1
+    (5, 36) COOLTRAINER_F TRAINER sight 3
+    (4, 70) CAMPER TRAINER sight 0
+    (6, 51) ITEM_BALL
+    (5, 66) ITEM_BALL
+    (6, 20) ITEM_BALL
+    (7, 33) ITEM_BALL
+  doors/warps: (2,5)->DARK_CAVE_BLACKTHORN_ENTRANCE
+  signs/hidden: (10,4) (13,80)
+  connections: up->BLACKTHORN_CITY; left->ROUTE46
+[Route45 (12,0) facing DOWN; free to move]
+
+### 2026-12-23T02:49:47Z took 0.82s
+$ goto 15 10 | walk down 1 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2 | walk right 2 | walk left 2
+> goto 15 10
+  at (14,10)
+> walk down 1
+  at (14,11), moved 1 of 1
+> walk right 2
+  at (16,11), moved 2 of 2
+> walk left 2
+  at (14,11), moved 2 of 2
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+[Route45 (15,11) facing RIGHT; battle]
+
+### 2026-12-23T02:49:49Z took 1.15s
+$ wait battle-menu 1500 | b
+> wait battle-menu 1500
+  battle-menu at frame 29001
+> b
+  WILD battle; battle
+    you: TYPHLOSION lv53 hp 162/162 
+    foe: GEODUDE lv46 HP bar 48/48 
+      move 1: EMBER FIRE pp 25 power 40 accuracy 100  The foe is attacked with small flames. The foe may suffer a burn.
+      move 2: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 3: FLAME_WHEEL FIRE pp 25 power 60 accuracy 100  The user makes a fiery charge at the foe. It may cause a burn.
+      move 4: CUT (HM01) NORMAL pp 30 power 50 accuracy 95  A basic attack. It can be used to cut down thin trees and grass.
+    party 1: TYPHLOSION lv53 162/162 
+    party 2: PIDGEOT lv51 161/161 
+    party 3: AMPHAROS lv51 168/168 
+    party 4: POLIWRATH lv50 165/165 
+    party 5: PILOSWINE lv50 175/175 
+    last text: What will TYPHLOSION do?
+[Route45 (15,11) facing RIGHT; battle]
+
