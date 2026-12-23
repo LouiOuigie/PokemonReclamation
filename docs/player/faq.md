@@ -254,6 +254,22 @@ Start with all three off. Turn on **3**, then **2**, then **1**.
 
 </details>
 
+### I can't find the Director, or the last Executive in the Radio Tower.
+
+The Radio Tower is on the west side of Goldenrod City. Heal and stock up before the last climb: the Executive at the end is a hard battle.
+
+<details>
+<summary>Show me the way</summary>
+
+1. In the tower, take the stairs up to the Director's office on the fifth floor. What you get there opens the locked door in Goldenrod's Underground.
+2. Behind that door, use the switches to reach the warehouse.
+3. The real Director is in the middle of the warehouse, and you go nearly all the way round to him. Go up on the left side, then down the next passage to the bottom. Go right along the bottom, up on the right side, left along the top, then down and in.
+4. Back in the tower, go to the third floor. Use the Director's card on the slot by the shutter on the right.
+5. Go through the shutter and up the stairs. On the fourth floor, the next stairs are right beside you.
+6. On the fifth floor, go right along the top, then **down** the far right side.
+
+</details>
+
 ### I'm lost in the Whirl Islands.
 
 Only one of the four islands leads all the way down. Bring REPELs, and an ESCAPE ROPE for the way back.
