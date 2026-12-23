@@ -103,6 +103,7 @@ It is meant to be the hardest part of Johto. If you came straight from the last 
 <summary>Show me what helps</summary>
 
 - **Levels.** The first opponents are around level 55 and the last is above 60. A few well-trained Pokémon do better than six weaker ones.
+- **Trainers you skipped.** Go back along earlier routes and battle the ones you walked past. They give both experience and the money for healing items.
 - **Where to train.** Wild Pokémon in the last cave before the League are around level 50. Use the **VS Seeker** to battle beaten Trainers again, and give a weaker Pokémon the **Exp. Share**.
 - **Free healing.** An old woman in a house on Route 26 heals your Pokémon.
 - **Spend your money first.** Losing costs you money, and you can't leave between battles. Buy Revives and Full Restores before you go in, and save.
