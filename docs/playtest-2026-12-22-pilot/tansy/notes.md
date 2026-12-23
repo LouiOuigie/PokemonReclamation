@@ -103,3 +103,5 @@ Known about this story: only the assignment text and Parts 1-5 above (six badges
 ## Part 7
 Known about this story: only the assignment text and Parts 1-6 above (seven badges, Rocket holds Goldenrod Radio Tower per radio broadcast, LANCE/hideout done, rival Silver).
 - 194 min: taking over on Route 36 (limit 50 more min, ~244). Goal (from radio): Goldenrod Radio Tower.
+- 195-204 min: dull, long hesitation in Route 36's hedge maze. Opened faq.md (only says Goldenrod is south). Rock Smash man met. Went through a path into Route 35's east lane = dead end (no sign saying so). Real way: gatehouse west of Route 36 -> National Park -> Route 35.
+- 208 min: reached GOLDENROD. Next: heal, Radio Tower.

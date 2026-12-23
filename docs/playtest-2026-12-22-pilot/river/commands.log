@@ -92749,3 +92749,4019 @@ $ state
     RATTATA      lv  4  hp 16/16       TACKLE, TAIL_WHIP
 [Route15 (25,11) facing RIGHT; battle]
 
+### 2026-12-23T18:17:10Z took 2.97s
+$ run | goto 16 11 | goto 1 6 | goto 0 11 | walk left 1 | goto 25 31 | look
+> run
+  Got away safely! /
+  -> battle over
+> goto 16 11
+  went through (walking LEFT): now in Route15_WestEntrance_1F (11,6)
+> goto 1 6
+  went through (walking LEFT): now in Route15 (9,11)
+> goto 0 11
+  at (0,11)
+> walk left 1
+  went through a warp to FuchsiaCity (47,21)
+> goto 25 31
+  went through the door: now in FuchsiaCity_PokemonCenter_1F (7,8)
+> look
+  FuchsiaCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +#.#############+
+     1 +###########P###+
+     2 +....###N.##....+
+     3 +....#######..N.+
+     4 +...............+
+     5 +............N..+
+     6 +#D.........##..+
+     7 +...........##..+
+     8 +....N..@.......+
+     9 +###############+
+    10 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 2) NURSE
+    (12, 5) MAN
+    (13, 3) COOLTRAINER_F
+    (4, 8) YOUNGSTER
+  doors/warps: (7,8)->FUCHSIA_CITY; (1,6)->FUCHSIA_CITY_POKEMON_CENTER_2F
+  text: GREAT BALL is selected.
+[FuchsiaCity_PokemonCenter_1F (7,8) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:17:14Z took 1.32s
+$ goto 11 2 | press UP | press A | frames 90 | press A | frames 90 | press A | frames 90 | press A | frames 120 | press A | frames 120 | shot
+> goto 11 2
+  at (11,2)
+> press UP
+  frame=443500
+> press A
+  frame=443516
+> frames 90
+  frame=443606
+> press A
+  frame=443622
+> frames 90
+  frame=443712
+> press A
+  frame=443728
+> frames 90
+  frame=443818
+> press A
+  frame=443834
+> frames 120
+  frame=443954
+> press A
+  frame=443970
+> frames 120
+  frame=444090
+> shot
+  .reclamation/emu/river/shots/river-1798049834715.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:17:18Z took 0.58s
+$ press A | frames 90 | press A | frames 90 | press A | frames 90 | shot
+> press A
+  frame=444108
+> frames 90
+  frame=444198
+> press A
+  frame=444214
+> frames 90
+  frame=444304
+> press A
+  frame=444320
+> frames 90
+  frame=444410
+> shot
+  .reclamation/emu/river/shots/river-1798049838110.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:17:22Z took 0.64s
+$ press DOWN | press A | frames 180 | press RIGHT | frames 10 | press DOWN | frames 10 | press DOWN | frames 10 | press DOWN | frames 20 | shot
+> press DOWN
+  frame=444428
+> press A
+  frame=444444
+> frames 180
+  frame=444624
+> press RIGHT
+  frame=444640
+> frames 10
+  frame=444650
+> press DOWN
+  frame=444666
+> frames 10
+  frame=444676
+> press DOWN
+  frame=444692
+> frames 10
+  frame=444702
+> press DOWN
+  frame=444718
+> frames 20
+  frame=444738
+> shot
+  .reclamation/emu/river/shots/river-1798049842188.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:17:25Z took 0.88s
+$ press A | frames 30 | press A | frames 90 | press A | frames 120 | press A | frames 30 | press A | frames 90 | press A | frames 120 | shot
+> press A
+  frame=444756
+> frames 30
+  frame=444786
+> press A
+  frame=444802
+> frames 90
+  frame=444892
+> press A
+  frame=444908
+> frames 120
+  frame=445028
+> press A
+  frame=445044
+> frames 30
+  frame=445074
+> press A
+  frame=445090
+> frames 90
+  frame=445180
+> press A
+  frame=445196
+> frames 120
+  frame=445316
+> shot
+  .reclamation/emu/river/shots/river-1798049845965.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:17:29Z took 0.78s
+$ press B | frames 90 | press A | frames 180 | press UP | press A | frames 180 | shot
+> press B
+  frame=445334
+> frames 90
+  frame=445424
+> press A
+  frame=445440
+> frames 180
+  frame=445620
+> press UP
+  frame=445636
+> press A
+  frame=445652
+> frames 180
+  frame=445832
+> shot
+  .reclamation/emu/river/shots/river-1798049849788.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:17:35Z took 0.48s
+$ press DOWN | frames 10 | press DOWN | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot
+> press DOWN
+  frame=445850
+> frames 10
+  frame=445860
+> press DOWN
+  frame=445876
+> frames 30
+  frame=445906
+> shot
+  .reclamation/emu/river/shots/river-1798049854937.png
+> press RIGHT
+  frame=445924
+> frames 30
+  frame=445954
+> shot
+  .reclamation/emu/river/shots/river-1798049854988.png
+> press RIGHT
+  frame=445972
+> frames 30
+  frame=446002
+> shot
+  .reclamation/emu/river/shots/river-1798049855042.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:17:39Z took 0.45s
+$ press UP | frames 30 | shot | press RIGHT | frames 30 | shot | press RIGHT | frames 30 | shot
+> press UP
+  frame=446020
+> frames 30
+  frame=446050
+> shot
+  .reclamation/emu/river/shots/river-1798049859266.png
+> press RIGHT
+  frame=446068
+> frames 30
+  frame=446098
+> shot
+  .reclamation/emu/river/shots/river-1798049859317.png
+> press RIGHT
+  frame=446116
+> frames 30
+  frame=446146
+> shot
+  .reclamation/emu/river/shots/river-1798049859366.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:17:47Z took 0.63s
+$ press LEFT | frames 10 | press LEFT | frames 30 | press A | frames 30 | press A | frames 120 | shot | press LEFT | frames 30 | shot
+> press LEFT
+  frame=446164
+> frames 10
+  frame=446174
+> press LEFT
+  frame=446190
+> frames 30
+  frame=446220
+> press A
+  frame=446236
+> frames 30
+  frame=446266
+> press A
+  frame=446282
+> frames 120
+  frame=446402
+> shot
+  .reclamation/emu/river/shots/river-1798049867484.png
+> press LEFT
+  frame=446420
+> frames 30
+  frame=446450
+> shot
+  .reclamation/emu/river/shots/river-1798049867533.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:17:52Z took 1.27s
+$ press A | frames 30 | press A | frames 120 | press B | frames 90 | press DOWN | press A | frames 180 | press B | frames 90 | press B | frames 90 | press B | frames 90 | press B | frames 90 | state
+> press A
+  frame=446468
+> frames 30
+  frame=446498
+> press A
+  frame=446514
+> frames 120
+  frame=446634
+> press B
+  frame=446650
+> frames 90
+  frame=446740
+> press DOWN
+  frame=446756
+> press A
+  frame=446772
+> frames 180
+  frame=446952
+> press B
+  frame=446968
+> frames 90
+  frame=447058
+> press B
+  frame=447074
+> frames 90
+  frame=447164
+> press B
+  frame=447180
+> frames 90
+  frame=447270
+> press B
+  frame=447286
+> frames 90
+  frame=447376
+> state
+  frame 447376  overworld
+  map FuchsiaCity_PokemonCenter_1F (11.5)  x 11 y 2  money 9498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 65  hp 173/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDORINO     lv 33  hp 89/89       DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    EXEGGCUTE    lv 24  hp 69/69       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T18:17:56Z took 2.56s
+$ use MOON_STONE NIDORINO
+> use MOON_STONE NIDORINO
+  error: list.index(x): x not in list
+  (that failed: the rest of this call is skipped)
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T18:17:57Z took 0.38s
+$ state | shot
+> state
+  frame 450056  overworld
+  map FuchsiaCity_PokemonCenter_1F (11.5)  x 11 y 2  money 9498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 65  hp 173/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    EXEGGCUTE    lv 24  hp 69/69       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+> shot
+  .reclamation/emu/river/shots/river-1798049877251.png
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T18:18:01Z took 2.48s
+$ use LEAF_STONE EXEGGCUTE
+> use LEAF_STONE EXEGGCUTE
+  error: list.index(x): x not in list
+  (that failed: the rest of this call is skipped)
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T18:18:01Z took 0.32s
+$ state
+> state
+  frame 452668  overworld
+  map FuchsiaCity_PokemonCenter_1F (11.5)  x 11 y 2  money 9498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 65  hp 173/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[FuchsiaCity_PokemonCenter_1F (11,2) facing UP; free to move]
+
+### 2026-12-23T18:18:17Z took 0.83s
+$ goto 7 8 | walk down 1 | walk down 1 | press START | frames 30 | shot
+> goto 7 8
+  went through (walking DOWN): now in FuchsiaCity (25,31)
+> walk down 1
+  at (25,32), moved 1 of 1
+> walk down 1
+  at (25,33), moved 1 of 1
+> press START
+  frame=453075
+> frames 30
+  frame=453105
+> shot
+  .reclamation/emu/river/shots/river-1798049897126.png
+[FuchsiaCity (25,33) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T18:18:20Z took 0.63s
+$ press UP | press A | frames 90 | press RIGHT | press A | frames 30 | press DOWN | press A | frames 200 | shot
+> press UP
+  frame=453123
+> press A
+  frame=453139
+> frames 90
+  frame=453229
+> press RIGHT
+  frame=453245
+> press A
+  frame=453261
+> frames 30
+  frame=453291
+> press DOWN
+  frame=453307
+> press A
+  frame=453323
+> frames 200
+  frame=453523
+> shot
+  .reclamation/emu/river/shots/river-1798049900497.png
+[FuchsiaCity (25,33) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:18:24Z took 0.45s
+$ press DOWN | frames 6 | press DOWN | frames 6 | press LEFT | frames 6 | press LEFT | frames 6 | press LEFT | frames 6 | press LEFT | frames 6 | press LEFT | frames 6 | press LEFT | frames 6 | press LEFT | frames 6 | press LEFT | frames 30 | shot
+> press DOWN
+  frame=453541
+> frames 6
+  frame=453547
+> press DOWN
+  frame=453563
+> frames 6
+  frame=453569
+> press LEFT
+  frame=453585
+> frames 6
+  frame=453591
+> press LEFT
+  frame=453607
+> frames 6
+  frame=453613
+> press LEFT
+  frame=453629
+> frames 6
+  frame=453635
+> press LEFT
+  frame=453651
+> frames 6
+  frame=453657
+> press LEFT
+  frame=453673
+> frames 6
+  frame=453679
+> press LEFT
+  frame=453695
+> frames 6
+  frame=453701
+> press LEFT
+  frame=453717
+> frames 6
+  frame=453723
+> press LEFT
+  frame=453739
+> frames 30
+  frame=453769
+> shot
+  .reclamation/emu/river/shots/river-1798049904212.png
+[FuchsiaCity (25,33) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:18:27Z took 0.68s
+$ press A | frames 400 | press B | frames 30 | look
+> press A
+  frame=453787
+> frames 400
+  frame=454187
+> press B
+  frame=454203
+> frames 30
+  frame=454233
+> look
+  CinnabarIsland (14,12) facing DOWN; free to move
+       0         1         2    
+       0123456789012345678901234
+     3 ##~~~###D###S....######~+
+     4 ~##~~..............#D##~+
+     5 ~##~~.................S# 
+     6 ~##~~.........N........# 
+     7 ~##~~#######...........~+
+     8 ##~~~############......~+
+     9 ##~~~###DSS##########..~+
+    10 ##~~~.......#########..~+
+    11 ##~~~......N##D####D#..~+
+    12 ~##~~~~~......@........~+
+    13 ~##~~~~~...............~+
+    14 ~##~~~~~...............~+
+    15 ~##~~~~~~~~~~~~~~~~~~~~~+
+    16 ~~##~~~~~~~~~~~~~~~~~~~~+
+    17 ~~######~~~~~~######~~~~+
+    18 ~~~~#################### 
+    19 ~~~~~~~~######~~~~~~#### 
+    20 +++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 6) WOMAN_2
+    (11, 11) OLD_MAN_1
+  doors/warps: (8,3)->POKEMON_MANSION_1F; (20,4)->CINNABAR_ISLAND_GYM; (8,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE; (14,11)->CINNABAR_ISLAND_POKEMON_CENTER_1F; (19,11)->CINNABAR_ISLAND_MART
+  signs/hidden: (12,3) (9,9) (22,5) (10,9)
+  connections: up->ROUTE21_SOUTH; right->ROUTE20
+[CinnabarIsland (14,12) facing DOWN; free to move]
+
+### 2026-12-23T18:18:30Z took 0.59s
+$ goto 8 9 | look
+> goto 8 9
+  went through the door: now in CinnabarIsland_PokemonLab_Entrance (4,9)
+> look
+  CinnabarIsland_PokemonLab_Entrance (4,9) facing UP; free to move
+        0         1        
+        0123456789012345678
+     0 +###################
+     1 +####S#############.
+     2 +.#.....#.##########
+     3 +.........##########
+     4 +##N.##...##########
+     5 +.#..##...###SD####S
+     6 +.#.................
+     7 +##.................
+     8 +...................
+     9 +....@......#..#..#.
+    10 +###################
+    11 ++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 4) SCIENTIST
+  doors/warps: (4,9)->CINNABAR_ISLAND; (13,5)->CINNABAR_ISLAND_POKEMON_LAB_LOUNGE; (19,5)->CINNABAR_ISLAND_POKEMON_LAB_RESEARCH_ROOM; (25,5)->CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM
+  signs/hidden: (4,1) (12,5) (18,5) (24,5)
+[CinnabarIsland_PokemonLab_Entrance (4,9) facing UP; free to move]
+
+### 2026-12-23T18:18:33Z took 1.19s
+$ goto 25 5 | look
+> goto 25 5
+  went through a door or stairs: now in CinnabarIsland_PokemonLab_ExperimentRoom (7,9)
+> look
+  CinnabarIsland_PokemonLab_ExperimentRoom (7,9) facing UP; free to move
+        0         1     
+        0123456789012345
+     0 +###############+
+     1 +#P#############+
+     2 +............##.+
+     3 +#...........N##+
+     4 +#.###..##......+
+     5 +.......##..###.+
+     6 +.......##..###.+
+     7 +..###......###.+
+     8 +...........N...+
+     9 +.......@.......+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) BOY
+    (12, 3) SCIENTIST
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+[CinnabarIsland_PokemonLab_ExperimentRoom (7,9) facing UP; free to move]
+
+### 2026-12-23T18:18:36Z took 1.32s
+$ goto 12 4 | press UP | press A | text 60
+> goto 12 4
+  at (12,4)
+> press UP
+  frame=455076
+> press A
+  frame=455092
+> text 60
+  "Hiya! / I am important doctor. Yes, very much so, indeed. / Here, I study rare POKéMON fossils. All the time, I study. / You! Have you a fossil for me?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:18:38Z took 0.94s
+$ press A | text 60
+> press A
+  frame=455680
+> text 60
+  "Oh! That is DOME FOSSIL, it is! / It is fossil of KABUTO, a POKéMON that is already extinct! / My Resurrection Machine will make that POKéMON live again!"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:18:40Z took 0.81s
+$ press A | text 60
+> press A
+  frame=456228
+> text 60
+  "So! You hurry and give me that! / RIVER handed over the DOME FOSSIL to the weird doctor."
+  "I take a little time! You go for walk a little while!"
+  -> free to move
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; free to move]
+
+### 2026-12-23T18:18:44Z took 2.35s
+$ goto 7 9 | goto 4 9 | goto 8 3 | look
+> goto 7 9
+  went through (walking DOWN): now in CinnabarIsland_PokemonLab_Entrance (25,6)
+> goto 4 9
+  went through (walking DOWN): now in CinnabarIsland (8,9)
+> goto 8 3
+  went through a door or stairs: now in PokemonMansion_1F (8,3)
+> look
+  PokemonMansion_1F (8,3) facing UP; a menu or scene, not the overworld (look at a shot)
+        0         1         2  
+        01234567890123456789012
+    -1 +  +++++++++++++++  ++++
+     0 +##...#######.....##....
+     1 +##...#######.....######
+     2 +##...#######.....######
+     3 +##...###@####....######
+     4 +.##................####
+     5 +.##..S................#
+     6 +.##...........N........
+     7 +.##..#######...........
+     8 +##...############......
+     9 +##...################..
+    10 +##..........#########..
+    11 +##.........N##P####PP..
+    12 +.##....................
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 6) SCIENTIST TRAINER sight 4
+    (11, 11) ITEM_BALL
+  doors/warps: (19,22)->POKEMON_MANSION_3F; (20,22)->POKEMON_MANSION_3F
+  signs/hidden: (5,5) (2,21)
+[PokemonMansion_1F (8,3) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:18:48Z took 1.16s
+$ frames 120 | goto 8 6 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk right 5 | walk left 5 | frames 500 | b
+> frames 120
+  frame=458444
+> goto 8 6
+  stopped at (8, 19): a battle started (b shows it)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=459198
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 173/195 
+    foe: RATTATA lv28 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 173/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild RATTATA appeared! /
+[PokemonMansion_1F (8,19) facing UP; battle]
+
+### 2026-12-23T18:18:51Z took 1.73s
+$ run | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk right 5
+  at (13,19), moved 5 of 5
+> walk left 5
+  at (8,19), moved 5 of 5
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=460531
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 173/195 
+    foe: KOFFING lv28 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 173/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild KOFFING appeared! /
+[PokemonMansion_1F (12,19) facing RIGHT; battle]
+
+### 2026-12-23T18:18:55Z took 2.60s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  KOFFING♀
+  RIVER used GREAT BALL!
+  Gotcha! KOFFING was caught! /
+  KOFFING’s data was added to the POKéDEX. /
+  Give a nickname to the captured KOFFING?
+  KOFFING was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PokemonMansion_1F (12,19) facing RIGHT; free to move]
+
+### 2026-12-23T18:18:59Z took 1.97s
+$ walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | frames 500 | b
+> walk right 5
+  at (15,19), moved 3 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk down 1
+  at (10,20), moved 1 of 1
+> walk up 1
+  at (10,19), moved 1 of 1
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  at (10,19), moved 5 of 5
+> frames 500
+  frame=463884
+> b
+  not in a battle
+[PokemonMansion_1F (10,19) facing LEFT; free to move]
+
+### 2026-12-23T18:19:02Z took 1.54s
+$ walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=464662
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 173/195 
+    foe: RATICATE lv36 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 18 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 173/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild RATICATE appeared! /
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:06Z took 1.79s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  RATICATE♂
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild RATICATE used QUICK ATTACK!
+  What will ZAPDOS do?
+  -> menu
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:09Z took 1.57s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  RATICATE♂
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild RATICATE used HYPER FANG!
+  Wild RATICATE’s attack missed!
+  -> menu
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:11Z took 1.49s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  RATICATE♂
+  RIVER used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild RATICATE used PURSUIT!
+  -> menu
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:14Z took 1.47s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  RATICATE♂
+  RIVER used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild RATICATE used PURSUIT!
+  -> menu
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:19Z took 2.67s
+$ fight 1 | ball GREAT_BALL
+> fight 1
+  ZAPDOS used THUNDER WAVE!
+  Wild RATICATE is paralyzed! It may be unable to move!
+  Wild RATICATE used SCARY FACE!
+  ZAPDOS’s SPEED harshly fell!
+  -> menu; you ZAPDOS 153/195 , foe: RATICATE lv36 HP bar 48/48 PAR
+> ball GREAT_BALL
+  RATICATE♂
+  RIVER used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild RATICATE is paralyzed! It can’t move!
+  -> menu
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:22Z took 2.23s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  RATICATE♂
+  RIVER used GREAT BALL!
+  Gotcha! RATICATE was caught! /
+  RATICATE’s data was added to the POKéDEX. /
+  Give a nickname to the captured RATICATE?
+  RATICATE was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PokemonMansion_1F (13,19) facing LEFT; free to move]
+
+### 2026-12-23T18:19:27Z took 1.98s
+$ walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> walk right 5
+  at (15,19), moved 2 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk down 1
+  at (10,20), moved 1 of 1
+> walk up 1
+  at (10,19), moved 1 of 1
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=474156
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 153/195 
+    foe: GRIMER lv30 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 153/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild GRIMER appeared! /
+[PokemonMansion_1F (11,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:31Z took 2.46s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  GRIMER♂
+  RIVER used GREAT BALL!
+  Gotcha! GRIMER was caught! /
+  GRIMER’s data was added to the POKéDEX. /
+  Give a nickname to the captured GRIMER?
+  GRIMER was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PokemonMansion_1F (11,19) facing LEFT; free to move]
+
+### 2026-12-23T18:19:34Z took 1.36s
+$ walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> walk right 5
+  at (15,19), moved 4 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=477051
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 153/195 
+    foe: RATICATE lv32 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 153/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild RATICATE appeared! /
+[PokemonMansion_1F (13,19) facing RIGHT; battle]
+
+### 2026-12-23T18:19:38Z took 1.96s
+$ run | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk right 5
+  at (15,19), moved 2 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=478403
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 153/195 
+    foe: VULPIX lv30 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 153/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild VULPIX appeared! /
+[PokemonMansion_1F (11,19) facing RIGHT; battle]
+
+### 2026-12-23T18:19:41Z took 2.12s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VULPIX♀
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild VULPIX used WILL-O-WISP!
+  ZAPDOS was burned!
+  ZAPDOS is hurt by its burn!
+  What will ZAPDOS do?
+  -> menu
+[PokemonMansion_1F (11,19) facing RIGHT; battle]
+
+### 2026-12-23T18:19:45Z took 2.29s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VULPIX♀
+  RIVER used GREAT BALL!
+  Gotcha! VULPIX was caught! /
+  VULPIX’s data was added to the POKéDEX. /
+  Give a nickname to the captured VULPIX?
+  VULPIX was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PokemonMansion_1F (11,19) facing RIGHT; free to move]
+
+### 2026-12-23T18:19:49Z took 1.61s
+$ walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> walk right 5
+  at (15,19), moved 4 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=482808
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 BRN
+    foe: KOFFING lv28 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 BRN
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild KOFFING appeared! /
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:19:54Z took 2.96s
+$ run | use FULL_HEAL ZAPDOS | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> use FULL_HEAL ZAPDOS
+  chose party member 1: ZAPDOS lv65
+  -> now ZAPDOS 129/195
+> walk right 5
+  at (15,19), moved 2 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=485590
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: GRIMER lv30 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild GRIMER appeared! /
+[PokemonMansion_1F (10,19) facing DOWN; battle]
+
+### 2026-12-23T18:19:54Z took 0.35s
+$ state
+> state
+  frame 485590  not in the overworld (menu, battle or script screen)
+  map PokemonMansion_1F (1.59)  x 10 y 19  money 9498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 65  hp 129/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[PokemonMansion_1F (10,19) facing DOWN; battle]
+
+### 2026-12-23T18:19:57Z took 1.81s
+$ run | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=487006
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: RATICATE lv32 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild RATICATE appeared! /
+[PokemonMansion_1F (13,19) facing LEFT; battle]
+
+### 2026-12-23T18:20:02Z took 2.40s
+$ run | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk down 1 | walk up 1 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | walk right 5 | walk left 5 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk right 5
+  at (15,19), moved 2 of 5 (blocked or turned)
+> walk left 5
+  at (10,19), moved 5 of 5
+> walk right 5
+  at (15,19), moved 5 of 5
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 1
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 5
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=488533
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: RATTATA lv28 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild RATTATA appeared! /
+[PokemonMansion_1F (10,19) facing LEFT; battle]
+
+### 2026-12-23T18:20:06Z took 1.06s
+$ run | press START | frames 30 | press UP | press A | frames 90 | shot
+> run
+  Got away safely! /
+  -> battle over
+> press START
+  frame=488963
+> frames 30
+  frame=488993
+> press UP
+  frame=489009
+> press A
+  frame=489025
+> frames 90
+  frame=489115
+> shot
+  .reclamation/emu/river/shots/river-1798050006844.png
+[PokemonMansion_1F (10,19) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:20:09Z took 0.40s
+$ press RIGHT | press DOWN | press A | frames 30 | shot
+> press RIGHT
+  frame=489133
+> press DOWN
+  frame=489149
+> press A
+  frame=489165
+> frames 30
+  frame=489195
+> shot
+  .reclamation/emu/river/shots/river-1798050009888.png
+[PokemonMansion_1F (10,19) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:20:13Z took 0.68s
+$ press DOWN | press DOWN | press A | frames 60 | press A | frames 400 | look
+> press DOWN
+  frame=489213
+> press DOWN
+  frame=489229
+> press A
+  frame=489245
+> frames 60
+  frame=489305
+> press A
+  frame=489321
+> frames 400
+  frame=489721
+> look
+  PokemonMansion_1F (10,19) facing LEFT; a menu or scene, not the overworld (look at a shot)
+        0         1         2    
+        0123456789012345678901234
+    10 +################..####...
+    11 +################..####...
+    12 +##############....#......
+    13 +#.........D###....#......
+    14 +#..........###....#......
+    15 +#.................#......
+    16 +#.................#......
+    17 +#...............#########
+    18 +#...............#########
+    19 +##........@.....#########
+    20 +###..#.....#...##..#####.
+    21 +##S..#.....#...##......#.
+    22 +###..#.....#...##..DD..#.
+    23 +###.............#......#.
+    24 +#...............#.....N##
+    25 +#....#.....#....#......##
+    26 +#....#.....#....#..######
+    27 +#....#.....#....#......##
+    28 +#...............#......##
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 24) SCIENTIST TRAINER sight 4
+    (29, 32) ITEM_BALL
+    (22, 6) ITEM_BALL
+    (27, 15) ITEM_BALL
+    (8, 8) YOUNGSTER TRAINER sight 1
+  doors/warps: (7,33)->CINNABAR_ISLAND; (8,33)->CINNABAR_ISLAND; (9,33)->CINNABAR_ISLAND; (10,13)->POKEMON_MANSION_2F; (25,27)->POKEMON_MANSION_B1F; (34,33)->CINNABAR_ISLAND; (19,22)->POKEMON_MANSION_3F; (20,22)->POKEMON_MANSION_3F
+  signs/hidden: (5,5) (2,21)
+  text: Want to escape from here and return to CINNABAR ISLAND?
+[PokemonMansion_1F (10,19) facing LEFT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:20:15Z took 1.12s
+$ press A | frames 500 | look
+> press A
+  frame=489737
+> frames 500
+  frame=490237
+> look
+  CinnabarIsland (8,4) facing DOWN; free to move
+        0         1         2  
+        01234567890123456789012
+    -1 +  +++++++++++++++  ++++
+     0 +##~~~#######....~##~~~~
+     1 +##~~~#######.....######
+     2 +##~~~#######.....######
+     3 +##~~~###D###S....######
+     4 +~##~~...@..........#D##
+     5 +~##~~.................S
+     6 +~##~~........N.........
+     7 +~##~~#######...........
+     8 +##~~~############......
+     9 +##~~~###DSS##########..
+    10 +##~~~.......#########..
+    11 +##~~~......N##D####D#..
+    12 +~##~~~~~...............
+    13 +~##~~~~~...............
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (13, 6) WOMAN_2
+    (11, 11) OLD_MAN_1
+  doors/warps: (8,3)->POKEMON_MANSION_1F; (20,4)->CINNABAR_ISLAND_GYM; (8,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE; (14,11)->CINNABAR_ISLAND_POKEMON_CENTER_1F; (19,11)->CINNABAR_ISLAND_MART
+  signs/hidden: (12,3) (9,9) (22,5) (10,9)
+  connections: up->ROUTE21_SOUTH; right->ROUTE20
+[CinnabarIsland (8,4) facing DOWN; free to move]
+
+### 2026-12-23T18:20:19Z took 1.97s
+$ goto 8 9 | goto 25 5 | goto 12 4 | press UP | press A | text 60
+> goto 8 9
+  went through the door: now in CinnabarIsland_PokemonLab_Entrance (4,9)
+> goto 25 5
+  went through a door or stairs: now in CinnabarIsland_PokemonLab_ExperimentRoom (7,9)
+> goto 12 4
+  at (12,4)
+> press UP
+  frame=491655
+> press A
+  frame=491671
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; free to move]
+
+### 2026-12-23T18:20:21Z took 0.39s
+$ look | press A | frames 90 | text 60
+> look
+  CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#P#############+
+     2 +............##.+
+     3 +#..........N.##+
+     4 +#.###..##...@..+
+     5 +.......##..###.+
+     6 +.......##..###.+
+     7 +..###......###.+
+     8 +...........N...+
+     9 +.......D.......+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) BOY
+    (11, 3) SCIENTIST
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+> press A
+  frame=491687
+> frames 90
+  frame=491777
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; free to move]
+
+### 2026-12-23T18:20:23Z took 0.51s
+$ press LEFT | frames 20 | press A | text 60
+> press LEFT
+  frame=491793
+> frames 20
+  frame=491813
+> press A
+  frame=491829
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing LEFT; free to move]
+
+### 2026-12-23T18:20:25Z took 0.43s
+$ look | goto 11 4 | press UP | frames 10 | press A | text 60
+> look
+  CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing LEFT; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#P#############+
+     2 +............##.+
+     3 +#...........N##+
+     4 +#.###..##...@..+
+     5 +.......##..###.+
+     6 +.......##..###.+
+     7 +..###......###.+
+     8 +...........N...+
+     9 +.......D.......+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) BOY
+    (12, 3) SCIENTIST
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+> goto 11 4
+  at (11,4)
+> press UP
+  frame=491862
+> frames 10
+  frame=491872
+> press A
+  frame=491888
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_ExperimentRoom (11,4) facing UP; free to move]
+
+### 2026-12-23T18:20:28Z took 1.02s
+$ goto 12 4 | press UP | frames 10 | press A | text 60 | look
+> goto 12 4
+  at (12,4)
+> press UP
+  frame=491929
+> frames 10
+  frame=491939
+> press A
+  frame=491955
+> text 60
+  "You late. Where were you? / Your fossil is back to life! It was KABUTO like I think!"
+  "RIVER received the KABUTO from the doctor."
+  "Do you want to give a nickname to this KABUTO?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+> look
+  CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; script or conversation running (use text)
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +#P#############+
+     2 +............##.+
+     3 +#...........N##+
+     4 +#.###..##...@..+
+     5 +.......##..###.+
+     6 +.......##..###.+
+     7 +..###......###.+
+     8 +...........N...+
+     9 +.......D.......+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (11, 8) BOY
+    (12, 3) SCIENTIST
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+  text: Do you want to give a nickname to this KABUTO?
+[CinnabarIsland_PokemonLab_ExperimentRoom (12,4) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:20:31Z took 1.38s
+$ press B | text 60 | goto 7 9 | goto 13 5 | look
+> press B
+  frame=492603
+> text 60
+  "KABUTO was transferred to BILL’S PC. / It was placed in BOX “BOX1.”"
+  -> free to move
+> goto 7 9
+  went through (walking DOWN): now in CinnabarIsland_PokemonLab_Entrance (25,6)
+> goto 13 5
+  went through a door or stairs: now in CinnabarIsland_PokemonLab_Lounge (7,9)
+> look
+  CinnabarIsland_PokemonLab_Lounge (7,9) facing UP; free to move
+        0         1     
+        0123456789012345
+     0 +###############+
+     1 +###############+
+     2 +...............+
+     3 +.....N.........+
+     4 +......###......+
+     5 +......###.N....+
+     6 +....N.###......+
+     7 +...............+
+     8 +...............+
+     9 +##.....@.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) SCIENTIST
+    (4, 6) OLD_MAN_2
+    (10, 5) WOMAN_2
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+[CinnabarIsland_PokemonLab_Lounge (7,9) facing UP; free to move]
+
+### 2026-12-23T18:20:33Z took 0.55s
+$ goto 5 4 | press UP | press A | text 60
+> goto 5 4
+  at (5,4)
+> press UP
+  frame=493566
+> press A
+  frame=493582
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_Lounge (5,3) facing UP; free to move]
+
+### 2026-12-23T18:20:36Z took 0.89s
+$ look | press A | frames 90 | text 60 | goto 10 6 | press UP | press A | text 60
+> look
+  CinnabarIsland_PokemonLab_Lounge (5,3) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +......N........+
+     3 +.....@.........+
+     4 +......###......+
+     5 +......###.N....+
+     6 +....N.###......+
+     7 +...............+
+     8 +...............+
+     9 +##.....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 2) SCIENTIST
+    (4, 6) OLD_MAN_2
+    (10, 5) WOMAN_2
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+> press A
+  frame=493598
+> frames 90
+  frame=493688
+> text 60
+  -> free to move
+> goto 10 6
+  at (10,6)
+> press UP
+  frame=493841
+> press A
+  frame=493857
+> text 60
+  "Hi! Do you have a VENONAT? / Want to trade it for my TANGELA?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[CinnabarIsland_PokemonLab_Lounge (10,6) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:20:39Z took 1.14s
+$ press B | text 60 | goto 4 7 | press UP | press A | text 60
+> press B
+  frame=494085
+> text 60
+  "That’s too bad."
+  -> free to move
+> goto 4 7
+  at (4,7)
+> press UP
+  frame=494342
+> press A
+  frame=494358
+> text 60
+  "Hello, there! Do you happen to have a RAICHU? / Would you agree to a trade for my ELECTRODE?"
+  -> a question: press A for YES / the first choice, press B for NO (a shot shows the choices); then `text` again
+[CinnabarIsland_PokemonLab_Lounge (4,7) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:20:41Z took 0.65s
+$ press B | text 60 | look | goto 6 3 | press UP | press A | text 60
+> press B
+  frame=494706
+> text 60
+  "Well, if you don’t want to…"
+  -> free to move
+> look
+  CinnabarIsland_PokemonLab_Lounge (4,7) facing UP; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +....N..........+
+     3 +...............+
+     4 +......###......+
+     5 +......###.N....+
+     6 +....N.###......+
+     7 +....@..........+
+     8 +...............+
+     9 +##.....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (4, 2) SCIENTIST
+    (4, 6) OLD_MAN_2
+    (10, 5) WOMAN_2
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+> goto 6 3
+  at (6,3)
+> press UP
+  frame=494947
+> press A
+  frame=494963
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_Lounge (6,3) facing UP; free to move]
+
+### 2026-12-23T18:20:43Z took 0.55s
+$ goto 4 3 | press UP | frames 10 | press A | text 60
+> goto 4 3
+  at (4,3)
+> press UP
+  frame=495044
+> frames 10
+  frame=495054
+> press A
+  frame=495070
+> text 60
+  -> free to move
+[CinnabarIsland_PokemonLab_Lounge (4,3) facing UP; free to move]
+
+### 2026-12-23T18:20:45Z took 0.38s
+$ press LEFT | press A | text 60 | look
+> press LEFT
+  frame=495086
+> press A
+  frame=495102
+> text 60
+  -> free to move
+> look
+  CinnabarIsland_PokemonLab_Lounge (4,3) facing LEFT; free to move
+        0         1     
+        0123456789012345
+    -1 +++++++++++++++++
+     0 +###############+
+     1 +###############+
+     2 +...............+
+     3 +....@N.........+
+     4 +......###......+
+     5 +......###.N....+
+     6 +....N.###......+
+     7 +...............+
+     8 +...............+
+     9 +##.....D.....##+
+    10 +###############+
+    11 +++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (5, 3) SCIENTIST
+    (4, 6) OLD_MAN_2
+    (10, 5) WOMAN_2
+  doors/warps: (7,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE
+[CinnabarIsland_PokemonLab_Lounge (4,3) facing LEFT; free to move]
+
+### 2026-12-23T18:20:47Z took 0.90s
+$ press RIGHT | frames 10 | press A | text 60
+> press RIGHT
+  frame=495118
+> frames 10
+  frame=495128
+> press A
+  frame=495144
+> text 60
+  "I found this most remarkable fossil inside MT. MOON. / I think it’s of a rare, prehistoric POKéMON."
+  -> free to move
+[CinnabarIsland_PokemonLab_Lounge (4,3) facing RIGHT; free to move]
+
+### 2026-12-23T18:20:52Z took 1.40s
+$ goto 7 9 | goto 4 9 | goto 19 11 | look
+> goto 7 9
+  went through (walking DOWN): now in CinnabarIsland_PokemonLab_Entrance (13,6)
+> goto 4 9
+  went through (walking DOWN): now in CinnabarIsland (8,9)
+> goto 19 11
+  went through the door: now in CinnabarIsland_Mart (4,7)
+> look
+  CinnabarIsland_Mart (4,7) facing UP; free to move
+        0         1 
+        012345678901
+    -1 +++++++++++++
+     0 +###########+
+     1 +###########+
+     2 +##.#..N.N.#+
+     3 +..N#.......+
+     4 +####...##.#+
+     5 +.......##.#+
+     6 +.##....##.#+
+     7 +....@......+
+     8 +###########+
+     9 +++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (2, 3) CLERK
+    (6, 2) WOMAN_2
+    (8, 2) SCIENTIST
+  doors/warps: (4,7)->CINNABAR_ISLAND
+[CinnabarIsland_Mart (4,7) facing UP; free to move]
+
+### 2026-12-23T18:20:55Z took 1.60s
+$ goto 3 3 | press LEFT | buy GREAT_BALL 10 | state
+> goto 3 3
+  at (3,5), facing UP toward (3,3) (press A to talk or read)
+> press LEFT
+  frame=496469
+> buy GREAT_BALL 10
+  error: no shop list opened: stand facing the clerk (`goto` him) and try again
+  (that failed: the rest of this call is skipped)
+[CinnabarIsland_Mart (3,5) facing LEFT; free to move]
+
+### 2026-12-23T18:20:57Z took 0.43s
+$ goto 3 3 | press A | frames 60 | shot
+> goto 3 3
+  at (3,5), facing UP toward (3,3) (press A to talk or read)
+> press A
+  frame=497831
+> frames 60
+  frame=497891
+> shot
+  .reclamation/emu/river/shots/river-1798050057575.png
+[CinnabarIsland_Mart (3,5) facing UP; free to move]
+
+### 2026-12-23T18:21:01Z took 1.71s
+$ goto 4 3 | press LEFT | buy GREAT_BALL 10 | state
+> goto 4 3
+  at (4,3)
+> press LEFT
+  frame=497966
+> buy GREAT_BALL 10
+  bought GREAT_BALL x10: spent 6000, money now 3498
+> state
+  frame 499414  overworld
+  map CinnabarIsland_Mart (12.7)  x 4 y 3  money 3498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 65  hp 129/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[CinnabarIsland_Mart (4,3) facing LEFT; free to move]
+
+### 2026-12-23T18:21:05Z took 0.79s
+$ goto 4 7 | walk down 1 | press START | frames 30 | press UP | press UP | shot
+> goto 4 7
+  went through (walking DOWN): now in CinnabarIsland (19,11)
+> walk down 1
+  at (19,12), moved 1 of 1
+> press START
+  frame=499668
+> frames 30
+  frame=499698
+> press UP
+  frame=499714
+> press UP
+  frame=499730
+> shot
+  .reclamation/emu/river/shots/river-1798050065919.png
+[CinnabarIsland (19,12) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T18:21:09Z took 0.55s
+$ press UP | press UP | press UP | press UP | press A | frames 90 | press RIGHT | frames 30 | shot
+> press UP
+  frame=499748
+> press UP
+  frame=499764
+> press UP
+  frame=499780
+> press UP
+  frame=499796
+> press A
+  frame=499812
+> frames 90
+  frame=499902
+> press RIGHT
+  frame=499918
+> frames 30
+  frame=499948
+> shot
+  .reclamation/emu/river/shots/river-1798050069806.png
+[CinnabarIsland (19,12) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:21:13Z took 0.45s
+$ press DOWN | press A | frames 30 | shot
+> press DOWN
+  frame=499966
+> press A
+  frame=499982
+> frames 30
+  frame=500012
+> shot
+  .reclamation/emu/river/shots/river-1798050073096.png
+[CinnabarIsland (19,12) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:21:16Z took 0.61s
+$ press DOWN | press A | frames 30 | press B | frames 60 | press B | frames 60 | press B | frames 30 | shot
+> press DOWN
+  frame=500030
+> press A
+  frame=500046
+> frames 30
+  frame=500076
+> press B
+  frame=500092
+> frames 60
+  frame=500152
+> press B
+  frame=500168
+> frames 60
+  frame=500228
+> press B
+  frame=500244
+> frames 30
+  frame=500274
+> shot
+  .reclamation/emu/river/shots/river-1798050076537.png
+[CinnabarIsland (19,12) facing DOWN; free to move]
+
+### 2026-12-23T18:21:20Z took 0.74s
+$ goto 8 12 | press LEFT | frames 20 | press SELECT | frames 200 | shot
+> goto 8 12
+  at (8,12)
+> press LEFT
+  frame=500397
+> frames 20
+  frame=500417
+> press SELECT
+  frame=500433
+> frames 200
+  frame=500633
+> shot
+  .reclamation/emu/river/shots/river-1798050080220.png
+[CinnabarIsland (8,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T18:21:23Z took 0.57s
+$ press A | frames 30 | press SELECT | frames 150 | press A | frames 30 | shot
+> press A
+  frame=500651
+> frames 30
+  frame=500681
+> press SELECT
+  frame=500697
+> frames 150
+  frame=500847
+> press A
+  frame=500863
+> frames 30
+  frame=500893
+> shot
+  .reclamation/emu/river/shots/river-1798050083611.png
+[CinnabarIsland (8,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T18:21:28Z took 0.46s
+$ frames 90 | shot
+> frames 90
+  frame=500985
+> shot
+  .reclamation/emu/river/shots/river-1798050088309.png
+[CinnabarIsland (8,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T18:21:31Z took 0.82s
+$ press A | frames 500 | b
+> press A
+  frame=501003
+> frames 500
+  frame=501503
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: KRABBY lv11 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild KRABBY appeared! /
+[CinnabarIsland (8,12) facing LEFT; battle]
+
+### 2026-12-23T18:21:35Z took 2.59s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  KRABBY♂
+  RIVER used GREAT BALL!
+  Gotcha! KRABBY was caught! /
+  KRABBY’s data was added to the POKéDEX. /
+  Give a nickname to the captured KRABBY?
+  KRABBY was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[CinnabarIsland (8,12) facing LEFT; free to move]
+
+### 2026-12-23T18:21:39Z took 1.42s
+$ press SELECT | frames 330 | press A | frames 500 | b
+> press SELECT
+  frame=503489
+> frames 330
+  frame=503819
+> press A
+  frame=503835
+> frames 500
+  frame=504335
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: KRABBY lv11 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild KRABBY appeared! /
+[CinnabarIsland (8,12) facing LEFT; battle]
+
+### 2026-12-23T18:21:42Z took 1.78s
+$ run | press SELECT | frames 330 | press A | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> press SELECT
+  frame=504765
+> frames 330
+  frame=505095
+> press A
+  frame=505111
+> frames 500
+  frame=505611
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: KRABBY lv15 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild KRABBY appeared! /
+[CinnabarIsland (8,12) facing LEFT; battle]
+
+### 2026-12-23T18:21:46Z took 2.43s
+$ run | press SELECT | frames 330 | press A | frames 500 | b | run | press SELECT | frames 330 | press A | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> press SELECT
+  frame=506041
+> frames 330
+  frame=506371
+> press A
+  frame=506387
+> frames 500
+  frame=506887
+> b
+  not in a battle
+> run
+  -> battle over
+> press SELECT
+  frame=506933
+> frames 330
+  frame=507263
+> press A
+  frame=507279
+> frames 500
+  frame=507779
+> b
+  not in a battle
+[CinnabarIsland (8,12) facing LEFT; free to move]
+
+### 2026-12-23T18:21:51Z took 1.61s
+$ run | press SELECT | frames 100 | press A | frames 60 | press A | frames 60 | press A | frames 60 | press A | frames 60 | press A | frames 60 | press A | frames 500 | b | shot
+> run
+  -> battle over
+> press SELECT
+  frame=507825
+> frames 100
+  frame=507925
+> press A
+  frame=507941
+> frames 60
+  frame=508001
+> press A
+  frame=508017
+> frames 60
+  frame=508077
+> press A
+  frame=508093
+> frames 60
+  frame=508153
+> press A
+  frame=508169
+> frames 60
+  frame=508229
+> press A
+  frame=508245
+> frames 60
+  frame=508305
+> press A
+  frame=508321
+> frames 500
+  frame=508821
+> b
+  not in a battle
+> shot
+  .reclamation/emu/river/shots/river-1798050111506.png
+[CinnabarIsland (8,12) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T18:21:55Z took 0.70s
+$ press A | frames 100 | press A | frames 200 | look
+> press A
+  frame=508839
+> frames 100
+  frame=508939
+> press A
+  frame=508955
+> frames 200
+  frame=509155
+> look
+  CinnabarIsland (7,12) facing LEFT SURFING; free to move
+        0         1         2 
+        0123456789012345678901
+     3 +##~~~###D###S....#####
+     4 +~##~~..............#D#
+     5 +~##~~.................
+     6 +~##~~.........N.......
+     7 +~##~~#######..........
+     8 +##~~~############.....
+     9 +##~~~###DSS##########.
+    10 +##~~~.......#########.
+    11 +##~~~......N##D####D#.
+    12 +~##~~~~@..............
+    13 +~##~~~~~..............
+    14 +~##~~~~~..............
+    15 +~##~~~~~~~~~~~~~~~~~~~
+    16 +~~##~~~~~~~~~~~~~~~~~~
+    17 +~~######~~~~~~######~~
+    18 +~~~~##################
+    19 +~~~~~~~~######~~~~~~##
+    20 +++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 6) WOMAN_2
+    (11, 11) OLD_MAN_1
+  doors/warps: (8,3)->POKEMON_MANSION_1F; (20,4)->CINNABAR_ISLAND_GYM; (8,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE; (14,11)->CINNABAR_ISLAND_POKEMON_CENTER_1F; (19,11)->CINNABAR_ISLAND_MART
+  signs/hidden: (12,3) (9,9) (22,5) (10,9)
+  connections: up->ROUTE21_SOUTH; right->ROUTE20
+[CinnabarIsland (7,12) facing LEFT; free to move]
+
+### 2026-12-23T18:21:58Z took 0.62s
+$ goto 3 16 | goto 22 14 | walk right 6 | look
+> goto 3 16
+  at (4,16), facing LEFT toward (3,16) (press A to talk or read)
+> goto 22 14
+  stopped at (4, 16): a battle started (b shows it)
+> walk right 6
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> look
+  CinnabarIsland (4,16) facing UP SURFING; battle
+        0         1        
+        0123456789012345678
+     7 +~##~~#######.......
+     8 +##~~~############..
+     9 +##~~~###DSS########
+    10 +##~~~.......#######
+    11 +##~~~......N##D####
+    12 +~##~~~~~...........
+    13 +~##~~~~~...........
+    14 +~##~~~~~...........
+    15 +~##~~~~~~~~~~~~~~~~
+    16 +~~##@~~~~~~~~~~~~~~
+    17 +~~######~~~~~~#####
+    18 +~~~~###############
+    19 +~~~~~~~~######~~~~~
+    20 ++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (14, 6) WOMAN_2
+    (11, 11) OLD_MAN_1
+  doors/warps: (8,3)->POKEMON_MANSION_1F; (20,4)->CINNABAR_ISLAND_GYM; (8,9)->CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE; (14,11)->CINNABAR_ISLAND_POKEMON_CENTER_1F; (19,11)->CINNABAR_ISLAND_MART
+  signs/hidden: (12,3) (9,9) (22,5) (10,9)
+  connections: up->ROUTE21_SOUTH; right->ROUTE20
+  text: BLASTOISE used SURF!
+[CinnabarIsland (4,16) facing UP; battle]
+
+### 2026-12-23T18:22:00Z took 0.83s
+$ frames 500 | b
+> frames 500
+  frame=509872
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: TENTACOOL lv26 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild TENTACOOL appeared! /
+[CinnabarIsland (4,16) facing UP; battle]
+
+### 2026-12-23T18:22:03Z took 1.51s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  TENTACOOL♀
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild TENTACOOL used SUPERSONIC!
+  ZAPDOS became confused!
+  What will ZAPDOS do?
+  -> menu
+[CinnabarIsland (4,16) facing UP; battle]
+
+### 2026-12-23T18:22:06Z took 1.83s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  TENTACOOL♀
+  RIVER used GREAT BALL!
+  Gotcha! TENTACOOL was caught! /
+  TENTACOOL’s data was added to the POKéDEX. /
+  Give a nickname to the captured TENTACOOL?
+  TENTACOOL was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[CinnabarIsland (4,16) facing UP; free to move]
+
+### 2026-12-23T18:22:09Z took 1.07s
+$ travel 23 14 | walk right 3 | look
+> travel 23 14
+  at (23,14)
+> walk right 3
+  went through a warp to Route20 (0,14)
+> look
+  Route20 (0,14) facing RIGHT SURFING; free to move
+        0         1    
+        012345678901234
+     5  ###########~##~
+     6  #~~######~~~##~
+     7 +~~~~~~~~~~~~~~~
+     8 +~~~~~~~~~~~~~~~
+     9 +~~~~~~~~~~~~~~~
+    10 +~~~~~~~~~~~~~~~
+    11 +~~~~~~~~N~~~~~~
+    12 +~~~~~~~~~~~~~~~
+    13 +~~~~~~~~~~~~~~~
+    14 +@~##~~~~~~~~##~
+    15 +~~##~~~~~~~~##~
+    16 +~~~~~~####~~~~~
+    17 +~~~~########~~#
+    18  ######~~~~#####
+    19  ####~~~~~~~~##~
+    20 ++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 11) SWIMMER_F_WATER TRAINER sight 3
+    (16, 14) PICNICKER TRAINER sight 1
+    (34, 7) SWIMMER_F_WATER TRAINER sight 4
+    (43, 9) ROCKER TRAINER sight 1
+    (23, 10) SWIMMER_M_WATER TRAINER sight 1
+    (73, 16) PICNICKER TRAINER sight 2
+    (111, 9) SWIMMER_M_WATER TRAINER sight 1
+    (106, 11) SWIMMER_M_WATER TRAINER sight 1
+    (93, 10) SWIMMER_F_WATER TRAINER sight 5
+    (54, 11) SWIMMER_F_WATER TRAINER sight 1
+    (69, 3) CAMPER
+  doors/warps: (60,8)->SEAFOAM_ISLANDS_1F; (72,14)->SEAFOAM_ISLANDS_1F
+  signs/hidden: (68,14) (64,8) (23,6)
+  connections: left->CINNABAR_ISLAND; right->ROUTE19
+[Route20 (0,14) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:12Z took 0.41s
+$ travel 60 8 | look
+> travel 60 8
+  no way found from (0, 14) to (60,8): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route20 (0,14) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:15Z took 1.66s
+$ travel 20 12 | travel 40 12 | travel 58 12 | look
+> travel 20 12
+  at (20,12)
+> travel 40 12
+  at (40,12)
+> travel 58 12
+  no way found from (40, 12) to (58,12): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route20 (40,12) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:16Z took 0.36s
+$ map
+> map
+  Route20 (40,12) facing RIGHT SURFING; free to move
+        0         1         2         3         4         5         6         7         8         9         0         1         2
+        0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890
+    -1 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+     0 +~~~~~~~~~~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~~~####~~~~~~~~~~~~#####~##~~~~####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 
+     1 +~~~~~~~~~~~~##~~~~########~~~~~~##~~~~~~##########~~~~~~~#####################~~~~~~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~###### 
+     2 +~~~~~~~~~~############~~##################~~~~######~~~~#########~####~~~~########~~##~~~~~~########~~~~####~~~~########+
+     3 +~~~~~~~~~~##~~####~~~~~~~~######~~######~~~~##~~~~####~###########~~.N......~~##################~~################~~~~~~+
+     4 +~##~~~~~~##~~~~~~~##~~...~~~~~~~~~~~~~~~~~~~##~~##~~##~###########...........~~~~~##~~######~~~~##~~####~~~~####~~~##~~~+
+     5  ###########~##~~~~##~......~~~~~~~##~~~~~~~~~~~~##~###############............~~~~~~~~~~~~~~~~~~##~~~~~~~~~~~~~~~~~##~~~+
+     6  #~~######~~~##~~~~~~~..S....~~~~~~##~~~~~~~~~~~~~~~###############....#####...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+     7 +~~~~~~~~~~~~~~~~~~~~~.......~~~~~~N~~~~~.....~~~~~##~~~.#########....#######..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+     8 +~~~~~~~~~~~~~~~~~~~~~......~~~~~~~~~~~~~...N..~~~~##~##..###D###S...#########.~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+     9 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~......~~~~##~##............###########~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~N~~~~~~~~+
+    10 +~~~~~~~~~~~~~~~~~~~~~~~N~~~~~~~~~~~~~~~~......~~~~##~~~~...........#############~~~~~~~~~~~~~N~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    11 +~~~~~~~~N~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~~~~~##~N~.......~~~~#############~~##~~~~~~~~~~~~~~~~~~~~~~N~~~~~~~~~~~~~+
+    12 +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...~~~~~~@~~~~~~~~~~##~~~~~~~~~~~~#############~##~##~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    13 +~~~~~~~~~~~~~~~~...~~~~~~~~~~~~...~~~~~~~~~~~~~~~~~~~##~~~~~~~~####.#########~~##~~~~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    14 +~~##~~~~~~~~##~.N..~~~~~~~~~~~~..~~~~~~~~~~~~~~~~~~~~############~~~S###D###~~~~##~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+
+    15 +~~##~~~~~~~~##~....~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~~~~########~~~~~.......~~~~~######~~##~~~~~~~~##~~~~~~~~~~~##~~~~~~~+
+    16 +~~~~~~####~~~~~~~~~~~~~~~~##~~~~~~~~##~~~~~~~~##~~~~~~~~~~~~~~~~~~~~~~~..N.~~~~~####~~####~~~~~~~~##~~####~~~~~##~~~~~~~+
+    17 +~~~~########~~######~~~~######~~~~######~~####~~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~####~~~~##~~~~####~~~~##########~~~~####~~+
+    18  ######~~~~################~~########~~##########################################~~~~~~~~##############~~~~############## 
+    19  ####~~~~~~~~##~~~~~~####~~~~~~####~~~~~~##~~~~##~~############################~~~~~~~~~~####~~~~####~~~~~~~~~~####~~~~## 
+    20 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 11) SWIMMER_F_WATER TRAINER sight 3
+    (16, 14) PICNICKER TRAINER sight 1
+    (34, 7) SWIMMER_F_WATER TRAINER sight 4
+    (43, 8) ROCKER TRAINER sight 1
+    (23, 10) SWIMMER_M_WATER TRAINER sight 1
+    (73, 16) PICNICKER TRAINER sight 2
+    (111, 9) SWIMMER_M_WATER TRAINER sight 1
+    (106, 11) SWIMMER_M_WATER TRAINER sight 1
+    (93, 10) SWIMMER_F_WATER TRAINER sight 5
+    (54, 11) SWIMMER_F_WATER TRAINER sight 1
+    (69, 3) CAMPER
+  doors/warps: (60,8)->SEAFOAM_ISLANDS_1F; (72,14)->SEAFOAM_ISLANDS_1F
+  signs/hidden: (68,14) (64,8) (23,6)
+  connections: left->CINNABAR_ISLAND; right->ROUTE19
+[Route20 (40,12) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:19Z took 0.44s
+$ travel 60 9 | look
+> travel 60 9
+  no way found from (40, 12) to (60,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route20 (40,12) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:22Z took 0.63s
+$ travel 45 11 | travel 45 9 | travel 60 9 | look
+> travel 45 11
+  at (45,11)
+> travel 45 9
+  at (45,9)
+> travel 60 9
+  no way found from (45, 9) to (60,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route20 (45,9) facing UP; free to move]
+
+### 2026-12-23T18:22:24Z took 0.41s
+$ travel 53 9 | travel 60 9 | travel 60 8 | shot
+> travel 53 9
+  no way found from (45, 9) to (53,9): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route20 (45,9) facing UP; free to move]
+
+### 2026-12-23T18:22:26Z took 0.39s
+$ shot
+> shot
+  .reclamation/emu/river/shots/river-1798050146111.png
+[Route20 (45,9) facing UP; free to move]
+
+### 2026-12-23T18:22:31Z took 0.41s
+$ travel 58 11
+> travel 58 11
+  no way found from (45, 9) to (58,11): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[Route20 (45,9) facing UP; free to move]
+
+### 2026-12-23T18:22:36Z took 2.63s
+$ travel 58 16 | travel 72 15 | travel 76 15 | look
+> travel 58 16
+  at (58,16)
+> travel 72 15
+  ran from TENTACOOL lv14: -> battle over
+  at (72,15)
+> travel 76 15
+  at (76,15)
+> look
+  Route20 (76,15) facing RIGHT SURFING; free to move
+               7         8         9
+       23456789012345678901234567890
+     6 ####....#####...~~~~~~~~~~~~~
+     7 ###....#######..~~~~~~~~~~~~~
+     8 ##S...#########.~~~~~~~~~~~~~
+     9 .....###########~~~~~~~~~~~~~
+    10 .....#############~~~~~~~~~~~
+    11 .~~~~#############~~##~~~~~~~
+    12 ~~~#############~##~##~~##~~~
+    13 ~####.#########~~##~~~~~##~~~
+    14 ###~~~S###D###~~~~##~~##~~~~~
+    15 #~~~~~.......~@~~~######~~##~
+    16 ~~~~~~~~~..N.~~~~~####~~####~
+    17 ~~~~~~~~~~~~~~~~####~~~~##~~~
+    18 ##################~~~~~~~~###
+    19 ################~~~~~~~~~~###
+    20 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 11) SWIMMER_F_WATER TRAINER sight 3
+    (16, 14) PICNICKER TRAINER sight 1
+    (34, 7) SWIMMER_F_WATER TRAINER sight 4
+    (43, 9) ROCKER TRAINER sight 1
+    (23, 10) SWIMMER_M_WATER TRAINER sight 1
+    (73, 16) PICNICKER TRAINER sight 2
+    (111, 9) SWIMMER_M_WATER TRAINER sight 1
+    (106, 11) SWIMMER_M_WATER TRAINER sight 1
+    (93, 10) SWIMMER_F_WATER TRAINER sight 5
+    (54, 11) SWIMMER_F_WATER TRAINER sight 1
+    (69, 3) CAMPER
+  doors/warps: (60,8)->SEAFOAM_ISLANDS_1F; (72,14)->SEAFOAM_ISLANDS_1F
+  signs/hidden: (68,14) (64,8) (23,6)
+  connections: left->CINNABAR_ISLAND; right->ROUTE19
+[Route20 (76,15) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:38Z took 0.52s
+$ travel 72 15 | walk up 1 | look
+> travel 72 15
+  at (72,15)
+> walk up 1
+  at (72,14), moved 1 of 1
+> look
+  Route20 (72,14) facing UP; script or conversation running (use text)
+         6         7         8      
+       89012345678901234567890123456
+     5 ########............~~~~~~~~~
+     6 ########....#####...~~~~~~~~~
+     7 #######....#######..~~~~~~~~~
+     8 ##D###S...#########.~~~~~~~~~
+     9 .........###########~~~~~~~~~
+    10 .........#############~~~~~~~
+    11 .....~~~~#############~~##~~~
+    12 ~~~~~~~#############~##~##~~#
+    13 ~~~~~####.#########~~##~~~~~#
+    14 #######~~~S###@###~~~~##~~##~
+    15 #####~~~~~.......~~~~~######~
+    16 ~~~~~~~~~~~~~..N.~~~~~####~~#
+    17 ~~~~~~~~~~~~~~~~~~~~####~~~~#
+    18 ######################~~~~~~~
+    19 ####################~~~~~~~~~
+    20 +++++++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (8, 11) SWIMMER_F_WATER TRAINER sight 3
+    (16, 14) PICNICKER TRAINER sight 1
+    (34, 7) SWIMMER_F_WATER TRAINER sight 4
+    (43, 9) ROCKER TRAINER sight 1
+    (23, 10) SWIMMER_M_WATER TRAINER sight 1
+    (73, 16) PICNICKER TRAINER sight 2
+    (111, 9) SWIMMER_M_WATER TRAINER sight 1
+    (106, 11) SWIMMER_M_WATER TRAINER sight 1
+    (93, 10) SWIMMER_F_WATER TRAINER sight 5
+    (54, 11) SWIMMER_F_WATER TRAINER sight 1
+    (69, 3) CAMPER
+  doors/warps: (60,8)->SEAFOAM_ISLANDS_1F; (72,14)->SEAFOAM_ISLANDS_1F
+  signs/hidden: (68,14) (64,8) (23,6)
+  connections: left->CINNABAR_ISLAND; right->ROUTE19
+  text: BLASTOISE used SURF!
+[Route20 (72,14) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T18:22:40Z took 0.65s
+$ walk up 1 | frames 100 | look
+> walk up 1
+  went through a warp to SeafoamIslands_1F (32,21)
+  (you stand on a door mat: `goto 32 21` goes through it, walking DOWN)
+> frames 100
+  frame=517276
+> look
+  SeafoamIslands_1F (32,21) facing UP; free to move
+         2         3        
+       890123456789012345678
+    12 ....N.##.........###+
+    13 ......##.........###+
+    14 ......##############+
+    15 ......##.........###+
+    16 ......##.........#.#+
+    17 ......##.........###+
+    18 ......##.........###+
+    19 ......##..D......###+
+    20 #############...####+
+    21 ##.##########.@.####+
+    22 ######.##########.##+
+    23 ####################+
+    24 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (22, 12) PUSHABLE_BOULDER TRAINER sight 0
+    (32, 9) PUSHABLE_BOULDER TRAINER sight 0
+    (11, 8) ITEM_BALL
+  doors/warps: (10,6)->SEAFOAM_ISLANDS_B1F; (31,4)->SEAFOAM_ISLANDS_B1F; (28,19)->SEAFOAM_ISLANDS_B1F; (6,21)->ROUTE20; (32,21)->ROUTE20; (21,8)->SEAFOAM_ISLANDS_B1F; (30,8)->SEAFOAM_ISLANDS_B1F
+[SeafoamIslands_1F (32,21) facing UP; free to move]
+
+### 2026-12-23T18:22:43Z took 0.97s
+$ goto 28 16 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk up 3 | walk down 3 | walk left 3 | walk right 3 | frames 500 | b
+> goto 28 16
+  at (28,16)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=518001
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 129/195 
+    foe: ZUBAT lv26 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 129/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild ZUBAT appeared! /
+[SeafoamIslands_1F (26,16) facing LEFT; battle]
+
+### 2026-12-23T18:22:46Z took 1.62s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  ZUBAT♀
+  RIVER used GREAT BALL!
+  Aargh! Almost had it!
+  Wild ZUBAT used WING ATTACK!
+  It’s not very effective…
+  -> menu
+[SeafoamIslands_1F (26,16) facing LEFT; battle]
+
+### 2026-12-23T18:22:49Z took 1.92s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  ZUBAT♀
+  RIVER used GREAT BALL!
+  Gotcha! ZUBAT was caught! /
+  ZUBAT’s data was added to the POKéDEX. /
+  Give a nickname to the captured ZUBAT?
+  ZUBAT was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[SeafoamIslands_1F (26,16) facing LEFT; free to move]
+
+### 2026-12-23T18:22:53Z took 1.49s
+$ walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk up 3 | walk down 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | frames 500 | b
+> walk left 3
+  at (26,16), moved 0 of 3 (blocked or turned)
+> walk right 3
+  at (29,16), moved 3 of 3
+> walk left 3
+  at (26,16), moved 3 of 3
+> walk right 3
+  at (29,16), moved 3 of 3
+> walk up 3
+  at (29,15), moved 1 of 3 (blocked or turned)
+> walk down 3
+  at (29,18), moved 3 of 3
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=522289
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 127/195 
+    foe: ZUBAT lv22 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 127/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild ZUBAT appeared! /
+[SeafoamIslands_1F (26,18) facing LEFT; battle]
+
+### 2026-12-23T18:22:55Z took 0.77s
+$ run | goto 28 19 | look
+> run
+  Got away safely! /
+  -> battle over
+> goto 28 19
+  went through a door or stairs: now in SeafoamIslands_B1F (28,19)
+> look
+  SeafoamIslands_B1F (28,19) facing RIGHT; free to move
+             2         3        
+       4567890123456789012345678
+    10 ......#.....#........###+
+    11 ......#.....############+
+    12 ...........#.........###+
+    13 ...........#.........###+
+    14 ..........N#......D..###+
+    15 ...........#.........###+
+    16 .###########.........###+
+    17 ...#........#........###+
+    18 ...#.N......#.#......###+
+    19 ...#.......D#.@......###+
+    20 #######################.+
+    21 ######################.#+
+    22 ######.#########.###.###+
+    23 +++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 18) ITEM_BALL
+    (24, 14) ITEM_BALL
+  doors/warps: (10,6)->SEAFOAM_ISLANDS_1F; (31,4)->SEAFOAM_ISLANDS_1F; (28,19)->SEAFOAM_ISLANDS_1F; (7,3)->SEAFOAM_ISLANDS_B2F; (17,9)->SEAFOAM_ISLANDS_B2F; (25,19)->SEAFOAM_ISLANDS_B2F; (32,14)->SEAFOAM_ISLANDS_B2F; (23,8)->SEAFOAM_ISLANDS_B2F; (28,8)->SEAFOAM_ISLANDS_B2F; (21,8)->SEAFOAM_ISLANDS_1F; (29,8)->SEAFOAM_ISLANDS_1F
+[SeafoamIslands_B1F (28,19) facing RIGHT; free to move]
+
+### 2026-12-23T18:22:59Z took 1.75s
+$ walk up 4 | walk down 4 | walk right 3 | walk left 3 | walk up 4 | walk down 4 | walk right 3 | walk left 3 | walk up 4 | walk down 4 | frames 500 | b
+> walk up 4
+  at (28,19), moved 0 of 4 (blocked or turned)
+> walk down 4
+  at (28,19), moved 0 of 4 (blocked or turned)
+> walk right 3
+  at (31,19), moved 3 of 3
+> walk left 3
+  at (28,19), moved 3 of 3
+> walk up 4
+  went through a warp to SeafoamIslands_1F (28,19)
+> walk down 4
+  at (28,19), moved 0 of 4 (blocked or turned)
+> walk right 3
+  at (31,19), moved 3 of 3
+> walk left 3
+  at (28,19), moved 3 of 3
+> walk up 4
+  went through a warp to SeafoamIslands_B1F (28,19)
+> walk down 4
+  at (28,19), moved 0 of 4 (blocked or turned)
+> frames 500
+  frame=524338
+> b
+  not in a battle
+[SeafoamIslands_B1F (28,19) facing DOWN; free to move]
+
+### 2026-12-23T18:23:01Z took 0.30s
+$ goto 25 17 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | walk left 3 | walk right 3 | frames 500 | b
+> goto 25 17
+  no way found from (28, 19) to (25,17): walls, water (needs SURF), a ledge, or a person in a one-tile path. `map` shows the tiles. goto never plans THROUGH a door or gate: `goto` the D tile itself (look lists doors/warps), then go on from the other side
+  (that failed: the rest of this call is skipped)
+[SeafoamIslands_B1F (28,19) facing DOWN; free to move]
+
+### 2026-12-23T18:23:04Z took 1.77s
+$ walk right 4 | walk up 4 | walk left 4 | walk right 4 | walk up 2 | walk down 2 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | frames 500 | b | look
+> walk right 4
+  at (32,19), moved 4 of 4
+> walk up 4
+  at (32,15), moved 4 of 4
+> walk left 4
+  at (28,15), moved 4 of 4
+> walk right 4
+  at (32,15), moved 4 of 4
+> walk up 2
+  went through a warp to SeafoamIslands_B2F (32,14)
+> walk down 2
+  at (32,16), moved 2 of 2
+> walk left 4
+  at (29,16), moved 3 of 4 (blocked or turned)
+> walk right 4
+  at (33,16), moved 4 of 4
+> walk left 4
+  at (29,16), moved 4 of 4
+> walk right 4
+  at (33,16), moved 4 of 4
+> frames 500
+  frame=525842
+> b
+  not in a battle
+> look
+  SeafoamIslands_B2F (33,16) facing RIGHT; free to move
+        2         3        
+       90123456789012345678
+     7 .#.D....####..#####+
+     8 .#...D##D.D.....###+
+     9 .#....##........###+
+    10 ........#.......###+
+    11 ........#.......###+
+    12 ........#.......###+
+    13 ........##.#.#.####+
+    14 #.......##...D.###.+
+    15 #.......##.....####+
+    16 ###..#####....@##.#+
+    17 .........#..D..##..+
+    18 ......#..#.....##..+
+    19 ##....D..#########.+
+    20 #################..+
+    21 ###.##.#########...+
+    22 #.......#.##.#.....+
+    23 #...............#..+
+    24 ++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) ITEM_BALL
+  doors/warps: (7,17)->SEAFOAM_ISLANDS_B3F; (32,4)->SEAFOAM_ISLANDS_B3F; (31,17)->SEAFOAM_ISLANDS_B3F; (7,4)->SEAFOAM_ISLANDS_B1F; (17,9)->SEAFOAM_ISLANDS_B1F; (25,19)->SEAFOAM_ISLANDS_B1F; (32,14)->SEAFOAM_ISLANDS_B1F; (22,7)->SEAFOAM_ISLANDS_B1F; (29,8)->SEAFOAM_ISLANDS_B1F; (24,8)->SEAFOAM_ISLANDS_B3F; (27,8)->SEAFOAM_ISLANDS_B3F
+[SeafoamIslands_B2F (33,16) facing RIGHT; free to move]
+
+### 2026-12-23T18:23:07Z took 0.93s
+$ walk left 4 | walk right 4 | walk down 2 | walk up 2 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | frames 500 | b
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=526540
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 127/195 
+    foe: PSYDUCK lv32 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 17 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 127/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild PSYDUCK appeared! /
+[SeafoamIslands_B2F (29,16) facing LEFT; battle]
+
+### 2026-12-23T18:23:10Z took 1.88s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  PSYDUCK♂
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild PSYDUCK used SCREECH!
+  ZAPDOS’s DEFENSE harshly fell!
+  -> menu
+[SeafoamIslands_B2F (29,16) facing LEFT; battle]
+
+### 2026-12-23T18:23:13Z took 1.28s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  PSYDUCK♂
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild PSYDUCK used PSYCH UP!
+  Wild PSYDUCK copied ZAPDOS’s stat changes!
+  What will ZAPDOS do?
+  -> menu
+[SeafoamIslands_B2F (29,16) facing LEFT; battle]
+
+### 2026-12-23T18:23:15Z took 1.19s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  PSYDUCK♂
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild PSYDUCK used CONFUSION!
+  -> menu
+[SeafoamIslands_B2F (29,16) facing LEFT; battle]
+
+### 2026-12-23T18:23:19Z took 2.49s
+$ fight 1 | ball GREAT_BALL
+> fight 1
+  ZAPDOS used THUNDER WAVE!
+  Wild PSYDUCK is paralyzed! It may be unable to move!
+  Wild PSYDUCK is paralyzed! It can’t move!
+  -> menu; you ZAPDOS 121/195 , foe: PSYDUCK lv32 HP bar 48/48 PAR
+> ball GREAT_BALL
+  PSYDUCK♂
+  RIVER used GREAT BALL!
+  Gotcha! PSYDUCK was caught! /
+  PSYDUCK’s data was added to the POKéDEX. /
+  Give a nickname to the captured PSYDUCK?
+  PSYDUCK was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[SeafoamIslands_B2F (29,16) facing LEFT; free to move]
+
+### 2026-12-23T18:23:22Z took 1.26s
+$ walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk down 2 | walk up 2 | walk left 4 | walk right 4 | frames 500 | b
+> walk left 4
+  at (29,16), moved 0 of 4 (blocked or turned)
+> walk right 4
+  at (33,16), moved 4 of 4
+> walk left 4
+  at (29,16), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=533429
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 121/195 
+    foe: SLOWPOKE lv30 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 16 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 121/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild SLOWPOKE appeared! /
+[SeafoamIslands_B2F (30,16) facing RIGHT; battle]
+
+### 2026-12-23T18:23:26Z took 2.23s
+$ fight 1 | ball GREAT_BALL
+> fight 1
+  ZAPDOS used THUNDER WAVE!
+  Wild SLOWPOKE is paralyzed! It may be unable to move!
+  Wild SLOWPOKE is paralyzed! It can’t move!
+  What will ZAPDOS do?
+  -> menu; you ZAPDOS 121/195 , foe: SLOWPOKE lv30 HP bar 48/48 PAR
+> ball GREAT_BALL
+  SLOWPOKE♂
+  RIVER used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild SLOWPOKE used DISABLE!
+  ZAPDOS’s THUNDER WAVE was disabled!
+  What will ZAPDOS do?
+  -> menu
+[SeafoamIslands_B2F (30,16) facing RIGHT; battle]
+
+### 2026-12-23T18:23:29Z took 1.70s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  SLOWPOKE♂
+  RIVER used GREAT BALL!
+  Gotcha! SLOWPOKE was caught! /
+  SLOWPOKE’s data was added to the POKéDEX. /
+  Give a nickname to the captured SLOWPOKE?
+  SLOWPOKE was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[SeafoamIslands_B2F (30,16) facing RIGHT; free to move]
+
+### 2026-12-23T18:23:34Z took 1.73s
+$ walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk down 2 | walk up 2 | walk left 4 | walk right 4 | frames 500 | b
+> walk left 4
+  at (29,16), moved 1 of 4 (blocked or turned)
+> walk right 4
+  at (33,16), moved 4 of 4
+> walk left 4
+  at (29,16), moved 4 of 4
+> walk right 4
+  at (33,16), moved 4 of 4
+> walk left 4
+  at (29,16), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 2
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=538516
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 121/195 
+    foe: ZUBAT lv22 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 15 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 121/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild ZUBAT appeared! /
+[SeafoamIslands_B2F (29,16) facing RIGHT; battle]
+
+### 2026-12-23T18:23:36Z took 0.80s
+$ run | press START | frames 30 | shot
+> run
+  Got away safely! /
+  -> battle over
+> press START
+  frame=538946
+> frames 30
+  frame=538976
+> shot
+  .reclamation/emu/river/shots/river-1798050216667.png
+[SeafoamIslands_B2F (29,16) facing RIGHT; script or conversation running (use text)]
+
+### 2026-12-23T18:23:40Z took 1.08s
+$ press UP | press A | frames 90 | press RIGHT | press DOWN | press A | frames 30 | press DOWN | press DOWN | press A | frames 60 | press A | frames 60 | press A | frames 500 | look
+> press UP
+  frame=538994
+> press A
+  frame=539010
+> frames 90
+  frame=539100
+> press RIGHT
+  frame=539116
+> press DOWN
+  frame=539132
+> press A
+  frame=539148
+> frames 30
+  frame=539178
+> press DOWN
+  frame=539194
+> press DOWN
+  frame=539210
+> press A
+  frame=539226
+> frames 60
+  frame=539286
+> press A
+  frame=539302
+> frames 60
+  frame=539362
+> press A
+  frame=539378
+> frames 500
+  frame=539878
+> look
+  SeafoamIslands_B2F (29,16) facing RIGHT; a menu or scene, not the overworld (look at a shot)
+            2         3        
+       567890123456789012345678
+     7 ..#..#.D....####..#####+
+     8 ..##.#...D##D.D.....###+
+     9 ..D..#....##........###+
+    10 ............#.......###+
+    11 ............#.......###+
+    12 ............#.......###+
+    13 ............##.#.#.####+
+    14 #####.......##...D.###.+
+    15 ...N#.......##.....####+
+    16 ....###..#####@....##.#+
+    17 .............#..D..##..+
+    18 ..........#..#.....##..+
+    19 ....##....D..#########.+
+    20 #####################..+
+    21 #######.##.#########...+
+    22 #####.......#.##.#.....+
+    23 ....#...............#..+
+    24 ++++++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (18, 15) ITEM_BALL
+  doors/warps: (7,17)->SEAFOAM_ISLANDS_B3F; (32,4)->SEAFOAM_ISLANDS_B3F; (31,17)->SEAFOAM_ISLANDS_B3F; (7,4)->SEAFOAM_ISLANDS_B1F; (17,9)->SEAFOAM_ISLANDS_B1F; (25,19)->SEAFOAM_ISLANDS_B1F; (32,14)->SEAFOAM_ISLANDS_B1F; (22,7)->SEAFOAM_ISLANDS_B1F; (29,8)->SEAFOAM_ISLANDS_B1F; (24,8)->SEAFOAM_ISLANDS_B3F; (27,8)->SEAFOAM_ISLANDS_B3F
+  text: Want to escape from here and return to ROUTE 20?
+[SeafoamIslands_B2F (29,16) facing RIGHT; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:23:43Z took 0.87s
+$ press A | frames 500 | state
+> press A
+  frame=539894
+> frames 500
+  frame=540394
+> state
+  frame 540394  overworld
+  map Route20 (3.38)  x 72 y 15  money 3498
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto none
+  party (6):
+    ZAPDOS       lv 65  hp 121/195     THUNDER_WAVE, AGILITY, SHOCK_WAVE, DRILL_PECK
+    FEAROW       lv 28  hp 76/76       PECK, FLY (HM02), PURSUIT, FURY_ATTACK
+    DIGLETT      lv 21  hp 36/36       FURY_SWIPES, CUT (HM01), MAGNITUDE, DIG
+    BLASTOISE    lv 59  hp 179/179     SKULL_BASH, WATER_PULSE, BITE, SURF (HM03)
+    NIDOKING     lv 33  hp 102/102     DOUBLE_KICK, POISON_STING, HORN_ATTACK, HELPING_HAND
+    EXEGGUTOR    lv 24  hp 86/86       HYPNOSIS, REFLECT, LEECH_SEED, CONFUSION
+[Route20 (72,15) facing DOWN; free to move]
+
+### 2026-12-23T18:23:46Z took 0.75s
+$ press START | frames 30 | press UP | press A | frames 90 | press RIGHT | press A | frames 30 | press DOWN | press A | frames 200 | shot
+> press START
+  frame=540410
+> frames 30
+  frame=540440
+> press UP
+  frame=540456
+> press A
+  frame=540472
+> frames 90
+  frame=540562
+> press RIGHT
+  frame=540578
+> press A
+  frame=540594
+> frames 30
+  frame=540624
+> press DOWN
+  frame=540640
+> press A
+  frame=540656
+> frames 200
+  frame=540856
+> shot
+  .reclamation/emu/river/shots/river-1798050226898.png
+[Route20 (72,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:23:51Z took 0.73s
+$ press B | frames 90 | press B | frames 90 | press B | frames 90 | press START | frames 30 | shot
+> press B
+  frame=540874
+> frames 90
+  frame=540964
+> press B
+  frame=540980
+> frames 90
+  frame=541070
+> press B
+  frame=541086
+> frames 90
+  frame=541176
+> press START
+  frame=541192
+> frames 30
+  frame=541222
+> shot
+  .reclamation/emu/river/shots/river-1798050231317.png
+[Route20 (72,15) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T18:23:55Z took 0.85s
+$ press DOWN | press A | frames 90 | press RIGHT | press A | frames 30 | press DOWN | press A | frames 200 | shot
+> press DOWN
+  frame=541240
+> press A
+  frame=541256
+> frames 90
+  frame=541346
+> press RIGHT
+  frame=541362
+> press A
+  frame=541378
+> frames 30
+  frame=541408
+> press DOWN
+  frame=541424
+> press A
+  frame=541440
+> frames 200
+  frame=541640
+> shot
+  .reclamation/emu/river/shots/river-1798050235326.png
+[Route20 (72,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:24:01Z took 0.73s
+$ press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press UP | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 6 | press RIGHT | frames 30 | shot
+> press UP
+  frame=541658
+> frames 6
+  frame=541664
+> press UP
+  frame=541680
+> frames 6
+  frame=541686
+> press UP
+  frame=541702
+> frames 6
+  frame=541708
+> press UP
+  frame=541724
+> frames 6
+  frame=541730
+> press UP
+  frame=541746
+> frames 6
+  frame=541752
+> press UP
+  frame=541768
+> frames 6
+  frame=541774
+> press UP
+  frame=541790
+> frames 6
+  frame=541796
+> press UP
+  frame=541812
+> frames 6
+  frame=541818
+> press UP
+  frame=541834
+> frames 6
+  frame=541840
+> press UP
+  frame=541856
+> frames 6
+  frame=541862
+> press RIGHT
+  frame=541878
+> frames 6
+  frame=541884
+> press RIGHT
+  frame=541900
+> frames 6
+  frame=541906
+> press RIGHT
+  frame=541922
+> frames 6
+  frame=541928
+> press RIGHT
+  frame=541944
+> frames 6
+  frame=541950
+> press RIGHT
+  frame=541966
+> frames 6
+  frame=541972
+> press RIGHT
+  frame=541988
+> frames 6
+  frame=541994
+> press RIGHT
+  frame=542010
+> frames 6
+  frame=542016
+> press RIGHT
+  frame=542032
+> frames 6
+  frame=542038
+> press RIGHT
+  frame=542054
+> frames 30
+  frame=542084
+> shot
+  .reclamation/emu/river/shots/river-1798050241035.png
+[Route20 (72,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:24:04Z took 0.40s
+$ press UP | frames 30 | shot
+> press UP
+  frame=542102
+> frames 30
+  frame=542132
+> shot
+  .reclamation/emu/river/shots/river-1798050244645.png
+[Route20 (72,15) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:24:08Z took 0.96s
+$ press A | frames 400 | press B | frames 30 | look
+> press A
+  frame=542150
+> frames 400
+  frame=542550
+> press B
+  frame=542566
+> frames 30
+  frame=542596
+> look
+  Route10 (13,21) facing DOWN; free to move
+        0         1         2    
+        0123456789012345678901234
+    12  ##vvvvvvvvvvvvv..##~~~##+
+    13  ##................#~~~##+
+    14  ##................#~~~##+
+    15  ###########.......#~~~##+
+    16  ###########.......#~~~##+
+    17  ################..#~~~##+
+    18  ################..#~~~##+
+    19  ########D#S#####..#~~~##+
+    20 +##........N##D##..#~~~##+
+    21 +##..###S##...@....#~~~##+
+    22 +##........N.......#~~~##+
+    23 +##........#.......#~~~##+
+    24 +##........N.......#~~~##+
+    25 +##........#.......#~~~##+
+    26 +##....S...N.......#~~~##+
+    27 +##.......N#.......#~~~##+
+    28 +##................#~~~##+
+    29 +##...............S#~~~##+
+    30 +###################~~~##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 60) PICNICKER TRAINER sight 2
+    (4, 62) HIKER TRAINER sight 1
+    (15, 70) POKE_MANIAC TRAINER sight 2
+    (4, 68) HIKER TRAINER sight 2
+    (13, 44) POKE_MANIAC TRAINER sight 5
+    (9, 27) PICNICKER TRAINER sight 2
+    (10, 20) CUT_TREE
+    (10, 22) CUT_TREE
+    (10, 24) CUT_TREE
+    (10, 26) CUT_TREE
+  doors/warps: (8,19)->ROCK_TUNNEL_1F; (8,57)->ROCK_TUNNEL_1F; (7,40)->POWER_PLANT; (13,20)->ROUTE10_POKEMON_CENTER_1F; (2,37)->POWER_PLANT
+  signs/hidden: (15,59) (6,42) (7,21) (10,19) (12,40) (6,26) (17,29) (20,57)
+  connections: down->LAVENDER_TOWN; left->ROUTE9
+[Route10 (13,21) facing DOWN; free to move]
+
+### 2026-12-23T18:24:12Z took 0.92s
+$ goto 18 24 | press RIGHT | frames 10 | press A | frames 100 | press A | frames 200 | look
+> goto 18 24
+  at (17,24), facing RIGHT toward (18,24) (press A to talk or read)
+> press RIGHT
+  frame=542677
+> frames 10
+  frame=542687
+> press A
+  frame=542703
+> frames 100
+  frame=542803
+> press A
+  frame=542819
+> frames 200
+  frame=543019
+> look
+  Route10 (17,24) facing RIGHT; free to move
+              1         2    
+       3456789012345678901234
+    15 ########.......#~~~##+
+    16 ########.......#~~~##+
+    17 #############..#~~~##+
+    18 #############..#~~~##+
+    19 #####D#S#####..#~~~##+
+    20 .......N##D##..#~~~##+
+    21 .###S##........#~~~##+
+    22 .......N.......#~~~##+
+    23 .......#.......#~~~##+
+    24 .......N......@#~~~##+
+    25 .......#.......#~~~##+
+    26 ...S...N.......#~~~##+
+    27 ......N#.......#~~~##+
+    28 ...............#~~~##+
+    29 ..............S#~~~##+
+    30 ################~~~##+
+    31 ##############..~~~##+
+    32 ##############..~~~##+
+    33 ##############..~~~##+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 60) PICNICKER TRAINER sight 2
+    (4, 62) HIKER TRAINER sight 1
+    (15, 70) POKE_MANIAC TRAINER sight 2
+    (4, 68) HIKER TRAINER sight 2
+    (13, 44) POKE_MANIAC TRAINER sight 5
+    (9, 27) PICNICKER TRAINER sight 2
+    (10, 20) CUT_TREE
+    (10, 22) CUT_TREE
+    (10, 24) CUT_TREE
+    (10, 26) CUT_TREE
+  doors/warps: (8,19)->ROCK_TUNNEL_1F; (8,57)->ROCK_TUNNEL_1F; (7,40)->POWER_PLANT; (13,20)->ROUTE10_POKEMON_CENTER_1F; (2,37)->POWER_PLANT
+  signs/hidden: (15,59) (6,42) (7,21) (10,19) (12,40) (6,26) (17,29) (20,57)
+  connections: down->LAVENDER_TOWN; left->ROUTE9
+[Route10 (17,24) facing RIGHT; free to move]
+
+### 2026-12-23T18:24:14Z took 0.39s
+$ map
+> map
+  Route10 (17,24) facing RIGHT; free to move
+        0         1         2    
+        0123456789012345678901234
+    -1 ++++++++++++++++++++++++++
+     0  ########################+
+     1  ##~~~~~~~~~~~~~~~~~~~~##+
+     2  ##~~~~~~~~~~~~~~~~~~~~##+
+     3  ##~~~~~~~~~~~~~~~~~~~~##+
+     4  ##.................~~~##+
+     5  ####..#############~~~##+
+     6  ##....,,,,,,,,,,,.#~~~##+
+     7  ##....,,,,,,,,,,,.#~~~##+
+     8 +......,,,,,,,,,,,.#~~~##+
+     9 +......,,,,,,,,,,,.#~~~##+
+    10 +......,,,,,,,,,,,.#~~~##+
+    11  ##................#~~~##+
+    12  ##vvvvvvvvvvvvv..##~~~##+
+    13  ##................#~~~##+
+    14  ##................#~~~##+
+    15  ###########.......#~~~##+
+    16  ###########.......#~~~##+
+    17  ################..#~~~##+
+    18  ################..#~~~##+
+    19  ########D#S#####..#~~~##+
+    20 +##........N##D##..#~~~##+
+    21 +##..###S##........#~~~##+
+    22 +##........N.......#~~~##+
+    23 +##........#.......#~~~##+
+    24 +##........N......@#~~~##+
+    25 +##........#.......#~~~##+
+    26 +##....S...N.......#~~~##+
+    27 +##.......N#.......#~~~##+
+    28 +##................#~~~##+
+    29 +##...............S#~~~##+
+    30 +###################~~~##+
+    31 +#################..~~~##+
+    32 +#################..~~~##+
+    33 +#################..~~~##+
+    34 +#################..~~~##+
+    35 +#################..~~~##+
+    36 +#.###############..~~~##+
+    37 +#.D##############..~~~##+
+    38 +#..##############..~~~##+
+    39 +#.###############..~~~##+
+    40 +#vv####D####S####..~~~##+
+    41 +#............###...~~~##+
+    42 +##....S......###...~~~##+
+    43 +##...........###...~~~##+
+    44 +##...........N.....~~~##+
+    45 +##.................~~~##+
+    46 +##...............~~~~~##+
+    47 +##~~~~~~~~~~~~~~~~~~~~##+
+    48 +##~~~~~~~~~~~~~~~~~~~~##+
+    49 +##~~~~~~~~~~~~~~~~~~~~##+
+    50 +########################+
+    51 +########################+
+    52 +########################+
+    53 +########################+
+    54 +########################+
+    55 +########################+
+    56 +#################.....##+
+    57 +########D########...S.##+
+    58 +###...................##+
+    59 +###............S......##+
+    60 +###....N..............##+
+    61 +###.........#####.....##+
+    62 +##..N.......#####v.vvv##+
+    63 +##...############.....##+
+    64 +##...############.....##+
+    65 +##vvv############.....##+
+    66 +##...############vvvv.##+
+    67 +##...############.....##+
+    68 +##..N.................##+
+    69 +##....................##+
+    70 +##.............N......##+
+    71 +###########...........##+
+    72 +###########...........##+
+    73 +###########...........##+
+    74 +###########vv.##########+
+    75 +###########...##########+
+    76 +########......##########+
+    77 +########......##########+
+    78 +########.....###########+
+    79 +########.....###########+
+    80 +        +++++           +
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 60) PICNICKER TRAINER sight 2
+    (4, 62) HIKER TRAINER sight 1
+    (15, 70) POKE_MANIAC TRAINER sight 2
+    (4, 68) HIKER TRAINER sight 2
+    (13, 44) POKE_MANIAC TRAINER sight 5
+    (9, 27) PICNICKER TRAINER sight 2
+    (10, 20) CUT_TREE
+    (10, 22) CUT_TREE
+    (10, 24) CUT_TREE
+    (10, 26) CUT_TREE
+  doors/warps: (8,19)->ROCK_TUNNEL_1F; (8,57)->ROCK_TUNNEL_1F; (7,40)->POWER_PLANT; (13,20)->ROUTE10_POKEMON_CENTER_1F; (2,37)->POWER_PLANT
+  signs/hidden: (15,59) (6,42) (7,21) (10,19) (12,40) (6,26) (17,29) (20,57)
+  connections: down->LAVENDER_TOWN; left->ROUTE9
+[Route10 (17,24) facing RIGHT; free to move]
+
+### 2026-12-23T18:24:24Z took 7.07s
+$ travel 18 4 | press RIGHT | frames 10 | press A | frames 100 | press A | frames 200 | travel 19 45 | travel 18 45 | travel 7 41 | look
+> travel 18 4
+  ran from EKANS lv15: -> battle over
+  ran from EKANS lv15: -> battle over
+  at (18,4)
+> press RIGHT
+  frame=545182
+> frames 10
+  frame=545192
+> press A
+  frame=545208
+> frames 100
+  frame=545308
+> press A
+  frame=545324
+> frames 200
+  frame=545524
+> travel 19 45
+  ran from TENTACOOL lv28: -> battle over
+  at (19,45)
+> travel 18 45
+  at (18,45)
+> travel 7 41
+  at (7,41)
+> look
+  Route10 (7,41) facing LEFT; free to move
+        0         1         2 
+        0123456789012345678901
+    32 +#################..~~~
+    33 +#################..~~~
+    34 +#################..~~~
+    35 +#################..~~~
+    36 +#.###############..~~~
+    37 +#.D##############..~~~
+    38 +#..##############..~~~
+    39 +#.###############..~~~
+    40 +#vv####D####S####..~~~
+    41 +#......@.....###...~~~
+    42 +##....S......###...~~~
+    43 +##...........###...~~~
+    44 +##...........N.....~~~
+    45 +##.................~~~
+    46 +##...............~~~~~
+    47 +##~~~~~~~~~~~~~~~~~~~~
+    48 +##~~~~~~~~~~~~~~~~~~~~
+    49 +##~~~~~~~~~~~~~~~~~~~~
+    50 +######################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 60) PICNICKER TRAINER sight 2
+    (4, 62) HIKER TRAINER sight 1
+    (15, 70) POKE_MANIAC TRAINER sight 2
+    (4, 68) HIKER TRAINER sight 2
+    (13, 44) POKE_MANIAC TRAINER sight 5
+    (9, 27) PICNICKER TRAINER sight 2
+    (10, 20) CUT_TREE
+    (10, 22) CUT_TREE
+    (10, 24) CUT_TREE
+    (10, 26) CUT_TREE
+  doors/warps: (8,19)->ROCK_TUNNEL_1F; (8,57)->ROCK_TUNNEL_1F; (7,40)->POWER_PLANT; (13,20)->ROUTE10_POKEMON_CENTER_1F; (2,37)->POWER_PLANT
+  signs/hidden: (15,59) (6,42) (7,21) (10,19) (12,40) (6,26) (17,29) (20,57)
+  connections: down->LAVENDER_TOWN; left->ROUTE9
+[Route10 (7,41) facing LEFT; free to move]
+
+### 2026-12-23T18:24:26Z took 0.71s
+$ goto 7 40 | look
+> goto 7 40
+  went through a door or stairs: now in PowerPlant (5,38)
+> look
+  PowerPlant (5,38) facing UP; free to move
+        0         1         
+        01234567890123456789
+    29 +######..#########...
+    30 +######..#########...
+    31 +#.........###.......
+    32 +#.........#.........
+    33 +##......###.........
+    34 +###.....######..####
+    35 +###.....######..####
+    36 +##.......####......#
+    37 +#.........##......##
+    38 +#....@....#.........
+    39 +####D#D#############
+    40 +++++++++++++++++++++
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 27) ITEM_BALL
+    (40, 22) ITEM_BALL
+    (46, 37) ITEM_BALL
+    (45, 4) ITEM_BALL
+    (26, 22) ITEM_BALL
+    (36, 5) ITEM_BALL
+    (30, 38) ITEM_BALL
+  doors/warps: (4,39)->ROUTE10; (5,38)->ROUTE10; (6,39)->ROUTE10; (1,11)->ROUTE10; (0,13)->ROUTE10
+  signs/hidden: (29,16) (8,12)
+[PowerPlant (5,38) facing UP; free to move]
+
+### 2026-12-23T18:24:29Z took 1.36s
+$ walk up 3 | walk down 3 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk up 3 | walk down 3 | walk right 4 | walk left 4 | frames 500 | b
+> walk up 3
+  at (5,35), moved 3 of 3
+> walk down 3
+  at (5,38), moved 3 of 3
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=548360
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 121/195 
+    foe: VOLTORB lv22 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 15 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 121/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild VOLTORB appeared! /
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:33Z took 2.23s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild VOLTORB used SCREECH!
+  ZAPDOS’s DEFENSE harshly fell!
+  -> menu
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:36Z took 1.50s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild VOLTORB used SONICBOOM!
+  -> menu
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:39Z took 1.65s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild VOLTORB used SONICBOOM!
+  -> menu
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:42Z took 1.78s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild VOLTORB used SCREECH!
+  ZAPDOS’s DEFENSE harshly fell!
+  -> menu
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:45Z took 1.58s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild VOLTORB used SONICBOOM!
+  -> menu
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:48Z took 1.46s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild VOLTORB used SONICBOOM!
+  -> menu
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:48Z took 0.35s
+$ b
+> b
+  WILD battle; battle
+    you: ZAPDOS lv65 hp 41/195 
+    foe: VOLTORB lv22 HP bar 48/48 
+      move 1: THUNDER_WAVE ELECTR pp 15 power - accuracy 100  A weak electric shock that is sure to cause paralysis if it hits.
+      move 2: AGILITY PSYCHC pp 30 power - accuracy -  The user relaxes and lightens its body to sharply boost its SPEED.
+      move 3: SHOCK_WAVE ELECTR pp 11 power 60 accuracy -  A rapid jolt of electricity strikes the foe. It can’t be evaded.
+      move 4: DRILL_PECK FLYING pp 13 power 80 accuracy 100  A corkscrewing attack with the sharp beak acting as a drill.
+    party 1: ZAPDOS lv65 41/195 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: NIDOKING lv33 102/102 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: What will ZAPDOS do?
+[PowerPlant (8,38) facing RIGHT; battle]
+
+### 2026-12-23T18:24:54Z took 3.29s
+$ fight 1 | ball GREAT_BALL
+> fight 1
+  ZAPDOS used THUNDER WAVE!
+  Wild VOLTORB is paralyzed! It may be unable to move!
+  Wild VOLTORB used SPARK!
+  -> menu; you ZAPDOS 36/195 , foe: VOLTORB lv22 HP bar 48/48 PAR
+> ball GREAT_BALL
+  VOLTORB
+  RIVER used GREAT BALL!
+  Gotcha! VOLTORB was caught! /
+  VOLTORB’s data was added to the POKéDEX. /
+  Give a nickname to the captured VOLTORB?
+  VOLTORB was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PowerPlant (8,38) facing RIGHT; free to move]
+
+### 2026-12-23T18:24:59Z took 2.04s
+$ lead NIDOKING | walk up 3 | walk down 3 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk up 3 | walk down 3 | walk left 4 | walk right 4 | frames 500 | b
+> lead NIDOKING
+  party now: NIDOKING, FEAROW, DIGLETT, BLASTOISE, ZAPDOS, EXEGGUTOR
+> walk up 3
+  at (8,36), moved 2 of 3 (blocked or turned)
+> walk down 3
+  at (8,38), moved 2 of 3 (blocked or turned)
+> walk left 4
+  at (4,38), moved 4 of 4
+> walk right 4
+  at (8,38), moved 4 of 4
+> walk left 4
+  at (4,38), moved 4 of 4
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=558746
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 102/102 
+    foe: MAGNEMITE lv22 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 102/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 36/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild MAGNEMITE appeared! /
+[PowerPlant (5,38) facing RIGHT; battle]
+
+### 2026-12-23T18:25:02Z took 1.91s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNEMITE
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild MAGNEMITE used SONICBOOM!
+  -> menu
+[PowerPlant (5,38) facing RIGHT; battle]
+
+### 2026-12-23T18:25:05Z took 1.76s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNEMITE
+  RIVER used GREAT BALL!
+  Shoot! It was so close, too!
+  Wild MAGNEMITE used SONICBOOM!
+  -> menu
+[PowerPlant (5,38) facing RIGHT; battle]
+
+### 2026-12-23T18:25:08Z took 1.65s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNEMITE
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild MAGNEMITE used SUPERSONIC!
+  NIDOKING became confused!
+  -> menu
+[PowerPlant (5,38) facing RIGHT; battle]
+
+### 2026-12-23T18:25:12Z took 2.31s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNEMITE
+  RIVER used GREAT BALL!
+  Gotcha! MAGNEMITE was caught! /
+  MAGNEMITE’s data was added to the POKéDEX. /
+  Give a nickname to the captured MAGNEMITE?
+  MAGNEMITE was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PowerPlant (5,38) facing RIGHT; free to move]
+
+### 2026-12-23T18:25:16Z took 1.90s
+$ walk up 3 | walk down 3 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk up 3 | walk down 3 | walk left 4 | walk right 4 | frames 500 | b
+> walk up 3
+  at (5,35), moved 3 of 3
+> walk down 3
+  at (5,38), moved 3 of 3
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk up 3
+  at (5,35), moved 3 of 3
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=565080
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 62/102 
+    foe: VOLTORB lv25 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 62/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 36/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild VOLTORB appeared! /
+[PowerPlant (5,38) facing DOWN; battle]
+
+### 2026-12-23T18:25:20Z took 2.35s
+$ run | walk up 3 | walk down 3 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk up 3 | walk down 3 | walk left 4 | walk right 4 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 3
+  at (5,35), moved 3 of 3
+> walk down 3
+  at (5,38), moved 3 of 3
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk up 3
+  at (5,35), moved 3 of 3
+> walk down 3
+  at (5,38), moved 3 of 3
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=566892
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 62/102 
+    foe: MAGNEMITE lv22 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 62/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 36/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild MAGNEMITE appeared! /
+[PowerPlant (3,38) facing LEFT; battle]
+
+### 2026-12-23T18:25:24Z took 1.78s
+$ run | walk up 3 | walk down 3 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | walk up 3 | walk down 3 | walk left 4 | walk right 4 | walk left 4 | walk right 4 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 3
+  at (3,35), moved 3 of 3
+> walk down 3
+  at (3,38), moved 3 of 3
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk up 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk down 3
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> walk right 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=568161
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 62/102 
+    foe: VOLTORB lv25 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 62/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 36/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild VOLTORB appeared! /
+[PowerPlant (1,38) facing LEFT; battle]
+
+### 2026-12-23T18:25:28Z took 3.04s
+$ run | walk up 3 | walk down 3 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | walk up 3 | walk down 3 | walk right 4 | walk left 4 | walk right 4 | walk left 4 | frames 500 | b
+> run
+  Got away safely! /
+  -> battle over
+> walk up 3
+  at (1,37), moved 1 of 3 (blocked or turned)
+> walk down 3
+  at (1,38), moved 1 of 3 (blocked or turned)
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk up 3
+  at (1,37), moved 1 of 3 (blocked or turned)
+> walk down 3
+  at (1,38), moved 1 of 3 (blocked or turned)
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk left 4
+  at (1,38), moved 4 of 4
+> walk right 4
+  at (5,38), moved 4 of 4
+> walk left 4
+  stopped: a battle started (`state` shows it; run or fight with presses)
+> frames 500
+  frame=570420
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 62/102 
+    foe: MAGNETON lv31 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 62/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 36/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: Wild MAGNETON appeared! /
+[PowerPlant (5,38) facing LEFT; battle]
+
+### 2026-12-23T18:25:33Z took 3.22s
+$ ball GREAT_BALL | ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNETON
+  RIVER used GREAT BALL!
+  Oh, no! The POKéMON broke free!
+  Wild MAGNETON used SUPERSONIC!
+  NIDOKING became confused!
+  -> menu
+> ball GREAT_BALL
+  MAGNETON
+  RIVER used GREAT BALL!
+  Aww! It appeared to be caught!
+  Wild MAGNETON used SONICBOOM!
+  Wild MAGNETON’s attack missed!
+  What will NIDOKING do?
+  -> menu
+[PowerPlant (5,38) facing LEFT; battle]
+
+### 2026-12-23T18:25:34Z took 0.34s
+$ b | bag
+> b
+  WILD battle; battle
+    you: NIDOKING lv33 hp 62/102 
+    foe: MAGNETON lv31 HP bar 48/48 
+      move 1: DOUBLE_KICK FIGHT pp 30 power 30 accuracy 100  Two legs are used to quickly kick the foe twice in one turn.
+      move 2: POISON_STING POISON pp 35 power 15 accuracy 100  The foe is stabbed with a toxic barb, etc. It may poison the foe.
+      move 3: HORN_ATTACK NORMAL pp 25 power 65 accuracy 100  The foe is jabbed with a sharply pointed horn to inflict damage.
+      move 4: HELPING_HAND NORMAL pp 20 power - accuracy 100  A move that boosts the power of the ally’s attack in a battle.
+    party 1: NIDOKING lv33 62/102 
+    party 2: FEAROW lv28 76/76 
+    party 3: DIGLETT lv21 36/36 
+    party 4: BLASTOISE lv59 179/179 
+    party 5: ZAPDOS lv65 36/195 
+    party 6: EXEGGUTOR lv24 86/86 
+    last text: What will NIDOKING do?
+> bag
+  ITEMS: AWAKENING x2, MOON_STONE x1, REVIVE x7, FULL_RESTORE x1, MAX_ETHER x1, FIRE_STONE x1, THUNDER_STONE x1
+  KEY ITEMS: TEACHY_TV x1, TM_CASE x1, FAME_CHECKER x1, SS_TICKET x1, VS_SEEKER x1, OLD_ROD x1, BICYCLE x1, LIFT_KEY x1, SILPH_SCOPE x1, POKE_FLUTE x1, CARD_KEY x1, SECRET_KEY x1, TRI_PASS x1, TOWN_MAP x1, BERRY_POUCH x1, GOOD_ROD x1
+  POKE BALLS: POKE_BALL x1, GREAT_BALL x3
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM05 x1, TM04 x1
+  BERRIES: IAPAPA_BERRY x1
+[PowerPlant (5,38) facing LEFT; battle]
+
+### 2026-12-23T18:25:38Z took 1.83s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNETON
+  RIVER used GREAT BALL!
+  Aargh! Almost had it!
+  Wild MAGNETON used THUNDER WAVE!
+  It doesn’t affect NIDOKING…
+  -> menu
+[PowerPlant (5,38) facing LEFT; battle]
+
+### 2026-12-23T18:25:41Z took 2.38s
+$ ball GREAT_BALL
+> ball GREAT_BALL
+  MAGNETON
+  RIVER used GREAT BALL!
+  Gotcha! MAGNETON was caught! /
+  MAGNETON’s data was added to the POKéDEX. /
+  Give a nickname to the captured MAGNETON?
+  MAGNETON was transferred to BILL’S PC. / It was placed in BOX “BOX1.”
+  -> battle over
+[PowerPlant (5,38) facing LEFT; free to move]
+
+### 2026-12-23T18:25:45Z took 0.73s
+$ goto 5 39 | walk down 1 | look | press START | frames 30 | shot
+> goto 5 39
+  at (5,38), facing DOWN toward (5,39) (press A to talk or read)
+> walk down 1
+  went through a warp to Route10 (7,41)
+> look
+  Route10 (7,41) facing DOWN; free to move
+        0         1         2 
+        0123456789012345678901
+    32 +#################..~~~
+    33 +#################..~~~
+    34 +#################..~~~
+    35 +#################..~~~
+    36 +#.###############..~~~
+    37 +#.D##############..~~~
+    38 +#..##############..~~~
+    39 +#.###############..~~~
+    40 +#vv####D####S####..~~~
+    41 +#......@.....###...~~~
+    42 +##....S......###...~~~
+    43 +##...........###...~~~
+    44 +##...........N.....~~~
+    45 +##.................~~~
+    46 +##...............~~~~~
+    47 +##~~~~~~~~~~~~~~~~~~~~
+    48 +##~~~~~~~~~~~~~~~~~~~~
+    49 +##~~~~~~~~~~~~~~~~~~~~
+    50 +######################
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (7, 60) PICNICKER TRAINER sight 2
+    (4, 62) HIKER TRAINER sight 1
+    (15, 70) POKE_MANIAC TRAINER sight 2
+    (4, 68) HIKER TRAINER sight 2
+    (13, 44) POKE_MANIAC TRAINER sight 5
+    (9, 27) PICNICKER TRAINER sight 2
+    (10, 20) CUT_TREE
+    (10, 22) CUT_TREE
+    (10, 24) CUT_TREE
+    (10, 26) CUT_TREE
+  doors/warps: (8,19)->ROCK_TUNNEL_1F; (8,57)->ROCK_TUNNEL_1F; (7,40)->POWER_PLANT; (13,20)->ROUTE10_POKEMON_CENTER_1F; (2,37)->POWER_PLANT
+  signs/hidden: (15,59) (6,42) (7,21) (10,19) (12,40) (6,26) (17,29) (20,57)
+  connections: down->LAVENDER_TOWN; left->ROUTE9
+> press START
+  frame=575690
+> frames 30
+  frame=575720
+> shot
+  .reclamation/emu/river/shots/river-1798050345213.png
+[Route10 (7,41) facing DOWN; script or conversation running (use text)]
+
+### 2026-12-23T18:25:49Z took 0.67s
+$ press A | frames 90 | press RIGHT | press A | frames 30 | press DOWN | press A | frames 200 | shot
+> press A
+  frame=575738
+> frames 90
+  frame=575828
+> press RIGHT
+  frame=575844
+> press A
+  frame=575860
+> frames 30
+  frame=575890
+> press DOWN
+  frame=575906
+> press A
+  frame=575922
+> frames 200
+  frame=576122
+> shot
+  .reclamation/emu/river/shots/river-1798050349460.png
+[Route10 (7,41) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:25:53Z took 0.51s
+$ press DOWN | frames 6 | press DOWN | frames 6 | press DOWN | frames 30 | shot
+> press DOWN
+  frame=576140
+> frames 6
+  frame=576146
+> press DOWN
+  frame=576162
+> frames 6
+  frame=576168
+> press DOWN
+  frame=576184
+> frames 30
+  frame=576214
+> shot
+  .reclamation/emu/river/shots/river-1798050352979.png
+[Route10 (7,41) facing DOWN; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T18:25:56Z took 0.78s
+$ press UP | frames 20 | press A | frames 400 | press B | frames 30 | look
+> press UP
+  frame=576232
+> frames 20
+  frame=576252
+> press A
+  frame=576268
+> frames 400
+  frame=576668
+> press B
+  frame=576684
+> frames 30
+  frame=576714
+> look
+  LavenderTown (6,6) facing DOWN; free to move
+        0         1         2
+        012345678901234567890
+    -1 +        +++++        
+     0  ########.....########
+     1  ########.....########
+     2  #########....########
+     3  #########....########
+     4  #########...S########
+     5  #...##D##....########
+     6  #.....@......#####D##
+     7  #.........N..........
+     8  #....................
+     9 +........#####........
+    10 +........#####......N.
+    11 +.......S##D##..S.....
+    12  #...........N........
+    13  #.................###
+    14  #..##########.....###
+    15  #..##########.....##D
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (19, 10) LITTLE_GIRL
+    (12, 12) WORKER_M
+    (10, 7) BOY
+  doors/warps: (18,6)->POKEMON_TOWER_1F; (6,5)->LAVENDER_TOWN_POKEMON_CENTER_1F; (10,11)->LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE; (5,16)->LAVENDER_TOWN_HOUSE1; (10,16)->LAVENDER_TOWN_HOUSE2; (20,15)->LAVENDER_TOWN_MART
+  signs/hidden: (12,4) (15,11) (21,7) (7,11)
+  connections: up->ROUTE10; down->ROUTE12; left->ROUTE8
+[LavenderTown (6,6) facing DOWN; free to move]
+

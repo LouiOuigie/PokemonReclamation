@@ -62,3 +62,5 @@ Known story: ex-KANTO Champion, restarted in JOHTO, seven badges; ROCKET holds G
 ## Part 5
 Known story: ex-KANTO Champion, restarted in JOHTO, seven badges; ROCKET holds GOLDENROD RADIO TOWER; 3 losses to the final EXECUTIVE. (I also know GSC generally; hack may differ.)
 - Start (149 min): screen on the loss. Plan: see party/money, shop REVIVE/HYPER POTION at DEPT. STORE, maybe train a bit, retry. (journal)
+- 151: woke in a CENTER. Before shopping, checked moves: GYARADOS had LEER. Taught it HM03 SURF (over LEER) and TM13 ICE BEAM (over TWISTER) - covers HOUNDOOM/NIDOKING/GOLBAT. Read FAQ (nothing about this fight; general "buy revives"). Next: DEPT. STORE.
+- 153-155: DEPT STORE (found by reading signs; game corner and station first). 2F has two clerks - REVIVE/FULL HEAL at one, SUPER POTION at the other; my first try at the second clerk failed because a menu was still open. Bought 10 REVIVE, 5 FULL HEAL, 22 SUPER POTION (27). No HYPER POTION seen on 2F/3F. Skipping grinding. Next: tower (far north-west, sign).

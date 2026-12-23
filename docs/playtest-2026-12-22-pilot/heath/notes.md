@@ -84,3 +84,6 @@ Prior knowledge of this particular game's story: nothing. (Looks like a Pokemon 
 - Start (min 150, budget to 195). Plan: save, then more leaders.
 - min 151-157: saved; walking out of the mansion took ~6 min (no Escape Rope/Repel, many wilds, statue toggles to reopen shutters).
 - min 158: swapped Sudowoodo for MEW at Fuchsia. min 159-163: KOGA's invisible-wall maze beat me (kept ending in the same dead spots). Switching to ERIKA (CUT tree likely blocks the gym).
+- min 164-165: walked all round CELADON, never found a way to the Gym's front/door (dead ends at tree rows and buildings). Flew to SAFFRON for SABRINA.
+- min 166-171: MAY waits between Saffron's gyms, forced battle. LOST (her Swampert 75 nearly dead). Breloom71, Metagross76, Milotic73, Salamence74, Magneton72, Swampert75. She used Full Restore once. No Grass answer to Swampert.
+- min 171-175: MAY still there (forced). 2nd LOSS, Swampert again. Idea: teach MEW TM22 SOLARBEAM (4x on Swampert). One more try; a 3rd loss means stop.

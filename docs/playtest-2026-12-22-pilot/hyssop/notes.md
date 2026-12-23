@@ -114,3 +114,7 @@ Prior knowledge of this particular game's story: nothing specific. It looks like
 - 225m: Found Route 38 through the gatehouse (sign). Trainers there are L25-29 and pay well (648, 2088): fun. Exp. Share moved to Geodude.
 - 229m: Grass gave only Raticate/Magnemite L26.
 - 231m: LOSS to a Route 38 trainer with Mr. Mime L29 (went in hurt, used my only Revive: greedy). Woke in Ecruteak Center.
+- 232-235m: More Route 38 trainers. Graveler evolved at 25. Money up to 4940; bought 4 Super Potions, 1 Revive, 2 Awakenings.
+- 237-242m: BEAT MORTY (4th try overall, 1st this part). FOGBADGE. Pidgeotto32 did most of it; Gengar's Hypnosis/Dream Eater still nearly ran it out. Morty names no next goal.
+- Next idea (FAQ): Surf at the Dance Theater in Ecruteak, then west to Olivine.
+- 242-246m: HESITATION: looked for the Dance Theater (signs, NPCs, house doors) and did not find it. One NPC mentioned the LAKE OF RAGE. STOPPED (main goal done, stuck on the next one). Standing by the pond in north-east Ecruteak. Pidgeotto32, Bayleef23, Graveler26, Poliwag9, Togepi5; party healthy. No save, no reset.

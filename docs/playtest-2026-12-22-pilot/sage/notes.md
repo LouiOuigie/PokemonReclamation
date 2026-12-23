@@ -12,3 +12,4 @@ Prior knowledge of this game's story: nothing (only the brief: Champion of Kanto
 - [8 min] ELM: go to MR. POKEMON on ROUTE 30, north of CHERRYGROVE, via ROUTE 29 (west). Elm heals in lab. Clear directions.
 - [14 min] Route 29 navigation was the fiddliest part: one-way ledges made me loop; went far east then north to get onto upper path. Caught Pidgey and Sentret.
 - [15 min] Healed at Cherrygrove PC. Team: Totodile 7, Pidgey, Sentret. Next: Mr. Pokemon, Route 30 north (Elm).
+- [18 min] HESITATED ~3 min in Cherrygrove: exit to Route 30 is a narrow 1-tile gap in the tree wall (north-west); I swept the north edge and missed it. Wanted: a signpost/visible path at the gap. Townsman only said 'to the north'. FAQ read, didn't cover it.
