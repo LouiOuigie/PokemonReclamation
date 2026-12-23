@@ -33,6 +33,15 @@
 - 43 min: trained on Route 26 Fisher and Route 27 (64,7)/(49,7) trainers. 46 min: beat WILL again (Wobbuffet MVP), then forfeited to DORI (2nd Dori loss in a row; third = stop). Money 0.
 - 46 min: taught Lickitung TM30 Shadow Ball over Disable for one more attempt.
 
+- 47 min: sixth League challenge lost at WILL's JYNX. Stopped here (no money, and I saw no realistic way through the League with this preparation).
+
+### Where the game stands (end of part 2)
+- Saved in INDIGO PLATEAU Center at 47 min. All healed. NOT champion. Money 0. Bag: Revive 1, Super Potion 5, Potion 5, Full Heal 6.
+- Party: Wobbuffet 59 (the MVP: Mirror Coat/Counter; holds Exp Share), Ampharos 55 (Thunder Punch, Iron Tail), Lickitung 49 (Shadow Ball, Surf, Ice Beam, Strength), Golbat 48 (still not Crobat), Gligar 47, Tangela 46. This is the original team; Box 1 untouched (Poliwrath was borrowed and returned).
+- Loss streaks now: WILL 1 in a row (beaten twice before), DORI 2 in a row (a third Dori loss is a stop).
+- Losing wipes the money, and you cannot leave the League between fights, so spend everything before entering.
+- Next I would: train to about 60 (and give the Exp Share to a weak one), earn money, buy Revives/Full Restores, then retry. At Will: Ampharos on Xatu, Wobbuffet on Jynx (keep its HP up), Mirror Coat Slowking; hit Espeon before it stacks Calm Mind.
+
 ## Where part 1 left the game
 - Saved inside DRAGON SHRINE with all 8 Johto badges. $25808. 14 min on the tool clock. No losses.
 - Party: Ampharos 51 (kept; paralysis, Light Screen), Golbat 46 (confuse, trap), Tangela 46 (stun, drain), Wobbuffet 45 (counter/trap, holds Exp Share), Lickitung 48 (Disable, Ice Beam, Surf, Strength), Gligar 47 (Screech, defence).

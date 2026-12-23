@@ -34364,3 +34364,659 @@ $ fight 1 | fight 1 | fight 1 | text 60 | state
     GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
 [JohtoLeague_DorisRoom (6,6) facing UP; free to move]
 
+### 2026-12-23T04:25:23Z took 6.66s
+$ travel 6 2 | frames 100 | goto 6 6 | press A | text 60 | wait battle-menu 1500 | fight 2 | fight 2 | b
+> travel 6 2
+  went through (walking UP): now in JohtoLeague_AndrewsRoom (6,9)
+> frames 100
+  frame=3478037
+> goto 6 6
+  at (6,6)
+> press A
+  frame=3478070
+> text 60
+  "I am ANDREW of the ELITE FOUR. / No fire, no ice, no ghosts. My POKéMON are plain ones. / People call them ordinary. I call them honest. They simply hit hard. / I hear you once held the highest seat in KANTO. Good. / Then you know what real strength feels like. Have some more!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3480204
+> fight 2
+  POLIWRATH used SURF!
+  Foe FEAROW fainted! /
+  POLIWRATH gained 972 EXP. Points! /
+  POLIWRATH♀
+  POLIWRATH grew to LV. 86! /
+  GLIGAR gained 972 EXP. Points! /
+  ELITE FOUR ANDREW is about to use TAUROS. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 2
+  POLIWRATH used SURF!
+  Foe TAUROS used SCARY FACE!
+  POLIWRATH’s SPEED harshly fell!
+  -> menu; you POLIWRATH 227/278 , foe: TAUROS lv56 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 227/278 
+    foe: TAUROS lv56 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 6 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 15 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 227/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv57 146/146 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:25:27Z took 2.90s
+$ fight 4 | fight 4 | b
+> fight 4
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe TAUROS’s FULL RESTORE restored health!
+  POLIWRATH used WATERFALL!
+  -> menu; you POLIWRATH 227/278 , foe: TAUROS lv56 HP bar 10/48 
+> fight 4
+  Foe TAUROS used DOUBLE-EDGE!
+  Foe TAUROS is hit with recoil!
+  POLIWRATH used WATERFALL!
+  Foe TAUROS fainted! /
+  POLIWRATH gained 1266 EXP. Points! /
+  GLIGAR gained 1266 EXP. Points! /
+  ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 187/278 
+    foe: TAUROS lv56 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 6 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 13 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 187/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv57 146/146 
+    party 6: GOLBAT lv66 193/193 
+    last text: ELITE FOUR ANDREW is about to use KANGASKHAN. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:25:33Z took 4.53s
+$ fight 4 | fight 4 | fight 4 | b
+> fight 4
+  Foe KANGASKHAN used FAKE OUT!
+  POLIWRATH flinched!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 174/278 , foe: KANGASKHAN lv57 HP bar 48/48 
+> fight 4
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  A critical hit!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  POLIWRATH used WATERFALL!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 96/278 , foe: KANGASKHAN lv57 HP bar 14/48 
+> fight 4
+  Foe KANGASKHAN used DOUBLE-EDGE!
+  Foe KANGASKHAN is hit with recoil!
+  Foe KANGASKHAN’s SHELL BELL restored its HP a little!
+  POLIWRATH used WATERFALL!
+  Foe KANGASKHAN fainted! /
+  POLIWRATH gained 1068 EXP. Points! /
+  GLIGAR gained 1068 EXP. Points! /
+  ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 63/278 
+    foe: KANGASKHAN lv57 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 12 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 6 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 63/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv57 146/146 
+    party 6: GOLBAT lv66 193/193 
+    last text: ELITE FOUR ANDREW is about to use GRANBULL. / Will DEBUG change POKéMON?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:25:39Z took 4.48s
+$ fight 2 | fight 2 | fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  Foe GRANBULL fainted! /
+  POLIWRATH gained 1105 EXP. Points! /
+  GLIGAR gained 1105 EXP. Points! /
+  GLIGAR grew to LV. 58! /
+  ELITE FOUR ANDREW is about to use URSARING. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 2
+  POLIWRATH used SURF!
+  Foe URSARING used EARTHQUAKE!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 33/278 , foe: URSARING lv59 HP bar 8/48 
+> fight 2
+  ELITE FOUR ANDREW used FULL RESTORE!
+  Foe URSARING’s FULL RESTORE restored health!
+  POLIWRATH used SURF!
+  -> menu; you POLIWRATH 33/278 , foe: URSARING lv59 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 33/278 
+    foe: URSARING lv59 HP bar 6/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 9 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 6 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 33/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv58 148/148 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_AndrewsRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:25:42Z took 1.82s
+$ fight 2 | text 60 | state
+> fight 2
+  POLIWRATH used SURF!
+  Foe URSARING fainted! /
+  POLIWRATH gained 1194 EXP. Points! /
+  GLIGAR gained 1194 EXP. Points! /
+  Player defeated ELITE FOUR ANDREW! /
+  Hah! Beaten fair and square!
+  DEBUG got ¥5900 for winning! /
+  -> battle over; a script is running (use text): Hah! Beaten fair and square!
+> text 60
+  "Hah! Beaten fair and square!"
+  "That was a plain, honest win. The best kind there is. / One more stands before the CHAMPION. Her room is dark. / Mind your step."
+  -> free to move
+> state
+  frame 3497344  overworld
+  map JohtoLeague_AndrewsRoom (44.88)  x 6 y 6  money 18880
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 86  hp 33/278      ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 73/209      THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 125/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 58  hp 148/148   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[JohtoLeague_AndrewsRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T04:25:54Z took 9.34s
+$ use FULL_RESTORE POLIWRATH | travel 6 2 | frames 100 | lead GLIGAR | goto 6 6 | press A | text 60 | wait battle-menu 1500 | fight 4 | switch POLIWRATH | fight 3 | fight 3 | b
+> use FULL_RESTORE POLIWRATH
+  chose party member 1: POLIWRATH lv86
+  -> now POLIWRATH 278/278
+> travel 6 2
+  went through (walking UP): now in JohtoLeague_KarensRoom (6,12)
+> frames 100
+  frame=3499085
+> lead GLIGAR
+  party now: GLIGAR, PILOSWINE, AMPHAROS, URSARING, POLIWRATH, GOLBAT
+> goto 6 6
+  at (6,6)
+> press A
+  frame=3499826
+> text 60
+  "I am KAREN of the ELITE FOUR. / You’re DEBUG? The CHAMPION who lost everything? / How amusing. / I love dark-type POKéMON. I find their wild, tough image appealing. / And they are so strong. / Think you can take them? Just try to entertain me. Let’s go."
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3501960
+> fight 4
+  GLIGAR used SCREECH!
+  Foe UMBREON’s DEFENSE harshly fell!
+  Foe UMBREON used CONFUSE RAY!
+  GLIGAR became confused!
+  What will GLIGAR do?
+  -> menu; you GLIGAR 148/148 , foe: UMBREON lv57 HP bar 48/48 
+> switch POLIWRATH
+  UMBREON♂
+  GLIGAR, that’s enough! Come back!
+  Go! POLIWRATH!
+  POLIWRATH♀
+  Foe UMBREON used FAINT ATTACK!
+  It’s not very effective…
+  -> menu; out now: POLIWRATH 269/278
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe UMBREON used CONFUSE RAY!
+  POLIWRATH became confused!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 269/278 , foe: UMBREON lv57 HP bar 16/48 
+> fight 3
+  POLIWRATH is confused!
+  It hurt itself in its confusion!
+  Foe UMBREON used MOONLIGHT!
+  Foe UMBREON regained health!
+  Foe UMBREON’s LEFTOVERS restored its HP a little!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 247/278 , foe: UMBREON lv57 HP bar 43/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 247/278 
+    foe: UMBREON lv57 HP bar 43/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 5 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: GLIGAR lv58 148/148 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: POLIWRATH lv86 247/278 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:25:58Z took 2.74s
+$ fight 3 | fight 3 | b
+> fight 3
+  POLIWRATH snapped out of confusion!
+  POLIWRATH used STRENGTH!
+  A critical hit!
+  Foe UMBREON fainted! /
+  GLIGAR gained 1804 EXP. Points! /
+  POLIWRATH gained 601 EXP. Points! /
+  ELITE FOUR KAREN is about to use HOUNDOOM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe HOUNDOOM used FLAMETHROWER!
+  It’s not very effective…
+  -> menu; you POLIWRATH 219/278 , foe: HOUNDOOM lv60 HP bar 13/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 219/278 
+    foe: HOUNDOOM lv60 HP bar 13/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 8 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 3 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: GLIGAR lv58 148/148 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: POLIWRATH lv86 219/278 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:26:02Z took 2.82s
+$ fight 2 | fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe HOUNDOOM fainted! /
+  GLIGAR gained 1311 EXP. Points! /
+  POLIWRATH gained 1311 EXP. Points! /
+  ELITE FOUR KAREN is about to use MURKROW. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> fight 2
+  POLIWRATH used SURF!
+  Foe MURKROW fainted! /
+  GLIGAR gained 664 EXP. Points! /
+  POLIWRATH gained 664 EXP. Points! /
+  ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 219/278 
+    foe: MURKROW lv58 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 6 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 3 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: GLIGAR lv58 148/148 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: POLIWRATH lv86 219/278 
+    party 6: GOLBAT lv66 193/193 
+    last text: ELITE FOUR KAREN is about to use GENGAR. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:26:05Z took 1.61s
+$ fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  Foe GENGAR fainted! /
+  GLIGAR gained 1159 EXP. Points! /
+  POLIWRATH gained 1159 EXP. Points! /
+  ELITE FOUR KAREN is about to use TYRANITAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 219/278 
+    foe: GENGAR lv57 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 5 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 3 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: GLIGAR lv58 148/148 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: POLIWRATH lv86 219/278 
+    party 6: GOLBAT lv66 193/193 
+    last text: ELITE FOUR KAREN is about to use TYRANITAR. / Will DEBUG change POKéMON?
+[JohtoLeague_KarensRoom (6,6) facing UP; battle]
+
+### 2026-12-23T04:26:10Z took 3.82s
+$ fight 2 | text 60 | state
+> fight 2
+  POLIWRATH used SURF!
+  It’s super effective!
+  Foe TYRANITAR fainted! /
+  GLIGAR gained 1377 EXP. Points! /
+  POLIWRATH gained 1377 EXP. Points! /
+  Player defeated ELITE FOUR KAREN! /
+  Well, aren’t you good. I like that in a TRAINER.
+  DEBUG got ¥6000 for winning! /
+  -> battle over; a script is running (use text): Well, aren’t you good. I like that in a TRAINER.
+> text 60
+  "Well, aren’t you good. I like that in a TRAINER."
+  "Strong POKéMON. Weak POKéMON. That is only how people see them. / A skilled TRAINER wins with the ones they care for. / You have done it with two teams. Go on. The CHAMPION is waiting."
+  -> free to move
+> state
+  frame 3518038  overworld
+  map JohtoLeague_KarensRoom (44.89)  x 6 y 6  money 24880
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    GLIGAR       lv 58  hp 148/148   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 73/209      THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 125/192     REST, SLASH, SNORE, THRASH
+    POLIWRATH    lv 86  hp 202/278     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[JohtoLeague_KarensRoom (6,6) facing UP; free to move]
+
+### 2026-12-23T04:26:19Z took 4.01s
+$ lead POLIWRATH | travel 6 2 | frames 100 | text 60 | text 60 | wait battle-menu 1500 | fight 3 | b
+> lead POLIWRATH
+  party now: POLIWRATH, PILOSWINE, AMPHAROS, URSARING, GLIGAR, GOLBAT
+> travel 6 2
+  went through a door or stairs: now in JohtoLeague_ChampionsRoom (6,9)
+> frames 100
+  frame=3519177
+> text 60
+  "SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the strongest team there is! / As the CHAMPION, I’ll prove it!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> text 60
+  "SILVER: …So you made it, DEBUG. / I told you I’d become the strongest TRAINER there is. / I beat the ELITE FOUR while you were still crawling through that cave. / I stopped stealing. I stopped shouting at my POKéMON. Losing to you taught me that much. / But I never stopped wanting to win. / I went as far as HOENN for this one. Every POKéMON here is the strongest I could find. / This is the strongest team there is! / As the CHAMPION, I’ll prove it!"
+  -> a menu or scene opened (look at a shot)
+> wait battle-menu 1500
+  battle-menu at frame 3521813
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe SNEASEL used SLASH!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 184/278 , foe: SNEASEL lv59 HP bar 6/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 184/278 
+    foe: SNEASEL lv59 HP bar 6/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 11 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 184/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv58 148/148 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:22Z took 1.30s
+$ fight 4 | b
+> fight 4
+  CHAMPION SILVER used FULL RESTORE!
+  Foe SNEASEL’s FULL RESTORE restored health!
+  POLIWRATH used WATERFALL!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 184/278 , foe: SNEASEL lv59 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 184/278 
+    foe: SNEASEL lv59 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 10 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 184/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv58 148/148 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:24Z took 1.13s
+$ fight 4 | b
+> fight 4
+  POLIWRATH used WATERFALL!
+  Foe SNEASEL fainted! /
+  POLIWRATH gained 834 EXP. Points! /
+  GLIGAR gained 834 EXP. Points! /
+  CHAMPION SILVER is about to use MAGNETON. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 184/278 
+    foe: SNEASEL lv59 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 4 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 184/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv58 148/148 
+    party 6: GOLBAT lv66 193/193 
+    last text: CHAMPION SILVER is about to use MAGNETON. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:27Z took 1.63s
+$ fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  Foe MAGNETON fainted! /
+  POLIWRATH gained 1051 EXP. Points! /
+  GLIGAR gained 1051 EXP. Points! /
+  CHAMPION SILVER is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 184/278 
+    foe: MAGNETON lv61 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 2 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 184/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv58 148/148 
+    party 6: GOLBAT lv66 193/193 
+    last text: CHAMPION SILVER is about to use ALAKAZAM. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:31Z took 1.68s
+$ fight 3 | b
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe ALAKAZAM used CALM MIND!
+  Foe ALAKAZAM’s SP. ATK rose!
+  Foe ALAKAZAM’s SP. DEF rose!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 184/278 , foe: ALAKAZAM lv61 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 184/278 
+    foe: ALAKAZAM lv61 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 3 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 1 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 184/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv58 148/148 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:33Z took 1.38s
+$ fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  Foe ALAKAZAM fainted! /
+  POLIWRATH gained 1215 EXP. Points! /
+  GLIGAR gained 1215 EXP. Points! /
+  GLIGAR grew to LV. 59! /
+  CHAMPION SILVER is about to use CROBAT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 184/278 
+    foe: ALAKAZAM lv61 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 6 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 1 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 184/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: CHAMPION SILVER is about to use CROBAT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:37Z took 1.61s
+$ fight 1 | b
+> fight 1
+  Foe CROBAT used AERIAL ACE!
+  It’s super effective!
+  POLIWRATH used ICE BEAM!
+  It’s super effective!
+  What will POLIWRATH do?
+  -> menu; you POLIWRATH 142/278 , foe: CROBAT lv60 HP bar 1/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 142/278 
+    foe: CROBAT lv60 HP bar 1/48 
+      move 1: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 1 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 9 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 142/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:40Z took 1.46s
+$ fight 4 | b
+> fight 4
+  Foe CROBAT used AERIAL ACE!
+  It’s super effective!
+  POLIWRATH used WATERFALL!
+  Foe CROBAT fainted! /
+  POLIWRATH gained 1311 EXP. Points! /
+  GLIGAR gained 1311 EXP. Points! /
+  CHAMPION SILVER is about to use GENGAR. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 102/278 
+    foe: CROBAT lv60 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 2 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 1 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 8 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 102/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: CHAMPION SILVER is about to use GENGAR. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:44Z took 1.60s
+$ fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  Foe GENGAR fainted! /
+  POLIWRATH gained 1240 EXP. Points! /
+  GLIGAR gained 1240 EXP. Points! /
+  CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+  -> a question (use the next POKeMON / switch?): `switch NAME` for YES, or fight for NO
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 102/278 
+    foe: GENGAR lv61 HP bar 0/48 
+      move 1: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 1 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 1 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 8 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 102/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv59 151/151 
+    party 6: GOLBAT lv66 193/193 
+    last text: CHAMPION SILVER is about to use SWAMPERT. / Will DEBUG change POKéMON?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:26:53Z took 2.50s
+$ switch GLIGAR | fight 4 | b
+> switch GLIGAR
+  GENGAR♂
+  POLIWRATH, good! Come back!
+  Go! GLIGAR!
+  GLIGAR♂
+  CHAMPION SILVER sent out SWAMPERT!
+  SWAMPERT♂
+  -> menu; out now: GLIGAR 151/151
+> fight 4
+  GLIGAR used SCREECH!
+  Foe SWAMPERT’s DEFENSE harshly fell!
+  Foe SWAMPERT used ICE BEAM!
+  It’s super effective!
+  GLIGAR fainted! /
+  -> another screen is open. If it is the party screen (your POKeMON fainted): `switch N` sends out party member N (1-6). Otherwise look at a shot and use presses
+> b
+  TRAINER battle; battle (another screen: party, bag, summary)
+    you: GLIGAR lv59 hp 0/151 
+    foe: SWAMPERT lv63 HP bar 48/48 
+      move 1: QUICK_ATTACK NORMAL pp 30 power 40 accuracy 100  An almost invisibly fast attack that is certain to strike first.
+      move 2: FAINT_ATTACK DARK pp 20 power 60 accuracy -  The user draws up close to the foe disarmingly, then hits without fail.
+      move 3: SLASH NORMAL pp 20 power 70 accuracy 100  The foe is slashed with claws, etc. It has a high critical-hit ratio.
+      move 4: SCREECH NORMAL pp 38 power - accuracy 85  An ear-splitting screech is emitted to sharply reduce the foe’s DEFENSE.
+    party 1: GLIGAR lv59 0/151 FNT
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: POLIWRATH lv86 102/278 
+    party 6: GOLBAT lv66 193/193 
+    last text: 
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
+

@@ -166,6 +166,10 @@ Prior knowledge of this game's story: nothing
 - Bag: 8 Hyper Potions, 4 Revives, 4 Awakenings, 1 Ether, 7 Poke Balls, 1 Great Ball, TM01/13/23/30/45/47, HM01/03/04/09.
 - Would do next: the radio says TEAM ROCKET has taken over the RADIO TOWER in GOLDENROD CITY -> go there. Consider TM13 Ice Beam on Gyarados (over Dragon Rage). Train Sudowoodo and Weepinbell.
 
+## Part 13 (from 157 min; training up to 25 min; stop at 217, 8th badge, 3 losses to one foe, or red flag)
+- [157m] Disclosure: I once ran `tail` on these notes (only `play` is allowed); no other effect.
+- Plan: exec's Golbat/Nidoking/Muk are weak to Psychic, Mightyena/Houndoom to Fighting/Water. So lead HYPNO, keep MUSCLE/GYARADOS for the Darks. Shop + short training first.
+
 ## Part 12 (from 142 min; stop at 192, next badge, 3 losses to one foe, or red flag)
 - [142-143m] Mahogany -> Goldenrod on foot (radio clue). TM13 Ice Beam on Gyarados over Dragon Rage; Exp. Share to Weepinbell.
 - [144m] Radio Tower: fake DIRECTOR on 5F (executive) -> real one is in the UNDERGROUND WAREHOUSE at the far end of the Underground; got BASEMENT KEY. Locked door is at (13,9) in the Underground.
