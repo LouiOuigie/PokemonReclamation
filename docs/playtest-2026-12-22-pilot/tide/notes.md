@@ -51,3 +51,12 @@ Next would do (only if supervisor allows another try): train to ~56+ across team
 - 68-76 min: grind with Surf+Waterfall: Poliwrath79, Golbat63, Ampharos62, Ursaring61, Piloswine60. Run 3 started.
 - 76-79 min (run 3): beat WILL, DORI, ANDREW. LOSS #2 in a row to KAREN (items exhausted; Umbreon Moonlight/Toxic). One more = stop.
 - 84-89 min (run 4): BEAT WILL, DORI, ANDREW and KAREN (Tyranitar in her team this time; finished Gengar with sandstorm + Surf). LOSS #1 to CHAMPION SILVER (Sneasel59, Magneton61, Alakazam61, ...). Poliwrath85ish.
+- 89-93 min (run 5): beat all four; LOSS #2 to SILVER (Swampert63; Poliwrath entered too worn). 
+- 93-96 min (run 6): **WON THE LEAGUE** (beat SILVER: Sneasel59, Magneton61, Alakazam61, Crobat60, Gengar61, Swampert63). Gligar SCREECH then Poliwrath finished Swampert.
+
+## Where the game stands (end of Part 3)
+CHAMPION. Hall of Fame screen showing ("Welcome to the HALL OF FAME!") at 96 min; it had shown SAVING just before. Stopped there (goal reached).
+Party: Poliwrath86 (the carry: Surf/Ice Beam/Strength/Waterfall), Golbat66 (Dori's grass types), Ursaring64 (caught this part; Slash/Thrash/Rest vs Psychic/Dark), Ampharos64 (vs Will's Xatu/Slowking, Gengar), Piloswine62, Gligar59 (Screech opener vs Umbreon/Swampert; holds Exp.Share).
+BOX1: Typhlosion53, Piloswine50, Pidgeot51 (untouched), plus Tangela47 (deposited for Ursaring).
+Money 31180. Bag: Revive x4, Full Heal x2, Awakening x1, Poke Ball x7.
+Next: watch credits/after-game; nothing required. If continuing: see what OAK/Silver unlock.

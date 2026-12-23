@@ -35020,3 +35020,148 @@ $ switch GLIGAR | fight 4 | b
     last text: 
 [JohtoLeague_ChampionsRoom (6,9) facing UP; battle (another screen: party, bag, summary)]
 
+### 2026-12-23T04:26:57Z took 2.20s
+$ switch 5 | fight 3 | b
+> switch 5
+  SWAMPERT♂
+  Go! POLIWRATH!
+  POLIWRATH♀
+  -> menu; out now: POLIWRATH 102/278
+> fight 3
+  POLIWRATH used STRENGTH!
+  Foe SWAMPERT used EARTHQUAKE!
+  Foe SWAMPERT’s LEFTOVERS restored its HP a little!
+  -> menu; you POLIWRATH 57/278 , foe: SWAMPERT lv63 HP bar 12/48 
+> b
+  TRAINER battle; battle
+    you: POLIWRATH lv86 hp 57/278 
+    foe: SWAMPERT lv63 HP bar 12/48 
+      move 1: ICE_BEAM ICE pp 5 power 95 accuracy 100  The foe is struck with an icy beam. It may freeze the foe solid.
+      move 2: SURF (HM03) WATER pp 1 power 95 accuracy 100  A big wave crashes down on the foe. Can also be used for crossing water.
+      move 3: STRENGTH (HM04) NORMAL pp 0 power 80 accuracy 100  The foe is slugged at maximum power. Can also be used to move boulders.
+      move 4: WATERFALL (HM07) WATER pp 8 power 80 accuracy 100  A powerful charge attack. It can also be used to climb a waterfall.
+    party 1: POLIWRATH lv86 57/278 
+    party 2: PILOSWINE lv62 213/213 
+    party 3: AMPHAROS lv64 73/209 SLP
+    party 4: URSARING lv64 125/192 
+    party 5: GLIGAR lv59 0/151 FNT
+    party 6: GOLBAT lv66 193/193 
+    last text: What will POLIWRATH do?
+[JohtoLeague_ChampionsRoom (6,9) facing UP; battle]
+
+### 2026-12-23T04:27:02Z took 1.57s
+$ fight 2 | b
+> fight 2
+  POLIWRATH used SURF!
+  Foe SWAMPERT fainted! /
+  POLIWRATH gained 2835 EXP. Points! /
+  Player defeated CHAMPION SILVER! /
+  …With all of this, I still lost…
+  DEBUG got ¥6300 for winning! /
+  -> battle over; a script is running (use text): SILVER: …Hmph. / The strongest POKéMON I could find, and you beat them with ones you raised from nothing. / …Maybe that’s the difference. / Maybe that
+> b
+  not in a battle
+[JohtoLeague_ChampionsRoom (6,9) facing UP; script or conversation running (use text)]
+
+### 2026-12-23T04:27:06Z took 1.63s
+$ text 60 | shot | look
+> text 60
+  "SILVER: …Hmph. / The strongest POKéMON I could find, and you beat them with ones you raised from nothing. / …Maybe that’s the difference. / Maybe that’s what I still don’t have."
+  "OAK: DEBUG!"
+  "OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!"
+  -> still busy and the text has not changed: a menu or choice is probably open (look at a shot)
+> shot
+  .reclamation/emu/tide/shots/tide-1798000026424.png
+> look
+  JohtoLeague_ChampionsRoom (6,9) facing LEFT; script or conversation running (use text)
+        0         1   
+        01234567890123
+     0 +#############+
+     1 +######.######+
+     2 +######D######+
+     3 +.............+
+     4 +.............+
+     5 +.............+
+     6 +.............+
+     7 +.............+
+     8 +.....NN......+
+     9 +......@......+
+    10 +.............+
+    11 +.............+
+    12 +.............+
+    13 +#...........#+
+    14 +#####...#####+
+    15 +#####...#####+
+    16 +#####...#####+
+    17 +#####...#####+
+    18 +#####...#####+
+  legend: @ you  . floor  , tall grass  = ice (you slide until something stops you)  # solid  ~ water  N person/object  D door/warp  S sign  P PC  v<>^ ledge  + map edge you can cross
+  people/objects:
+    (6, 8) SILVER
+    (5, 8) PROF_OAK
+  doors/warps: (6,19)->JOHTO_LEAGUE_KARENS_ROOM; (6,2)->JOHTO_LEAGUE_HALL_OF_FAME
+  text: OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!
+[JohtoLeague_ChampionsRoom (6,9) facing LEFT; script or conversation running (use text)]
+
+### 2026-12-23T04:27:10Z took 3.05s
+$ press A | text 60 | frames 300 | text 60 | shot | state
+> press A
+  frame=3540489
+> text 60
+  "OAK: I came the moment I heard you had reached the LEAGUE! / When I sent you to JOHTO, I only asked for your help. I never imagined this. / Robbed of everything, and here you stand, a CHAMPION again, with a team that is all your own!"
+  "OAK: And you are SILVER. PROF. ELM told me about you. / You took a POKéMON that wasn’t yours. Then you trained hard enough to sit in this room. / Both of those are true. Don’t forget either of them."
+  "SILVER: …I know. / DEBUG. I’ll keep training. Next time, this seat stays mine."
+  "OAK: DEBUG! Come with me!"
+  "OAK: Er-hem! Congratulations, DEBUG! / You know this floor. The POKéMON HALL OF FAME. / Your first team is recorded here. Whoever holds those POKéMON now cannot take that away. / Today your new team joins them. / DEBUG! You have worked hard to become the CHAMPION a second time! / Your POKéMON will be recorded in the HALL OF FAME!"
+  -> still talking after 60 presses; `text` again
+> frames 300
+  frame=3543189
+> text 60
+  "OAK: Er-hem! Congratulations, DEBUG! / You know this floor. The POKéMON HALL OF FAME. / Your first team is recorded here. Whoever holds those POKéMON now cannot take that away. / Today your new team joins them. / DEBUG! You have worked hard to become the CHAMPION a second time! / Your POKéMON will be recorded in the HALL OF FAME!"
+  -> a menu or scene opened (look at a shot)
+> shot
+  .reclamation/emu/tide/shots/tide-1798000030652.png
+> state
+  frame 3544051  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_HallOfFame (44.91)  x 5 y 4  money 31180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 86  hp 278/278     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 209/209     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 192/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 59  hp 151/151   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:27:14Z took 1.16s
+$ frames 1200 | shot | state
+> frames 1200
+  frame=3545251
+> shot
+  .reclamation/emu/tide/shots/tide-1798000034888.png
+> state
+  frame 3545253  not in the overworld (menu, battle or script screen)
+  map JohtoLeague_HallOfFame (44.91)  x 5 y 4  money 31180
+  badges: Kanto [1, 2, 3, 4, 5, 6, 7, 8]  Johto [1, 2, 3, 4, 5, 6, 7, 8]
+  party (6):
+    POLIWRATH    lv 86  hp 278/278     ICE_BEAM, SURF (HM03), STRENGTH (HM04), WATERFALL (HM07)
+    PILOSWINE    lv 62  hp 213/213     ENDURE, TAKE_DOWN, MIST, BLIZZARD
+    AMPHAROS     lv 64  hp 209/209     THUNDER_WAVE, THUNDER, THUNDER_PUNCH, LIGHT_SCREEN
+    URSARING     lv 64  hp 192/192     REST, SLASH, SNORE, THRASH
+    GLIGAR       lv 59  hp 151/151   @EXP_SHARE  QUICK_ATTACK, FAINT_ATTACK, SLASH, SCREECH
+    GOLBAT       lv 66  hp 193/193     AIR_CUTTER, SHADOW_BALL, POISON_FANG, HAZE
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+
+### 2026-12-23T04:27:22Z took 0.29s
+$ bag | shot
+> bag
+  ITEMS: AWAKENING x1, FULL_HEAL x2, REVIVE x4
+  KEY ITEMS: SQUIRTBOTTLE x1, TM_CASE x1, BERRY_POUCH x1, RED_SCALE x1, CLEAR_BELL x1, SILVER_WING x1
+  POKE BALLS: POKE_BALL x7
+  TMs: HM01 x1, HM02 x1, HM03 x1, HM04 x1, HM07 x1, HM09 x1, TM01 x1, TM23 x1
+  BERRIES: ORAN_BERRY x1
+> shot
+  .reclamation/emu/tide/shots/tide-1798000042452.png
+[JohtoLeague_HallOfFame (5,4) facing UP; a menu or scene, not the overworld (look at a shot)]
+

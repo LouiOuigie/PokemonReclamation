@@ -169,6 +169,8 @@ Prior knowledge of this game's story: nothing
 ## Part 13 (from 157 min; training up to 25 min; stop at 217, 8th badge, 3 losses to one foe, or red flag)
 - [157m] Disclosure: I once ran `tail` on these notes (only `play` is allowed); no other effect.
 - Plan: exec's Golbat/Nidoking/Muk are weak to Psychic, Mightyena/Houndoom to Fighting/Water. So lead HYPNO, keep MUSCLE/GYARADOS for the Darks. Shop + short training first.
+- [157-158m] ~1 min shopping (Dept 2F: 6 Revives, 8 Super Potions; no Hyper). No training.
+- [158-161m] BEAT the 5F executive (try 1 of 3). Got CLEAR BELL + SILVER WING. CLUES (director): Rocket up to something at TIN TOWER (Ecruteak); Lugia-like sleeper in WHIRL ISLANDS (Route 41). Fun: yes, tense. Sudowoodo sacrifice -> Fake Out trick finished Nidoking.
 
 ## Part 12 (from 142 min; stop at 192, next badge, 3 losses to one foe, or red flag)
 - [142-143m] Mahogany -> Goldenrod on foot (radio clue). TM13 Ice Beam on Gyarados over Dragon Rage; Exp. Share to Weepinbell.

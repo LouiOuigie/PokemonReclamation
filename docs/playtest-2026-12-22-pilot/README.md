@@ -100,8 +100,9 @@ One save on `6d1c11ca`, from a new game. Blind until Mt. Moon; from there with t
 | 4 | Thunder Badge from Lt. Surge, second try | Wartortle 29, Kadabra 19, Diglett 19, Spearow 10 | 16 | 2 (Gary on the S.S. Anne; Surge), each won on the next try | `river/end-4/` |
 | 5 | Rainbow Badge from Erika, first try | Wartortle 33, Kadabra 25, Fearow 21, Diglett 20, Rattata 4, Pidgey 3 | 17 | 0 | `river/end-5/` |
 | 6 | Rocket Hideout, Pokemon Tower, Snorlax caught; Soul Badge from Koga, second try | Blastoise 38, Kadabra 34, Snorlax 31, Fearow 26, Diglett 21, Rattata 4 | 20 | 1 (Koga) | `river/end-6/` |
+| 7 | Safari Zone tried and left; Silph Co, Gary and Giovanni; Marsh Badge from Sabrina, first try | Blastoise 41, Kadabra 37, Snorlax 31, Fearow 26, Diglett 21, Rattata 4 | 12 | 0 | `river/end-7/` |
 
-Paused after stage 6 from 03:43 to 04:15 UTC to keep the long journey near its 10% share; stage 7 is running. Its notes give a route through the hideout's B2F arrow maze, which it called the dull part and solved mostly by trial and error; the route-finder cannot plan over arrow tiles.
+Paused after stage 6 from 03:43 to 04:15 UTC to keep the long journey near its 10% share; paused again after stage 7 at 04:27, because the account is near its usage limit. In stage 7 nothing it heard pointed it to Saffron or Silph Co; it went from memory of FireRed. Dull: the Safari Zone's raised ground, where the route-finder also failed. Its notes give a route through the hideout's B2F arrow maze, which it called the dull part and solved mostly by trial and error; the route-finder cannot plan over arrow tiles.
 
 The three Mt. Moon map layouts are identical to stock FireRed.
 
@@ -118,7 +119,8 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
 | `juniper` | `icepath`, blind, same words as `sorrel` -> next new town | Out of ideas in Ice Path 1F after 13 min, 0 losses |
 | `spruce` | Same | Out of ideas in Ice Path 1F after 14 min, 0 losses |
 | `tide` | `blackthorn`, route-finder, must build its own six -> eighth badge | Rising Badge in 14 min, 1 loss to Clair, won the rematch: Ampharos 52, Poliwrath 50 (supplied), Golbat 49, Gligar 47, Swinub 47, Tangela 46 (caught). `tide/end/` |
-| `tide`, second part | The same six -> the League | Beat Gold on the second try, then three losses in a row to Will, the first of the Elite Four, in 24 min; the last with one Pokemon left and Espeon at 34 of 48 bar units. Ampharos 57, Poliwrath 52, Piloswine 51, Golbat 51, Gligar 49, Tangela 47; money 0. `tide/end-3/`. Continues as a planned experiment: up to 25 min of its own preparation, at most three more tries at Will |
+| `tide`, second part | The same six -> the League | Beat Gold on the second try, then three losses in a row to Will, the first of the Elite Four, in 24 min; the last with one Pokemon left and Espeon at 34 of 48 bar units. Ampharos 57, Poliwrath 52, Piloswine 51, Golbat 51, Gligar 49, Tangela 47; money 0. `tide/end-3/`. Continued below |
+| `tide`, third part | A planned experiment, a fresh player: its own preparation, then the League | **Won the Johto League on its sixth run**, beating Champion Silver (Sneasel 59, Magneton 61, Alakazam 61, Crobat 60, Gengar 61, Swampert 63). Lost to Karen twice, Andrew once and Silver twice on the way; beat Will all six times. Poliwrath 86, Golbat 66, Ursaring 64 (caught in Victory Road), Ampharos 64, Piloswine 62, Gligar 59; Poliwrath and Ampharos were supplied. The game's clock read 15:56, from Blackthorn. `tide/champion/` |
 | `wren` | Hive Badge save, now with the route-finder and a fresh player -> next badge | Three losses in a row to Whitney in 18 min, the last with her Miltank at about half HP. Quilava 26, Weepinbell 22, Drowzee 19, Makuhita 18 (traded in the Department Store), Togepi 5. `wren/end-6/`. Continues with its own plan, at most three more tries |
 | `wren`, second part | Trained in the Goldenrod Underground, Route 35 and National Park, 15 Super Potions -> Whitney | Three more losses in 10 min; her Miltank survived the first with 1 of 48 bar units. Quilava 27, Makuhita 23, Weepinbell 22, Drowzee 19, Togepi 5; money 0. `wren/end-8/`. Now allowed up to 25 min to train or change its team |
 | `wren`, third part | Up to 25 min to train or change its team -> Whitney, then the next badge | Trained for 2 min, Makuhita evolved at 24, beat Whitney on the first new try; Fog Badge from Morty on the second try. 13 min. Hariyama 31, Quilava 30, Sudowoodo 28, Weepinbell 22, Drowzee 20, Togepi 5. `wren/end-9/`. Continues |
@@ -169,6 +171,21 @@ Chosen by the supervisor under Louie's standing instruction. Fresh runs use `a12
   - So the trio was the problem, not the battle. Two of the three were weak to the first Pokemon's Surf. This was its third try, so it also knew Lapras by then.
 - **`linden` noticed the hesitation without being told:** "LAPRAS looked over at DEBUG..." and no attack, several times in its second battle. It called this the best moment and wanted to know whether something it does causes it.
 - Typhlosion and Sudowoodo are both weak to Lapras's Surf, so this trio is a poor match for Max's first Pokemon. `maple`'s trio (Ampharos, Gyarados, Piloswine) won on its third try.
+- **Correction to every time in this file: "active min" is not a person's playing time.** It is how long the player program ran, and the emulator runs many times faster than a real console. The game's own clock (`supervisor-tools/playtime.log`, which agrees with the frame counter within half an hour) reads:
+
+  | Save | "Active min" shown | Game's own clock |
+  |---|---|---|
+  | `river/end-7`, New Game to six Kanto badges | 108 | 9:31 |
+  | `wren/end-13`, Summons to seven Johto badges and the Radio Tower's last boss | 157 | 11:36 |
+  | `tide/champion`, Blackthorn to Champion | 96 | 15:56 |
+  | `sedge/end-2`, Blackthorn to Dori | 47 | 5:24 |
+  | `cedar`, stopped at the shutters | 24 | 1:45 |
+  | `yarrow/end`, Radio Tower to the Director | 26 | 2:01 |
+  | `alder`, Ice Path | 18 | 0:50 |
+  | `linden/end-3`, three battles with Max | 28 | 0:21 |
+
+  The minutes still say how the testing effort was shared out. They must not be read as how long a part of the game takes.
+- **So `tide`'s "16 min" of preparation was about 3.5 hours of play**, and it trained twice more: its training commands add up to 8.4 of its 16 hours. The League win shows it can be done with a team mostly caught in Johto, not that it is comfortable.
 - `tide` met the League with a team of levels 47-57 against Will's 54-57.
 - `sedge`, with a quite different team, met the same step: levels 46-53 against Will's 54-57 and Dori's 55. It called the jump steep. Both teams started from the supplied Blackthorn save, so this says little yet about a team raised through all of Johto; `wren` and `laurel` can show that.
 - `sedge` reported that losing "takes all your money". It does not: a loss costs 120 times the highest level (`ComputeWhiteOutMoneyLoss`), and its first cost 6,360 of 50,236. It then spent 32,800 on healing, and later 12,000, and had nothing left after its fourth loss.

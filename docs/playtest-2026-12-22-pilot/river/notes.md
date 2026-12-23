@@ -100,3 +100,16 @@ Saw: a Rocket's line on B2F says the boss talked of seeing ghosts with the SILPH
 - Bag: Super Potion x13, Revive x5, Full Heal x4, Awakening x3, Moon Stone, Poke Ball x1; TM06/09/19/34/39, HM01, HM05; Poke Flute, Silph Scope, Lift Key, Old Rod, Bicycle.
 - Next (no clue heard yet; FireRed memory): Safari Zone in Fuchsia (HM03 Surf, Gold Teeth for the Warden -> HM04 Strength); then Saffron (guards want a drink from Celadon Dept Store roof; Silph Co, Sabrina) is the likely 6th badge.
 - Tool notes: route-finder `goto` cannot handle spin tiles and, inside the B2F maze, walked me back out; it also repeatedly claimed "a person stands in the only way" in Fuchsia Gym when a waypoint route existed. `use` in a fight works. 
+
+## Part 7
+97-100m: Fuchsia Warden (toothless, unintelligible; FireRed memory: lost teeth in Safari). Tried Safari Zone for Surf: terraces/stairs ate the time, RETIREd from START menu. Surf, Gold Teeth, Strength all still not obtained.
+101m: Went to Saffron (FireRed memory). Route 16 needs CUT on the tree at (41,11). Celadon roof drinks do NOT open the gates; guard wants TEA from old woman in Celadon Condominiums 1F (3,9).
+102-107m: Silph Co: CARD KEY on 5F (22,21), reached via pad (10,20)->9F->back, then walk right. 9F card doors. 3F: open door at (21,12) from (22,13), pad (13,14)->7F. Beat Gary (Snorlax and Fearow and Kadabra fainted; won). 7F pad (5,8)->11F, beat Giovanni, got MASTER BALL.
+108m: Saffron Gym pads from entrance: (18,20),(20,23),(8,23),(8,12),(12,4),(20,12),(20,7),(0,7) -> Sabrina. Beat Sabrina: MARSHBADGE (6th) + TM04. Blastoise Bite + Kadabra Psychic. Healed + saved. STOPPED: assignment done. No losses.
+
+### Handover (end of Part 7)
+- Saved inside Saffron City Pokemon Center. Badges 6: Boulder, Cascade, Thunder, Rainbow, Soul, Marsh. Money 35534.
+- Party: Blastoise Lv41 (Dig, Water Pulse, Bite, Withdraw; anchor), Kadabra Lv37 (Psybeam, Psychic, Recover, Flash; hardest hitter; Psychic replaced Confusion), Snorlax Lv31 (Headbutt, Yawn, Rest, Snore; bulk), Fearow Lv26 (Peck, Growl, Pursuit, Fury Attack), Diglett Lv21 (Cut user, electric immunity), Rattata Lv4 (filler, swap it).
+- Bag: Super Potion x4, Revive x3, Full Heal x3, Awakening x3, Master Ball, Poke Ball x1, Moon Stone, Fresh Water, TM04, Card Key.
+- Next (no clue heard yet; FireRed memory): Blaine on Cinnabar is 7th. Needs Surf (Safari Zone secret house, West area) and Strength (give Gold Teeth to Warden). Surf south from Pallet or Fuchsia's Route 19. Buy Super Potions first. Underlevelled: Snorlax, Fearow, Diglett.
+- Tool quirks: `goto` often reports "no way"/"person in the way" around terraces (Safari), card-key doors and warp pads; short `walk` legs work. In Safari terraces, look at shots for the stairs.
