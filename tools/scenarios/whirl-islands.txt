@@ -4,6 +4,8 @@
 # Expect: each `state` names the map the comment before it says; the last one is Route41 (12,19).
 boot
 setflag FLAG_CHEAT_REPEL
+# SABRINA's scene on B2F (whirl-islands-sabrina.txt) is over: it would stop the walk
+setvar VAR_MAP_SCENE_WHIRL_ISLANDS_B2F 1
 # 1. Route 41, below the north-west island's door -> WhirlIslands_NW (5,7)
 warp Route41 12 18
 frames 40

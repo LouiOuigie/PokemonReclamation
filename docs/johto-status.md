@@ -661,6 +661,10 @@ Its place in the story is the project owner's (2026-12-09): the Rocket hideout u
 - (Done 2026-12-22.) Crystal's rival battle in MT. MOON is LEAF's: `docs/masters-league-plan.md`, "LEAF".
 - Route 46's trainers were raised to Clair's range when Route 45 was built (2026-12-07, ADR 0004).
 - Day and night, planned for version 2.
+- (Done 2026-12-23, overnight before the freeze.)
+  - **HM07 WATERFALL** lies on the ICE PATH's second patch of ice, the way to the League needs it, and nobody said where it is. With the RISINGBADGE CLAIR now does (the agent's line), only to a player without it: `tools/tests/check_waterfall_hint.py`. The FAQ lists where every HM is in JOHTO.
+  - Four lines were cut off at the right of their box or nearly so (ROUTE 39's TRAINER TIPS, CLAIR's and JASMINE's statues, KYLE): `tools/tests/check_text_width.py` measures all of ours.
+  - `tools/tests/check_scenes.py` begins every scene of ours from every way into its map and loses every story battle: no way to be stuck was found (735 ways in, 100 battles).
 - (Reviewed 2026-12-23, playtests of issue #77; nothing changed in the game for these.)
   - **MAX's refused orders** are not too easy to miss for a person: each line stays a full second after it prints and no button skips it; with two turns a POKéMON a player sees about two from the first five, the ace refuses 80% of its turns, and MAX says "They held back. For you." The AI players skipped past them.
   - **"Previously on your quest"** after the homecoming's credits shows the hideout, because the battle there is the last event FireRed records; the save is in PALLET TOWN.

@@ -75,5 +75,6 @@ Route39_Text_FarmSign::
     .string "Enjoy Our Fresh and Tasty Milk$"
 
 Route39_Text_TrainerTips::
-    .string "TRAINER TIPS\n"
-    .string "Use HEADBUTT on trees to shake POKéMON out!$"
+    .string "TRAINER TIPS\p"
+    .string "Use HEADBUTT on trees to shake\n"
+    .string "POKéMON out!$"

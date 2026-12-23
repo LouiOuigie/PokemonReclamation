@@ -3,7 +3,8 @@ BlackthornGym_1F_Text_Statue::
     .string "LEADER: CLAIR$"
 
 BlackthornGym_1F_Text_StatueWon::
-    .string "BLACKTHORN POKéMON GYM LEADER: CLAIR\p"
+    .string "BLACKTHORN POKéMON GYM\n"
+    .string "LEADER: CLAIR\p"
     .string "WINNING TRAINERS: {PLAYER}$"
 
 BlackthornGym_1F_Text_MikeSeen::

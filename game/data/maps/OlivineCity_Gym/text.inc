@@ -22,7 +22,8 @@ OlivineCity_Gym_Text_Statue::
     .string "LEADER: JASMINE$"
 
 OlivineCity_Gym_Text_StatueWon::
-    .string "OLIVINE POKéMON GYM LEADER: JASMINE\p"
+    .string "OLIVINE POKéMON GYM\n"
+    .string "LEADER: JASMINE\p"
     .string "WINNING TRAINERS: {PLAYER}$"
 
 OlivineCity_Gym_Text_Intro::

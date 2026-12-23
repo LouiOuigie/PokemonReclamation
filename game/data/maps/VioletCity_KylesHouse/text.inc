@@ -5,6 +5,7 @@ VioletCity_KylesHouse_Text_TradedMonGrowsQuickly::
     .string "BADGE, they may disobey you.$"
 
 VioletCity_KylesHouse_Text_KylePhanpy::
-    .string "KYLE: I've got a PHANPY named TRUNKS.\p"
+    .string "KYLE: I've got a PHANPY named\n"
+    .string "TRUNKS.\p"
     .string "Someday I'd like to trade it for a\n"
     .string "BELLSPROUT, but not just yet.$"

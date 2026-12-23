@@ -139,3 +139,10 @@ DragonShrine_Text_RisingBadgeExplanation::
 DragonShrine_Text_Speechless::
     .string "………………………………$"
 
+
+DragonShrine_Text_WhereWaterfallIs::
+    .string "You don't have HM07, do you?\n"
+    .string "It was lying on the ice, on the\l"
+    .string "first floor of the ICE PATH.\p"
+    .string "You won't reach the LEAGUE without\n"
+    .string "it. Go and look!$"

@@ -71,6 +71,30 @@ Kanto opens again at the end of the main story.
 
 Still stuck? It may be a bug. [Tell us where you are](../../../../issues/new/choose).
 
+### I can't get past water, a tree, a boulder or a waterfall.
+
+You need a move from an HM, and a Johto badge to use it outside battle. The ones you had in Kanto don't count here. Every HM can be found again in Johto.
+
+**If a waterfall stops you after the eighth badge,** you probably walked past an item in the Ice Path.
+
+<details>
+<summary>Show me where they all are</summary>
+
+| Move | Where | Badge you need |
+|---|---|---|
+| Flash | Sprout Tower, Violet City: beat the Elder | Violet City |
+| Cut | Ilex Forest: find the lost Farfetch'd | Azalea Town |
+| Rock Smash | Route 36: talk to the man after you clear the odd tree | none |
+| Surf | Dance Theater, Ecruteak City: beat all five dancers, then talk to the man watching | Ecruteak City |
+| Strength | The café in Olivine City: talk to the sailor | Goldenrod City |
+| Fly | Cianwood City: talk to Chuck's wife outside the Gym after you beat him | Cianwood City |
+| Whirlpool | Given to you as part of the story in Mahogany Town | Mahogany Town |
+| Waterfall | Ice Path, first floor: the item ball on the **second** patch of ice, in the middle of the cave | Blackthorn City |
+
+You need Waterfall to reach the League.
+
+</details>
+
 ### How do the switches under Goldenrod work?
 
 The **order** matters, not just which switches are on. Most shutters open and close out of sight. The Rockets down there talk about it, so listen to them after you beat them.
@@ -93,7 +117,7 @@ On ice you slide until something stops you, so look for the rock that will stop 
 
 1. **To the big sheet of ice.** From the entrance, go right onto the first strip of ice. Slide **down, right, down**, and step off to the right. Walk right, then up as far as you can, then follow the floor back to the left. It ends at the big sheet in the northwest.
 2. **Across it.** Step on going left, then slide **up**. Work your way to the **top left** corner. From there, slide **down, right, down, right**. You stop on a short strip of floor on the east side.
-3. **The gap.** The strip is six tiles wide. Go up through the gap above its fourth tile from the left. Don't go straight east: that leads onto a second patch of ice.
+3. **The gap.** The strip is six tiles wide. Go up through the gap above its fourth tile from the left. The second patch of ice, straight to the east, isn't the way out, but the item on it is **HM07 Waterfall**. You need it later, so come back for it.
 4. **To the ladder.** Go up to the long corridor along the top of the cave. Follow it east almost to the end, come down through the gap there, and the ladder is on the right.
 
 </details>

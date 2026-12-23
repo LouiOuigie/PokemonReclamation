@@ -138,6 +138,8 @@ DragonShrine_EventScript_Passed::
 	waitbuttonpress
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox DragonShrine_Text_RisingBadgeExplanation
+	checkitem ITEM_HM07
+	call_if_eq VAR_RESULT, FALSE, DragonShrine_EventScript_ClairWhereWaterfallIs
 	closemessage
 	applymovement LOCALID_DRAGON_SHRINE_ELDER, DragonShrine_Movement_ElderWalksAway1
 	waitmovement 0
@@ -275,3 +277,8 @@ DragonShrine_Movement_ClairWalksOut::
 	walk_down
 	walk_down
 	step_end
+
+@ Only for a player who walked past HM07 in the ICE PATH: the way to the League needs it, and nobody else says where it is.
+DragonShrine_EventScript_ClairWhereWaterfallIs::
+	msgbox DragonShrine_Text_WhereWaterfallIs
+	return
