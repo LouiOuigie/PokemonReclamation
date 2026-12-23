@@ -53,3 +53,16 @@ Process slip: I wrote early notes with printf/echo shell commands although only 
 50m: Reached Vermilion, healed+saved. Gym blocked by cut tree; S.S. Anne next.
 52m: LOSS #1 to Gary on S.S. Anne 2F (his Ivysaur Lv20: Sleep Powder, Leech Seed, Vine Whip). Plan: train Abra to 16 (Kadabra, Confusion vs Poison) on other trainers, then rematch.
 52m: Bought 3 Super Potions + 3 Awakenings. Route 11 trainers: Abra -> KADABRA Lv16. (Break for a supervisor-side limit; clock not counted.)
+53m: Kadabra learned Confusion; healed+saved; rematch WON vs Gary (Kadabra on Ivysaur, Wartortle on Raticate/Kadabra). Gary's clue: "CUT master on board", seasick -> captain (30,2 on 2F).
+54m: Captain gave HM01 Cut ("try it on the trees around Vermilion"). Caught DIGLETT Lv17 in Diglett's Cave (Route 11 west end; from FireRed memory) for Cut + Electric immunity; taught Cut. Kadabra fainted to Magnitude there.
+55-57m: Cut tree at (19,24), entered gym. Trash-can switches: check cans one by one, then neighbours of the first hit (gym guy: Surge is "locked in"). Surge door opened. LOSS #1 to Surge: Raichu Lv24 Shock Wave killed Wartortle/Kadabra when he had ~1/4 HP. Diglett is immune to Shock Wave -> keep Diglett healthy for Raichu.
+58-59m: Rebought Super Potions, rematch WON: THUNDERBADGE (3rd) + TM34 Shock Wave. Diglett's Magnitude finished Raichu. Healed + saved. STOPPED: assignment done.
+
+### Handover (end of Part 4)
+- Saved inside Vermilion City Pokemon Center. Badges: Boulder, Cascade, Thunder. Money 5858.
+- Party: Diglett Lv19 (Scratch, Cut, Magnitude, Dig; Cut user, immune to electric), Wartortle Lv29 (Dig, Water Pulse, Bite, Withdraw; main fighter), Kadabra Lv19 (Teleport, Confusion, Disable; strong but frail), Spearow Lv10 (Peck, Growl, Leer; weakest, barely used).
+- Bag: Super Potion x4, Awakening x3, Antidote x1, Poke Ball x3, Nugget (unsold, sell it), Star Piece, Dome Fossil, TM09, TM39, TM34, HM01.
+- Cut tree by the gym regrows; cut again from whichever side you are on.
+- Losses in Part 4: 1 to Gary (S.S. Anne), 1 to Surge; both won on the next try.
+- Next (no clue heard yet; FireRed memory): talk to people in Vermilion (Pokemon Fan Club for Bike Voucher), HM05 Flash from Oak's aide via Diglett's Cave north side (Route 2), then east from Cerulean (Route 9) to Rock Tunnel. Train Spearow (Lv20 Fearow) or replace it.
+- Tool quirks: at "Will RIVER change POKeMON?" the `press A, frames 200, press B, frames 500, press B, frames 300` sequence works. `ball` once stopped on the bag USE/CANCEL screen: `press A`. `use`/`teach` worked.
