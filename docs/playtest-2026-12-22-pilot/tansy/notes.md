@@ -45,3 +45,4 @@ Known about this story: only the assignment text and Parts 1-2 (lost team to Roc
 - 72-73 min: 3 trainers beaten, but I pushed the middle boulder into a dead end. Puzzle moment (good). Leaving gym to reset. Plan: right boulder up, left boulder up, middle boulder right.
 - 74-75 min: puzzle solved second try. LOSS vs Chuck (1st): went in with Flaaffy fainted; Poliwrath L40 finished Typhlosion. Retry healed: Typhlosion lead, Flaaffy for Poliwrath.
 - 76-78 min: BEAT Chuck (retry). Hyper Potions on Poliwrath made it long. STORMBADGE, TM01. Next: sail back to Olivine, lighthouse.
+- 79-81 min: my mistake: sailed back without healing. Beat Swimmer Berke with Krabby alone; LOSS to a swimmer's Gyarados L34. Back in Cianwood. Heal, Flaaffy first, resail.
