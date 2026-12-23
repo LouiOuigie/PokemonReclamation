@@ -128,6 +128,21 @@ Stand on this side of it each time: below, below, above, left, above, right, bel
 
 </details>
 
+### I can't find the way out of Ilex Forest.
+
+After you bring the Farfetch'd home and learn Cut, cut the small tree by the shrine. The way out is the gate in the **top left** corner of the forest. It leads to Route 34 and Goldenrod City.
+
+<details>
+<summary>Show me the way</summary>
+
+1. From the shrine, go left to the edge of the forest, then up to the pond.
+2. Go right along the bottom of the pond and up its right side, into the tall grass.
+3. Go right across the forest until the path turns up, then follow it to the very top.
+4. Go left along the top, then down where the path turns.
+5. Go left through the grass above the pond to the gate.
+
+</details>
+
 ### I'm lost in Mt. Mortar.
 
 To get through to Mahogany Town, you need only a small part of the cave. The rest is worth exploring later, with REPELs.
